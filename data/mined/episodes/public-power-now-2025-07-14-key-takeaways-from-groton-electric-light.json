@@ -1,0 +1,332 @@
+{
+  "episode_id": "public-power-now-2025-07-14-key-takeaways-from-groton-electric-light",
+  "one_liner": "Retired Groton Electric Light manager Kevin Kelly says a simple two-part rate with a tenfold peak price moved more than 10% of evening load, at no running cost, where demand response programs had not paid for themselves.",
+  "summary": "Kevin Kelly ran Groton Electric Light Department, a municipal utility in Massachusetts, and helped the American Public Power Association write a case study on its time-of-use rate. He explains the rate from the cost side. A utility's costs change by the hour, so its rates should too. In New England, twelve monthly transmission peaks and one annual capacity peak can drive about 25% of his budget, and 90% of those peaks fell between 4 and 8 p.m. A first attempt to match rates to costs exactly was too complicated to explain, so he used two periods: a long cheap one and a four-hour expensive one. His reading of past programs told him the peak price has to be more than six times the off-peak price to change behavior, and he chose ten. The rate began at 4 and 40 cents per kWh for generation and is now 5 and 50 cents. The distribution charge stays flat, so the full bill shows a smaller ratio, and a milder version applies in the four winter months. Hourly meters made this possible. Before that, the utility tried demand response for ten years; it shed about 2 kW per installed point, but installation, maintenance and software costs ate the benefit. Kelly says the new rate moved well over 10% of evening load, and that Groton now peaks before 4 p.m. or after 8 p.m. His lessons are that it can be done, the multiplier must be large, and the utility must keep it simple and communicate constantly. The interview comes from the association's own podcast, and no outside check of the results is offered.",
+  "why_it_matters": "It gives one utility's working design and reasoning: aim one short, steep peak price at the few hours that set transmission and capacity charges. The load shift is Kelly's own report without a stated control group or bill impact, and Groton's load now sometimes peaks after 8 p.m., so part of the peak moved rather than vanished.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "storage-flexibility",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Kevin Kelly",
+      "role": "Former manager, retired",
+      "org": "Groton Electric Light Department"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:16",
+      "title": "Two buckets instead of exact costs",
+      "summary": "Kelly drops a cost-exact design as too complicated and targets the 4 to 8 p.m. window where most peaks fall."
+    },
+    {
+      "at": "00:03:17",
+      "title": "The 4-40 rate and its winter version",
+      "summary": "Generation is priced ten times higher in the peak; distribution stays flat and winter has a lower multiplier."
+    },
+    {
+      "at": "00:05:45",
+      "title": "Meters first, then a decade of demand response",
+      "summary": "Hourly metering allowed many programs, but demand response did not cover its costs."
+    },
+    {
+      "at": "00:07:53",
+      "title": "What customers gain",
+      "summary": "Shifted load lowers generation, capacity and transmission costs without an ongoing program expense."
+    },
+    {
+      "at": "00:09:57",
+      "title": "Takeaways from the case study",
+      "summary": "It can be done, the multiplier must be large, and the rate must be simple enough for office staff to explain."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In New England, twelve transmission peaks and one capacity peak a year can drive about 25% of Groton's budget, so the utility aimed its rate at those 13 peaks.",
+      "kind": "mechanism",
+      "speaker": "Kevin Kelly",
+      "at": "00:02:17",
+      "quote": "our 12 transmission and one capacity peak can drive about 25% of our budget",
+      "concepts": [
+        "Coincident Peak",
+        "Time-of-Use Rate",
+        "Network Service Peak Load",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Groton's recent history before the new rate, 90% of its monthly and annual peaks fell between 4 p.m. and 8 p.m.",
+      "kind": "number",
+      "speaker": "Kevin Kelly",
+      "at": "00:02:17",
+      "quote": "those peaks were between 4 p.m. and 8 p.m.",
+      "concepts": [
+        "Peak Demand",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kelly concludes from past programs he studied that a time-of-use rate changes behavior only if the peak price is more than six times the off-peak price; Groton chose a round multiplier of ten.",
+      "kind": "mechanism",
+      "speaker": "Kevin Kelly",
+      "at": "00:02:17",
+      "quote": "the multiplier really has to be greater than six",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Groton's rate started at 4 cents for 20 hours a day and 40 cents from 4 to 8 p.m., and by 2025 was 5 and 50 cents, for the generation part of the bill only and for eight months of the year.",
+      "kind": "number",
+      "speaker": "Kevin Kelly",
+      "at": "00:03:17",
+      "quote": "the rate was four cents 20 hours a day",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Supply Charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because Groton's distribution charge is flat, the total price customers see in the peak is less than ten times the off-peak price.",
+      "kind": "fact",
+      "speaker": "Kevin Kelly",
+      "at": "00:03:17",
+      "quote": "the total rate isn't a 10 multiplier, just the generation portion of the bill",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Delivery Charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Groton's first attempt to make rates equal costs was too complicated to explain to anyone, and Kelly says each step toward accuracy adds complexity that keeps customers from responding.",
+      "kind": "mechanism",
+      "speaker": "Kevin Kelly",
+      "at": "00:11:02",
+      "quote": "every step you make to make them more accurate actually makes the rates more complicated",
+      "concepts": [
+        "Rate Design",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response programs at Groton between 2010 and 2020 shed about 2 kW per installed point, but installation, maintenance and software costs meant they did not pay for themselves.",
+      "kind": "fact",
+      "speaker": "Kevin Kelly",
+      "at": "00:06:47",
+      "quote": "they do not yield enough benefits to cover their costs",
+      "concepts": [
+        "Demand Response",
+        "Direct Load Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kelly says Groton's time-of-use rate has moved well over 10% of evening load into off-peak hours, saving on generation, capacity and transmission without ongoing program costs.",
+      "kind": "number",
+      "speaker": "Kevin Kelly",
+      "at": "00:07:53",
+      "quote": "we've shifted well over 10% of our evening load into the off-peak hours",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Groton's substation load used to peak between 5 and 7 p.m.; it now typically peaks from 3 to 4 p.m. and sometimes from 8 to 9 p.m., where the rebound after the peak period can set the monthly peak.",
+      "kind": "fact",
+      "speaker": "Kevin Kelly",
+      "at": "00:12:07",
+      "quote": "Sometimes that after eight o'clock peak is actually the peak for the month",
+      "concepts": [
+        "Peak Demand",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Late modernization helped Groton: still reading meters by hand in 2003, it had no recent drive-by system to write off and went straight to a two-way network with hourly data on all customers.",
+      "kind": "fact",
+      "speaker": "Kevin Kelly",
+      "at": "00:05:45",
+      "quote": "We didn't have to worry about depreciating that",
+      "concepts": [
+        "Advanced Metering Infrastructure"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kelly says strong and repeated communication keeps customers from being upset by time-of-use rates, though there are always a couple of complainers.",
+      "kind": "opinion",
+      "speaker": "Kevin Kelly",
+      "at": "00:04:25",
+      "quote": "If you communicate aggressively, you can do this",
+      "concepts": [
+        "Time-of-Use Rate"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of monthly and annual peaks falling between 4 and 8 p.m., before the new rate",
+      "value": "90",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Groton, Massachusetts",
+      "speaker": "Kevin Kelly",
+      "at": "00:02:17"
+    },
+    {
+      "metric": "Share of utility budget driven by 12 transmission peaks and one capacity peak",
+      "value": "about 25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "New England",
+      "speaker": "Kevin Kelly",
+      "at": "00:02:17"
+    },
+    {
+      "metric": "Peak to off-peak multiplier needed to change behavior, Kelly's reading of past programs",
+      "value": "greater than 6",
+      "unit": "ratio",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Kevin Kelly",
+      "at": "00:02:17"
+    },
+    {
+      "metric": "Peak to off-peak multiplier chosen, generation portion",
+      "value": "10",
+      "unit": "ratio",
+      "as_of": "2025",
+      "region": "Groton, Massachusetts",
+      "speaker": "Kevin Kelly",
+      "at": "00:02:17"
+    },
+    {
+      "metric": "Generation rate at launch, off-peak and peak",
+      "value": "4 and 40",
+      "unit": "cents",
+      "as_of": "2021",
+      "region": "Groton, Massachusetts",
+      "speaker": "Kevin Kelly",
+      "at": "00:03:17"
+    },
+    {
+      "metric": "Generation rate now, off-peak and peak",
+      "value": "5 and 50",
+      "unit": "cents",
+      "as_of": "2025-07",
+      "region": "Groton, Massachusetts",
+      "speaker": "Kevin Kelly",
+      "at": "00:03:17"
+    },
+    {
+      "metric": "Evening load shifted to off-peak hours",
+      "value": "well over 10",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Groton, Massachusetts",
+      "speaker": "Kevin Kelly",
+      "at": "00:07:53"
+    },
+    {
+      "metric": "Load shed per installed demand response point",
+      "value": "2",
+      "unit": "kW",
+      "as_of": "2020",
+      "region": "Groton, Massachusetts",
+      "speaker": "Kevin Kelly",
+      "at": "00:06:47"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Aim the price at the billing peaks",
+      "explanation": "Find the few hours that set transmission and capacity charges, see when they usually fall, and put one short, steep price there. Everything else can stay cheap and simple.",
+      "speaker": "Kevin Kelly",
+      "at": "00:02:17"
+    },
+    {
+      "name": "Simple enough for the front office",
+      "explanation": "A rate works only if customers understand it, and they learn it from office staff. If staff cannot explain it, added accuracy lowers the response instead of raising it.",
+      "speaker": "Kevin Kelly",
+      "at": "00:11:02"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether customers will accept time-of-use rates",
+      "position": "It can be done; with heavy communication customers accept the rate and, in his words, love it.",
+      "against": "Peer utility managers in New England who expected upset customers",
+      "speaker": "Kevin Kelly",
+      "at": "00:09:57"
+    },
+    {
+      "topic": "Demand response or rate design",
+      "position": "Rate design brings savings without an ongoing program cost, while device programs did not cover theirs.",
+      "against": "The common use of demand response programs, including Groton's own from 2010 to 2020",
+      "speaker": "Kevin Kelly",
+      "at": "00:06:47"
+    }
+  ],
+  "concepts": [
+    "Public Power Utility",
+    "Coincident Peak",
+    "Time-of-Use Rate",
+    "Network Service Peak Load",
+    "Peak Demand",
+    "Rate Design",
+    "Supply Charge",
+    "Delivery Charge",
+    "Demand Response",
+    "Direct Load Control",
+    "Load Flexibility",
+    "Advanced Metering Infrastructure"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Groton Electric Light Department",
+      "kind": "company"
+    },
+    {
+      "name": "American Public Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Kevin Kelly",
+      "kind": "person"
+    },
+    {
+      "name": "Paul Ciampoli",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Groton Electric Light Department time-of-use rate design case study",
+      "author": "American Public Power Association",
+      "at": "00:00:09"
+    }
+  ],
+  "open_questions": [
+    "How much did the average Groton bill change after the time-of-use rate?",
+    "As more customers shift, will a new peak after 8 p.m. grow large enough to need a different price window?",
+    "How much of the load shift lasts in the winter months, when the multiplier is lower?",
+    "Would the same design hold for a large investor-owned utility without a board and office staff so close to customers?"
+  ]
+}

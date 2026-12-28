@@ -1,0 +1,603 @@
+{
+  "episode_id": "npm-interconnections-2025-11-04-npm-interconnections-us-episode-171-onsite",
+  "one_liner": "Panelists selling or buying onsite power say data center demand has moved in about a year from one-to-three-year bridge power to generation for the life of the site, but split on gas, solar and how far out to build.",
+  "summary": "This is a recorded panel from NPM's distributed generation forum in New York on October 23, 2025, moderated by Ike Emehelu of Akin. Charlie Daum of Generate Capital says customers asked a year ago for bridge power of one to three years, then five to seven, and now for the life of the data center. Kevin Imboden of EdgeConneX says his company first built its own gas supply in Ireland because the grid was closed to it, and now does so almost everywhere for speed. Hannan Happi of Exowatt, which sells solar heat storage, argues that time to power has overtaken cost and even reliability, that campuses belong in deserts, and that solar with batteries is already cheaper than new gas or nuclear. Imboden politely disagrees on location: remote sites suit AI training, but he expects inference to grow, and inference needs low latency near metro areas. He also expects most of his sites to run on gas for the foreseeable future. Duncan Campbell of Scale Microgrids says the work now resembles running a utility, that batteries will be at every site, and that plants should be dispatchable so they keep value if a grid connection arrives. On whether this is a bubble, Imboden expects consolidation, not collapse. Campbell argues that single loads above 1 GW have never been normal grid customers, though his count came from ChatGPT. On finance, Daum looks for a reputable developer with a letter of intent from a creditworthy tenant for ten or more years, and Imboden says the problem is the sheer amount of money. Everyone on stage earns from this demand, and nobody presents the case for waiting for the grid.",
+  "why_it_matters": "It shows what buyers and builders of onsite power were asking for in late 2025: permanent plants, gas first with batteries, and a creditworthy tenant as the test of a real project. The useful disagreement is between a data center owner who needs metro locations and round-the-clock gas, and a solar storage vendor who wants campuses moved to land with cheap sun.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "project-finance-development",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Kevin Imboden",
+      "role": "Global Director of Competitive Intelligence",
+      "org": "EdgeConneX"
+    },
+    {
+      "name": "Charlie Daum",
+      "role": "VP of Development and Origination",
+      "org": "Generate Capital"
+    },
+    {
+      "name": "Duncan Campbell",
+      "role": "VP of Data Center Solutions",
+      "org": "Scale Microgrids"
+    },
+    {
+      "name": "Hannan Happi",
+      "role": "CEO and Co-Founder",
+      "org": "Exowatt"
+    },
+    {
+      "name": "Ike Emehelu",
+      "role": "Partner, Projects & Energy Transition Group (moderator)",
+      "org": "Akin"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:29",
+      "title": "From bridge power to permanent power",
+      "summary": "Requests moved within a year from a one-to-three-year gap to generation for the life of the data center."
+    },
+    {
+      "at": "00:06:48",
+      "title": "A different job for distributed generation",
+      "summary": "Developers used to answer programs and tariffs; now they must run real power systems that keep chips on."
+    },
+    {
+      "at": "00:07:50",
+      "title": "Stranded assets and where to build",
+      "summary": "Happi favors deserts, Imboden favors metro outskirts for inference, Campbell favors dispatchable plants with later uses."
+    },
+    {
+      "at": "00:14:27",
+      "title": "Which technology",
+      "summary": "Exowatt's one-cent goal, solar and batteries against gas and nuclear, and gas as the main choice for EdgeConneX."
+    },
+    {
+      "at": "00:22:09",
+      "title": "Constraints",
+      "summary": "Land, equipment, gas supply, air permits, labor and community consent."
+    },
+    {
+      "at": "00:27:02",
+      "title": "Is it a bubble",
+      "summary": "Consolidation is expected in the middle and lower tiers; gigawatt loads may never have been normal for the grid."
+    },
+    {
+      "at": "00:34:27",
+      "title": "What makes a project investable",
+      "summary": "A reputable developer, a creditworthy tenant and a term of ten years or more; demand has been pre-leasing sites."
+    },
+    {
+      "at": "00:39:28",
+      "title": "Community opposition and jobs",
+      "summary": "Data centers bring few jobs and local costs; the panel suggests manufacturing, training and better communication."
+    },
+    {
+      "at": "00:43:46",
+      "title": "Taxes, financing and closing views",
+      "summary": "State and local tax breaks matter more than federal credits here, and the volume of capital needed is the hard part."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Within about a year, data center requests for onsite power moved from bridging a one-to-three-year wait for utility service, to five to seven years, to running behind the meter for the life of the site.",
+      "kind": "fact",
+      "speaker": "Charlie Daum",
+      "at": "00:03:29",
+      "quote": "now it's just can we run behind the meter generation for the life of the data center",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EdgeConneX first built its own gas infrastructure in Ireland, where Imboden says data centers take about 30% of grid power and new grid connections were no longer allowed; it now builds onsite supply almost all the time.",
+      "kind": "fact",
+      "speaker": "Kevin Imboden",
+      "at": "00:04:33",
+      "quote": "it's not a question of if we're gonna do it, it's how often we're gonna do it",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Happi says some data center customers have relaxed their demand for five or six nines of reliability because time to power matters more in the AI race. He sells a competing power product and names no customer.",
+      "kind": "opinion",
+      "speaker": "Hannan Happi",
+      "at": "00:05:37",
+      "quote": "data centers are famous for asking for five or six nines of reliability for power. Now that's starting to become less and less of a thing",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Distributed generation for data centers is a different business from the past 10 to 15 years: developers used to fit projects to programs and tariffs, and now have to operate power systems that keep the load on, more like a utility.",
+      "kind": "opinion",
+      "speaker": "Duncan Campbell",
+      "at": "00:07:50",
+      "quote": "This is a lot more about operating real power systems that keep the lights on. It looks much more like being a utility",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Remote campuses carry more re-leasing risk because they would serve only AI training. Imboden expects inference to grow, and early signs are that it needs latency of a few milliseconds, which keeps sites near metro areas.",
+      "kind": "mechanism",
+      "speaker": "Kevin Imboden",
+      "at": "00:12:21",
+      "quote": "AI inference workloads are gonna look more like more typical cloud workloads where there is a latency issue",
+      "concepts": [
+        "AI Inference Workload",
+        "AI Training Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EdgeConneX is comfortable building gas plants for its campuses because it often signs 15-year leases for a whole campus with one very highly rated tenant, which removes much of the offtake risk.",
+      "kind": "mechanism",
+      "speaker": "Kevin Imboden",
+      "at": "00:12:21",
+      "quote": "A lot of times we're signing 15-year leases for an entire campus with a triple A rated company",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Hyperscale Data Center",
+        "Stranded Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An onsite plant avoids being stranded if it is dispatchable: when a grid connection arrives it can act as backup, run when market prices justify it and sell ancillary services, while a baseload-only plant costing more than grid power has no such value.",
+      "kind": "mechanism",
+      "speaker": "Duncan Campbell",
+      "at": "00:14:27",
+      "quote": "if your plant is highly dispatchable, can be backup, can economically participate in the grid",
+      "concepts": [
+        "Stranded Cost",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Exowatt aims to sell electricity at one cent per kWh from a factory-built module that gathers sunlight with a lens and stores it as heat in bricks. This is a company goal that depends on making the units in very large numbers.",
+      "kind": "opinion",
+      "speaker": "Hannan Happi",
+      "at": "00:14:27",
+      "quote": "goal to be able to generate electricity at one cent per kilowatt-hour",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Happi puts new gas turbine power at 7 to 12 cents per kWh, the best nuclear projections at 12 to 14 cents, and solar with batteries, using Chinese equipment, at 6 to 8 cents even for 24-hour onsite supply. He sells solar storage and cites no source.",
+      "kind": "number",
+      "speaker": "Hannan Happi",
+      "at": "00:20:08",
+      "quote": "Nuclear's best projections are starting at 12, 14 cents a kilowatt-hour",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Small Modular Reactor",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "EdgeConneX expects most of its sites to run on natural gas for the foreseeable future, with solar as an add-on and nuclear as wait-and-see, because some customers need round-the-clock power.",
+      "kind": "forecast",
+      "speaker": "Kevin Imboden",
+      "at": "00:19:05",
+      "quote": "overwhelmingly, we're looking at the majority of our sites still to be powered by gas",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries will be at every type of data center site, on-grid or off-grid, because they respond to load swings far faster than gas generators, which are heavy spinning machines. Campbell's company builds solar, battery and gas systems.",
+      "kind": "mechanism",
+      "speaker": "Duncan Campbell",
+      "at": "00:21:09",
+      "quote": "The ability to so rapidly respond to uh adjustments in load at the site and harmonize that with production of gas generators",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Computational Load",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In October 2025 a buyer calling a turbine or engine vendor could expect equipment no earlier than about the first quarter of 2028, before adding time for the gas line and air permits.",
+      "kind": "number",
+      "speaker": "Charlie Daum",
+      "at": "00:22:09",
+      "quote": "if you call a turbine vendor or an engine vendor today, Q128 is about the earliest you're gonna be able to get equipment",
+      "concepts": [
+        "Combustion Turbine",
+        "Reciprocating Internal Combustion Engine",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Imboden says that five years ago a large data center lease was 5 MW. Daum says people now talk casually about 1,500 MW at one site, when 100 MW was a huge power project 20 years ago.",
+      "kind": "number",
+      "speaker": "Kevin Imboden",
+      "at": "00:25:59",
+      "quote": "five years ago a large lease was five megawatts",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Campbell says only something like 40 single loads of 1 GW or more are grid-connected worldwide, all aluminum smelters with captive power or special curtailment deals, so gigawatt data centers bringing their own power is normal. He took the count from ChatGPT and said it might be slightly wrong.",
+      "kind": "opinion",
+      "speaker": "Duncan Campbell",
+      "at": "00:31:22",
+      "quote": "how many one gigawatt plus point source loads there are connected to the grid on Earth, it's something like 40",
+      "concepts": [
+        "Large Load Interconnection",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Emehelu cites a Bloom Energy report in which the share of data center operators wanting onsite generation rose from 13% to 38% in six months. Bloom sells onsite fuel cells, so this is a vendor's figure.",
+      "kind": "number",
+      "speaker": "Ike Emehelu",
+      "at": "00:34:27",
+      "quote": "the share of data center operators that demand on demand on-site generation move from 13% to 38% in six months",
+      "concepts": [
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Generate Capital's simplest test of a de-risked onsite power project is a reputable data center developer holding a letter of intent with a creditworthy tenant for ten or more years; then it will fund development.",
+      "kind": "opinion",
+      "speaker": "Charlie Daum",
+      "at": "00:34:27",
+      "quote": "a reputable data center developer owner operator that has an LOI with a credit worthy tenant for ten plus years",
+      "concepts": [
+        "Project Finance",
+        "Speculative Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Speculative building has been covered by demand so far: EdgeConneX projects begun without a tenant were pre-leased long before completion, and customers ask for four or five times what it can deliver.",
+      "kind": "fact",
+      "speaker": "Kevin Imboden",
+      "at": "00:38:26",
+      "quote": "if you have power on a reasonable timeline, someone takes it",
+      "concepts": [
+        "Powered Land",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Communities resist data centers because the buildings use land and water, bring few permanent jobs and are seen as raising power prices, while tax revenue is the main local gain. Happi suggests pairing them with factories.",
+      "kind": "opinion",
+      "speaker": "Hannan Happi",
+      "at": "00:40:29",
+      "quote": "they don't really create any jobs",
+      "concepts": [
+        "Data Center",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State and local tax breaks matter more to data center siting than federal energy credits: more than half of US states offer property or sales tax relief that Imboden says can save tens or hundreds of millions of dollars over an asset's life.",
+      "kind": "fact",
+      "speaker": "Kevin Imboden",
+      "at": "00:43:46",
+      "quote": "over half the states in the US have different uh state level tax incentives for data center development",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Imboden says the financing problem for data centers is volume, not credit quality: a development now takes six to eight banks, and as many again to refinance once it is operating.",
+      "kind": "fact",
+      "speaker": "Kevin Imboden",
+      "at": "00:47:09",
+      "quote": "any development we do now takes six to eight banks",
+      "concepts": [
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Daum wants developers to bring utilities into onsite projects early, because the assets are useful for a long time and could be blended into the grid to the benefit of ratepayers; he also says utilities do not move fast.",
+      "kind": "opinion",
+      "speaker": "Charlie Daum",
+      "at": "00:50:20",
+      "quote": "I'd love to see earlier folks like you and us co-opt the utilities, and the utilities want to be co-opted",
+      "concepts": [
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data center share of grid power",
+      "value": "about 30",
+      "unit": "percent",
+      "as_of": "2025-10",
+      "region": "Ireland",
+      "speaker": "Kevin Imboden",
+      "at": "00:04:33"
+    },
+    {
+      "metric": "EdgeConneX operational capacity",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2025-10",
+      "region": "Global",
+      "speaker": "Kevin Imboden",
+      "at": "00:01:09"
+    },
+    {
+      "metric": "Earliest delivery for a new turbine or engine order",
+      "value": "Q1 2028",
+      "unit": "quarter",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Charlie Daum",
+      "at": "00:22:09"
+    },
+    {
+      "metric": "Power cost from natural gas turbines, vendor estimate",
+      "value": "7 to 12",
+      "unit": "cents/kWh",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Hannan Happi",
+      "at": "00:20:08"
+    },
+    {
+      "metric": "Best projected cost of new nuclear, vendor estimate",
+      "value": "12 to 14",
+      "unit": "cents/kWh",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Hannan Happi",
+      "at": "00:20:08"
+    },
+    {
+      "metric": "Cost of solar with batteries using Chinese equipment, vendor estimate",
+      "value": "6 to 8",
+      "unit": "cents/kWh",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Hannan Happi",
+      "at": "00:20:08"
+    },
+    {
+      "metric": "New power needed, figure repeated from an earlier session",
+      "value": "7.5",
+      "unit": "GW/month",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Hannan Happi",
+      "at": "00:17:59"
+    },
+    {
+      "metric": "Campus lease term EdgeConneX often signs with a top-rated tenant",
+      "value": "15",
+      "unit": "years",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Kevin Imboden",
+      "at": "00:12:21"
+    },
+    {
+      "metric": "Data center operators wanting onsite generation, Bloom Energy report",
+      "value": "from 13 to 38 in six months",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Ike Emehelu",
+      "at": "00:34:27"
+    },
+    {
+      "metric": "Capital per GW of data center capacity, including compute",
+      "value": "40 to 50",
+      "unit": "$ billion/GW",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Unclear speaker",
+      "at": "00:47:09"
+    },
+    {
+      "metric": "Cost to build a data center",
+      "value": "10 to 12, 14 at the very high end",
+      "unit": "$ million/MW",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Kevin Imboden",
+      "at": "00:48:10"
+    },
+    {
+      "metric": "Banks needed to finance one development",
+      "value": "6 to 8",
+      "unit": "banks",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Kevin Imboden",
+      "at": "00:47:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Design the plant for its second life",
+      "explanation": "Assume the grid will arrive one day. A plant that can become backup, a peaker or an ancillary service provider keeps earning; one built only for constant output is stranded once grid power is cheaper.",
+      "speaker": "Duncan Campbell",
+      "at": "00:14:27"
+    },
+    {
+      "name": "Credit first, megawatts second",
+      "explanation": "To tell real demand from speculation, start with the tenant: a creditworthy user signed for ten or more years means the site will be built, and the power plant can be underwritten on that.",
+      "speaker": "Charlie Daum",
+      "at": "00:34:27"
+    },
+    {
+      "name": "What is normal for a gigawatt load",
+      "explanation": "Before assuming the grid will return to serving any load, look at who already uses a gigawatt at one point. If those users bring their own supply or agree to curtail, onsite power is the rule and not a stopgap.",
+      "speaker": "Duncan Campbell",
+      "at": "00:31:22"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Exowatt aims to reach a production run rate of at least a million units within three to five years.",
+      "speaker": "Hannan Happi",
+      "at": "00:16:54",
+      "quote": "our goal is to get to a production run rate of at least a million units in the next three to five years",
+      "deadline": "2030-10"
+    },
+    {
+      "text": "Mergers and some failures will thin out mid-sized and small data center and AI companies over the next few years, leaving a handful of players.",
+      "speaker": "Kevin Imboden",
+      "at": "00:29:05",
+      "quote": "over the next few years you're gonna see this gigantic uh compression in the mid-sector and the low sector, lots of MA",
+      "deadline": null
+    },
+    {
+      "text": "EdgeConneX expects to be probably four to five times its current size of about 1 GW over the next few years, based on its project volume.",
+      "speaker": "Kevin Imboden",
+      "at": "00:01:09",
+      "quote": "We're expecting to be probably four to five times that size based on our current project volume",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Where to build large data centers",
+      "position": "Build on the outskirts of metro areas, because inference will need low latency and a remote training-only campus is harder to re-lease.",
+      "against": "Hannan Happi, who wants campuses in deserts with cheap land and strong sun, away from communities",
+      "speaker": "Kevin Imboden",
+      "at": "00:11:16"
+    },
+    {
+      "topic": "Gas or renewables for onsite power",
+      "position": "Gas is not the answer to everything; solar, wind and batteries are quicker to deploy and cheaper, and nuclear is a false hope on cost.",
+      "against": "The industry's rush to buy gas generators, including Imboden's plan to power most sites with gas",
+      "speaker": "Hannan Happi",
+      "at": "00:49:16"
+    },
+    {
+      "topic": "Whether onsite power for data centers is a passing phase",
+      "position": "Gigawatt single-site loads were never ordinary grid customers, so onsite supply should be expected to persist.",
+      "against": "The view that the grid will catch up in a few years and distributed generation will lose the market",
+      "speaker": "Duncan Campbell",
+      "at": "00:31:22"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Off-Grid Data Center",
+    "Speed to Power",
+    "Stranded Cost",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Computational Load",
+    "Battery Energy Storage System",
+    "Long-Duration Energy Storage",
+    "Levelized Cost of Energy",
+    "Small Modular Reactor",
+    "Combustion Turbine",
+    "Reciprocating Internal Combustion Engine",
+    "Large Load Interconnection",
+    "Load Growth",
+    "Project Finance",
+    "Speculative Load",
+    "Powered Land",
+    "Energy Affordability"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "New Project Media",
+      "kind": "company"
+    },
+    {
+      "name": "EdgeConneX",
+      "kind": "company"
+    },
+    {
+      "name": "Generate Capital",
+      "kind": "company"
+    },
+    {
+      "name": "Scale Microgrids",
+      "kind": "company"
+    },
+    {
+      "name": "Exowatt",
+      "kind": "company"
+    },
+    {
+      "name": "Bloom Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Kevin Imboden",
+      "kind": "person"
+    },
+    {
+      "name": "Charlie Daum",
+      "kind": "person"
+    },
+    {
+      "name": "Duncan Campbell",
+      "kind": "person"
+    },
+    {
+      "name": "Hannan Happi",
+      "kind": "person"
+    },
+    {
+      "name": "Ike Emehelu",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Bloom Energy report on data center operators' demand for onsite generation",
+      "author": "Bloom Energy",
+      "at": "00:34:27"
+    }
+  ],
+  "open_questions": [
+    "What reliability do hyperscalers now put in onsite power contracts, given Happi's claim that the usual nines are being relaxed?",
+    "Who carries the risk when an onsite plant misses its reliability target and the equipment warranty does not cover it?",
+    "What does a gas and battery plant for a gigawatt campus cost per kWh against grid supply once a connection arrives?",
+    "How many existing loads above 1 GW are there, and how do they really get their power?",
+    "Will AI inference pull campuses back toward metro areas, or will training sites in remote areas find new tenants?"
+  ]
+}

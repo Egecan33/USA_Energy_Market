@@ -1,0 +1,688 @@
+{
+  "episode_id": "energy-capital-2025-10-02-nrg-s-gigawatt-vpp-in-texas",
+  "one_liner": "NRG's Travis Kavulla argues that Texas retail competition can turn thermostats into a hedge against peak prices, but that winter risk and unfair transmission charges need public action.",
+  "summary": "Doug Lewin interviews Travis Kavulla, NRG's vice president of regulatory affairs and a former Montana commissioner, before a live audience at the SPEER workshop. Kavulla starts from incentives. Most Texans pay a flat rate, so when the spot price rises above it, their retailer earns more by paying them to use less. Smart meter data and automated devices now make that practical, and retailers compete on what they can automate in a home. He sees demand flexibility as the low-hanging fruit while turbines and labor are scarce. NRG has put a one-gigawatt virtual power plant with Renew Home at the center of its retail offer and reached 150 MW in 2025, helped by Vivint staff who install the devices. He supports ERCOT's NPRR 1296, which would pay retailers when residential customers cut use in the tightest hours. It is capped at 500 MW and would offset part of the cost of hardware that is stranded when a customer switches supplier. He admits it would somewhat erode the scarcity prices that generators rely on, and NRG owns generation too. Two problems lie beyond the market, in his view. An energy-only market gives little reason to invest against a rare winter storm, although electric-heat homes used about twice their hot-day demand during Uri. And cost recovery rewards utilities for spending capital, while the four coincident peak method lets large customers avoid transmission costs, leaving residential customers with a third of the energy use and half of the transmission cost. He would start by widening the allocation, perhaps to twelve monthly peaks. His employer sells to residential customers and could gain from several of these changes.",
+  "why_it_matters": "It explains why a competitive retailer has its own reason to pay for demand reduction, and where that reason stops: devices leave with the customer, and rare winter events do not repay private capital. It also ties the review of four coincident peak charges under Senate Bill 6 to household bills, with figures that come from NRG and need checking against ERCOT and PUC data.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "storage-flexibility",
+    "regional-markets",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Travis Kavulla",
+      "role": "Vice President of Regulatory Affairs",
+      "org": "NRG Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:35",
+      "title": "When a retailer wants you to use less",
+      "summary": "Spot prices above the flat rate reverse the retailer's incentive, and smart meters plus automation make it possible to act."
+    },
+    {
+      "at": "00:10:54",
+      "title": "Flexibility while supply is constrained",
+      "summary": "With turbines and labor scarce, demand flexibility is the nearest resource, and residential load is less tapped than industrial."
+    },
+    {
+      "at": "00:16:36",
+      "title": "Load factor and fixed costs",
+      "summary": "Using more energy without adding to the peak spreads fixed costs and lowers the rate."
+    },
+    {
+      "at": "00:19:00",
+      "title": "NRG's virtual power plant",
+      "summary": "The one-gigawatt goal, 150 MW reached in 2025, and a free smart home package as the way in."
+    },
+    {
+      "at": "00:27:46",
+      "title": "ERCOT's residential demand response proposal",
+      "summary": "NPRR 1296 would pay retailers for residential reductions in peak net load hours, and NRG breaks with other generators to support it."
+    },
+    {
+      "at": "00:33:34",
+      "title": "Efficiency programs and winter heating",
+      "summary": "Utility programs should work through retailers, but rare winter storms may need public money."
+    },
+    {
+      "at": "00:46:50",
+      "title": "Why utilities prefer capital",
+      "summary": "Cost-of-service rules and trackers reward spending; a multi-year budget would restore trade-offs."
+    },
+    {
+      "at": "00:51:17",
+      "title": "Reforming four coincident peak charges",
+      "summary": "Large customers can avoid transmission costs that shift to residential customers, and the PUC has been told to review it."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A Texas retailer selling at a flat rate wants customers to use more until the spot price rises above that rate; then each unit sold loses money, and paying the customer to use less becomes worthwhile for both.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:04:50",
+      "quote": "my cost is actually exceeding the amount of revenue I’ll collect from you",
+      "concepts": [
+        "Retail Electric Provider",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas has overcome the metering barrier to demand response: Smart Meter Texas is a central store of smart meter data that lets retailers settle customers' bills on short intervals.",
+      "kind": "fact",
+      "speaker": "Travis Kavulla",
+      "at": "00:04:50",
+      "quote": "Smart Meter Texas retains and compiles a central repository of all smart meter data",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Interval Settlement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas retailers now compete on which devices they can put into a home and automate, not only on price, which Kavulla says is seen almost nowhere else in the United States.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:04:50",
+      "quote": "on what kind of cool things they can get into your home and automate",
+      "concepts": [
+        "Retail Choice",
+        "Retail Electric Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because turbines, batteries and labor are in short supply, demand flexibility is the easiest resource to obtain until new generation catches up with Texas load growth.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:12:53",
+      "quote": "the low hanging fruit really is then demand flexibility in the meantime",
+      "concepts": [
+        "Load Flexibility",
+        "Load Growth",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NRG can bring three gas plants online over the next couple of years because it had long been paying for a place in a turbine maker's production line.",
+      "kind": "fact",
+      "speaker": "Travis Kavulla",
+      "at": "00:12:53",
+      "quote": "we were paying for a place in line with one of the major turbine manufacturers for a good long while before that",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Combustion Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas retailers mostly do not pass time-varying prices to households. They automate the response themselves and share the savings through a rebate or a lower rate.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:15:54",
+      "quote": "they will take on the onus of automating sources of demand flexibility and try to capture that incentive",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Retail Electric Provider",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A power grid's fixed costs are divided by the energy that flows through it to give the rate, so using more energy without triggering new fixed costs lowers the price per kilowatt-hour.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:18:17",
+      "quote": "you take the total dollars of fixed costs and you divide it by how much throughput there is on the system",
+      "concepts": [
+        "Load Factor",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NRG's virtual power plant in Texas reached 150 MW in 2025 toward a one-gigawatt goal for 2035, several times what the company had expected for that year.",
+      "kind": "number",
+      "speaker": "Travis Kavulla",
+      "at": "00:20:16",
+      "quote": "This year we hit 150 megawatts of the goal, which is a ramp up several times our original expectations",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A thermostat program needs installers as well as devices: NRG relies on Vivint staff to fit them in homes, because equipment that is only mailed out often stays in the box.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:20:16",
+      "quote": "being able to actually ensure that from the warehouse to people’s homes, you have this installation taking place",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Smart thermostats can in some ways hedge residential air conditioning demand better than a peaker plant, a battery or an on-peak block of power, because they match its shape and need less capital, according to NRG.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:20:16",
+      "quote": "a much better hedge against residential consumption than any of those other things, which are much more capital intensive",
+      "concepts": [
+        "Virtual Power Plant",
+        "Hedge Ratio",
+        "Load-Serving Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NRG customers with the free smart home package open its app more than a dozen times a day on average, for the doorbell camera and not for energy use, which gives the retailer a way into the home.",
+      "kind": "number",
+      "speaker": "Travis Kavulla",
+      "at": "00:23:22",
+      "quote": "people check it on average more than a dozen times a day for the doorbell camera, but not for their energy use",
+      "concepts": [
+        "Retail Electric Provider",
+        "Customer Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's proposed NPRR 1296 would pay retailers when enrolled residential customers use less than a representative sample during peak net load hours. It is capped at 500 MW, or 9,000 MWh.",
+      "kind": "fact",
+      "speaker": "Travis Kavulla",
+      "at": "00:29:52",
+      "quote": "It’s 500 megawatts capped, or if you translate it into volumes, 9,000 megawatt hours",
+      "concepts": [
+        "Demand Response",
+        "Customer Baseline",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Retail choice weakens the case for free thermostats: if the customer moves to another provider the next year, the retailer has stranded the asset, whereas a power plant stays with its owner.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:29:52",
+      "quote": "I’ve just stranded an asset",
+      "concepts": [
+        "Retail Choice",
+        "Stranded Cost",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NRG estimates that ERCOT's residential demand response payment would probably double or triple the gross margin available for program costs and customer rebates; its study was not yet published.",
+      "kind": "forecast",
+      "speaker": "Travis Kavulla",
+      "at": "00:29:52",
+      "quote": "it would probably double or triple the gross margin available to pay for program costs and to rebate to customers",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Paying for residential demand response will somewhat erode the ERCOT scarcity prices that signal generation investment, a cost Kavulla accepts because of rapid demand growth.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:29:52",
+      "quote": "I, to some degree, agree that it will have a somewhat erosive effect on those scarcity prices",
+      "concepts": [
+        "Scarcity Pricing",
+        "Energy-Only Market",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In utility-run efficiency programs, vendors can come to treat the utility as their customer, since it pays and can dismiss them, which works against good outcomes for households. Kavulla says he saw this outside Texas.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:35:37",
+      "quote": "end up not seeing the actual end use customer as their customer because they view the utility as their customer",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "An energy-only market rarely pays private investors to cut demand for a rare winter storm, because the event does not come back each year as summer peaks do, so heat pump programs may need public spending.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:41:20",
+      "quote": "it is difficult to get an energy-only market to make, you know, solid demand side investments to hedge against",
+      "concepts": [
+        "Energy-Only Market",
+        "Winter Peaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An NRG study of 5,000 electric-heat homes in north Texas that kept power during Winter Storm Uri found they used about twice as much electricity at the storm's height as on a 90 to 95 degree day.",
+      "kind": "number",
+      "speaker": "Travis Kavulla",
+      "at": "00:41:20",
+      "quote": "those customers were using something like two times the electricity that they would be using on like a 90, 95 degree day",
+      "concepts": [
+        "Winter Peaking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A study commissioned by ERCOT put the economic potential of heat pumps at 20,000 MW, while Texas utility efficiency programs save on the order of 10 to 20 MW, as Lewin recalls from data a couple of years old.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:37:55",
+      "quote": "20,000 megawatts of economic potential is out there from heat pumps",
+      "concepts": [
+        "Winter Peaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cost-of-service regulation pays a utility more for spending more capital and nothing extra for using existing assets well, and it gives no return on operating costs, so utilities prefer to own rather than contract.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:47:59",
+      "quote": "The more capital I spend as a utility, the more profit I make. Spend more, make more",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Averch-Johnson Effect",
+        "Rate Base"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Cost trackers remove one of the few checks on utility capital spending, the lag between spending the money and recovering it from customers.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:47:59",
+      "quote": "many commissions have cost adjustment clauses or trackers or factors that basically cause those investments to be recouped almost as quickly as they are made",
+      "concepts": [
+        "Regulatory Lag",
+        "Rate Rider",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas's four coincident peak method gives large industrial customers an incentive worth $10,000 to $20,000/MWh to shut down in four 15-minute intervals, which shifts fixed grid costs to customers who cannot respond.",
+      "kind": "number",
+      "speaker": "Travis Kavulla",
+      "at": "00:53:20",
+      "quote": "ranges between what amounts to $10,000 and $20,000 a megawatt hour that they’re able to avoid",
+      "concepts": [
+        "Four Coincident Peak",
+        "Transmission Cost Allocation",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential customers in the competitive part of Texas use about a third of the energy but pay for half of the transmission grid, according to NRG's Kavulla.",
+      "kind": "number",
+      "speaker": "Travis Kavulla",
+      "at": "00:53:20",
+      "quote": "residential customers in the competitive market in Texas use a third of the energy, but they pay for half of the transmission grid",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Cost Shifting",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Moving Texas transmission charges from four to twelve monthly peaks would widen the base and shift cost back toward large customers, while still tying charges to demand.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:54:44",
+      "quote": "maybe it’s just going from 4CP to 12CP or something",
+      "concepts": [
+        "Four Coincident Peak",
+        "Transmission Cost Allocation",
+        "Coincident Peak"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "NRG virtual power plant enrolled in Texas",
+      "value": "150",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:20:16"
+    },
+    {
+      "metric": "NRG virtual power plant goal for 2035",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:19:00"
+    },
+    {
+      "metric": "NRG customers across North America",
+      "value": "about 8",
+      "unit": "million customers",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "Travis Kavulla",
+      "at": "00:02:11"
+    },
+    {
+      "metric": "Cap on ERCOT's proposed residential demand response program",
+      "value": "500",
+      "unit": "MW",
+      "as_of": "2025-09",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:29:52"
+    },
+    {
+      "metric": "Energy volume of ERCOT's proposed residential demand response program",
+      "value": "9,000",
+      "unit": "MWh",
+      "as_of": "2025-09",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:29:52"
+    },
+    {
+      "metric": "Bitcoin mining share of ERCOT's Emergency Response Service",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2025-09",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:29:36"
+    },
+    {
+      "metric": "ERCOT system load factor",
+      "value": "about 53",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:16:36"
+    },
+    {
+      "metric": "Additional demand ERCOT projects over four to five years",
+      "value": "about 65",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:16:36"
+    },
+    {
+      "metric": "Electric-heat home use at the height of Uri relative to a 90 to 95 degree day",
+      "value": "about 2",
+      "unit": "times",
+      "as_of": "2021-02",
+      "region": "North Texas",
+      "speaker": "Travis Kavulla",
+      "at": "00:41:20"
+    },
+    {
+      "metric": "Economic potential of heat pumps in Texas",
+      "value": "20,000",
+      "unit": "MW",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:37:55"
+    },
+    {
+      "metric": "Avoidable transmission cost in four coincident peak intervals",
+      "value": "10,000 to 20,000",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:53:20"
+    },
+    {
+      "metric": "Residential share of transmission cost in the competitive market",
+      "value": "half",
+      "unit": null,
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:53:20"
+    },
+    {
+      "metric": "Rise in transmission and distribution costs over ten years",
+      "value": "about 120",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:53:20"
+    },
+    {
+      "metric": "Further transmission spending under discussion",
+      "value": "30",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:54:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Find the price where the seller's incentive flips",
+      "explanation": "A flat-rate retailer wants more sales until its cost of supply passes the retail rate, and then it wants fewer. The size of that gap is the budget for paying customers to respond.",
+      "speaker": "Travis Kavulla",
+      "at": "00:04:50"
+    },
+    {
+      "name": "The great division problem",
+      "explanation": "The rate equals fixed costs divided by throughput. Growth lowers rates when it adds energy without adding fixed cost, and raises them when it needs new capacity.",
+      "speaker": "Travis Kavulla",
+      "at": "00:18:17"
+    },
+    {
+      "name": "Power plants cannot walk away, thermostats can",
+      "explanation": "Distributed devices sit with a customer who may switch supplier, so whoever pays for them carries a stranding risk that owners of central plants do not. Support programs should cover that specific risk.",
+      "speaker": "Travis Kavulla",
+      "at": "00:29:52"
+    },
+    {
+      "name": "Match the funding to how often the event comes",
+      "explanation": "Private capital can pay for flexibility used at every summer peak. For a peak that comes once in many years, returns are too rare, so public support or direct customer investment is needed.",
+      "speaker": "Travis Kavulla",
+      "at": "00:41:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "A further $30 billion of transmission spending, now under discussion, will double ERCOT's transmission revenue requirement.",
+      "speaker": "Travis Kavulla",
+      "at": "00:54:30",
+      "quote": "spending another $30 billion in the transmission system, which will double the ERCOT transmission revenue requirement",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "ERCOT's residential demand response payment (NPRR 1296)",
+      "position": "The program is prudent while demand is growing this fast, even though it erodes scarcity prices somewhat.",
+      "against": "Other Texas power generators, who say it weakens the price signal for generation investment",
+      "speaker": "Travis Kavulla",
+      "at": "00:29:52"
+    },
+    {
+      "topic": "Who should pay for the transmission grid",
+      "position": "Letting large customers avoid costs through four coincident peak charges is unfair, especially when the grid is being expanded for them.",
+      "against": "The current four coincident peak allocation, which benefits large industrial customers",
+      "speaker": "Travis Kavulla",
+      "at": "00:55:09"
+    },
+    {
+      "topic": "Return on capital only",
+      "position": "Utilities should manage to a multi-year budget so that they weigh operating against capital spending.",
+      "against": "Cost-of-service regulation as practiced in nearly all US states",
+      "speaker": "Travis Kavulla",
+      "at": "00:47:59"
+    }
+  ],
+  "concepts": [
+    "Retail Electric Provider",
+    "Demand Response",
+    "Advanced Metering Infrastructure",
+    "Interval Settlement",
+    "Retail Choice",
+    "Load Flexibility",
+    "Load Growth",
+    "Slot Reservation Agreement",
+    "Combustion Turbine",
+    "Time-of-Use Rate",
+    "Load Factor",
+    "Rate Design",
+    "Virtual Power Plant",
+    "Hedge Ratio",
+    "Load-Serving Entity",
+    "Customer Inertia",
+    "Customer Baseline",
+    "Net Load",
+    "Stranded Cost",
+    "Scarcity Pricing",
+    "Energy-Only Market",
+    "Winter Peaking",
+    "Cost-of-Service Regulation",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Regulatory Lag",
+    "Rate Rider",
+    "Four Coincident Peak",
+    "Transmission Cost Allocation",
+    "Cost Shifting",
+    "Energy Affordability",
+    "Coincident Peak",
+    "Emergency Response Service",
+    "Multi-Year Rate Plan",
+    "Performance-Based Regulation",
+    "Aggregate Distributed Energy Resource"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Vivint",
+      "kind": "company"
+    },
+    {
+      "name": "Renew Home",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "NPRR 1296",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "CenterPoint Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Oncor Electric Delivery",
+      "kind": "company"
+    },
+    {
+      "name": "Railroad Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Energy Waste Advisory Council",
+      "kind": "organization"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Travis Kavulla",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Why is the Smart Grid So Dumb?",
+      "author": "Travis Kavulla",
+      "at": "00:03:35"
+    },
+    {
+      "kind": "book",
+      "title": "Prophets of Regulation",
+      "author": null,
+      "at": "00:10:54"
+    },
+    {
+      "kind": "other",
+      "title": "University of Chicago syllabus on utility regulation and electricity market design",
+      "author": "Travis Kavulla",
+      "at": "00:02:11"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University paper on data center flexibility and system headroom (title not given on air)",
+      "author": "Tyler Norris and colleagues",
+      "at": "00:10:54"
+    },
+    {
+      "kind": "report",
+      "title": "Texas State Auditor report on Railroad Commission inspections of critical gas facilities",
+      "author": "Texas State Auditor's Office",
+      "at": "00:37:55"
+    },
+    {
+      "kind": "report",
+      "title": "Study commissioned by ERCOT on heat pump potential, by Texas A&M",
+      "author": null,
+      "at": "00:37:55"
+    }
+  ],
+  "open_questions": [
+    "How does NRG count the 150 MW: enrolled devices, tested reductions or metered reductions in peak hours?",
+    "How far would NPRR 1296 lower ERCOT scarcity prices, and would the lost generation investment outweigh the demand reduction?",
+    "What will the PUC adopt in place of four coincident peak charges, and how much cost would move from residential to large customers?",
+    "Who should pay for replacing resistance heating in Texas homes if retailers cannot earn a return on it?"
+  ]
+}

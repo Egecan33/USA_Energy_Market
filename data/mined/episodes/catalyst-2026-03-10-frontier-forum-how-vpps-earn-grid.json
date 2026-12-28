@@ -1,0 +1,577 @@
+{
+  "episode_id": "catalyst-2026-03-10-frontier-forum-how-vpps-earn-grid",
+  "one_liner": "In a sponsored forum, EnergyHub argues that virtual power plants can already do a peaker's job; with Duke Energy it traces the remaining gap to operator trust, system integration and value set mostly in the peak hour.",
+  "summary": "This is partner content: EnergyHub sells the platform discussed and Duke Energy is its client, so no critic is in the room. Stephen Lacey hosts. The episode opens with Duke's record winter peaks, when it called almost all of its winter programs. Seth Frader-Thompson of EnergyHub says large numbers make these fleets forecastable: with about 160,000 devices, a few customers can opt out on any day without spoiling the result. Stacy Phillips of Duke adds that a program must be repeatable and reliable at scale, and wanted by customers. Duke waited until enough homes were buying batteries, and 18 months later had 45 MW. She counts a million participating customers and about 2 GW in winter and 2.5 GW in summer, already in the resource plans. Planners first ask what customers can do at peak and plan generation around that. Trust still took time: the EnergyHub thermostat program entered reserves only in about year three, after forecasts, reports and third-party audits. Frader-Thompson then presents the Huels test, which asks whether an operator could tell a virtual power plant from a conventional one, and a maturity scale from level zero, one-way switches, to level four, where the fleet also supports the distribution network. Phillips rates Duke a strong level two and prefers to judge by customer friction. In her view, one-hour events instead of three or four moved her old switches from level zero to level two. She also names the limits. In Duke's vertically integrated markets the value sits mostly in the peak hour, some of its utilities have limits on program hours, and full parity would need integration into the energy management system. She sees level four as further off; he calls it a five-year goal.",
+  "why_it_matters": "It shows how a large regulated utility actually brings customer devices into reserves: start with the meters it has, prove the forecast, shorten events, and give operators one simple tool. The commercial limit is also clear, since advanced capability earns little where system value is set by avoided cost in one peak hour. Treat the peaker equivalence as the vendor's view, because the episode gives no independent performance data.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "capacity-adequacy",
+    "utilities-finance",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Stacy Phillips",
+      "role": "Managing Director of Customer Load Management",
+      "org": "Duke Energy"
+    },
+    {
+      "name": "Seth Frader-Thompson",
+      "role": "President and co-founder",
+      "org": "EnergyHub"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Winter storms and Duke's device fleet",
+      "summary": "Back-to-back cold snaps pushed Duke to record winter peaks, and it called almost all of its winter programs."
+    },
+    {
+      "at": "00:05:42",
+      "title": "Why the resource became reliable",
+      "summary": "Scale makes output statistically forecastable, and programs must be repeatable and wanted by customers. Duke timed its battery program to customer demand."
+    },
+    {
+      "at": "00:09:44",
+      "title": "How planners and operators use it",
+      "summary": "Customer programs sit in Duke's resource plans, and new ones enter reserves only after years of proof."
+    },
+    {
+      "at": "00:12:45",
+      "title": "Old demand response versus a modern VPP",
+      "summary": "Two-way data and scale are the main differences, but Duke still runs a million mostly one-way switches and measures them with smart meters."
+    },
+    {
+      "at": "00:16:27",
+      "title": "The Huels test",
+      "summary": "EnergyHub's test asks whether an operator could tell the fleet from a power plant. Phillips says operators do not want to see a difference."
+    },
+    {
+      "at": "00:20:00",
+      "title": "Customer friction and peak-hour value",
+      "summary": "Shorter events raise trust, but Duke's system value is concentrated in the peak hour."
+    },
+    {
+      "at": "00:24:43",
+      "title": "The maturity levels",
+      "summary": "Levels run from one-way switches to fleets that serve the bulk grid, the feeder and the customer together."
+    },
+    {
+      "at": "00:26:37",
+      "title": "How far away is level four",
+      "summary": "Phillips puts Duke at a strong level two and sees level four as further off, while Frader-Thompson calls it a five-year goal."
+    },
+    {
+      "at": "00:30:43",
+      "title": "One screen for the control room",
+      "summary": "Duke built a simple dispatch tool for operators, who used it on their own in an unplanned event."
+    }
+  ],
+  "claims": [
+    {
+      "text": "During the early 2026 cold snaps that set record winter peaks at Duke Energy, the utility called almost all of its winter customer programs, which combine load control switches, smart thermostats, batteries and water heaters.",
+      "kind": "fact",
+      "speaker": "Stacy Phillips",
+      "at": "00:01:15",
+      "quote": "during those two weekends, we called almost all of our winter programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Winter Peaking",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large scale makes a virtual power plant forecastable: with about 160,000 devices in Duke's program, small numbers of customers can skip a given day while the total output stays predictable with high certainty.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:05:42",
+      "quote": "it's also so big that it's very easy to statistically forecast",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Duke Energy waited to offer a battery incentive until it judged that enough customers would be buying batteries. Its rates are below the national average, so the savings case may be weaker than elsewhere. Eighteen months later the program had 45 MW.",
+      "kind": "fact",
+      "speaker": "Stacy Phillips",
+      "at": "00:07:42",
+      "quote": "18 months later, we've got 45 megawatts of it",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response was once an emergency tool that utilities preferred not to use. EnergyHub's president says repeatable programs are now used maybe dozens of times a year and are moving toward hundreds.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:07:42",
+      "quote": "today I think maybe dozens of times per year but moving toward hundreds of times per year",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customer programs held in reserve have value even when they are not dispatched: they let a utility buy less, or avoid having a peaking unit ready to start, which lowers costs for all customers and not only participants.",
+      "kind": "mechanism",
+      "speaker": "Stacy Phillips",
+      "at": "00:07:42",
+      "quote": "their um capability being in reserves, which allows us to not have to purchase as much",
+      "concepts": [
+        "Operating Reserve",
+        "Demand Response",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Duke Energy has a million customers in its load programs, with about 2 GW available in winter and 2.5 GW in summer across its utilities, and the capability is counted in its integrated resource plans.",
+      "kind": "number",
+      "speaker": "Stacy Phillips",
+      "at": "00:09:44",
+      "quote": "We've got 2 gawatts across all the utilities in the winter and 2 and a half in the summer",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke's planners start with what customers can provide at peak and then plan the rest of centralized generation around it, an approach one of them calls shrinking the challenge.",
+      "kind": "fact",
+      "speaker": "Stacy Phillips",
+      "at": "00:11:36",
+      "quote": "they start first with what can customers help us do at peak and then they back plan the rest of the centralized generation based on that",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke's thermostat program with EnergyHub was not counted in reserves until about its third year, because a seasonal resource takes a couple of years to learn to use, optimize and forecast before the control room accepts it.",
+      "kind": "fact",
+      "speaker": "Stacy Phillips",
+      "at": "00:11:36",
+      "quote": "our thermostat program with Energy Hub was not in reserves, I think, until year three",
+      "concepts": [
+        "Operating Reserve",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Duke brings its control room reports that show how each program was forecast and performed, and uses third parties to audit the work, before operators treat a customer resource as reliable.",
+      "kind": "fact",
+      "speaker": "Stacy Phillips",
+      "at": "00:12:45",
+      "quote": "We even bring in third parties to audit our work and really prove to them that this is real",
+      "concepts": [
+        "Virtual Power Plant",
+        "Operating Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A virtual power plant starts to interest a utility control room at roughly 50 MW, the scale of an individual peaker plant, according to EnergyHub's president, who credits the threshold to Duke's Stacy Phillips.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:12:45",
+      "quote": "a threshold like somewhere around 50 megawatts",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most of Duke's million load control switches are one-way, so data scientists use smart meter data after each event to find the load drop and feed the result back into the forecast.",
+      "kind": "mechanism",
+      "speaker": "Stacy Phillips",
+      "at": "00:12:45",
+      "quote": "we have a million switches in the field and um and the vast majority of them are one way",
+      "concepts": [
+        "Direct Load Control",
+        "Advanced Metering Infrastructure"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EnergyHub's president says utilities have it backwards when they plan about $20 million of software infrastructure before launching a program; Duke started with basic tools and improved them over time.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:14:46",
+      "quote": "let's build out $20 million worth of of software infrastructure before we even stand up a program",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Huels test, proposed by EnergyHub, asks whether a virtual power plant could replace a traditional power plant without the grid operator noticing the difference. It is meant to address operator trust rather than technical viability.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:16:27",
+      "quote": "Could you swap out a a VPP for a traditional power plant and they can't tell the difference",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid operators accept resources with different strengths, as they do with combustion turbines and coal, provided they can forecast how much notice a resource needs, how long it runs and when it can run again.",
+      "kind": "mechanism",
+      "speaker": "Stacy Phillips",
+      "at": "00:18:20",
+      "quote": "how long can I run it and then what do I need to know about it afterwards and when can I run it again",
+      "concepts": [
+        "Virtual Power Plant",
+        "Operating Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Cutting switch events from three or four hours to one hour at a time stopped customers from leaving Duke's program, which in Phillips's view raised the maturity of the old switches because operators will use a resource more when no one gets angry.",
+      "kind": "mechanism",
+      "speaker": "Stacy Phillips",
+      "at": "00:20:00",
+      "quote": "Now we run them one hour at a time, and customers don't leave the program from using it",
+      "concepts": [
+        "Direct Load Control",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Duke's vertically integrated markets the value of customer programs is set by avoided generation, transmission and distribution cost in the peak hour, and other hours carry little incremental value, so new capability does not automatically earn more.",
+      "kind": "mechanism",
+      "speaker": "Stacy Phillips",
+      "at": "00:21:32",
+      "quote": "our system value is set by the avoided cost at of generation transmission and distribution in that peak hour",
+      "concepts": [
+        "Avoided Cost",
+        "Vertically Integrated Utility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulators tend to apply one measurement approach to all distributed resources, although a battery can be used almost every day while switches and thermostats have narrower uses. EnergyHub wants more credit for repeatable daily performance.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:23:01",
+      "quote": "We tend to have kind of a one-sizefits-all M&V approach",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In EnergyHub's maturity model, level three requires a fully automated virtual power plant that is also connected to the utility's unit commitment, forecasting and resource planning tools, not only a bilateral promise to participate.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:24:43",
+      "quote": "It's got to plug into unit commitment",
+      "concepts": [
+        "Virtual Power Plant",
+        "Integrated Resource Plan",
+        "Security-Constrained Unit Commitment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Level four of EnergyHub's model means serving several goals at once: relieving a local feeder or transformer, answering bulk grid conditions and saving the customer money, for example under a time-of-use rate.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:26:37",
+      "quote": "saves the customer money while simultaneously providing those grid services to the utility",
+      "concepts": [
+        "Virtual Power Plant",
+        "Time-of-Use Rate",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most utilities cannot yet support full level four operation, because managed EV charging needs an accurate network model, asset thermal limits and congestion data that are not available in a system a vendor can plug into.",
+      "kind": "fact",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:28:05",
+      "quote": "most utilities are realistically not at the point where there's a system we can just plug into and do full level four",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EnergyHub's president rates thermostat fleets at a strong level two on his firm's zero-to-four maturity scale and battery fleets at or near level three; smart EV charging comes close to four only in isolation, without the integration that level requires.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:28:05",
+      "quote": "you could make a pretty good case that they are at level three or very close to level three",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Full parity between virtual power plants and power plants at Duke would require integration into the energy management system, and in some of its utilities regulatory limits on program hours also have to be worked through.",
+      "kind": "fact",
+      "speaker": "Stacy Phillips",
+      "at": "00:29:30",
+      "quote": "As long as our resources are sitting outside of that they are kind of different",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke gave its energy control center one lightweight tool that shows the load drop operators will get. Operators have since dispatched customer programs themselves, including on a Saturday night for an unanticipated need in early 2026.",
+      "kind": "fact",
+      "speaker": "Stacy Phillips",
+      "at": "00:30:43",
+      "quote": "In an unanticipated need, they decided to hit it on a Saturday night",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Flexible winter capacity Phillips cites for Duke",
+      "value": "180",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "Duke Energy territories",
+      "speaker": "Stacy Phillips",
+      "at": "00:14:46"
+    },
+    {
+      "metric": "Capacity just deployed from a traditional thermostat program, with batteries added on top",
+      "value": "about 120",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "Duke Energy territories",
+      "speaker": "Unclear speaker",
+      "at": "00:01:15"
+    },
+    {
+      "metric": "Devices in Duke's program, as Frader-Thompson recalls",
+      "value": "160,000",
+      "unit": "devices",
+      "as_of": "2026-02",
+      "region": "Duke Energy territories",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:05:42"
+    },
+    {
+      "metric": "Duke residential battery program after 18 months",
+      "value": "45",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "Duke Energy territories",
+      "speaker": "Stacy Phillips",
+      "at": "00:07:42"
+    },
+    {
+      "metric": "Customers in Duke's load programs",
+      "value": "1 million",
+      "unit": "customers",
+      "as_of": "2026-02",
+      "region": "Duke Energy territories",
+      "speaker": "Stacy Phillips",
+      "at": "00:09:44"
+    },
+    {
+      "metric": "Duke customer program capability, winter",
+      "value": "2",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "Duke Energy territories",
+      "speaker": "Stacy Phillips",
+      "at": "00:09:44"
+    },
+    {
+      "metric": "Duke customer program capability, summer",
+      "value": "2.5",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "Duke Energy territories",
+      "speaker": "Stacy Phillips",
+      "at": "00:09:44"
+    },
+    {
+      "metric": "Approximate scale at which a VPP interests the control room",
+      "value": "around 50",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:12:45"
+    },
+    {
+      "metric": "Load control switches in the field at Duke, mostly one-way",
+      "value": "1 million",
+      "unit": "switches",
+      "as_of": "2026-02",
+      "region": "Duke Energy territories",
+      "speaker": "Stacy Phillips",
+      "at": "00:12:45"
+    },
+    {
+      "metric": "Utilities working with EnergyHub, vendor figure",
+      "value": "more than 160",
+      "unit": "utilities",
+      "as_of": "2026-03",
+      "region": "North America",
+      "speaker": "Stephen Lacey",
+      "at": "00:34:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The Huels test",
+      "explanation": "Judge a new resource by whether its user can tell it from the one it replaces. If the control room cannot tell a device fleet from a power plant, the remaining objections are about trust rather than capability.",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:16:27"
+    },
+    {
+      "name": "Shrink the challenge",
+      "explanation": "Plan from the customer side first: ask what customers can remove from the peak, then size central generation for what is left, instead of adding customer programs at the end.",
+      "speaker": "Stacy Phillips",
+      "at": "00:11:36"
+    },
+    {
+      "name": "Maturity measured by friction",
+      "explanation": "A program matures when operators can call it without annoying customers, even if the hardware is old. Less friction leads to more use, and more use builds the record that earns trust.",
+      "speaker": "Stacy Phillips",
+      "at": "00:20:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Level four virtual power plants, which also support the distribution network, are a five-year goal rather than a ten-year one.",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:28:05",
+      "quote": "I think it's a fiveyear goal",
+      "deadline": "2031"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How close level four virtual power plants are",
+      "position": "Level four is aspirational and further off, given the data system integration and cyber work that remains.",
+      "against": "Seth Frader-Thompson of EnergyHub, who says it feels near and is a five-year goal",
+      "speaker": "Stacy Phillips",
+      "at": "00:26:37"
+    },
+    {
+      "topic": "Whether to build software before starting a program",
+      "position": "Start the program with basic tools and improve it over time.",
+      "against": "Utility plans that build about $20 million of software infrastructure before any program exists",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:14:46"
+    },
+    {
+      "topic": "What makes a program mature",
+      "position": "Look at customer friction rather than technology, since better event design moved one-way switches up in practice.",
+      "against": "A technology-based scale such as EnergyHub's maturity levels",
+      "speaker": "Stacy Phillips",
+      "at": "00:20:00"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Demand Response",
+    "Direct Load Control",
+    "DER Aggregation",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Winter Peaking",
+    "Peak Demand",
+    "Peaking Power Plant",
+    "Integrated Resource Plan",
+    "Operating Reserve",
+    "Operating Reliability",
+    "Load Flexibility",
+    "Avoided Cost",
+    "Vertically Integrated Utility",
+    "Advanced Metering Infrastructure",
+    "Time-of-Use Rate",
+    "Electric Vehicle Charging Load",
+    "Security-Constrained Unit Commitment",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Huels Test",
+      "definition": "EnergyHub's test of virtual power plant quality: whether a grid operator could tell the difference between the device fleet and a traditional power plant when dispatching it.",
+      "aliases": [
+        "Hules test"
+      ]
+    },
+    {
+      "name": "VPP Maturity Model",
+      "definition": "EnergyHub's scale from level zero, one-way switches, to level four, automated fleets that serve the bulk grid, the distribution network and the customer at the same time.",
+      "aliases": [
+        "virtual power plant maturity framework",
+        "VPP levels"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "EnergyHub",
+      "kind": "company"
+    },
+    {
+      "name": "Latitude Media",
+      "kind": "company"
+    },
+    {
+      "name": "Stacy Phillips",
+      "kind": "person"
+    },
+    {
+      "name": "Seth Frader-Thompson",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "EnergyHub white paper on the VPP maturity model and the Huels test",
+      "author": "EnergyHub",
+      "at": "00:14:46"
+    }
+  ],
+  "open_questions": [
+    "Will regulators pay more for a battery that can be used every day than for a one-season switch?",
+    "How did Duke's programs perform against forecast in the early 2026 peaks? The episode gives capacity, not measured results.",
+    "What incremental value can a vertically integrated utility assign to customer programs outside the peak hour?",
+    "What would it take to put customer resources inside a utility's energy management system?"
+  ]
+}

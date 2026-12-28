@@ -1,0 +1,81 @@
+{
+  "episode_id": "rbn-blogcast-2026-03-31-turn-me-loose-where-western-canadian",
+  "one_liner": "RBN traces 2025 Western Canadian crude to its true destinations and finds deliveries to the US Gulf Coast have hardly grown in a decade, as Trans Mountain sends more barrels to Asia and the Midwest stays the largest market.",
+  "summary": "This audio version of an RBN Energy blog by Mike Dunn, the fourth in a series, maps where Western Canadian Sedimentary Basin crude went in 2025. Supply was 5.4 million barrels per day, about two-thirds heavy, and 4.8 million left the basin. Enbridge's Mainline carried about 3 million, Trans Mountain roughly 715,000, Keystone 585,000, three Montana systems an estimated 360,000 to 380,000 and rail about 80,000, down from nearly 300,000 in 2019. RBN then adjusts official import data, which do not separate western from eastern Canadian barrels, count barrels passing through Oklahoma as Midwest imports and miss re-exports from the Gulf. On that basis the Midwest took 2.3 million barrels per day, not the 2.8 million in EIA data, and its share of the market fell from 51% in 2013 to 43%. The Gulf Coast took just under 700,000, against EIA's figure of just over 400,000, but that was down more than 100,000 from 2024 because Trans Mountain pulled barrels west. Offshore exports rose by nearly 180,000 to about 430,000 barrels per day. China was the largest buyer at nearly 200,000, and its purchases of Gulf Coast re-exports fell to zero after the Trans Mountain expansion started. India and Spain buy through the Gulf. The blog also notes that the Midwest took nearly three times as much of this heavy crude as the Gulf, although the Gulf has nearly three times the coking capacity. Later parts of the series will cover proposed pipelines and whether capacity runs short again.",
+  "why_it_matters": "Raw EIA import data put Midwest use of Canadian crude about 0.5 million barrels per day above RBN's figure for Western Canadian barrels (our subtraction) and understate the Gulf Coast. The adjusted baseline also shows that new offshore outlets have diverted barrels that would otherwise have gone to the Gulf. The figures are RBN's own estimates from several sources, and the text promotes an RBN study on routes through the Rockies.",
+  "signal": 3,
+  "pillars": ["oil-refined-products", "data-analytics"],
+  "guests": [],
+  "sections": [
+    {"at": "00:00:02", "title": "A corrected view of Canadian crude", "summary": "RBN sets out to piece together true end markets and separate heavy from light barrels."},
+    {"at": "00:02:17", "title": "The export pipelines", "summary": "Volumes and heavy shares for the Enbridge Mainline, Trans Mountain and Keystone."},
+    {"at": "00:03:29", "title": "Montana systems and rail", "summary": "Three southbound systems feed the Rockies; rail has shrunk since 2019."},
+    {"at": "00:05:39", "title": "The supply balance", "summary": "Total supply, local use and exports for 2025, and which systems drove growth."},
+    {"at": "00:06:43", "title": "Where the barrels really end up", "summary": "Corrections to EIA data change the Midwest and Gulf Coast figures."},
+    {"at": "00:08:59", "title": "Offshore buyers", "summary": "Trans Mountain lifted exports to Asia; India and Spain are supplied from the Gulf Coast."}
+  ],
+  "claims": [
+    {"text": "The Enbridge Mainline moved about 3 million barrels per day of Western Canadian crude in 2025, 70% heavy, with about 2.4 million going to the US Midwest and Gulf Coast markets.", "kind": "number", "speaker": "Mike Dunn", "at": "00:02:17", "quote": "moved about 3 million barrels per day of crude oil out of the WCSB in 2025, 70% heavy", "concepts": ["Heavy Crude Oil", "Takeaway Capacity"], "confidence": "high"},
+    {"text": "Trans Mountain moved roughly 715,000 barrels per day of Western Canadian crude to the west coast in 2025, 56% heavy: 60,000 stayed in British Columbia, 210,000 went by pipe to Washington State and the rest left by tanker.", "kind": "number", "speaker": "Mike Dunn", "at": "00:02:17", "quote": "moved roughly 715,000 barrels per day of WCSB crude to Canada's West Coast last year", "concepts": ["Heavy Crude Oil", "Takeaway Capacity"], "confidence": "high"},
+    {"text": "Crude by rail from Western Canada to the US averaged about 80,000 barrels per day in 2025, all heavy, down from nearly 300,000 in 2019, when the basin was short of pipeline capacity.", "kind": "number", "speaker": "Mike Dunn", "at": "00:04:32", "quote": "down from a peak of nearly 300,000 barrels per day in 2019 when the WCSB was short pipeline capacity", "concepts": ["Crude by Rail", "Takeaway Capacity"], "confidence": "high"},
+    {"text": "Western Canada supplied 5.4 million barrels per day of crude in 2025, about two-thirds heavy, made up of 5.1 million of production and 0.3 million of imports; 4.8 million left the basin.", "kind": "number", "speaker": "Mike Dunn", "at": "00:05:39", "quote": "came from 5.1 million barrels per day of production and 0.3 million barrels per day of imports", "concepts": ["Regional Crude Balance", "Heavy Crude Oil"], "confidence": "high"},
+    {"text": "The Enbridge Mainline supplied almost all added export pipeline capacity from Western Canada from 2011 until the 590,000 barrel per day Trans Mountain expansion started in 2024.", "kind": "fact", "speaker": "Mike Dunn", "at": "00:05:39", "quote": "the mainline provided almost all the incremental pipeline egress capacity out of the WCSB from 2011", "concepts": ["Takeaway Capacity"], "confidence": "high"},
+    {"text": "EIA import data misplace Canadian crude: most of the 445,000 barrels per day reported as imports into Oklahoma in 2025 ended up on the Gulf Coast, and the data do not account for re-exports or separate western from eastern Canadian barrels.", "kind": "mechanism", "speaker": "Mike Dunn", "at": "00:06:43", "quote": "are ultimately delivered to the Gulf Coast, Pad III", "concepts": ["Petroleum Administration for Defense District", "Crude Oil Re-Export"], "confidence": "high"},
+    {"text": "RBN estimates that the US Midwest took 2.3 million barrels per day of Western Canadian crude in 2025, below EIA's 2.8 million for all Canadian imports, and that its share fell from a 51% peak in 2013 to 43%.", "kind": "number", "speaker": "Mike Dunn", "at": "00:07:50", "quote": "from a peak of 51% in 2013 to 43% in 2025", "concepts": ["Petroleum Administration for Defense District"], "confidence": "high"},
+    {"text": "RBN estimates Gulf Coast deliveries of Western Canadian crude at just under 700,000 barrels per day in 2025, down over 100,000 from the 2024 peak because more barrels went west on Trans Mountain.", "kind": "number", "speaker": "Mike Dunn", "at": "00:07:50", "quote": "they were down over 100,000 barrels per day from the 2024 peak due to growing WCSB deliveries to the west coast on Transmountain", "concepts": ["Petroleum Administration for Defense District", "Takeaway Capacity"], "confidence": "high"},
+    {"text": "Offshore exports of Western Canadian crude reached about 430,000 barrels per day in 2025, up nearly 180,000 in a year, thanks to a full year of the Trans Mountain expansion.", "kind": "number", "speaker": "Mike Dunn", "at": "00:08:59", "quote": "were up by nearly 180,000 barrels per day year over year, benefiting from a full year of TMX operations", "concepts": ["Takeaway Capacity", "Crude Oil Re-Export"], "confidence": "high"},
+    {"text": "The US Midwest took nearly three times as much Western Canadian heavy crude as the Gulf Coast in 2025, although the Gulf Coast has nearly three times the Midwest's coking capacity.", "kind": "number", "speaker": "Mike Dunn", "at": "00:10:08", "quote": "Even though Pad 3 has nearly three times the coking capacity of Pad 2", "concepts": ["Delayed Coking", "Heavy Crude Oil", "Petroleum Administration for Defense District"], "confidence": "high"},
+    {"text": "China bought nearly 200,000 barrels per day of Western Canadian crude in 2025, the most of any offshore buyer, and its purchases of Gulf Coast re-exports fell to zero shortly after the Trans Mountain expansion opened.", "kind": "fact", "speaker": "Mike Dunn", "at": "00:10:08", "quote": "those purchases fell to zero shortly after the expansion began flowing", "concepts": ["Crude Oil Re-Export"], "confidence": "high"},
+    {"text": "India and Spain get Western Canadian crude mainly through Gulf Coast re-exports, at about 84,000 and 48,000 barrels per day in 2025; Indian volumes rose after Chinese purchases there fell in 2024.", "kind": "number", "speaker": "Mike Dunn", "at": "00:10:08", "quote": "India bought approximately 84,000 barrels per day last year", "concepts": ["Crude Oil Re-Export"], "confidence": "high"},
+    {"text": "Exports off the continent made up 10% of Western Canadian crude exports outside Canada in 2025 and diverted barrels that would otherwise have gone to the Gulf Coast, where deliveries have hardly grown in a decade.", "kind": "mechanism", "speaker": "Mike Dunn", "at": "00:11:15", "quote": "diverting flows that would have otherwise ended up along the Gulf Coast", "concepts": ["Takeaway Capacity", "Heavy Crude Oil"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Western Canadian crude supply", "value": "5.4 million", "unit": "b/d", "as_of": "2025", "region": "Western Canada", "speaker": "Mike Dunn", "at": "00:05:39"},
+    {"metric": "Total crude leaving Western Canada", "value": "4.8 million", "unit": "b/d", "as_of": "2025", "region": "Western Canada", "speaker": "Mike Dunn", "at": "00:05:39"},
+    {"metric": "Enbridge Mainline crude volume out of Western Canada", "value": "about 3 million", "unit": "b/d", "as_of": "2025", "region": "Western Canada", "speaker": "Mike Dunn", "at": "00:02:17"},
+    {"metric": "Keystone crude volume at the US border, 99% heavy", "value": "585,000", "unit": "b/d", "as_of": "2025", "region": "Western Canada to United States", "speaker": "Mike Dunn", "at": "00:03:29"},
+    {"metric": "Combined volume of the Express, Bow River and Rangeland systems, estimate", "value": "360,000 to 380,000", "unit": "b/d", "as_of": "2025", "region": "Western Canada to Montana", "speaker": "Mike Dunn", "at": "00:03:29"},
+    {"metric": "Trans Mountain expansion capacity", "value": "590,000", "unit": "b/d", "as_of": "2024", "region": "Western Canada", "speaker": "Mike Dunn", "at": "00:05:39"},
+    {"metric": "Western Canadian crude delivered to the Midwest (PADD 2), RBN estimate", "value": "2.3 million", "unit": "b/d", "as_of": "2025", "region": "US Midwest", "speaker": "Mike Dunn", "at": "00:07:50"},
+    {"metric": "Midwest imports of Canadian crude, EIA estimate", "value": "2.8 million", "unit": "b/d", "as_of": "2025", "region": "US Midwest", "speaker": "Mike Dunn", "at": "00:07:50"},
+    {"metric": "Western Canadian crude delivered to the Gulf Coast (PADD 3), RBN estimate", "value": "just under 700,000", "unit": "b/d", "as_of": "2025", "region": "US Gulf Coast", "speaker": "Mike Dunn", "at": "00:07:50"},
+    {"metric": "Gulf Coast imports of Canadian crude, EIA estimate", "value": "just over 400,000", "unit": "b/d", "as_of": "2025", "region": "US Gulf Coast", "speaker": "Mike Dunn", "at": "00:07:50"},
+    {"metric": "Western Canadian crude delivered to the US West Coast (PADD 5)", "value": "370,000", "unit": "b/d", "as_of": "2025", "region": "US West Coast", "speaker": "Mike Dunn", "at": "00:08:59"},
+    {"metric": "Offshore exports of Western Canadian crude", "value": "approximately 430,000", "unit": "b/d", "as_of": "2025", "region": "Global", "speaker": "Mike Dunn", "at": "00:08:59"},
+    {"metric": "China's purchases of Western Canadian crude", "value": "nearly 200,000", "unit": "b/d", "as_of": "2025", "region": "China", "speaker": "Mike Dunn", "at": "00:10:08"}
+  ],
+  "mental_models": [
+    {"name": "First stop is not final market", "explanation": "Import statistics record where a barrel enters, not where it is refined. For crude that passes through a hub, subtract onward pipeline flows and re-exports before judging a region's demand.", "speaker": "Mike Dunn", "at": "00:06:43"}
+  ],
+  "predictions": [
+    {"text": "More Western Canadian crude will move into Montana and through the Rockies corridor in the coming years as production grows and underused pipelines are optimized to reach the Gulf Coast.", "speaker": "Mike Dunn", "at": "00:04:32", "quote": "you should expect more WCSB barrels to be moving into Montana and through the Pad 4 corridor in the coming years", "deadline": null}
+  ],
+  "disagreements": [
+    {"topic": "How much Canadian crude the Midwest and the Gulf Coast use", "position": "After tracing onward flows, the Midwest uses about 2.3 million barrels per day of Western Canadian crude and the Gulf Coast just under 700,000.", "against": "Readings taken straight from EIA import data, at 2.8 million and just over 400,000", "speaker": "Mike Dunn", "at": "00:07:50"}
+  ],
+  "concepts": ["Heavy Crude Oil", "Takeaway Capacity", "Crude by Rail", "Regional Crude Balance", "Petroleum Administration for Defense District", "Crude Oil Re-Export", "Delayed Coking"],
+  "new_concepts": [
+    {"name": "Crude by Rail", "definition": "Moving crude oil in tank cars, usually as an outlet when pipelines are full because it costs more per barrel.", "aliases": ["crude-by-rail", "CBR"]},
+    {"name": "Regional Crude Balance", "definition": "An account of a region's crude supply, local refinery use, imports and exports that shows how much must leave and by which route.", "aliases": ["regional crude oil balance", "crude oil balance"]},
+    {"name": "Crude Oil Re-Export", "definition": "Exporting foreign crude that was first imported, such as Canadian barrels shipped offshore from the US Gulf Coast.", "aliases": ["crude re-export", "Gulf Coast re-exports"]}
+  ],
+  "entities": [
+    {"name": "RBN Energy", "kind": "company"},
+    {"name": "Enbridge", "kind": "company"},
+    {"name": "Trans Mountain Pipeline", "kind": "company"},
+    {"name": "South Bow", "kind": "company"},
+    {"name": "Energy Information Administration", "kind": "agency"},
+    {"name": "Cushing Hub", "kind": "market"},
+    {"name": "Western Canadian Sedimentary Basin", "kind": "market"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Roundabout: Canada to Rockies Crude Flows Reshaping the PADD 4 Guernsey Market", "author": "RBN Energy", "at": "00:01:10"},
+    {"kind": "dataset", "title": "Canadian crude imports by region", "author": "Energy Information Administration", "at": "00:06:43"}
+  ],
+  "open_questions": [
+    "Will Western Canada run short of export pipeline capacity again in the next few years? RBN leaves this for later in the series.",
+    "Why has the Gulf Coast, with far more coking capacity, not drawn more of the growing heavy supply: pipeline limits, price or competing grades?",
+    "How will the disruption of Middle East crude flows change Asian and Gulf Coast demand for Canadian heavy barrels?",
+    "The text says 0.6 million b/d of supply stayed in the basin while refineries there ran 0.7 million. What explains the gap?"
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "episode_id": "volts-2025-08-06-what-the-feoc",
+  "one_liner": "Two former Biden energy officials argue that the 2025 law's foreign entity rules are so broad, vague and open to clawback that they may work as a shadow repeal of clean energy tax credits.",
+  "summary": "David Roberts talks with Jake Higdon and Isabel Munilla, who worked on foreign entity of concern (FEOC) rules at the Department of Energy under Biden. Roberts first presses them on why dependence on China is a problem at all. Munilla points to the supply shocks of COVID and the Ukraine war, to the concentration of production and to export controls on rare earths, gallium and germanium, while accepting that several of these were retaliation. Higdon says the Biden approach aimed to turn off Chinese supply gradually while investing at home and with allies, and applied mainly to the $7,500 electric vehicle credit. Compliance meant hundreds or thousands of pages from suppliers, and worked only because the reward was large enough. The law passed in July 2025 extends restrictions to nearly all advanced manufacturing and generation credits and to every part of the supply chain, adds untested concepts such as foreign-influenced entities and material assistance, and allows a 10-year recapture for some violations. Higdon says the rules may amount to a bit of a shadow repeal: his best guess is that very few projects can claim credits with confidence. He names two ways through, starting construction before 2026 and, for stationary storage, using the diligence already done for vehicles. He also sees room in the text for a friendlier Treasury to focus on critical components, set bright lines and allow licensing from Chinese firms. Munilla's main criticism is incoherence, since the same law ends support for the industries it says it wants to bring home. All three speakers share this critique, and nobody defends the new rules.",
+  "why_it_matters": "It explains the design logic behind foreign entity rules from people who wrote the first version: a restriction works only if the reward covers the cost of proving compliance. It is useful for judging which parts of the 2025 rules Treasury could soften without a new law. Both guests are critics who worked on the earlier rules, and they spoke before Treasury issued guidance on the new ones, so their view of how unworkable the rules are was a forecast.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "project-finance-development",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Jake Higdon",
+      "role": "Former senior advisor on manufacturing, US Department of Energy",
+      "org": "California Forward"
+    },
+    {
+      "name": "Isabel Munilla",
+      "role": "Consultant; former Department of Energy official for critical minerals and international market development",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0006",
+      "title": "Why worry about supply chains from China",
+      "summary": "Roberts tests the security argument against free trade theory; the guests answer with shocks, concentration and export controls."
+    },
+    {
+      "at": "p0025",
+      "title": "What the Biden team wanted",
+      "summary": "A gradual shift through domestic investment and allies, focused on vehicles, batteries and critical minerals."
+    },
+    {
+      "at": "p0037",
+      "title": "Writing the first FEOC rules",
+      "summary": "Defining control, phasing in rules and building a compliance program with automakers."
+    },
+    {
+      "at": "p0051",
+      "title": "The conservative critique and Ford-CATL",
+      "summary": "Republicans saw the rules as too soft; the licensing deal became a flashpoint."
+    },
+    {
+      "at": "p0057",
+      "title": "What the 2025 law changed",
+      "summary": "Wider scope, new tests, an executive order for strict reading and a 10-year recapture period."
+    },
+    {
+      "at": "p0075",
+      "title": "Can anyone comply",
+      "summary": "Early construction and storage experience offer paths; for most others it depends on risk appetite."
+    },
+    {
+      "at": "p0079",
+      "title": "What a future administration could fix",
+      "summary": "Interpretation can narrow the scope, set bright lines and allow learning from foreign firms."
+    },
+    {
+      "at": "p0086",
+      "title": "Coherence and the long view",
+      "summary": "Tax, tariff and investment policy pull against each other; the guests favor an allied supply bloc."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Washington's concern about clean energy supply chains had two parts: long-term reliance on China for minerals and components, and losing the investment and manufacturing benefits of the energy transition.",
+      "kind": "opinion",
+      "speaker": "Jake Higdon",
+      "at": "p0007",
+      "quote": "we might be reliant on China over the long term in supplying the inputs",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China cut rare earth exports to Japan in 2010 after a maritime dispute, when Japan relied on it for about 90% of supply; Japan answered by investing in the Australian producer Lynas and has stayed invested through price swings.",
+      "kind": "fact",
+      "speaker": "Isabel Munilla",
+      "at": "p0016",
+      "quote": "Japan was relying on China for about 90% of its rare earth supply",
+      "concepts": [
+        "Supply Chain Concentration Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "China restricted gallium and germanium exports in July 2023, banned them to the US in December 2024 and restricted rare earths and high-performance magnets in April 2025; Munilla accepts that the later steps were retaliation.",
+      "kind": "fact",
+      "speaker": "Isabel Munilla",
+      "at": "p0018",
+      "quote": "in December last year, they banned exports of gallium and germanium to the US outright",
+      "concepts": [
+        "Supply Chain Concentration Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clean energy accounted for 40% of China's GDP growth in 2023, according to Munilla, who presents it as evidence that the sector is a national economic strategy.",
+      "kind": "number",
+      "speaker": "Isabel Munilla",
+      "at": "p0010",
+      "quote": "40% of China's GDP growth in 2023 was clean energy",
+      "concepts": [
+        "Supply Chain Concentration Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Biden approach was to reduce Chinese supply step by step while investing in replacements at home and with allies, because domestic production has long lead times and the US may lack an advantage in some technologies.",
+      "kind": "mechanism",
+      "speaker": "Jake Higdon",
+      "at": "p0026",
+      "quote": "you have to start to turn the valve off in terms of Chinese supply while simultaneously making investment in a new path",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The foreign entity of concern concept entered energy law through the battery grants of the Bipartisan Infrastructure Law, about $7 billion, as a factor to consider; the Inflation Reduction Act then made it a condition for the 30D electric vehicle credit.",
+      "kind": "fact",
+      "speaker": "Jake Higdon",
+      "at": "p0045",
+      "quote": "It was included in the DOE battery grants program, about $7 billion for battery grants at DOE",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Automakers handed over hundreds or thousands of pages of supplier letters, board seats and ownership data to qualify for the electric vehicle credit, and this was possible only because $7,500 per vehicle made the effort worth it.",
+      "kind": "mechanism",
+      "speaker": "Jake Higdon",
+      "at": "p0047",
+      "quote": "all of that work was only possible because the carrot at the end of the day was strong enough",
+      "concepts": [
+        "Supplier Certification",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During the roughly 18 months in which the first foreign entity rules were written, the market already began to move, because the statute gave a direction even before the details were known.",
+      "kind": "opinion",
+      "speaker": "Isabel Munilla",
+      "at": "p0043",
+      "quote": "it was really interesting to see how much the market was already moving",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The July 2025 law extends foreign entity restrictions from a few critical segments to virtually all advanced manufacturing and electricity generation credits and to every part of the supply chain.",
+      "kind": "fact",
+      "speaker": "Jake Higdon",
+      "at": "p0058",
+      "quote": "expanded in scope to virtually all advanced manufacturing and electricity generation incentives as well as to every part of the supply chain",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Material Assistance Cost Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The 2025 rules bring in untested concepts that decide whether a technology gets credits: foreign-influenced entities, material assistance and control measured by how much debt Chinese holders own.",
+      "kind": "fact",
+      "speaker": "Jake Higdon",
+      "at": "p0060",
+      "quote": "these are new, totally untested concepts that will make or break whether technologies can or can't get tax credits",
+      "concepts": [
+        "Foreign-Influenced Entity",
+        "Material Assistance Cost Ratio",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Material assistance is an affirmative test: a company must show that a rising percentage of the material in its equipment has been determined to be free of foreign entities, and in August 2025 it was still uncertain how to do the calculation.",
+      "kind": "mechanism",
+      "speaker": "Jake Higdon",
+      "at": "p0062",
+      "quote": "affirmatively determined to not have foreign entities in it",
+      "concepts": [
+        "Material Assistance Cost Ratio",
+        "Material Assistance Threshold Percentage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Violations of the effective control rules for licenses and contracts carry a 10-year recapture period, so a developer would have to assure lenders that nothing will come to light for a decade.",
+      "kind": "mechanism",
+      "speaker": "Jake Higdon",
+      "at": "p0066",
+      "quote": "There's a 10-year recapture period on violations of those rules",
+      "concepts": [
+        "Foreign Entity Payment Recapture",
+        "Effective Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Suppliers often resist sharing proprietary ownership and sourcing data; this was already a problem with a handful of automakers and will almost certainly recur in solar, wind, geothermal and other sectors that have never done such diligence.",
+      "kind": "opinion",
+      "speaker": "Jake Higdon",
+      "at": "p0074",
+      "quote": "are almost certainly going to run into these issues with information availability",
+      "concepts": [
+        "Supplier Certification",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Projects that commence construction before 2026 avoid the new foreign entity restrictions, although a presidential executive order also seeks to tighten what counts as commencing construction.",
+      "kind": "mechanism",
+      "speaker": "Jake Higdon",
+      "at": "p0076",
+      "quote": "if you can commence construction this year before 2026 and the foreign entity restrictions fully kick in, then you dodge this whole",
+      "concepts": [
+        "Beginning of Construction",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Stationary battery storage might cope with the new rules better than other sectors, because battery makers already did supply chain diligence for the electric vehicle credit.",
+      "kind": "opinion",
+      "speaker": "Jake Higdon",
+      "at": "p0078",
+      "quote": "folks have been doing this for the electric vehicle tax credit",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Supplier Certification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Higdon says the 2025 foreign entity rules may amount to a bit of a shadow repeal of clean energy tax credits, since only developers with a very high risk appetite could claim them without certainty on how the rules apply.",
+      "kind": "opinion",
+      "speaker": "Jake Higdon",
+      "at": "p0078",
+      "quote": "these rules may amount to a bit of a shadow repeal of the tax credit",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 law leaves Treasury room to interpret the rules less strictly without new legislation, by limiting material assistance to critical components and clarifying which licenses and contracts are allowed; Higdon does not expect the Trump administration to do so.",
+      "kind": "opinion",
+      "speaker": "Jake Higdon",
+      "at": "p0080",
+      "quote": "there is an opportunity within the letter of the law here to interpret the rules in a way that is not the maximum stringency",
+      "concepts": [
+        "Material Assistance Cost Ratio",
+        "Effective Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Licensing Chinese technology is a way for the US to catch up: Ford's agreement with CATL would bring lithium iron phosphate know-how to a US plant, yet it set off a political storm in 2023, when some Republicans found the earlier rules too soft.",
+      "kind": "opinion",
+      "speaker": "Jake Higdon",
+      "at": "p0052",
+      "quote": "if we can just license some of their technology and start to bring this information and this know-how back to the United States",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Effective Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US policy contradicts itself: the same law that restricts Chinese content also ends support for electric vehicles, wind, solar and critical minerals manufacturing, the sectors it is meant to bring home.",
+      "kind": "opinion",
+      "speaker": "Isabel Munilla",
+      "at": "p0086",
+      "quote": "we're sunsetting financial support to really important clean energy sectors",
+      "concepts": [
+        "Wind and Solar Credit Termination",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts says the sourcing rules apply only to clean energy: a type of natural gas drill bit comes almost entirely from China, at about 99% of supply by his account, and faces no such restriction.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "p0057",
+      "quote": "China has like 99% of the supply chain for this particular kind of drill bit",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Japan's reliance on China for rare earths before the export cut",
+      "value": "about 90",
+      "unit": "percent",
+      "as_of": "2010",
+      "region": "Japan",
+      "speaker": "Isabel Munilla",
+      "at": "p0016"
+    },
+    {
+      "metric": "Share of China's GDP growth from clean energy",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "China",
+      "speaker": "Isabel Munilla",
+      "at": "p0010"
+    },
+    {
+      "metric": "DOE battery grants under the Bipartisan Infrastructure Law",
+      "value": "about 7",
+      "unit": "$ billion",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Jake Higdon",
+      "at": "p0045"
+    },
+    {
+      "metric": "Electric vehicle tax credit under Section 30D",
+      "value": "7,500",
+      "unit": "$ per vehicle",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jake Higdon",
+      "at": "p0048"
+    },
+    {
+      "metric": "Recapture period for effective control violations",
+      "value": "10",
+      "unit": "years",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Jake Higdon",
+      "at": "p0066"
+    },
+    {
+      "metric": "Time taken to write the first foreign entity rules",
+      "value": "about 18",
+      "unit": "months",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Isabel Munilla",
+      "at": "p0043"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Match the stick to the carrot",
+      "explanation": "A sourcing restriction on a subsidy changes behavior only while the subsidy is worth more than the cost of proving compliance. Raise the burden or the clawback risk too far and firms give up the subsidy, so the restriction works as a repeal.",
+      "speaker": "Jake Higdon",
+      "at": "p0048"
+    },
+    {
+      "name": "Three different supply chain dangers",
+      "explanation": "Roberts separates a global shock that stops all trade, concentration that creates single points of failure and deliberate use of dependence as a weapon. Each calls for a different amount of domestic supply, so it helps to ask which one a policy is meant to address.",
+      "speaker": "David Roberts",
+      "at": "p0011"
+    },
+    {
+      "name": "Run the playbook in reverse",
+      "explanation": "China took technologies invented in the US and scaled them up. A country that is behind can do the same through licenses and joint work, so rules that forbid learning from the leader can lock in the gap.",
+      "speaker": "Jake Higdon",
+      "at": "p0082"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Very few clean energy projects will be able to claim tax credits under the 2025 foreign entity rules, apart from those that start construction early or already did the diligence.",
+      "speaker": "Jake Higdon",
+      "at": "p0078",
+      "quote": "my best guess is that very few projects will be able to do that",
+      "deadline": null
+    },
+    {
+      "text": "The Trump administration will not use the latitude in the law to interpret the foreign entity rules less strictly.",
+      "speaker": "Jake Higdon",
+      "at": "p0080",
+      "quote": "I don't think, based on the executive order that we talked about, that this administration is going to do that",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Chinese dominance is a real danger",
+      "position": "Free trade theory sees nothing wrong with specialization, and a country worried about retaliation should stop provoking it with tariffs.",
+      "against": "The guests' case that China uses supply dependence as a weapon",
+      "speaker": "David Roberts",
+      "at": "p0019"
+    },
+    {
+      "topic": "Whether strict rules help the US compete with China",
+      "position": "Being tough on China while ending support for these industries amounts to throwing in the towel, not competing.",
+      "against": "Republicans in Congress who found the Biden rules not stringent or punitive enough",
+      "speaker": "Jake Higdon",
+      "at": "p0092"
+    }
+  ],
+  "concepts": [
+    "Prohibited Foreign Entity",
+    "Material Assistance Cost Ratio",
+    "Effective Control",
+    "Supply Chain Concentration Risk",
+    "Supplier Certification",
+    "Foreign-Influenced Entity",
+    "Material Assistance Threshold Percentage",
+    "Foreign Entity Payment Recapture",
+    "Beginning of Construction",
+    "Battery Energy Storage System",
+    "Technology-Neutral Clean Electricity Credit",
+    "Lithium Iron Phosphate Battery",
+    "Wind and Solar Credit Termination"
+  ],
+  "new_concepts": [
+    {
+      "name": "Supply Chain Concentration Risk",
+      "definition": "The exposure created when one country or firm makes most of the world's supply of a mineral, component or technology, so that an outage, an export control or a trade dispute can stop projects elsewhere.",
+      "aliases": [
+        "supply chain chokepoint",
+        "supply concentration"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jake Higdon",
+      "kind": "person"
+    },
+    {
+      "name": "Isabel Munilla",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Internal Revenue Code Section 30D",
+      "kind": "law"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "Internal Revenue Service",
+      "kind": "agency"
+    },
+    {
+      "name": "CATL",
+      "kind": "company"
+    },
+    {
+      "name": "Ford",
+      "kind": "company"
+    },
+    {
+      "name": "Lynas",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Executive order of 2021 on supply chains",
+      "author": "Biden administration",
+      "at": "p0029"
+    },
+    {
+      "kind": "other",
+      "title": "G7 five-point plan on critical mineral security (2023)",
+      "author": "G7",
+      "at": "p0094"
+    }
+  ],
+  "open_questions": [
+    "Does the material assistance test reach every bolt and screw, or only listed critical components?",
+    "Will lenders accept a 10-year recapture risk, and at what price?",
+    "Which kinds of license from a Chinese technology owner avoid effective control?",
+    "How large a domestic or allied share is enough to protect against each type of supply shock?",
+    "How would supporters of the 2025 rules answer the claim that they work as a shadow repeal?"
+  ]
+}

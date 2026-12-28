@@ -1,0 +1,494 @@
+{
+  "episode_id": "npm-interconnections-2025-10-28-npm-interconnections-us-episode-170-allison",
+  "one_liner": "Former FERC commissioner Allison Clements, now a data center adviser, backs federal large load interconnection rules but expects years of litigation, and sees flexible load and better use of the existing grid as the near-term way in.",
+  "summary": "Days after Energy Secretary Chris Wright told FERC to start a rulemaking on large load interconnection, NPM editor Kyle Yonker interviews Allison Clements, a former FERC commissioner who now advises data center developers at the firm ASG. She says the 16-page directive does two things: it claims FERC jurisdiction over large loads that connect at transmission level, which has been left to the states, and it offers faster study for loads that bring their own supply or accept curtailment. She personally thinks FERC has the authority, but she expects years of litigation from states and utilities and worries about how open access and non-discrimination rules will hold up in the details. She sees the administration's energy policy and its AI goals as partly at cross purposes, is unsettled by the stopping of projects under way, and trusts the market to keep looking for the cheapest reliable power. On utility tariffs for large loads, she supports the aim but warns that some utilities overcorrect. Requiring a creditworthy customer too early favours hyperscalers and shrinks the field of developers, which is also the field she advises. Her central point is that new load needs either new grid or better use of the existing grid. Planning reforms such as FERC Order 1920 will not help before about 2029 to the early 2030s, so the next 12 to 24 months depend on load flexibility and grid-enhancing technology, and both need utility incentives and clearer rules. She adds that developers and utilities all endorse paying a fair share while nobody has defined it, because system upgrades and market price effects are hard to assign to one deal. She is not bullish on the timing of new nuclear.",
+  "why_it_matters": "The interview states the case for federal large load rules from someone who has been a regulator and now works for the industry that would benefit, so her support should be read with that in mind. It also names the point where tariff debates get stuck: direct connection costs can be billed to a customer, but shared upgrades and higher market prices reach everyone and have no agreed split.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "storage-flexibility",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Allison Clements",
+      "role": "Adviser to data center developers; former FERC commissioner",
+      "org": "ASG"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:04",
+      "title": "DOE's directive to FERC",
+      "summary": "What the 16-page directive asks for: federal jurisdiction over large load interconnection and faster study for flexible or self-supplied load."
+    },
+    {
+      "at": "00:03:19",
+      "title": "Legal footing and guardrails",
+      "summary": "Clements expects years of litigation, thinks FERC has jurisdiction and points to open access rules as the guardrail."
+    },
+    {
+      "at": "00:06:47",
+      "title": "From FERC to data center strategy",
+      "summary": "She describes ASG and her move from policy to transactions that pair land, power and data centers."
+    },
+    {
+      "at": "00:10:10",
+      "title": "Federal policy at cross purposes",
+      "summary": "AI ambitions sit beside project stoppages; she expects the market to outlast policy swings."
+    },
+    {
+      "at": "00:13:27",
+      "title": "Utility large load tariffs",
+      "summary": "Tariffs can work, but some overcorrect and shut out smaller developers."
+    },
+    {
+      "at": "00:15:51",
+      "title": "Siting follows available power",
+      "summary": "Developers now bring projects to power, and regional rules will shape where data centers go."
+    },
+    {
+      "at": "00:18:04",
+      "title": "Bottlenecks and quick wins",
+      "summary": "Several regulators share each decision, planning reform is slow, and flexibility and grid-enhancing technology are the near-term tools."
+    },
+    {
+      "at": "00:24:45",
+      "title": "Price, reliability and fair share",
+      "summary": "Data centers still pay rising prices for speed, reliability needs are loosening slightly, and fair share has no definition."
+    },
+    {
+      "at": "00:28:08",
+      "title": "Nuclear, storage and what comes next",
+      "summary": "She doubts the nuclear timeline and points to storage in California as proof that technology can change the picture."
+    }
+  ],
+  "claims": [
+    {
+      "text": "DOE's October 2025 directive tells FERC to write a rule asserting federal jurisdiction over large loads that interconnect at transmission level, an area FERC had left to the states out of tradition and collegiality.",
+      "kind": "fact",
+      "speaker": "Allison Clements",
+      "at": "00:02:19",
+      "quote": "FERC has jurisdiction over large load interconnections at the transmission system level, which has heretofore been considered a state issue",
+      "concepts": [
+        "Large Load Interconnection",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The DOE directive would speed up interconnection studies for new loads that arrive with or near their own supply and for loads that agree to be curtailed or otherwise flexible.",
+      "kind": "fact",
+      "speaker": "Allison Clements",
+      "at": "00:02:19",
+      "quote": "it also allows for accelerated interconnection for load willing to be flexible",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Flexibility",
+        "Co-Location"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clements personally thinks FERC has the legal authority to do what DOE asks on large load interconnection, based on statute and court interpretation, but expects a rocky political path.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:04:25",
+      "quote": "I personally think FERC has the jurisdiction to do what the secretary has asked it to do",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC separates transmission from local distribution with a seven-factor test that looks at the facts of each line, which Clements calls not the cleanest test.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:04:25",
+      "quote": "FERC uses something called the seven-factor test",
+      "concepts": [
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Open access and non-discrimination requirements in the Federal Power Act are meant to stop the federal government from handing interconnection rights to favoured parties, though Clements says the design and implementation of the rule will be a concern.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:05:32",
+      "quote": "there are open access and non-discrimination requirements written into the Federal Power Act",
+      "concepts": [
+        "Open Access Transmission Tariff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Trump administration's energy policy and its AI dominance goals work against each other in some ways, and stopping projects already under way hurts the power supply that AI needs.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:11:20",
+      "quote": "are interacting at cross purposes in some ways",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility large load tariffs should and can work, but some utilities overcorrect or miscorrect, so that the requirements do not match the actual risk that new data centers bring.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:13:27",
+      "quote": "utilities are either overcorrecting relative to the need to protect customers",
+      "concepts": [
+        "Large Load Tariff",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Requiring developers to show creditworthy customers just to enter a utility's interconnection queue favours hyperscalers with strong credit and reduces competition among data center developers. Clements advises such developers.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:14:37",
+      "quote": "impact the competitiveness and the robustness of the data center development industry",
+      "concepts": [
+        "Collateral Requirement",
+        "Load Interconnection Queue",
+        "Speculative Load",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AEP Ohio said its data center pipeline fell from 30 GW to 13 GW after it introduced its data center tariff, according to interviewer Kyle Yonker.",
+      "kind": "number",
+      "speaker": "Kyle Yonker",
+      "at": "00:15:51",
+      "quote": "their data center pipeline had shrunk from 30 gigawatts down to 30, 13 gigawatts",
+      "concepts": [
+        "Large Load Tariff",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM had no reliability crisis in October 2025, but declining capacity margins and large new loads would eventually lead to a resource adequacy problem, in Clements's view.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:16:52",
+      "quote": "there is no reliability crisis in PJM, for example",
+      "concepts": [
+        "Resource Adequacy",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center siting has shifted from bringing power to the project toward bringing the project to the power, with developers searching for pockets of unconstrained transmission capacity.",
+      "kind": "fact",
+      "speaker": "Allison Clements",
+      "at": "00:16:52",
+      "quote": "kind of a transformation from bringing the power to the project and to bringing the project to the power",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of October 2025, connecting a new load to the grid is governed by state rules, while the question of whether the transmission system has room for it is a FERC matter, so one project can face two or three regulators or legislatures.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:19:22",
+      "quote": "is there room on the transmission system to support the kind of new load that's coming on, that's a federal, that's a FERC jurisdictional question",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load flexibility means a data center agrees in advance to cut its grid use for a limited number of peak hours a year, through curtailment, lower or relocated computing, backup generation, or flexibility bought from third parties such as virtual power plants.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:21:33",
+      "quote": "in some bounded limited number of hours per year",
+      "concepts": [
+        "Load Flexibility",
+        "Flexible Data Center",
+        "Spatial Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The grid is planned for a handful of the hottest and coldest days, so it has spare capacity much of the year. Grid-enhancing hardware and software can use that headroom, but only if utilities are given an incentive to install it.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:23:39",
+      "quote": "we plan our grid to run 80 miles an hour, but we operate it at 40 miles an hour most of the year",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Grid Utilization Metric"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Prices for access to power keep rising and data centers still pay them, because they want speed to power and accept a premium for it, though they are not completely insensitive to cost.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:28:08",
+      "quote": "they want speed to power and will pay a premium for it",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The old rule that data centers need five nines of reliability at all times is showing cracks, partly because laws such as Texas Senate Bill 6 require shutoffs in emergencies.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:25:54",
+      "quote": "I think you're seeing some cracks around the edges there",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers and utilities both say large loads should pay their fair share, but there is no definition of it, because system upgrades and market price effects reach all customers and are hard to quantify in a single transaction.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:26:59",
+      "quote": "there's no real definition of what constitutes one's fair share",
+      "concepts": [
+        "Cost Causation",
+        "Large Load Rate Impact",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clements is not bullish on the time frame for advanced modular nuclear reactors. As a counterexample of fast technology, she says California has avoided its earlier summer shutoffs since adding about six and a half gigawatts of storage.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:29:09",
+      "quote": "six and a half gigawatts of storage later, they haven't faced those problems in the summer",
+      "concepts": [
+        "Small Modular Reactor",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Length of the DOE large load directive",
+      "value": "16",
+      "unit": "pages",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Allison Clements",
+      "at": "00:02:19"
+    },
+    {
+      "metric": "AEP Ohio data center pipeline before its data center tariff",
+      "value": "30",
+      "unit": "GW",
+      "as_of": null,
+      "region": "Ohio",
+      "speaker": "Kyle Yonker",
+      "at": "00:15:51"
+    },
+    {
+      "metric": "AEP Ohio data center pipeline after its data center tariff",
+      "value": "13",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Ohio",
+      "speaker": "Kyle Yonker",
+      "at": "00:15:51"
+    },
+    {
+      "metric": "Storage added in California since its summer shutoffs, as recalled",
+      "value": "6.5",
+      "unit": "GW",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Allison Clements",
+      "at": "00:29:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two choices for new load",
+      "explanation": "New demand can be served only by building new grid and supply or by using the existing system more efficiently. The second is faster, so near-term access depends on flexibility and grid-enhancing technology.",
+      "speaker": "Allison Clements",
+      "at": "00:16:52"
+    },
+    {
+      "name": "An 80 mph road driven at 40",
+      "explanation": "The grid is designed for its few most extreme days and runs well below that limit most of the year. The gap is the headroom that flexible loads and better control technology can use.",
+      "speaker": "Allison Clements",
+      "at": "00:23:39"
+    },
+    {
+      "name": "Match tariff terms to actual risk",
+      "explanation": "A large load tariff should ask for as much security as the new load really puts at risk. Asking for more protects the utility on paper but removes viable developers from the market.",
+      "speaker": "Allison Clements",
+      "at": "00:15:51"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Federal jurisdiction over large load interconnection will be litigated for years.",
+      "speaker": "Allison Clements",
+      "at": "00:03:19",
+      "quote": "there's gonna be litigation for years on this question",
+      "deadline": null
+    },
+    {
+      "text": "Long-term planning reforms such as FERC Order 1920 will not start to show results before about 2029 to the early 2030s.",
+      "speaker": "Allison Clements",
+      "at": "00:20:29",
+      "quote": "2029, 2030, early 30s before those kind of policies start to bear fruit",
+      "deadline": "2029"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Who controls large load interconnection",
+      "position": "FERC has the authority to regulate large loads that connect at transmission level.",
+      "against": "States and utilities that want to keep control over connecting large loads",
+      "speaker": "Allison Clements",
+      "at": "00:04:25"
+    },
+    {
+      "topic": "How strict large load tariffs should be",
+      "position": "Terms should match the real risk of each load, because excessive entry requirements shrink the pool of developers.",
+      "against": "Utilities that she says overcorrect in the name of customer protection",
+      "speaker": "Allison Clements",
+      "at": "00:14:37"
+    }
+  ],
+  "concepts": [
+    "Large Load Interconnection",
+    "Federal-State Jurisdictional Divide",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Co-Location",
+    "Open Access Transmission Tariff",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load Tariff",
+    "Stranded Cost",
+    "Collateral Requirement",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Resource Adequacy",
+    "Speed to Power",
+    "Spatial Flexibility",
+    "Virtual Power Plant",
+    "Grid-Enhancing Technology",
+    "Long-Term Regional Transmission Planning",
+    "Cost Causation",
+    "Large Load Rate Impact",
+    "Battery Energy Storage System"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "Department of Energy Organization Act",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "AEP Ohio Data Center Tariff",
+      "kind": "law"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "ASG",
+      "kind": "company"
+    },
+    {
+      "name": "New Project Media",
+      "kind": "company"
+    },
+    {
+      "name": "Allison Clements",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Laura Swett",
+      "kind": "person"
+    },
+    {
+      "name": "David Rosner",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "DOE letter and directive to FERC on large load interconnection (October 2025)",
+      "author": "US Department of Energy",
+      "at": "00:01:04"
+    },
+    {
+      "kind": "other",
+      "title": "FERC exit speech, June 2024",
+      "author": "Allison Clements",
+      "at": "00:10:10"
+    }
+  ],
+  "open_questions": [
+    "Will FERC's rule set out what counts as a load being close to its supply for the faster study path?",
+    "How would open access rules apply when one load gets faster interconnection than another?",
+    "How should system upgrades and higher market prices caused by large loads be split between those loads and other customers?",
+    "How much of the fall in AEP Ohio's pipeline, from 30 GW to 13 GW as Yonker cites it, was speculative and how much moved to other utilities?"
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "episode_id": "energy-gang-2023-01-27-the-renaissance-of-nuclear-power",
+  "one_liner": "In January 2023 DOE's Katy Huff says doubling US nuclear by 2050 means building at the record pace of 1970 to 1990, with advanced reactors short of a fuel that only Russia sells at commercial scale.",
+  "summary": "Ed Crooks hosts a full show on nuclear power with Katy Huff, who leads the Energy Department's nuclear office, Carl Perez of the start-up Exodys Energy, and Melissa Lott of Columbia University. All three see renewed interest, driven by net zero targets and by Russia's invasion of Ukraine, and Huff recalls that the renaissance of her early career never really panned out. Lott gives the system argument: a grid without firm power gets very expensive, so nuclear belongs beside renewables and storage. Huff says every White House pathway to net zero keeps at least today's nuclear capacity in 2050, and possibly doubles it. Doubling needs about 95 GW, as much as the US built between 1970 and 1990, plus replacements for reactors that close. She thinks the country can probably do it. From Vogtle she takes two lessons: finish the design before starting work, and have enough skilled labor. Lott asks whether a regulator whose mandate is safety is set up for a large build-out. Perez replies that strict rules are what won him over. Huff describes three cost-shared projects due around 2030, from NuScale, TerraPower and X-energy. The weak point is fuel. Advanced designs need uranium enriched to nearly 20%, and Russia is the only commercial-scale supplier, while about 20% of the enriched uranium used by existing US reactors is Russian. Perez's company wants to make this fuel from spent fuel. The guests end on trust, which Huff ties to the government's unmet duty to take spent fuel and to builders keeping their cost promises. Nobody on the panel argues against nuclear, and cost gets little scrutiny.",
+  "why_it_matters": "The episode fixes a set of official expectations from early 2023 that can now be checked: three advanced plants around 2030, a federal request for proposals on high-assay fuel within weeks or months, and a doubling of nuclear by 2050. Its most durable part is the fuel problem, which cuts against the energy security case the guests make. Every speaker has a reason to be favorable. Huff headed the federal nuclear office, Perez sells fuel recycling and Lott's research supports firm power, so overruns are mentioned but not weighed against other options.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "coal-nuclear-fuel",
+    "federal-policy-tax",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Katy Huff",
+      "role": "Assistant Secretary for Nuclear Energy",
+      "org": "US Department of Energy"
+    },
+    {
+      "name": "Carl Perez",
+      "role": "Chief executive",
+      "org": "Exodys Energy"
+    },
+    {
+      "name": "Melissa Lott",
+      "role": "Director of research",
+      "org": "Columbia University Center on Global Energy Policy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:06:14",
+      "title": "Why interest has returned",
+      "summary": "Energy security after the invasion of Ukraine joins climate goals as a reason to look at nuclear again."
+    },
+    {
+      "at": "00:14:52",
+      "title": "Lessons from the last false dawn",
+      "summary": "Huff says Vogtle taught the industry to finish designs first and secure skilled labor."
+    },
+    {
+      "at": "00:16:59",
+      "title": "What net zero asks of nuclear",
+      "summary": "At least today's capacity in 2050 and possibly double, which means repeating the fastest US build ever."
+    },
+    {
+      "at": "00:19:08",
+      "title": "Is the regulator ready",
+      "summary": "Lott questions whether the NRC is set up for a build-out; Huff says it needs more capacity and Perez defends strict rules."
+    },
+    {
+      "at": "00:24:32",
+      "title": "Types of reactor",
+      "summary": "Small light-water reactors, advanced coolants and fuels, and gigawatt plants suit different uses."
+    },
+    {
+      "at": "00:28:42",
+      "title": "Three projects around 2030",
+      "summary": "NuScale, TerraPower and X-energy carry the federal demonstration effort."
+    },
+    {
+      "at": "00:31:54",
+      "title": "High-assay fuel and Russia",
+      "summary": "Advanced reactors need fuel that only Russia supplies commercially."
+    },
+    {
+      "at": "00:38:16",
+      "title": "Trust and spent fuel",
+      "summary": "Huff links public doubt to broken promises on waste and cost."
+    },
+    {
+      "at": "00:43:37",
+      "title": "Zaporizhzhia",
+      "summary": "Huff calls the situation unacceptable and points to designs that can go 72 hours without intervention."
+    },
+    {
+      "at": "00:46:51",
+      "title": "What it will take",
+      "summary": "Private capital, delivery on budget, community engagement and patience."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Every pathway in the White House net zero analysis keeps at least as much nuclear on the US grid in 2050 as in 2023, and possibly double, depending on how far renewables and grid storage can scale.",
+      "kind": "fact",
+      "speaker": "Katy Huff",
+      "at": "00:16:59",
+      "quote": "all of them include at least as much nuclear as we have today remaining on the grid in 2050",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US built 95 GW of nuclear capacity between 1970 and 1990. Doubling the fleet by 2050 would take the same amount again, plus replacements for reactors that do not win license extensions, so construction would have to match the fastest pace the country has reached.",
+      "kind": "number",
+      "speaker": "Katy Huff",
+      "at": "00:19:08",
+      "quote": "between 1970 and 1990, the United States built 95 gigawatts electric of nuclear capacity",
+      "concepts": [
+        "Subsequent License Renewal",
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Huff thinks the US can probably double its nuclear capacity by 2050, on the grounds that it has built that fast before.",
+      "kind": "forecast",
+      "speaker": "Katy Huff",
+      "at": "00:18:06",
+      "quote": "I think we probably can get there by 2050",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Huff says Vogtle in Georgia, the small part of the earlier renaissance that was built, taught two lessons: complete the design before starting work, and make sure the region has enough electricians, boilermakers, welders and other skilled workers.",
+      "kind": "opinion",
+      "speaker": "Katy Huff",
+      "at": "00:14:52",
+      "quote": "Learned about making sure that the design is fully complete before it's starting work",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lott says a net zero grid needs three kinds of resource, variable renewables, storage and firm dispatchable power, and that taking any one away makes it much more expensive. She argues the cost to watch is the customer's whole bill, not the price of one cheap kilowatt-hour.",
+      "kind": "mechanism",
+      "speaker": "Melissa Lott",
+      "at": "00:49:00",
+      "quote": "You take any one of those buckets out, and a net zero future gets really expensive",
+      "concepts": [
+        "Clean Firm Power",
+        "System Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lott questions whether the Nuclear Regulatory Commission is fit for a large build-out, since an agency judged only on safety can always find that not building is safest.",
+      "kind": "opinion",
+      "speaker": "Melissa Lott",
+      "at": "00:19:08",
+      "quote": "Do you think that the Nuclear Regulatory Commission is fit for purpose for a build-out like this?",
+      "concepts": [
+        "Nuclear Licensing Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Perez argues that nuclear should not be deregulated. Other industries should instead meet the same standard: if gas plants had to capture and account for all their waste, their operating cost would look different.",
+      "kind": "opinion",
+      "speaker": "Carl Perez",
+      "at": "00:22:20",
+      "quote": "If we were doing the same for natural gas plants, I think the price of operating a natural gas plant would be different",
+      "concepts": [
+        "Nuclear Licensing Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors aim to cut cost by moving construction to a factory. Huff compares it to building airplanes instead of airports, and says on-site construction is part of the reason gigawatt plants are so expensive.",
+      "kind": "mechanism",
+      "speaker": "Katy Huff",
+      "at": "00:25:32",
+      "quote": "you're sort of building reactors like airplanes rather than airports",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In January 2023 the Energy Department was sharing the cost of three commercial reactor projects aimed at about 2030: a six-unit NuScale plant, TerraPower's Natrium, which might slip because of fuel, and X-energy's Xe-100.",
+      "kind": "fact",
+      "speaker": "Katy Huff",
+      "at": "00:28:42",
+      "quote": "we have three DOE cost-shared projects that will build commercial nuclear plants in the United States",
+      "concepts": [
+        "Small Modular Reactor",
+        "High-Temperature Gas-Cooled Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most existing reactors use uranium enriched to about 5%, while many advanced designs need close to 20%, known as high-assay low-enriched uranium. In early 2023 Russia was the only commercial-scale supplier of it.",
+      "kind": "fact",
+      "speaker": "Katy Huff",
+      "at": "00:33:00",
+      "quote": "That is the only commercial scale supplier in the world for high assay, low-enriched uranium",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Uranium Enrichment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 20% of the enriched uranium used by the existing US reactor fleet was enriched in Russia, as of early 2023. Huff calls it a huge problem that needs investment in the fuel cycle and possibly import restrictions.",
+      "kind": "number",
+      "speaker": "Katy Huff",
+      "at": "00:35:05",
+      "quote": "About 20% of the enriched uranium that we use to feed our existing fleet in the United States is Russian enriched",
+      "concepts": [
+        "Uranium Enrichment",
+        "Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nuclear plants are less exposed to sudden supply cuts than gas plants because they refuel only every 18 months to two years and can store years of fuel on site, which gives time to build other sources of enrichment.",
+      "kind": "mechanism",
+      "speaker": "Katy Huff",
+      "at": "00:35:05",
+      "quote": "Nuclear reactors can store, you know, many years of fuel on site, which makes them very energy secure",
+      "concepts": [
+        "Uranium Enrichment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Perez says reactors use only about 5% of their fuel, so recycling the 90,000 tons of US spent fuel could provide centuries of energy independence. His company plans to make high-assay fuel feedstock from it.",
+      "kind": "opinion",
+      "speaker": "Carl Perez",
+      "at": "00:36:13",
+      "quote": "there is that option of using the 90,000 tons of spent nuclear fuel in the United States",
+      "concepts": [
+        "Nuclear Fuel Reprocessing",
+        "Spent Nuclear Fuel",
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Adding one reactor at every existing US nuclear site would give about 100 GW without opening a new site, and Perez says units already running at the site help pay for new ones, as at Vogtle.",
+      "kind": "opinion",
+      "speaker": "Carl Perez",
+      "at": "00:31:54",
+      "quote": "if you add a reactor at every site, you won't have to build any new site in the United States, and you can add 100 gigawatts of power",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Perez says most recent European reactor orders, such as Poland's, are for gigawatt-scale units, and that customers told his company they wanted larger output.",
+      "kind": "fact",
+      "speaker": "Carl Perez",
+      "at": "00:30:48",
+      "quote": "most of the reactor orders that are happening right now in Europe, whether it's Poland or are usually for gigawatt scale reactors",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Perez blames France's nuclear troubles on 20 to 30 years of telling young people that the industry was closing, which left it short of welders and draftsmen, not on a failure of the technology.",
+      "kind": "opinion",
+      "speaker": "Carl Perez",
+      "at": "00:23:31",
+      "quote": "you cannot be surprised when we no longer have nuclear welders or draftsmen",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Huff says distrust of large institutions is at the root of many doubts about nuclear. The federal government is legally required to take spent fuel and has not, so her office restarted a consent-based search for an interim storage site.",
+      "kind": "fact",
+      "speaker": "Katy Huff",
+      "at": "00:38:16",
+      "quote": "we've been able to restart a process for consent-based siting of an interim storage facility",
+      "concepts": [
+        "Consent-Based Siting",
+        "Consolidated Interim Storage",
+        "Spent Nuclear Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Westinghouse's AP1000 can go 72 hours after losing off-site power with no human action, and needs very little after that, which Huff cites as the kind of design Ukraine would likely choose after the threats to the Zaporizhzhia plant.",
+      "kind": "fact",
+      "speaker": "Katy Huff",
+      "at": "00:45:48",
+      "quote": "the Westinghouse AP1000 has 72 hours after a sort of the beginning of such an event where you don't have to do anything",
+      "concepts": [
+        "Passive Safety"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Perez cites Lazard for a cost of $29/MWh at US nuclear plants that have been refurbished and had their lives extended, among the cheapest power in the country. The figure does not apply to new plants.",
+      "kind": "number",
+      "speaker": "Carl Perez",
+      "at": "00:51:11",
+      "quote": "actually one of the cheapest sources of electricity uh in the United States at $29 a megawatt-hour",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Subsequent License Renewal"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US nuclear capacity built from 1970 to 1990",
+      "value": "95",
+      "unit": "GW",
+      "as_of": "1990",
+      "region": "United States",
+      "speaker": "Katy Huff",
+      "at": "00:19:08"
+    },
+    {
+      "metric": "Federal support for the demonstration reactor cost shares",
+      "value": "2.5 billion",
+      "unit": "$",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Katy Huff",
+      "at": "00:16:59"
+    },
+    {
+      "metric": "Share of enriched uranium for US reactors that was enriched in Russia",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Katy Huff",
+      "at": "00:35:05"
+    },
+    {
+      "metric": "Russia's share of world uranium enrichment capacity",
+      "value": "about 45",
+      "unit": "percent",
+      "as_of": "2023-01",
+      "region": "World",
+      "speaker": "Ed Crooks",
+      "at": "00:34:05"
+    },
+    {
+      "metric": "Capacity factor of nuclear plants",
+      "value": "about 92",
+      "unit": "percent",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Katy Huff",
+      "at": "00:35:05"
+    },
+    {
+      "metric": "Spent nuclear fuel in the United States",
+      "value": "90,000",
+      "unit": "tons",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Carl Perez",
+      "at": "00:36:13"
+    },
+    {
+      "metric": "Spent nuclear fuel worldwide",
+      "value": "about 400,000",
+      "unit": "tons",
+      "as_of": "2023-01",
+      "region": "World",
+      "speaker": "Carl Perez",
+      "at": "00:37:15"
+    },
+    {
+      "metric": "Global spending on nuclear plant safety upgrades after Fukushima",
+      "value": "about 47 billion",
+      "unit": "$",
+      "as_of": "2023-01",
+      "region": "World",
+      "speaker": "Carl Perez",
+      "at": "00:10:35"
+    },
+    {
+      "metric": "Cost of power from refurbished, life-extended US nuclear plants, citing Lazard",
+      "value": "29",
+      "unit": "$/MWh",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Carl Perez",
+      "at": "00:51:11"
+    },
+    {
+      "metric": "AP1000 reactors Westinghouse is to build in Poland",
+      "value": "3, possibly 6",
+      "unit": "reactors",
+      "as_of": "2023-01",
+      "region": "Poland",
+      "speaker": "Katy Huff",
+      "at": "00:12:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three buckets for a net zero grid",
+      "explanation": "Sort resources into variable renewables, storage and firm dispatchable power, then test what a plan costs with one bucket removed. The total bill for round-the-clock supply matters, not the cheapest single unit of energy.",
+      "speaker": "Melissa Lott",
+      "at": "00:49:00"
+    },
+    {
+      "name": "Airplanes, not airports",
+      "explanation": "Products made repeatedly in a factory get cheaper with practice, while large projects built on site start over each time. The case for small reactors rests on becoming the first kind.",
+      "speaker": "Katy Huff",
+      "at": "00:25:32"
+    },
+    {
+      "name": "The speed of trust",
+      "explanation": "Projects that depend on public consent move only as fast as institutions keep their promises. Missed budgets and unmoved waste slow the next project as much as technical problems do.",
+      "speaker": "Katy Huff",
+      "at": "00:38:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The three cost-shared projects from NuScale, TerraPower and X-energy will, if successful, be on the grid commercially around 2030.",
+      "speaker": "Katy Huff",
+      "at": "00:28:42",
+      "quote": "those three cost shared projects are going to be commercial on the grid when they reach their deadlines, all around that 2030 timeframe",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "China will start its liquid-fueled molten salt reactor in Wuwei within a couple of weeks of January 2023.",
+      "speaker": "Carl Perez",
+      "at": "00:30:48",
+      "quote": "in a couple of weeks, China's gonna be starting up their liquid-fueled molten salt reactor",
+      "deadline": "2023-02"
+    },
+    {
+      "text": "The Energy Department will issue a request for proposals on high-assay low-enriched uranium within weeks or months.",
+      "speaker": "Katy Huff",
+      "at": "00:36:13",
+      "quote": "that'll result in a request for proposals in the coming weeks or months",
+      "deadline": null
+    },
+    {
+      "text": "New US nuclear projects will not hit the same obstacles on schedule and cost that Vogtle did.",
+      "speaker": "Katy Huff",
+      "at": "00:15:56",
+      "quote": "I don't think we'll hit the same roadblocks around implementation",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether nuclear regulation is a barrier",
+      "position": "Strict regulation is a strength, and other energy industries should be brought up to it instead of nuclear being brought down.",
+      "against": "Melissa Lott's question whether a safety mandate makes the NRC unfit for a large build-out",
+      "speaker": "Carl Perez",
+      "at": "00:21:15"
+    },
+    {
+      "topic": "Whether nuclear gives energy security",
+      "position": "Heavy dependence on Russian enrichment looks like a huge problem for a technology promoted as secure.",
+      "against": "The guests' argument that nuclear strengthens energy security; Huff agrees that the fuel dependence is a huge problem",
+      "speaker": "Ed Crooks",
+      "at": "00:34:05"
+    }
+  ],
+  "concepts": [
+    "Clean Firm Power",
+    "Small Modular Reactor",
+    "High-Temperature Gas-Cooled Reactor",
+    "Tristructural Isotropic Fuel",
+    "Molten Salt Reactor",
+    "High-Assay Low-Enriched Uranium",
+    "Low-Enriched Uranium",
+    "Uranium Enrichment",
+    "Nuclear Fuel Reprocessing",
+    "Spent Nuclear Fuel",
+    "Consolidated Interim Storage",
+    "Consent-Based Siting",
+    "Subsequent License Renewal",
+    "Nuclear Licensing Reform",
+    "Passive Safety",
+    "First-of-a-Kind Plant",
+    "Capacity Factor",
+    "Levelized Cost of Energy",
+    "System Levelized Cost of Energy"
+  ],
+  "new_concepts": [
+    {
+      "name": "Molten Salt Reactor",
+      "definition": "A nuclear reactor cooled by liquid salt at high temperature and low pressure, in some designs with the fuel dissolved in the salt.",
+      "aliases": [
+        "MSR",
+        "liquid-fueled molten salt reactor"
+      ]
+    },
+    {
+      "name": "Consent-Based Siting",
+      "definition": "Choosing a site for nuclear waste storage or disposal by inviting communities to volunteer, instead of having the federal government impose one.",
+      "aliases": [
+        "consent based siting",
+        "voluntary siting"
+      ]
+    },
+    {
+      "name": "Passive Safety",
+      "definition": "Reactor design features that shut down the chain reaction and remove heat through physics and natural forces, with no operator action or external power.",
+      "aliases": [
+        "passive safety system",
+        "walkaway safety"
+      ]
+    },
+    {
+      "name": "Nuclear Licensing Reform",
+      "definition": "Changes to how the US Nuclear Regulatory Commission reviews reactors, such as added staff, fixed deadlines and streamlined reviews, to handle more applications.",
+      "aliases": [
+        "NRC reform",
+        "NRC modernization"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Katy Huff",
+      "kind": "person"
+    },
+    {
+      "name": "Carl Perez",
+      "kind": "person"
+    },
+    {
+      "name": "Melissa Lott",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Exodys Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NuScale Power",
+      "kind": "company"
+    },
+    {
+      "name": "TerraPower",
+      "kind": "company"
+    },
+    {
+      "name": "X-energy",
+      "kind": "company"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Lazard",
+      "kind": "company"
+    },
+    {
+      "name": "Vogtle Units 3 and 4 Completion",
+      "kind": "event"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "White House report on pathways to net zero",
+      "author": "White House",
+      "at": "00:16:59"
+    },
+    {
+      "kind": "book",
+      "title": "The Making of the Atomic Bomb",
+      "author": "Richard Rhodes",
+      "at": "00:03:11"
+    },
+    {
+      "kind": "report",
+      "title": "Lazard figures on the cost of energy",
+      "author": "Lazard",
+      "at": "00:51:11"
+    }
+  ],
+  "open_questions": [
+    "Who will supply high-assay fuel for the first advanced reactors if Russian supply is not acceptable?",
+    "Can the US repeat its 1970 to 1990 construction pace with today's workforce and regulator?",
+    "Do factory-built small reactors come out cheaper per MWh than another large unit at an existing site?",
+    "What would the total cost of a doubled nuclear fleet be, and who would carry the overruns? The panel does not say.",
+    "Will any community volunteer to host interim storage for spent fuel?"
+  ]
+}

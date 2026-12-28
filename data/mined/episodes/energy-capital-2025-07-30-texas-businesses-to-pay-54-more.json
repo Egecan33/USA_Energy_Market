@@ -1,0 +1,467 @@
+{
+  "episode_id": "energy-capital-2025-07-30-texas-businesses-to-pay-54-more",
+  "one_liner": "Energy Innovation's model finds that the 2025 budget law costs Texas 77 GW of new wind and solar in a decade against 2.5 GW of added gas, leaving large users paying 54% more than they would have without the law.",
+  "summary": "Doug Lewin interviews Dan O'Brien, senior modeling analyst at Energy Innovation, about the group's model of the July 2025 federal budget law. The biggest effect is the repeal and shortening of clean electricity tax credits. Texas loses more capacity than any other state: about 77 GW over ten years, roughly two thirds solar and one third wind, with most of the loss in the early 2030s. The model adds only about 2.5 GW of gas, because developers cannot get turbines for the next four or five years. Existing combined-cycle plants run more hours instead. O'Brien says their capacity factor would have fallen into the 30s by the 2030s with the credits, and rises to 50% to 60% without them. More gas burn raises gas prices, and power prices follow: about 20% for Texas households, or $480 a year by 2035, and 54% for large users, whose bills hold fewer fixed delivery costs. O'Brien stresses that these figures compare two futures, not the future with today. Texas also loses about 94,000 jobs net by 2035. The results rest on assumptions. Approved projects are assumed to start construction early and keep the credit, so strict Treasury guidance would bring higher prices sooner. O'Brien did not have his demand forecast at hand, although Lewin says it matters a lot. Both men criticize the law and favor a gradual phase-out of credits over a cliff.",
+  "why_it_matters": "The 54% in the title is easy to misread. It is the gap between a modeled world with the law and one without it, not a rise from today's price, and the year it applies to is not stated on air. The useful mechanism is that lost renewables are replaced mainly by running existing gas plants harder, which exposes Texas to gas prices. The model's demand assumption was not stated on air, and nobody in the episode argues for the law, so the result needs checking against other models.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "generation",
+    "retail-affordability",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Dan O'Brien",
+      "role": "Senior modeling analyst",
+      "org": "Energy Innovation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:25",
+      "title": "What the law changes",
+      "summary": "It cuts clean electricity credits, expands oil and gas leasing and delays conservation funding."
+    },
+    {
+      "at": "00:04:35",
+      "title": "77 GW lost and 2.5 GW of gas gained",
+      "summary": "Texas loses the most capacity of any state, and a turbine shortage limits the gas response."
+    },
+    {
+      "at": "00:08:20",
+      "title": "Gas plants run harder",
+      "summary": "Combined-cycle capacity factors rise and do not fall as they would have with the credits."
+    },
+    {
+      "at": "00:09:27",
+      "title": "Safe harbor and demand assumptions",
+      "summary": "The model lets approved plants start early; strict Treasury guidance or higher demand would change the result."
+    },
+    {
+      "at": "00:14:08",
+      "title": "Household costs",
+      "summary": "Texas homes pay about $480 a year more by 2035, with the largest effects in the South and Midwest."
+    },
+    {
+      "at": "00:20:13",
+      "title": "Large users pay 54% more",
+      "summary": "Commercial and industrial prices rise more because fixed delivery costs are a smaller part of their bill."
+    },
+    {
+      "at": "00:25:09",
+      "title": "Jobs and rural counties",
+      "summary": "The model shows a net loss of about 94,000 Texas jobs by 2035."
+    },
+    {
+      "at": "00:29:50",
+      "title": "Phase out, not cliff",
+      "summary": "Both speakers accept an end to credits but want a gradual and bipartisan schedule."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Energy Innovation's model finds that the 2025 federal budget law cuts new power capacity in Texas by about 77 GW over ten years compared with no law, the largest loss of any state, about two thirds of it solar and one third wind.",
+      "kind": "number",
+      "speaker": "Dan O'Brien",
+      "at": "00:04:35",
+      "quote": "about 77 gigawatts of lost capacity in the next decade",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The same model adds only about 2.5 GW of gas capacity in Texas, because utilities and developers cannot source new gas turbines for plants they might want to build in the next four or five years.",
+      "kind": "mechanism",
+      "speaker": "Dan O'Brien",
+      "at": "00:06:51",
+      "quote": "about 2 and 1 half gigawatts of new gas capacity is what we project to come from the bill",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When renewables are not built and turbines are short, the gap is filled by existing gas plants running more hours, not by new plants.",
+      "kind": "mechanism",
+      "speaker": "Dan O'Brien",
+      "at": "00:06:51",
+      "quote": "existing gas plants, especially, are just running longer hours of the day",
+      "concepts": [
+        "Capacity Factor",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the model, combined-cycle capacity factors fall from 40% to 50% today to the 30s in the 2030s if tax credits stay, and rise to 50% to 60% under the 2025 law.",
+      "kind": "forecast",
+      "speaker": "Dan O'Brien",
+      "at": "00:08:36",
+      "quote": "as a result of the bill, the trend reverses and those plants are running more hours into the 50s and 60% range",
+      "concepts": [
+        "Capacity Factor",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The model assumes that planned plants with regulatory approval that have not started construction will start in 2025 to keep the tax credit, so stricter Treasury guidance would bring larger losses and higher prices sooner.",
+      "kind": "mechanism",
+      "speaker": "Dan O'Brien",
+      "at": "00:10:18",
+      "quote": "we assume that all those plants that have received regulatory approval but have not yet started construction can pull forward that construction date",
+      "concepts": [
+        "Beginning of Construction",
+        "Continuity Safe Harbor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "O'Brien could not state the demand forecast behind the Texas results and guessed it sits in the middle of a range that Lewin put at 110 GW to about 200 GW for the early 2030s.",
+      "kind": "fact",
+      "speaker": "Dan O'Brien",
+      "at": "00:12:48",
+      "quote": "I don't have a number to put in front of you right now, but my guess is somewhere in the middle there",
+      "concepts": [
+        "Load Growth",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fewer renewables raise power prices twice: gas plants run more often, and the added gas demand is greater than the added gas supply from the law, which raises the gas price itself.",
+      "kind": "mechanism",
+      "speaker": "Dan O'Brien",
+      "at": "00:14:25",
+      "quote": "the incremental gas demand from the bill outweighs the incremental gas production from the bill",
+      "concepts": [
+        "Merit Order",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas households would spend about $480 a year more on energy by 2035 than without the law, a power price about 20% higher. Across states the increase ranges from $50 to $650.",
+      "kind": "number",
+      "speaker": "Dan O'Brien",
+      "at": "00:14:25",
+      "quote": "what we find is around $480 a year of increased energy spending",
+      "concepts": [
+        "Energy Affordability",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power prices for large Texas users would be 54% higher with the 2025 law than without it, a comparison of two modeled futures and not a rise from 2025 prices.",
+      "kind": "number",
+      "speaker": "Dan O'Brien",
+      "at": "00:21:46",
+      "quote": "54% is what we found",
+      "concepts": [
+        "Counterfactual Baseline",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Household power prices rise by a smaller percentage than industrial ones when generation costs jump, because households also pay for transmission and distribution, which do not change with fuel.",
+      "kind": "mechanism",
+      "speaker": "Dan O'Brien",
+      "at": "00:20:13",
+      "quote": "we pay for the distribution that gets it into our homes",
+      "concepts": [
+        "Delivery Charge",
+        "Supply Charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The largest price effects fall in southern and midwestern states that have strong wind and sun but no strict renewable portfolio standard, since such a mandate keeps projects going when tax credits end.",
+      "kind": "mechanism",
+      "speaker": "Dan O'Brien",
+      "at": "00:14:25",
+      "quote": "a lot of these are states that don't have strict renewable portfolio standards",
+      "concepts": [
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The model shows Texas losing about 100,000 jobs by 2035 outside coal, oil and gas, and gaining about 6,000 in those three sectors, for a net loss of about 94,000.",
+      "kind": "forecast",
+      "speaker": "Dan O'Brien",
+      "at": "00:25:46",
+      "quote": "The overall loss is around 94,000 jobs just in Texas alone",
+      "concepts": [
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A report by Josh Rhodes found that renewables saved ERCOT customers about $32 billion in total between 2010 and 2022, as O'Brien recalls it.",
+      "kind": "number",
+      "speaker": "Dan O'Brien",
+      "at": "00:20:13",
+      "quote": "about $32 billion of cumulative savings thanks to renewables in ERCOT",
+      "concepts": [
+        "Merit Order"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lewin says most of the recent rise in Texas power bills came from transmission and above all distribution, so higher generation costs from the law would come on top of that.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:17:53",
+      "quote": "Most of the increase in the last few years has come from transmission and distribution",
+      "concepts": [
+        "Delivery Charge",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Both speakers accept that clean energy tax credits should end, but want a gradual schedule agreed by both parties so that consumers are not hurt and policy is not reversed at the next change of government.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:29:50",
+      "quote": "I actually think it's okay to phase them out, if it's actually a phase out",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Modeled loss of new power capacity over ten years against no law",
+      "value": "about 77",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "Texas",
+      "speaker": "Dan O'Brien",
+      "at": "00:04:35"
+    },
+    {
+      "metric": "Modeled loss of solar capacity against no law",
+      "value": "54",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Modeled loss of wind capacity against no law",
+      "value": "23",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Modeled gain in gas capacity against no law",
+      "value": "about 2.5",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "Texas",
+      "speaker": "Dan O'Brien",
+      "at": "00:06:51"
+    },
+    {
+      "metric": "Texas all-time summer peak demand",
+      "value": "about 85",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Current combined-cycle capacity factor",
+      "value": "around 40 to 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Dan O'Brien",
+      "at": "00:08:36"
+    },
+    {
+      "metric": "Modeled extra household energy spending against no law",
+      "value": "around 480",
+      "unit": "$/year",
+      "as_of": "2035",
+      "region": "Texas",
+      "speaker": "Dan O'Brien",
+      "at": "00:14:25"
+    },
+    {
+      "metric": "Modeled extra household energy spending against no law, range across states",
+      "value": "50 to 650",
+      "unit": "$/year",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Dan O'Brien",
+      "at": "00:14:25"
+    },
+    {
+      "metric": "Modeled price increase for large consumers against no law",
+      "value": "54",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Dan O'Brien",
+      "at": "00:21:46"
+    },
+    {
+      "metric": "Modeled net change in jobs against no law",
+      "value": "around -94,000",
+      "unit": "jobs",
+      "as_of": "2035",
+      "region": "Texas",
+      "speaker": "Dan O'Brien",
+      "at": "00:25:46"
+    },
+    {
+      "metric": "Cumulative savings from renewables, 2010 to 2022, as recalled from a Josh Rhodes report",
+      "value": "about 32",
+      "unit": "billion $",
+      "as_of": "2022",
+      "region": "ERCOT",
+      "speaker": "Dan O'Brien",
+      "at": "00:20:13"
+    },
+    {
+      "metric": "People behind on electric or gas bills",
+      "value": "1 in 6",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Doug Lewin",
+      "at": "00:17:53"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Compare futures, not today",
+      "explanation": "A policy model reports the gap between a world with the law and one without it. A 54% increase can mean that prices would have been much lower otherwise, so always ask what the baseline is before comparing with a current bill.",
+      "speaker": "Dan O'Brien",
+      "at": "00:23:31"
+    },
+    {
+      "name": "Fixed delivery costs cushion the percentage",
+      "explanation": "The same rise in generation cost is a small percentage for a household, whose bill includes wires, and a large one for a plant that pays mostly for energy. Look at the share of generation in the bill to see who is exposed.",
+      "speaker": "Dan O'Brien",
+      "at": "00:20:13"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Combined-cycle gas plants will run at capacity factors of 50% to 60% in the 2030s under the 2025 law.",
+      "speaker": "Dan O'Brien",
+      "at": "00:08:36",
+      "quote": "those plants are running more hours into the 50s and 60% range",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether ending credits brings more gas plants",
+      "position": "The model adds only about 2.5 GW of gas in Texas because turbines cannot be sourced, so existing plants run harder and prices rise.",
+      "against": "The view Doug Lewin attributes to the law's authors, that fewer renewables would be replaced by a lot more gas",
+      "speaker": "Dan O'Brien",
+      "at": "00:06:51"
+    },
+    {
+      "topic": "How to end clean energy tax credits",
+      "position": "Phase them out gradually, with support from both parties, so that consumers and manufacturers do not absorb a sudden shock.",
+      "against": "The abrupt cutoff in the 2025 federal budget law",
+      "speaker": "Doug Lewin",
+      "at": "00:29:50"
+    }
+  ],
+  "concepts": [
+    "Technology-Neutral Clean Electricity Credit",
+    "Capacity Expansion Model",
+    "Counterfactual Baseline",
+    "Capacity Factor",
+    "Combined-Cycle Gas Turbine",
+    "Beginning of Construction",
+    "Continuity Safe Harbor",
+    "Load Growth",
+    "Energy Affordability",
+    "Residential Electric Bill",
+    "Delivery Charge",
+    "Supply Charge",
+    "Merit Order",
+    "Renewable Portfolio Standard",
+    "Utility Arrearage"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Energy Innovation",
+      "kind": "organization"
+    },
+    {
+      "name": "Dan O'Brien",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 819",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Report on cumulative renewable energy savings in ERCOT, 2010 to 2022",
+      "author": "Josh Rhodes",
+      "at": "00:20:13"
+    },
+    {
+      "kind": "dataset",
+      "title": "Energy Information Administration list of planned power plants",
+      "author": "Energy Information Administration",
+      "at": "00:10:18"
+    },
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast episode with Olivier Beaufils of Aurora Energy Research",
+      "author": "Doug Lewin",
+      "at": "00:12:03"
+    }
+  ],
+  "open_questions": [
+    "What ERCOT demand forecast does the Energy Innovation model use, and how much does the 54% change with a lower or higher one?",
+    "What would the 77 GW loss become under strict Treasury guidance on the start of construction?",
+    "How much of the gap could batteries, demand response or imports of turbines fill if prices rise as modeled?",
+    "What absolute price per MWh do the two modeled futures show for large Texas users?"
+  ]
+}

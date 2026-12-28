@@ -1,0 +1,527 @@
+{
+  "episode_id": "volts-2024-11-13-residential-solar-is-becoming-residential-solar",
+  "one_liner": "Sunrun CEO Mary Powell says home solar is becoming a solar, storage and grid services business, but admits that grid payments alone do not yet persuade a customer to buy a battery.",
+  "summary": "At the DERvos conference in Brooklyn, David Roberts asks Mary Powell what Sunrun now is. She calls it a clean energy lifestyle company. About 12% of customers bought something beyond solar when she arrived, while 56% of those now being installed take storage. Roberts raises California's cut to net metering. Powell says the push towards storage was right but the abrupt change was dumb: it devastated small installers just as interest rates rose, and favoured Sunrun, which already knew storage. On virtual power plants, which she prefers to call distributed power plants, more than 20,000 customers take part, 16,000 of them in one California program with automatic enrollment and a $700 payment. She gives no percentage of the installed fleet, which stood at 7.6 GW of solar and 1.8 GWh of storage. Asked whether grid payments alone would persuade someone who never has outages to buy a battery, she answers not yet, but expects regulators to push utilities towards these resources within three to five years. Until then the pitch is protection from outages, complex rates and rising bills, at a cost she says is no worse than the current utility bill for most buyers. She agrees that systems should be sized for future demand and not only today's load, and that customers need one trusted company because many choices freeze them. Utilities should not be that company, she argues, since they are not trusted and need years for approvals. Sunrun is in talks with data center companies, under confidentiality agreements, about using such fleets, which she agrees would be cheaper and faster than large plants.",
+  "why_it_matters": "It fixes a baseline for late 2024: how much home storage Sunrun had installed, how many customers were in grid programs, and what still blocked the business case. Powell runs Sunrun and formerly ran the utility Green Mountain Power, so her view of utilities is informed but her market claims are a seller's. Roberts is openly sympathetic and the audience was the DER industry, so cost and reliability doubts got little time.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "demand-load-growth",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Mary Powell",
+      "role": "CEO",
+      "org": "Sunrun"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "From solar panels to a lifestyle company",
+      "summary": "Storage attachment rose from about 12% to 56% of installed customers after a deliberate pivot."
+    },
+    {
+      "at": "p0012",
+      "title": "Cars and chargers",
+      "summary": "EV chargers are a small line used to start electrification, with a vehicle-to-grid pilot in Maryland."
+    },
+    {
+      "at": "p0015",
+      "title": "California's net metering change",
+      "summary": "Powell supports the move towards storage and condemns the abrupt way it was done."
+    },
+    {
+      "at": "p0025",
+      "title": "Scale of the distributed power plant",
+      "summary": "More than 20,000 customers are in programs, with automatic enrollment in California."
+    },
+    {
+      "at": "p0039",
+      "title": "Is grid value enough to sell a battery",
+      "summary": "Not yet, she says, but supply pressure should raise what grid programs pay within three to five years."
+    },
+    {
+      "at": "p0046",
+      "title": "Sizing beyond the home's own load",
+      "summary": "Sunrun is moving to larger systems based on where a customer's use is heading."
+    },
+    {
+      "at": "p0057",
+      "title": "Controlling the whole home",
+      "summary": "The aim is to own the coordination of battery, vehicle and appliances, partly through SPAN panels."
+    },
+    {
+      "at": "p0076",
+      "title": "Integration and the utility's role",
+      "summary": "Powell favours one integrated private provider and rejects letting utilities rate-base the products."
+    },
+    {
+      "at": "p0083",
+      "title": "Data centers and nuclear",
+      "summary": "Sunrun is discussing two models with data center companies; Roberts asks why they prefer nuclear."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sunrun's share of installed customers with storage reached 56% in late 2024, up from about 12% of buyers taking anything besides solar when Powell became CEO.",
+      "kind": "number",
+      "speaker": "Mary Powell",
+      "at": "p0008",
+      "quote": "now 56% of our installed customers have solar plus storage",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sunrun had 7.6 GW of solar and 1.8 GWh of storage installed on homes by November 2024.",
+      "kind": "number",
+      "speaker": "Mary Powell",
+      "at": "p0026",
+      "quote": "we're sitting on top of 7.6 gigawatts of solar and 1.8 gigawatt-hours of storage already",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More than 20,000 Sunrun customers were in grid service programs in late 2024, of whom 16,000 were in one California program.",
+      "kind": "number",
+      "speaker": "Mary Powell",
+      "at": "p0026",
+      "quote": "We had 16,000 in our California program",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Automatic enrollment with a right to opt out works for home battery programs: Sunrun's California customers were offered $700 to stay in, and Powell says fewer than a handful, or perhaps five, declined.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0030",
+      "quote": "You're going to be included in this program and you can opt out",
+      "concepts": [
+        "Virtual Power Plant",
+        "Customer Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most Sunrun customers were still solar-only in late 2024 because of earlier sales, so adding storage to existing homes is a large open market.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0072",
+      "quote": "the vast majority of our customers still are solar only because of our legacy",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Powell says California's net metering change was right to encourage storage but wrong in its speed, and that it devastated solar-only dealers and small companies as interest rates were also rising.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0016",
+      "quote": "why do it in such an incredibly abrupt, abrasive way?",
+      "concepts": [
+        "Net Billing",
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Powell concedes that Sunrun was disproportionately favoured by California's net metering change because it already had storage expertise that smaller rivals lacked.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0016",
+      "quote": "we were disproportionately favored in that because we did have storage expertise",
+      "concepts": [
+        "Net Billing",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Powell rejects the argument that California rooftop solar is a subsidy for wealthy people, saying about 50% of the customers Sunrun talks to are of low to moderate income and that the state relied on a backward-looking study.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0022",
+      "quote": "50% of the customers we're talking to today are low to moderate income customers",
+      "concepts": [
+        "Cost Shifting",
+        "Net Energy Metering"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Payments from grid programs were not enough in 2024 to persuade a customer without outage worries to buy a battery, partly because programs are too unstable for a salesperson to promise a yearly amount.",
+      "kind": "mechanism",
+      "speaker": "Mary Powell",
+      "at": "p0041",
+      "quote": "we don't have sophisticated data and stability of programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Powell expects a cycle in which tight supply raises what utilities pay for home batteries, which lets sellers promise income, which brings in more customers and so more capacity.",
+      "kind": "mechanism",
+      "speaker": "Mary Powell",
+      "at": "p0041",
+      "quote": "that will absolutely open up the aperture of customers that will want storage",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For 90% of Sunrun's current buyers of solar plus storage, Powell says, the result is at worst about the same cost as the old utility bill in the vast majority of cases, and in many cases a small saving.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0048",
+      "quote": "the worst case is it's a bill swap",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Residential Electric Bill"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Customers often use more electricity after they go solar because they feel better about it, a pattern Powell also saw with efficient light bulbs, so Sunrun is moving to size systems for where use is heading.",
+      "kind": "mechanism",
+      "speaker": "Mary Powell",
+      "at": "p0047",
+      "quote": "they go solar and then they immediately start using more energy",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Powell wants the company that controls the home's total electric load, with the car included, since that position allows it to coordinate and dispatch everything to suit the customer's rates and life.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0062",
+      "quote": "the one that actually owns the space around controlling the electric load of the home",
+      "concepts": [
+        "Load Flexibility",
+        "Electric Vehicle Charging Load",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One Maryland customer earned $1,700 in credits by backing up the grid with a Ford F-150 Lightning, in a Sunrun pilot Roberts describes as three customers.",
+      "kind": "number",
+      "speaker": "Mary Powell",
+      "at": "p0012",
+      "quote": "he's gotten seventeen hundred dollars in credits",
+      "concepts": [
+        "Virtual Power Plant",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Powell argues that utilities should not sell home energy products because they are not trusted and a three-year regulatory process would leave products outdated at launch; she led one herself at Green Mountain Power.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0081",
+      "quote": "first of all, it's going to take them through a three-year regulatory process",
+      "concepts": [
+        "Rate Base",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Too many separate offers slow electrification, because even willing homeowners froze between efficiency, weatherization and other choices; one monthly payment from one provider is what moves them.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0077",
+      "quote": "coming at consumers from so many directions is actually confusing them and slowing down the energy transition",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sunrun was in talks with data center companies in late 2024, under confidentiality agreements, on two models: using its existing customers near a new site, and a custom fleet built together with a utility.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0086",
+      "quote": "we're under NDAs, so I can't talk about them specifically, but we are talking to data center players",
+      "concepts": [
+        "Data Center",
+        "Virtual Power Plant",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Powell says 10% of the plants on the grid are there for 1% of the time, and that home solar and storage can offset such peaking plants.",
+      "kind": "number",
+      "speaker": "Mary Powell",
+      "at": "p0028",
+      "quote": "10% of the plants on the grid are there for 1% of the time",
+      "concepts": [
+        "Peaking Power Plant",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Sunrun installed customers with solar plus storage",
+      "value": "56",
+      "unit": "percent",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0008"
+    },
+    {
+      "metric": "Sunrun buyers who took a product besides solar before the pivot",
+      "value": "about 12",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0008"
+    },
+    {
+      "metric": "Sunrun installed solar capacity",
+      "value": "7.6",
+      "unit": "GW",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0026"
+    },
+    {
+      "metric": "Sunrun installed storage",
+      "value": "1.8",
+      "unit": "GWh",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0026"
+    },
+    {
+      "metric": "Sunrun customers in grid programs",
+      "value": "above 20,000",
+      "unit": "customers",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0026"
+    },
+    {
+      "metric": "Sunrun customers in its California program",
+      "value": "16,000",
+      "unit": "customers",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Mary Powell",
+      "at": "p0026"
+    },
+    {
+      "metric": "Payment offered for staying in the California program",
+      "value": "700",
+      "unit": "$",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Mary Powell",
+      "at": "p0030"
+    },
+    {
+      "metric": "Credits earned by one customer with a Ford F-150 Lightning",
+      "value": "1,700",
+      "unit": "$",
+      "as_of": "2024",
+      "region": "Maryland",
+      "speaker": "Mary Powell",
+      "at": "p0012"
+    },
+    {
+      "metric": "Sunrun customers with EV chargers",
+      "value": "a couple thousand",
+      "unit": "customers",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0012"
+    },
+    {
+      "metric": "Prospective Sunrun customers with low to moderate income, as stated by the CEO",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0022"
+    },
+    {
+      "metric": "Customers in Green Mountain Power's Powerwall program, from memory",
+      "value": "maybe 4,000",
+      "unit": "customers",
+      "as_of": "2024",
+      "region": "Vermont",
+      "speaker": "Mary Powell",
+      "at": "p0081"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "It is not what you do, it is how you do it",
+      "explanation": "A policy can point the right way and still do harm through speed. Separate the direction of a rule change from its transition, because an abrupt change rewards firms that already have the new skill and removes those that needed time.",
+      "speaker": "Mary Powell",
+      "at": "p0017"
+    },
+    {
+      "name": "Size for where the customer is going",
+      "explanation": "A system sized to last year's bill is too small once the home adds a car, a heat pump or simply uses more. When grid programs pay for spare capacity, the case for sizing above current load gets stronger.",
+      "speaker": "Mary Powell",
+      "at": "p0048"
+    },
+    {
+      "name": "One payment beats many choices",
+      "explanation": "Customers who want to act can stall when each upgrade is a separate decision. Bundling the products into one offer with one monthly payment removes the decision cost that delays adoption.",
+      "speaker": "Mary Powell",
+      "at": "p0079"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Regulators will push US utilities to use home solar and storage fleets in a dramatic way within three to five years of late 2024.",
+      "speaker": "Mary Powell",
+      "at": "p0040",
+      "quote": "regulators will likely be pushing utilities to leverage resources like we have in a very dramatic way in the next three to five years",
+      "deadline": "2029-11"
+    },
+    {
+      "text": "Grid program payments will become enough on their own to persuade homeowners without outage problems to buy a battery.",
+      "speaker": "Mary Powell",
+      "at": "p0040",
+      "quote": "Not yet, but that is 100% coming, in my view",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether utilities should sell and rate-base home energy products",
+      "position": "Utilities are not trusted, move slowly and block competition, so the open market should provide the products.",
+      "against": "The argument, raised but not endorsed by David Roberts, that the utility is the natural single point of contact",
+      "speaker": "Mary Powell",
+      "at": "p0081"
+    },
+    {
+      "topic": "Who benefits from California rooftop solar",
+      "position": "The claim of a subsidy for the wealthy is outdated, since about half of the people Sunrun talks to have low to moderate incomes.",
+      "against": "Supporters of California's net metering change who relied on a look-back study",
+      "speaker": "Mary Powell",
+      "at": "p0022"
+    },
+    {
+      "topic": "Nuclear plants for data centers",
+      "position": "Distributed power plants are cheaper and could supply steady power, so tech companies should fund them instead.",
+      "against": "Technology companies that are turning to nuclear plants for data center supply",
+      "speaker": "David Roberts",
+      "at": "p0083"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Virtual Power Plant",
+    "Customer Inertia",
+    "Net Billing",
+    "Net Energy Metering",
+    "Cost Shifting",
+    "Load Growth",
+    "Residential Electric Bill",
+    "Electrification",
+    "Load Flexibility",
+    "Electric Vehicle Charging Load",
+    "Rate Base",
+    "Vertically Integrated Utility",
+    "Data Center",
+    "Speed to Power",
+    "Peaking Power Plant"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Mary Powell",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Green Mountain Power",
+      "kind": "company"
+    },
+    {
+      "name": "SPAN",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Ford",
+      "kind": "company"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "DER Task Force",
+      "kind": "organization"
+    },
+    {
+      "name": "San Diego Gas and Electric",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Earlier Volts interview with Mary Powell",
+      "author": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "kind": "other",
+      "title": "New Yorker article on the Green Mountain Power home retrofit in Rutland, Vermont",
+      "author": "Bill McKibben",
+      "at": "p0077"
+    }
+  ],
+  "open_questions": [
+    "What yearly payment, and with what certainty, would sell a battery to a homeowner who never has outages?",
+    "How far can home fleets supply steady power for a data center through the night and through long periods of bad weather?",
+    "Will automatic enrollment keep such low opt-out rates when programs dispatch more often?",
+    "How many of Sunrun's solar-only customers will add storage to an existing system?"
+  ]
+}

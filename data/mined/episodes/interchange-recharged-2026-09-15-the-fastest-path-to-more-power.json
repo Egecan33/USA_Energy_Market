@@ -1,0 +1,469 @@
+{
+  "episode_id": "interchange-recharged-2026-09-15-the-fastest-path-to-more-power",
+  "one_liner": "In an episode sponsored by their company, two CTC Global executives argue that swapping steel-core wires for carbon-core ones doubles a line's capacity in about 18 months, against 10 to 15 years for a new line.",
+  "summary": "CTC Global, which makes the ACCC advanced conductor, sponsors this episode and supplies both guests, chief executive JD Sitton and chief policy and grid strategy officer Theodore Paradise. Their argument starts with the tower. Existing towers limit how heavy a wire can be, and a steel-core wire sags as it heats, which sets the line's thermal limit. A carbon-core conductor of the same size and weight sags little and, they say, carries about twice the power on the same towers. The larger benefit is time. Reconductoring takes about 18 months, a full rebuild of a right-of-way five to seven years and a new parallel line 10 to 15 years. Much of that difference comes from permitting and local opposition, which work on existing towers mostly avoids. Paradise says the grid was already strained by electrification and an aging fleet before AI, and that data centers which arrive in 18 to 24 months have broken the usual planning pace. On cost, the guests claim less than half that of the traditional route, and they cite Grid Strategies for savings of five to six dollars per dollar spent on transmission. They say US utilities once treated the product as a niche fix and now ask how to use it at scale. The reliability case rests on higher temperature ratings, long use at emergency ratings, wildfire behavior seen in anecdotes, and fiber sensors that report on line condition. They do not oppose new lines; they say reconductoring is the only quick answer while those are built. No independent voice tests the figures, and about 92% of the miles installed are outside the US.",
+  "why_it_matters": "The time comparison is the useful part, because it treats reconductoring as a way to buy years rather than only megawatts. The evidence comes from the maker of the product, on a show it sponsored, so the doubling of capacity and the cost ratios need checking against utility filings. Two limits were not raised on air and are added here as outside knowledge: long lines are often limited by voltage or stability rather than heat, and substations may need upgrades before a line can carry more.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "reliability-resilience",
+    "demand-load-growth",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "JD Sitton",
+      "role": "Chief executive officer",
+      "org": "CTC Global"
+    },
+    {
+      "name": "Theodore Paradise",
+      "role": "Chief policy and grid strategy officer",
+      "org": "CTC Global"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:13",
+      "title": "What an advanced conductor is",
+      "summary": "A carbon fiber core with efficient aluminum replaces steel, and CTC says it has served over 300 utilities."
+    },
+    {
+      "at": "00:04:23",
+      "title": "Towers and sag as the limits",
+      "summary": "Tower strength caps wire weight and heat-driven sag caps power, which a carbon core is said to relieve."
+    },
+    {
+      "at": "00:08:55",
+      "title": "Stress before AI and speed after it",
+      "summary": "Electrification and retirements strained the grid first; data centers then arrived faster than grid planning works."
+    },
+    {
+      "at": "00:12:16",
+      "title": "From niche fix to scale",
+      "summary": "Utilities now ask how to roll out reconductoring, and the guests compare 18 months with 5 to 15 years."
+    },
+    {
+      "at": "00:15:27",
+      "title": "Community opposition",
+      "summary": "A story from Amarillo shows public fear of data centers; work on existing towers avoids much of the conflict."
+    },
+    {
+      "at": "00:26:33",
+      "title": "Cost and affordability",
+      "summary": "The guests link transmission capacity to lower congestion and claim reconductoring costs far less than a new line."
+    },
+    {
+      "at": "00:34:32",
+      "title": "Reliability, fire and sensing",
+      "summary": "Higher temperature ratings, behavior in wildfires and fiber sensing are presented as reliability gains."
+    },
+    {
+      "at": "00:42:37",
+      "title": "Looking back in five years",
+      "summary": "Both hope the industry will ask why it did not move sooner, and note that most of the use so far is abroad."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Reconductoring a transmission line on its existing towers takes about 18 months with most utilities, against five to seven years to rebuild the right-of-way and 10 to 15 years for a new parallel line, according to CTC Global.",
+      "kind": "number",
+      "speaker": "JD Sitton",
+      "at": "00:14:27",
+      "quote": "That's a process that with most utilities takes about 18 months, start to finish",
+      "concepts": [
+        "Reconductoring",
+        "Advanced Conductor",
+        "Right-of-Way"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Towers limit how much power a line can carry, since more power needs a heavier steel-core wire that they cannot hold; CTC says a carbon-core conductor of equal size and weight gives twice the capacity on the same towers.",
+      "kind": "mechanism",
+      "speaker": "JD Sitton",
+      "at": "00:05:39",
+      "quote": "get twice the capacity down that existing right-of-way with the existing towers",
+      "concepts": [
+        "Advanced Conductor",
+        "Reconductoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heat makes a steel-core conductor sag, and that sag sets the line's thermal limit; a carbon core largely removes the sag, so the same line can carry more power with less risk of touching vegetation.",
+      "kind": "mechanism",
+      "speaker": "Theodore Paradise",
+      "at": "00:07:55",
+      "quote": "that very sag characteristic that sets the thermal limit of the line is then not that limiting element anymore",
+      "concepts": [
+        "Advanced Conductor",
+        "Reconductoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Paradise blames the August 2003 blackout in the Eastern Interconnection on line sag into vegetation. Outside the episode: the official investigation also cited failed alarms and operator errors.",
+      "kind": "fact",
+      "speaker": "Theodore Paradise",
+      "at": "00:07:55",
+      "quote": "that was caused by sag into vegetation",
+      "concepts": [
+        "Advanced Conductor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "CTC Global claims that its conductor adds grid capacity for less than half the cost of traditional infrastructure in every case, and often for 20% of it.",
+      "kind": "number",
+      "speaker": "JD Sitton",
+      "at": "00:03:17",
+      "quote": "in every case less than half the cost, and oftentimes it's 20% of the cost",
+      "concepts": [
+        "Advanced Conductor",
+        "Reconductoring"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The US grid was already strained before AI by electrification, an aging generation fleet and the need to move wind and solar power; AI added speed, with data centers arriving in 18 to 24 months while lines and plants take about a decade.",
+      "kind": "opinion",
+      "speaker": "Theodore Paradise",
+      "at": "00:10:01",
+      "quote": "are completely outpaced by a data center, for example, that might be added in 18 or 24 months",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Five years ago US utilities used advanced conductors as a niche fix for needs outside their plans; they now invite CTC Global to discuss scaling them for new loads, interconnection queues and better use of capital.",
+      "kind": "fact",
+      "speaker": "JD Sitton",
+      "at": "00:12:16",
+      "quote": "they're inviting us in to talk about how they can scale the deployment of the technology",
+      "concepts": [
+        "Advanced Conductor",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Much of the seven to ten or more years needed for new transmission is spent on opposition rather than construction, so reconductoring on existing towers is faster mainly because it avoids that fight.",
+      "kind": "mechanism",
+      "speaker": "Theodore Paradise",
+      "at": "00:17:39",
+      "quote": "A lot of what that time is is opposition to new infrastructure projects",
+      "concepts": [
+        "Local Siting Opposition",
+        "Reconductoring",
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal permitting reform would not end grassroots opposition to large infrastructure, so projects that need no new towers keep their advantage even if a bill passes.",
+      "kind": "opinion",
+      "speaker": "Theodore Paradise",
+      "at": "00:18:40",
+      "quote": "doesn't solve grassroots opposition to significant infrastructure",
+      "concepts": [
+        "Permitting Reform",
+        "Local Siting Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Added transmission capacity widens the choice of sites for data centers and factories, because access to power is one of the biggest factors in where they locate, so less disruptive locations become possible.",
+      "kind": "mechanism",
+      "speaker": "Theodore Paradise",
+      "at": "00:19:48",
+      "quote": "one of the very biggest drivers of location is power",
+      "concepts": [
+        "Data Center",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Paradise cites work by the consultancy Grid Strategies that finds five to six dollars of savings for each dollar invested in transmission, mainly by relieving congestion and letting cheaper power reach customers.",
+      "kind": "number",
+      "speaker": "Theodore Paradise",
+      "at": "00:27:41",
+      "quote": "for every dollar invested, it's five to six dollars of savings",
+      "concepts": [
+        "Congestion Revenue",
+        "Reconductoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In new lines, a strong conductor with little sag allows shorter towers set further apart, and reuse of an existing line costs about 70% less than a new one, CTC Global says.",
+      "kind": "number",
+      "speaker": "Theodore Paradise",
+      "at": "00:28:41",
+      "quote": "70% less than building a new line",
+      "concepts": [
+        "Advanced Conductor",
+        "Reconductoring"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A traditional steel-core conductor is rated to about 90 degrees Celsius and usually run at no more than about 60, while CTC's ACCC conductor is rated at 180 degrees and up to 200 in emergencies.",
+      "kind": "number",
+      "speaker": "JD Sitton",
+      "at": "00:35:41",
+      "quote": "it's rated at 180 degrees Celsius",
+      "concepts": [
+        "Advanced Conductor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CTC says it tested its conductor at the emergency rating for more than a year without damage, whereas traditional lines may exceed normal limits only for hours, minutes or seconds, which gives operators more time in a contingency.",
+      "kind": "fact",
+      "speaker": "Theodore Paradise",
+      "at": "00:38:03",
+      "quote": "we've tested it at the emergency rating for over a year, and the conductor's fine",
+      "concepts": [
+        "Advanced Conductor",
+        "N-1 Criterion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CTC reports anecdotal cases in which a wildfire burned wood poles but left its conductor intact, so crews rehung the wire and restored service in hours or days instead of weeks or months.",
+      "kind": "fact",
+      "speaker": "JD Sitton",
+      "at": "00:37:00",
+      "quote": "we've got many anecdotal observations where wildfires have come through",
+      "concepts": [
+        "Advanced Conductor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Fiber optics built into the conductor's core can report ice load, fallen branches and gunshot damage continuously; Sitton says one utility leader told CTC that such data would let him release 30% more capacity.",
+      "kind": "fact",
+      "speaker": "JD Sitton",
+      "at": "00:41:36",
+      "quote": "You give me that information, I'll give you 30% more capacity today",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "CTC Global counts about 140,000 miles of its conductor in some 2,000 projects and 70 countries, with roughly 92% of it outside the United States.",
+      "kind": "number",
+      "speaker": "Theodore Paradise",
+      "at": "00:42:37",
+      "quote": "140,000 miles deployed, right? 92%-ish of that outside the US",
+      "concepts": [
+        "Advanced Conductor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Time to reconductor an existing line (CTC Global)",
+      "value": "about 18",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "JD Sitton",
+      "at": "00:14:27"
+    },
+    {
+      "metric": "Time to rebuild a line on an existing right-of-way (CTC Global)",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "JD Sitton",
+      "at": "00:14:27"
+    },
+    {
+      "metric": "Time to build a new parallel line (CTC Global)",
+      "value": "10 to 15",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "JD Sitton",
+      "at": "00:14:27"
+    },
+    {
+      "metric": "Savings per dollar invested in transmission, citing Grid Strategies",
+      "value": "5 to 6",
+      "unit": "$",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Theodore Paradise",
+      "at": "00:27:41"
+    },
+    {
+      "metric": "Cost reduction of reusing an existing line compared with a new one (CTC Global)",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Theodore Paradise",
+      "at": "00:28:41"
+    },
+    {
+      "metric": "Maximum temperature rating of a traditional conductor",
+      "value": "around 90",
+      "unit": "degrees Celsius",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "JD Sitton",
+      "at": "00:35:41"
+    },
+    {
+      "metric": "Temperature rating of CTC's ACCC conductor",
+      "value": "180",
+      "unit": "degrees Celsius",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "JD Sitton",
+      "at": "00:35:41"
+    },
+    {
+      "metric": "CTC conductor deployed worldwide",
+      "value": "140,000",
+      "unit": "miles",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Theodore Paradise",
+      "at": "00:42:37"
+    },
+    {
+      "metric": "Share of CTC deployment outside the US",
+      "value": "about 92",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Theodore Paradise",
+      "at": "00:42:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three clocks for the same corridor",
+      "explanation": "Compare options by when the capacity arrives: new wire on old towers, a rebuilt line, or a new route. Savings that begin a decade earlier may matter more than a larger project that comes later.",
+      "speaker": "JD Sitton",
+      "at": "00:14:27"
+    },
+    {
+      "name": "Find the limiting part",
+      "explanation": "A line carries only what its weakest limit allows. If the limit is sag or tower load, a better wire releases capacity; the first question for any line is which limit binds.",
+      "speaker": "Theodore Paradise",
+      "at": "00:07:55"
+    },
+    {
+      "name": "Reliability as justified confidence",
+      "explanation": "Reliable service means that the operator knows why the lights will stay on. More thermal margin and better information on line condition both count, because they add reasons for that confidence.",
+      "speaker": "Theodore Paradise",
+      "at": "00:38:03"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether AI caused the grid's problems",
+      "position": "The grid was already stressed by electrification, retirements and new generation; AI added size and above all speed.",
+      "against": "The common view that the grid was fine until AI came along",
+      "speaker": "Theodore Paradise",
+      "at": "00:08:55"
+    },
+    {
+      "topic": "Whether reconductoring adds to customer bills",
+      "position": "Lower congestion, cheaper structures and faster delivery make it a saving when the whole energy market is counted.",
+      "against": "The assumption, which he expects from listeners, that replacing conductors across the grid must be expensive",
+      "speaker": "Theodore Paradise",
+      "at": "00:26:33"
+    }
+  ],
+  "concepts": [
+    "Advanced Conductor",
+    "Reconductoring",
+    "Right-of-Way",
+    "Load Growth",
+    "Data Center",
+    "Large Load",
+    "Speed to Power",
+    "Interconnection Queue",
+    "Congestion Revenue",
+    "N-1 Criterion",
+    "Dynamic Line Rating",
+    "Grid-Enhancing Technology",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to law or agency practice meant to shorten or limit environmental review, litigation and approvals for energy and infrastructure projects.",
+      "aliases": [
+        "federal permitting reform"
+      ]
+    },
+    {
+      "name": "Local Siting Opposition",
+      "definition": "Resistance by residents or local governments to hosting energy infrastructure or data centers, which can block or delay a project regardless of its system value.",
+      "aliases": [
+        "community opposition",
+        "local opposition"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "CTC Global",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Grid Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "Northeast Blackout of 2003",
+      "kind": "event"
+    },
+    {
+      "name": "JD Sitton",
+      "kind": "person"
+    },
+    {
+      "name": "Theodore Paradise",
+      "kind": "person"
+    },
+    {
+      "name": "Sylvia Leyva Martinez",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Grid Strategies study on savings from transmission investment (title not given)",
+      "author": "Grid Strategies",
+      "at": "00:27:41"
+    }
+  ],
+  "open_questions": [
+    "What share of congested US lines is limited by conductor heat and sag rather than by voltage, stability or substation equipment?",
+    "What do finished US reconductoring projects show for cost per added megawatt and months from approval to service?",
+    "Why has the US used so little of a conductor that is 20 years old when other countries have used it widely?",
+    "How are line outages managed while a heavily loaded line is taken down and rewired?",
+    "Would regulators let a utility raise a line's rating by 30% on the strength of sensor data?"
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "episode_id": "transmission-modo-2024-10-10-virtual-power-plants-with-geoff-ferrell-2",
+  "one_liner": "Geoff Ferrell of home battery maker sonnen argues that virtual power plants built on batteries beat thermostat programs because they do not depend on what people do, and that rules and metering are what hold them back.",
+  "summary": "Geoff Ferrell, who runs sonnen's virtual power plant business in the Americas, tells Modo Energy's Quentin Scrimshire why the company sees the home battery as a way in and the service built on it as the product. Older demand response adjusts thermostats and water heaters, and he says it fails in two ways: people override it when they get uncomfortable, and many US homes leak their stored cooling within an hour. Operators then have to bid only a fraction of the capacity they enrolled. A battery fixed to the wall can charge and discharge without anyone noticing. In his example 10,000 homes make a 50 MW, 100 MWh resource, spread over many points on the network, so it can ease local equipment instead of loading transmission lines. In California he says sonnen takes part in energy, resource adequacy and spinning reserve markets, partly through partners. Asked why growth is slow, he names regulation first: grid operators must know how to verify what a device behind a utility meter delivered, and utilities must know how to pay for it while still covering the grid. He sees progress where programs accept data from a certified meter inside the battery. Daily cycling also makes battery chemistry matter more than it does for a unit kept for outages, which is his case for lithium iron phosphate. On electric cars he and Scrimshire differ in tone: Ferrell sees them as useful but secondary, because a car may be away or its owner may opt out, while Scrimshire is very hopeful about vehicle-to-grid.",
+  "why_it_matters": "The contrast between enrolled and dependable megawatts explains why two programs of the same size can be worth different amounts to a grid operator. The metering point is the practical one to follow, since payment depends on proof at the device. Ferrell sells home batteries and services on them, so his ranking of batteries above thermostats and cars is a commercial position, and he calls one of his participation figures a guess.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "wholesale-design",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Geoff Ferrell",
+      "role": "Senior Vice President, Global C&I and VPP Project Business, Americas",
+      "org": "sonnen, Inc."
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "sonnen's origins",
+      "summary": "A German home battery maker founded in 2010 as solar support there began to change; Ferrell first came to it as a home builder and customer."
+    },
+    {
+      "at": "00:07:20",
+      "title": "Hardware as the way in",
+      "summary": "The battery is a gateway to the home, and the services run on it are the product."
+    },
+    {
+      "at": "00:10:33",
+      "title": "Shell's ownership",
+      "summary": "Shell bought sonnen in 2019 and was seeking a partner to take a share in 2024."
+    },
+    {
+      "at": "00:13:43",
+      "title": "Batteries against behavior-based demand response",
+      "summary": "Thermostat programs depend on occupants and the building, so their capacity is discounted."
+    },
+    {
+      "at": "00:17:00",
+      "title": "Swarm logic",
+      "summary": "Thousands of small units act as one plant while easing local grid equipment."
+    },
+    {
+      "at": "00:22:26",
+      "title": "Why lithium iron phosphate",
+      "summary": "Weight does not matter in a home, while safety and cycle life do."
+    },
+    {
+      "at": "00:26:42",
+      "title": "Which markets pay",
+      "summary": "California participation, reserve rules and the limits of current market definitions."
+    },
+    {
+      "at": "00:29:59",
+      "title": "Barriers: rules, value and metering",
+      "summary": "Operators need to verify delivery and utilities need a way to credit it; device meters may help."
+    },
+    {
+      "at": "00:35:29",
+      "title": "Electric cars and the home gateway",
+      "summary": "Ferrell treats cars as a second resource behind a fixed battery."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Thermostat and appliance demand response is hard to count on because occupants override it: a customer paid perhaps $25 a year presses the button when the house is uncomfortable, and Ferrell describes operators bidding only about half of enrolled capacity.",
+      "kind": "mechanism",
+      "speaker": "Geoff Ferrell",
+      "at": "00:15:50",
+      "quote": "I'm gonna bid 50% of it because I don't know",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pre-cooling a home to ride through the evening peak works poorly in much of the US housing stock, because leaky homes lose the stored cooling in about 45 minutes to an hour.",
+      "kind": "mechanism",
+      "speaker": "Geoff Ferrell",
+      "at": "00:14:47",
+      "quote": "a lot of that air conditioning leaks out of a home, you know, in about 45 minutes, an hour tops",
+      "concepts": [
+        "Demand Response",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A home battery can take part in grid programs without affecting the people in the house, so its capacity does not depend on behavior. This is a battery seller's account of its main advantage.",
+      "kind": "mechanism",
+      "speaker": "Geoff Ferrell",
+      "at": "00:15:50",
+      "quote": "it's completely behavior independent",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Ferrell's example, 10,000 home batteries acting together form a 50 MW, 100 MWh resource that can be bid into a wholesale market, which by simple division is 5 kW and 10 kWh per home.",
+      "kind": "number",
+      "speaker": "Geoff Ferrell",
+      "at": "00:18:03",
+      "quote": "if I take 10,000 of these individual systems, I now have 50 megawatts of energy that I can bid into the market",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spreading storage over many homes lets an operator answer grid needs at the exact spot, down to a transformer or substation, instead of sending power from one distant plant over congested lines. Ferrell says this completely removes overloading worries, a claim he does not support with data.",
+      "kind": "mechanism",
+      "speaker": "Geoff Ferrell",
+      "at": "00:18:03",
+      "quote": "we can really target the way we respond to those signals very, very surgically",
+      "concepts": [
+        "Virtual Power Plant",
+        "Transmission Congestion",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Ferrell guesses that well over 80% of the home batteries sonnen has sold worldwide take part in virtual power plants.",
+      "kind": "number",
+      "speaker": "Geoff Ferrell",
+      "at": "00:21:26",
+      "quote": "well over 80% of the batteries that we've sold are actively participating in virtual power plants today",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Over 90% of sonnen's current US sales in 2024 went to places where the battery joins its own program or a utility one that uses it daily, not to buyers who only want backup.",
+      "kind": "number",
+      "speaker": "Geoff Ferrell",
+      "at": "00:21:26",
+      "quote": "over 90% of our sales happening today are being sold into marketplaces where they're using either zone and connect or a utility program",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Daily grid use changes what makes a good home battery. A backup unit runs a few times a year, so cycle life hardly matters, while a unit cycled every day needs durable chemistry, safety and a reliable connection.",
+      "kind": "mechanism",
+      "speaker": "Geoff Ferrell",
+      "at": "00:08:23",
+      "quote": "where you are cycling that battery every day, the chemistry matters, the durability matters, the safety of that battery matters",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sonnen has used lithium iron phosphate cells since it was founded, accepting more weight and lower energy density because a fixed home unit needs safety and long life more than lightness.",
+      "kind": "fact",
+      "speaker": "Geoff Ferrell",
+      "at": "00:22:26",
+      "quote": "the zonan battery has been lithium iron phosphate-based chemistry since day one",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In California in 2024 sonnen's home batteries took part in energy and power markets, resource adequacy and spinning reserves, some of it through partners.",
+      "kind": "fact",
+      "speaker": "Geoff Ferrell",
+      "at": "00:27:46",
+      "quote": "we are actively participating in resource adequacy, and we are actively participating in spinning reserves",
+      "concepts": [
+        "Resource Adequacy",
+        "Synchronized Reserve",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US markets differ in what they pay a home battery for: some reward net injection to the grid, others pay only for bringing the customer's meter down to zero.",
+      "kind": "fact",
+      "speaker": "Geoff Ferrell",
+      "at": "00:26:42",
+      "quote": "Other markets are zero out your meter. We'll pay you to zero out your meter",
+      "concepts": [
+        "DER Aggregation",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Home batteries are often placed in spinning reserve classes although nothing in them spins, because Ferrell says US market rules define that product best. He expects non-spinning reserve to pay better in future if speed is valued.",
+      "kind": "opinion",
+      "speaker": "Geoff Ferrell",
+      "at": "00:28:58",
+      "quote": "we drop into a lot of spinning reserves classes just because they know how to define it better",
+      "concepts": [
+        "Synchronized Reserve",
+        "Non-Synchronized Reserve",
+        "Grid-Following Inverter"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Regulation is the first barrier to larger virtual power plants: grid operators need a way to verify that a device behind a customer's meter delivered the megawatts it was asked for.",
+      "kind": "mechanism",
+      "speaker": "Geoff Ferrell",
+      "at": "00:29:59",
+      "quote": "I asked you for three megawatts. Did you give me three megawatts? And how do I validate that?",
+      "concepts": [
+        "Virtual Power Plant",
+        "Device-Level Metering",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities need a model that credits customers for power from behind the meter and still pays for the network already built, and they must then persuade their regulators to accept it.",
+      "kind": "mechanism",
+      "speaker": "Geoff Ferrell",
+      "at": "00:31:02",
+      "quote": "make sure that I'm still also paying for the infrastructure that I've put in place and creating a viable business model",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some US programs have begun to accept data from a certified meter inside the home battery instead of relying only on the utility meter, so that energy can be credited at finer time steps.",
+      "kind": "fact",
+      "speaker": "Geoff Ferrell",
+      "at": "00:33:05",
+      "quote": "if your system includes a revenue grade certified meter, we'd like to access that data",
+      "concepts": [
+        "Device-Level Metering",
+        "Advanced Metering Infrastructure"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A single homeowner could never sell reserves alone; an aggregator with the licenses and tools can, which turns the battery sale into a continuing service with recurring revenue.",
+      "kind": "mechanism",
+      "speaker": "Geoff Ferrell",
+      "at": "00:35:29",
+      "quote": "an individual battery homeowner would never have access to monetize the battery to do that",
+      "concepts": [
+        "DER Aggregation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electric cars bring the behavior problem back: the car may be away, unplugged or needed soon. Ferrell therefore treats cars as a second resource behind a fixed home battery.",
+      "kind": "opinion",
+      "speaker": "Geoff Ferrell",
+      "at": "00:35:29",
+      "quote": "Is that car home? Is it plugged in? Does it have reservoir?",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sonnen already earns money in Europe by varying how fast electric cars charge in response to price or frequency signals, without drawing power out of the car.",
+      "kind": "fact",
+      "speaker": "Geoff Ferrell",
+      "at": "00:37:38",
+      "quote": "the ability to vary the rate of charge of an EV, not necessarily pulling from the EV",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "sonnen systems installed worldwide",
+      "value": "over 170,000",
+      "unit": "systems",
+      "as_of": "2024-10",
+      "region": "World",
+      "speaker": "Geoff Ferrell",
+      "at": "00:19:19"
+    },
+    {
+      "metric": "sonnen employees",
+      "value": "about 1,200",
+      "unit": "people",
+      "as_of": "2024-10",
+      "region": "World",
+      "speaker": "Geoff Ferrell",
+      "at": "00:09:26"
+    },
+    {
+      "metric": "Power from an example fleet of 10,000 home batteries",
+      "value": "50",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Geoff Ferrell",
+      "at": "00:18:03"
+    },
+    {
+      "metric": "Energy from an example fleet of 10,000 home batteries",
+      "value": "100",
+      "unit": "MWh",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Geoff Ferrell",
+      "at": "00:18:03"
+    },
+    {
+      "metric": "Typical sonnen home battery size, US",
+      "value": "30 to 35",
+      "unit": "kWh",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Geoff Ferrell",
+      "at": "00:37:38"
+    },
+    {
+      "metric": "Typical sonnen home battery size, Europe",
+      "value": "20",
+      "unit": "kWh",
+      "as_of": "2024",
+      "region": "Europe",
+      "speaker": "Geoff Ferrell",
+      "at": "00:36:36"
+    },
+    {
+      "metric": "Price Shell paid for sonnen in 2019, as the host recalls",
+      "value": "500 million",
+      "unit": "EUR",
+      "as_of": "2019",
+      "region": null,
+      "speaker": "Quentin Scrimshire",
+      "at": "00:10:33"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Enrolled against dependable megawatts",
+      "explanation": "Compare flexible resources by what can be bid with confidence, not by what is signed up. Anything that needs people to stay uncomfortable or to be at home must be discounted; a device that acts unnoticed needs less of a discount.",
+      "speaker": "Geoff Ferrell",
+      "at": "00:15:50"
+    },
+    {
+      "name": "Hardware as gateway",
+      "explanation": "When a device is becoming a commodity, its maker can treat it as the entry to a customer relationship and earn from the services run on it. The hardware must still be good enough to survive the service.",
+      "speaker": "Geoff Ferrell",
+      "at": "00:07:20"
+    },
+    {
+      "name": "Not all kilowatt-hours are equal",
+      "explanation": "Energy sent out or saved at 5 p.m. in summer is worth far more than energy used at 2 a.m. Meters and tariffs that cannot see the hour or the source cannot pay fairly for flexibility.",
+      "speaker": "Geoff Ferrell",
+      "at": "00:32:02"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Non-spinning reserve will pay home batteries better than spinning reserve does, especially if markets come to value fast response.",
+      "speaker": "Geoff Ferrell",
+      "at": "00:28:58",
+      "quote": "in the future, non-spin is actually going to offer better monetization",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Fixed batteries or connected appliances as the core of a virtual power plant",
+      "position": "A fixed home battery should anchor the system, with thermostats, water heaters and cars called on when available.",
+      "against": "Firms that build programs on connected devices such as thermostats, water heaters and cars alone",
+      "speaker": "Geoff Ferrell",
+      "at": "00:35:29"
+    },
+    {
+      "topic": "Role of electric cars",
+      "position": "Cars and home batteries complement each other and need not compete.",
+      "against": "Quentin Scrimshire's point that both draw on the same capital for battery cells, which raises the question of where that money is best spent",
+      "speaker": "Geoff Ferrell",
+      "at": "00:37:38"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Demand Response",
+    "DER Aggregation",
+    "Distributed Energy Resource",
+    "Peak Demand",
+    "Lithium Iron Phosphate Battery",
+    "Resource Adequacy",
+    "Synchronized Reserve",
+    "Non-Synchronized Reserve",
+    "Grid-Following Inverter",
+    "Advanced Metering Infrastructure",
+    "Rate Design",
+    "Load Flexibility",
+    "Transmission Congestion",
+    "Net Energy Metering",
+    "Device-Level Metering"
+  ],
+  "new_concepts": [
+    {
+      "name": "Device-Level Metering",
+      "definition": "Settling payments for a distributed resource on data from a certified meter inside the device, such as a home battery, instead of the utility meter for the whole site.",
+      "aliases": [
+        "device telemetry settlement",
+        "battery submetering",
+        "behind-the-meter device metering"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "sonnen",
+      "kind": "company"
+    },
+    {
+      "name": "Shell plc",
+      "kind": "company"
+    },
+    {
+      "name": "Geoff Ferrell",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What share of enrolled capacity do battery-based virtual power plants deliver in real events, compared with thermostat programs?",
+    "Which US programs accept the battery's own meter for payment, and what accuracy do they require?",
+    "How should a utility credit exports from home batteries and still recover the cost of its network?",
+    "Does a fixed home battery still earn its cost once most homes have an electric car that can send power back?"
+  ]
+}

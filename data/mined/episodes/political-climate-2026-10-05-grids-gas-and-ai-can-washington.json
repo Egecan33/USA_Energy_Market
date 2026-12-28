@@ -1,0 +1,653 @@
+{
+  "episode_id": "political-climate-2026-10-05-grids-gas-and-ai-can-washington",
+  "one_liner": "Hurlbut and Chatterjee call the new bipartisan permitting bill the best deal available while its negotiators still lead their committees, but warn that House opponents or a disengaged president could sink it.",
+  "summary": "Julia Pyper, Brandon Hurlbut and Neil Chatterjee record just as the text of the Bipartisan American Affordability and Jobs Act comes out. Hurlbut says Democrats should take it. It trades time limits on NEPA review for transmission, distributed resource access to wholesale markets, grid-enhancing technology mandates, and 25 to 50% cost recovery for developers whose permits the White House revokes. Chatterjee expects the Senate to pass it but worries about the House, where utilities on one side and environmental groups on the other may attack it, and about whether President Trump will push. Both say the deal depends on the current committee leaders. Pyper calls it a leap of faith that the administration will process renewable permits; Chatterjee, citing direct talks with senior White House officials, says they are cooperating. The talk moves to gas. Pyper cites 378 GW of planned US gas capacity, half of it for data centers. Chatterjee would blend gas with solar and batteries, while Hurlbut thinks transmission could leave some of that gas unbuilt and sees renewables, not gas, as the coming energy superpower. On data centers, Hurlbut relays an operative's doubt that new ones will start soon, and Oracle's force majeure notice in New Mexico is the example. Chatterjee then warns that both parties are turning against competitive power markets, for opposite reasons. The episode closes on affordability: DOE's Alex Fitzsimmons predicts meaningfully lower prices within two years, Hurlbut is skeptical and suggests cheap Chinese goods through joint ventures, and Senator Curtis's clip argues that China competes unfairly. The show is funded by ClearPath, whose event supplied several clips.",
+  "why_it_matters": "It captures the coalition logic of the permitting deal on the day its text appeared: who has to hold back whom, and why two of the hosts think waiting for a new Congress is riskier than accepting this version. Chatterjee's warning about a left and right retreat from wholesale markets is the point with the longest life for power market participants. All three hosts have business interests in clean energy or advisory firms, and no opponent of the bill speaks.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Chris Wright",
+      "role": "US Secretary of Energy, recorded event remarks",
+      "org": "US Department of Energy"
+    },
+    {
+      "name": "John Curtis",
+      "role": "US Senator, Republican of Utah, recorded event remarks",
+      "org": "US Senate"
+    },
+    {
+      "name": "Ariel Horowitz",
+      "role": "Data center energy lead, recorded event remarks",
+      "org": "Anthropic"
+    },
+    {
+      "name": "Alex Fitzsimmons",
+      "role": "Associate deputy secretary of energy, recorded event remarks",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:14",
+      "title": "The permitting bill arrives",
+      "summary": "Bipartisan text is released after a dispute over wind and solar permits; Hurlbut lists what Democrats get."
+    },
+    {
+      "at": "00:06:19",
+      "title": "Senate, House and White House hurdles",
+      "summary": "Chatterjee expects the four committee leaders to hold and fears a fight in the House."
+    },
+    {
+      "at": "00:10:41",
+      "title": "Why now",
+      "summary": "New committee leaders and the same president would make a better deal unlikely in the next Congress."
+    },
+    {
+      "at": "00:11:43",
+      "title": "Gas for data centers",
+      "summary": "A 378 GW gas pipeline prompts a debate about blending gas with renewables and about global trends."
+    },
+    {
+      "at": "00:18:02",
+      "title": "Data center backlash and who pays",
+      "summary": "Curtis says the tech industry lost trust; Anthropic says it wants to carry its own demand risk."
+    },
+    {
+      "at": "00:23:20",
+      "title": "Oracle and local vetoes",
+      "summary": "A force majeure notice in New Mexico and local approval politics suggest projects may stall."
+    },
+    {
+      "at": "00:28:35",
+      "title": "Market reform beyond tax credits",
+      "summary": "Brian Deese points to the Texas model; Chatterjee warns of a bipartisan retreat from competitive markets."
+    },
+    {
+      "at": "00:36:16",
+      "title": "Who influences regulators",
+      "summary": "Utilities bring large teams to dockets that other companies and citizens rarely join."
+    },
+    {
+      "at": "00:39:26",
+      "title": "Will prices fall",
+      "summary": "DOE promises lower prices in two years; Hurlbut says the best case may be slower growth."
+    },
+    {
+      "at": "00:44:02",
+      "title": "Cheap goods from China",
+      "summary": "Hurlbut suggests joint ventures and technology licensing; Curtis's clip objects to unfair competition."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hurlbut says the Bipartisan American Affordability and Jobs Act trades time limits on NEPA-type reviews for transmission build-out, wholesale market access for distributed energy and mandates for grid-enhancing technologies.",
+      "kind": "fact",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:05:18",
+      "quote": "there should be some time limits on the permitting review under things like NEPA",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Distributed Energy Resource",
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the October 2026 permitting bill, developers whose renewable permits the White House revokes could recover 25 to 50% of their investment cost, which Hurlbut says could expose the government to billions of dollars.",
+      "kind": "mechanism",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:05:18",
+      "quote": "those developers can take action and get 25 to 50% investment cost recovery",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee expects opposition to the permitting bill from two sides in the House: utilities that dislike the transmission language and environmental groups that dislike the gas language.",
+      "kind": "forecast",
+      "speaker": "Neil Chatterjee",
+      "at": "00:06:19",
+      "quote": "utilities who don't like some of the transmission language, and from the left, environmental groups who don't like some of the gas language",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities resist federal transmission provisions, Chatterjee says, because they want to control transmission investment, earn a guaranteed return and avoid ceding authority from state commissions to FERC.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:08:26",
+      "quote": "utilities historically favor their ability to kind of control transmission investment and get that guaranteed ROE",
+      "concepts": [
+        "Authorized Return on Equity",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hurlbut argues that Democrats should not wait for a stronger Congress, because committee leaders who negotiated the permitting bill would change and President Trump could still veto a different version for two more years.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:10:41",
+      "quote": "the construct of these committees will change in the new Congress",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Global Energy Monitor counts 378 GW of planned natural gas capacity in the US development pipeline, half of it for data centers; capacity developed directly for data centers nearly doubled in the first half of 2026.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:11:43",
+      "quote": "There are now 378 gigawatts of planned natural gas capacity currently in the US development pipeline",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee says most noise pollution at data centers comes from behind-the-meter gas generators and not from the data centers themselves, so blending gas with renewables would reduce a main source of local complaints.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:14:52",
+      "quote": "It's coming from behind the meter gas generators",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Chatterjee, who works for a residential clean energy developer, says 15,000 home solar systems with batteries equal the power of a gas peaker plant and can be sited in 120 days, against maybe three to five years for a new gas turbine.",
+      "kind": "number",
+      "speaker": "Neil Chatterjee",
+      "at": "00:14:52",
+      "quote": "15,000 residential solar systems with a battery provide the same amount of power as a gas peaker plant",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Solar",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Hurlbut doubts that all the planned US gas capacity for data centers will be built if the permitting bill passes, because new transmission would unlock renewables and behind-the-meter gas power costs far more than grid power.",
+      "kind": "forecast",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:16:00",
+      "quote": "I'm not sure all of the gas in that pipeline that you noted, Julia, will get built",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Wind and solar generated more electricity than gas worldwide in a single month for the first time in 2026, 531 TWh against 477 TWh, according to figures Hurlbut cites without a source.",
+      "kind": "number",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:17:01",
+      "quote": "wind and solar generated more electricity than gas worldwide for the first time in a single month this year",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anthropic's data center energy lead says the company wants policies that let it carry the risk of its own power demand materializing or not, so that the risk does not fall on ratepayers or other energy users.",
+      "kind": "opinion",
+      "speaker": "Ariel Horowitz",
+      "at": "00:20:04",
+      "quote": "we want to be able to hold that risk around our own demand, materializing or not materializing",
+      "concepts": [
+        "Large Load Tariff",
+        "Stranded Cost",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The October 2026 permitting bill makes the ratepayer protection pledge mandatory, so data centers would have to pay their own costs; Hurlbut calls that necessary but not sufficient to get data centers built.",
+      "kind": "fact",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:22:16",
+      "quote": "it basically codifies the ratepayer protection pledge. It forces, it's not voluntary, it forces them to pay",
+      "concepts": [
+        "Large Load Tariff",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hurlbut reports that a political operative organizing support for data center developers is not sure another US data center that is not already under construction will be built anytime soon, because of community opposition.",
+      "kind": "forecast",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:23:20",
+      "quote": "he's not sure we build another data center in this country anytime soon that's not already under construction",
+      "concepts": [
+        "Data Center",
+        "Data Center Moratorium"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Oracle invoked force majeure against its developer on a Stargate data center project in New Mexico, which Hurlbut ties to community opposition; Chatterjee says it came about a day after FERC cleared the environmental review of the project's gas pipeline.",
+      "kind": "fact",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:23:20",
+      "quote": "Oracle invoked the force majeure clause for its project in New Mexico, the Stargate project",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee says 34 to 36 disputed wind projects are moving forward because of a direct commitment from the White House, which he bases on his own talks with senior officials.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:26:29",
+      "quote": "there was a direct commitment from the White House",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Support for competitive wholesale power markets is weakening in both parties: Chatterjee says some Democrats see capacity payments as a lifeline for uneconomic fossil plants, while Republicans say the markets exist to serve the energy transition.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:33:49",
+      "quote": "there might be a bipartisan coalition coming together amongst the left and the right to move away from markets",
+      "concepts": [
+        "Capacity Market",
+        "Organized Wholesale Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US energy policy has leaned on tax credits mainly because of the Senate filibuster: Hurlbut says budget reconciliation avoids the 60-vote threshold but cannot carry real policy, so he does not consider credits the ideal tool.",
+      "kind": "mechanism",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:31:44",
+      "quote": "reconciliation, you can't do real policy. It's really just a budgetary tool",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities dominate regulatory proceedings because the work is business development for them and they field dozens of full-time staff, while for a technology company it is a costly side task, says Pyper, who works for GoodLeap.",
+      "kind": "opinion",
+      "speaker": "Julia Pyper",
+      "at": "00:36:16",
+      "quote": "It is business development if you are a utility, whereas it's one piece of what you do if you're a technology company",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hurlbut suggests allowing cheap Chinese EVs, batteries and solar into the US through joint ventures or licensing without Chinese majority control, as a way to lower living costs and learn to make the products at home.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:46:10",
+      "quote": "you license their technology, and then we teach ourselves how to build it here with them",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Senator John Curtis argues that US innovators can beat any competitor except on an uneven field, where rivals use forced labor, take intellectual property and face no emission standards, so China-processed critical minerals should not be tolerated on those terms.",
+      "kind": "opinion",
+      "speaker": "John Curtis",
+      "at": "00:48:12",
+      "quote": "that's a tough world to compete in. And we're not always going to win that",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Planned natural gas capacity in the US development pipeline, Global Energy Monitor",
+      "value": "378",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:11:43"
+    },
+    {
+      "metric": "Share of planned US gas capacity that is for data centers",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:11:43"
+    },
+    {
+      "metric": "Growth in US gas production since 2019",
+      "value": "27",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:12:48"
+    },
+    {
+      "metric": "Gas share of US primary energy",
+      "value": "over 36",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:12:48"
+    },
+    {
+      "metric": "Investment cost recovery for developers whose permits are revoked, under the permitting bill",
+      "value": "25 to 50",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:05:18"
+    },
+    {
+      "metric": "Wind projects the president agreed to move forward, as reported by Senator Capito",
+      "value": "34",
+      "unit": "projects",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:04:14"
+    },
+    {
+      "metric": "Global wind and solar generation in the month they first passed gas",
+      "value": "531",
+      "unit": "TWh",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:17:01"
+    },
+    {
+      "metric": "Global gas generation in the same month",
+      "value": "477",
+      "unit": "TWh",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:17:01"
+    },
+    {
+      "metric": "Gas share of electricity after five straight years of decline, from 23.9 percent",
+      "value": "21.8",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Global",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:17:01"
+    },
+    {
+      "metric": "Fall in Oracle's share price on the day of the force majeure news",
+      "value": "5",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Unclear speaker",
+      "at": "00:23:20"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Each side holds back its own flank",
+      "explanation": "A bipartisan deal survives only if the negotiators on each side restrain their own allies: Democrats the environmental groups, Republicans the utilities. Watch whether that discipline holds, not only the vote count.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:21:11"
+    },
+    {
+      "name": "Compare a deal with the next negotiators",
+      "explanation": "The alternative to a deal is not the ideal bill but whatever the next set of people would produce. If the committee leaders change and the veto stays, waiting can lower the value of the best available outcome.",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:10:41"
+    },
+    {
+      "name": "Necessary but not sufficient",
+      "explanation": "Fixing one barrier, such as permitting or cost responsibility, may be required without being enough. After each reform, ask which remaining barrier, for example local consent, still stops the project.",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:22:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The US Senate will pass the bipartisan permitting bill, with its four lead negotiators holding together.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:06:19",
+      "quote": "I think the Senate's gonna get this done. I think that the four corners are gonna hold together",
+      "deadline": null
+    },
+    {
+      "text": "US electricity prices will be meaningfully lower two years after September 2026 than they were then.",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:40:29",
+      "quote": "you're also going to see meaningfully lower electricity prices in two years than you have today",
+      "deadline": "2028-09"
+    },
+    {
+      "text": "Large-scale and small-scale nuclear projects in the US will have steel in the ground within two years of September 2026.",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:40:29",
+      "quote": "you will see steel in the ground for large-scale nuclear, small-scale nuclear",
+      "deadline": "2028-09"
+    },
+    {
+      "text": "Democrats will very likely win majorities in both the House and the Senate in the November 2026 midterms.",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:09:38",
+      "quote": "it's looking very likely that we're gonna have majority in the House and the Senate",
+      "deadline": "2026-11"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether gas is America's coming energy superpower",
+      "position": "The rest of the world is buying solar and avoiding gas imports, so renewables, and maybe nuclear, will be the superpower.",
+      "against": "Energy Secretary Chris Wright, who sees gas in that role",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:17:01"
+    },
+    {
+      "topic": "The Senate filibuster",
+      "position": "The filibuster should stay, because it gave Democrats influence over the permitting package and forces negotiated policy.",
+      "against": "Hurlbut, who has always wanted it gone and says it pushes policy into budget bills",
+      "speaker": "Neil Chatterjee",
+      "at": "00:32:45"
+    },
+    {
+      "topic": "Whether the administration will honor renewable permits",
+      "position": "The commitment is a leap of faith, close to a handshake deal, because even legal protections end up in court.",
+      "against": "Chatterjee, who says senior White House officials are cooperating",
+      "speaker": "Julia Pyper",
+      "at": "00:26:29"
+    },
+    {
+      "topic": "Whether politicians can lower energy costs",
+      "position": "It is really hard to lower costs, and certain policies may only slow the rise, which is difficult to campaign on.",
+      "against": "Fitzsimmons's promise of meaningfully lower electricity prices in two years",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:43:00"
+    },
+    {
+      "topic": "Trade with China on clean energy goods",
+      "position": "Rivals that ignore labor, intellectual property and emission rules make competition unfair, so such imports should face scrutiny.",
+      "against": "Those who would accept Chinese-processed critical minerals; Hurlbut argues for joint ventures with safeguards",
+      "speaker": "John Curtis",
+      "at": "00:48:12"
+    }
+  ],
+  "concepts": [
+    "Project Certainty",
+    "Grid-Enhancing Technology",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Gas Generation",
+    "Data Center",
+    "Data Center Moratorium",
+    "Large Load Tariff",
+    "Stranded Cost",
+    "Authorized Return on Equity",
+    "Federal-State Jurisdictional Divide",
+    "Capacity Market",
+    "Organized Wholesale Market",
+    "Virtual Power Plant",
+    "Behind-the-Meter Solar",
+    "Speed to Power",
+    "Prohibited Foreign Entity",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to federal law and agency practice that shorten or simplify the approvals an energy project needs, such as review deadlines, limits on lawsuits and stronger federal authority over interstate transmission.",
+      "aliases": [
+        "permitting bill",
+        "federal permitting reform"
+      ]
+    },
+    {
+      "name": "Data Center Community Opposition",
+      "definition": "Local resistance to data center projects over rates, water, noise, secrecy and dislike of AI, expressed at hearings, in zoning decisions and in elections.",
+      "aliases": [
+        "data center backlash",
+        "local opposition to data centers"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bipartisan American Affordability and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "SPEED Act",
+      "kind": "law"
+    },
+    {
+      "name": "Ratepayer Protection Pledge",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "ClearPath",
+      "kind": "organization"
+    },
+    {
+      "name": "American Petroleum Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Global Energy Monitor",
+      "kind": "organization"
+    },
+    {
+      "name": "Anthropic",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "GoodLeap",
+      "kind": "company"
+    },
+    {
+      "name": "Palmetto",
+      "kind": "company"
+    },
+    {
+      "name": "Julia Pyper",
+      "kind": "person"
+    },
+    {
+      "name": "Brandon Hurlbut",
+      "kind": "person"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Shelley Moore Capito",
+      "kind": "person"
+    },
+    {
+      "name": "Mike Lee",
+      "kind": "person"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "kind": "person"
+    },
+    {
+      "name": "Martin Heinrich",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "John Curtis",
+      "kind": "person"
+    },
+    {
+      "name": "Alex Fitzsimmons",
+      "kind": "person"
+    },
+    {
+      "name": "Ariel Horowitz",
+      "kind": "person"
+    },
+    {
+      "name": "Brian Deese",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Global Energy Monitor count of planned US gas capacity, 2026",
+      "author": "Global Energy Monitor",
+      "at": "00:11:43"
+    },
+    {
+      "kind": "other",
+      "title": "Foreign Affairs article by Brian Deese on US economic policy toward China",
+      "author": "Brian Deese",
+      "at": "00:45:04"
+    }
+  ],
+  "open_questions": [
+    "Will House leaders move the Senate permitting text unchanged, and will President Trump push them to do it?",
+    "What protection do renewable developers really have if the administration delays permits instead of revoking them?",
+    "Would requiring local consent for data centers clear a path for projects or produce more gridlock?",
+    "Which parts of the Texas market model does Brian Deese want other regions to adopt?",
+    "How much of the 189 GW of gas planned for data centers (half of 378 GW, calculated here) will be built?"
+  ]
+}

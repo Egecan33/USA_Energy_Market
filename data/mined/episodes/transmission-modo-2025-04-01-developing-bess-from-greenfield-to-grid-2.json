@@ -1,0 +1,394 @@
+{
+  "episode_id": "transmission-modo-2025-04-01-developing-bess-from-greenfield-to-grid-2",
+  "one_liner": "Deriva's Ravi Sharma describes battery development as step-by-step removal of risk, with network upgrade costs the hardest unknown, and expects utilities to own more of the storage outside Texas and California.",
+  "summary": "Quentin Scrimshire of Modo Energy interviews Ravi Sharma, who leads storage development at Deriva Energy, the former Duke Energy commercial renewables business now owned by Brookfield. Sharma splits development into three stages. The early stage covers market choice, site prospecting, land, local ordinances and a first guess at grid cost, and in most of the US it ends when the project enters the interconnection queue. The middle stage adds engineering, discretionary permits, financial models and a view of the customer, who may be a utility on a 15 or 20 year tolling agreement. Throughout, the developer's job is to find and reduce risk, and each step adds value that can be sold or kept. The hardest unknown is network upgrades. Cost estimates shift as other projects drop out of a cluster study, and a project already well funded can be assigned tens or even hundreds of millions of dollars. Good sites are contested: if one is good, five others have probably looked at it. Batteries face an extra hurdle outside ERCOT, because earning capacity value needs a higher grade of interconnection service than an energy-only renewable plant. His wish list is for grid studies that reflect how batteries really run, accreditation and procurement that value long duration, and new business models with corporate buyers. His closing view, offered as possibly contrarian, is that storage in the vertically integrated markets toward the east will not follow the Texas or California path: utilities will want to own batteries at sites they already control, so developers may sell projects late in development or through build transfers.",
+  "why_it_matters": "It is a clear working description of how a US battery project gains value and where it can fail, useful for reading developer pipelines. The point about utility ownership warns against applying ERCOT or CAISO revenue logic to vertically integrated states. It is one developer's account, with few numbers and no cost data, and his views on interconnection studies come with his own caveat that he is not an expert there. The host's company sells battery market data.",
+  "signal": 3,
+  "pillars": [
+    "project-finance-development",
+    "storage-flexibility",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Ravi Sharma",
+      "role": "Director of Development, Energy Storage",
+      "org": "Deriva Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Deriva and its new owner",
+      "summary": "The former Duke Energy commercial renewables business now belongs to Brookfield and operates about 6 GW."
+    },
+    {
+      "at": "00:04:02",
+      "title": "Three stages of development",
+      "summary": "Early, middle and late stages each reduce risk and add value that a developer can sell or keep."
+    },
+    {
+      "at": "00:12:08",
+      "title": "Judging a grid connection",
+      "summary": "Tools and consultants give estimates, but cluster studies keep moving and upgrade bills can sink a project."
+    },
+    {
+      "at": "00:14:08",
+      "title": "Competition for sites",
+      "summary": "Good sites attract several developers, which pushes some toward less desirable locations or line taps."
+    },
+    {
+      "at": "00:20:11",
+      "title": "What gets in the way of storage",
+      "summary": "Interconnection, land competition and the need for a capacity-grade connection are the main obstacles."
+    },
+    {
+      "at": "00:24:15",
+      "title": "Regulatory wish list",
+      "summary": "Sharma wants studies that match battery operation, better value for long duration and new business models."
+    },
+    {
+      "at": "00:28:16",
+      "title": "Utilities as owners",
+      "summary": "He expects vertically integrated markets to favor utility-owned batteries at existing sites and late-stage project sales."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A battery developer's fundamental role is to manage risk and uncertainty: project value rises as each risk is found and reduced, and the developer can sell at any stage or keep the asset for 20 years or more.",
+      "kind": "mechanism",
+      "speaker": "Ravi Sharma",
+      "at": "00:06:04",
+      "quote": "is to manage risk and uncertainty",
+      "concepts": [
+        "Development Pipeline",
+        "Development Capital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some US developers specialize in one stage: they secure land and enter a market early, then sell projects to developers that carry them through later stages, construction and operation.",
+      "kind": "fact",
+      "speaker": "Ravi Sharma",
+      "at": "00:04:02",
+      "quote": "their specialty is land acquisition and sighting and getting into a market really early",
+      "concepts": [
+        "Development Pipeline",
+        "Site Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In most parts of the US, the early stage of a storage project ends when the interconnection application is filed and the project enters the queue. The middle stage then adds engineering design, permitting and financial modeling.",
+      "kind": "mechanism",
+      "speaker": "Ravi Sharma",
+      "at": "00:10:06",
+      "quote": "in most parts of the US that kind of ends the early stage",
+      "concepts": [
+        "Interconnection Queue",
+        "Development Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Estimating network upgrade costs for a battery before the studies finish is very hard, because in a cluster study generators drop out and costs are reallocated among those that remain.",
+      "kind": "mechanism",
+      "speaker": "Ravi Sharma",
+      "at": "00:12:08",
+      "quote": "in like a cluster Q process things are constantly moving through the phases",
+      "concepts": [
+        "Cluster Study",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery project that has already absorbed money can be assigned tens or even hundreds of millions of dollars of network upgrades in some US markets. Sharma says tens may be workable but hundreds may not, depending on size.",
+      "kind": "mechanism",
+      "speaker": "Ravi Sharma",
+      "at": "00:14:08",
+      "quote": "tens or even hundreds of millions of dollars in upgrades which makes a project like not feasible anymore",
+      "concepts": [
+        "Network Upgrade",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Competition for US battery sites is intense: Sharma says that if a site is good, odds are five other people have already looked at it, which may drive developers to less desirable locations or line taps.",
+      "kind": "opinion",
+      "speaker": "Ravi Sharma",
+      "at": "00:14:08",
+      "quote": "if it's a good site then odds are five other people have looked at it already",
+      "concepts": [
+        "Site Control",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In most US markets other than ERCOT, a battery needs a higher level of interconnection service than an energy-only renewable plant, because its revenue case usually includes capacity value.",
+      "kind": "mechanism",
+      "speaker": "Ravi Sharma",
+      "at": "00:20:11",
+      "quote": "you really need a higher level of interconnection service than you may let's say for an energy only renewable asset",
+      "concepts": [
+        "Network Resource Interconnection Service",
+        "Energy Resource Interconnection Service",
+        "Revenue Stacking",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Capacity requirements are set by forecasting demand and adding a reserve margin. Resources are then paid to be installed and available, with a duty to offer in the day-ahead market and deliver when called.",
+      "kind": "mechanism",
+      "speaker": "Ravi Sharma",
+      "at": "00:22:13",
+      "quote": "they add typically a reserve margin on top of that so a safety factor",
+      "concepts": [
+        "Capacity Market",
+        "Planning Reserve Margin",
+        "Must-Offer Obligation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries are starting to fill some of the capacity role usually met by gas turbine peakers, which run rarely but must be available on extreme days.",
+      "kind": "fact",
+      "speaker": "Ravi Sharma",
+      "at": "00:22:13",
+      "quote": "are kind of taking some of that or or filling some of those same needs",
+      "concepts": [
+        "Peaking Power Plant",
+        "Battery Energy Storage System",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sharma wants storage studied and charged for grid upgrades in line with how it operates. A fully deliverable battery may be assessed as if it injected power 24 hours a day, though he says he is not an expert on the study method.",
+      "kind": "opinion",
+      "speaker": "Ravi Sharma",
+      "at": "00:24:15",
+      "quote": "you may be assessed based on right injecting 24 hours a day",
+      "concepts": [
+        "Network Upgrade",
+        "Network Resource Interconnection Service"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Long-duration storage will need capacity accreditation that values its extra hours, or mandated procurement of the kind California has started, before it advances more widely in the US, in Sharma's view.",
+      "kind": "opinion",
+      "speaker": "Ravi Sharma",
+      "at": "00:26:16",
+      "quote": "there's starting to be more mandated procurement for for long duration storage",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Effective Load Carrying Capability",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In many US markets outside ERCOT, storage developers contract with utilities and load-serving entities, a smaller customer pool than renewables have, because corporate buyers remain somewhat untapped for batteries.",
+      "kind": "fact",
+      "speaker": "Ravi Sharma",
+      "at": "00:26:16",
+      "quote": "we have a a smaller customer pool than maybe Renewables do",
+      "concepts": [
+        "Load-Serving Entity",
+        "Battery Toll",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sharma expects utilities in many regions toward the east to seek ownership of batteries, adding them on land they already hold next to substations they control or by using surplus interconnection capacity.",
+      "kind": "forecast",
+      "speaker": "Ravi Sharma",
+      "at": "00:28:16",
+      "quote": "a a desire to own assets",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Surplus Interconnection Service",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where utilities want to own storage, developers may take the early risk that utilities are not allowed to take and then sell the project before notice to proceed or through a build transfer.",
+      "kind": "mechanism",
+      "speaker": "Ravi Sharma",
+      "at": "00:30:18",
+      "quote": "in the form of developers right flipping pre notice to proceed",
+      "concepts": [
+        "Notice to Proceed",
+        "Vertically Integrated Utility",
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The hedges, volatile nodal prices and duck curve spreads that drive storage value in Texas and California should not be expected to play out as heavily in the vertically integrated markets toward the east, where the value is of a different kind.",
+      "kind": "opinion",
+      "speaker": "Ravi Sharma",
+      "at": "00:32:21",
+      "quote": "it's just a different kind of value",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Energy Arbitrage",
+        "Duck Curve"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Deriva Energy capacity in operation, rounded",
+      "value": "6",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ravi Sharma",
+      "at": "00:02:00"
+    },
+    {
+      "metric": "Deriva Energy employees",
+      "value": "a little over 500",
+      "unit": "people",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ravi Sharma",
+      "at": "00:02:00"
+    },
+    {
+      "metric": "Example term of a utility tolling agreement for a battery",
+      "value": "15 or 20",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ravi Sharma",
+      "at": "00:12:08"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Development as risk removal",
+      "explanation": "Treat a project as a list of unknowns. Each one that is found and resolved raises the project's value, and the developer decides at every milestone whether to sell the lower-risk project or keep going.",
+      "speaker": "Ravi Sharma",
+      "at": "00:06:04"
+    },
+    {
+      "name": "Fatal flaws first, price second",
+      "explanation": "Screen a site for anything that would stop it outright, such as a serious environmental risk or a very large upgrade bill. Only then use the financial model to see whether the remaining problems still allow a market price and return.",
+      "speaker": "Ravi Sharma",
+      "at": "00:16:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Utilities in vertically integrated US markets toward the east will own more of the batteries built there, so storage will not develop in the same way as in Texas and California.",
+      "speaker": "Ravi Sharma",
+      "at": "00:28:16",
+      "quote": "we'll see utilities flexing a little bit more their of their muscle",
+      "deadline": null
+    },
+    {
+      "text": "More storage projects in those utility markets will be sold by developers late in development or through build transfers.",
+      "speaker": "Ravi Sharma",
+      "at": "00:30:18",
+      "quote": "or build transfers is is something that that I think we'll we'll see a lot a lot more of",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How storage will spread across the US",
+      "position": "Many regions will follow a utility-owned model shaped by vertically integrated companies, not the merchant and hedged model of Texas or California.",
+      "against": "The industry assumption that storage elsewhere will evolve as it has in mature markets",
+      "speaker": "Ravi Sharma",
+      "at": "00:28:16"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Development Pipeline",
+    "Development Capital",
+    "Site Control",
+    "Interconnection Queue",
+    "Cluster Study",
+    "Network Upgrade",
+    "Network Resource Interconnection Service",
+    "Energy Resource Interconnection Service",
+    "Surplus Interconnection Service",
+    "Capacity Market",
+    "Planning Reserve Margin",
+    "Must-Offer Obligation",
+    "Resource Adequacy",
+    "Capacity Accreditation",
+    "Effective Load Carrying Capability",
+    "Long-Duration Energy Storage",
+    "Peaking Power Plant",
+    "Revenue Stacking",
+    "Battery Toll",
+    "Load-Serving Entity",
+    "Vertically Integrated Utility",
+    "Notice to Proceed",
+    "Energy Arbitrage",
+    "Duck Curve"
+  ],
+  "new_concepts": [
+    {
+      "name": "Build-Transfer Agreement",
+      "definition": "A contract under which a developer develops and builds a project and then transfers ownership to a utility or other buyer, usually at or near completion, so the buyer owns the asset without taking early development risk.",
+      "aliases": [
+        "build transfer",
+        "BTA",
+        "build-own-transfer"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Deriva Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Brookfield Asset Management",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Ravi Sharma",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What share of battery projects fail because of network upgrade allocations, and at what stage?",
+    "How should grid studies model a battery that can choose when to inject and withdraw?",
+    "How many utilities will use surplus interconnection at existing plants to add storage, and how much capacity could that supply?",
+    "If utilities prefer to own storage, what happens to the value of early-stage battery pipelines in those states?"
+  ]
+}

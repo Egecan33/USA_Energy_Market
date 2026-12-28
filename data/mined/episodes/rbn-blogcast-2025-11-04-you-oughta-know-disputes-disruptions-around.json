@@ -1,0 +1,430 @@
+{
+  "episode_id": "rbn-blogcast-2025-11-04-you-oughta-know-disputes-disruptions-around",
+  "one_liner": "FERC is months late in starting the review that sets oil pipeline rate ceilings from July 2026, and a 2024 court ruling means mistakes may be hard to correct once the new index takes effect.",
+  "summary": "This is a narrated RBN Energy blog, credited in the transcript to Emily Mollin, on the index that caps most interstate oil, refined product and NGL pipeline rates. Because oil pipelines are common carriers, firm contracts are the exception and general tariff rates drive revenue, so the index matters more than any other rule: about 80% of the industry relies on it. The blog explains the calculation. Once every five years FERC takes cost data from Form 6, works out the change in cost per barrel-mile, trims outliers, averages three measures of the middle and compares the result with past producer price inflation. The difference becomes an adder to future inflation. The current cycle went wrong. In December 2020 FERC set the index at inflation plus 0.78%. In January 2022, six months after it took effect, a new majority cut it to inflation minus 0.21%. In July 2024 the D.C. Circuit threw out the cut, because FERC had changed a rule already in force without new notice and comment, and did not rule on its merits. FERC restored the first index and then proposed to adopt the lower one through proper procedure, a proposal still pending. Some shippers cite this to withhold payment of invoiced increases. Meanwhile the review for July 2026 to June 2031, which normally starts in June of the year before, had not begun by November 2025 and was with the White House regulatory office. A final index might come only in spring 2026, leaving little time for challenges and making pipeline budgets and projects harder to plan.",
+  "why_it_matters": "It is a compact guide to how a pipeline's rate ceiling is built and why a change of one percentage point leads to years of litigation. The point to keep is procedural: after the D.C. Circuit ruling, FERC may have little room to correct an index once it takes effect on July 1. RBN sells analysis of these markets and gives the positions of pipelines and shippers only briefly.",
+  "signal": 4,
+  "pillars": [
+    "oil-refined-products",
+    "regulation-institutions"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:01:04",
+      "title": "Why oil pipelines have an index",
+      "summary": "The 1992 energy law asked for simpler regulation, and Order 561 replaced most rate cases with a uniform index."
+    },
+    {
+      "at": "00:02:22",
+      "title": "Common carriage versus contract carriage",
+      "summary": "Oil pipelines earn from general tariffs where gas pipelines earn from firm contracts, which gives the index its weight."
+    },
+    {
+      "at": "00:04:30",
+      "title": "How the index is calculated",
+      "summary": "Form 6 cost data, trimmed and averaged, is compared with producer price inflation to find the adder."
+    },
+    {
+      "at": "00:05:36",
+      "title": "The mid-cycle cut and the court",
+      "summary": "FERC lowered the index in 2022 and the D.C. Circuit reversed it in 2024 on procedure."
+    },
+    {
+      "at": "00:07:49",
+      "title": "A second attempt and unpaid invoices",
+      "summary": "A proposal to restore the lower index is still pending and shippers use it to dispute bills."
+    },
+    {
+      "at": "00:10:07",
+      "title": "The next review is late",
+      "summary": "The 2026 to 2031 index had not been proposed by November 2025 and was under White House review."
+    },
+    {
+      "at": "00:12:20",
+      "title": "Less room to fix errors",
+      "summary": "After the ruling, an index in force can only be changed through a new rulemaking."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 80% of the US oil pipeline industry relies on FERC's rate index and not on cost-of-service or market-based rates, which makes the five-year index review its most important regulatory process.",
+      "kind": "number",
+      "speaker": "Emily Mollin",
+      "at": "00:02:22",
+      "quote": "about 80% of the oil pipeline industry relies on it",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Interstate oil pipelines are common carriers that must serve shippers on reasonable request, so general tariff rates drive their revenue, while interstate gas pipelines sell firm service under contract at FERC-determined rates.",
+      "kind": "mechanism",
+      "speaker": "Emily Mollin",
+      "at": "00:02:22",
+      "quote": "for regulated oil pipelines, firm service is the exception, not the rule",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Firm Transportation",
+        "Pipeline Shipper"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC's index caps rates instead of setting them: where competition does not push a rate below the cap, the indexed rate is what the pipeline charges.",
+      "kind": "mechanism",
+      "speaker": "Emily Mollin",
+      "at": "00:01:04",
+      "quote": "in markets where competition doesn't push the rates lower than the cap, the indexed rate is what's charged",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC sets the oil pipeline index with the Kahn method: cost change per barrel-mile over five years from Form 6 data, outliers trimmed, then the average of median, mean and weighted mean. The gap between that and past PPI-FG inflation becomes the adder.",
+      "kind": "mechanism",
+      "speaker": "Emily Mollin",
+      "at": "00:04:30",
+      "quote": "FERC calculates three measures of the dataset's central tendency, median, mean and weighted mean, then averages those three measures",
+      "concepts": [
+        "Kahn Methodology",
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The oil pipeline ceiling moves every July 1 with producer price inflation: the yearly adjustment was nearly 10% in 2022 and as high as 14% in 2023, against 1% to 3% in a typical year.",
+      "kind": "number",
+      "speaker": "Emily Mollin",
+      "at": "00:05:36",
+      "quote": "the annual multiplier jumped to nearly 10% in 2022 and as high as 14% in 2023",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Oil pipelines need not raise rates to the ceiling, but must cut them if the ceiling falls below what they charge.",
+      "kind": "mechanism",
+      "speaker": "Emily Mollin",
+      "at": "00:05:36",
+      "quote": "they must reduce them if the ceiling falls and their rates are at or above the new ceiling",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC set the 2021 to 2026 oil pipeline index at PPI-FG plus 0.78% in December 2020 and cut it to PPI-FG minus 0.21% in January 2022, six months after it took effect, a step the blog calls unprecedented.",
+      "kind": "fact",
+      "speaker": "Emily Mollin",
+      "at": "00:06:44",
+      "quote": "FERC took the unprecedented step of revising the five-year index downward to PPI FG-0.21%",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A main dispute in the index review was whether it should reflect a 2018 D.C. Circuit decision that ended recovery of an income tax allowance for pipelines organized as master limited partnerships; FERC's 2020 majority sided with the pipelines.",
+      "kind": "fact",
+      "speaker": "Emily Mollin",
+      "at": "00:05:36",
+      "quote": "disallowing the recovery of a so-called income tax allowance in pipeline rates",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The D.C. Circuit vacated FERC's 2022 index cut in July 2024 on procedure and not on merit: the first index carried legal consequences from July 1, 2021, so changing it required a new notice and comment rulemaking.",
+      "kind": "fact",
+      "speaker": "Emily Mollin",
+      "at": "00:07:49",
+      "quote": "by seeking to modify the rate index without engaging in a new notice and comment rulemaking",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Vacatur"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In October 2024 FERC proposed to bring back the lower PPI-FG minus 0.21% index by formal rulemaking for the rest of the cycle to June 2026, and the proposal was still pending a year later.",
+      "kind": "fact",
+      "speaker": "Emily Mollin",
+      "at": "00:09:05",
+      "quote": "the notice remains pending before FERC and no action has been taken to change the current rate index",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some shippers have refused to pay invoiced oil pipeline rate increases, pointing to FERC's inaction on Antero Resources' November 2024 petition and to its pending proposal for a lower index.",
+      "kind": "fact",
+      "speaker": "Emily Mollin",
+      "at": "00:09:05",
+      "quote": "as a reason to not pay invoiced rate increases implemented by certain carriers last fall",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Pipeline Shipper"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC normally starts the five-year index review in June of the year before, but by November 4, 2025, the review for July 2026 to June 2031 had not begun, and the rulemaking had been under review at the White House regulatory office since spring.",
+      "kind": "fact",
+      "speaker": "Emily Mollin",
+      "at": "00:10:07",
+      "quote": "the rate index rulemaking has been under review by the Office of Management and Budgets",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A February 2025 executive order requires independent agencies such as FERC to send rule proposals to the White House for review before publication, which adds a step to the oil pipeline index process.",
+      "kind": "fact",
+      "speaker": "Emily Mollin",
+      "at": "00:11:18",
+      "quote": "President Trump issued an executive order emphasizing the role of the White House in reviewing rulemaking proposals",
+      "concepts": [
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With a comment period like those of past reviews, the oil pipeline index for July 2026 may not be published until spring 2026, which would leave the industry little time to review it or ask for changes.",
+      "kind": "forecast",
+      "speaker": "Emily Mollin",
+      "at": "00:11:18",
+      "quote": "a new rate index may not be published until the spring",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If rehearing requests are still open when the new index takes effect on July 1, 2026, FERC may have few ways to correct it, because the 2024 ruling bars changes to a rule in force without a new rulemaking.",
+      "kind": "mechanism",
+      "speaker": "Emily Mollin",
+      "at": "00:12:20",
+      "quote": "there are real concerns that FERC will have limited options to revise or adjust the rate index",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Just and Reasonable Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uncertainty over the next index makes it harder for oil pipeline operators to plan maintenance budgets and expansions, and may put some projects at risk.",
+      "kind": "opinion",
+      "speaker": "Emily Mollin",
+      "at": "00:12:20",
+      "quote": "that uncertainty makes it harder to plan everything from day-to-day maintenance budgets to long-term expansion",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of the oil pipeline industry that relies on the FERC index",
+      "value": "about 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Emily Mollin",
+      "at": "00:02:22"
+    },
+    {
+      "metric": "Index adder over PPI-FG set in December 2020 and reinstated in September 2024",
+      "value": "+0.78",
+      "unit": "percent",
+      "as_of": "2021-07",
+      "region": "United States",
+      "speaker": "Emily Mollin",
+      "at": "00:05:36"
+    },
+    {
+      "metric": "Index adder over PPI-FG set in January 2022 and vacated in July 2024",
+      "value": "-0.21",
+      "unit": "percent",
+      "as_of": "2022-01",
+      "region": "United States",
+      "speaker": "Emily Mollin",
+      "at": "00:06:44"
+    },
+    {
+      "metric": "Annual ceiling adjustment",
+      "value": "nearly 10",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Emily Mollin",
+      "at": "00:05:36"
+    },
+    {
+      "metric": "Annual ceiling adjustment, upper level",
+      "value": "as high as 14",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Emily Mollin",
+      "at": "00:05:36"
+    },
+    {
+      "metric": "Annual ceiling adjustment in a typical year",
+      "value": "1 to 3",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Emily Mollin",
+      "at": "00:05:36"
+    },
+    {
+      "metric": "Comment period FERC has allowed in past index reviews",
+      "value": "60",
+      "unit": "days",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Emily Mollin",
+      "at": "00:10:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Inflation plus the industry's own drift",
+      "explanation": "A cap can follow general inflation and add a fixed term for how the industry's costs moved against inflation in the last period. It saves individual rate cases, but the fight moves to which costs and which data trimming go into that term.",
+      "speaker": "Emily Mollin",
+      "at": "00:04:30"
+    },
+    {
+      "name": "Once in force, start again",
+      "explanation": "In the court's logic as the blog explains it, once people must comply with a rule the agency cannot change it without the full public process. Any delay before the effective date therefore uses up the time for correction.",
+      "speaker": "Emily Mollin",
+      "at": "00:12:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "FERC is unlikely to act on its October 2024 proposal to lower the current oil pipeline index before that index expires on June 30, 2026.",
+      "speaker": "Emily Mollin",
+      "at": "00:10:07",
+      "quote": "There is little expectation that FERC will act in the supplemental notice that it issued in October 2024",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether shippers must pay the reinstated index rates",
+      "position": "Some shippers dispute invoices, citing FERC's silence on the Antero petition and its proposal to return to the lower index.",
+      "against": "Pipelines such as Enterprise Products Partners, which asked FERC in June 2025 to dismiss the Antero complaint",
+      "speaker": "Emily Mollin",
+      "at": "00:09:05"
+    }
+  ],
+  "concepts": [
+    "Oil Pipeline Index",
+    "Kahn Methodology",
+    "Firm Transportation",
+    "Pipeline Shipper",
+    "Cost-of-Service Regulation",
+    "Just and Reasonable Standard",
+    "Vacatur",
+    "Independent Regulatory Agency"
+  ],
+  "new_concepts": [
+    {
+      "name": "Vacatur",
+      "definition": "A court's cancellation of an agency order or rule, which restores the earlier legal state unless the court leaves the order in place while the agency corrects it.",
+      "aliases": [
+        "vacated order",
+        "vacate"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Information and Regulatory Affairs",
+      "kind": "agency"
+    },
+    {
+      "name": "US Court of Appeals for the D.C. Circuit",
+      "kind": "organization"
+    },
+    {
+      "name": "Liquid Energy Pipeline Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Liquid Energy Pipeline Association v. FERC",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order No. 561",
+      "kind": "law"
+    },
+    {
+      "name": "Energy Policy Act of 1992",
+      "kind": "law"
+    },
+    {
+      "name": "Interstate Commerce Act",
+      "kind": "law"
+    },
+    {
+      "name": "Administrative Procedure Act",
+      "kind": "law"
+    },
+    {
+      "name": "Five-Year Review of the Oil Pipeline Index",
+      "kind": "law"
+    },
+    {
+      "name": "Antero Resources",
+      "kind": "company"
+    },
+    {
+      "name": "Enterprise Products Partners",
+      "kind": "company"
+    },
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Alfred Kahn",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Drifting, the first blog in the RBN series on the oil pipeline rate index",
+      "author": "RBN Energy",
+      "at": "00:01:04"
+    },
+    {
+      "kind": "dataset",
+      "title": "FERC Form No. 6 annual report of oil pipeline companies",
+      "author": "Federal Energy Regulatory Commission",
+      "at": "00:03:28"
+    }
+  ],
+  "open_questions": [
+    "When will FERC publish its proposal for the index that starts on July 1, 2026, and how long will the comment period be?",
+    "What remedies will FERC order for rates charged under the index cut that the court vacated?",
+    "Will the next index again treat the lost income tax allowance of partnership pipelines as a cost change?",
+    "Will FERC rule on the Antero petition, or will unpaid invoices be settled privately?"
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "episode_id": "rbn-blogcast-2026-05-01-the-big-picture-the-coming-battle",
+  "one_liner": "RBN's Housley Carr argues that new pipelines into the US Southeast ease the transport problem but not the supply one: the region will compete for the same gas as Louisiana's LNG terminals.",
+  "summary": "This is a narrated RBN blog by Housley Carr, the second in a series. It uses RBN's own Arrow model, a product the company sells, and gives no price forecast. Gas demand along the Gulf Coast is rising from LNG terminals, data centers, industry and new power plants as far east as Florida, and that growth is treated as settled. What is open is where the gas will come from. The Southeast, here Mississippi, Alabama, Florida, Georgia and South Carolina, already has some of the few trading points priced above Henry Hub for most of the year. Seven projects from Williams, Boardwalk, Kinder Morgan and Energy Transfer are planned, with the dated ones between late 2027 and 2030. They ease the pipeline constraint, but buyers will then face stronger competition for the gas itself. The biggest rivals are LNG terminals in Louisiana and just across the Texas line: five already use more than 11 Bcf/d together, and two more are coming. Power plants matter less by volume. Ten combined-cycle plants that Entergy is developing for Meta's Hyperion data center would use roughly 1 to 1.2 Bcf/d, against about 4 for Sabine Pass alone. The model shows the shift already under way in South Louisiana. As Plaquemines LNG grows and the first phase of CP2 starts, net flow from there to the Southeast should average under 1 Bcf/d in 2026 and 2027, and turn into net inflow in summer and in the shoulder months. Flow from Northeast Louisiana is expected to hold near 5 Bcf/d. Further east, Transco now brings Marcellus and Utica gas south as far as the Georgia and South Carolina border. The blog expects the contest to intensify every year into the 2030s. The closing part is about an Elton John album and is not extracted.",
+  "why_it_matters": "It separates two problems that are easily merged: having a pipeline and having gas to put in it. For anyone who follows Southeast power or gas prices, the signal to watch is the flow between South Louisiana and the Southeast, which the model expects to reverse for part of the year as LNG terminals grow. Future flows are RBN's modeled values, and pipeline dates are company plans.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "generation",
+    "demand-load-growth"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "A region short of pipeline capacity",
+      "summary": "Fast demand growth has strained pipelines in the Southeast and put its trading points above Henry Hub for most of the year."
+    },
+    {
+      "at": "00:02:06",
+      "title": "Seven pipeline projects",
+      "summary": "Williams, Boardwalk, Kinder Morgan and Energy Transfer plan expansions, with dated projects running from late 2027 to 2030."
+    },
+    {
+      "at": "00:04:15",
+      "title": "The competitors for supply",
+      "summary": "LNG terminals in Louisiana and Southeast Texas use far more gas than new power plants, including those for Meta's data center."
+    },
+    {
+      "at": "00:05:24",
+      "title": "What the Arrow model shows",
+      "summary": "South Louisiana's net flow to the Southeast shrinks and reverses in some months as Plaquemines and CP2 grow, while flow from Northeast Louisiana stays near 5 Bcf/d."
+    },
+    {
+      "at": "00:07:45",
+      "title": "Gas from the north",
+      "summary": "Transco and other north-to-south routes bring Marcellus and Utica gas deeper into the Southeast."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sonat, Florida Zone 3 and Transco Zone 4 are among the few US gas trading points priced above Henry Hub for most of the year, because demand growth in the Southeast has outrun its older pipelines.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:01:05",
+      "quote": "being among the very few locations where gas is priced at a premium to Henry Hub for most of the year",
+      "concepts": ["Natural Gas Basis", "Takeaway Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Williams' Southeast Supply Enhancement is planned to add 1.6 Bcf/d of southbound capacity on the Transco system in the fourth quarter of 2027.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:02:06",
+      "quote": "which in Q4 2027 will add 1.6 BCF per day of southbound capacity on the company's Transco system",
+      "concepts": ["Takeaway Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Kinder Morgan's 2.1 Bcf/d Mississippi Crossing pipeline is planned for the fourth quarter of 2028. It would carry gas southeast across Mississippi and link Tennessee Gas Pipeline with Transco and Sonat.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:02:06",
+      "quote": "Kinder Morgan's 2.1 BCF per day Mississippi Crossing, MSX, which in Q4 2028 will move gas southeast across the state's midsection",
+      "concepts": ["Takeaway Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Kinder Morgan's South System Expansion 4 is planned to add 1.3 Bcf/d to Sonat's main line through Mississippi, Alabama and Georgia, in two phases in late 2028 and late 2029.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:03:07",
+      "quote": "by 1.3 BCF per day in two phases coming online in Q4 2028 and Q4 2029",
+      "concepts": ["Takeaway Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "New pipelines ease constraints into and through the Southeast but do not secure supply: gas buyers there will face growing competition for the gas that fills those pipelines.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:03:07",
+      "quote": "gas consumers in the region will face increasingly fierce competition for gas supply",
+      "concepts": ["Takeaway Capacity", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Five LNG terminals in Louisiana and just across the Texas line, namely Sabine Pass, Cameron, Calcasieu Pass, Plaquemines and Golden Pass, use more than 11 Bcf/d of gas together. Port Arthur LNG and CP2 are due over the next few years.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:04:15",
+      "quote": "Five large terminals with current combined gas demand of more than 11 BCF per day",
+      "concepts": ["Liquefied Natural Gas", "Feedgas"],
+      "confidence": "high"
+    },
+    {
+      "text": "Entergy Louisiana is developing ten combined-cycle plants with 7,500 MW in total for Meta's Hyperion data center in Richland Parish, starting in phases, mostly between 2028 and 2030.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:04:15",
+      "quote": "new combined cycle plants with a combined 7,500 MW",
+      "concepts": ["Combined-Cycle Gas Turbine", "Hyperscale Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Power plants use far less gas than LNG terminals: the ten Entergy plants for Hyperion will likely take 1 to 1.2 Bcf/d together, against roughly 4 Bcf/d for Sabine Pass LNG alone.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:04:15",
+      "quote": "the 10 energy plants will likely use a total of 1 to 1.2 BCF per day, compared to the roughly 4 BCF per day consumed by Sabine Pass LNG alone",
+      "concepts": ["Feedgas", "Power Burn"],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN's Arrow model divides Texas, Louisiana and nearby states into 11 regional markets and 37 pipeline corridors. It sums production, demand and net flows for each hub, then projects corridor flows, capacity needs and price differences between hubs.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:05:24",
+      "quote": "into 11 regional markets and market hubs, and 37 pipeline corridors",
+      "concepts": ["Natural Gas Basis"],
+      "confidence": "high"
+    },
+    {
+      "text": "South Louisiana produces only about 2 Bcf/d of gas and receives 7 to 8 Bcf/d from other areas. It is a net exporter to Southwest Louisiana and the Southeast and also feeds Plaquemines LNG.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:05:24",
+      "quote": "South Louisiana produces only modest amounts of gas, about 2 BCF per day, and receives 7-8 BCF per day from elsewhere",
+      "concepts": ["Feedgas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "RBN's model shows net gas flow from South Louisiana to the Southeast averaging under 1 Bcf/d in 2026 and 2027 and reversing in summer and shoulder months, as Plaquemines LNG grows and CP2's first phase starts.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:06:29",
+      "quote": "net outflows to the southeast average less than 1 BCF per day in 2026-27, and flip to net inflows in the summer and shoulder months",
+      "concepts": ["Feedgas", "Pipeline Flow Reversal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "RBN expects gas flow from Northeast Louisiana to the Southeast, on lines such as Gulf South, Sonat and Midcontinent Express, to stay near 5 Bcf/d.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:06:29",
+      "quote": "are expected to remain steady at about 5 BCF per day",
+      "concepts": ["Takeaway Capacity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transco, built to carry gas from south to north, now brings Marcellus and Utica gas into the Southeast. Its null point, where gas flows neither north nor south, has recently been near the Georgia and South Carolina border.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:07:45",
+      "quote": "the point at which gas flows neither north nor south, has recently been hanging around the Georgia South Carolina border",
+      "concepts": ["Pipeline Null Point", "Pipeline Flow Reversal"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Southeast Supply Enhancement capacity, planned for Q4 2027",
+      "value": "1.6",
+      "unit": "Bcf/d",
+      "as_of": "2027",
+      "region": "US Southeast",
+      "speaker": "Housley Carr",
+      "at": "00:02:06"
+    },
+    {
+      "metric": "Kosciusko Junction Pipeline capacity, as soon as 2028",
+      "value": "1.16",
+      "unit": "Bcf/d",
+      "as_of": "2028",
+      "region": "Mississippi",
+      "speaker": "Housley Carr",
+      "at": "00:02:06"
+    },
+    {
+      "metric": "Mississippi Crossing capacity, planned for Q4 2028",
+      "value": "2.1",
+      "unit": "Bcf/d",
+      "as_of": "2028",
+      "region": "Mississippi",
+      "speaker": "Housley Carr",
+      "at": "00:02:06"
+    },
+    {
+      "metric": "South System Expansion 4 capacity, planned for Q4 2028 and Q4 2029",
+      "value": "1.3",
+      "unit": "Bcf/d",
+      "as_of": "2029",
+      "region": "US Southeast",
+      "speaker": "Housley Carr",
+      "at": "00:03:07"
+    },
+    {
+      "metric": "Elba Express Bridge Project capacity, as soon as Q2 2030",
+      "value": "at least 325 MMcf/d, as much as 1 Bcf/d",
+      "unit": null,
+      "as_of": "2030",
+      "region": "South Carolina",
+      "speaker": "Housley Carr",
+      "at": "00:03:07"
+    },
+    {
+      "metric": "Florida Gas Transmission looping project capacity, planned for Q4 2028",
+      "value": "550",
+      "unit": "MMcf/d",
+      "as_of": "2028",
+      "region": "US Southeast",
+      "speaker": "Housley Carr",
+      "at": "00:03:07"
+    },
+    {
+      "metric": "South Mississippi Project capacity (no date given)",
+      "value": "up to 2",
+      "unit": "Bcf/d",
+      "as_of": null,
+      "region": "US Southeast",
+      "speaker": "Housley Carr",
+      "at": "00:03:07"
+    },
+    {
+      "metric": "Gas demand of five LNG terminals in Louisiana and Southeast Texas",
+      "value": "more than 11",
+      "unit": "Bcf/d",
+      "as_of": "2026-05",
+      "region": "Louisiana and Southeast Texas",
+      "speaker": "Housley Carr",
+      "at": "00:04:15"
+    },
+    {
+      "metric": "Gas demand of Sabine Pass LNG",
+      "value": "roughly 4",
+      "unit": "Bcf/d",
+      "as_of": "2026-05",
+      "region": "Louisiana",
+      "speaker": "Housley Carr",
+      "at": "00:04:15"
+    },
+    {
+      "metric": "Expected gas use of ten Entergy plants for Meta's Hyperion data center",
+      "value": "1 to 1.2",
+      "unit": "Bcf/d",
+      "as_of": "2030",
+      "region": "Louisiana",
+      "speaker": "Housley Carr",
+      "at": "00:04:15"
+    },
+    {
+      "metric": "Modeled gas flow from Northeast Louisiana to the Southeast",
+      "value": "about 5",
+      "unit": "Bcf/d",
+      "as_of": "2027",
+      "region": "Northeast Louisiana",
+      "speaker": "Housley Carr",
+      "at": "00:06:29"
+    },
+    {
+      "metric": "Mountain Valley Pipeline capacity and planned expansion",
+      "value": "2 Bcf/d plus 600 MMcf/d",
+      "unit": null,
+      "as_of": "2026-05",
+      "region": "Appalachia",
+      "speaker": "Housley Carr",
+      "at": "00:07:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Pipe is not supply",
+      "explanation": "A new pipeline removes a transport limit and also joins its buyers to a wider contest for the same gas. Ask who else can bid for the molecules at the receiving end before counting the new capacity as security of supply.",
+      "speaker": "Housley Carr",
+      "at": "00:03:07"
+    },
+    {
+      "name": "Watch the null point",
+      "explanation": "On a pipeline that receives gas from both ends, the place where gas flows in neither direction shows which supply area is gaining ground. As it moves south on Transco, Appalachian gas is reaching further.",
+      "speaker": "Housley Carr",
+      "at": "00:07:45"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Net gas outflow from South Louisiana to the Southeast will average less than 1 Bcf/d in 2026 and 2027 and will turn into net inflow in summer and shoulder months.",
+      "speaker": "Housley Carr",
+      "at": "00:06:29",
+      "quote": "net outflows to the southeast average less than 1 BCF per day in 2026-27, and flip to net inflows in the summer and shoulder months",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Williams' Southeast Supply Enhancement will add 1.6 Bcf/d of southbound Transco capacity in the fourth quarter of 2027.",
+      "speaker": "Housley Carr",
+      "at": "00:02:06",
+      "quote": "which in Q4 2027 will add 1.6 BCF per day of southbound capacity",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Kinder Morgan's 2.1 Bcf/d Mississippi Crossing will be moving gas in the fourth quarter of 2028.",
+      "speaker": "Housley Carr",
+      "at": "00:02:06",
+      "quote": "which in Q4 2028 will move gas southeast across the state's midsection",
+      "deadline": "2028-12-31"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Natural Gas Basis",
+    "Takeaway Capacity",
+    "Liquefied Natural Gas",
+    "Feedgas",
+    "Combined-Cycle Gas Turbine",
+    "Hyperscale Data Center",
+    "Power Burn",
+    "Behind-the-Meter Gas Generation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Pipeline Null Point",
+      "definition": "The place on a pipeline supplied from both ends where gas flows in neither direction. It moves as supply and demand change and shows how far each supply area reaches.",
+      "aliases": ["null point", "floating null point"]
+    },
+    {
+      "name": "Pipeline Flow Reversal",
+      "definition": "Changing the direction of flow on an existing pipeline, so that it can serve a new supply basin or market without a new route.",
+      "aliases": ["pipeline reversal", "reversed pipeline", "line reversal"]
+    }
+  ],
+  "entities": [
+    { "name": "RBN Energy", "kind": "company" },
+    { "name": "Housley Carr", "kind": "person" },
+    { "name": "Williams Companies", "kind": "company" },
+    { "name": "Transcontinental Gas Pipe Line", "kind": "company" },
+    { "name": "Southeast Supply Enhancement", "kind": "company" },
+    { "name": "Boardwalk Pipelines", "kind": "company" },
+    { "name": "Kinder Morgan", "kind": "company" },
+    { "name": "Mississippi Crossing", "kind": "company" },
+    { "name": "Energy Transfer", "kind": "company" },
+    { "name": "Mountain Valley Pipeline", "kind": "company" },
+    { "name": "Entergy", "kind": "company" },
+    { "name": "Meta Platforms", "kind": "company" },
+    { "name": "Sabine Pass LNG", "kind": "company" },
+    { "name": "Plaquemines LNG", "kind": "company" },
+    { "name": "Golden Pass LNG", "kind": "company" },
+    { "name": "Cameron LNG", "kind": "company" },
+    { "name": "Calcasieu Pass LNG", "kind": "company" },
+    { "name": "Port Arthur LNG", "kind": "company" },
+    { "name": "CP2 LNG", "kind": "company" },
+    { "name": "Henry Hub", "kind": "market" },
+    { "name": "Haynesville Shale", "kind": "market" }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "The Big Picture, part one (RBN blog on Southeast gas demand and pipelines)",
+      "author": "Housley Carr",
+      "at": "00:01:05"
+    },
+    {
+      "kind": "other",
+      "title": "All Shook Up (RBN blog introducing the Arrow model)",
+      "author": "RBN Energy",
+      "at": "00:05:24"
+    }
+  ],
+  "open_questions": [
+    "Which supply area will fill the new Southeast pipelines if Louisiana's LNG terminals keep taking more gas?",
+    "How far will Southeast prices rise above Henry Hub once supply rather than pipeline space is the limit? The blog gives no price forecast.",
+    "How many of the seven pipeline projects will enter service on the dates given?",
+    "How will gas buyers in Virginia, North Carolina and Tennessee be affected as more Appalachian gas goes past them?"
+  ]
+}

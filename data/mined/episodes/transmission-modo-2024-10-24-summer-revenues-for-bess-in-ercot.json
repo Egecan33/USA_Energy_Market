@@ -1,0 +1,407 @@
+{
+  "episode_id": "transmission-modo-2024-10-24-summer-revenues-for-bess-in-ercot",
+  "one_liner": "ERCOT battery revenue was heading for a 60% to 70% fall in 2024 as fewer extreme days met far more solar and batteries, which saturated ancillary services and held down evening prices; some owners now look to fixed tolling fees.",
+  "summary": "In a short episode recorded in October 2024, Modo Energy's ERCOT lead Brandt Vermillion explains to his colleague Quentin why Texas batteries earned so much less than in 2023. Modo sells battery revenue data and benchmarks, and the revenue figures are its own. The average battery made about $200 per kW in 2023 and was tracking toward $60 to $70 in 2024. In 2023 roughly 75% to 85% of revenue came in the summer months, and about half came on only 13 days. Summer 2024 was the sixth hottest on record but had far fewer extreme days. It also had about 9 GW more solar, which cut midday prices, and about 4 GW more batteries. Commercially operational storage went from 3 GW to 7 GW in about a year, and ERCOT's count was nearer 9 GW. Batteries also behaved differently. About 85% of their revenue came from ancillary services in 2023; competition there then pushed them into energy, where they moved solar output into the evening and offered at lower prices, which held back the evening spikes they used to profit from. Ancillary services are saturated in most hours, though batteries supply only about 60% to 70% of the volume, because gas peakers can still provide the slower products. Vermillion then describes two responses. Some operators trade the spread between day-ahead and real-time prices, which adds flexibility and some revenue security. Some owners look to tolling agreements, taking a flat fee and passing the optimization risk to another party. He expects strong storage growth again next year.",
+  "why_it_matters": "It is a clear case of storage changing the prices that it depends on, first in ancillary services and then in the evening peak. Anyone valuing an ERCOT battery should not treat 2023 as normal, since about half of that year's revenue came from 13 days. The episode does not separate how much of the fall came from weather, solar or batteries, and the 2024 figure is a projection made before year end.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "regional-markets",
+    "project-finance-development",
+    "trading-risk"
+  ],
+  "guests": [
+    {
+      "name": "Brandt Vermillion",
+      "role": "ERCOT Market Lead",
+      "org": "Modo Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:00",
+      "title": "How much storage ERCOT has",
+      "summary": "About 7 GW is fully commercial and about 9 GW is counted by ERCOT, against 3 GW a year earlier."
+    },
+    {
+      "at": "00:04:05",
+      "title": "Why summer matters",
+      "summary": "Heat raises demand and prices, and most 2023 battery revenue came from a few summer days."
+    },
+    {
+      "at": "00:06:13",
+      "title": "Why summer 2024 was different",
+      "summary": "There were fewer extreme days, about 9 GW more solar and about 4 GW more batteries, and prices fell at midday and in the evening."
+    },
+    {
+      "at": "00:10:27",
+      "title": "Batteries and the evening ramp",
+      "summary": "Fast batteries at lower offer prices now cover the net load ramp that once caused price spikes."
+    },
+    {
+      "at": "00:11:44",
+      "title": "Ancillary service saturation",
+      "summary": "Prices are near record lows in most hours, but gas peakers still supply part of the slower products and scarcity still pays."
+    },
+    {
+      "at": "00:12:47",
+      "title": "Day-ahead and real-time trading",
+      "summary": "Operators can sell day-ahead and then decide whether to deliver or to buy back in real time."
+    },
+    {
+      "at": "00:14:54",
+      "title": "Tolling agreements",
+      "summary": "Revenue swings lead some owners to trade upside for a flat fee."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT had about 7 GW of fully commercial battery storage in October 2024, up from about 3 GW a year earlier. ERCOT's own count was about 9 GW because it includes batteries still finishing commissioning tests.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:02:00",
+      "quote": "we're right around seven gigawatts of commercially operational storage",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Commercial Operation Date"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The average ERCOT battery earned around $200 per kW in 2023 and was tracking toward $60 to $70 per kW in 2024, according to Modo Energy's battery revenue index as of October 2024.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:08",
+      "quote": "the average battery in ERCOT made around $200 a kilowatt or $200,000 a megawatt, obviously. And this year, that's tracking to be more in the you know, $60 to $70 per kilowatt",
+      "concepts": [
+        "Realized Revenue Benchmark",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About half of ERCOT battery revenue in 2023 came from only 13 days, most of them in June, July and August, and the summer months gave roughly 75% to 85% of the year's total.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:08",
+      "quote": "around 50% of revenues came from just 13 days last year",
+      "concepts": [
+        "Merchant Storage",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT added about 9 GW of solar between July 2023 and July 2024, and average prices from noon to early evening were significantly lower in summer 2024 than a year before.",
+      "kind": "fact",
+      "speaker": "Brandt Vermillion",
+      "at": "00:07:16",
+      "quote": "Average prices are significantly lower during those hours this year to last year",
+      "concepts": [
+        "Duck Curve",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Around 85% of ERCOT battery revenue came from ancillary services in 2023. In 2024 competition in those markets pushed batteries toward energy arbitrage.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:07:16",
+      "quote": "last year it's around 85% of battery revenues coming from ancillary services",
+      "concepts": [
+        "Ancillary Service",
+        "Energy Arbitrage",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries reduce the evening price spikes that they earn from: as more of them move midday solar into the evening and offer at lower prices, the net load ramp is met quickly and scarcity prices appear less often.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:10:27",
+      "quote": "batteries are beginning to lower the price at which they're offering some of that capacity into the markets",
+      "concepts": [
+        "Battery Cannibalization",
+        "Net Load Ramp",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT ancillary services were saturated in most hours of 2024, with prices relative to energy basically at all-time lows, in large part because competing batteries pushed offers down.",
+      "kind": "fact",
+      "speaker": "Brandt Vermillion",
+      "at": "00:11:44",
+      "quote": "ancillary service prices relative to energy are basically at all time lows",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries supply about 60% to 70% of the ancillary service volume that ERCOT buys. Gas peakers still provide much of the rest, mainly in ECRS and non-spin, where units have more time to start.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:11:44",
+      "quote": "it's more like 60 or 70% of the volume that's procured by ERCOT",
+      "concepts": [
+        "ERCOT Contingency Reserve Service",
+        "Non-Spinning Reserve Service",
+        "Peaking Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ancillary services still offer batteries some revenue when the market expects scarcity, because high energy prices raise ancillary prices too, even in a market that is saturated in most hours.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:12:47",
+      "quote": "there is still some room for revenue opportunity in ancillary services whenever there's kind of an anticipated scarcity condition",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In DART trading, a battery sells energy in the day-ahead market and, if real-time prices turn out much lower, chooses not to deliver and keeps the difference between the two prices. This adds flexibility and some advance certainty on revenue.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:13:50",
+      "quote": "they end up capturing the spread between the day-ahead price and the real-time price",
+      "concepts": [
+        "Day-Ahead to Real-Time Spread",
+        "Day-Ahead Market",
+        "Real-Time Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery tolling agreement moves market risk from the owner to an operator: the operator pays a flat fee, in effect a lease, and keeps whatever it can earn by running the asset.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:15:56",
+      "quote": "we'll just take a flat fee and let you operate this asset, and basically whatever you make is yours to keep",
+      "concepts": [
+        "Battery Toll",
+        "Tolling Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The 60% to 70% fall in ERCOT battery revenue from 2023 to 2024 has started to motivate some owners to seek tolling agreements, giving up good years for steadier income.",
+      "kind": "opinion",
+      "speaker": "Brandt Vermillion",
+      "at": "00:16:59",
+      "quote": "that has started to motivate some people that are owners of assets to just lock up some of that security",
+      "concepts": [
+        "Battery Toll",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Commercially operational battery storage, Modo definition",
+      "value": "around 7",
+      "unit": "GW",
+      "as_of": "2024-10",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:02:00"
+    },
+    {
+      "metric": "Battery storage by ERCOT's count, including units in final commissioning",
+      "value": "about 9",
+      "unit": "GW",
+      "as_of": "2024-10",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:02:00"
+    },
+    {
+      "metric": "Battery storage about a year earlier",
+      "value": "about 3",
+      "unit": "GW",
+      "as_of": "2023-11",
+      "region": "ERCOT",
+      "speaker": "Quentin",
+      "at": "00:02:00"
+    },
+    {
+      "metric": "Average battery revenue in 2023",
+      "value": "around 200",
+      "unit": "$/kW",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:08"
+    },
+    {
+      "metric": "Average battery revenue in 2024, projected before year end",
+      "value": "60 to 70",
+      "unit": "$/kW",
+      "as_of": "2024",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:08"
+    },
+    {
+      "metric": "Fall in battery revenue, June 2024 against June 2023",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2024-06",
+      "region": "ERCOT",
+      "speaker": "Unclear speaker",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Share of 2023 battery revenue earned in the summer months",
+      "value": "around 75, maybe 80 to 85",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:08"
+    },
+    {
+      "metric": "Share of 2023 battery revenue earned on the best 13 days",
+      "value": "around 50",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:08"
+    },
+    {
+      "metric": "Share of battery revenue from ancillary services",
+      "value": "around 85",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:07:16"
+    },
+    {
+      "metric": "Solar capacity added, July 2023 to July 2024",
+      "value": "around 9",
+      "unit": "GW",
+      "as_of": "2024-07",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:08:18"
+    },
+    {
+      "metric": "Installed solar capacity",
+      "value": "above 25",
+      "unit": "GW",
+      "as_of": "2024-10",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:08:18"
+    },
+    {
+      "metric": "Share of ancillary service volume supplied by batteries",
+      "value": "60 to 70",
+      "unit": "percent",
+      "as_of": "2024-10",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:11:44"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage erodes its own spread",
+      "explanation": "Batteries earn from scarcity and price gaps, and each new battery reduces both. In ERCOT they filled ancillary services first, then moved into energy and lowered the evening peak, so past revenue can overstate future revenue when capacity is growing fast.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:10:27"
+    },
+    {
+      "name": "Revenue concentration",
+      "explanation": "Check how few days produce most of the income. If half a year's revenue comes from 13 days, the average year is a poor guide and the asset behaves like a bet on extremes.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:08"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Commercially operational battery storage in ERCOT will grow in the next year by a similar amount to the last year, and might double again from about 7 GW.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:03:04",
+      "quote": "we're kind of expecting similar growth in terms of that number next year, potentially again doubling",
+      "deadline": "2025"
+    },
+    {
+      "text": "ERCOT's daily price shape could move toward a duck or canyon curve like California's, with low midday prices and an evening rise, as solar grows.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:08:18",
+      "quote": "I think that is kind of the direction we're heading in",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether a hot summer guarantees battery revenue",
+      "position": "The number of extreme days and the amount of new supply matter more than the seasonal average, so the sixth hottest summer still paid poorly.",
+      "against": "The expectation, put by Quentin, that a very hot summer should make batteries a lot of money",
+      "speaker": "Brandt Vermillion",
+      "at": "00:06:13"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Battery Cannibalization",
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "Energy Arbitrage",
+    "Net Load",
+    "Net Load Ramp",
+    "Duck Curve",
+    "Scarcity Pricing",
+    "Realized Revenue Benchmark",
+    "Merchant Storage",
+    "ERCOT Contingency Reserve Service",
+    "Non-Spinning Reserve Service",
+    "Peaking Power Plant",
+    "Day-Ahead to Real-Time Spread",
+    "Day-Ahead Market",
+    "Real-Time Market",
+    "Battery Toll",
+    "Tolling Agreement",
+    "Commercial Operation Date"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Brandt Vermillion",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Modo Energy ERCOT battery revenue index",
+      "author": "Modo Energy",
+      "at": "00:05:08"
+    }
+  ],
+  "open_questions": [
+    "How much of the 2024 revenue fall came from weather, how much from solar and how much from new batteries?",
+    "What flat fee levels were tolling counterparties offering after the 2024 fall?",
+    "If batteries lower evening prices as they grow, at what capacity does new storage in ERCOT stop paying for itself?",
+    "How would flat data center demand change the overnight and early morning prices that batteries charge at?"
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "episode_id": "transmission-modo-2025-11-11-whats-driving-americas-uneven-battery-energy-2",
+  "one_liner": "Modo Energy's US analysts say battery economics differ by market: ERCOT and CAISO are saturated and moving to energy arbitrage and longer duration, while PJM, MISO, SPP and New York lean on policy or capacity pay.",
+  "summary": "Two Modo Energy colleagues, Pete Berini and Brandt Vermillion, compare US battery markets. In the mature ones, California and Texas, batteries have saturated ancillary services and dampened volatility, partly helped by weather, so revenue has fallen and shifted to energy arbitrage. In the emerging ones, New York, PJM, MISO and SPP, incentives and capacity prices drive the case instead. Federal policy has changed too. The One Big Beautiful Bill Act ends wind and solar credits from 2028, which Modo's modeling says pulls projects forward and hurts wind most over the longer term. Storage can qualify into the 2030s, but only by buying a rising share of its cost outside China and other restricted countries, which leaves developers to choose between a cheaper Chinese system and the 30% credit. Duration follows market rules: California's resource adequacy contracts required four hours, while ERCOT paid one-hour and two-hour batteries alike until ancillary services saturated, and two-hour systems now earn a 50 to 80% premium. Capacity markets reward longer duration through accreditation, but annual auctions such as PJM's fix neither the price nor the accreditation value for long. Queues hold 40 GW or more of storage in most regions and up to 160 GW in ERCOT, yet only 20 to 30% of projects typically finish. In ERCOT investors now want contracted revenue, but few deals close: developers ask for $9 to $11 per kW-month, offtakers offer $6 to $7, and batteries have been earning $3 to $5. Berini expects old thermal plants to stay longer than forecast and ERCOT storage owners to consolidate. Vermillion doubts the new tax law will change much how much storage is built in the long run.",
+  "why_it_matters": "It puts figures on the ERCOT offtake standoff and explains why the same battery is financed differently in each region: contract certainty, not hardware, sets the difference. Both guests work for Modo, which sells storage benchmarks and forecasts, so the revenue, price and queue figures are the company's own view. The two guests describe the wind and solar credit deadline differently, so check the statute.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "regional-markets",
+    "project-finance-development",
+    "federal-policy-tax",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Pete Berini",
+      "role": "Director of industry, US",
+      "org": "Modo Energy"
+    },
+    {
+      "name": "Brandt Vermillion",
+      "role": "US research lead; formerly an ERCOT control room support engineer",
+      "org": "Modo Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:02",
+      "title": "Mature and emerging storage markets",
+      "summary": "CAISO and ERCOT have moved from ancillary services to arbitrage with lower revenue; other regions depend on policy or capacity pay."
+    },
+    {
+      "at": "00:08:21",
+      "title": "Federal tax policy after OBBBA",
+      "summary": "Wind and solar credits end from 2028, pulling projects forward; wind suffers most afterward."
+    },
+    {
+      "at": "00:13:38",
+      "title": "Storage credits and Chinese supply",
+      "summary": "Batteries keep credits into the 2030s if enough cost comes from outside restricted countries, which creates a price trade-off."
+    },
+    {
+      "at": "00:18:53",
+      "title": "What drives duration",
+      "summary": "Resource adequacy rules set four hours in California; ERCOT saturation pushed developers from one hour to two and beyond."
+    },
+    {
+      "at": "00:23:17",
+      "title": "Capacity markets explained",
+      "summary": "Price-only and capacity markets signal new build differently; accreditation decides what each megawatt is paid for."
+    },
+    {
+      "at": "00:28:48",
+      "title": "Uncertain accreditation",
+      "summary": "California's bilateral contracts lock in value, while PJM's annual auctions leave both price and accreditation open."
+    },
+    {
+      "at": "00:29:49",
+      "title": "Queues and expected build",
+      "summary": "Large storage queues, low completion rates, and gigawatts still coming to an ERCOT market with weak revenue."
+    },
+    {
+      "at": "00:35:14",
+      "title": "Offtake agreements",
+      "summary": "Tolls, floors and revenue shares are widely discussed in ERCOT but blocked by a wide bid-ask spread."
+    },
+    {
+      "at": "00:43:30",
+      "title": "Contrarian views",
+      "summary": "Thermal plants last longer, storage owners consolidate, and the tax law matters less for storage than people think."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In CAISO and ERCOT, the mature US storage markets, ancillary services are saturated and batteries rely more on energy arbitrage, while New York, PJM, MISO and SPP storage is driven more by policy incentives than pure economics.",
+      "kind": "mechanism",
+      "speaker": "Pete Berini",
+      "at": "00:05:02",
+      "quote": "it's less driven by pure economics and more being driven by policy incentives",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Energy Arbitrage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries in California and Texas have reduced the price volatility they earn from, and the weather of the last couple of years added to the drop in ancillary service and arbitrage revenue.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:06:09",
+      "quote": "the storage resources themselves have have played a major role in in limiting some of that",
+      "concepts": [
+        "Battery Cannibalization",
+        "Energy Arbitrage",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With wind and solar tax credits ending from 2028, Modo's capacity expansion modeling shows renewable projects being pulled forward, with strong deployment through about the end of the decade as developers safe-harbor.",
+      "kind": "forecast",
+      "speaker": "Pete Berini",
+      "at": "00:10:25",
+      "quote": "what's coming out of our capacity expansion modeling is really a pull forward of a lot of those those renewable builds",
+      "concepts": [
+        "Wind and Solar Credit Termination",
+        "Beginning of Construction",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Losing federal tax credits hurts wind more than solar or storage in the medium and long term, because wind is a mature technology without yearly cost declines, the best sites are taken and new transmission is hard to build.",
+      "kind": "mechanism",
+      "speaker": "Pete Berini",
+      "at": "00:11:26",
+      "quote": "we see as having an outsized impact on wind development, particularly",
+      "concepts": [
+        "Onshore Wind Power",
+        "Production Tax Credit",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the One Big Beautiful Bill Act, storage keeps investment tax credit eligibility into the 2030s, but a rising share of project cost must come from outside restricted countries, which for batteries mainly means outside China.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:14:41",
+      "quote": "an increase in proportion of project costs have to come from somewhere outside of China",
+      "concepts": [
+        "Investment Tax Credit",
+        "Material Assistance Cost Ratio",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vermillion says all solar and wind projects lose tax credits after January 1, 2028 with no exceptions, but Berini says in the same discussion that safe-harbored projects can still come online near the end of the decade.",
+      "kind": "fact",
+      "speaker": "Brandt Vermillion",
+      "at": "00:13:38",
+      "quote": "they're not gonna be able to qualify for any type of tax credit after the first of January 2028",
+      "concepts": [
+        "Wind and Solar Credit Termination",
+        "Beginning of Construction"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Modo's figure is that a Chinese battery system must cost about 43% less than a domestic one to be worth giving up the 30% investment tax credit. Simple arithmetic suggests about 30% less, and 43% is the gap measured from the cheaper price, so the base may be misstated.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:16:46",
+      "quote": "if your capital cost outlay from a Chinese manufacturer is 43% lower than the domestic manufacturer, then it's actually worth foregoing that investment tax credit",
+      "concepts": [
+        "Investment Tax Credit",
+        "Material Assistance Cost Ratio"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Modo hears in the industry that Chinese battery makers are cutting prices to match the value of the US tax credit, absorbing much of the difference, which could push system costs down over the next few years.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:15:46",
+      "quote": "we have the margin one way or another to bring the prices that we're able to sell to developers at down",
+      "concepts": [
+        "Material Assistance Cost Ratio",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California built almost only four-hour batteries because resource adequacy contracts, its version of a capacity market, require that duration.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:18:53",
+      "quote": "we've seen almost exclusively four-hour duration batteries come into play",
+      "concepts": [
+        "Duration Requirement",
+        "Resource Adequacy",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT once built mostly one-hour batteries because ancillary services paid one-hour, two-hour and four-hour systems almost the same, so extra hours of capacity were not worth their cost.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:19:54",
+      "quote": "there wasn't really much to gain by paying that additional amount of capex to add that second hour",
+      "concepts": [
+        "Storage Duration",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In ERCOT, two-hour batteries went from earning roughly the same as one-hour batteries a few years ago to a premium of 50 to 80% in 2025, because arbitrage rewards the ability to cover longer evening peaks.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:20:59",
+      "quote": "ranging between that 50 to 80% premium for those two-hour duration resources",
+      "concepts": [
+        "Storage Duration",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Annual capacity auctions such as PJM's fix neither the future price nor the future accreditation value, while California's bilateral resource adequacy contracts lock in a resource's capacity value for the long term.",
+      "kind": "mechanism",
+      "speaker": "Pete Berini",
+      "at": "00:28:48",
+      "quote": "you don't get the same type of security of A, what that price is, and I would say B, what that actual ELCC value is gonna be",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Base Residual Auction",
+        "Bilateral Capacity Contract"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As the net peak moves later into the evening, solar and wind accreditation falls and longer batteries hold more of their capacity value than shorter ones.",
+      "kind": "mechanism",
+      "speaker": "Pete Berini",
+      "at": "00:29:49",
+      "quote": "the longer duration battery storage assets tend to retain more of that value",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Storage Duration",
+        "Net Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California's 2025 move from monthly to hour-by-hour resource adequacy requirements gives batteries longer than four hours, or able to cycle twice, more ways to earn capacity revenue.",
+      "kind": "mechanism",
+      "speaker": "Pete Berini",
+      "at": "00:25:37",
+      "quote": "it now gives increasing revenue opportunities for longer and longer duration",
+      "concepts": [
+        "Slice of Day",
+        "Resource Adequacy",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most US grid operators have 40 to 50 GW or more of storage in their interconnection queues, and ERCOT has as much as 150 to 160 GW at some stage of the process.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:29:49",
+      "quote": "in some markets, like ERCOT, that's as high as 150, 160 gigawatts at some stage of the interconnection process",
+      "concepts": [
+        "Interconnection Queue",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Usually only 20 to 30% of projects that enter a US interconnection queue reach commercial operation, according to Modo and outside studies Vermillion cites without naming.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:30:56",
+      "quote": "somewhere between 20 or 30% of projects that actually reach commercial operations",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT developers keep building despite weak revenue because they believe in long-term demand growth and further coal retirements, which would need more storage than exists today.",
+      "kind": "opinion",
+      "speaker": "Brandt Vermillion",
+      "at": "00:32:05",
+      "quote": "you have a lot of developers that believe in the longer term need for these resources",
+      "concepts": [
+        "Load Growth",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT batteries have earned about $3 to $5 per kW-month over the past 15 to 18 months; developers ask $9 to $11 in offtake deals to price in extreme months, while offtakers offer $6 to $7.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:38:19",
+      "quote": "we want closer to nine or 10 or 11 dollars per kilowatt month for these off-take agreements",
+      "concepts": [
+        "Physical Toll",
+        "Merchant Storage",
+        "Battery Toll"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT battery offtake deals stall because offtakers think the amount of storage built and coming means it would take several unlikely extreme events to justify the price developers want.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:39:19",
+      "quote": "It's going to take multiple extreme events that are probably relatively low likelihood, at least in their view",
+      "concepts": [
+        "Battery Toll",
+        "Battery Cannibalization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Only five or six ERCOT battery resources were operating under some offtake agreement in late 2025, with a few more expected over the following year or two.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:38:19",
+      "quote": "there's only five or six resources that are actively uh participating in some type of off-take agreement",
+      "concepts": [
+        "Battery Toll"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Between a full toll and full merchant exposure, much of the US battery offtake discussion centers on a floor price that covers debt service plus a revenue split, sometimes 60/40 or 70/30 between owner and optimizer.",
+      "kind": "mechanism",
+      "speaker": "Pete Berini",
+      "at": "00:41:27",
+      "quote": "there's usually a revenue split, sometimes 60, 40, 70, 30 between the owner and the set optimizer of the asset",
+      "concepts": [
+        "Floor and Revenue Share",
+        "Revenue Share Agreement",
+        "Optimization Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lenders and investors in ERCOT almost expect a battery to arrive with some contracted revenue, at least enough to cover debt service, while capacity revenue in PJM or CAISO and New York's index storage credit are seen as more bankable.",
+      "kind": "fact",
+      "speaker": "Brandt Vermillion",
+      "at": "00:42:29",
+      "quote": "they almost expect you to come to the table with at least",
+      "concepts": [
+        "Index Storage Credit",
+        "Project Finance",
+        "Battery Toll"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vermillion doubts the One Big Beautiful Bill Act will much change how much US storage is built in the long run, because falling prices and better batteries outweigh policy headwinds.",
+      "kind": "opinion",
+      "speaker": "Brandt Vermillion",
+      "at": "00:44:33",
+      "quote": "I'm skeptical of how much of an impact it actually has",
+      "concepts": [
+        "Investment Tax Credit",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Investment tax credit used in Modo's domestic battery example",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brandt Vermillion",
+      "at": "00:16:46"
+    },
+    {
+      "metric": "Revenue premium of two-hour over one-hour batteries",
+      "value": "50 to 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:20:59"
+    },
+    {
+      "metric": "Storage in the interconnection queue, high end",
+      "value": "150 to 160",
+      "unit": "GW",
+      "as_of": "2025-11",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:29:49"
+    },
+    {
+      "metric": "Storage in most ISO queues, minimum",
+      "value": "40 to 50 or more",
+      "unit": "GW",
+      "as_of": "2025-11",
+      "region": "US ISO regions",
+      "speaker": "Brandt Vermillion",
+      "at": "00:29:49"
+    },
+    {
+      "metric": "Share of queued projects that reach commercial operation",
+      "value": "20 to 30",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brandt Vermillion",
+      "at": "00:30:56"
+    },
+    {
+      "metric": "New storage expected over the next 15 or so months, upper view",
+      "value": "as much as 8 to 10",
+      "unit": "GW",
+      "as_of": "2025-11",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:30:56"
+    },
+    {
+      "metric": "Battery revenue over the past 15 to 18 months",
+      "value": "3 to 5",
+      "unit": "$/kW-month",
+      "as_of": "2025-11",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:38:19"
+    },
+    {
+      "metric": "Offtake price sought by battery developers",
+      "value": "9 to 11",
+      "unit": "$/kW-month",
+      "as_of": "2025-11",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:38:19"
+    },
+    {
+      "metric": "Offtake price offered by offtakers",
+      "value": "6 to 7",
+      "unit": "$/kW-month",
+      "as_of": "2025-11",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:39:19"
+    },
+    {
+      "metric": "Batteries operating under an offtake agreement",
+      "value": "5 or 6",
+      "unit": "resources",
+      "as_of": "2025-11",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:38:19"
+    },
+    {
+      "metric": "Historical accreditation of solar and wind, as stated",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Pete Berini",
+      "at": "00:26:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Duration follows the payment rule",
+      "explanation": "A battery's hours are set by how its market pays. A capacity rule with a duration test yields exactly that duration; flat ancillary pay yields the shortest battery; arbitrage after saturation rewards more hours.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:18:53"
+    },
+    {
+      "name": "The offtake spectrum",
+      "explanation": "Place each deal between a full toll, which swaps the asset's revenue for fixed payments, and full merchant exposure. A floor with a revenue split sits in the middle: the floor serves the lender and the split keeps some exposure to price spikes.",
+      "speaker": "Pete Berini",
+      "at": "00:40:19"
+    },
+    {
+      "name": "Contract tenor as accreditation insurance",
+      "explanation": "The risk that a resource's capacity value is revised matters only as far as the contract is short. Compare markets by how long a contract fixes both the price and the accredited quantity.",
+      "speaker": "Pete Berini",
+      "at": "00:28:48"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Storage in MISO, SPP, PJM and New York ISO will grow from megawatts to gigawatts in each market by the end of the decade.",
+      "speaker": "Pete Berini",
+      "at": "00:32:05",
+      "quote": "by the end of this decade, we're gonna go from megawatts to gigawatts in all of those markets",
+      "deadline": "2030"
+    },
+    {
+      "text": "As much as 8 to 10 GW of new storage will come online in ERCOT within about 15 months of November 2025.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:30:56",
+      "quote": "10 gigawatts of new energy storage capacity from a rated power perspective to come online here in the next 15 or so months",
+      "deadline": "2027-02"
+    },
+    {
+      "text": "More US thermal plants, coal and old gas included, will stay online for longer than states, utilities or perhaps the EIA project.",
+      "speaker": "Pete Berini",
+      "at": "00:43:30",
+      "quote": "we're gonna have a lot more thermal online for a lot longer than uh states utilities or maybe the EIA will have us think",
+      "deadline": null
+    },
+    {
+      "text": "The energy storage market, particularly in ERCOT, will see large consolidation as entrants earn less than they expected.",
+      "speaker": "Pete Berini",
+      "at": "00:44:33",
+      "quote": "there's gonna be a large consolidation within the the energy storage market",
+      "deadline": null
+    },
+    {
+      "text": "Four-hour batteries, barely present in ERCOT in 2025, will become more common there over the next few years through new builds and augmentation.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:20:59",
+      "quote": "we're expecting here over the next few years to see that become a more and more common thing",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Effect of the One Big Beautiful Bill Act on storage",
+      "position": "The law forces decisions but will have limited effect on how much storage is built in the long run.",
+      "against": "The common view, as Vermillion frames it by calling his own contrarian, that the law is a major setback for storage",
+      "speaker": "Brandt Vermillion",
+      "at": "00:44:33"
+    },
+    {
+      "topic": "How soon thermal plants retire",
+      "position": "The capacity crunch will make it hard to give up any firm capacity, regardless of the storage coming.",
+      "against": "Retirement outlooks from states, utilities and possibly the EIA",
+      "speaker": "Pete Berini",
+      "at": "00:43:30"
+    }
+  ],
+  "concepts": [
+    "Ancillary Service Saturation",
+    "Energy Arbitrage",
+    "Battery Energy Storage System",
+    "Battery Cannibalization",
+    "Merchant Storage",
+    "Wind and Solar Credit Termination",
+    "Beginning of Construction",
+    "Capacity Expansion Model",
+    "Onshore Wind Power",
+    "Production Tax Credit",
+    "Investment Tax Credit",
+    "Learning Rate",
+    "Material Assistance Cost Ratio",
+    "Prohibited Foreign Entity",
+    "Duration Requirement",
+    "Resource Adequacy",
+    "Storage Duration",
+    "Effective Load Carrying Capability",
+    "Base Residual Auction",
+    "Bilateral Capacity Contract",
+    "Net Load",
+    "Slice of Day",
+    "Interconnection Queue",
+    "Load Growth",
+    "Physical Toll",
+    "Battery Toll",
+    "Floor and Revenue Share",
+    "Revenue Share Agreement",
+    "Optimization Agreement",
+    "Index Storage Credit",
+    "Project Finance",
+    "Capacity Market",
+    "Energy-Only Market",
+    "Planning Reserve Margin",
+    "Net Cost of New Entry"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "SPP",
+      "kind": "market"
+    },
+    {
+      "name": "NYISO",
+      "kind": "market"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Pete Berini",
+      "kind": "person"
+    },
+    {
+      "name": "Brandt Vermillion",
+      "kind": "person"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "At what price will ERCOT developers and offtakers meet, and will it take a high-price season or a wave of distressed owners to get there?",
+    "Is Modo's 43% threshold for a Chinese system measured against the domestic price or the Chinese one, and does it include tariffs?",
+    "How many of the 8 to 10 GW expected in ERCOT get built if revenue stays at $3 to $5 per kW-month?",
+    "How will PJM storage projects be financed when auctions are annual and accreditation values keep changing?"
+  ]
+}

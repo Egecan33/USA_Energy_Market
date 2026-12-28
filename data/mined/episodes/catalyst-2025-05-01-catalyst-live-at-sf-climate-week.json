@@ -1,0 +1,372 @@
+{
+  "episode_id": "catalyst-2025-05-01-catalyst-live-at-sf-climate-week",
+  "one_liner": "At a live show in April 2025, Nick Chaset of Octopus Energy US and investor Mike Schroepfer argue that energy products sell on savings, resilience or comfort, not climate, and split on data center load growth and home demand response.",
+  "summary": "Shayle Kann hosts a live, partly humorous episode at San Francisco Climate Week with Nick Chaset, CEO of Octopus Energy US and former head of a Bay Area community choice supplier, and Mike Schroepfer, a venture investor and former CTO of Meta. The first third is the useful part. Kann notes that a large share of the sector's few big successes were consumer products. Schroepfer says a consumer product must pass two tests, people must love it and enough people must have the problem, and that the label climate tech hides the real question of why somebody pays. Chaset says most energy products are invisible to users, so rooftop solar won on bill savings and home batteries sell on resilience and savings, with being green a side benefit. A game of overhyped or underhyped follows. Chaset calls data center load growth overhyped because utilities and regulators cannot add tens of gigawatts quickly; Kann gets him to agree that he doubts the supply, not the demand. Schroepfer answers that manufacturing and EVs are also large parts of load growth, but that rich technology firms will find ways to build. On flexibility, Chaset says about half of Octopus's EV customers let it manage charging, while Schroepfer finds home demand response hard to scale and prefers commercial sites. Both call AI for climate overhyped. The awards round is mostly quick opinion, though Chaset warns that policy uncertainty and lost permitting staff work against any large capital project. All three have a commercial interest: Chaset sells retail energy, and Schroepfer and Kann invest in the sector.",
+  "why_it_matters": "The exchange on home flexibility sets out a live question for virtual power plants: a retailer with large enrollment says a simple customer offer solves it, and an investor says the market is too scattered. Most other statements are off-the-cuff opinions in a game format and should not be used as evidence.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Mike Schroepfer",
+      "role": "Founder and partner",
+      "org": "Gigascale Capital"
+    },
+    {
+      "name": "Nick Chaset",
+      "role": "CEO",
+      "org": "Octopus Energy US"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:49",
+      "title": "Why consumer products matter",
+      "summary": "Kann notes that a disproportionate share of proven climate tech successes were consumer companies; Schroepfer gives his two tests for a consumer product."
+    },
+    {
+      "at": "00:08:51",
+      "title": "Selling energy to households",
+      "summary": "Chaset explains why savings and resilience sell while invisible energy products struggle."
+    },
+    {
+      "at": "00:16:07",
+      "title": "Data center load growth",
+      "summary": "Overhyped because the grid cannot be built fast enough, or underhyped because rich buyers will find a way."
+    },
+    {
+      "at": "00:21:24",
+      "title": "Fusion and carbon removal",
+      "summary": "Both guests lean to underhyped on fusion and split on carbon removal, mainly over cost and who pays."
+    },
+    {
+      "at": "00:26:54",
+      "title": "Virtual power plants and flexibility",
+      "summary": "Chaset cites EV charging enrollment; Schroepfer prefers commercial and industrial demand response."
+    },
+    {
+      "at": "00:31:07",
+      "title": "AI for climate tech",
+      "summary": "Both call it overhyped because it rarely solves the hardest part, manufacturing at scale."
+    },
+    {
+      "at": "00:34:15",
+      "title": "Awards: politics, neglected ideas and odd bets",
+      "summary": "Critical minerals, policy uncertainty, EVs, wave power and a water heater that sells computing."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The climate tech sector has few generational startup successes, and Kann thinks a disproportionate share of the proven ones were consumer products such as Tesla and Nest.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:03:49",
+      "quote": "I think that a disproportionate share of them to date have been consumer products, consumer companies",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rooftop solar companies grew because they solved a felt problem, a high electric bill, with a simple offer: Chaset describes signing on an iPad for about 25 percent savings and not having to think about it again.",
+      "kind": "mechanism",
+      "speaker": "Nick Chaset",
+      "at": "00:10:17",
+      "quote": "I can save 25% on my electric bill that I feel is too high by signing on an iPad",
+      "concepts": [
+        "Third-Party-Owned Solar",
+        "Behind-the-Meter Solar",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential solar took off when leases and power purchase agreements let companies offer savings from day one, which Kann calls an economic product with almost no consumer experience.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:11:52",
+      "quote": "the thing that unlocked residential solar was the introduction of the lease",
+      "concepts": [
+        "Third-Party-Owned Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Home solar and storage sold in the East Bay on resilience against shutoffs and on bill savings. Chaset says few customers put being green first.",
+      "kind": "fact",
+      "speaker": "Nick Chaset",
+      "at": "00:14:55",
+      "quote": "who are really focused first and foremost on I want to be green was actually pretty low",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Solar",
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Climate tech is a poor name for a market segment, Schroepfer argues, because customers pay for savings, an easier life or business growth, not for a climate label.",
+      "kind": "opinion",
+      "speaker": "Mike Schroepfer",
+      "at": "00:13:41",
+      "quote": "we use this word climate tech like it's an actual good definition of a market segment",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chaset calls data center load growth overhyped because connection capacity depends on utilities and regulators whose processes are slow by design, so tens of gigawatts cannot simply skip planning rules. He agrees that his doubt is about supply, not demand.",
+      "kind": "opinion",
+      "speaker": "Nick Chaset",
+      "at": "00:17:08",
+      "quote": "the ability to sort of expand connection capacity is reliant on utilities who are then in turn relying on their regulatory commissions",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Regulatory Lag"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "People give data centers too much of the credit for US load growth, Schroepfer says, since manufacturing and EVs are also large parts of it. He still expects technology firms with money and skilled engineers to find ways around power limits.",
+      "kind": "opinion",
+      "speaker": "Mike Schroepfer",
+      "at": "00:18:16",
+      "quote": "manufacturing and EVs are are are a huge portion of that",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About half of Octopus Energy's customers with EVs signed up over 18 months to let it manage their charging, some 250,000 to 300,000 vehicles. Chaset gives this as the company's figure and does not say which countries it covers.",
+      "kind": "number",
+      "speaker": "Nick Chaset",
+      "at": "00:27:58",
+      "quote": "50% of our customers that have EVs have signed up to allow us to manage when we charge their EV in the last 18 months",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Managed EV charging is nearly free flexibility because the driver only cares that the car is charged by morning, while a thermostat is the hardest home device because it asks people to be less comfortable.",
+      "kind": "mechanism",
+      "speaker": "Nick Chaset",
+      "at": "00:27:58",
+      "quote": "a thermostat because you're actually asking somebody to be less comfortable",
+      "concepts": [
+        "Load Flexibility",
+        "Electric Vehicle Charging Load",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Schroepfer sees home demand response as overhyped, because signing up scattered households is hard, and commercial and industrial demand response as underhyped, because a single plant of many hundred megawatts can save a lot of money.",
+      "kind": "opinion",
+      "speaker": "Mike Schroepfer",
+      "at": "00:29:14",
+      "quote": "It's just like so damn hard to get consumers to sign up for these things and it's such a fragmented market",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pool pumps account for about one gigawatt of peak load in Texas, by Chaset's figure, although they do not need to run at peak. The obstacle is getting the owners involved.",
+      "kind": "number",
+      "speaker": "Nick Chaset",
+      "at": "00:29:14",
+      "quote": "one gigawatt of peak load is attributable to pool pumps",
+      "concepts": [
+        "Load Flexibility",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Carbon removal needs to cost under $100 a ton before governments can afford it at scale, in Schroepfer's view, and he expects methods such as rock weathering, ocean alkalinity and biochar to get there faster than people think.",
+      "kind": "opinion",
+      "speaker": "Mike Schroepfer",
+      "at": "00:25:07",
+      "quote": "under $100 a ton, you start to get to the place where you can start affording it",
+      "concepts": [
+        "Carbon Removal"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "AI helps climate tech less than people claim because it speeds up discovery, while the hardest part of many climate products is manufacturing them cheaply at scale.",
+      "kind": "opinion",
+      "speaker": "Mike Schroepfer",
+      "at": "00:31:07",
+      "quote": "AI for material science great for discovering new materials the manufacturing scale up is usually the hard part",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chaset was bearish in April 2025 on geothermal, nuclear, critical minerals and carbon capture alike, because large capital projects need certainty while tariffs and interest rate signals kept changing and the Interior Department lacked staff to approve permits.",
+      "kind": "opinion",
+      "speaker": "Nick Chaset",
+      "at": "00:36:18",
+      "quote": "they all require uh large capital investments that require certainty uh and we are in a period of massive uncertainty",
+      "concepts": [
+        "Federal Permitting Nexus",
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Trade limits on critical minerals work faster than new supply: Kann notes that replacing Chinese graphite with a US operation would take longer than the presidential term in which the flow is cut.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:34:15",
+      "quote": "how long it takes to actually build a new mine or refining project",
+      "concepts": [
+        
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of Octopus Energy's EV customers enrolled in managed charging",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025-04",
+      "region": null,
+      "speaker": "Nick Chaset",
+      "at": "00:27:58"
+    },
+    {
+      "metric": "EVs whose charging Octopus Energy manages",
+      "value": "250,000 to 300,000",
+      "unit": "vehicles",
+      "as_of": "2025-04",
+      "region": null,
+      "speaker": "Nick Chaset",
+      "at": "00:27:58"
+    },
+    {
+      "metric": "Peak load attributable to pool pumps",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Nick Chaset",
+      "at": "00:29:14"
+    },
+    {
+      "metric": "Cost level at which Schroepfer thinks governments can start to afford carbon removal",
+      "value": "under 100",
+      "unit": "$/ton",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Mike Schroepfer",
+      "at": "00:25:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two tests for a consumer product",
+      "explanation": "People must love the product, and the problem it solves must be common and near the top of their list. Schroepfer's Portal video device at Facebook passed the first test and failed the second.",
+      "speaker": "Mike Schroepfer",
+      "at": "00:07:12"
+    },
+    {
+      "name": "Delight or savings",
+      "explanation": "Home energy products succeed in two ways: a better daily experience, such as a Tesla or an induction stove, or a pure saving with almost no experience, such as leased rooftop solar.",
+      "speaker": "Shayle Kann",
+      "at": "00:11:52"
+    },
+    {
+      "name": "Overlay the pie charts",
+      "explanation": "Draw the hardest or most valuable parts of a problem, then the parts that AI solves. If the two do not overlap, adding AI changes little, however good it is at its own part.",
+      "speaker": "Mike Schroepfer",
+      "at": "00:31:07"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Data center load growth",
+      "position": "It is underhyped in one sense: chip sales are real, and well-funded companies will find creative ways to get power.",
+      "against": "Nick Chaset, who thinks utility and regulatory processes will keep most of the capacity from being built quickly",
+      "speaker": "Mike Schroepfer",
+      "at": "00:18:16"
+    },
+    {
+      "topic": "Home demand response",
+      "position": "Residential flexibility scales when enrollment is easy for the customer, as Octopus's EV program shows.",
+      "against": "Mike Schroepfer, who calls consumer demand response overhyped and hard to scale",
+      "speaker": "Nick Chaset",
+      "at": "00:29:14"
+    },
+    {
+      "topic": "Carbon removal",
+      "position": "Low-cost nature-based methods will scale faster than people realize once they cost under $100 a ton.",
+      "against": "Nick Chaset, who calls it overhyped for now because consumers will not pay for a long-term benefit and most governments are pulling back",
+      "speaker": "Mike Schroepfer",
+      "at": "00:25:07"
+    }
+  ],
+  "concepts": [
+    "Load Flexibility",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Electric Vehicle Charging Load",
+    "Data Center",
+    "Load Growth",
+    "Third-Party-Owned Solar",
+    "Behind-the-Meter Storage",
+    "Residential Electric Bill",
+    "Carbon Removal"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Nick Chaset",
+      "kind": "person"
+    },
+    {
+      "name": "Mike Schroepfer",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Octopus Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Gigascale Capital",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Ava Community Energy",
+      "kind": "organization"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Can Octopus repeat its EV charging enrollment in US states where the utility, not a retailer, owns the customer relationship?",
+    "Which is cheaper per reliable megawatt: enrolling homes with EVs and batteries or a few large commercial sites?",
+    "How much of US load growth to 2030 comes from data centers compared with manufacturing and EVs?"
+  ]
+}

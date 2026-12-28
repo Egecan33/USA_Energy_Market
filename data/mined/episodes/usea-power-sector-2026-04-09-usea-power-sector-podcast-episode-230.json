@@ -1,0 +1,323 @@
+{
+  "episode_id": "usea-power-sector-2026-04-09-usea-power-sector-podcast-episode-230",
+  "one_liner": "AspenTech's Sally Jacquemin says utilities now rank virtual power plants somewhat lower because data centers pull attention to large firm generation, while she calls grid control software foundational.",
+  "summary": "Herman Trabish asks Sally Jacquemin of AspenTech Digital Grid Management, part of Emerson, why utilities are giving virtual power plants a lower priority. She describes a VPP as many small devices that matter to a utility only at scale, when they become one lever for keeping load and supply in balance. Tax credits and high energy prices made them economic only in the last few years, and she puts today's US total at under 1% of national demand. The race to build data centers has shifted utility attention to firm rotating generation, nuclear or gas, which takes years and typically runs over budget. VPPs are not forgotten, only a little less urgent. Trabish answers with a McKinsey estimate of a little over 37 GW, about 2 to 2.5% of US load, and stresses that estimates differ. Asked what can serve demand through 2030, she names no single answer: a toolbox of large plants, VPPs, batteries and smarter software that gets more out of existing equipment. On documenting and paying for distributed resources, she says use cases, rates and cost bases differ too much for a standard payback, and compares the control technology to a house's concrete slab. The last part turns to distribution modernization. Some utilities still run on paper maps and spreadsheets, others face floods of alarms, skilled workers are short, and she agrees that the grid has been underinvested for decades. The limit is affordability, because the cost goes to customers' bills. She sells the software category she recommends, and the sponsor is a VPP company.",
+  "why_it_matters": "It records how a grid software vendor sees utility priorities in early 2026: firm generation first, VPPs as a fine-tuning tool. The episode also shows how unsettled VPP counting is, since guest and host give shares of US load from under 1% to about 2.5% and capacity figures that cannot both be right. Check any VPP capacity number for its definition before using it.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "utilities-finance",
+    "demand-load-growth",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Sally Jacquemin",
+      "role": "Vice president of power and utilities; board observer at Virtual Peaker",
+      "org": "AspenTech Digital Grid Management, Emerson"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:48",
+      "title": "What a virtual power plant is to a utility",
+      "summary": "Small devices become a balancing lever only when there are enough of them on the grid."
+    },
+    {
+      "at": "00:04:59",
+      "title": "Why VPPs slipped down the list",
+      "summary": "VPPs are still small, and data centers have moved utility attention to firm rotating generation."
+    },
+    {
+      "at": "00:08:06",
+      "title": "Rival estimates and the toolbox answer",
+      "summary": "Trabish cites a larger McKinsey figure; Jacquemin lists generation, VPPs, batteries and optimization software."
+    },
+    {
+      "at": "00:14:05",
+      "title": "Can distributed resources be measured and paid for",
+      "summary": "Use cases, rates and cost bases vary by utility, so there is no standard payback for the technology."
+    },
+    {
+      "at": "00:17:22",
+      "title": "Modernizing distribution",
+      "summary": "Paper maps, alarm floods and worker shortages drive demand for control-room software."
+    },
+    {
+      "at": "00:20:02",
+      "title": "Underinvestment meets affordability",
+      "summary": "Both agree that the grid is underinvested, and Jacquemin names customer bills as the constraint."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A virtual power plant interests a utility only at scale: single thermostats, chargers or rooftop arrays do not matter, but a critical mass of them becomes one lever for matching load to supply.",
+      "kind": "mechanism",
+      "speaker": "Sally Jacquemin",
+      "at": "00:02:59",
+      "quote": "when they reach a critical mass, when there's enough of these distributed energy resources around, then it becomes interesting to the utility",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tax credits and high energy prices made rooftop solar and home EV chargers economic only in the last few years, which is why distributed resources have become a meaningful amount of controllable power in some US areas.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:02:59",
+      "quote": "it's really only become interesting in the last few years when there is tax credits and when energy prices are so high",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jacquemin says virtual power plants supply less than 1% of US power demand. Her figure of about 500 VPPs and 30 megawatts is probably a slip or a transcription error for gigawatts.",
+      "kind": "number",
+      "speaker": "Sally Jacquemin",
+      "at": "00:04:59",
+      "quote": "This is less than 1% of the overall power demand",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Trabish cites a McKinsey estimate of a little over 37 GW of US VPP capacity, about 2 to 2.5% of total US load, and warns that estimates of VPP capacity differ significantly.",
+      "kind": "number",
+      "speaker": "Herman K. Trabish",
+      "at": "00:08:06",
+      "quote": "I think there's about 37 a little over 37 gigawatts",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities have shifted some of their focus from VPPs to building firm rotating generation, nuclear or gas turbines, because data centers are such large power consumers.",
+      "kind": "fact",
+      "speaker": "Sally Jacquemin",
+      "at": "00:07:00",
+      "quote": "utilities have had to shift their focus somewhat to work on what we call base load generation",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jacquemin claims that no amount of VPPs anywhere can support even a single data center. She offers no figures, and the 37 GW estimate the host cites next points the other way.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:04:59",
+      "quote": "there's no amount of VPPs anywhere that can support even a single",
+      "concepts": [
+        "Virtual Power Plant",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "There is no standard payback for VPP and DER control technology, because utilities differ in use case, rates and cost basis: some want load shedding in one overloaded area, some want customer engagement, some want to manage data center growth.",
+      "kind": "mechanism",
+      "speaker": "Sally Jacquemin",
+      "at": "00:15:34",
+      "quote": "there's no prescribed way to say here's the the payback from implementing a particular technology",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Optimization software that weighs several objectives and all grid constraints at once can let a utility push perhaps 1% more power through existing equipment without overloading it, which she says equates to real money.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:09:23",
+      "quote": "if I can get 1% more of power through that equipment, through that substation without putting it at risk for for overload",
+      "concepts": [
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Jacquemin says utilities are blowing past their 10-year load growth projections in about six months, which pushes them toward faster planning and capacity study tools.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:11:26",
+      "quote": "are blowing past their 10-year projections in like six months",
+      "concepts": [
+        "Load Growth",
+        "Load Forecast"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Some utilities still manage their distribution grid with paper maps and Excel spreadsheets, while some AspenTech customers can receive about 2,000 alarms in a single second, more than a person can read.",
+      "kind": "fact",
+      "speaker": "Sally Jacquemin",
+      "at": "00:18:38",
+      "quote": "there are still utilities that use paper maps that are managing the grid with Excel spreadsheets",
+      "concepts": [
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The utility industry has a critical shortage of skilled workers, both to operate control software and to install and maintain it.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:20:02",
+      "quote": "We are at a critical shortage of skilled workers in this industry",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US grid has been underinvested in for decades, but the spending needed to fix it goes to customers' bills at a time of cost-of-living concern, so affordability is the limit on distribution modernization.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:21:39",
+      "quote": "we've been underinvesting in our grid for a long time for decades",
+      "concepts": [
+        "Energy Affordability",
+        "Capital Plan"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Number of virtual power plants, depending on the data source",
+      "value": "about 500",
+      "unit": "VPPs",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sally Jacquemin",
+      "at": "00:04:59"
+    },
+    {
+      "metric": "VPP share of overall US power demand",
+      "value": "less than 1",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sally Jacquemin",
+      "at": "00:04:59"
+    },
+    {
+      "metric": "VPP capacity, McKinsey estimate as recalled by the host",
+      "value": "a little over 37",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:08:06"
+    },
+    {
+      "metric": "VPP share of US total load, as recalled by the host",
+      "value": "2 to 2.5",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:08:06"
+    },
+    {
+      "metric": "Alarms that a utility control room can receive in one second, some AspenTech customers",
+      "value": "2,000",
+      "unit": "alarms/second",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Sally Jacquemin",
+      "at": "00:18:38"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The concrete slab test for grid software",
+      "explanation": "Some technology has no clean payback of its own because everything else depends on it. Jacquemin compares grid control systems to a house's foundation: asking for its stand-alone return misses that the walls cannot be built without it. The argument also suits a vendor, so it needs a check on which parts are really foundational.",
+      "speaker": "Sally Jacquemin",
+      "at": "00:15:34"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "How large US virtual power plants already are",
+      "position": "Estimates vary widely, and McKinsey's figure of a little over 37 GW could be significant depending on how and where the resources are used.",
+      "against": "Jacquemin's figure of under 1% of US demand and her view that VPPs are still only a fine tune of the balancing equation",
+      "speaker": "Herman K. Trabish",
+      "at": "00:08:06"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Behind-the-Meter Solar",
+    "Data Center",
+    "Load Growth",
+    "Load Forecast",
+    "Grid-Enhancing Technology",
+    "Distribution Reliability",
+    "Energy Affordability",
+    "Capital Plan"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Utility software that monitors, forecasts and dispatches many small resources such as batteries, solar and flexible loads, so that they can operate together like a power plant.",
+      "aliases": [
+        "DERMS",
+        "grid DERMS",
+        "edge DERMS"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "AspenTech",
+      "kind": "company"
+    },
+    {
+      "name": "Emerson",
+      "kind": "company"
+    },
+    {
+      "name": "EnergyHub",
+      "kind": "company"
+    },
+    {
+      "name": "Virtual Peaker",
+      "kind": "company"
+    },
+    {
+      "name": "McKinsey",
+      "kind": "company"
+    },
+    {
+      "name": "United States Energy Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Sally Jacquemin",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Which definition of a VPP explains the gap between under 1% of US demand and McKinsey's figure of a little over 37 GW?",
+    "Did the loss of tax credits lower utility interest in VPPs? Trabish asks, and Jacquemin does not answer directly.",
+    "How much extra throughput has optimization software delivered on real substations, measured rather than hoped for?",
+    "Which distribution investments would a utility drop first if affordability becomes the binding limit?"
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "episode_id": "rbn-blogcast-2025-12-22-happy-together-a-renewed-push-for",
+  "one_liner": "RBN Energy explains why gas plants on interruptible pipeline service fail or pay dearly in the coldest hours, and why a National Petroleum Council report says pipelines and storage have not kept up with gas demand.",
+  "summary": "This is an audio version of an RBN Energy blog by Housley Carr, part of a miniseries on a newly released National Petroleum Council report requested by Energy Secretary Chris Wright. Gas now produces well over 40% of US electricity, and power is by far the largest gas consumer, at about 37 Bcf a day in 2024, so trouble in one system can cascade into the other. Regulators have worked on this since FERC Order 698 in 2007, and the 2014 Polar Vortex and winter storms Uri and Elliott made it urgent. The core of the piece is how pipeline service is sold. Firm transportation customers pay a monthly reservation charge whether or not they ship, and those payments fund the pipeline. Capacity they do not use is offered as interruptible service, which costs far less because the customer pays only for delivered volumes, but which disappears when firm holders need the pipe. A combined-cycle plant that runs around the clock can justify firm service. A peaking plant running a few hundred hours a year almost always chooses interruptible. Its hours of need are the same cold hours when local gas utilities fill the pipes for heating, so it either cannot run or pays whatever firm holders ask, and power prices jump. Dual-fuel units with stored diesel or LNG are partial answers. Carr calls generators on interruptible service inherently unreliable and asks whether more should buy firm capacity, though he accepts it costs ratepayers more for most of the year. The council finds gas demand up by half since 2013 while pipeline delivery capacity rose 26% and storage 2%. Its recommendations are left for the next blog.",
+  "why_it_matters": "It is a clear explanation of a reliability gap that comes from contracts, not only from hardware: the cheapest fuel arrangement for a peaker fails in the hours it exists to serve. It also gives three growth figures to set against data center plans. The council wrote the report at the energy secretary's request, and RBN sells reports and consulting; who would pay for more firm service is raised but not answered.",
+  "signal": 4,
+  "pillars": [
+    "natural-gas",
+    "reliability-resilience",
+    "generation",
+    "wholesale-design"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "A renewed push",
+      "summary": "A National Petroleum Council report requested by Secretary Wright revives gas-electric coordination."
+    },
+    {
+      "at": "00:01:09",
+      "title": "How gas and power became tied",
+      "summary": "Gas leads US generation, and power is the largest user of gas."
+    },
+    {
+      "at": "00:02:23",
+      "title": "Earlier efforts and warnings",
+      "summary": "FERC Orders 698 and 809 and the 2014 Polar Vortex showed the risk of interruptible supply."
+    },
+    {
+      "at": "00:04:43",
+      "title": "Firm and interruptible service",
+      "summary": "How reservation charges, capacity release and interruptible bids work."
+    },
+    {
+      "at": "00:06:51",
+      "title": "Why peakers choose the risky option",
+      "summary": "Low running hours make firm service costly, yet need peaks when pipelines are full."
+    },
+    {
+      "at": "00:08:58",
+      "title": "Uri, Elliott and new pressures",
+      "summary": "Storm failures, renewable balancing, electric heating and data centers raise the strain."
+    },
+    {
+      "at": "00:10:02",
+      "title": "Pipelines and storage lag demand",
+      "summary": "The report finds capacity additions far behind demand growth and less flexibility for power plants."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Natural gas produced well over 40% of US electricity in recent years, against about 16% for coal, 18% for nuclear and 21% for hydro and other renewables. In 2001 coal had 51% and gas 17%.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:01:09",
+      "quote": "accounting for well over 40% of the electricity produced in the US in recent years",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Electric power became the largest US consumer of natural gas, at about 37 Bcf per day on average in 2024, after running level with industrial and residential-commercial demand in 2010.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:01:09",
+      "quote": "rising to about 37 BCF per day, on average, in 2024",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The National Petroleum Council warned in a late 2025 report that dependence between gas infrastructure and the electric grid now runs both ways, so disruption in one system can cascade into the other.",
+      "kind": "opinion",
+      "speaker": "Housley Carr",
+      "at": "00:02:23",
+      "quote": "disruption in one system can now cascade into the other",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas pipelines were designed mainly for steady loads from local gas utilities, but now serve a power sector that uses gas for both around-the-clock output and fast ramping.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:02:23",
+      "quote": "once designed primarily to serve steady rateable loads from local distribution companies",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC addressed gas-electric coordination with Order 698 in 2007, which set protocols for sharing flow data, and Order 809 in 2015, which moved gas pipeline scheduling closer to power market timing.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:02:23",
+      "quote": "FERC's Order 809 revised gas pipeline scheduling to better align it with power markets",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Nomination Cycle"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Firm transportation customers pay a monthly reservation charge for a maximum daily quantity whether or not they use it, plus a much smaller charge per unit delivered, and pipeline owners rely on those payments to recover their investment.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:04:43",
+      "quote": "The customers pay the FT charge whether they use the capacity or not",
+      "concepts": [
+        "Firm Transportation",
+        "Reservation Charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Interruptible pipeline service sells capacity that firm customers do not use. The buyer pays only for gas delivered, at up to a maximum regulated rate, but loses service when firm use is high.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:05:44",
+      "quote": "IT is curtailed only when high utilization of FT preempts IT service",
+      "concepts": [
+        "Interruptible Transportation",
+        "Firm Transportation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Firm pipeline customers can release capacity they do not expect to need to the highest bidder for a set period, as a New England gas utility might in summer.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:05:44",
+      "quote": "FT customers can offer capacity releases, which make a portion of the capacity they don't expect to need available",
+      "concepts": [
+        "Capacity Release"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A combined-cycle plant that runs near full output all year can justify firm gas transportation, while a peaker running a few hundred to a couple of thousand hours would almost always choose cheaper interruptible service.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:06:51",
+      "quote": "would almost always opt for IT service and bid for capacity only when it expects to need it",
+      "concepts": [
+        "Peaking Power Plant",
+        "Combined-Cycle Gas Turbine",
+        "Interruptible Transportation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Interruptible gas service fails power plants when they are needed most, because long cold spells lift electricity demand at the same time as gas utilities fill the pipelines to heat homes and businesses.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:06:51",
+      "quote": "it's precisely during periods of very high demand for electricity",
+      "concepts": [
+        "Interruptible Transportation",
+        "Gas-Electric Coordination",
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A generator without firm gas in a cold snap either cannot run or buys from firm capacity holders at very high prices, and electricity prices jump just as consumption rises.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:07:51",
+      "quote": "This causes electricity prices to go through the roof right when consumers are spiking their consumption",
+      "concepts": [
+        "Interruptible Transportation",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Carr calls generators that rely on interruptible gas service inherently unreliable: they may save ratepayers money for much of the year, but one price spike can wipe out the savings.",
+      "kind": "opinion",
+      "speaker": "Housley Carr",
+      "at": "00:07:51",
+      "quote": "The bottom line generators relying on IT are inherently unreliable",
+      "concepts": [
+        "Interruptible Transportation",
+        "Firm Transportation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some gas plants can also burn diesel stored on site, and others could stockpile LNG for days when pipeline gas is unavailable, although an LNG facility can be large and costly.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:07:51",
+      "quote": "dual fuel facilities capable of being fired by either gas or diesel",
+      "concepts": [
+        "Dual-Fuel Capability",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Winter Storm Uri, ERCOT's rotating outages also cut power to gas wellheads and processing facilities, which reduced gas supply and made the outages spiral.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:08:58",
+      "quote": "including natural gas wellheads and gas gathering and processing facilities, causing outages to spiral",
+      "concepts": [
+        "Winter Storm Uri",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US gas demand has grown by half since 2013, while interstate pipeline delivery capacity rose only 26% and gas storage delivery capacity 2%, according to the National Petroleum Council.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:11:07",
+      "quote": "the delivery capacity of interstate pipelines and gas storage facilities has only increased by 26% and 2%, respectively",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most US gas pipeline expansion in the past decade reversed flows or added compression instead of building long new lines, which raised volumes but left less flexibility for power plants, the National Petroleum Council found.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:10:02",
+      "quote": "most of this work has involved reversing flow directions and adding compressors rather than building new long-distance lines",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Considerable US gas storage was added along the Gulf Coast in the couple of years to late 2025, but much of it serves LNG export terminals rather than power plants and is far from Northeast markets. Storage expansion in other regions has been minimal.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:11:07",
+      "quote": "much of that is tied to the needs of LNG export terminals, not power generation",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Gas share of US electricity generation",
+      "value": "well over 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Housley Carr",
+      "at": "00:01:09"
+    },
+    {
+      "metric": "Gas share of US electricity generation in 2001",
+      "value": "17",
+      "unit": "percent",
+      "as_of": "2001",
+      "region": "United States",
+      "speaker": "Housley Carr",
+      "at": "00:01:09"
+    },
+    {
+      "metric": "Gas consumption by the US power sector",
+      "value": "about 37",
+      "unit": "Bcf/day",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Housley Carr",
+      "at": "00:01:09"
+    },
+    {
+      "metric": "Growth in US gas demand since 2013",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Housley Carr",
+      "at": "00:11:07"
+    },
+    {
+      "metric": "Growth in interstate pipeline delivery capacity since 2013",
+      "value": "26",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Housley Carr",
+      "at": "00:11:07"
+    },
+    {
+      "metric": "Growth in gas storage delivery capacity since 2013",
+      "value": "2",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Housley Carr",
+      "at": "00:11:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Cheap access fails when it is needed",
+      "explanation": "Interruptible service is cheap because the buyer never pays for unused capacity, and in return someone else has priority. If your need peaks at the same time as theirs, the saving is really an unpriced bet that the peak will not come.",
+      "speaker": "Housley Carr",
+      "at": "00:06:51"
+    },
+    {
+      "name": "Running hours decide the fuel contract",
+      "explanation": "A fixed reservation charge is spread over the hours a plant runs. Around-the-clock plants can carry it, while plants that run a few hundred hours cannot, so the units kept for emergencies tend to have the weakest fuel supply.",
+      "speaker": "Housley Carr",
+      "at": "00:06:51"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether interruptible gas service is acceptable for power plants",
+      "position": "Generators relying on it are inherently unreliable, and more of them should consider firm service with support from regulators and ratepayers.",
+      "against": "The common practice of peaking plants and their owners, who avoid firm charges to keep costs low",
+      "speaker": "Housley Carr",
+      "at": "00:07:51"
+    }
+  ],
+  "concepts": [
+    "Gas-Electric Coordination",
+    "Firm Transportation",
+    "Interruptible Transportation",
+    "Reservation Charge",
+    "Capacity Release",
+    "Nomination Cycle",
+    "Peaking Power Plant",
+    "Combined-Cycle Gas Turbine",
+    "Dual-Fuel Capability",
+    "Liquefied Natural Gas",
+    "Price Formation",
+    "Winter Storm Uri"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "National Petroleum Council",
+      "kind": "organization"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 809",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 698",
+      "kind": "law"
+    },
+    {
+      "name": "North American Energy Standards Board",
+      "kind": "organization"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "2014 Polar Vortex",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Housley Carr",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Reliable Energy: Delivering on the Promise of Gas-Electric Coordination",
+      "author": "National Petroleum Council",
+      "at": "00:02:23"
+    }
+  ],
+  "open_questions": [
+    "Who should pay for firm gas service at plants that run only a few hundred hours a year?",
+    "How many US gas plants rely on interruptible service, and in which regions? The blog gives no count.",
+    "Is dual fuel with stored diesel cheaper than firm pipeline capacity for a peaker?",
+    "Will new gas plants for data centers contract for firm service, and what will that leave for existing plants?"
+  ]
+}

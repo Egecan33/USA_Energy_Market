@@ -1,0 +1,570 @@
+{
+  "episode_id": "open-circuit-2025-08-01-is-america-giving-up-on-clean",
+  "one_liner": "MJ Shiao of American Clean Power says US clean energy factories already near opening will generally open, but unclear foreign-sourcing and tariff rules are pausing the upstream plants that a real domestic supply chain needs.",
+  "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton ask MJ Shiao of the trade group American Clean Power whether the US manufacturing boom is ending. Shiao says his group's upbeat report of May 2025 assumed stable tax credits and clearer trade policy, and that by late July both had reversed. Hamilton recalls the starting point, with China dominant in solar wafers and batteries, and credits the infrastructure, chips and inflation reduction laws for the shift. Shah agrees that it is a good news story but faults the industry: more than 30 proposed solar plants, many upstream, found no long-term buyers, and by his account only Qcells in Georgia moved ahead, apart from cheap module plants. Shiao answers that wafers or battery materials take years to build and a decade to repay, so buyers will not commit while federal policy swings. Plants come in order, final assembly first and components later, and the pause hits just as the second step begins. Factories running or with equipment imported will open; early-stage upstream plans wait. Batteries are the bright spot for Shah, at 270 GWh of capacity in 2025. Grid equipment and metals are weaker, and he sees AI outbidding green metals for power. Several rules work against their stated purpose. Tariffs can make an imported finished part easier to price than a US-made one, and the new foreign entity rules are least clear for manufacturers. Shah adds that one-off deals, such as the Pentagon's stake in MP, give others no path to follow. The guests look to states, to Treasury guidance and to 2026 for clarity.",
+  "why_it_matters": "It shows what counts of announced or cancelled projects can hide: on Shiao's account assembly plants keep opening while the cell, wafer and material plants behind them wait. It also links trade and tax rules to power costs, since manufacturers need cheap electricity while policy slows the supply that Shiao says is needed. The guest speaks for an industry association, Shah ran the federal loan office that backed some of these factories, and Hamilton works with startups, so none is a neutral judge of the subsidies.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "storage-flexibility",
+    "generation",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "MJ Shiao",
+      "role": "Vice president of supply chain and manufacturing",
+      "org": "American Clean Power Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:45",
+      "title": "Two reports, two pictures",
+      "summary": "The association's May report was optimistic; trackers that include electric vehicles show large cancellations."
+    },
+    {
+      "at": "00:09:23",
+      "title": "How reshoring became a goal",
+      "summary": "Before 2020 the US imported most solar and battery equipment, and early solar tariffs built little at home."
+    },
+    {
+      "at": "00:13:09",
+      "title": "The missing offtake for upstream plants",
+      "summary": "Shah blames buyers for not signing contracts; Shiao blames unstable federal policy."
+    },
+    {
+      "at": "00:15:10",
+      "title": "What the three laws built",
+      "summary": "Assembly plants came first and cells were starting to follow when the pause came."
+    },
+    {
+      "at": "00:23:55",
+      "title": "Jobs and local spending",
+      "summary": "Association figures on spending, wages and job multipliers from more than 200 plants."
+    },
+    {
+      "at": "00:31:55",
+      "title": "Strong and weak sectors",
+      "summary": "Batteries lead, grid equipment is beginning, and metals depend on cheap electricity."
+    },
+    {
+      "at": "00:39:54",
+      "title": "Rules that punish domestic makers",
+      "summary": "Tariffs and foreign entity rules add cost uncertainty that importers of finished parts avoid."
+    },
+    {
+      "at": "00:45:11",
+      "title": "Who pauses and who proceeds",
+      "summary": "Late-stage plants open while early upstream projects wait, and one-off federal deals confuse investors."
+    },
+    {
+      "at": "00:52:36",
+      "title": "What to watch in 2026",
+      "summary": "Foreign entity guidance, defense loan programs, nuclear supply chains and consumer prices."
+    }
+  ],
+  "claims": [
+    {
+      "text": "American Clean Power's optimistic May 2025 manufacturing report assumed that tax credits would be preserved and trade policy would become more certain. By the end of July 2025 neither had happened, and Shiao heard of investments freezing.",
+      "kind": "fact",
+      "speaker": "MJ Shiao",
+      "at": "00:07:29",
+      "quote": "neither of those things have emerged and we've actually seen a reversal",
+      "concepts": [
+        "Reshoring",
+        "Domestic Content Bonus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Before 2020 the US made under 10% of its solar equipment and had almost no battery manufacturing, while China held about 95% of solar wafers, 75% of cells and 70% of modules, by Hamilton's figures.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:10:29",
+      "quote": "China absolutely dominated 95% of wafers, 75% of cells, 70% of modules",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US tariffs on Chinese solar modules from 2012 acted as a tax on the industry, because no support for domestic factories came with them and little module manufacturing followed.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:11:30",
+      "quote": "we're going to tax Chinese solar mod manufacturing, but we're not going to help people build manufacturing here",
+      "concepts": [
+        "Antidumping and Countervailing Duty",
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "More than 30 solar module, cell and wafer factories were proposed in the US, and Shah says most deals to onshore cells and wafers still lack buyers, because large developers would not sign long-term contracts. He names Qcells in Dalton, Georgia as the exception.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:13:09",
+      "quote": "the vast majority of deals that would onshore sell and wafer manufacturing are still waiting for offtake agreements from the industry",
+      "concepts": [
+        "Reshoring",
+        "Bankability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Upstream plants for polysilicon, wafers or battery materials take several years to build and a decade or more to pay back, so buyers and investors will not commit while federal policy swings between administrations.",
+      "kind": "mechanism",
+      "speaker": "MJ Shiao",
+      "at": "00:13:09",
+      "quote": "these are multi-year construction timelines and then you have you know a decade or longer investment",
+      "concepts": [
+        "Reshoring",
+        "Industrial Policy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New supply chains start with the end product and then move upstream. The US built solar and battery module plants first, and the 2025 pause arrived as cell factories were starting to come online.",
+      "kind": "mechanism",
+      "speaker": "MJ Shiao",
+      "at": "00:15:10",
+      "quote": "as typically happens when you're building out any kind of new supply chain you start with the end product",
+      "concepts": [
+        "Reshoring",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 380 manufacturing facilities were announced under the recent federal laws, and half were operating by March 2025.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:16:54",
+      "quote": "380 manufacturing facilities were announced and half of them were operational by this March",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Wellesley College tracker counted 34 US clean energy and electric vehicle projects paused, cancelled or cut since Trump took office, worth $31 billion. In the same period 68 projects worth $24 billion advanced and 489 worth about $240 billion did not change.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:23:55",
+      "quote": "489 projects that have no change at all. And that's like 240 billion of investment",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "More than 200 primary clean energy factories generate about $33 billion a year in US spending and support nearly 122,000 jobs, with four jobs elsewhere for each factory job. These are estimates by American Clean Power, the industry's own association.",
+      "kind": "number",
+      "speaker": "MJ Shiao",
+      "at": "00:23:55",
+      "quote": "are spurring about 33 billion in annual domestic uh economic spending",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries are the strongest case of US onshoring: from little beyond Panasonic's plant in 2021, capacity was on track for 270 GWh in 2025, now with lithium iron phosphate and zinc products as well.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:33:59",
+      "quote": "on track to 270 gwatt hours this year of battery manufacturing capacity",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Zinc Battery",
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Domestic grid equipment will grow only if buyers, electric utilities among them, agree to pay for it even when it costs perhaps 10% more than imports.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:35:35",
+      "quote": "we're going to buy equipment that's made here, even if it's 10% more expensive than getting it from another country",
+      "concepts": [
+        "Advanced Conductor",
+        "Transformer Shortage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New aluminum smelters depend on finding power: electricity is about 40% of the cost of aluminum, and the US share of world supply fell from about a third in 1980 to about 1%, by Hamilton's account.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:38:51",
+      "quote": "40% of the cost of aluminum is energy is electricity",
+      "concepts": [
+        "Aluminum Smelting",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tariffs can favor imports of finished parts over US-made ones: the duty on one imported component is known, while a domestic maker with inputs from many countries cannot work out its cost or quote a firm price.",
+      "kind": "mechanism",
+      "speaker": "MJ Shiao",
+      "at": "00:39:54",
+      "quote": "it's simpler to just buy an end component or you know, a downstream component because you know exactly what tariffs are going to apply",
+      "concepts": [
+        "Section 232 Tariff",
+        "Reshoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The foreign entity rules added to the 45X manufacturing credit in 2025 are least clear for manufacturers, which must check their whole supply chain without knowing the standard.",
+      "kind": "fact",
+      "speaker": "MJ Shiao",
+      "at": "00:39:54",
+      "quote": "some of the prohibitive foreign entity rules are the grayest and the least clear when you apply that to manufacturers",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Material Assistance Cost Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Factories that are operating or have imported their production lines will generally open despite policy changes. Those still choosing sites, especially upstream plants, are the ones that pause.",
+      "kind": "mechanism",
+      "speaker": "MJ Shiao",
+      "at": "00:45:11",
+      "quote": "if a facility is operating or had imported its manufacturing lines, it's going to come online",
+      "concepts": [
+        "Reshoring",
+        "Project Realization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "One-off federal deals can freeze a sector. Shah says the $400 million defense equity stake in MP, a rare earth company he says had never made magnets, left other magnet projects unable to close because nobody knows how to get the same terms.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:47:12",
+      "quote": "you can't get another permanent magnet deal done because they're saying what was this deal",
+      "concepts": [
+        "Critical Mineral Processing",
+        "Industrial Policy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Green metals projects in the US are being re-evaluated because AI data centers want the same electricity more and early power cost assumptions no longer hold.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:50:51",
+      "quote": "desire for AI to get that access to electricity more than green metals",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Foreign entity rules also reach nuclear: they disrupt the existing AP1000 supply chain, which would have to move before ten new units, the number in an executive order, could comply.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:55:43",
+      "quote": "you're going to have to shift those supply chains to be able to meet the fiat rules",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "AP1000"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Policy that slows clean energy deployment also undermines domestic factories, because it removes their home market and the affordable power that manufacturers and data centers need.",
+      "kind": "opinion",
+      "speaker": "MJ Shiao",
+      "at": "00:57:30",
+      "quote": "destroy the domestic end market for those products",
+      "concepts": [
+        "Reshoring",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Yearly US spending generated by clean energy factories, American Clean Power estimate",
+      "value": "about 33 billion",
+      "unit": "$ per year",
+      "as_of": "2025-05",
+      "region": "United States",
+      "speaker": "MJ Shiao",
+      "at": "00:23:55"
+    },
+    {
+      "metric": "US jobs supported by active clean energy factories, American Clean Power estimate",
+      "value": "nearly 122,000",
+      "unit": "jobs",
+      "as_of": "2025-05",
+      "region": "United States",
+      "speaker": "MJ Shiao",
+      "at": "00:25:55"
+    },
+    {
+      "metric": "Clean energy manufacturing pay and benefits above the average US job, American Clean Power estimate",
+      "value": "42,000",
+      "unit": "$ per year",
+      "as_of": "2025-05",
+      "region": "United States",
+      "speaker": "MJ Shiao",
+      "at": "00:25:55"
+    },
+    {
+      "metric": "Investment in projects paused, cancelled or cut since January 2025, Wellesley tracker",
+      "value": "31 billion",
+      "unit": "$",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:22:17"
+    },
+    {
+      "metric": "Investment in projects that advanced since January 2025, Wellesley tracker",
+      "value": "24 billion",
+      "unit": "$",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:22:17"
+    },
+    {
+      "metric": "US battery manufacturing capacity expected in 2025",
+      "value": "270",
+      "unit": "GWh per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:33:59"
+    },
+    {
+      "metric": "Electricity share of aluminum cost",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:38:51"
+    },
+    {
+      "metric": "US share of world aluminum supply",
+      "value": "1",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:36:50"
+    },
+    {
+      "metric": "Defense Department equity in MP rare earth deal, as stated",
+      "value": "400 million",
+      "unit": "$",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:47:12"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Supply chains build backwards",
+      "explanation": "A new supply chain starts with the end product, and component and material plants follow only as the first facilities get established and policy support lasts. The upstream stage is therefore where a policy pause shows.",
+      "speaker": "MJ Shiao",
+      "at": "00:15:10"
+    },
+    {
+      "name": "The point of no return for a factory",
+      "explanation": "Once a production line is imported or running, the owner will try to make it work whatever the policy. Before that, waiting is easy, so policy shocks fall on the earliest-stage projects.",
+      "speaker": "MJ Shiao",
+      "at": "00:45:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US battery manufacturing capacity will reach about 400 GWh in a few years.",
+      "speaker": "Jigar Shah",
+      "at": "00:33:59",
+      "quote": "I think that number will be 400 gatt hours in a few years",
+      "deadline": null
+    },
+    {
+      "text": "The United States is on track to become an exporter of lithium by the early 2030s.",
+      "speaker": "Jigar Shah",
+      "at": "00:33:59",
+      "quote": "we're on track to being an exporter of lithium",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Why upstream solar plants stalled",
+      "position": "Policy whiplash under several administrations left buyers without a signal strong enough for decade-long commitments.",
+      "against": "Jigar Shah, who blames large developers for refusing to sign long-term offtake contracts",
+      "speaker": "MJ Shiao",
+      "at": "00:13:09"
+    },
+    {
+      "topic": "Whether to concede manufacturing to China",
+      "position": "Giving up now is like leaving a football game after the first field goal; most of the technology and the volume is still to come.",
+      "against": "People who say China has already won and the US should just buy from there",
+      "speaker": "MJ Shiao",
+      "at": "00:22:17"
+    }
+  ],
+  "concepts": [
+    "Reshoring",
+    "Domestic Content Bonus",
+    "Prohibited Foreign Entity",
+    "Material Assistance Cost Ratio",
+    "Section 232 Tariff",
+    "Antidumping and Countervailing Duty",
+    "Industrial Policy",
+    "Battery Energy Storage System",
+    "Lithium Iron Phosphate Battery",
+    "Zinc Battery",
+    "Iron-Air Battery",
+    "Advanced Conductor",
+    "Transformer Shortage",
+    "Critical Mineral Processing",
+    "Aluminum Smelting",
+    "AP1000",
+    "Bankability",
+    "Project Realization",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Industrial Policy",
+      "definition": "Deliberate government use of tariffs, credits, loans or equity to build up chosen domestic industries.",
+      "aliases": []
+    },
+    {
+      "name": "Transformer Shortage",
+      "definition": "A period in which demand for grid transformers exceeds trusted manufacturing supply, which lengthens waits and raises prices.",
+      "aliases": []
+    },
+    {
+      "name": "Critical Mineral Processing",
+      "definition": "The refining of mined materials such as lithium, graphite and rare earths into forms used in batteries, magnets and electronics.",
+      "aliases": []
+    },
+    {
+      "name": "Aluminum Smelting",
+      "definition": "The electricity-intensive process that turns alumina into aluminum metal, with power as a main cost.",
+      "aliases": []
+    },
+    {
+      "name": "AP1000",
+      "definition": "Westinghouse's large pressurized water reactor design, used at Vogtle and proposed for new US units.",
+      "aliases": []
+    },
+    {
+      "name": "Bankability",
+      "definition": "The degree to which a project's contracts, technology and counterparties satisfy lenders enough to provide finance.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "MJ Shiao",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Advanced Manufacturing Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "CHIPS and Science Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Jones Act",
+      "kind": "law"
+    },
+    {
+      "name": "Hanwha Qcells",
+      "kind": "company"
+    },
+    {
+      "name": "MP Materials",
+      "kind": "company"
+    },
+    {
+      "name": "Eos Energy Enterprises",
+      "kind": "company"
+    },
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Defense",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "American Clean Power clean energy manufacturing report, May 2025",
+      "author": "American Clean Power Association",
+      "at": "00:07:29"
+    },
+    {
+      "kind": "dataset",
+      "title": "The Big Green Machine",
+      "author": "Jay Turner, Wellesley College",
+      "at": "00:22:17"
+    }
+  ],
+  "open_questions": [
+    "How will Treasury define the foreign entity rules for 45X, and will manufacturers be able to document compliance?",
+    "Will US cell, wafer and battery material plants restart planning in 2026, or will the pause become permanent?",
+    "Which federal office handles critical mineral loans after money moved from the energy loan office to the Defense Department?",
+    "Will utilities pay a premium for domestic grid equipment if regulators and customers focus on affordability?"
+  ]
+}

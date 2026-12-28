@@ -1,0 +1,631 @@
+{
+  "episode_id": "energy-gang-2026-04-28-uber-s-electric-bet-on-electric",
+  "one_liner": "Two Uber executives say the cost and scarcity of public charging holds back EV drivers, while its robotaxi charging sites are steady loads of three to eight megawatts that need new transformers and sometimes stopgap gas power.",
+  "summary": "Ed Crooks and Amy Myers Jaffe interview Andrew Cornelia, Uber's head of electrification, and Samarth Kedrawal, its head of fleet and autonomous vehicles, during the oil price shock of the Iran war. Cornelia says EVs already cost drivers less over the vehicle's life in some markets while fares stay about the same, so drivers keep more. The barrier is charging. Uber drivers adopt EVs five times faster than the general population but mostly charge in public, where charging can be 30 to 40% of monthly ownership cost. Uber's answer is routing in the app, discounts of 30 to 40% from chosen networks in return for steering demand to them, spread-out payments for home chargers, and financial backstops so charging companies will build in dense cities. Crooks brings the counter-evidence: London drivers tell him about queues and fast-charging prices that leave little saving. Kedrawal then describes autonomous fleets. They are electric because cars that run 16 to 20 hours a day favor low running costs. Uber is taking control of depots and of inner-city pit stops with 10 to 30 chargers. Many sites need three to five megawatts, some eight, and run at upwards of 65% utilization, so for now the load is steady rather than flexible. Some sites needed new transformers, and Uber bridges the wait for a connection with temporary liquefied natural gas. Selling power back from parked fleets is seen as years if not decades away. On vehicles, Cornelia and Jaffe link faster adoption to cheap Chinese models, which the US keeps out: about 10% of Uber's US miles are electric against 20% in Europe and more than 40% in London. The company's claims about driver earnings and growth are its own figures, given without data on air.",
+  "why_it_matters": "Autonomous fleet charging is a new kind of urban load: small next to a data center, but steady, in distribution-constrained places and already asking for new transformers. The interview gives rare operator figures for site size and utilization, and shows the same bridge-power habit that data centers have. All operating figures come from Uber executives describing their own strategy.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Andrew Cornelia",
+      "role": "Global head of electrification and sustainability",
+      "org": "Uber"
+    },
+    {
+      "name": "Samarth Kedrawal",
+      "role": "Global head of fleet and autonomous vehicles",
+      "org": "Uber"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Director, Energy, Climate Justice and Sustainability Lab",
+      "org": "New York University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:09",
+      "title": "Why Uber wants electric drivers",
+      "summary": "Newer, quieter cars please riders, and lower lifetime cost leaves drivers with more where the economics work."
+    },
+    {
+      "at": "00:10:38",
+      "title": "Autonomous vehicles as existential",
+      "summary": "Kedrawal expects AVs to lower the price per mile and expand the market; high daily use makes them electric."
+    },
+    {
+      "at": "00:14:55",
+      "title": "Charging as the main barrier",
+      "summary": "In-app routing, discounts, backstop agreements and home charging leases are Uber's tools for drivers who rely on public chargers."
+    },
+    {
+      "at": "00:20:12",
+      "title": "What London drivers say",
+      "summary": "Crooks reports long waits and fast-charging prices that leave one driver little saving over petrol."
+    },
+    {
+      "at": "00:23:36",
+      "title": "How an autonomous fleet charges",
+      "summary": "Uptime rules: cars return at about 20 to 25% charge, fill to 80% and are timed to be near demand by late afternoon."
+    },
+    {
+      "at": "00:29:02",
+      "title": "Depots and pit stops",
+      "summary": "One industrial-zone depot handles maintenance; several open-air charging lots sit close to demand."
+    },
+    {
+      "at": "00:31:10",
+      "title": "Finding the power",
+      "summary": "Sites need megawatts from the distribution grid, new transformers and early work with utilities."
+    },
+    {
+      "at": "00:36:25",
+      "title": "Flexible load or mini data center",
+      "summary": "Human drivers respond to time-of-use prices; autonomous fleets run almost all day and do not yet."
+    },
+    {
+      "at": "00:40:49",
+      "title": "Fleets as grid assets",
+      "summary": "Vehicle-to-grid is plausible eventually, but the guests doubt it is near and do not know if it would pay."
+    },
+    {
+      "at": "00:47:29",
+      "title": "Chinese EVs and trade barriers",
+      "summary": "Adoption differs by access to cheap vehicles; Jaffe argues US carmakers risk losing export markets."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In select markets the total cost of owning an EV, including fuel, maintenance and the car itself, is lower for Uber drivers than the alternative, while fares are about the same, so drivers keep the difference.",
+      "kind": "fact",
+      "speaker": "Andrew Cornelia",
+      "at": "00:06:15",
+      "quote": "especially the way that our drivers uh ride and use, uh, will be lower compared to an alternative",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uber's drivers adopt EVs five times faster than the general population, but the vast majority do most of their charging in public, while ordinary owners charge at home about 80% of the time.",
+      "kind": "number",
+      "speaker": "Andrew Cornelia",
+      "at": "00:17:00",
+      "quote": "where the normal population will charge at home 80% of the time, it's almost an inverse equation for our drivers",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Charging makes up 30 to 40% of a driver's monthly total cost of ownership when it is mostly public, so halving the charging price would cut total cost by about 15 to 20%.",
+      "kind": "mechanism",
+      "speaker": "Andrew Cornelia",
+      "at": "00:21:19",
+      "quote": "30 to 40% of your monthly total cost of ownership is actually from EV charging, especially if it's in the public domain",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uber gets discounts of 30 to 40% for its drivers from preferred charging networks in exchange for steering driver demand to their stations.",
+      "kind": "mechanism",
+      "speaker": "Andrew Cornelia",
+      "at": "00:22:19",
+      "quote": "in exchange for really our promotional engine, which is influencing our demand towards their stations, we are getting anywhere between you know a 30 to 40 percent discount",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uber has signed letters of intent with five charge point operators in Europe and the US to give a financial backstop for new charging in underserved urban centers, where its drivers work.",
+      "kind": "fact",
+      "speaker": "Andrew Cornelia",
+      "at": "00:17:00",
+      "quote": "we've actually signed LOIs with five charge point operators, both in Europe as well as in the US",
+      "concepts": [
+        "Charging Demand Backstop"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Charging companies have been reluctant to build three-to-five-megawatt urban sites without protection from merchant risk; a demand guarantee from a large fleet platform gives them the confidence to spend the capital.",
+      "kind": "mechanism",
+      "speaker": "Andrew Cornelia",
+      "at": "00:38:37",
+      "quote": "these charging companies historically have been reticent to put that type of capital in the ground without having some backstop",
+      "concepts": [
+        "Charging Demand Backstop"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some Uber drivers in London report long waits for fast chargers and fast-charging prices so high that they doubt they save anything over a petrol car; one told Crooks he might go back to petrol.",
+      "kind": "fact",
+      "speaker": "Ed Crooks",
+      "at": "00:20:12",
+      "quote": "I don't think I'm saving a lot uh on the petrol engine car because the fast charging price is very high",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Autonomous fleets are electric because their cars run 16 to 20 hours a day, and at that intensity the lower running cost of an EV dominates.",
+      "kind": "mechanism",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:13:53",
+      "quote": "just the ongoing cost of running these cars 16, 18, 20 hours a day, it just makes a lot more sense to be electric",
+      "concepts": [
+        "Robotaxi"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Uber sends an autonomous car to charge when the battery is down to about 20 to 25%, charges it only to 80% to extend battery life, and tends to charge and clean around 2 p.m. so cars are near demand by 4 to 4:30 p.m.",
+      "kind": "mechanism",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:24:37",
+      "quote": "the cars come in once they're closer to about 25 or 20% charge, and then we charge them up to 80%",
+      "concepts": [
+        "Robotaxi",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Uber's autonomous fleet network pairs a depot in an industrial area, for maintenance and inspection, with several pit stops of roughly 10 to 30 chargers close to demand, to cut empty miles.",
+      "kind": "mechanism",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:30:03",
+      "quote": "we could have maybe one depot which takes care of maintenance, and we could have a distributed set of pit stops",
+      "concepts": [
+        "Robotaxi"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many of Uber's autonomous vehicle charging sites need three to five megawatts and some requests go to eight; without that power a site is of little use for autonomous cars.",
+      "kind": "number",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:33:19",
+      "quote": "many of these sites are three, four, five megawatts, and some of our sites we're asking for even more, right? Like outputs of eight megawatts",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A few Uber charging sites started with about one to two megawatts and needed new transformers to get the additional power requested.",
+      "kind": "fact",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:34:20",
+      "quote": "we've had a few sites already where we had to have new transformers put in the site",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Uber's autonomous vehicle charging sites run at upwards of 65% utilization every day, against maybe 20 to 25% for a well-used public site, which makes their load quite steady, similar to a data center.",
+      "kind": "number",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:38:37",
+      "quote": "A V sites, you're seeing upwards of 65% every day",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uber uses liquefied natural gas on a temporary basis for the first six months at some charging sites while it waits for a grid connection, and says it buys credits to offset the emissions.",
+      "kind": "fact",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:45:13",
+      "quote": "liquid natural gas, just to make sure we for the first six months while we wait for the connection to come through",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Time-of-use discounts agreed with charging companies change when Uber's human drivers charge, because drivers are very price-sensitive.",
+      "kind": "mechanism",
+      "speaker": "Andrew Cornelia",
+      "at": "00:39:41",
+      "quote": "we're seeing meaningful change in behavior when we do it",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Managed EV Charging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A charging load that comes at midday solar surplus or overnight wind surplus and avoids peak hours can be attractive to a utility, unlike a data center that draws power around the clock.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:36:25",
+      "quote": "especially if you start making your algorithm to come only at times that are not peak demand times",
+      "concepts": [
+        "Load Flexibility",
+        "Managed EV Charging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uber expects its autonomous fleets could eventually give power back to the grid, but that is a few years if not decades away, and it does not know whether this would ever earn more than carrying riders.",
+      "kind": "opinion",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:41:53",
+      "quote": "this is a few years, if not decades down the line",
+      "concepts": [
+        "Vehicle-to-Grid",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EVs account for more than 40% of Uber's miles in London, about 20% across Europe and closer to 10% in the US, with California much higher; much of the gap comes from vehicle supply and mix.",
+      "kind": "number",
+      "speaker": "Andrew Cornelia",
+      "at": "00:48:35",
+      "quote": "across Europe, 20% of our E of our miles are EV miles. In the US, as a comparison, it's closer to about 10%",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Trade restrictions have kept low-cost, high-quality Chinese EVs out of the US, and Uber sees EV adoption move meaningfully faster in markets where drivers can buy them.",
+      "kind": "opinion",
+      "speaker": "Andrew Cornelia",
+      "at": "00:54:08",
+      "quote": "trade restrictions have prevented obviously some of these vehicles from being available in US markets",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Blocking Chinese cars from the US will not decide Detroit's fate, because US carmakers also depend on export markets such as Mexico, where a $27,000 Chinese EV competes with US trucks that now cost $80,000 to $110,000.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:49:36",
+      "quote": "trying to block Chinese cars from coming to the US is not really what's going to affect the fate of Detroit",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "GM's chief financial officer Paul Jacobson said it takes four to six months of sustained high gasoline prices before people change car-buying preferences, and Jaffe says GM will therefore not change its EV plans because of the war.",
+      "kind": "fact",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:51:50",
+      "quote": "it takes four to six months of sustained high gasoline prices before people start to change their car buying preferences",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Austin and Atlanta, where Uber offers Waymo's autonomous cars, are growing at almost twice the average rate of Uber's other US markets, and driver earnings there show better trends.",
+      "kind": "number",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:59:16",
+      "quote": "those two markets are growing almost twice the average growth rate of our undermarkets in the US",
+      "concepts": [
+        "Robotaxi"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "EV share of Uber miles, London",
+      "value": "40 plus",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "London",
+      "speaker": "Andrew Cornelia",
+      "at": "00:48:35"
+    },
+    {
+      "metric": "EV share of Uber miles, Europe",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Europe",
+      "speaker": "Andrew Cornelia",
+      "at": "00:48:35"
+    },
+    {
+      "metric": "EV share of Uber miles, United States",
+      "value": "about 10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Andrew Cornelia",
+      "at": "00:48:35"
+    },
+    {
+      "metric": "Charging share of a driver's monthly total cost of ownership, mostly public charging",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Andrew Cornelia",
+      "at": "00:21:19"
+    },
+    {
+      "metric": "Driver saving from home instead of public charging (said as per year here; he later says per month, which looks like a slip)",
+      "value": "close to 8,000",
+      "unit": "$/year",
+      "as_of": "2026",
+      "region": "United Kingdom",
+      "speaker": "Andrew Cornelia",
+      "at": "00:07:19"
+    },
+    {
+      "metric": "Discount on public charging through Uber agreements",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Andrew Cornelia",
+      "at": "00:22:19"
+    },
+    {
+      "metric": "Power demand of many autonomous vehicle charging sites",
+      "value": "3 to 5",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Samarth Kedrawal",
+      "at": "00:33:19"
+    },
+    {
+      "metric": "Largest site power request mentioned",
+      "value": "8",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Samarth Kedrawal",
+      "at": "00:33:19"
+    },
+    {
+      "metric": "Household equivalent of the power requested for one parking lot",
+      "value": "4,000 or 5,000",
+      "unit": "households",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Samarth Kedrawal",
+      "at": "00:36:25"
+    },
+    {
+      "metric": "Chargers per pit stop",
+      "value": "10 to 30",
+      "unit": "chargers",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Samarth Kedrawal",
+      "at": "00:29:02"
+    },
+    {
+      "metric": "Utilization of Uber's autonomous vehicle charging sites",
+      "value": "upwards of 65",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Samarth Kedrawal",
+      "at": "00:38:37"
+    },
+    {
+      "metric": "Utilization of a well-used public charging site",
+      "value": "20 to 25",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Samarth Kedrawal",
+      "at": "00:37:32"
+    },
+    {
+      "metric": "Daily operating hours of an autonomous car",
+      "value": "16 to 20",
+      "unit": "hours/day",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Samarth Kedrawal",
+      "at": "00:13:53"
+    },
+    {
+      "metric": "EV share of new cars sold in California",
+      "value": "one in four",
+      "unit": null,
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:50:48"
+    },
+    {
+      "metric": "Rise in Octopus Energy EV charging unit sales, as quoted",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:50:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Uptime-first charging",
+      "explanation": "When the vehicle is expensive and works almost all day, the electricity price is secondary: charging is scheduled around the next demand peak, and flexibility for the grid only appears once there is spare charger and fleet capacity.",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:24:37"
+    },
+    {
+      "name": "Demand aggregator as infrastructure backstop",
+      "explanation": "A platform that can direct customers to a site can lend that certainty to the builder: it guarantees use, the builder takes on capital it would not risk alone, and the platform gets lower prices for its users.",
+      "speaker": "Andrew Cornelia",
+      "at": "00:38:37"
+    },
+    {
+      "name": "Moving right to left along the value chain",
+      "explanation": "Kedrawal splits robotaxis into vehicle maker, driving software, fleet management and distribution. Tesla started with the vehicle and moves toward the app; Uber started with the app and moves back into fleets, sites and vehicle supply deals.",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:46:28"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Within ten years EVs will go from a minority segment to the core of the business in a majority of Uber's markets.",
+      "speaker": "Andrew Cornelia",
+      "at": "00:56:11",
+      "quote": "a majority of our markets will flip from this being a minority or small segment to just the market",
+      "deadline": "2036"
+    },
+    {
+      "text": "Uber's fleet will still be a hybrid of human drivers and autonomous vehicles over the next five to ten years.",
+      "speaker": "Andrew Cornelia",
+      "at": "00:42:58",
+      "quote": "what the fleet looks like over the next five to ten years, it will always be hybrid",
+      "deadline": "2036"
+    },
+    {
+      "text": "The US will stay a tough market for EVs however the Iran war plays out, even as EVs become more compelling globally.",
+      "speaker": "Ed Crooks",
+      "at": "01:00:29",
+      "quote": "it's still going to be a tough market for EVs, I think, whatever happens",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "GM's response to the oil shock",
+      "position": "Not adjusting EV plans is super short-sighted, because carmakers must compete for buyers outside the US who can choose cheap Chinese EVs.",
+      "against": "GM chief financial officer Paul Jacobson, who says buyers change preferences only after four to six months of high gasoline prices",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:51:50"
+    },
+    {
+      "topic": "Whether autonomous cars hurt drivers",
+      "position": "Driver earnings and market growth have risen where Uber runs autonomous cars.",
+      "against": "People who attack or oppose autonomous vehicles to protect human drivers' earnings",
+      "speaker": "Samarth Kedrawal",
+      "at": "00:59:16"
+    },
+    {
+      "topic": "Whether public fast charging saves drivers money",
+      "position": "At current fast-charging prices some drivers see little saving and would return to petrol.",
+      "against": "Uber's case that EVs leave drivers better off, which Cornelia limits to markets where total cost works",
+      "speaker": "Ed Crooks",
+      "at": "00:20:12"
+    }
+  ],
+  "concepts": [
+    "Electric Vehicle Charging Load",
+    "Robotaxi",
+    "Charging Demand Backstop",
+    "Load Factor",
+    "Behind-the-Meter Gas Generation",
+    "Time-of-Use Rate",
+    "Managed EV Charging",
+    "Load Flexibility",
+    "Vehicle-to-Grid",
+    "Virtual Power Plant"
+  ],
+  "new_concepts": [
+    {
+      "name": "Robotaxi",
+      "definition": "A commercial passenger vehicle that drives without a human on board and is run as a fleet service, with economics that depend on hours of use, charging uptime and empty miles.",
+      "aliases": [
+        "robo taxi",
+        "autonomous ride hailing"
+      ]
+    },
+    {
+      "name": "Charging Demand Backstop",
+      "definition": "A financial commitment by a fleet or platform to a charging company that guarantees use of new charging sites, reducing the merchant risk of building them.",
+      "aliases": [
+        "charging backstop agreement"
+      ]
+    },
+    {
+      "name": "Managed EV Charging",
+      "definition": "Shifting when and how fast electric vehicles charge, by price or direct control, to lower cost or fit grid limits.",
+      "aliases": [
+        "managed charging",
+        "smart charging"
+      ]
+    },
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Discharging electric vehicle batteries to the power system, for grid services, backup or energy sales.",
+      "aliases": [
+        "V2G"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Uber",
+      "kind": "company"
+    },
+    {
+      "name": "Waymo",
+      "kind": "company"
+    },
+    {
+      "name": "WeRide",
+      "kind": "company"
+    },
+    {
+      "name": "Rivian",
+      "kind": "company"
+    },
+    {
+      "name": "Lucid",
+      "kind": "company"
+    },
+    {
+      "name": "General Motors",
+      "kind": "company"
+    },
+    {
+      "name": "Pod Point",
+      "kind": "company"
+    },
+    {
+      "name": "Andrew Cornelia",
+      "kind": "person"
+    },
+    {
+      "name": "Samarth Kedrawal",
+      "kind": "person"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "New York Times coverage of Uber's charging announcement",
+      "author": "New York Times",
+      "at": "00:15:57"
+    }
+  ],
+  "open_questions": [
+    "How will distribution utilities treat many three-to-eight-megawatt charging sites in one city, and who pays for the transformers?",
+    "At what fleet size does an autonomous operator have enough spare chargers to follow time-of-use prices?",
+    "Would paying fleets for grid support ever beat the revenue from carrying riders?",
+    "How much of the faster growth in Austin and Atlanta comes from autonomous cars rather than from the cities themselves?"
+  ]
+}

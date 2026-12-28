@@ -1,0 +1,310 @@
+{
+  "episode_id": "catalyst-2025-03-20-the-coming-robotics-wave",
+  "one_liner": "Two investors at Energy Impact Partners argue that cheaper parts and better AI now make single-purpose robots practical for energy construction and upkeep, from stringing power lines to mounting solar panels.",
+  "summary": "Shayle Kann talks with Andy Lubershane, his partner and head of research at Energy Impact Partners, about robotics in energy and climate technology. Lubershane starts with demand. Fewer young workers, a likely tighter immigration policy and flat or falling productivity in manufacturing and construction all make physical labor harder to find. Neither of them has heard of a project that failed for lack of workers; the effect shows up as higher wages, turnover and a general drag. The bigger change is on the supply side. AI lets robots learn tasks in less predictable settings, and sensors, motors, batteries and computing have become much cheaper, with lidar down about 90% in 15 years. A robot replaces operating cost with capital, so the economics depend on high utilization and on pricing close to the human alternative. High interest rates and rising electricity prices work against it, and robotics as a service moves the financing burden to the supplier. For energy, both favor robots built for one job. Their examples are Infravision's drone system for stringing transmission conductor, drone inspection and now blade repair on wind turbines, solar module installation, mowing under panels, and clearing vegetation to prevent wildfire. Solar construction suits today's robots because the work repeats while the terrain varies only within limits. Early entrants can gain an advantage by collecting field data before rivals arrive. General-purpose humanoid robots are at least ten times harder, in Lubershane's view, and he doubts that companies selling robot foundation models will hold a lasting advantage.",
+  "why_it_matters": "For the power sector the point is narrow but practical: labor-heavy steps such as conductor stringing, module mounting and vegetation control are where automation may first change cost and speed. Kann and Lubershane are colleagues at a venture investor whose portfolio includes Infravision and Scythe, and no cost or speed result from a real project is given, so treat this as an investment thesis from March 2025.",
+  "signal": 2,
+  "pillars": [
+    "project-finance-development",
+    "generation",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Andy Lubershane",
+      "role": "Partner and head of research",
+      "org": "Energy Impact Partners"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:38",
+      "title": "Why robotics now: the labor side",
+      "summary": "Demographics, immigration policy and weak productivity raise interest in automating physical work."
+    },
+    {
+      "at": "00:09:42",
+      "title": "Why robotics now: the technology side",
+      "summary": "AI handles less structured settings, and nearly every robot component has become cheaper."
+    },
+    {
+      "at": "00:14:33",
+      "title": "Unit economics",
+      "summary": "Payback depends on utilization and on pricing near the cost of human labor; interest and power prices are headwinds."
+    },
+    {
+      "at": "00:19:54",
+      "title": "Transmission stringing and other vertical robots",
+      "summary": "Infravision's drone system is the lead example of a robot built for one energy task."
+    },
+    {
+      "at": "00:25:36",
+      "title": "Wind, solar, vegetation and wildfire",
+      "summary": "Inspection is moving into maintenance, and solar construction sits in a workable middle ground of difficulty."
+    },
+    {
+      "at": "00:32:55",
+      "title": "Where to invest",
+      "summary": "Vertical robots with an early data lead are preferred over humanoids and robot foundation models."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Labor productivity in manufacturing has been flat for 10 to 15 years and in construction it has declined for about a decade, according to Lubershane, which raises the value of robots in energy projects.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:06:32",
+      "quote": "in construction it's actually worryingly declining really for the past decade",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Neither Kann nor Lubershane had heard of an energy project that failed because it could not find workers; labor scarcity shows up as rising wages, turnover and retraining cost.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:07:41",
+      "quote": "I don't think we ever see it in terms of like project canceled",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "The cost of lidar, a sensor that robots use to navigate, has fallen by about 90% in 15 years, driven largely by investment in autonomous vehicles.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:13:08",
+      "quote": "has come way down I think 90% um in the past 15 years",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A robot swaps recurring labor cost for upfront capital, so its economics depend on high utilization, and cheaper batteries help by cutting both the purchase price and the running cost.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:14:33",
+      "quote": "if you are building a robot it is still substituting capex for opex",
+      "concepts": [
+        "Capex to Operating Expense Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kann says robotics payback can be remarkably fast when the service is priced near the cost of human labor and the machine is used heavily; the open questions are whether that price holds and whether the robots are reliable.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:13:08",
+      "quote": "the payback periods on these things are like remarkably fast, assuming you get high enough utilization",
+      "concepts": [
+        "Capex to Operating Expense Ratio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High interest rates and rising electricity prices are marginal headwinds for robotics, and Lubershane sees cost of capital as the bigger of the two.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:18:35",
+      "quote": "especially on cost of capital. I think that's the bigger constraint",
+      "concepts": [
+        "Weighted Average Cost of Capital"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robotics as a service moves the cost of capital from the customer to the robot maker, and it can raise utilization because one machine is shared among several customers.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:18:35",
+      "quote": "shifts the cost of capital from the customer to the robotic producer",
+      "concepts": [
+        "Capex to Operating Expense Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Infravision, a company in the speakers' own investment portfolio, uses a drone linked to a ground system to string transmission conductor, a task otherwise done by crews in helicopters near towers.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:21:33",
+      "quote": "enables the drone to string a transmission conductor",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Robots suit tasks where the old method was heavily overbuilt as well as labor-heavy, such as using helicopters to string power lines, and they can take people out of dangerous work.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:23:35",
+      "quote": "where we've just like dramatically overengineered because that's been the only way to build something in the past",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Drones already inspect wind turbines widely, and a handful of companies have moved from inspection to robotic maintenance of turbine blades.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:26:47",
+      "quote": "now there are a handful of robotics companies that are doing uh maintenance on wind turbine blades",
+      "concepts": [
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New utility-scale solar modules of around 700 watts weigh more than 80 pounds and often need two or three people to lift, which makes module placement a target for automation.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:26:47",
+      "quote": "your 700 watt module now is is 80 plus pounds",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large solar construction is a good frontier for today's robots: the work repeats over thousands of acres, and terrain and weather vary enough to need AI but not enough to require a machine that can handle anything.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:28:51",
+      "quote": "it's not so chaotic that you need like robots that are capable of responding to anything that comes at them",
+      "concepts": [
+        "Single-Axis Tracking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vegetation management is one of the larger operating expenses at large solar projects, and specialized autonomous mowers that pass under panels are being developed for it.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:30:53",
+      "quote": "vegetation management, which actually is a significant expense",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "A company building robots for one use case needs to be early, because field data on odd situations trains its system and can give it a lead before a later rival arrives.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:34:56",
+      "quote": "actually get it into the field fast enough to generate that kind of a that kind of a data moat",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lubershane judges general-purpose humanoid robots to be at least one order of magnitude harder than specialized robots, despite investments he puts in the hundreds of millions of dollars or more.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:36:57",
+      "quote": "at least one order of magnitude, maybe a couple orders of magnitude harder problem",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Fall in lidar system cost over the past 15 years",
+      "value": "about 90",
+      "unit": "percent",
+      "as_of": "2025-03",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:13:08"
+    },
+    {
+      "metric": "Weight of a new 700 W solar module",
+      "value": "more than 80",
+      "unit": "pounds",
+      "as_of": "2025-03",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:26:47"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "How long is the tail of strange events",
+      "explanation": "Rank an automation task by how many odd situations the machine must handle. A fixed factory arm has almost none, a city car has a very long tail, and solar field work sits between, which is where useful robots can be built relatively quickly.",
+      "speaker": "Andy Lubershane",
+      "at": "00:30:53"
+    },
+    {
+      "name": "Look for the helicopter",
+      "explanation": "The best target for automation is not only costly labor but a task where an oversized method was the only option. Replacing a helicopter crew with a drone changes cost, speed and safety together.",
+      "speaker": "Shayle Kann",
+      "at": "00:23:35"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "General-purpose against single-purpose robots",
+      "position": "Robots built for one use case are the better bet now, because the humanoid problem is at least ten times harder.",
+      "against": "Investors and companies, with Tesla as the main example, that expect humanoid robots to cover a wide range of tasks",
+      "speaker": "Andy Lubershane",
+      "at": "00:36:57"
+    },
+    {
+      "topic": "Robot foundation models as a business",
+      "position": "He is not sure of their long-term advantage and doubts that makers of advanced robots will give up that part of the value chain.",
+      "against": "Companies raising capital to sell general movement models to robot makers",
+      "speaker": "Andy Lubershane",
+      "at": "00:38:59"
+    }
+  ],
+  "concepts": [
+    "Learning Rate",
+    "Capex to Operating Expense Ratio",
+    "Weighted Average Cost of Capital",
+    "Onshore Wind Power",
+    "Single-Axis Tracking"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Infravision",
+      "kind": "company"
+    },
+    {
+      "name": "Scythe Robotics",
+      "kind": "company"
+    },
+    {
+      "name": "Andy Lubershane",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "State of Robotics",
+      "author": "F-Prime Capital",
+      "at": "00:21:33"
+    },
+    {
+      "kind": "paper",
+      "title": "PaLM-E robotics language model research",
+      "author": "Google",
+      "at": "00:09:42"
+    },
+    {
+      "kind": "paper",
+      "title": "Mobile ALOHA robot training research",
+      "author": "Stanford University",
+      "at": "00:09:42"
+    }
+  ],
+  "open_questions": [
+    "How much faster or cheaper is transmission stringing with a drone system than with a helicopter, on a finished project?",
+    "What utilization do solar installation robots reach once weather, terrain and moves between sites are counted?",
+    "Do robotics-as-a-service contracts keep prices near the cost of human labor once several suppliers compete?"
+  ]
+}

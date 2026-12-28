@@ -1,0 +1,548 @@
+{
+  "episode_id": "open-circuit-2025-10-31-the-real-reason-electricity-prices-are",
+  "one_liner": "Reading a Berkeley Lab study, the hosts say wires spending, gas swings and weather hardening raised US power prices while new load diluted fixed costs, and that the next five years depend on avoiding overbuild for large loads.",
+  "summary": "Stephen Lacey, Jigar Shah and guest co-host Caroline Golin, formerly of Google and now an adviser to utilities and developers, discuss a Lawrence Berkeley National Laboratory report on US electricity prices. As Lacey reads it, generation costs fell 35% since 2005 while transmission costs tripled and distribution costs more than doubled; net metering and state-mandated renewables played a modest part. Golin says this began over a decade ago. With flat load, utilities needed somewhere to invest, and grid modernization cases passed because intervenors had no framework to challenge them. States that attracted data centers spread those costs over more sales; states that did not saw prices rise. Shah adds that utilities ignored cheaper technology and that regulators lack staff to review every project. On transparency, Golin sees weak models and missing expertise rather than concealment, while Shah blames the profit motive and points to public power. Golin replies that she has not seen municipal utilities do much better. Looking ahead, they say the past five years do not guarantee the next five: if large loads may connect only through traditional upgrades and new plants, Golin expects rates to rise, but storage, virtual power plants and line ratings could hold them down. The last part covers Energy Secretary Chris Wright's request that FERC speed up large load interconnection. Golin likes parts of the policy but worries about a rushed process and too narrow a toolkit. Shah welcomes it as a fight with utilities and wants state laws that set asset utilization targets.",
+  "why_it_matters": "It explains why load growth and falling average rates can go together, and why that is not a law: the effect depended on spare capacity and on fixed costs already in rates. Regulators and data center developers can use the test Golin sets, whether a new load may bring solutions other than network upgrades and new plants. Golin advises utilities, suppliers and developers, and Shah is an investor who works with demand flexibility companies, so both have a stake in the solutions they favor.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "utilities-finance",
+    "demand-load-growth",
+    "regulation-institutions",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Caroline Golin",
+      "role": "CEO; guest co-host and former global head of energy market development at Google",
+      "org": "Envision Energy Advisors"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:06:21",
+      "title": "What the Berkeley Lab study found",
+      "summary": "Gas volatility, wires costs and weather hardening lead the list; renewables and data centers do not."
+    },
+    {
+      "at": "00:07:26",
+      "title": "A ten-year-old story",
+      "summary": "Flat load and aging systems pushed utilities into grid modernization cases that few intervenors could contest."
+    },
+    {
+      "at": "00:12:15",
+      "title": "Technology that utilities did not adopt",
+      "summary": "Shah argues that familiar equipment was overbought while cheaper options were tested without end."
+    },
+    {
+      "at": "00:16:39",
+      "title": "Why distribution spending is opaque",
+      "summary": "Weak models, thin expertise and overloaded regulators make prudence review hard."
+    },
+    {
+      "at": "00:23:18",
+      "title": "Ownership and incentives",
+      "summary": "The speakers disagree on whether investor ownership is the problem."
+    },
+    {
+      "at": "00:28:13",
+      "title": "Mandates against market renewables",
+      "summary": "Integration and balancing costs explain why mandated renewables raised rates slightly."
+    },
+    {
+      "at": "00:33:32",
+      "title": "How large loads diluted costs",
+      "summary": "Grid costs are spread over all classes, so more sales lower the residential share."
+    },
+    {
+      "at": "00:44:56",
+      "title": "The next five years",
+      "summary": "The outcome depends on which solutions large loads may bring when they connect."
+    },
+    {
+      "at": "00:51:19",
+      "title": "The DOE large load proposal",
+      "summary": "Fast interconnection for flexible loads draws support, with doubts about process and scope."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Lacey reports from the Berkeley Lab study that US generation costs are down 35% since 2005 while transmission costs have tripled and distribution costs have more than doubled.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:07:26",
+      "quote": "generation costs are actually down 35% since 2005. But transmission costs have tripled, distribution costs have more than doubled",
+      "concepts": [
+        "Average Retail Price",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says utility grid modernization spending took off when load went flat, because an aging system needed work and utilities had no other way to spend capital and earn a return.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:07:26",
+      "quote": "we have no way to spend capital anymore therefore we have no way to earn a return",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Multi-billion dollar grid modernization cases were approved for small reliability gains because intervenors had no framework to assess or contest them, and the costs then went into rate base.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:09:12",
+      "quote": "the interveners across the country didn't have a framework for how to how to assess this and push back on it",
+      "concepts": [
+        "Rate Base",
+        "Prudence Review",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators judge generation by whether it meets load and peak demand, and wires by safety and reliability scores. Golin says treating the two separately leads to overinvestment and poor delivery.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:13:48",
+      "quote": "the regulators are using two different yard sticks to measure investment",
+      "concepts": [
+        "Distribution Reliability",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says net metering stops being neutral as it grows: the cost effect becomes uncertain above about 1% penetration and turns into a cost for neighbors above about 5%, unless systems include batteries that the utility dispatches. He cites studies without naming them.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:13:48",
+      "quote": "beyond 5% penetration, then you are like most certainly costing your neighbors money",
+      "concepts": [
+        "Net Energy Metering",
+        "Cost Shifting",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin argues that opaque distribution spending comes less from concealment than from utilities not knowing how to run the scenario analysis, and says the vast majority do not even know where all the homes on their system are.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:18:41",
+      "quote": "I think it's a product of the utilities not actually knowing what the scenario analysis should be",
+      "concepts": [
+        "Prudence Review"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says regulators lack the staff to review every project a utility files, so they examine one or two closely and in effect preapprove the rest.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:20:18",
+      "quote": "let me just take two of these projects and like and take a deep look at two of them because I can't get to all 50",
+      "concepts": [
+        "Prudence Review",
+        "Regulatory Compact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Market-based renewables lowered US electricity prices while renewables built under state mandates raised them slightly, according to the Berkeley Lab study as Lacey summarizes it.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:28:13",
+      "quote": "market-based renewables lowered prices while renewables built under state renewable energy mandates raised them slightly",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah's example of mandate cost is Colorado: wind at $17/MWh came with about $3 billion of transmission upgrades in Xcel's rate base, which he thinks a market process would have avoided with batteries at the wind sites.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:28:13",
+      "quote": "they had to rate base $3 billion worth of transmission upgrades for that wind power",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Rate Base",
+        "Co-Located Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Large loads lowered household rates because grid modernization and hardening costs are shared by all customer classes: more sales means a larger denominator, and states without new load spread the same costs over fewer kilowatt-hours.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:34:40",
+      "quote": "The smaller denominator means increased costs at the residential level and at the commercial level",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Load Growth",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Golin says Dominion's roughly $6 billion grid modernization package and a 100% renewable energy standard hit bills at about the time data center load surged, which held down the cost for the average residential customer. She flags her dates as unchecked.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:34:40",
+      "quote": "that data center growth actually kept the cost of both of those packages down for the average residential customer",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says US grid assets are used at around 50% most of the time and the system reaches its peak in only 3% to 4% of the year, so load that flexes in those hours can spread costs without forcing upgrades.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:40:44",
+      "quote": "it's only like the 3 to 4% of the year that we're actually hitting a peak",
+      "concepts": [
+        "Load Flexibility",
+        "Grid Utilization Metric",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers resisted flexibility partly because of precedent: Golin says states had for years discouraged industrial demand response, even mandating opt-outs, so data centers asked to be treated like any other economic development customer.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:42:46",
+      "quote": "for years in this in this country, we have disincentivized demand response and flexibility at the industrial level",
+      "concepts": [
+        "Demand Response",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Golin says data centers will raise rates if they may connect only through traditional network upgrades and new power plants, and need not if storage, virtual power plants, efficiency and dynamic line ratings are allowed. She is not confident the second path will be taken.",
+      "kind": "forecast",
+      "speaker": "Caroline Golin",
+      "at": "00:44:56",
+      "quote": "through building new power plants, then they will raise rates",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Large Load Interconnection",
+        "Virtual Power Plant",
+        "Dynamic Line Rating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities are paid to deploy capital, not to deliver electrons quickly, so low-cost options that connect a load sooner go against their incentives.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:46:25",
+      "quote": "We incentivize capital deployment. We don't incentivize electronic",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy Secretary Chris Wright asked FERC in October 2025 to speed up large load interconnection, with priority treatment for loads that agree to be curtailable. Critics cited by Lacey fear weaker reliability and costs shifted to other customers.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:19",
+      "quote": "these large loads that agree to be flexible, curtailable, could get priority treatment",
+      "concepts": [
+        "Large Load Interconnection",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Golin says the DOE proposal makes data centers pay 100% of network upgrades but does not ask whether the upgrade is the best option, and that without state incentives for utilities the result will be gridlock.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:54:36",
+      "quote": "the data centers are supposed to pay for 100% of the network upgrade in a traditional approach",
+      "concepts": [
+        "Network Upgrade",
+        "Large Load Interconnection",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Change in US generation costs since 2005, per the Berkeley Lab study",
+      "value": "-35",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:07:26"
+    },
+    {
+      "metric": "US transmission costs relative to 2005",
+      "value": "tripled",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:07:26"
+    },
+    {
+      "metric": "Share of wholesale-market renewables deployed by corporate buyers, as stated by Golin",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "00:09:12"
+    },
+    {
+      "metric": "Dominion grid modernization case in Virginia",
+      "value": "6",
+      "unit": "$ billion",
+      "as_of": null,
+      "region": "Virginia",
+      "speaker": "Caroline Golin",
+      "at": "00:10:46"
+    },
+    {
+      "metric": "California households with net metering",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Jigar Shah",
+      "at": "00:15:35"
+    },
+    {
+      "metric": "Price of imported wind power in the Colorado example",
+      "value": "17",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": "Colorado",
+      "speaker": "Jigar Shah",
+      "at": "00:28:13"
+    },
+    {
+      "metric": "Typical use of existing grid assets, as stated by Shah",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:40:44"
+    },
+    {
+      "metric": "Large load interconnection requests per utility about seven years earlier",
+      "value": "5 to 10",
+      "unit": "requests/year",
+      "as_of": "2018",
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "00:43:48"
+    },
+    {
+      "metric": "Wait for a large load that brings no solutions of its own",
+      "value": "10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "00:48:17"
+    },
+    {
+      "metric": "Review window in the DOE large load proposal",
+      "value": "60",
+      "unit": "days",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Numerator and denominator of rates",
+      "explanation": "A rate is fixed grid cost over kilowatt-hours sold. New load lowers it only while the added sales outgrow the added cost. Ask what each new customer does to both numbers before saying load growth raises or lowers bills.",
+      "speaker": "Caroline Golin",
+      "at": "00:34:40"
+    },
+    {
+      "name": "Widen the aperture",
+      "explanation": "Judge an interconnection rule by the range of solutions it accepts. If only network upgrades and new plants count, cost follows; if storage, efficiency, line ratings and distribution flexibility count, the same load may be served for less.",
+      "speaker": "Caroline Golin",
+      "at": "00:44:56"
+    },
+    {
+      "name": "Not waste, but the wrong target",
+      "explanation": "Most items in a utility plan, such as tree trimming or undergrounding, are useful alone. The better question is what grid they add up to, not whether each line is good or bad.",
+      "speaker": "Caroline Golin",
+      "at": "00:26:59"
+    },
+    {
+      "name": "Regulate the outcome, not the fuel",
+      "explanation": "Shah proposes a state law that sets an asset utilization target and requires a plan to reach it, instead of bans on technologies. The regulator then has one measure to hold the utility to.",
+      "speaker": "Jigar Shah",
+      "at": "00:58:06"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "FERC will move from the first comment round on the DOE large load proposal, due in mid-November 2025, to a notice of proposed rulemaking.",
+      "speaker": "Jigar Shah",
+      "at": "00:56:04",
+      "quote": "it's due by November 15th and then we're going to go into a noper for sure",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether investor ownership is the root problem",
+      "position": "She has not seen many municipal utilities do much better, though she puts that down to risk aversion.",
+      "against": "Jigar Shah, who argues that for-profit utilities cannot do the job and that a municipal type of utility is needed",
+      "speaker": "Caroline Golin",
+      "at": "00:24:18"
+    },
+    {
+      "topic": "What raised electricity prices",
+      "position": "Infrastructure replacement, extreme weather and gas volatility did, not renewable mandates or data centers.",
+      "against": "Politicians and pundits who blame renewable mandates or data centers",
+      "speaker": "Stephen Lacey",
+      "at": "00:01:21"
+    },
+    {
+      "topic": "Utility attitudes to change",
+      "position": "Some utilities see that their protected position can be taken away and would change if financial markets and regulators accepted a new model.",
+      "against": "Jigar Shah, who says utilities like the situation and want no regulation or innovation",
+      "speaker": "Caroline Golin",
+      "at": "00:22:19"
+    },
+    {
+      "topic": "Whether the DOE proposal is a war on utilities",
+      "position": "It can be a license for vertically integrated utilities to manage a load queue and decide where data centers connect.",
+      "against": "Jigar Shah, who welcomes the proposal as the administration going to war with the utility sector",
+      "speaker": "Caroline Golin",
+      "at": "01:00:08"
+    }
+  ],
+  "concepts": [
+    "Average Retail Price",
+    "Energy Affordability",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Prudence Review",
+    "Distribution Reliability",
+    "Net Energy Metering",
+    "Cost Shifting",
+    "Behind-the-Meter Storage",
+    "Regulatory Compact",
+    "Renewable Portfolio Standard",
+    "Co-Located Storage",
+    "Large Load Rate Impact",
+    "Load Growth",
+    "Data Center",
+    "Load Flexibility",
+    "Grid Utilization Metric",
+    "Load Factor",
+    "Demand Response",
+    "Flexible Data Center",
+    "Large Load Interconnection",
+    "Virtual Power Plant",
+    "Dynamic Line Rating",
+    "Speed to Power",
+    "Network Upgrade",
+    "Performance-Based Regulation"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Lawrence Berkeley National Laboratory study of what drove US electricity prices",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:06:21"
+    },
+    {
+      "kind": "report",
+      "title": "Virtual Power Plants liftoff report",
+      "author": "US Department of Energy",
+      "at": "00:49:18"
+    },
+    {
+      "kind": "report",
+      "title": "Grid modernization liftoff report",
+      "author": "US Department of Energy",
+      "at": "00:49:18"
+    }
+  ],
+  "open_questions": [
+    "Does the rate relief from load growth hold once new load needs new plants and transmission rather than spare capacity?",
+    "Lacey gives the load growth effect on national rates since 2019, but the transcript garbles the figure. What does the report state?",
+    "What framework would let intervenors test distribution spending circuit by circuit?",
+    "Which basis point incentives would make a utility prefer cheaper, faster options to network upgrades?",
+    "How would an asset utilization target be measured, and could it weaken reliability margins?"
+  ]
+}

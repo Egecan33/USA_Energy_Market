@@ -1,0 +1,629 @@
+{
+  "episode_id": "catalyst-2026-07-30-the-commercial-battery-comeback",
+  "one_liner": "Voltus's Tim Hade argues commercial batteries are becoming worth buying as capacity value rises, hardware gets about a third cheaper and AI cuts deal costs, but serving data centers depends on aggregating many small sites.",
+  "summary": "Shayle Kann opens with a pattern: commercial and industrial (C&I) solar lost to residential and utility scale, and storage has so far repeated it. Tim Hade, who co-founded Brightfield and sold it to the aggregator Voltus, says roughly 90% of the storage added in five years is utility scale and 10% residential, so C&I is close to nothing. His diagnosis is economics. Commercial customers run a cost-benefit test, and early projects by firms such as Stem worked only in edge cases with heavy state subsidies. He sets a rule of thumb: a 5% cut in net electricity spend starts a conversation and 10% makes a good project. On revenue he names four streams: time-of-use arbitrage, demand charge management, ancillary services and capacity. The last has changed most, because PJM prices rose about elevenfold and hyperscalers can now sign bilateral capacity deals outside the auction cap. Kann counters that batteries have already flattened arbitrage in ERCOT. Hade agrees that owners there are not rewarded for the value they give the grid and calls it a market design problem. On cost, the investment tax credit survived the 2025 budget law and system hardware fell about 30% in 18 months, though few products exist between 100 kW and 1 MW. Half of an illustrative $800/kWh project is soft cost. Hade says AI agents have cut his transaction costs from $200 to between $25 and $50 per kWh, and he expects installation costs to halve in five years. Kann's last challenge is scale: one data center needs hundreds of megawatts, about the size of today's whole C&I fleet. Hade's answer is aggregation, and he admits it remains the open question. Kann discloses that his firm co-led Brightfield's seed round.",
+  "why_it_matters": "It gives a usable cost and revenue stack for mid-size customer-sited batteries, a segment that rarely gets its own numbers, and it ties the case to hyperscalers paying for capacity bilaterally in PJM. The figures come from someone who sells these projects and works for the aggregator that would bundle them, and the interviewer's firm was an investor, so treat them as a seller's case to test against real quotes.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "demand-load-growth",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Tim Hade",
+      "role": "Senior vice president at Voltus; co-founder and former CEO of Brightfield, which Voltus acquired",
+      "org": "Voltus"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "The missing middle",
+      "summary": "Kann compares C&I storage with C&I solar, which led the US market in the mid-2000s and then stalled, and discloses his firm's investment in Brightfield."
+    },
+    {
+      "at": "00:02:07",
+      "title": "Why C&I storage never took off",
+      "summary": "Commercial customers buy on economics alone, and savings rarely justified the effort outside subsidized states such as California."
+    },
+    {
+      "at": "00:06:45",
+      "title": "What a customer needs to see",
+      "summary": "Simpler contracts and standard financing cut the time burden; 5% off net electricity spend opens a conversation and more than 10% is a strong project."
+    },
+    {
+      "at": "00:10:00",
+      "title": "Four revenue streams",
+      "summary": "Time-of-use arbitrage, demand charge management, ancillary services and capacity, with capacity the one that changed most."
+    },
+    {
+      "at": "00:16:19",
+      "title": "The saturation counterargument",
+      "summary": "ERCOT batteries have held prices down, so owners help the grid without being paid much for it."
+    },
+    {
+      "at": "00:19:33",
+      "title": "Tax credits and hardware costs",
+      "summary": "The storage tax credit survived the 2025 law and hardware fell 30% to 40%, but products between 100 kW and 1 MW are scarce."
+    },
+    {
+      "at": "00:24:48",
+      "title": "Why C&I could grow fastest",
+      "summary": "Queue waits of four to nine years block new utility-scale batteries; Kann replies that the queue is long because many projects are already in it."
+    },
+    {
+      "at": "00:26:51",
+      "title": "Soft costs, AI and customer acquisition",
+      "summary": "Hade splits an $800/kWh project into its parts and explains how agents, repetition and a clearer offer shrink the soft half."
+    },
+    {
+      "at": "00:34:16",
+      "title": "Bring your own capacity and scale",
+      "summary": "Hyperscalers think in gigawatts, so single-site batteries matter to them only when an aggregator bundles and accredits them."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US grid storage grew from under 2 GW going into 2020 to about 40 GW by 2025, and Hade puts the split at roughly 90% utility scale and 10% residential, which leaves almost nothing for commercial and industrial sites.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:02:07",
+      "quote": "something like 90% of it is utility scale and 10% is residential",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential storage found a market before commercial storage because many homeowners do not buy batteries on economics alone, while commercial customers adopt mainly on economics.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:03:22",
+      "quote": "a lot of Resi storage isn't a purely economic decision",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Between about 2015 and 2020 commercial storage was an edge case: most projects sat in states with heavy storage subsidies, led by California, or in special programs such as the one Southern California Edison ran after the Aliso Canyon gas leak.",
+      "kind": "fact",
+      "speaker": "Tim Hade",
+      "at": "00:05:42",
+      "quote": "in states that had pretty heavy state level subsidies to incentivize the deployment of storage",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hade's rule of thumb for selling a commercial battery is that a 5% cut in the customer's net electricity spend is worth a conversation, and a cut above 10% is probably a very good project.",
+      "kind": "opinion",
+      "speaker": "Tim Hade",
+      "at": "00:07:55",
+      "quote": "if you can reduce the customer's uh net electricity spend by five percent, uh, it's worth having a conversation",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rising retail rates do not by themselves help a customer-sited battery. They help behind-the-meter generation; storage gains only if the rate structure widens the gap between cheap and expensive hours or raises demand charges.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:10:00",
+      "quote": "You could have rising rates and then no better economic value proposition for storage",
+      "concepts": [
+        "Rate Design",
+        "Time-of-Use Rate",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A customer-sited battery earns from four streams: time-of-use arbitrage, demand charge management, ancillary services and capacity. The mix varies by utility, state and region.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:10:00",
+      "quote": "if you think about the distributed storage value stack on the revenue side, there's really four components to it",
+      "concepts": [
+        "Revenue Stacking",
+        "Energy Arbitrage",
+        "Ancillary Service",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hade says the demand charge part of many commercial electricity bills has grown faster than the energy part, which has made demand charge management with batteries more valuable over the last decade.",
+      "kind": "fact",
+      "speaker": "Tim Hade",
+      "at": "00:11:07",
+      "quote": "the demand charge component of a lot of people's electricity bills has outpaced energy",
+      "concepts": [
+        "Retail Demand Charge",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity is the revenue stream that changed most for commercial batteries in the 18 months to mid-2026, because hyperscalers can sign bilateral contracts to get capacity deployed on the grid faster.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:12:08",
+      "quote": "hyperscalers have the ability to execute bilateral contracts to get capacity deployed on the grid faster",
+      "concepts": [
+        "Bilateral Capacity Contract",
+        "Bring Your Own Capacity",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade says recent PJM capacity auctions hit the price cap without clearing the capacity needed. Bilateral deals sit outside that cap, so hyperscalers can pay what they judge reasonable.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:15:17",
+      "quote": "they don't have exposure to that cap. So they can kind of pay whatever price they deem reasonable to pay",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Bilateral Capacity Contract",
+        "Bring Your Own Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Added storage erodes its own arbitrage value: Kann says a recent hot day set an ERCOT net load record with 10 GW of batteries discharging, and prices never passed $250/MWh.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:16:19",
+      "quote": "we had 10 gigawatts of batteries dispatched. And so prices never got above 250 bucks a megawatt-hour",
+      "concepts": [
+        "Battery Cannibalization",
+        "Energy Arbitrage",
+        "Net Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade sees a market design problem in ERCOT: many experts credit solar and storage with saving the grid, yet a lot of the people who installed those batteries are not being rewarded for the investment.",
+      "kind": "opinion",
+      "speaker": "Tim Hade",
+      "at": "00:17:24",
+      "quote": "a lot of people who have installed batteries in ERCOT, which have saved the grid, are not being economically rewarded for those investments",
+      "concepts": [
+        "Price Formation",
+        "Battery Cannibalization",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The storage investment tax credit survived the July 2025 budget law: a 30% base, plus 10 points for domestic content and 10 for an energy community. Hade says a lot of new storage qualifies for the full 50%.",
+      "kind": "fact",
+      "speaker": "Tim Hade",
+      "at": "00:20:33",
+      "quote": "a lot of storage being deployed in the US today is eligible for a 50% investment tax credit",
+      "concepts": [
+        "Investment Tax Credit",
+        "Domestic Content Bonus",
+        "Energy Community Bonus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hade estimates that battery costs fell about 40% at the pack level and about 30% at the system level in the 18 months to mid-2026, depending on whose analysis is used.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:20:33",
+      "quote": "battery costs are down like 40%, depending on sort of what analysis you look at. And at the system level, maybe like 30%",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery products are plentiful above 1 MW, where utility-scale blocks fit, and below 100 kW, where home units can be stacked. The gap lies between 100 kW and 1 MW, which is where most commercial sites fall.",
+      "kind": "fact",
+      "speaker": "Tim Hade",
+      "at": "00:23:44",
+      "quote": "The gap is sort of between 100 kilowatts and a megawatt",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hade puts the average queue wait for a new utility-scale battery at about six years in PJM, maybe nine in CAISO and maybe four in ERCOT, which would push near-term battery demand toward residential and commercial sites.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:24:48",
+      "quote": "on average, you're waiting about six years right now",
+      "concepts": [
+        "Interconnection Queue",
+        "Standalone Storage",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Long interconnection queues do not mean utility-scale storage will stall: a new project waits because so many storage projects are already ahead of it, and Kann expects much of that to come online.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:25:48",
+      "quote": "the reason for that is because there are so many storage projects in front of you in the queue",
+      "concepts": [
+        "Interconnection Queue",
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Hade's illustrative $800/kWh commercial battery project, hardware is $300 to $400, software about $100, installation about $200 and transaction costs about $200, so soft cost is about half the total.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:27:52",
+      "quote": "About $200 a kilowatt-hour of that is installation costs, and about $200 a kilowatt-hour of that is what I generally call transaction cost",
+      "concepts": [
+        "Soft Costs",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade says his company now spends $25 to $50 per kWh on transaction work that used to cost $200, by training AI agents on repetitive tasks such as financial modeling, contract drafting and interconnection filings.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:28:53",
+      "quote": "we're currently doing for $25 to $50 a kilowatt-hour",
+      "concepts": [
+        "Soft Costs"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Commercial battery installation is expensive partly because the market is thin: a customer pays an average electrician both to learn the job and to do it, so repetition should lower the cost.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:29:56",
+      "quote": "You're paying for them to learn how to install a commercial and industrial battery, and you're paying for them to install",
+      "concepts": [
+        "Learning Rate",
+        "Soft Costs"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customer acquisition cost depends on how hard the product is to sell. When Hade closed about 1 in 20 prospects, the signed project carried the cost of the other 19 trips; at a hit rate of maybe 30% that cost falls sharply.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:33:09",
+      "quote": "customer acquisition costs are essentially a proxy for how hard it is to sell the thing that you're trying to sell",
+      "concepts": [
+        "Soft Costs"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "To matter to a data center, commercial storage must reach hundreds of megawatts, which Kann says is already the size of the entire existing commercial storage portfolio, and it must do so quickly and in one area.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:35:17",
+      "quote": "you're already the size of the existing entire portfolio of CNI storage",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Virtual Power Plant",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One 1 MW commercial battery means nothing to a hyperscaler, but a thousand of them, aggregated and accredited as capacity, can matter a lot. Hade, whose employer sells that aggregation, calls doing it enormously complex.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:36:18",
+      "quote": "a thousand one megawatt CNI sites matters a lot to a hyperscaler",
+      "concepts": [
+        "DER Aggregation",
+        "Virtual Power Plant",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Total storage on the US grid going into 2020",
+      "value": "less than 2",
+      "unit": "GW",
+      "as_of": "2020",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:02:07"
+    },
+    {
+      "metric": "Total storage on the US grid in 2025",
+      "value": "about 40",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:02:07"
+    },
+    {
+      "metric": "Net electricity bill saving that makes a commercial battery a really good project",
+      "value": "more than 10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:09:00"
+    },
+    {
+      "metric": "Rise in PJM capacity prices over 36 months, as stated",
+      "value": "11",
+      "unit": "times",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Tim Hade",
+      "at": "00:14:14"
+    },
+    {
+      "metric": "ERCOT battery discharge on a record net load day",
+      "value": "10",
+      "unit": "GW",
+      "as_of": "2026-07",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:16:19"
+    },
+    {
+      "metric": "Price level ERCOT did not exceed on that day",
+      "value": "250",
+      "unit": "$/MWh",
+      "as_of": "2026-07",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:16:19"
+    },
+    {
+      "metric": "Fall in battery pack cost over 18 months",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:20:33"
+    },
+    {
+      "metric": "Fall in battery system hardware cost over 18 months",
+      "value": "about 30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:20:33"
+    },
+    {
+      "metric": "Average queue wait for a new utility-scale battery in PJM",
+      "value": "about 6",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Tim Hade",
+      "at": "00:24:48"
+    },
+    {
+      "metric": "Queue wait for a new utility-scale battery in CAISO",
+      "value": "maybe 9",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "CAISO",
+      "speaker": "Tim Hade",
+      "at": "00:24:48"
+    },
+    {
+      "metric": "Queue wait for a new utility-scale battery in ERCOT",
+      "value": "maybe 4",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Tim Hade",
+      "at": "00:25:48"
+    },
+    {
+      "metric": "Average commercial battery project cost, illustrative",
+      "value": "800",
+      "unit": "$/kWh",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Tim Hade",
+      "at": "00:27:52"
+    },
+    {
+      "metric": "Transaction cost per project at Hade's company, down from 200",
+      "value": "25 to 50",
+      "unit": "$/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:28:53"
+    },
+    {
+      "metric": "Hade's sales hit rate ten years ago",
+      "value": "probably about 5",
+      "unit": "percent",
+      "as_of": "2016",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:33:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Vitamin versus painkiller",
+      "explanation": "Customers put off a purchase that is merely good for them and hurry to buy one that stops a pain. Hade says rising electric rates moved bill savings from the first group to the second for many commercial customers.",
+      "speaker": "Tim Hade",
+      "at": "00:09:00"
+    },
+    {
+      "name": "Acquisition cost as a proxy for how hard the sale is",
+      "explanation": "Each signed deal pays for every failed pitch before it. If a better offer lifts the hit rate from about 1 in 20 to about 1 in 3, acquisition cost per signed deal falls.",
+      "speaker": "Tim Hade",
+      "at": "00:33:09"
+    },
+    {
+      "name": "The missing middle carries large-project complexity on a small base",
+      "explanation": "Permitting, design and contracting for a mid-size project are of similar complexity to a utility-scale one but are spread over far fewer units, so soft cost per kWh decides whether the segment exists.",
+      "speaker": "Shayle Kann",
+      "at": "00:26:51"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Commercial and industrial storage will be the fastest growing segment of the US battery market by growth rate, not by total megawatts, over the next three to five years.",
+      "speaker": "Tim Hade",
+      "at": "00:24:48",
+      "quote": "CNI over the next three to five years is gonna be the fastest growing sector of the market",
+      "deadline": "2031"
+    },
+    {
+      "text": "Average transaction cost for commercial batteries will fall about 90% over three years, from about $200 to maybe $20 per kWh, mainly because of AI tools.",
+      "speaker": "Tim Hade",
+      "at": "00:30:59",
+      "quote": "over the next three years, the transaction cost bucket will go from an average of about $200 a kilowatt-hour to maybe $20 a kilowatt-hour",
+      "deadline": "2029"
+    },
+    {
+      "text": "Installation cost for commercial batteries will probably halve over five years, from about $200 to about $100 per kWh.",
+      "speaker": "Tim Hade",
+      "at": "00:30:59",
+      "quote": "So going from $200 a kilowatt-hour to $100 a kilowatt-hour",
+      "deadline": "2031"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether long queues hand the market to commercial storage",
+      "position": "The queue is long because it is already full of storage, so a lot of utility-scale capacity will still come online.",
+      "against": "Tim Hade's argument that waits of four to nine years leave residential and commercial sites as the way to add batteries quickly",
+      "speaker": "Shayle Kann",
+      "at": "00:25:48"
+    },
+    {
+      "topic": "Whether storage revenue only goes up",
+      "position": "In markets with a lot of storage, arbitrage value has been flat or falling because of the batteries themselves.",
+      "against": "Tim Hade's statement that the four value streams together are going up and to the right",
+      "speaker": "Shayle Kann",
+      "at": "00:16:19"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Behind-the-Meter Storage",
+    "Revenue Stacking",
+    "Time-of-Use Rate",
+    "Energy Arbitrage",
+    "Retail Demand Charge",
+    "Ancillary Service",
+    "Capacity Market",
+    "Bilateral Capacity Contract",
+    "Bring Your Own Capacity",
+    "PJM Capacity Price Collar",
+    "Battery Cannibalization",
+    "Investment Tax Credit",
+    "Domestic Content Bonus",
+    "Energy Community Bonus",
+    "Soft Costs",
+    "Interconnection Queue",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Hyperscale Data Center",
+    "Speed to Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a large new load, usually a data center, secures the capacity to match its demand itself, for example through a bilateral contract with an aggregator of customer batteries, instead of relying on the capacity auction.",
+      "aliases": [
+        "BYOC",
+        "bring your own capacity"
+      ]
+    },
+    {
+      "name": "Soft Costs",
+      "definition": "Project costs other than equipment, such as customer acquisition, permitting, interconnection filings, contracting, financing and installation labor, which weigh most on small and mid-sized projects.",
+      "aliases": [
+        "soft cost",
+        "transaction cost"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Voltus",
+      "kind": "company"
+    },
+    {
+      "name": "Brightfield",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Stem",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Tim Hade",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Dana Guernsey",
+      "kind": "person"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How does an aggregator get hundreds of small batteries accredited as capacity that counts toward a data center's obligation?",
+    "Can commercial storage reach hundreds of megawatts in one metro area fast enough to matter to a hyperscaler?",
+    "What market rules would pay storage owners for the savings and reliability they give a grid such as ERCOT?",
+    "Hade's own parts ($400 hardware and software, $100 installation, $20 transaction) add to $520 per kWh, not the $510 he states. Which input did he have in mind?",
+    "Will more manufacturers build products between 100 kW and 1 MW before the market proves itself?"
+  ]
+}

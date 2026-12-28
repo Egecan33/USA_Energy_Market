@@ -1,0 +1,411 @@
+{
+  "episode_id": "catalyst-2024-12-02-frontier-forum-why-utilities-should-go",
+  "one_liner": "In a sponsored talk, Arizona Public Service and its vendor EnergyHub say a virtual power plant of nearly 200 MW, mostly thermostats, won over grid operators once it was large enough to see and performed through a record-hot summer.",
+  "summary": "This is a partner episode made with EnergyHub, which sells the platform that Arizona Public Service uses, and both guests have a stake in the program they describe. Kerri Carnes of APS and EnergyHub co-founder Seth Frader-Thompson talk with Stephen Lacey about how a virtual power plant earned trust inside a utility. Planners are conservative by duty, Carnes says, and 20 MW looks like noise to an operations team. What changed was scale and an extreme summer during the pandemic, when the program was called several times and worked as expected. It is now near 200 MW; thermostats delivered 163 MW of that in summer 2024, with commercial demand response, behavioral programs and some batteries making up the rest. Water heaters were tried and shut down over communication problems. APS counts avoided real-time purchases, plant starts and fuel as savings for all customers. Frader-Thompson says data can take a new executive only so far, and that they have to use the resource before they plan on it. He cites tens of thousands of events with reliability above 99.9%, a vendor figure. Close to 10% of APS customers take part, which he puts at two to three times the national average. Combining thermostats, batteries and EVs can stretch events from three or four hours to eight. For large loads, he suggests a VPP could cover the 20 to 100 hours a year when a utility cannot promise firm power. Carnes stresses that a VPP is not a combined-cycle plant, because customers are on the other end and must want to stay. Both see diverse devices and AI dispatch as next, and Frader-Thompson says the main barrier is utility culture.",
+  "why_it_matters": "It describes how a utility came to treat customer devices as a planning resource, and which step mattered: operators had to see it work at a visible size. The speakers are the program owner and its vendor, and nobody on the panel tests the reliability or savings claims, so those figures need an independent source before use.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Kerri Carnes",
+      "role": "Director of customer-to-grid solutions",
+      "org": "Arizona Public Service"
+    },
+    {
+      "name": "Seth Frader-Thompson",
+      "role": "Co-founder and president",
+      "org": "EnergyHub"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "From a few megawatts to a real resource",
+      "summary": "APS began with thermostats and grew the program as summer peaks rose."
+    },
+    {
+      "at": "00:04:13",
+      "title": "What built trust",
+      "summary": "Scale and repeated performance in an extreme summer convinced operators; data alone does not convince new planners."
+    },
+    {
+      "at": "00:07:30",
+      "title": "What is in the virtual power plant",
+      "summary": "Thermostats dominate, water heaters failed on communications, and mixed devices allow longer events."
+    },
+    {
+      "at": "00:10:39",
+      "title": "Keeping customers enrolled",
+      "summary": "Bill credits help, but program design has to follow customer feedback because participation can end."
+    },
+    {
+      "at": "00:11:50",
+      "title": "Batteries and electric vehicles",
+      "summary": "APS wants to understand each technology before scaling; the vendor sees value in stacking uses."
+    },
+    {
+      "at": "00:15:02",
+      "title": "Load growth and firm service",
+      "summary": "A VPP could fill the limited hours when a utility cannot offer firm power to a data center."
+    },
+    {
+      "at": "00:20:17",
+      "title": "What comes next",
+      "summary": "More device types, AI dispatch that respects customer comfort, and a utility culture that tolerates iteration."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Arizona Public Service's virtual power plant was nearing 200 MW in late 2024, with thermostats providing 163 MW in summer 2024 and the rest from commercial demand response, home batteries and behavioral programs.",
+      "kind": "number",
+      "speaker": "Kerri Carnes",
+      "at": "00:07:30",
+      "quote": "this summer we achieved 163 megawatts with the thermostats",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response",
+        "Direct Load Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid operators ignored APS's customer program at 20 MW because it looked like noise; trust came when it grew large enough for them to see the system respond.",
+      "kind": "mechanism",
+      "speaker": "Kerri Carnes",
+      "at": "00:02:10",
+      "quote": "20 megawatts, that feels like noise to them",
+      "concepts": [
+        "Virtual Power Plant",
+        "Operating Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An extreme summer during the pandemic settled the question inside APS: the virtual power plant was called several times and performed as expected, so the utility began to treat it as a dependable asset.",
+      "kind": "fact",
+      "speaker": "Kerri Carnes",
+      "at": "00:04:13",
+      "quote": "We had to call on it several times that summer, and it functioned exactly in the way that we expected it to",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "APS counts its virtual power plant as an affordability tool because calling it avoided expensive real-time market purchases, a conventional plant start and fuel.",
+      "kind": "mechanism",
+      "speaker": "Kerri Carnes",
+      "at": "00:05:21",
+      "quote": "We didn't have to go to the market and buy expensive power in the real-time market",
+      "concepts": [
+        "Virtual Power Plant",
+        "Avoided Cost",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EnergyHub's president says data from tens of thousands of events shows a virtual power plant is more than 99.9% reliable, yet an executive at a ten-year client asked whether to derate the resource by 50% or 90%.",
+      "kind": "number",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:06:27",
+      "quote": "tens of thousands of events showing that this thing is 99.9 plus percent reliable",
+      "concepts": [
+        "Virtual Power Plant",
+        "Capacity Accreditation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Frader-Thompson says close to 10% of APS customers take part in its virtual power plant programs, about two to three times what EnergyHub sees as a national average.",
+      "kind": "number",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:09:34",
+      "quote": "closing in on 10% of their customers participating in these VPP programs",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mixing device types lets a virtual power plant do more than any one device class: with thermostats, batteries and EVs, three- or four-hour events can become eight-hour events.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:08:30",
+      "quote": "instead of a three or four-hour event, you can now do an eight-hour event",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource",
+        "Duration Requirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "APS removed water heaters from its virtual power plant because of communication problems with the devices, and would bring them back if communication protocols improve.",
+      "kind": "fact",
+      "speaker": "Kerri Carnes",
+      "at": "00:07:30",
+      "quote": "we had some communications challenges with with those assets, so we actually shut that down",
+      "concepts": [
+        "Virtual Power Plant",
+        "Direct Load Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A virtual power plant is not the same as starting a combined-cycle unit, Carnes says, because customers are on the other end; the burden differs by device, so APS wants to understand each one before scaling it.",
+      "kind": "opinion",
+      "speaker": "Kerri Carnes",
+      "at": "00:12:53",
+      "quote": "When we call on the virtual power plant, there are customers on the other end of that",
+      "concepts": [
+        "Virtual Power Plant",
+        "Customer-Initiated Load Reduction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If a utility cannot offer a data center firm power in, say, 20 to 100 hours a year, a virtual power plant could supply the flexibility to cover those hours, provided planners trust it enough to count it.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:17:12",
+      "quote": "we'll cover that 20 hours, 100 hours with load flexibility, the VPPs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility",
+        "Data Center",
+        "Effective Spare Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Planners who model only the worst case and assume that load cannot be controlled will never plan on a virtual power plant, so experience has to come before planning credit.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:17:12",
+      "quote": "always assuming that that you that load is completely uncontrolled, you're never going to conclude you can plan to have it",
+      "concepts": [
+        "Virtual Power Plant",
+        "Integrated Resource Plan",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EVs give a virtual power plant little during the late-afternoon summer peak because few are plugged in then, but offer much flexibility overnight, and school buses may be available in the afternoon.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:15:02",
+      "quote": "you don't have a lot of EVs plugged in during the traditional sort of summer late afternoon peak",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After decades of energy efficiency gains, many utility planning teams have lost practice in planning for load growth, utilities tell EnergyHub.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:19:16",
+      "quote": "a lot of planning teams have not been focused on planning for load growth",
+      "concepts": [
+        "Load Growth",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Frader-Thompson says the innovation that matters most for virtual power plants is cultural: the utilities that succeed iterate quickly and shut down what fails, a habit utilities have historically not been rewarded for.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:23:43",
+      "quote": "They've all gotten good at iteration",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "APS virtual power plant capacity",
+      "value": "nearing 200",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Arizona",
+      "speaker": "Kerri Carnes",
+      "at": "00:07:30"
+    },
+    {
+      "metric": "Capacity delivered by thermostats, summer 2024",
+      "value": "163",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Arizona",
+      "speaker": "Kerri Carnes",
+      "at": "00:07:30"
+    },
+    {
+      "metric": "Reliability of virtual power plants over tens of thousands of events, EnergyHub claim",
+      "value": "99.9 plus",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:06:27"
+    },
+    {
+      "metric": "Share of APS customers in virtual power plant programs",
+      "value": "closing in on 10",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Arizona",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:09:34"
+    },
+    {
+      "metric": "Ratio of on-peak to off-peak price in APS's time-of-use rate, approximate",
+      "value": "3 or 4 to 1",
+      "unit": "ratio",
+      "as_of": "2024",
+      "region": "Arizona",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:13:57"
+    },
+    {
+      "metric": "APS peak demand anticipated by 2031, as stated by the host",
+      "value": "more than 13",
+      "unit": "GW",
+      "as_of": "2031",
+      "region": "Arizona",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:02"
+    },
+    {
+      "metric": "Growth in APS peak demand to 2031, as stated by the host",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2031",
+      "region": "Arizona",
+      "speaker": "Stephen Lacey",
+      "at": "00:16:10"
+    },
+    {
+      "metric": "Utilities working with EnergyHub",
+      "value": "over 70",
+      "unit": "utilities",
+      "as_of": "2024-12",
+      "region": "North America",
+      "speaker": "Stephen Lacey",
+      "at": "00:26:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Trust follows visible scale",
+      "explanation": "An operator will not rely on a resource too small to see on the system. Grow it until calling it makes a visible difference, then let repeated events under stress, not slides, change how operators and planners treat it.",
+      "speaker": "Kerri Carnes",
+      "at": "00:02:10"
+    },
+    {
+      "name": "Tetris for flexible devices",
+      "explanation": "Each device has its own shape in time: thermostats in the afternoon, EVs overnight, batteries anywhere. The work is fitting the shapes together to match the load profile the system needs.",
+      "speaker": "Kerri Carnes",
+      "at": "00:20:17"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "APS peak demand will rise about 40%, to more than 13 GW, by 2031, a utility forecast repeated by the host.",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:02",
+      "quote": "by 2031, you anticipate an additional peak of more than 13 gigawatts",
+      "deadline": "2031"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How much to derate a virtual power plant",
+      "position": "Event data shows the resource performs, so a 50% or 90% derate is not justified.",
+      "against": "An unnamed utility executive who assumed a large derate was needed",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:06:27"
+    },
+    {
+      "topic": "How California regulates virtual power plants",
+      "position": "Other states offer examples of how to do this a lot better.",
+      "against": "California regulators",
+      "speaker": "Seth Frader-Thompson",
+      "at": "00:25:51"
+    }
+  ],
+  "concepts": [
+    "Time-of-Use Rate",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Direct Load Control",
+    "Operating Reliability",
+    "Peak Demand",
+    "Avoided Cost",
+    "Energy Affordability",
+    "Capacity Accreditation",
+    "Distributed Energy Resource",
+    "Duration Requirement",
+    "Customer-Initiated Load Reduction",
+    "Load Flexibility",
+    "Data Center",
+    "Effective Spare Capacity",
+    "Integrated Resource Plan",
+    "Resource Adequacy",
+    "Electric Vehicle Charging Load",
+    "Load Growth"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Arizona Public Service",
+      "kind": "company"
+    },
+    {
+      "name": "EnergyHub",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Eversource Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Kerri Carnes",
+      "kind": "person"
+    },
+    {
+      "name": "Seth Frader-Thompson",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How does APS measure what the virtual power plant delivers, and what capacity value does its resource plan give it?",
+    "What does the program cost per kW compared with a peaking plant or a grid battery?",
+    "How often can thermostats be called in a long heat wave before customers leave the program?",
+    "Has any utility signed a data center on the promise that a virtual power plant will cover its non-firm hours?"
+  ]
+}

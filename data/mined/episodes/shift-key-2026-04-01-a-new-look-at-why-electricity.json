@@ -1,0 +1,577 @@
+{
+  "episode_id": "shift-key-2026-04-01-a-new-look-at-why-electricity",
+  "one_liner": "Heatmap and MIT launch monthly utility-level data on US residential electricity rates and bills, and its builders argue that asking whether rates or usage drive a high bill is the first step to a real diagnosis.",
+  "summary": "Robinson Meyer uses the episode to launch the Electricity Price Hub, a public data platform that Heatmap built with MIT's energy policy center. His guests, Brian Deese and Lauren Sidner, helped make it, so this is partly a product announcement. Deese starts with the gap: price data came late, was averaged over states or the nation, and gave neither the household's bill nor the reason for it. He blames a system split across dozens of jurisdictions that report in different forms. Sidner explains the method. The team takes residential rates and riders from state regulators or utility rate books, pairs them with federal usage data, and sorts each charge into generation, transmission or distribution, going to rate case filings when a charge covers several. Deese stresses that the tool does not answer the policy question by itself. The central lesson is that rates and bills are different problems. Alabama has moderate rates but high bills because homes use a lot of power, while Manhattan has high rates and small bills. Inside PJM, Deese reports changes from a 30% rate increase to a 5% decrease, and Sidner ties the spread to capacity auction exposure, owned generation and local bottlenecks. Extreme weather raises distribution costs beyond California, with Texas and Florida as her examples. Virginia passes more and more of the bill through separate charges, which weakens the incentive to manage cost. Deese leaves wanting a stronger federal push through FERC and says others have a lot to learn from Texas, though he does not think its model can be copied everywhere. Sidner stresses the large information advantage that utilities hold.",
+  "why_it_matters": "Debates about whether data centers, renewables or wires raise bills usually rest on national averages. This episode describes a dataset, going back to 2021, that splits residential rates by function for individual utilities, and it explains how the split is made, which is what a user needs before trusting it. The regional explanations offered on air are first readings by the people who built the tool, not tested results.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "data-analytics",
+    "utilities-finance",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Brian Deese",
+      "role": "Institute Innovation Fellow; former director of the White House National Economic Council under President Biden",
+      "org": "MIT Center for Energy and Environmental Policy Research"
+    },
+    {
+      "name": "Lauren Sidner",
+      "role": "Senior advisor; former senior advisor to climate envoy John Kerry",
+      "org": "MIT Center for Energy and Environmental Policy Research"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Why power prices are hard to see",
+      "summary": "Meyer sets out rising prices, over $28 billion of rate requests and the lack of timely local data, then announces the tool."
+    },
+    {
+      "at": "00:04:14",
+      "title": "What was wrong with the old data",
+      "summary": "Data was delayed, aggregated and silent on bills and causes because dozens of jurisdictions report in their own way."
+    },
+    {
+      "at": "00:09:30",
+      "title": "What the Electricity Price Hub does",
+      "summary": "It gives monthly, comparable rates and bills at a local level, split into generation, transmission and distribution, but it does not assign causes."
+    },
+    {
+      "at": "00:15:06",
+      "title": "How the data is built",
+      "summary": "Rates come from regulators and utility rate books, usage mostly from federal data, and mixed charges are split with rate case filings."
+    },
+    {
+      "at": "00:21:27",
+      "title": "Rates versus bills",
+      "summary": "Alabama shows moderate rates with high bills; Manhattan shows the reverse."
+    },
+    {
+      "at": "00:25:42",
+      "title": "Utility incentives and what the work changed",
+      "summary": "Efficiency often does not pay the utility. Deese wants a stronger federal role; Sidner stresses the utility's information advantage."
+    },
+    {
+      "at": "00:32:36",
+      "title": "Regional readings and Texas",
+      "summary": "New England and California stand out on rates, the Southeast on bills, and Texas and the Southwest do well on both."
+    },
+    {
+      "at": "00:34:45",
+      "title": "Inside PJM",
+      "summary": "Outcomes within PJM range widely depending on auction exposure, owned generation and local constraints."
+    },
+    {
+      "at": "00:38:03",
+      "title": "Weather, riders and volatility",
+      "summary": "Storm and wildfire costs lift distribution charges, Virginia relies on many separate charges, and parts of New Jersey swing sharply within a year."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US utilities asked for more than $28 billion in rate increases in 2025, and many of those requests were approved and will reach customers in 2026 or 2027.",
+      "kind": "number",
+      "speaker": "Robinson Meyer",
+      "at": "00:01:01",
+      "quote": "utilities asked for more than $28 billion in rate hikes, and many of those hikes were approved by state regulators",
+      "concepts": [
+        "Rate Request",
+        "General Rate Case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Before this tool, public US electricity price data had three faults: it came with a delay of three to twelve months, it was averaged at state or national level, and it showed the rate without the bill or the cause.",
+      "kind": "fact",
+      "speaker": "Brian Deese",
+      "at": "00:04:14",
+      "quote": "You could find data three months, six months, twelve months delay",
+      "concepts": [
+        "Average Retail Price",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US electricity price data is slow and hard to compare because the country has dozens of separate systems and jurisdictions, each with its own timing and format for releasing rates.",
+      "kind": "mechanism",
+      "speaker": "Brian Deese",
+      "at": "00:06:24",
+      "quote": "a reflection of this patchwork of dozens and dozens and dozens of different jurisdictions around the US",
+      "concepts": [
+        "Average Retail Price",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The best federal data shows average rates by utility but not what goes into them, so it cannot show which cost drivers are at work in one place or another.",
+      "kind": "fact",
+      "speaker": "Lauren Sidner",
+      "at": "00:08:27",
+      "quote": "it doesn't tell you any of the kind of things that go into that rate",
+      "concepts": [
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Electricity Price Hub publishes monthly residential rates and average bills at close to ZIP code level, split into generation, transmission and distribution. Deese says it supplies the data but does not itself say what caused a change.",
+      "kind": "fact",
+      "speaker": "Brian Deese",
+      "at": "00:11:44",
+      "quote": "It is not actually a prescriptive tool that on its own, as of today, comes to all of those conclusions",
+      "concepts": [
+        "Residential Electric Bill",
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The hub's average rate for a utility and month comes from the standard residential rate plus every other charge a typical customer pays, taken from regulators or rate books, combined mainly with EIA data on average residential usage in that place and month.",
+      "kind": "mechanism",
+      "speaker": "Lauren Sidner",
+      "at": "00:16:07",
+      "quote": "pair it with information primarily from the EIA on the average usage by residential customers in a specific place in a specific month",
+      "concepts": [
+        "Average Retail Price",
+        "Residential Electric Bill",
+        "Rate Rider"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "To split a bill by function, the hub first classifies each charge from the wording of the utility tariff. Charges that span functions, most often base rates, are split using the revenue requirement allocated to residential customers in the rate filing.",
+      "kind": "mechanism",
+      "speaker": "Lauren Sidner",
+      "at": "00:18:14",
+      "quote": "specifically look at what has been allocated to the residential customers and how those costs have been functionalized in those filings",
+      "concepts": [
+        "Revenue Requirement",
+        "Cost-of-Service Study",
+        "Delivery Charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Alabama's electricity rates are neither very high nor rising very fast, but typical household bills are high compared with other parts of the country because cooling needs are large and houses are less efficient.",
+      "kind": "mechanism",
+      "speaker": "Brian Deese",
+      "at": "00:21:27",
+      "quote": "the typical residential customer in Alabama uses a lot of electricity, principally because you have to do a lot of cooling",
+      "concepts": [
+        "Residential Electric Bill",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slowing rate growth would not fix the main complaint in Alabama, where the problem is the size of the bill, so policy needs to separate rate-driven from usage-driven affordability problems first.",
+      "kind": "opinion",
+      "speaker": "Brian Deese",
+      "at": "00:22:34",
+      "quote": "you could slow the growth in the electricity rate in Alabama and not actually get at the core thing that's bugging people",
+      "concepts": [
+        "Energy Affordability",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wisconsin, Michigan and Arizona have residential electricity rates above the national average but average bills below it.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:23:38",
+      "quote": "Wisconsin, Michigan, Arizona all have rates that are above the national average, but bills that are below the national average",
+      "concepts": [
+        "Residential Electric Bill",
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many states let utilities recover the cost of efficiency programs, and fewer also let them recover the revenue those programs or distributed energy take away, to remove the utility's disincentive to support efficiency.",
+      "kind": "mechanism",
+      "speaker": "Lauren Sidner",
+      "at": "00:26:52",
+      "quote": "charges that allow utilities to recover the revenue that they lose because of those programs",
+      "concepts": [
+        "Revenue Decoupling",
+        "Rate Rider"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Deese says the project made him think FERC and national authority should push harder for consumer-friendly reform, without taking over from states, after years of federal reluctance to give FERC a more assertive role.",
+      "kind": "opinion",
+      "speaker": "Brian Deese",
+      "at": "00:29:16",
+      "quote": "you need to have a more full-throated national role",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even in the states with the best disclosure, utilities keep a large information advantage, so Sidner would start by fixing utility incentives before choosing solutions tailored to one place.",
+      "kind": "opinion",
+      "speaker": "Lauren Sidner",
+      "at": "00:30:35",
+      "quote": "the utility still has this huge information advantage",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On a first reading of the data, Texas, Arizona and New Mexico combine fairly cheap rates with fairly cheap bills despite very high cooling needs, while Tennessee and Alabama have cheap power per kWh but high monthly bills.",
+      "kind": "opinion",
+      "speaker": "Robinson Meyer",
+      "at": "00:32:36",
+      "quote": "both have pretty cheap power rates and also pretty cheap electricity bills, despite extremely high cooling needs",
+      "concepts": [
+        "Residential Electric Bill",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Deese links lower Texas rates and bills to a system that lets cheap generation connect quickly, but says the Texas model cannot simply be stamped onto every other jurisdiction.",
+      "kind": "opinion",
+      "speaker": "Brian Deese",
+      "at": "00:33:43",
+      "quote": "the system that enables the quickest and most efficient deployment of cheap and efficient power onto the grid",
+      "concepts": [
+        "Speed to Power",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential rate changes inside PJM vary more than PJM-wide figures suggest: by utility they run from a 30% increase to a 5% decrease, and generation-related charges from a 40% increase to a 10% decrease.",
+      "kind": "number",
+      "speaker": "Brian Deese",
+      "at": "00:35:50",
+      "quote": "literally a 30% increase in rates to a 5% decrease in rates",
+      "concepts": [
+        "Average Retail Price",
+        "Supply Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM utilities differ in price outcomes because some stay out of the capacity auction, some own generation that shields them, and some sit in pockets with little local generation or grid bottlenecks that block cheaper power.",
+      "kind": "mechanism",
+      "speaker": "Lauren Sidner",
+      "at": "00:36:55",
+      "quote": "there are some of the utilities that don't participate in the capacity auction",
+      "concepts": [
+        "Fixed Resource Requirement",
+        "Capacity Market",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In parts of California the distribution part of the residential bill has roughly doubled or more in five years, in large part because of wildfire repair, prevention and liability costs.",
+      "kind": "number",
+      "speaker": "Lauren Sidner",
+      "at": "00:38:03",
+      "quote": "We've seen the distribution part of the bill for parts of the state kind of as much as or more than double in five years",
+      "concepts": [
+        "Delivery Charge",
+        "Storm Cost Recovery",
+        "Residential Electric Bill"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storm costs are raising grid charges outside California: a large Texas wires utility asked for over $800 million a year and attributes the largest part to three years of storm damage, and Tampa Electric's storm charges more than doubled in five years.",
+      "kind": "number",
+      "speaker": "Lauren Sidner",
+      "at": "00:39:14",
+      "quote": "an increase in annual revenue of something like over 800 million, and they by their own description say that the largest kind of portion of that increase is attributable to storm damage over the last three years",
+      "concepts": [
+        "Storm Cost Recovery",
+        "General Rate Case",
+        "Transmission and Distribution Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Virginia more and more of the residential bill flows through charges outside base rates. When costs pass straight through to customers regardless of budget, the utility has little built-in incentive to control them.",
+      "kind": "mechanism",
+      "speaker": "Lauren Sidner",
+      "at": "00:40:24",
+      "quote": "There's not a whole lot of built-in incentive for the utility to manage that",
+      "concepts": [
+        "Rate Rider",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers of Atlantic City Electric and Rockland Electric in New Jersey have seen electricity prices swing by more than 200% within a year. Deese suspects extreme weather plays a part but calls that speculative.",
+      "kind": "number",
+      "speaker": "Brian Deese",
+      "at": "00:41:25",
+      "quote": "you see 200% plus swings in electricity prices intra year within the year",
+      "concepts": [
+        "Average Retail Price",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "If household electricity becomes as volatile as gasoline but with less visible prices, people will have less reason to switch to heat pumps and electric vehicles, which would hurt electrification and decarbonization.",
+      "kind": "opinion",
+      "speaker": "Robinson Meyer",
+      "at": "00:42:32",
+      "quote": "if they have the sense that electricity prices are as volatile as gas prices, that is really, really bad for the whole project",
+      "concepts": [
+        "Electrification",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Rate increases requested by US utilities in 2025",
+      "value": "more than 28",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:01:01"
+    },
+    {
+      "metric": "Largest utility-level residential rate increase within PJM",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Brian Deese",
+      "at": "00:35:50"
+    },
+    {
+      "metric": "Largest utility-level residential rate decrease within PJM",
+      "value": "5",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Brian Deese",
+      "at": "00:35:50"
+    },
+    {
+      "metric": "Range of change in generation-related charges among PJM utilities",
+      "value": "40 increase to 10 decrease",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Brian Deese",
+      "at": "00:35:50"
+    },
+    {
+      "metric": "Annual revenue increase requested by a large Texas transmission and distribution utility",
+      "value": "over 800",
+      "unit": "million $",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Lauren Sidner",
+      "at": "00:39:14"
+    },
+    {
+      "metric": "Growth in Tampa Electric storm charges over five years",
+      "value": "more than 2",
+      "unit": "times",
+      "as_of": "2026",
+      "region": "Florida",
+      "speaker": "Lauren Sidner",
+      "at": "00:39:14"
+    },
+    {
+      "metric": "Growth in the distribution part of the bill in parts of California over five years",
+      "value": "about 2 or more",
+      "unit": "times",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Lauren Sidner",
+      "at": "00:38:03"
+    },
+    {
+      "metric": "Price swing within a year at Atlantic City Electric or Rockland Electric",
+      "value": "more than 200",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "New Jersey",
+      "speaker": "Brian Deese",
+      "at": "00:41:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Rate or bill first",
+      "explanation": "Before asking why power is expensive somewhere, ask how much of the problem is the price per kWh and how much is the amount used. The two call for different remedies: rate reform for one, efficiency and housing for the other.",
+      "speaker": "Brian Deese",
+      "at": "00:23:38"
+    },
+    {
+      "name": "Pass-through weakens cost control",
+      "explanation": "The more of a utility's costs move to customers automatically through separate charges, whatever was budgeted, the less reason the utility has to manage those costs.",
+      "speaker": "Lauren Sidner",
+      "at": "00:40:24"
+    },
+    {
+      "name": "The rate is an allocation tool, the bill is the revenue",
+      "explanation": "The price per kWh is the mechanism a utility uses to spread system costs. What covers its costs and profit is the revenue it receives from each household, so the bill matters more than the rate for the upkeep of the system.",
+      "speaker": "Robinson Meyer",
+      "at": "00:24:40"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US power prices are unlikely to rise faster than overall inflation in 2026, which Meyer puts down to the Iran war.",
+      "speaker": "Robinson Meyer",
+      "at": "00:01:01",
+      "quote": "I think power prices are unlikely to exceed inflation again this year, thanks to the Iran War",
+      "deadline": "2026-12"
+    },
+    {
+      "text": "Extreme weather will keep adding to distribution and other grid costs on electricity bills across the United States.",
+      "speaker": "Lauren Sidner",
+      "at": "00:39:14",
+      "quote": "throughout the country, this is going to be adding to distribution and other grid costs going forward",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether wind and solar explain higher rates",
+      "position": "The lack of timely local data gave officials an opening to claim that the mere presence of wind and solar raises rates.",
+      "against": "Energy Secretary Chris Wright, who Meyer says makes that claim",
+      "speaker": "Robinson Meyer",
+      "at": "00:02:02"
+    },
+    {
+      "topic": "Federal role in retail affordability",
+      "position": "FERC and national authority should give a hard nudge toward pro-consumer reform.",
+      "against": "The long-held federal view that states and utility jurisdictions are where the action is, so FERC should hold back",
+      "speaker": "Brian Deese",
+      "at": "00:29:16"
+    },
+    {
+      "topic": "Whether Texas lessons apply in PJM and the Northeast",
+      "position": "The belief that nothing Texas does could work in PJM or the Northeast should be challenged, though the model cannot be copied whole.",
+      "against": "The accepted view that regional differences rule it out",
+      "speaker": "Brian Deese",
+      "at": "00:34:45"
+    }
+  ],
+  "concepts": [
+    "Average Retail Price",
+    "Residential Electric Bill",
+    "Energy Affordability",
+    "Rate Request",
+    "General Rate Case",
+    "Rate Rider",
+    "Revenue Requirement",
+    "Cost-of-Service Study",
+    "Delivery Charge",
+    "Supply Charge",
+    "Volumetric Rate",
+    "Revenue Decoupling",
+    "Performance-Based Regulation",
+    "Storm Cost Recovery",
+    "Public Utility Commission",
+    "Federal-State Jurisdictional Divide",
+    "Capacity Market",
+    "Electrification"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "MIT Center for Energy and Environmental Policy Research",
+      "kind": "organization"
+    },
+    {
+      "name": "Brian Deese",
+      "kind": "person"
+    },
+    {
+      "name": "Lauren Sidner",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Alabama Power",
+      "kind": "company"
+    },
+    {
+      "name": "Consolidated Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Tampa Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Atlantic City Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Rockland Electric",
+      "kind": "company"
+    },
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Electricity Price Hub",
+      "author": "Heatmap and MIT Center for Energy and Environmental Policy Research",
+      "at": "00:02:02"
+    }
+  ],
+  "open_questions": [
+    "Over what period do the PJM figures of a 30% increase and a 5% decrease run? Deese does not say.",
+    "How much of the generation cost increase in central New Jersey is due to data centers, once the hub's data is tested rather than read by eye?",
+    "Why do Texas, Arizona and New Mexico keep both rates and bills low despite heavy cooling demand?",
+    "What drives price swings above 200% within a year in parts of New Jersey?",
+    "Which reforms would reward a utility for making its own system more efficient?"
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "episode_id": "energy-gang-2025-05-13-can-we-add-dozens-of-giant",
+  "one_liner": "Duke's Tyler Norris explains his estimate that US grids could take up to 76 GW of new load if it cut use for 0.25% of its potential uptime, a first-order result that leaves out transmission limits.",
+  "summary": "Ed Crooks and Amy Myers Jaffe interview Tyler Norris, lead author of Duke University's Rethinking Load Growth paper. Norris says regulators in the Southeast had been told that new load is entirely inflexible, so his team tested what would happen if it were not. Power systems are planned around a few extreme hours. Across 22 balancing authorities with about 95% of US load, new load that gave up 0.25% of its maximum annual use would leave room for up to 76 GW. He calls this a first-order analysis without transmission constraints. Crooks asks whether the flexibility really exists. Norris points to documented demand response at data centers but agrees that it has not been done at scale, and that most of it is on-site generators or batteries, not shifted computing. He says data centers average about 50% utilization in a national laboratory estimate, that AI sites are expected to run higher, and that many requests are oversized. The practical route he expects is interim flexibility: a site accepts curtailment for two to five hours at peak in order to connect sooner, until upgrades are finished. On co-location he separates taking an existing plant away from the grid, which alarmed people, from bringing new on-site resources. Jaffe argues that virtual power plants are already large and can ease local congestion, and Norris adds that electric vehicles need managed charging for the same reason. He insists that the paper is no excuse to stop building wires and plants. For planners the obstacle is rules: new load is treated as fully firm by default, and flexibility only counts once planners can rely on it.",
+  "why_it_matters": "Crooks calls this the hottest academic energy paper of the year, and the interview makes its limits plain: no transmission constraints, historical data, and flexibility that is assumed, not observed at scale. It also shows where the decision sits, in how utilities and grid operators count flexible load in interconnection and reserve planning.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "capacity-adequacy",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Tyler Norris",
+      "role": "James B. Duke Fellow and PhD student, Nicholas School of the Environment; former solar and storage developer",
+      "org": "Duke University"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Director, Energy, Climate Justice and Sustainability Lab",
+      "org": "New York University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:15",
+      "title": "The question and the method",
+      "summary": "Regulators were told new load is inflexible; the study tests flexible load across 22 balancing authorities."
+    },
+    {
+      "at": "00:06:31",
+      "title": "Do data centers run around the clock",
+      "summary": "Utilization is below nameplate, though AI sites are expected to run higher, and five nines describes availability and not power use."
+    },
+    {
+      "at": "00:12:10",
+      "title": "Is the flexibility real",
+      "summary": "Crooks and Jaffe challenge the assumption and the aggregation; Norris cites examples but no scale."
+    },
+    {
+      "at": "00:19:59",
+      "title": "Blackout risk and speed to power",
+      "summary": "Adding firm load faster than supply raises risk, while flexible load may connect sooner."
+    },
+    {
+      "at": "00:24:02",
+      "title": "Backup power against shifted computing",
+      "summary": "Most demand response today is on-site power; training workloads could be deferred by a few hours."
+    },
+    {
+      "at": "00:35:00",
+      "title": "What co-location means",
+      "summary": "Taking existing plants for one load differs from bringing new on-site resources that help at peak."
+    },
+    {
+      "at": "00:40:58",
+      "title": "Limits of the estimate",
+      "summary": "Transmission constraints and local limits are the next step, and planners still treat new load as firm."
+    },
+    {
+      "at": "00:44:06",
+      "title": "Virtual power plants and electric vehicles",
+      "summary": "Jaffe cites programs of hundreds to thousands of megawatts; Norris stresses managed charging."
+    },
+    {
+      "at": "00:55:08",
+      "title": "Free electrons",
+      "summary": "Fusion plans in Virginia, the shipping carbon charge and falling oil prices."
+    }
+  ],
+  "claims": [
+    {
+      "text": "If new load gave up 0.25% of its maximum potential annual use, US power systems could take up to 76 GW more, according to Duke's study of 22 balancing authorities covering about 95% of US load.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:05:26",
+      "quote": "then you could add up to 76 gigawatts of new load across the US",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Load Flexibility",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Duke headroom estimate is a first-order analysis that does not account for transmission network constraints.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:06:31",
+      "quote": "this is a first-order analysis, we don't account for transmission network constraints",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power systems have large unused headroom because they are planned around a very small number of hours in heat waves and cold snaps, and outside those hours much of the capacity is free.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:04:18",
+      "quote": "we really plan the entire power system around a very small number of hours",
+      "concepts": [
+        "System Headroom",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US data centers use about 50% of their maximum potential power on average, in a Lawrence Berkeley National Laboratory estimate cited by Norris; AI sites are expected to run higher because their chips cost more.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:07:35",
+      "quote": "it's about a 50% utilization rate for data centers",
+      "concepts": [
+        "Data Center Utilization",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center guarantee of 99.999% uptime means the chips are available to customers, not that the site draws its rated power; chips rarely reach their nameplate rating in operation.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:10:01",
+      "quote": "it does not mean that the chips are actually being used 99.99% of the time",
+      "concepts": [
+        "Data Center Utilization",
+        "IT Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers have often asked utilities for much more interconnection capacity than they use, for redundancy and the option to expand, a habit formed when headroom was plentiful.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:11:08",
+      "quote": "the data centers oftentimes have been significantly oversized in terms of their request to the electric utilities",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Realization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers already take part in demand response in several US regions, Europe and Asia, but Norris agrees that flexibility has not been implemented at scale.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:15:28",
+      "quote": "it is fair to say that it hasn't been implemented at scale yet",
+      "concepts": [
+        "Demand Response",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most data center flexibility today comes from on-site generators or storage and not from moving or delaying computing work.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:25:06",
+      "quote": "most of it is tapping on-site uh generators and or storage",
+      "concepts": [
+        "Flexible Data Center",
+        "Behind-the-Meter Generation",
+        "Spatial Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI training may be more flexible than cloud services because training work can be deferred or run early by a few hours, and grid stress events last about two to five hours on average.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:25:06",
+      "quote": "you have a higher concentration of deferrable and batchable workloads in the form of the training loads",
+      "concepts": [
+        "AI Training Workload",
+        "Temporal Flexibility",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Adding large inflexible load faster than new generation and transmission raises loss of load risk for existing customers, and treating new load equally with old in load shedding is a policy choice.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:19:59",
+      "quote": "you're making a policy decision to treat the new load on the same playing field as the existing load",
+      "concepts": [
+        "Loss of Load Expectation",
+        "Resource Adequacy",
+        "Firm Load Shed"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center willing to cut use at peak may connect sooner, because avoiding overloads in those hours can defer slow and expensive thermal upgrades such as reconductoring lines or replacing transformers.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:22:28",
+      "quote": "you may be able to defer or even mitigate the need for uh some transmission and distribution upgrades",
+      "concepts": [
+        "Speed to Power",
+        "Network Upgrade",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Norris thinks interim flexibility is the most likely first use: data centers accept curtailment to connect sooner and become fully firm once grid upgrades are finished.",
+      "kind": "forecast",
+      "speaker": "Tyler Norris",
+      "at": "00:22:28",
+      "quote": "that could be entirely an interim arrangement",
+      "concepts": [
+        "Speed to Power",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission providers by default plan all new load as fully firm, at maximum nameplate on the peak and under contingencies and local stress cases, which is why new load triggers so many upgrades.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:43:04",
+      "quote": "The the default posture is you treat all new load as 100% firm",
+      "concepts": [
+        "Large Load Interconnection",
+        "Network Upgrade",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Duke paper is not an argument against building transmission and generation, which Norris says the US must still do because equipment is aging and plants are retiring.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:44:06",
+      "quote": "Like we absolutely have to do so for a whole set of reasons",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Dedicating an existing PJM plant to one large load removes capacity from the market and can change power flows enough to require network upgrades, while new on-site resources used in stress hours add to the system.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:36:15",
+      "quote": "you're removing a capacity resource that's currently serving the broader market",
+      "concepts": [
+        "Co-Location",
+        "Resource Adequacy",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Aging fossil plants that run less leave paid-for grid connections underused, so batteries or nearby renewables could share them through surplus interconnection service.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:32:54",
+      "quote": "you have a lot of underutilized capacity available at those points of interconnected",
+      "concepts": [
+        "Surplus Interconnection Service",
+        "Point of Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Virtual power plants are not too small to matter: Jaffe's students counted 1,487 MW at Southern in Alabama, and a project she names as CalReady has about 370 to 375 MW.",
+      "kind": "number",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:46:11",
+      "quote": "how much Southern has in VPPs in Alabama, for example, and it's 1,487 megawatts",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Without managed charging, electric vehicles that charge at existing system peaks would overload the grid in some jurisdictions, so shifting them in time is a necessity.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:48:18",
+      "quote": "there's no way that we can accommodate that level of load growth that quickly in certain jurisdictions if they all show up on peak",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load flexibility can buy time and capital, and guard against overbuilding gas in a way that leaves the system long on capacity by the early 2030s and crowds out clean firm resources such as fusion.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:55:08",
+      "quote": "to guard against the risk that we overbuild on gas and end up excessively long on capacity by the early 2030s",
+      "concepts": [
+        "Load Flexibility",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New load that could be added with 0.25% curtailment",
+      "value": "up to 76",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:05:26"
+    },
+    {
+      "metric": "Hours a year equal to 0.25% curtailment, computed on air by the host",
+      "value": "about 21",
+      "unit": "hours/year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:12:10"
+    },
+    {
+      "metric": "Announced US data center projects, Wood Mackenzie data, not all expected to be built",
+      "value": "more than 90",
+      "unit": "GW",
+      "as_of": "2025-05",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:12:10"
+    },
+    {
+      "metric": "Share of US load covered by the 22 balancing authorities studied",
+      "value": "about 95",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:04:18"
+    },
+    {
+      "metric": "Average data center power utilization, Lawrence Berkeley National Laboratory estimate",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:07:35"
+    },
+    {
+      "metric": "Average length of the curtailment periods",
+      "value": "2 to 5",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:25:06"
+    },
+    {
+      "metric": "Virtual power plant capacity of Southern in Alabama, compiled by Jaffe's students",
+      "value": "1,487",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Alabama",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:46:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Plan for the peak, live in the headroom",
+      "explanation": "A grid sized for a few extreme hours is mostly idle the rest of the year. New load that avoids only those hours uses capacity that already exists.",
+      "speaker": "Tyler Norris",
+      "at": "00:04:18"
+    },
+    {
+      "name": "Marking the buffet",
+      "explanation": "Large customers who reserve far more capacity than they use are like the first guests at a buffet who fence off food they may never eat, leaving less for those behind them.",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:17:40"
+    },
+    {
+      "name": "Assume a can opener",
+      "explanation": "Before using a result, find the assumption that does the work. Here it is that flexibility will be there at the hour the grid needs it.",
+      "speaker": "Ed Crooks",
+      "at": "00:13:12"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The first wide use of data center flexibility will be as an interim arrangement to connect sooner, until firm grid upgrades are complete.",
+      "speaker": "Tyler Norris",
+      "at": "00:22:28",
+      "quote": "I think this is most likely as a sort of tip of the spear",
+      "deadline": null
+    },
+    {
+      "text": "The shipping industry will not mount a giant pushback against the International Maritime Organization's carbon charge.",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:57:28",
+      "quote": "there is not going to be this giant pushback against this effort in the IMO",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the assumed flexibility exists",
+      "position": "Examples of data center demand response exist and architecture and rules can change, even if it has not reached scale.",
+      "against": "Ed Crooks's challenge that the paper assumes the flexibility it needs",
+      "speaker": "Tyler Norris",
+      "at": "00:15:28"
+    },
+    {
+      "topic": "Whether national headroom hides local limits",
+      "position": "Aggregating headroom washes out congestion at specific locations, which is where the crises happen.",
+      "against": "Reading the 76 GW result as usable everywhere, a challenge she poses as a hostile economist would",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:14:24"
+    },
+    {
+      "topic": "Size of virtual power plants",
+      "position": "Existing programs of hundreds to thousands of megawatts show they are large enough to matter.",
+      "against": "Utilities that dismiss them and Ed Crooks, whom she calls a VPP skeptic",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:47:13"
+    }
+  ],
+  "concepts": [
+    "Curtailment-Enabled Headroom",
+    "Load Flexibility",
+    "Large Load",
+    "System Headroom",
+    "Peak Demand",
+    "Data Center",
+    "Data Center Utilization",
+    "Large Load Interconnection",
+    "Load Realization",
+    "Demand Response",
+    "Flexible Data Center",
+    "Behind-the-Meter Generation",
+    "Spatial Flexibility",
+    "Temporal Flexibility",
+    "AI Training Workload",
+    "Loss of Load Expectation",
+    "Resource Adequacy",
+    "Firm Load Shed",
+    "Speed to Power",
+    "Network Upgrade",
+    "Long-Term Load Forecast",
+    "Load Growth",
+    "Co-Location",
+    "Surplus Interconnection Service",
+    "Point of Interconnection",
+    "Virtual Power Plant",
+    "Electric Vehicle Charging Load",
+    "Clean Firm Power",
+    "IT Load",
+    "Transmission Congestion"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "Duke University",
+      "kind": "organization"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Emerald AI",
+      "kind": "company"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Commonwealth Fusion Systems",
+      "kind": "company"
+    },
+    {
+      "name": "International Maritime Organization",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Rethinking Load Growth: Assessing the Potential for Integration of Large Flexible Loads in US Power Systems",
+      "author": "Tyler Norris and co-authors, Duke University",
+      "at": "00:03:15"
+    },
+    {
+      "kind": "report",
+      "title": "Data center energy usage report",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:07:35"
+    },
+    {
+      "kind": "report",
+      "title": "Long-term reliability assessment, December 2024",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:19:59"
+    },
+    {
+      "kind": "report",
+      "title": "Virtual power plant liftoff report",
+      "author": "Department of Energy",
+      "at": "00:48:18"
+    }
+  ],
+  "open_questions": [
+    "How much of the 76 GW remains once transmission and local constraints are included?",
+    "Will utilities and grid operators count flexible load in interconnection studies and reserve margins, and with what penalty for failing to cut?",
+    "Can AI sites defer training in practice, or will flexibility mean running on-site gas and diesel generators in the worst hours?",
+    "Who is cut first in an emergency, new large loads or existing customers?",
+    "Would grid operators let a data center pay other customers to reduce demand in its place?"
+  ]
+}

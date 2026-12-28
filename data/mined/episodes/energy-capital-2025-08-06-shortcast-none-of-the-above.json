@@ -1,0 +1,421 @@
+{
+  "episode_id": "energy-capital-2025-08-06-shortcast-none-of-the-above",
+  "one_liner": "Doug Lewin argues that the Trump administration cannot win the AI race while blocking renewables and storage, because gas turbines and nuclear cannot arrive in volume before the president's term ends.",
+  "summary": "Doug Lewin reads his July 31, 2025 newsletter article aloud and adds comments, so this is one advocate's opinion with no other voice. He credits the White House for a serious AI plan on subjects such as the workforce, then says its section on the electric grid sets goals without a path. His argument runs on arithmetic. ERCOT expects about 60 GW of new demand in Texas. A Duke University study he cites found that making new load flexible in 1% of hours could absorb 15 GW without new supply, which still leaves about 45 GW. The largest turbine maker, GE Vernova, builds about 20 GW a year for the whole world, and advanced nuclear is at least five to seven years off. That leaves renewables and storage, which he says make up more than 90% of what is being built. He offers the Stargate site in Abilene as proof that AI developers already think this way: 1.2 GW at first, with about 350 MW of gas and the rest from wind, solar and storage. Against that he lists federal actions he sees as red tape: the interior secretary's personal approval for renewable projects on federal land, a cancelled loan guarantee for the Grain Belt Express transmission line, and an executive order to tighten the start-of-construction rules for tax credits. His way out is for Treasury to issue quick, clear guidance so that developers can use the credits before they expire. He concedes that other sources are needed too and that a painful cliff follows the credits.",
+  "why_it_matters": "It is a clear statement, from a Texas advocate, of the conflict between federal AI goals and federal limits on wind, solar and storage. The useful part is the comparison of turbine output with ERCOT's expected load. He takes the 60 GW forecast at face value and compares it with nameplate supply, so the argument leaves out how much wind and solar count toward reliability at peak.",
+  "signal": 2,
+  "pillars": [
+    "federal-policy-tax",
+    "demand-load-growth",
+    "generation"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "The contradiction",
+      "summary": "Lewin credits the AI plan but says the administration is lacking on power supply and the grid."
+    },
+    {
+      "at": "00:04:31",
+      "title": "Where will the power come from",
+      "summary": "Gas faces supply chain limits and nuclear is years away, while renewables and storage are growing."
+    },
+    {
+      "at": "00:05:50",
+      "title": "The Texas arithmetic",
+      "summary": "Expected demand growth of 60 GW against flexible load and global turbine output."
+    },
+    {
+      "at": "00:07:18",
+      "title": "Stargate as evidence",
+      "summary": "The Abilene AI campus plans to run on wind, storage and incremental gas."
+    },
+    {
+      "at": "00:09:57",
+      "title": "Federal actions",
+      "summary": "Interior approvals, the Grain Belt Express loan guarantee and the start-of-construction order."
+    },
+    {
+      "at": "00:12:46",
+      "title": "The way out",
+      "summary": "Quick Treasury guidance so projects can use tax credits before they expire."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The White House AI Action Plan of July 2025 sets goals for the electric grid but gives no detailed path to the large amount of power it says the AI race needs, in Lewin's reading.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:04:31",
+      "quote": "its electric grid section has no details at all",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT expects demand to rise by about 60 GW, while GE Vernova, the largest gas turbine maker, builds about 20 GW a year for the whole world, so gas alone cannot cover Texas growth quickly.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:05:50",
+      "quote": "makes about 20 gawatt worth of gas turbines every year for the globe",
+      "concepts": [
+        "Gas Turbine Lead Time",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Duke University study by Tyler Norris and colleagues found, as Lewin cites it, that ERCOT could take on 15 GW of new load without new supply if that load were flexible in 1% of hours.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:05:50",
+      "quote": "if you had just 1% of the hours as flexible load, you could accommodate 15 gawatts of new demand without any new supply",
+      "concepts": [
+        "Load Flexibility",
+        "Curtailment-Enabled Headroom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lewin says gas plants will face severe supply chain limits for at least the next half decade, and that new advanced nuclear is at least five to seven years away.",
+      "kind": "forecast",
+      "speaker": "Doug Lewin",
+      "at": "00:04:31",
+      "quote": "Gas plants face brutal marketdriven supply chain challenges over at least the next half decade",
+      "concepts": [
+        "Gas Turbine Lead Time",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Stargate AI campus in Abilene, Texas needs 1.2 GW at first, with about 350 MW of gas and the remaining roughly 70% from wind, solar and storage, according to Lewin.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:15:28",
+      "quote": "They're going to have 350 megawatts of gas about 30%",
+      "concepts": [
+        "Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cheap power and high reliability come from running on renewables when they are available, shaping load with flexibility, demand response and storage, and burning gas only for the remaining need.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:08:19",
+      "quote": "they will use gas incrementally where needed",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In July 2025 the administration required the interior secretary's personal approval for renewable projects on federal land. Lewin thinks it may also reach projects that need endangered species or migratory bird review, but says he is not sure.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:09:57",
+      "quote": "personal approval for any renewable energy project to be built on federal land",
+      "concepts": [
+        "Federal Permitting Nexus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Department of Energy cancelled a loan guarantee in July 2025 for the Grain Belt Express, a transmission line across the Midwest that would have connected many kinds of power sources.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:11:01",
+      "quote": "the Department of Energy cancelled a loan guarantee for a vital new transmission line across the Midwest",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A 2025 executive order told Treasury to tighten the start-of-construction test for wind and solar tax credits that Congress had kept available, and Senator Grassley held up Treasury nominees to get clarity.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:11:01",
+      "quote": "telling them to put in place tougher restrictions on the start construction dates",
+      "concepts": [
+        "Beginning of Construction",
+        "Wind and Solar Credit Termination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lewin says renewables and batteries make up more than 90% of new power capacity almost everywhere in the world because they are cheaper, so blocking them removes the main source of new supply. He names no source for the figure.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:12:46",
+      "quote": "Renewables and batteries constitute the vast majority of power built just about everywhere in the world, over 90%",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Stopping coal plant retirements would do little to meet demand growth in Texas, which the federal Energy Information Administration put at 14% for 2026.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:01:36",
+      "quote": "That really is a drop in the bucket for what we're seeing as far as the demand growth",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers can add a lot of US power in the next several years if Treasury quickly issues guidance that lets them use tax credits before they expire; Lewin expects a painful cliff afterward.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:12:46",
+      "quote": "there will be a painful cliff after the tax credits expire",
+      "concepts": [
+        "Beginning of Construction",
+        "Wind and Solar Credit Termination"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Texas electricity demand growth projected for 2026 by the EIA",
+      "value": "14",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:01:36"
+    },
+    {
+      "metric": "New demand ERCOT expects, no year given",
+      "value": "about 60",
+      "unit": "GW",
+      "as_of": "2025-08",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "New load ERCOT could serve with flexibility in 1% of hours, per the Duke study",
+      "value": "15",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "GE Vernova annual gas turbine output",
+      "value": "about 20",
+      "unit": "GW/year",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Doug Lewin",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "Initial power need of the Stargate site in Abilene",
+      "value": "1.2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Abilene, Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:07:18"
+    },
+    {
+      "metric": "Later power need of the Stargate site in Abilene",
+      "value": "5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Abilene, Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:07:18"
+    },
+    {
+      "metric": "Gas generation planned at the Stargate site",
+      "value": "350",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Abilene, Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:15:28"
+    },
+    {
+      "metric": "Peak demand of the city of Austin",
+      "value": "about 3",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Austin, Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:07:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Compare the need with the factory",
+      "explanation": "Before accepting a supply plan, set the new demand against what the world's manufacturers can build in a year. If one region's need is several times a leading maker's global output, that resource cannot be the whole answer in the near term.",
+      "speaker": "Doug Lewin",
+      "at": "00:05:50"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Texas electricity demand will grow 14% in 2026, a federal projection that Lewin relays.",
+      "speaker": "Doug Lewin",
+      "at": "00:01:36",
+      "quote": "Texas going to see 14% demand growth in 2026",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "New advanced nuclear power will take at least five to seven years from mid-2025 to arrive.",
+      "speaker": "Doug Lewin",
+      "at": "00:04:31",
+      "quote": "it'll take at least 5 to seven years, and almost certainly longer than that",
+      "deadline": "2030"
+    },
+    {
+      "text": "New US gas generation over the rest of the president's term will be limited to plants already contracted.",
+      "speaker": "Doug Lewin",
+      "at": "00:15:28",
+      "quote": "You'll get some new gas in the next three and a half years that has already been contracted will be built",
+      "deadline": "2029-01"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Which resources can power AI growth",
+      "position": "Only renewables and storage can be added fast enough in this presidential term, so limits on them undercut the AI goal.",
+      "against": "The Trump administration, which favors gas, coal and nuclear and restricts wind and solar",
+      "speaker": "Doug Lewin",
+      "at": "00:15:28"
+    },
+    {
+      "topic": "Keeping coal plants open",
+      "position": "Halting retirements adds almost nothing against the growth expected in Texas.",
+      "against": "Interior Secretary Burgum and Energy Secretary Wright, who stress the need to stop coal retirements",
+      "speaker": "Doug Lewin",
+      "at": "00:01:36"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Load Flexibility",
+    "Curtailment-Enabled Headroom",
+    "Small Modular Reactor",
+    "Demand Response",
+    "Battery Energy Storage System",
+    "Federal Permitting Nexus",
+    "Federal Loan Guarantee",
+    "Beginning of Construction",
+    "Wind and Solar Credit Termination",
+    "Planned Coal Retirement",
+    "Behind-the-Meter Generation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Gas Turbine Lead Time",
+      "definition": "The wait between ordering a gas turbine and receiving it, which grew to several years in the mid-2020s as orders passed what the few large makers can build.",
+      "aliases": [
+        "turbine backlog",
+        "turbine shortage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Crusoe",
+      "kind": "company"
+    },
+    {
+      "name": "Stargate",
+      "kind": "company"
+    },
+    {
+      "name": "Grain Belt Express",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Interior",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Chuck Grassley",
+      "kind": "person"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "None of the Above, newsletter article of July 31, 2025",
+      "author": "Doug Lewin",
+      "at": "00:00:00"
+    },
+    {
+      "kind": "report",
+      "title": "America's AI Action Plan",
+      "author": "The White House",
+      "at": "00:03:09"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University study of flexible large loads and grid headroom",
+      "author": "Tyler Norris and colleagues",
+      "at": "00:05:50"
+    },
+    {
+      "kind": "podcast",
+      "title": "All-In podcast interview with Chase Lochmiller of Crusoe",
+      "author": "All-In",
+      "at": "00:07:18"
+    }
+  ],
+  "open_questions": [
+    "How much of ERCOT's expected 60 GW of new demand will be built, and by when?",
+    "How many gigawatts of wind, solar and storage would it take to supply 45 GW of firm demand at the hardest hours?",
+    "Over a year, what share of the Abilene site's energy comes from gas and the grid? The figures given are capacity, not energy.",
+    "What will replace the tax credits for wind and solar after they expire?"
+  ]
+}

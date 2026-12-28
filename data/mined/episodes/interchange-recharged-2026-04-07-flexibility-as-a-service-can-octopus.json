@@ -1,0 +1,439 @@
+{
+  "episode_id": "interchange-recharged-2026-04-07-flexibility-as-a-service-can-octopus",
+  "one_liner": "Octopus Energy US chief Nick Chaset blames weak US home flexibility programs on siloed regulation, and says a planned majority stake in Uplight would give Octopus the utility access to try its one-app model.",
+  "summary": "Bridget van Dorsten interviews Nick Chaset, CEO of Octopus Energy US, days after Octopus announced a majority stake in Uplight beside Schneider Electric; approvals and closing were still ahead. Chaset explains the deal by market access. Octopus grew where customers choose their supplier, but most US customers cannot, and utility contracts take a long time to win. Uplight already serves more than 60 utilities, including eight of the ten largest. His main argument is about participation. Opt-in programs in the US reach under 5% of customers and device-based ones about 25%, while he says 60% of Octopus's electric vehicle customers enroll. He puts the gap down to regulation that created a separate program, app and login for each device, and sometimes bars customers from joining more than one. Octopus offers a single app, a sign-up of about 30 seconds and a benefit stated as a lower bill, and it asks for device access only after it has earned trust. He wants devices to respond to the tariff in small ways every day, which he expects to make customers more willing to join event programs. On data centers, he sees home flexibility as new capacity that large loads can buy, and as a way to connect a 500 MW site at a 400 MW point if thousands of homes respond reliably. Asked when, he says regulatory approvals can take years and much of the offer still has to be tested with utilities. The figures are the company's own, and no enrollment result from its Southern California program is given.",
+  "why_it_matters": "It states clearly the regulatory explanation for low US participation in home flexibility, and names the vendor strategy that follows: buy access to utilities instead of waiting for retail choice. The comparison is between Octopus's own electric vehicle customers, who chose their supplier, and utility programs for everyone, so it does not prove that the result will carry over. The idea of connecting a larger data center behind a smaller grid connection depends on planners accepting statistical load reductions, which he says still needs to happen.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "demand-load-growth",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Nick Chaset",
+      "role": "CEO",
+      "org": "Octopus Energy US"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:08",
+      "title": "Why Octopus bought into Uplight",
+      "summary": "Most US customers cannot choose a supplier and utility contracting is slow, so Octopus sought a partner already inside utilities."
+    },
+    {
+      "at": "00:05:56",
+      "title": "Texas retail and the Southern California Edison program",
+      "summary": "Octopus sells directly in Texas and runs a localized app with Southern California Edison."
+    },
+    {
+      "at": "00:10:32",
+      "title": "What changes for Uplight's utilities",
+      "summary": "Nothing on day one; later, access to the Octopus app and perhaps to the Kraken platform."
+    },
+    {
+      "at": "00:14:41",
+      "title": "From events to daily optimization",
+      "summary": "Small continuous changes that cut bills should also make customers more willing to respond in emergencies."
+    },
+    {
+      "at": "00:15:49",
+      "title": "The participation gap",
+      "summary": "Chaset compares enrollment rates and blames programs built device by device under regulatory mandates."
+    },
+    {
+      "at": "00:21:18",
+      "title": "Trust and the utility channel",
+      "summary": "Customers connect devices to companies they already trust; unknown third parties struggle."
+    },
+    {
+      "at": "00:25:36",
+      "title": "How Kraken and Uplight differ",
+      "summary": "Kraken replaces a utility's core systems, while Uplight works on top of existing ones."
+    },
+    {
+      "at": "00:31:58",
+      "title": "Home flexibility and data centers",
+      "summary": "He describes bill relief, bring-your-own capacity and smaller grid connections for large loads."
+    },
+    {
+      "at": "00:36:20",
+      "title": "Timing and regulatory speed",
+      "summary": "Approvals can take years, and Chaset asks regulators to shorten the cycle."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Octopus Energy's CEO for the US says it is taking a majority of Uplight, a deal announced in spring 2026 and not yet closed, because utility contracts take a long time to win and Uplight already serves over 60 utilities, including eight of the ten largest.",
+      "kind": "fact",
+      "speaker": "Nick Chaset",
+      "at": "00:04:24",
+      "quote": "currently serves over 60 different utilities across the country, eight of the 10 biggest utilities",
+      "concepts": [
+        "Virtual Power Plant",
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US consumer flexibility programs that require opt-in reach less than 5% of customers, and those that enroll a device automatically, such as Nest thermostats, reach only about 25%, by Chaset's figures.",
+      "kind": "number",
+      "speaker": "Nick Chaset",
+      "at": "00:19:06",
+      "quote": "you see less than 5% of consumers who participate. For flexibility programs where it's device based, so the device may automatically be enrolled, say uh rush hour rewards is a famous one associated with NES thermostats, even there, you're only seeing 25% participation rates",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Octopus says 60% of its customers who drive an electric vehicle enroll in its flexibility programs, within a range of 50% to 70% that Chaset also gives. The figure is the company's own and covers its own customers, not a utility's whole customer base.",
+      "kind": "number",
+      "speaker": "Nick Chaset",
+      "at": "00:19:06",
+      "quote": "60% of those customers enroll in our flexibility management programs",
+      "concepts": [
+        "Managed EV Charging",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chaset blames low US participation on regulatory design: commissions mandated separate programs for thermostats, vehicles, batteries and heat pumps, so customers face several apps, logins and enrollments.",
+      "kind": "mechanism",
+      "speaker": "Nick Chaset",
+      "at": "00:18:00",
+      "quote": "I actually don't think this is a utility program design issue so much as a regulatory design issue",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some US flexibility programs prohibit a customer who has enrolled one device, such as a thermostat, from enrolling other devices in other programs.",
+      "kind": "fact",
+      "speaker": "Nick Chaset",
+      "at": "00:19:06",
+      "quote": "I'm now prohibited from participating any of my other assets in other flexibility programs",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small daily adjustments of home devices against the tariff lower the bill continuously, and Chaset argues that this makes customers more willing to respond to rare events, where he says a lot of the value can be.",
+      "kind": "mechanism",
+      "speaker": "Nick Chaset",
+      "at": "00:14:41",
+      "quote": "expand the value of flexibility beyond just payments for events to continuous optimization and continuous savings",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response",
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many US flexibility programs are run by third parties that customers do not know, and Chaset sees this lack of trust as part of the reason for low enrollment; the utility's name is a better starting point.",
+      "kind": "mechanism",
+      "speaker": "Nick Chaset",
+      "at": "00:22:19",
+      "quote": "are implemented by third parties who have not established that trustful relationship with the consumer",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kraken and Uplight sit at different layers: Kraken replaces a utility's billing, customer and flexibility systems with one platform, while Uplight draws data from the existing system to inform customers and enroll devices.",
+      "kind": "mechanism",
+      "speaker": "Nick Chaset",
+      "at": "00:28:50",
+      "quote": "Uplight is a system that is designed to interact with the existing CIS system, extract information",
+      "concepts": [
+        "Distributed Energy Resource Management System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bring-your-own capacity deals, in which a flexibility provider creates new capacity in a market such as PJM for a large load, began with large commercial customers; Chaset sees no reason why homes could not take part.",
+      "kind": "opinion",
+      "speaker": "Nick Chaset",
+      "at": "00:33:08",
+      "quote": "flexibility providers will create net new capacity in markets like PJM and then make that net new capacity available to a large load",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Virtual Power Plant",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If a utility could rely statistically on tens of thousands of homes to cut load in the 50 to 250 highest hours, it might connect a 500 MW data center at a 400 MW point of interconnection. This is Chaset's illustration, not a project.",
+      "kind": "mechanism",
+      "speaker": "Nick Chaset",
+      "at": "00:34:08",
+      "quote": "get confident in connecting a 500 megawatt data center at a 400 megawatt point of interconnection",
+      "concepts": [
+        "Point of Interconnection",
+        "Large Load Interconnection",
+        "Load Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Data centers earn far more from running than they pay for power, so in many hours it may be better for all sides to pay households to cut load than to ask the data center to ramp down.",
+      "kind": "opinion",
+      "speaker": "Nick Chaset",
+      "at": "00:35:13",
+      "quote": "heavy incentive to continue to operate at full load because of the differential between the revenue they can generate and the cost of electricity",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A utility that applies to try a new customer program can wait 18 to 24 months for approval, by which time the technology may be obsolete, so Chaset asks regulators to shorten the cycle.",
+      "kind": "opinion",
+      "speaker": "Nick Chaset",
+      "at": "00:40:33",
+      "quote": "it goes through the 18 months or 24 months of approvals, the thing they wanted to try may be obsolete",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Joining home flexibility to data center connections is not yet approved practice: Chaset says much work is under way but the regulatory proceedings can take years.",
+      "kind": "fact",
+      "speaker": "Nick Chaset",
+      "at": "00:37:23",
+      "quote": "They can't implement these changes until they have the approval of their regulators. And those processes can take years",
+      "concepts": [
+        "Large Load Interconnection",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Xcel Energy is placing larger batteries at commercial and industrial sites in Minnesota to offset demand from large data centers, which Chaset cites as a model close to what he wants to do with homes.",
+      "kind": "fact",
+      "speaker": "Nick Chaset",
+      "at": "00:36:20",
+      "quote": "deploying larger scale batteries at commercial industrial sites to mitigate the demands from large data centers",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US utilities served by Uplight",
+      "value": "over 60",
+      "unit": "utilities",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Nick Chaset",
+      "at": "00:04:24"
+    },
+    {
+      "metric": "Participation in US opt-in home flexibility programs",
+      "value": "less than 5",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Nick Chaset",
+      "at": "00:19:06"
+    },
+    {
+      "metric": "Participation in device-based programs with automatic enrollment",
+      "value": "about 25",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Nick Chaset",
+      "at": "00:19:06"
+    },
+    {
+      "metric": "Octopus customers with an electric vehicle who enroll in flexibility, company figure",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": null,
+      "speaker": "Nick Chaset",
+      "at": "00:19:06"
+    },
+    {
+      "metric": "Monthly customer savings the Octopus app aims for through daily changes",
+      "value": "5 to 20",
+      "unit": "$/month",
+      "as_of": "2026-04",
+      "region": "Southern California",
+      "speaker": "Nick Chaset",
+      "at": "00:08:11"
+    },
+    {
+      "metric": "Meters operated on the Kraken platform, company figure",
+      "value": "75",
+      "unit": "million meters",
+      "as_of": "2026-04",
+      "region": "World",
+      "speaker": "Nick Chaset",
+      "at": "00:11:36"
+    },
+    {
+      "metric": "Time for regulatory approval of a new utility program",
+      "value": "18 to 24",
+      "unit": "months",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Nick Chaset",
+      "at": "00:40:33"
+    },
+    {
+      "metric": "Discount on electric vehicle charging in an Octopus flexibility tariff, company figure",
+      "value": "75",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": null,
+      "speaker": "Nick Chaset",
+      "at": "00:16:49"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Daily value buys emergency response",
+      "explanation": "Customers who see a small saving every day accept control of their devices more easily, so the program can count on them in the few hours when response is worth most.",
+      "speaker": "Nick Chaset",
+      "at": "00:14:41"
+    },
+    {
+      "name": "Service first, devices later",
+      "explanation": "Do not open the relationship by asking to control a thermostat or car. Answer bills and problems well for months, then offer savings from connecting a device.",
+      "speaker": "Nick Chaset",
+      "at": "00:22:19"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Why Americans do not join flexibility programs",
+      "position": "Customers in Texas, Tokyo and Turin want much the same things: fair treatment, some control over cost and comfort. The cause is program and regulatory design.",
+      "against": "The suggestion, raised by the host, that American culture or mindset explains low enrollment",
+      "speaker": "Nick Chaset",
+      "at": "00:24:35"
+    },
+    {
+      "topic": "Whether data centers should be the ones to flex",
+      "position": "Data centers must be able to ramp down in emergencies, but in many hours paying consumers to flex is the better choice.",
+      "against": "The current focus on making data centers themselves flexible",
+      "speaker": "Nick Chaset",
+      "at": "00:35:13"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Demand Response",
+    "Load Flexibility",
+    "Retail Choice",
+    "Managed EV Charging",
+    "Dynamic Pricing",
+    "DER Aggregation",
+    "Distributed Energy Resource Management System",
+    "Bring Your Own Capacity",
+    "Data Center",
+    "Flexible Data Center",
+    "Large Load Interconnection",
+    "Point of Interconnection",
+    "Community Choice Aggregation",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Managed EV Charging",
+      "definition": "Control of when electric vehicles charge, by a utility or supplier with the customer's consent, to move load away from peak hours.",
+      "aliases": [
+        "smart charging",
+        "managed charging"
+      ]
+    },
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a large customer supplies or contracts the capacity its utility lacks, so that it can connect sooner.",
+      "aliases": [
+        "BYOC"
+      ]
+    },
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Software that a utility or aggregator uses to connect, monitor and dispatch many customer-side devices.",
+      "aliases": [
+        "DERMS"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Nick Chaset",
+      "kind": "person"
+    },
+    {
+      "name": "Bridget van Dorsten",
+      "kind": "person"
+    },
+    {
+      "name": "Octopus Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Uplight",
+      "kind": "company"
+    },
+    {
+      "name": "Schneider Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Kraken Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "EnergyHub",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What participation has the Octopus app reached with Southern California Edison customers?",
+    "Can enrollment above 50% be repeated when the customer did not choose the supplier?",
+    "Which utility will first let home flexibility count toward a smaller grid connection for a data center?",
+    "How much home flexibility would replace 100 MW for a few hundred hours a year, and at what cost?"
+  ]
+}

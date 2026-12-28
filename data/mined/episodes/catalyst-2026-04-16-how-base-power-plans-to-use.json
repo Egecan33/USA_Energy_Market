@@ -1,0 +1,510 @@
+{
+  "episode_id": "catalyst-2026-04-16-how-base-power-plans-to-use",
+  "one_liner": "Base Power CEO Zach Dell claims company-owned home batteries can undercut utility-scale storage by designing, building, installing and operating them in-house; he gives growth figures but no cost per megawatt.",
+  "summary": "In this re-run from October 2025, recorded the day after Base Power announced a $1 billion Series C, founder and CEO Zach Dell describes the company as a gentailer whose whole generation fleet is home batteries. In ERCOT it sells retail power, installs a 25 or 50 kWh battery it owns, charges $19 or $29 a month, and trades the battery, keeping at least 20% charge for the homeowner. Dell's central claim is that Base can land a megawatt faster and cheaper than utility-scale storage. It avoids land, site work, interconnection cost and the queue, designs its own packs to capture margin above the cell, and splits installation so a truck driver mounts the unit and an electrician wires it later. Shayle Kann pushes back: scale economies have favored large projects in solar, and land and interconnection are small next to hardware, so Base must make a very cheap battery. Dell agrees and adds that it must also last and perform in heat and cold. Kann raises fixed labor against spiky demand, retail churn and falling ERCOT volatility. Dell answers that Base is supply constrained, has lost one direct customer from about 5,000 homes, and holds batteries and retail load that generally hedge each other, though batteries earn more when prices are volatile. In regulated markets Base wants to sell capacity to utilities, with homeowners getting cheap backup or a payment. He says it deploys about 20 MW a month and expects about 100 MW a month a year later.",
+  "why_it_matters": "It lays out how a company-owned home battery can earn from three sources in ERCOT and from a capacity contract elsewhere, and it gives a dated deployment target to check. The cost claim is the founder's own, made a day after a large raise, and no capital cost figure or outside evidence was offered. The host's objection, that hardware and labor outweigh land and interconnection, is the point to test.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "regional-markets",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Zach Dell",
+      "role": "Co-founder and CEO",
+      "org": "Base Power"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:07",
+      "title": "The raise and the pitch",
+      "summary": "Base raised $1 billion at a $4 billion post-money valuation; Dell describes it as an electricity provider that owns batteries on customers' homes."
+    },
+    {
+      "at": "00:04:17",
+      "title": "Customer offer and system cost",
+      "summary": "Homeowners pay a low monthly fee for backup, while the company competes on the landed cost of a megawatt."
+    },
+    {
+      "at": "00:06:24",
+      "title": "Sharing one battery between grid and home",
+      "summary": "Base discharges for one to two hours a day and guarantees 20% of capacity to the homeowner."
+    },
+    {
+      "at": "00:09:34",
+      "title": "Can home batteries beat utility scale on cost",
+      "summary": "Dell lists the costs Base avoids and the margin it captures; Kann says hardware cost is the real test."
+    },
+    {
+      "at": "00:15:13",
+      "title": "Design for grid duty and fast installation",
+      "summary": "Ground mounting and separating heavy lifting from electrical work are meant to cut a six to eight hour job to one or two."
+    },
+    {
+      "at": "00:19:17",
+      "title": "Labor and spiky demand",
+      "summary": "Kann compares early residential solar; Dell says a supply constrained company has an easier labor problem for now."
+    },
+    {
+      "at": "00:23:27",
+      "title": "Churn and volatility in ERCOT",
+      "summary": "Dell reports one direct customer lost and says the battery and retail positions generally hedge each other."
+    },
+    {
+      "at": "00:29:55",
+      "title": "Selling capacity to regulated utilities",
+      "summary": "Base wants utilities to buy distributed storage as a grid resource, with the homeowner offer varying by local reliability."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Base Power raised $1 billion in a Series C at a $4 billion post-money valuation in October 2025, which Kann calls certainly the largest Series C in the energy space.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:01:07",
+      "quote": "They raised a billion dollars with a B at a $4 billion post money valuation",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Base Power works as a gentailer in ERCOT: it owns and operates batteries on customers' homes and sells those customers retail power, with a generation fleet made entirely of storage.",
+      "kind": "fact",
+      "speaker": "Zach Dell",
+      "at": "00:03:16",
+      "quote": "we own and operate battery storage on the grid and we sell retail power to homeowners",
+      "concepts": [
+        "Gentailer",
+        "Behind-the-Meter Storage",
+        "Retail Electric Provider"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Base Power charged Texas homeowners $19 a month for a 25 kWh backup system and $29 a month for a 50 kWh system in October 2025, a price its CEO calls the most affordable home backup on the market. An upfront fee also applies; its size was not given.",
+      "kind": "number",
+      "speaker": "Zach Dell",
+      "at": "00:04:17",
+      "quote": "for $19 a month for the 25 kilowatt-hour system and $29 a month for the 50 kilowatt-hour system",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Larger home batteries lower the levelized cost for a deployer because most soft costs scale with the number of systems installed, not with their size.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:06:24",
+      "quote": "most of your soft costs scale with number of systems you're going to deploy",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Levelized Cost of Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Base Power guarantees the homeowner 20% of battery capacity at all times. Because it discharges for only one to two hours a day, Dell considers an outage at the lowest state of charge unlikely.",
+      "kind": "mechanism",
+      "speaker": "Zach Dell",
+      "at": "00:07:33",
+      "quote": "we guarantee 20% of the capacity of the battery to the customer no matter what",
+      "concepts": [
+        "State of Charge",
+        "Behind-the-Meter Storage",
+        "Energy Arbitrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dell says outages and high power prices are less correlated than one might think, which lets one home battery serve both backup and market trading. He gave no data for this.",
+      "kind": "opinion",
+      "speaker": "Zach Dell",
+      "at": "00:07:33",
+      "quote": "outages and high prices are are actually not as correlated as one might think",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Energy Arbitrage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Base Power's CEO claims it can beat utility-scale storage on fully landed cost by a significant margin, because home batteries avoid land, site development, interconnection cost and the queue. No cost per megawatt was given.",
+      "kind": "opinion",
+      "speaker": "Zach Dell",
+      "at": "00:13:01",
+      "quote": "on a on a fully landed basis, we can beat utility scale uh by a pretty significant margin",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage",
+        "Interconnection Queue"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Land and interconnection are small parts of a utility-scale battery's cost next to hardware and probably construction labor, so a home battery company can only match it by making a very cheap battery.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:14:09",
+      "quote": "really, what you need to do is make a dirt cheap battery, a dirt cheap residential battery",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Economies of scale have favored large solar projects in the United States: utility-scale solar costs under $1 per watt and residential solar about $4 per watt, by the host's round figures.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:10:40",
+      "quote": "we get utility scale solar sub a dollar a watt and residential solar for four bucks a watt in the US",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home batteries on the market in 2025 were not designed for grid service, according to Base's CEO, because their makers sell them at an upfront margin alongside home solar and do not design for capacity or energy markets.",
+      "kind": "opinion",
+      "speaker": "Zach Dell",
+      "at": "00:15:13",
+      "quote": "they don't really care about, you know, participation in in capacity markets and energy markets",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Cycle Aging"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Independent installers who charge time and materials have no reason to install home batteries quickly, while a company that designs and installs its own unit gains directly from a shorter job.",
+      "kind": "mechanism",
+      "speaker": "Zach Dell",
+      "at": "00:18:12",
+      "quote": "those guys charge time and materials, and so they actually want the install to take as long as possible",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Base Power says it can cut a home battery installation from six to eight hours to one or two by letting a truck driver do the heavy mounting and a licensed electrician do about 30 minutes of wiring the next day.",
+      "kind": "mechanism",
+      "speaker": "Zach Dell",
+      "at": "00:19:17",
+      "quote": "you don't have to couple these things into a six to eight-hour install. Now it takes an hour or two",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Base Power had about 5,000 Texas homes with batteries in October 2025 and says only one customer of its direct business had ever left. Base is a young company, so the figure covers a short period.",
+      "kind": "number",
+      "speaker": "Zach Dell",
+      "at": "00:24:33",
+      "quote": "in our direct business, we have had one customer churn ever",
+      "concepts": [
+        "Retail Electric Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A company-owned home battery can earn three ways in ERCOT: a fixed monthly fee from the homeowner, charging and discharging in the market, and a retail margin on power sales.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:26:35",
+      "quote": "the homeowner's paying you a fixed monthly amount for the battery, then you're operating the battery in ERCOT",
+      "concepts": [
+        "Revenue Stacking",
+        "Energy Arbitrage",
+        "Retail Electric Provider"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery fleet hedges a retail power book, because volatile prices help the batteries and hurt the retail side. Dell says this lets Base skip some hedges other retailers need, though batteries are still more profitable when volatility is high.",
+      "kind": "mechanism",
+      "speaker": "Zach Dell",
+      "at": "00:27:36",
+      "quote": "because we have a long position, we can be more creative with our short position",
+      "concepts": [
+        "Gentailer",
+        "Retail Electric Provider",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low price volatility in ERCOT should correct itself: weak returns slow battery building while load and solar keep growing, until volatility returns. Dell says he does not predict the timing.",
+      "kind": "forecast",
+      "speaker": "Zach Dell",
+      "at": "00:28:42",
+      "quote": "load growth is likely to still march up, solar additions are likely to still march up. And so eventually the market snaps back",
+      "concepts": [
+        "Battery Cannibalization",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In regulated markets, Base Power wants to sell megawatts of capacity to the utility under a tolling agreement or similar contract, while the homeowner stays a utility customer and gets cheap backup or a payment.",
+      "kind": "fact",
+      "speaker": "Zach Dell",
+      "at": "00:32:01",
+      "quote": "they're willing to pay us a large amount in a tolling agreement or whatever the structure is",
+      "concepts": [
+        "Tolling Agreement",
+        "Virtual Power Plant",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many utilities are wary of distributed capacity because early demand response, such as smart thermostats, promised much and delivered little, though Dell says they are starting to come around. Company-owned batteries avoid customer overrides, he argues.",
+      "kind": "opinion",
+      "speaker": "Zach Dell",
+      "at": "00:33:10",
+      "quote": "many of these utilities have kind of bad tastes in their mouth from DR 1.0",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Base Power was deploying about 20 MW a month in Texas in October 2025, by its CEO's account.",
+      "kind": "number",
+      "speaker": "Zach Dell",
+      "at": "00:35:14",
+      "quote": "we are deploying megawatts in Texas very quickly, uh, like on the order of 20 megawatts a month",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Base Power Series C raise",
+      "value": "1",
+      "unit": "billion $",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "Base Power post-money valuation",
+      "value": "4",
+      "unit": "billion $",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "Base Power monthly fee, 25 kWh system",
+      "value": "19",
+      "unit": "$/month",
+      "as_of": "2025-10",
+      "region": "ERCOT",
+      "speaker": "Zach Dell",
+      "at": "00:04:17"
+    },
+    {
+      "metric": "Base Power monthly fee, 50 kWh system",
+      "value": "29",
+      "unit": "$/month",
+      "as_of": "2025-10",
+      "region": "ERCOT",
+      "speaker": "Zach Dell",
+      "at": "00:04:17"
+    },
+    {
+      "metric": "Battery capacity guaranteed to the homeowner",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2025-10",
+      "region": "ERCOT",
+      "speaker": "Zach Dell",
+      "at": "00:07:33"
+    },
+    {
+      "metric": "Daily discharge window of a Base Power battery",
+      "value": "1 to 2",
+      "unit": "hours",
+      "as_of": "2025-10",
+      "region": "ERCOT",
+      "speaker": "Zach Dell",
+      "at": "00:07:33"
+    },
+    {
+      "metric": "Planned next-generation unit size, installable in pairs for 80 kWh",
+      "value": "40",
+      "unit": "kWh",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Zach Dell",
+      "at": "00:08:33"
+    },
+    {
+      "metric": "Residential solar cost, host's round figure",
+      "value": "4",
+      "unit": "$/W",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:10:40"
+    },
+    {
+      "metric": "Utility-scale solar cost, host's round figure",
+      "value": "under 1",
+      "unit": "$/W",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:10:40"
+    },
+    {
+      "metric": "Homes with Base Power batteries",
+      "value": "on the order of 5,000",
+      "unit": "homes",
+      "as_of": "2025-10",
+      "region": "Texas",
+      "speaker": "Zach Dell",
+      "at": "00:24:33"
+    },
+    {
+      "metric": "Base Power deployment rate",
+      "value": "on the order of 20",
+      "unit": "MW/month",
+      "as_of": "2025-10",
+      "region": "Texas",
+      "speaker": "Zach Dell",
+      "at": "00:35:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two kinds of gain from vertical integration",
+      "explanation": "Owning more steps can simply stack margins, or it can let a company design the product differently. The second is stronger: because Base also installs, it can design a ground-mounted unit that is quick to fit, which a separate manufacturer has little reason to do.",
+      "speaker": "Shayle Kann",
+      "at": "00:15:13"
+    },
+    {
+      "name": "Which constraint binds the business",
+      "explanation": "A company is limited by supply, demand or capital. A fixed installation crew is hard to manage when demand is the limit and arrives in spikes, and much easier when orders exceed what the company can build.",
+      "speaker": "Zach Dell",
+      "at": "00:21:20"
+    },
+    {
+      "name": "Long batteries against a short retail book",
+      "explanation": "A retailer that owns batteries holds opposite exposures: price spikes hurt its load obligations and pay its fleet. Good years for one side tend to be weak years for the other, so the firm plans to last through both and does not try to call the market.",
+      "speaker": "Zach Dell",
+      "at": "00:27:36"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Base Power expects to deploy on the order of 100 MW a month by October 2026, up from about 20 MW a month in October 2025.",
+      "speaker": "Zach Dell",
+      "at": "00:36:15",
+      "quote": "We think by this time next year we'll be deploying on the order of 100 megawatts a month",
+      "deadline": "2026-10"
+    },
+    {
+      "text": "Base Power will bring the lowest-cost home battery to market, a claim its CEO asks the industry to hold the company to.",
+      "speaker": "Zach Dell",
+      "at": "00:14:09",
+      "quote": "we are going to land the lowest cost uh home home battery on the market",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether home batteries can be cheaper than utility-scale storage",
+      "position": "Owning design, manufacturing and installation, and avoiding land, site work and interconnection, lets Base beat utility scale on landed cost.",
+      "against": "Shayle Kann's point that land and interconnection are minor next to hardware and that solar showed large economies of scale",
+      "speaker": "Zach Dell",
+      "at": "00:11:45"
+    },
+    {
+      "topic": "What home battery buyers want",
+      "position": "Most homeowners care about cost and reliability, so the product should be a financial no-brainer on the ground next to the air conditioner.",
+      "against": "Home energy companies of the last decade that sold wall-mounted batteries as premium products",
+      "speaker": "Zach Dell",
+      "at": "00:13:01"
+    }
+  ],
+  "concepts": [
+    "Gentailer",
+    "Behind-the-Meter Storage",
+    "Battery Energy Storage System",
+    "Retail Electric Provider",
+    "Energy Arbitrage",
+    "Revenue Stacking",
+    "State of Charge",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Tolling Agreement",
+    "Interconnection Queue",
+    "Battery Cannibalization",
+    "Merchant Storage",
+    "Speed to Power",
+    "Load Growth",
+    "Levelized Cost of Storage",
+    "Behind-the-Meter Solar",
+    "Cycle Aging",
+    "Vertically Integrated Utility"
+  ],
+  "new_concepts": [
+    {
+      "name": "Gentailer",
+      "definition": "A company that owns generation or storage and also sells retail electricity, so that its wholesale and retail positions partly hedge each other.",
+      "aliases": [
+        "generator-retailer",
+        "gen-tailer"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "SolarCity",
+      "kind": "company"
+    },
+    {
+      "name": "Zach Dell",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What is Base Power's all-in cost per kilowatt and kilowatt-hour, including customer acquisition, against a utility-scale battery of the same duration?",
+    "Did Base Power reach about 100 MW a month by October 2026?",
+    "Does low customer churn hold once the fleet is older and more homes change hands?",
+    "Will regulated utilities buy distributed batteries as capacity in ordinary procurements, or only through separate virtual power plant programs?",
+    "How would daily grid use and several more years of low ERCOT volatility affect battery life and returns?"
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "episode_id": "energy-gang-2025-04-25-what-do-the-tariff-wars-mean",
+  "one_liner": "Weeks after the April 2025 tariffs, Zitara's Shyam Srinivasan says Chinese overproduction has made batteries cheap enough to absorb much of a tariff, while SEIA's Abigail Ross Hopper sees planned US factories pausing.",
+  "summary": "Recorded live at Wood Mackenzie's solar and storage summit in April 2025, the episode asks how solar and storage companies act when tariffs and tax credits are both in doubt. Srinivasan says the tariffs were predictable and buyers prepared for them. Those with strong balance sheets stockpiled solar panels; batteries were stockpiled less because they degrade. The two uncertainties pull in opposite directions: tax credit risk says build now, tariff risk says wait. Contracted projects are moving, while some corporate buyers and unbuilt factories pause. On batteries, Srinivasan turns the usual story around. Chinese factories, with state support, expanded for electric car demand that did not arrive, and that overcapacity drove prices down. He cites an analysis by Fractal's Judy McElroy showing that next year's batteries would still be cheaper with tariffs up to 75%. He thinks US cell production at scale is very hard, and that trying to make LFP without CATL's help makes no sense today. On solar, Hopper says the US has 50 GW of module capacity but only 2 GW of cells, and that upstream factories need certainty about both the manufacturing credit and demand. On Congress, she expects the tax credits to survive with changes, possibly to their term and to foreign ownership rules, with a bill more likely before the August break than in May. Srinivasan is certain storage would thrive without the investment tax credit. Hopper is more careful: losing it would bring a material fall in deployment that hits smaller companies hardest.",
+  "why_it_matters": "It records what the solar trade group's chief expected from Congress in April 2025, which makes it useful for scoring industry judgment. Outside knowledge, not in the episode: the tax law signed in July 2025 ended wind and solar credits much sooner than she expected. Both guests have a stake, since SEIA lobbies for the credits and Zitara sells battery software and is advertised in the episode.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "storage-flexibility",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Abigail Ross Hopper",
+      "role": "President and CEO",
+      "org": "Solar Energy Industries Association"
+    },
+    {
+      "name": "Shyam Srinivasan",
+      "role": "CEO and co-founder",
+      "org": "Zitara Technologies"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:13",
+      "title": "Buying ahead of a trade war",
+      "summary": "Companies with strong balance sheets stockpiled panels and some batteries before the tariffs."
+    },
+    {
+      "at": "00:06:22",
+      "title": "Wait or build",
+      "summary": "Tax credit risk pushes projects forward while tariff risk argues for delay."
+    },
+    {
+      "at": "00:09:38",
+      "title": "Why batteries got so cheap",
+      "summary": "Chinese overcapacity built for electric cars spilled into grid storage and drove costs down."
+    },
+    {
+      "at": "00:11:41",
+      "title": "Solar trade cases and US factories",
+      "summary": "Hopper separates dumping from injury and describes modules returning first, then cells and wafers."
+    },
+    {
+      "at": "00:14:47",
+      "title": "Can the US make battery cells",
+      "summary": "Volume, infrastructure and dependence on CATL's know-how make domestic LFP production hard."
+    },
+    {
+      "at": "00:21:18",
+      "title": "What Congress will do to the tax credits",
+      "summary": "Hopper expects survival with shorter terms and foreign entity limits, most likely by August."
+    },
+    {
+      "at": "00:25:40",
+      "title": "Life without the credits",
+      "summary": "Srinivasan is sure storage thrives; Hopper expects a material drop, uneven across companies."
+    },
+    {
+      "at": "00:26:41",
+      "title": "Five years out",
+      "summary": "Hopper expects interconnection, transmission and labor to be the limits, not demand."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Uncertainty about US solar and storage policy in 2025 pulled both ways: tax credit risk argued for starting construction quickly to lock in current rates, while tariff risk argued for waiting.",
+      "kind": "mechanism",
+      "speaker": "Ed Crooks",
+      "at": "00:07:31",
+      "quote": "that uncertainty might argue for waiting",
+      "concepts": [
+        "Beginning of Construction",
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Only US solar and storage companies with a strong enough balance sheet could manage tariff risk by stockpiling equipment in 2025, Hopper says.",
+      "kind": "opinion",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:03:14",
+      "quote": "there's only certain companies that can do that, right?",
+      "concepts": [
+        "Project Finance",
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar panels were stockpiled much more than batteries before the 2025 tariffs, because batteries degrade in storage, though cells kept at the right charge and temperature may lose little in a year.",
+      "kind": "fact",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:04:16",
+      "quote": "stockpiling batteries has been considered a risky thing to do because batteries degrade over time, they have a shelf life",
+      "concepts": [
+        "Battery Energy Storage System",
+        "State of Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Corporate buyers outside the AI sector were postponing renewable contracts in April 2025 until tax credits and their own tax liability became clear, while projects already contracted moved ahead, Hopper reports.",
+      "kind": "fact",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:06:22",
+      "quote": "a lot of corporate off takers who are not kind of in the AI space are saying, you know what, why don't we wait and see",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Companies that had announced US clean energy factories but not started building were pausing in April 2025, because the fate of the 45X manufacturing credit was unclear.",
+      "kind": "fact",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:06:22",
+      "quote": "we're not totally sure what's gonna happen to 45X, and so they're sort of taking a uh a pause of their own",
+      "concepts": [
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid battery prices fell because Chinese factories, funded by the state, expanded for an electric car boom that did not arrive in the US and Europe, leaving capacity far larger than grid storage needs.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:10:40",
+      "quote": "when they turned on overproduction for EV scale, and that EV demand didn't show up, that's why we see, you know, such dramatic reduction in the cost",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The price of building a grid-scale battery fell by almost 50% between 2023 and 2024, according to Srinivasan, which left projects economic despite tariff risk.",
+      "kind": "number",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:02:13",
+      "quote": "the price of building a grid scale asset come down almost 50%",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A chart by Judy McElroy of Fractal, as Srinivasan recalls it, showed that grid batteries bought a year later would still be cheaper in capital cost unless tariffs reached 75%.",
+      "kind": "number",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:11:41",
+      "quote": "until you got to a 75% tariff, next year's best will be cheaper from the CapEx perspective",
+      "concepts": [
+        "Section 301 Tariff",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Srinivasan says a 150% tariff on Chinese batteries might even be fair or necessary given the state's funding of overproduction, while adding that this does not mean he supports it.",
+      "kind": "opinion",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:10:40",
+      "quote": "why 150% tariff might even be fair or necessary",
+      "concepts": [
+        "Section 301 Tariff",
+        "Antidumping and Countervailing Duty"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "US solar trade cases need proof of injury to domestic producers as well as dumping, and Hopper testified in the case on four Southeast Asian countries that many US module and cell makers are healthy.",
+      "kind": "fact",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:11:41",
+      "quote": "my testimony was not about whether there was dumping, it was about whether there was injury to the United States",
+      "concepts": [
+        "Antidumping and Countervailing Duty"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In April 2025 the United States had about 50 GW of solar module capacity but only 2 GW of cell capacity, because cell plants are more complex, need more permits and take longer to build.",
+      "kind": "number",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:18:06",
+      "quote": "we have 50 gigawatts of module capacity, we have two gigawatts of cell capacity",
+      "concepts": [
+        "Domestic Content Bonus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US solar manufacturing returned in the order SEIA's earlier study predicted: modules first, then cells, ingots and wafers with inverters and trackers, but upstream investors now hesitate over both the credit and demand.",
+      "kind": "fact",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:13:46",
+      "quote": "Modules come first, you bring the sort of the end product here first, and then the cells, and then the ingots and wafers",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Onshoring Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Srinivasan argues that it makes no sense to try to build LFP batteries in the US without CATL's help today, at a time when Congress was debating whether licenses from foreign entities of concern should cost a company its tax credits.",
+      "kind": "opinion",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:17:05",
+      "quote": "it just does not make sense to try to build an LP battery without CATL's help today",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China's edge in battery manufacturing is no longer cheap labor but supplier density: tooling and raw materials sit in the same factory town, so a production line can be changed in a week instead of a month.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:20:16",
+      "quote": "I can turn something around in a week and not a month",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tariffs do more to bring back production of residential and commercial batteries than grid-scale ones, because cells are a smaller part of those systems' cost and inverters and labor a larger part.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:14:47",
+      "quote": "the cells themselves are a less significant portion of that project cost",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In April 2025 Hopper expected Congress to keep the investment and production tax credits but change them, possibly with a shorter term and with foreign entity limits, and thought the manufacturing credit was the safest.",
+      "kind": "forecast",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:21:18",
+      "quote": "at the end of the day have those tax credits intact, which I think will be the case, there will be changes",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit",
+        "Prohibited Foreign Entity",
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Few members of Congress understood in 2025 what tax credit transferability does, so SEIA was teaching that it brings new money into many markets.",
+      "kind": "fact",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:22:25",
+      "quote": "There's not a ton of awareness on in Congress about what that does",
+      "concepts": [
+        "Tax Credit Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An early end to the tax credits would bring a material fall in US solar deployment, says Hopper, citing SEIA's work with Wood Mackenzie; she thinks smaller companies would suffer more than utility-scale firms that serve AI demand.",
+      "kind": "forecast",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:26:41",
+      "quote": "it will have a significant um downward uh uh impact on our deployment numbers",
+      "concepts": [
+        "Wind and Solar Credit Termination",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Srinivasan points to the UK, where grid batteries meet their return targets on open markets without a tax credit, as a sign that US storage can survive without the investment tax credit.",
+      "kind": "opinion",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:24:35",
+      "quote": "there isn't a tax credit, but people are still competing on open markets",
+      "concepts": [
+        "Merchant Storage",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low battery prices and tax credits let owners hide weak controls by oversizing systems by about 25%, says Srinivasan, whose company sells battery monitoring software.",
+      "kind": "opinion",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:25:40",
+      "quote": "They oversize their batteries by 25% and you know, cope with really bad signals and bad controls",
+      "concepts": [
+        "Battery Augmentation",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Fall in the price of building a grid-scale battery, 2023 to 2024",
+      "value": "almost 50",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Shyam Srinivasan",
+      "at": "00:02:13"
+    },
+    {
+      "metric": "Tariff level above which next year's grid battery would cost more, Fractal analysis as recalled",
+      "value": "75",
+      "unit": "percent",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:11:41"
+    },
+    {
+      "metric": "Battery demand from electric cars relative to grid storage",
+      "value": "100",
+      "unit": "times",
+      "as_of": "2022",
+      "region": null,
+      "speaker": "Shyam Srinivasan",
+      "at": "00:10:40"
+    },
+    {
+      "metric": "US solar module manufacturing capacity",
+      "value": "50",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:18:06"
+    },
+    {
+      "metric": "US solar cell manufacturing capacity",
+      "value": "2",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:18:06"
+    },
+    {
+      "metric": "Typical battery oversizing, as stated by a monitoring vendor",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2025-04",
+      "region": null,
+      "speaker": "Shyam Srinivasan",
+      "at": "00:25:40"
+    },
+    {
+      "metric": "Storage added to grids in four years",
+      "value": "100 to 150",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": null,
+      "speaker": "Shyam Srinivasan",
+      "at": "00:28:47"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two uncertainties, opposite clocks",
+      "explanation": "Policy risks do not simply add up. An expiring incentive rewards speed, an unsettled tariff rewards delay, so ask which clock dominates for each project before reading a pause as weakness.",
+      "speaker": "Ed Crooks",
+      "at": "00:07:31"
+    },
+    {
+      "name": "Spillover from the bigger market",
+      "explanation": "Grid storage prices are set by a much larger neighbor, electric cars. When that market over-builds, storage gets cheap; when it stalls, investment in battery factories suffers too.",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:10:40"
+    },
+    {
+      "name": "Supply chains return from the end product up",
+      "explanation": "Assembly of the final product comes back first, and the more complex upstream steps follow only if both the incentive and the demand for the product look durable.",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:13:46"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Congress will change the investment and production tax credits but keep them in place.",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:21:18",
+      "quote": "this Congress will put their stamp on the ITC, the PTC, the clean energy industry",
+      "deadline": "2027-01-03"
+    },
+    {
+      "text": "The tax bill will pass before Congress's August 2025 break and not in May.",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:24:35",
+      "quote": "our lobbyists are telling us before the August break is sort of the more realistic timeline",
+      "deadline": "2025-08"
+    },
+    {
+      "text": "The US grid battery industry will thrive even if the investment tax credit is removed.",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:25:40",
+      "quote": "I'm 100% certain it thrives",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What losing the tax credits would do",
+      "position": "It would cause a material fall in deployment and would hurt smaller companies most.",
+      "against": "Shyam Srinivasan's view that storage is certain to thrive and may even perform better without subsidy",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:25:40"
+    },
+    {
+      "topic": "What caused the battery trade war",
+      "position": "Batteries and electric cars are a huge reason why there is a trade war, and a high tariff might even be fair.",
+      "against": "Ed Crooks's framing of storage as exposed to the trade war because its supply chain depends on China",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:09:38"
+    },
+    {
+      "topic": "Claims that wind and solar are unreliable and raise prices",
+      "position": "These are three repeated talking points, and data on price and time to market have been effective answers.",
+      "against": "The Trump administration, including the energy secretary",
+      "speaker": "Abigail Ross Hopper",
+      "at": "00:23:25"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Lithium Iron Phosphate Battery",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Tax Credit Transfer",
+    "Prohibited Foreign Entity",
+    "Beginning of Construction",
+    "Five Percent Safe Harbor",
+    "Antidumping and Countervailing Duty",
+    "Section 301 Tariff",
+    "Domestic Content Bonus",
+    "Behind-the-Meter Storage",
+    "Merchant Storage",
+    "Wind and Solar Credit Termination",
+    "Technology-Neutral Clean Electricity Credit",
+    "Project Finance",
+    "Development Pipeline",
+    "State of Charge",
+    "Power Purchase Agreement",
+    "Learning Rate",
+    "Onshoring Plan",
+    "Battery Augmentation"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Solar Energy Industries Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Abigail Ross Hopper",
+      "kind": "person"
+    },
+    {
+      "name": "Shyam Srinivasan",
+      "kind": "person"
+    },
+    {
+      "name": "Zitara Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "CATL",
+      "kind": "company"
+    },
+    {
+      "name": "Ford",
+      "kind": "company"
+    },
+    {
+      "name": "US International Trade Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Advanced Manufacturing Production Credit",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "SEIA study of the US solar supply chain done before the Inflation Reduction Act",
+      "author": "Solar Energy Industries Association",
+      "at": "00:13:46"
+    },
+    {
+      "kind": "other",
+      "title": "Fractal presentation on battery cost under different tariff levels",
+      "author": "Judy McElroy",
+      "at": "00:11:41"
+    }
+  ],
+  "open_questions": [
+    "At what tariff level did US grid battery projects stop being economic in practice?",
+    "Can the US build LFP cells at scale if tax rules bar licensing from Chinese makers?",
+    "Did smaller solar companies suffer more than utility-scale developers once the credits were cut?"
+  ]
+}

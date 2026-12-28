@@ -1,0 +1,571 @@
+{
+  "episode_id": "catalyst-2026-04-02-building-a-domestic-nuclear-fuel-supply",
+  "one_liner": "Scott Nolan of enrichment startup General Matter says enrichment is the main bottleneck in US nuclear fuel: no US-owned plant works at scale, Russia still supplies about a fifth, and import waivers end on January 1, 2028.",
+  "summary": "Scott Nolan, founder and CEO of enrichment startup General Matter, walks Shayle Kann through the five steps of nuclear fuel: mining, conversion, enrichment, deconversion and fabrication. The US does four of them, he says, but no US company enriches at commercial scale. A European-owned plant in New Mexico covers about 20% of US demand and the rest comes from overseas, with Russia at 20 to 25% depending on the year. Congress banned Russian imports in 2024, but waivers keep them flowing until January 1, 2028. Nolan traces the gap to the end of the Cold War. The US fell from something like 86% of world enrichment at its peak to under 0.1% by US companies, as Russian and European gas centrifuges beat its older gaseous diffusion plants. The business itself is a toll: utilities buy uranium, keep title and pay per unit of separative work, so an LEU enricher has little exposure to uranium prices. Kann notes that LEU has steady demand from the existing fleet, while demand around 2030 for HALEU, enriched up to 19.75% for most advanced reactors, has wide error bars. Reactor developers struggle to raise money without assured fuel, and fuel makers hesitate to build for reactors that are not deployed. Nolan says his company is taking the long side of that bet with a DOE award for HALEU capacity and a leased 100-acre site at Paducah, Kentucky, where the US last enriched at commercial scale, until 2013. Nolan expects conversion to be the next bottleneck and would use a magic wand on US uranium mining, where he blames permitting. He gives no plant cost, unit price or enrichment technology.",
+  "why_it_matters": "It sets a date to watch, the end of Russian import waivers on January 1, 2028, against the new Paducah plant that Nolan expects before the end of the decade. It also shows who carries which risk: LEU enrichment is a toll on stable demand, while HALEU is a bet on advanced reactors, supported by a DOE award. Nolan sells enrichment and backs its urgency, so his ranking of bottlenecks is an interested one.",
+  "signal": 4,
+  "pillars": [
+    "coal-nuclear-fuel",
+    "federal-policy-tax",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Scott Nolan",
+      "role": "Founder and CEO",
+      "org": "General Matter"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:02",
+      "title": "Five steps from mine to fuel",
+      "summary": "Mining, conversion to gas, enrichment, deconversion and fabrication; the US lacks commercial-scale enrichment by a US company."
+    },
+    {
+      "at": "00:03:11",
+      "title": "One conversion plant",
+      "summary": "The Honeywell plant in Metropolis, Illinois is the only US converter; it was mothballed in the 2010s and is ramping back up."
+    },
+    {
+      "at": "00:07:23",
+      "title": "What enrichment is and who pays",
+      "summary": "Utilities own the uranium and pay for separative work; natural uranium at 0.711% U-235 is raised to 3 to 5% or up to 19.75%."
+    },
+    {
+      "at": "00:10:31",
+      "title": "Dependence on Europe and Russia",
+      "summary": "About three quarters of US enrichment is European and a fifth to a quarter Russian, under waivers that end in 2028."
+    },
+    {
+      "at": "00:12:46",
+      "title": "How the US lost enrichment",
+      "summary": "Megatons to Megawatts and older diffusion technology left US plants unable to compete with centrifuges."
+    },
+    {
+      "at": "00:15:54",
+      "title": "LEU and HALEU",
+      "summary": "Smaller reactor cores need higher enrichment; HALEU is available commercially only from Russia, with limited DOE material for first units."
+    },
+    {
+      "at": "00:22:30",
+      "title": "The chicken-and-egg problem",
+      "summary": "HALEU demand is uncertain; General Matter says it will build ahead of demand with a DOE award."
+    },
+    {
+      "at": "00:26:49",
+      "title": "Paducah",
+      "summary": "About 100 leased acres at the former gaseous diffusion site, chosen for local support, workers and power."
+    },
+    {
+      "at": "00:28:53",
+      "title": "Commodity exposure and customers",
+      "summary": "LEU is tolling; HALEU buyers often want finished enriched product, which exposes the enricher to uranium and conversion prices."
+    },
+    {
+      "at": "00:32:01",
+      "title": "What to fix next",
+      "summary": "Conversion, then US uranium mining, where Nolan blames permitting."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Nuclear fuel for US reactors is made in five steps: mining, conversion to a gas, enrichment, deconversion to a solid and fuel fabrication. Nolan says enrichment is the one step the US does not do at commercial scale.",
+      "kind": "mechanism",
+      "speaker": "Scott Nolan",
+      "at": "00:02:06",
+      "quote": "The US does not do the middle step at commercial scale. So that's where the bottleneck is",
+      "concepts": [
+        "Nuclear Fuel Cycle",
+        "Uranium Enrichment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US reactors get about 75% of their enrichment from European producers and about 25% from Russia, by Nolan's account; he later says Russia has slipped to about 20% as utilities diversify ahead of 2028.",
+      "kind": "number",
+      "speaker": "Scott Nolan",
+      "at": "00:10:31",
+      "quote": "it's about 75% Europe, European producers, um, and it's about 25% Russia",
+      "concepts": [
+        "Uranium Enrichment",
+        "Low-Enriched Uranium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The only commercial enrichment plant on US soil is run in New Mexico by the European firm Urenko and covers about 20% of US demand; no US-owned producer works at commercial scale.",
+      "kind": "fact",
+      "speaker": "Scott Nolan",
+      "at": "00:11:45",
+      "quote": "There is one facility in the US that's run by a European firm called Urenko down in New Mexico, and that produces about 20% of US demand",
+      "concepts": [
+        "Uranium Enrichment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Congress banned Russian uranium imports in 2024, but the Secretary of Energy can waive the ban when a utility has no other source. All current Russian supply comes in under those waivers, which expire on January 1, 2028.",
+      "kind": "fact",
+      "speaker": "Scott Nolan",
+      "at": "00:12:46",
+      "quote": "that waiver process expires January 1st, 2028",
+      "concepts": [
+        "Russian Low-Enriched Uranium Waiver"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US companies went from something like 86% of world enrichment at the peak to less than 0.1% today.",
+      "kind": "number",
+      "speaker": "Scott Nolan",
+      "at": "00:14:52",
+      "quote": "we went from a place of 86% global market share down to less than 0.1% today by US companies or US entities",
+      "concepts": [
+        "Uranium Enrichment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US lost enrichment because it kept gaseous diffusion, a first-generation technology, while Russian and European producers moved to gas centrifuges, and US plants could not run profitably against them after privatization.",
+      "kind": "mechanism",
+      "speaker": "Scott Nolan",
+      "at": "00:13:47",
+      "quote": "it was just really hard to operate profitably in the face of European producers and Russian enrichment who were both using gas centrifuges",
+      "concepts": [
+        "Gas Centrifuge Enrichment",
+        "Uranium Enrichment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Enrichment is a tolling business: utilities usually buy the uranium and keep title, and pay the enricher in separative work units, which Nolan describes as the degree of separation times the mass processed.",
+      "kind": "mechanism",
+      "speaker": "Scott Nolan",
+      "at": "00:08:23",
+      "quote": "everything downstream is basically a tolling operation as services, you know, per kilo or per some other unit operation",
+      "concepts": [
+        "Separative Work Unit",
+        "Separative Work Unit Contract",
+        "Tolling Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Enrichment raises the U-235 share of natural uranium hexafluoride from 0.711% to 3 to 5% for LEU used in today's large reactors, or up to 19.75% for HALEU used in advanced reactors.",
+      "kind": "mechanism",
+      "speaker": "Scott Nolan",
+      "at": "00:09:27",
+      "quote": "it can be as high as 19.75% for HALU, high assay LEU for advanced reactors",
+      "concepts": [
+        "Uranium Hexafluoride",
+        "Low-Enriched Uranium",
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Smaller reactors need higher enrichment because a smaller core holds less fuel, so designers raise U-235 content to reach criticality and get workable burnup and refueling cycles; most choose 19.75% to stay just under the 20% threshold.",
+      "kind": "mechanism",
+      "speaker": "Scott Nolan",
+      "at": "00:17:58",
+      "quote": "as we look to uh factory build reactors and make them smaller, the core has to get smaller",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nolan calls anything above 20% enrichment weapons grade. Outside knowledge: 20% is the threshold for highly enriched uranium, and weapons-grade material is normally put near 90%.",
+      "kind": "fact",
+      "speaker": "Scott Nolan",
+      "at": "00:10:31",
+      "quote": "weapons grade is anything above 20%",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A buyer who wanted HALEU commercially would have to get it from Russia. DOE has released some to advanced reactor developers, but Nolan says that covers only first demonstrations and deployments.",
+      "kind": "fact",
+      "speaker": "Scott Nolan",
+      "at": "00:18:59",
+      "quote": "that's that's really only gonna take them through first demonstrations, first deployments to really scale up, we'll need a new supply",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "HALEU has a two-sided market failure: producers will not build capacity for reactors that are not deployed, and reactor developers struggle to raise money and operate without assured fuel.",
+      "kind": "mechanism",
+      "speaker": "Scott Nolan",
+      "at": "00:24:37",
+      "quote": "why should producers produce capacity for something that hasn't even been deployed and is a very tiny emerging market",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "LEU and HALEU carry different demand risk: LEU serves a stable operating fleet, while Kann says the error bars on HALEU demand in 2030 to 2032 look big because nobody knows how fast advanced reactors will scale.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:23:32",
+      "quote": "the error bars on how much HALU demand there is in 2030 or 2031, 2032, whatever in the early years of this, the error bars seem pretty big",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Making HALEU rather than LEU does not change the physics of enrichment. What changes is criticality safety and licensing, for example smaller vessels for a given volume of uranium.",
+      "kind": "mechanism",
+      "speaker": "Scott Nolan",
+      "at": "00:21:10",
+      "quote": "fundamentally the process does not have to change from a physics standpoint",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Uranium Enrichment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "General Matter's DOE enrichment award is for HALEU capacity, and Nolan says all of it will go toward the Paducah, Kentucky plant. He does not state the amount on air.",
+      "kind": "fact",
+      "speaker": "Scott Nolan",
+      "at": "00:25:44",
+      "quote": "the DOE enrichment award that we received is for HALU capacity building",
+      "concepts": [
+        "Milestone-Based Enrichment Award",
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "General Matter chose Paducah after about a year of looking at something like a thousand parcels in over 10 other states. It has leased about 100 acres of the DOE site where the US last did commercial-scale enrichment, until 2013.",
+      "kind": "fact",
+      "speaker": "Scott Nolan",
+      "at": "00:26:49",
+      "quote": "we found Paducah to be the most supportive, the most excited about bringing enrichment capacity back",
+      "concepts": [
+        "Uranium Enrichment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "General Matter believes the HALEU capacity it plans at Paducah would cover US demand through the middle of the 2030s and potentially to 2040, along with enough LEU capacity to displace adversarial imports. No capacity figure is given.",
+      "kind": "forecast",
+      "speaker": "Scott Nolan",
+      "at": "00:25:44",
+      "quote": "we believe to take us through the middle of the next decade, potentially all the way to 2040",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Uranium Enrichment"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "An LEU enricher is indifferent to the uranium price because the customer supplies the material. A HALEU enricher is less insulated: reactor vendors often lack fuel buying teams and want finished enriched product, so the enricher must buy U3O8 and conversion itself.",
+      "kind": "mechanism",
+      "speaker": "Scott Nolan",
+      "at": "00:29:54",
+      "quote": "in many cases, we'll be buying the U308 and uh having it converted and enriching it and selling EUP",
+      "concepts": [
+        "Enriched Uranium Product",
+        "Uranium Ore Concentrate",
+        "Tolling Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US has one uranium conversion plant, in Metropolis, Illinois, run by Honeywell for more than 50 years, now under its spinoff Solstice. It was mothballed when the market weakened in the 2010s and has been ramping back toward nameplate.",
+      "kind": "fact",
+      "speaker": "Scott Nolan",
+      "at": "00:04:18",
+      "quote": "the conversion market had a tough time and that facility was actually mothballed um and then it was brought back",
+      "concepts": [
+        "Uranium Conversion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nolan sees spare conversion capacity and inventory today, but says that after roughly a doubling of enrichment on US soil, conversion would probably need to expand too. He recalls a Nuclear Energy Institute survey in which utilities named it the next big bottleneck.",
+      "kind": "forecast",
+      "speaker": "Scott Nolan",
+      "at": "00:06:20",
+      "quote": "post like a doubling of US enrichment on US soil, you're probably looking at needing to expand conversion in one way or another",
+      "concepts": [
+        "Uranium Conversion",
+        "Uranium Enrichment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann argues that reactor makers developing their own projects is a passing stage: in no other part of power generation does the equipment maker develop all the projects, so HALEU buyers should shift to developers and utilities. His firm invests in nuclear developer Elementl Power.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:30:56",
+      "quote": "It's not the long-term state of any other market in power generation",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US uranium deposits are not as good as those of some other countries, and Nolan says mine permitting time is a main complaint of US miners. He argues rules should reflect in situ recovery, which he calls lower impact.",
+      "kind": "opinion",
+      "speaker": "Scott Nolan",
+      "at": "00:33:04",
+      "quote": "a lot of the challenges are just around things like mining permits and uh how long that takes",
+      "concepts": [
+        "Uranium Ore Concentrate"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of US enrichment from European producers",
+      "value": "about 75",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Scott Nolan",
+      "at": "00:10:31"
+    },
+    {
+      "metric": "Share of US enrichment from Russia",
+      "value": "20 to 25",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Scott Nolan",
+      "at": "00:11:45"
+    },
+    {
+      "metric": "Share of US enrichment demand met by Urenko's New Mexico plant",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Scott Nolan",
+      "at": "00:11:45"
+    },
+    {
+      "metric": "US share of global enrichment at its peak",
+      "value": "something like 86",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Global",
+      "speaker": "Scott Nolan",
+      "at": "00:12:46"
+    },
+    {
+      "metric": "Global enrichment share of US companies",
+      "value": "less than 0.1",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Scott Nolan",
+      "at": "00:14:52"
+    },
+    {
+      "metric": "End of the waiver process for Russian uranium imports",
+      "value": "January 1, 2028",
+      "unit": "date",
+      "as_of": "2028-01-01",
+      "region": "United States",
+      "speaker": "Scott Nolan",
+      "at": "00:12:46"
+    },
+    {
+      "metric": "U-235 content of natural uranium",
+      "value": "0.711",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Scott Nolan",
+      "at": "00:09:27"
+    },
+    {
+      "metric": "U-235 content of LEU for traditional reactors",
+      "value": "3 to 5",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Scott Nolan",
+      "at": "00:16:54"
+    },
+    {
+      "metric": "Usual U-235 content of HALEU",
+      "value": "15 to 19.75",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Scott Nolan",
+      "at": "00:16:54"
+    },
+    {
+      "metric": "Leased area of the General Matter site at Paducah",
+      "value": "about 100",
+      "unit": "acres",
+      "as_of": "2026",
+      "region": "Kentucky",
+      "speaker": "Scott Nolan",
+      "at": "00:27:50"
+    },
+    {
+      "metric": "Closure of the Paducah Gaseous Diffusion Plant",
+      "value": "2013",
+      "unit": "year",
+      "as_of": "2013",
+      "region": "Kentucky",
+      "speaker": "Scott Nolan",
+      "at": "00:26:49"
+    },
+    {
+      "metric": "Abandoned uranium mines, a statistic Kann says he heard",
+      "value": "about 13,000",
+      "unit": "mines",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:34:06"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Toll the step, not the commodity",
+      "explanation": "When the customer owns the feedstock and pays for a unit of processing, the processor earns a service fee and is indifferent to the commodity price. Exposure returns as soon as the customer wants a finished product instead.",
+      "speaker": "Scott Nolan",
+      "at": "00:28:53"
+    },
+    {
+      "name": "Someone has to go long first",
+      "explanation": "In a two-sided market where fuel waits for reactors and reactors wait for fuel, nothing moves until one side builds ahead of demand. Kann adds that this is a case where government money makes sense.",
+      "speaker": "Scott Nolan",
+      "at": "00:24:37"
+    },
+    {
+      "name": "Bottlenecks move along the chain",
+      "explanation": "Fixing one step of a supply chain shifts the limit to the next. Nolan's order for US nuclear fuel is enrichment, then conversion, then mining.",
+      "speaker": "Scott Nolan",
+      "at": "00:32:01"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "General Matter will bring HALEU enrichment online at Paducah, Kentucky by the end of the decade.",
+      "speaker": "Scott Nolan",
+      "at": "00:20:07",
+      "quote": "we'll be bringing that online by the end of the decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "The US uranium conversion bottleneck will be solved within five to ten years.",
+      "speaker": "Scott Nolan",
+      "at": "00:05:20",
+      "quote": "we think it's something that'll get solved over the next five to ten years",
+      "deadline": "2036"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether to build HALEU capacity before demand is clear",
+      "position": "Build a lot of capacity now, because reactor developers cannot wait years for fuel after their units are ready and demand will surprise on the upside.",
+      "against": "Kann's caution that demand in the early 2030s is very uncertain, and producers who wait for deployed reactors",
+      "speaker": "Scott Nolan",
+      "at": "00:25:44"
+    }
+  ],
+  "concepts": [
+    "Nuclear Fuel Cycle",
+    "Uranium Enrichment",
+    "Low-Enriched Uranium",
+    "High-Assay Low-Enriched Uranium",
+    "Russian Low-Enriched Uranium Waiver",
+    "Gas Centrifuge Enrichment",
+    "Separative Work Unit",
+    "Separative Work Unit Contract",
+    "Tolling Agreement",
+    "Uranium Hexafluoride",
+    "Uranium Conversion",
+    "Uranium Ore Concentrate",
+    "Enriched Uranium Product",
+    "Milestone-Based Enrichment Award",
+    "Small Modular Reactor",
+    "Deconversion",
+    "Nuclear Fuel Fabrication"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "General Matter",
+      "kind": "company"
+    },
+    {
+      "name": "Scott Nolan",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Prohibiting Russian Uranium Imports Act",
+      "kind": "law"
+    },
+    {
+      "name": "Urenko",
+      "kind": "company"
+    },
+    {
+      "name": "Centrus Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Solstice Advanced Materials",
+      "kind": "company"
+    },
+    {
+      "name": "Cameco",
+      "kind": "company"
+    },
+    {
+      "name": "Nuclear Energy Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Founders Fund",
+      "kind": "company"
+    },
+    {
+      "name": "Elementl Power",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Nuclear Energy Institute survey of utilities on fuel supply chain bottlenecks",
+      "author": "Nuclear Energy Institute",
+      "at": "00:06:20"
+    }
+  ],
+  "open_questions": [
+    "What fills US enrichment demand between the end of Russian waivers on January 1, 2028 and the start of new plants, which Nolan puts before the end of the decade?",
+    "What enrichment technology will General Matter use, and at what cost per separative work unit against European centrifuge plants?",
+    "How much HALEU will advanced reactors need in 2030 to 2032?",
+    "How far can the Metropolis conversion plant expand, and who will build a second US conversion plant?",
+    "How large is the DOE award against the full cost of the Paducah plant?"
+  ]
+}

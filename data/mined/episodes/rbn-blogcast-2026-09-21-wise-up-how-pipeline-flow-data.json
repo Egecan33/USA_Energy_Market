@@ -1,0 +1,346 @@
+{
+  "episode_id": "rbn-blogcast-2026-09-21-wise-up-how-pipeline-flow-data",
+  "one_liner": "RBN shows how to confirm that new Texas pipelines are running even though they report no flows, by reading prices and connected interstate pipelines, and says the Permian has probably seen its last negative gas prices for years.",
+  "summary": "This RBN blog by Lindsay Schneider, read aloud, is partly a lesson and openly partly an advertisement for a paid course on October 21, 2026. It starts in the Permian Basin. Waha gas averaged below zero in every month but one between September 2025 and May 2026, then turned positive in mid-June when the Gulf Coast Express expansion started. The basin produces large amounts of gas with its oil, has almost no local market and depends on pipelines to carry the gas away. The difficulty for analysts is that nearly all the new pipelines stay within Texas. They are not regulated by FERC and report no flow data. The blog shows how to see them anyway. Waha prices rose from below minus $1 to above $1.50 per million BTU within days, and new connection points appeared in the databases of interstate pipelines near Agua Dulce shortly before. The second new line, Hugh Brinson, was harder to detect because it connects mostly to other intrastate pipes and the market was already looser, but flows rose on its owner's other lines near Carthage. The method is then applied to Appalachia. When Mountain Valley Pipeline opened in June 2024, total flows to the Southeast hardly changed; only the source of the gas did. Volumes grew after Transco was expanded further along the route, by about 700 million cubic feet a day by spring 2026. Two more projects due in 2027 should raise them again. The rest previews the course. The blog accepts that public data never shows everything, and says the skill lies in knowing what matters.",
+  "why_it_matters": "It offers a reusable method for a real gap in the data: much of the new Texas pipeline capacity cannot be observed directly, so price and neighboring interstate postings have to stand in for it. The Mountain Valley example also corrects a common assumption, since a new pipeline into a constrained area may only change whose gas is delivered. The publisher sells the course and data behind this analysis, and it gives no Permian production or capacity figures to support its view on Waha prices.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "data-analytics",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Lindsay Schneider",
+      "role": "Principal analyst and consultant; author of the blog",
+      "org": "Novi Labs / RBN Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Waha turns positive",
+      "summary": "Months of negative prices ended in mid-June 2026 when new pipeline capacity opened."
+    },
+    {
+      "at": "00:02:13",
+      "title": "Pipelines that report no flows",
+      "summary": "New Permian lines are intrastate, outside FERC regulation, so their start has to be inferred."
+    },
+    {
+      "at": "00:03:16",
+      "title": "Detecting Gulf Coast Express and Hugh Brinson",
+      "summary": "Price moves, new interconnection points and flows on connected lines give the evidence."
+    },
+    {
+      "at": "00:04:24",
+      "title": "Mountain Valley and the Southeast",
+      "summary": "The new line first changed the source of supply; volumes grew only as Transco was expanded."
+    },
+    {
+      "at": "00:06:46",
+      "title": "Course preview",
+      "summary": "Rockies Express, a West Coast balance and the Gulf Coast are the planned teaching examples."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Natural gas at the Waha Hub in West Texas averaged below zero in every month from September 2025 to May 2026 except January, and turned positive in mid-June 2026 when the Gulf Coast Express expansion began service.",
+      "kind": "fact",
+      "speaker": "Lindsay Schneider",
+      "at": "00:00:02",
+      "quote": "averaged below zero every month between September 2025 and May 2026, except January",
+      "concepts": [
+        "Negative Gas Price",
+        "Takeaway Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Permian gas prices went negative because the basin produces large amounts of gas together with oil, has almost no local demand and lacked enough pipeline capacity to move the gas elsewhere.",
+      "kind": "mechanism",
+      "speaker": "Lindsay Schneider",
+      "at": "00:01:04",
+      "quote": "because of its location in West Texas and southeastern New Mexico, there is almost no local market to serve",
+      "concepts": [
+        "Associated Natural Gas",
+        "Takeaway Capacity",
+        "Negative Gas Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nearly all new Permian gas pipelines are intrastate, so FERC does not regulate them and they report no flow data. Companies often announce the start of service only well after the fact.",
+      "kind": "fact",
+      "speaker": "Lindsay Schneider",
+      "at": "00:02:13",
+      "quote": "Intrastate pipelines have to report far less data than the pipelines that cross state lines and don't report any flow data",
+      "concepts": [
+        "Intrastate Natural Gas Pipeline",
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Waha cash gas went from less than minus $1 to above $1.50 per million BTU within a few days in summer 2026, which was one sign that the Gulf Coast Express expansion, which reports no flows, was running.",
+      "kind": "number",
+      "speaker": "Lindsay Schneider",
+      "at": "00:02:13",
+      "quote": "Waha cash prices went from less than negative $1 per million BTU to above $1.50 per million BTU",
+      "concepts": [
+        "Negative Gas Price",
+        "Natural Gas Basis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New receipt points on connected interstate pipelines reveal the start of an intrastate line: points on Tennessee Gas Pipeline and NGPL near Agua Dulce appeared in early June 2026, just before Waha prices reversed.",
+      "kind": "mechanism",
+      "speaker": "Lindsay Schneider",
+      "at": "00:03:16",
+      "quote": "two new connection points in the Agua Dulce area began reporting in the days just before Waha prices reversed",
+      "concepts": [
+        "Intrastate Natural Gas Pipeline",
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The start of the Hugh Brinson Pipeline was harder to see than Gulf Coast Express, because it ties mostly into other intrastate lines and the market was already less constrained. The sign was higher flow on Energy Transfer's other pipelines near Carthage.",
+      "kind": "mechanism",
+      "speaker": "Lindsay Schneider",
+      "at": "00:03:16",
+      "quote": "it is mostly tied into other intrastate infrastructure and the market was already somewhat debottlenecked, so the price response wasn't as clear",
+      "concepts": [
+        "Intrastate Natural Gas Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When the 2 Bcf/d Mountain Valley Pipeline opened in June 2024, total Appalachian flows to the Southeast did not materially change, because the Southeast beyond its end point was short of pipeline capacity. Southwest Marcellus gas mostly competed with gas from Northeast Pennsylvania.",
+      "kind": "mechanism",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:33",
+      "quote": "When MVP first started, the total flows didn't materially change, just the source of the production",
+      "concepts": [
+        "Takeaway Capacity",
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Appalachian gas flows to the Southeast were about 700 MMcf/d higher in spring 2026 than in spring 2024. Around 400 MMcf/d of growth came by the start of 2025, after Transco was expanded in Virginia and North Carolina.",
+      "kind": "number",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:33",
+      "quote": "this spring total outflows were around 700 million cubic feet per day higher than they were in spring 2024",
+      "concepts": [
+        "Takeaway Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two projects due in 2027 should lift Appalachian gas flows to the Southeast further: Southeast Supply Enhancement, at nearly 1.6 Bcf/d, and MVP Southgate, at 550 MMcf/d without passing through Transco.",
+      "kind": "forecast",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:33",
+      "quote": "The Southeast supply enhancement will increase deliverability in the Southeast by nearly 1.6 BCF per day",
+      "concepts": [
+        "Takeaway Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Rockies Express Pipeline was finished in 2009 to carry Rockies gas east, then reworked to flow both ways when Appalachian shale turned its target market into a supply region.",
+      "kind": "fact",
+      "speaker": "Lindsay Schneider",
+      "at": "00:06:46",
+      "quote": "Rex's owners ultimately decided to rework the pipeline to move Marcellus Utica gas west",
+      "concepts": [
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Waha cash price range since July 2026",
+      "value": "1.50 to 2",
+      "unit": "$/MMBtu",
+      "as_of": "2026-09",
+      "region": "Permian Basin",
+      "speaker": "Lindsay Schneider",
+      "at": "00:03:16"
+    },
+    {
+      "metric": "Capacity of Mountain Valley Pipeline",
+      "value": "2",
+      "unit": "Bcf/d",
+      "as_of": "2024-06",
+      "region": "Appalachia",
+      "speaker": "Lindsay Schneider",
+      "at": "00:04:24"
+    },
+    {
+      "metric": "Increase in Appalachian gas flows to the Southeast by the beginning of 2025",
+      "value": "around 400",
+      "unit": "MMcf/d",
+      "as_of": "2025-01",
+      "region": "Appalachia to Southeast",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "Increase in Appalachian gas flows to the Southeast, spring 2024 to spring 2026",
+      "value": "around 700",
+      "unit": "MMcf/d",
+      "as_of": "2026-05",
+      "region": "Appalachia to Southeast",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "Capacity of the Southeast Supply Enhancement project",
+      "value": "nearly 1.6",
+      "unit": "Bcf/d",
+      "as_of": "2027",
+      "region": "Southeast United States",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "Capacity of MVP Southgate",
+      "value": "550",
+      "unit": "MMcf/d",
+      "as_of": "2027",
+      "region": "Southeast United States",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:33"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "See the hidden pipe through its neighbors",
+      "explanation": "When an asset does not report, look at what it touches. A price move at the constrained hub, new points in the databases of connected interstate lines and higher flow at the far end together show that it is running. Each sign is partial; agreement between them is the evidence.",
+      "speaker": "Lindsay Schneider",
+      "at": "00:03:16"
+    },
+    {
+      "name": "New capacity can move the source, not the total",
+      "explanation": "A pipeline that ends in a constrained area does not raise deliveries until the next section is expanded. Until then, producers at both ends compete for the same space, so compare total outflow with the split between sources.",
+      "speaker": "Lindsay Schneider",
+      "at": "00:04:24"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Waha gas prices have likely seen the last of negative averages for years to come, because of the capacity opened in 2026 and more to follow.",
+      "speaker": "Lindsay Schneider",
+      "at": "00:00:02",
+      "quote": "the basin has likely seen the last of negative prices for years to come",
+      "deadline": null
+    },
+    {
+      "text": "Transco's Southeast Supply Enhancement will enter service in the second half of 2027.",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:33",
+      "quote": "is due online in the second half of 2027",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Negative Gas Price",
+    "Takeaway Capacity",
+    "Associated Natural Gas",
+    "Natural Gas Basis",
+    "Interstate Natural Gas Pipeline",
+    "Intrastate Natural Gas Pipeline"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Waha Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Appalachian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Agua Dulce Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Gulf Coast Express Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Hugh Brinson Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Mountain Valley Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Transcontinental Gas Pipe Line",
+      "kind": "company"
+    },
+    {
+      "name": "Southeast Supply Enhancement",
+      "kind": "company"
+    },
+    {
+      "name": "Rockies Express Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Kinder Morgan",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Transfer",
+      "kind": "company"
+    },
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Novi Labs",
+      "kind": "company"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Lindsay Schneider",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Open the Door (RBN blog on Permian gas constraints)",
+      "author": "RBN Energy",
+      "at": "00:01:04"
+    },
+    {
+      "kind": "other",
+      "title": "Rescue Me (RBN blog on Mountain Valley Pipeline)",
+      "author": "RBN Energy",
+      "at": "00:04:24"
+    }
+  ],
+  "open_questions": [
+    "Where and when will the next bottleneck for Permian gas appear? The blog asks this and does not answer it.",
+    "How much gas does the Gulf Coast Express expansion carry in total, given that only part of it shows up on interstate pipelines?",
+    "Will Appalachian production grow as fast as the new Southeast capacity allows?"
+  ]
+}

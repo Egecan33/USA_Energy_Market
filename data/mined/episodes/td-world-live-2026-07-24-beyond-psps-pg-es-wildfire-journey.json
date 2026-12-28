@@ -1,0 +1,646 @@
+{
+  "episode_id": "td-world-live-2026-07-24-beyond-psps-pg-es-wildfire-journey",
+  "one_liner": "PG&E's wildfire chief describes a layered defense: fast-trip line settings he says cut ignitions about 70%, narrower shutoffs, undergrounding for the riskiest miles, and sensors that so far cover about 5% of the high-fire grid.",
+  "summary": "Andy Abranches, who runs wildfire mitigation at Pacific Gas and Electric (PG&E), walks T&D World's Jeff Postelwait through the utility's program. Every figure is PG&E's own. Safety shutoffs hit almost a million customers in 2019, about 50,000 in 2024 and roughly 17,000 to 18,000 in 2025, but he declines to call that a trend, because weather decides how often shutoffs are needed. What the utility controls is how narrow each one is, through sectionalizing and better forecasts. On cost, he says PG&E pared back a large vegetation program once enhanced powerline safety settings (EPSS) did the job better for much less money, and is working to cut the unit cost of undergrounding. EPSS trips a line in a tenth of a second when something touches it. It covers the whole high-fire area plus a buffer, is switched on only when conditions call for it, and has cut ignitions by around 70%. Undergrounding, which he rates 99% effective, is aimed at the riskiest fifth of 25,000 high-fire miles, and rock, floodplains, steep grades and water crossings rule it out in places. The newest layer is continuous monitoring: pole sensors that feel vibration, radio-frequency fault detection, substation analytics, and hourly voltage from 5.5 million smart meters read by machine learning. The hard part, he says, is feeding those signals into dispatch without sending crews on false alarms. He credits San Diego Gas & Electric with starting far earlier and says PG&E could have prevented many fires by copying it sooner. He gives no bill impact when asked about affordability.",
+  "why_it_matters": "It shows how one large utility ranks its wildfire tools: a cheap protection setting everywhere in the risk zone, power shutoffs for extreme days, and expensive undergrounding mainly where its model says the risk will persist. The admission that a vegetation program was cut back because a settings change worked better for less is useful when judging wildfire spending. The numbers come from the utility that is asking regulators to approve the undergrounding plan, and none is tested in the interview.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "utilities-finance",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Andy Abranches",
+      "role": "Vice President of Wildfire Mitigation",
+      "org": "Pacific Gas and Electric"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:06",
+      "title": "Shutoffs since 2019",
+      "summary": "Customers affected fell from almost a million in 2019 to under 20,000 in 2025, but weather drives the count, so he points to sectionalizing and forecasting instead."
+    },
+    {
+      "at": "00:04:23",
+      "title": "Cost of wildfire work",
+      "summary": "Vegetation work pared back in favor of protection settings, remote sensing to target crews, and efforts to lower undergrounding unit cost."
+    },
+    {
+      "at": "00:08:48",
+      "title": "Continuous monitoring",
+      "summary": "Pole vibration sensors, radio-frequency early fault detection, substation fault analysis and smart meter voltage, and the work of fitting signals into dispatch."
+    },
+    {
+      "at": "00:17:33",
+      "title": "Enhanced powerline safety settings",
+      "summary": "A sensitive trip setting that shuts off power in a tenth of a second, enabled when conditions are elevated but not extreme."
+    },
+    {
+      "at": "00:20:49",
+      "title": "Learning from other utilities",
+      "summary": "Credit to San Diego Gas & Electric, an annual conference, and why he avoids the term best practice."
+    },
+    {
+      "at": "00:24:07",
+      "title": "Where to underground",
+      "summary": "A risk model picks the top fifth of high-fire miles; terrain rules out some places, which get overhead hardening or remote grids."
+    },
+    {
+      "at": "00:29:32",
+      "title": "Weather, heat and lightning",
+      "summary": "1,600 weather stations, extreme heat, and tracking transformers after nearby dry lightning."
+    },
+    {
+      "at": "00:32:40",
+      "title": "Lessons from the Los Angeles fires",
+      "summary": "Thermal camera checks for rekindling and clearing ground around transmission towers."
+    },
+    {
+      "at": "00:37:57",
+      "title": "Policy",
+      "summary": "State grants, county coordinators, SB 254 and the California Earthquake Authority report."
+    },
+    {
+      "at": "00:42:37",
+      "title": "AI uses now and next",
+      "summary": "Camera detection, faster smart meter reads and mining a decade of satellite images."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PG&E's 2019 safety shutoff took out almost a million customers; its shutoffs reached about 50,000 customers in 2024 and roughly 17,000 to 18,000 in 2025, by its own count.",
+      "kind": "number",
+      "speaker": "Andy Abranches",
+      "at": "00:02:15",
+      "quote": "we only de-energized uh impacted basically around uh 17,000 customers",
+      "concepts": [
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E's wildfire chief says the utility does not know whether it has reduced the number of safety shutoffs, because weather decides how many are needed; what it can control is being ready and keeping each one narrow.",
+      "kind": "opinion",
+      "speaker": "Andy Abranches",
+      "at": "00:02:15",
+      "quote": "the real answer is we don't know, simply because when you think of it from a PSPS event, it's really driven by what are the weather conditions",
+      "concepts": [
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E credits line sectionalizing alone with sparing on the order of 450,000 customers from shutoffs when it compares 2024 with its past practice. The transcript garbles the figure as '450 50,000', and the method is not explained.",
+      "kind": "number",
+      "speaker": "Andy Abranches",
+      "at": "00:03:21",
+      "quote": "by sectionalizing alone, we've mitigated about 450 50,000 customers",
+      "concepts": [
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "PG&E pared back its large enhanced vegetation management program because enhanced powerline safety settings gave better wildfire mitigation at a much lower cost.",
+      "kind": "fact",
+      "speaker": "Andy Abranches",
+      "at": "00:05:37",
+      "quote": "we decided to pair down because we had a better mitigation in terms of enhanced power line safety settings at a much lower cost",
+      "concepts": [
+        "Enhanced Powerline Safety Settings"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Enhanced powerline safety settings set reclosers and other protection devices between their normal mode and the very sensitive hotline tag mode used for worker safety, so a line shuts off in a tenth of a second when something touches it.",
+      "kind": "mechanism",
+      "speaker": "Andy Abranches",
+      "at": "00:18:39",
+      "quote": "we devised a setting that basically will turn off turn off the power in one-tenth of a circuit second",
+      "concepts": [
+        "Enhanced Powerline Safety Settings"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Cutting the time a fault lasts reduces wildfire ignitions because far less energy is released, so the arc flash when an object contacts the line is much smaller. Abranches says the energy varies with the square of the time.",
+      "kind": "mechanism",
+      "speaker": "Andy Abranches",
+      "at": "00:18:39",
+      "quote": "by cutting that time down, you actually reduce the energy density tremendously",
+      "concepts": [
+        "Enhanced Powerline Safety Settings"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E says enhanced powerline safety settings have reduced its ignitions by around 70%. No baseline period or method is given in the interview.",
+      "kind": "number",
+      "speaker": "Andy Abranches",
+      "at": "00:20:49",
+      "quote": "it's reduced uh our ignitions by in the range of 70%",
+      "concepts": [
+        "Enhanced Powerline Safety Settings"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E stages its line protection by fire danger: normal settings on ordinary days, sensitive trip settings when it is hot, dry and low in humidity, and a full power shutoff when strong winds arrive.",
+      "kind": "mechanism",
+      "speaker": "Andy Abranches",
+      "at": "00:19:47",
+      "quote": "EPSS, the PSPS is for the extreme danger. Uh EPSS is when the danger is building",
+      "concepts": [
+        "Enhanced Powerline Safety Settings",
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vibration sensors about the size of a shoebox, mounted on poles without connecting to the line, can sense contact with the wires from sometimes three to four miles away and send an alert only when a pattern looks abnormal.",
+      "kind": "mechanism",
+      "speaker": "Andy Abranches",
+      "at": "00:10:01",
+      "quote": "the vibration can be felt for sometimes like three to four miles away on all of the distribution poles on either side",
+      "concepts": [
+        "Continuous Grid Monitoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early fault detection units connect to the line every three to four miles, read the radio-frequency field around it for changes from its normal pattern, and place a problem within about 30 feet.",
+      "kind": "mechanism",
+      "speaker": "Andy Abranches",
+      "at": "00:11:07",
+      "quote": "they're looking at basically what is that radio frequency field around the lines and reading it for normal signature pattern",
+      "concepts": [
+        "Continuous Grid Monitoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E runs hourly voltage readings from 5.5 million smart meters through a machine learning model to spot degrading secondary and service drop wires, in some cases before a field worker can see any damage.",
+      "kind": "mechanism",
+      "speaker": "Andy Abranches",
+      "at": "00:12:35",
+      "quote": "you can take that data from 5.5 million meters using a machine learning model to tell you if there's something degrading on the secondary and service drop side",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Continuous Grid Monitoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Apart from smart meters, PG&E's continuous monitoring technologies covered only about 5% of its grid in high-fire threat districts as of July 2026.",
+      "kind": "number",
+      "speaker": "Andy Abranches",
+      "at": "00:14:57",
+      "quote": "coverage only about five percent of our grid in the high-fire thread district is covered",
+      "concepts": [
+        "Continuous Grid Monitoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "For PG&E the hard part of grid sensors was not getting crews to accept them but tying the signals into dispatch, since sending a worker to a site where nothing is wrong wastes time; it curated the tools for four to five years first.",
+      "kind": "opinion",
+      "speaker": "Andy Abranches",
+      "at": "00:14:57",
+      "quote": "the challenge is taking all that information and integrating it with our existing processes for dispatch",
+      "concepts": [
+        "Continuous Grid Monitoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E's wildfire chief says San Diego Gas & Electric began its wildfire work around 2006, and that PG&E could have prevented a lot of fires had it adopted those practices earlier.",
+      "kind": "opinion",
+      "speaker": "Andy Abranches",
+      "at": "00:20:49",
+      "quote": "if we had paid attention to them and started to implement uh their practices on our system earlier, um we could have prevented a lot of fires",
+      "concepts": [
+        "Enhanced Powerline Safety Settings",
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E calls its shared handbook utility wildfire practices, not best practices, because terrain, weather and vegetation differ and each utility should choose the layers of protection that fit its own territory.",
+      "kind": "opinion",
+      "speaker": "Andy Abranches",
+      "at": "00:22:58",
+      "quote": "it may be a really good practice within my service territory, but my service territory is made up of a particular type of geography",
+      "concepts": [
+        "Grid Hardening"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E focuses undergrounding on the top 20% of risk in its 25,000 high-fire miles, using a distribution risk model now in its fourth version, on the view that the risk there will persist for decades.",
+      "kind": "fact",
+      "speaker": "Andy Abranches",
+      "at": "00:25:11",
+      "quote": "so we focus the undergrounding in the top 20%",
+      "concepts": [
+        "Undergrounding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E's risk model does not give a recently burned area a lower score for its missing vegetation, because the plants grow back and the wind patterns that bring fire there stay similar.",
+      "kind": "mechanism",
+      "speaker": "Andy Abranches",
+      "at": "00:26:12",
+      "quote": "once that vegetation comes back, those wind patterns that dictate that a fire will come there are pretty similar",
+      "concepts": [
+        "Undergrounding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E has committed to underground 10,000 of its 25,000 high-fire miles, about 40%, and had passed 1,000 miles by July 2026.",
+      "kind": "number",
+      "speaker": "Andy Abranches",
+      "at": "00:27:20",
+      "quote": "We've only committed to right now undergrounding 10,000 of our 25,000",
+      "concepts": [
+        "Undergrounding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hard rock, floodplains, steep grades and water crossings can make undergrounding the wrong choice, and PG&E uses overhead hardening or a remote grid in such places.",
+      "kind": "fact",
+      "speaker": "Andy Abranches",
+      "at": "00:28:21",
+      "quote": "you have extremely hard rock, where you have floodplains, uh, where you have very steep grades",
+      "concepts": [
+        "Undergrounding",
+        "Grid Hardening"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Dry lightning near power lines can damage transformers that then fail later rather than at once, so PG&E uses lightning locations to decide which transformers to monitor more closely and replace before failure.",
+      "kind": "mechanism",
+      "speaker": "Andy Abranches",
+      "at": "00:31:39",
+      "quote": "those transformers don't fail immediately, they fail over time then",
+      "concepts": [
+        "Continuous Grid Monitoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the Palisades Fire, which Abranches describes as a rekindled earlier fire, PG&E sends teams with thermal cameras to sites where its equipment caused an ignition; 27 checks in 2025 found three hot spots.",
+      "kind": "fact",
+      "speaker": "Andy Abranches",
+      "at": "00:34:49",
+      "quote": "on 27 of those that we looked at last year, we found actually uh three hotspots",
+      "concepts": [
+        "Grid Hardening"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Drawing on the Eaton Fire, PG&E cleared 50-foot spaces around about 4,000 of the roughly 6,000 transmission towers its risk model flags, with the other 2,000 planned for 2026.",
+      "kind": "number",
+      "speaker": "Andy Abranches",
+      "at": "00:35:52",
+      "quote": "we cleared 4,000 of the vegetation around our highest risk transmission towers",
+      "concepts": [
+        "Grid Hardening"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI placed on wildfire cameras in mid-2023 began to detect ignitions faster than satellites and in some cases faster than 911 calls, and CAL FIRE dispatches directly from the signal.",
+      "kind": "fact",
+      "speaker": "Andy Abranches",
+      "at": "00:42:37",
+      "quote": "the AI detected the ignition faster than the satellites, faster in some cases than 911",
+      "concepts": [
+        "Continuous Grid Monitoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E says it had no significant wildfire in its territory in 2023, 2024 or 2025. Abranches does not define significant or say whether he means only fires started by utility equipment.",
+      "kind": "fact",
+      "speaker": "Andy Abranches",
+      "at": "00:04:23",
+      "quote": "we have not had a significant fire in PGD service territory",
+      "concepts": [
+        "Grid Hardening"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Customers affected by PG&E's 2019 safety shutoff",
+      "value": "almost 1,000,000",
+      "unit": "customers",
+      "as_of": "2019",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:01:06"
+    },
+    {
+      "metric": "Customers affected by PG&E safety shutoffs in 2024",
+      "value": "about 50,000",
+      "unit": "customers",
+      "as_of": "2024",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:02:15"
+    },
+    {
+      "metric": "Customers affected by PG&E safety shutoffs in 2025",
+      "value": "around 17,000 to 18,000",
+      "unit": "customers",
+      "as_of": "2025",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:02:15"
+    },
+    {
+      "metric": "Undergrounding cost as stated, with no unit given on air",
+      "value": "4 million",
+      "unit": "$",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:06:37"
+    },
+    {
+      "metric": "PG&E smart meters used for voltage analysis",
+      "value": "5.5 million",
+      "unit": "meters",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:12:35"
+    },
+    {
+      "metric": "Share of the high-fire grid covered by continuous monitoring other than smart meters",
+      "value": "about 5",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "PG&E high-fire threat districts",
+      "speaker": "Andy Abranches",
+      "at": "00:14:57"
+    },
+    {
+      "metric": "Line miles protected by enhanced powerline safety settings, including a buffer zone",
+      "value": "44,000",
+      "unit": "miles",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:19:47"
+    },
+    {
+      "metric": "Line miles in PG&E's high-fire threat districts",
+      "value": "25,000",
+      "unit": "miles",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:19:47"
+    },
+    {
+      "metric": "Reduction in ignitions credited to enhanced powerline safety settings",
+      "value": "in the range of 70",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:20:49"
+    },
+    {
+      "metric": "Wildfire risk reduction credited to undergrounding",
+      "value": "99",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:24:07"
+    },
+    {
+      "metric": "Miles PG&E has committed to underground",
+      "value": "10,000",
+      "unit": "miles",
+      "as_of": "2026-07",
+      "region": "PG&E high-fire threat districts",
+      "speaker": "Andy Abranches",
+      "at": "00:27:20"
+    },
+    {
+      "metric": "Total PG&E distribution line miles",
+      "value": "80,000",
+      "unit": "miles",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:27:20"
+    },
+    {
+      "metric": "PG&E weather stations",
+      "value": "1,600, of which 1,400 have AI forecasting",
+      "unit": "stations",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:29:32"
+    },
+    {
+      "metric": "Wildfire detection cameras in California",
+      "value": "1,200",
+      "unit": "cameras",
+      "as_of": "2026-07",
+      "region": "California",
+      "speaker": "Andy Abranches",
+      "at": "00:44:07"
+    },
+    {
+      "metric": "Annual cost of full-time county wildfire coordinators",
+      "value": "8 million",
+      "unit": "$/year",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Andy Abranches",
+      "at": "00:41:28"
+    },
+    {
+      "metric": "Smart meter readings expected at 15-minute intervals",
+      "value": "32,000",
+      "unit": "readings per second",
+      "as_of": "2026-07",
+      "region": "PG&E service territory",
+      "speaker": "Andy Abranches",
+      "at": "00:45:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Staged protection",
+      "explanation": "Match how intrusive the protection is to how dangerous the day is: normal settings, then sensitive trip settings as heat and dryness build, then a full shutoff for extreme wind. Customers face the costliest step only on the worst days.",
+      "speaker": "Andy Abranches",
+      "at": "00:19:47"
+    },
+    {
+      "name": "The right layers, not all the layers",
+      "explanation": "Use overlapping defenses so one can fail safely, but stop adding layers when they no longer give customers much more protection. Which layers are right depends on the terrain, weather and vegetation of each territory.",
+      "speaker": "Andy Abranches",
+      "at": "00:22:58"
+    },
+    {
+      "name": "Spend the permanent fix on persistent risk",
+      "explanation": "Put the most expensive, longest-lived mitigation where risk will still be high in twenty years, and ignore temporary dips such as a recently burned slope whose vegetation will return.",
+      "speaker": "Andy Abranches",
+      "at": "00:26:12"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PG&E hopes to have about 1,600 miles of line undergrounded by the end of 2026.",
+      "speaker": "Andy Abranches",
+      "at": "00:27:20",
+      "quote": "uh we hopefully have uh uh 1600 uh done by then by the end of this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "PG&E will clear vegetation around the remaining 2,000 of its highest-risk transmission towers in 2026.",
+      "speaker": "Andy Abranches",
+      "at": "00:35:52",
+      "quote": "we'll do the the remaining 2,000 this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "California will start to adopt policies drawn from the California Earthquake Authority's April 2026 wildfire report during 2026 and 2027.",
+      "speaker": "Andy Abranches",
+      "at": "00:40:23",
+      "quote": "over this year and next year we'll start to see uh policies come coming out",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether falling shutoff counts show success",
+      "position": "The number of customers shut off cannot be read as improvement on its own, because weather decides how many shutoffs are needed.",
+      "against": "The host's question, which treats fewer shutoffs as the measure of progress",
+      "speaker": "Andy Abranches",
+      "at": "00:02:15"
+    },
+    {
+      "topic": "Best practices in wildfire mitigation",
+      "position": "What works in one territory may not suit another, and the field is still in its infancy, so shared methods should be called practices, not best practices.",
+      "against": "The common use of the term best practice, which the host also used",
+      "speaker": "Andy Abranches",
+      "at": "00:21:53"
+    }
+  ],
+  "concepts": [
+    "Public Safety Power Shutoff",
+    "Undergrounding",
+    "Advanced Metering Infrastructure"
+  ],
+  "new_concepts": [
+    {
+      "name": "Enhanced Powerline Safety Settings",
+      "definition": "Sensitive protection settings on reclosers and similar devices that cut power within about a tenth of a second when something touches a line, used on dry, high-risk days to prevent ignitions.",
+      "aliases": [
+        "EPSS",
+        "fast-trip settings"
+      ]
+    },
+    {
+      "name": "Continuous Grid Monitoring",
+      "definition": "Always-on sensing of distribution lines through vibration, radio-frequency, voltage and power signals, with software that flags abnormal patterns so crews can fix faults before they cause outages or fires.",
+      "aliases": [
+        "early fault detection",
+        "distribution fault anticipation"
+      ]
+    },
+    {
+      "name": "Grid Hardening",
+      "definition": "Utility spending to make wires and equipment withstand wildfire, storms and other hazards, such as stronger poles, covered wire and cleared ground around towers.",
+      "aliases": [
+        "system hardening",
+        "overhead hardening"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "San Diego Gas & Electric",
+      "kind": "company"
+    },
+    {
+      "name": "California Senate Bill 254",
+      "kind": "law"
+    },
+    {
+      "name": "California Earthquake Authority",
+      "kind": "agency"
+    },
+    {
+      "name": "CAL FIRE",
+      "kind": "agency"
+    },
+    {
+      "name": "Palisades Fire",
+      "kind": "event"
+    },
+    {
+      "name": "Eaton Fire",
+      "kind": "event"
+    },
+    {
+      "name": "Planet Labs",
+      "kind": "company"
+    },
+    {
+      "name": "Andy Abranches",
+      "kind": "person"
+    },
+    {
+      "name": "Jeff Postelwait",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "California Earthquake Authority report on wildfire policy under SB 254, published April 1, 2026",
+      "author": "California Earthquake Authority",
+      "at": "00:40:23"
+    },
+    {
+      "kind": "book",
+      "title": "Utility wildfire practices book from PG&E's annual conference",
+      "author": "Pacific Gas and Electric",
+      "at": "00:21:53"
+    },
+    {
+      "kind": "other",
+      "title": "EPSS arc flash comparison video on PG&E's YouTube channel",
+      "author": "Pacific Gas and Electric",
+      "at": "00:18:39"
+    }
+  ],
+  "open_questions": [
+    "What baseline and method lie behind the 70% ignition reduction credited to enhanced powerline safety settings?",
+    "If a settings change cuts ignitions by about 70% at low cost, how much added risk reduction does undergrounding 10,000 miles buy per dollar?",
+    "How many extra outages do customers get from the sensitive trip settings? The interview does not say.",
+    "What has the wildfire program added to customer bills? The host asked about affordability and got examples of cost cutting but no bill figure.",
+    "What does 32,000 readings a second count? One value from 5.5 million meters every 15 minutes would be about 6,100 a second (our arithmetic)."
+  ]
+}

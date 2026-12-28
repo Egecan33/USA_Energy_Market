@@ -1,0 +1,544 @@
+{
+  "episode_id": "energy-desk-2024-10-07-inside-power-markets-capacity-auctions-batteries",
+  "one_liner": "Mobius's Rishi Sahay reads PJM's 2024 capacity price as a wanted but still weak signal for new plants, and says batteries now depend on energy arbitrage while multi-day reliability still needs thermal plants.",
+  "summary": "Alex Melvin interviews Rishi Sahay, a vice president in the strategy group at Mobius Risk Group, in October 2024. They begin with PJM's capacity auction, which cleared just under $270/MW-day against about $29 a year before, with some zones above $440. Sahay says the jump started from a very depressed level and names the causes: higher load forecasts, coal retirements, a larger reserve requirement and, above all, lower capacity ratings, including for gas plants after Winter Storm Elliott. Critics object that reliability must-run plants were left out, which raises prices and rewards existing owners. Sahay grants that ratepayers carry the cost but says PJM wants the signal, and that even this price is not a clear one: Vistra's CEO put it at less than half the revenue a new plant needs. The talk then turns to batteries. Cell costs are down about 90% since 2010, but ancillary markets are small and filling up, so batteries now set those prices and must earn from moving energy across the day. That works where solar creates wide spreads, as in California, while New York and Massachusetts add support programs. Gas plants pay for the change through more ramping. Lithium-ion does not suit week-long storage, longer-duration options lack both scale and a market that rewards them, and Sahay says there is no answer yet for many days of low wind and solar except thermal plants. New gas faces weak economics and a federal carbon capture rule, transmission is hard to build, and he expects higher prices as a result.",
+  "why_it_matters": "It ties three trends to one question, what pays for capacity that is needed only sometimes. A high auction price may not finance a plant, ancillary income fades as batteries fill the market, and no market yet rewards long storage duration. The speakers work for Mobius, whose interest is in helping producers and consumers manage price risk. Outside knowledge: PJM price caps and changes to the federal power plant rules came after this recording.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "storage-flexibility",
+    "regional-markets",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Rishi Sahay",
+      "role": "Vice president, strategy group",
+      "org": "Mobius Risk Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:05",
+      "title": "PJM's record auction",
+      "summary": "Prices rose from about $29 to about $270/MW-day, from a depressed base and with higher load and lower ratings."
+    },
+    {
+      "at": "00:03:10",
+      "title": "How capacity ratings changed the result",
+      "summary": "Melvin lists ratings by technology; gas ratings fell after Winter Storm Elliott."
+    },
+    {
+      "at": "00:05:20",
+      "title": "Must-run plants and who benefits",
+      "summary": "Critics say leaving out must-run plants inflates prices; Sahay weighs the ratepayer cost against the need for new supply."
+    },
+    {
+      "at": "00:09:40",
+      "title": "Batteries from ancillary services to arbitrage",
+      "summary": "Falling cell costs filled thin ancillary markets, so batteries turn to daily price spreads and state programs."
+    },
+    {
+      "at": "00:15:00",
+      "title": "Ramping costs for thermal plants",
+      "summary": "Midday solar forces gas plants to cycle, which costs money and wears units."
+    },
+    {
+      "at": "00:17:08",
+      "title": "Longer storage and multi-day shortfalls",
+      "summary": "Lithium-ion fits two to four hours; week-long gaps in wind and solar still need thermal plants."
+    },
+    {
+      "at": "00:21:15",
+      "title": "Gas, federal rules and transmission",
+      "summary": "New gas faces weak economics and policy risk, while transmission limits remote renewables."
+    },
+    {
+      "at": "00:25:41",
+      "title": "What buyers and developers should watch",
+      "summary": "Real-time exposure in West Texas and changing contract structures make risk management matter more."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM's 2024 capacity auction cleared just under $270/MW-day against about $29 the year before, a rise of 833%, but the earlier price was unusually low, so the jump overstates the move from a normal level.",
+      "kind": "number",
+      "speaker": "Rishi Sahay",
+      "at": "00:01:08",
+      "quote": "it's not fair to say they've gone up 9X off a kind of normal level",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM raised its peak load forecast for 2030 by about 10% before the 2024 capacity auction, a revision Sahay links to data centers and one of the reasons prices rose.",
+      "kind": "number",
+      "speaker": "Rishi Sahay",
+      "at": "00:02:08",
+      "quote": "for 2030, they expect 10% more peak load than they did previously",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lower effective load carrying capability ratings, including for gas plants after their failures in Winter Storm Elliott, were what made the significant difference in PJM's 2024 auction price, according to Sahay.",
+      "kind": "mechanism",
+      "speaker": "Rishi Sahay",
+      "at": "00:03:10",
+      "quote": "the thing that really actually made it a significant difference in these auctions is they reduced even for gas plants",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Capacity Accreditation",
+        "Winter Storm Elliott"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A PJM capacity rating converts nameplate into accredited megawatts: 100 MW of onshore wind at a 35% rating counts as 35 MW in the auction.",
+      "kind": "mechanism",
+      "speaker": "Alex Melvin",
+      "at": "00:03:10",
+      "quote": "your effective capacity for that auction would be 35 megawatts of capacity, not the 100 megawatts of nameplate wind",
+      "concepts": [
+        "ELCC Class Rating",
+        "Effective Load Carrying Capability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM capacity ratings quoted for 2026 were 95% for nuclear, 84% for coal, about 61% for gas and offshore wind, 35% for onshore wind, falling to a forecast 15% by 2034, and 7 to 11% for solar.",
+      "kind": "number",
+      "speaker": "Alex Melvin",
+      "at": "00:04:18",
+      "quote": "nuclear is at 95, kind of holding steady, coal 84, gas down to 61% this year",
+      "concepts": [
+        "ELCC Class Rating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reliability must-run plants in PJM were not required to bid in the 2024 capacity auction. Because the auction is very inelastic, leaving them out makes prices clear much higher and rewards owners of existing plants, critics say.",
+      "kind": "mechanism",
+      "speaker": "Rishi Sahay",
+      "at": "00:05:20",
+      "quote": "because it's very inelastic structure, prices will clear much higher and they will get rewarded",
+      "concepts": [
+        "Reliability Must-Run",
+        "Base Residual Auction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Even at record 2024 prices, PJM capacity revenue covered about 40%, or less than half, of what a new plant needs, a figure Sahay recalls from Vistra's CEO. He concludes that the signal to build is not clear.",
+      "kind": "number",
+      "speaker": "Rishi Sahay",
+      "at": "00:06:22",
+      "quote": "I think the number he said was around 40% or less than half of the revenues that you would need to build a plant",
+      "concepts": [
+        "Cost of New Entry",
+        "Missing Money",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM moved from average to marginal capacity ratings, so an extra solar or offshore wind farm counts for less when many similar plants already run at the same hours, while uncorrelated output keeps more value.",
+      "kind": "mechanism",
+      "speaker": "Rishi Sahay",
+      "at": "00:08:34",
+      "quote": "PGM has just switched to a marginal ELCC calculation instead of an average",
+      "concepts": [
+        "Marginal Capacity Accreditation",
+        "Effective Load Carrying Capability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lithium-ion battery cell costs fell about 90% from 2010 to 2024, from roughly $1,200 to $120 per kWh, which Sahay gives as approximate numbers and credits largely to electric vehicles.",
+      "kind": "number",
+      "speaker": "Rishi Sahay",
+      "at": "00:09:40",
+      "quote": "They're down around 90% from let's say $1,200 a kilowatt-hour to more like 120",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ancillary service markets are small, about 1 GW in many regions and perhaps closer to 10 GW in Texas, so growing battery fleets now set those prices more often and can no longer earn terrific returns from them alone.",
+      "kind": "mechanism",
+      "speaker": "Rishi Sahay",
+      "at": "00:10:44",
+      "quote": "batteries are now setting the marginal price for ancillaries more often",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Almost no utility-scale solar project in California is built without a battery any more, because midday prices are frequently near zero and solar alone earns much less.",
+      "kind": "fact",
+      "speaker": "Rishi Sahay",
+      "at": "00:11:49",
+      "quote": "now almost none are done without a battery because the economics of doing one without a battery are much worse now",
+      "concepts": [
+        "Co-Located Storage",
+        "Duck Curve",
+        "Energy Arbitrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where market prices alone do not support batteries, as in the Northeast, state programs add revenue: New York's Index Storage Credit and Massachusetts's Clean Peak program, with a New York goal of 6 GW by 2030.",
+      "kind": "fact",
+      "speaker": "Rishi Sahay",
+      "at": "00:12:55",
+      "quote": "there are significant programs being constructed to augment revenues",
+      "concepts": [
+        "Index Storage Credit",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Midday solar raises the cost of running thermal plants, because units that used to run all day must ramp down and up again, and some were not built for it. Melvin adds that the cycling stresses the equipment.",
+      "kind": "mechanism",
+      "speaker": "Rishi Sahay",
+      "at": "00:15:00",
+      "quote": "it needs to ramp down when the sun comes up",
+      "concepts": [
+        "Cycling Cost",
+        "Net Load Ramp",
+        "Duck Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Long-duration storage such as iron-air and compressed air is still far from wide commercial use, and even a 20-hour battery has no market structure that pays for that duration, so scale awaits an incentive.",
+      "kind": "mechanism",
+      "speaker": "Rishi Sahay",
+      "at": "00:19:12",
+      "quote": "even if you had 20-hour storage, there isn't currently a market structure that is rewarding you for that",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Iron-Air Battery",
+        "Compressed Air Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For several days or weeks of low wind and solar, Sahay says no technology available at scale in 2024 can replace the thermal fleet, so planners must model thermal plants as the backstop.",
+      "kind": "opinion",
+      "speaker": "Rishi Sahay",
+      "at": "00:21:15",
+      "quote": "today there is no other technology we can name that would at scale uh replace the thermal fleet",
+      "concepts": [
+        "Resource Adequacy",
+        "Long-Duration Energy Storage",
+        "Dunkelflaute"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New gas plants faced difficult economics in 2024: renewables cut the hours they run, and a federal rule would require new plants to capture 90% of carbon emissions by 2032, which almost no plant then did.",
+      "kind": "fact",
+      "speaker": "Rishi Sahay",
+      "at": "00:21:15",
+      "quote": "capture and storage technology by 2032 that would capture 90% of your emissions",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The end of Chevron deference in 2024 makes it uncertain whether the EPA carbon capture requirement for gas plants will last, in Melvin's view.",
+      "kind": "opinion",
+      "speaker": "Alex Melvin",
+      "at": "00:23:38",
+      "quote": "I wonder what the sticking power of that CCS mandate would be for, say, 2032",
+      "concepts": [
+        "Chevron Deference",
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth, retiring dispatchable plants and hard-to-build transmission together point to higher power prices and bills, because thermal plants are leaving in some cases without a replacement.",
+      "kind": "forecast",
+      "speaker": "Rishi Sahay",
+      "at": "00:25:41",
+      "quote": "that all makes for a mix of generally speaking, higher prices, higher electricity bills",
+      "concepts": [
+        "Load Growth",
+        "Energy Affordability",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM capacity price, 2024 auction, general region",
+      "value": "just under 270",
+      "unit": "$/MW-day",
+      "as_of": "2024-07",
+      "region": "PJM",
+      "speaker": "Alex Melvin",
+      "at": "00:00:05"
+    },
+    {
+      "metric": "PJM capacity price in some zones, 2024 auction",
+      "value": "over 440",
+      "unit": "$/MW-day",
+      "as_of": "2024-07",
+      "region": "PJM",
+      "speaker": "Alex Melvin",
+      "at": "00:00:05"
+    },
+    {
+      "metric": "PJM capacity price, prior auction",
+      "value": "just under 29",
+      "unit": "$/MW-day",
+      "as_of": "2023",
+      "region": "PJM",
+      "speaker": "Rishi Sahay",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "Increase in PJM's 2030 peak load expectation",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Rishi Sahay",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "PJM capacity rating, onshore wind",
+      "value": "35",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Alex Melvin",
+      "at": "00:04:18"
+    },
+    {
+      "metric": "PJM capacity rating, onshore wind, forecast",
+      "value": "15",
+      "unit": "percent",
+      "as_of": "2034",
+      "region": "PJM",
+      "speaker": "Alex Melvin",
+      "at": "00:04:18"
+    },
+    {
+      "metric": "PJM capacity rating, gas, as stated for \"this year\"",
+      "value": "61",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Alex Melvin",
+      "at": "00:04:18"
+    },
+    {
+      "metric": "Share of a new plant's required revenue covered by the PJM price, per Vistra's CEO as recalled",
+      "value": "around 40",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Rishi Sahay",
+      "at": "00:06:22"
+    },
+    {
+      "metric": "Lithium-ion cell cost, approximate",
+      "value": "about 120",
+      "unit": "$/kWh",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Rishi Sahay",
+      "at": "00:09:40"
+    },
+    {
+      "metric": "Batteries expected online in Texas at year end",
+      "value": "about 10",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "ERCOT",
+      "speaker": "Rishi Sahay",
+      "at": "00:10:44"
+    },
+    {
+      "metric": "New York battery storage target",
+      "value": "6",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "New York",
+      "speaker": "Rishi Sahay",
+      "at": "00:12:55"
+    },
+    {
+      "metric": "Gas in US interconnection queues, rough scale",
+      "value": "5 to 10",
+      "unit": "GW per year",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Rishi Sahay",
+      "at": "00:21:15"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Percent change needs a base",
+      "explanation": "A ninefold price rise sounds like a crisis, but it can start from an abnormal low. Compare the new level with what it should achieve, such as the revenue a new plant needs, before judging whether it is high.",
+      "speaker": "Rishi Sahay",
+      "at": "00:01:08"
+    },
+    {
+      "name": "Small markets fill up first",
+      "explanation": "Batteries entered through ancillary services because they do that job cheaply. Such markets are thin, so success ends the easy return and pushes new projects toward the larger but tighter daily energy spread.",
+      "speaker": "Rishi Sahay",
+      "at": "00:10:44"
+    },
+    {
+      "name": "Technology follows the market product",
+      "explanation": "Storage of a given duration reaches scale only when some market pays for that duration. Lithium-ion grew on frequency regulation and daily shifting; longer storage waits for a rule or product that rewards it.",
+      "speaker": "Rishi Sahay",
+      "at": "00:19:12"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Texas will have about 10 GW of batteries online at the end of 2024.",
+      "speaker": "Rishi Sahay",
+      "at": "00:10:44",
+      "quote": "we're going to have about 10 gigawatts of batteries online at the end of the year in Texas",
+      "deadline": "2024-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether PJM's 2024 capacity price was inflated",
+      "position": "PJM wants a price that brings new generation, since load is growing and coal is retiring, and the price is still below what a new plant needs.",
+      "against": "The Sierra Club and other groups, which say leaving out must-run plants skewed prices higher at ratepayers' expense",
+      "speaker": "Rishi Sahay",
+      "at": "00:05:20"
+    }
+  ],
+  "concepts": [
+    "Base Residual Auction",
+    "Capacity Market",
+    "Effective Load Carrying Capability",
+    "ELCC Class Rating",
+    "Marginal Capacity Accreditation",
+    "Capacity Accreditation",
+    "Reliability Must-Run",
+    "Cost of New Entry",
+    "Missing Money",
+    "Resource Adequacy",
+    "Load Growth",
+    "Data Center",
+    "Winter Storm Elliott",
+    "Battery Energy Storage System",
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "Energy Arbitrage",
+    "Co-Located Storage",
+    "Duck Curve",
+    "Net Load Ramp",
+    "Cycling Cost",
+    "Index Storage Credit",
+    "Long-Duration Energy Storage",
+    "Iron-Air Battery",
+    "Compressed Air Energy Storage",
+    "Combined-Cycle Gas Turbine",
+    "Carbon Capture and Storage",
+    "Chevron Deference",
+    "Energy Affordability",
+    "Dunkelflaute"
+  ],
+  "new_concepts": [
+    {
+      "name": "Dunkelflaute",
+      "definition": "A period of several days with little wind and sun, which daily batteries cannot cover and which sets the need for firm or multi-day backup supply.",
+      "aliases": [
+        "dunkel flaute",
+        "multi-day renewable lull"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Mobius Risk Group",
+      "kind": "company"
+    },
+    {
+      "name": "Ascend Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Vistra",
+      "kind": "company"
+    },
+    {
+      "name": "Sierra Club",
+      "kind": "organization"
+    },
+    {
+      "name": "Carbon Pollution Standards",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "2025-2026 Base Residual Auction",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Rishi Sahay",
+      "kind": "person"
+    },
+    {
+      "name": "Alex Melvin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Letter from the Sierra Club and other groups on reliability must-run plants in PJM's capacity auction",
+      "author": "Sierra Club and others",
+      "at": "00:04:18"
+    }
+  ],
+  "open_questions": [
+    "How much lower would PJM's 2024 auction have cleared with reliability must-run plants counted as supply?",
+    "What market product would pay for storage of 20 hours or more?",
+    "How wide must daily price spreads be for new batteries to earn enough once ancillary income is gone?",
+    "Which resource will planners rely on for a week of low wind and solar if new gas plants are not built?"
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "episode_id": "energy-policy-now-2018-10-09-gas-pipelines-a-threat-to-grid",
+  "one_liner": "Former FERC official Bill Hederman plays down the physical risk from gas pipelines in 2018: failures do not cascade and New England's winter shortage was a contract problem. He worries more about cyber oversight.",
+  "summary": "Andy Stone asks Bill Hederman of the Kleinman Center, who founded FERC's market oversight office and once ran business development at a pipeline, whether growing use of gas makes pipelines a weak point for the grid. Hederman has just attended an event on cyber threats that the gas industry helped organize. He says there had never been a successful cyber attack on a pipeline as of October 2018, and that a pipe failure does not cascade: operators close valves and isolate it, unlike the 2003 blackout, when a tree in Ohio cut power to 50 million people. The electric industry's worry is different. It trusts its own defenses but not those of its main fuel supplier. On winter supply, he says an EIA review of the last cold spell found that gas held up. New England ran short on some days because nobody had bought firm winter pipeline capacity, and dual-fuel plants burned stored oil instead. He calls the Trump administration's case for paying coal and nuclear plants for fuel security largely semantics. On-site fuel lowers interruption risk, but coal piles have run low before, and the mix is the most diverse it has ever been. He sees no reason to amend the Natural Gas Act. The larger gap is at state level, where NERC standards do not cover distribution, smart meters or connected devices. He wants cyber maturity levels audited by independent experts, and discloses that the Edison Electric Institute partly funded that work. He would leave coordination between pipelines and generators to the parties unless there is market power.",
+  "why_it_matters": "It separates three risks: physical failure, missing firm contracts and cyber attack. Hederman's view that New England's trouble was unbought firm capacity points to contracts, not pipe failures. The statement that no pipeline had suffered a successful cyber attack dates from October 2018; as outside context, not from the episode, the Colonial Pipeline ransomware attack came in May 2021.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "natural-gas",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Bill Hederman",
+      "role": "Senior fellow; founder of FERC's Office of Market Oversight and Investigations",
+      "org": "Kleinman Center for Energy Policy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:12",
+      "title": "Why pipeline security is getting attention",
+      "summary": "Electricity companies question the gas supply, and gas trade groups respond by describing their cyber work."
+    },
+    {
+      "at": "00:04:18",
+      "title": "How vulnerable pipelines are",
+      "summary": "No successful cyber attack so far, and failures can be isolated, but the power sector doubts the gas industry's defenses."
+    },
+    {
+      "at": "00:07:29",
+      "title": "Lessons from the last winter",
+      "summary": "Gas supply held in general; New England's shortage came from a lack of firm contracts."
+    },
+    {
+      "at": "00:08:32",
+      "title": "Who oversees pipeline security",
+      "summary": "Trade group steps, and the overlapping roles of FERC, PHMSA and the NTSB."
+    },
+    {
+      "at": "00:10:41",
+      "title": "The fuel security debate",
+      "summary": "Hederman weighs on-site coal and nuclear fuel against firm gas and finds the difference overstated."
+    },
+    {
+      "at": "00:13:04",
+      "title": "Where cyber regulation should go",
+      "summary": "States need skills to cover distribution systems, with audited maturity levels matched to risk."
+    },
+    {
+      "at": "00:17:17",
+      "title": "Coordination between pipelines and generators",
+      "summary": "He sees a customer relations dispute that regulators should enter only if market power is involved."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hederman said in October 2018 that there had never been a successful cyber attack on a pipeline, so experts drew their lessons from two attacks on the electric system in Ukraine.",
+      "kind": "fact",
+      "speaker": "Bill Hederman",
+      "at": "00:04:18",
+      "quote": "there's never been a successful cyber attack on a pipeline",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas pipeline failures do not cascade as electric failures can: operators close valves and isolate the damaged section, while the 2003 blackout began with a tree on a line in Ohio and cut power to 50 million people.",
+      "kind": "mechanism",
+      "speaker": "Bill Hederman",
+      "at": "00:04:18",
+      "quote": "If a section of a pipe goes, you turn some valves and you've isolated the problem",
+      "concepts": [
+        "Cascading Outage",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The electric industry thinks it has done a good job on its own cyber perimeter but is unsure about the gas industry's, whose fuel is a critical input that passes through those defenses.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:05:22",
+      "quote": "we're not sure about the defense perimeter around the gas industry",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2018 electricity and oil and gas each had their own information sharing body for cyber threats, but as far as Hederman could tell there was none that brought all three together.",
+      "kind": "fact",
+      "speaker": "Bill Hederman",
+      "at": "00:03:17",
+      "quote": "it doesn't sound like there's still one that brings oil, gas, and electricity together to share",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New England's gas shortage on some days of the winter of 2017/18 was a contract issue, not a reliability issue: nobody had bought firm winter capacity on the pipelines.",
+      "kind": "mechanism",
+      "speaker": "Bill Hederman",
+      "at": "00:07:29",
+      "quote": "So it wasn't a reliability issue, it was a contract issue",
+      "concepts": [
+        "Firm Transportation",
+        "Gas-Electric Coordination",
+        "Firm Fuel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An EIA assessment of the winter 2017/18 bomb cyclone concluded that gas availability did not fail and that the system in general worked well, and Hederman thinks PJM found its own system in good shape.",
+      "kind": "fact",
+      "speaker": "Bill Hederman",
+      "at": "00:07:29",
+      "quote": "concluded that the gas availability did not fail and in general everything worked pretty well",
+      "concepts": [
+        "Resource Adequacy",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New England got through the winter by placing fuel oil in advance at dual-fuel plants, most of which can burn oil for up to 30 days; some came close to that limit.",
+      "kind": "fact",
+      "speaker": "Bill Hederman",
+      "at": "00:08:32",
+      "quote": "dual fired plants can use up to 30 days of uh of fuel oil",
+      "concepts": [
+        "Dual-Fuel Capability",
+        "Firm Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The board of the interstate pipeline trade group INGAA passed a resolution in 2018 to raise its members' cyber practices, including more board-level briefings.",
+      "kind": "fact",
+      "speaker": "Bill Hederman",
+      "at": "00:08:32",
+      "quote": "passed a resolution about upping all of their cyber practices",
+      "concepts": [
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Authority over pipelines is divided: PHMSA handles pipeline dangers, the NTSB investigates fatal accidents, and FERC has some authority over reliability. Hederman sees no reason to amend the Natural Gas Act to change that.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:10:41",
+      "quote": "I don't see any reason to amend the Natural Gas Act at this point",
+      "concepts": [
+        "Interstate Natural Gas Pipeline",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Having 90 days of coal or two years of nuclear fuel on site cuts the risk of a fuel interruption, but coal stocks are not guaranteed: crude oil trains from the Bakken once pushed coal trains off the tracks and piles ran very low.",
+      "kind": "mechanism",
+      "speaker": "Bill Hederman",
+      "at": "00:12:00",
+      "quote": "it wasn't that long ago that the coal piles were getting very low",
+      "concepts": [
+        "Coal Stockpile",
+        "Firm Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas interruptions under firm supply contracts are rare enough to count as de minimis, and the mix of generation fuels in 2018 was the most diverse it had ever been, which Hederman sets against the case for fuel security payments to coal and nuclear plants.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:13:04",
+      "quote": "the most diverse in the mix of different fuels for generation today than we've ever been",
+      "concepts": [
+        "Firm Transportation",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC standards do not apply to low-voltage distribution, so smart meters, connected devices and demand-side systems are open entry points for malware that state regulators must learn to oversee.",
+      "kind": "mechanism",
+      "speaker": "Bill Hederman",
+      "at": "00:14:08",
+      "quote": "NERC standards do not apply in the low voltage distribution world",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Advanced Metering Infrastructure",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hederman proposes that independent experts audit each utility against a cyber maturity scale, with a higher level expected of utilities in large cities. The Edison Electric Institute partly funded the work behind this idea.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:15:15",
+      "quote": "it has to be uh audited by uh objective and capable third party",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hederman, a former pipeline executive, sees the dispute over information sharing between generators and pipelines as customer relations, to be worked out by the parties unless market power is involved.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:18:26",
+      "quote": "I don't think it's a place for the uh regulators to jump in if it's just a matter of uh customer dispute",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Pipeline Shipper"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of US electricity generated from natural gas",
+      "value": "about one third",
+      "unit": null,
+      "as_of": "2018",
+      "region": "United States",
+      "speaker": "Andy Stone",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "People who lost power in the 2003 Northeast blackout",
+      "value": "50 million",
+      "unit": "people",
+      "as_of": "2003",
+      "region": "Northeast United States",
+      "speaker": "Bill Hederman",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Days most dual-fuel plants can burn fuel oil",
+      "value": "up to 30",
+      "unit": "days",
+      "as_of": "2018",
+      "region": "New England",
+      "speaker": "Bill Hederman",
+      "at": "00:08:32"
+    },
+    {
+      "metric": "Coal stock on site used in the fuel security argument",
+      "value": "90",
+      "unit": "days",
+      "as_of": "2018",
+      "region": "United States",
+      "speaker": "Bill Hederman",
+      "at": "00:12:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Physical shortage or contract shortage",
+      "explanation": "When fuel does not arrive, ask first whether the pipe failed or whether nobody paid for firm delivery. Hederman puts New England's difficult winter days in the second group: the gas supply had not been contracted.",
+      "speaker": "Bill Hederman",
+      "at": "00:07:29"
+    },
+    {
+      "name": "Maturity matched to consequence",
+      "explanation": "Rate cyber readiness on a zero to five scale through an independent audit, and set the required level by what a breach would do. A small, secure utility may be fine at two while one in a major city should reach four or five. The weakest link is still a way in.",
+      "speaker": "Bill Hederman",
+      "at": "00:15:15"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Fuel security payments for coal and nuclear plants",
+      "position": "The debate is largely about semantics: a proper risk assessment shows vulnerabilities that are not materially different, though keeping some diversity makes sense.",
+      "against": "The Trump administration's case that reliance on just-in-time gas justifies above-market payments to coal and nuclear plants",
+      "speaker": "Bill Hederman",
+      "at": "00:12:00"
+    },
+    {
+      "topic": "Whether FERC should require pipelines to coordinate with the power sector",
+      "position": "Pipelines and generators should settle it as supplier and customer, with regulators stepping in only for market power.",
+      "against": "Market operators such as PJM that want FERC to require closer work and information sharing",
+      "speaker": "Bill Hederman",
+      "at": "00:18:26"
+    }
+  ],
+  "concepts": [
+    "Gas-Electric Coordination",
+    "Grid Resilience",
+    "Cascading Outage",
+    "Firm Transportation",
+    "Firm Fuel",
+    "Dual-Fuel Capability",
+    "Coal Stockpile",
+    "Interstate Natural Gas Pipeline",
+    "Critical Infrastructure Protection Standard",
+    "Advanced Metering Infrastructure",
+    "Federal-State Jurisdictional Divide",
+    "Pipeline Shipper"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Pipeline and Hazardous Materials Safety Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Homeland Security",
+      "kind": "agency"
+    },
+    {
+      "name": "Interstate Natural Gas Association of America",
+      "kind": "organization"
+    },
+    {
+      "name": "American Gas Association",
+      "kind": "organization"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Edison Electric Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Kleinman Center for Energy Policy",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Natural Gas Act",
+      "kind": "law"
+    },
+    {
+      "name": "Northeast Blackout of 2003",
+      "kind": "event"
+    },
+    {
+      "name": "Bill Hederman",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Grid Resilience in the Cyber Age, with Gladys Brown",
+      "author": "Energy Policy Now",
+      "at": "00:00:00"
+    },
+    {
+      "kind": "report",
+      "title": "EIA assessment of the winter 2017/18 bomb cyclone (title not given)",
+      "author": "Energy Information Administration",
+      "at": "00:07:29"
+    },
+    {
+      "kind": "other",
+      "title": "Cybersecurity maturity model of the Department of Energy and framework of NIST",
+      "author": "Department of Energy and National Institute of Standards and Technology",
+      "at": "00:14:08"
+    }
+  ],
+  "open_questions": [
+    "Who should pay for firm winter pipeline capacity in New England if generators do not buy it on their own?",
+    "Would a joint oil, gas and electricity information sharing body have changed how any later incident was handled?",
+    "Which agency would lead if a cyber attack on a pipeline caused a power shortage?",
+    "How many state commissions have the staff to audit cyber maturity at distribution utilities?"
+  ]
+}

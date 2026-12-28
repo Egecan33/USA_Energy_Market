@@ -1,0 +1,515 @@
+{
+  "episode_id": "shift-key-2025-05-07-spains-blackout-and-the-miracle-of",
+  "one_liner": "Jesse Jenkins explains the April 2025 Iberian blackout through frequency and voltage control: low inertia probably did not start it but left the grid unable to recover once cut off from France, and the fixes are cheap.",
+  "summary": "Recorded a week after the April 28, 2025 blackout in Spain and Portugal, before any investigation had reported, this episode uses the event to explain how a grid stays alive. Jesse Jenkins describes a synchronized machine held by two tolerances. Frequency may move about one hertz, and is defended in layers: the inertia of spinning generators responds instantly, governors within seconds, frequency regulation second by second from reserves scheduled in advance. Voltage may move about 5%, and must be controlled locally. In Spain two generators tripped within 1.5 seconds, the link to France opened, and the system collapsed about five seconds after the start; the operator later disclosed a third loss about 19 seconds earlier. Asked whether renewables were to blame, Jenkins says low inertia is not a plausible trigger, because Spain shared the inertia of all Europe until it was cut off. Once islanded, with few thermal units scheduled, it lacked the inertia to recover. The trigger is unknown; he offers a control fault, a frequency oscillation or a local voltage spike as candidates. Solutions exist: commit more thermal plants, install synchronous condensers, or let inverters supply synthetic inertia and voltage support, which needs updated grid codes. He argues the cost is small, citing a thesis that put inertia for a decarbonized Australian grid at about 2% of cost, and says reserves are the wrong place to save. Compared with gas supply failures in US cold snaps, these risks have similar impact but are far cheaper to fix. The episode closes with MISO's $21.8 billion transmission plan, two federal solar permits in Arizona, and criticism of Trump administration energy policy.",
+  "why_it_matters": "It gives a clean way to split the renewables question in two: what starts a disturbance, and what lets a grid survive it. The cost comparison is also useful, since it ranks frequency and voltage protection as cheap insurance next to hardening gas supply. Treat the account of the cause as early and partly speculative, as both speakers say; official reports published later should be used for what actually happened.",
+  "signal": 4,
+  "pillars": [
+    "grid-fundamentals",
+    "reliability-resilience",
+    "generation",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Jesse Jenkins",
+      "role": "Professor of energy systems engineering and co-host",
+      "org": "Princeton University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:19",
+      "title": "What was known a week later",
+      "summary": "The Iberian grid went from 25 GW to zero in seconds and stayed down about ten hours."
+    },
+    {
+      "at": "00:10:32",
+      "title": "Frequency, voltage and the synchronized machine",
+      "summary": "Alternating current, the water-pipe picture of voltage, and why generators across a continent spin together."
+    },
+    {
+      "at": "00:20:07",
+      "title": "Layers of frequency control",
+      "summary": "Inertia, governor response, regulation reserves and day-ahead scheduling work on successively longer timescales."
+    },
+    {
+      "at": "00:26:54",
+      "title": "Did renewables cause it",
+      "summary": "Low inertia is unlikely as the trigger but likely made the islanded system unable to recover."
+    },
+    {
+      "at": "00:33:18",
+      "title": "Ways to supply inertia",
+      "summary": "Thermal commitment, synchronous condensers and inverters, with a cost estimate of about 2%."
+    },
+    {
+      "at": "00:38:40",
+      "title": "Voltage and reactive power",
+      "summary": "Voltage is local; distributed solar and wind complicate it, and their inverters could also control it."
+    },
+    {
+      "at": "00:48:30",
+      "title": "Scenarios and the price of resilience",
+      "summary": "Several causes remain plausible, and reserves are a small part of the bill."
+    },
+    {
+      "at": "00:53:57",
+      "title": "How the US risk differs",
+      "summary": "Gas supply failure in cold weather costs much more to fix than frequency and voltage weakness."
+    },
+    {
+      "at": "00:57:08",
+      "title": "Upshifts: MISO lines and federal solar permits",
+      "summary": "MISO's 765 kV backbone plan and the first solar permits under the second Trump administration."
+    }
+  ],
+  "claims": [
+    {
+      "text": "On April 28, 2025 the Iberian grid fell from supplying about 25 GW to zero at 12:33 Central European Time, and power was out for about 10 hours across mainland Spain and Portugal.",
+      "kind": "fact",
+      "speaker": "Robinson Meyer",
+      "at": "00:05:19",
+      "quote": "the grid went from supplying 25 gigawatts of electricity to customers across Spain and Portugal to supplying zero gigawatts",
+      "concepts": [
+        "Cascading Outage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two generators in southwest Spain went offline within 1.5 seconds and the full cascade followed about three and a half seconds later, too fast for any human to intervene.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:07:23",
+      "quote": "within 1.5 seconds, two generators went offline very quickly",
+      "concepts": [
+        "Cascading Outage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most grids are designed to survive the loss of any one large component; the Iberian event involved at least two nearly simultaneous losses, which is beyond that design standard.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:08:26",
+      "quote": "most grids are designed to operate under an N minus one contingency",
+      "concepts": [
+        "N-1 Criterion",
+        "Most Severe Single Contingency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid frequency rises when generation exceeds demand and falls when demand exceeds generation; a sustained deviation of more than about 1 Hz can make synchronized equipment disconnect to protect itself, which causes cascading failure.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:15:52",
+      "quote": "it can trigger generators and other devices that are synchronized to disconnect from the grid to protect themselves",
+      "concepts": [
+        "Grid Frequency",
+        "Cascading Outage",
+        "Ride-Through"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Frequency control works in layers: inertia acts instantly, governors respond within a few seconds, regulation reserves follow operator signals second by second, and the capacity for those reserves is usually scheduled a day ahead.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:25:33",
+      "quote": "Then we have the governor response, which is a few seconds, then we have the frequency regulation",
+      "concepts": [
+        "Inertia",
+        "Primary Frequency Response",
+        "Frequency Regulation",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Much of the frequency regulation in modern grids now comes from lithium-ion batteries, because they respond very quickly to control signals.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:32",
+      "quote": "a lot of the frequency regulation we get now in modern grids is from lithium-ion batteries",
+      "concepts": [
+        "Frequency Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jenkins does not find low inertia plausible as the event that started the Iberian blackout, because Spain and Portugal were drawing on the inertia of the whole continental grid until the link to France opened.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:56",
+      "quote": "I don't think it's plausible as the precipitating event",
+      "concepts": [
+        "Inertia",
+        "Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Once cut off from France, the Iberian grid lacked enough inertia to recover, because the operator had scheduled only a couple thousand megawatts of conventional thermal units and the share of solar and wind was very high.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:28:58",
+      "quote": "once the grid disconnected, it certainly lacked enough inertia to recover at that point",
+      "concepts": [
+        "Inertia",
+        "Critical Inertia",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Keeping gas or nuclear plants at minimum output for inertia works as an insurance policy, but it burns fuel and forces curtailment of free wind and solar, so operators under cost pressure may cut it close.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:34:19",
+      "quote": "it's an insurance policy. It makes the grid more reliable to have that inertia there, but it's not free",
+      "concepts": [
+        "Inertia",
+        "Security-Constrained Unit Commitment",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A Melbourne doctoral thesis Jenkins reviewed found that supplying inertia in a fully decarbonized Australian grid with synchronous condensers and occasional gas commitment would raise grid cost by only about 2%.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:32",
+      "quote": "it would only raise the cost of the grid by about 2%",
+      "concepts": [
+        "Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Voltage must be controlled locally within about 5% of its nominal value, while frequency can be supported by generators anywhere on a synchronous grid, so voltage problems need local sources of reactive power.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:41:47",
+      "quote": "for voltage, I have to do it locally at the location where the voltage deviation is",
+      "concepts": [
+        "Reactive Power",
+        "Voltage Stability",
+        "Grid Frequency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar and wind inverters usually run at a fixed power factor, so reactive power and local voltage move with the weather; letting inverters vary reactive power independently would let them solve the problem on site at very low cost.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:45:05",
+      "quote": "we need to basically let the inverters free up how much reactive power they want to supply",
+      "concepts": [
+        "Fixed Power Factor Control",
+        "Inverter-Based Resource",
+        "Reactive Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Inverter-based voltage support is available but not widely adopted, because grid codes do not require it and poorly coordinated controls could fight each other and cause oscillations.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:47:24",
+      "quote": "It's just not widely adopted as part of the grid code in many parts of the world",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Virtual Inertia",
+        "Ride-Through"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jenkins says a more excited generator consumes reactive power and lowers voltage. Outside knowledge: the usual description is the reverse, with over-excited machines supplying reactive power, so this passage should not be cited.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:42:49",
+      "quote": "If they get more excited, they consume more reactive power, which would lower the voltage",
+      "concepts": [
+        "Reactive Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Available measures could have prevented the Iberian blackout, in Jenkins's view: more committed gas generators, synthetic inertia or voltage support from inverters, or synchronous condensers.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:49:30",
+      "quote": "Could we have could we have prevented it? Absolutely. There's available solutions to do it",
+      "concepts": [
+        "Virtual Inertia",
+        "Voltage Stability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ancillary services make up about a couple of percent, probably less than one percent, of Jenkins's own bill in PJM by his estimate, so he argues spending could double with little notice.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:52:37",
+      "quote": "it's a it's like a couple percent of my total bill, probably less than a percent of my total bill",
+      "concepts": [
+        "Ancillary Service",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas supply failures in cold weather and frequency or voltage collapse both risk system-wide blackouts, but fixing gas supply takes billions in buried gathering lines and pipeline capacity, while grid stability measures cost far less.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:56:03",
+      "quote": "The solutions to making the gas supply more resilient in the winter are a lot more expensive",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Voltage Stability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "MISO's long-term transmission plan calls for over $21.8 billion in its northern region, including a 765 kV backbone, expected to help connect about 120 GW of new supply, with lines hoped to be in service in 2030 to 2032.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:58:12",
+      "quote": "an investment of over $21.8 billion in expanding regional transmission in the northern portion of their grid",
+      "concepts": [
+        "Long Range Transmission Planning",
+        "765-Kilovolt Transmission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission between the Midwest and the East Coast is consistently constrained where it crosses the Appalachian Mountains, so moving more Midwest power east requires expanding those paths.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "01:01:16",
+      "quote": "those lines are at max capacity",
+      "concepts": [
+        "Transmission Congestion",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Iberian load being served just before the blackout",
+      "value": "25",
+      "unit": "GW",
+      "as_of": "2025-04-28",
+      "region": "Spain and Portugal",
+      "speaker": "Robinson Meyer",
+      "at": "00:05:19"
+    },
+    {
+      "metric": "Duration of the Iberian blackout",
+      "value": "about 10",
+      "unit": "hours",
+      "as_of": "2025-04-28",
+      "region": "Spain and Portugal",
+      "speaker": "Robinson Meyer",
+      "at": "00:06:20"
+    },
+    {
+      "metric": "Time from the first generator loss to full collapse",
+      "value": "about 5",
+      "unit": "seconds",
+      "as_of": "2025-04-28",
+      "region": "Spain and Portugal",
+      "speaker": "Jesse Jenkins",
+      "at": "00:07:23"
+    },
+    {
+      "metric": "Voltage tolerance around nominal",
+      "value": "plus or minus 5",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:32"
+    },
+    {
+      "metric": "Added grid cost of supplying inertia in a fully decarbonized system, from a doctoral thesis",
+      "value": "about 2",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Australia",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:32"
+    },
+    {
+      "metric": "Distributed solar capacity in Spain, as Jenkins recalls",
+      "value": "7 or 8",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Spain",
+      "speaker": "Jesse Jenkins",
+      "at": "00:43:55"
+    },
+    {
+      "metric": "Investment in MISO's long-term transmission plan for its northern region",
+      "value": "over 21.8",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "MISO North",
+      "speaker": "Jesse Jenkins",
+      "at": "00:58:12"
+    },
+    {
+      "metric": "New supply that MISO's plan is expected to help connect",
+      "value": "about 120",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "MISO North",
+      "speaker": "Jesse Jenkins",
+      "at": "00:59:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Trigger versus survival",
+      "explanation": "Separate what starts a disturbance from what lets the system ride through it. Low inertia can be innocent of the first and guilty of the second, because the answer changes the moment an area is cut off from its neighbors.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:28:58"
+    },
+    {
+      "name": "Cascade of timescales",
+      "explanation": "Reliability is built in layers: physics at the speed of light, governors in seconds, operator signals second by second, reserve scheduling a day ahead and plant building years ahead. Each layer covers what the faster one cannot sustain.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:25:33"
+    },
+    {
+      "name": "Logistics at the speed of light",
+      "explanation": "A grid is just-in-time delivery with almost no stock. Anyone who dislikes that brittleness has to hold more inventory, meaning reserves and inertia, and accept the cost, so the choice is always between resilience and efficiency.",
+      "speaker": "Robinson Meyer",
+      "at": "00:51:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US natural gas prices will rise as new LNG export capacity comes online and other factors tighten supply.",
+      "speaker": "Robinson Meyer",
+      "at": "01:06:46",
+      "quote": "So we know gas prices are going up through a number of factors",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether renewables caused the Iberian blackout",
+      "position": "Low inertia is not a plausible trigger, though it weakened the system once it was islanded; the trigger was still unknown.",
+      "against": "Commentators who blamed the high share of solar and wind and the resulting lack of inertia",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:56"
+    },
+    {
+      "topic": "Where to save on electricity cost",
+      "position": "Reserves and ancillary services are a small part of the bill and worth increasing, so cutting them is a poor way to save.",
+      "against": "A political push in Spain to lower energy costs, which may have led the operator to commit fewer reserves",
+      "speaker": "Jesse Jenkins",
+      "at": "00:53:57"
+    }
+  ],
+  "concepts": [
+    "Cascading Outage",
+    "N-1 Criterion",
+    "Most Severe Single Contingency",
+    "Grid Frequency",
+    "Ride-Through",
+    "Inertia",
+    "Critical Inertia",
+    "Virtual Inertia",
+    "Primary Frequency Response",
+    "Frequency Regulation",
+    "Operating Reserve",
+    "Interconnection",
+    "Inverter-Based Resource",
+    "Security-Constrained Unit Commitment",
+    "Reactive Power",
+    "Voltage Stability",
+    "Fixed Power Factor Control",
+    "Ancillary Service",
+    "Residential Electric Bill",
+    "Gas-Electric Coordination",
+    "Long Range Transmission Planning",
+    "765-Kilovolt Transmission",
+    "Transmission Congestion",
+    "Interregional Transmission Planning"
+  ],
+  "new_concepts": [
+    {
+      "name": "Synchronous Condenser",
+      "definition": "A spinning synchronous machine with no energy source of its own that supplies inertia and supplies or absorbs reactive power; retired coal units can be converted into one.",
+      "aliases": [
+        "synchronized condenser",
+        "synchronous compensator",
+        "syncon"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    },
+    {
+      "name": "Red Eléctrica de España",
+      "kind": "company"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "Bureau of Land Management",
+      "kind": "agency"
+    },
+    {
+      "name": "Northeast Blackout of 2003",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Doctoral thesis on supplying inertia in a fully decarbonized Australian grid",
+      "author": null,
+      "at": "00:35:26"
+    },
+    {
+      "kind": "report",
+      "title": "MISO long-term transmission plan with a 765 kV backbone",
+      "author": "MISO",
+      "at": "00:58:12"
+    }
+  ],
+  "open_questions": [
+    "What tripped the first generators in southern Spain: a frequency oscillation, a voltage spike or unrelated faults? This was unknown when the episode was recorded.",
+    "Did the Spanish operator commit fewer thermal units than it should have, and was cost the reason?",
+    "Which control standards let many inverters support voltage and inertia without causing oscillations?",
+    "How much inertia should each region hold against the chance of being cut off from its neighbors?",
+    "How exposed are ERCOT and the other US interconnections to a similar double contingency?"
+  ]
+}

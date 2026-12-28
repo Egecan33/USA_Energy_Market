@@ -1,0 +1,474 @@
+{
+  "episode_id": "npm-interconnections-2025-08-19-npm-interconnections-us-episode-161-putting",
+  "one_liner": "A powered-land developer, a data center builder and a lender explain what scale changes: gas on site as interim power, much more equity per building, and doubt about what a rural training site is worth after its first lease.",
+  "summary": "This is the recording of a webinar held on August 12, 2025 by New Project Media, a data vendor that opens with a product pitch. Kyle Younker moderates Craig McKesson of Takanock, which develops powered land with on-site gas, Bill Thomas of CleanArc, which builds hyperscale data centers, and Syed Ahmed of Apterra, Apollo's infrastructure lending platform. Thomas reads Texas Senate Bill 6 as a response to queues that no longer make sense: about 150 GW of load under study in Texas against a summer peak near 84 GW. The aim, he says, is to make developers accountable for costs and for what they report. McKesson describes a model in which on-site turbines serve the data center for three to five years and then become a grid resource once utility power arrives. Thomas adds that diesel backup does not scale and expects gas engines to replace it. On siting, Ahmed says he would find it hard to lend beyond the first lease on a rural training site, while inference and cloud sites near customers can earn credit for extensions. More generally, he says later value depends on whether power stays scarce. On capital, Thomas says his planned building grew from 24 MW to 134.4 MW, costs rose perhaps 40%, leverage fell and the equity needed rose eight to ten times in about three years. Ahmed says banks alone cannot cover this and that new AI tenants lack the credit of the hyperscalers. The panel splits on renewables: Ahmed doubts they can carry a data center around the clock, while Thomas says the industry has an electron problem and cannot be picky. McKesson says that for hyperscale customers, being online two or three years early justifies the cost of on-site power today.",
+  "why_it_matters": "It shows what lenders and developers were weighing in mid-2025: lease length, tenant credit and residual value, not only megawatts. The useful warning is Ahmed's. If power stops being scarce, through new sources or on-site generation, the premium on a site that merely has power may fade. The panelists sell powered land, data centers and debt, and most of their figures are rough recollections, so treat the numbers as indications of direction.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Craig McKesson",
+      "role": "Chief Commercial Officer",
+      "org": "Takanock"
+    },
+    {
+      "name": "Bill Thomas",
+      "role": "Chief Energy Officer",
+      "org": "CleanArc Data Centers"
+    },
+    {
+      "name": "Syed Ahmed",
+      "role": "Head of Digital Infrastructure",
+      "org": "Apterra Infrastructure Capital"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:07:34",
+      "title": "Three angles on data centers",
+      "summary": "After a product presentation, the panelists introduce a powered-land developer, Apollo's infrastructure lending platform and a greenfield data center builder."
+    },
+    {
+      "at": "00:10:44",
+      "title": "Texas Senate Bill 6",
+      "summary": "Thomas explains the law as an attempt to assign costs and improve load forecasts when queued load far exceeds the system peak."
+    },
+    {
+      "at": "00:14:05",
+      "title": "On-site gas as interim power",
+      "summary": "McKesson describes generation that serves the site first and the grid later; Ahmed calls gas the most available near-term option."
+    },
+    {
+      "at": "00:19:57",
+      "title": "Powered land and backup design",
+      "summary": "Thomas reports a flood of powered-land offers and says diesel backup is unsustainable at this scale."
+    },
+    {
+      "at": "00:23:09",
+      "title": "Siting for training or inference",
+      "summary": "Primary markets keep options open. Lenders hesitate to value rural training sites after the first lease, and latency still limits inference sites."
+    },
+    {
+      "at": "00:31:11",
+      "title": "New developers and new tenants",
+      "summary": "Untraditional developers and GPU-as-a-service companies bring execution and credit risk; utilities respond with deposits and cluster studies."
+    },
+    {
+      "at": "00:36:39",
+      "title": "Capital stacks",
+      "summary": "Larger buildings and higher costs cut leverage and multiply the equity needed, so private credit and public markets join the banks."
+    },
+    {
+      "at": "00:46:14",
+      "title": "Audience questions",
+      "summary": "Utilization and load swings, refurbished turbines, renewables with storage, gas price exposure and who bears power costs."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 150 GW of load was under study in Texas in August 2025 against a summer peak of about 84 GW, with about 90 GW of it in Oncor's territory, as Thomas recalls.",
+      "kind": "number",
+      "speaker": "Bill Thomas",
+      "at": "00:11:45",
+      "quote": "I think there's a hundred and fifty gigawatts of load that it's now being studied",
+      "concepts": ["Load Interconnection Queue", "Speculative Load", "Peak Demand"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Senate Bill 6 was meant to protect ratepayers by fixing who is responsible for the grid costs of large loads and to help utilities and ERCOT forecast load, according to Thomas. He adds that its effect on cost transparency remains to be seen.",
+      "kind": "opinion",
+      "speaker": "Bill Thomas",
+      "at": "00:11:45",
+      "quote": "the intent here was to really focus on um cost accountability and and who's going to be responsible for those costs",
+      "concepts": ["Large Load Interconnection", "Transmission Cost Allocation", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Takanock's model is on-site gas generation that powers a data center for three to five years in markets such as Dallas, Northern Virginia or Arizona, then becomes a grid resource once the substation is energized.",
+      "kind": "mechanism",
+      "speaker": "Craig McKesson",
+      "at": "00:14:05",
+      "quote": "to the term to the tune of three to five years of of interim power capability",
+      "concepts": ["Powered Land", "Behind-the-Meter Gas Generation", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Takanock builds with natural gas turbines in 40 MW blocks for 500 MW to gigawatt campuses. McKesson compares that with fuel cells of about 300 to 350 kW each, which would mean far more units to maintain.",
+      "kind": "number",
+      "speaker": "Craig McKesson",
+      "at": "00:16:34",
+      "quote": "I think is about 300 to 350 KW per cell fuel cell",
+      "concepts": ["Behind-the-Meter Gas Generation", "Combustion Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas is the most practical near-term source of on-site power for data centers and the one Ahmed sees most often: small modular reactors have no clear date, and he considers renewables unable to serve as baseload.",
+      "kind": "opinion",
+      "speaker": "Syed Ahmed",
+      "at": "00:17:43",
+      "quote": "I think gas is probably the most near-term solution, right?",
+      "concepts": ["Behind-the-Meter Gas Generation", "Small Modular Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A lender judges a new on-site power technology as it would without the data center: whether it is proven, what warranties and performance guarantees come with it, and whether fuel supply and permits are in place.",
+      "kind": "mechanism",
+      "speaker": "Syed Ahmed",
+      "at": "00:18:53",
+      "quote": "is it proven has it been used before what kind of warranties are you getting are there minimum guarantees on the performance side",
+      "concepts": ["Behind-the-Meter Generation", "Private Credit"],
+      "confidence": "high"
+    },
+    {
+      "text": "CleanArc was being shown at least about 100 powered-land positions a week in mid-2025, of varying quality, from landowners, renewable developers and industrial developers.",
+      "kind": "number",
+      "speaker": "Bill Thomas",
+      "at": "00:19:57",
+      "quote": "I would say a hundred powered land positions um a week at least",
+      "concepts": ["Powered Land", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Diesel generators cannot remain the backup for hyperscale data centers, Thomas argues, and he expects gas engines to take that role, which requires more gas infrastructure and redesigned buildings.",
+      "kind": "forecast",
+      "speaker": "Bill Thomas",
+      "at": "00:22:06",
+      "quote": "you're going to see a transition to gas engines in those roles. So that means gas infrastructure needs to be built out",
+      "concepts": ["Reciprocating Internal Combustion Engine", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "One utility-scale peaker plant on site, properly designed, could replace the 50 or so diesel generators of a typical site plan, which moves capital from backup equipment to power supply. McKesson's company develops such plants.",
+      "kind": "mechanism",
+      "speaker": "Craig McKesson",
+      "at": "00:23:09",
+      "quote": "having an on-site, you know, peaker plant, utility scale peaker plant that's designed in an appropriate way, can actually facilitate and and take the place of uh those 50 generators",
+      "concepts": ["Peaking Power Plant", "Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ahmed says it would be tough for his firm to look beyond the first use of a rural data center built for AI training, because inference has to be closer to customers and the technology in 10 to 15 years is unknown.",
+      "kind": "mechanism",
+      "speaker": "Syed Ahmed",
+      "at": "00:25:26",
+      "quote": "if we are in a rural location that is specialized for training, I think for us it would be tough to take a view beyond that initial use",
+      "concepts": ["AI Training Workload", "Merchant Tail", "Private Credit"],
+      "confidence": "high"
+    },
+    {
+      "text": "For inference or cloud sites near customers, a lender may take a 20 to 25 year view on an initial 15 year lease, giving some credit to an extension.",
+      "kind": "mechanism",
+      "speaker": "Syed Ahmed",
+      "at": "00:26:30",
+      "quote": "if the initial lease is 15 years, maybe we're thinking 20 years or 25 years and giving some credit to to the extension",
+      "concepts": ["AI Inference Workload", "Private Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center's value after its first lease rests largely on power being scarce today. If on-site generation or other new sources relieve grid bottlenecks, a site's power access may no longer set it apart, so the outcome could go either way.",
+      "kind": "mechanism",
+      "speaker": "Syed Ahmed",
+      "at": "00:26:30",
+      "quote": "a lot of it comes down to today power is the let's say the scarcity value",
+      "concepts": ["Powered Land", "Speed to Power", "Merchant Tail"],
+      "confidence": "medium"
+    },
+    {
+      "text": "CleanArc sites cloud data centers within about 1.5 milliseconds round trip of major peering hubs, which limits where they can be. Thomas believes latency will also matter for AI inference.",
+      "kind": "mechanism",
+      "speaker": "Bill Thomas",
+      "at": "00:28:35",
+      "quote": "somewhere in that you know one and a half millisecond round trip from the major peering hubs",
+      "concepts": ["AI Inference Workload", "Hyperscale Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "GPU-as-a-service companies are taking 50, 100 and sometimes 200 MW on single campuses. They lack the credit ratings of hyperscale tenants, so lenders must structure for contract execution and for who refinances the loan.",
+      "kind": "fact",
+      "speaker": "Syed Ahmed",
+      "at": "00:32:27",
+      "quote": "coming in and taking on 50, 100, sometimes 200 megawatts on single single campuses",
+      "concepts": ["Investment Grade", "Counterparty Credit Risk", "Private Credit"],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities are separating serious developers from speculators with high deposits for load studies and with cluster studies that examine how transmission and generation costs are allocated.",
+      "kind": "fact",
+      "speaker": "Bill Thomas",
+      "at": "00:34:40",
+      "quote": "you're already starting to see some gating uh methodologies up front with um high deposits uh for load studies",
+      "concepts": ["Speculative Load", "Cluster Study", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The average data center grew from about 50 MW two years earlier, up to 100 MW at the high end, to about 100 to 200 MW in 2025, by Ahmed's estimate.",
+      "kind": "number",
+      "speaker": "Syed Ahmed",
+      "at": "00:37:43",
+      "quote": "I think today the average size is maybe 100 to 200",
+      "concepts": ["Data Center", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "CleanArc first planned 24 MW buildings; its next one in Virginia is 134.4 MW of critical IT load. With construction cost up about 40% and lower leverage, the equity required rose eight to ten times in about three years.",
+      "kind": "number",
+      "speaker": "Bill Thomas",
+      "at": "00:39:56",
+      "quote": "the capital stack required on the equity side went up literally by you know a factor of eight to 10",
+      "concepts": ["Sponsor Equity", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Banks used to finance data center construction and institutional markets then refinanced stabilized assets through securitizations and private placements. A single campus of $5 to $10 billion now needs banks, private investors and perhaps public markets together.",
+      "kind": "mechanism",
+      "speaker": "Syed Ahmed",
+      "at": "00:38:48",
+      "quote": "then maybe five to ten billion, you'll need a mix of both you know, banks, private investors, maybe public markets",
+      "concepts": ["Private Credit", "Construction Loan"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI data centers are not a new asset class, Ahmed and McKesson agree: they are real estate financed on a lease and a tenant's credit, although AI load is more volatile and the sums are far larger.",
+      "kind": "opinion",
+      "speaker": "Craig McKesson",
+      "at": "00:42:06",
+      "quote": "from an underwriting perspective, um the fundamentals are the same, but the magnitude has increased exponentially",
+      "concepts": ["Data Center", "Private Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Typical enterprise data centers ran at 50% to 60% utilization a few years ago and cloud at perhaps 60% to 70%. McKesson expects inference to run probably in the 90s, while training is spiky and strains power systems.",
+      "kind": "number",
+      "speaker": "Craig McKesson",
+      "at": "00:48:25",
+      "quote": "the typical enterprise um utilization was in that 50 to 60 range percent range",
+      "concepts": ["Data Center Utilization", "AI Inference Workload", "AI Training Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fast swings in AI load must be absorbed somewhere, for example by utility-scale batteries or power supply units. Otherwise the variation in current leads to failure or faster wear of hardware, so AI workloads raise building cost.",
+      "kind": "mechanism",
+      "speaker": "Bill Thomas",
+      "at": "00:47:22",
+      "quote": "something has to absorb uh that intermittency and that that variance in the in the currents",
+      "concepts": ["Computational Load", "Battery Energy Storage System", "AI Training Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center tenants typically bear all power costs, so the limit on gas prices for on-site generation is how much the customer will absorb. The comparison is interim power now against waiting four years for the grid.",
+      "kind": "mechanism",
+      "speaker": "Syed Ahmed",
+      "at": "00:52:43",
+      "quote": "you typically the customer is in charge of all the power costs",
+      "concepts": ["Behind-the-Meter Gas Generation", "Speed to Power"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Load under study in Texas",
+      "value": "about 150",
+      "unit": "GW",
+      "as_of": "2025-08",
+      "region": "ERCOT",
+      "speaker": "Bill Thomas",
+      "at": "00:11:45"
+    },
+    {
+      "metric": "ERCOT summer peak load",
+      "value": "about 84",
+      "unit": "GW",
+      "as_of": "2025-08",
+      "region": "ERCOT",
+      "speaker": "Bill Thomas",
+      "at": "00:11:45"
+    },
+    {
+      "metric": "Load under study in Oncor's territory",
+      "value": "about 90",
+      "unit": "GW",
+      "as_of": "2025-08",
+      "region": "Oncor",
+      "speaker": "Bill Thomas",
+      "at": "00:12:46"
+    },
+    {
+      "metric": "Interim on-site power before grid connection",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "Dallas, Northern Virginia, Arizona",
+      "speaker": "Craig McKesson",
+      "at": "00:14:05"
+    },
+    {
+      "metric": "Powered-land positions shown to CleanArc",
+      "value": "at least 100",
+      "unit": "per week",
+      "as_of": "2025-08",
+      "region": "United States",
+      "speaker": "Bill Thomas",
+      "at": "00:19:57"
+    },
+    {
+      "metric": "Average data center size two years earlier and in 2025",
+      "value": "maybe 50, then maybe 100 to 200",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Syed Ahmed",
+      "at": "00:37:43"
+    },
+    {
+      "metric": "CleanArc building size, original plan and next Virginia building",
+      "value": "24, then 134.4",
+      "unit": "MW of critical IT load",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Bill Thomas",
+      "at": "00:38:48"
+    },
+    {
+      "metric": "Construction cost increase after the pandemic",
+      "value": "probably 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Bill Thomas",
+      "at": "00:39:56"
+    },
+    {
+      "metric": "Increase in equity required over about three years",
+      "value": "8 to 10",
+      "unit": "times",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Bill Thomas",
+      "at": "00:39:56"
+    },
+    {
+      "metric": "Cost of a single large campus",
+      "value": "maybe 5 to 10 billion",
+      "unit": "USD",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Syed Ahmed",
+      "at": "00:38:48"
+    },
+    {
+      "metric": "Spread of a triple-A commercial mortgage bond over Treasuries, as an example",
+      "value": "150",
+      "unit": "basis points",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Syed Ahmed",
+      "at": "00:44:07"
+    },
+    {
+      "metric": "Enterprise and traditional cloud data center utilization",
+      "value": "50 to 60, and maybe 60 to 70",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Craig McKesson",
+      "at": "00:48:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Bridge first, grid resource later",
+      "explanation": "Treat on-site generation as two assets in sequence. For the first years it buys the tenant an early start; after utility power arrives the same plant sells capacity or energy to the grid. Its cost is judged against the value of starting early, not against utility rates alone.",
+      "speaker": "Craig McKesson",
+      "at": "00:14:05"
+    },
+    {
+      "name": "Residual value follows the second tenant",
+      "explanation": "Ask who would lease the building when the first contract ends. A site near customers can move from training to inference or cloud and earns credit for an extension. A remote single-purpose site may have no second use, so a lender will not look past the first lease.",
+      "speaker": "Syed Ahmed",
+      "at": "00:25:26"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "CleanArc will build a 134.4 MW critical IT building in Virginia in the year after August 2025.",
+      "speaker": "Bill Thomas",
+      "at": "00:38:48",
+      "quote": "in uh the next year in Virginia is going to be 134.4 megawatts of critical IT",
+      "deadline": "2026-08"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Renewables with storage as data center power",
+      "position": "The industry has an electron problem and cannot be picky, so it should take renewables, batteries and gas together, especially what deploys fastest.",
+      "against": "Syed Ahmed's doubt that renewables, even with storage, are the best technology for 100 to 200 MW of round-the-clock load",
+      "speaker": "Bill Thomas",
+      "at": "00:51:41"
+    },
+    {
+      "topic": "Whether AI data centers are a new asset class",
+      "position": "They are the same infrastructure with a new customer and use, although design and service terms must change.",
+      "against": "Media descriptions of AI data centers as a new asset class, raised by Kyle Younker",
+      "speaker": "Syed Ahmed",
+      "at": "00:39:56"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Peak Demand",
+    "Large Load Interconnection",
+    "Transmission Cost Allocation",
+    "Powered Land",
+    "Behind-the-Meter Gas Generation",
+    "Behind-the-Meter Generation",
+    "Speed to Power",
+    "Combustion Turbine",
+    "Small Modular Reactor",
+    "Reciprocating Internal Combustion Engine",
+    "Peaking Power Plant",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Private Credit",
+    "Investment Grade",
+    "Counterparty Credit Risk",
+    "Cluster Study",
+    "Sponsor Equity",
+    "Construction Loan",
+    "Data Center Utilization",
+    "Computational Load",
+    "Battery Energy Storage System"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Takanock", "kind": "company" },
+    { "name": "CleanArc Data Centers", "kind": "company" },
+    { "name": "Apterra Infrastructure Capital", "kind": "company" },
+    { "name": "Apollo Global Management", "kind": "company" },
+    { "name": "New Project Media", "kind": "company" },
+    { "name": "ArcLight Capital Partners", "kind": "company" },
+    { "name": "DigitalBridge", "kind": "company" },
+    { "name": "CoreWeave", "kind": "company" },
+    { "name": "Bloom Energy", "kind": "company" },
+    { "name": "Oncor Electric Delivery", "kind": "company" },
+    { "name": "Texas Senate Bill 6", "kind": "law" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "Craig McKesson", "kind": "person" },
+    { "name": "Bill Thomas", "kind": "person" },
+    { "name": "Syed Ahmed", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "What is a gigawatt-scale rural training campus worth when its first lease ends?",
+    "How high would gas prices have to go before tenants stop paying for on-site generation? The panel had no answer.",
+    "Will Senate Bill 6 reduce the 150 GW of Texas load under study, or only change who files?",
+    "Will utilities accept on-site plants as grid resources once the data center has moved to utility power?"
+  ]
+}

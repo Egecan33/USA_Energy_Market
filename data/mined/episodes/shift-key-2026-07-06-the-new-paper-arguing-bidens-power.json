@@ -1,0 +1,609 @@
+{
+  "episode_id": "shift-key-2026-07-06-the-new-paper-arguing-bidens-power",
+  "one_liner": "Lily Bermel's modeling finds OB3 keeps about three quarters of the clean capacity and two thirds of the power sector emissions cuts of the Biden-era policy path, so she puts permitting ahead of restoring wind and solar credits.",
+  "summary": "Robinson Meyer interviews Lily Bermel, a Columbia visiting fellow and former Biden State Department climate advisor, about her report \"Glass Half Full\". She compares two model runs supplied by Energy Innovation: the Inflation Reduction Act plus EPA power plant rules, frozen around December 2024, and the One Big Beautiful Bill Act (OB3) with those rules removed, around July 2025. The second keeps 74% of new clean capacity, 71% of new clean generation and 67% of emissions reductions. Fossil capacity is only 4% larger, but fossil generation is 19% higher on average because the fleet, mainly gas, runs more. Coal also retires more slowly. Only onshore wind falls below half. These are modeled numbers for the power sector alone, and they leave out the Trump administration's executive actions against wind and solar.\n\nBermel explains the small gap by the maturity of wind and solar, safe-harbored projects and long lead times. She does not think the IRA would have reached its full projected power sector cuts either, because transmission was not built faster. Subsidy solved the demand side and exposed permitting and supply limits. Her lag analysis says restoring the credits buys back about two and a half years of solar deployment, while both scenarios run into the same build cap. She therefore ranks permitting reform first, then spending on grid equipment and on clean firm technologies such as geothermal and nuclear. Meyer presses her on whether permitting reform would really lift that cap and on what happens if AI demand and power prices fall. She answers that electrification will bring a larger load than AI. She also says writing the report clarified for her the role of gas, which fills the clean energy gap and provides services wind, solar and storage do not, and that clean energy is not always the cheapest option.",
+  "why_it_matters": "It gives a former Biden climate official's case against making the wind and solar credits the next Democratic priority, with a number attached: about two and a half years of delay in solar deployment. The result rests on one model with a built-in cap on how fast capacity can be built, no clean firm deployment in the coming decade and no executive branch interference, so it measures the effect of the law and the rules, not what is happening to projects.",
+  "signal": 4,
+  "pillars": [
+    "federal-policy-tax",
+    "generation",
+    "transmission-interconnection",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Lily Bermel",
+      "role": "Visiting fellow, author of the \"Glass Half Full\" report; former climate policy advisor at the State Department",
+      "org": "Columbia Center on Global Energy Policy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:11",
+      "title": "The two scenarios and the headline result",
+      "summary": "OB3 without EPA rules is compared with the IRA plus EPA rules; most clean capacity, generation and emissions cuts survive in the model."
+    },
+    {
+      "at": "00:07:27",
+      "title": "Same fossil fleet, run harder",
+      "summary": "Fossil capacity barely changes, but generation rises and coal retires more slowly without the power plant rules."
+    },
+    {
+      "at": "00:11:00",
+      "title": "Shallow and deep decarbonization",
+      "summary": "Clean energy that meets new demand is separated from clean energy that displaces running fossil plants, which needs clean firm power."
+    },
+    {
+      "at": "00:14:18",
+      "title": "Why repeal had a modest effect",
+      "summary": "Mature costs, the interconnection queue, safe harbor and long lead times carry wind and solar; the model shows no clean firm build."
+    },
+    {
+      "at": "00:19:54",
+      "title": "Onshore wind as the loser",
+      "summary": "Long timelines, transmission needs and capital intensity make onshore wind the most credit-sensitive technology."
+    },
+    {
+      "at": "00:23:07",
+      "title": "Would the IRA have delivered?",
+      "summary": "Bermel says not in full, because transmission and permitting held back the build-out."
+    },
+    {
+      "at": "00:26:16",
+      "title": "Permitting reform over tax credits",
+      "summary": "A lag of about two and a half years and a shared build cap lead her to rank permitting first."
+    },
+    {
+      "at": "00:30:40",
+      "title": "Politics, power prices and the AI question",
+      "summary": "The credits have lost bipartisan support, and Meyer asks what happens if AI demand and prices fall."
+    },
+    {
+      "at": "00:34:08",
+      "title": "What she learned about gas and what to fund",
+      "summary": "Gas fills the clean energy gap, so public money should go to the grid and to clean firm technologies."
+    },
+    {
+      "at": "00:44:09",
+      "title": "Is clean always cheapest?",
+      "summary": "New solar beats new gas under narrow conditions; Lazard's levelized cost leaves out grid and system costs."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In modeling for Lily Bermel's \"Glass Half Full\" report, the One Big Beautiful Bill Act scenario keeps 74% of new clean capacity, 71% of new clean generation and 67% of the power sector emissions reductions of the scenario with the IRA and Biden EPA rules in place.",
+      "kind": "number",
+      "speaker": "Robinson Meyer",
+      "at": "00:03:11",
+      "quote": "preserves 74% of new and clean energy capacity, 71% of new clean generation, and 67% of emissions reductions",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bermel's comparison changes two things at once: the tax credits cut back by the One Big Beautiful Bill Act and the EPA power plant regulations. The baseline is roughly the policy of December 2024 frozen in place, and the other case is roughly the policy of July 2025.",
+      "kind": "fact",
+      "speaker": "Lily Bermel",
+      "at": "00:05:15",
+      "quote": "The second scenario is with the one big beautiful bill act, OB3, and then all of those regulations taken away",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "The modeled result leaves out the Trump administration's coordinated executive branch actions against wind and solar since July 2025, so it is a projection of the law and rules, not of real-world outcomes.",
+      "kind": "fact",
+      "speaker": "Lily Bermel",
+      "at": "00:05:15",
+      "quote": "the model does not include all of the, you know, the coordinated executive branch actions that the Trump administration has done on wind and solar since then",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Compared with the IRA trajectory, the OB3 scenario has only 4% more fossil capacity but 19% more fossil generation on average over the coming decade: about the same fleet, run harder.",
+      "kind": "number",
+      "speaker": "Lily Bermel",
+      "at": "00:07:27",
+      "quote": "it's fossil generation that surges 19% more on average over the coming decade compared to the IRA trajectory",
+      "concepts": [
+        "Capacity Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Without the EPA power plant rules, coal in the model still retires but more slowly, which leaves a fossil fleet of similar size that is more coal-heavy and so emits more.",
+      "kind": "mechanism",
+      "speaker": "Lily Bermel",
+      "at": "00:08:33",
+      "quote": "coal still retires, but it retires more slowly today than it would have if the regulations were still on board",
+      "concepts": [
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clean energy can decarbonize in a shallow way, by meeting new demand that fossil plants would otherwise serve, or in a deep way, by displacing fossil plants that already run. Building clean energy often does only the first.",
+      "kind": "mechanism",
+      "speaker": "Lily Bermel",
+      "at": "00:11:00",
+      "quote": "A deeper decarbonization is clean energy that is built that mitigates emissions that have already been happening from fossil plants that are already running",
+      "concepts": [
+        "Shallow Versus Deep Decarbonization",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind, solar and storage do not provide the same reliability services as gas, coal, nuclear or geothermal, so a grid with more variable renewables sometimes needs more gas capacity, and retiring the fossil fleet eventually needs clean firm power.",
+      "kind": "mechanism",
+      "speaker": "Lily Bermel",
+      "at": "00:12:03",
+      "quote": "you actually sometimes need more gas capacity to meet its intermittency and to support it from happening",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind and solar deployment through 2030 is partly locked in by safe-harbored tax credits: Bermel cites Rhodium Group's Taking Stock report, whose low, medium and high emissions scenarios show the same deployment through 2030.",
+      "kind": "fact",
+      "speaker": "Lily Bermel",
+      "at": "00:15:27",
+      "quote": "their low, medium, and high emission scenarios, that the deployment that's happening through 2030 is the same",
+      "concepts": [
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Energy Innovation model behind the report deploys no clean firm technologies in the coming decade, because the projects do not pencil out under its cost and performance assumptions. Bermel argues real commercialization is running ahead of that.",
+      "kind": "fact",
+      "speaker": "Lily Bermel",
+      "at": "00:17:37",
+      "quote": "the model itself actually does not pick up on these clean firm technologies deploying at all in the coming decade",
+      "concepts": [
+        "Clean Firm Power",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Onshore wind is the only technology that keeps less than half of its IRA-case capacity. It has long development timelines, needs a lot of transmission and carries high upfront and finance costs, which makes it very sensitive to tax credits.",
+      "kind": "mechanism",
+      "speaker": "Lily Bermel",
+      "at": "00:20:58",
+      "quote": "It has high upfront costs, high project finance costs, and whatnot. So that helps make it very credit sensitive",
+      "concepts": [
+        "Onshore Wind Power",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Offshore wind is less sensitive to federal tax credits than onshore wind because it depends more on state procurement mandates.",
+      "kind": "mechanism",
+      "speaker": "Lily Bermel",
+      "at": "00:20:58",
+      "quote": "Offshore wind is interestingly like less credit sensitive because it's more connected to state procurement mandates",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bermel does not think the IRA would have delivered its full projected power sector emissions cuts. She cites a Jesse Jenkins study that 80% of the law's emissions benefits hinged on building transmission faster, which did not happen.",
+      "kind": "opinion",
+      "speaker": "Lily Bermel",
+      "at": "00:23:07",
+      "quote": "80% of the IRA's emissions benefits hinged on could we build transmission faster",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By making clean energy cheaper and lifting demand for it, the IRA exposed how far supply-side limits, above all the permitting process, hold back the build-out.",
+      "kind": "mechanism",
+      "speaker": "Lily Bermel",
+      "at": "00:24:09",
+      "quote": "we therefore exposed how supply-side constrained we are",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bermel's lag analysis finds the OB3 scenario reaches the solar deployment of the IRA trajectory, for example more than 300 GW in 2031, about two and a half years later, so restoring the credits would buy back only that much deployment.",
+      "kind": "number",
+      "speaker": "Lily Bermel",
+      "at": "00:26:16",
+      "quote": "in restoring the clean energy tax credits, you are only buying back two and a half years worth of deployment",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Both of Bermel's scenarios contain a hard cap on how much and how fast capacity can be built, so in the model restored tax credits only reach the same ceiling sooner. She argues permitting reform would lift the ceiling.",
+      "kind": "mechanism",
+      "speaker": "Lily Bermel",
+      "at": "00:26:16",
+      "quote": "both scenarios have a literal cap in them about how much they can build and how fast they can build it",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Permitting reform would help clean energy more than fossil fuels, Bermel argues, because clean projects are more exposed to permits, need more new infrastructure and make up about 95% of the interconnection queue.",
+      "kind": "opinion",
+      "speaker": "Lily Bermel",
+      "at": "00:28:29",
+      "quote": "The queue itself is 95% clean, like it will net benefit clean",
+      "concepts": [
+        "Interconnection Queue",
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The wind and solar tax credits were extended on a bipartisan basis for 30 to 40 years, but a one-party vote expanded clean energy credits in 2022 and another one-party vote removed those for wind and solar, so Bermel no longer regards them as bipartisan.",
+      "kind": "fact",
+      "speaker": "Lily Bermel",
+      "at": "00:30:40",
+      "quote": "the wind and solar tax credits are no longer bipartisan, that it will take a one-party vote to bring them back",
+      "concepts": [
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Evidence on whether large loads directly raise electricity prices is mixed. Bermel cites Lawrence Berkeley National Laboratory work showing that in some areas prices tracked inflation until very recently.",
+      "kind": "fact",
+      "speaker": "Lily Bermel",
+      "at": "00:33:03",
+      "quote": "in some areas, prices are tracking with inflation up until only super super recently",
+      "concepts": [
+        "Data Center",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas is the only cost-competitive and available technology today that provides turbine-based grid services on demand, in Bermel's view, so a clean alternative has to come from nuclear, geothermal and later options.",
+      "kind": "opinion",
+      "speaker": "Lily Bermel",
+      "at": "00:35:09",
+      "quote": "Gas is the only cost competitive and available technology to do that right now",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-enhancing technologies, reconductoring, virtual power plants and demand response should be pursued at once, but Bermel calls them probably marginal: they buy a little time, while meeting demand growth means at least doubling the grid.",
+      "kind": "opinion",
+      "speaker": "Lily Bermel",
+      "at": "00:36:14",
+      "quote": "it's probably marginal and just like buys a little bit of time for all of the building that we really need to do",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Reconductoring",
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "New solar is cheaper than new gas only in a narrow context: the region already has enough reliability, the transmission is built and solar's share is still low. Against existing fossil plants, new clean energy does not always win.",
+      "kind": "mechanism",
+      "speaker": "Lily Bermel",
+      "at": "00:45:21",
+      "quote": "in the really narrow context, when that market or that region has enough reliability already, if it already has the transmission built",
+      "concepts": [
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lazard's levelized cost of energy, the most cited evidence that clean is cheapest, leaves out the grid and system costs of connecting renewables, Bermel says.",
+      "kind": "fact",
+      "speaker": "Lily Bermel",
+      "at": "00:46:22",
+      "quote": "it doesn't take into account the grid costs and the systems costs that it takes to connect renewables to the grid",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "System Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of the IRA trajectory's new clean capacity kept in the OB3 scenario (modeled)",
+      "value": "74",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:03:11"
+    },
+    {
+      "metric": "Share of the IRA trajectory's new clean generation kept in the OB3 scenario (modeled)",
+      "value": "71",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:03:11"
+    },
+    {
+      "metric": "Share of the IRA trajectory's power sector emissions reductions kept in the OB3 scenario (modeled)",
+      "value": "67",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:03:11"
+    },
+    {
+      "metric": "Extra fossil capacity in the OB3 scenario compared with the IRA trajectory (modeled)",
+      "value": "4",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Lily Bermel",
+      "at": "00:07:27"
+    },
+    {
+      "metric": "Extra fossil generation in the OB3 scenario, average over the coming decade (modeled)",
+      "value": "19",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Lily Bermel",
+      "at": "00:07:27"
+    },
+    {
+      "metric": "Wind and solar share of the interconnection queue, as stated",
+      "value": "95",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Lily Bermel",
+      "at": "00:15:27"
+    },
+    {
+      "metric": "Federal loans announced by the Office of Energy Dominance Financing for nuclear plants, from memory",
+      "value": "17.5",
+      "unit": "billion $",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Lily Bermel",
+      "at": "00:18:45"
+    },
+    {
+      "metric": "Share of IRA emissions benefits that depended on faster transmission build-out, as cited from Jesse Jenkins",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Lily Bermel",
+      "at": "00:23:07"
+    },
+    {
+      "metric": "Solar deployment lag of the OB3 scenario behind the IRA trajectory (modeled)",
+      "value": "2.5",
+      "unit": "years",
+      "as_of": "2031",
+      "region": "United States",
+      "speaker": "Lily Bermel",
+      "at": "00:26:16"
+    },
+    {
+      "metric": "Public support received by geothermal relative to solar, a statistic she saw",
+      "value": "one-tenth",
+      "unit": null,
+      "as_of": null,
+      "region": null,
+      "speaker": "Lily Bermel",
+      "at": "00:35:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Shallow versus deep decarbonization",
+      "explanation": "Ask whether new clean power meets growth or displaces plants that already run. The first offsets emissions that would have happened; only the second cuts existing ones, and it needs firm clean capacity that can take over reliability services.",
+      "speaker": "Lily Bermel",
+      "at": "00:11:00"
+    },
+    {
+      "name": "Approach the ceiling or lift it",
+      "explanation": "When a build-out is capped by permits, transmission and supply, a subsidy only brings the system to the cap sooner. Measure the subsidy as years of delay avoided, and compare that with a reform that raises the cap itself.",
+      "speaker": "Lily Bermel",
+      "at": "00:26:16"
+    },
+    {
+      "name": "Levelized cost of calories",
+      "explanation": "Ranking power sources by levelized cost is like choosing a diet by the cost of calories: it would tell you to live on oatmeal cooked in canola oil. A grid needs other services, just as a body needs other nutrients.",
+      "speaker": "Robinson Meyer",
+      "at": "00:47:25"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Electricity demand growth from electrifying vehicles, buildings and industry will be larger than the growth from AI, and will come mostly in the next decade.",
+      "speaker": "Lily Bermel",
+      "at": "00:33:03",
+      "quote": "It's actually smaller than the demands that will come from electrification from EVs, from building, from industry. That comes more next decade",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Restoring the wind and solar tax credits",
+      "position": "Not worth the cost, because it buys back only about two and a half years of deployment; permitting and other supply limits deserve the political capital.",
+      "against": "Democrats who want the credits restored",
+      "speaker": "Lily Bermel",
+      "at": "00:26:16"
+    },
+    {
+      "topic": "Whether permitting reform would raise the build ceiling",
+      "position": "He asks whether we know that a reform package would lift the cap, since the cap is a modeling device and the contents of the package are not known.",
+      "against": "Lily Bermel's argument that permitting reform will completely lift the ceiling",
+      "speaker": "Robinson Meyer",
+      "at": "00:27:24"
+    },
+    {
+      "topic": "Clean energy as always the cheapest option",
+      "position": "Clean is competitive but not always cheapest once existing plants, reliability, transmission and solar's share are counted.",
+      "against": "The \"clean is cheap and cheap is clean\" message that Meyer says he hears from elected Democrats",
+      "speaker": "Lily Bermel",
+      "at": "00:46:22"
+    }
+  ],
+  "concepts": [
+    "Technology-Neutral Clean Electricity Credit",
+    "Production Tax Credit",
+    "Investment Tax Credit",
+    "Capacity Factor",
+    "Planned Coal Retirement",
+    "Load Growth",
+    "Clean Firm Power",
+    "Safe-Harbored Pipeline",
+    "Enhanced Geothermal System",
+    "Onshore Wind Power",
+    "Offshore Wind Power",
+    "Regional Transmission Planning",
+    "Permitting Reform",
+    "Interconnection Queue",
+    "Data Center",
+    "Energy Affordability",
+    "Grid-Enhancing Technology",
+    "Reconductoring",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Levelized Cost of Energy",
+    "System Levelized Cost of Energy",
+    "Electrification",
+    "Shallow Versus Deep Decarbonization"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to the laws and court rules that govern approval of energy infrastructure, meant to shorten the time to build, limit litigation and give projects more certainty that a permit will stand.",
+      "aliases": [
+        "permit reform",
+        "federal permitting reform"
+      ]
+    },
+    {
+      "name": "Shallow Versus Deep Decarbonization",
+      "definition": "The distinction between clean energy that meets new demand and avoids new emissions, and clean energy that displaces fossil plants already running and cuts existing emissions.",
+      "aliases": [
+        "shallow decarbonization",
+        "deep decarbonization"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "National Environmental Policy Act",
+      "kind": "law"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Innovation",
+      "kind": "organization"
+    },
+    {
+      "name": "Rhodium Group",
+      "kind": "company"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Lazard",
+      "kind": "company"
+    },
+    {
+      "name": "Lily Bermel",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Glass Half Full",
+      "author": "Lily Bermel",
+      "at": "00:06:23"
+    },
+    {
+      "kind": "report",
+      "title": "Taking Stock",
+      "author": "Rhodium Group",
+      "at": "00:15:27"
+    },
+    {
+      "kind": "report",
+      "title": "Report on transmission's role in achieving the IRA's emissions reductions",
+      "author": "Jesse Jenkins",
+      "at": "00:23:07"
+    },
+    {
+      "kind": "report",
+      "title": "Review of IRA modeling, finding that later models projected smaller benefits",
+      "author": "John Bistline and others",
+      "at": "00:23:07"
+    },
+    {
+      "kind": "report",
+      "title": "Lawrence Berkeley National Laboratory study of large loads and electricity prices",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:33:03"
+    },
+    {
+      "kind": "report",
+      "title": "Report on the cost of undoing a portion of the Trump agenda",
+      "author": "Brendan Duke",
+      "at": "00:37:18"
+    }
+  ],
+  "open_questions": [
+    "How much of the modeled gap comes from the tax credits and how much from removing the EPA power plant rules?",
+    "How different would the result be if executive branch actions against wind and solar were modeled?",
+    "What would a permitting package need to contain to raise the build cap in practice, and by how much?",
+    "Would the case against restoring the credits hold if AI demand and power prices fell?",
+    "How would the emissions result change if clean firm technologies deploy faster than the model assumes?"
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "episode_id": "power-podcast-2026-05-19-214-md-a-positions-itself-as",
+  "one_liner": "MD&A specialists say hundreds of GE 7FA gas turbines from the 2000 to 2004 boom reach their rotor life limit within the same few years, and that owners must order parts three to five years ahead.",
+  "summary": "Aaron Larson of POWER magazine interviews three specialists from MD&A, a turbine service company owned by Mitsubishi, about its business in extending the life of GE gas turbine rotors. Dave Fernandes explains why the 7FA became the target. Between 600 and 700 were sold in the US from 2000 to 2004, and MD&A counts 800 to 900 units of the types it serves. Many will reach the end of their rated rotor life within five to seven years. GE is fully capable of the work, he says, but no single company can supply all the forgings and shop time in that window. Kevin Roy describes the reverse engineering. MD&A bought turbines that had never run, measured the parts, tested materials with help from its parent, wrote its own drawings and then searched the world for shops that can forge and machine the alloys. Jason Wheeler covers the shop work in St. Louis, where rotors are taken apart, inspected, fitted with new wheels where needed and certified for another life. The company wants to keep spare rotors ready for exchange, so an owner loses only the time for removal and installation. The central message is about timing. Three pressures meet: many units of the same age, parts that take years to make, and few shops able to do the work. A rotor needed in three to five years has to enter production now. This is a sales conversation. No prices are given, no customer or competing view is heard, and the claim that owners should worry comes from the company that sells the remedy.",
+  "why_it_matters": "It points to a supply constraint that is separate from new turbine orders: keeping the existing gas fleet running also depends on scarce forgings and shop space, just as data center demand is expected to keep these units busy. For anyone who models gas capacity, long rotor outages near the 144,000-hour limit are a risk to check unit by unit. The episode gives no count of how many units have already been extended or have spare rotors.",
+  "signal": 2,
+  "pillars": [
+    "generation",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Dave Fernandes",
+      "role": "Gas Turbine Program Manager",
+      "org": "MD&A"
+    },
+    {
+      "name": "Jason Wheeler",
+      "role": "Gas Turbine Rotor Repairs General Manager",
+      "org": "MD&A"
+    },
+    {
+      "name": "Kevin Roy",
+      "role": "Principal Engineer, Parts",
+      "org": "MD&A"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:07",
+      "title": "Why the 7FA fleet",
+      "summary": "The gas turbine boom of 2000 to 2004 left a large group of identical units that age together."
+    },
+    {
+      "at": "00:03:49",
+      "title": "Reverse engineering from unused machines",
+      "summary": "Parts that never ran show the original geometry, while coatings and surface treatment need hands-on inspection."
+    },
+    {
+      "at": "00:08:35",
+      "title": "Drawings, suppliers and quality",
+      "summary": "MD&A made its own production drawings and qualified the few suppliers able to forge and machine the alloys."
+    },
+    {
+      "at": "00:13:04",
+      "title": "Stock, lead times and the St. Louis shop",
+      "summary": "The company stocks parts that are replaced often and tells customers to place orders several years ahead."
+    },
+    {
+      "at": "00:16:26",
+      "title": "Exchange rotors",
+      "summary": "A ready spare rotor limits the outage to removal and installation, and the old rotor is then rebuilt for the next customer."
+    },
+    {
+      "at": "00:19:56",
+      "title": "Three pressures on owners",
+      "summary": "Unit count, part lead times and limited shop space together leave little room for late planning."
+    },
+    {
+      "at": "00:21:07",
+      "title": "How a rotor job proceeds",
+      "summary": "Inspection, unstacking, testing, replacement and rebalancing lead to certification for another life."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Between 600 and 700 GE 7FA gas turbines were sold in the US during the boom of 2000 to 2004, which is why MD&A chose this model when it entered gas turbine services.",
+      "kind": "number",
+      "speaker": "Dave Fernandes",
+      "at": "00:01:07",
+      "quote": "between six and 700 of these that were sold in just that time frame",
+      "concepts": [
+        "Combustion Turbine",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "MD&A argues that no single company can service all 7FA turbines reaching the end of rotor life over a period of five to seven years, because the forgings and shop time are not available. It says GE is fully able to do the work itself.",
+      "kind": "opinion",
+      "speaker": "Dave Fernandes",
+      "at": "00:02:25",
+      "quote": "no one entity can serve all the turbines that are out there that are coming to rotor end of life",
+      "concepts": [
+        "Rotor Life Extension",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "To copy turbine rotor parts, MD&A bought machines that had never run, because unused parts show the exact geometry that left the factory. Scanning alone cannot reveal coatings, shot peening or surface finish, so experts must also examine the parts.",
+      "kind": "mechanism",
+      "speaker": "Kevin Roy",
+      "at": "00:03:49",
+      "quote": "we got something that is exactly as it was produced",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MD&A, which presents itself as an alternative to GE for these rotors, is owned by Mitsubishi. The parent helped with material testing and analysis, but MD&A works on GE machines and Mitsubishi does not.",
+      "kind": "fact",
+      "speaker": "Jason Wheeler",
+      "at": "00:11:57",
+      "quote": "we work on GE frames, they do not. So, there is a delineation",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Few suppliers in the world can forge or machine the high alloys used in the turbine section to the required tolerances and surface finish, so an independent service company has to qualify vendors globally.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:09:40",
+      "quote": "This is very niche capability within the world",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Owners of 7FA turbines should not count on superalloy forgings being available at short notice and should place purchase orders several years before they need them.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "00:14:21",
+      "quote": "should place POs several several years out from when the actual need is",
+      "concepts": [
+        "Rotor Life Extension",
+        "Planned Outage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An exchange program shortens a rotor outage. The owner receives a rebuilt rotor and is down only for disassembly, the swap and restart, while the removed rotor is refurbished for the next customer. MD&A already does this with 7FH2 generators and is building the turbine version.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:16:26",
+      "quote": "we aim to always have seed rotors in place to provide as an exchange",
+      "concepts": [
+        "Rotor Life Extension",
+        "Planned Outage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 7FA rotor needed in three to five years has to enter production now, because its components take more than a year to make. An owner who finds an urgent need without spare parts faces a long outage.",
+      "kind": "mechanism",
+      "speaker": "Kevin Roy",
+      "at": "00:17:53",
+      "quote": "If you know you need a rotor in 3 to 5 years, it starts getting built today",
+      "concepts": [
+        "Rotor Life Extension",
+        "Planned Outage",
+        "Forced Outage Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three pressures meet in the 7FA fleet: hundreds of units that will keep running as server demand grows, long lead times for critical parts, and very few shops worldwide able to service rotors of this size.",
+      "kind": "mechanism",
+      "speaker": "Dave Fernandes",
+      "at": "00:19:56",
+      "quote": "the number of units coupled with the long lead time parts coupled with the limited shop space in the world are the three prongs",
+      "concepts": [
+        "Rotor Life Extension",
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some larger owners already run their own spare rotor programs and move rotors between 7F units to manage hours and starts, which leaves smaller or less prepared owners most exposed to a rotor failure.",
+      "kind": "fact",
+      "speaker": "Jason Wheeler",
+      "at": "00:18:54",
+      "quote": "Some larger customers have their own seed rotor programs where they're leapfrogging 7Fs through their fleet",
+      "concepts": [
+        "Rotor Life Extension",
+        "Forced Outage Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The manufacturer's limit for a 7FA rotor is 144,000 operating hours or 5,000 starts, and for a 7EA rotor 200,000 hours or 5,000 starts. Many owners, mainly of 7EA units, already run well beyond the limit.",
+      "kind": "number",
+      "speaker": "Jason Wheeler",
+      "at": "00:23:58",
+      "quote": "7FA rotor end of life is 144,000 hours",
+      "concepts": [
+        "Rotor Life Extension",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "GE 7FA gas turbines sold in the US from 2000 to 2004",
+      "value": "600 to 700",
+      "unit": "units",
+      "as_of": "2004",
+      "region": "United States",
+      "speaker": "Dave Fernandes",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "7F units of the types that MD&A serves",
+      "value": "800 to 900",
+      "unit": "units",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Dave Fernandes",
+      "at": "00:02:25"
+    },
+    {
+      "metric": "Period in which these rotors reach end of life",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Dave Fernandes",
+      "at": "00:02:25"
+    },
+    {
+      "metric": "7FA rotor life limit in operating hours",
+      "value": "144,000",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Wheeler",
+      "at": "00:23:58"
+    },
+    {
+      "metric": "7EA rotor life limit in operating hours",
+      "value": "200,000",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Wheeler",
+      "at": "00:23:58"
+    },
+    {
+      "metric": "Rotor life limit in starts, 7FA and 7EA",
+      "value": "5,000",
+      "unit": "starts",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Wheeler",
+      "at": "00:23:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A building boom returns as a maintenance peak",
+      "explanation": "Equipment installed in a short boom reaches its life limit in a short window too. Count the units of the same age, then compare them with part lead times and shop slots to see whether the service market can absorb them.",
+      "speaker": "Dave Fernandes",
+      "at": "00:19:56"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Rotor Life Extension",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Planned Outage",
+    "Forced Outage Rate",
+    "Load Growth",
+    "Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Rotor Life Extension",
+      "definition": "Taking apart, inspecting and partly replacing a gas turbine rotor when it reaches the manufacturer's limit of hours or starts, so that it can run for another period.",
+      "aliases": [
+        "gas turbine rotor life extension",
+        "rotor end of life",
+        "seed rotor exchange"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "MD&A",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Mitsubishi Heavy Industries",
+      "kind": "company"
+    },
+    {
+      "name": "Dave Fernandes",
+      "kind": "person"
+    },
+    {
+      "name": "Jason Wheeler",
+      "kind": "person"
+    },
+    {
+      "name": "Kevin Roy",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Technical Information Letter 1576 on gas turbine rotor life",
+      "author": "GE",
+      "at": "00:25:05"
+    }
+  ],
+  "open_questions": [
+    "How many US 7FA units reach the 144,000-hour or 5,000-start limit in each year, and in which markets?",
+    "How do insurers treat turbines that run past the manufacturer's rotor limit?",
+    "What does a rotor life extension or exchange cost compared with a new unit or with retirement?",
+    "How long is a typical outage with an exchange rotor, and how long without one?"
+  ]
+}

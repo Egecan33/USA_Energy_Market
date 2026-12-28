@@ -1,0 +1,608 @@
+{
+  "episode_id": "energy-evolution-2026-06-09-how-battery-storage-is-transforming-the",
+  "one_liner": "A storage trade group head says market rules, as in PJM, are now a key barrier to fast battery growth, while Form Energy's CEO argues that multi-day grid events need storage far cheaper than lithium-ion.",
+  "summary": "Dan Testa of S&P Global presents two interviews about US battery storage; the first was recorded in March 2026 and the second appears to come from the same conference. Both guests sell or represent storage, and no buyer or critic is heard. Testa sets the scale: 17.75 GW of large batteries added in 2025, up 52%, and developer plans for 185 GW through 2030, although other forecasts say 93 to 104 GW. Noah Roberts of the Energy Storage Coalition, a trade group, says US storage grew 15-fold in five years and should pass 500 GWh around 2030. He describes lithium iron phosphate cells covering up to eight hours, a move from solar pairing to standalone sites after tax law changed, and spread from Texas and California to the Midwest and East. He says US system production now exceeds domestic demand and that cell capacity could reach 100 GWh by early 2027. A key barrier, in his view, is detailed market rules that treat every resource as generation. He names PJM, which has under 1 GW online and whose draft large load rules would not really accommodate storage. Mateo Jaramillo of Form Energy then argues that lithium-ion is three to four times too expensive for weather events lasting four to five days. Form's iron-air battery is meant to discharge for 100 hours. Its first customer delivery came at the end of 2025, and it announced a 300 MW, 30 GWh project with Xcel and Google. So far it sells to regulated utilities. Third-party project finance must wait for years of field data, and he expects wholesale markets to need at least a few years to pay for this kind of reliability.",
+  "why_it_matters": "It separates two storage businesses that are often discussed together: daily shifting with lithium cells, which is already scaling, and multi-day reliability, which has one announced large project and little operating record. Both guests put the next step in market design, so PJM's treatment of storage in its large load rules is a concrete thing to watch. The growth and factory figures come from a trade group and a manufacturer and should be checked.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "regional-markets",
+    "demand-load-growth",
+    "federal-policy-tax",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Noah Roberts",
+      "role": "Executive Director",
+      "org": "Energy Storage Coalition"
+    },
+    {
+      "name": "Mateo Jaramillo",
+      "role": "CEO",
+      "org": "Form Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:10",
+      "title": "How fast storage is growing",
+      "summary": "Testa gives S&P figures for 2025 additions and developer plans, and notes that other forecasts are much lower."
+    },
+    {
+      "at": "00:03:20",
+      "title": "The trade group's growth case",
+      "summary": "Roberts describes 15-fold growth, a target above 500 GWh around 2030 and domestic system production above demand."
+    },
+    {
+      "at": "00:04:22",
+      "title": "Technologies and what storage does",
+      "summary": "Lithium iron phosphate covers short durations, while iron-air and geothermal storage target longer ones."
+    },
+    {
+      "at": "00:06:25",
+      "title": "Where storage is built",
+      "summary": "Texas and California lead, the Midwest and East Coast are rising, and most projects are now standalone."
+    },
+    {
+      "at": "00:09:38",
+      "title": "Storage for data centers",
+      "summary": "Roberts lists projects that combine storage with renewables, gas, diesel or the existing grid."
+    },
+    {
+      "at": "00:10:42",
+      "title": "Tax policy and US manufacturing",
+      "summary": "The 2025 budget law left storage credits largely intact, and system and cell production are growing."
+    },
+    {
+      "at": "00:12:47",
+      "title": "Market rules as the barrier",
+      "summary": "Capacity and ancillary service rules treat storage as generation, with PJM as the main example."
+    },
+    {
+      "at": "00:15:58",
+      "title": "Form Energy's case for 100 hours",
+      "summary": "Jaramillo says multi-day weather events need a much cheaper battery than lithium-ion."
+    },
+    {
+      "at": "00:20:17",
+      "title": "Scaling, buyers and finance",
+      "summary": "Form plans volume production, sells to regulated utilities and needs a track record before project finance and wholesale markets open."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US utilities and independent developers added 17.75 GW of large-scale battery storage in 2025, up 52% from 2024, which made batteries the second largest source of new capacity after solar, according to S&P Global Market Intelligence.",
+      "kind": "number",
+      "speaker": "Dan Testa",
+      "at": "00:01:10",
+      "quote": "added 17.75 gigawatts of large-scale battery storage capacity",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Developers plan 185 GW of new large US batteries through 2030, which S&P's Testa calls one of the more bullish projections, since other industry forecasts expect about 93 to 104 GW over the same period.",
+      "kind": "forecast",
+      "speaker": "Dan Testa",
+      "at": "00:02:18",
+      "quote": "developers intend to build 185 gigawatts of new large-scale battery capacity through 2030",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US energy storage grew from about 2 GW to roughly 15 times that in five years, according to the Energy Storage Coalition, a trade group for battery storage producers.",
+      "kind": "number",
+      "speaker": "Noah Roberts",
+      "at": "00:03:20",
+      "quote": "That has scaled 15-fold in the last five years",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium iron phosphate batteries dominate US storage at durations up to eight hours and handle daily balancing, while multi-day technologies such as iron-air are suited to reliability problems that last several days.",
+      "kind": "mechanism",
+      "speaker": "Noah Roberts",
+      "at": "00:04:22",
+      "quote": "that really covers the zero to eight hour duration",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Storage Duration",
+        "Multi-Day Storage",
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The basic value of grid storage is that it stores the cheapest megawatt and uses it to replace the most expensive one, which also raises the use of existing grid assets, in the trade group's description.",
+      "kind": "mechanism",
+      "speaker": "Noah Roberts",
+      "at": "00:05:24",
+      "quote": "taking the cheapest megawatt that we have and replacing the most expensive megawatt with that cheapest megawatt",
+      "concepts": [
+        "Energy Arbitrage",
+        "Grid Utilization Metric"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas went from under 1 GW of energy storage to close to 17 GW in five years and was about level with California in early 2026, according to the Energy Storage Coalition.",
+      "kind": "number",
+      "speaker": "Noah Roberts",
+      "at": "00:06:25",
+      "quote": "from under a gigawatt five years ago to close to 17 gigawatts now",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early US storage was often paired with solar because tax credits required it. After that rule changed, most projects became standalone, says Roberts, while the host's introduction describes most new systems as located near solar farms.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:08:33",
+      "quote": "what we see is the majority of energy storage projects are standalone",
+      "concepts": [
+        "Standalone Storage",
+        "Co-Located Storage",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "DTE in Michigan expects one Oracle data center to raise its load by 25%, and Roberts says the utility is meeting that with five storage projects that make better use of the generation already on its grid.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:09:38",
+      "quote": "their load is going to grow by 25% just from one data center",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Grid Utilization Metric"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US production of storage systems, meaning enclosures, racks and power electronics, passed 100% of domestic demand in early 2026, and US cell capacity went from zero in 2024 to 20 GWh at the end of 2025, according to the trade group.",
+      "kind": "number",
+      "speaker": "Noah Roberts",
+      "at": "00:11:45",
+      "quote": "we had zero gigawatt-hours of cell manufacturing capacity in the United States. At the end of 2025, that shot up to 20 gigawatt-hours",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy storage can be manufactured and connected to the US grid in 12 to 24 months, which the trade group presents as one of its main advantages when power is needed quickly.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:12:47",
+      "quote": "It can be manufactured and connected to the grid in 12 to 24 months",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regional market rules are a key barrier to wider storage growth, Roberts argues, because capacity and ancillary service rules treat every technology like generation, while storage is also load and transmission.",
+      "kind": "mechanism",
+      "speaker": "Noah Roberts",
+      "at": "00:13:50",
+      "quote": "historically, they treat all technologies like generation",
+      "concepts": [
+        "Capacity Market",
+        "Ancillary Service",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM had less than 1 GW of storage online in early 2026, and Roberts says its draft large load interconnection rules would not really accommodate storage, although PJM is exploring changes to its market rules.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:14:52",
+      "quote": "draft rules at this point would not really accommodate storage",
+      "concepts": [
+        "Large Load Interconnection",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium-ion batteries are three to four times too expensive to cover the weather events of roughly four to five days that drive grid reliability risk, according to the CEO of Form Energy, which sells an iron-air alternative.",
+      "kind": "opinion",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:15:58",
+      "quote": "it is still too expensive by a factor of about three to four in order to address the reliability challenge",
+      "concepts": [
+        "Multi-Day Storage",
+        "Iron-Air Battery",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage duration is set by cost: the cheaper a battery is per unit of energy, the longer it can discharge economically. This is why Form Energy chose iron and air for a battery of 100 hours or more.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:17:02",
+      "quote": "duration and cost go hand in hand for batteries and the cheaper it is the longer it can discharge cost effectively",
+      "concepts": [
+        "Storage Duration",
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 15% of the US electric system is used in 5% or fewer of the hours in a year, often in blocks of about 100 hours, says Form Energy's CEO, who presents multi-day storage as a way to need less idle capacity.",
+      "kind": "number",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:18:04",
+      "quote": "we have 15% of the electric system that's used 5% or fewer hours of the year",
+      "concepts": [
+        "Multi-Day Storage",
+        "Capacity Factor",
+        "Peaking Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy made its first customer delivery, to a utility in Minnesota, at the end of 2025 and was on its second-generation system in 2026, so its commercial operating record was still short.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:19:10",
+      "quote": "We did make our first customer delivery at the end of last year",
+      "concepts": [
+        "Iron-Air Battery",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In early 2026 Form Energy announced a 300 MW, 30 GWh iron-air project with Xcel Energy and Google and a 120 MW deal with Crusoe.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:21:22",
+      "quote": "a 300 megawatt, 30 gigawatt-hour project with Excel Energy and Google",
+      "concepts": [
+        "Iron-Air Battery",
+        "Hyperscale Data Center",
+        "Multi-Day Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Third-party project finance usually takes no technology or scale-up risk and wants years of field performance, so Form Energy sells to regulated utilities first and expects merchant projects only later in the decade.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:24:42",
+      "quote": "typically that kind of financing does not take any tech risk or any scale-up risk",
+      "concepts": [
+        "Project Finance",
+        "Merchant Storage",
+        "Rate Base"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vertically integrated utilities can buy multi-day storage before wholesale markets do, because they run their own internal planning and price reliability in many ways, for which market designs have no equivalent yet.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:25:44",
+      "quote": "they run their own internal markets and they price reliability in many ways",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Effective Load Carrying Capability",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Large-scale battery storage added in 2025",
+      "value": "17.75",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Dan Testa",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "Increase in annual battery additions, 2025 over 2024",
+      "value": "52",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Dan Testa",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "New large-scale battery capacity intended by developers through 2030",
+      "value": "185",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Dan Testa",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Other industry forecasts for the same period",
+      "value": "93 to 104",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Dan Testa",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Energy storage operating five years earlier",
+      "value": "about 2",
+      "unit": "GW",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "Noah Roberts",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Energy storage in Texas, trade group figure",
+      "value": "close to 17",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "Texas",
+      "speaker": "Noah Roberts",
+      "at": "00:06:25"
+    },
+    {
+      "metric": "Battery cell manufacturing capacity, trade group figure",
+      "value": "20",
+      "unit": "GWh",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Noah Roberts",
+      "at": "00:11:45"
+    },
+    {
+      "metric": "Time to manufacture and connect energy storage",
+      "value": "12 to 24",
+      "unit": "months",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Noah Roberts",
+      "at": "00:12:47"
+    },
+    {
+      "metric": "Energy storage online in PJM",
+      "value": "less than 1",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "PJM",
+      "speaker": "Noah Roberts",
+      "at": "00:13:50"
+    },
+    {
+      "metric": "Cost of lithium-ion relative to what multi-day events would need, Form Energy view",
+      "value": "3 to 4",
+      "unit": "times",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:15:58"
+    },
+    {
+      "metric": "Share of the electric system used in 5% or fewer hours of the year",
+      "value": "15",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:18:04"
+    },
+    {
+      "metric": "Form Energy project with Xcel Energy and Google",
+      "value": "300 MW, 30 GWh",
+      "unit": null,
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:21:22"
+    },
+    {
+      "metric": "Domestic content of Form Energy batteries, company figure",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:22:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Cost sets duration",
+      "explanation": "A battery's useful duration is an economic limit, not only a technical one. As the cost per unit of energy falls, longer and rarer discharges start to pay, so different chemistries serve different problems.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:17:02"
+    },
+    {
+      "name": "Cheapest megawatt replaces the most expensive",
+      "explanation": "Storage does not make energy. It moves low-cost supply into high-cost hours, so its value depends on the gap between the two and on how much of the existing system stands idle.",
+      "speaker": "Noah Roberts",
+      "at": "00:05:24"
+    },
+    {
+      "name": "Sell first to the buyer who can value it",
+      "explanation": "A new technology without a market price for its main benefit goes first to buyers who plan for that benefit themselves. The operating record then opens cheaper finance and, later, market revenue.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:24:42"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The US grid should have more than 500 GWh of energy storage around 2030.",
+      "speaker": "Noah Roberts",
+      "at": "00:03:20",
+      "quote": "we should see over 500 gigawatt-hours of energy storage on the grid around 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "US battery cell manufacturing capacity for storage could reach 100 GWh by the end of 2026 or early 2027.",
+      "speaker": "Noah Roberts",
+      "at": "00:11:45",
+      "quote": "By the end of this year or early 2027, we could see cell manufacturing reach 100 gigawatt-hours",
+      "deadline": "2027"
+    },
+    {
+      "text": "Form Energy expects to produce batteries at gigawatts per year by the end of the decade.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:20:17",
+      "quote": "which means into the gigawatts per year",
+      "deadline": "2030"
+    },
+    {
+      "text": "It will be at least a few years before US wholesale markets value multi-day storage as regulated utilities do.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:25:44",
+      "quote": "it I think it'll be at least a few years before we see that emerge",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether market rules fit storage",
+      "position": "Rules that treat storage only as generation make it harder to deploy and to be paid for its value.",
+      "against": "PJM's market framework and its draft large load rules",
+      "speaker": "Noah Roberts",
+      "at": "00:13:50"
+    },
+    {
+      "topic": "Whether lithium-ion can cover multi-day reliability",
+      "position": "It costs three to four times too much for events that last four to five days.",
+      "against": "The assumption that lithium-ion can serve every grid storage need; no one is named",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:15:58"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Lithium Iron Phosphate Battery",
+    "Iron-Air Battery",
+    "Multi-Day Storage",
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Standalone Storage",
+    "Co-Located Storage",
+    "Development Pipeline",
+    "Energy Arbitrage",
+    "Grid Utilization Metric",
+    "Speed to Power",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Load Growth",
+    "Large Load Interconnection",
+    "Capacity Market",
+    "Ancillary Service",
+    "Effective Load Carrying Capability",
+    "Investment Tax Credit",
+    "Reshoring",
+    "Project Finance",
+    "Merchant Storage",
+    "Rate Base",
+    "Vertically Integrated Utility",
+    "Capacity Factor",
+    "Peaking Power Plant",
+    "First-of-a-Kind Plant"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Energy Storage Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "S&P Global",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Crusoe",
+      "kind": "company"
+    },
+    {
+      "name": "DTE Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Northern Indiana Public Service Company",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Noah Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Mateo Jaramillo",
+      "kind": "person"
+    },
+    {
+      "name": "Dan Testa",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "S&P Global Market Intelligence data on US battery storage additions and plans",
+      "author": "S&P Global",
+      "at": "00:01:10"
+    }
+  ],
+  "open_questions": [
+    "Will PJM's final large load rules let storage count as the capacity that a data center brings?",
+    "How have Form Energy's first systems performed in the field, including efficiency? The interview gives no figure for either.",
+    "What does an iron-air battery cost per kWh, against the three to four times gap claimed for lithium-ion?",
+    "Which forecast for 2030 is closer, developer plans of 185 GW or the lower industry range of 93 to 104 GW?"
+  ]
+}

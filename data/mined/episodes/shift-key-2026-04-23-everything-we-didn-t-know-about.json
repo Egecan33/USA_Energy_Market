@@ -1,0 +1,667 @@
+{
+  "episode_id": "shift-key-2026-04-23-everything-we-didn-t-know-about",
+  "one_liner": "Fervo's IPO filing puts its first large plant near $7,000/kW and shows real project debt, but the flow rate that largely sets well economics is still unknown and most of Cape Station phase two is unfunded.",
+  "summary": "Robinson Meyer, Princeton's Jesse Jenkins and Heatmap's Matthew Zeitlin read Fervo Energy's April 2026 IPO filing. Jenkins, whose lab has done research with Fervo since about 2020, explains the technology. Conventional geothermal needs heat, natural fractures and water in one place, so the US has only about 3.5 GW. Fervo drills into hot, impermeable rock, turns the wells sideways and fractures the rock to create its own reservoir, which makes the design repeatable. Because it can be repeated, costs should fall with experience in drilling, reservoir design and standardized 50 MW surface units. His lab's modeling finds that the investment tax credit and good early sites could be enough to reach about 100 GW or more in the US by 2050, depending on gas prices. The reservoir could also act as storage by holding back fluid when power is cheap, although Fervo does not plan that commercially in the short term. Zeitlin describes a company with almost no revenue that expects about 100 MW and then another 400 MW to start coming online from around the end of 2026. It is built around premium contracts at roughly $100 to $130/MWh, above all with Google, which holds an option on up to 3 GW and no obligation. Meyer points to the funding gap: a $940 million second phase that is mostly unfunded, which he compares to a biotech firm selling shares during drug trials. Jenkins counters that $421 million of non-recourse debt for a technology proven only at 3 MW is remarkable. His main caution is that the filing cannot show the flow rate through the fractures, which determines output per well. Pumping harder raises output but drains the heat sooner. Induced seismicity is also listed as a risk.",
+  "why_it_matters": "It gives a checklist for judging next-generation geothermal: cost per kilowatt against the learning curve, whether lenders will take project risk without recourse, and above all measured flow rates once Cape Station has run for a while. The voices are close to the company: Jenkins has worked with Fervo on research, and Meyer discloses that his brother recently joined it.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "project-finance-development",
+    "demand-load-growth",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Jesse Jenkins",
+      "role": "Professor of energy systems engineering; head of a lab that has done research with Fervo",
+      "org": "Princeton University"
+    },
+    {
+      "name": "Matthew Zeitlin",
+      "role": "Staff writer covering the Fervo filing",
+      "org": "Heatmap News"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:08",
+      "title": "Why conventional geothermal stayed small",
+      "summary": "It needs hot rock, natural fractures and water together, and every site is different."
+    },
+    {
+      "at": "00:05:13",
+      "title": "Engineering the reservoir",
+      "summary": "Fervo uses horizontal drilling and hydraulic fracturing in impermeable hot rock, which turns geothermal into a repeatable design."
+    },
+    {
+      "at": "00:09:26",
+      "title": "Resource size and the learning curve",
+      "summary": "Drilling, reservoir design and standard surface plants can all get cheaper with experience."
+    },
+    {
+      "at": "00:14:06",
+      "title": "Land position",
+      "summary": "Fervo leased almost 600,000 acres of federal land before interest in enhanced geothermal rose."
+    },
+    {
+      "at": "00:15:12",
+      "title": "Geothermal as storage",
+      "summary": "Holding fluid underground when power is cheap and releasing it at peak could raise the value of a plant."
+    },
+    {
+      "at": "00:19:27",
+      "title": "Revenue model and the Google option",
+      "summary": "Fervo has almost no revenue and expects to sell premium clean firm contracts, mostly to Google."
+    },
+    {
+      "at": "00:23:44",
+      "title": "Funding gap and project debt",
+      "summary": "Phase two of Cape Station is mostly unfunded, but phase one raised non-recourse debt from nine lenders."
+    },
+    {
+      "at": "00:28:06",
+      "title": "Costs against the learning curve",
+      "summary": "About $7,000/kW for phase one sits near the higher-cost path in Jenkins's modeling."
+    },
+    {
+      "at": "00:31:18",
+      "title": "The unknown: flow rate",
+      "summary": "How fast water circulates through the fractures decides output per well and reservoir life."
+    },
+    {
+      "at": "00:33:20",
+      "title": "Pipeline and founder control",
+      "summary": "The filing lists several multi-gigawatt sites and a dual-class share structure."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The United States has only about 3.5 GW of operating geothermal power, all conventional hydrothermal, because that approach needs hot rock, natural fractures and water in the same place, and most finds support only about 15 to 25 MW.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:03:08",
+      "quote": "we have only three and a half gigawatts of geothermal in the United States operating today",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Enhanced geothermal drills into hot, impermeable rock, runs parallel horizontal wells for kilometers and fractures the rock between them, then circulates water from an outside source through that engineered reservoir.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:05:13",
+      "quote": "use hydraulic fracturing to create the reservoir that you need to circulate water through",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Hydraulic Fracturing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 15% of the power an enhanced geothermal plant produces usually goes to its own injection pumps, so net output is lower than gross.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:08:20",
+      "quote": "usually on the order of like 15% of the power produced by an enhanced geothermal power plant is actually used to run that injection pump",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Enhanced geothermal can follow a learning curve because its reservoirs can be engineered to deliver heat in standard increments, so the same surface unit can be bought and installed many times instead of designing each turbine for one site.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:11:48",
+      "quote": "you can basically engineer the reservoir to produce the right increments of heat for a standard power plant",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo has procured 1.7 GW of standardized 50 MW surface power units from the turbine maker Turboden, confirmed in its IPO filing.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:10:39",
+      "quote": "they've procured 1.7 gigawatts of what they're calling geoblocks or 50 megawatt standardized power units",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If drilling and surface plant costs fall as modeled, enhanced geothermal could be competitive in pockets of the eastern US such as Mississippi, West Virginia, New York and Pennsylvania, not only in the West.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:13:02",
+      "quote": "there are pockets in the East in places like Mississippi and West Virginia and New York and Pennsylvania",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo holds leases on almost 600,000 acres of federal land, bought mostly before 2020 at lower cost than current acreage, and the company says today's lease offerings no longer interest it.",
+      "kind": "fact",
+      "speaker": "Robinson Meyer",
+      "at": "00:14:06",
+      "quote": "Fervo has acquired almost 600,000 acres of federal land where they believe there's good geothermal resources",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An enhanced geothermal reservoir can work like a battery: when power is cheap the operator throttles production and pumps harder, building pressure underground, then at peak hours stops pumping, which alone lifts net output about 15%, and releases a surge of hot fluid.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:16",
+      "quote": "You stop pumping with your injection well, and that immediately boosts your power output by like 15%",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The main cost of flexible geothermal is a larger surface plant: a 50 MW baseload project might need to handle 75 to 80 MW of peak flow, while the underground storage itself is effectively free.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:16",
+      "quote": "you might need to be able to accommodate 75 or 80 megawatts of peak flow",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Princeton modeling found flexible operation as important as drilling cost reductions to the long-term economics of geothermal, but Fervo has done only limited tests of it and does not plan commercial use in the short term.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:18:25",
+      "quote": "it was as important as drilling cost reductions to the long-term economics of geothermal energy",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Value Factor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fervo's plan assumes long-term contracts at something like $100 to $130/MWh, which Zeitlin calls the going price for clean firm power bought by a large technology company.",
+      "kind": "number",
+      "speaker": "Matthew Zeitlin",
+      "at": "00:21:35",
+      "quote": "something like 100 to 130 a megawatt-hour PPAs",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo's framework with Google covers up to 3 GW, but it is an option for Google rather than a contract: neither side is obligated, and Google can set conditions such as audit rights on projects it buys from.",
+      "kind": "fact",
+      "speaker": "Matthew Zeitlin",
+      "at": "00:21:35",
+      "quote": "they would potentially sell up to three gigawatts of PPAs to Google",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fervo reported revenue of $138,000 in 2025, down from $199,000 in 2024, against a 2025 loss of almost $58 million and about $789 million of construction in progress.",
+      "kind": "number",
+      "speaker": "Robinson Meyer",
+      "at": "00:23:44",
+      "quote": "Fervo's revenue last year was 138,000. Their revenue in 2024 was 199,000",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fervo needs $125 million to finish phase one of Cape Station in Utah, while phase two, the source of most of the project's output, is a $940 million project that the filing says is mostly unfunded.",
+      "kind": "number",
+      "speaker": "Robinson Meyer",
+      "at": "00:23:44",
+      "quote": "that's a $940 million project, of which the S1 says I believe the term is majority unfunded or something",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fervo raised about $421 million of non-recourse debt from nine lenders for Cape Station phase one, the kind of loan normally given to mature wind, solar or battery projects, although its technology had run only at 3 MW for about a year.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:25:50",
+      "quote": "Raising $421 million for a technology that has so far been deployed at three megawatt scale and operated for about a year is quite remarkable",
+      "concepts": [
+        "Non-Recourse Debt",
+        "Project Finance",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fervo's filing puts Cape Station phase one at about $7,000/kW, compared with perhaps $2,000 to $3,000/kW for a new combined-cycle gas plant in 2026, though geothermal then has no fuel cost.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:28:06",
+      "quote": "the cost of Cape Station phase one being about $7,000 per kilowatt",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Combined-Cycle Gas Turbine",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Princeton's learning-curve study found that the investment tax credit for projects commencing through 2032 plus development at the best early sites could take US enhanced geothermal to about 100 GW or more by 2050, depending on gas prices. It assumed about $5,000/kW in its base case after 500 MW was built.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:30:08",
+      "quote": "is enough to bootstrap the learning curve to a level that could take geothermal to be about 100 gigawatts or more",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Investment Tax Credit",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The key unknown in Fervo's economics is the rate at which water flows through the fractures, because it largely sets how much energy each well yields, and it will not be known until Cape Station has run for some time.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:31:18",
+      "quote": "That's the key determinant of basically how much energy you can extract per well you've drilled",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pumping harder can lift geothermal output when natural flow is weak, but it extracts heat faster and shortens reservoir life, so more wells must be drilled later to hold production.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:32:20",
+      "quote": "the effect of that would be to extract heat faster and shorten the longevity of that reservoir",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fervo's filing lists earthquakes caused by deep fluid injection as a risk that could be difficult to insure.",
+      "kind": "fact",
+      "speaker": "Robinson Meyer",
+      "at": "00:33:20",
+      "quote": "doing fluid injection at depths could increase the seismic risk",
+      "concepts": [
+        "Induced Seismicity",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fervo is going public with a dual-class share structure in which founders' shares carry, as Zeitlin recalls, 40 times the votes of common stock, a setup more familiar from technology and media firms than from publicly traded oil and gas companies.",
+      "kind": "fact",
+      "speaker": "Matthew Zeitlin",
+      "at": "00:34:40",
+      "quote": "They've adopted this dual-class share structure",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Operating geothermal capacity, all conventional",
+      "value": "3.5",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:03:08"
+    },
+    {
+      "metric": "Share of enhanced geothermal output used by injection pumps",
+      "value": "on the order of 15",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:08:20"
+    },
+    {
+      "metric": "Standardized surface units procured from Turboden",
+      "value": "1.7",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:10:39"
+    },
+    {
+      "metric": "Long-term cost target for enhanced geothermal",
+      "value": "about 3,000",
+      "unit": "$/kW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:13:02"
+    },
+    {
+      "metric": "Federal land under lease by Fervo",
+      "value": "almost 600,000",
+      "unit": "acres",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:14:06"
+    },
+    {
+      "metric": "Contract price range for clean firm power in Fervo's plan",
+      "value": "100 to 130",
+      "unit": "$/MWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Matthew Zeitlin",
+      "at": "00:21:35"
+    },
+    {
+      "metric": "Maximum volume of the non-binding Google framework",
+      "value": "3",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Matthew Zeitlin",
+      "at": "00:21:35"
+    },
+    {
+      "metric": "Fervo revenue",
+      "value": "138,000",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:23:44"
+    },
+    {
+      "metric": "Fervo net loss",
+      "value": "almost 58 million",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:23:44"
+    },
+    {
+      "metric": "Fervo construction in progress on the balance sheet",
+      "value": "about 789 million",
+      "unit": "$",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:23:44"
+    },
+    {
+      "metric": "Cost to finish Cape Station phase one",
+      "value": "125 million",
+      "unit": "$",
+      "as_of": "2026-04",
+      "region": "Utah",
+      "speaker": "Robinson Meyer",
+      "at": "00:23:44"
+    },
+    {
+      "metric": "Cost of Cape Station phase two, mostly unfunded",
+      "value": "940 million",
+      "unit": "$",
+      "as_of": "2026-04",
+      "region": "Utah",
+      "speaker": "Robinson Meyer",
+      "at": "00:23:44"
+    },
+    {
+      "metric": "Non-recourse debt raised for Cape Station phase one",
+      "value": "421 million",
+      "unit": "$",
+      "as_of": "2026-04",
+      "region": "Utah",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:49"
+    },
+    {
+      "metric": "Cape Station phase one capital cost",
+      "value": "about 7,000",
+      "unit": "$/kW",
+      "as_of": "2026-04",
+      "region": "Utah",
+      "speaker": "Jesse Jenkins",
+      "at": "00:28:06"
+    },
+    {
+      "metric": "New combined-cycle gas plant capital cost",
+      "value": "2,000 to 3,000",
+      "unit": "$/kW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:28:06"
+    },
+    {
+      "metric": "Modeled base-case cost after 500 MW of enhanced geothermal is built",
+      "value": "about 5,000",
+      "unit": "$/kW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:30:08"
+    },
+    {
+      "metric": "Resource Fervo claims at the Corsac site, on 41,000 acres",
+      "value": "8.1",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Nevada",
+      "speaker": "Robinson Meyer",
+      "at": "00:33:20"
+    },
+    {
+      "metric": "Resource Fervo claims at Cape Station (Meyer says megawatts, but his comparison with the whole US fleet shows he means gigawatts)",
+      "value": "4.3",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Utah",
+      "speaker": "Robinson Meyer",
+      "at": "00:33:20"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two ways to win: lower cost or higher value",
+      "explanation": "A technology earns the spread between what its output is worth and what it costs. Shifting output from worthless hours to scarce hours widens the spread just as a cost cut does, so flexibility should be counted beside cost reductions.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:18:25"
+    },
+    {
+      "name": "Turn the resource into a product",
+      "explanation": "A resource that must be found stays bespoke and gets little cheaper with experience. A resource that is engineered to a standard size can be copied, and repetition is what starts a learning curve.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:11:48"
+    },
+    {
+      "name": "The biotech IPO analogy",
+      "explanation": "An energy hardware company that lists before its main product is proven resembles a drug company that lists during trials: public shareholders fund the last tests in exchange for a share of the outcome.",
+      "speaker": "Robinson Meyer",
+      "at": "00:24:49"
+    },
+    {
+      "name": "SEC filing as a cost disclosure test",
+      "explanation": "Startups are optimistic about their own costs. A figure in a securities filing deserves more weight than the same figure in conversation, because dramatically misreporting it can carry fraud liability.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:29:06"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Fervo's Cape Station will start bringing about 100 MW online from the end of 2026 or the beginning of 2027, with another 400 MW over the following few years, according to the company's plan.",
+      "speaker": "Matthew Zeitlin",
+      "at": "00:20:34",
+      "quote": "something like 100 and then another 400 megawatts ideally coming online starting at the end of this year",
+      "deadline": "2027"
+    },
+    {
+      "text": "US enhanced geothermal could reach about 100 GW or more by 2050 with the investment tax credit and early development at the best sites, without a wider carbon policy; the outcome depends on natural gas prices.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:30:08",
+      "quote": "could take geothermal to be about 100 gigawatts or more, depending on natural gas prices",
+      "deadline": "2050"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether geothermal should run as baseload",
+      "position": "Where cheap solar and wind make many hours nearly worthless, a geothermal plant earns more by storing pressure and shifting output than by running flat.",
+      "against": "The common view that a plant with no fuel cost should run around the clock",
+      "speaker": "Jesse Jenkins",
+      "at": "00:15:12"
+    },
+    {
+      "topic": "Whether Fervo is like an early-stage biotech listing",
+      "position": "The analogy is reasonable, but Fervo has already raised project-level non-recourse debt, which lenders normally reserve for mature technologies.",
+      "against": "Robinson Meyer's comparison of the IPO to a drug company listing during trials",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:49"
+    }
+  ],
+  "concepts": [
+    "Enhanced Geothermal System",
+    "Hydrothermal Geothermal Power",
+    "Hydraulic Fracturing",
+    "Learning Rate",
+    "Clean Firm Power",
+    "Long-Duration Energy Storage",
+    "Value Factor",
+    "Power Purchase Agreement",
+    "Project Finance",
+    "Non-Recourse Debt",
+    "First-of-a-Kind Plant",
+    "Overnight Capital Cost",
+    "Combined-Cycle Gas Turbine",
+    "Investment Tax Credit",
+    "Induced Seismicity"
+  ],
+  "new_concepts": [
+    {
+      "name": "Induced Seismicity",
+      "definition": "Earthquakes triggered by human activity underground, such as injecting fluid at depth for geothermal reservoirs, wastewater disposal or carbon storage.",
+      "aliases": [
+        "injection-induced earthquakes"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Turboden",
+      "kind": "company"
+    },
+    {
+      "name": "Devon Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "Princeton ZERO Lab",
+      "kind": "organization"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Cape Station First Power",
+      "kind": "event"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Matthew Zeitlin",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "Tim Latimer",
+      "kind": "person"
+    },
+    {
+      "name": "Jack Norbeck",
+      "kind": "person"
+    },
+    {
+      "name": "John Arnold",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Fervo Energy Form S-1 registration statement",
+      "author": "Fervo Energy",
+      "at": "00:01:06"
+    },
+    {
+      "kind": "paper",
+      "title": "Princeton study on experience-driven cost reductions and national scale-up of enhanced geothermal",
+      "author": "Jesse Jenkins and coauthors",
+      "at": "00:11:48"
+    },
+    {
+      "kind": "paper",
+      "title": "Princeton study on flexible operation of enhanced geothermal",
+      "author": "Jesse Jenkins and coauthors",
+      "at": "00:18:25"
+    },
+    {
+      "kind": "other",
+      "title": "8 Things We Learned From Fervo's IPO Filing",
+      "author": "Matthew Zeitlin",
+      "at": "00:35:47"
+    }
+  ],
+  "open_questions": [
+    "What flow rates will Cape Station sustain, and for how many years, once it runs commercially?",
+    "What interest rate did the nine lenders charge on the $421 million phase one loan?",
+    "Who will fund the $940 million second phase, and will the federal loan office take part?",
+    "How much of the 3 GW framework will Google turn into binding contracts, and at what price?",
+    "Can phase two reach about $5,000/kW, the point where Princeton's base-case learning curve starts?"
+  ]
+}

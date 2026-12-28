@@ -1,0 +1,404 @@
+{
+  "episode_id": "energy-policy-now-2025-08-19-from-the-energy-policy-now-archive",
+  "one_liner": "Brattle's Ryan Hledik argues that virtual power plants can provide real capacity from devices customers already own, and that a main barrier is that utilities earn a return on equipment but not on paying customers.",
+  "summary": "This is a rerun of an interview recorded in October 2024. Andy Stone asks Ryan Hledik of The Brattle Group what virtual power plants are and why they have not spread faster. Hledik places them in a line of development. Demand response cut peaks in a few critical hours, demand flexibility manages load around the clock, and virtual power plants add customers who also send power back from solar panels, batteries and perhaps vehicles. Their appeal in 2024 is timing: load from data centers, electrification and factories is growing while equipment shortages and interconnection delays hold back new plants, and the customer devices are already connected. He estimates 30 to 50 GW may already exist in the United States, mostly as traditional demand response, and points to an Xcel air conditioning program with over 500 MW and more than half of eligible homes enrolled. One of the largest barriers is regulation. Investor-owned utilities earn a return on capital they invest, not on payments to customers, so regulators would need performance incentives or a return on program spending. Other obstacles are closed communication standards and the split between state and federal authority, since devices answering a wholesale signal together could overload a local circuit. Programs protect customers through limits on use and the right to opt out. On fairness, he suggests rebates that need no equipment, sharing part of the savings with all customers, and free batteries for low-income homes. He treats customer turnover as noise that averages out at scale, and values the ability to grow or shrink a program as demand becomes clear. A California bill to require a share of peak from virtual power plants did not pass.",
+  "why_it_matters": "It gives a compact map of what holds virtual power plants back, with regulation ahead of technology. The point about option value is worth keeping while load forecasts are uncertain: a program can slow down, a power plant cannot. The conversation dates from October 2024, so its remarks on federal tax credits and loans describe the policy of that time. Hledik works for a consultancy whose own research on virtual power plants he cites.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "regulation-institutions",
+    "utilities-finance",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Ryan Hledik",
+      "role": "Principal",
+      "org": "The Brattle Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:05",
+      "title": "From demand response to virtual power plants",
+      "summary": "Peak reduction grew into round-the-clock flexibility and then into customers who also export power."
+    },
+    {
+      "at": "00:04:23",
+      "title": "The problem they solve now",
+      "summary": "Load is growing while equipment and interconnection limits slow new plants."
+    },
+    {
+      "at": "00:06:34",
+      "title": "Order 2222 and wholesale access",
+      "summary": "FERC opened wholesale markets to aggregations that push power onto the grid."
+    },
+    {
+      "at": "00:07:42",
+      "title": "Size today",
+      "summary": "An estimated 30 to 50 GW, mostly traditional demand response, with Xcel as the example of scale."
+    },
+    {
+      "at": "00:09:51",
+      "title": "Utility incentives",
+      "summary": "Utilities earn on capital, not on customer payments; performance incentives can close the gap."
+    },
+    {
+      "at": "00:12:14",
+      "title": "Standards and jurisdiction",
+      "summary": "Closed device protocols and split state and federal oversight slow aggregation."
+    },
+    {
+      "at": "00:15:31",
+      "title": "Customers: limits, pay and fairness",
+      "summary": "Opt-outs, enrollment payments, peak time rebates and support for low-income homes."
+    },
+    {
+      "at": "00:21:04",
+      "title": "Mandates and federal support",
+      "summary": "A failed California bill, IRA incentives and DOE loans."
+    },
+    {
+      "at": "00:22:09",
+      "title": "Turnover and option value",
+      "summary": "Churn averages out at scale, and the program can grow or shrink with demand."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Virtual power plants extend demand response: earlier programs only cut peak demand in critical hours, while virtual power plants also manage load around the clock and draw on customers who send power back from solar, batteries and possibly vehicles.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:03:21",
+      "quote": "Virtual power plants are an evolution of this same concept",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Virtual power plants can fill the gap between fast load growth and slow new supply because they use devices that customers have already bought and connected for their own reasons.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:05:28",
+      "quote": "bridge that gap and provide the capacity that we need to serve all of this new load",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Growth",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Order 2222 of 2020 requires wholesale market operators to write rules for aggregations of customers who sell power into the market, going beyond earlier orders that covered demand reductions only.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:07:42",
+      "quote": "it's potentially also going to be about customers who are now pushing electrons onto the grid",
+      "concepts": [
+        "DER Aggregation",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Brattle estimated in 2024 that roughly 30 to 50 GW of virtual power plants may already exist in the United States, depending on the definition, mostly as traditional demand response.",
+      "kind": "number",
+      "speaker": "Ryan Hledik",
+      "at": "00:07:42",
+      "quote": "there could be roughly 30 to 50 gigawatts of virtual power plants already existing in the US today",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Xcel Energy's air conditioning program in the upper Midwest has enrolled more than half of eligible residential customers and, when Hledik last checked, provided over 500 MW of capacity.",
+      "kind": "number",
+      "speaker": "Ryan Hledik",
+      "at": "00:08:51",
+      "quote": "more than half of eligible residential customers have voluntarily enrolled in this program",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some US utilities have more than 10% of their peak demand under some form of control, so demand-side programs can reach a significant scale when conditions are right.",
+      "kind": "number",
+      "speaker": "Ryan Hledik",
+      "at": "00:08:51",
+      "quote": "utilities have more than 10% of their peak demand under some type of control",
+      "concepts": [
+        "Demand Response",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One of the biggest barriers to virtual power plants is that investor-owned utilities earn a return on capital investment but not on paying customers to use less, even when the reliability benefit is the same.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:09:51",
+      "quote": "They don't earn the same return when they're going out and paying their customers to use less of their product",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Virtual Power Plant",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulators can align utility interests with virtual power plants in two ways: an earnings bonus for reaching a demand reduction target by a set date, or a return on the program's operating costs.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:11:03",
+      "quote": "we're going to allow you to effectively earn a return on the operational expenses that you're paying into that program",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Device makers sometimes avoid open communication standards on purpose to keep their place in the market, which makes it harder to combine different technologies in one virtual power plant.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:12:14",
+      "quote": "there isn't always an open standard that's been adopted for communicating with each of the technologies",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If many customer devices in one area answer the same wholesale market signal at once, they can overload local circuits or transformers, which is cited as a reason for states to keep such resources out of wholesale markets.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:14:27",
+      "quote": "that could lead to overloading local circuits or transformers on the distribution system",
+      "concepts": [
+        "DER Aggregation",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Virtual power plant programs limit how often devices are controlled and usually let customers opt out of an event; few use the option often, but having it helps them decide to join.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:16:40",
+      "quote": "knowing that that option exists is enough to get customers over the hurdle of participating",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Peak time rebates pay any customer for estimated usage cuts in critical hours, so households without a battery, electric vehicle or smart thermostat can also take part.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:18:50",
+      "quote": "we will pay you for what we estimate to be your usage reduction during those hours",
+      "concepts": [
+        "Peak Time Rebate",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Brattle's research finds that a virtual power plant's savings may often exceed the payments needed to enroll customers, so part of the savings can lower rates for everyone, including those who do not join.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:19:58",
+      "quote": "there's a portion of the cost savings that can be reserved as a benefit for all customers",
+      "concepts": [
+        "Virtual Power Plant",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A few utilities have given batteries free to low-income customers because it was a cheaper way to serve their needs than expensive distribution investment.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:21:04",
+      "quote": "have literally given that battery to the customers for free",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California considered but did not adopt a 2024 bill that would have required utilities to meet a set share of peak demand from virtual power plants, similar to a renewable portfolio standard.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:21:04",
+      "quote": "That legislation wasn't ultimately adopted",
+      "concepts": [
+        "Virtual Power Plant",
+        "Renewable Portfolio Standard",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A virtual power plant has option value that a power station lacks: it can grow as demand appears and slow down if demand does not, while a plant is a commitment of 20 to 40 years.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:24:12",
+      "quote": "if that demand growth doesn't materialize, you aren't stuck with having overbuilt capacity",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The largest cost of a virtual power plant is the payment to participating customers, not the software that connects their devices.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:24:12",
+      "quote": "largest cost in these programs is the incentive payment that's going back to customers",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Virtual power plant capacity already in place, mostly traditional demand response",
+      "value": "30 to 50",
+      "unit": "GW",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "Ryan Hledik",
+      "at": "00:07:42"
+    },
+    {
+      "metric": "Capacity of Xcel's residential air conditioning program",
+      "value": "over 500",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Upper Midwest",
+      "speaker": "Ryan Hledik",
+      "at": "00:08:51"
+    },
+    {
+      "metric": "Share of peak demand under control at some leading utilities",
+      "value": "more than 10",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Ryan Hledik",
+      "at": "00:08:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Capacity you can dial back",
+      "explanation": "When the forecast is uncertain, a resource built in small, reversible steps has value beyond its cost. A program can follow demand up or down, while a plant locks in one forecast for decades.",
+      "speaker": "Ryan Hledik",
+      "at": "00:24:12"
+    },
+    {
+      "name": "Same benefit, different paycheck",
+      "explanation": "Two solutions with equal value to the grid will not be adopted equally if the company choosing between them is paid for only one. Look at how the decision maker earns money before asking whether the technology works.",
+      "speaker": "Ryan Hledik",
+      "at": "00:09:51"
+    },
+    {
+      "name": "Solve one problem without creating another",
+      "explanation": "A resource that serves the wholesale market also acts on a local circuit. Participation rules should be written so that a benefit at one level does not cause a fault at the other, rather than banning participation.",
+      "speaker": "Ryan Hledik",
+      "at": "00:15:31"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Keeping customer devices out of wholesale markets",
+      "position": "Rules that prevent local overloads are a more constructive answer than barring distributed resources from wholesale markets.",
+      "against": "States that use, or might use, an opt-out to block participation because of local grid risks",
+      "speaker": "Ryan Hledik",
+      "at": "00:15:31"
+    },
+    {
+      "topic": "Whether customer turnover makes virtual power plants unreliable",
+      "position": "At scale, entries and exits average out and the program still appears as a significant resource.",
+      "against": "The concern, raised by Andy Stone from his reading, that customers coming and going creates uncertainty for investors",
+      "speaker": "Ryan Hledik",
+      "at": "00:23:09"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Demand Response",
+    "Load Flexibility",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Averch-Johnson Effect",
+    "Performance-Based Regulation",
+    "Peak Time Rebate",
+    "Peak Demand",
+    "Resource Adequacy",
+    "Renewable Portfolio Standard",
+    "Behind-the-Meter Storage",
+    "Energy Affordability",
+    "Load Growth"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Ryan Hledik",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 719",
+      "kind": "law"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much of the estimated 30 to 50 GW can be called every day rather than only in emergencies?",
+    "Which states have actually let utilities earn a return on virtual power plant program spending, and did enrollment grow?",
+    "Who should write the rules when a device serves both a wholesale market and a local circuit?",
+    "Would a peak demand mandate for virtual power plants work better than earnings incentives?"
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "episode_id": "frequency-band-2026-05-20-frequency-band-s1-e2-decoding-ancillary",
+  "one_liner": "Economist Emma Nicholson and EPRI's Robin Hytowitz explain ancillary services as insurance that must be redefined as grid risks change, from generator loss to wind and solar uncertainty and possibly large loads.",
+  "summary": "On CAISO's own podcast, Paul Dockery and Becky Robinson ask two former FERC colleagues to explain ancillary services, first through analogies. Umbrellas, meeting snacks, a basketball bench, car insurance and water in a drought each show one side of the subject: paying for readiness, needing several kinds of it, and deciding how much to hold. The second half is technical. Robin Hytowitz of EPRI separates reserves that answer an event, such as the loss of a generator, from regulation, which corrects constant small imbalances. Not all are bought in auctions; some are paid at cost, and inertia is not paid for at all because it is abundant. Emma Nicholson of Charles River Associates gives the history. FERC Order 888 defined the classic services for a thermal fleet. As wind and solar grew, MISO and CAISO created short ramping products to cover uncertainty in net load, SPP followed and added a longer uncertainty product, and CAISO is adding a day-ahead imbalance reserve with its extended day-ahead market. Operators usually infer the price from the profit a plant gives up by holding back, co-optimized with energy, though newer products increasingly allow explicit bids. Two problems remain. Reserves are bought by zone or for the whole system, so a plant behind a congested line can be paid for ramp it cannot deliver, as happened with wind in MISO. And quantities fixed far ahead, some once a year, do not match risks that change by the hour, which is the case for dynamic reserves. Buying too little risks blackouts, while buying too much is costly and can distort price formation in the energy market. Both guests think very large loads that disconnect at once may call for new services, but Nicholson says engineers must first establish the need.",
+  "why_it_matters": "It explains why the list of reserve products keeps growing and the discussion supplies three questions to ask of any new one (our grouping, not the speakers'): which risk it covers, whether it can be delivered where it is needed, and whether the quantity follows system conditions. For battery and flexible load owners, new products signal what operators will pay for. The show belongs to CAISO, Hytowitz works for EPRI, which counts more than 700 utilities as members and runs the DCFlex program for flexible large loads, and Nicholson credits CAISO as the only operator she knows of that has addressed deliverability, so other operators' views are missing. The speakers give their own views, not those of their organizations.",
+  "signal": 3,
+  "pillars": [
+    "wholesale-design",
+    "grid-fundamentals",
+    "storage-flexibility",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Emma Nicholson",
+      "role": "Principal, energy practice; former FERC senior economic adviser",
+      "org": "Charles River Associates"
+    },
+    {
+      "name": "Robin Hytowitz",
+      "role": "Program lead, wholesale markets",
+      "org": "Electric Power Research Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:06:10",
+      "title": "Umbrellas, snacks and the bench",
+      "summary": "The first analogies present reserves as paid readiness of several kinds, under a budget."
+    },
+    {
+      "at": "00:22:02",
+      "title": "Insurance, warranties and water",
+      "summary": "Coverage depends on the technology, and a free service can become scarce."
+    },
+    {
+      "at": "00:35:41",
+      "title": "A map of ancillary services",
+      "summary": "EPRI's scheme separates event reserves, regulation, planning reserves, voltage control and black start."
+    },
+    {
+      "at": "00:38:15",
+      "title": "What area control error measures",
+      "summary": "Each balancing area keeps its own supply, demand and exchanges in tight balance."
+    },
+    {
+      "at": "00:43:30",
+      "title": "Why some services are not paid",
+      "summary": "Abundant, very local or very cheap services are not worth an auction."
+    },
+    {
+      "at": "00:47:56",
+      "title": "From Order 888 to uncertainty products",
+      "summary": "Wind and solar growth led to ramping products and then to longer and day-ahead reserves."
+    },
+    {
+      "at": "00:55:42",
+      "title": "Bids and opportunity cost",
+      "summary": "Classic reserves are priced by inferred opportunity cost, while newer products allow more explicit bids."
+    },
+    {
+      "at": "01:00:27",
+      "title": "Deliverability",
+      "summary": "Zonal procurement can select plants that are stuck behind transmission limits."
+    },
+    {
+      "at": "01:06:14",
+      "title": "How much to buy",
+      "summary": "Dynamic reserves would let quantities follow the risk of each hour."
+    },
+    {
+      "at": "01:12:56",
+      "title": "Large loads as a new contingency",
+      "summary": "The sudden loss of a very large load may need new requirements or downward reserves."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Reserves fall into two groups: those that answer an event, such as spinning and non-spinning contingency reserves after a generator trips, and those that correct everyday imbalance, such as regulation, which works on area control error.",
+      "kind": "mechanism",
+      "speaker": "Robin Hytowitz",
+      "at": "00:07:16",
+      "quote": "there are reserves that are event driven and there are a handful that are not",
+      "concepts": [
+        "Contingency Reserve",
+        "Frequency Regulation",
+        "Area Control Error"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Not all US ancillary services are bought at auction. Spinning, non-spinning and regulation reserves are, some services only recover cost, and others, such as ERCOT's fast frequency response, are sold in some markets and not in others.",
+      "kind": "fact",
+      "speaker": "Robin Hytowitz",
+      "at": "00:37:07",
+      "quote": "there are some that just get cost recovery, and there are others where some markets have them as an auction where it's emerging",
+      "concepts": [
+        "Ancillary Service",
+        "Fast Frequency Response",
+        "Synchronized Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Separate prices for reserves are not strictly necessary for reliability. Parts of the US without organized markets carry operating reserves and manage area control error without pricing them; markets add price discovery and competition at least cost.",
+      "kind": "fact",
+      "speaker": "Emma Nicholson",
+      "at": "00:41:26",
+      "quote": "there are other parts of The US that do all of these things and they manage ACE and have operating reserves, but they don't price them separately",
+      "concepts": [
+        "Ancillary Service",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid inertia is not paid for in the US because it is abundant in the Eastern and Western interconnections, so a market price would be essentially zero. Nicholson adds that this could change.",
+      "kind": "mechanism",
+      "speaker": "Emma Nicholson",
+      "at": "00:43:30",
+      "quote": "It is an abundant supply in both the Eastern and Western interconnect",
+      "concepts": [
+        "Inertia",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT may be the US system closest in theory to paying for inertia, because it is smaller and has a growing share of inverter-based resources without spinning mass.",
+      "kind": "opinion",
+      "speaker": "Emma Nicholson",
+      "at": "00:44:34",
+      "quote": "to pay for inertia might be ERCOT because they are a smaller system",
+      "concepts": [
+        "Inertia",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some services have no market because one would not work: voltage support is so local that there would be no competition, and black start may be an example of a service so cheap that running a product would cost more than its benefit.",
+      "kind": "mechanism",
+      "speaker": "Robin Hytowitz",
+      "at": "00:45:46",
+      "quote": "the cost of the service is so small, the cost of administering a product outweighs the benefits",
+      "concepts": [
+        "Black Start Service",
+        "Voltage Stability",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fewer rotating machines need not lead to a paid inertia product: many inverter-based resources can provide synthetic inertia through devices on the system, so Hytowitz says the need can be handled without pricing it.",
+      "kind": "mechanism",
+      "speaker": "Robin Hytowitz",
+      "at": "00:45:46",
+      "quote": "there's ways to to handle it without necessarily needing to price it as a product",
+      "concepts": [
+        "Inertia",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Order 888 set out the classic services for a thermal fleet: regulation, ten-minute reserves to recover from a contingency, and thirty-minute reserves to replace those used.",
+      "kind": "fact",
+      "speaker": "Emma Nicholson",
+      "at": "00:47:56",
+      "quote": "Regulation, ten minute reserves and thirty minute reserves are the classic eight eighty eight ancillary services",
+      "concepts": [
+        "Ancillary Service",
+        "Frequency Regulation",
+        "Thirty-Minute Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO and CAISO were the first US operators with a ramp product, which holds ten or fifteen minutes of ramping ability to cover uncertainty in net load, meaning load minus wind and solar. SPP followed.",
+      "kind": "fact",
+      "speaker": "Emma Nicholson",
+      "at": "00:50:06",
+      "quote": "it manages what we call in the business net load uncertainty",
+      "concepts": [
+        "Ramp Capability Product",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As the share of wind and solar rises, systems first need short ramp products and later longer ones; SPP already holds a two-hour uncertainty product.",
+      "kind": "mechanism",
+      "speaker": "Emma Nicholson",
+      "at": "00:51:32",
+      "quote": "it's essentially a two hour product to say within two hours, you you have this reserve that you're holding to manage longer term uncertainty",
+      "concepts": [
+        "Ramp Capability Product",
+        "Net Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CAISO's imbalance reserve, introduced with its extended day-ahead market, puts an uncertainty product in the day-ahead market for the first time to cover differences between the day-ahead forecast and real time.",
+      "kind": "fact",
+      "speaker": "Becky Robinson",
+      "at": "00:53:38",
+      "quote": "EDAM introducing that uncertainty product in the day ahead market for the first time",
+      "concepts": [
+        "Imbalance Reserve",
+        "Day-Ahead Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "For ten- and thirty-minute reserves, the operator usually infers the price: it pays a plant the profit lost by holding back energy, and co-optimizes energy and reserves so that following instructions is the best choice.",
+      "kind": "mechanism",
+      "speaker": "Emma Nicholson",
+      "at": "00:56:56",
+      "quote": "I have to make you financially indifferent between providing energy and this operating reserve",
+      "concepts": [
+        "Lost Opportunity Cost",
+        "Co-Optimization",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Longer uncertainty products increasingly allow explicit bids, because an offline unit has start-up, fuel and wear costs that an inferred opportunity cost misses.",
+      "kind": "mechanism",
+      "speaker": "Emma Nicholson",
+      "at": "00:58:08",
+      "quote": "explicit bidding rather than an imputed opportunity cost based bid",
+      "concepts": [
+        "Lost Opportunity Cost",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Buying reserves by zone and not by location can pay for capacity that cannot be delivered: in MISO, constrained wind plants looked as if they had free headroom and were selected for ramp.",
+      "kind": "mechanism",
+      "speaker": "Emma Nicholson",
+      "at": "01:02:16",
+      "quote": "The market software simply couldn't recognize it's actually transmission constrained",
+      "concepts": [
+        "Reserve Deliverability",
+        "Ramp Capability Product",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "CAISO uses deployment scenarios to estimate which resources are likely to be constrained and adds that to the clearing of its flexible ramp. Nicholson says it is the only operator she knows of that has addressed the problem.",
+      "kind": "fact",
+      "speaker": "Emma Nicholson",
+      "at": "01:05:10",
+      "quote": "the CAISO is the only one that I'm aware of that's actually addressed this",
+      "concepts": [
+        "Reserve Deliverability",
+        "Ramp Capability Product"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some reserve quantities are fixed for a year at a time and do not follow weather or system conditions; dynamic reserves would change the amount with the risk of the moment.",
+      "kind": "mechanism",
+      "speaker": "Robin Hytowitz",
+      "at": "01:06:54",
+      "quote": "some of the quantities are chosen far ahead of time, and some of them are on an annual basis",
+      "concepts": [
+        "Dynamic Reserves",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On a system with much solar, more reserves may be needed at midday or around sunrise and sunset and none for solar at night, unlike the steady risk of a thermal plant failing. NYISO is far ahead in studying this.",
+      "kind": "mechanism",
+      "speaker": "Emma Nicholson",
+      "at": "01:08:14",
+      "quote": "at night, you don't have to, obviously, carry reserves to manage solar output uncertainty",
+      "concepts": [
+        "Dynamic Reserves",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The amount of reserves is an economic trade-off without one right answer: too little risks catastrophic blackouts, while too much overpays and can distort price formation in the energy market.",
+      "kind": "opinion",
+      "speaker": "Emma Nicholson",
+      "at": "01:11:10",
+      "quote": "If you gold plate it and you have too much reserves, you're overpaying",
+      "concepts": [
+        "Operating Reserve",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A market price for a new need, such as fast ramping, tells investors that it is valued and lets storage, demand response and distributed resources compete to meet it.",
+      "kind": "mechanism",
+      "speaker": "Emma Nicholson",
+      "at": "01:10:04",
+      "quote": "investors won't have any idea to invest in it",
+      "concepts": [
+        "Ancillary Service",
+        "Demand Response",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The largest contingency on a grid may no longer be the loss of a generator, because a very large load can drop at once, like a hundred factories tripping together.",
+      "kind": "opinion",
+      "speaker": "Robin Hytowitz",
+      "at": "01:14:23",
+      "quote": "what is our largest contingency anymore? Is it the loss of a generator? Maybe, maybe not",
+      "concepts": [
+        "Large Load Loss Event",
+        "Most Severe Single Contingency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Contingency reserves work only upward today; the sudden loss of a large load raises the question of an event-based product in the downward direction.",
+      "kind": "opinion",
+      "speaker": "Robin Hytowitz",
+      "at": "01:15:26",
+      "quote": "we have a lot of upward reserves, so do we need more downward reserve products",
+      "concepts": [
+        "Contingency Reserve",
+        "Large Load Loss Event"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of the time that wind cleared for ramp or reserves in MISO was transmission constrained, from memory; she first said 90",
+      "value": "97",
+      "unit": "percent",
+      "as_of": null,
+      "region": "MISO",
+      "speaker": "Emma Nicholson",
+      "at": "01:02:16"
+    },
+    {
+      "metric": "Horizon of SPP's uncertainty product",
+      "value": "2",
+      "unit": "hours",
+      "as_of": "2026-05",
+      "region": "SPP",
+      "speaker": "Emma Nicholson",
+      "at": "00:51:32"
+    },
+    {
+      "metric": "Horizon of short-term ramp products, depending on the market",
+      "value": "10 or 15",
+      "unit": "minutes",
+      "as_of": "2026-05",
+      "region": "MISO, CAISO and SPP",
+      "speaker": "Emma Nicholson",
+      "at": "00:50:06"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Reserves as the bench of a basketball team",
+      "explanation": "Bench players are paid to be ready, need different skills and compete with starters for a limited budget. The same three questions apply to reserves: ready for what, with which skills, and at what cost to the energy side.",
+      "speaker": "Emma Nicholson",
+      "at": "00:16:59"
+    },
+    {
+      "name": "The right insurance depends on the technology",
+      "explanation": "A drivetrain warranty that covers whatever oil touches is of little use for an electric car. In the same way, a reserve product defined for a thermal fleet may cover the wrong risk once the fleet changes.",
+      "speaker": "Paul Dockery",
+      "at": "00:23:29"
+    },
+    {
+      "name": "Abundant services are free until they are scarce",
+      "explanation": "Water needs no rules when it rains and needs rationing in a drought. Inertia is unpaid today for the same reason, so watch for the point at which a free by-product of generation runs short. Hytowitz credits the water comparison to her EPRI colleague Nikita Singhal.",
+      "speaker": "Robin Hytowitz",
+      "at": "00:27:25"
+    },
+    {
+      "name": "Ancillary services as a list of a grid's risks",
+      "explanation": "To learn what worries an operator, read its reserve products. Ramp products point to uncertain wind and solar output, and a product for the sudden loss of load would point to very large customers.",
+      "speaker": "Emma Nicholson",
+      "at": "01:11:10"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether providers should bid for reserves or be paid an inferred cost",
+      "position": "Bids can help, because outside factors affect how an owner runs a portfolio and the operator's optimization cannot see them.",
+      "against": "The classic design, described by Nicholson, in which the operator infers the cost from the energy bid",
+      "speaker": "Robin Hytowitz",
+      "at": "00:59:59"
+    },
+    {
+      "topic": "Whether large loads need new ancillary services",
+      "position": "It is an engineering question first; a product should follow only after studies show a need that existing services miss.",
+      "against": "The suggestion in the discussion that large loads may call for new products",
+      "speaker": "Emma Nicholson",
+      "at": "01:15:46"
+    }
+  ],
+  "concepts": [
+    "Contingency Reserve",
+    "Frequency Regulation",
+    "Area Control Error",
+    "Ancillary Service",
+    "Fast Frequency Response",
+    "Synchronized Reserve",
+    "Operating Reserve",
+    "Inertia",
+    "Inverter-Based Resource",
+    "Black Start Service",
+    "Voltage Stability",
+    "Thirty-Minute Reserve",
+    "Ramp Capability Product",
+    "Net Load",
+    "Imbalance Reserve",
+    "Day-Ahead Market",
+    "Lost Opportunity Cost",
+    "Co-Optimization",
+    "Reserve Deliverability",
+    "Transmission Congestion",
+    "Dynamic Reserves",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "Large Load Loss Event",
+    "Most Severe Single Contingency"
+  ],
+  "new_concepts": [
+    {
+      "name": "Dynamic Reserves",
+      "definition": "Reserve requirements that change with forecast conditions such as weather, largest unit or load, instead of being fixed for a season or a year.",
+      "aliases": [
+        "dynamic reserve requirement",
+        "dynamic operating reserves"
+      ]
+    },
+    {
+      "name": "Reserve Deliverability",
+      "definition": "Whether reserves bought for a zone or a whole system can reach the place where they are needed, given transmission limits at the time of use.",
+      "aliases": [
+        "deliverability of reserves",
+        "ancillary service deliverability"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Extended Day-Ahead Market",
+      "kind": "market"
+    },
+    {
+      "name": "FERC Order 888",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Charles River Associates",
+      "kind": "organization"
+    },
+    {
+      "name": "Emma Nicholson",
+      "kind": "person"
+    },
+    {
+      "name": "Robin Hytowitz",
+      "kind": "person"
+    },
+    {
+      "name": "Paul Dockery",
+      "kind": "person"
+    },
+    {
+      "name": "Becky Robinson",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "EPRI wholesale electricity market reference guide, updated yearly",
+      "author": "Electric Power Research Institute",
+      "at": "01:18:38"
+    },
+    {
+      "kind": "report",
+      "title": "FERC's electricity market primer",
+      "author": "Federal Energy Regulatory Commission",
+      "at": "01:18:38"
+    },
+    {
+      "kind": "other",
+      "title": "DCFlex, EPRI's initiative on data center flexibility",
+      "author": "Electric Power Research Institute",
+      "at": "01:18:38"
+    }
+  ],
+  "open_questions": [
+    "How should an operator decide how much uncertainty to cover with reserves, and who should pay for it?",
+    "Will the sudden loss of large loads require a downward contingency reserve, or can existing regulation handle it?",
+    "Can locational limits be added to reserve procurement without making the market software too slow or complex?",
+    "At what level of inverter-based generation would inertia become scarce enough to price?",
+    "How does CAISO's day-ahead imbalance reserve change real-time prices and battery revenue?"
+  ]
+}

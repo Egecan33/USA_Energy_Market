@@ -1,0 +1,610 @@
+{
+  "episode_id": "energy-solutions-epsa-2025-08-05-forecasting-the-future-eia-data-on",
+  "one_liner": "EIA's Angelina LaRose explains what mid-2025 data show, with gas prices up, coal and solar output both rising and winter peaks growing fast, and stresses that EIA's long-term outlooks are projections, not predictions.",
+  "summary": "Todd Snitchler, head of the competitive power suppliers' trade group EPSA, interviews Angelina LaRose, who leads energy analysis at the US Energy Information Administration. She starts with the July 2025 Short-Term Energy Outlook. Henry Hub gas is forecast more than 50% higher than in 2024 because LNG exports grow while production stays roughly flat, and summer wholesale power prices are up by as much as about 12% in most regions. Higher gas prices make coal more economic, so in the first four months of 2025 coal generation rose 23% while grid-scale solar rose 42% and total generation about 5%. She ties part of that to weather and part to structural load growth. Winter peaks, she says, are growing much faster than summer ones, driven by heat pumps and by loads such as data centers that run regardless of weather. EIA does not model data centers directly. It gives each electricity use an hourly and seasonal load shape, and in its reference case commercial computing grows from 8% of commercial electricity use in 2024 to 20% by 2050. She then explains the limits of the work. Core cases follow enforceable laws, not goals. The 2025 long-term outlook stops at laws in place in December 2024, so it predates the One Big Beautiful Bill Act, whose provisions EIA was still reviewing. The short-term outlook does not model transmission limits explicitly. Retail power prices have risen faster than inflation since 2022 while gasoline and heating oil fell, and EIA expects that to continue in its short-term forecast. She places the sharpest capacity risk where load forecasts are highest, in ERCOT and PJM. Snitchler closes with EPSA's own view that gas remains the backbone of the system, which is his group's position and not EIA's.",
+  "why_it_matters": "It is a guide to reading EIA numbers from the person responsible for them: check whether a figure is data, a short-term forecast or a long-term projection, and which laws the case assumes. Anyone quoting the 2025 Annual Energy Outlook as a government prediction, or as if it included the One Big Beautiful Bill Act, is misreading it.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "demand-load-growth",
+    "generation",
+    "natural-gas",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Angelina LaRose",
+      "role": "Assistant Administrator for Energy Analysis",
+      "org": "US Energy Information Administration"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:18",
+      "title": "What EIA is",
+      "summary": "An independent statistical agency inside DOE whose reports need no approval outside its administrator."
+    },
+    {
+      "at": "00:03:21",
+      "title": "July 2025 short-term outlook",
+      "summary": "Higher gas prices lift wholesale power prices and coal use while solar keeps growing."
+    },
+    {
+      "at": "00:05:25",
+      "title": "Weather and infrastructure limits",
+      "summary": "EIA uses NOAA outlooks, trims production for storms and freeze-offs, and does not explicitly model transmission in the short term."
+    },
+    {
+      "at": "00:08:50",
+      "title": "The changing generation mix",
+      "summary": "Data for early 2025 show coal, solar and total output up, with gas following summer peaks and batteries growing."
+    },
+    {
+      "at": "00:10:53",
+      "title": "How EIA models load growth",
+      "summary": "Load shapes by end use stand in for data centers, and supply is built out at least cost."
+    },
+    {
+      "at": "00:13:57",
+      "title": "Peak stress and winter growth",
+      "summary": "Gas handles ramps and peaks, winter peaks grow faster, and solar with storage trims evening gas use."
+    },
+    {
+      "at": "00:17:08",
+      "title": "Modeling policy",
+      "summary": "Reference cases follow enforceable law, with alternative cases for uncertain policy and no goal seeking."
+    },
+    {
+      "at": "00:21:33",
+      "title": "Prices, risk and regions",
+      "summary": "Retail power prices outpace inflation, and capacity risk is sharpest where load forecasts are highest."
+    },
+    {
+      "at": "00:33:34",
+      "title": "Projections, not predictions",
+      "summary": "LaRose asks users to compare cases and the width of outcomes instead of quoting one line."
+    }
+  ],
+  "claims": [
+    {
+      "text": "EIA's July 2025 short-term outlook put Henry Hub gas prices for 2025 more than 50% above 2024, because strong LNG export growth met relatively flat US gas production.",
+      "kind": "forecast",
+      "speaker": "Angelina LaRose",
+      "at": "00:04:24",
+      "quote": "prices at the Henry Hub for 2025 over 50% higher this year compared to last year",
+      "concepts": [
+        "Short-Term Energy Outlook",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EIA forecast in July 2025 that wholesale power prices in most US regions would be up by as much as about 12% in summer 2025 compared with summer 2024, with higher gas prices as a clear driver.",
+      "kind": "forecast",
+      "speaker": "Angelina LaRose",
+      "at": "00:04:24",
+      "quote": "wholesale power prices in most regions are also up to about 12% this summer compared to last summer",
+      "concepts": [
+        "Short-Term Energy Outlook"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Higher gas prices made coal plants more economic in 2025, and US coal generation in the first four months rose 23% from the same months of 2024.",
+      "kind": "number",
+      "speaker": "Angelina LaRose",
+      "at": "00:08:50",
+      "quote": "up 23% compared to the first four months of last year",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Electric Power Monthly"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EIA data for early 2025 show grid-scale solar generation up 42% and behind-the-meter solar up 11% from a year earlier.",
+      "kind": "number",
+      "speaker": "Angelina LaRose",
+      "at": "00:08:50",
+      "quote": "We're showing grid scale solar up 42%, behind the meter solar up 11%",
+      "concepts": [
+        "Electric Power Monthly",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Total US generation was up 5% in early 2025, which LaRose reads as partly a response to temperatures and partly structural load growth.",
+      "kind": "number",
+      "speaker": "Angelina LaRose",
+      "at": "00:09:53",
+      "quote": "it also speaks to structural load growth",
+      "concepts": [
+        "Load Growth",
+        "Weather Normalization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EIA's short-term outlook does not model electric transmission constraints explicitly; it monitors them, and gas pipeline constraints reach its wholesale power prices indirectly through regional gas basis.",
+      "kind": "mechanism",
+      "speaker": "Angelina LaRose",
+      "at": "00:06:35",
+      "quote": "we don't model electric transmission constraints explicitly",
+      "concepts": [
+        "Short-Term Energy Outlook",
+        "Natural Gas Basis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EIA lowers its production forecast for peak hurricane months and for winter freeze-offs, and it also accounts for lost demand when storms interrupt LNG exports.",
+      "kind": "mechanism",
+      "speaker": "Angelina LaRose",
+      "at": "00:06:35",
+      "quote": "we'll reduce our production forecast to account for freeze-offs",
+      "concepts": [
+        "Freeze-Off",
+        "Short-Term Energy Outlook",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EIA's long-term model does not represent data centers as a category. It models their parts, such as servers, cooling and lighting, gives each use a time-of-day and seasonal load shape, and then builds supply at least cost to meet annual, hourly and peak demand.",
+      "kind": "mechanism",
+      "speaker": "Angelina LaRose",
+      "at": "00:11:55",
+      "quote": "we assign specific time of day or seasonal load shapes to each of these electricity uses",
+      "concepts": [
+        "Annual Energy Outlook",
+        "National Energy Modeling System",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In EIA's Annual Energy Outlook 2025 reference case, computing grows from an estimated 8% of commercial sector electricity use in 2024 to 20% by 2050, more than any other commercial end use.",
+      "kind": "forecast",
+      "speaker": "Angelina LaRose",
+      "at": "00:12:55",
+      "quote": "Computing accounted for an estimated 8% of commercial sector electricity consumption in 2024, but it grows to 20% by 2050",
+      "concepts": [
+        "Annual Energy Outlook",
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the short-term outlook EIA looks for the fingerprints of data centers in commercial sector demand in regions with many data centers and large flexible loads.",
+      "kind": "mechanism",
+      "speaker": "Angelina LaRose",
+      "at": "00:12:55",
+      "quote": "we tried to detect fingerprints of possible data center loads",
+      "concepts": [
+        "Short-Term Energy Outlook",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US peak demand usually comes in summer, but winter peak demand is growing much faster, because of heat pumps and loads such as data centers and industry that do not depend on weather.",
+      "kind": "fact",
+      "speaker": "Angelina LaRose",
+      "at": "00:13:57",
+      "quote": "this winter peak is actually growing at a much faster rate",
+      "concepts": [
+        "Winter Peaking",
+        "Peak Demand",
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In some US regions grid-scale solar combined with batteries has reduced the need for natural gas in the evening supply stack, while gas still covers typical ramps and peak hours.",
+      "kind": "fact",
+      "speaker": "Angelina LaRose",
+      "at": "00:15:06",
+      "quote": "have really moderated the need for natural gas in the evening supply stack",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Net Load Ramp",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EIA's reference case and most core side cases assume current laws and regulations. For the 2025 long-term outlook that means laws as of December 2024, and EIA was still reviewing the One Big Beautiful Bill Act for later modeling.",
+      "kind": "fact",
+      "speaker": "Angelina LaRose",
+      "at": "00:17:08",
+      "quote": "most of our core side cases are modeled under current laws and regulations",
+      "concepts": [
+        "Annual Energy Outlook",
+        "Counterfactual Baseline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EIA models enforceable policies and not goals, so its models show how close existing law comes to a target instead of solving for a path to reach it.",
+      "kind": "mechanism",
+      "speaker": "Angelina LaRose",
+      "at": "00:20:27",
+      "quote": "EIA models enforceable policies and we don't model goals",
+      "concepts": [
+        "Annual Energy Outlook",
+        "National Energy Modeling System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US retail electricity prices have risen faster than inflation since 2022 while nominal prices of oil-linked fuels such as gasoline and heating oil declined, and EIA expects the electricity trend to continue in its short-term outlook.",
+      "kind": "fact",
+      "speaker": "Angelina LaRose",
+      "at": "00:21:33",
+      "quote": "retail electricity prices have increased faster than the rate of inflation",
+      "concepts": [
+        "Real Electricity Price",
+        "Average Retail Price",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After nearly two decades of flat use, EIA's mid-2025 short-term forecast has US electricity consumption growing 1.7% a year on average, led by the commercial sector at 2.6% and industry at 2.1%.",
+      "kind": "forecast",
+      "speaker": "Angelina LaRose",
+      "at": "00:23:48",
+      "quote": "growing at an average rate of 1.7% per year",
+      "concepts": [
+        "Load Growth",
+        "Short-Term Energy Outlook"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT projects potential summer peak demand rising from 87 GW in 2025 to 145 GW around 2030 or 2031, driven by data centers, population, industry and electrification. The spoken figures are garbled, with a stray 100 GW, so check them against ERCOT.",
+      "kind": "number",
+      "speaker": "Angelina LaRose",
+      "at": "00:24:54",
+      "quote": "ERCOT projects the potential growth in summer peak electricity demand rising from 87 gigawatts",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Peak Demand"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "PJM's 2024 regional plan forecasts system-wide load growth of 1.6% a year over ten years, double the 0.8% a year it forecast in 2023.",
+      "kind": "number",
+      "speaker": "Angelina LaRose",
+      "at": "00:24:54",
+      "quote": "they forecast 10 year system-wide growth to be 1.6% per year",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Regional Transmission Expansion Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EIA's long-term outlooks are projections, not predictions, and should be read across cases to see how wide the range of outcomes is.",
+      "kind": "opinion",
+      "speaker": "Angelina LaRose",
+      "at": "00:33:34",
+      "quote": "they're projections, they're not predictions",
+      "concepts": [
+        "Annual Energy Outlook"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EPSA, which represents competitive power suppliers with about 175,000 MW, holds that natural gas remains the backbone of the US power system and that markets must send the right signals for investment.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:35:48",
+      "quote": "natural gas continues to be the backbone of our power system",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Forecast increase in the Henry Hub gas price over 2024",
+      "value": "over 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:04:24"
+    },
+    {
+      "metric": "Forecast increase in summer wholesale power prices in most regions over 2024",
+      "value": "up to about 12",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:04:24"
+    },
+    {
+      "metric": "Forecast increase in summer solar generation over 2024",
+      "value": "about 33 (stated as about a third)",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:04:24"
+    },
+    {
+      "metric": "Increase in coal generation, first four months over a year earlier",
+      "value": "23",
+      "unit": "percent",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "Increase in grid-scale solar generation over a year earlier",
+      "value": "42",
+      "unit": "percent",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "Increase in behind-the-meter solar generation over a year earlier",
+      "value": "11",
+      "unit": "percent",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "Increase in total generation, year to date",
+      "value": "5",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:09:53"
+    },
+    {
+      "metric": "Computing share of commercial electricity use, estimate",
+      "value": "8",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:12:55"
+    },
+    {
+      "metric": "Computing share of commercial electricity use, AEO2025 reference case",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:12:55"
+    },
+    {
+      "metric": "Forecast average growth in electricity consumption",
+      "value": "1.7",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:23:48"
+    },
+    {
+      "metric": "Forecast average growth in commercial electricity consumption",
+      "value": "2.6",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:23:48"
+    },
+    {
+      "metric": "Forecast average growth in industrial electricity consumption",
+      "value": "2.1",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Angelina LaRose",
+      "at": "00:23:48"
+    },
+    {
+      "metric": "Ten-year load growth forecast in PJM's 2024 plan",
+      "value": "1.6",
+      "unit": "percent per year",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Angelina LaRose",
+      "at": "00:24:54"
+    },
+    {
+      "metric": "Ten-year load growth forecast PJM made in 2023",
+      "value": "0.8",
+      "unit": "percent per year",
+      "as_of": "2023",
+      "region": "PJM",
+      "speaker": "Angelina LaRose",
+      "at": "00:25:55"
+    },
+    {
+      "metric": "Generation capacity of EPSA members",
+      "value": "about 175,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Todd Snitchler",
+      "at": "00:36:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Projection, not prediction",
+      "explanation": "A reference case answers what happens if today's enforceable laws and trends continue. Read it beside the other cases, and treat the spread between them as the real message.",
+      "speaker": "Angelina LaRose",
+      "at": "00:33:34"
+    },
+    {
+      "name": "Sixteen-ounce glass",
+      "explanation": "A neutral analyst does not call the glass half full or half empty but says that it holds 16 ounces and contains eight. LaRose uses it to describe EIA's policy neutrality.",
+      "speaker": "Angelina LaRose",
+      "at": "00:28:11"
+    },
+    {
+      "name": "Load shapes instead of labels",
+      "explanation": "A new kind of demand can be modeled without its own category by adding up its parts, each with an hourly and seasonal shape. The mix of parts then changes the system peak, not only annual energy.",
+      "speaker": "Angelina LaRose",
+      "at": "00:11:55"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "EIA's July 2025 forecast has the 2025 Henry Hub price more than 50% above 2024.",
+      "speaker": "Angelina LaRose",
+      "at": "00:04:24",
+      "quote": "prices at the Henry Hub for 2025 over 50% higher this year compared to last year",
+      "deadline": "2025"
+    },
+    {
+      "text": "US retail electricity prices will keep rising faster than inflation through EIA's short-term forecast, which runs to the end of 2026.",
+      "speaker": "Angelina LaRose",
+      "at": "00:21:33",
+      "quote": "we expect that to continue within our short-term energy outlook",
+      "deadline": "2026"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How to describe EIA outlooks",
+      "position": "Long-term outlooks are conditional projections to be compared across cases.",
+      "against": "Writers who say that EIA or the US government is predicting a given outcome",
+      "speaker": "Angelina LaRose",
+      "at": "00:34:46"
+    }
+  ],
+  "concepts": [
+    "Short-Term Energy Outlook",
+    "Annual Energy Outlook",
+    "National Energy Modeling System",
+    "Electric Power Monthly",
+    "Hourly Electric Grid Monitor",
+    "Annual Electric Generator Report",
+    "Counterfactual Baseline",
+    "Liquefied Natural Gas",
+    "Coal-Gas Switching",
+    "Behind-the-Meter Solar",
+    "Battery Energy Storage System",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Winter Peaking",
+    "Peak Demand",
+    "Data Center",
+    "Freeze-Off",
+    "Net Load Ramp",
+    "Merit Order",
+    "Average Retail Price",
+    "Real Electricity Price",
+    "Energy Affordability"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Electric Power Supply Association",
+      "kind": "organization"
+    },
+    {
+      "name": "National Oceanic and Atmospheric Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Angelina LaRose",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Snitchler",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Short-Term Energy Outlook, July 2025",
+      "author": "US Energy Information Administration",
+      "at": "00:03:21"
+    },
+    {
+      "kind": "report",
+      "title": "Annual Energy Outlook 2025",
+      "author": "US Energy Information Administration",
+      "at": "00:12:55"
+    },
+    {
+      "kind": "dataset",
+      "title": "Hourly Electric Grid Monitor",
+      "author": "US Energy Information Administration",
+      "at": "00:09:53"
+    },
+    {
+      "kind": "dataset",
+      "title": "Electric Power Monthly",
+      "author": "US Energy Information Administration",
+      "at": "00:08:50"
+    },
+    {
+      "kind": "dataset",
+      "title": "US Energy Atlas",
+      "author": "US Energy Information Administration",
+      "at": "00:06:35"
+    },
+    {
+      "kind": "report",
+      "title": "Regional transmission plan, 2024",
+      "author": "PJM Interconnection",
+      "at": "00:24:54"
+    }
+  ],
+  "open_questions": [
+    "How does the One Big Beautiful Bill Act change EIA's long-term projections for solar, storage and gas once it is modeled?",
+    "How large is the error from leaving transmission constraints out of the short-term outlook in congested regions?",
+    "How much of the 5% rise in early 2025 generation was weather and how much was structural load growth?",
+    "Would modeling data centers as their own category change EIA's peak demand projections?"
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "episode_id": "volts-2025-07-04-pg-e-tries-to-prove-that",
+  "one_liner": "PG&E's innovation head says loads that accept day-ahead limits can connect years before grid upgrades and help cut rates, but argues that buying home batteries instead of a new feeder still does not pay.",
+  "summary": "David Roberts asks Quinn Nakayama, who leads PG&E's Grid Research, Innovation and Development program, whether a large and much criticized utility can innovate. Nakayama speaks for the company throughout. He says wildfire risk absorbed its innovation work after 2017, and that the new program publishes its problem statements so vendors bring solutions to stated needs. He admits utilities hire engineers and project managers rather than people who build products, and cannot do basic research themselves. The strongest part is about load. New load that brings in more revenue than it costs lowers rates, so speed matters. A highway fast charger that would wait years for a substation can instead follow a day-ahead limit from PG&E and get about 96% of what it asked for; Pepsi's electric trucks were connected 18 months early this way, though the first summer test was still to come. He calls this a bridge, not a replacement for building. He then cools two popular ideas. The system-wide duck curve hides local peaks, so charging everyone at noon could overload distribution lines, and buying home batteries costs far more per unit of capacity than a new feeder. Data centers might be connected years earlier if they agree to run on backup power when two transmission lines fail, but he has not tested that with customers. On homes, smart panels and new meters could avoid panel upgrades. He ends by crediting California's protected research fund, and says aggregators remain necessary partly because customers do not trust utilities.",
+  "why_it_matters": "It shows a large utility treating flexibility as a faster way to collect revenue from new load, not only as an emergency tool, which matters to charger, fleet and data center developers waiting for capacity. It also states the utility case against distributed capacity procurement in dollars per feeder, a comparison others can check. The evidence comes from PG&E itself, and curtailment results were not yet in.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "transmission-interconnection",
+    "utilities-finance",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Quinn Nakayama",
+      "role": "Head of the Grid Research, Innovation and Development (GRiD) program",
+      "org": "Pacific Gas and Electric"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0008",
+      "title": "From wildfire focus to a wider remit",
+      "summary": "Wildfire risk took over innovation after 2017; the new program adds vehicles, planning and affordability."
+    },
+    {
+      "at": "p0020",
+      "title": "Publishing the problem list",
+      "summary": "The R&D strategy report tells vendors what PG&E needs, to avoid technology in search of a problem."
+    },
+    {
+      "at": "p0031",
+      "title": "What utilities are bad at",
+      "summary": "Product development is not a skill utilities hire for, and basic research is beyond them."
+    },
+    {
+      "at": "p0053",
+      "title": "Cost of the wires",
+      "summary": "Most of the rate is transmission and distribution, so Nakayama wants research aimed there."
+    },
+    {
+      "at": "p0064",
+      "title": "Flexible connection for vehicle charging",
+      "summary": "Day-ahead limits let chargers and fleets connect before upgrades are built."
+    },
+    {
+      "at": "p0090",
+      "title": "Local grids against the duck curve",
+      "summary": "Distribution peaks differ from the system curve, so value stacking has to be local."
+    },
+    {
+      "at": "p0102",
+      "title": "Why PG&E does not buy distributed capacity",
+      "summary": "A feeder gives far more capacity per dollar than home batteries, by Nakayama's math."
+    },
+    {
+      "at": "p0106",
+      "title": "Data centers and contingencies",
+      "summary": "Backup generation during rare double outages could bring connection forward by about three years."
+    },
+    {
+      "at": "p0122",
+      "title": "Undergrounding and the gas question",
+      "summary": "A cost target of $2.5 million a mile, and electrification limited by small panels."
+    },
+    {
+      "at": "p0140",
+      "title": "Aggregators, trust and protected research money",
+      "summary": "Third parties stay necessary for now, and the EPIC fund is presented as a model for other states."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Nakayama says utilities are poor at innovation partly because they hire for engineering and project management, while product development is a separate skill that few of their staff have practiced.",
+      "kind": "opinion",
+      "speaker": "Quinn Nakayama",
+      "at": "p0031",
+      "quote": "product development and project management are two completely separate skill sets",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 40% of PG&E's rates go to generation and 60% or more to transmission and distribution, so Nakayama argues research should aim at cutting the cost of wires and substations.",
+      "kind": "number",
+      "speaker": "Quinn Nakayama",
+      "at": "p0053",
+      "quote": "40% of our rates go to generation",
+      "concepts": [
+        "Energy Affordability",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Reconductoring with advanced conductors can add 30% to 40% to a line's transmission capacity without significant tower upgrades, according to Nakayama.",
+      "kind": "number",
+      "speaker": "Quinn Nakayama",
+      "at": "p0059",
+      "quote": "I can get 30 to 40% more from my transmission",
+      "concepts": [
+        "Advanced Conductor",
+        "Reconductoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nakayama says California utilities no longer need reasons to invest: with more capital work than they can handle, the aim is to do it at the lowest cost so that load growth can bring rates down.",
+      "kind": "opinion",
+      "speaker": "Quinn Nakayama",
+      "at": "p0063",
+      "quote": "California has more rate base, more capital than we could ever dream about",
+      "concepts": [
+        "Rate Base",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "PG&E calls a load beneficial when its revenue exceeds the cost of connecting and serving it, because the surplus lowers rates for all customers. Electric vehicles are its main example.",
+      "kind": "mechanism",
+      "speaker": "Quinn Nakayama",
+      "at": "p0065",
+      "quote": "the revenue that we get from these types of loads exceeds the cost that it takes to put them onto the system",
+      "concepts": [
+        "Load Growth",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E offers fast chargers about 96% of the power they request before upgrades are finished if they follow hourly limits sent a day ahead, since the local grid is over capacity for only a few hours on a few peak summer days.",
+      "kind": "mechanism",
+      "speaker": "Quinn Nakayama",
+      "at": "p0071",
+      "quote": "I'll get you interconnected with 96% of what you want tomorrow",
+      "concepts": [
+        "Flexible Interconnection",
+        "Electric Vehicle Charging Load",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Flexible connection put Pepsi's electric trucks on PG&E's grid 18 months early, which Nakayama credits with 8,000 tons of avoided CO2 and about $1 million in fuel savings. How often the site must curtail was still unknown in July 2025.",
+      "kind": "fact",
+      "speaker": "Quinn Nakayama",
+      "at": "p0079",
+      "quote": "we got their electric trucks on 18 months ahead of schedule",
+      "concepts": [
+        "Flexible Interconnection",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E treats flexible connection as a bridge: it still plans to build the upgrade, which then frees the customer from the limits and serves others nearby.",
+      "kind": "fact",
+      "speaker": "Quinn Nakayama",
+      "at": "p0089",
+      "quote": "this is a bridge solution and a very powerful bridge solution, but it's still a bridge",
+      "concepts": [
+        "Flexible Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The duck curve describes California's whole system, not its local grids. With less solar on distribution circuits, noon there is near mid-peak, so telling every driver to charge at noon could overload distribution lines.",
+      "kind": "mechanism",
+      "speaker": "Quinn Nakayama",
+      "at": "p0095",
+      "quote": "you'll have the opposite impact of overloading the distribution system",
+      "concepts": [
+        "Duck Curve",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E tried procuring distributed resources for local constraints and found them too costly. Nakayama says $6 million to $8 million buys either a feeder of 12.5 to 21.9 MW or home batteries of about 6 to 8 MW.",
+      "kind": "number",
+      "speaker": "Quinn Nakayama",
+      "at": "p0105",
+      "quote": "a new feeder, a new circuit on our system costs anywhere on average, $6 to $8 million",
+      "concepts": [
+        "Distributed Capacity Procurement",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nakayama prices a home battery at about $10,000 installed for 10 kWh. Miner's note: at that price $6 million to $8 million buys 6 to 8 MWh, not the 12 to 16 MWh he states, and his 300 MWh or more for a feeder is energy carried in a day, not energy stored.",
+      "kind": "number",
+      "speaker": "Quinn Nakayama",
+      "at": "p0105",
+      "quote": "it's about $10,000 installed, and I get about 10 kilowatt hours from that battery",
+      "concepts": [
+        "Distributed Capacity Procurement",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In some transmission pockets PG&E can serve a new data center while all lines are in service, but losing one or two lines would overload the area by tens of megawatts and up to nearly 100 MW, which is why upgrades can take about six years.",
+      "kind": "mechanism",
+      "speaker": "Quinn Nakayama",
+      "at": "p0111",
+      "quote": "The problem is if I lose one transmission line or I lose two transmission lines",
+      "concepts": [
+        "N-1 Criterion",
+        "Large Load Interconnection",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E is considering connecting data centers about three years early if they agree to go offline and run on backup generators during a rare double line outage. Nakayama did not yet know whether customers want this.",
+      "kind": "fact",
+      "speaker": "Quinn Nakayama",
+      "at": "p0113",
+      "quote": "Can I have permission to kick you offline, have you run off of your backup generators",
+      "concepts": [
+        "Flexible Data Center",
+        "Speed to Power",
+        "N-1 Criterion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E's target for undergrounding power lines is $2.5 million a mile or less, the level at which Nakayama says it becomes really effective in high wildfire risk areas.",
+      "kind": "number",
+      "speaker": "Quinn Nakayama",
+      "at": "p0123",
+      "quote": "if we can get undergrounding to be $2.5 million a line mile and lower",
+      "concepts": [
+        "Undergrounding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Half of PG&E's service territory has 100-amp or 60-amp electrical service, so moving homes from gas to electric often raises the question of a panel, service wire or transformer upgrade.",
+      "kind": "number",
+      "speaker": "Quinn Nakayama",
+      "at": "p0127",
+      "quote": "half of our service territory has a 100-amp panel",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Smart panels and next-generation meters can avoid home service upgrades by slowing an EV charger while the air conditioner runs. Nakayama says a meter collar device might cost under $1,000, but that is a hope, not a quoted price.",
+      "kind": "mechanism",
+      "speaker": "Quinn Nakayama",
+      "at": "p0135",
+      "quote": "What if my EV charges just a little bit slower when the AC runs",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Electrification",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E still needs third-party aggregators for virtual power plants because it is not connected to every customer device and because customers trust aggregators more than the utility.",
+      "kind": "opinion",
+      "speaker": "Quinn Nakayama",
+      "at": "p0144",
+      "quote": "they have the trust of the customers where we don't",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's EPIC program gives utilities innovation money that cannot be used for anything else. Nakayama says peers elsewhere want the same and that without protected funds this work is very hard to do.",
+      "kind": "fact",
+      "speaker": "Quinn Nakayama",
+      "at": "p0155",
+      "quote": "takes funding that can't be used for anything else except for innovation and research into development",
+      "concepts": [],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "CPUC fine on PG&E in 2020",
+      "value": "1.9",
+      "unit": "$ billion",
+      "as_of": "2020",
+      "region": "California",
+      "speaker": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "metric": "Target cut in customers' total energy spending, gasoline included",
+      "value": "30 or greater",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Quinn Nakayama",
+      "at": "p0015"
+    },
+    {
+      "metric": "Power wanted by one highway fast-charging site",
+      "value": "4 to 6",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Quinn Nakayama",
+      "at": "p0069"
+    },
+    {
+      "metric": "Time to add a substation and lines for such a site",
+      "value": "4",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "PG&E territory",
+      "speaker": "Quinn Nakayama",
+      "at": "p0071"
+    },
+    {
+      "metric": "Pepsi truck connection brought forward by flexible service",
+      "value": "18",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "PG&E territory",
+      "speaker": "Quinn Nakayama",
+      "at": "p0079"
+    },
+    {
+      "metric": "Average cost of a new distribution feeder",
+      "value": "6 to 8",
+      "unit": "$ million",
+      "as_of": "2025",
+      "region": "PG&E territory",
+      "speaker": "Quinn Nakayama",
+      "at": "p0105"
+    },
+    {
+      "metric": "Capacity of a new 12 kV feeder",
+      "value": "12.5",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "PG&E territory",
+      "speaker": "Quinn Nakayama",
+      "at": "p0105"
+    },
+    {
+      "metric": "Capacity of a new 21 kV feeder",
+      "value": "21.9",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "PG&E territory",
+      "speaker": "Quinn Nakayama",
+      "at": "p0105"
+    },
+    {
+      "metric": "Data center requests in the Santa Clara area cluster study, from memory",
+      "value": "about 1.8",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Santa Clara, California",
+      "speaker": "Quinn Nakayama",
+      "at": "p0107"
+    },
+    {
+      "metric": "Undergrounding cost target",
+      "value": "2.5 or lower",
+      "unit": "$ million/mile",
+      "as_of": "2025",
+      "region": "PG&E territory",
+      "speaker": "Quinn Nakayama",
+      "at": "p0123"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Beneficial load test",
+      "explanation": "Ask whether a new customer's revenue exceeds the cost it adds. If it does, connecting it sooner lowers rates for everyone, so time to connect becomes a rate issue and not only a customer service issue.",
+      "speaker": "Quinn Nakayama",
+      "at": "p0065"
+    },
+    {
+      "name": "VPPs for what and for where",
+      "explanation": "Taking cars off a road in Bakersfield does not clear a jam in Oakland. Flexible resources have value only at the place and hour of the constraint, so check the local load shape before paying for a system-wide response.",
+      "speaker": "Quinn Nakayama",
+      "at": "p0101"
+    },
+    {
+      "name": "Squint at the constraint",
+      "explanation": "A study that says no may rest on a few summer hours or a rare double outage. Find how often the limit really binds, then offer service around it instead of a wait for the full upgrade.",
+      "speaker": "Quinn Nakayama",
+      "at": "p0113"
+    },
+    {
+      "name": "Publish the problem, not the tender",
+      "explanation": "Suppliers otherwise arrive with a technology in search of a problem. A public list of unsolved needs, with the size of the market behind it, lets them aim their work.",
+      "speaker": "Quinn Nakayama",
+      "at": "p0025"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Why advanced conductors spread slowly",
+      "position": "Utilities are adopting them, there are several competing suppliers, and load growth now gives utilities a reason to use them.",
+      "against": "David Roberts, who says utilities lack competitive pressure and so do not spend on upgrading lines",
+      "speaker": "Quinn Nakayama",
+      "at": "p0061"
+    },
+    {
+      "topic": "Procuring distributed capacity instead of building feeders",
+      "position": "PG&E tried it and it was not cost effective, because a feeder gives far more capacity for the same money.",
+      "against": "The proposal by Pier LaFarge, raised by David Roberts, that utilities should procure distributed resources where the grid needs them",
+      "speaker": "Quinn Nakayama",
+      "at": "p0103"
+    },
+    {
+      "topic": "What drives utility investment",
+      "position": "Rate base is part of it, but hardening against hazards and load growth is now the main driver.",
+      "against": "The view, put by David Roberts, that utility money is always pulled toward rate base for its return",
+      "speaker": "Quinn Nakayama",
+      "at": "p0159"
+    }
+  ],
+  "concepts": [
+    "Energy Affordability",
+    "Rate Design",
+    "Advanced Conductor",
+    "Reconductoring",
+    "Rate Base",
+    "Load Growth",
+    "Electric Vehicle Charging Load",
+    "Load Flexibility",
+    "Speed to Power",
+    "Duck Curve",
+    "Behind-the-Meter Storage",
+    "N-1 Criterion",
+    "Large Load Interconnection",
+    "Data Center",
+    "Flexible Data Center",
+    "Undergrounding",
+    "Electrification",
+    "Advanced Metering Infrastructure",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Public Safety Power Shutoff"
+  ],
+  "new_concepts": [
+    {
+      "name": "Flexible Interconnection",
+      "definition": "Connecting a customer before grid upgrades are complete on condition that it follows limits set by the utility during constrained hours, instead of waiting for full firm capacity.",
+      "aliases": [
+        "Flex Connect",
+        "flexible service connection"
+      ]
+    },
+    {
+      "name": "Distributed Capacity Procurement",
+      "definition": "A utility program that buys distributed resources at chosen grid locations to relieve local constraints or defer network investment.",
+      "aliases": [
+        "DCP"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Electric Program Investment Charge",
+      "kind": "law"
+    },
+    {
+      "name": "PepsiCo",
+      "kind": "company"
+    },
+    {
+      "name": "SPAN",
+      "kind": "company"
+    },
+    {
+      "name": "TS Conductor",
+      "kind": "company"
+    },
+    {
+      "name": "Quinn Nakayama",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Patti Poppe",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "California Burning",
+      "author": "Katherine Blunt",
+      "at": "p0002"
+    },
+    {
+      "kind": "report",
+      "title": "PG&E R&D strategy report",
+      "author": "Pacific Gas and Electric",
+      "at": "p0025"
+    },
+    {
+      "kind": "book",
+      "title": "Abundance",
+      "author": "Ezra Klein and Derek Thompson",
+      "at": "p0039"
+    },
+    {
+      "kind": "paper",
+      "title": "Nicholas Institute paper on flexible data centers",
+      "author": "Nicholas Institute",
+      "at": "p0074"
+    }
+  ],
+  "open_questions": [
+    "How many hours were flexibly connected customers such as Pepsi actually curtailed in summer 2025?",
+    "How does the feeder comparison change if existing batteries and vehicles are used, so that PG&E pays only for their response?",
+    "Will data centers accept being switched to backup generators during double line outages, and will California air rules allow it?",
+    "How does PG&E plan to wind down its gas network in line with the state's 2045 target? Nakayama leaves that to California.",
+    "Do rates fall when flexible load connects early, once the later upgrades enter rate base?"
+  ]
+}

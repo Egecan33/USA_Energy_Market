@@ -1,0 +1,641 @@
+{
+  "episode_id": "shift-key-2025-11-05-how-evs-can-actually-help-the",
+  "one_liner": "WeaveGrid's CEO argues that home EV charging, spread out by software down to the local transformer, can lower distribution costs and rates for everyone, while fixed 9 p.m. timers just create a second peak.",
+  "summary": "Robinson Meyer and Jesse Jenkins interview Apoorv Bhargava, chief executive of WeaveGrid, which manages EV charging for utilities. Bhargava starts from what drives rates: distribution spending first, then resilience, then new load. EVs matter there because they are both the cost and the cure. He counts about 7.5 million plug-in vehicles and about 40 GW of nameplate charging load. If a street follows the same 9 p.m. price signal, the bulk system gains but the local transformer can overload. Jenkins adds that a car draws 5 to 11 kW and rarely needs its full battery, so charging can move across days. Bhargava wants the driver to set only the range needed and never think about it again, as with a flat phone plan, while software balances wholesale price, feeder and transformer. He dislikes the term virtual power plant and says claims that one dimmed device equals a power plant are absurd; reliability has to be earned from distribution engineers with good data and daily control. The hard parts are institutional: utilities that distrust customer devices, regulators that approve pilots and not budgets, and automakers that built connected cars without energy management in mind. Jenkins supplies the counter-case from his own garage, where his charger lost its smart functions when the maker left the US and his Ford was not supported. On utility incentives, Bhargava says growth reduces the need for new regulation if spending on flexibility can earn a return like a transformer, and he praises Maryland for allowing that. He calls California the worst laggard and asks for clear outcomes over mandates. In the closing segment Jenkins reports that the EV sales share fell from about 12% in September to about 5% in October 2025 after the tax credit ended.",
+  "why_it_matters": "The episode separates two problems that are often merged: moving charging to cheap hours helps the bulk system, but only staggering it protects the local wires, where Bhargava says the largest rate pressure comes from. It also names a concrete regulatory lever, treating program costs as a regulatory asset. The savings figures come from the company that sells the service, and the 40 GW is nameplate that he agrees would never charge all at once, so read it as an upper bound and not as available capacity.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "demand-load-growth",
+    "utilities-finance",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Apoorv Bhargava",
+      "role": "Co-founder and chief executive",
+      "org": "WeaveGrid"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:17",
+      "title": "What is driving rates",
+      "summary": "Bhargava ranks distribution spending first, resilience second and load growth third."
+    },
+    {
+      "at": "00:07:26",
+      "title": "EVs as cost driver and cost reducer",
+      "summary": "About 40 GW of nameplate sits in garages; unmanaged it overloads transformers, managed it improves their use."
+    },
+    {
+      "at": "00:13:05",
+      "title": "Doubts about virtual power plants",
+      "summary": "He rejects the claim that dimming a device equals a power plant, but says aggregation can help local grids in ways plants cannot."
+    },
+    {
+      "at": "00:15:07",
+      "title": "The scale of one car",
+      "summary": "Jenkins compares charging load and battery size with air conditioners and home batteries."
+    },
+    {
+      "at": "00:21:29",
+      "title": "Three ways to charge",
+      "summary": "Immediate, scheduled and managed charging, and why schedules cause a secondary surge."
+    },
+    {
+      "at": "00:28:04",
+      "title": "Customer experience and automaker links",
+      "summary": "Drivers enroll through a utility or automaker app and set the range they need."
+    },
+    {
+      "at": "00:34:34",
+      "title": "Change management and standards",
+      "summary": "Trust, pilots, data costs and the lack of a common protocol are harder than the software."
+    },
+    {
+      "at": "00:49:15",
+      "title": "What states should do",
+      "summary": "Bhargava wants defined scale and value, not more pilots, and criticizes California."
+    },
+    {
+      "at": "00:52:31",
+      "title": "Utilities in a growth era",
+      "summary": "Load growth makes utilities more open to flexibility, and Jenkins explains why his 2016 study came too early."
+    },
+    {
+      "at": "01:01:36",
+      "title": "How utilities get paid for flexibility",
+      "summary": "Regulatory asset treatment lets a utility earn on managed charging as it would on a transformer."
+    },
+    {
+      "at": "01:10:22",
+      "title": "Upshift, downshift",
+      "summary": "EV sales fall after the tax credit ends; EPA keeps Energy Star but still plans to end greenhouse gas reporting."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Bhargava ranks the causes of rising US electricity rates as distribution spending first, resilience second, and load growth from data centers, electrification and reindustrialization third.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:05:22",
+      "quote": "Distribution spending is like the number one thing that is causing rates to go up",
+      "concepts": [
+        "Energy Affordability",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electric vehicles in US garages represent about 40 GW of nameplate charging load, more than any other customer-side resource, by WeaveGrid's estimate.",
+      "kind": "number",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:07:26",
+      "quote": "There's about 40 gigawatts of nameplate capacity sitting around in people's garages",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If many EV owners start charging at 9 p.m. to catch a cheap rate, the bulk system problem is solved but the local transformer can overload, so time-of-use timing alone can raise distribution cost.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:08:29",
+      "quote": "you may have moved it to a cheaper time, but you just caused your local transformer to overload",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Managed EV charging can lower the bills of customers who do not take part, because better use of the distribution system spreads fixed cost; Bhargava says many other customer programs do not pass that test.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:11:53",
+      "quote": "drives savings for what are known as non participating customers",
+      "concepts": [
+        "Load Factor",
+        "Energy Affordability",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bhargava, who runs an aggregator, says a group of batteries does not perform like a true power plant, but it can do things on the local distribution system that a power plant cannot.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:13:05",
+      "quote": "An aggregation of batteries doesn't perform the same way as a true power plant",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An EV charges at roughly 5 to 11 kW, against about half a kilowatt for a window air conditioner and about 4 kW for central air conditioning, so one car can equal two or three whole-home cooling systems.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:08",
+      "quote": "it charges at probably somewhere between five and 11 kilowatts of total load",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EV charging can shift across days and not only hours, because a car with roughly 300 miles of range may use only 15 to 30 miles on a typical day.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:11",
+      "quote": "So we can move around demand across days, not just hours",
+      "concepts": [
+        "Load Flexibility",
+        "Temporal Flexibility",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Managed charging differs from demand response in frequency: demand response sheds load about five times a year, while managed charging is meant to be part of daily grid operations.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:19:26",
+      "quote": "Demand response was all about five times a year, we just gotta shed the load",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Xcel Energy's Colorado territory, WeaveGrid says it raises charging for thousands of vehicles when wind would otherwise be curtailed and staggers them so the feeder does not overload.",
+      "kind": "fact",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:20:28",
+      "quote": "thousands of vehicles every day are actually increasing their charge at the moments when there's too much wind energy",
+      "concepts": [
+        "Revenue Stacking",
+        "Renewable Curtailment",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Public Service Electric and Gas in New Jersey offers an off-peak rebate only for EV charging, which Jenkins says takes about 75% off his charging cost after 9 p.m. or on weekends.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:22:35",
+      "quote": "basically 75% off my charging if I do it after 9 p.m. or on weekends",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utility engineers accept customer devices as grid resources only when data and control are reliable enough to call on every day, which WeaveGrid pursues through direct integrations with automakers.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:28:04",
+      "quote": "when I'm calling it every day, not five times a year, but every single day, it now is becoming a part of my core operations",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bhargava holds, and calls it a controversial view, that the US has overinvested in making EV charging resemble gas stations, since he says about 80% of charging still happens at home.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:33:25",
+      "quote": "we've overinvested in trying to make EVs be like gas stations",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The hardest barrier to EV flexibility is change management and not technology: utilities must trust customer devices, regulators must move from pilots to full budgets, and automakers must price their data within reach.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:35:36",
+      "quote": "It's about getting regulators to stop approving pilot programs, but to actually approve at scale budgets",
+      "concepts": [
+        "Load Flexibility",
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Automakers in the US built their connected vehicle systems without energy management as a use case, so there is no common way for any EV to talk to any utility, as a phone does with any network.",
+      "kind": "fact",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:38:42",
+      "quote": "energy management was just not a use case that kind of was factored in",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jenkins's own charger lost its smart functions when its maker left the US market, and his Ford was not on the utility's supported vehicle list, which shows that managed charging is not yet available to every EV owner.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:41:52",
+      "quote": "my smart charger, which at that point was able to talk to BSCG's rebate program, got bricked and now it's a dumb charger",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some aggregators reach vehicles by reverse engineering automaker apps, known as screen scraping; Bhargava, a competitor with paid automaker contracts, says this breaks at scale and damages trust.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:47:11",
+      "quote": "This stuff does not work at scale. It breaks, it causes customer pain, it causes utility pain",
+      "concepts": [
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bhargava says California is failing the most among states on scaling managed charging, although its Public Advocates Office had just reported on how electrification affects the distribution system.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:50:26",
+      "quote": "I will be like the state failing the most right now on this is California",
+      "concepts": [
+        "Load Flexibility",
+        "Public Utility Commission"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Distributed resources had little value in the 2010s because flat demand meant few investments to avoid; with load growing, a home battery or smart charger can avoid generation, transmission and distribution capacity at once.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:56:13",
+      "quote": "can provide all three, can provide distribution, transmission, and generation capacity",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Growth",
+        "Avoided Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The best distributed resource is one the customer already owns, such as an EV or a heating system, because the cost is enrollment and software and not capital that may sit idle.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:57:20",
+      "quote": "the best distributed resource is the one that's already there",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bhargava says an Argonne National Laboratory analysis with Exelon of the federally funded Maryland smart charging program found downward pressure on rates, and a benefit above two dollars per dollar spent if it were scaled up.",
+      "kind": "number",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:59:29",
+      "quote": "if we could scale this thing, it was gonna drive even higher benefits at over like 2x the number of dollars spent",
+      "concepts": [
+        "Energy Affordability",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Maryland's commission lets Exelon treat WeaveGrid program costs, including software and customer incentives, as a regulatory asset, so the utility earns on them as it would on a transformer and recovers them over years, for example ten.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "01:02:36",
+      "quote": "gets to treat Weave Grid as exactly the same as rate-basing another transformer",
+      "concepts": [
+        "Regulatory Asset",
+        "Rate Base",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cost-of-service utilities are biased against flexibility that avoids capital spending, since they earn a return on capital but only pass through operating expense.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "01:01:36",
+      "quote": "they're going to be systematically biased against turning to your solution to avoid investing in capital",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The EV share of US vehicle sales fell from about 12% in September 2025 to about 5% in October, the first month after the $7,500 federal tax credit ended, by early JD Power and S&P Global Mobility estimates.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "01:10:22",
+      "quote": "the EV market share plummeted from about 12% of vehicles sold in September to only 5% in October",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Plug-in vehicles on US roads, including plug-in hybrids",
+      "value": "7 to 7.5",
+      "unit": "million vehicles",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:15:07"
+    },
+    {
+      "metric": "Nameplate charging load of US electric vehicles (WeaveGrid estimate)",
+      "value": "about 40",
+      "unit": "GW",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:18:16"
+    },
+    {
+      "metric": "Total vehicles on US roads",
+      "value": "280",
+      "unit": "million vehicles",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:09:39"
+    },
+    {
+      "metric": "Charging load of one electric vehicle",
+      "value": "5 to 11",
+      "unit": "kW",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:08"
+    },
+    {
+      "metric": "Battery size of a Ford Mustang Mach-E extended range",
+      "value": "about 90",
+      "unit": "kWh",
+      "as_of": "2025-11",
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:08"
+    },
+    {
+      "metric": "Battery size of a typical Tesla Powerwall",
+      "value": "about 14",
+      "unit": "kWh",
+      "as_of": "2025-11",
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:11"
+    },
+    {
+      "metric": "Utility spending on compliance demand response programs (speaker says he is probably wrong on the exact figure)",
+      "value": "in the order of 300",
+      "unit": "million $",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:20:28"
+    },
+    {
+      "metric": "Bill credit for customers in the Colorado managed charging program",
+      "value": "150",
+      "unit": "$/year",
+      "as_of": "2025-11",
+      "region": "Colorado",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:21:29"
+    },
+    {
+      "metric": "Bill credit offered to Toyota and Lexus EV drivers in the Baltimore managed charging program",
+      "value": "10",
+      "unit": "$/month",
+      "as_of": "2025-11",
+      "region": "Maryland",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:30:07"
+    },
+    {
+      "metric": "Share of EV charging that happens at home",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:33:25"
+    },
+    {
+      "metric": "Connected vehicles that WeaveGrid says it can reach",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:42:54"
+    },
+    {
+      "metric": "EV share of new vehicle sales, September 2025",
+      "value": "about 12",
+      "unit": "percent",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "01:10:22"
+    },
+    {
+      "metric": "EV share of new vehicle sales, October 2025",
+      "value": "5",
+      "unit": "percent",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "01:10:22"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Charge the car like a phone plan",
+      "explanation": "The customer buys an outcome, a car with enough range by morning, at a flat and simple price. The provider then manages load in the background, as a mobile network does when it moves a phone between speeds. Prices that customers must watch every day are the wrong interface.",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:26:00"
+    },
+    {
+      "name": "Pilot for technology or pilot for value",
+      "explanation": "A pilot that tests technology can be small. A pilot meant to prove value must be large, because one car or charger cannot deliver a distribution service; thousands can. Judge a program by which question it is able to answer.",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:43:54"
+    },
+    {
+      "name": "Equivalency for flexibility spending",
+      "explanation": "A utility will choose flexibility when a dollar spent on it earns the same way as a dollar of wires. In a period of load growth that equal treatment can be enough, without replacing the cost-of-service model.",
+      "speaker": "Apoorv Bhargava",
+      "at": "01:01:36"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Tens of gigawatts more EV charging load will be added in the US over the next few years.",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:18:16",
+      "quote": "We're gonna add tens of gigawatts more over the next few years",
+      "deadline": null
+    },
+    {
+      "text": "US EV sales will probably settle at a decline of 35% to 50% year on year after the federal tax credit ended, before the market grows again.",
+      "speaker": "Jesse Jenkins",
+      "at": "01:12:28",
+      "quote": "We'll probably be somewhere in that 50 to 35% decline year on year before the market then starts kind of growing again naturally",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether a dimmed device equals a power plant",
+      "position": "It does not perform the same or show up as reliably, and engineers are right to doubt the claim until reliability is shown.",
+      "against": "People in the flexibility industry who ask for power plant payments for turning down one device",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:15:07"
+    },
+    {
+      "topic": "Public fast charging as the priority",
+      "position": "Most charging happens at home and the grid is the hidden cost, so attention has been spent in the wrong place.",
+      "against": "The gas station model of EV charging and the focus on range anxiety",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:33:25"
+    }
+  ],
+  "concepts": [
+    "Energy Affordability",
+    "Load Growth",
+    "Electric Vehicle Charging Load",
+    "Distributed Energy Resource",
+    "Time-of-Use Rate",
+    "Load Factor",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Demand Response",
+    "Revenue Stacking",
+    "Renewable Curtailment",
+    "Public Utility Commission",
+    "Avoided Cost",
+    "Regulatory Asset",
+    "Rate Base",
+    "Averch-Johnson Effect",
+    "Cost-of-Service Regulation",
+    "Electrification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Managed Charging",
+      "definition": "Control of when and how fast electric vehicles charge, usually by a utility or its software provider, so that each car is ready on time while load is staggered to protect local wires and use cheap power.",
+      "aliases": [
+        "V1G",
+        "managed EV charging",
+        "smart charging"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "WeaveGrid",
+      "kind": "company"
+    },
+    {
+      "name": "Apoorv Bhargava",
+      "kind": "person"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "Exelon",
+      "kind": "company"
+    },
+    {
+      "name": "Baltimore Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Maryland Public Service Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Toyota",
+      "kind": "company"
+    },
+    {
+      "name": "Rivian",
+      "kind": "company"
+    },
+    {
+      "name": "Argonne National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Utility of the Future",
+      "author": "MIT Energy Initiative",
+      "at": "00:55:08"
+    },
+    {
+      "kind": "report",
+      "title": "California Public Advocates Office report on electrification and the distribution system (2025)",
+      "author": "California Public Advocates Office",
+      "at": "00:50:26"
+    },
+    {
+      "kind": "report",
+      "title": "Argonne National Laboratory analysis of the Maryland smart charge management program",
+      "author": "Argonne National Laboratory",
+      "at": "00:59:29"
+    },
+    {
+      "kind": "podcast",
+      "title": "Shift Key: Utility Regulation Really Sucks",
+      "author": "Heatmap",
+      "at": "01:03:42"
+    }
+  ],
+  "open_questions": [
+    "How many of the 40 GW of nameplate EV charging load could a utility actually move in a given evening hour?",
+    "What did the Argonne and Exelon analysis measure in the existing Maryland program, as opposed to the scaled case?",
+    "Should a common connection standard for vehicles come from state law, federal rules or competition between automakers?",
+    "Does the US EV sales decline after the tax credit settle nearer 35% or 50%?"
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "episode_id": "catalyst-2026-06-04-surprising-trends-in-global-electricity-generation",
+  "one_liner": "Ember's Nic Fulghum says solar supplied three quarters of the world's added electricity demand in 2025, enough with wind for a small fall in fossil generation, and that batteries let it grow past the midday peak in leading markets.",
+  "summary": "Shayle Kann, who calls himself an electricity bull, and Nic Fulghum, co-author of Ember's Global Electricity Review, read the 2025 data by generation rather than capacity. Solar output rose 636 TWh, or 30%, the fastest rate in eight years, and covered about three quarters of an 849 TWh rise in demand. Wind added just over 200 TWh, so clean growth slightly exceeded demand growth and fossil generation slipped, only the fifth such fall this century. Fulghum separates the two countries behind the drop. In China he sees a structural change: new coal plants still open, but they run less and are being retrofitted to throttle down at midday. In India the fall came mainly from cool weather that held demand down, and he expects the structural point closer to 2030, or perhaps 2035. He argues India will not repeat China's coal boom, because its economy needs less than half the electricity per unit of GDP and because cheap wind and solar are already available. The limits get attention too. Chinese curtailment is probably higher than reported, market rules lag, and his own gut feeling is that solar's growth rate slows in 2026. Batteries are the way through the midday peak: 2025 additions could shift about 14% of new solar output worldwide, more than 50% in Chile and Australia, and only about 20% in the US. Kann concludes that batteries must grow two to three times as fast as solar in lagging markets. Both warn that this will be uneven, since revenue models decide deployment and Texas merchant batteries already earn less than expected. On gas, Fulghum treats the US, with its cheap domestic supply, as the exception to a flat global picture.",
+  "why_it_matters": "For the US market the useful points are the comparison and the metric. The US could shift about 20% of its new solar output with new batteries, against a 50% level that Fulghum says is enough to flatten the midday peak, so there is room for storage to grow faster than solar if revenue models hold. The episode also marks the US as the main place where gas generation is set to rise, while import-dependent buyers in Asia and Europe are, in his account, unwilling to commit to more gas. Ember wrote the report under discussion, and Kann invests in energy startups.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "storage-flexibility",
+    "demand-load-growth",
+    "natural-gas",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Nic Fulghum",
+      "role": "Senior energy and climate data analyst; co-author of the Global Electricity Review",
+      "org": "Ember"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Why look at generation",
+      "summary": "Kann sets out his bullish view of electricity and picks Ember's review because it measures output, not capacity."
+    },
+    {
+      "at": "00:02:21",
+      "title": "Solar's record year",
+      "summary": "Solar added 636 TWh, up 30%, and no source has gone from 100 to 2,000 TWh faster."
+    },
+    {
+      "at": "00:08:36",
+      "title": "Clean growth passes demand growth",
+      "summary": "Solar and wind together covered nearly all new demand, and fossil generation fell slightly."
+    },
+    {
+      "at": "00:10:41",
+      "title": "China and India fall for different reasons",
+      "summary": "China's flat fossil output looks structural; India's 2025 fall came mostly from mild weather."
+    },
+    {
+      "at": "00:13:46",
+      "title": "China's coal fleet changes role",
+      "summary": "New plants open while capacity factors fall, minimum loads drop and curtailment stays high."
+    },
+    {
+      "at": "00:19:14",
+      "title": "Nuclear in China",
+      "summary": "China leads nuclear construction, but even there nuclear grows far more slowly than wind and solar."
+    },
+    {
+      "at": "00:22:40",
+      "title": "Why India is not China 15 years later",
+      "summary": "Lower electricity intensity and earlier access to cheap renewables point to a much lower coal peak."
+    },
+    {
+      "at": "00:26:51",
+      "title": "Batteries and the midday peak",
+      "summary": "Ember compares daily battery capacity added with daily solar output added, by country."
+    },
+    {
+      "at": "00:33:26",
+      "title": "Why storage growth will be uneven",
+      "summary": "Revenue models switch markets on in steps, and ERCOT shows a boom followed by thin spreads."
+    },
+    {
+      "at": "00:36:39",
+      "title": "Gas and the US exception",
+      "summary": "Global gas generation barely grew in 2025; cheap domestic supply makes the US different."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Global solar generation rose by 636 TWh in 2025, a 30% increase and the highest growth rate in eight years, according to Ember.",
+      "kind": "number",
+      "speaker": "Nic Fulghum",
+      "at": "00:02:21",
+      "quote": "increased by 636 terawatt-hours",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar generation has grown by an average of 27% a year over the last ten years, so 2025's 30% fits a fairly steady exponential path of about 25 to 30% a year.",
+      "kind": "number",
+      "speaker": "Nic Fulghum",
+      "at": "00:05:25",
+      "quote": "we've now had over the last 10 years, the average was 27%",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "No electricity source has grown from 100 TWh to 2,000 TWh of annual global output as quickly as solar, which took roughly 10 to 12 years; wind took slightly longer, and nuclear grew on a similar path in the 1970s and 1980s before it leveled off.",
+      "kind": "fact",
+      "speaker": "Nic Fulghum",
+      "at": "00:06:29",
+      "quote": "no source has ever made that jump as quickly as solar has",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar covered three quarters of the rise in global electricity demand in 2025, and wind, with just over 200 TWh, covered almost all of the rest.",
+      "kind": "number",
+      "speaker": "Nic Fulghum",
+      "at": "00:08:36",
+      "quote": "exactly three quarters of the increase in electricity demand",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Global fossil generation fell slightly in 2025, for only the fifth time this century and the first time since 2020, led by lower coal generation in both China and India.",
+      "kind": "fact",
+      "speaker": "Nic Fulghum",
+      "at": "00:09:37",
+      "quote": "for only the fifth time in the century and for the first time since 2020",
+      "concepts": [
+        "Thermal Coal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Whether fossil generation rises or falls in a year is a race between two quantities: the increase in electricity demand and the increase in clean generation. In 2025 the clean increase was just a little larger.",
+      "kind": "mechanism",
+      "speaker": "Nic Fulghum",
+      "at": "00:09:37",
+      "quote": "it's basically always a game of how big is the increase in electricity demand and how high is the increase in clean electricity",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "India's drop in fossil generation in 2025 was mainly a weather effect: cooler temperatures cut cooling demand in a year of record renewable additions, so it is not yet a structural trend.",
+      "kind": "mechanism",
+      "speaker": "Nic Fulghum",
+      "at": "00:11:42",
+      "quote": "electricity demand growth was significantly lower than in previous years. And the reason for that was mainly just the weather",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "China's current wave of coal plant construction traces back to power shortfalls in 2020 and especially 2021, which prompted a policy reaction that China can turn into finished plants within three or four years.",
+      "kind": "mechanism",
+      "speaker": "Nic Fulghum",
+      "at": "00:13:46",
+      "quote": "there were shortfalls in electricity generation, particularly in 2021",
+      "concepts": [
+        "Capacity Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chinese coal capacity is still growing, but the fleet's capacity factor has fallen consistently over the last few years as solar and wind meet more of the load, so capacity headlines mislead about coal burn.",
+      "kind": "fact",
+      "speaker": "Nic Fulghum",
+      "at": "00:14:49",
+      "quote": "the capacity factor for coal has been falling consistently over the last few years",
+      "concepts": [
+        "Capacity Factor",
+        "Thermal Coal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "China is actively lowering the minimum level at which coal plants can run, by policy and by technical retrofit, so that they can throttle down at midday and make room for solar.",
+      "kind": "mechanism",
+      "speaker": "Nic Fulghum",
+      "at": "00:14:49",
+      "quote": "China is actively reducing the lowest level that coal plants can run at",
+      "concepts": [
+        "Minimum Stable Generation",
+        "Renewable Curtailment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ember thinks curtailment of wind and solar in China is likely significantly higher than the official figures, because generation is growing less than installed capacity would suggest.",
+      "kind": "opinion",
+      "speaker": "Nic Fulghum",
+      "at": "00:18:05",
+      "quote": "curtailment likely is significantly higher than what is being reported",
+      "concepts": [
+        "Renewable Curtailment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "India's electricity demand today is about where China's was 15 years ago, but India needs less than half as much electricity as China per unit of GDP because its economy leans more on services.",
+      "kind": "fact",
+      "speaker": "Nic Fulghum",
+      "at": "00:23:43",
+      "quote": "to achieve the same level of GDP growth as China does. Like less than half",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "India's wind and solar generation per person is already five times what China's was 15 years ago, at the comparable stage of electricity demand.",
+      "kind": "number",
+      "speaker": "Nic Fulghum",
+      "at": "00:24:46",
+      "quote": "already five times higher than China's was 15 years ago",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Ember compares the battery energy capacity added in a year with the average daily output of the solar added that year. For 2025, about 250 GWh of batteries against a bit less than 2 TWh a day of new solar means about 14% of new solar output could be shifted, assuming one full cycle a day.",
+      "kind": "mechanism",
+      "speaker": "Nic Fulghum",
+      "at": "00:29:00",
+      "quote": "14% of all the solar generation, the additional solar generation we had globally can be shifted to different parts of the day",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Energy Arbitrage",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fulghum first says batteries installed worldwide in 2025 came to around 200 GWh, 46% more than the year before, and a minute later uses 250 GWh. The 14% shifting figure only works with 250 GWh, so the first number looks like a rounding or a slip.",
+      "kind": "number",
+      "speaker": "Nic Fulghum",
+      "at": "00:27:52",
+      "quote": "the installations in 2025 were around 200 gigawatt-hours of energy capacity from batteries",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Batteries able to move about 50% of the daily output of new solar are enough to remove its midday peak, because the morning and afternoon hours still have room for solar delivered directly.",
+      "kind": "mechanism",
+      "speaker": "Nic Fulghum",
+      "at": "00:30:08",
+      "quote": "So 50% is enough to take all of the peak away",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Duck Curve",
+        "Renewable Curtailment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Australia, solar generation is no longer growing in the middle of the day but in the shoulder hours and evening, and most of California's solar growth also now lands in shoulder hours, because batteries absorb the midday output.",
+      "kind": "fact",
+      "speaker": "Nic Fulghum",
+      "at": "00:31:10",
+      "quote": "in Australia, solar generation isn't growing in the middle of the day",
+      "concepts": [
+        "Duck Curve",
+        "Hybrid Power Plant",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By the share of 2025's new solar output that new batteries could shift, the US stood at 20%, China at 18% and the EU at 9%, against well over 50% in Chile and Australia, in Ember's data as read out by Kann.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:32:17",
+      "quote": "The US down at 20%, China down at 18%, the EU down at 9%",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kann infers from Ember's data that batteries should grow roughly two to three times as fast as solar in markets such as the US and China, to reach the point where new storage can absorb the new midday peak.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:32:17",
+      "quote": "batteries should be growing at roughly two to three times the rate that solar should",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery deployment by country comes in steps rather than a smooth line, because even with cheap technology a market needs a workable revenue model or an off-taker before private capital builds.",
+      "kind": "mechanism",
+      "speaker": "Nic Fulghum",
+      "at": "00:33:26",
+      "quote": "there might just not be the right revenue models",
+      "concepts": [
+        "Revenue Stacking",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's battery boom and a couple of years of milder conditions have left low spreads, so many merchant batteries earn less than expected and the next wave will be harder to finance.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:35:34",
+      "quote": "a lot of merchant batteries in ERCOT that are not performing to expectations",
+      "concepts": [
+        "Battery Cannibalization",
+        "Merchant Storage",
+        "Energy Arbitrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Global gas-fired generation grew only 30 to 40 TWh in 2025, about one eighteenth of solar's increase, and neither China nor India is growing gas generation.",
+      "kind": "number",
+      "speaker": "Nic Fulghum",
+      "at": "00:37:49",
+      "quote": "between 30 and 40 terawatt-hours. Again, solar was 636",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US differs from Europe, Japan and Korea on gas because its supply is domestic and cheap, in part almost a byproduct of oil production, while importers depend on world LNG prices.",
+      "kind": "mechanism",
+      "speaker": "Nic Fulghum",
+      "at": "00:38:52",
+      "quote": "gas in some respects in the US is almost a byproduct",
+      "concepts": [
+        "Associated Natural Gas",
+        "Liquefied Natural Gas",
+        "Coal-Gas Switching"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Increase in global solar generation",
+      "value": "636",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:02:21"
+    },
+    {
+      "metric": "Growth rate of global solar generation",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:02:21"
+    },
+    {
+      "metric": "Total global solar generation",
+      "value": "about 2,700",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:06:29"
+    },
+    {
+      "metric": "Net increase in global electricity generation",
+      "value": "about 849",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Shayle Kann",
+      "at": "00:08:36"
+    },
+    {
+      "metric": "Increase in global wind generation",
+      "value": "just over 200",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:08:36"
+    },
+    {
+      "metric": "Solar share of global electricity",
+      "value": "8 to 9",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:07:32"
+    },
+    {
+      "metric": "Growth in annual battery installations over 2024",
+      "value": "46",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:27:52"
+    },
+    {
+      "metric": "Battery energy capacity installed in the year (first figure given)",
+      "value": "around 200",
+      "unit": "GWh",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:27:52"
+    },
+    {
+      "metric": "Battery energy capacity installed in the year (figure used in the shifting calculation)",
+      "value": "250",
+      "unit": "GWh",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:29:00"
+    },
+    {
+      "metric": "Share of new solar output that new batteries could shift, world",
+      "value": "14",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:29:00"
+    },
+    {
+      "metric": "Share of new solar output that new batteries could shift, US",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:32:17"
+    },
+    {
+      "metric": "Share of new solar output that new batteries could shift, China",
+      "value": "18",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Shayle Kann",
+      "at": "00:32:17"
+    },
+    {
+      "metric": "Share of new solar output that new batteries could shift, EU",
+      "value": "9",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "European Union",
+      "speaker": "Shayle Kann",
+      "at": "00:32:17"
+    },
+    {
+      "metric": "Increase in global gas-fired generation",
+      "value": "30 to 40",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nic Fulghum",
+      "at": "00:37:49"
+    },
+    {
+      "metric": "Electricity share of final energy demand",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Batteries added against solar added",
+      "explanation": "Divide the battery energy capacity installed in a year by the average daily output of the solar installed that year. Around 50% is enough to absorb the new midday peak; a low share matters only where solar penetration is already high enough to cause curtailment.",
+      "speaker": "Nic Fulghum",
+      "at": "00:30:08"
+    },
+    {
+      "name": "Generation shows what capacity hides",
+      "explanation": "Capacity is a leading indicator for the next 6 to 12 months; generation shows how the system actually works. China can add coal plants and burn less coal, and can add solar faster than solar output grows.",
+      "speaker": "Nic Fulghum",
+      "at": "00:02:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Solar's relative growth rate will probably step down in 2026 from 2025's 30%, even if the absolute increase sets another record. Fulghum calls this a gut feeling and says he has had it in earlier years too.",
+      "speaker": "Nic Fulghum",
+      "at": "00:05:25",
+      "quote": "maybe 2026 is the year where that uh relative growth rate will step down a little bit",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "India will reach the point where new demand is met entirely by clean power, so that fossil generation need not grow, as soon as 2030 and possibly closer to 2035.",
+      "speaker": "Nic Fulghum",
+      "at": "00:26:51",
+      "quote": "it might not be exactly 2030, might be closer to 2035",
+      "deadline": "2035-12-31"
+    },
+    {
+      "text": "India's coal generation will peak at a level three to maybe four times lower than China's peak.",
+      "speaker": "Nic Fulghum",
+      "at": "00:25:49",
+      "quote": "three to maybe even four times lower than where China's peak was",
+      "deadline": null
+    },
+    {
+      "text": "Annual battery installations worldwide will step up again after 2025's 46% jump, with several more years of growth to come.",
+      "speaker": "Nic Fulghum",
+      "at": "00:27:52",
+      "quote": "we do expect another step up next year as well",
+      "deadline": null
+    },
+    {
+      "text": "US natural gas generation will rise over the coming years as new gas plants are built for data centers and load growth.",
+      "speaker": "Shayle Kann",
+      "at": "00:37:49",
+      "quote": "the curve is going to bend back upward again for natural gas",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "China's new coal plants",
+      "position": "New coal capacity does not mean rising coal generation; capacity factors are falling and fossil output has been flat.",
+      "against": "Headlines saying China is still betting on coal",
+      "speaker": "Nic Fulghum",
+      "at": "00:13:46"
+    },
+    {
+      "topic": "India as the next China",
+      "position": "India is on a completely different path, with lower electricity intensity and early access to cheap solar and wind, so its coal peak will be far lower.",
+      "against": "The assumption that India five or ten years from now can be read from China's past",
+      "speaker": "Nic Fulghum",
+      "at": "00:25:49"
+    },
+    {
+      "topic": "Solar maturity",
+      "position": "Solar is still on the exponential part of its adoption curve after about 17 years, with no sign of leveling off.",
+      "against": "The long-held expectation that solar growth would flatten into an S curve",
+      "speaker": "Shayle Kann",
+      "at": "00:04:24"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Capacity Factor",
+    "Thermal Coal",
+    "Minimum Stable Generation",
+    "Renewable Curtailment",
+    "Battery Energy Storage System",
+    "Energy Arbitrage",
+    "Storage Duration",
+    "Duck Curve",
+    "Hybrid Power Plant",
+    "Merchant Storage",
+    "Revenue Stacking",
+    "Battery Cannibalization",
+    "Liquefied Natural Gas",
+    "Associated Natural Gas",
+    "Coal-Gas Switching"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Ember",
+      "kind": "organization"
+    },
+    {
+      "name": "Nic Fulghum",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Global Electricity Review 2026",
+      "author": "Ember",
+      "at": "00:01:10"
+    }
+  ],
+  "open_questions": [
+    "How much of China's wind and solar output is really curtailed, given that Fulghum expects the true level to be well above the reported one?",
+    "When will solar's growth rate turn down, and at what share of global electricity?",
+    "Can batteries in ERCOT and similar markets still be financed after a boom has compressed the spreads they live on?",
+    "Will China's new nuclear fleet have to run flexibly as solar and wind grow, or is there enough coal left to displace first?",
+    "Will India's fossil generation rise again in a year with normal temperatures?"
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "episode_id": "catalyst-2025-07-24-repurposing-ev-batteries-for-grid-storage",
+  "one_liner": "Redwood Materials' CTO Colin Campbell says used EV packs now pay as grid storage before recycling, because plugging in whole packs is so cheap that one or two years of second life is enough.",
+  "summary": "Shayle Kann asks Colin Campbell, chief technology officer of the battery recycler Redwood Materials, why the company now sends old EV packs to the grid before it recycles them. Campbell says the packs arrive in better shape than people expect, typically with about 20% less capacity and 20% more impedance. After a brief mechanical and electrical check, about 95% of packs that pass are usable for grid storage. Redwood does not open them. It wheels them to a field and plugs them in, and the work sits in the power electronics and software that make many different packs act as one asset. Because installation and swapping are cheap, a pack needs only one or two years and low hundreds of cycles to pay, and the metals are still recovered afterward, so Campbell calls storage a detour and not a rival to recycling. He admits that he was long skeptical that used packs could compete with purpose-built systems and says the case has made sense only in the last year. Supply follows the car market with a lag of about ten years: about 5 GWh a year of rated capacity now leaves US roads, against about 50 GWh of new grid batteries deployed last year. He sees the best fit in durations of four hours, eight hours or longer, where slow discharge hides weak cells and cheap energy capacity matters most. Used LFP packs also work, he says, though their economics differ. Campbell gives no installed cost, price or field performance data, so the central claim rests on his word.",
+  "why_it_matters": "If the claim holds, second-life packs are a domestic storage supply with a volume that can be forecast from car sales a decade earlier, aimed at longer durations than new lithium-ion usually serves. Redwood says it collects more than 80% of end-of-life EV packs in the US, so the advantage may belong to the company that controls the packs. The evidence comes from the seller, and no cost figure is offered.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Colin Campbell",
+      "role": "Chief technology officer",
+      "org": "Redwood Materials"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:22",
+      "title": "Recycle or repurpose",
+      "summary": "Kann sets out the choice between recovering materials and reusing packs as stationary storage."
+    },
+    {
+      "at": "00:04:10",
+      "title": "Condition of returned packs",
+      "summary": "EV packs come back with roughly 20% lower capacity and 20% higher impedance, mostly NMC chemistry built about ten years ago."
+    },
+    {
+      "at": "00:06:45",
+      "title": "The decision and its economics",
+      "summary": "A short inspection sorts packs, and low integration cost means little remaining life is needed."
+    },
+    {
+      "at": "00:13:10",
+      "title": "How the packs are deployed",
+      "summary": "Whole packs are wheeled out and plugged in; the difficulty is in electronics, software and collecting packs."
+    },
+    {
+      "at": "00:17:13",
+      "title": "How large the supply is",
+      "summary": "Returns are set by car sales a decade earlier, now about 5 GWh a year in the US."
+    },
+    {
+      "at": "00:23:07",
+      "title": "Why long duration fits",
+      "summary": "Slow discharge tolerates weak cells, and cheap energy capacity allows eight hours or more."
+    }
+  ],
+  "claims": [
+    {
+      "text": "EV packs typically reach Redwood with about 20% less capacity and about 20% higher impedance than new, and in good physical condition.",
+      "kind": "number",
+      "speaker": "Colin Campbell",
+      "at": "00:04:10",
+      "quote": "something like 20% increase in impedance, 20% decrease in capacity is is typical for what we see",
+      "concepts": [
+        "Second-Life Battery",
+        "Cycle Aging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Of the EV packs that pass Redwood's brief mechanical and electrical checks, about 95% are usable for grid-scale storage.",
+      "kind": "number",
+      "speaker": "Colin Campbell",
+      "at": "00:07:45",
+      "quote": "95% of the time the pack is going to be usable for grids scale energy storage",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Second-life storage and recycling are additive: Redwood says it sends packs to grid service first when that is economic, which it puts at 95% of the time, and then recovers the metals.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "00:10:52",
+      "quote": "So it's it's additive. We think of it as a detour",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A repurposed EV pack needs only one or two years on the grid, or low hundreds of cycles, to make economic sense in Redwood's design, because integration and swap costs are very low.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "00:10:52",
+      "quote": "it's really one or two years, hundreds of cycles, low hundreds of cycles",
+      "concepts": [
+        "Second-Life Battery",
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Campbell was himself skeptical that second-life packs could compete with purpose-built storage, and says it began to make sense only in the last year as more packs came back and Redwood found a cheap way to integrate them.",
+      "kind": "opinion",
+      "speaker": "Colin Campbell",
+      "at": "00:13:10",
+      "quote": "how can this possibly compete with a purpose-built product",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood deploys packs as they came out of the car: about five minutes of electrical inspection, no opening of the pack or removal of modules, then a plug-in connection at an outdoor site.",
+      "kind": "fact",
+      "speaker": "Colin Campbell",
+      "at": "00:14:21",
+      "quote": "We are really using them as they were installed in the car",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The hard part of second-life storage is not the battery but the electronics and software that communicate with many kinds of pack and dispatch each one as part of a single asset, plus a low-cost site design.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "00:14:21",
+      "quote": "to integrate an incredibly wide variety of packs",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood says it collects more than 80% of end-of-life EV packs in the US, which gives it a feedstock advantage that is hard to copy.",
+      "kind": "number",
+      "speaker": "Colin Campbell",
+      "at": "00:15:43",
+      "quote": "we are already collecting north of 80% of the end of life EV packs across the nation",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 5 GWh a year of EV batteries, measured at original rating, was coming off US roads in 2025, about a tenth of the roughly 50 GWh of grid storage deployed in the US the year before.",
+      "kind": "number",
+      "speaker": "Colin Campbell",
+      "at": "00:17:13",
+      "quote": "already coming off the road today is a is a tenth of what's being deployed",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Future second-life supply can be forecast because the packs already exist: today's returns were built about ten years ago, while about 150 GWh a year of new EV batteries is now going into service.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "00:17:13",
+      "quote": "we can predict how much energy is going to be available for this and at what time",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Second-life packs suit longer durations, from about 4 to 8 hours and perhaps 20, because slow discharge makes a weak cell or an impedance imbalance matter much less.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "00:23:07",
+      "quote": "when you're discharging them more slowly, you can tolerate more than you could at the high C rates",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage",
+        "Second-Life Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New lithium-ion projects of very long duration are rare because cost rises with duration, so cheaper used energy capacity could make 8 to 12 hour systems affordable; Campbell agreed with this framing by Kann.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "00:25:40",
+      "quote": "it's because the cost of that energy is lower",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Used LFP packs have lower metal value and a different cycle life than the NMC packs returning today, but Campbell says it still makes economic sense to deploy them on the grid.",
+      "kind": "opinion",
+      "speaker": "Colin Campbell",
+      "at": "00:21:58",
+      "quote": "the economics are different for LFP, but they still solve",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Typical capacity loss of EV packs when received",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "00:04:10"
+    },
+    {
+      "metric": "Share of packs passing inspection that are usable for grid storage",
+      "value": "95",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "00:07:45"
+    },
+    {
+      "metric": "Second life needed to make economic sense",
+      "value": "1 to 2",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "00:10:52"
+    },
+    {
+      "metric": "EV battery capacity coming off the road each year, at original rating",
+      "value": "on the order of 5",
+      "unit": "GWh/year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "00:17:13"
+    },
+    {
+      "metric": "New EV battery capacity going into service each year",
+      "value": "on the order of 150",
+      "unit": "GWh/year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "00:17:13"
+    },
+    {
+      "metric": "Grid battery storage deployed in the previous year",
+      "value": "on the order of 50",
+      "unit": "GWh",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "00:17:13"
+    },
+    {
+      "metric": "Redwood's own estimate of its share of US end-of-life EV packs collected",
+      "value": "more than 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "00:15:43"
+    },
+    {
+      "metric": "Rough delivered price of a new LFP storage project, a guess by the host",
+      "value": "a couple hundred",
+      "unit": "$/kWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:12:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage as a detour before recycling",
+      "explanation": "Reuse and recycling are two steps, not two options: a pack earns from grid service for a while, and its metals are still recovered afterward.",
+      "speaker": "Colin Campbell",
+      "at": "00:10:52"
+    },
+    {
+      "name": "Slow discharge forgives weak cells",
+      "explanation": "The weakest cell in a series string limits power when discharge is fast. At low current that limit matters little, so tired batteries belong in high-energy, low-power uses.",
+      "speaker": "Colin Campbell",
+      "at": "00:24:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Redwood expects to refurbish and deploy low single-digit gigawatt-hours of second-life storage in 2025 and 2026.",
+      "speaker": "Colin Campbell",
+      "at": "00:26:52",
+      "quote": "low singledigit gigawatt hours this year, next year",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Best use of an end-of-life EV battery",
+      "position": "Most packs should serve the grid first and be recycled afterward.",
+      "against": "The view, historically dominant according to Kann, that recycling for materials is the right answer",
+      "speaker": "Colin Campbell",
+      "at": "00:10:52"
+    }
+  ],
+  "concepts": [
+    "Second-Life Battery",
+    "Battery Energy Storage System",
+    "Cycle Aging",
+    "Storage Duration",
+    "Long-Duration Energy Storage",
+    "Lithium Iron Phosphate Battery"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Redwood Materials",
+      "kind": "company"
+    },
+    {
+      "name": "Colin Campbell",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What is the installed cost per kWh of a Redwood second-life system compared with a new LFP system?",
+    "How do used packs behave in the field after one or two years of grid cycling, and how often must they be swapped?",
+    "What warranty and fire safety terms do buyers and insurers accept for packs of mixed age and chemistry?",
+    "Does the case survive if new LFP prices keep falling or tariffs on them are removed?"
+  ]
+}

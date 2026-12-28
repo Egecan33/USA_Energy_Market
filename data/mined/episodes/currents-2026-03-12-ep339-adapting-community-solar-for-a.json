@@ -1,0 +1,518 @@
+{
+  "episode_id": "currents-2026-03-12-ep339-adapting-community-solar-for-a",
+  "one_liner": "Developer Aaron Halimi argues that where subscription community solar will not open, utility-run procurement is a workable substitute, and that California distributed projects need credit against resource adequacy to scale.",
+  "summary": "Todd Alexander of Norton Rose Fulbright talks with Aaron Halimi, founder and CEO of the distributed solar developer Renewable Properties. Halimi would still prefer community solar with third-party subscriptions everywhere, but says the industry has failed to open new states that way in the last couple of years. His alternative is procurement run by the utility: developers bid their lowest price, and the utility, which already has the customers, passes on the discount. California does this for disadvantaged communities, and Duke's sleeved green tariff in the Carolinas is a similar case of a utility staying in the middle. He concedes that pricing community solar at the full retail rate is over, and puts its value somewhere between that and remote utility-scale power. In California his new trade group wants the Energy Commission to treat front-of-the-meter distributed projects as load modifiers, which would cut a utility's resource adequacy requirement. It also wants lawmakers to revisit how the utility commission carried out AB 2316. Data centers help small projects because they can be online faster than a 500 MW plant. After the 2025 tax law, he says, the rules are at least known and deal volume is up, but capital favors established sponsors that safe-harbored their projects, and smaller developers are selling. His utility PPA bids are about 20% higher than 12 to 18 months earlier, which he puts down to tariffs, labor and safe-harbor costs. The scarce input, in his view, is people. He is most bullish on small batteries, and expects standalone storage to beat solar plus storage around 2029 or 2030, when the solar credit is gone.",
+  "why_it_matters": "It is a developer's account of how a 1 to 20 MW project gets sold when no subscription program exists: a utility procurement, a price below retail, and in California a credit against the resource adequacy requirement. It also describes a split market in early 2026, where sponsors with safe-harbored pipelines get capital and others sell. Halimi's company sells projects into this market and belongs to the trade group behind the California proposal, so the price and valuation statements are one seller's view, without data.",
+  "signal": 3,
+  "pillars": [
+    "project-finance-development",
+    "generation",
+    "storage-flexibility",
+    "federal-policy-tax",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Aaron Halimi",
+      "role": "Founder and CEO",
+      "org": "Renewable Properties"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:07",
+      "title": "Subscription community solar has stopped spreading",
+      "summary": "Strong programs exist in a few states, but the industry has not opened new markets with that model in recent years."
+    },
+    {
+      "at": "00:02:18",
+      "title": "Utility-led procurement as the alternative",
+      "summary": "Developers bid into a utility solicitation and the utility passes discounts to its own customers."
+    },
+    {
+      "at": "00:03:22",
+      "title": "What distributed solar is worth",
+      "summary": "Halimi drops the full retail rate as a benchmark and seeks load modifier status in California."
+    },
+    {
+      "at": "00:05:40",
+      "title": "Keeping the utility in the deal",
+      "summary": "Duke's sleeved arrangement shows a regulated utility helping customers buy renewable energy."
+    },
+    {
+      "at": "00:07:45",
+      "title": "Data centers and speed to market",
+      "summary": "Small projects can come online faster than large ones, and that speed has value to large loads."
+    },
+    {
+      "at": "00:09:51",
+      "title": "Certainty after the 2025 tax law",
+      "summary": "Known rules and rising demand have brought investors back, mainly to established sponsors."
+    },
+    {
+      "at": "00:13:08",
+      "title": "Selling half at notice to proceed",
+      "summary": "Renewable Properties holds about half of its output and sells the rest before construction."
+    },
+    {
+      "at": "00:14:09",
+      "title": "PPA prices and the labor constraint",
+      "summary": "Bids are about 20% higher than 12 to 18 months earlier, and people are the limiting input."
+    },
+    {
+      "at": "00:16:12",
+      "title": "Good and bad states",
+      "summary": "New York leads; Maine and Rhode Island show the risk of retroactive change."
+    },
+    {
+      "at": "00:19:29",
+      "title": "Small-scale storage",
+      "summary": "Standalone batteries become more attractive than solar plus storage as the solar credit ends."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The US community solar industry has failed over the last couple of years to open additional state markets under the third-party subscription model, even though established programs run in states such as New York, Illinois, Maryland and Minnesota.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:01:07",
+      "quote": "we as an industry have failed to open up additional markets across the country with that construct",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a utility-led community solar procurement, developers bid the lowest price they can into a utility solicitation, and the utility uses its existing customer relationships to offer subscribers a discount. California does this for low-to-moderate-income customers in its disadvantaged communities program.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:02:18",
+      "quote": "we would bid the lowest price we possibly could to that solicitation. That utility would then have existing customer relationships",
+      "concepts": [
+        "Community Solar",
+        "Utility-Led Community Solar Procurement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Halimi says community solar can no longer expect to be paid the current retail rate. He puts its value above remote utility-scale solar because of locational and capacity benefits, and in between the two on price.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:03:22",
+      "quote": "I think the days of saying community solar should be at the current retail rate are over",
+      "concepts": [
+        "Community Solar",
+        "Value of Distributed Energy Resources"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If California grants front-of-the-meter distributed generation load modifier status, a utility could use those projects to reduce its resource adequacy requirement. That would give the projects capacity value without winning scarce full capacity deliverability status from CAISO.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:04:27",
+      "quote": "those utilities that have DG resources can use those DG resources as an offset to their RA requirement",
+      "concepts": [
+        "Load Modifier",
+        "Resource Adequacy",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Halimi says the California Public Utilities Commission implemented AB 2316, the state's community solar law, in a way that did the opposite of what the legislature intended. His trade group wants lawmakers to revisit it.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:04:27",
+      "quote": "what you intended with AB 2316 is not what the CPUC did",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities are more inclined to support distributed generation when they stay part of the transaction, because they want to keep the relationship with their customer.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:05:40",
+      "quote": "the utility wants to maintain that relationship with their customer",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the regulated Carolinas, Duke runs a sleeved green tariff: a large customer wants renewable energy, and Duke sits between that customer and the developer in the PPA. In ERCOT or PJM a generator can contract with the customer directly.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:06:44",
+      "quote": "Duke will effectively help facilitate that between that customer and the developer and kind of sit in between that PPA",
+      "concepts": [
+        "Green Tariff",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Halimi defines front-of-the-meter distributed generation as projects of roughly 1 to 20 MW interconnected at 46 kV and below, and says its advantage for data center demand is that it can come online much faster than a 500 MW utility-scale project.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:07:45",
+      "quote": "we could come online much quicker than a large 500 megawatt utility scale project",
+      "concepts": [
+        "Speed to Power",
+        "Distributed Energy Resource",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Halimi says renewable developers had more certainty in early 2026 than a year before, because the One Big Beautiful Bill settled the tax rules even where developers dislike them, and his firm is seeing a large rise in deal volume. Tariffs remain unsettled.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:10:53",
+      "quote": "We may not like the rules of the road, but we know what they are",
+      "concepts": [
+        "Tax Equity",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The mid-size community solar market has split in two. Well-capitalized developers with safe-harbored pipelines keep their access to capital, while smaller developers that did not safe harbor struggle to attract it and are selling projects.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:11:55",
+      "quote": "you have kind of a tale of two developers right now",
+      "concepts": [
+        "Safe-Harbored Pipeline",
+        "Tax Equity",
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Halimi reports that prices have held for the projects his firm sells at notice to proceed, but may not be holding for smaller developers that have not safe-harbored their pipelines.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:13:08",
+      "quote": "we're seeing valuations maybe not hold for the smaller developers where they haven't safe harbored their future",
+      "concepts": [
+        "Notice to Proceed",
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renewable Properties started as an owner and operator only. It now sells about half of its projects at notice to proceed and finances and keeps the other half on its own balance sheet.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:13:08",
+      "quote": "about half of our throughput we finance and hold on our balance sheet long term and the other half we sell into the market at NTP",
+      "concepts": [
+        "Notice to Proceed"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "For the same distributed solar project, Halimi's PPA bid to a utility in March 2026 is about 20% higher than 12 to 18 months earlier. He says his margin is unchanged and the rise passes through tariffs, labor shortages and safe-harbor costs.",
+      "kind": "number",
+      "speaker": "Aaron Halimi",
+      "at": "00:15:11",
+      "quote": "for the same project I was bidding to a utility maybe 12 to 18 months ago at PPA price is about 20% higher",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Halimi sees skilled people as the limiting input for distributed solar and storage in 2026, not equipment, capital or know-how, and field labor is tighter than development or finance staff.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:16:12",
+      "quote": "the constraining variable is people. That's the constraining variable. It's not equipment, it's not capital, it's not know-how",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York's value of distributed energy resources tariff is, in Halimi's view, the gold standard for distributed generation programs, and the state is now extending it to distributed storage.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:16:12",
+      "quote": "New York is kind of the gold standard as it relates to DG deployment",
+      "concepts": [
+        "Value of Distributed Energy Resources",
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Maine changed its community solar program retroactively, and a group of developers is fighting the change in court. Rhode Island has introduced legislation for a retroactive change of its own.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:17:18",
+      "quote": "they had effectively retroactive change to a program that currently a group of developers is is fighting in court",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar plus storage loses its edge over standalone storage around 2029 to 2030, because the battery can still earn a tax credit then and the solar cannot.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:19:29",
+      "quote": "you can get the tax credit on the storage, but you won't be able to on the solar",
+      "concepts": [
+        "Standalone Storage",
+        "Investment Tax Credit",
+        "Wind and Solar Credit Termination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Renewable Properties avoided foreign entity rules for most of its pipeline by starting construction in 2025, so it does not expect the rules to matter much for it until 2030. Projects it safe harbored in 2026 are subject to them.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:20:30",
+      "quote": "we don't have to start thinking about FEOC in a real meaningful way until 2030",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Beginning of Construction",
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Renewable Properties projects completed",
+      "value": "58",
+      "unit": "projects",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Renewable Properties capacity completed",
+      "value": "a little over 300",
+      "unit": "MW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Increase in the PPA price bid for the same project over 12 to 18 months",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:15:11"
+    },
+    {
+      "metric": "Size range Halimi uses for front-of-the-meter distributed generation",
+      "value": "1 to 20",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:07:45"
+    },
+    {
+      "metric": "Upper interconnection voltage for that range",
+      "value": "46",
+      "unit": "kV",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:07:45"
+    },
+    {
+      "metric": "Share of the firm's projects sold at notice to proceed",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:13:08"
+    },
+    {
+      "metric": "Size range of the distributed battery opportunity",
+      "value": "5 to 20",
+      "unit": "MW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:20:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Keep the utility in the transaction",
+      "explanation": "A distributed energy program is easier to open when the utility keeps the customer relationship and stands between buyer and developer, because the model then does not threaten what the utility most wants to protect.",
+      "speaker": "Aaron Halimi",
+      "at": "00:05:40"
+    },
+    {
+      "name": "Known rules beat good rules",
+      "explanation": "For a capital-intensive developer, settled rules it dislikes can be better for raising money than better rules that might still change, because investors return once the terms are fixed.",
+      "speaker": "Aaron Halimi",
+      "at": "00:10:53"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data center demand will keep pushing buyers toward smaller, faster projects, for example 25 MW instead of 100 MW, over the next two to four years.",
+      "speaker": "Aaron Halimi",
+      "at": "00:08:50",
+      "quote": "that trend will continue over the next two to four years",
+      "deadline": "2030-03"
+    },
+    {
+      "text": "By 2029 to 2030, solar plus storage will be less attractive to develop than standalone storage.",
+      "speaker": "Aaron Halimi",
+      "at": "00:19:29",
+      "quote": "come 2029, 2030, it won't be as interesting as just doing standalone storage",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "A battery supply chain that meets the foreign entity rules will be available by 2029 to 2030.",
+      "speaker": "Aaron Halimi",
+      "at": "00:20:30",
+      "quote": "the supply chain will be there as it relates for batteries, you know, come 2029, 2030",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How California carried out its community solar law",
+      "position": "The commission did the opposite of what the legislature intended, so the program needs a second look.",
+      "against": "The California Public Utilities Commission's implementation of AB 2316",
+      "speaker": "Aaron Halimi",
+      "at": "00:04:27"
+    },
+    {
+      "topic": "Compensation for community solar",
+      "position": "Holding out for the full retail rate is no longer realistic; the right price lies between retail and utility-scale.",
+      "against": "The industry's earlier position that community solar should earn the retail rate",
+      "speaker": "Aaron Halimi",
+      "at": "00:03:22"
+    }
+  ],
+  "concepts": [
+    "Community Solar",
+    "Utility-Led Community Solar Procurement",
+    "Value of Distributed Energy Resources",
+    "Load Modifier",
+    "Resource Adequacy",
+    "Distributed Energy Resource",
+    "Green Tariff",
+    "Power Purchase Agreement",
+    "Speed to Power",
+    "Data Center",
+    "Tax Equity",
+    "Investment Tax Credit",
+    "Safe-Harbored Pipeline",
+    "Notice to Proceed",
+    "Standalone Storage",
+    "Wind and Solar Credit Termination",
+    "Prohibited Foreign Entity",
+    "Beginning of Construction"
+  ],
+  "new_concepts": [
+    {
+      "name": "Community Solar",
+      "definition": "A distribution-connected solar project whose output is shared by subscribers who receive bill credits, without panels on their own premises.",
+      "aliases": [
+        "shared solar"
+      ]
+    },
+    {
+      "name": "Utility-Led Community Solar Procurement",
+      "definition": "A community solar model in which the utility buys project output through a competitive solicitation and offers the discount to its own customers, instead of a developer or third party signing up subscribers.",
+      "aliases": [
+        "utility-led procurement",
+        "utility-run community solar"
+      ]
+    },
+    {
+      "name": "Load Modifier",
+      "definition": "California treatment that counts a resource as a reduction in a utility's forecast load, which lowers its resource adequacy requirement instead of supplying capacity to meet it.",
+      "aliases": [
+        "load modifier status",
+        "load-modifying treatment"
+      ]
+    },
+    {
+      "name": "Value of Distributed Energy Resources",
+      "definition": "New York's method of paying distributed generation for exports by adding components for energy, capacity, environmental value and local grid value.",
+      "aliases": [
+        "VDER",
+        "value stack"
+      ]
+    },
+    {
+      "name": "Green Tariff",
+      "definition": "A utility rate or program through which customers, usually large ones, buy renewable energy that the utility contracts for and passes through, often called a sleeved PPA in regulated states.",
+      "aliases": [
+        "sleeved PPA",
+        "utility green tariff"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Aaron Halimi",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Alexander",
+      "kind": "person"
+    },
+    {
+      "name": "Renewable Properties",
+      "kind": "company"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "California Energy Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California AB 2316",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Will the California Energy Commission grant load modifier status to front-of-the-meter distributed generation, and how much resource adequacy value would it bring?",
+    "At what price do utility-led community solar solicitations clear compared with subscription programs?",
+    "Will the courts let Maine's retroactive change to its community solar program stand?",
+    "How much of the 20% rise in PPA bids comes from tariffs, how much from labor and how much from safe-harbor costs?"
+  ]
+}

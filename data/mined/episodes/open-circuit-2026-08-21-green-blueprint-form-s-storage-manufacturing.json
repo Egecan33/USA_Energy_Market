@@ -1,0 +1,535 @@
+{
+  "episode_id": "open-circuit-2026-08-21-green-blueprint-form-s-storage-manufacturing",
+  "one_liner": "Form Energy's CEO says the biggest challenge of its 100-hour iron-air battery was scaling up electrode manufacturing, and that he should have brought a manufacturing mindset into the design work much earlier.",
+  "summary": "Open Circuit reruns a Green Blueprint interview in which Lara Pierpoint talks with Mateo Jaramillo, co-founder and CEO of Form Energy, which sells iron-air batteries. Jaramillo, who worked on lithium-ion at Tesla for more than seven years, says storage can only compete with gas if it lasts much longer and therefore costs much less. Before choosing a chemistry, co-founder Marco Ferrara built capacity expansion models with sub-hourly data and many years of weather. They pointed to a battery at $20/kWh for the whole system and about 100 hours of discharge. Iron-air was picked on cost: its raw materials are under $1/kWh by his account, against roughly $30 for unprocessed lithium-ion minerals. He describes three uses: riding through multi-day weather events, covering tight stretches of many days, and helping large loads connect and win local approval. Form decided on a factory in 2022 and put it on an old steel mill site in Weirton, West Virginia. It stayed in the US because no iron-air supply chain existed, the chemistry was still changing, and learning loops had to be short. West Virginia offered $290 million of financing tied to 750 jobs, and the Department of Energy added a $150 million grant. The worst trouble was the electrode line, which he likens to about 25 Goldilocks problems in a row, while the cell and system design also had to be redone. The second design cut seal length by more than 75% and connections by two-thirds without changing the electrochemistry. His main regret is not bringing manufacturing into design earlier. Lately, AI models that propose experiments have cut some electrochemistry work from months to days, he says. All of this is the company's own account, and no achieved system cost or efficiency figure is given.",
+  "why_it_matters": "It is a first-hand account of what stands between a working battery cell and a factory product, useful for judging any new storage technology that claims it can replace gas peakers. The $20/kWh figure is a target the company says it is headed towards, not a reported result, and the interview was aired by a show that notes the company is on the IPO watch list, so cost and field performance still need outside evidence.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Mateo Jaramillo",
+      "role": "CEO and co-founder",
+      "org": "Form Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Why the episode is rerun now",
+      "summary": "Stephen Lacey introduces the interview and notes Form's new $750 million funding round and first commercial deployments."
+    },
+    {
+      "at": "00:05:15",
+      "title": "A battery meant to compete with gas",
+      "summary": "Jaramillo explains why very long duration at very low cost is needed, and brands the product an e-peaker."
+    },
+    {
+      "at": "00:06:20",
+      "title": "A consolidating storage field",
+      "summary": "Few new chemistries are being funded, because lithium-ion keeps getting cheaper and sets the bar."
+    },
+    {
+      "at": "00:08:25",
+      "title": "Why iron-air",
+      "summary": "The choice came down to raw material cost and the long duration that low cost allows."
+    },
+    {
+      "at": "00:10:31",
+      "title": "Modeling before chemistry",
+      "summary": "Marco Ferrara's capacity expansion tools gave the cost and duration target, and the opening for talks with utilities."
+    },
+    {
+      "at": "00:13:38",
+      "title": "How utilities would use it",
+      "summary": "Multi-day weather events, long tight periods and faster connection of large loads are the recurring use cases."
+    },
+    {
+      "at": "00:15:43",
+      "title": "Choosing a US factory in Weirton",
+      "summary": "Form scaled from lab to pilot to a West Virginia plant, ruling out overseas manufacturing and passing over California."
+    },
+    {
+      "at": "00:24:12",
+      "title": "Electrodes, redesign and process control",
+      "summary": "Three different manufacturing environments run side by side, with electrodes the hardest, while the system design was also redone."
+    },
+    {
+      "at": "00:34:46",
+      "title": "What he would do differently, and the funding stack",
+      "summary": "Manufacturing should have been part of design earlier; state money, a federal grant and equity paid for the plant."
+    },
+    {
+      "at": "00:39:37",
+      "title": "AI in electrochemistry",
+      "summary": "Models that propose experiments help close the gap between physics models and test results."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Form Energy closed a $750 million Series G round in 2026, bringing its total investment to $2 billion, according to Open Circuit host Stephen Lacey, who also says it is on the IPO watch list.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:00",
+      "quote": "Form just closed a $750 million Series G funding round",
+      "concepts": [
+        "Multi-Day Storage",
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid storage cannot compete with gas, the large incumbent on the US grid, without a much longer duration, and long duration in turn is only possible at a much lower cost than lithium-ion offers.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:05:15",
+      "quote": "absent that cost point and therefore duration, um you you really can't compete with uh with gas",
+      "concepts": [
+        "Multi-Day Storage",
+        "Storage Duration",
+        "Peaking Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy's target since its founding has been $20/kWh all in at the system level, a price it chose because it sits far enough below lithium-ion to stay differentiated as lithium-ion gets cheaper.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:07:23",
+      "quote": "we always were targeting something that would be $20 a kilowatt-hour all in at the system level",
+      "concepts": [
+        "Iron-Air Battery",
+        "Multi-Day Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Few new battery chemistry companies are being started, because lithium-ion is expected to become very cheap and a new entrant that cannot beat it on its own terms has no reason to exist, says Form Energy's CEO.",
+      "kind": "opinion",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:07:23",
+      "quote": "unless you can point to, you know, beating lithium ion at its own game, then there's really no point",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Iron-air starts from raw materials costing under $1/kWh, against roughly $30/kWh for unprocessed lithium-ion minerals, by the Form Energy CEO's estimate; the difficulty is keeping that advantage through processing.",
+      "kind": "number",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:09:25",
+      "quote": "you're starting with a raw cost of materials that's less than a dollar per kilowatt-hour",
+      "concepts": [
+        "Iron-Air Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy built capacity expansion models before choosing a chemistry. Using sub-hourly data and many years of weather, instead of an average week, gave very different answers about which storage durations are worth building.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:11:33",
+      "quote": "you get very different answers about what kinds of storage are then therefore entitled to bring a lot of value on the grid",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Co-Optimization",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy's own modeling found that a battery at $20/kWh with about 100 hours of duration would bring large value to the grid and lower the cost of the whole resource portfolio, including the battery itself.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:12:37",
+      "quote": "you get the 100 hours, and you have a very entitled place to bring a ton of value to the grid",
+      "concepts": [
+        "Multi-Day Storage",
+        "Capacity Expansion Model",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Beyond riding through multi-day weather events, a 100-hour battery can run like a gas peaker in tight periods, for example discharging 10 hours a day for 10 days in a row.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:13:38",
+      "quote": "You discharge only for 10 hours a day, 10 days in a row",
+      "concepts": [
+        "Multi-Day Storage",
+        "Peaking Power Plant",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy's CEO pitches multi-day storage as a way to bring data centers and other large loads online faster and win community approval, since it adds reliability without local emissions; he says this use case has no neat graph to prove it.",
+      "kind": "opinion",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:14:40",
+      "quote": "this doesn't have a neat tidy graph that I can point to",
+      "concepts": [
+        "Large Load",
+        "Data Center",
+        "Speed to Power",
+        "Multi-Day Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Form Energy chose US manufacturing for three practical reasons: no iron-air supply chain existed to contract with, the chemistry and the manufacturing were one problem still being solved, and owning the site shortened learning cycles.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:18:54",
+      "quote": "there is no existing manufacturing supply chain for an ironair battery",
+      "concepts": [
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Form Energy picked Weirton, West Virginia, over California for quick construction, state and local officials who were all aligned, rail and river access at an old steel mill, and an industrial labor pool; California's housing shortage counted against it.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:22:07",
+      "quote": "it has a really huge housing problem too, which is a labor problem on the other side of things",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Electrode production was the hardest part of scaling iron-air: roughly 25 process steps in a row each had to be just right at the same time as rate and yield, and Form made more than 100,000 meter-scale electrodes on the way to process control.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:25:22",
+      "quote": "it's a sort of a compounding Goldilocks problem 25 times in a row, more or less",
+      "concepts": [
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Form Energy's first system design ran 119 hours on discharge, but it needed so many mitigations that the company knew it would not reach its cost target and redesigned the cell and system while still fixing electrode production.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:28:06",
+      "quote": "prove 119 hours on discharge and hit the our round trip efficiencies",
+      "concepts": [
+        "Iron-Air Battery",
+        "Storage Duration",
+        "Round-Trip Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy's second system design cut the length of seals by more than 75% and the number of connections in an enclosure by two-thirds, while keeping the electrode materials and processes the same.",
+      "kind": "number",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:30:09",
+      "quote": "we reduced the amount of seal path, you know, from the first design to the second design by more than 75%",
+      "concepts": [
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Form Energy's CEO says his main lesson is to test designs against real factory equipment, vendors and tooling lead times from the beginning, instead of adding engineering and then manufacturing to an R&D company one after the other.",
+      "kind": "opinion",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:35:56",
+      "quote": "It is never too early to to really rigorously probe and test and and push back on design from a manufacturing standpoint",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "West Virginia provided $290 million of financing for Form Energy's Weirton factory in exchange for 750 jobs by the end of 2028, and the company says that support is why it built there instead of renting a cheaper, lower-risk building.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:35:56",
+      "quote": "provided 290 million dollars of financing in exchange for 750 jobs by the end of 2028",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Form Energy won a $150 million Department of Energy grant from the infrastructure law for manufacturing equipment, and says none of its grants were affected by the new administration's review of every grant.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:38:32",
+      "quote": "none of our grants were affected",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Form Energy uses AI models to propose experiments that narrow the gap between its physics-based electrode models and test results, and says some electrochemistry work now takes a few days instead of a few months.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:41:49",
+      "quote": "we sort of are able to do things on electrochemistry in a few days that previously would have taken us a few months",
+      "concepts": [
+        "Iron-Air Battery"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Form Energy Series G funding round",
+      "value": "750 million",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Total investment in Form Energy after the Series G",
+      "value": "2 billion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Form Energy's target system cost, all in",
+      "value": "20",
+      "unit": "$/kWh",
+      "as_of": null,
+      "region": null,
+      "speaker": "Mateo Jaramillo",
+      "at": "00:07:23"
+    },
+    {
+      "metric": "Raw material cost of an iron-air battery, company estimate",
+      "value": "less than 1",
+      "unit": "$/kWh",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Mateo Jaramillo",
+      "at": "00:09:25"
+    },
+    {
+      "metric": "Cost of unprocessed lithium-ion minerals, rough estimate",
+      "value": "about 30",
+      "unit": "$/kWh",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Mateo Jaramillo",
+      "at": "00:09:25"
+    },
+    {
+      "metric": "Weirton factory floor area",
+      "value": "1 million, about half of it operating",
+      "unit": "square feet",
+      "as_of": "2026",
+      "region": "West Virginia",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:16:43"
+    },
+    {
+      "metric": "Time to build the Weirton factory",
+      "value": "9",
+      "unit": "months",
+      "as_of": null,
+      "region": "West Virginia",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:31:10"
+    },
+    {
+      "metric": "Weight of one battery in a shipping container",
+      "value": "80,000",
+      "unit": "pounds",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Mateo Jaramillo",
+      "at": "00:17:50"
+    },
+    {
+      "metric": "Electrodes made while gaining process control",
+      "value": "more than 100,000",
+      "unit": "electrodes",
+      "as_of": "2026",
+      "region": "West Virginia",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:26:25"
+    },
+    {
+      "metric": "Discharge duration shown by the first system design",
+      "value": "119",
+      "unit": "hours",
+      "as_of": null,
+      "region": null,
+      "speaker": "Mateo Jaramillo",
+      "at": "00:28:06"
+    },
+    {
+      "metric": "Reduction in total connections, first to second design",
+      "value": "two-thirds",
+      "unit": null,
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Mateo Jaramillo",
+      "at": "00:30:09"
+    },
+    {
+      "metric": "West Virginia financing for the factory",
+      "value": "290 million",
+      "unit": "$",
+      "as_of": null,
+      "region": "West Virginia",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:35:56"
+    },
+    {
+      "metric": "Jobs promised in exchange for the state financing",
+      "value": "750",
+      "unit": "jobs",
+      "as_of": "2028",
+      "region": "West Virginia",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:35:56"
+    },
+    {
+      "metric": "Department of Energy manufacturing grant to Form Energy",
+      "value": "150 million",
+      "unit": "$",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:35:56"
+    },
+    {
+      "metric": "Domestic content of Form Energy batteries, company figure",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:38:32"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Model the gap first, then pick the technology",
+      "explanation": "Work out with detailed system modeling what cost and duration the grid would pay for, then choose the chemistry that can reach that point. Form used the result as a treasure map and as the opening for talks with utilities before it had hardware.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:11:33"
+    },
+    {
+      "name": "Keep your distance from the falling incumbent",
+      "explanation": "When the leading technology keeps getting cheaper, a challenger needs a cost target far enough below it that the incumbent's progress does not erase the advantage.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:07:23"
+    },
+    {
+      "name": "Electrochemistry and manufacturing are one problem",
+      "explanation": "A new battery chemistry is not understood until it is made at relevant scale, throughput, yield and cost, so in his view it makes little sense to develop it in one place and produce it overseas.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:19:57"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Form Energy's iron-air system will get to the $20/kWh all-in cost it has targeted since its founding; the CEO says only that the company is headed towards it and gives no date.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:08:25",
+      "quote": "we feel is still very much the entitlement there that we're that we're headed towards",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Where to manufacture a new battery",
+      "position": "A company still inventing its electrochemistry should own its production on site in the US, because developing here and making it overseas does not make sense.",
+      "against": "The approach Pierpoint sees at other battery companies, which partner with manufacturing capacity in China",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:18:54"
+    },
+    {
+      "topic": "How to model storage value",
+      "position": "Storage should be valued with sub-hourly data over many years of weather, because simplified periods give very different answers.",
+      "against": "Industry capacity expansion practice of solving for an average week in a year",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:11:33"
+    }
+  ],
+  "concepts": [
+    "Iron-Air Battery",
+    "Multi-Day Storage",
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Peaking Power Plant",
+    "Battery Energy Storage System",
+    "Capacity Expansion Model",
+    "Co-Optimization",
+    "Round-Trip Efficiency",
+    "Large Load",
+    "Data Center",
+    "Speed to Power",
+    "Resource Adequacy",
+    "Winter Storm Uri"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Mateo Jaramillo",
+      "kind": "person"
+    },
+    {
+      "name": "Marco Ferrara",
+      "kind": "person"
+    },
+    {
+      "name": "Lara Pierpoint",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Latitude Media",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "The Green Blueprint",
+      "author": "Latitude Media with Trellis Climate",
+      "at": "00:46:00"
+    }
+  ],
+  "open_questions": [
+    "What does a Form Energy system cost per kWh today, and how far is that from the $20 target?",
+    "What round-trip efficiency do the batteries reach in the field? The CEO says the first design hit its efficiency goal but gives no number.",
+    "How do utilities and grid operators value 100 hours of storage against a gas peaker or stacked lithium-ion?",
+    "Will the redesigned system hold its yield when the second half of the factory starts operating?",
+    "Can Form reach 750 jobs in Weirton by the end of 2028, the condition of the state financing?"
+  ]
+}

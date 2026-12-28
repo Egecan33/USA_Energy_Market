@@ -1,0 +1,633 @@
+{
+  "episode_id": "open-circuit-2025-05-23-a-high-stakes-energy-showdown-in",
+  "one_liner": "In May 2025 Doug Lewin argues that three Texas Senate bills on backup, permitting and gas pairing for wind and solar would raise costs without adding reliability, against a market already building storage on price signals.",
+  "summary": "Doug Lewin, who writes the Texas Energy and Power Newsletter, joins the Open Circuit hosts in the last weeks of the 2025 Texas session. He starts with what works. Texas has an energy-only wholesale market and retail choice, has added about 40 GW in four years, and has twice the renewable generation of California. He says nearly the whole business community now backs new supply out of pragmatism. Jigar Shah adds that midday solar has become so cheap that new projects are paired with batteries, which supply the capacity while solar supplies the fuel. Demand is growing by more than 5% a year, before most data centers arrive. The conversation then turns to Winter Storm Uri in 2021. Supporters of the bills blame renewables; Lewin says every resource failed in part and the largest share of lost output came from the gas system. Since then, power plants have been weatherized but gas supply still falls in freezes. He describes three bills that had passed the Senate. SB 715 would make wind and solar buy backup, retroactively. SB 388 would tie each megawatt of wind or solar to a megawatt of gas or similar. SB 819 would give the utility commission approval power over renewable projects. His core objection is that reserves are bought for the whole system based on risk, not plant by plant. He cites Aurora modeling that slowing renewables and retiring some would add $5 billion in costs and cause summer load shedding. All four speakers oppose the bills, and no supporter is heard. Lewin declines to predict the outcome.",
+  "why_it_matters": "It lays out the reasoning against resource-specific firming rules, an idea Texas had already taken up in 2023: reliability risk belongs to the system, and rules for single technologies raise cost without targeting the failure that happened. Read it as one side of the case. Lewin is an energy consultant, Shah a clean energy investor and Hamilton a former policy director of the storage trade group; the episode was recorded before the session ended on June 2, 2025; and the cost figures come from modeling of a general scenario, not of a specific bill.",
+  "signal": 3,
+  "pillars": [
+    "regional-markets",
+    "regulation-institutions",
+    "reliability-resilience",
+    "demand-load-growth",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Doug Lewin",
+      "role": "President of Stoic Energy Consulting, author of the Texas Energy and Power Newsletter, host of the Energy Capital podcast",
+      "org": "Stoic Energy Consulting"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:47",
+      "title": "Why Texas matters",
+      "summary": "Lewin points to scale, the energy-only market and a business community that has moved from indifference to support."
+    },
+    {
+      "at": "00:09:50",
+      "title": "Solar, batteries and midday prices",
+      "summary": "Shah explains why solar now comes with batteries and how that could support much higher peak load."
+    },
+    {
+      "at": "00:13:13",
+      "title": "Distributed batteries and retail competition",
+      "summary": "Retail choice brings home batteries and virtual power plants through competing suppliers."
+    },
+    {
+      "at": "00:18:28",
+      "title": "Who supports the boom",
+      "summary": "Lewin says most voters and many rural Republicans like the expansion, but the supporters are quieter than the critics."
+    },
+    {
+      "at": "00:23:04",
+      "title": "Load growth and flexible load",
+      "summary": "Consumption is already growing by over 5% a year, and Texas is writing rules for flexible large loads."
+    },
+    {
+      "at": "00:27:48",
+      "title": "Winter Storm Uri and its diagnosis",
+      "summary": "Lewin says every resource failed in part, gas most of all, and that the gas supply system is still vulnerable."
+    },
+    {
+      "at": "00:33:49",
+      "title": "Disinformation and politics",
+      "summary": "Shah sees a funded campaign; Lewin blames algorithms and ideological money while keeping room for common ground."
+    },
+    {
+      "at": "00:41:42",
+      "title": "The three bills",
+      "summary": "SB 715, SB 819 and SB 388 would impose backup, permitting and gas-pairing rules on wind and solar."
+    },
+    {
+      "at": "00:51:52",
+      "title": "What the modeling says",
+      "summary": "Aurora and IdeaSmiths studies point to higher costs and load shedding if renewable growth is choked off."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Texas has twice the renewable generation of California, the next largest state, while California still led in storage and distributed generation as of May 2025.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:05:47",
+      "quote": "twice the renewable generation of the next largest state, California",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large Texas employers, manufacturers and oil companies that once opposed or ignored renewables now support adding them, because they see new supply as the way to keep electricity costs down while the economy grows.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:07:48",
+      "quote": "otherwise all of our electric bills are going to go, you know, significantly higher without it",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar without storage is no longer worth building in Texas, in Shah's view, because the midday glut pushes prices negative, so projects now come with batteries to shift the output.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:10:58",
+      "quote": "solar is now not worth deploying as a naked resource",
+      "concepts": [
+        "Negative Pricing",
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah describes the new Texas resource mix as batteries providing the capacity and solar providing cheap fuel to charge them.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:10:58",
+      "quote": "the batteries are the ones who are actually providing capacity and the solar is providing cheap fuel to fill up those batteries",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT had about 11 GW of storage and 160 GW in the queue in May 2025, which Lewin gives as proof that energy-only price spikes already call for flexible supply without a firming mandate. Queue volume is not the same as built capacity.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:12:11",
+      "quote": "We have 11 GB of storage and we have 160 GB of storage in the queue",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retail choice, open to people in about 75% of Texas, brings home batteries to market through suppliers such as Base Power, Octopus Energy and Tesla, and presses NRG and Vistra to match them or be left behind.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:15:16",
+      "quote": "People in 75% of the state of Texas have choice",
+      "concepts": [
+        "Retail Choice",
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas electricity consumption grew at more than 5% a year over the four years to 2025. If that pace merely continued, without a further boost from data centers, it would be the fastest since the 1960s.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:23:04",
+      "quote": "If that were to continue, not even increase with with data centers and all that, just continue at that rate, that would be the highest since the 1960s",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers use something like 5% of electricity in Texas, against perhaps 20% to 25% in Virginia, which Lewin takes to mean Texas has room for more. He gives both shares from memory.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:24:45",
+      "quote": "Data centers are something like 5% of consumption in Texas",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Senate Bill 6 and House Bill 3970, as pending in May 2025, contained a faster route to the grid for large loads that are flexible, bring their own generation or can turn down at certain times.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:25:49",
+      "quote": "if you have a flexible load, you bring your own generation, you can turn down at certain times, then you can get onto the grid quicker",
+      "concepts": [
+        "Load Flexibility",
+        "Speed to Power",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During Winter Storm Uri every type of generation lost output, but the largest share of the loss came from the gas supply system and gas power plants, so blaming renewables for the outages is false as an empirical matter.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:30:18",
+      "quote": "the lion share of what was reduced was from the the gas supply system and gas power plants",
+      "concepts": [
+        "Firm Load Shed",
+        "Freeze-Off"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas weatherization rules after Uri cut outage rates at thermal power plants in later winter storms, but the gas supply system was not fixed: gas supply to the Permian still drops every time it freezes.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:31:48",
+      "quote": "What has not been fixed is the gas supply system which is still very vulnerable",
+      "concepts": [
+        "Freeze-Off"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 3 million Texas homes use electric resistance heat, which pushes winter storm demand far above what supply could meet during Uri.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:31:48",
+      "quote": "We have 3 million homes that use that kind of heat",
+      "concepts": [
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Senate Bill 715 would have required only wind and solar to carry backup and applied it to existing plants. The firming provision already in law was more technology neutral and applied only from 2027.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:41:42",
+      "quote": "makes it not technology neutral, just targets wind and solar and makes it retroactive",
+      "concepts": [
+        "Resource-Specific Firming Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas Senate Bill 388, as Lewin describes it, would require a megawatt of gas, or in theory nuclear or other supply, for each megawatt of wind or solar built, which would tie the state's growth to the availability of scarce gas turbines.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:44:37",
+      "quote": "for every 1 megawatt of wind or solar you build, you have to have a megawatt of gas with it",
+      "concepts": [
+        "Resource-Specific Firming Requirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Senate Bill 819 would give the utility commission approval power over renewable projects and set large setbacks. Lewin calls it one of the strongest permitting regimes in the country, if not the strongest.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:44:37",
+      "quote": "permitting authority to the PUC like up or down on renewable projects",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators buy reserves for the whole system based on risk, not on resource type. Making each plant buy its own cover would be like requiring every 1,200 MW nuclear unit to hold its own contingency reserve, which would be extremely expensive.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:46:38",
+      "quote": "we back up the system based on risk, not on resource type",
+      "concepts": [
+        "Contingency Reserve",
+        "Resource-Specific Firming Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT CEO Pablo Vegas told a Texas Senate committee in 2023 that an earlier firming bill would act as a tax on consumers and was unnecessary, by Lewin's account.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:46:38",
+      "quote": "it would be a tax on consumers that this would raise costs for everybody",
+      "concepts": [
+        "Resource-Specific Firming Requirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora Energy Research modeled a general case in which Texas chokes off renewable growth and some plants retire, not a specific bill. It found 2 to 3 GW of summer load shedding and $5 billion in added costs, or $225 per household.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:51:52",
+      "quote": "you could see two to three gigawatts of load shed in the summertime",
+      "concepts": [
+        "Firm Load Shed",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues that clean energy is the only physical way for Texas to go from 86 GW to 140 GW of peak load by 2030, so raising its cost means either higher prices or lost economic growth.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:50:36",
+      "quote": "The only physical way to do that is clean energy. There is no other way for them to do it",
+      "concepts": [
+        "Load Growth",
+        "Peak Demand"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Hamilton says 36 House Republicans, five of them Texans, signed a letter to repeal clean energy tax credits although their districts together have more than $100 billion in announced clean energy investment.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:35:50",
+      "quote": "those 36 districts represent over a hundred billion in announced clean energy investment",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Generation and storage capacity added in Texas over four years",
+      "value": "about 40",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:24:45"
+    },
+    {
+      "metric": "Battery storage in ERCOT",
+      "value": "11",
+      "unit": "GW",
+      "as_of": "2025-05",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:12:11"
+    },
+    {
+      "metric": "Battery storage in the ERCOT interconnection queue",
+      "value": "160",
+      "unit": "GW",
+      "as_of": "2025-05",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:12:11"
+    },
+    {
+      "metric": "Annual growth in Texas electricity consumption over the last four years",
+      "value": "over 5",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:23:04"
+    },
+    {
+      "metric": "Peak load in Texas, current",
+      "value": "86",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Jigar Shah",
+      "at": "00:10:58"
+    },
+    {
+      "metric": "Texas peak load expected for 2030, as cited by Shah",
+      "value": "140",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Jigar Shah",
+      "at": "00:10:58"
+    },
+    {
+      "metric": "Texas peak load in Aurora's projection for about five years ahead",
+      "value": "100 to 105",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:51:52"
+    },
+    {
+      "metric": "Added market cost in Aurora's choked-off renewables scenario",
+      "value": "5",
+      "unit": "billion $",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:51:52"
+    },
+    {
+      "metric": "Added yearly cost for a 100 MW industrial customer in Aurora's scenario",
+      "value": "6",
+      "unit": "million $",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:51:52"
+    },
+    {
+      "metric": "Largest generation shortfall in IdeaSmiths and similar studies, at higher load growth",
+      "value": "as high as 20 to 30",
+      "unit": "GW",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:51:52"
+    },
+    {
+      "metric": "Generation taken offline by Winter Storm Uri",
+      "value": "50",
+      "unit": "GW",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Stephen Lacey",
+      "at": "00:27:48"
+    },
+    {
+      "metric": "Texas homes with electric resistance heat",
+      "value": "3",
+      "unit": "million homes",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:31:48"
+    },
+    {
+      "metric": "Grid headroom if large loads flex for 1% of hours, from the Duke study as Lewin cites it",
+      "value": "15",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:25:49"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Back up the system, not the plant",
+      "explanation": "Reserves are cheapest when pooled against the largest risks on the whole grid. Test any firming rule by applying it evenly: if it would be absurd to make each nuclear unit carry its own reserve, it is hard to defend for wind and solar alone.",
+      "speaker": "Doug Lewin",
+      "at": "00:46:38"
+    },
+    {
+      "name": "Wrong diagnosis, wrong cure",
+      "explanation": "When a bill cites a past failure as its reason, check which part of the system actually failed. A rule aimed at a different part adds cost and leaves the original weakness in place.",
+      "speaker": "Doug Lewin",
+      "at": "00:31:48"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Electricity growth in Texas will probably reach 9% or 10% a year by the end of the decade.",
+      "speaker": "Doug Lewin",
+      "at": "00:25:49",
+      "quote": "I think we're probably going to get to 9 or 10% growth by by the end of the decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "Texas will add even more than 40 GW of power in the four years from 2025, provided policymakers do not disrupt it.",
+      "speaker": "Doug Lewin",
+      "at": "00:24:45",
+      "quote": "We're on pace again if policymakers don't mess it up to add even more than that in the next four years",
+      "deadline": "2029-05"
+    },
+    {
+      "text": "Peak load in the Texas grid will rise from 86 GW to about 140 GW by 2030.",
+      "speaker": "Jigar Shah",
+      "at": "00:10:58",
+      "quote": "the Texas grid is going from 86 gawatt of peak load to 140 gawatt, I think, of peak load by 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "Texas will overtake California in battery storage and distributed generation, the two measures where California still led in May 2025.",
+      "speaker": "Doug Lewin",
+      "at": "00:05:47",
+      "quote": "we'll talk about how those are rising in Texas. And I think that's going to change too",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What caused the Winter Storm Uri outages",
+      "position": "All resources lost output and the gas supply system and gas plants accounted for the largest share, so firming rules for wind and solar treat the wrong cause.",
+      "against": "Texas legislators backing SB 715, who still say renewables caused the outages",
+      "speaker": "Doug Lewin",
+      "at": "00:30:18"
+    },
+    {
+      "topic": "How fast Texas peak load will grow",
+      "position": "Aurora expects about 100 to 105 GW in five years and does not accept the 140 GW projection, though it still finds shortfalls if renewables are curbed.",
+      "against": "The 140 GW by 2030 projection that Jigar Shah cites",
+      "speaker": "Doug Lewin",
+      "at": "00:51:52"
+    },
+    {
+      "topic": "Whether opponents of renewables act in good faith",
+      "position": "Critics are part of a well-funded disinformation campaign and do not deserve the benefit of the doubt.",
+      "against": "The habit of giving opponents the benefit of the doubt; Lewin agrees some mislead on purpose but wants to keep dialogue open",
+      "speaker": "Jigar Shah",
+      "at": "00:33:49"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Negative Pricing",
+    "Co-Located Storage",
+    "Battery Energy Storage System",
+    "Energy-Only Market",
+    "Retail Choice",
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "Data Center",
+    "Load Flexibility",
+    "Speed to Power",
+    "Flexible Data Center",
+    "Firm Load Shed",
+    "Freeze-Off",
+    "Peak Demand",
+    "Contingency Reserve",
+    "Resource Adequacy",
+    "Resource-Specific Firming Requirement"
+  ],
+  "new_concepts": [
+    {
+      "name": "Resource-Specific Firming Requirement",
+      "definition": "A rule that makes individual generators, usually wind and solar, supply or buy their own backup capacity, instead of pooling reserves across the whole power system.",
+      "aliases": [
+        "firming requirement",
+        "firming mandate",
+        "generator firming obligation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Senate Bill 715",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 388",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 819",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Aurora Energy Research",
+      "kind": "company"
+    },
+    {
+      "name": "IdeaSmiths",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Vistra",
+      "kind": "company"
+    },
+    {
+      "name": "Texas Public Policy Foundation",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas Association of Business",
+      "kind": "organization"
+    },
+    {
+      "name": "Stoic Energy Consulting",
+      "kind": "company"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "FERC and NERC report on the February 2021 cold weather outages (Winter Storm Uri)",
+      "author": "FERC and NERC",
+      "at": "00:31:48"
+    },
+    {
+      "kind": "report",
+      "title": "UT Energy Institute report on Winter Storm Uri",
+      "author": "University of Texas Energy Institute",
+      "at": "00:31:48"
+    },
+    {
+      "kind": "report",
+      "title": "Aurora Energy Research modeling of slower renewable development in Texas",
+      "author": "Aurora Energy Research",
+      "at": "00:51:52"
+    },
+    {
+      "kind": "report",
+      "title": "IdeaSmiths studies on Texas generation shortfalls for the Texas Consumer Association",
+      "author": "Josh Rhodes and IdeaSmiths",
+      "at": "00:51:52"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University study on flexible large loads and grid headroom",
+      "author": "Tyler Norris",
+      "at": "00:25:49"
+    }
+  ],
+  "open_questions": [
+    "What happened to SB 715, SB 388 and SB 819 in the Texas House before the session ended on June 2, 2025?",
+    "How do supporters of the firming bills answer the point that reserves are bought for the system and not for each plant?",
+    "What would it take to weatherize the Texas gas supply system to the standard now applied to power plants?",
+    "How much of the 160 GW of storage in the queue will be built?"
+  ]
+}

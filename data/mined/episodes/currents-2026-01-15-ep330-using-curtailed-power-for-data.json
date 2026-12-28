@@ -1,0 +1,352 @@
+{
+  "episode_id": "currents-2026-01-15-ep330-using-curtailed-power-for-data",
+  "one_liner": "Soluna's chief executive pitches data centers built beside curtailed wind and solar plants as a faster route to power, and concedes that the model suits batch computing, not real-time services.",
+  "summary": "Todd Alexander of the law firm Norton Rose Fulbright interviews John Belizaire, chief executive of Soluna Holdings, about putting data centers next to renewable plants that cannot sell all their output. Belizaire says developers crowd into the best wind sites, curtailment appears a few years later, and some plants his company has studied lose upwards of 30 to 40% of their power. Soluna connects behind the meter at the plant's own substation, pays the owner the same price it would have received, and draws from the grid through the same substation when the wind drops. He says this gets power in 12 to 18 months, against three to five years by the usual route. The company began by hosting Bitcoin miners and is moving to AI customers. Alexander presses on the weak points. Data centers run around the clock, and a user will not wait while a site is switched off. Belizaire answers that real-time services are not ideal for these sites, but that AI training and other batch work can pause and resume, so the data center can also act for the grid like a battery. Asked whether better chips will solve the power problem, he says no: efficiency leads people to use more computing. The last part covers finance, including a debt facility from Generate Capital, more than 1 GW of projects operating or in progress, and ways to reassure a power plant about a young buyer, such as cash collateral, letters of credit and looking through to a stronger end customer. This is a company telling its own story. The figures are Soluna's, no operating results are given, and nobody asks how often its sites are actually curtailed or what the backup grid power costs.",
+  "why_it_matters": "The interview describes a concrete structure for turning congestion into load: shared interconnection, behind-the-meter supply, grid backup and an offtake contract backed by outside credit. It also marks the limit of the idea, since only computing that can be paused fits it. Anyone testing the business case would need curtailment data by site and the price of grid power in the hours without wind, which are not given.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "generation",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "John Belizaire",
+      "role": "Chief executive officer",
+      "org": "Soluna Holdings"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:04",
+      "title": "What renewable computing means",
+      "summary": "Soluna builds data centers beside curtailed renewable plants, first for Bitcoin miners and now for AI."
+    },
+    {
+      "at": "00:02:10",
+      "title": "How much power is stranded",
+      "summary": "Belizaire describes heavy curtailment in Texas and explains why wind farms end up next to each other."
+    },
+    {
+      "at": "00:05:27",
+      "title": "Filling the gaps",
+      "summary": "A shared substation gives access to the plant's curtailed power and to the grid when output is low."
+    },
+    {
+      "at": "00:09:01",
+      "title": "Demand from cloud and AI",
+      "summary": "Cloud growth, AI use and private company data point to more load; grids now ask data centers to bring generation."
+    },
+    {
+      "at": "00:14:36",
+      "title": "Flexibility as a grid product",
+      "summary": "The data center can ramp down like demand response; real-time services do not suit it, batch work does."
+    },
+    {
+      "at": "00:20:07",
+      "title": "Sustainability and efficiency",
+      "summary": "Belizaire worries that AI is driving fossil generation and expects efficient chips to raise total use."
+    },
+    {
+      "at": "00:28:01",
+      "title": "Funding and counterparty credit",
+      "summary": "Debt from Generate Capital recycles equity; credit support can make a new kind of buyer acceptable to power plants."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Soluna builds data centers beside renewable plants that are heavily curtailed and buys the energy they cannot sell; it started by hosting large listed Bitcoin miners and is converting the sites into AI campuses as well.",
+      "kind": "fact",
+      "speaker": "John Belizaire",
+      "at": "00:01:07",
+      "quote": "building data center projects that are co-located with those power plants and we consume that excess energy",
+      "concepts": ["Co-Location", "Renewable Curtailment", "Cryptocurrency Mining Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "Some renewable plants that Soluna has analyzed lose upwards of 30 to 40% of their output to curtailment, which often starts a few years after they open. Soluna sells a remedy, so the figure describes its target sites, not the average plant.",
+      "kind": "number",
+      "speaker": "John Belizaire",
+      "at": "00:02:10",
+      "quote": "you can see upwards of 30 to 40% of their power being curtailed",
+      "concepts": ["Renewable Curtailment"],
+      "confidence": "low"
+    },
+    {
+      "text": "Renewable plants cluster because every developer looks for the same best wind or solar sites, so neighbors end up with the same curtailment problem. Belizaire compares it to McDonald's and Burger King opening next to each other.",
+      "kind": "mechanism",
+      "speaker": "John Belizaire",
+      "at": "00:03:19",
+      "quote": "You will tend to find lots of wind resources really right across the street from each other",
+      "concepts": ["Renewable Curtailment", "Transmission Congestion"],
+      "confidence": "high"
+    },
+    {
+      "text": "Curtailment follows when developers overbuild an area with a good resource and the transmission to carry the power away does not keep up.",
+      "kind": "mechanism",
+      "speaker": "Todd Alexander",
+      "at": "00:05:27",
+      "quote": "it winds up at some point get overbuilt, and then you don't have transmission and you have curtailment",
+      "concepts": ["Renewable Curtailment", "Transmission Congestion"],
+      "confidence": "high"
+    },
+    {
+      "text": "Soluna once estimated that about 250 TWh of energy is wasted worldwide each year through curtailment. Belizaire recalls the figure from memory and gives no method.",
+      "kind": "number",
+      "speaker": "John Belizaire",
+      "at": "00:04:24",
+      "quote": "we calculated something like 250 terawatt-hours of energy is wasted on a global basis every single year",
+      "concepts": ["Renewable Curtailment"],
+      "confidence": "low"
+    },
+    {
+      "text": "A data center tied into a renewable plant's own substation can run around the clock: it takes power the plant would have sent to the grid, at the same price to the owner, and draws from the grid through the same two-way substation at other times.",
+      "kind": "mechanism",
+      "speaker": "John Belizaire",
+      "at": "00:06:44",
+      "quote": "We pay them the same price, so they're economically indifferent",
+      "concepts": ["Co-Location", "Behind-the-Meter Generation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Connecting a data center behind the meter at an existing renewable plant can deliver power in 12 to 18 months instead of three to five years, according to Soluna, which sells this service.",
+      "kind": "number",
+      "speaker": "John Belizaire",
+      "at": "00:06:44",
+      "quote": "we can get power in you know 12 to 18 months versus three to five years",
+      "concepts": ["Speed to Power", "Co-Location", "Behind-the-Meter Generation"],
+      "confidence": "low"
+    },
+    {
+      "text": "Grids are telling data centers to bring their own generation, which is pushing developers toward gas turbines and nuclear plants.",
+      "kind": "fact",
+      "speaker": "John Belizaire",
+      "at": "00:12:19",
+      "quote": "So we want you to bring your own generation",
+      "concepts": ["Behind-the-Meter Gas Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A flexible data center can serve the grid somewhat like a battery: it absorbs power when there is too much and ramps down when the grid signals, which returns that output to other users.",
+      "kind": "mechanism",
+      "speaker": "John Belizaire",
+      "at": "00:15:45",
+      "quote": "when the grid does need it, it can signal us to return that power, release it to the grid",
+      "concepts": ["Flexible Data Center", "Demand Response", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers for real-time services such as video streaming are not a good fit for sites that may be switched off with the wind.",
+      "kind": "opinion",
+      "speaker": "John Belizaire",
+      "at": "00:17:59",
+      "quote": "it won't be ideal for these locations where I may need to take the data center offline",
+      "concepts": ["Flexible Data Center", "AI Inference Workload"],
+      "confidence": "high"
+    },
+    {
+      "text": "AI training and other batch computing can pause and resume, so these are the workloads that suit data centers tied to variable renewable power.",
+      "kind": "mechanism",
+      "speaker": "John Belizaire",
+      "at": "00:19:03",
+      "quote": "it actually can do that training, pause, let some power go back to the grid, wake back up again and continue the training",
+      "concepts": ["AI Training Workload", "Temporal Flexibility", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Better chips will not cut total power use, because cheaper computing leads people to use more of it, as happened with phones and LED lights.",
+      "kind": "opinion",
+      "speaker": "John Belizaire",
+      "at": "00:25:53",
+      "quote": "as soon as you have more power or in AI parlance, more tokens per watt, if you will, you're just gonna use more tokens",
+      "concepts": ["Jevons Paradox", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The rush to power large AI data centers is increasing the use of fossil fuels, including, from what Belizaire hears, restarted coal plants and new gas, while companies have paused their sustainability plans.",
+      "kind": "opinion",
+      "speaker": "John Belizaire",
+      "at": "00:21:14",
+      "quote": "all of the big announcements you're seeing these big data centers are actually driving the increase of fossil related fuels",
+      "concepts": ["Behind-the-Meter Gas Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Soluna uses project debt from Generate Capital to refinance existing data centers and release equity for the next ones; it counts over 1 GW of projects in operation, construction or development, and a longer pipeline of 2.8 GW.",
+      "kind": "fact",
+      "speaker": "John Belizaire",
+      "at": "00:28:01",
+      "quote": "refinance our current projects to unlock equity that can then be recycled or or reinvested into our next set of projects",
+      "concepts": ["Project Finance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A power plant can accept a young data center company as a buyer if the contract has cash collateral or letters of credit, or lets the plant look through to a strong end customer that backs the payments.",
+      "kind": "mechanism",
+      "speaker": "John Belizaire",
+      "at": "00:31:31",
+      "quote": "You might use cash-based credit enhancements and letters of credit",
+      "concepts": ["Letter of Credit", "Power Purchase Agreement", "Collateral Requirement"],
+      "confidence": "high"
+    },
+    {
+      "text": "Power plant developers should consider splitting their output between a data center and the grid or another buyer, instead of relying on one traditional offtaker.",
+      "kind": "opinion",
+      "speaker": "John Belizaire",
+      "at": "00:33:41",
+      "quote": "Maybe you sell some of your power to the data center and some to the grid or some to another off taker",
+      "concepts": ["Power Purchase Agreement", "Co-Location"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Curtailed share of output at heavily curtailed plants studied by Soluna",
+      "value": "upwards of 30 to 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "John Belizaire",
+      "at": "00:02:10"
+    },
+    {
+      "metric": "Energy wasted worldwide each year, Soluna estimate from memory",
+      "value": "about 250",
+      "unit": "TWh/year",
+      "as_of": null,
+      "region": "Global",
+      "speaker": "John Belizaire",
+      "at": "00:04:24"
+    },
+    {
+      "metric": "Time to power for a data center behind the meter at a renewable plant, company claim",
+      "value": "12 to 18",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "John Belizaire",
+      "at": "00:06:44"
+    },
+    {
+      "metric": "Time to power by the usual route, company claim",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "John Belizaire",
+      "at": "00:06:44"
+    },
+    {
+      "metric": "Growth of cloud computing",
+      "value": "mid-teens",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "John Belizaire",
+      "at": "00:09:01"
+    },
+    {
+      "metric": "Soluna projects in operation, construction or development",
+      "value": "over 1",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": null,
+      "speaker": "John Belizaire",
+      "at": "00:28:01"
+    },
+    {
+      "metric": "Soluna long-term pipeline",
+      "value": "2.8",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": null,
+      "speaker": "John Belizaire",
+      "at": "00:29:03"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The McDonald's and Burger King problem",
+      "explanation": "Rivals who all search for the best location end up side by side and spoil it for each other. In wind and solar, the best resource area fills with projects until the shared grid connection becomes the limit.",
+      "speaker": "John Belizaire",
+      "at": "00:03:19"
+    },
+    {
+      "name": "Move the load to the power",
+      "explanation": "The usual question is how to bring electricity to data centers near population centers. Reversing it, and moving computing that can tolerate distance and pauses to places with spare power, avoids some of the wait for the grid.",
+      "speaker": "John Belizaire",
+      "at": "00:11:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Total power use by AI will rise even as chips become more efficient, though growth may flatten at some point.",
+      "speaker": "John Belizaire",
+      "at": "00:26:54",
+      "quote": "the total consumption amount will definitely increase",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether chip efficiency will ease power demand",
+      "position": "Efficiency lowers the energy per task but raises total use, as with phones and lighting.",
+      "against": "Host Todd Alexander's suggestion that better chips could be a big part of the solution",
+      "speaker": "John Belizaire",
+      "at": "00:25:53"
+    },
+    {
+      "topic": "Whether there is a power shortage for computing",
+      "position": "Large amounts of power are already on the network and going to waste, so the problem is where data centers are built.",
+      "against": "The common industry view that there is no power available for new data centers",
+      "speaker": "John Belizaire",
+      "at": "00:04:24"
+    }
+  ],
+  "concepts": [
+    "Co-Location",
+    "Renewable Curtailment",
+    "Cryptocurrency Mining Load",
+    "Transmission Congestion",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Speed to Power",
+    "Data Center",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Demand Response",
+    "Temporal Flexibility",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Jevons Paradox",
+    "Load Growth",
+    "Project Finance",
+    "Letter of Credit",
+    "Collateral Requirement",
+    "Power Purchase Agreement"
+  ],
+  "new_concepts": [
+    {
+      "name": "Jevons Paradox",
+      "definition": "The pattern in which making a resource cheaper or more efficient to use raises total consumption of it, applied here to AI chips and electricity demand.",
+      "aliases": ["Jevons principle", "rebound effect"]
+    }
+  ],
+  "entities": [
+    { "name": "Soluna Holdings", "kind": "company" },
+    { "name": "Norton Rose Fulbright", "kind": "company" },
+    { "name": "Generate Capital", "kind": "company" },
+    { "name": "Spring Lane Capital", "kind": "company" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "John Belizaire", "kind": "person" },
+    { "name": "Todd Alexander", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "What share of the energy used at Soluna's operating sites is curtailed power, and how much is bought from the grid?",
+    "What does the grid power cost in the hours when the wind or solar plant is not producing?",
+    "How many hours a year can an AI customer accept being switched off, and what discount does it want in return?",
+    "Belizaire equates 250 TWh of wasted energy with about 80 million barrels of oil. At about 1,700 kWh per barrel, an outside conversion, it would be nearer 150 million. Which figure is wrong?"
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "episode_id": "volts-2023-09-11-grid-scale-batteries-do-not-currently",
+  "one_liner": "The founders of Tierra Climate say most ERCOT batteries they studied raised emissions in 2022 because markets pay for frequency service and not for carbon, and propose offsets at $50 to $100 per ton to change that.",
+  "summary": "David Roberts talks with Emma Konet and Jacob Mansfield, founders of the startup Tierra Climate, about why grid batteries can raise carbon emissions. Konet lists three sources of battery income: arbitrage, ancillary services and capacity payments. Arbitrage alone does not have to raise emissions, but round-trip losses of about 15%, location and the pull of ancillary services often lead to that result. In the company's study of 24 ERCOT batteries in 2022, based on REsurety's locational marginal emissions data, 19 raised emissions, five lowered them and only one did so meaningfully, a solar plus storage site. Capacity markets add a siting problem, because power must be deliverable, which keeps batteries away from congested renewable areas. In their modeling, a $50 carbon tax would fix the problem, but both think it unlikely in US politics. Their alternative is to let batteries sell verified reductions as carbon offsets through a registry such as Verra. Mansfield argues that this avoids the usual offset weakness, since the effect can be calculated after each day and not promised for a century. Their study suggests that a price of $50 to $100 per ton is needed, more than nature-based offsets and far less than direct air capture. Konet says $50 can turn a daily spread of $20 to $30 into $70 to $80 when a battery displaces a unit emitting one ton per MWh. Roberts notes that the problem should fade as renewables and transmission grow, and they agree that this is quite far away. The founders would earn money as intermediaries, so this is also a pitch.",
+  "why_it_matters": "It is a clear explanation of why storage is not automatically clean, and a reminder that dispatch follows revenue. For battery investors, it adds a possible carbon revenue stream and an early warning on ancillary service saturation in ERCOT. The central evidence is the startup's own study of 24 batteries in one market and one year, so it should not be read as a national measurement.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "environmental-markets",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Emma Konet",
+      "role": "Co-founder",
+      "org": "Tierra Climate"
+    },
+    {
+      "name": "Jacob Mansfield",
+      "role": "Co-founder",
+      "org": "Tierra Climate"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "How batteries make money",
+      "summary": "Arbitrage, ancillary services and capacity, with less transparency in vertically integrated areas."
+    },
+    {
+      "at": "p0015",
+      "title": "Ancillary markets are small",
+      "summary": "ERCOT buys 3 to 5 GW of these services against about 85 GW of load, so batteries will soon fill them."
+    },
+    {
+      "at": "p0019",
+      "title": "Why arbitrage can raise emissions",
+      "summary": "Losses, location and competing services separate profit from carbon reduction."
+    },
+    {
+      "at": "p0027",
+      "title": "Measuring with locational marginal emissions",
+      "summary": "The study matches charge and discharge to the carbon intensity of the marginal unit."
+    },
+    {
+      "at": "p0036",
+      "title": "Other markets and capacity rules",
+      "summary": "MISO and SPP look like the next opportunity; deliverability tests push batteries away from renewable areas."
+    },
+    {
+      "at": "p0049",
+      "title": "A carbon tax would solve it",
+      "summary": "Modeling with a $50 tax turns the effect around, but the politics are missing."
+    },
+    {
+      "at": "p0057",
+      "title": "Corporate buyers and the offset idea",
+      "summary": "Corporate demand built much of US renewables; batteries have no environmental attribute to sell."
+    },
+    {
+      "at": "p0074",
+      "title": "Are these offsets credible",
+      "summary": "Mansfield contrasts daily measured effects with long promises in forestry offsets."
+    },
+    {
+      "at": "p0079",
+      "title": "Price and behavior",
+      "summary": "$50 to $100 per ton is the range where dispatch changes enough to matter."
+    },
+    {
+      "at": "p0091",
+      "title": "Transmission, congestion and timing",
+      "summary": "Structural congestion will last; the first approved offset is hoped for in 2024."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Batteries in US restructured markets have three revenue streams: energy arbitrage, ancillary services that keep grid frequency at 60 Hz, and capacity payments, which exist in basically every restructured market except Texas.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0005",
+      "quote": "batteries typically have three ways in which they make money",
+      "concepts": [
+        "Energy Arbitrage",
+        "Ancillary Service",
+        "Capacity Market",
+        "Revenue Stacking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's ancillary service markets were only 3 to 5 GW in 2023 against about 85 GW of load, and the operating battery fleet was not far from that size, so this revenue stream was close to saturation.",
+      "kind": "number",
+      "speaker": "Emma Konet",
+      "at": "p0015",
+      "quote": "we are not far from having three to five gigawatts of batteries in the ERCOT market operational",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many batteries in 2023 struggled to earn enough to reach break-even, and ancillary services had been keeping them afloat, according to Konet, who worked at a battery company before.",
+      "kind": "opinion",
+      "speaker": "Emma Konet",
+      "at": "p0015",
+      "quote": "A lot of batteries actually struggle to make enough revenue to meet their break-even hurdle",
+      "concepts": [
+        "Merchant Storage",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery arbitrage does not always raise emissions: the effect depends strongly on location, but power markets do not reward batteries for siting where they would cut carbon.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0021",
+      "quote": "energy markets and power markets do not incentivize batteries to site in those places",
+      "concepts": [
+        "Energy Arbitrage",
+        "Locational Marginal Emissions"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lithium-ion batteries on the grid have an average round-trip efficiency of about 85%, and the energy lost in storage is the main reason why arbitrage can add emissions.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0021",
+      "quote": "the big reason is because of the round trip energy efficiency of batteries",
+      "concepts": [
+        "Round-Trip Efficiency",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ancillary service duty can raise battery emissions, because a battery may charge at uneconomic times to hold the required state of charge, or cycle quickly to follow a frequency signal that has nothing to do with carbon.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0027",
+      "quote": "a battery might charge uneconomically in the real-time market to satisfy a state of charge requirement",
+      "concepts": [
+        "State of Charge",
+        "Ancillary Service",
+        "Locational Marginal Emissions"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Tierra Climate's study of 24 batteries in ERCOT in 2022, 19 increased carbon emissions and five reduced them; only one, paired with solar, did so meaningfully.",
+      "kind": "number",
+      "speaker": "Emma Konet",
+      "at": "p0033",
+      "quote": "we found that over the course of the year, 19 of them actually increased carbon emissions",
+      "concepts": [
+        "Locational Marginal Emissions",
+        "Battery Energy Storage System",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tierra Climate modeled that paying batteries for carbon could make badly located units less emissive, turn some units from raising to cutting emissions and double the effect of units that already cut them.",
+      "kind": "opinion",
+      "speaker": "Emma Konet",
+      "at": "p0033",
+      "quote": "We could actually flip those batteries from being emissive to being abating",
+      "concepts": [
+        "Carbon Credit",
+        "Locational Marginal Emissions"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity markets affect where batteries are sited more than how they run: capacity must be deliverable to load, so a battery near bottlenecked renewables may lose the capacity payment or face very large transmission upgrade costs.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0039",
+      "quote": "when you have a capacity market that power has to be deliverable to load in order to get a capacity payment",
+      "concepts": [
+        "Capacity Deliverability",
+        "Capacity Market",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Tierra Climate's production cost modeling, adding a battery to a grid without a carbon price raised emissions, while the same grid with a $50 carbon tax saw them fall, because generators build the cost into their offers.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0049",
+      "quote": "if you add a battery to a grid without a carbon price, based on how all the mechanisms of power markets work, you would see emissions increase today",
+      "concepts": [
+        "Production Cost Model",
+        "Carbon Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over half of the renewables developed in the US have offtake agreements with large commercial and industrial customers, according to Mansfield, who used to arrange such deals; batteries lack a comparable environmental product to sell.",
+      "kind": "number",
+      "speaker": "Jacob Mansfield",
+      "at": "p0057",
+      "quote": "over half of all the renewables developed in the United States have offtake agreements in place with large commercial and industrial customers",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Voluntary Green Power Procurement",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mansfield, citing a Bloomberg report from 2023, says about three cents are invested in batteries for every dollar that goes to renewables, and partly blames the lack of a revenue stream for cutting emissions.",
+      "kind": "number",
+      "speaker": "Jacob Mansfield",
+      "at": "p0059",
+      "quote": "$0.03 for every dollar that goes towards renewables is being invested in batteries",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mansfield argues that battery offsets are more credible than forestry offsets, because the effect on the grid can be calculated at the end of each day from real operation and does not depend on promises about the next hundred years.",
+      "kind": "opinion",
+      "speaker": "Jacob Mansfield",
+      "at": "p0077",
+      "quote": "we can look back and calculate what was the empirical impact of a battery on the grid",
+      "concepts": [
+        "Carbon Credit",
+        "Voluntary Carbon Market",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tierra Climate's study suggests that a carbon price of $50 to $100 per ton is needed for batteries to change behavior meaningfully; $5 would barely move them, and there are diminishing returns because batteries cannot abate without limit.",
+      "kind": "number",
+      "speaker": "Jacob Mansfield",
+      "at": "p0079",
+      "quote": "based on our study, we found that it's between fifty dollars to one hundred dollars",
+      "concepts": [
+        "Carbon Credit",
+        "Carbon Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A full battery cycle costs about $25 in degradation, while the typical daily price spread on a US grid is $20 to $30, so many batteries prefer ancillary services to arbitrage.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0087",
+      "quote": "the kind of value that I think that the industry has landed on is about $25 to cycle the whole thing",
+      "concepts": [
+        "Cycle Aging",
+        "Energy Arbitrage",
+        "Top-Bottom Spread"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A $50 per ton carbon payment could raise a battery's arbitrage opportunity from $20 to $30 up to $70 to $80, if it displaces a unit that emits roughly one ton per MWh, which Konet uses as a simplifying assumption.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0089",
+      "quote": "all of a sudden your arbitrage opportunity goes from 20 - 30 to 70 - 80",
+      "concepts": [
+        "Energy Arbitrage",
+        "Carbon Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries that rely on one congested line can lose their revenue when transmission is built, as happened in West Texas, while wide voltage constraints between renewable regions and load centers last much longer.",
+      "kind": "mechanism",
+      "speaker": "Emma Konet",
+      "at": "p0094",
+      "quote": "They built like two transmission lines and the opportunity went away",
+      "concepts": [
+        "Transmission Congestion",
+        "Battery Cannibalization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In September 2022 Meta did a pilot transaction with the Texas battery developer Broad Reach that paid batteries to reduce emissions, measured with locational marginal emissions data; Mansfield does not know the exact terms.",
+      "kind": "fact",
+      "speaker": "Jacob Mansfield",
+      "at": "p0097",
+      "quote": "Meta did a pilot transaction with a battery developer in Texas called Broad Reach",
+      "concepts": [
+        "Locational Marginal Emissions",
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The problem should fade when the grid has enough renewables and transmission for batteries to cut emissions by simply following prices, but Konet thinks that point is quite far away.",
+      "kind": "opinion",
+      "speaker": "Emma Konet",
+      "at": "p0047",
+      "quote": "Yeah, I think it's quite far away",
+      "concepts": [
+        "Energy Arbitrage",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "ERCOT batteries studied that increased emissions",
+      "value": "19 of 24",
+      "unit": "batteries",
+      "as_of": "2022",
+      "region": "ERCOT",
+      "speaker": "Emma Konet",
+      "at": "p0033"
+    },
+    {
+      "metric": "ERCOT batteries studied that reduced emissions",
+      "value": "5 of 24",
+      "unit": "batteries",
+      "as_of": "2022",
+      "region": "ERCOT",
+      "speaker": "Emma Konet",
+      "at": "p0033"
+    },
+    {
+      "metric": "ERCOT load",
+      "value": "around 85",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Emma Konet",
+      "at": "p0015"
+    },
+    {
+      "metric": "ERCOT ancillary service market size",
+      "value": "3 to 5",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Emma Konet",
+      "at": "p0015"
+    },
+    {
+      "metric": "Average round-trip efficiency of grid lithium-ion batteries",
+      "value": "about 85",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Emma Konet",
+      "at": "p0023"
+    },
+    {
+      "metric": "Typical daily spread between lowest and highest power price",
+      "value": "20 to 30",
+      "unit": "$ (per MWh implied)",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Emma Konet",
+      "at": "p0087"
+    },
+    {
+      "metric": "Degradation cost of cycling a battery, industry rule of thumb",
+      "value": "about 25",
+      "unit": "$ (per MWh implied)",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Emma Konet",
+      "at": "p0087"
+    },
+    {
+      "metric": "Carbon price needed to change battery behavior, company study",
+      "value": "50 to 100",
+      "unit": "$/ton CO2",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Jacob Mansfield",
+      "at": "p0079"
+    },
+    {
+      "metric": "High end of nature-based offset prices",
+      "value": "probably about 20",
+      "unit": "$/ton CO2",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Jacob Mansfield",
+      "at": "p0079"
+    },
+    {
+      "metric": "Verra's share of voluntary carbon offsets issued",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Jacob Mansfield",
+      "at": "p0073"
+    },
+    {
+      "metric": "Carbon tax used in the production cost model",
+      "value": "50",
+      "unit": "$ (per ton implied)",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Emma Konet",
+      "at": "p0049"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Dispatch follows revenue, not virtue",
+      "explanation": "A resource described as clean behaves according to what it is paid for. To predict its emissions, look at the services it sells and the marginal plant when it charges and discharges, not at the technology.",
+      "speaker": "Emma Konet",
+      "at": "p0028"
+    },
+    {
+      "name": "Measure the next unit, not the average",
+      "explanation": "The carbon effect of a new load or battery depends on which plant responds at that place and time. Averages over a year or a region hide this, so two identical batteries can have opposite effects.",
+      "speaker": "David Roberts",
+      "at": "p0031"
+    },
+    {
+      "name": "Isolated or structural congestion",
+      "explanation": "Before relying on a price spread, ask what causes it. One overloaded line can be fixed by a new line within a couple of years, while a wide voltage limit between regions takes much longer to solve.",
+      "speaker": "Emma Konet",
+      "at": "p0094"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT ancillary services will see significant price pressure within two to three years of September 2023 as batteries fill the market.",
+      "speaker": "Emma Konet",
+      "at": "p0015",
+      "quote": "in the next two to three years, we'll see some significant price pressure on those services",
+      "deadline": "2026-09"
+    },
+    {
+      "text": "An approved carbon offset for battery operation could be in place in 2024, which Mansfield calls a really good bet.",
+      "speaker": "Jacob Mansfield",
+      "at": "p0105",
+      "quote": "next year is probably a really good bet in terms of maybe having something in place to get approved offset",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "Price and emissions gaps between parts of the grid will continue basically in perpetuity, because new renewables fill each new transmission line.",
+      "speaker": "Emma Konet",
+      "at": "p0092",
+      "quote": "You're going to continue to see an arbitrage gap in both price and emissions in certain parts of the grid",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether battery offsets are more trustworthy than other avoidance offsets",
+      "position": "They are a different product, because the effect is measured after the fact from operating and grid data and checked by a third party.",
+      "against": "Critics of carbon offsets such as Joe Romm, an earlier Volts guest",
+      "speaker": "Jacob Mansfield",
+      "at": "p0075"
+    },
+    {
+      "topic": "Whether paying batteries in congested areas turns their owners against new transmission",
+      "position": "This is unlikely, since the main constraints are structural and new generation fills added capacity.",
+      "against": "The concern raised by David Roberts that battery owners would profit from missing transmission",
+      "speaker": "Emma Konet",
+      "at": "p0094"
+    }
+  ],
+  "concepts": [
+    "Energy Arbitrage",
+    "Locational Marginal Emissions",
+    "Carbon Credit",
+    "Voluntary Carbon Market",
+    "Scope 2 Emissions",
+    "Ancillary Service",
+    "Capacity Market",
+    "Revenue Stacking",
+    "Ancillary Service Saturation",
+    "Merchant Storage",
+    "Round-Trip Efficiency",
+    "State of Charge",
+    "Battery Energy Storage System",
+    "Hybrid Power Plant",
+    "Capacity Deliverability",
+    "Network Upgrade",
+    "Production Cost Model",
+    "Carbon Price",
+    "Power Purchase Agreement",
+    "Voluntary Green Power Procurement",
+    "Renewable Energy Certificate",
+    "Additionality",
+    "Cycle Aging",
+    "Top-Bottom Spread",
+    "Transmission Congestion",
+    "Battery Cannibalization"
+  ],
+  "new_concepts": [
+    {
+      "name": "Locational Marginal Emissions",
+      "definition": "The change in grid emissions caused by adding or removing one unit of power at a given place and time, set by the generator that responds, usually expressed in tons of CO2 per MWh.",
+      "aliases": [
+        "LME",
+        "locational marginal emissions rate",
+        "marginal emissions rate"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Tierra Climate",
+      "kind": "company"
+    },
+    {
+      "name": "Emma Konet",
+      "kind": "person"
+    },
+    {
+      "name": "Jacob Mansfield",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "REsurety",
+      "kind": "company"
+    },
+    {
+      "name": "Verra",
+      "kind": "organization"
+    },
+    {
+      "name": "Greenhouse Gas Protocol",
+      "kind": "organization"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Broad Reach Power",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Research on emissions from grid storage operation",
+      "author": "Eric Hittinger",
+      "at": "p0001"
+    },
+    {
+      "kind": "other",
+      "title": "Vox article on batteries and carbon emissions (2018)",
+      "author": "David Roberts",
+      "at": "p0001"
+    },
+    {
+      "kind": "report",
+      "title": "Tierra Climate study of 24 ERCOT batteries in 2022",
+      "author": "Tierra Climate",
+      "at": "p0033"
+    },
+    {
+      "kind": "dataset",
+      "title": "Locational Marginal Emissions data",
+      "author": "REsurety",
+      "at": "p0027"
+    },
+    {
+      "kind": "report",
+      "title": "Bloomberg report on energy transition investment (2023)",
+      "author": "Bloomberg",
+      "at": "p0059"
+    },
+    {
+      "kind": "report",
+      "title": "MISO study on batteries, transmission or both for decarbonization",
+      "author": "MISO",
+      "at": "p0095"
+    }
+  ],
+  "open_questions": [
+    "Would the result of 19 out of 24 hold in other markets, in later years or for longer-duration batteries?",
+    "How would an offset method treat a battery that lets more renewables be built, an effect that marginal emissions data does not capture?",
+    "What baseline shows that a battery changed its behavior because of the payment and would not have done so anyway?",
+    "Mansfield converts a $20 certificate at 0.3 to 0.4 tons per MWh into $30 to $50 per ton, but the division gives about $50 to $67. Which input is meant?",
+    "Did a registry approve a battery offset method in 2024 as hoped?"
+  ]
+}

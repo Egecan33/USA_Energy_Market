@@ -1,0 +1,361 @@
+{
+  "episode_id": "catalyst-2026-04-30-how-ai-is-modernizing-epcs",
+  "one_liner": "SOLV Energy CEO George Hershman argues that logistics, more than labor, limits how fast gigawatt-scale solar gets built. Robots still trail human crews one for one, so he buys early, plans centrally and simulates sites.",
+  "summary": "George Hershman runs SOLV Energy, one of the largest US builders of solar and storage plants, which went public in early 2026. He tells Shayle Kann that solar construction has not followed the seven-year boom and bust he knew in commercial building: it has grown steadily since 2008, with small dips around 2017 and 2018, and load growth is now speeding it up. Operating and maintaining more than 20 GW of plants gives the firm recurring revenue to smooth out construction. Larger projects bring leverage. Projects now average over 300 MW, and a team that once ran a small site can run one of 300 or 400 MW with some extra management, so megawatts grow faster than staff. Kann raises the labor shortage. Hershman answers that a solar site differs from a data center: 85 to 90% of the work is mechanical and can be taught to local hires, and only 10 to 15% needs skilled electricians. Asked what would be hardest to scale, he says logistics. The number of trucks a site can receive, and the parking and busing of workers, become the limit. A missing part slows the whole sequence, as in 2022 and 2023 when panels were stuck offshore and at the border, so SOLV buys common items months ahead and delivers early rather than just in time. On automation he is measured. Every site tests some form of it, but people still install faster than robots one for one, and he hopes to cut 10 to 15% from build times. The AI use he describes most closely is simulation of site layout, bus routes and laydown areas, run on production data the company has collected for about 12 years.",
+  "why_it_matters": "For anyone modeling how fast solar and storage can meet load growth, it moves attention from headcount to site logistics and procurement timing, and gives a builder's own target of 10 to 15% off build times, and 20% in some regions, from leaner methods and automation together. Hershman leads a listed company whose business is solar and storage construction, so his claims about demand, labor supply and the lack of busts come from an interested party.",
+  "signal": 3,
+  "pillars": [
+    "project-finance-development",
+    "generation",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "George Hershman",
+      "role": "CEO",
+      "org": "SOLV Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:12",
+      "title": "Solar construction without the bust",
+      "summary": "Hershman describes steady growth since 2008, small dips in 2017 and 2018, and maintenance revenue that smooths the construction business."
+    },
+    {
+      "at": "00:07:03",
+      "title": "Bigger projects, similar teams",
+      "summary": "Projects averaging over 300 MW let management staff grow more slowly than megawatts."
+    },
+    {
+      "at": "00:09:16",
+      "title": "Is labor the limit",
+      "summary": "Most solar site work is mechanical and trainable, unlike data center electrical work, but labor is expensive and SOLV wants to use less of it."
+    },
+    {
+      "at": "00:12:34",
+      "title": "Speed as the reason to automate",
+      "summary": "Customers ask for faster builds; SOLV targets 10 to 15% off the schedule and up to 20% in some regions."
+    },
+    {
+      "at": "00:15:01",
+      "title": "Logistics as the hardest thing to scale",
+      "summary": "Truck movements, parking and busing gate a two-gigawatt site before labor does."
+    },
+    {
+      "at": "00:19:45",
+      "title": "Supply chain shocks and early buying",
+      "summary": "Panel disruption in 2022 and 2023 left projects waiting; SOLV now buys standard items far ahead and avoids just-in-time delivery."
+    },
+    {
+      "at": "00:25:11",
+      "title": "AI for site planning",
+      "summary": "Simulations of layout, transport and laydown areas replace trial and error, using data from SOLV's own platform."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Solar construction has grown steadily since SOLV began in 2008, with small dips in 2017 and 2018 after the expected 2016 tax credit cliff, rather than following the roughly seven-year cycle Hershman saw in commercial construction.",
+      "kind": "fact",
+      "speaker": "George Hershman",
+      "at": "00:02:40",
+      "quote": "there was a little bit of a development hangover from the original what you know the ITC cliff",
+      "concepts": ["Investment Tax Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hershman argues that US load growth can only be met with solar and storage because they are fastest to deploy and lowest in cost. He runs a solar and storage builder and offers no comparison with other resources.",
+      "kind": "opinion",
+      "speaker": "George Hershman",
+      "at": "00:03:43",
+      "quote": "now we're seeing significant load growth that the only way to meet it is with solar and storage",
+      "concepts": ["Load Growth", "Speed to Power", "Battery Energy Storage System"],
+      "confidence": "low"
+    },
+    {
+      "text": "SOLV smooths lumpy construction revenue by also operating and maintaining plants over lives of 35 years or more, and manages over 20 GW of projects across the US.",
+      "kind": "fact",
+      "speaker": "George Hershman",
+      "at": "00:04:52",
+      "quote": "we manage over 20 gigawatts of projects across the country",
+      "concepts": ["Engineering Procurement and Construction Contract"],
+      "confidence": "high"
+    },
+    {
+      "text": "SOLV's solar projects now average over 300 MW and reach a gigawatt, and one project team with some added management can run a site of 300 to 400 MW, so megawatts rise faster than management staff.",
+      "kind": "mechanism",
+      "speaker": "George Hershman",
+      "at": "00:07:03",
+      "quote": "averaging over 300 megawatts and up to a gigawatt in scale",
+      "concepts": ["Engineering Procurement and Construction Contract"],
+      "confidence": "high"
+    },
+    {
+      "text": "Hershman estimates that 85 to 90% of the work on a solar project is mechanical labor that can be taught, such as setting posts, bolting racking and mounting modules, and 10 to 15% needs skilled electricians.",
+      "kind": "number",
+      "speaker": "George Hershman",
+      "at": "00:10:16",
+      "quote": "probably 85 to 90 percent of that is really you know labor and mechanical labor",
+      "concepts": ["Solar Construction Labor Mix"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar construction is less exposed to the electrician shortage than data center construction, where skilled terminations and electrical work are needed throughout the site. SOLV still needs highly skilled crews for high-voltage and substation work.",
+      "kind": "mechanism",
+      "speaker": "George Hershman",
+      "at": "00:10:16",
+      "quote": "Where in a data center that's happening, you know, every square inch of a project",
+      "concepts": ["Solar Construction Labor Mix", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Build time for a given solar project size depends on region: Hershman says the same 300 MW might take 12 months in one area and 16 in another, with the Northeast harder than West Texas.",
+      "kind": "number",
+      "speaker": "George Hershman",
+      "at": "00:12:34",
+      "quote": "certain areas you could do it in 12 months, certain areas you're gonna do it in 16 months",
+      "concepts": ["Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "SOLV aims to cut roughly 10 to 15% from total solar build time through leaner methods and automation, and expects about 20% efficiency in certain regions, less where weather limits buildable days.",
+      "kind": "forecast",
+      "speaker": "George Hershman",
+      "at": "00:13:37",
+      "quote": "how do we just cut, you know, 15% or 10% out of a total build",
+      "concepts": ["Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "SOLV customers ask less about whether a project of a given scale can be built than about how much faster it can be built, which makes speed the main reason to automate.",
+      "kind": "fact",
+      "speaker": "George Hershman",
+      "at": "00:12:34",
+      "quote": "how do you build a project of this scale faster",
+      "concepts": ["Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "At a two-gigawatt solar site the number of trucks that can be moved, not the number of workers, becomes the gating activity, along with parking and busing the crews.",
+      "kind": "mechanism",
+      "speaker": "George Hershman",
+      "at": "00:15:01",
+      "quote": "the amount of trucks that we have to move becomes the gating activity not the amount of people",
+      "concepts": ["Construction Logistics Constraint", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "On a one-for-one basis human crews still install solar faster than the robots on the market in April 2026. Hershman sees a role for robots in added shifts, such as a third shift.",
+      "kind": "fact",
+      "speaker": "George Hershman",
+      "at": "00:18:43",
+      "quote": "I can still use human capital and labor to produce faster than robotics that are out there in the market",
+      "concepts": ["Construction Robotics"],
+      "confidence": "high"
+    },
+    {
+      "text": "Supply chain disruption has been the biggest hit to SOLV's business. In 2022 and 2023 panels were stuck offshore and at the border, and some projects had racking built and no panels to mount.",
+      "kind": "fact",
+      "speaker": "George Hershman",
+      "at": "00:19:45",
+      "quote": "solar panels were stuck offshore, they were stuck at the border",
+      "concepts": ["Construction Logistics Constraint"],
+      "confidence": "high"
+    },
+    {
+      "text": "Missing material costs a solar builder twice: crews stand idle or are sent home and later retrained, and the rest of the project then runs behind while it catches up.",
+      "kind": "mechanism",
+      "speaker": "George Hershman",
+      "at": "00:20:46",
+      "quote": "if we don't have a piece of material or a torque tube or something that we need at a certain time then the whole system gets slowed down",
+      "concepts": ["Construction Logistics Constraint"],
+      "confidence": "high"
+    },
+    {
+      "text": "Just-in-time delivery, standard on small, constrained commercial building sites, makes large solar projects late. SOLV prefers to deliver early and accept the cost of handling material twice.",
+      "kind": "mechanism",
+      "speaker": "George Hershman",
+      "at": "00:22:59",
+      "quote": "I would rather deliver on site and double handle versus the concern about not having material when I needed it",
+      "concepts": ["Construction Logistics Constraint"],
+      "confidence": "high"
+    },
+    {
+      "text": "SOLV buys standard items months to a year ahead across its whole project fleet, leaving only job-specific parts to order later. Hershman illustrates it with cable: if 80% is common to every project, only 20% needs custom buying.",
+      "kind": "mechanism",
+      "speaker": "George Hershman",
+      "at": "00:24:06",
+      "quote": "if we use 80% of the same cable on every project, then just buy, you know, just buy out months, if not a year ahead",
+      "concepts": ["Construction Logistics Constraint", "Engineering Procurement and Construction Contract"],
+      "confidence": "high"
+    },
+    {
+      "text": "SOLV uses AI simulation to test where workers park, how they are bused and how many laydown areas a site needs, which it once had to learn by measuring a live site. The internal challenge is to make each person 15% or 15 minutes more productive.",
+      "kind": "fact",
+      "speaker": "George Hershman",
+      "at": "00:26:13",
+      "quote": "doing simulation models on just plant layout, where do you park people to get them to the work site the most efficient",
+      "concepts": ["Construction Logistics Constraint"],
+      "confidence": "high"
+    },
+    {
+      "text": "SOLV's simulations rest on production data gathered in real time by Sunscreen, an internal platform started about 12 years before the episode, combined with commercially available tools.",
+      "kind": "fact",
+      "speaker": "George Hershman",
+      "at": "00:29:35",
+      "quote": "built a program called Sunscreen that collects all of our project data so it gets collected in real time",
+      "concepts": [],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Average size of solar projects SOLV builds",
+      "value": "over 300",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "George Hershman",
+      "at": "00:07:03"
+    },
+    {
+      "metric": "SOLV Energy employees",
+      "value": "2,600",
+      "unit": "employees",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "George Hershman",
+      "at": "00:08:14"
+    },
+    {
+      "metric": "Projects managed under SOLV's operations and maintenance business",
+      "value": "over 20",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "George Hershman",
+      "at": "00:04:52"
+    },
+    {
+      "metric": "Share of solar project work that is mechanical labor",
+      "value": "probably 85 to 90",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "George Hershman",
+      "at": "00:10:16"
+    },
+    {
+      "metric": "Share of solar project work that needs skilled electricians",
+      "value": "10 to 15",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "George Hershman",
+      "at": "00:10:16"
+    },
+    {
+      "metric": "Build time for an example 300 MW solar project, by region",
+      "value": "12 to 16",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "George Hershman",
+      "at": "00:12:34"
+    },
+    {
+      "metric": "Cut in total build time SOLV is targeting",
+      "value": "10 to 15",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "George Hershman",
+      "at": "00:13:37"
+    },
+    {
+      "metric": "Expected efficiency gain in certain regions",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "George Hershman",
+      "at": "00:13:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Construction as manufacturing",
+      "explanation": "A solar plant is the same task repeated about a million times, so making each repetition slightly more efficient cuts total build time. SOLV pairs this with central pre-construction and purchasing across all its projects.",
+      "speaker": "George Hershman",
+      "at": "00:15:01"
+    },
+    {
+      "name": "Keep the machine fed",
+      "explanation": "In a fast repetitive build, the cost of a missing part is larger than the cost of storing or moving it twice, because an idle crew loses momentum for the rest of the job. Buffer stock is cheaper than waiting.",
+      "speaker": "George Hershman",
+      "at": "00:20:46"
+    },
+    {
+      "name": "Operating leverage from project size",
+      "explanation": "Management effort scales mostly with the number of projects, not with megawatts. When average project size rises, the same teams, with some added management, deliver more capacity, and it is mainly trainable field labor that has to grow.",
+      "speaker": "George Hershman",
+      "at": "00:07:03"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether labor is the main limit on solar construction",
+      "position": "Most solar field work is mechanical and can be taught to local hires, so logistics would be harder to scale than people.",
+      "against": "The conventional view, put by Shayle Kann, that a shortage of skilled labor constrains construction, made worse by the data center boom",
+      "speaker": "George Hershman",
+      "at": "00:10:16"
+    },
+    {
+      "topic": "Just-in-time delivery",
+      "position": "On large solar sites material must arrive early, because the work moves so fast that just-in-time delivery makes the project late.",
+      "against": "The just-in-time practice of commercial construction, where Hershman spent the first two thirds of his career",
+      "speaker": "George Hershman",
+      "at": "00:22:59"
+    }
+  ],
+  "concepts": [
+    "Engineering Procurement and Construction Contract",
+    "Investment Tax Credit",
+    "Load Growth",
+    "Speed to Power",
+    "Battery Energy Storage System",
+    "Data Center",
+    "Solar Construction Labor Mix",
+    "Construction Logistics Constraint",
+    "Construction Robotics"
+  ],
+  "new_concepts": [
+    {
+      "name": "Construction Logistics Constraint",
+      "definition": "The limit on power plant build rate set by moving equipment, trucks and workers to and within the site, rather than by the number of workers or the installation task itself.",
+      "aliases": ["site logistics constraint", "construction logistics bottleneck"]
+    },
+    {
+      "name": "Solar Construction Labor Mix",
+      "definition": "The split of field work on a utility-scale solar project between trainable mechanical labor and skilled electrical labor, which determines how exposed the build is to electrician shortages.",
+      "aliases": ["solar labor mix", "mechanical versus electrical labor share"]
+    },
+    {
+      "name": "Construction Robotics",
+      "definition": "Machines that automate repetitive field tasks in power plant construction, such as setting posts or mounting solar modules.",
+      "aliases": ["construction automation", "solar installation robots"]
+    }
+  ],
+  "entities": [
+    { "name": "SOLV Energy", "kind": "company" },
+    { "name": "George Hershman", "kind": "person" },
+    { "name": "Shayle Kann", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "What does it cost to hold months of standard parts ahead of need, and who pays when tariffs or designs change?",
+    "At what cost and speed does a robotic crew beat a human crew one for one, rather than only filling added shifts?",
+    "How much of the time lost on a large solar site is internal transport and breaks, and how much of that have the simulations recovered?"
+  ]
+}

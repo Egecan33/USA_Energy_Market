@@ -1,0 +1,358 @@
+{
+  "episode_id": "usea-power-sector-2023-11-29-usea-power-sector-podcast-episode-5",
+  "one_liner": "DOE's Jen Downing says virtual power plants can help meet about 200 GW of new peak needs by 2030 at lower cost, but regulation that pays utilities for capital spending works against them.",
+  "summary": "Herman Trabish interviews Jen Downing, senior adviser at DOE's Loan Programs Office and lead author of its 2023 paper on virtual power plants. She describes them as groups of customer devices, such as batteries, EV chargers, water heaters and flexible industrial loads, that balance supply and demand as a power plant would. Her case starts with need. US peak demand is expected to grow by about 60 GW by 2030, while about 140 GW of old coal and gas capacity retires, so roughly 200 GW of peak demand needs new resources. Because customers buy these devices anyway, she says harnessing them could save about $10 billion a year in grid costs, and most of what is spent goes back to customers as payments. Her examples run from one-time payments by Tesla in a California heat wave to a Hawaii program with a sign-up bonus, a monthly fee and an export credit. Trabish asks whether such plants show up when demand spikes. Downing answers that a portfolio can be reliable even if single devices are not, because aggregators use past data and hold a buffer, though she wants performance data to be more widely available. She then names two gaps in pay. In most places power delivered without using the wires earns no more than power from a gas plant. And investor-owned utilities earn a return on capital but none on operating costs, so a low-capital solution earns them little. Time runs out before remedies are discussed.",
+  "why_it_matters": "It is a short and clear statement of the federal case for virtual power plants in 2023, from the lead author of the DOE paper. The incentive argument, return on capital against pass-through of operating cost, is its most reusable part. The numbers are DOE projections from that year, and the claim that these plants can replace gas peakers comes from the episode title, not from tested evidence given on air.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "utilities-finance",
+    "capacity-adequacy",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Jen Downing",
+      "role": "Senior adviser, Loan Programs Office; lead author of the virtual power plant Liftoff paper",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:31",
+      "title": "What a virtual power plant is",
+      "summary": "Downing widens a Brattle definition to include batteries, chargers, water heaters and flexible commercial and industrial loads."
+    },
+    {
+      "at": "00:03:39",
+      "title": "The peak gap to 2030",
+      "summary": "Peak growth plus retirements leaves about 200 GW to be met by new resources."
+    },
+    {
+      "at": "00:05:49",
+      "title": "What customers earn",
+      "summary": "Examples from California and Hawaii show one-time, upfront, monthly and export payments."
+    },
+    {
+      "at": "00:09:02",
+      "title": "Will they show up, and who runs them?",
+      "summary": "A portfolio with a buffer can be dependable; either aggregators or utilities can operate it."
+    },
+    {
+      "at": "00:13:41",
+      "title": "Uncompensated value and utility incentives",
+      "summary": "Avoided distribution cost is rarely paid for, and utilities earn on capital, not on programs."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A virtual power plant balances the grid by moving demand as well as by supplying power, for example by delaying an electric car's charging from 6 p.m. to 10 or 11 p.m.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:02:36",
+      "quote": "Instead, it reschedules that charging to 10 or 11 p.m",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of 2023, DOE expected US peak demand to grow by about 60 GW by 2030 while about 140 GW of mainly coal and older gas peak capacity retires, leaving about 200 GW of peak demand to be served by new resources.",
+      "kind": "number",
+      "speaker": "Jen Downing",
+      "at": "00:04:41",
+      "quote": "you get about 200 gigawatts of peak demand that is going to have to be served by new resources added to the grid by 2030",
+      "concepts": [
+        "Peak Demand",
+        "Virtual Power Plant",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants could save about $10 billion a year in avoided or deferred US grid costs, because they use devices that customers already pay for. This is the DOE paper's projection, not a measured result.",
+      "kind": "number",
+      "speaker": "Jen Downing",
+      "at": "00:04:41",
+      "quote": "we could actually save about 10 billion dollars per year in avoided or deferred grid costs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most of the money spent on operating a virtual power plant returns to customers as incentive payments, unlike spending on a conventional plant.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:05:49",
+      "quote": "the vast majority of the dollars that go into operating these resources flows right back to the consumer in the form of an incentive payment",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a Hawaii program run by the aggregator Swell with the local utility, battery owners are paid in three ways: a sign-up bonus of a few hundred to about $1,000 per kilowatt, a monthly fee of about $12 to $15 and an export credit near 20 cents per kilowatt-hour.",
+      "kind": "number",
+      "speaker": "Jen Downing",
+      "at": "00:08:00",
+      "quote": "somewhere between a couple hundred and around a thousand dollars per kilowatt",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Export Compensation Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A virtual power plant can be dependable even when some devices do not respond, because aggregators predict behavior from past data and hold a buffer above the capacity they bid.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:10:10",
+      "quote": "VPPs will show up even if not every individual DER distributed energy resource shows up",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Downing says the market needs wider access to performance data from virtual power plants, so that people can see for themselves where they have worked.",
+      "kind": "opinion",
+      "speaker": "Jen Downing",
+      "at": "00:11:10",
+      "quote": "we need uh better access market wide to that performance data",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants follow two business models: an aggregator bids devices into the wholesale market, as Sunrun did in ISO New England, or a utility runs the program itself, as Eversource and National Grid do with ConnectedSolutions.",
+      "kind": "fact",
+      "speaker": "Jen Downing",
+      "at": "00:12:13",
+      "quote": "Alternatively, you can have utilities doing it themselves",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power from local devices that never crosses distribution wires can defer grid upgrades, but in most US jurisdictions it is paid the same per kilowatt-hour as power from a gas peaker.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:13:41",
+      "quote": "a kilowatt-hour from a virtual power plant is treated the same as a kilowatt-hour from a natural gas speaker plant",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant",
+        "Non-Wires Alternative"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Investor-owned utilities earn a return on capital, for example about 7% on a new substation, but pass operating costs through without margin, so they have little financial reason to choose a virtual power plant that needs almost no capital.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:15:43",
+      "quote": "one of which earns a seven percent profit, and the other earns very little profit because they only make money on CapEx, then you have misaligned incentives",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Investor-Owned Utility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Expected growth in US peak demand to 2030",
+      "value": "about 60",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Jen Downing",
+      "at": "00:03:39"
+    },
+    {
+      "metric": "Peak generating capacity expected to retire by 2030",
+      "value": "about 140",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Jen Downing",
+      "at": "00:04:41"
+    },
+    {
+      "metric": "Peak demand to be served by new resources by 2030",
+      "value": "about 200",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Jen Downing",
+      "at": "00:04:41"
+    },
+    {
+      "metric": "Projected yearly grid savings from virtual power plants",
+      "value": "about 10",
+      "unit": "billion $/year",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Jen Downing",
+      "at": "00:04:41"
+    },
+    {
+      "metric": "Sign-up bonus for a battery in the Hawaii program",
+      "value": "about 200 to 1,000",
+      "unit": "$/kW",
+      "as_of": "2023",
+      "region": "Hawaii",
+      "speaker": "Jen Downing",
+      "at": "00:08:00"
+    },
+    {
+      "metric": "Record California peak demand, as cited by the host",
+      "value": "52",
+      "unit": "GW",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Herman K. Trabish",
+      "at": "00:09:02"
+    },
+    {
+      "metric": "Highest three-hour demand ramp in California, as cited by the host",
+      "value": "almost 21",
+      "unit": "GW",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Herman K. Trabish",
+      "at": "00:09:02"
+    },
+    {
+      "metric": "Example utility margin on capital investment",
+      "value": "about 7",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Jen Downing",
+      "at": "00:14:43"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A portfolio, not a machine",
+      "explanation": "Judge a virtual power plant as you would a retirement fund. Single holdings can fail, but a large, varied group with a buffer gives a predictable result, so the useful question is how the whole performs.",
+      "speaker": "Jen Downing",
+      "at": "00:10:10"
+    },
+    {
+      "name": "Follow the margin",
+      "explanation": "To see which option a regulated utility will prefer, check which one earns a return. If capital earns a margin and operating cost does not, the cheaper program is at a disadvantage against the more expensive asset.",
+      "speaker": "Jen Downing",
+      "at": "00:14:43"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US peak demand will grow by about 60 GW between 2023 and 2030.",
+      "speaker": "Jen Downing",
+      "at": "00:03:39",
+      "quote": "Between now and 2030, we're expecting peak demand on the grid to grow by about 60 gigawatts",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Virtual Power Plant",
+    "Load Flexibility",
+    "Demand Response",
+    "Peak Demand",
+    "Resource Adequacy",
+    "Behind-the-Meter Storage",
+    "Export Compensation Rate",
+    "DER Aggregation",
+    "Peaking Power Plant",
+    "Non-Wires Alternative",
+    "Averch-Johnson Effect",
+    "Investor-Owned Utility",
+    "Performance-Based Regulation",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Use of demand response, storage, efficiency or distributed generation to defer or avoid a grid investment such as a substation.",
+      "aliases": [
+        "NWA",
+        "non-wires solution"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jen Downing",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Swell Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Eversource Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "DOE virtual power plant Liftoff paper",
+      "author": "Jen Downing and others, US Department of Energy",
+      "at": "00:00:04"
+    },
+    {
+      "kind": "report",
+      "title": "Brattle Group definition of virtual power plants",
+      "author": "The Brattle Group",
+      "at": "00:01:31"
+    }
+  ],
+  "open_questions": [
+    "How often have virtual power plants delivered the capacity they promised during real peaks?",
+    "How should a regulator price the distribution cost that a local device defers?",
+    "What return would make a utility indifferent between a substation and a virtual power plant?",
+    "How much of the 200 GW could these programs realistically cover by 2030?"
+  ]
+}

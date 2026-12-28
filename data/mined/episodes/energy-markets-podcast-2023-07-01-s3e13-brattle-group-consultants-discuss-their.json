@@ -1,0 +1,416 @@
+{
+  "episode_id": "energy-markets-podcast-2023-07-01-s3e13-brattle-group-consultants-discuss-their",
+  "one_liner": "Brattle's authors say South Carolina could save about $300 million a year by pooling power operations with a wide region, mostly thanks to weather diversity, and need not take up retail choice or break up utilities to get it.",
+  "summary": "Bryan Lee interviews John Tsoukalis and Andrew Levitt of the Brattle Group about a study that South Carolina's legislature ordered. The headline is an operating saving of about $300 million a year if the Carolinas joined a wholesale market with PJM, and almost $200 million from a similar market across the Southeast. Levitt says the gap has nothing to do with PJM's policies. It comes from weather: the Southeast is hot or cold all at once, while PJM's footprint often is not. The authors insist that they do not propose a radical change. States have taken smaller steps in the West, where utilities share dispatch and adequacy programs without a full regional transmission organization, and Tsoukalis says that route could bring the same benefits. Most utilities in regional organizations are still vertically integrated, Levitt adds, and he offers East Kentucky Power Cooperative as an example of one that saved money by joining PJM. Competition in new generation and at retail comes later, if at all. Retail choice cannot work without a wholesale market, its record for households is mixed, and large industrial buyers have more to gain if exit fees protect the customers who stay. Lee then asks whether locational pricing suits a grid with much wind and solar. Both defend it: a zero price is a correct signal to use more power, and open prices support competition, though long-term contracts and ancillary services need more attention. The authors were paid to do the study and offer further help, and no South Carolina utility appears to answer them. Tsoukalis can only speculate about why utilities resist.",
+  "why_it_matters": "The study separates two things that debates over market reform often mix: pooling the operation of power plants, which brings most of the measured saving, and competition in generation or retail, which is a separate choice. That distinction still helps in judging proposals in the Southeast and West. The savings are 2023 modeling estimates, and the interview does not go into joining costs.",
+  "signal": 4,
+  "pillars": [
+    "wholesale-design",
+    "regional-markets",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "John Tsoukalis",
+      "role": "Principal",
+      "org": "The Brattle Group"
+    },
+    {
+      "name": "Andrew Levitt",
+      "role": "Senior consultant",
+      "org": "The Brattle Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "The savings estimate",
+      "summary": "Joining a market with PJM saves the most, a Southeast market somewhat less, and South Carolina alone is too small."
+    },
+    {
+      "at": "p0010",
+      "title": "Why a wider footprint helps",
+      "summary": "Different weather across PJM lowers both operating cost and the capacity each area must hold."
+    },
+    {
+      "at": "p0013",
+      "title": "Three groups of reform",
+      "summary": "The study covered wholesale pooling, competition to supply capacity, and retail rules."
+    },
+    {
+      "at": "p0016",
+      "title": "Incremental steps",
+      "summary": "The authors point to Western markets and suggest that the state regulator run an open process."
+    },
+    {
+      "at": "p0020",
+      "title": "Pooling without deregulation",
+      "summary": "Regional organizations are full of vertically integrated utilities, and the Southeast already shares some functions."
+    },
+    {
+      "at": "p0026",
+      "title": "Retail choice",
+      "summary": "Evidence for households is mixed; large buyers can benefit when exit is properly priced."
+    },
+    {
+      "at": "p0039",
+      "title": "Locational pricing with zero-cost power",
+      "summary": "Both guests defend spot prices and call for more long-term hedging and better ancillary services."
+    },
+    {
+      "at": "p0050",
+      "title": "Why the Southeast is slow",
+      "summary": "The guests cite utility culture and a fear of further reform, and expect solar growth to change operators' minds."
+    },
+    {
+      "at": "p0057",
+      "title": "How pooling led to locational prices",
+      "summary": "Levitt compares PJM's old shared-savings settlements with prices at each location."
+    }
+  ],
+  "claims": [
+    {
+      "text": "South Carolina could save about $300 million a year in operating costs if the Carolinas joined a regional wholesale market with the existing PJM footprint, according to Brattle's modeling of joint unit commitment, joint dispatch and shared transmission.",
+      "kind": "number",
+      "speaker": "John Tsoukalis",
+      "at": "p0006",
+      "quote": "our estimate of operational benefits from being part of a regional wholesale market for power",
+      "concepts": ["Regional Transmission Organization", "Security-Constrained Unit Commitment", "Security-Constrained Economic Dispatch"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new wholesale market across the Southeast, covering the current members of the Southeast Energy Exchange Market, would save South Carolina almost $200 million a year, by Brattle's estimate.",
+      "kind": "number",
+      "speaker": "John Tsoukalis",
+      "at": "p0006",
+      "quote": "they could save almost $200 million a year by creating a similar market in the Southeast",
+      "concepts": ["Regional Transmission Organization", "Power Pooling"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Joining PJM saves South Carolina more than a Southeast-only market because weather differs: the Southeast tends to be very hot or very cold all at once, while much of PJM is not, which lowers both operating costs and the capacity that must be held.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "p0010",
+      "quote": "that's really nothing to do with the policy outlook in PJM. It's just about weather",
+      "concepts": ["Power Pooling", "Resource Adequacy", "Winter Storm Elliott"],
+      "confidence": "high"
+    },
+    {
+      "text": "South Carolina is too small for a market of its own: Brattle did not study one covering only the Santee Cooper and Dominion areas, because regional markets work best over a large footprint.",
+      "kind": "opinion",
+      "speaker": "John Tsoukalis",
+      "at": "p0008",
+      "quote": "these kinds of regional markets work best when you have larger footprints",
+      "concepts": ["Power Pooling", "Regional Transmission Organization"],
+      "confidence": "high"
+    },
+    {
+      "text": "A state can get the same pooling benefits without joining a regional transmission organization, by combining a day-ahead market like the West's EDAM with a shared resource adequacy program, which avoids joint transmission tariffs and regional planning.",
+      "kind": "opinion",
+      "speaker": "John Tsoukalis",
+      "at": "p0017",
+      "quote": "resource adequacy market would give you exactly the same benefits we studied",
+      "concepts": ["Day-Ahead Market", "Resource Adequacy", "Power Pooling"],
+      "confidence": "medium"
+    },
+    {
+      "text": "No US state had moved in one step from vertically integrated utilities to full deregulation in the 25 years before 2023; the newer pattern, seen in the West, is to add market functions one at a time.",
+      "kind": "fact",
+      "speaker": "John Tsoukalis",
+      "at": "p0017",
+      "quote": "It's been 25 years since any state has moved all the way from the traditional vertically integrated model to a fully deregulated one",
+      "concepts": ["Electricity Restructuring", "Vertically Integrated Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Regional transmission organizations are compatible with traditional regulation: most of the utilities in them, counted by number, are vertically integrated and in traditionally regulated states.",
+      "kind": "fact",
+      "speaker": "Andrew Levitt",
+      "at": "p0020",
+      "quote": "RTOs are perfectly compatible with the traditional cost-of-service regulation model for utilities",
+      "concepts": ["Regional Transmission Organization", "Cost-of-Service Regulation", "Vertically Integrated Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "East Kentucky Power Cooperative saved on capacity after joining PJM in 2012, because it now plans for its share of PJM's summer peak instead of its own winter peak, which was about 50% higher than its summer peak.",
+      "kind": "fact",
+      "speaker": "Andrew Levitt",
+      "at": "p0021",
+      "quote": "I'm saving a bunch of money on capacity because now I'm getting a share of PJM summer capacity peak",
+      "concepts": ["Coincident Peak", "Resource Adequacy", "Electric Cooperative"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Southeast Energy Exchange Market covers a wide area but started with small functions: it automatically matches buyers and sellers for trades of 15 minutes or less.",
+      "kind": "fact",
+      "speaker": "Andrew Levitt",
+      "at": "p0022",
+      "quote": "the super spot market of 15-minute and faster trades, but it's automatically matching buyers and sellers",
+      "concepts": ["Power Pooling"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retail choice depends on a working competitive wholesale market, so a state that starts with retail reform is starting at the wrong end.",
+      "kind": "mechanism",
+      "speaker": "John Tsoukalis",
+      "at": "p0024",
+      "quote": "you can't really do retail choice unless you have competitive wholesale markets that are working already",
+      "concepts": ["Retail Choice"],
+      "confidence": "high"
+    },
+    {
+      "text": "Retail choice for US households has a mixed record: in most states that allow it, most residential customers still take default service from the old utility, with Texas and perhaps Illinois as exceptions.",
+      "kind": "fact",
+      "speaker": "John Tsoukalis",
+      "at": "p0027",
+      "quote": "most residential customers are still on the provider of last resort, the incumbent utility",
+      "concepts": ["Retail Choice", "Default Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large power users such as steel mills and data centers can cut costs with retail choice, but when they leave the utility they must pay fees designed so that they do not leave their share of costs to everyone else.",
+      "kind": "mechanism",
+      "speaker": "John Tsoukalis",
+      "at": "p0029",
+      "quote": "you got to make sure that they're not leaving behind a bunch of costs for everyone else to pay for",
+      "concepts": ["Retail Choice", "Exit Fee", "Cost Shifting", "Stranded Cost"],
+      "confidence": "high"
+    },
+    {
+      "text": "An industrial customer that can choose its supply terms could avoid hedge costs of about 10% or more of its energy bill, and capacity costs that could be 30% or more, if it agrees to cut use when the grid is short. Levitt gives these as rough figures.",
+      "kind": "number",
+      "speaker": "Andrew Levitt",
+      "at": "p0034",
+      "quote": "the energy hedge cost is on the order of 10% or more on the energy side",
+      "concepts": ["Demand Response", "Retail Choice"],
+      "confidence": "low"
+    },
+    {
+      "text": "Locational prices remain useful when wind and solar push them to zero, because a zero price correctly tells batteries, vehicles and flexible factories that extra use adds no cost to society.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "p0042",
+      "quote": "If the marginal price is zero, any load – what that means, I mean, by definition is any load facing that that price can increase their consumption",
+      "concepts": ["Locational Marginal Pricing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Long-term contracts matter more for financing new plants as renewables grow, and market designs should encourage hedges of 10 to 20 years between buyers and generators alongside the spot market, not in place of it.",
+      "kind": "opinion",
+      "speaker": "Andrew Levitt",
+      "at": "p0043",
+      "quote": "we should recognize that the long-term contracts exist. And we should encourage that and have designs that recognize and encourage that",
+      "concepts": ["Power Purchase Agreement", "Locational Marginal Pricing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Replacing spot markets with contracts alone would remove the public price at each location, and with it much of the competitive benefit that wholesale markets have brought.",
+      "kind": "opinion",
+      "speaker": "John Tsoukalis",
+      "at": "p0045",
+      "quote": "There's tremendous competitive benefits that have come from the wholesale market just because everything is transparent",
+      "concepts": ["Locational Marginal Pricing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before locational prices, PJM's utilities settled joint dispatch by shared savings: when one ran more and another ran less, a payment between them split the gain. Levitt says that worked but gave the wrong incentives at the margin, which locational prices correct.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "p0057",
+      "quote": "they had a shared-savings approach",
+      "concepts": ["Locational Marginal Pricing", "Power Pooling"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Southeastern utilities may resist even a modest wholesale market because they fear it will lead to later demands for generation divestiture and retail competition. Tsoukalis labels this speculation.",
+      "kind": "opinion",
+      "speaker": "John Tsoukalis",
+      "at": "p0052",
+      "quote": "I think there is a little bit of a give-an-inch-take-a-mile mentality that probably infiltrates some of this discussion",
+      "concepts": ["Electricity Restructuring", "Vertically Integrated Utility"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Annual operating savings for South Carolina in a market with PJM and the Carolinas, modeled",
+      "value": "300",
+      "unit": "$ million/year",
+      "as_of": "2023",
+      "region": "South Carolina",
+      "speaker": "John Tsoukalis",
+      "at": "p0006"
+    },
+    {
+      "metric": "Annual operating savings for South Carolina in a Southeast market, modeled",
+      "value": "almost 200",
+      "unit": "$ million/year",
+      "as_of": "2023",
+      "region": "South Carolina",
+      "speaker": "John Tsoukalis",
+      "at": "p0006"
+    },
+    {
+      "metric": "Share of the West covered by the Western Energy Imbalance Market, as stated",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Western United States",
+      "speaker": "John Tsoukalis",
+      "at": "p0017"
+    },
+    {
+      "metric": "East Kentucky Power Cooperative's winter peak above its summer peak before joining PJM",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": "2012",
+      "region": "Kentucky",
+      "speaker": "Andrew Levitt",
+      "at": "p0021"
+    },
+    {
+      "metric": "Hedge cost within an industrial customer's energy cost, rough figure",
+      "value": "10 or more",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Andrew Levitt",
+      "at": "p0034"
+    },
+    {
+      "metric": "Capacity cost that a curtailable industrial customer might avoid, rough figure",
+      "value": "30 or more",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Andrew Levitt",
+      "at": "p0034"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Pooling and competition are separate choices",
+      "explanation": "Ask of each reform whether it changes who schedules the plants or who owns and sells the power. The first is technical and works with regulated monopolies; the second changes the business model. Most of the modeled saving here comes from the first.",
+      "speaker": "Andrew Levitt",
+      "at": "p0020"
+    },
+    {
+      "name": "Start at the beginning of the path",
+      "explanation": "Reforms depend on each other: shared operation first, then wholesale competition, then choices about retail. Skipping ahead fails because later steps rely on prices that the earlier ones create.",
+      "speaker": "John Tsoukalis",
+      "at": "p0024"
+    },
+    {
+      "name": "The spot price anchors the contract",
+      "explanation": "A long-term hedge is a bet on future spot prices, so the spot market directs both daily operation and the terms of long contracts. Contracts add to it and cannot replace it.",
+      "speaker": "Andrew Levitt",
+      "at": "p0044"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Rapid solar growth will make balancing a small area harder and push Southeastern grid operators toward shared central dispatch.",
+      "speaker": "Andrew Levitt",
+      "at": "p0055",
+      "quote": "that kind of operational lever I think is going to become more and more real as that solar just shoots up in the Southeast",
+      "deadline": null
+    },
+    {
+      "text": "The West will have an EDAM-style day-ahead market running within a couple of years of mid-2023.",
+      "speaker": "John Tsoukalis",
+      "at": "p0061",
+      "quote": "that they will have in the West in the next couple of years",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether locational pricing suits a clean power system",
+      "position": "Zero prices are useful signals, so spot markets should stay and be complemented by long-term contracts.",
+      "against": "Critics, mentioned by host Bryan Lee, who say that locational marginal pricing is not adequate for the energy transition",
+      "speaker": "Andrew Levitt",
+      "at": "p0042"
+    },
+    {
+      "topic": "What the Brattle report recommends",
+      "position": "It recommends sharing generation resources across a region, not generation divestiture or residential retail choice.",
+      "against": "Trade press coverage and others who, he says, spread wrong accounts of the report",
+      "speaker": "John Tsoukalis",
+      "at": "p0060"
+    }
+  ],
+  "concepts": [
+    "Regional Transmission Organization",
+    "Security-Constrained Unit Commitment",
+    "Security-Constrained Economic Dispatch",
+    "Power Pooling",
+    "Resource Adequacy",
+    "Winter Storm Elliott",
+    "Day-Ahead Market",
+    "Electricity Restructuring",
+    "Vertically Integrated Utility",
+    "Cost-of-Service Regulation",
+    "Coincident Peak",
+    "Electric Cooperative",
+    "Retail Choice",
+    "Default Service",
+    "Exit Fee",
+    "Cost Shifting",
+    "Stranded Cost",
+    "Community Choice Aggregation",
+    "Integrated Resource Plan",
+    "Demand Response",
+    "Locational Marginal Pricing",
+    "Power Purchase Agreement",
+    "Ancillary Service",
+    "Capacity Market"
+  ],
+  "new_concepts": [
+    {
+      "name": "Power Pooling",
+      "definition": "An arrangement in which several utilities share generation, reserves or dispatch over a wide area to lower cost and the capacity each must hold, with or without a regional transmission organization.",
+      "aliases": ["power pool", "regional pooling", "joint dispatch arrangement"]
+    }
+  ],
+  "entities": [
+    { "name": "The Brattle Group", "kind": "company" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "Southeast Energy Exchange Market", "kind": "market" },
+    { "name": "Energy Imbalance Market", "kind": "market" },
+    { "name": "Extended Day-Ahead Market", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "Western Resource Adequacy Program", "kind": "organization" },
+    { "name": "South Carolina Act 187", "kind": "law" },
+    { "name": "Santee Cooper", "kind": "company" },
+    { "name": "Duke Energy", "kind": "company" },
+    { "name": "East Kentucky Power Cooperative", "kind": "company" },
+    { "name": "Winter Storm Elliott", "kind": "event" },
+    { "name": "William Hogan", "kind": "person" },
+    { "name": "John Tsoukalis", "kind": "person" },
+    { "name": "Andrew Levitt", "kind": "person" },
+    { "name": "Bryan Lee", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Brattle Group report for the South Carolina legislature on electricity market reform",
+      "author": "The Brattle Group",
+      "at": "p0005"
+    },
+    {
+      "kind": "paper",
+      "title": "Brattle white paper on possible savings from a wholesale market in North Carolina",
+      "author": "John Tsoukalis and Brattle colleagues",
+      "at": "p0038"
+    }
+  ],
+  "open_questions": [
+    "What would it cost South Carolina to join PJM or build a Southeast market, and what is the net saving after that?",
+    "Would North Carolina take part, since both main scenarios need it?",
+    "Did the state adopt a law that lets its regulator run the open process Brattle recommended?",
+    "How would the savings change if the Southeast Energy Exchange Market added joint dispatch or a day-ahead market?",
+    "Should regulators require load to hold long-term hedges, or leave that to buyers and sellers?"
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "episode_id": "catalyst-2023-11-09-mailbag-episode-interest-rates-carbon-dioxide",
+  "one_liner": "In a November 2023 mailbag, Shayle Kann separates slow load growth from regional data center crunches, treats higher interest rates as a painful but passing repricing, and defends the large grid over microgrids.",
+  "summary": "Sarah Golden of GreenBiz puts listener questions to the show's usual host, Shayle Kann, a partner at Energy Impact Partners. On load growth he separates two shapes. Electric vehicles and heat pumps build slowly along adoption curves, while factories, green hydrogen and above all data centers arrive fast and cluster in a few regions such as Northern Virginia and Atlanta. He thinks data centers are good on balance, because technology companies led renewable purchasing and signed the first enhanced geothermal contract. He agrees solar module prices have crashed, in line with past cycles, which helps deployment and could dampen US manufacturing if it lasts, though he worries more about interest rates. Those, he says, force assets and contracts to be repriced over perhaps a couple of years and hit offshore wind and residential solar hardest, but will probably not decide the climate outcome. He notes that Jigar Shah thinks he overstates this. The carbon capture credit made capture more attractive, yet two Midwest carbon dioxide pipelines have struggled for permits. Asked about microgrids, he says a connected community should strengthen the main grid and add local backup, not leave the grid, while distributed resources can relieve part of the delivery bottleneck. He argues that planners do not model multi-day extreme weather well enough. On carbon removal he sets four tests, cheap, scalable, durable and measurable, and says nearly every method struggles with at least one. He closes with why European energy firms buy American clean energy companies and what climate technology investors can expect in developing countries.",
+  "why_it_matters": "Several ideas outlast the 2023 news: the split between gradual and clustered load growth, the four tests for carbon removal, and the point that islanding answers outages and not interconnection delay. The views are those of a venture investor who names holdings in steel, hydrogen and carbon capture, and many figures are given from memory. The short answers offer little evidence, so treat them as framing and check the numbers elsewhere.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "project-finance-development",
+    "federal-policy-tax",
+    "environmental-markets",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Sarah Golden",
+      "role": "Vice president of energy, guest host for this episode",
+      "org": "GreenBiz"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:17",
+      "title": "Two shapes of load growth",
+      "summary": "Consumer electrification builds gradually; factories, hydrogen and data centers create fast regional crunches."
+    },
+    {
+      "at": "00:07:23",
+      "title": "Data centers: problem or help",
+      "summary": "They absorb much capacity, but their owners led renewable purchasing and accept risks others avoid."
+    },
+    {
+      "at": "00:09:27",
+      "title": "Falling solar module prices",
+      "summary": "Cheap modules help deployment and offset inflation, and could make new US factories harder to justify if the slump lasts."
+    },
+    {
+      "at": "00:13:35",
+      "title": "The Inflation Reduction Act after a year",
+      "summary": "Treasury guidance has been slow, and carbon dioxide pipelines have proved hard to permit."
+    },
+    {
+      "at": "00:16:40",
+      "title": "Interest rates",
+      "summary": "Kann expects a painful repricing for perhaps a couple of years, with offshore wind and residential solar hit hardest."
+    },
+    {
+      "at": "00:19:43",
+      "title": "Main grid, microgrids and distributed resources",
+      "summary": "He favors upgrading the main grid with local backup, and sees distributed resources as partial relief."
+    },
+    {
+      "at": "00:30:43",
+      "title": "Weather and reserve modeling",
+      "summary": "Multi-day extreme events come more often than planning assumes, while the grid grows more dependent on weather."
+    },
+    {
+      "at": "00:32:49",
+      "title": "Why carbon removal has no winner",
+      "summary": "Four tests explain the variety of methods; cheap natural methods tend to be hard to measure and engineered ones expensive."
+    },
+    {
+      "at": "00:39:14",
+      "title": "European buyers and the global south",
+      "summary": "Kann gives three reasons for European purchases in the US and says some technologies will spread globally and others will not."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Load growth takes two shapes: electric vehicles and heat pumps rise steadily along adoption curves over five to ten years, while factories, green hydrogen and data centers create fast crunches in a few regions.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:05:19",
+      "quote": "there's some load growth that is going to be consistent and sort of a building wave",
+      "concepts": [
+        "Load Growth",
+        "Electric Vehicle Charging Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers cluster because once one hyperscale company enters a market, others and then colocation developers follow. Kann thinks the data center queue in Northern Virginia in 2023 exceeded the region's existing system capacity.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:06:19",
+      "quote": "once hyperscalers enter those markets, then more hyperscalers enter, then the colos and developers enter",
+      "concepts": [
+        "Data Center",
+        "Load Interconnection Queue",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Georgia Power filed an amended resource plan in 2023 to add something like 6 GW over a few years for data center and industrial load, by Kann's recollection.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:07:23",
+      "quote": "it's something like another six gigawatts of capacity over the next few years to meet new load",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers are good for decarbonization on balance, Kann argues, because technology companies led corporate renewable buying, now push hourly matching, and signed the first US enhanced geothermal contract, between Google and Fervo.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:09:27",
+      "quote": "I generally think on balance it's good because those customer sets tend to be particularly progressive",
+      "concepts": [
+        "Data Center",
+        "Hourly Matching",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar module prices fell to about 16.5 cents per watt in September 2023, a new low in a figure a listener cited from Bloomberg New Energy Finance. Kann calls it the crash phase of a cyclical market.",
+      "kind": "number",
+      "speaker": "Sarah Golden",
+      "at": "00:09:27",
+      "quote": "new lows in the price of modules at about 16.5 cents per watt",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low module prices help solar deployment by offsetting inflation, but they also lower the import price US factories compete with, so a long slump would probably dampen the domestic manufacturing build-out.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:12:32",
+      "quote": "that probably would put a dampening effect on the manufacturing buildup",
+      "concepts": [
+        "Domestic Content Bonus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Treasury guidance on parts of the Inflation Reduction Act, including the hydrogen production tax credit, was still missing more than a year after the law passed, a delay that matters for investment decisions.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:13:35",
+      "quote": "one thing I did not see coming is how long it was going to take Treasury to issue the guidance",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Inflation Reduction Act made point source carbon capture far more lucrative by raising the 45Q credit, which Kann recalls as going from about $45 to $80 a ton.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:14:36",
+      "quote": "the credit went from I think 45 a ton to $80 a ton",
+      "concepts": [
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Two large Midwest carbon dioxide pipelines, planned to carry gas from ethanol plants to storage wells, ran into severe permitting trouble by late 2023, so capture may pay and still lack a route to storage.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:15:39",
+      "quote": "both of those have turned out to be incredibly difficult to get built, to get permitted, more like",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Fuel Ethanol"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Higher interest rates force energy assets and power contracts to be repriced, which Kann expected to cause a painful shakeout for perhaps a couple of years without knocking the climate trajectory off course.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:17:41",
+      "quote": "Some developers are going to lose a bunch of money because they price things",
+      "concepts": [
+        "Weighted Average Cost of Capital",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Offshore wind and residential solar are the US markets most exposed to high interest rates. In residential solar the effect is added to policy changes such as California's net metering reform.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:17:41",
+      "quote": "Offshore wind is an obvious one residential solar is another one",
+      "concepts": [
+        "Offshore Wind Power",
+        "Behind-the-Meter Solar",
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A community at the edge of the grid does best on cost and reliability by upgrading its main connection and adding a local backup system that can island, not by going off grid.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:20:44",
+      "quote": "upgrade the big grid and try to install basically a resiliency driven system at the local level",
+      "concepts": [
+        "Microgrid",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A microgrid does not remove the need for interconnection, because a customer that keeps a grid link must still be served at peak. Agreeing to cut load for limited periods is a possible middle course for large customers.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:22:50",
+      "quote": "I'm willing to participate in demand response events that look like X, Y, and Z",
+      "concepts": [
+        "Microgrid",
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California's net metering changes made residential solar harder to sell but value it appropriately in Kann's view, since they reward solar with batteries that delivers in the evening peak and not at midday when power is curtailed.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:26:02",
+      "quote": "to really incentivize adding batteries if you're gonna do residential solar in California",
+      "concepts": [
+        "Net Billing",
+        "Duck Curve",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid planning does not yet model extreme weather well enough: multi-day events in places such as Texas now come about every three years, while each is still treated as roughly a one in a hundred year event.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:30:43",
+      "quote": "each one of them is individually considered to be a one in a hundred year event or something like that",
+      "concepts": [
+        "Resource Adequacy",
+        "Loss of Load Expectation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An ideal carbon removal method is cheap (under $100 a ton, better under $50), scalable to billions of tons, durable and easy to verify. Basically every known method fails or struggles on at least one of these.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:35:55",
+      "quote": "if you take those four criteria as the four criteria, basically everything fails on at least one of them",
+      "concepts": [
+        "Carbon Removal",
+        "Direct Air Capture"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cheaper carbon removal methods tend to be based on nature and are hard to verify, while expensive engineered methods produce a pure stream of carbon dioxide that is easy to measure. Kann calls this a broad first approximation.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:38:00",
+      "quote": "the things that are cheaper today are harder to verify because they tend to be nature-based",
+      "concepts": [
+        "Carbon Removal",
+        "Direct Air Capture"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "European energy companies buy more US clean energy firms than the reverse for three reasons: the US market is large, European utilities are more international, and European oil majors moved into clean energy earlier.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:41:30",
+      "quote": "electricity conglomerates tend to be more international by nature and more global by nature than the US based ones",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low price is necessary but not sufficient for a clean technology to spread; as utilities say, it has to be the least cost and best fit for the system that buys it.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:47:50",
+      "quote": "often that the term that that gets used is least cost best fit",
+      "concepts": [
+        "Green Premium",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Global solar module price, BloombergNEF figure cited by a listener",
+      "value": "about 16.5",
+      "unit": "cents/W",
+      "as_of": "2023-09",
+      "region": "World",
+      "speaker": "Sarah Golden",
+      "at": "00:09:27"
+    },
+    {
+      "metric": "Capacity Georgia Power sought in its amended resource plan, from memory",
+      "value": "something like 6",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "Georgia",
+      "speaker": "Shayle Kann",
+      "at": "00:07:23"
+    },
+    {
+      "metric": "45Q carbon capture credit after the Inflation Reduction Act, from memory",
+      "value": "80",
+      "unit": "$/ton",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:14:36"
+    },
+    {
+      "metric": "Cost Kann uses as the threshold for cheap carbon removal",
+      "value": "under 100, ideally under 50",
+      "unit": "$/ton",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:34:53"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Building waves and sudden crunches",
+      "explanation": "Sort new load by how fast it arrives and how clustered it is. Consumer adoption gives planners years and spreads out; large projects land in a few places at once and strain delivery there within a few years.",
+      "speaker": "Shayle Kann",
+      "at": "00:05:19"
+    },
+    {
+      "name": "Four tests for carbon removal",
+      "explanation": "Score each method on cost, scale, durability and ease of measurement. Because each one is weak somewhere, a mix is more likely than a single winner, and the weak score shows where its developers must improve.",
+      "speaker": "Shayle Kann",
+      "at": "00:34:53"
+    },
+    {
+      "name": "Least cost, best fit",
+      "explanation": "A buyer chooses the cheapest option that also suits its needs. Being cheapest is not enough if the resource does not match the system, and a better fit can justify a higher price.",
+      "speaker": "Shayle Kann",
+      "at": "00:47:50"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Kann thinks the US residential solar market might shrink over the year after November 2023, because of interest rates and policy changes such as California's net metering reform.",
+      "speaker": "Shayle Kann",
+      "at": "00:17:41",
+      "quote": "that's a market that might be down over the next year, you know, relative to to this year",
+      "deadline": "2024-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How much interest rates matter to clean energy",
+      "position": "The repricing of assets and contracts will be challenging and is worth stressing, even if it does not change the long-run path.",
+      "against": "Jigar Shah, who, as Kann reports it, thinks the effect is less of a big deal and that Kann overhypes it",
+      "speaker": "Shayle Kann",
+      "at": "00:16:40"
+    },
+    {
+      "topic": "Whether the future grid is a set of microgrids",
+      "position": "The main grid remains the best source of cost and reliability; microgrids are for resilience.",
+      "against": "The belief that the system will or should become many small separate microgrids",
+      "speaker": "Shayle Kann",
+      "at": "00:19:43"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Electric Vehicle Charging Load",
+    "Load Interconnection Queue",
+    "Integrated Resource Plan",
+    "Hourly Matching",
+    "Enhanced Geothermal System",
+    "Domestic Content Bonus",
+    "Project Certainty",
+    "Carbon Capture and Storage",
+    "Fuel Ethanol",
+    "Weighted Average Cost of Capital",
+    "Power Purchase Agreement",
+    "Offshore Wind Power",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Net Energy Metering",
+    "Net Billing",
+    "Duck Curve",
+    "Microgrid",
+    "Grid Resilience",
+    "Load Flexibility",
+    "Demand Response",
+    "Resource Adequacy",
+    "Loss of Load Expectation",
+    "Carbon Removal",
+    "Direct Air Capture",
+    "Green Premium"
+  ],
+  "new_concepts": [
+    {
+      "name": "Microgrid",
+      "definition": "A local group of generation, storage and loads that can disconnect from the main grid and run on its own during an outage.",
+      "aliases": [
+        "microgrids",
+        "islandable system"
+      ]
+    },
+    {
+      "name": "Green Premium",
+      "definition": "The extra cost of a low-carbon product or technology over the conventional one it would replace.",
+      "aliases": [
+        "green premiums"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Ørsted",
+      "kind": "company"
+    },
+    {
+      "name": "Boston Metal",
+      "kind": "company"
+    },
+    {
+      "name": "Georgia Power",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Sarah Golden",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Catalyst: Navigating the electrification gauntlet",
+      "author": "Shayle Kann",
+      "at": "00:04:17"
+    },
+    {
+      "kind": "report",
+      "title": "Bloomberg New Energy Finance solar photovoltaics outlook, September 2023",
+      "author": "BloombergNEF",
+      "at": "00:09:27"
+    }
+  ],
+  "open_questions": [
+    "Can carbon captured at Midwest ethanol plants reach storage wells if pipelines cannot be permitted?",
+    "Did US residential solar shrink in 2024, and how much of the change came from interest rates as opposed to California's rule change?",
+    "How should reserve planning price multi-day weather events that now recur every few years?",
+    "Which carbon removal method will first meet the tests of cost, scale, durability and measurement together?"
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "episode_id": "shift-key-2025-08-13-how-electricity-markets-work",
+  "one_liner": "Jesse Jenkins derives US power prices from one rule, run the cheapest plant first and pay everyone the last plant's cost, then adds losses and grid congestion to explain why the price differs at every location.",
+  "summary": "In this teaching episode Princeton professor and co-host Jesse Jenkins explains wholesale power markets to Robinson Meyer. He starts with one utility that owns nuclear, coal and gas plants and turns on the cheapest first. The last plant turned on sets the marginal cost of one more megawatt-hour. Power pools stretched that rule across neighboring utilities from the 1920s, and restructured markets now apply it to independent generators. Everyone is paid the same clearing price because that makes truthful bids sensible; under pay-as-bid, each plant guesses, and wrong guesses raise total cost. Cheaper plants earn a margin above their running cost, called inframarginal rent, which pays their fixed costs and in theory guides investment. Reserve and regulation services are bought separately and cost little in total. Two consequences follow. When gas prices rise the supply curve gets steeper, so power prices become higher and more volatile. When wind and solar produce, they lower the price, including their own. Jenkins then drops the assumption that the grid is a copper sheet. Power divides over parallel lines by impedance, not by choice, so the first line to reach its limit restricts all of them, and the grid must also survive the loss of any one line. The result is a locational marginal price for each point, computed as the shadow price of demand in a least-cost dispatch. Europe prices by large zones and pays to redispatch afterward. Most US consumers never see nodal prices, because these are averaged across a utility's territory; Jenkins thinks automation makes that averaging more costly. The episode ends before long-run investment is covered.",
+  "why_it_matters": "It is a compact, reusable account of why one gas plant can set the price for a whole region, why solar lowers its own revenue, and why places on two sides of a grid constraint can have prices hundreds of dollars apart. It also marks its own limits: the link from short-run prices to investment is stated as theory, and Jenkins says risk and uncertainty complicate it. Most of the numbers are teaching examples and not market data.",
+  "signal": 4,
+  "pillars": [
+    "grid-fundamentals",
+    "wholesale-design",
+    "generation",
+    "transmission-interconnection",
+    "natural-gas"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:05:59",
+      "title": "From power pools to markets",
+      "summary": "Neighboring utilities in Pennsylvania and New Jersey began pooling plants in the 1920s to cut cost, long before restructuring."
+    },
+    {
+      "at": "00:08:02",
+      "title": "Economic dispatch and the marginal plant",
+      "summary": "A utility ranks plants by variable cost; the last one running sets the marginal cost, and base load describes demand, not a plant."
+    },
+    {
+      "at": "00:15:50",
+      "title": "What the energy market leaves out",
+      "summary": "Inertia, frequency regulation and reserves are separate services, valuable per unit but a small part of the bill."
+    },
+    {
+      "at": "00:20:05",
+      "title": "Why everyone gets the same price",
+      "summary": "A uniform price makes honest bids rational, while pay-as-bid rewards guessing."
+    },
+    {
+      "at": "00:22:09",
+      "title": "Inframarginal rent and investment",
+      "summary": "Margins above running cost pay for fixed cost, and plants with low running cost tend to be the ones with high fixed cost."
+    },
+    {
+      "at": "00:31:49",
+      "title": "Gas prices and renewables move the curve",
+      "summary": "Expensive gas steepens the supply curve and raises volatility; wind and solar push it outward and lower prices."
+    },
+    {
+      "at": "00:41:26",
+      "title": "Losses, parallel lines and congestion",
+      "summary": "Power flows by physics, so one constrained line limits all parallel paths and splits the market."
+    },
+    {
+      "at": "00:48:15",
+      "title": "Locational marginal prices",
+      "summary": "Each node's price is the system cost of serving one more megawatt there, computed by optimization software."
+    },
+    {
+      "at": "00:54:50",
+      "title": "The Southeast, the West and Europe",
+      "summary": "Regulated utilities trade at the edges, and Europe clears large zones first and fixes the flows later."
+    },
+    {
+      "at": "01:00:12",
+      "title": "What consumers do not see",
+      "summary": "Most US customers pay a territory average, which blunts signals that automated devices could now use."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Power trading between US utilities long predates restructuring: utilities in southeastern Pennsylvania and New Jersey began operating their plants as a pool in the 1920s, the origin of PJM, to run the least-cost mix across both territories.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:05:59",
+      "quote": "actually goes all the way back to the 1920s",
+      "concepts": [
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Economic dispatch ranks power plants by variable cost and turns on the cheapest first until demand is met, so expensive plants run only when demand is high.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:09",
+      "quote": "I'm just going to start turning on the cheapest power plant first until I meet my demand",
+      "concepts": [
+        "Merit Order",
+        "Security-Constrained Economic Dispatch",
+        "Short-Run Marginal Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Base load is a feature of electricity demand, the level below which it never falls, and not a feature of a power plant; plants with low running costs simply suit that part of demand.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:09",
+      "quote": "It's actually a feature of the demand, or in electricity parlance, the load",
+      "concepts": [
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The value of one more or one less megawatt-hour is the variable cost of the last generator that can still move up or down, not the average cost of all running generators, because only that generator changes its output.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:12:36",
+      "quote": "the variable cost of that last generator, not the average cost of all the generators that are operating",
+      "concepts": [
+        "Short-Run Marginal Cost",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ancillary services such as frequency regulation and reserves are priced outside the core energy market. They are valuable per unit but a small fraction of the electricity bill, because little of each is needed.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:19:02",
+      "quote": "A small fraction of what we pay in our electricity bill is for all of those ancillary services",
+      "concepts": [
+        "Ancillary Service",
+        "Frequency Regulation",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Inertia is typically not paid for in US power markets, because spinning generators supply it as a matter of physics and the supply has been ample.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:55",
+      "quote": "in the case of inertia, they're typically not paid for",
+      "concepts": [
+        "Inertia",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Paying every generator the same clearing price encourages truthful bids: a plant that will not set the price gains nothing by overstating its cost and is willing to run whenever the price covers that cost.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:20:05",
+      "quote": "As long as I'm paid exactly what it costs me to generate or more, I'm perfectly happy to turn on",
+      "concepts": [
+        "Uniform Clearing Price",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A pay-as-bid power market can raise total cost, because each generator guesses how high it can bid; a cheap plant that guesses too high is passed over for a more expensive one.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:21:06",
+      "quote": "this pay as bid market idea is not incentive compatible",
+      "concepts": [
+        "Pay-as-Bid Auction",
+        "Uniform Clearing Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Inframarginal rent, the gap between the market price and a plant's own running cost, pays for fixed costs such as staff, property tax and return to investors. In theory, expected rent is what drives decisions to build or retire plants.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:25:27",
+      "quote": "those expected revenues are what in theory are supposed to support investment in new capacity",
+      "concepts": [
+        "Inframarginal Rent",
+        "Missing Money"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wind and solar enter at the bottom of the supply curve and push costlier plants out, so the more they produce, the lower the clearing price they themselves receive.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:21",
+      "quote": "the more they produce, the more they're pushing the more expensive generators off the market",
+      "concepts": [
+        "Market Value of Renewable Generation",
+        "Value Factor",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fixed and variable costs tend to run in opposite directions across technologies, which lets one energy price support both: plants with cheap output run often and earn margin for their capital, and peakers must be cheap to build because they earn little.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:34",
+      "quote": "you have this inverse relationship between fixed cost and variable cost",
+      "concepts": [
+        "Inframarginal Rent",
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Local air pollution is worst on peak-demand days partly because peaking plants run too few hours to pay for expensive pollution controls, and much demand response is really on-site backup generation.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:31:49",
+      "quote": "they can't afford to invest in expensive air quality controls",
+      "concepts": [
+        "Peaking Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When a gas plant is marginal, the power price is the gas price times its heat rate. At a heat rate of 7 MMBtu/MWh, gas at $4/MMBtu gives $28/MWh and gas at $8/MMBtu gives $56/MWh, in Jenkins's worked example of a plant about 50% efficient.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:37:01",
+      "quote": "when gas prices are $4 an MMBtu, my marginal cost of production is about $28",
+      "concepts": [
+        "Heat Rate",
+        "Short-Run Marginal Cost",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Higher gas prices make power prices more volatile as well as higher: less efficient gas plants rise in cost by more, the supply curve steepens, and each change in demand moves the price further.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:32:53",
+      "quote": "that's basically making your supply curve steeper when the price of gas goes up and flatter when the price of gas goes down",
+      "concepts": [
+        "Merit Order",
+        "Heat Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US wholesale power prices are more sensitive to gas prices than average generation cost is, because gas plants, which make over 35% of US electricity, most often set the marginal price.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:33:54",
+      "quote": "our electricity markets become even more sensitive to the price of gas than if you were to just look at the average cost of generation",
+      "concepts": [
+        "Merit Order",
+        "Short-Run Marginal Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Transmission losses fall with the square of voltage and rise with the square of power flow. Jenkins puts average losses at around 1% of generation, while the marginal loss on a heavily loaded line may reach 5% to 10%.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:41:26",
+      "quote": "Typically on the order of like 1% of all power generated is lost in transmission lines",
+      "concepts": [
+        "Marginal Loss Component"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power divides between parallel lines in inverse proportion to impedance, so if one path is twice as easy, two-thirds of the flow takes it. Whichever line reaches its limit first therefore restricts every parallel path.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:43:44",
+      "quote": "it will split in inverse proportion to the impedance of each line",
+      "concepts": [
+        "Transmission Congestion",
+        "Loop Flow"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid operators limit flows so that the system survives the sudden loss of any one line, because power reroutes instantly to parallel paths and no operator has time to react.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:46:05",
+      "quote": "the grid should be resilient to any one transmission line failing at any time",
+      "concepts": [
+        "N-1 Criterion",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A locational marginal price is the change in total system generation cost from one more megawatt of demand at that point, including losses and congestion. It comes out of least-cost dispatch software as the shadow price of the local demand constraint.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:53:39",
+      "quote": "if I were to consume one more megawatt at any location, what would its total effect be on the cost of generation across the system",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Shadow Price",
+        "Security-Constrained Economic Dispatch"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Places at the edge of the grid, such as Long Island and Cape Cod, tend to see congestion most often and pay higher prices, because constrained lines cut them off from cheaper generators.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:50:29",
+      "quote": "those tend to be the places that experience that congestion most often and have higher prices because of it",
+      "concepts": [
+        "Transmission Congestion",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Europe clears large zones, usually whole countries, on power exchanges and then pays to redispatch plants when the trades do not fit the grid. That gives up some efficiency for a very large, liquid market, while US regions dispatch precisely but trade poorly across their borders.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:58:02",
+      "quote": "what it allows them to do is have huge liquid markets that go across wide regions",
+      "concepts": [
+        "Zonal Electricity Market",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most US consumers do not face nodal prices: unless they are large users in the wholesale market, prices are averaged across the utility's territory, which is seen as fair but weakens the signal for where solar and batteries are worth most.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "01:00:12",
+      "quote": "average it out across that area so that everybody that is paying the same per megawatt-hour across the whole utility's territory",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Dynamic Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hiding local prices from households costs more than it did 20 years ago, because smart thermostats and car chargers can now respond automatically, where before nobody could act on a price.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "01:02:23",
+      "quote": "the opportunity cost of not passing them through to demand at a more granular scale is is getting larger and larger",
+      "concepts": [
+        "Dynamic Pricing",
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Real-time market clearing interval",
+      "value": "5",
+      "unit": "minutes",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:19:02"
+    },
+    {
+      "metric": "Gas share of US electricity generation",
+      "value": "over 35",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:33:54"
+    },
+    {
+      "metric": "Marginal cost of a gas plant with heat rate 7 at $4/MMBtu gas, worked example",
+      "value": "28",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:37:01"
+    },
+    {
+      "metric": "Marginal cost of a gas plant with heat rate 7 at $8/MMBtu gas, worked example",
+      "value": "56",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:38:07"
+    },
+    {
+      "metric": "Average share of generated power lost in transmission lines, rough figure",
+      "value": "about 1",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:41:26"
+    },
+    {
+      "metric": "Marginal loss on a heavily loaded lower-voltage line, rough figure",
+      "value": "up to 10",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:41:26"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The marginal plant sets the price",
+      "explanation": "Stack plants by running cost and find where demand crosses the stack. That one plant's cost is the price for all. To ask why a price moved, ask what changed the plant at the crossing: demand, fuel cost, or cheap output pushing the stack outward.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:12:36"
+    },
+    {
+      "name": "Congestion fronts",
+      "explanation": "Locational prices behave like a weather map. Constrained lines form a front, with cheap power trapped on one side and scarcity on the other. Jenkins illustrates with $0 in windy Iowa beside $500/MWh in Chicago.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:49:26"
+    },
+    {
+      "name": "The first full tunnel closes them all",
+      "explanation": "On roads, drivers can choose another bridge. On a meshed grid flows divide by physics, so when one parallel path is full, none of the others can carry more from the same source to the same place.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:47:08"
+    },
+    {
+      "name": "Congested lines multiply marginal plants",
+      "explanation": "With no congestion there is one marginal generator. Each binding constraint tends to add another, so n congestions give n plus one marginal generators, and each area's price follows its own.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:51:29"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether paying cheap plants the marginal price is wasteful",
+      "position": "A uniform price is the least-cost design, because pay-as-bid encourages generators to hide their costs and guess.",
+      "against": "The common objection, which Jenkins voices himself, that customers overpay plants that would run for less",
+      "speaker": "Jesse Jenkins",
+      "at": "00:20:05"
+    },
+    {
+      "topic": "What base load means",
+      "position": "Base load is a property of demand, not of a power plant.",
+      "against": "The common use of the term as a type of power plant",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:09"
+    }
+  ],
+  "concepts": [
+    "Merit Order",
+    "Security-Constrained Economic Dispatch",
+    "Short-Run Marginal Cost",
+    "Inframarginal Rent",
+    "Missing Money",
+    "Ancillary Service",
+    "Frequency Regulation",
+    "Operating Reserve",
+    "Inertia",
+    "Real-Time Market",
+    "Market Value of Renewable Generation",
+    "Value Factor",
+    "Renewable Curtailment",
+    "Duck Curve",
+    "Net Load",
+    "Peaking Power Plant",
+    "Combined-Cycle Gas Turbine",
+    "Heat Rate",
+    "Demand Response",
+    "Marginal Loss Component",
+    "Transmission Congestion",
+    "Loop Flow",
+    "N-1 Criterion",
+    "Locational Marginal Pricing",
+    "Shadow Price",
+    "Dynamic Pricing",
+    "Load Flexibility",
+    "Electricity Restructuring"
+  ],
+  "new_concepts": [
+    {
+      "name": "Uniform Clearing Price",
+      "definition": "An auction rule that pays every accepted seller the price of the last offer needed to meet demand, whatever each seller bid.",
+      "aliases": [
+        "single clearing price",
+        "pay-as-clear",
+        "pay-as-cleared"
+      ]
+    },
+    {
+      "name": "Pay-as-Bid Auction",
+      "definition": "An auction rule that pays each accepted seller its own offer price, which leads sellers to bid their guess of the clearing price and not their cost.",
+      "aliases": [
+        "discriminatory auction",
+        "pay as bid"
+      ]
+    },
+    {
+      "name": "Zonal Electricity Market",
+      "definition": "A market that clears one price for a large area and ignores constraints inside it, then pays generators to redispatch when the resulting flows do not fit the grid.",
+      "aliases": [
+        "zonal pricing",
+        "bidding zone market"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "Princeton University",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Imbalance Market",
+      "kind": "market"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "PECO Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Public Service Electric and Gas",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Lecture slides on electricity pricing in the short run and in the long run",
+      "author": "Jesse Jenkins",
+      "at": "00:35:58"
+    },
+    {
+      "kind": "other",
+      "title": "Work on deriving locational marginal prices from least-cost dispatch software",
+      "author": "Ignacio Perez-Arriaga",
+      "at": "00:52:33"
+    }
+  ],
+  "open_questions": [
+    "Do inframarginal rents pay for new plants in practice, given the risk and uncertainty Jenkins sets aside? The episode leaves long-run prices for a later lesson.",
+    "How should US markets pass local prices to households while keeping the fairness that average rates provide?",
+    "Should inertia be paid for as spinning generators leave the system?",
+    "How much is lost at the borders between US market regions because operators do not use shared lines well?"
+  ]
+}

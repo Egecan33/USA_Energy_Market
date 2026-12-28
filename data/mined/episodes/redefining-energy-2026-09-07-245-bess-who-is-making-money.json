@@ -1,0 +1,562 @@
+{
+  "episode_id": "redefining-energy-2026-09-07-245-bess-who-is-making-money",
+  "one_liner": "Modo Energy's Ed Porter says battery revenue follows market saturation: over $300,000 per MW a year for a four-hour system in PJM, but only $25,000 to $30,000 in Texas, too little to finance a new battery.",
+  "summary": "Laurent Segalen and Gerard Reid ask Ed Porter of Modo Energy where grid batteries make money in 2026. Porter describes three phases. Before saturation, thermal plants set a high price for fast response and batteries collect it: a four-hour system earns over 300,000 per MW a year in Poland and over $300,000 in PJM, and Germany pays about 200,000 euros, though it is heading for saturation. Once there are enough batteries to supply the service they compete with each other, and revenue drops to the value of wholesale trading. Britain earns about 70,000 pounds, while Texas is at $25,000 to $30,000 and Australia is similarly weak after its fleet doubled in a year. Segalen estimates that a two-hour system costing $500,000 per MW needs $70,000 to $80,000 a year, and Porter agrees. People still build in Texas because they bet on data center demand, while owners with heavy debt from two or three years ago are suffering. In a third phase, batteries sell system strength, such as voltage support and inertia, which Britain and Germany pay for and Australia enforces through a fee. Averages also hide wide ranges by location, duration and cycling. Hot summers are giving European batteries a second earning season. On duration, Porter sees four to six hours as natural because it allows two cycles a day, while longer systems must be very cheap. He gives no single best market: investors should play to their own edge, such as adding batteries to weak solar sites or extending old one-hour systems. The hosts close by saying that the best battery managers come from gas trading, not from wind and solar.",
+  "why_it_matters": "It gives comparable 2026 revenue levels for US and foreign battery markets with a simple rule for why they differ, which helps judge whether today's high PJM revenue will last. Porter's company sells battery forecasts and benchmarks, the figures are rounded, each hides a wide range between assets, and currencies and durations vary between them.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "regional-markets",
+    "trading-risk",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Ed Porter",
+      "role": "Director, Europe",
+      "org": "Modo Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:40",
+      "title": "What Modo does",
+      "summary": "Forecasts, benchmarks, research and due diligence for battery, solar and wind investors."
+    },
+    {
+      "at": "00:04:42",
+      "title": "Three phases of a battery market",
+      "summary": "Fast-response scarcity, then wholesale competition, then system services."
+    },
+    {
+      "at": "00:07:43",
+      "title": "Why Texas revenue collapsed",
+      "summary": "Quick connection brought a wave of batteries and solar that removed scarcity, and builders now bet on data center demand."
+    },
+    {
+      "at": "00:11:19",
+      "title": "Data centers and behind-the-meter storage",
+      "summary": "On-site batteries mostly stay hidden from the market but can leave sharper peaks for the grid."
+    },
+    {
+      "at": "00:13:22",
+      "title": "Sudden load loss",
+      "summary": "A 3 GW data center trip in Virginia shows a problem that large battery fleets are suited to solve."
+    },
+    {
+      "at": "00:15:14",
+      "title": "Extreme weather",
+      "summary": "Hot summers stress European systems and give batteries a second earning season."
+    },
+    {
+      "at": "00:18:06",
+      "title": "Australia and system strength",
+      "summary": "Overbuilding cut revenue, while voltage and inertia services open a third phase."
+    },
+    {
+      "at": "00:22:08",
+      "title": "Location in Great Britain",
+      "summary": "A national price with local fixes in the last hour gives some sites far higher returns."
+    },
+    {
+      "at": "00:25:58",
+      "title": "Duration",
+      "summary": "Four to six hours fits two daily cycles; longer systems need very low cost."
+    },
+    {
+      "at": "00:28:44",
+      "title": "Where to invest",
+      "summary": "Porter tells investors to use an existing edge, and the hosts credit gas traders with the best results."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Before a market saturates, batteries earn very high returns from fast-response services because thermal plants, which are poorly suited to rapid changes, still set the price.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:04:55",
+      "quote": "because the price still gets set by the thermal assets, which is sort of right at the top, your batteries are making very, very good returns",
+      "concepts": [
+        "Ancillary Service",
+        "Ancillary Service Saturation",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Once there are enough batteries to supply a whole ancillary service, they compete with each other and revenue falls to the opportunity cost of the next market, which nine times out of ten is wholesale energy.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:06:17",
+      "quote": "it then gets set by the opportunity cost of an adjacent market. And that nine times out of 10 is the wholesale market",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Battery Cannibalization",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In September 2026 a four-hour battery was earning over $300,000 per MW a year in PJM, according to Modo, which Porter says makes the payback very straightforward.",
+      "kind": "number",
+      "speaker": "Ed Porter",
+      "at": "00:04:55",
+      "quote": "currently running at over $ 300, 000 per megawatt per year for a four-hour system",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries in Texas were earning about $25,000 to $30,000 per MW a year in 2026, which Porter says is not enough to finance a new battery.",
+      "kind": "number",
+      "speaker": "Ed Porter",
+      "at": "00:07:15",
+      "quote": "000 per megawatt per year. That is not enough to finance a new battery",
+      "concepts": [
+        "Merchant Storage",
+        "Battery Cannibalization",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas became the place to build because ancillary prices were high and connection was quick; the wave of batteries and solar then removed scarcity, which cut owner revenue and gave consumers a less volatile market.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:07:57",
+      "quote": "That has given them a lot of capability to deal with system stress, which has brought down the revenues for those asset owners",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Battery Cannibalization",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Investors still build batteries in Texas because they expect data center demand to bring back tight, high-priced hours in an energy-only market, while owners with heavy debt from two to three years ago are suffering.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:10:22",
+      "quote": "if you had a highly geared battery from two to three years ago, right now you're suffering in Texas",
+      "concepts": [
+        "Energy-Only Market",
+        "Merchant Storage",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By Segalen's rough math, a two-hour battery at $250 per kWh costs $500,000 per MW and needs $70,000 to $80,000 per MW a year at a cost of capital of 8 to 12%. Porter agrees.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:09:12",
+      "quote": "if you have a cost of capital between 8 and 12 you will need 70,000 to 80,000 a year",
+      "concepts": [
+        "Hurdle Revenue",
+        "Weighted Average Cost of Capital",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australian battery revenue fell to low levels because the grid-scale fleet doubled in a year while behind-the-meter storage grew by a similar amount, removing scarcity from the market.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:18:40",
+      "quote": "Australia both doubled the size of its grid scale connected battery fleet in a year",
+      "concepts": [
+        "Battery Cannibalization",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a third phase, batteries with grid-forming inverters are paid for system strength such as voltage support, fault current and inertia, needs that grow as thermal plants close.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:19:21",
+      "quote": "there are these other things that batteries can do and mostly through grid forming inverters where you can get additional system strength",
+      "concepts": [
+        "Grid-Forming Inverter",
+        "Inertia",
+        "Voltage Stability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Britain pays batteries roughly 10,000 to 20,000 per MW a year for stability services and Germany about 10,000 for inertia, while Australia charges a system strength fee that a battery can avoid by providing the service.",
+      "kind": "number",
+      "speaker": "Ed Porter",
+      "at": "00:21:19",
+      "quote": "I think we pay them somewhere between 10 and 20,000 per megawatt per year",
+      "concepts": [
+        "Inertia",
+        "Grid-Forming Inverter"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries that cover short electrical disturbances inside a data center barely affect the grid-scale storage market, because the bulk of the load still comes through and the battery is held in reserve.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:11:44",
+      "quote": "it doesn't matter so much for the grid scale",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heavy use of behind-the-meter solar and batteries can remove most of a site's energy purchases yet leave a sharp remaining demand in tight periods, which raises peak prices.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:12:37",
+      "quote": "if you have a lot of behind the meter solutions, you can get some very spiky things coming to market and some very high peak prices",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Behind-the-Meter Storage",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On July 22, 2026, transmission issues in Virginia made 3 GW of data center load disappear from PJM in one second, as Segalen describes it.",
+      "kind": "fact",
+      "speaker": "Laurent Segalen",
+      "at": "00:13:22",
+      "quote": "you had transmission issues and three gigawatts of data centers vanished",
+      "concepts": [
+        "Large Load Loss Event",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "European summers are turning from a rest period into a second earning season for batteries, because heat limits thermal plants and air conditioning adds load at night, though not every summer will be as hot as 2026.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:17:14",
+      "quote": "Now summer looks like a really good opportunity for batteries",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Great Britain trades power at one national price and fixes local problems only in the last hour before delivery, where batteries undercut gas and earn extra for being in the right place.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:22:40",
+      "quote": "things only get locational when you get into the balancing mechanism",
+      "concepts": [
+        "Transmission Congestion",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery revenue that comes from local congestion can end when a new transmission line resolves it, but such lines take 10 to 15 years, so owners should see the change coming.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:24:53",
+      "quote": "They will resolve congestion. They are quite slow, like 10 to 15 years to get built",
+      "concepts": [
+        "Transmission Congestion",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Returns that raise consumer bills through a market loophole tend to be closed sooner than owners expect, so a robust storage case lowers bills while it earns money.",
+      "kind": "opinion",
+      "speaker": "Ed Porter",
+      "at": "00:24:53",
+      "quote": "those loopholes get closed sooner than you expect",
+      "concepts": [
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Four to six hours is a natural battery duration because it allows two cycles a day; each extra megawatt-hour is used less, so 16-hour systems must be extremely cheap to pay.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:27:15",
+      "quote": "to get two cycles out of an asset, it needs to be around four to six hours",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Porter's advice to battery investors is to use an existing edge: add storage to weak solar assets, extend one-hour systems from 2018 and 2019 to four hours, or time a grid connection in Poland, the Netherlands, Belgium or PJM.",
+      "kind": "opinion",
+      "speaker": "Ed Porter",
+      "at": "00:29:16",
+      "quote": "It's much more about execution than it is about picking the right play",
+      "concepts": [
+        "Battery Augmentation",
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Both hosts say the people doing best with batteries come from gas trading and not from wind and solar, since batteries earn more when the grid has problems.",
+      "kind": "opinion",
+      "speaker": "Gerard Reid",
+      "at": "00:34:08",
+      "quote": "The people who are really making the money on this are the guys that come from the gas trading area",
+      "concepts": [
+        "Asset-Backed Trading",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Annual revenue of a four-hour battery, PJM",
+      "value": "over 300,000",
+      "unit": "$/MW-year",
+      "as_of": "2026-09",
+      "region": "PJM",
+      "speaker": "Ed Porter",
+      "at": "00:04:55"
+    },
+    {
+      "metric": "Annual revenue of a four-hour battery, Poland (currency not stated)",
+      "value": "over 300,000",
+      "unit": "per MW-year",
+      "as_of": "2026-09",
+      "region": "Poland",
+      "speaker": "Ed Porter",
+      "at": "00:04:55"
+    },
+    {
+      "metric": "Annual battery revenue, Germany",
+      "value": "about 200,000",
+      "unit": "EUR/MW-year",
+      "as_of": "2026-09",
+      "region": "Germany",
+      "speaker": "Ed Porter",
+      "at": "00:04:55"
+    },
+    {
+      "metric": "Annual battery revenue, Great Britain",
+      "value": "around 70,000",
+      "unit": "GBP/MW-year",
+      "as_of": "2026-09",
+      "region": "Great Britain",
+      "speaker": "Ed Porter",
+      "at": "00:06:17"
+    },
+    {
+      "metric": "Annual battery revenue, Texas",
+      "value": "25,000 to 30,000",
+      "unit": "$/MW-year",
+      "as_of": "2026-09",
+      "region": "ERCOT",
+      "speaker": "Ed Porter",
+      "at": "00:07:15"
+    },
+    {
+      "metric": "Assumed installed cost of a battery system",
+      "value": "250,000",
+      "unit": "$/MWh",
+      "as_of": "2026-09",
+      "region": null,
+      "speaker": "Laurent Segalen",
+      "at": "00:09:12"
+    },
+    {
+      "metric": "Revenue needed for a two-hour battery at 8 to 12% cost of capital (rough estimate)",
+      "value": "70,000 to 80,000",
+      "unit": "$/MW-year",
+      "as_of": "2026-09",
+      "region": null,
+      "speaker": "Laurent Segalen",
+      "at": "00:09:12"
+    },
+    {
+      "metric": "Data center load lost in the July 22, 2026 Virginia event",
+      "value": "3",
+      "unit": "GW",
+      "as_of": "2026-07-22",
+      "region": "PJM",
+      "speaker": "Laurent Segalen",
+      "at": "00:13:22"
+    },
+    {
+      "metric": "Solar capture rate in Spain, February",
+      "value": "about 10",
+      "unit": "percent of baseload price",
+      "as_of": "2026-02",
+      "region": "Spain",
+      "speaker": "Ed Porter",
+      "at": "00:15:33"
+    },
+    {
+      "metric": "Stability service payments in Great Britain",
+      "value": "10,000 to 20,000",
+      "unit": "per MW-year",
+      "as_of": "2026-09",
+      "region": "Great Britain",
+      "speaker": "Ed Porter",
+      "at": "00:21:19"
+    },
+    {
+      "metric": "Longest asset procured in Britain's long duration storage competition",
+      "value": "up to 15.5",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": "Great Britain",
+      "speaker": "Ed Porter",
+      "at": "00:26:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three phases of a battery market",
+      "explanation": "First, scarce fast-response services priced by thermal plants; second, wholesale trading after batteries compete away those prices; third, payment for system strength as thermal plants leave. Ask which phase a market is in before trusting its current revenue.",
+      "speaker": "Ed Porter",
+      "at": "00:04:55"
+    },
+    {
+      "name": "The long battery's idle hours",
+      "explanation": "Each added hour of storage is cycled less often, so its cost per use rises. The best duration is the longest one that still fits two cycles into the daily pattern of peaks, unless extra hours are very cheap.",
+      "speaker": "Ed Porter",
+      "at": "00:27:15"
+    },
+    {
+      "name": "Profit aligned with bills",
+      "explanation": "Revenue that also lowers consumer cost is likely to last, while revenue from a rule quirk that raises bills invites a rule change. Use the direction of the bill effect as a test of durability.",
+      "speaker": "Ed Porter",
+      "at": "00:24:53"
+    },
+    {
+      "name": "Batteries earn from trouble",
+      "explanation": "A generator loses money when events break its plan, while a battery earns more as the grid has more problems to solve. That reverses the instincts of wind and solar investors.",
+      "speaker": "Laurent Segalen",
+      "at": "00:32:25"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Battery additions in Australia will slow because current revenue will not clear investors' hurdle rates.",
+      "speaker": "Ed Porter",
+      "at": "00:18:57",
+      "quote": "it's going to slow down the addition of future batteries into the Australian grid because investors won't get over hurdle rates",
+      "deadline": null
+    },
+    {
+      "text": "Silicon anodes will begin to replace graphite in 2027 and make lithium iron phosphate batteries five times more energy dense.",
+      "speaker": "Laurent Segalen",
+      "at": "00:28:44",
+      "quote": "your LFP are going to be five times more energy dense. That's one of my predictions for next year, silicon anodes",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How soon new battery chemistries matter",
+      "position": "Wait for a technology to deliver a system at the 100 MWh to 1 GWh scale before committing much to it.",
+      "against": "Laurent Segalen, who calls this overly pessimistic and expects a silicon anode revolution",
+      "speaker": "Ed Porter",
+      "at": "00:27:15"
+    },
+    {
+      "topic": "National pricing with late local fixes",
+      "position": "Markets should give locational signals well ahead of time, because leaving them to the last hour is complicated and invites rule disputes.",
+      "against": "Great Britain's single national wholesale price",
+      "speaker": "Ed Porter",
+      "at": "00:24:07"
+    }
+  ],
+  "concepts": [
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "Battery Energy Storage System",
+    "Battery Cannibalization",
+    "Energy Arbitrage",
+    "Revenue Stacking",
+    "Merchant Storage",
+    "Speed to Power",
+    "Energy-Only Market",
+    "Data Center",
+    "Hurdle Revenue",
+    "Weighted Average Cost of Capital",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Grid-Forming Inverter",
+    "Inertia",
+    "Voltage Stability",
+    "Peak Demand",
+    "Large Load Loss Event",
+    "Transmission Congestion",
+    "Locational Marginal Pricing",
+    "Storage Duration",
+    "Long-Duration Energy Storage",
+    "Battery Augmentation",
+    "Co-Located Storage",
+    "Asset-Backed Trading",
+    "Lithium Iron Phosphate Battery",
+    "Sodium-Ion Battery",
+    "Realized Revenue Benchmark"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "National Electricity Market",
+      "kind": "market"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Field",
+      "kind": "company"
+    },
+    {
+      "name": "Ed Porter",
+      "kind": "person"
+    },
+    {
+      "name": "Laurent Segalen",
+      "kind": "person"
+    },
+    {
+      "name": "Gerard Reid",
+      "kind": "person"
+    },
+    {
+      "name": "July 2026 PJM Large Load Event",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How many gigawatts of batteries would it take to push PJM from the first phase into the second?",
+    "What cost does the two-year payback in Poland assume, given that a four-hour system at $250,000 per MWh would cost about $1 million per MW?",
+    "Will data center demand in Texas arrive soon enough to rescue owners with heavy debt?",
+    "Could US grid operators buy voltage and inertia from batteries through auctions as Britain and Germany do?"
+  ]
+}

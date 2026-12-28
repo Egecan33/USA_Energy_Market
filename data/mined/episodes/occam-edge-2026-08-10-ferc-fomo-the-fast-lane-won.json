@@ -1,0 +1,507 @@
+{
+  "episode_id": "occam-edge-2026-08-10-ferc-fomo-the-fast-lane-won",
+  "one_liner": "FERC's June 2026 show-cause orders could pull data centers back to the grid, but in Occam Edge's model only if the wait falls by half, to about 30 months, and the orders do nothing for air permits, turbines or ERCOT.",
+  "summary": "Two unnamed hosts read through a June 22, 2026 brief by Occam Edge, the show's own brand, on FERC's June 18 large load orders. They start with the cost of waiting. The brief puts a 1 GW AI campus at $10 to $12 billion of revenue a year, and derives $600 to $750 million of lost value for each month of delay at a 7% discount rate over 20 years. That explains the choice developers were making. The grid path takes about 60 months and $1.5 billion per GW in network upgrades. A private gas plant takes 22 months on paper, 29 after a risk adjustment, and costs $2.2 billion per GW, so developers paid $0.7 billion more to save 31 months. The premium also buys new exposure: air permits, pipelines, back-ordered turbines and sole responsibility for uptime. FERC then told six grid operators to justify or change their large load rules within 60 days and to report on resource adequacy within 30 days after that. The brief reruns its model with shorter queues. Cuts of 10% or 25% leave hybrid designs valuable; a 50% cut, to 30 months, brings the grid level with private generation and lifts the modelled value of a grid-only campus to about $100 billion. The hosts stress the limits. The order builds nothing, covers no Texas project under ERCOT, and does not rescue a project stuck on an air permit. It sorts projects: grid-reliant hybrids in the six regions gain, fully islanded campuses gain almost nothing. They expect the real tests in 2027 and 2028, and close by asking whether returning load will strengthen the grid or crowd out other customers.",
+  "why_it_matters": "It gives a simple test for any data center announcement: is the grid queue the project's only gate, or one of several? The 50% cut is a modelling scenario; nothing on air says that FERC ordered it or that an operator promised it. All figures come from the show's own brand and are read out without challenge, and the cost of delay is built on campus revenue, with no operating or hardware cost mentioned on air.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "demand-load-growth",
+    "regulation-institutions",
+    "project-finance-development"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "The cost of waiting",
+      "summary": "The brief's value of earliness puts a month of delay at $600 to $750 million for a 1 GW AI campus."
+    },
+    {
+      "at": "00:06:19",
+      "title": "Grid path against private plant",
+      "summary": "Sixty months and $1.5 billion per GW on the grid, against a risk-adjusted 29 months and $2.2 billion per GW behind the meter."
+    },
+    {
+      "at": "00:08:29",
+      "title": "What the private route costs beyond money",
+      "summary": "Developers become energy producers, with air permits, gas supply, turbines and uptime all on their own account."
+    },
+    {
+      "at": "00:10:39",
+      "title": "The FERC order",
+      "summary": "Show-cause proceedings under Section 206 give six grid operators 60 days to justify or rewrite large load rules."
+    },
+    {
+      "at": "00:13:47",
+      "title": "The Texas gap",
+      "summary": "ERCOT sits outside FERC's jurisdiction here, so its projects stay under state rules."
+    },
+    {
+      "at": "00:14:48",
+      "title": "The tipping point",
+      "summary": "In the brief's model the grid only matches private generation when the wait falls by half, to 30 months."
+    },
+    {
+      "at": "00:18:04",
+      "title": "Who gains and who does not",
+      "summary": "Grid-reliant hybrids in covered regions gain; islanded campuses and projects stuck on permits do not."
+    },
+    {
+      "at": "00:21:20",
+      "title": "What to watch",
+      "summary": "The hosts point past the 60-day filing window to state permits, substations and fuel contracts in 2027 and 2028."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Occam Edge estimates that each month of delay costs the developer of a large AI campus between $600 million and $750 million in lost value.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:00:00",
+      "quote": "600 million and 750 million dollars in lost value for every 30 days they are delayed",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Occam Edge's value of earliness works by discounting: it assumes $10 to $12 billion of annual revenue for a 1 GW campus, a 7% discount rate and a 20-year life, then measures how much present value is lost as those cash flows move later.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:04:08",
+      "quote": "a standard seven percent discount rate on the money and a twenty-year lifespan for the facility",
+      "concepts": [
+        "Speed to Power",
+        "Discounted Cash Flow Method"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The brief says a modern 1 GW AI campus generates $10 to $12 billion of revenue a year, which it bases on first-quarter 2026 revenue at providers such as CoreWeave and on public pricing for NVIDIA GB200 NVL72 racks.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:03:04",
+      "quote": "generates between 10 and 12 billion dollars in annual revenue",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A traditional large load grid interconnection takes about 60 months, according to the Occam Edge brief, and one host describes that as one of its more conservative scenarios.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:06:19",
+      "quote": "getting that large load grid interconnection currently takes about 60 months",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On the grid path the developer also pays network upgrade costs for transmission lines and substations, which Occam Edge puts at around $1.5 billion per GW.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:06:19",
+      "quote": "pegs that cost at around $1.5 billion per gigawatt",
+      "concepts": [
+        "Network Upgrade",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Occam Edge prices a behind-the-meter gas plant for a data center at about $2.2 billion per GW, with a theoretical build time of 22 months that it raises to 29 months for risk.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:07:24",
+      "quote": "this costs about two point two billion dollars per gigawatt. Wow. Two point two billion. Yeah. And the theoretical build time for that gas plant is twenty-two months",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before the FERC order, the brief's figures imply developers were paying $0.7 billion per GW more for private generation in order to reach power 31 months sooner than through the grid queue.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:08:29",
+      "quote": "They are spending nearly a billion dollars extra just to bypass the utility grid queue and save thirty-one months of waiting",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building private gas generation turns a data center developer into an energy producer that must pass new source review and prevention of significant deterioration, with air quality modelling that can take years and is open to lawsuits from local opponents.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:09:38",
+      "quote": "That process alone can drag on for years, and it is highly vulnerable to lawsuits from local opposition groups",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A campus with a captive plant takes over the uptime risk that a utility would otherwise carry: if the private plant trips, computing stops and the developer is the one in breach of its contract.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:10:39",
+      "quote": "if your captive power plant blinks, the AI compute stops, and you are the one violating the massive contract",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On June 18, 2026 FERC opened show-cause proceedings under Section 206 of the Federal Power Act, requiring six regional grid operators to justify their large load interconnection rules or change them within 60 days.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:11:43",
+      "quote": "FERC gave these operators 60 days to fix their large load interconnection tariffs",
+      "concepts": [
+        "Section 206 Show-Cause Proceeding",
+        "Large Load Interconnection",
+        "Large Load Tariff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After the 60-day tariff deadline, the six grid operators had a further 30 days to report how they would keep enough generation as large data centers connect.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:11:43",
+      "quote": "30 days to report on how they actually intend to maintain adequate power generation",
+      "concepts": [
+        "Resource Adequacy",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The brief lists five reform areas in the FERC order: cost-shift prevention and transparency, faster and clearer studies, co-location rules, transmission services for flexible loads, and better processes for studying nearby generation.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:13:47",
+      "quote": "They also demanded clear rules for co-location, um, new transmission services for flexible loads",
+      "concepts": [
+        "Co-Location",
+        "Cost Shifting",
+        "Load Flexibility",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load queues are clogged by speculative projects that may not have financing, so utilities can spend years studying connections for facilities that might never be built while funded developers wait.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:12:45",
+      "quote": "So utilities spend years studying whether they can connect a project that might never get built",
+      "concepts": [
+        "Speculative Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT is excluded from FERC's June 2026 large load order because its grid does not meaningfully cross state lines, so Texas data center projects there remain governed by state rules.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:13:47",
+      "quote": "ERCOT's grid does not meaningfully cross state lines",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Occam Edge's model a 10% or 25% cut in the 60-month grid wait, to 54 or 45 months, improves the grid case but still leaves hybrid grid and on-site designs with a lot of financial value.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:15:48",
+      "quote": "they still hold a lot of financial value",
+      "concepts": [
+        "Speed to Power",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The tipping point in Occam Edge's model is a 50% cut in the grid wait: at 30 months the grid reaches practical parity with a private gas plant built in 29 months.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:15:48",
+      "quote": "30 months suddenly reaches practical parity with that 29 month behind the meter DIY build",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Gas Generation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Occam Edge's model values a grid-only 1 GW AI campus at about $100 billion of net present value if the grid wait falls to 30 months, because revenue of $10 to $12 billion a year starts two and a half years sooner.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:15:48",
+      "quote": "the net present value of a purely grin-only one gigawatt campus, it jumps to an astonishing 100 billion dollars",
+      "concepts": [
+        "Speed to Power",
+        "Discounted Cash Flow Method"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A FERC interconnection order does not build anything: it does not settle state environmental cases or procure high-voltage transformers, which the hosts say have multi-year backlogs worldwide.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:18:04",
+      "quote": "It definitely doesn't procure high voltage transformers, which currently have massive multi-year supply chain backlogs globally",
+      "concepts": [
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The FERC order works as a sorting mechanism for project risk: the winners are grid-reliant hybrids in the six covered markets whose only major problem was the interconnection wait.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "00:19:11",
+      "quote": "grid reliant hybrids located in those six covered grid markets",
+      "concepts": [
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fully islanded campuses gain almost nothing from FERC's order, because their risk sits in environmental review and turbine supply and not in the grid queue.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "00:20:14",
+      "quote": "They're still completely burdened by all those environmental reviews and turbine supply chain constraints",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A strong federal signal and a stalled state air permit can apply to the same data center project at the same time, so the federal calendar is a poor guide to when a campus will be powered.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "00:21:20",
+      "quote": "a strong federal signal and a stalled state air permit can absolutely exist on the exact same project",
+      "concepts": [
+        "Speed to Power",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Lost value per month of delay for a large AI data center (Occam Edge estimate)",
+      "value": "600 to 750",
+      "unit": "million $/month",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Annual revenue of a 1 GW AI campus (Occam Edge estimate)",
+      "value": "10 to 12",
+      "unit": "billion $/year",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:03:04"
+    },
+    {
+      "metric": "Discount rate assumed in the brief's model",
+      "value": "7",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": null,
+      "speaker": "Unclear speaker",
+      "at": "00:04:08"
+    },
+    {
+      "metric": "Time to a large load grid interconnection, as used in the brief",
+      "value": "about 60",
+      "unit": "months",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:06:19"
+    },
+    {
+      "metric": "Network upgrade cost on the grid path (Occam Edge estimate)",
+      "value": "around 1.5",
+      "unit": "billion $/GW",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:06:19"
+    },
+    {
+      "metric": "Cost of a behind-the-meter gas plant (Occam Edge estimate)",
+      "value": "about 2.2",
+      "unit": "billion $/GW",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:07:24"
+    },
+    {
+      "metric": "Build time of a behind-the-meter gas plant, theoretical and risk-adjusted",
+      "value": "22 and 29",
+      "unit": "months",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:07:24"
+    },
+    {
+      "metric": "Deadline for grid operators to answer FERC on large load tariffs",
+      "value": "60",
+      "unit": "days",
+      "as_of": "2026-06-18",
+      "region": "PJM, MISO, SPP, CAISO, ISO-NE and NYISO",
+      "speaker": "Unclear speaker",
+      "at": "00:11:43"
+    },
+    {
+      "metric": "Modelled net present value of a grid-only 1 GW campus with a 30-month wait",
+      "value": "100",
+      "unit": "billion $",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:15:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Value of earliness",
+      "explanation": "Price impatience directly: discount the project's future cash flows, shift them by a month, and the loss is the most a developer should pay for a month of speed. It explains why a costlier private plant could look like a bargain against a long grid queue.",
+      "speaker": "Unclear speaker",
+      "at": "00:03:04"
+    },
+    {
+      "name": "One gate, not the whole path",
+      "explanation": "A policy that clears one bottleneck only helps projects for which that bottleneck was binding. Ask of each project which gates remain, such as air permits, transformers, turbines and fuel, before treating a reform as faster power.",
+      "speaker": "Unclear speaker",
+      "at": "00:19:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The physical signals that decide when AI campuses start running, such as state operating authority, substations and fuel contracts, will come in 2027 and 2028 and not in the 2026 FERC filing window.",
+      "speaker": "Unclear speaker",
+      "at": "00:21:20",
+      "quote": "those are going to happen in 2027 and 2028",
+      "deadline": "2028-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What a federal fast lane delivers",
+      "position": "Clearing the interconnection queue is one step; the order pours no concrete, wins no permits and buys no transformers.",
+      "against": "Headline readings of the FERC order as faster power for data centers nationwide",
+      "speaker": "Unclear speaker",
+      "at": "00:18:04"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Data Center",
+    "Discounted Cash Flow Method",
+    "Hyperscale Data Center",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Network Upgrade",
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Section 206 Show-Cause Proceeding",
+    "Large Load Tariff",
+    "Resource Adequacy",
+    "Co-Location",
+    "Cost Shifting",
+    "Load Flexibility",
+    "Speculative Load",
+    "Federal-State Jurisdictional Divide"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Occam Edge",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "SPP",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "ISO-NE",
+      "kind": "market"
+    },
+    {
+      "name": "NYISO",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CoreWeave",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "FERC FOMO: The Fast Lane Won't Instantly Power Your Data Center (June 22, 2026)",
+      "author": "Occam Edge",
+      "at": "00:01:01"
+    }
+  ],
+  "open_questions": [
+    "Did any of the six grid operators propose tariff changes that would cut the large load wait by half, the level the brief's model needs?",
+    "How far does the cost of a month's delay fall if hardware, power and operating costs are set against the campus revenue?",
+    "If large campuses return to the grid, does their capital strengthen it for everyone or do they crowd out other customers?",
+    "How much generation would the six regions need to serve campuses that drop their private plants?"
+  ]
+}

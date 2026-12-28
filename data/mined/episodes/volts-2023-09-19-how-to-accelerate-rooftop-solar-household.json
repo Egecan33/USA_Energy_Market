@@ -1,0 +1,542 @@
+{
+  "episode_id": "volts-2023-09-19-how-to-accelerate-rooftop-solar-household",
+  "one_liner": "Sunrun CEO Mary Powell says US rooftop solar costs more than Australia's mainly because interconnection and permitting are not standardized, and that utilities should use home batteries as a resource instead of resisting them.",
+  "summary": "David Roberts asks Mary Powell, chief executive of Sunrun and before that a long-time leader of the Vermont utility Green Mountain Power, why US rooftop solar costs about twice as much as in Australia. Powell speaks as the head of the largest US residential solar company. She blames soft costs: utility interconnection, which can cost $100 to $10,000 and take months, and local permits. Her fixes are fixed fees like the $200 one in Illinois, meter collars, smart inverters and SolarAPP, an automated permit tool that Sunrun helped develop with the national laboratory NREL. She sees no labor shortage at Sunrun, expects equipment costs to fall, and says higher interest rates were absorbed because Sunrun often sold about 30% below utility rates and now sells two products per customer in key markets. On net metering, Roberts states the critics' case that solar owners shift fixed grid costs to others. Powell does not rebut it with numbers. She calls the California debate backward-looking and argues that solar homes later add electric load and can become controllable capacity. Her example is a 2023 program with PG&E that paid Sunrun battery customers a flat $750 for three months of dispatch. She recalls that rooftop solar in Rutland, Vermont, served as an alternative to a transmission project of a little over $100 million, and says regulation mostly rewards utilities for building. On panel disposal she points to 30 to 35 years of life and a recycling partner.",
+  "why_it_matters": "It gives a provider's list of the process steps that make US rooftop solar expensive, each of which a state or utility could change without new technology. It also records an early example of home batteries sold as summer capacity to a large California utility. Read it as advocacy: the savings and program figures are Sunrun's own, and the cost shift question is left unanswered.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "generation",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Mary Powell",
+      "role": "CEO; former CEO of Green Mountain Power",
+      "org": "Sunrun"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0003",
+      "title": "Why Australia is ahead",
+      "summary": "Roberts sets out the gap in penetration, cost and speed."
+    },
+    {
+      "at": "p0008",
+      "title": "What customers want",
+      "summary": "Savings still matter, but Powell hears more demand for stable prices and independence."
+    },
+    {
+      "at": "p0013",
+      "title": "Interconnection",
+      "summary": "Rules, costs and waiting times differ by utility; standard fees and technical rules would help."
+    },
+    {
+      "at": "p0026",
+      "title": "Permitting and SolarAPP",
+      "summary": "An automated tool replaces manual local permits, with uneven adoption."
+    },
+    {
+      "at": "p0044",
+      "title": "Labor, supply chains and interest rates",
+      "summary": "Powell reports enough applicants, falling equipment costs and room to absorb higher rates."
+    },
+    {
+      "at": "p0063",
+      "title": "Net metering",
+      "summary": "Roberts gives the cost shift argument; Powell answers with future load and grid value."
+    },
+    {
+      "at": "p0076",
+      "title": "Virtual power plants",
+      "summary": "Many small devices fail gradually, unlike a single peaker, and the PG&E program pays customers a flat fee."
+    },
+    {
+      "at": "p0104",
+      "title": "Bundles and the Ford partnership",
+      "summary": "Bidirectional truck charging sells better than Ford expected, and Sunrun plans wider home packages."
+    },
+    {
+      "at": "p0108",
+      "title": "Third-party ownership and end of life",
+      "summary": "Sunrun usually owns and maintains the panels, and plans to renew systems and recycle old equipment."
+    },
+    {
+      "at": "p0121",
+      "title": "Avoided grid investment",
+      "summary": "A Vermont case shows solar in place of a transmission project, with no clear way to pay solar owners for it."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US rooftop solar reached about 4% of homes in 2023 against 30% to 35% in Australia, which Roberts puts down mainly to Australian systems being two to three times cheaper and much faster to install.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0003",
+      "quote": "the US is at, I think, something like 4% rooftop solar penetration",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnecting a US home solar and battery system can cost from $100 to $10,000 depending on study fees and required upgrades, and some states add months of delay, according to Powell.",
+      "kind": "number",
+      "speaker": "Mary Powell",
+      "at": "p0017",
+      "quote": "the costs can range from one hundred dollars to ten thousand dollars depending on study costs or required upgrades",
+      "concepts": [
+        "Interconnection",
+        "Solar Soft Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Illinois fixed the residential interconnection fee at $200 through its Climate and Equitable Jobs Act. Powell cites it as a way to stop upgrade costs from surprising households.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0023",
+      "quote": "they enacted a $200 interconnection fee so there are no surprises with upgrade costs",
+      "concepts": [
+        "Interconnection",
+        "Solar Soft Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Meter collar adapters let a home connect solar and batteries without a main panel upgrade. Powell says dozens of US utilities allow customer-owned collars but the majority still block them.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0023",
+      "quote": "dozens of utilities allow for customer owned meter collars, but the majority still continue to block their use",
+      "concepts": [
+        "Interconnection",
+        "Solar Soft Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hawaii uses two smart inverter functions, volt-var and volt-watt, so that homes can add solar without upgrades to distribution circuits or customer service lines.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0023",
+      "quote": "Hawaii now uses a combination of a voltvar function and a volt watt function",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "SolarAPP, launched by NREL in 2021 with Sunrun's help, automates local solar permits. Powell says it had issued more than 24,000 permits by September 2023 and turned a process of weeks to months into an instant one.",
+      "kind": "number",
+      "speaker": "Mary Powell",
+      "at": "p0035",
+      "quote": "we have more than 24,000 permits that have been issued via SolarAPP across the country",
+      "concepts": [
+        "Solar Soft Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sunrun absorbed higher interest rates and supply costs because in many US areas it had been selling power at about 30% below the utility price, after large rises in utility rates.",
+      "kind": "mechanism",
+      "speaker": "Mary Powell",
+      "at": "p0057",
+      "quote": "we were selling at like 30% below the utility",
+      "concepts": [
+        "Third-Party-Owned Solar",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Powell says the Inflation Reduction Act helped Sunrun most through a long and stable extension of the federal tax credit, ahead of the energy community, low-income and domestic content adders that were still reaching the market in 2023.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0062",
+      "quote": "the most significant impact on us was just the extension of the federal tax credit",
+      "concepts": [
+        "Investment Tax Credit",
+        "Energy Community Bonus",
+        "Domestic Content Bonus",
+        "Low-Income Communities Bonus Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Critics of net metering argue that when solar owners wipe out their bills, the fixed costs of the grid fall on customers who cannot afford solar. Roberts presents this as the critics' case, not as his own finding.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0063",
+      "quote": "all the fixed costs of maintaining the grid get lumped onto who remains",
+      "concepts": [
+        "Net Energy Metering",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Powell counters that solar customers tend to be the first to add electric vehicles, heat pumps and induction stoves, so that in many cases a solar home ended up using more utility load than before.",
+      "kind": "mechanism",
+      "speaker": "Mary Powell",
+      "at": "p0065",
+      "quote": "in many cases, we ended up supporting more load at that home than we did before",
+      "concepts": [
+        "Electrification",
+        "Net Energy Metering",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery at a distribution substation could soak up surplus power on circuits that utilities close to new solar, which Powell, a former utility chief, offers as an alternative to refusing connections.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0019",
+      "quote": "put some storage, some power packs or utilizing some other storage technology at the substation",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A virtual power plant fails gradually: if a few of its many devices do not respond, 95% to 99% of the capacity remains, while a single gas peaker either starts or does not.",
+      "kind": "mechanism",
+      "speaker": "Mary Powell",
+      "at": "p0081",
+      "quote": "If a few of them you don't pull from, you still have 99% or 95%, right",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant",
+        "Forced Outage Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2023 PG&E paid existing Sunrun solar and battery customers a flat $750 for a three-month summer reliability program, with Sunrun dispatching the batteries centrally and keeping reserve for outages.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0095",
+      "quote": "It was just a flat fee for these three months",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Powell says virtual power plants advance mostly through policymakers and regulators, as in California, rather than through utilities acting on their own, apart from a few.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0103",
+      "quote": "largely coming more from the policy perspective and the regulatory perspective than the utility perspective",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Rutland, Vermont, Green Mountain Power encouraged rooftop solar as a non-transmission alternative to a project Powell recalls at a little over $100 million.",
+      "kind": "number",
+      "speaker": "Mary Powell",
+      "at": "p0122",
+      "quote": "I think that project was like a little over $100 million by putting online more solar energy capacity in that area",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Non-Wires Alternative"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Powell says utilities resist distributed energy partly because the regulatory system largely rewards them for building assets, so the fault is not theirs alone.",
+      "kind": "opinion",
+      "speaker": "Mary Powell",
+      "at": "p0124",
+      "quote": "they're also part of a broader regulatory construct that is really largely incenting them to build stuff",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sunrun usually owns the panels and sells the power to the homeowner, so it carries upkeep and disposal. Powell puts panel life at 30 to 35 years and says Sunrun works with the recycler Solarcycle, without giving a disposal cost.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0111",
+      "quote": "The technology is good to go for 30 to 35 years",
+      "concepts": [
+        "Third-Party-Owned Solar"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Rooftop solar penetration among US households",
+      "value": "about 4",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0003"
+    },
+    {
+      "metric": "Rooftop solar penetration in Australia",
+      "value": "30 to 35",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Australia",
+      "speaker": "David Roberts",
+      "at": "p0003"
+    },
+    {
+      "metric": "Share of Sunrun's new California customers who add a battery",
+      "value": "about 80",
+      "unit": "percent",
+      "as_of": "2023-09",
+      "region": "California",
+      "speaker": "Mary Powell",
+      "at": "p0008"
+    },
+    {
+      "metric": "Residential interconnection fee in Illinois",
+      "value": "200",
+      "unit": "$",
+      "as_of": "2023",
+      "region": "Illinois",
+      "speaker": "Mary Powell",
+      "at": "p0023"
+    },
+    {
+      "metric": "Permits issued through SolarAPP",
+      "value": "more than 24,000",
+      "unit": "permits",
+      "as_of": "2023-09",
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0035"
+    },
+    {
+      "metric": "City population above which California requires automated solar permitting",
+      "value": "50,000",
+      "unit": "people",
+      "as_of": "2022",
+      "region": "California",
+      "speaker": "Mary Powell",
+      "at": "p0043"
+    },
+    {
+      "metric": "County population above which California requires automated solar permitting",
+      "value": "150,000",
+      "unit": "people",
+      "as_of": "2022",
+      "region": "California",
+      "speaker": "Mary Powell",
+      "at": "p0043"
+    },
+    {
+      "metric": "Sunrun price compared with the utility rate in many markets, before cost increases",
+      "value": "about 30 below",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0057"
+    },
+    {
+      "metric": "Payment per customer in the PG&E summer battery program",
+      "value": "750",
+      "unit": "$ for three months",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Mary Powell",
+      "at": "p0093"
+    },
+    {
+      "metric": "Sunrun customers in the PG&E program, as stated by Powell",
+      "value": "tens of thousands",
+      "unit": "customers",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Mary Powell",
+      "at": "p0093"
+    },
+    {
+      "metric": "Average time an American owns a home",
+      "value": "about 7",
+      "unit": "years",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Mary Powell",
+      "at": "p0111"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Asset lens against threat lens",
+      "explanation": "Asking how a new technology can become valuable to the system gives a different answer from asking how to cope with a disruption. Powell uses this to explain why utilities facing the same rooftop solar reach opposite policies.",
+      "speaker": "Mary Powell",
+      "at": "p0064"
+    },
+    {
+      "name": "Flatten the peak instead of chasing it",
+      "explanation": "A grid built for the worst minute of a rare day stands partly idle. Coordinating many small loads and batteries lowers the peak itself, so less has to be built for it.",
+      "speaker": "Mary Powell",
+      "at": "p0075"
+    },
+    {
+      "name": "Graceful degradation",
+      "explanation": "A resource made of many small units loses a little capacity when some fail, while a single large unit loses all of it. Reliability planning should compare how resources fail, not only their size.",
+      "speaker": "David Roberts",
+      "at": "p0084"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Sunrun's equipment costs will decline from late 2023 into 2024.",
+      "speaker": "Mary Powell",
+      "at": "p0049",
+      "quote": "as we look out to the end of this year and into next year, we actually see declining costs",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "Sunrun will offer batteries without solar to customers from about the end of 2023.",
+      "speaker": "Mary Powell",
+      "at": "p0068",
+      "quote": "we're actually going to be offering storage only to customers by the end of the year, going into next year",
+      "deadline": "2024-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Net metering",
+      "position": "The debate rests on a look-back study and ignores the load and controllable capacity that solar homes can bring.",
+      "against": "Net metering critics, as described by David Roberts, who say solar owners shift fixed grid costs to other customers",
+      "speaker": "Mary Powell",
+      "at": "p0065"
+    },
+    {
+      "topic": "Closing saturated circuits to new solar",
+      "position": "Utilities could add storage at the substation or use smart inverters instead of refusing connections.",
+      "against": "Utilities that prohibit new solar on saturated circuits",
+      "speaker": "Mary Powell",
+      "at": "p0019"
+    },
+    {
+      "topic": "Whether solar work offers good jobs",
+      "position": "Sunrun attracts plenty of electricians and installers with pay, benefits and stability.",
+      "against": "The criticism, raised by David Roberts, that solar jobs pay less than unionized fossil fuel jobs and are often gig work",
+      "speaker": "Mary Powell",
+      "at": "p0047"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Solar",
+    "Interconnection",
+    "Inverter-Based Resource",
+    "Third-Party-Owned Solar",
+    "Average Retail Price",
+    "Investment Tax Credit",
+    "Energy Community Bonus",
+    "Domestic Content Bonus",
+    "Low-Income Communities Bonus Credit",
+    "Net Energy Metering",
+    "Cost Shifting",
+    "Electrification",
+    "Load Growth",
+    "Battery Energy Storage System",
+    "Virtual Power Plant",
+    "Peaking Power Plant",
+    "Forced Outage Rate",
+    "DER Aggregation",
+    "Behind-the-Meter Storage",
+    "Averch-Johnson Effect",
+    "Cost-of-Service Regulation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Solar Soft Cost",
+      "definition": "The part of an installed solar price that is not equipment, such as permitting, interconnection, customer acquisition and labor overhead.",
+      "aliases": [
+        "soft costs"
+      ]
+    },
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Local generation, storage or demand reduction used in place of a planned transmission or distribution project.",
+      "aliases": [
+        "non-transmission alternative",
+        "NWA"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Green Mountain Power",
+      "kind": "company"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Ford Motor Company",
+      "kind": "company"
+    },
+    {
+      "name": "SPAN",
+      "kind": "company"
+    },
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Illinois Climate and Equitable Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Mary Powell",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "SolarAPP automated permitting platform",
+      "author": "NREL",
+      "at": "p0027"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode with the CEO of Span",
+      "author": "David Roberts",
+      "at": "p0133"
+    }
+  ],
+  "open_questions": [
+    "How large is the cost shift from net metering once added electric load is counted? Powell gives no figure.",
+    "How many megawatts did the 2023 PG&E battery program deliver at peak, and how many customers took part?",
+    "How should solar owners be paid when they defer a grid project? Both speakers say no clear mechanism exists.",
+    "What will it cost Sunrun to remove and recycle the systems it owns?",
+    "Which utilities still block meter collars, and on what grounds?"
+  ]
+}

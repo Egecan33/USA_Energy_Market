@@ -1,0 +1,136 @@
+{
+  "episode_id": "public-power-now-2024-09-02-battery-energy-storage-system-project-reliability",
+  "one_liner": "A small Kentucky municipal utility turned to a 12 MW, four-hour battery after bids for a gas peaker came in too high, expecting MISO capacity, ancillary and time-shifting value plus local resiliency.",
+  "summary": "Brad Bickett, general manager of Henderson Municipal Power & Light in Kentucky, describes to the American Public Power Association's Paul Ciampoli how a utility with about 12,000 electric meters came to plan a battery with NextEra Energy. The path began with an integrated resource plan covering 20 years. The utility first sought proposals for a gas reciprocating engine peaking plant, but gas supply was a challenge and the cost came in well above budget. It then sought storage proposals, was pleased with some of the responses, and has agreed general terms for a 12 MW, 48 MWh system; a definitive agreement was still being negotiated. Bickett expects value in three forms from the MISO market: capacity the utility must hold, ancillary services, and charging when energy is cheap and selling when demand is higher. Because the battery connects to the distribution system, he also expects better local resiliency. It equals roughly 10% of the projected 102 MW peak. He places the project in a region still heavily reliant on fossil fuel that is changing faster than many people like. On reliability, he credits tree trimming above all, since squirrels, birds, trees and storms caused 72% of outages in 2023, and adds some undergrounding downtown. The last part covers public trust. The utility is working with the fire department, local officials and planners on an ordinance and guidelines, because residents worry about thermal runaway and sometimes rely on internet information that does not match the project.",
+  "why_it_matters": "It is a plain example of how a small public power utility chose storage: a gas option priced out, then a battery valued from several MISO revenue streams. It also shows how much of the work is local safety rules and answering questions. The benefits are the manager's expectations before a final contract, with no prices or revenue figures given, so the episode shows the reasoning and not the result.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "reliability-resilience",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    { "name": "Brad Bickett", "role": "General Manager", "org": "Henderson Municipal Power & Light" }
+  ],
+  "sections": [
+    { "at": "00:00:05", "title": "The utility and its manager", "summary": "Bickett describes a small Kentucky electric and fiber utility and his background in power supply." },
+    { "at": "00:03:09", "title": "From gas peaker to battery", "summary": "A resource plan led first to a gas engine tender, which came in too expensive, and then to a storage tender." },
+    { "at": "00:05:17", "title": "How the battery should pay", "summary": "He lists capacity, ancillary services, energy time-shifting and local resiliency." },
+    { "at": "00:07:34", "title": "Preventing outages", "summary": "Tree trimming is the main tool, supported by outage tracking and selective undergrounding." },
+    { "at": "00:11:26", "title": "Safety and public questions", "summary": "The utility works with the fire department and local leaders on an ordinance to address thermal runaway concerns." }
+  ],
+  "claims": [
+    {
+      "text": "Henderson Municipal Power & Light set aside a planned gas reciprocating engine peaker because of gas supply challenges and bids well above budget, then moved to battery storage, another option from its integrated resource plan.",
+      "kind": "fact",
+      "speaker": "Brad Bickett",
+      "at": "00:03:09",
+      "quote": "the cost came in quite a bit higher than what we had had planned budgeted for so we focused a little bit more on the storage",
+      "concepts": ["Integrated Resource Plan", "Reciprocating Internal Combustion Engine", "Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "Henderson's planned battery with NextEra Energy is a 12 MW, four-hour system of 48 MWh, with general terms agreed but no definitive agreement signed as of September 2024.",
+      "kind": "fact",
+      "speaker": "Brad Bickett",
+      "at": "00:03:09",
+      "quote": "the 12 megawatt system that will discharge that amount over a four-hour period",
+      "concepts": ["Battery Energy Storage System", "Storage Duration"],
+      "confidence": "high"
+    },
+    {
+      "text": "A municipal utility in MISO can stack battery value from capacity it must hold for its customers, ancillary services, and charging with energy bought at one time and sold at a time of higher demand.",
+      "kind": "mechanism",
+      "speaker": "Brad Bickett",
+      "at": "00:05:17",
+      "quote": "selling the energy at a time of higher demand",
+      "concepts": ["Revenue Stacking", "Ancillary Service", "Energy Arbitrage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Henderson plans to connect its battery to the distribution system, which Bickett expects to improve local resiliency; its 12 MW compares with a projected peak of 102 MW, about 10%.",
+      "kind": "number",
+      "speaker": "Brad Bickett",
+      "at": "00:06:32",
+      "quote": "it will improve the local resiliency as we're going to connect this to our distribution system. And just to give you some some idea of scale, it's the 12 megawatt battery",
+      "concepts": ["Battery Energy Storage System", "Peak Demand"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Henderson buys all of its power from the MISO market and hedges with contracts, which is why a battery gives it more control over when it uses energy.",
+      "kind": "fact",
+      "speaker": "Brad Bickett",
+      "at": "00:06:32",
+      "quote": "we buy all of our power you know from MISO in the market and then we hedge ourselves",
+      "concepts": ["Public Power Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "The generation mix in Henderson's region is still heavily fossil but is changing, probably faster than many people are comfortable with, so Bickett expects storage to become very important as intermittent resources grow.",
+      "kind": "opinion",
+      "speaker": "Brad Bickett",
+      "at": "00:05:17",
+      "quote": "that's changing over time, but probably quick more quickly than a lot of people are comfortable with",
+      "concepts": ["Battery Energy Storage System", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Squirrels, birds, trees and storms caused 72% of Henderson's outages in 2023, and Bickett calls tree trimming the single largest way to prevent outages.",
+      "kind": "number",
+      "speaker": "Brad Bickett",
+      "at": "00:07:34",
+      "quote": "in 2023 were caused by either squirrels, birds, trees, or storms",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Henderson spends about 15% to 20% of its distribution budget on tree trimming, and in the last five years has begun moving some downtown lines underground, an expensive step.",
+      "kind": "number",
+      "speaker": "Brad Bickett",
+      "at": "00:08:42",
+      "quote": "between 15 and 20 percent of our distribution budget",
+      "concepts": ["Undergrounding"],
+      "confidence": "high"
+    },
+    {
+      "text": "Ahead of its battery project, Henderson was working with the fire department, city and county leaders and planners on a local ordinance and extra guidelines, because there are concerns about thermal runaway.",
+      "kind": "fact",
+      "speaker": "Brad Bickett",
+      "at": "00:11:26",
+      "quote": "work very closely with our local fire department",
+      "concepts": ["Thermal Runaway", "Battery Energy Storage System"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    { "metric": "Electric meters served by Henderson Municipal Power & Light", "value": "about 12,000", "unit": "meters", "as_of": "2024", "region": "Henderson, Kentucky", "speaker": "Brad Bickett", "at": "00:01:08" },
+    { "metric": "Planned battery power", "value": "12", "unit": "MW", "as_of": "2024-09", "region": "Henderson, Kentucky", "speaker": "Brad Bickett", "at": "00:03:09" },
+    { "metric": "Planned battery energy", "value": "48", "unit": "MWh", "as_of": "2024-09", "region": "Henderson, Kentucky", "speaker": "Brad Bickett", "at": "00:03:09" },
+    { "metric": "Projected peak demand", "value": "102", "unit": "MW", "as_of": "2024", "region": "Henderson, Kentucky", "speaker": "Brad Bickett", "at": "00:06:32" },
+    { "metric": "Outages caused by squirrels, birds, trees or storms", "value": "72", "unit": "percent", "as_of": "2023", "region": "Henderson, Kentucky", "speaker": "Brad Bickett", "at": "00:07:34" },
+    { "metric": "Share of the distribution budget spent on tree trimming", "value": "15 to 20", "unit": "percent", "as_of": "2024", "region": "Henderson, Kentucky", "speaker": "Brad Bickett", "at": "00:08:42" }
+  ],
+  "mental_models": [],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Battery Energy Storage System", "Integrated Resource Plan", "Reciprocating Internal Combustion Engine", "Storage Duration",
+    "Revenue Stacking", "Ancillary Service", "Energy Arbitrage", "Peak Demand", "Public Power Utility", "Resource Adequacy",
+    "Undergrounding", "Thermal Runaway"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Henderson Municipal Power & Light", "kind": "company" },
+    { "name": "American Public Power Association", "kind": "organization" },
+    { "name": "NextEra Energy", "kind": "company" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "Brad Bickett", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "What price and term did Henderson finally agree with NextEra, and who keeps the market revenue?",
+    "How much capacity credit will MISO give a four-hour battery over the life of the contract?",
+    "What does the local ordinance require, and did it change the cost or schedule of the battery?",
+    "Can the battery really support local resiliency during an outage, and for how long? Bickett does not explain how it would work."
+  ]
+}

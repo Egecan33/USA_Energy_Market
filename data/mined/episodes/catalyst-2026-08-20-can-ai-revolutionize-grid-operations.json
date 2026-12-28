@@ -1,0 +1,577 @@
+{
+  "episode_id": "catalyst-2026-08-20-can-ai-revolutionize-grid-operations",
+  "one_liner": "ThinkLabs AI's Josh Wong says utility studies are slow, siloed and find problems, not fixes, and that AI trained on each grid's physics can cut them to minutes, propose solutions and, one day, link planning with operations.",
+  "summary": "Shayle Kann, whose firm Energy Impact Partners is an investor in ThinkLabs, asks its founder Josh Wong how utilities plan and run the grid. Wong, a former planning engineer, starts with silos: transmission, distribution and DER planning are separate, and every study is a separate job on the same underlying model. He says half the time or more, especially in distribution, goes to cleaning data. Studies are still mostly built on worst-case hours, and the tools report violations, not solutions, so the fix rests on the planner's trial and error. That worked when the answer was always an upgrade. With affordability and supply chain limits, planners must now weigh flexibility, batteries, switching and wires. He puts a bulk system interconnection study at six to nine months and about a quarter million dollars, before restudies. His answer is physics-informed AI: small models trained separately for each utility on power flow. He claims training runs of about 10 minutes and $5, over 99.9% accuracy, studies in minutes and thousands of generated line combinations. These are vendor figures, and nobody tests them on air. On operations, Kann suggests that existing automation leaves less for AI to gain. Wong says the opposite. The field equipment is automated, but the control room is mostly alarm management, records are never reconciled into one history, and planning results rarely reach operators except as spreadsheets. Last, on data centers with their own gas generation, he says islands cost more than sharing and make transients harder to study. He believes the grid already has latent capacity for most, if not all, of today's data centers, and that such sites should be treated as micro utilities.",
+  "why_it_matters": "It gives a planner's view of where interconnection time goes: data cleanup, one-off studies and trial-and-error fixes. Wong's diagnosis is mainly about process, though he agrees that lines must be upgraded too. The performance claims come from the company selling the product, on a show whose host's firm is an investor in it, so they need outside checks before anyone relies on them.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "data-analytics",
+    "demand-load-growth",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Josh Wong",
+      "role": "CEO and founder",
+      "org": "ThinkLabs AI"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "The broken grid complaint",
+      "summary": "Kann says most people who call the grid broken do not know how utilities work, and discloses that his firm is an investor in ThinkLabs."
+    },
+    {
+      "at": "00:02:14",
+      "title": "How planning studies are done today",
+      "summary": "Siloed departments, data cleanup, worst-case hours and repeated restudies, with tools that show problems but not solutions."
+    },
+    {
+      "at": "00:08:36",
+      "title": "Transmission versus distribution studies",
+      "summary": "Transmission studies cover a whole region, are slow and costly; distribution studies are simpler and parallel, but worse in data and far larger in number."
+    },
+    {
+      "at": "00:11:44",
+      "title": "Physics-informed AI",
+      "summary": "Wong explains training a separate, deterministic model on each utility's own grid, and how it differs from a large language model."
+    },
+    {
+      "at": "00:17:10",
+      "title": "Speed, cost and generated solutions",
+      "summary": "ThinkLabs' own figures on training cost, accuracy and study time, and the claim that AI can propose line combinations."
+    },
+    {
+      "at": "00:20:40",
+      "title": "What operations looks like",
+      "summary": "Field equipment runs itself; people handle switching plans, crews and a flood of alarms."
+    },
+    {
+      "at": "00:25:04",
+      "title": "Where AI could help operators",
+      "summary": "Wong rejects the idea of a lower ceiling in operations and describes continuous analysis and daily closed-loop learning."
+    },
+    {
+      "at": "00:27:14",
+      "title": "The seam between planning and operations",
+      "summary": "Study results rarely inform operators, and planning horizons themselves do not connect."
+    },
+    {
+      "at": "00:31:27",
+      "title": "Data center microgrids",
+      "summary": "Wong weighs behind-the-meter generation against latent grid capacity and proposes treating the sites as micro utilities."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Utility planning runs in silos: Wong says one very large East Coast investor-owned utility has about 12 departments doing their own work inside transmission planning alone, and every study is separate even though the underlying grid model is the same.",
+      "kind": "fact",
+      "speaker": "Josh Wong",
+      "at": "00:02:14",
+      "quote": "Even transmission planning, there are like 12 departments doing their own thing",
+      "concepts": [
+        "Regional Transmission Planning",
+        "Power Flow Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wong estimates that half or more of the time in a utility planning study, especially in distribution, goes to cleaning up data that sits in many different places.",
+      "kind": "number",
+      "speaker": "Josh Wong",
+      "at": "00:02:14",
+      "quote": "I would say half, if not more of the time, especially for distribution, is on cleaning up data",
+      "concepts": [
+        "Data Reconciliation",
+        "Power Flow Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility planning is still by and large worst-case planning: engineers take the few worst hours of the year, project them over about 10 years and plan to that standard. Some now study 96, 288 or 576 hours a year, while a full 8,760-hour profile is the gold standard that most have not reached.",
+      "kind": "mechanism",
+      "speaker": "Josh Wong",
+      "at": "00:03:22",
+      "quote": "That's gonna be worst case for the next 10 years, and you plan to that level of standard",
+      "concepts": [
+        "Power Flow Model",
+        "Peak Demand",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Traditional grid planning tools report congestion and voltage violations but do not propose fixes, so the solution depends on the planner's experience and trial and error.",
+      "kind": "mechanism",
+      "speaker": "Josh Wong",
+      "at": "00:04:22",
+      "quote": "all the studies tells you problems, not solutions",
+      "concepts": [
+        "Power Flow Model",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Trial-and-error planning was workable while the answer was always to build more substations, wires and transformers. Affordability and supply chain delays now force planners to compare curtailment, batteries, switching and upgrades, which multiplies the combinations to test.",
+      "kind": "mechanism",
+      "speaker": "Josh Wong",
+      "at": "00:05:28",
+      "quote": "But that's not gonna cut it right now because of affordability and supply chain",
+      "concepts": [
+        "Load Flexibility",
+        "Battery Energy Storage System",
+        "Network Upgrade"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wong says most utilities quote six to nine months for a cluster study or a large load interconnection study, at a typical cost of about a quarter million dollars per study, and restudies add to that.",
+      "kind": "number",
+      "speaker": "Josh Wong",
+      "at": "00:09:37",
+      "quote": "I think most utilities are talking about six to nine months to perform one of those studies",
+      "concepts": [
+        "Cluster Study",
+        "Cluster Restudy",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wong argues that clustering interconnection requests is a shortcut that does not make the queue more certain, because the queue changes all the time.",
+      "kind": "opinion",
+      "speaker": "Josh Wong",
+      "at": "00:09:37",
+      "quote": "even if you cluster it, I think it doesn't add any more certainty to the queue",
+      "concepts": [
+        "Cluster Study",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distribution studies can mostly be run in parallel, one feeder at a time, but they have worse data than transmission studies because distribution data has fewer checks and audit trails and the system has many more nodes.",
+      "kind": "mechanism",
+      "speaker": "Josh Wong",
+      "at": "00:10:43",
+      "quote": "But the good thing is it can be completely parallelized",
+      "concepts": [
+        "Power Flow Model",
+        "Data Reconciliation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Citing a public study ThinkLabs did with Southern California Edison, Wong recalls that the utility projects up to 10,000 energization requests a month, each taking about 30 to 45 days.",
+      "kind": "number",
+      "speaker": "Josh Wong",
+      "at": "00:10:43",
+      "quote": "I think they're projecting like up to 10,000 of these energization requests per month",
+      "concepts": [
+        "Load Growth",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Physics-informed AI for the grid means training machine learning models on how power flows, how voltage behaves and how loads respond in contingencies, so that the utility, which authorizes the interconnection, can trust and act on the results.",
+      "kind": "mechanism",
+      "speaker": "Josh Wong",
+      "at": "00:13:55",
+      "quote": "to for AI to be trustworthy, we need AI to learn the physics of the grid",
+      "concepts": [
+        "Physics-Informed AI",
+        "Power Flow Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wong says ThinkLabs' models cannot hallucinate because they are deterministic: the same question always gets the same answer. This is the vendor's own description of its product.",
+      "kind": "opinion",
+      "speaker": "Josh Wong",
+      "at": "00:16:03",
+      "quote": "You ask it the same thing, it will give you the same answer all the time",
+      "concepts": [
+        "Physics-Informed AI"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "ThinkLabs trains a separate model for each utility and does not cross-train on another utility's data, because Wong says that would violate the utilities' security.",
+      "kind": "fact",
+      "speaker": "Josh Wong",
+      "at": "00:16:03",
+      "quote": "We're not getting one utility's data and trying to cross-train with another utility's data",
+      "concepts": [
+        "Physics-Informed AI"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ThinkLabs claims that a power flow model of a couple of thousand buses, typically the size of a state, trains in about 10 minutes for maybe $5 of compute and is over 99.9% accurate on voltages and line flows. The figures are the company's own.",
+      "kind": "number",
+      "speaker": "Josh Wong",
+      "at": "00:17:10",
+      "quote": "that 10 minute training run costs maybe five bucks of compute",
+      "concepts": [
+        "Physics-Informed AI",
+        "Power Flow Model"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "ThinkLabs claims that interconnection studies that used to take nine months now take it 10 minutes or less. The figure is the vendor's own.",
+      "kind": "number",
+      "speaker": "Josh Wong",
+      "at": "00:17:10",
+      "quote": "interconnection studies now takes us only a matter of a couple of minutes, like 10 minutes or less",
+      "concepts": [
+        "Large Load Interconnection",
+        "Physics-Informed AI"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Wong says that in a recent example with a large utility, ThinkLabs' model took around 15 minutes to generate over 10,000 line combinations that could serve load growth across the system operator's region.",
+      "kind": "number",
+      "speaker": "Josh Wong",
+      "at": "00:19:22",
+      "quote": "around 15 minutes to generate about over 10,000 line compines",
+      "concepts": [
+        "Physics-Informed AI",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Congestion is starting to squeeze grid maintenance: under constant worst-case assumptions, utilities are beginning to struggle to find times when a line can be taken out of service for planned work, and without planned work they cannot upgrade the grid.",
+      "kind": "mechanism",
+      "speaker": "Josh Wong",
+      "at": "00:22:54",
+      "quote": "if we overload the grid too much, we we can't work on it",
+      "concepts": [
+        "Planned Outage",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Field equipment in substations and at generator sites is almost fully autonomous, because balancing is too fast for people. The control room is mostly alarm management, which relies on simple rules and human intuition and still overwhelms operators.",
+      "kind": "mechanism",
+      "speaker": "Josh Wong",
+      "at": "00:24:02",
+      "quote": "the control room more or less is mostly alarm management",
+      "concepts": [
+        "Operating Reliability",
+        "Distribution Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wong thinks AI has even more potential in grid operations than in planning, because one-off studies could become continuous real-time analysis and reliability and workforce efficiency have been the larger sources of value.",
+      "kind": "opinion",
+      "speaker": "Josh Wong",
+      "at": "00:25:04",
+      "quote": "I think it is the complete opposite. I think the potential is even higher",
+      "concepts": [
+        "Physics-Informed AI",
+        "Operating Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities have no closed feedback loop from daily operations: learning comes only from post-event investigations, and SCADA, PMU and work order records are not reconciled into one history of events.",
+      "kind": "fact",
+      "speaker": "Josh Wong",
+      "at": "00:26:10",
+      "quote": "Currently, there is no closed loop feedback until you have a post modem",
+      "concepts": [
+        "Data Reconciliation",
+        "Operating Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Planning study assumptions and results very rarely feed into real-time operations. At best the seam is a set of Excel spreadsheets that week-ahead operational planners use as fixed criteria.",
+      "kind": "fact",
+      "speaker": "Josh Wong",
+      "at": "00:28:17",
+      "quote": "that is a very, very rare scenario that they these study assumptions and results actually feed into operations",
+      "concepts": [
+        "Power Flow Model",
+        "Operating Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wong believes the grid has enough existing latent capacity to connect the majority, if not all, of today's data centers, if utilities can find where it is and improve planning and operations. He offers no study for this.",
+      "kind": "opinion",
+      "speaker": "Josh Wong",
+      "at": "00:33:41",
+      "quote": "I believe the grid has enough existing latent capacity to connect the majority, if not all of the data centers today",
+      "concepts": [
+        "System Headroom",
+        "Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Behind-the-meter generation can connect data centers faster where the grid lacks capacity, but it complicates electromagnetic transients and other non-steady states, and the extra studies would bog down utilities further.",
+      "kind": "mechanism",
+      "speaker": "Josh Wong",
+      "at": "00:34:43",
+      "quote": "will get way more complicated with all these behind the meter resources",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Microgrid",
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wong argues that data centers built with their own generation are on the scale of new cities and towns and should be planned as micro utilities with a responsibility to reinforce the grid, not as single customers.",
+      "kind": "opinion",
+      "speaker": "Josh Wong",
+      "at": "00:34:43",
+      "quote": "rather than microgrids, I would rather say micro utilities",
+      "concepts": [
+        "Microgrid",
+        "Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Departments inside transmission planning at one large East Coast investor-owned utility",
+      "value": "about 12",
+      "unit": "departments",
+      "as_of": "2026",
+      "region": "US East Coast",
+      "speaker": "Josh Wong",
+      "at": "00:02:14"
+    },
+    {
+      "metric": "Share of study time spent cleaning data, especially in distribution (guest's estimate)",
+      "value": "half or more",
+      "unit": null,
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Josh Wong",
+      "at": "00:02:14"
+    },
+    {
+      "metric": "Time for a cluster or large load interconnection study",
+      "value": "6 to 9",
+      "unit": "months",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Josh Wong",
+      "at": "00:09:37"
+    },
+    {
+      "metric": "Typical internal cost of a bulk system interconnection study",
+      "value": "about 250,000",
+      "unit": "$ per study",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Josh Wong",
+      "at": "00:09:37"
+    },
+    {
+      "metric": "Projected energization requests at Southern California Edison",
+      "value": "up to 10,000",
+      "unit": "requests per month",
+      "as_of": "2026",
+      "region": "Southern California Edison",
+      "speaker": "Josh Wong",
+      "at": "00:10:43"
+    },
+    {
+      "metric": "Time to process one energization request",
+      "value": "30 to 45",
+      "unit": "days",
+      "as_of": "2026",
+      "region": "Southern California Edison",
+      "speaker": "Josh Wong",
+      "at": "00:10:43"
+    },
+    {
+      "metric": "Training run time for a ThinkLabs power flow model (vendor claim)",
+      "value": "about 10",
+      "unit": "minutes",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Josh Wong",
+      "at": "00:17:10"
+    },
+    {
+      "metric": "Compute cost of one ThinkLabs training run (vendor claim)",
+      "value": "maybe 5",
+      "unit": "$",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Josh Wong",
+      "at": "00:17:10"
+    },
+    {
+      "metric": "Accuracy of ThinkLabs power flow models across system states (vendor claim)",
+      "value": "over 99.9",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Josh Wong",
+      "at": "00:17:10"
+    },
+    {
+      "metric": "Line combinations generated in around 15 minutes for one large utility (vendor claim)",
+      "value": "over 10,000",
+      "unit": "combinations",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Josh Wong",
+      "at": "00:19:22"
+    },
+    {
+      "metric": "Residential power price paid by the host in California",
+      "value": "over 40",
+      "unit": "cents/kWh",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Shayle Kann",
+      "at": "00:01:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Problems versus solutions",
+      "explanation": "A simulator that lists violations leaves the search for a fix to a person. When only one kind of fix exists that is fine; when flexibility, storage, switching and wires all compete, the search itself becomes the bottleneck.",
+      "speaker": "Josh Wong",
+      "at": "00:04:22"
+    },
+    {
+      "name": "Processes shaped by the limits of the tools",
+      "explanation": "Wong says utilities have adapted their people and processes around what their analytics can do. No platform holds long-term, medium-term and short-term planning together, so the organization is split along the same lines.",
+      "speaker": "Josh Wong",
+      "at": "00:30:27"
+    },
+    {
+      "name": "Data center as micro utility",
+      "explanation": "A site with its own generation and the load of a town is better planned like a small utility, with duties to the grid and neighbors, than like one more customer.",
+      "speaker": "Josh Wong",
+      "at": "00:34:43"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Where AI helps utilities most",
+      "position": "Operations has even more potential than planning, because studies can become continuous and reliability and workforce gains are large.",
+      "against": "Shayle Kann's suggestion that operations are already automated, so the ceiling for improvement may be lower than in planning",
+      "speaker": "Josh Wong",
+      "at": "00:25:04"
+    },
+    {
+      "topic": "Behind-the-meter generation for data centers",
+      "position": "Separate islands always cost more than sharing resources, and the same money could upgrade the shared grid, though on-site generation can help in the meantime where capacity is truly lacking.",
+      "against": "Developers planning tens of gigawatts of data centers on their own generation as a bridge to a grid connection",
+      "speaker": "Josh Wong",
+      "at": "00:32:34"
+    },
+    {
+      "topic": "Whether the grid is broken",
+      "position": "Reliability is wildly impressive, and most people who call the grid broken do not know how utilities work.",
+      "against": "Commentators who keep referring to a broken grid that needs fixing",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    }
+  ],
+  "concepts": [
+    "Cluster Study",
+    "Cluster Restudy",
+    "Interconnection Queue",
+    "Large Load Interconnection",
+    "Power Flow Model",
+    "Data Reconciliation",
+    "Regional Transmission Planning",
+    "Network Upgrade",
+    "Load Flexibility",
+    "System Headroom",
+    "Planned Outage",
+    "Transmission Congestion",
+    "Operating Reliability",
+    "Distribution Reliability",
+    "Data Center",
+    "Behind-the-Meter Generation",
+    "Speed to Power",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Physics-Informed AI",
+      "definition": "Machine learning models trained to respect or reproduce the physical equations of a system, such as power flow on a grid, so that they can stand in for slower engineering simulation.",
+      "aliases": [
+        "physics-informed machine learning",
+        "physics-informed neural network"
+      ]
+    },
+    {
+      "name": "Microgrid",
+      "definition": "A local group of loads, generation and often storage that can run connected to the main grid or as an island.",
+      "aliases": [
+        "microgrids",
+        "micro grid"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ThinkLabs AI",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Josh Wong",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "ThinkLabs public study with Southern California Edison on energization requests (title not given)",
+      "author": "ThinkLabs AI and Southern California Edison",
+      "at": "00:10:43"
+    }
+  ],
+  "open_questions": [
+    "How do ThinkLabs' accuracy and speed claims hold up when a utility or an independent lab tests them on contingencies outside the training scenarios?",
+    "If half of study time goes to data cleanup, how much of the six to nine months can a faster power flow model remove?",
+    "Where is the latent capacity that Wong believes could connect most data centers, and what study would show it?",
+    "Who would regulate a data center campus treated as a micro utility, and what duties to its neighbors would it carry?"
+  ]
+}

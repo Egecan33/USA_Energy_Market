@@ -1,0 +1,517 @@
+{
+  "episode_id": "epri-current-2026-07-22-75-how-could-data-center-growth",
+  "one_liner": "EPRI researchers estimate that over 2015 to 2024 data center growth modestly lowered US state average power prices versus what they would have been, but warn that pace, build limits and overbuilding could change that.",
+  "summary": "EPRI host Samantha Gilman interviews two EPRI colleagues, Geoff Blanford and Asa Watten, about their own working paper on data centers and electricity prices. Watten's headline is a counterfactual: prices rose for everyone between 2015 and 2024, but where data centers arrived they rose by modestly less than they would have otherwise. A simple correlation cannot prove that, because developers may choose cheap states. The authors therefore use an instrumental variable, the original map of the interstate highway network. Fiber follows highways and data centers follow fiber, so the map predicts location while, they argue, being unrelated to later price trends once state GDP and population are controlled for. The estimate is that each doubling of a state's data center capacity lowered prices by 3.5% relative to the counterfactual. With average state growth of about 160% from 2019 to 2024, residential prices would have been about 6% higher without it. Watten stresses that this is an average effect on average prices, so some places could have gone the other way, and rate design is smoothed over. The explanation is fixed cost: electricity is priced near system average cost, marginal generation is cheap, and new gas, renewables and storage cost less than the embedded fleet. Then come the caveats. Growth may outrun supply chains, permitting and resource adequacy, and overbuilding for demand that never arrives would run the effect in reverse. Blanford concedes that recent PJM capacity auctions already show some pressure and fall after the study period. Flexible demand, the subject of EPRI's DCFlex project, is offered as the bridge. Both close by arguing that load growth, including electrification, supports affordability in the long run.",
+  "why_it_matters": "The paper gives a causal estimate, not just a correlation, for the claim that load growth spreads fixed grid costs, and it states the limits: a state-level average through 2024, before the most recent PJM capacity auctions the guests mention. Anyone citing the 3.5% or 6% figure should carry those limits with it. The guests are discussing their own research and EPRI's own DCFlex project, and the host is an EPRI colleague, so nobody on air argues the other side.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "demand-load-growth",
+    "utilities-finance",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Geoff Blanford",
+      "role": "Principal technical executive, Energy Systems and Climate Analysis",
+      "org": "EPRI"
+    },
+    {
+      "name": "Asa Watten",
+      "role": "Research economist, Energy Systems and Climate Analysis",
+      "org": "EPRI"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:29",
+      "title": "The counterintuitive finding",
+      "summary": "Data centers modestly lowered prices against the counterfactual over 2015 to 2024, while actual prices rose, mainly in places such as California and the Northeast."
+    },
+    {
+      "at": "00:04:39",
+      "title": "Correlation, causation and the highway map",
+      "summary": "Because data centers may seek cheap states, the authors use the original interstate highway map as an instrument for location."
+    },
+    {
+      "at": "00:09:23",
+      "title": "Reading the 6% figure",
+      "summary": "A 3.5% effect per doubling and average growth of about 160% give roughly 6%, as an average effect on average prices."
+    },
+    {
+      "at": "00:12:40",
+      "title": "Why more load can lower average cost",
+      "summary": "Fixed network and plant costs are spread over more sales, and new resources are cheaper than the embedded system average."
+    },
+    {
+      "at": "00:18:14",
+      "title": "Three asterisks on the future",
+      "summary": "Pace, build constraints and uncertainty about future demand could weaken or reverse the effect; recent PJM capacity auctions hint at short-term pressure."
+    },
+    {
+      "at": "00:22:40",
+      "title": "Flexibility as the bridge",
+      "summary": "Curtailing for a few critical hours a year could let load connect before new capacity is built."
+    },
+    {
+      "at": "00:24:49",
+      "title": "Electrification and the wider narrative",
+      "summary": "The authors argue that electric vehicles and heat pumps can also help spread costs, and that growth is not the cause of rising rates."
+    }
+  ],
+  "claims": [
+    {
+      "text": "EPRI's analysis of 2015 to 2024 data finds that data center growth caused US electricity prices to be modestly lower than they would have been otherwise, even though prices rose for everybody in that period.",
+      "kind": "fact",
+      "speaker": "Asa Watten",
+      "at": "00:02:29",
+      "quote": "they caused prices to be lower than what they would have been otherwise by a modest amount",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Data Center",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over 2015 to 2024, US electricity price increases were concentrated mainly in places like California and the Northeast, while data centers were showing up in places like Texas and Virginia.",
+      "kind": "fact",
+      "speaker": "Asa Watten",
+      "at": "00:03:35",
+      "quote": "mainly in places like California and the Northeast",
+      "concepts": [
+        "Average Retail Price",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The EPRI authors do not claim that data centers lowered prices in absolute terms: prices have been rising, but data centers and load growth are not the reason, or at least have not been so far.",
+      "kind": "opinion",
+      "speaker": "Geoff Blanford",
+      "at": "00:04:39",
+      "quote": "we're not saying that data centers lowered prices. They obviously have been rising",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Recent US commercial and industrial load growth is generally negatively correlated with electricity prices: relative to the average state, prices are lower where load has increased.",
+      "kind": "fact",
+      "speaker": "Asa Watten",
+      "at": "00:04:39",
+      "quote": "the recent trends in load growth from commercial and industrial sources are generally negatively correlated with prices",
+      "concepts": [
+        "Load Growth",
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A negative correlation between data centers and electricity prices does not prove that data centers lower prices, because electricity is a major cost of running one and developers have a reason to choose places that are already cheap.",
+      "kind": "mechanism",
+      "speaker": "Asa Watten",
+      "at": "00:05:53",
+      "quote": "the correlation is simply picking up that uh data centers or other types of low growth want to be in cheap places",
+      "concepts": [
+        "Data Center",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI's study uses the original US interstate highway map as an instrumental variable for data center location: fiber optic cable generally follows highways and data centers want to be near fiber, while the map is argued to be unrelated to how prices changed over time, after controlling for state factors such as GDP and population.",
+      "kind": "mechanism",
+      "speaker": "Asa Watten",
+      "at": "00:06:55",
+      "quote": "fiber optic cables are generally going to follow the highway network",
+      "concepts": [
+        "Data Center",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI estimates that every doubling of data center capacity within a US state caused prices to be 3.5% lower than they would have been otherwise.",
+      "kind": "number",
+      "speaker": "Asa Watten",
+      "at": "00:08:12",
+      "quote": "they caused prices to be lower by three and a half percent than they would have been otherwise",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The average US state saw data center growth of about 160% from 2019 to 2024. Multiplied by EPRI's 3.5% effect per doubling, that rounds to residential prices about 6% higher had those data centers not been built, which is a model estimate and not a measured change.",
+      "kind": "number",
+      "speaker": "Asa Watten",
+      "at": "00:10:30",
+      "quote": "electricity prices would have been six percent higher without those data centers",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI's data center price result is an average effect on average prices, so the effect could have gone the other way in some states and been more negative in others.",
+      "kind": "mechanism",
+      "speaker": "Asa Watten",
+      "at": "00:11:39",
+      "quote": "the effect could have gone the other way in some places",
+      "concepts": [
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The EPRI study measures price as all revenue from residential customers divided by the kilowatt-hours they use, so it smooths over fixed charges, volumetric charges and rate design.",
+      "kind": "mechanism",
+      "speaker": "Asa Watten",
+      "at": "00:12:40",
+      "quote": "we're taking all of the revenue that's coming in from residential customers and dividing that by the number of kilowatt-hours that they use",
+      "concepts": [
+        "Average Retail Price",
+        "Rate Design",
+        "Fixed Customer Charge",
+        "Volumetric Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electricity prices differ from most commodity prices because they are constructed to align with the average cost of the system and not with the most expensive last unit, so added demand can spread large fixed costs over more customers and kilowatt-hours.",
+      "kind": "mechanism",
+      "speaker": "Asa Watten",
+      "at": "00:13:41",
+      "quote": "constructed to align with the average cost of the system, not the most expensive last unit",
+      "concepts": [
+        "Fixed Cost Offset",
+        "Average Retail Price",
+        "Revenue Requirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Raising generation from the marginal unit might cost only three or four cents per kilowatt-hour, while the US average price is about 14 cents, because the price must also recover the fixed cost of power plants, transmission and distribution.",
+      "kind": "number",
+      "speaker": "Geoff Blanford",
+      "at": "00:14:49",
+      "quote": "that might be only like three or four cents",
+      "concepts": [
+        "Short-Run Marginal Cost",
+        "Fixed Cost Offset",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth can lower average generation cost even when it requires new capacity, because the current mix of new gas, renewables and storage is cheaper than the older plants embedded in the system average.",
+      "kind": "mechanism",
+      "speaker": "Geoff Blanford",
+      "at": "00:17:00",
+      "quote": "the things that we add now are just cheaper than the than what the system is built from, at least on the generation side",
+      "concepts": [
+        "Load Growth",
+        "Rate Base",
+        "Revenue Requirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Very fast data center growth can break the usual link between load growth and lower prices, because costs may be incurred before the new customers arrive and supply chains were not ready, as recent increases in generator costs show.",
+      "kind": "mechanism",
+      "speaker": "Asa Watten",
+      "at": "00:18:14",
+      "quote": "it could be that costs are being incurred before the new customers arrive",
+      "concepts": [
+        "Load Growth",
+        "Large Load Rate Impact",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Resource adequacy is the EPRI authors' main concern about future data center growth: if supply cannot be built in time, curtailment would have to grow to keep the system running.",
+      "kind": "opinion",
+      "speaker": "Asa Watten",
+      "at": "00:19:20",
+      "quote": "our main concern is uh resource adequacy",
+      "concepts": [
+        "Resource Adequacy",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the power system is overbuilt for data center demand that does not show up, the fixed cost effect runs in reverse: a larger system is paid for by fewer kilowatt-hours.",
+      "kind": "mechanism",
+      "speaker": "Asa Watten",
+      "at": "00:20:29",
+      "quote": "then you have a larger power system that is being paid for by fewer kilowatt-hours",
+      "concepts": [
+        "Stranded Cost",
+        "Speculative Load",
+        "Fixed Cost Offset"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Blanford says short-term price pressure from data center growth is already visible a little in PJM's capacity market, in auctions held after the EPRI study's data ended, so the analysis needs to be redone with newer data.",
+      "kind": "fact",
+      "speaker": "Geoff Blanford",
+      "at": "00:21:32",
+      "quote": "we need to redo things once we get more data to see how how this effect is evolving",
+      "concepts": [
+        "Capacity Market",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center can generally be brought online a lot faster than new power infrastructure, which puts pressure on the system and may force costlier ways of meeting load while capacity is being built.",
+      "kind": "mechanism",
+      "speaker": "Geoff Blanford",
+      "at": "00:21:32",
+      "quote": "You can put a data center online a lot faster than you can bring power infrastructure online",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Curtailing data center activity in the critical hours that most tax the grid, possibly only a few hours a year, would let most of the load come online in the many hours when there is enough capacity.",
+      "kind": "mechanism",
+      "speaker": "Geoff Blanford",
+      "at": "00:23:48",
+      "quote": "It could be a few hours a year but those hours would allow most of the load to come online",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility",
+        "Demand Response",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Household electrification could be a double win in the long run, cutting a household's total energy spending through electric vehicles and heat pumps while spreading system costs, though it carries the same pace problems as data centers.",
+      "kind": "opinion",
+      "speaker": "Asa Watten",
+      "at": "00:25:53",
+      "quote": "potentially these adopting these things could be a double win, at least in the long run",
+      "concepts": [
+        "Electrification",
+        "Energy Affordability",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Blanford expects electricity prices will probably not fall soon, because the trends pushing them up, such as grid modernization, resilience spending and wildfire impacts in California, will probably continue and sit mostly in the distribution system.",
+      "kind": "forecast",
+      "speaker": "Geoff Blanford",
+      "at": "00:28:17",
+      "quote": "the trends that have been driving their increases are are probably going to continue",
+      "concepts": [
+        "Average Retail Price",
+        "Delivery Charge",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Estimated price effect of each doubling of in-state data center capacity, versus the counterfactual (EPRI model)",
+      "value": "-3.5",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Asa Watten",
+      "at": "00:08:12"
+    },
+    {
+      "metric": "Average state data center growth, 2019 to 2024",
+      "value": "about 160",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Asa Watten",
+      "at": "00:10:30"
+    },
+    {
+      "metric": "Estimated extra residential price had 2019 to 2024 data centers not been built (EPRI model)",
+      "value": "6",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Asa Watten",
+      "at": "00:10:30"
+    },
+    {
+      "metric": "Cost of increasing generation from the marginal unit, as a rough illustration",
+      "value": "3 to 4",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Geoff Blanford",
+      "at": "00:14:49"
+    },
+    {
+      "metric": "US average electricity price, from memory",
+      "value": "14",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Geoff Blanford",
+      "at": "00:15:57"
+    },
+    {
+      "metric": "Possible data center share of US electricity use by 2030 (EPRI Powering Intelligence report)",
+      "value": "9 to 17",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Samantha Gilman",
+      "at": "00:17:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Average cost pricing versus last-unit pricing",
+      "explanation": "In a commodity market, more demand moves up to a more expensive last unit and raises the price for all. In a system dominated by fixed cost and priced near average cost, more demand spreads the fixed cost and can lower the price, as long as the added cost is below the average.",
+      "speaker": "Asa Watten",
+      "at": "00:13:41"
+    },
+    {
+      "name": "Find a cause of location that is not a cause of price",
+      "explanation": "To test whether a facility changes prices or simply picks cheap places, find something that predicts where it goes but is unrelated to price trends. Here old highway routes predict fiber, and fiber predicts data centers.",
+      "speaker": "Asa Watten",
+      "at": "00:06:55"
+    },
+    {
+      "name": "Three asterisks on load growth",
+      "explanation": "The rule that load growth lowers average cost depends on three conditions: the pace is not so fast that costs come before customers, new supply can actually be built, and the expected demand shows up.",
+      "speaker": "Asa Watten",
+      "at": "00:18:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "EPRI's Powering Intelligence report says data centers could account for 9 to 17% of US electricity use by 2030, which Blanford describes as a doubling to tripling of today's level.",
+      "speaker": "Geoff Blanford",
+      "at": "00:20:29",
+      "quote": "you mentioned nine to 17%. That was in our power and intelligence report. That's by 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers are driving up electricity rates",
+      "position": "Prices rose for other reasons; EPRI estimates that through 2024 data center growth held prices modestly below what they would have been.",
+      "against": "Headlines and commentary that assume rising prices and data center growth must be linked",
+      "speaker": "Geoff Blanford",
+      "at": "00:03:35"
+    },
+    {
+      "topic": "Whether load growth makes electrification unaffordable",
+      "position": "Data centers have not been raising rates in the way critics say, so their growth is not a reason to give up on electrification, which can cut household energy spending.",
+      "against": "The recent argument that if data centers already raise rates this much, electrification should not be pursued",
+      "speaker": "Asa Watten",
+      "at": "00:24:49"
+    }
+  ],
+  "concepts": [
+    "Large Load Rate Impact",
+    "Data Center",
+    "Average Retail Price",
+    "Load Growth",
+    "Fixed Cost Offset",
+    "Short-Run Marginal Cost",
+    "Revenue Requirement",
+    "Rate Base",
+    "Rate Design",
+    "Fixed Customer Charge",
+    "Volumetric Rate",
+    "Delivery Charge",
+    "Energy Affordability",
+    "Resource Adequacy",
+    "Capacity Market",
+    "Stranded Cost",
+    "Speculative Load",
+    "Speed to Power",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Demand Response",
+    "Electrification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Instrumental Variable",
+      "definition": "An econometric method that estimates a causal effect by using a factor that shifts the suspected cause but is argued to have no other link to the outcome, for example old highway routes predicting data center sites when testing their effect on power prices.",
+      "aliases": [
+        "instrumental variables",
+        "IV estimation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Geoff Blanford",
+      "kind": "person"
+    },
+    {
+      "name": "Asa Watten",
+      "kind": "person"
+    },
+    {
+      "name": "Samantha Gilman",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "EPRI working paper on data center growth and electricity prices (arXiv 2606.19777; title not given on air)",
+      "author": "Geoff Blanford and Asa Watten",
+      "at": "00:04:39"
+    },
+    {
+      "kind": "report",
+      "title": "Powering Intelligence",
+      "author": "EPRI",
+      "at": "00:17:00"
+    },
+    {
+      "kind": "report",
+      "title": "Energy Wallet",
+      "author": "EPRI",
+      "at": "00:25:53"
+    },
+    {
+      "kind": "other",
+      "title": "DCFlex Initiative",
+      "author": "EPRI",
+      "at": "00:22:40"
+    }
+  ],
+  "open_questions": [
+    "Does the negative price effect survive when data after 2024, including the recent PJM capacity auctions, is added?",
+    "In which states or utility territories did the effect go the other way, and what do they have in common?",
+    "How are the savings divided between residential customers and data centers once rate design is considered?",
+    "Could the highway map affect electricity prices through some path other than data centers, beyond the GDP and population controls?",
+    "At what pace of growth do costs incurred before customers arrive outweigh the spreading of fixed costs?"
+  ]
+}

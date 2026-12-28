@@ -1,0 +1,449 @@
+{
+  "episode_id": "energy-capital-2025-11-19-how-ai-data-centers-can-go",
+  "one_liner": "Emerald AI founder Varun Sivaram argues that AI data centers able to cut power on a grid signal can connect faster and spread fixed grid costs, citing a Phoenix test that held a 25% cut for three hours.",
+  "summary": "Doug Lewin interviews Varun Sivaram, founder of Emerald AI, which sells software that makes data center load controllable, so the case comes from an interested party. Sivaram sets out two paths. On the villain path, data centers raise bills and strain the grid, and communities refuse them. On the hero path, they use spare capacity and cut load when it is needed. His evidence is a test at an Oracle data center in Phoenix with EPRI, NVIDIA and Salt River Project: on a utility signal, a GPU cluster running a mix of AI work cut power by 25% for three hours, with controlled ramps and no rebound above baseline. He sorts flexibility into four kinds: slowing or pausing jobs, moving them to another site, using on-site resources such as batteries, and paying neighbors for theirs. Emerald handles the first three. Compute and batteries complement each other, because a battery must recharge between events while compute can respond several times a day. The affordability argument is arithmetic: rates rise when the cost of new kilowatts grows faster than revenue from new kilowatt-hours, and flexible load reverses that. Lewin says Texas already shows the pattern, with energy use up 11% to 12% over two years and no peak above 2023. For ERCOT, Sivaram backs a proposal by an Emerald adviser to extend connect and manage to load, and cites a Duke study that finds 10 to 15 GW of headroom for about 0.5% curtailment. He also states the limit: data centers will not accept open-ended curtailment, so the framework needs guardrails. On climate, he thinks AI could use a quarter of grid power within 10 to 15 years, and that flexibility buys time for nuclear and geothermal.",
+  "why_it_matters": "It gives one concrete test result to set against the common claim that AI load cannot flex, and a clear test for bills: does revenue from new energy use outpace the cost of new capacity? The evidence is early. The Phoenix test covered one GPU cluster, the California case was a simulation, and most of the claims come from a founder whose investors and advisers appear in the story.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "transmission-interconnection",
+    "retail-affordability",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Varun Sivaram",
+      "role": "Founder and CEO; senior fellow at the Council on Foreign Relations",
+      "org": "Emerald AI"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:19",
+      "title": "Villain path and hero path",
+      "summary": "Data centers can raise bills and strain grids, or use existing capacity better and help in tight hours."
+    },
+    {
+      "at": "00:06:10",
+      "title": "The Phoenix test",
+      "summary": "A GPU cluster cut power by 25% for three hours on a utility signal; the team also simulated a 2020 California event."
+    },
+    {
+      "at": "00:09:58",
+      "title": "Next deployments and ERCOT's yellow light",
+      "summary": "London and Virginia projects follow; ERCOT's CEO wants help before an emergency, not only during one."
+    },
+    {
+      "at": "00:13:49",
+      "title": "Four kinds of flexibility",
+      "summary": "Temporal, spatial, on-site resource and adjacent flexibility, with Emerald working on the first three."
+    },
+    {
+      "at": "00:24:26",
+      "title": "Stacking compute and batteries",
+      "summary": "Each resource has limits, so software chooses among them in real time while protecting customer jobs."
+    },
+    {
+      "at": "00:30:39",
+      "title": "How more load can lower bills",
+      "summary": "Costs per user fall if energy sales grow faster than capacity; Texas recorded higher use without a higher peak."
+    },
+    {
+      "at": "00:36:28",
+      "title": "Why ERCOT",
+      "summary": "Demand from developers, spare headroom and fast rule changes make it Sivaram's preferred place to start."
+    },
+    {
+      "at": "00:40:35",
+      "title": "Connect and manage for load",
+      "summary": "A planning guide proposal would let flexible loads connect sooner, with limits on how often they are curtailed."
+    },
+    {
+      "at": "00:47:23",
+      "title": "Climate and buying time",
+      "summary": "Flexible load could steady a grid with more solar and wind while nuclear and geothermal develop."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In a Phoenix test with EPRI, Oracle, NVIDIA and Salt River Project, Emerald AI's software cut the power of a GPU cluster running mixed AI work by 25% for three hours on a utility signal, with controlled ramps and no rebound above baseline.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:06:10",
+      "quote": "we can then reduce the power consumption by 25% for three hours",
+      "concepts": ["Flexible Data Center", "Temporal Flexibility", "Demand Response"],
+      "confidence": "high"
+    },
+    {
+      "text": "Sivaram says the average household power bill in Columbus, Ohio rose by $240 in 2025 because of data centers. He names no source on air.",
+      "kind": "number",
+      "speaker": "Varun Sivaram",
+      "at": "00:03:19",
+      "quote": "The average annual household power bill in Columbus, Ohio rose by $240 directly attributable to data centers in 2025",
+      "concepts": ["Large Load Rate Impact", "Residential Electric Bill"],
+      "confidence": "low"
+    },
+    {
+      "text": "Emerald simulated the August 2020 California event in which a 500 MW gas plant tripped, and Sivaram argues that its software on data centers in that territory could have avoided the rolling blackouts. This is a simulation run in Phoenix, not a field result.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:06:10",
+      "quote": "Had we had Emerald AI deployed on data centers in that service territory, we could have avoided the rolling blackouts that ensued",
+      "concepts": ["Flexible Data Center", "Firm Load Shed"],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT CEO Pablo Vegas told Sivaram that he wants data center flexibility to act when conditions are flashing yellow, before a scarcity event, and not only in an emergency.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:09:58",
+      "quote": "When they’re flashing yellow and it looks like, you know, we might be approaching a scarcity event",
+      "concepts": ["Load Flexibility", "Demand Response", "Energy Emergency Alert"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center flexibility comes in four kinds: temporal (slow or pause jobs), spatial (move jobs to another site), on-site resources such as batteries, and adjacent (paying for flexibility from nearby homes). Emerald works on the first three.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:17:57",
+      "quote": "The first three are onsite. The first two are computational, temporal, spatial",
+      "concepts": ["Temporal Flexibility", "Spatial Flexibility", "Behind-the-Meter Storage", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Within one site, AI power use can be cut by changing GPU clock frequency, rescheduling jobs or giving particular jobs fewer resources.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:13:49",
+      "quote": "changing the clock frequency on the Nvidia GPUs or it’s rescheduling workloads",
+      "concepts": ["Temporal Flexibility", "Computational Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "Moving work between sites suits inference, where a model is already set up in several places, but probably not a large training run, because there is too much data to transfer.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:13:49",
+      "quote": "It’s probably not gonna work for a large training run because there’s too much data to transfer",
+      "concepts": ["Spatial Flexibility", "AI Inference Workload", "AI Training Workload"],
+      "confidence": "high"
+    },
+    {
+      "text": "Sending a chatbot query from Phoenix to Dallas adds milliseconds, while the wait for a first response is a second or more, so users would not notice the move.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:17:01",
+      "quote": "It’s going to be measured in milliseconds, right? You will not notice it",
+      "concepts": ["Spatial Flexibility", "AI Inference Workload"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries and compute flexibility complement each other: a battery must recharge between events and may be too short for an eight-hour one, while compute can respond several times a day and carry a long event.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:24:26",
+      "quote": "You can dispatch a battery but you then need to recharge it before you dispatch it again",
+      "concepts": ["Battery Energy Storage System", "State of Charge", "Flexible Data Center", "Storage Duration"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Everyone's rates rise when a utility must pay for new kilowatts of capacity faster than it earns revenue from new kilowatt-hours, and flexible load helps because it adds sales without adding as much peak.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:33:33",
+      "quote": "if you have to pay for new kilowatts faster than you get revenue from new kilowatt-hours, then everybody’s rates go up",
+      "concepts": ["Fixed Cost Offset", "Large Load Rate Impact", "Load Factor", "Peak Demand"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's 2023 peak demand record was not reached in 2024 or 2025, while electricity use grew about 11% to 12% over two years and minimum demand rose in every month of 2025 so far against 2024.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:35:17",
+      "quote": "the highest peak demand we had in 2023, we did not reach in 2024 or 2025",
+      "concepts": ["Peak Demand", "Load Growth", "Load Factor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Lawrence Berkeley National Laboratory study, as Lewin recalls it, found that states with higher electricity use saw rates fall, but unevenly: more for large users than for residential customers.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:30:39",
+      "quote": "Rates are going down more for large users than for residential",
+      "concepts": ["Average Retail Price", "Load Growth", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Citing a Duke study by Tyler Norris, Sivaram says ERCOT has 10 to 15 GW of headroom that flexible load could use, with cuts of about 25% for a couple of hours at a time and 200 or fewer hours a year, on the order of 0.5% curtailment.",
+      "kind": "number",
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35",
+      "quote": "10 to 15 gigawatts of headroom in ERCOT is achievable just with very minimal curtailment",
+      "concepts": ["Curtailment-Enabled Headroom", "Connect and Manage", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Emerald adviser Arushi Sharma Frank worked with ERCOT on a planning guide revision that would let a large flexible load connect as a controllable load resource and cut its wait to under a couple of years. Emerald co-signed the proposal.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35",
+      "quote": "connect and provide this kind of flexibility as a controllable load resource and thereby reduce its interconnection time below a couple of years",
+      "concepts": ["Connect and Manage", "Controllable Load Resource", "Large Load Interconnection", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connect and manage cannot simply be copied from generators to load. A generator can be curtailed at any time, but data centers would not accept something like 2,000 hours a year, so a load version needs guardrails on how much it is cut.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35",
+      "quote": "there are limits to what data centers are going to be willing to tolerate",
+      "concepts": ["Connect and Manage", "Large Load Interconnection", "Load Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "An official ERCOT presentation to the PUC in autumn 2025 said that large loads willing to adjust consumption could have an opportunity to interconnect before transmission or resource additions are in place.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:44:18",
+      "quote": "large loads that are willing to respond to system conditions could have an opportunity to interconnect",
+      "concepts": ["Flexible Interconnection", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Emerald, NVIDIA, Digital Realty and EPRI plan a 96 MW power-flexible AI data center in Virginia, which Sivaram calls the reference design for later AI factories.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35",
+      "quote": "that’s going to be a 96-megawatt, almost a hundred megawatt facility",
+      "concepts": ["Flexible Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center operators will not accept an outside switch that cuts their power at will. They want to control their own load in answer to a signal and prove that they did it, which is the interface Emerald sells.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:45:15",
+      "quote": "credibly, verifiably, and enforceably control its own load in response to signals that it receives",
+      "concepts": ["Flexible Data Center", "Direct Load Control", "Demand Response"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Power cut held in the Phoenix AI data center test",
+      "value": "25",
+      "unit": "percent for 3 hours",
+      "as_of": "2025",
+      "region": "Phoenix, Arizona",
+      "speaker": "Varun Sivaram",
+      "at": "00:06:10"
+    },
+    {
+      "metric": "Bill increase in Columbus, Ohio blamed on data centers",
+      "value": "240",
+      "unit": "$ per household per year",
+      "as_of": "2025",
+      "region": "Columbus, Ohio",
+      "speaker": "Varun Sivaram",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Gas plant loss in the simulated California event",
+      "value": "500",
+      "unit": "MW",
+      "as_of": "2020-08",
+      "region": "CAISO",
+      "speaker": "Varun Sivaram",
+      "at": "00:06:10"
+    },
+    {
+      "metric": "Growth in Texas electricity use over two years",
+      "value": "11 to 12",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:35:17"
+    },
+    {
+      "metric": "EIA forecast of next-year growth in Texas electricity use, as recalled",
+      "value": "14",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:35:17"
+    },
+    {
+      "metric": "ERCOT headroom for flexible load, from a Duke study",
+      "value": "10 to 15",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35"
+    },
+    {
+      "metric": "Curtailment needed to use that headroom",
+      "value": "about 0.5",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35"
+    },
+    {
+      "metric": "Investment said to be waiting to build AI data centers",
+      "value": "4",
+      "unit": "trillion $",
+      "as_of": "2025-11",
+      "region": null,
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35"
+    },
+    {
+      "metric": "Size of the planned power-flexible AI data center in Virginia",
+      "value": "96",
+      "unit": "MW",
+      "as_of": "2025-11",
+      "region": "Virginia",
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Kilowatts against kilowatt-hours",
+      "explanation": "To judge whether new load helps or hurts other customers, compare two growth rates: the cost of new capacity and the revenue from new energy sold. If capacity cost grows faster, rates rise; if energy revenue grows faster, the fixed cost is spread and rates can fall.",
+      "speaker": "Varun Sivaram",
+      "at": "00:33:33"
+    },
+    {
+      "name": "A supply curve of flexibility",
+      "explanation": "Rank every way a site can cut its draw (pausing jobs, moving jobs, batteries, fuel cells, permit-limited diesel) by cost and by constraint, then choose the mix for each event, since each option runs out in a different way.",
+      "speaker": "Varun Sivaram",
+      "at": "00:24:26"
+    },
+    {
+      "name": "Act at yellow, not at red",
+      "explanation": "Flexible load is worth more if it responds when the system is drifting toward scarcity, because early relief can keep the grid from reaching an emergency at all.",
+      "speaker": "Varun Sivaram",
+      "at": "00:09:58"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "AI could start to use 25% of power on the grid within a decade to a decade and a half.",
+      "speaker": "Varun Sivaram",
+      "at": "00:47:23",
+      "quote": "you could see AI within a decade, decade and a half, start to use 25% of power on the grid",
+      "deadline": "2040-12-31"
+    },
+    {
+      "text": "New nuclear is realistically about 10 years away in Texas, with five years the most optimistic case, as Lewin recalls ERCOT chairman Bill Flores saying. Lewin agrees.",
+      "speaker": "Doug Lewin",
+      "at": "00:49:32",
+      "quote": "I’d love to see it be five years. I think realistically it’s probably 10",
+      "deadline": "2035-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether AI data centers can flex at all",
+      "position": "Almost all AI uses have some temporal or spatial flexibility, and without power the chips earn nothing, so flexibility that brings an earlier connection is worth having.",
+      "against": "The view Lewin often hears, that chips are too expensive to run at less than 100%",
+      "speaker": "Varun Sivaram",
+      "at": "00:17:57"
+    },
+    {
+      "topic": "Climate effect of AI load",
+      "position": "People who say AI's energy use will not matter for emissions are wrong; the outcome depends on whether load is flexible and which supply it brings.",
+      "against": "Those who dismiss the emissions effect of AI",
+      "speaker": "Varun Sivaram",
+      "at": "00:47:23"
+    }
+  ],
+  "concepts": [
+    "Flexible Data Center",
+    "Temporal Flexibility",
+    "Spatial Flexibility",
+    "Load Flexibility",
+    "Connect and Manage",
+    "Controllable Load Resource",
+    "Curtailment-Enabled Headroom",
+    "Flexible Interconnection",
+    "Large Load Interconnection",
+    "Speed to Power",
+    "Demand Response",
+    "Battery Energy Storage System",
+    "Virtual Power Plant",
+    "Fixed Cost Offset",
+    "Large Load Rate Impact",
+    "Load Factor",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Peak Demand"
+  ],
+  "new_concepts": [
+    {
+      "name": "Flexible Interconnection",
+      "definition": "A connection agreement that gives a customer service before all grid upgrades are built, on condition that it reduces its draw when a grid constraint binds.",
+      "aliases": ["flexible connection", "flexible interconnection agreement", "non-firm interconnection"]
+    }
+  ],
+  "entities": [
+    { "name": "Emerald AI", "kind": "company" },
+    { "name": "Varun Sivaram", "kind": "person" },
+    { "name": "Doug Lewin", "kind": "person" },
+    { "name": "NVIDIA", "kind": "company" },
+    { "name": "Electric Power Research Institute", "kind": "organization" },
+    { "name": "Oracle", "kind": "company" },
+    { "name": "Salt River Project", "kind": "company" },
+    { "name": "National Grid", "kind": "company" },
+    { "name": "Digital Realty", "kind": "company" },
+    { "name": "Crusoe", "kind": "company" },
+    { "name": "Base Power", "kind": "company" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Pablo Vegas", "kind": "person" },
+    { "name": "Arushi Sharma Frank", "kind": "person" },
+    { "name": "Tyler Norris", "kind": "person" },
+    { "name": "Texas Reliability Entity", "kind": "organization" },
+    { "name": "Texas Senate Bill 6", "kind": "law" },
+    { "name": "Large Load Interconnection Rulemaking", "kind": "law" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Peer-reviewed results of the Phoenix AI data center flexibility test, accepted by Nature Energy",
+      "author": "Emerald AI and partners",
+      "at": "00:06:10"
+    },
+    {
+      "kind": "report",
+      "title": "Duke University study of headroom for flexible load",
+      "author": "Tyler Norris",
+      "at": "00:36:28"
+    },
+    {
+      "kind": "report",
+      "title": "Lawrence Berkeley National Laboratory study of state electricity use and rates",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:30:39"
+    },
+    {
+      "kind": "book",
+      "title": "The Worlds I See",
+      "author": "Fei-Fei Li",
+      "at": "00:27:21"
+    }
+  ],
+  "open_questions": [
+    "Would the Phoenix result hold at a commercial site of about 100 MW with paying cloud customers?",
+    "How many hours of curtailment a year would data center operators sign for, and what earlier connection date would they want in return?",
+    "What penalty applies if a data center fails to reduce load after it has been connected early on that promise?",
+    "Can ERCOT keep energy use growing faster than peak demand as very large loads connect?",
+    "How would a utility verify and credit flexibility bought from nearby homes toward a data center's own obligation?"
+  ]
+}

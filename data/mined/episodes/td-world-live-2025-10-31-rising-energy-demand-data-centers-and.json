@@ -1,0 +1,465 @@
+{
+  "episode_id": "td-world-live-2025-10-31-rising-energy-demand-data-centers-and",
+  "one_liner": "Two trade editors discuss why utilities want commitments from data centers before building for them, and why the nuclear revival depends on someone agreeing to go first, perhaps through consortiums that repeat one reactor design.",
+  "summary": "Jeff Postelwait of T&D World and Rod Walton of Microgrid Knowledge and Energy Tech, two editors at the same publisher, talk through the year's coverage without an outside guest. Postelwait opens with an EPRI finding that data centers could use up to 9% of US power generation by 2030, more than double today, after years of flat demand. Walton says utilities are uneasy about investing upfront for load that may turn out to be a half or a third of what was forecast, and points to American Electric Power seeking commitments from large customers. Both ask why other customers should carry costs for a specialty customer, citing the protests over Amazon's deal with Talen at the Susquehanna nuclear plant, and note that data centers bring fewer visible jobs than factories. On supply, Postelwait lists chips, transformers, skilled labor, interconnection and capital as the real bottlenecks, and Walton puts a new interconnected project at three years or more. Walton argues some grid spending could go to the edge of the system, while Postelwait recalls a FERC commissioner saying poles and wires still have to be built. The second half is about nuclear. Walton says tech companies want steady, zero-carbon power and are signing long-term contracts, though no small modular reactor has been built in the US and probably none will be before the early 2030s. Vogtle cost around $35 billion for two units, but people close to it say the second went better. Postelwait reports that Department of Energy loan officials favor a consortium approach, with about 10 reactors of one design, because nobody wants to be first. Both favor building nuclear, and Walton wants an all-of-the-above mix with gas as the main fuel through at least 2050.",
+  "why_it_matters": "It is a useful snapshot of how the trade press framed load growth and nuclear in late 2025, not a source of new evidence. Most facts are second-hand, recalled in conversation, and both speakers openly support nuclear. The point worth keeping is that first-mover cost and a workforce that disperses after each project are treated as the obstacles, which is the case made for ordering reactors in series.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Rod Walton",
+      "role": "Managing editor, Microgrid Knowledge and Energy Tech",
+      "org": "Endeavor B2B"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:18",
+      "title": "Load growth returns",
+      "summary": "An EPRI estimate for data center demand is set against a decade of flat load forecasts."
+    },
+    {
+      "at": "00:04:30",
+      "title": "Utilities and big tech",
+      "summary": "Utilities worry about building for load that may not arrive and about who pays for a specialty customer."
+    },
+    {
+      "at": "00:10:00",
+      "title": "Public perception and jobs",
+      "summary": "Tax breaks and special rates look odd when bills rise and data centers employ few people."
+    },
+    {
+      "at": "00:15:06",
+      "title": "Grid edge or poles and wires",
+      "summary": "The editors weigh distributed upgrades against large grid expansion."
+    },
+    {
+      "at": "00:17:20",
+      "title": "What could slow the build-out",
+      "summary": "Chips, transformers, labor, interconnection and capital, plus at least three years to deliver a project."
+    },
+    {
+      "at": "00:22:02",
+      "title": "Small modular reactors",
+      "summary": "Tech and industrial buyers back designs that have not yet been built in the US."
+    },
+    {
+      "at": "00:26:39",
+      "title": "Lessons from Vogtle and the first-mover problem",
+      "summary": "The second unit went better than the first, and a consortium building one design is offered as the way forward."
+    },
+    {
+      "at": "00:35:08",
+      "title": "Can the US still build big things",
+      "summary": "Walton argues for an all-of-the-above build-out with some overbuilding."
+    }
+  ],
+  "claims": [
+    {
+      "text": "An EPRI study found that data centers could consume up to 9% of US power generation by 2030, more than double their share in 2025, as cited by T&D World's managing editor.",
+      "kind": "number",
+      "speaker": "Jeff Postelwait",
+      "at": "00:02:18",
+      "quote": "the data centers could consume up to nine percent of US power generation by 2030",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities worry about upfront investment for data center load: a utility that prepares for 10 or 15 GW and sees only a half or a third of it is left with lost investment.",
+      "kind": "mechanism",
+      "speaker": "Rod Walton",
+      "at": "00:08:54",
+      "quote": "it ends up only being a half of that or a third of that, you know, there's some lost investment there",
+      "concepts": [
+        "Stranded Cost",
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "American Electric Power has worked on load commitments with large customers, asking for guarantees that demand will appear before it upgrades its grid for them.",
+      "kind": "fact",
+      "speaker": "Rod Walton",
+      "at": "00:08:54",
+      "quote": "we need some guarantees that this is gonna happen the way it's happening",
+      "concepts": [
+        "Large Load Tariff",
+        "Minimum Billing Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Amazon's power deal with Talen Energy at the Susquehanna nuclear plant drew protests and FERC cases over why everyone should bear the cost of what benefits one specialty customer.",
+      "kind": "fact",
+      "speaker": "Rod Walton",
+      "at": "00:07:44",
+      "quote": "why should everybody bear the financial burden for what benefits a specialty customer no matter how big they are",
+      "concepts": [
+        "Cost Shifting",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers are a harder sell to communities than factories, since a factory with a similar electrical build-out may employ 400 or 500 people for a long time and makes something people can see.",
+      "kind": "opinion",
+      "speaker": "Rod Walton",
+      "at": "00:11:01",
+      "quote": "it's going to employ 400 people, it's going to employ 500 people",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Charles River Associates vice president told T&D World that a utility's regulatory regime strongly affects its enthusiasm for data centers, and that many strategies to attract them focus on shortening interconnection, study and approval timelines.",
+      "kind": "fact",
+      "speaker": "Jeff Postelwait",
+      "at": "00:14:06",
+      "quote": "the regulatory regime where the utility does business has a strong effect on the utilities' enthusiasm for data centers",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The American Society of Civil Engineers gave US energy infrastructure a D plus in its 2025 report, with a shortfall Walton recalls as a trillion dollars or more.",
+      "kind": "number",
+      "speaker": "Rod Walton",
+      "at": "00:15:06",
+      "quote": "energy was a energy was a D plus",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-edge technology can make the system more efficient, but at some point its benefits are used up and the grid still has to be rebuilt and expanded with poles and wires, an argument Postelwait credits to a FERC commissioner he cannot name.",
+      "kind": "opinion",
+      "speaker": "Jeff Postelwait",
+      "at": "00:16:17",
+      "quote": "we are going to have to build our way out of it",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bottlenecks on data center construction in late 2025 were computer chips, transformers, skilled labor, available interconnections and capital, by Postelwait's account of his reporting.",
+      "kind": "fact",
+      "speaker": "Jeff Postelwait",
+      "at": "00:17:20",
+      "quote": "transformers being hard to source uh lack of skilled labor",
+      "concepts": [
+        "Data Center",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A grid-connected power project approved today would take a minimum of about three years to commission, by Walton's estimate, and nuclear restarts or small modular reactors would take longer.",
+      "kind": "opinion",
+      "speaker": "Rod Walton",
+      "at": "00:19:16",
+      "quote": "to make it a reality to commissioning minimum I think three years",
+      "concepts": [
+        "Speed to Power",
+        "Nuclear Plant Restart",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tech companies are drawn to nuclear because, apart from limited hydropower, it is the only resource Walton sees that combines a high capacity factor, round-the-clock output and zero carbon emissions.",
+      "kind": "opinion",
+      "speaker": "Rod Walton",
+      "at": "00:22:02",
+      "quote": "there's only one fuel out there that runs with a high capacity factor that runs baseload",
+      "concepts": [
+        "Capacity Factor",
+        "Clean Firm Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of October 2025 no small modular reactor had been built in the United States.",
+      "kind": "fact",
+      "speaker": "Rod Walton",
+      "at": "00:23:05",
+      "quote": "not a single one has ever been built in America yet",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Amazon and Energy Northwest plan an X-energy small modular reactor plant called Cascade in Washington State for the mid-2030s, starting with four units and possibly adding eight more.",
+      "kind": "fact",
+      "speaker": "Rod Walton",
+      "at": "00:27:42",
+      "quote": "once they do that there's plan plans to add maybe eight more",
+      "concepts": [
+        "Small Modular Reactor",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dow plans to use X-energy's Xe-100 reactor design to power a South Texas manufacturing site now served by gas, and the project was under NRC review in late 2025.",
+      "kind": "fact",
+      "speaker": "Rod Walton",
+      "at": "00:25:36",
+      "quote": "they've got a plan now to use X energy's XE 100 reactor design",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vogtle Units 3 and 4 cost in the range of $35 billion and took about a decade, but people close to the project say the second unit went a lot better because of lessons from the first.",
+      "kind": "number",
+      "speaker": "Rod Walton",
+      "at": "00:27:42",
+      "quote": "you could put it in the range of $35 billion dollars for the two units",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Department of Energy loan office source told Postelwait that nobody wants to be first in new nuclear and would rather be fifth, which is the case for building in consortiums.",
+      "kind": "opinion",
+      "speaker": "Jeff Postelwait",
+      "at": "00:31:09",
+      "quote": "nobody wants to be first in new nuclear, they'd rather be fifth",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Department of Energy's loan office told Postelwait that it plans to coordinate about 10 reactors of one design to create economies of scale and rebuild the nuclear supply chain and workforce.",
+      "kind": "fact",
+      "speaker": "Jeff Postelwait",
+      "at": "00:32:11",
+      "quote": "their plan is to coordinate building of about 10 reactors of the same design",
+      "concepts": [
+        "Federal Loan Guarantee",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nuclear supporters argue that new AP1000 projects must start soon, before experienced workers from Vogtle and Palisades move to other industries.",
+      "kind": "opinion",
+      "speaker": "Jeff Postelwait",
+      "at": "00:33:19",
+      "quote": "these experienced workers from Vogel and Palisades don't just sort of disperse back into other industries",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Upper estimate of data center share of US power generation, EPRI",
+      "value": "up to 9",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jeff Postelwait",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "New data center projects that could come online over the next decade, source not named",
+      "value": "more than 100",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jeff Postelwait",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Cost of Vogtle Units 3 and 4",
+      "value": "in the range of 35",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "Georgia",
+      "speaker": "Rod Walton",
+      "at": "00:27:42"
+    },
+    {
+      "metric": "Reactors of one design the DOE loan office plans to coordinate",
+      "value": "about 10",
+      "unit": "reactors",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jeff Postelwait",
+      "at": "00:32:11"
+    },
+    {
+      "metric": "Operating US nuclear reactors",
+      "value": "94",
+      "unit": "reactors",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rod Walton",
+      "at": "00:33:19"
+    },
+    {
+      "metric": "Nuclear share of US utility-scale electricity",
+      "value": "about 18",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rod Walton",
+      "at": "00:33:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Everybody would rather be fifth",
+      "explanation": "The first builder of a new design pays for the learning that later builders use, so each firm waits. Sharing the first units across a consortium, or committing to a series, spreads that cost and gets past the wait.",
+      "speaker": "Jeff Postelwait",
+      "at": "00:31:09"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "No small modular reactor will be built in the United States before the early 2030s, probably.",
+      "speaker": "Rod Walton",
+      "at": "00:23:05",
+      "quote": "probably won't be before sometime in the early 2030s",
+      "deadline": null
+    },
+    {
+      "text": "Natural gas will probably be the primary US fuel through at least 2050.",
+      "speaker": "Rod Walton",
+      "at": "00:37:10",
+      "quote": "for this particular period through at least 2050, it's gonna be the probably the primary fuel resource in the US",
+      "deadline": "2050"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether grid spending should go to the edge or to wires",
+      "position": "Technology at the grid edge helps, but in the end the system has to be rebuilt and expanded with physical infrastructure.",
+      "against": "The school of thought, described by Rod Walton, that money is better spent on distributed upgrades than on long-distance transmission",
+      "speaker": "Jeff Postelwait",
+      "at": "00:16:17"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Load Growth",
+    "Stranded Cost",
+    "Speculative Load",
+    "Large Load Tariff",
+    "Minimum Billing Demand",
+    "Cost Shifting",
+    "Co-Location",
+    "Speed to Power",
+    "Distributed Energy Resource",
+    "Grid-Enhancing Technology",
+    "Interconnection Queue",
+    "Nuclear Plant Restart",
+    "Small Modular Reactor",
+    "Capacity Factor",
+    "Clean Firm Power",
+    "Learning Rate",
+    "First-of-a-Kind Plant",
+    "Federal Loan Guarantee"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "X-energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dow",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Northwest",
+      "kind": "organization"
+    },
+    {
+      "name": "Charles River Associates",
+      "kind": "organization"
+    },
+    {
+      "name": "American Society of Civil Engineers",
+      "kind": "organization"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Vogtle Units 3 and 4 Completion",
+      "kind": "event"
+    },
+    {
+      "name": "Jeff Postelwait",
+      "kind": "person"
+    },
+    {
+      "name": "Rod Walton",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "EPRI study on data center electricity use by 2030",
+      "author": "Electric Power Research Institute",
+      "at": "00:02:18"
+    },
+    {
+      "kind": "report",
+      "title": "2025 infrastructure report card",
+      "author": "American Society of Civil Engineers",
+      "at": "00:15:06"
+    }
+  ],
+  "open_questions": [
+    "Who would own and pay for the first units in a consortium that orders about 10 reactors of one design?",
+    "How firm are the load commitments utilities get from data centers, and what happens when load falls short?",
+    "How much of the needed grid work could distributed resources replace? Neither editor offers a figure.",
+    "Can demand for AI wait for plants that take three years or more to build?"
+  ]
+}

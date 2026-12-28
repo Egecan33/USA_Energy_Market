@@ -1,0 +1,502 @@
+{
+  "episode_id": "energy-capital-2024-01-16-the-energy-capital-podcast-episode-1",
+  "one_liner": "Former Texas utility commissioner Will McAdams says Uri was a chain of failures, not a market failure, and that scaling up aggregated small resources and sharing distribution costs would do most for ERCOT.",
+  "summary": "Doug Lewin interviews Will McAdams weeks after he left the Public Utility Commission of Texas, where he was the first commissioner appointed after Winter Storm Uri. McAdams says he felt partly responsible, having shaped energy policy as a Senate aide. He rejects the idea that Uri was a market failure. In his account industrial load had been electrifying unnoticed, regulators did not track which loads were critical, wind plants froze, and failures cascaded. He is proudest of the winterization standard, whose cost generators must carry, and of the pilot that lets aggregated devices under 1 MW sell ancillary services. His regret is distribution cost. Local customers pay for all of it, while large industrials connect at transmission and pay none, so he wants the cost of a coming 40-year upgrade spread across the system. On markets, he helped stop a capacity market in 2013 and later wondered if that was a mistake. Having watched PJM, he concludes that capacity payments are excellent at keeping old plants but may not bring new ones; PJM's new plants came with cheap Marcellus gas. He sees the Performance Credit Mechanism as one more adder, close to his own earlier credit idea, and says ERCOT told him it would still need its full set of ancillary services. He expects price volatility to push customers to invest in their own resources. On efficiency, he says state law ties the commission's hands and warns that many heat pumps on sale behave like strip heaters in the cold. He points to load forecasts, which missed by 10 to 35% in Winter Storm Elliott, as a reason to rely on markets over central control. His two priorities are wider use of virtual power plants in ancillary services and shared distribution costs.",
+  "why_it_matters": "It is an insider's account of why Texas chose winterization rules, an aggregation pilot and a capped performance credit after Uri, and it names the cost question that follows: who pays for the distribution grid if small resources support the whole system. McAdams is defending decisions he took part in, and no industrial customer or advocate of a capacity market is there to answer him.",
+  "signal": 4,
+  "pillars": [
+    "wholesale-design",
+    "reliability-resilience",
+    "storage-flexibility",
+    "regulation-institutions",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Will McAdams",
+      "role": "Former commissioner",
+      "org": "Public Utility Commission of Texas"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "From Senate aide to commissioner",
+      "summary": "McAdams describes ten years in Texas energy policy and joining an emptied commission after Uri."
+    },
+    {
+      "at": "p0011",
+      "title": "What caused Uri",
+      "summary": "He blames a confluence of hidden load growth, untracked critical loads, frozen wind plants and cascading failures."
+    },
+    {
+      "at": "p0013",
+      "title": "Winterization and the pilot",
+      "summary": "His two proudest results are a strict standard paid for by generators and a fast-built aggregation pilot."
+    },
+    {
+      "at": "p0016",
+      "title": "Who pays for distribution",
+      "summary": "He wants distribution upgrades charged across the system, including industrial users who pay nothing now."
+    },
+    {
+      "at": "p0030",
+      "title": "A distribution system operator",
+      "summary": "ERCOT planners saw the need but did not want the job; utilities and cooperatives would have to give up some authority."
+    },
+    {
+      "at": "p0037",
+      "title": "How the virtual power plant pilot works",
+      "summary": "Aggregated devices under 1 MW sell into ancillary services, with demand reductions left for a later phase."
+    },
+    {
+      "at": "p0046",
+      "title": "Volatility as the driver",
+      "summary": "He expects price swings, not warnings, to make customers invest in their own resources."
+    },
+    {
+      "at": "p0054",
+      "title": "Winter load and efficiency",
+      "summary": "Resistance heat drives winter peaks, while restrictive law and poor equipment on store shelves slow the response."
+    },
+    {
+      "at": "p0070",
+      "title": "Capacity, performance credits and ancillary services",
+      "summary": "He weighs capacity markets, the capped performance credit and his own earlier credit proposal."
+    },
+    {
+      "at": "p0091",
+      "title": "Forecast errors and faith in markets",
+      "summary": "Large load forecast misses in Elliott make him wary of central control, human or artificial."
+    },
+    {
+      "at": "p0106",
+      "title": "Two policies and the future grid",
+      "summary": "He would scale virtual power plants in ancillary services and share distribution costs, and foresees more islanded planning."
+    }
+  ],
+  "claims": [
+    {
+      "text": "McAdams says emphatically that Winter Storm Uri was not a market failure but a confluence of events: fast industrial electrification, critical loads that regulators and ERCOT did not track, frozen wind plants and cascading system failures.",
+      "kind": "opinion",
+      "speaker": "Will McAdams",
+      "at": "p0011",
+      "quote": "it was a confluence of events. It was not a market failure",
+      "concepts": ["Winter Storm Uri", "Cascading Outage", "Energy-Only Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before Uri, Texas industry had been switching gas-fired processes to electric power over about two years without planners seeing how much, so load jumped as the storm arrived.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "p0011",
+      "quote": "What we didn't realize is how much gas-driven industrial processes over that two-year period were being converted to electrified systems",
+      "concepts": ["Electrification", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas decided after Uri that generators would carry the cost of winterization as a cost of doing business, under a strict standard that counts wind chill. McAdams calls it the most stringent in the country.",
+      "kind": "fact",
+      "speaker": "Will McAdams",
+      "at": "p0013",
+      "quote": "These costs will be borne by the resources that support the system. This is a part of their cost of doing business",
+      "concepts": ["Generator Weatherization"],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas created its Aggregated Distributed Energy Resource pilot in about five months and had it live within nine, letting small customers act together as a virtual power plant.",
+      "kind": "fact",
+      "speaker": "Will McAdams",
+      "at": "p0014",
+      "quote": "we stood up the aggregated distributed energy resource pilot program in a five month period, launched it to where it was live within nine months",
+      "concepts": ["Aggregate Distributed Energy Resource", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Texas pilot is aimed at resources below 1 MW, roughly a Walmart or 300 to 600 homes, and lets them sell mainly into ERCOT's ancillary service markets when power is most valuable.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "p0038",
+      "quote": "I'm talking about everything below one megawatt. And to put it in perspective, one megawatt is a Walmart, or it's a neighborhood of three to six hundred homes",
+      "concepts": ["Aggregate Distributed Energy Resource", "Ancillary Service"],
+      "confidence": "high"
+    },
+    {
+      "text": "McAdams argues that virtual power plants suit ERCOT Contingency Reserve Service because they can respond almost instantly. The service was opened to them in December 2023, according to Lewin.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "p0038",
+      "quote": "they are perfect to meet that need because they can dispatch almost instantaneously",
+      "concepts": ["ERCOT Contingency Reserve Service", "Aggregate Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The pilot gives Texas retail electric providers a business case to build the controls that dispatch home devices and reduce demand, a value signal McAdams says did not exist before.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "p0042",
+      "quote": "it sends a value signal to create a business case for the retail electric providers to actually develop the technologies needed",
+      "concepts": ["Retail Electric Provider", "Virtual Power Plant", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large Texas industrial customers pay no distribution costs because they build their own substations and connect at transmission, so homes and small businesses in each utility's territory carry the local grid.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "p0025",
+      "quote": "Because they're not interconnected at the distribution level. They bypass that by building their own substations and interconnecting right there at transmission",
+      "concepts": ["Distribution Cost Socialization", "Cost Causation"],
+      "confidence": "high"
+    },
+    {
+      "text": "McAdams wants distribution costs spread over the whole ERCOT system, as transmission costs are, on the ground that upgraded local grids with small resources will lower prices and support reliability for industrial users too.",
+      "kind": "opinion",
+      "speaker": "Will McAdams",
+      "at": "p0016",
+      "quote": "ultimately decide that those costs need to be borne by the system as a whole",
+      "concepts": ["Distribution Cost Socialization", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT planners told McAdams that something like a distribution system operator is ultimately needed but that ERCOT does not want the role. Utilities, cooperatives and city systems would have to cede some authority to one.",
+      "kind": "fact",
+      "speaker": "Will McAdams",
+      "at": "p0031",
+      "quote": "we believe ultimately something like that is needed. We don't want to do it",
+      "concepts": ["Distribution System Operator"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rising transmission congestion already acts as a price signal for resources near load, because nodal prices rise on the short side of a bottleneck, and small resources can meet that need.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "p0027",
+      "quote": "that sends a signal that there needs to be more resources closer to the loads",
+      "concepts": ["Transmission Congestion", "Locational Marginal Pricing", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Customers invest in batteries and flexible devices only after they feel price volatility, McAdams argues, so swings in cost and not warnings will bring demand-side supply in the near term.",
+      "kind": "forecast",
+      "speaker": "Will McAdams",
+      "at": "p0046",
+      "quote": "ultimately, cost volatility will drive consumers and the market to answer this question",
+      "concepts": ["Scarcity Pricing", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas law tightly limits what the utility commission can do on energy efficiency, which McAdams gives as one reason he worked on virtual power plants first. He wants the legislature to revisit the commission's powers, targets and funding.",
+      "kind": "fact",
+      "speaker": "Will McAdams",
+      "at": "p0057",
+      "quote": "the conditions upon which the PUC can set energy efficiency standards are pretty restrictive",
+      "concepts": ["Energy Efficiency"],
+      "confidence": "high"
+    },
+    {
+      "text": "About three and a half million Texas homes use electric resistance heat, which Lewin says makes winter demand very steep. A University of Texas team put underlying demand in Uri at 87 GW, above ERCOT's 77 GW estimate.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "p0056",
+      "quote": "This team of researchers at UT believes it was 87 gigawatts during Uri driven by extremely inefficient heat and poorly insulated homes",
+      "concepts": ["Electric Resistance Heating", "Winter Peaking", "Winter Storm Uri"],
+      "confidence": "medium"
+    },
+    {
+      "text": "McAdams claims, citing a talk with NERC's Jim Robb and TEPRI, that 90% of heat pumps in big stores are not variable cycle models and act essentially as strip heaters. The figure is second-hand and he gives no study.",
+      "kind": "number",
+      "speaker": "Will McAdams",
+      "at": "p0064",
+      "quote": "90% of the heat pumps that you will find in Home Depot or Lowe's are not variable cycle heat pumps",
+      "concepts": ["Electric Resistance Heating", "Winter Peaking"],
+      "confidence": "low"
+    },
+    {
+      "text": "Capacity markets are excellent at keeping existing plants but may not pay enough to build new ones. McAdams says PJM's new plants came mainly because Marcellus gas was very cheap, and about as many plants closed as opened.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "p0071",
+      "quote": "capacity is excellent for retaining generation. Okay, it is excellent for propping up previously installed plants",
+      "concepts": ["Capacity Market", "Cost of New Entry"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Performance Credit Mechanism is, in McAdams's view, an adder that pays resources that perform in high-risk hours and not a full capacity market. ERCOT told him it would still need its full suite of ancillary services alongside it.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "p0074",
+      "quote": "would you still need that amount, or the suite, of ancillary services that we're developing",
+      "concepts": ["Performance Credit Mechanism", "Ancillary Service", "Capacity Market"],
+      "confidence": "high"
+    },
+    {
+      "text": "McAdams sees the capped Performance Credit Mechanism as nearly the same as the dispatchable energy credit he proposed in 2021, open to all resources that perform. He concedes that such credits can skew bids into dispatch.",
+      "kind": "opinion",
+      "speaker": "Will McAdams",
+      "at": "p0080",
+      "quote": "PCM is a deck, ultimately, with a one billion dollar cap for all resources that perform",
+      "concepts": ["Performance Credit Mechanism", "Dispatchable Energy Credit"],
+      "confidence": "high"
+    },
+    {
+      "text": "Load forecasts for Winter Storm Elliott missed by about 10% to 35% across the affected US grids, McAdams says. Lewin puts ERCOT's miss at 23% and attributes such errors to resistance heating.",
+      "kind": "number",
+      "speaker": "Will McAdams",
+      "at": "p0091",
+      "quote": "they missed their load forecast from anywhere from by a magnitude of 10% to 30 to 35%",
+      "concepts": ["Short-Term Load Forecast", "Winter Storm Elliott", "Forecast Bias"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If virtual power plants are allowed a larger share of ERCOT's ancillary services, McAdams expects them to be overbuilt, move into the energy market and lower prices as wind did, which would then cut the need for ancillary services.",
+      "kind": "forecast",
+      "speaker": "Will McAdams",
+      "at": "p0106",
+      "quote": "if they engage with our energy markets, then the ancillaries will not nearly be as necessary",
+      "concepts": ["Virtual Power Plant", "Ancillary Service", "Ancillary Service Saturation"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Upper size of resources in the Texas aggregation pilot",
+      "value": "1",
+      "unit": "MW",
+      "as_of": "2024-01",
+      "region": "ERCOT",
+      "speaker": "Will McAdams",
+      "at": "p0038"
+    },
+    {
+      "metric": "ERCOT conservation calls in summer 2023",
+      "value": "11",
+      "unit": "calls",
+      "as_of": "2023-09",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0043"
+    },
+    {
+      "metric": "Texas homes with electric resistance heat",
+      "value": "3.5",
+      "unit": "million homes",
+      "as_of": "2024-01",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "p0056"
+    },
+    {
+      "metric": "Estimate of underlying demand in Winter Storm Uri, ERCOT",
+      "value": "77",
+      "unit": "GW",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0056"
+    },
+    {
+      "metric": "Estimate of underlying demand in Winter Storm Uri, University of Texas researchers",
+      "value": "87",
+      "unit": "GW",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0056"
+    },
+    {
+      "metric": "Federal efficiency rebate money coming to Texas over five years",
+      "value": "690",
+      "unit": "million $",
+      "as_of": "2024-01",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "p0063"
+    },
+    {
+      "metric": "Legislative net cost cap on the Performance Credit Mechanism",
+      "value": "1",
+      "unit": "billion $",
+      "as_of": "2024-01",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0073"
+    },
+    {
+      "metric": "ERCOT load forecast miss in Winter Storm Elliott",
+      "value": "23",
+      "unit": "percent",
+      "as_of": "2022-12",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0092"
+    },
+    {
+      "metric": "Solar capacity in ERCOT",
+      "value": "about 22",
+      "unit": "GW",
+      "as_of": "2024-01",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0094"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Capacity as a dial, not a switch",
+      "explanation": "Every power system buys some capacity, if only as ancillary services. The design question is how far to turn the dial: enough to bring resources for the hardest hours, but not so far that old, unreliable plants never retire.",
+      "speaker": "Doug Lewin",
+      "at": "p0082"
+    },
+    {
+      "name": "Climb rate of demand",
+      "explanation": "Energy efficiency works as a brake on the slope of load growth. A gentle hill gives planners time to build in order; a fighter-jet climb forces rushed spending and price shocks.",
+      "speaker": "Will McAdams",
+      "at": "p0057"
+    },
+    {
+      "name": "Costs should follow the benefit, not the wire",
+      "explanation": "If resources on the local grid support the whole system, McAdams argues that the whole system should pay for the local grid. The rule moves cost from who connects there to who gains from it.",
+      "speaker": "Will McAdams",
+      "at": "p0107"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT's battery capacity, which McAdams says had doubled, will double again very soon.",
+      "speaker": "Will McAdams",
+      "at": "p0097",
+      "quote": "We've doubled our battery capacity. We will double it again very soon",
+      "deadline": null
+    },
+    {
+      "text": "Electricity costs for Texas consumers will rise in the near term, as they did after deregulation, before customer participation brings them down.",
+      "speaker": "Will McAdams",
+      "at": "p0109",
+      "quote": "in the near term, costs will go up. They will go up just like they did when deregulation happened",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Texas should rely on large new plants supported by capacity payments",
+      "position": "Many small resources close to customers, dispatched together, are a better investment than a large fleet of big plants, which leads to overbuilding and poor use of capital.",
+      "against": "The prevailing policy preference for big transmission-connected plants, on which McAdams says he might be outvoted",
+      "speaker": "Will McAdams",
+      "at": "p0072"
+    },
+    {
+      "topic": "Whether summers of conservation calls are inevitable",
+      "position": "Paid, coordinated customer devices could replace public appeals and emergencies.",
+      "against": "ERCOT chief operating officer Woody Rickerson, who answered yes when McAdams asked whether such calls were the future",
+      "speaker": "Doug Lewin",
+      "at": "p0045"
+    },
+    {
+      "topic": "Who should pay for distribution upgrades",
+      "position": "Industrial customers connected at transmission should share distribution costs, because they benefit from the reliability and lower prices.",
+      "against": "The current Texas policy, under which only customers in each utility's territory pay",
+      "speaker": "Will McAdams",
+      "at": "p0107"
+    }
+  ],
+  "concepts": [
+    "Winter Storm Uri",
+    "Cascading Outage",
+    "Energy-Only Market",
+    "Electrification",
+    "Load Growth",
+    "Generator Weatherization",
+    "Aggregate Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Ancillary Service",
+    "ERCOT Contingency Reserve Service",
+    "Retail Electric Provider",
+    "Demand Response",
+    "Distribution Cost Socialization",
+    "Cost Causation",
+    "Transmission Cost Allocation",
+    "Distribution System Operator",
+    "Transmission Congestion",
+    "Locational Marginal Pricing",
+    "Distributed Energy Resource",
+    "Scarcity Pricing",
+    "Energy Efficiency",
+    "Electric Resistance Heating",
+    "Winter Peaking",
+    "Capacity Market",
+    "Cost of New Entry",
+    "Performance Credit Mechanism",
+    "Dispatchable Energy Credit",
+    "Short-Term Load Forecast",
+    "Winter Storm Elliott",
+    "Forecast Bias",
+    "Ancillary Service Saturation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Generator Weatherization",
+      "definition": "Physical and staffing measures, such as insulation, windbreaks and heat tracing, that keep a power plant running in extreme cold or heat, often required and inspected under a regulatory standard.",
+      "aliases": ["power plant weatherization", "winterization"]
+    },
+    {
+      "name": "Distribution System Operator",
+      "definition": "An entity that coordinates and dispatches resources connected to the distribution grid, such as batteries, vehicles and flexible loads, much as a grid operator does for the transmission system.",
+      "aliases": ["DSO"]
+    },
+    {
+      "name": "Distribution Cost Socialization",
+      "definition": "Spreading the cost of local distribution grids across all customers of a power system, including large users connected at transmission, instead of charging only customers in each utility's territory.",
+      "aliases": ["socializing distribution costs", "system-wide distribution cost allocation"]
+    },
+    {
+      "name": "Electric Resistance Heating",
+      "definition": "Space heating that turns electricity directly into heat, which draws far more power than a heat pump and raises winter peaks.",
+      "aliases": ["resistance heat", "resistance heating", "strip heat"]
+    },
+    {
+      "name": "Dispatchable Energy Credit",
+      "definition": "A proposed tradable credit, modeled on renewable energy credits, that pays dispatchable resources for energy delivered in high-need periods without a full capacity market.",
+      "aliases": ["DEC", "dispatchable energy credits"]
+    },
+    {
+      "name": "Energy Efficiency",
+      "definition": "Getting the same service from less energy, through better equipment and buildings, which lowers bills and slows the growth of peak demand.",
+      "aliases": ["energy efficiency measures", "end-use efficiency"]
+    }
+  ],
+  "entities": [
+    { "name": "Public Utility Commission of Texas", "kind": "agency" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "State Energy Conservation Office", "kind": "agency" },
+    { "name": "Texas Senate Bill 1699", "kind": "law" },
+    { "name": "Winter Storm Uri", "kind": "event" },
+    { "name": "Winter Storm Elliott", "kind": "event" },
+    { "name": "Will McAdams", "kind": "person" },
+    { "name": "Doug Lewin", "kind": "person" },
+    { "name": "Woody Rickerson", "kind": "person" },
+    { "name": "Peter Lake", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "FERC and NERC report recommending better load forecasting after Winter Storm Elliott",
+      "author": "FERC and NERC",
+      "at": "p0092"
+    },
+    {
+      "kind": "other",
+      "title": "University of Texas symposium presentation estimating demand during Winter Storm Uri",
+      "author": null,
+      "at": "p0056"
+    }
+  ],
+  "open_questions": [
+    "How would industrial customers answer the argument that they should pay for distribution grids they do not use directly?",
+    "Who should act as distribution system operator in Texas: ERCOT, the wires companies or an independent body?",
+    "Can small aggregated resources meet a multi-day winter event, or only short ancillary service needs?",
+    "Does the Performance Credit Mechanism, with a $1 billion cap, bring any new plants if ancillary services stay as large as they are?",
+    "What share of heat pumps sold in Texas really fall back on resistance heat in cold weather?"
+  ]
+}

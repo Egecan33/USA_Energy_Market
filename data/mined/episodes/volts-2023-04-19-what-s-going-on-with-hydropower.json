@@ -1,0 +1,510 @@
+{
+  "episode_id": "volts-2023-04-19-what-s-going-on-with-hydropower",
+  "one_liner": "DOE's Jennifer Garson says big new US dams are most likely over, and that the real water power prospects are relicensing today's fleet, powering existing dams and building closed-loop pumped storage, with marine energy small for a decade.",
+  "summary": "David Roberts interviews Jennifer Garson, who heads the Department of Energy's Water Power Technologies Office, in April 2023. She says large conventional dams are most likely tapped out in the US. The remaining potential lies in assets that exist. Only 3% of 90,000 dams have power, and upgrades, non-powered dams and some new stream reaches could add about 13 GW. The obstacles are capital cost, customers' willingness to pay, and licensing that involves more agencies than nuclear does. Up to about half of the fleet faces relicensing within ten years, and power is lost if owners cannot get through. On drought, the western fleet kept 80% of average generation in the worst drought this century, although reservoirs helped, and long-term studies project slightly higher output on average with less summer runoff in places. Small hydro costs more, roughly 70 dollars against 20 for solar as she states it, so its case rests on firm power and on places with few alternatives. Pumped storage supplies about 93% of US storage from 43 plants. Garson says her office found more than 15,000 possible closed-loop sites, but how many are practical was still being studied. High upfront cost, contracts shorter than the life of the asset, and the question of whether to build before the wind and solar exist hold projects back. She warns against relying only on storage technologies still at pilot scale. On marine energy, tidal is more mature than wave, grid scale is a question for after the next ten years, and the early value is in ocean sensors and remote communities that burn costly diesel.",
+  "why_it_matters": "It gives a compact map of where water power could still grow and what blocks each part, from the official who funds the research. Relicensing is the point to keep: the risk is losing firm capacity already in service, not only failing to add more. Garson's office exists to advance these technologies, so her potential figures need care, and she says herself that practical feasibility for pumped storage is still being analyzed. All data are from early 2023.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "storage-flexibility",
+    "regulation-institutions",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Jennifer Garson",
+      "role": "Director, Water Power Technologies Office",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "What water power covers",
+      "summary": "Conventional dams, small and run-of-river hydro, conduits, pumped storage, and marine energy."
+    },
+    {
+      "at": "p0008",
+      "title": "Large dams and their emissions",
+      "summary": "No large new US dams are expected, and the scale of reservoir methane is still under study."
+    },
+    {
+      "at": "p0015",
+      "title": "Power from dams that already exist",
+      "summary": "Potential in non-powered dams and fleet upgrades, against capital cost and licensing."
+    },
+    {
+      "at": "p0030",
+      "title": "Relicensing risk",
+      "summary": "Up to about half of the fleet is due for relicensing within ten years."
+    },
+    {
+      "at": "p0036",
+      "title": "Drought and climate",
+      "summary": "Fleet-wide output has held up better than headlines suggest, while seasonal timing will shift."
+    },
+    {
+      "at": "p0041",
+      "title": "Small hydro economics",
+      "summary": "Higher cost, justified by firm output and local value."
+    },
+    {
+      "at": "p0051",
+      "title": "Pumped storage",
+      "summary": "Upgrades at existing plants, a large map of closed-loop sites, and a timing problem with renewables."
+    },
+    {
+      "at": "p0088",
+      "title": "Marine energy",
+      "summary": "Tidal, wave and ocean thermal technologies, their cost of demonstration, and early uses off the grid."
+    },
+    {
+      "at": "p0128",
+      "title": "The next decade",
+      "summary": "Garson expects the existing fleet, a first new pumped storage project and small community systems to stand out."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Large conventional hydropower in the United States is most likely tapped out, and no big new dams on rivers are expected soon, though this is not necessarily true in other countries.",
+      "kind": "opinion",
+      "speaker": "Jennifer Garson",
+      "at": "p0009",
+      "quote": "in terms of large conventional hydropower, we are most likely tapped out",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The scale and timing of methane emissions from US hydropower reservoirs were still unsettled in 2023, and the Department of Energy was studying which sensors and measurements could answer the question.",
+      "kind": "fact",
+      "speaker": "Jennifer Garson",
+      "at": "p0013",
+      "quote": "there's still unsettled research on the magnitude of the impact, also the timing of the impact",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Only 3% of the 90,000 dams in the United States produce power; many were built for flood control, recreation or irrigation.",
+      "kind": "number",
+      "speaker": "Jennifer Garson",
+      "at": "p0016",
+      "quote": "there are 90,000 dams in the United States, and only 3% actually have power",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 600 US non-powered dams have more than 1 MW of potential each and hold 90% of the total; the largest 100 account for about 8 GW and the top ten for about 3 GW.",
+      "kind": "number",
+      "speaker": "Jennifer Garson",
+      "at": "p0020",
+      "quote": "The top hundred largest dams represent about 8 gigawatts, and the top ten represent about 3 gigawatts",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US hydropower generation could grow by about 13 GW through upgrades at existing plants, power at non-powered dams and some new stream sites, with an early estimate of about 36 GW more in new pumped storage.",
+      "kind": "number",
+      "speaker": "Jennifer Garson",
+      "at": "p0021",
+      "quote": "you could actually have a combined growth of about 13 gigawatts of new hydropower generation capacity",
+      "concepts": [
+        "Conventional Hydropower",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydropower licensing in the United States involves more agencies than nuclear licensing does, according to a study by the Department of Energy's water power office.",
+      "kind": "fact",
+      "speaker": "Jennifer Garson",
+      "at": "p0025",
+      "quote": "the number of agencies even involved in hydropower licensing actually exceeds that for nuclear",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hydropower provides about 40% of US black start capability, the ability to restart the grid after a blackout.",
+      "kind": "number",
+      "speaker": "Jennifer Garson",
+      "at": "p0027",
+      "quote": "it's 40% of the black start capabilities is actually provided by hydro",
+      "concepts": [
+        "Black Start Service",
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Up to about 50% of the US hydropower fleet is due for relicensing in the ten years after 2023, and output will be lost where plants cannot get through the process.",
+      "kind": "fact",
+      "speaker": "Jennifer Garson",
+      "at": "p0031",
+      "quote": "up to about 50% of our fleet in the next ten years is up for relicensing",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The western US hydropower fleet still produced 80% of its average generation in the worst drought of this century, helped by water stored in reservoirs and by wetter conditions in some regions while others were dry.",
+      "kind": "fact",
+      "speaker": "Jennifer Garson",
+      "at": "p0037",
+      "quote": "the Western hydropower fleet still sustained 80% of its average generation during the worst drought this century",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Long-term average runoff and hydropower output are projected to rise slightly across the continental US, but some summer runoff is projected to fall by mid-century, which may shift hydropower's role from summer toward spring or winter.",
+      "kind": "forecast",
+      "speaker": "Jennifer Garson",
+      "at": "p0039",
+      "quote": "projected to slightly increase across the continental US, but some summer runoff is projected to decrease",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small hydropower costs roughly $70 against about $20 for solar per unit of energy, as Garson states it, so its investment case depends on customers paying more for firm, flexible power and local benefits.",
+      "kind": "mechanism",
+      "speaker": "Jennifer Garson",
+      "at": "p0050",
+      "quote": "the $20 per megawatt you would see for solar and the 70 for hydro",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pumped storage made up about 93% of US grid storage in 2023, from only 43 plants that were originally built to complement nuclear power.",
+      "kind": "number",
+      "speaker": "Jennifer Garson",
+      "at": "p0052",
+      "quote": "that's actually just from 43 pump storage plants",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Upgrades at existing US pumped storage plants added 1.3 GW between 2010 and 2019, almost as much as all other storage types combined added in that period.",
+      "kind": "number",
+      "speaker": "Jennifer Garson",
+      "at": "p0056",
+      "quote": "between 2010 and 2019, we added 1.3 gigawatts of PSH capacity",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Department of Energy identified more than 15,000 US sites where closed-loop pumped storage is geographically possible, but in 2023 it had not yet worked out how much could practically be built.",
+      "kind": "fact",
+      "speaker": "Jennifer Garson",
+      "at": "p0064",
+      "quote": "there are more than 15,000 sites that you could actually have for additional facilities",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Closed-loop pumped storage is hard to finance because capital cost comes first, contracts may assume a ten-year payback for assets that can last 100 years, and plants that take seven to ten years must be started before the renewables they serve exist.",
+      "kind": "mechanism",
+      "speaker": "Jennifer Garson",
+      "at": "p0074",
+      "quote": "The biggest challenge with anything pump storage-related is the high capital cost at the beginning of a project",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Relying for all long-duration storage on technologies still at pilot or demonstration scale is risky, because moving from laboratory to commercial product takes a long time and pumped storage already works, argues the head of DOE's water power office.",
+      "kind": "opinion",
+      "speaker": "Jennifer Garson",
+      "at": "p0082",
+      "quote": "if we bank all of our long-duration storage needs on technologies that are still at that pilot or commercial demo scale",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Marine energy stalls between pilot and market because proof requires costly projects in the ocean that venture and philanthropic money often avoid, so federal funding has to carry much of the early risk.",
+      "kind": "mechanism",
+      "speaker": "Jennifer Garson",
+      "at": "p0102",
+      "quote": "to prove that the marine energy works, you have to get it in the ocean",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Marine energy's early value is in small uses, such as ocean sensors and remote communities on costly diesel, where power at 50 to 60 cents per kWh would still be a substantial saving.",
+      "kind": "opinion",
+      "speaker": "Jennifer Garson",
+      "at": "p0127",
+      "quote": "50-60 cents a kilowatt-hour, that's still a substantial price savings",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Dams in the United States",
+      "value": "90,000",
+      "unit": "dams",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0016"
+    },
+    {
+      "metric": "Hydropower share of total US load",
+      "value": "about 6.5",
+      "unit": "%",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0021"
+    },
+    {
+      "metric": "Capacity added by retrofitting 36 non-powered dams, 2000 to 2020",
+      "value": "about 0.5",
+      "unit": "GW",
+      "as_of": "2020",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0020"
+    },
+    {
+      "metric": "Potential for new pumped storage, initial estimate",
+      "value": "about 36",
+      "unit": "GW",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0021"
+    },
+    {
+      "metric": "Share of US hydropower plants below 10 MW",
+      "value": "72",
+      "unit": "%",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0044"
+    },
+    {
+      "metric": "Capacity of small US hydropower plants",
+      "value": "almost 3.65",
+      "unit": "GW",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0044"
+    },
+    {
+      "metric": "Pumped storage share of US grid storage",
+      "value": "about 93",
+      "unit": "%",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0052"
+    },
+    {
+      "metric": "Possible closed-loop pumped storage sites",
+      "value": "more than 15,000",
+      "unit": "sites",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0064"
+    },
+    {
+      "metric": "Time to commission a large closed-loop pumped storage plant",
+      "value": "7 to 10",
+      "unit": "years",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0074"
+    },
+    {
+      "metric": "Planned DOE solicitation for tidal energy",
+      "value": "45",
+      "unit": "million USD",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0100"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The storage and renewables chicken-and-egg",
+      "explanation": "Assets with long build times must be started for a grid that does not exist yet. If builders wait until wind and solar create the need, the storage arrives years late; if they build first, contracts have nothing to anchor on.",
+      "speaker": "Jennifer Garson",
+      "at": "p0074"
+    },
+    {
+      "name": "Value of small power depends on what it replaces",
+      "explanation": "Judge a local technology against the cost of the local alternative, not the bulk market. Expensive marine or small hydro power can still save money and improve predictability where the alternative is delivered diesel.",
+      "speaker": "Jennifer Garson",
+      "at": "p0127"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "At least one new US pumped storage project will break ground and start serving the grid in the decade after April 2023.",
+      "speaker": "Jennifer Garson",
+      "at": "p0129",
+      "quote": "we're going to see a first pump storage project, at least one break ground and start serving the grid",
+      "deadline": "2033"
+    },
+    {
+      "text": "Grid-scale marine energy will need about ten years from 2023 before systems produce larger volumes of electricity.",
+      "speaker": "Jennifer Garson",
+      "at": "p0119",
+      "quote": "I think it'll take us the next ten years to really figure it out",
+      "deadline": "2033"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether marine energy is always ten years away",
+      "position": "It is real, with more devices in the water and tidal projects already delivering power in Europe, and the need is for funded demonstrations.",
+      "against": "David Roberts's comparison with cellulosic biofuels, which stayed ten years out for decades",
+      "speaker": "Jennifer Garson",
+      "at": "p0091"
+    }
+  ],
+  "concepts": [
+    "Conventional Hydropower",
+    "Hydropower Relicensing",
+    "Pumped Storage Hydropower",
+    "Long-Duration Energy Storage",
+    "Black Start Service",
+    "First-of-a-Kind Plant",
+    "Round-Trip Efficiency",
+    "Power Marketing Administration"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Powered Dam",
+      "definition": "An existing dam built for flood control, irrigation, recreation or other uses that has no generator and could be retrofitted to produce hydropower.",
+      "aliases": [
+        "NPD",
+        "non-power dam",
+        "powering non-powered dams"
+      ]
+    },
+    {
+      "name": "Closed-Loop Pumped Storage",
+      "definition": "Pumped storage that moves water between two built reservoirs not connected to a natural river, which widens the choice of sites and avoids most effects on waterways.",
+      "aliases": [
+        "closed-loop pumped hydro",
+        "off-river pumped storage"
+      ]
+    },
+    {
+      "name": "Marine Energy",
+      "definition": "Electricity or mechanical power captured from waves, tides, ocean currents or ocean temperature differences.",
+      "aliases": [
+        "marine renewable energy",
+        "wave energy",
+        "tidal energy"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Water Power Technologies Office",
+      "kind": "agency"
+    },
+    {
+      "name": "Jennifer Garson",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Army Corps of Engineers",
+      "kind": "agency"
+    },
+    {
+      "name": "Oak Ridge National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Tennessee Valley Authority",
+      "kind": "agency"
+    },
+    {
+      "name": "Idaho Falls Power",
+      "kind": "company"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "SECURE Water Act Section 9505 assessment of climate effects on hydropower",
+      "author": "Oak Ridge National Laboratory",
+      "at": "p0039"
+    },
+    {
+      "kind": "report",
+      "title": "DOE study of the hydropower licensing and relicensing process",
+      "author": "US Department of Energy",
+      "at": "p0025"
+    },
+    {
+      "kind": "other",
+      "title": "Uncommon Dialogue on hydropower and river conservation",
+      "author": "Stanford University",
+      "at": "p0014"
+    }
+  ],
+  "open_questions": [
+    "How much closed-loop pumped storage is practical once cost, water, land and transmission are counted?",
+    "Garson says half of the fleet is federal and that up to about 50% of the fleet is up for relicensing. Is the second figure a share of the whole fleet or only of the non-federal part?",
+    "How would western output hold up in a drought if reservoirs were already low? DOE was still analyzing this.",
+    "The transcript gives $110 billion for marine energy in the infrastructure law, with parts of $40 and $70.4. Her complaint about low funding suggests millions were meant. What is the correct figure?"
+  ]
+}

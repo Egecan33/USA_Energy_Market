@@ -1,0 +1,331 @@
+{
+  "episode_id": "rbn-blogcast-2025-08-21-finding-my-way-canada-s-pitch",
+  "one_liner": "RBN's Ellen Chang says Canada pitches data centers on cheap hydropower and Alberta gas, but its hydro growth potential lies mostly in remote areas without fiber networks, away from where developers want to build.",
+  "summary": "Ellen Chang's blog, read aloud, asks what Canada can offer data center developers beside the established US hubs. Canada has 283 operating data centers, mostly in Toronto, Montreal and Vancouver, against nearly 4,000 in the US. Its main selling point is power. Hydro supplies about 60% of Canadian electricity, compared with about 6% in the US, and a Royal Bank of Canada report ranks hydro-supplied cities among the cheapest and cleanest in North America. US industrial prices in key data center states can be 30% to 40% higher. Hydro also brings storage, reserves and stability, and a cool climate lowers cooling needs. Then come the limits. Hydro capacity depends on geography: Quebec has 38,400 MW installed but Alberta only about 900 MW. Canada has large undeveloped potential, but most of it is in remote places such as the Yukon and the Northwest Territories, which lack fiber networks, while Quebec and Ontario, likelier to have fiber, have a somewhat limited ability to add more. Interest is still strong. Regulators are reviewing applications for about 15,000 MW, mostly in Alberta and Ontario, and the RBC report says data centers could take about 14% of Canadian demand by 2030. Alberta offers a different pitch, built on natural gas, and has set up a cabinet working group to draw $100 billion of private investment over five years. Its most recent win is a Beacon AI plan for 4,500 MW. Chang concludes that Canada is on developers' radar but may be held back by geography and capacity.",
+  "why_it_matters": "It describes two different offers to data centers: hydropower in provinces with somewhat limited room to add more, and natural gas in Alberta, where gas already supplies most of the electricity. Applications in both are counted together, so check which power source stands behind a given project. Several figures come from one bank report, others carry no source, and applications under review are not projects under construction.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "natural-gas"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "What developers look for",
+      "summary": "Power, price, fiber and climate decide sites, and Canada has its own mix of them."
+    },
+    {
+      "at": "00:02:11",
+      "title": "The hydropower advantage",
+      "summary": "Hydro gives Canada cheap, clean and steady power in its main cities."
+    },
+    {
+      "at": "00:03:19",
+      "title": "Limits of hydropower",
+      "summary": "Capacity is uneven across provinces and most new potential is far from fiber networks."
+    },
+    {
+      "at": "00:04:19",
+      "title": "Applications and demand forecasts",
+      "summary": "About 15,000 MW is under review, and utilities are adding data centers to their plans."
+    },
+    {
+      "at": "00:05:23",
+      "title": "Alberta's gas-based pitch",
+      "summary": "Alberta seeks $100 billion of investment with natural gas as the main selling point."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hydropower produces about 60% of Canada's electricity, compared with about 6% in the US, and nuclear adds another 15% in Canada.",
+      "kind": "number",
+      "speaker": "Ellen Chang",
+      "at": "00:02:11",
+      "quote": "hydropower produces about 60% of Canada's electricity, compared to about 6% in the US",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Industrial power prices in key US data center states can be 30% to 40% higher than in Canadian cities supplied by hydropower, before counting the extra power needed for cooling.",
+      "kind": "number",
+      "speaker": "Ellen Chang",
+      "at": "00:03:19",
+      "quote": "U.S. industrial power prices in key data center states can be 30% to 40% more expensive",
+      "concepts": [
+        "Conventional Hydropower",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydropower can appeal to data centers for more than price: it offers storage, reserve power and system stability, and it is far less intermittent than wind and solar even though output can vary.",
+      "kind": "mechanism",
+      "speaker": "Ellen Chang",
+      "at": "00:03:19",
+      "quote": "Hydropower also offers operational benefits that might be particularly appealing to data centers",
+      "concepts": [
+        "Conventional Hydropower",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most of Canada's untapped hydropower lies in remote areas such as the Yukon and Northwest Territories that lack fiber networks, while Quebec and Ontario, which are likelier to have the fiber, have a somewhat limited ability to add hydro capacity.",
+      "kind": "fact",
+      "speaker": "Ellen Chang",
+      "at": "00:04:19",
+      "quote": "most of the potential growth lies in more remote areas like the Yukon and the Northwest Territories, which do not have access to fiber optic networks",
+      "concepts": [
+        "Conventional Hydropower",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Canada has about 76,000 MW of installed hydropower and more than 160,000 MW of potential. Quebec has 38,400 MW installed, British Columbia 13,800 MW, Ontario 8,500 MW and Alberta about 900 MW.",
+      "kind": "number",
+      "speaker": "Ellen Chang",
+      "at": "00:04:19",
+      "quote": "Canada has about 76,000 MW of installed hydropower capacity but more than 160,000 MW of potential capacity",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Canadian regulators were reviewing data center applications with an estimated 15,000 MW of combined capacity in August 2025, mostly in Alberta and Ontario.",
+      "kind": "number",
+      "speaker": "Ellen Chang",
+      "at": "00:04:19",
+      "quote": "regulators reviewing applications with an estimated combined capacity of 15,000 MW, mostly in Alberta and Ontario",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers could account for about 14% of Canadian power demand by 2030, according to a Royal Bank of Canada report, similar to US estimates of 12% to 15%.",
+      "kind": "forecast",
+      "speaker": "Ellen Chang",
+      "at": "00:04:19",
+      "quote": "the sector could account for about 14% of Canadian power demand by 2030",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydro-Quebec's supply plan expects data centers to add 4.1 TWh of demand from 2023 to 2032, out of 25 TWh of total growth, much of it from transport electrification and decarbonization.",
+      "kind": "number",
+      "speaker": "Ellen Chang",
+      "at": "00:05:23",
+      "quote": "anticipates an increase of 4.1 TWh in datacenter demand from 2023 to 2032",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Alberta, which produces more than half of Canada's natural gas, created a cabinet working group in 2024 to attract $100 billion of private data center investment over five years, with gas as a main selling point.",
+      "kind": "fact",
+      "speaker": "Ellen Chang",
+      "at": "00:05:23",
+      "quote": "created a cabinet working group last year to attract 100 billion dollars of private investment in data centers over five years",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Beacon AI said in May 2025 that it would build 4,500 MW of data centers in Alberta, citing natural gas supply, corporate taxes and skilled labor. This is a company announcement, not capacity under construction.",
+      "kind": "fact",
+      "speaker": "Ellen Chang",
+      "at": "00:06:25",
+      "quote": "which said in May it would build 4,500 MW of data centers in the province",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Canada has 283 operating data centers against nearly 4,000 in the US. The blog calls this less than 1% of the US total, but its own counts give roughly 7% (arithmetic added here).",
+      "kind": "number",
+      "speaker": "Ellen Chang",
+      "at": "00:01:06",
+      "quote": "Canada has 283 data centers in operation, and while that's less than 1% of the US total",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Operating data centers in Canada",
+      "value": "283",
+      "unit": "sites",
+      "as_of": "2025-08",
+      "region": "Canada",
+      "speaker": "Ellen Chang",
+      "at": "00:01:06"
+    },
+    {
+      "metric": "Operating data centers in the US",
+      "value": "nearly 4,000",
+      "unit": "sites",
+      "as_of": "2025-08",
+      "region": "United States",
+      "speaker": "Ellen Chang",
+      "at": "00:01:06"
+    },
+    {
+      "metric": "Hydropower share of electricity",
+      "value": "about 60",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Canada",
+      "speaker": "Ellen Chang",
+      "at": "00:02:11"
+    },
+    {
+      "metric": "Installed hydropower capacity",
+      "value": "38,400",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Quebec",
+      "speaker": "Ellen Chang",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Installed hydropower capacity",
+      "value": "about 76,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Canada",
+      "speaker": "Ellen Chang",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Data center applications under regulatory review",
+      "value": "15,000",
+      "unit": "MW",
+      "as_of": "2025-08",
+      "region": "Canada",
+      "speaker": "Ellen Chang",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Data center share of power demand by 2030, RBC estimate",
+      "value": "about 14",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "Canada",
+      "speaker": "Ellen Chang",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Added data center demand from 2023 to 2032 in Hydro-Quebec's plan",
+      "value": "4.1",
+      "unit": "TWh",
+      "as_of": "2032",
+      "region": "Quebec",
+      "speaker": "Ellen Chang",
+      "at": "00:05:23"
+    },
+    {
+      "metric": "Private data center investment Alberta wants over five years",
+      "value": "100",
+      "unit": "billion $ (currency not stated)",
+      "as_of": "2024",
+      "region": "Alberta",
+      "speaker": "Ellen Chang",
+      "at": "00:05:23"
+    },
+    {
+      "metric": "Data center capacity announced by Beacon AI",
+      "value": "4,500",
+      "unit": "MW",
+      "as_of": "2025-05",
+      "region": "Alberta",
+      "speaker": "Ellen Chang",
+      "at": "00:06:25"
+    }
+  ],
+  "mental_models": [],
+  "predictions": [
+    {
+      "text": "Data centers could take about 14% of Canadian power demand by 2030, a Royal Bank of Canada estimate that the blog passes on.",
+      "speaker": "Ellen Chang",
+      "at": "00:04:19",
+      "quote": "the sector could account for about 14% of Canadian power demand by 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Conventional Hydropower",
+    "Data Center",
+    "Load Growth",
+    "Electrification"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Royal Bank of Canada",
+      "kind": "company"
+    },
+    {
+      "name": "Hydro-Québec",
+      "kind": "company"
+    },
+    {
+      "name": "Beacon AI",
+      "kind": "company"
+    },
+    {
+      "name": "Ontario Independent Electricity System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Ellen Chang",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Royal Bank of Canada report on data centers and Canadian power (title not given)",
+      "author": "Royal Bank of Canada",
+      "at": "00:02:11"
+    },
+    {
+      "kind": "dataset",
+      "title": "DataCenterMap.com data center directory",
+      "author": "DataCenterMap.com",
+      "at": "00:01:06"
+    },
+    {
+      "kind": "report",
+      "title": "Hydro-Quebec electricity supply plan, 2023 to 2032",
+      "author": "Hydro-Québec",
+      "at": "00:05:23"
+    }
+  ],
+  "open_questions": [
+    "How much of the 15,000 MW under review will be built, and on what power source?",
+    "Does Canada's price advantage hold for new large loads, or only for existing hydro supply?",
+    "How would a gas-supplied data center build-out in Alberta affect gas demand and power prices there?"
+  ]
+}

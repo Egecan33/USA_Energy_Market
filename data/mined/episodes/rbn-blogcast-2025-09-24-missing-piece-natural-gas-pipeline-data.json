@@ -1,0 +1,362 @@
+{
+  "episode_id": "rbn-blogcast-2025-09-24-missing-piece-natural-gas-pipeline-data",
+  "one_liner": "RBN Energy, promoting its gas class, shows how public pipeline flow data explains negative Waha prices, reveals LNG outages early, and tracks how Mountain Valley Pipeline first shifted Appalachian gas flows, not raised them.",
+  "summary": "This RBN Energy blog, written by Lindsay Schneider, calls itself a blatant advertorial for a paid natural gas master class in October 2025, but it works through real cases. The first is the Permian. Cash prices at Waha went negative a record 49 times in 2024 and at least eight times in 2025 up to late September, after outages and maintenance on several pipelines trapped surplus gas. Appalachian producers may cut output when prices fall too low, but Permian producers keep going because oil pays for the well, and hedges and firm pipeline capacity protect many of them from the worst spot prices. RBN expects congestion to last through the fall, and likely the spring, until new capacity arrives in 2026: Blackcomb at 2.5 Bcf/d, Hugh Brinson with at least 1.5 Bcf/d, and a 570 MMcf/d expansion of Gulf Coast Express. The second case is Freeport LNG. When the terminal runs normally, early and final nominations are close; when it trips, the gap between them shows the time and size of the outage before any official statement. The third is Mountain Valley Pipeline, a 2 Bcf/d line that started in 2024 but ends in one of the most constrained parts of the Southeast. At first it mostly made two Appalachian supply areas compete with each other. After debottlenecking projects, flows through Station 165 rose by 300 MMcf/d from a year earlier. The last is Rockies Express, built to carry western gas east and later made bidirectional when Appalachian shale arrived. The wider message is that much US pipeline data is public, and that the skill lies in knowing which points matter.",
+  "why_it_matters": "It gives a compact method for reading gas markets from pipeline postings and explains why Permian producers keep flowing gas below zero when Appalachian producers may cut back. It is marketing for RBN's own course, the figures come from RBN's reports, and no other view is offered.",
+  "signal": 2,
+  "pillars": [
+    "natural-gas",
+    "data-analytics"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Waha below zero again",
+      "summary": "Outages and maintenance trapped Permian gas in late summer 2025."
+    },
+    {
+      "at": "00:01:12",
+      "title": "Why Permian producers accept negative prices",
+      "summary": "Oil economics, hedges and firm capacity keep wells flowing when spot gas is worthless."
+    },
+    {
+      "at": "00:02:15",
+      "title": "New Permian pipelines due in 2026",
+      "summary": "Blackcomb, Hugh Brinson and the Gulf Coast Express expansion should relieve the constraint."
+    },
+    {
+      "at": "00:03:23",
+      "title": "Reading an LNG outage in the nominations",
+      "summary": "The gap between timely and final flows at Freeport shows when and how much feedgas was cut."
+    },
+    {
+      "at": "00:05:36",
+      "title": "What Mountain Valley Pipeline changed",
+      "summary": "It shifted flows first and raised them only once downstream bottlenecks were eased."
+    },
+    {
+      "at": "00:06:43",
+      "title": "Rockies Express turns around",
+      "summary": "A west-to-east line became bidirectional after Appalachian shale changed the map."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Waha cash gas prices were negative a record 49 times in 2024 and at least eight times in 2025 by late September, which RBN links to pipeline outages, seasonal maintenance and surging Permian production.",
+      "kind": "number",
+      "speaker": "Lindsay Schneider",
+      "at": "00:01:12",
+      "quote": "Negative gas pricing at Waha happened a record 49 times last year, and at least eight times so far this year",
+      "concepts": [
+        "Negative Gas Price",
+        "Takeaway Capacity",
+        "Natural Gas Basis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Permian producers keep producing gas at negative prices because oil drives their economics, while Appalachian producers may cut back or curtail when gas prices fall too low.",
+      "kind": "mechanism",
+      "speaker": "Lindsay Schneider",
+      "at": "00:01:12",
+      "quote": "in the Permian, where oil economics are the driver, producers keep going",
+      "concepts": [
+        "Associated Natural Gas",
+        "Negative Gas Price",
+        "Producer Curtailment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most gas producers and marketers hold price hedges and contracted pipeline capacity for part of their supply, so they do not necessarily receive the worst spot prices.",
+      "kind": "mechanism",
+      "speaker": "Lindsay Schneider",
+      "at": "00:01:12",
+      "quote": "a combination of price hedges and contracted pipeline capacity for some portion of their supply",
+      "concepts": [
+        "Firm Transportation",
+        "Natural Gas Basis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two new pipelines should add Permian takeaway in 2026: Blackcomb with 2.5 Bcf/d to Agua Dulce and Hugh Brinson with at least 1.5 Bcf/d to the Dallas area; a Gulf Coast Express expansion adds 570 MMcf/d.",
+      "kind": "fact",
+      "speaker": "Lindsay Schneider",
+      "at": "00:02:15",
+      "quote": "will add 2.5 BCF per day of capacity to the Agua Dulce Hub in South Texas",
+      "concepts": [
+        "Takeaway Capacity",
+        "Intrastate Natural Gas Pipeline",
+        "Billion Cubic Feet per Day"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When an LNG terminal such as Freeport runs normally, timely, intraday and final pipeline nominations stay close; an unplanned outage opens a gap that shows its timing and scale before official statements.",
+      "kind": "mechanism",
+      "speaker": "Lindsay Schneider",
+      "at": "00:04:30",
+      "quote": "making it easy to spot the timing and scale of a disruption",
+      "concepts": [
+        "Gas Nomination",
+        "Nomination Cycle",
+        "Feedgas",
+        "Implied Flow"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Timely flows are the nominations submitted before the main early deadline, and final flows are the volumes actually delivered over the complete gas day.",
+      "kind": "fact",
+      "speaker": "Lindsay Schneider",
+      "at": "00:04:30",
+      "quote": "Final natural gas flows reflect the actual delivery volumes that reach the facility over the complete gas day",
+      "concepts": [
+        "Nomination Cycle",
+        "Gas Day",
+        "Gas Nomination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mountain Valley Pipeline, at 2 Bcf/d, first mostly caused competition between Northeast Pennsylvania and Southwest Marcellus gas instead of higher Appalachian output, because it delivers into one of the most pipeline-constrained parts of the country.",
+      "kind": "mechanism",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:36",
+      "quote": "the pipeline has mostly caused intra-region competition between Northeast Pennsylvania",
+      "concepts": [
+        "Interstate Natural Gas Pipeline",
+        "Takeaway Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After debottlenecking projects in the Southeast entered service, flows through Transco Station 165 rose 300 MMcf/d from a year earlier, and RBN reports Appalachian production at an all-time high.",
+      "kind": "number",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:36",
+      "quote": "increase by 300 million cubic feet per day year over year",
+      "concepts": [
+        "Interstate Natural Gas Pipeline",
+        "Dry Natural Gas Production"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rockies Express was completed in 2009 to bring Rockies gas to the Midwest and Northeast just as Appalachian shale emerged, and its owners later made it bidirectional so Marcellus and Utica gas could move west.",
+      "kind": "fact",
+      "speaker": "Lindsay Schneider",
+      "at": "00:06:43",
+      "quote": "Rex's owners ultimately decided to rework the pipeline to enable Marcellus Utica gas to move west",
+      "concepts": [
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Occurrences of negative cash gas prices at Waha, record year",
+      "value": "49",
+      "unit": "times",
+      "as_of": "2024",
+      "region": "Permian Basin",
+      "speaker": "Lindsay Schneider",
+      "at": "00:01:12"
+    },
+    {
+      "metric": "Occurrences of negative cash gas prices at Waha, year to late September",
+      "value": "at least 8",
+      "unit": "times",
+      "as_of": "2025-09",
+      "region": "Permian Basin",
+      "speaker": "Lindsay Schneider",
+      "at": "00:01:12"
+    },
+    {
+      "metric": "Blackcomb Pipeline capacity to Agua Dulce",
+      "value": "2.5",
+      "unit": "Bcf/d",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Lindsay Schneider",
+      "at": "00:02:15"
+    },
+    {
+      "metric": "Hugh Brinson Pipeline capacity to the Dallas area",
+      "value": "at least 1.5",
+      "unit": "Bcf/d",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Lindsay Schneider",
+      "at": "00:02:15"
+    },
+    {
+      "metric": "Gulf Coast Express expansion",
+      "value": "570",
+      "unit": "MMcf/d",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Lindsay Schneider",
+      "at": "00:02:15"
+    },
+    {
+      "metric": "Gulf Coast Express capacity after expansion",
+      "value": "about 2.57",
+      "unit": "Bcf/d",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Lindsay Schneider",
+      "at": "00:02:15"
+    },
+    {
+      "metric": "Mountain Valley Pipeline capacity",
+      "value": "2",
+      "unit": "Bcf/d",
+      "as_of": "2024",
+      "region": "Appalachian Basin",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:36"
+    },
+    {
+      "metric": "Year-over-year increase in flows through Transco Station 165",
+      "value": "300",
+      "unit": "MMcf/d",
+      "as_of": "2025-09",
+      "region": "Southeast United States",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:36"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Who pays for the well",
+      "explanation": "To predict how producers react to a gas price, ask which product pays for drilling. Where gas pays, low prices cut supply; where oil pays, gas is a byproduct that flows even at a negative price until pipelines relieve it.",
+      "speaker": "Lindsay Schneider",
+      "at": "00:01:12"
+    },
+    {
+      "name": "A pipe is only as useful as its exit",
+      "explanation": "New capacity into a constrained area moves competition around instead of adding supply. Look at what lies downstream of the end point before counting a pipeline as growth.",
+      "speaker": "Lindsay Schneider",
+      "at": "00:05:36"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Blackcomb and Hugh Brinson pipelines will come online in 2026.",
+      "speaker": "Lindsay Schneider",
+      "at": "00:00:02",
+      "quote": "before the new Blackcomb and Hugh Brinson pipelines come online in 2026",
+      "deadline": "2026"
+    },
+    {
+      "text": "Permian gas congestion will persist through fall 2025 and likely return in spring 2026.",
+      "speaker": "Lindsay Schneider",
+      "at": "00:00:02",
+      "quote": "Persistent congestion will remain a big headache this fall and likely again in the spring",
+      "deadline": "2026"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Negative Gas Price",
+    "Takeaway Capacity",
+    "Natural Gas Basis",
+    "Associated Natural Gas",
+    "Producer Curtailment",
+    "Firm Transportation",
+    "Intrastate Natural Gas Pipeline",
+    "Billion Cubic Feet per Day",
+    "Gas Nomination",
+    "Nomination Cycle",
+    "Feedgas",
+    "Implied Flow",
+    "Gas Day",
+    "Interstate Natural Gas Pipeline",
+    "Dry Natural Gas Production"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Waha Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Agua Dulce Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Appalachian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Blackcomb Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Hugh Brinson Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Gulf Coast Express Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Mountain Valley Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Rockies Express Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Transcontinental Gas Pipe Line",
+      "kind": "company"
+    },
+    {
+      "name": "Freeport LNG",
+      "kind": "company"
+    },
+    {
+      "name": "WhiteWater",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Transfer",
+      "kind": "company"
+    },
+    {
+      "name": "Kinder Morgan",
+      "kind": "company"
+    },
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "NATGAS Appalachia report",
+      "author": "RBN Energy",
+      "at": "00:05:36"
+    },
+    {
+      "kind": "other",
+      "title": "Rescue Me, RBN blog on Mountain Valley Pipeline",
+      "author": "RBN Energy",
+      "at": "00:05:36"
+    }
+  ],
+  "open_questions": [
+    "How often will Waha prices go negative once the 2026 pipelines are in service, and how soon will production fill them?",
+    "How much of the 300 MMcf/d increase at Station 165 came from Mountain Valley gas and how much from other Appalachian supply?"
+  ]
+}

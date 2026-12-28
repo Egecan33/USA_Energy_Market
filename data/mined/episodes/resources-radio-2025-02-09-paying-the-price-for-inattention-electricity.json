@@ -1,0 +1,464 @@
+{
+  "episode_id": "resources-radio-2025-02-09-paying-the-price-for-inattention-electricity",
+  "one_liner": "Economist Jenya Kahn-Lang finds that in Baltimore's retail choice market suppliers charge inattentive households more, through renewals and door-to-door sales, and that poorer areas pay the highest prices.",
+  "summary": "Daniel Raimi interviews Jenya Kahn-Lang, a fellow at Resources for the Future, about her paper on residential retail choice in Baltimore. She explains that retail choice lets companies that act as financial intermediaries buy power and sell it to households, with a regulated default for those who do not choose. It was sold on lower costs, new rate designs and less buyer power for utilities. The evidence on average prices is mixed, she says, so she studies the spread. The median supply price is about 9 cents per kWh and the default about 7 or 8, yet some households pay nothing and about 5% pay more than double the median. The variation is almost as large among customers of a single supplier as across the market. High prices cluster in low-income zip codes and in those with more Black, Hispanic and immigrant residents, renters and people with limited English. She attributes this to inattention: 82% of survey respondents guessed a price above 50 cents per kWh, which nobody paid. Suppliers exploit it in two ways, by raising prices at automatic renewal and by selling dearer plans in person while offering cheap ones to people who search. When Covid stopped in-person marketing, sign-ups at high prices fell sharply. Density makes door-to-door sales cheaper in poor neighborhoods, so segregation drives the unequal result. In her model, which assumes that suppliers earn no excess profit, the extra revenue goes into marketing that wastes almost $2 million a year in the region. She prefers reform to abolition, because suppliers might still innovate and because the market is a good place to learn how to protect consumers, but she grants that ending retail choice would protect vulnerable customers directly. She has no estimate of what average prices would have been without retail choice.",
+  "why_it_matters": "It moves the retail choice debate from the average price to who pays the high ones and why, with billing data and a survey behind it. The Covid sales ban works as a natural test: when in-person marketing stopped, high-price sign-ups fell. For regulators this points to marketing rules and renewal terms as the places to act, although Kahn-Lang says better information alone has so far had small effects.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "regulation-institutions",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Jenya Kahn-Lang",
+      "role": "Fellow",
+      "org": "Resources for the Future"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:07",
+      "title": "What retail choice is",
+      "summary": "Unbundling generation, wires and retail; suppliers as financial intermediaries beside a regulated default."
+    },
+    {
+      "at": "00:05:18",
+      "title": "What it was meant to do",
+      "summary": "Lower costs, innovative rates and less buyer power for utilities in the wholesale market."
+    },
+    {
+      "at": "00:08:28",
+      "title": "Price spread in Baltimore",
+      "summary": "Billing, marketing, website and survey data show neighbors paying very different prices for the same power."
+    },
+    {
+      "at": "00:12:57",
+      "title": "Who pays the high prices",
+      "summary": "Low-income households and areas with more Black, Hispanic and immigrant residents pay more."
+    },
+    {
+      "at": "00:13:59",
+      "title": "Inattention and price discrimination",
+      "summary": "Customers do not know their price; suppliers raise it at renewal and charge more through in-person sales."
+    },
+    {
+      "at": "00:18:22",
+      "title": "What states are doing",
+      "summary": "Small fixes such as minimum terms, and large ones that force low prices or exit for some customers."
+    },
+    {
+      "at": "00:20:34",
+      "title": "Reform or abolish",
+      "summary": "The cost of wasteful marketing, the case for ending retail choice, and why she still prefers reform."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Retail electricity suppliers act as financial intermediaries: they buy power from generators, set the plans and hedge costs, but handle no physical delivery. Most states with retail choice keep a regulated default for customers who do not choose.",
+      "kind": "mechanism",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:04:08",
+      "quote": "you can really think of them as financial intermediaries",
+      "concepts": [
+        "Retail Choice",
+        "Competitive Retail Supplier",
+        "Default Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Supporters of retail choice promised three things: lower costs through competition, innovation such as time-varying rates, and less risk that a utility acting as the only buyer would push down wholesale prices.",
+      "kind": "fact",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:05:18",
+      "quote": "There were three key proposed benefits. The first was to reduce costs and retail prices",
+      "concepts": [
+        "Retail Choice",
+        "Electricity Restructuring",
+        "Dynamic Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Research is mixed on whether retail choice lowered average household prices. In Baltimore the striking result is the spread: some households pay nothing for supply and others more than five times Kahn-Lang's estimate of marginal cost.",
+      "kind": "fact",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:08:28",
+      "quote": "other households paying over five times my estimates of those marginal costs",
+      "concepts": [
+        "Retail Choice",
+        "Price Discrimination on Inattention"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The standard deviation of household supply prices in a typical month in Baltimore's retail market is a little over 4 cents per kWh, roughly $37 a month. It is still about 3.5 cents within a single supplier, so the choice of supplier explains little of it.",
+      "kind": "number",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:10:52",
+      "quote": "a little over four cents per kilowatt-hour",
+      "concepts": [
+        "Retail Choice",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The median supply price in Baltimore's retail choice market is about 9 cents per kWh, households that stay out pay a default of about 7 or 8 cents, and about 5% of households pay more than double the median.",
+      "kind": "number",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:11:55",
+      "quote": "About 5% of households pay over double that median price",
+      "concepts": [
+        "Default Service",
+        "Price to Compare",
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Free or very cheap electricity in retail choice markets is probably an opening offer: customers sign up near zero and may be moved to higher prices when the contract renews, unless they keep switching.",
+      "kind": "mechanism",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:11:55",
+      "quote": "as their contracts renew, their price might increase",
+      "concepts": [
+        "Teaser Rate",
+        "Customer Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Prices in Baltimore's retail market run high for recipients of low-income subsidies, in zip codes with median household income under $60,000, and in areas with more Black, Hispanic and immigrant residents, renters or limited English.",
+      "kind": "fact",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:12:57",
+      "quote": "low and moderate income households and marginalized communities face especially high prices",
+      "concepts": [
+        "Energy Burden",
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The share of Black residents is an especially strong predictor of retail electricity price in Kahn-Lang's Baltimore data and can explain about 45% of the variation in average price across zip codes. She notes that many demographics are correlated.",
+      "kind": "number",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:13:59",
+      "quote": "it can actually explain about 45% of the variation in average prices across zip codes",
+      "concepts": [
+        "Energy Burden",
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Kahn-Lang's survey, 82% of respondents asked to guess their electricity price said more than 50 cents per kWh, a level nobody was paying, which suggests that most households do not know what a reasonable price is.",
+      "kind": "number",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:13:59",
+      "quote": "82% of respondents guessed a price above 50 cents",
+      "concepts": [
+        "Customer Inertia",
+        "Price Discrimination on Inattention"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Suppliers raise prices on customers who are not paying attention: contracts renew automatically and can renew at a higher price, and on average the more often a household's contract has renewed, the more it pays.",
+      "kind": "mechanism",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:15:04",
+      "quote": "the more times a household's contract gets renewed, the higher their price is, at least on average",
+      "concepts": [
+        "Customer Inertia",
+        "Price Discrimination on Inattention",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Suppliers offer low prices to households that search and higher prices through marketing, above all in person, so new sign-ups in Baltimore form two groups, with the larger one at high prices.",
+      "kind": "mechanism",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:15:04",
+      "quote": "they offer low prices to households who search and higher prices through marketing, especially in-person marketing",
+      "concepts": [
+        "Price Discrimination on Inattention",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When Covid brought a moratorium on in-person marketing, the number of Baltimore households signing up at high prices fell sharply, which is evidence that door-to-door and table sales are the channel for those prices.",
+      "kind": "fact",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:16:10",
+      "quote": "there was a moratorium on in-person marketing, and I saw a large reduction in the number of people signing up at those high prices",
+      "concepts": [
+        "Price Discrimination on Inattention",
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In-person marketing is the key driver of higher prices in poor areas: low-income households more often live in dense neighborhoods where door-to-door sales are cheap, so residential segregation makes them targets.",
+      "kind": "mechanism",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:16:10",
+      "quote": "it's going to be cheaper to market door to door if the doors are closer together",
+      "concepts": [
+        "Energy Burden",
+        "Price Discrimination on Inattention"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most surveyed customers who signed up through a marketer did so to cut their bill, yet many ended up at a higher price, often because they believed the marketer knew the subject.",
+      "kind": "fact",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:18:22",
+      "quote": "a lot of them are signing up at a higher price",
+      "concepts": [
+        "Retail Choice",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State reforms of retail choice fall into two camps: small ones such as minimum contract terms that limit price changes, and large ones that make suppliers offer low prices or leave the market for some customers. Maryland passed a large reform bill.",
+      "kind": "fact",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:19:25",
+      "quote": "large reforms that essentially require suppliers to offer low prices or and the market entirely for some customers",
+      "concepts": [
+        "Retail Choice",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Inattention makes suppliers compete with marketing instead of price. Kahn-Lang estimates the waste at almost $2 million a year in the Baltimore area, from a model that assumes suppliers earn no economic profit.",
+      "kind": "number",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:21:40",
+      "quote": "I estimate almost two million dollars a year in just the Baltimore metropolitan region",
+      "concepts": [
+        "Price Discrimination on Inattention",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kahn-Lang does not claim that average prices are higher than they would be without retail choice. She has no good counterfactual and sees a good argument that some competition pushes utility prices down.",
+      "kind": "opinion",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:22:48",
+      "quote": "I don't have a good counterfactual there",
+      "concepts": [
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kahn-Lang would reform residential retail choice, not end it, because suppliers could become aggregators that make household demand respond to the grid, though innovation so far has been fairly limited. She calls the choice a tough one.",
+      "kind": "opinion",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:25:53",
+      "quote": "with some reforms, retail choice suppliers could be well positioned to deliver some important innovations",
+      "concepts": [
+        "Retail Choice",
+        "DER Aggregation",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Median residential supply price in the retail choice market",
+      "value": "about 9",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "Baltimore",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Default supply price for households not in the market",
+      "value": "about 7 or 8",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "Baltimore",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Standard deviation of household supply prices in a typical month",
+      "value": "a little over 4",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "Baltimore",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:10:52"
+    },
+    {
+      "metric": "Standard deviation of supply prices after controlling for supplier",
+      "value": "about 3.5",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "Baltimore",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:10:52"
+    },
+    {
+      "metric": "One standard deviation in price as a monthly bill difference",
+      "value": "roughly 37",
+      "unit": "$/month",
+      "as_of": null,
+      "region": "Baltimore",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:10:52"
+    },
+    {
+      "metric": "Households paying more than double the median price",
+      "value": "about 5",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Baltimore",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Variation in average zip code price explained by the share of Black residents",
+      "value": "about 45",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Baltimore",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:13:59"
+    },
+    {
+      "metric": "Survey respondents who guessed a price above 50 cents per kWh",
+      "value": "82",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Maryland, Connecticut and Washington, DC",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:13:59"
+    },
+    {
+      "metric": "Estimated yearly welfare loss from supplier marketing",
+      "value": "almost 2",
+      "unit": "$ million/year",
+      "as_of": null,
+      "region": "Baltimore",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:21:40"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Look at the spread, not the average",
+      "explanation": "Whether a market lowered prices on average can hide its main effect. Ask who pays the high prices, who pays the low ones and what sorts people into each group, because a flat average can include large transfers between similar households.",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:09:38"
+    },
+    {
+      "name": "Competing for inattention",
+      "explanation": "Competition lowers prices only when buyers notice them. If they do not, firms compete by marketing to win customers and raise the price later, so profits are spent on sales effort that gives society nothing.",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:21:40"
+    },
+    {
+      "name": "The sales channel sets the price",
+      "explanation": "The same product can carry a low price where customers search and a high one where sellers come to them. To find who is overcharged, map where the sales channel is cheap to run, such as dense neighborhoods for door-to-door selling.",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:16:10"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "End residential retail choice or reform it",
+      "position": "Reform it: suppliers may still deliver demand-side innovation, and the market is a good place to learn how to protect inattentive consumers.",
+      "against": "The case for ending it, seen in a failed Massachusetts bill, that abolition is the straightforward way to protect vulnerable customers; Kahn-Lang says she is sympathetic",
+      "speaker": "Jenya Kahn-Lang",
+      "at": "00:24:53"
+    }
+  ],
+  "concepts": [
+    "Retail Choice",
+    "Competitive Retail Supplier",
+    "Default Service",
+    "Price Discrimination on Inattention",
+    "Customer Inertia",
+    "Teaser Rate",
+    "Price to Compare",
+    "Energy Burden",
+    "Dynamic Pricing",
+    "Electricity Restructuring",
+    "DER Aggregation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Price Discrimination on Inattention",
+      "definition": "Charging more to customers who do not watch prices, for example by raising the price at automatic renewal or by selling dearer plans through in-person marketing while offering cheap ones to people who search.",
+      "aliases": [
+        "competing for inattention",
+        "inattention pricing"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jenya Kahn-Lang",
+      "kind": "person"
+    },
+    {
+      "name": "Daniel Raimi",
+      "kind": "person"
+    },
+    {
+      "name": "Resources for the Future",
+      "kind": "organization"
+    },
+    {
+      "name": "Baltimore Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "DC Department of Energy and Environment",
+      "kind": "agency"
+    },
+    {
+      "name": "CirclesX",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Competing for (In)attention: Price Discrimination in Residential Electricity Markets",
+      "author": "Jenya Kahn-Lang",
+      "at": "00:07:27"
+    },
+    {
+      "kind": "other",
+      "title": "CirclesX lawsuit over gas supply during Winter Storm Uri",
+      "author": "CirclesX",
+      "at": "00:29:01"
+    }
+  ],
+  "open_questions": [
+    "What would Baltimore households have paid on average without retail choice?",
+    "Did Maryland's reform cut the high-price sign-ups, or did suppliers leave the market?",
+    "Do information campaigns, such as the one tested with the DC Department of Energy and Environment, change switching and prices?",
+    "Can suppliers earn enough from demand-side services to compete on something other than marketing?"
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "episode_id": "energy-gang-2025-06-06-energy-and-the-big-beautiful-bill",
+  "one_liner": "At ACORE's June 2025 forum, a former Treasury official says the House bill's foreign entity rules in effect repeal clean energy credits, and a China analyst calls it incoherent to curb quick-to-build power in an AI race.",
+  "summary": "Ed Crooks and Amy Myers Jaffe record at the ACORE Finance Forum while the Senate drafts its answer to the House reconciliation bill. Joseph Webster of the Atlantic Council speaks first, on China. He treats Chinese equipment as a real but case-by-case risk: internet-connected parts such as inverters matter more than panels, and he knows of no documented attack. He prefers deterrence and spot checks to blanket bans, but expects connected Chinese parts to have to come out within five years. He sorts views of AI into sprinters, marathoners and skeptics. The sprinter view favors whatever can be built fastest, and he calls it incoherent for the US to hold back solar, wind and batteries while favoring gas. Seth Hanlon, who helped run the tax credit guidance at Treasury, and Lesley Hunter of ACORE then take up the bill. Hanlon says the foreign entity rules reach every part and raw material, and Hunter says many companies could not administer them. Hanlon thinks the authors knew this, and that the rules amount to repeal presented as a gradual phase-out. Hunter calls the requirement to start construction within 60 days very onerous, and explains that capital raised by selling credits makes up a third to two thirds of a project's funding. Both want clear rules, and Hunter wants time to adjust. In the closing talk the hosts broadly agree that credits for mature technologies should end, since they add political risk to the cost of capital, but over years and not two months. They also fault Washington for pulling in different directions on AI, tax, tariffs and permitting. Jaffe adds that subsidies for electric car buyers are hard to defend beside Medicaid.",
+  "why_it_matters": "It records what the clean energy side was asking for just before the Senate text appeared: bright-line foreign entity rules, a named list of strategic components, and an end to the 60-day construction deadline. It also explains why credit changes hit financing at once, because many developers sell credits to raise capital. ACORE hosted the show and lobbies on this bill, and Hanlon helped write the rules being replaced, so the case for the House text is mostly absent. Outside knowledge, not from the episode: the bill was signed on July 4, 2025, earlier than Hanlon expected.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "project-finance-development",
+    "demand-load-growth",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Joseph Webster",
+      "role": "Senior fellow, energy and geopolitics with a focus on China",
+      "org": "Atlantic Council"
+    },
+    {
+      "name": "Seth Hanlon",
+      "role": "Senior fellow at the Tax Law Center; former Treasury deputy assistant secretary for tax and climate policy",
+      "org": "New York University School of Law"
+    },
+    {
+      "name": "Lesley Hunter",
+      "role": "Senior vice president for policy and engagement",
+      "org": "American Council on Renewable Energy"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Director of the Energy, Climate Justice and Sustainability Lab; regular guest and co-host",
+      "org": "New York University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:15",
+      "title": "How risky is Chinese equipment",
+      "summary": "Webster separates connected devices such as inverters from passive ones and notes that no attack has been documented."
+    },
+    {
+      "at": "00:07:33",
+      "title": "Deterrence and spot checks",
+      "summary": "He prefers a national strategy with random teardowns to a ban on everything Chinese."
+    },
+    {
+      "at": "00:13:58",
+      "title": "Sprinters, marathoners and skeptics",
+      "summary": "Three views of the AI race lead to three energy strategies."
+    },
+    {
+      "at": "00:17:10",
+      "title": "An incoherent US approach",
+      "summary": "China builds everything while the US holds back quick-to-build sources and favors gas."
+    },
+    {
+      "at": "00:20:21",
+      "title": "Batteries as a security question",
+      "summary": "Better batteries matter for drones, autonomous vehicles and submarines as well as the grid."
+    },
+    {
+      "at": "00:25:39",
+      "title": "Writing and rewriting the tax rules",
+      "summary": "Hanlon describes a sprint of guidance after 2022 and doubts new guidance would come soon."
+    },
+    {
+      "at": "00:32:36",
+      "title": "Where the bill stands",
+      "summary": "The Senate is drafting; Hanlon expects a milder text and a finish around the August recess."
+    },
+    {
+      "at": "00:35:41",
+      "title": "Foreign entity restrictions",
+      "summary": "The House version covers every part of a facility and is described as impossible to administer."
+    },
+    {
+      "at": "00:42:26",
+      "title": "The 60-day rule and what to ask for",
+      "summary": "ACORE wants the construction deadline changed; Hanlon wants bright lines and a list of strategic components."
+    },
+    {
+      "at": "00:53:37",
+      "title": "Why abrupt change hurts financing",
+      "summary": "Sold credits provide one third to two thirds of project capital, so contracts would have to be redone."
+    },
+    {
+      "at": "00:57:54",
+      "title": "The hosts on phasing out credits",
+      "summary": "Crooks and Jaffe favor ending credits for mature technologies over a middle length of time and want joined-up policy."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Webster says the security risk of Chinese energy equipment depends on the item: internet-connected devices such as inverters pose potential risks, while solar panels with no connection are much less of a concern.",
+      "kind": "opinion",
+      "speaker": "Joseph Webster",
+      "at": "00:03:15",
+      "quote": "things that are internet connected pose more security threats than those that are not",
+      "concepts": [
+        "Energy Equipment Security Risk",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of June 2025, Webster knew of no documented case of Chinese security organizations using inverters to destabilize a grid, although Reuters had reported unexplained communications devices found in some equipment. He calls it a latent capability that a Taiwan crisis could bring into use.",
+      "kind": "fact",
+      "speaker": "Joseph Webster",
+      "at": "00:05:26",
+      "quote": "there is no documented evidence of CCP security organizations using inverters to destabilize the grid",
+      "concepts": [
+        "Energy Equipment Security Risk",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Webster thinks cryptocurrency mines with substantial Chinese involvement are probably the most prominent weak point in the US grid, because an operator could raise or cut a large load suddenly. He knows of no case in which this has happened.",
+      "kind": "opinion",
+      "speaker": "Joseph Webster",
+      "at": "00:05:26",
+      "quote": "Probably the most prominent is actually not inverters. It's probably cryptocurrencies",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Energy Equipment Security Risk"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Webster proposes deterrence plus spot checks, meaning random teardowns of imported components, instead of inspecting everything. A higher chance of detection lowers the overall risk without stopping imports.",
+      "kind": "opinion",
+      "speaker": "Joseph Webster",
+      "at": "00:08:33",
+      "quote": "by increasing probability of detection, you you lower your overall risk",
+      "concepts": [
+        "Energy Equipment Security Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "How urgent new power supply looks depends on the view of AI. If the first country to general AI wins for good, the priority is whatever can be built fastest, which favors solar, onshore wind and batteries. If AI is overhyped, new gas plants risk becoming stranded assets.",
+      "kind": "mechanism",
+      "speaker": "Joseph Webster",
+      "at": "00:16:05",
+      "quote": "just as many electrons as so we can get as quickly as possible, especially. And so that really advantages solar batteries, wind onshore wind",
+      "concepts": [
+        "Speed to Power",
+        "Load Growth",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Webster calls US policy incoherent: it seeks more LNG exports and more gas-fired power at home while holding back solar, wind and batteries, with no apparent recognition of the trade-offs.",
+      "kind": "opinion",
+      "speaker": "Joseph Webster",
+      "at": "00:18:16",
+      "quote": "arguably incoherent approach where we want to ship more LNG abroad. We also want to constrain solar and wind and batteries",
+      "concepts": [
+        "Load Growth",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the Inflation Reduction Act passed, Treasury issued about a dozen major clean energy regulations in roughly two and a half years, a pace Hanlon calls unprecedented for tax rules and which still left some work undone.",
+      "kind": "fact",
+      "speaker": "Seth Hanlon",
+      "at": "00:26:48",
+      "quote": "we did do a dozen or so major regulations in a essentially a two and a half year sprint after IRA passed",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Inflation Reduction Act's foreign entity rules covered only electric vehicle batteries and still took Treasury and the Energy Department about two years to write. The House bill of May 2025 reaches every component and raw material in a facility.",
+      "kind": "fact",
+      "speaker": "Seth Hanlon",
+      "at": "00:36:53",
+      "quote": "it took us essentially two years to write those rules in conjunction with the Department of Energy",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Specified Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ACORE says many companies could not administer the House bill's foreign entity rules, in part because widely held public companies cannot trace all of their ownership and influence.",
+      "kind": "opinion",
+      "speaker": "Lesley Hunter",
+      "at": "00:37:57",
+      "quote": "they're written in such a way that they're unadministratable for many companies to implement",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Publicly Traded Entity Exception"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hanlon says workable foreign entity rules would draw clear lines, rely only on information a developer or manufacturer can obtain, and name the strategic components that matter, so that one minor part cannot disqualify a whole facility.",
+      "kind": "opinion",
+      "speaker": "Seth Hanlon",
+      "at": "00:43:32",
+      "quote": "I think they need to focus on information that is knowable to the taxpayer",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Material Assistance Cost Ratio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hanlon argues the House bill's foreign entity rules are not meant to work: in effect they repeal the clean energy credits while allowing the change to be sold as a gradual phase-out. He believes the authors knew this, but many House members may not have.",
+      "kind": "opinion",
+      "speaker": "Seth Hanlon",
+      "at": "00:47:55",
+      "quote": "what is effectively a whole wholesale repeal of the credits, but is something that can be sold as a measured gradual",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Technology-Neutral Credit Phase-Out"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The final House bill of May 2025 gave projects 60 days to be under construction or lose the credits. Hunter says it was a last-minute change absent from the Ways and Means text, and that it would stop many projects that had already raised significant capital.",
+      "kind": "fact",
+      "speaker": "Lesley Hunter",
+      "at": "00:42:26",
+      "quote": "the 60-day requirement is very onerous. It would essentially prevent a lot of projects that are actively under development",
+      "concepts": [
+        "Beginning of Construction",
+        "Technology-Neutral Credit Phase-Out"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capital raised by selling tax credits makes up about one third to two thirds of the capital stack for wind, solar and storage projects, because many developers cannot use the credits themselves. An abrupt rule change therefore means new contracts and new financing parties.",
+      "kind": "mechanism",
+      "speaker": "Lesley Hunter",
+      "at": "00:53:37",
+      "quote": "That capital is responsible for about one-third to two-thirds of the overall capital stack of that project",
+      "concepts": [
+        "Tax Equity",
+        "Capital Stack",
+        "Tax Credit Monetization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ACORE says the technologies that can be deployed over the next few years to meet AI and manufacturing demand are wind, solar, storage and some natural gas, because nuclear and others have longer timelines and supply chain limits.",
+      "kind": "opinion",
+      "speaker": "Lesley Hunter",
+      "at": "00:41:16",
+      "quote": "what you can deploy over the next few years here are wind, solar, and storage, and a component of natural gas",
+      "concepts": [
+        "Speed to Power",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hunter credits the 45X advanced manufacturing credit with about 50 new US manufacturing facilities, and warns that moving a global supply chain onshore takes time.",
+      "kind": "number",
+      "speaker": "Lesley Hunter",
+      "at": "00:39:07",
+      "quote": "has stimulated about 50 new manufacturing facilities in the US",
+      "concepts": [
+        "Advanced Manufacturing Production Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crooks argues that tax credits for mature technologies such as wind and solar raise the cost of capital, because investors must price in what the next Congress may do and because tax equity adds complexity. He still supports credits for early-stage technologies.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "00:59:00",
+      "quote": "they raise the cost of capital because they have an element of political risk into investment",
+      "concepts": [
+        "Tax Equity",
+        "Technology-Neutral Credit Phase-Out",
+        "Weighted Average Cost of Capital"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crooks says a phase-out of the credits is desirable, but that seven years is probably too long and the two months in the House bill is definitely too short.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "01:00:01",
+      "quote": "Two months, which is what is planned under the House version of the bill that was passed, is definitely too short",
+      "concepts": [
+        "Technology-Neutral Credit Phase-Out"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jaffe says putting energy into one large bill made credits compete with Medicaid and state tax relief, and that a subsidy for buying electric cars cannot win against medical care, even though she sees competitive and security reasons for it.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "01:05:41",
+      "quote": "I certainly can't tell someone I'm taking away their support for their vital necessary medical treatments to give someone a subsidy on an electric vehicle",
+      "concepts": [
+        "Technology-Neutral Credit Phase-Out"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crooks says the US is one of the most expensive places in the world to install solar, more expensive than Europe, and that permitting reform could cut costs without taking money from other priorities.",
+      "kind": "fact",
+      "speaker": "Ed Crooks",
+      "at": "01:11:02",
+      "quote": "the United States is one of the most expensive jurisdictions in the world, if not the most expensive, to install new solar capacity",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of project capital raised by selling tax credits for wind, solar and storage",
+      "value": "one-third to two-thirds",
+      "unit": "of the capital stack",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Lesley Hunter",
+      "at": "00:53:37"
+    },
+    {
+      "metric": "Manufacturing facilities credited to the 45X credit",
+      "value": "about 50",
+      "unit": "facilities",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Lesley Hunter",
+      "at": "00:39:07"
+    },
+    {
+      "metric": "Republican members of Congress who recently signed letters supporting IRA credits",
+      "value": "about 25",
+      "unit": "members",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Lesley Hunter",
+      "at": "00:31:35"
+    },
+    {
+      "metric": "Construction start window in the House bill",
+      "value": "60",
+      "unit": "days",
+      "as_of": "2025-05",
+      "region": "United States",
+      "speaker": "Lesley Hunter",
+      "at": "00:42:26"
+    },
+    {
+      "metric": "Republican votes the Senate could lose and still pass the bill",
+      "value": "3",
+      "unit": "votes",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Seth Hanlon",
+      "at": "00:33:39"
+    },
+    {
+      "metric": "DJI share of the world consumer drone market",
+      "value": "about 70",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Joseph Webster",
+      "at": "00:22:27"
+    },
+    {
+      "metric": "Drones used by Ukraine per year, earlier figure",
+      "value": "about 1.2 million",
+      "unit": "drones per year",
+      "as_of": null,
+      "region": "Ukraine",
+      "speaker": "Joseph Webster",
+      "at": "00:21:24"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Sprinters, marathoners and skeptics",
+      "explanation": "Ask what someone believes about AI before judging their energy plan. Sprinters think the first to general AI wins for good and want any power now. Marathoners expect a long race with uneven gains. Skeptics see a bubble and fear stranded gas plants. Webster says most experts are marathoners.",
+      "speaker": "Joseph Webster",
+      "at": "00:13:58"
+    },
+    {
+      "name": "Repeal by compliance",
+      "explanation": "A credit can stay in law and still be worthless if eligibility depends on facts nobody can obtain. Read the compliance rules, not just the phase-out dates, to see what a credit is worth.",
+      "speaker": "Seth Hanlon",
+      "at": "00:48:56"
+    },
+    {
+      "name": "Runway matters more than direction",
+      "explanation": "Markets can adapt to losing a subsidy or a supplier if they have time. The damage comes from changing contracts and supply chains in two months instead of over years.",
+      "speaker": "Ed Crooks",
+      "at": "00:54:40"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Senate's version of the reconciliation bill will be more moderate than the House's on clean energy credits.",
+      "speaker": "Seth Hanlon",
+      "at": "00:33:39",
+      "quote": "the Senate bill will be more moderate than the House bill with regard to the clean energy credits",
+      "deadline": null
+    },
+    {
+      "text": "The reconciliation bill will most likely be enacted around the start of the August 2025 recess, not by July 4.",
+      "speaker": "Seth Hanlon",
+      "at": "00:34:41",
+      "quote": "a lot of people are looking at the beginning of the August recess as really the most likely time that a bill might actually be enacted",
+      "deadline": "2025-08-31"
+    },
+    {
+      "text": "Internet-connected Chinese components in US energy systems will have to be removed within about five years, and possibly much sooner.",
+      "speaker": "Joseph Webster",
+      "at": "00:10:52",
+      "quote": "I would have the expectation that those would need to be removed within the next five years, potentially much sooner",
+      "deadline": "2030-06"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Baseload against variable power for AI",
+      "position": "Data centers do need reliable power, but China uses coal and also builds solar, wind and batteries at scale; excluding quick sources makes no sense in a race.",
+      "against": "The administration's argument, as put by Ed Crooks, that wind and solar are worth much less than baseload power",
+      "speaker": "Joseph Webster",
+      "at": "00:19:20"
+    },
+    {
+      "topic": "Whether Treasury was slow on credit guidance",
+      "position": "The pace was unprecedented for tax rules, given technical subjects and limited staff.",
+      "against": "The widespread industry view, put by Ed Crooks, that guidance came slowly",
+      "speaker": "Seth Hanlon",
+      "at": "00:26:48"
+    },
+    {
+      "topic": "Whether tax credits are good for clean energy",
+      "position": "For established technologies they add political risk and financing complexity, so a phase-out is desirable.",
+      "against": "ACORE's emphasis on keeping credits available while demand grows",
+      "speaker": "Ed Crooks",
+      "at": "00:57:54"
+    }
+  ],
+  "concepts": [
+    "Prohibited Foreign Entity",
+    "Specified Foreign Entity",
+    "Publicly Traded Entity Exception",
+    "Material Assistance Cost Ratio",
+    "Beginning of Construction",
+    "Technology-Neutral Credit Phase-Out",
+    "Technology-Neutral Clean Electricity Credit",
+    "Advanced Manufacturing Production Credit",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Tax Equity",
+    "Tax Credit Monetization",
+    "Capital Stack",
+    "Weighted Average Cost of Capital",
+    "Energy Equipment Security Risk",
+    "Inverter-Based Resource",
+    "Cryptocurrency Mining Load",
+    "Speed to Power",
+    "Load Growth",
+    "Stranded Cost",
+    "Permitting Reform",
+    "Budget Reconciliation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Energy Equipment Security Risk",
+      "definition": "The chance that imported grid or power equipment, above all internet-connected devices such as inverters, could be used by a foreign state to disrupt electricity supply.",
+      "aliases": [
+        "Chinese inverter risk",
+        "supply chain security risk"
+      ]
+    },
+    {
+      "name": "Advanced Manufacturing Production Credit",
+      "definition": "The federal tax credit under Section 45X that pays US producers per unit of eligible components such as solar cells, modules and battery cells.",
+      "aliases": [
+        "45X",
+        "Section 45X credit"
+      ]
+    },
+    {
+      "name": "Budget Reconciliation",
+      "definition": "A US congressional process that lets a bill on spending and revenue pass the Senate by simple majority, provided each provision has a budget effect.",
+      "aliases": [
+        "reconciliation bill",
+        "Byrd rule"
+      ]
+    },
+    {
+      "name": "Permitting Reform",
+      "definition": "Legislative changes intended to speed federal and other approvals for energy infrastructure such as transmission, clean generation and fossil projects.",
+      "aliases": [
+        "federal permitting reform"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Joseph Webster",
+      "kind": "person"
+    },
+    {
+      "name": "Seth Hanlon",
+      "kind": "person"
+    },
+    {
+      "name": "Lesley Hunter",
+      "kind": "person"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "Atlantic Council",
+      "kind": "organization"
+    },
+    {
+      "name": "American Council on Renewable Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "CATL",
+      "kind": "company"
+    },
+    {
+      "name": "DJI",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Reuters report on unexplained communication devices in Chinese inverters",
+      "author": "Reuters",
+      "at": "00:04:25"
+    }
+  ],
+  "open_questions": [
+    "What would project finance for wind, solar and storage look like without tax equity as a main source of capital?",
+    "How long a phase-out keeps projects moving without paying for ones that would be built anyway?",
+    "Which grid components are strategic enough to name in law, and who should decide?",
+    "Did House members understand how far the foreign entity rules reached when they voted?",
+    "Why does installing solar cost more in the US than in Europe?"
+  ]
+}

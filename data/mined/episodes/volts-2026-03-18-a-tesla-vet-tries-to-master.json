@@ -1,0 +1,708 @@
+{
+  "episode_id": "volts-2026-03-18-a-tesla-vet-tries-to-master",
+  "one_liner": "Lunar Energy's founder argues that whole-home batteries under device-neutral software can act as a power plant, but his main evidence of scale is one California program, and links to utility control rooms are still weak.",
+  "summary": "Kunal Girotra ran Tesla's residential energy business and left in 2020 to found Lunar Energy, which has just raised $232 million. He tells David Roberts that the home battery, not the solar panel or the smart panel, is the foundation of the electric home. Lunar builds its own modular hardware, and it bought the UK firm Moixa to get Gridshare, software that runs other makers' batteries for utilities, retailers and aggregators. On hardware, he says the 2025 switch from NMC to LFP cells was purely about cost and calls the safety case for LFP a myth. On software, he says forecasts and a rolling 48-hour plan saved California customers roughly $350 to $450 more than simple self-consumption, and agrees the result depends on California's fast-changing rates. The best evidence for scale is California's DSGS program, where he puts Sunrun's home battery dispatch at 5 MW in 2023, under 100 MW in 2024 and about 500 MW in 2025, with Lunar's software running about 130 MW of it. Roberts presses on two weak points. Homes in one region may all be short at the same hour, and mass battery adoption may erase the price swings that pay for it. Girotra answers that household loads vary widely and that saturation is many years away, but he concedes the logic. He also admits that Lunar has not integrated well with utility control rooms. For growth he wants FERC Order 2222 implemented quickly, says talks are under way with hyperscalers that might pay for home batteries as grid capacity, and accepts that utilities may end up as the aggregators.",
+  "why_it_matters": "The interview gives a vendor's view of what separates a whole-home virtual power plant from a fleet of thermostats, and of who might pay for one: lease companies, Texas retailers, community choice aggregators, utilities or data centers. Girotra sells this hardware and software, so the savings, dispatch and safety statements are company claims without outside checks. The Texas points are useful for anyone modelling home batteries there, because delivery charges on charging energy are not refunded on export.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "demand-load-growth",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Kunal Girotra",
+      "role": "Founder and CEO",
+      "org": "Lunar Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0006",
+      "title": "Why leave Tesla",
+      "summary": "Girotra saw a gap for a complete home ecosystem instead of separate widgets from several makers."
+    },
+    {
+      "at": "p0009",
+      "title": "Closed hardware, open software",
+      "summary": "Lunar wants to be the Apple of home hardware and the Android of battery control, with the software bought through Moixa."
+    },
+    {
+      "at": "p0024",
+      "title": "Inside the battery system",
+      "summary": "Five-kWh modules, one integrated inverter, a move from NMC to LFP cells and a breaker panel that can island the home."
+    },
+    {
+      "at": "p0054",
+      "title": "Where home batteries pencil out",
+      "summary": "Rates, outages, grid payments and clean energy differ by state; Texas adoption is led by resilience in the installer channel."
+    },
+    {
+      "at": "p0062",
+      "title": "Customer acquisition",
+      "summary": "Lunar sells through installers and expects simpler products and visible payments to lower acquisition cost."
+    },
+    {
+      "at": "p0069",
+      "title": "The 48-hour plan",
+      "summary": "Site metering, solar and load forecasts and published rates feed a cost-minimizing schedule checked every half hour."
+    },
+    {
+      "at": "p0085",
+      "title": "Gridshare and VPP maturity",
+      "summary": "Three Bay Area community choice aggregators use the software; device control is strong, utility control-room links are not."
+    },
+    {
+      "at": "p0100",
+      "title": "Correlated homes and shrinking arbitrage",
+      "summary": "Roberts tests whether homes are too alike and whether batteries will erase the price swings they live on."
+    },
+    {
+      "at": "p0107",
+      "title": "Leasing",
+      "summary": "Most sales are leases, and lease owners keep the systems as power plant assets."
+    },
+    {
+      "at": "p0114",
+      "title": "Hyperscalers as funders",
+      "summary": "Both see data centers as a source of money for home batteries; the deal needs the utility at the table."
+    },
+    {
+      "at": "p0125",
+      "title": "Order 2222 and who aggregates",
+      "summary": "Girotra asks for faster market access and accepts that utilities could become the aggregators."
+    },
+    {
+      "at": "p0140",
+      "title": "Expansion and tax credits",
+      "summary": "Eight more states in 2026, US assembly, and leases that keep the investment tax credit."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Girotra says California's DSGS program shows how fast home batteries scaled: Sunrun alone dispatched about 500 MW in 2025, against less than 100 MW in 2024 and 5 MW in 2023.",
+      "kind": "number",
+      "speaker": "Kunal Girotra",
+      "at": "p0097",
+      "quote": "Sunrun alone dispatched about 500 megawatts of home batteries",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lunar's Gridshare software dispatched about 130 MW of Sunrun's roughly 500 MW in California's 2025 DSGS program, because it ran all the non-Tesla batteries while Tesla dispatched its own.",
+      "kind": "number",
+      "speaker": "Kunal Girotra",
+      "at": "p0097",
+      "quote": "Lunar dispatched about 130 megawatts of those because all the non-Tesla batteries were dispatched by us",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lunar moved its home battery from NMC to LFP cells in late 2025 for cost alone; Girotra, a battery maker, calls the idea that LFP is safer a myth because safety depends on chemistry plus system design.",
+      "kind": "opinion",
+      "speaker": "Kunal Girotra",
+      "at": "p0032",
+      "quote": "Safety is a function of chemistry plus system design",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Switching from NMC to LFP costs about 30% of energy density at the cell level, but Lunar kept the same 5 kWh module size because NMC needs space for extra safety design that LFP does not.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0034",
+      "quote": "There's a 30% energy density loss on a cell level",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Per-panel DC converters limit the damage from one shaded, dirty or badly angled panel, which would drag down a whole string on a string inverter; Girotra, who sells them, puts the gain at 2% to 10% more energy.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0048",
+      "quote": "It gives anywhere from 2 to 10% more energy than a string inverter",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home battery adoption in Texas is among the highest in the country although rates are not that high, because buyers want protection from outages; Girotra says different markets are led by resilience, energy savings or VPP payments.",
+      "kind": "opinion",
+      "speaker": "Kunal Girotra",
+      "at": "p0058",
+      "quote": "it is one of the highest deployments of home batteries in that state because outages are quite high",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The sales channel decides what a Texas home battery is used for: installers cannot influence arbitrage and sell resilience, while an energy retailer such as Base Power does the arbitrage and uses the battery as a physical hedge.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0060",
+      "quote": "the energy retailer is the one doing the arbitrage. They use it as a physical hedge",
+      "concepts": [
+        "Energy Arbitrage",
+        "Behind-the-Meter Storage",
+        "Retail Electric Provider"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery without solar in Texas pays transmission and distribution charges on the energy it imports, and exporting later does not cancel them, so Girotra says the ideal retailer offer there pairs storage with solar.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0103",
+      "quote": "Even though you export energy back, the T&D charges don't get canceled out",
+      "concepts": [
+        "Delivery Charge",
+        "Energy Arbitrage",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lunar's home software forecasts solar, load and prices, picks the lowest-cost of about 300 candidate 48-hour plans, and rechecks every 30 minutes whether to keep or change the plan.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0071",
+      "quote": "Every day we create a 48-hour plan",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Dynamic Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lunar says its software saved California customers in 2025 an average of about $380 to $450 more than plain self-consumption on a 20 kWh system; Girotra gives $350 to $450 a moment later and states no time period.",
+      "kind": "number",
+      "speaker": "Kunal Girotra",
+      "at": "p0075",
+      "quote": "on average we saved about $450 more — $380 to $450 more for a 20 kilowatt-hour system in California",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Dynamic Pricing"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The value of battery optimization software depends on how often tariffs change: Girotra says it works in California, Japan and the UK because prices there move every hour, half hour or 15 minutes.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0079",
+      "quote": "The reason it's so good in California is because the utility rates are so dynamic",
+      "concepts": [
+        "Dynamic Pricing",
+        "Export Compensation Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three Bay Area community choice aggregators, Ava, SVCE and PCE, use Lunar's Gridshare to manage home energy devices, with the plan of reducing their resource adequacy purchases and later trading in the CAISO market.",
+      "kind": "fact",
+      "speaker": "Kunal Girotra",
+      "at": "p0085",
+      "quote": "We have a contract with three of the major community choice aggregators in California",
+      "concepts": [
+        "Community Choice Aggregation",
+        "Virtual Power Plant",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Girotra argues that whole-home systems make a better virtual power plant than thermostats because the operator sees the site meter and can take a different amount from each home, for example 8 kWh from a nearly full battery instead of a flat 2 kWh from everyone.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0091",
+      "quote": "thermostats were the DERs of the last decade",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lunar's weak point, by its founder's own account, is integration with utility control systems such as SCADA; he says it needs more willingness from utilities so that an operator can signal the devices from the control room.",
+      "kind": "opinion",
+      "speaker": "Kunal Girotra",
+      "at": "p0093",
+      "quote": "Now that, I would say, Lunar hasn't done that part well",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Against the worry that homes in one region peak together, Girotra says loads differ widely even between neighbours, by as much as five times in his example, because of family size, home size and efficiency; he grants that heat makes them partly correlated.",
+      "kind": "opinion",
+      "speaker": "Kunal Girotra",
+      "at": "p0101",
+      "quote": "You're partially correct, but the consumption patterns change quite a bit at a home level",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Girotra concedes that if every home had a battery, price volatility would shrink and the arbitrage business model would be at risk, but he expects that to take many years.",
+      "kind": "opinion",
+      "speaker": "Kunal Girotra",
+      "at": "p0103",
+      "quote": "if every home had a battery magically tomorrow, then your volatility is significantly reduced",
+      "concepts": [
+        "Energy Arbitrage",
+        "Battery Cannibalization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 99% of Sunrun's sales are now leases, by Girotra's account, priced so that the monthly payment for solar and storage is below the previous electricity bill with nothing paid upfront.",
+      "kind": "fact",
+      "speaker": "Kunal Girotra",
+      "at": "p0107",
+      "quote": "Sunrun, 99% of their sales now are not upfront sales. They lease the system",
+      "concepts": [
+        "Third-Party-Owned Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lease companies have less reason to hand home systems to the customer because they control them and can enroll them in virtual power plants, which makes the systems power plant assets.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0109",
+      "quote": "there is less incentive for them to give it back to the customer because they are now power plant assets",
+      "concepts": [
+        "Third-Party-Owned Solar",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lunar is in talks with hyperscalers about funding home batteries as grid capacity; outside deregulated markets like Texas the deal needs three parties, because the utility bills the customer and someone must decide who owns the system and where the credit goes.",
+      "kind": "fact",
+      "speaker": "Kunal Girotra",
+      "at": "p0115",
+      "quote": "We are having several such conversations with the hyperscalers exactly how you describe",
+      "concepts": [
+        "Data Center",
+        "Virtual Power Plant",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a PG&E program run through Sunrun, Lunar's software cut peaks on congested distribution transformers: it sent a daily capacity forecast by area, PG&E returned the transformer load shape, and home batteries shaved the peak. Girotra gives no figures for the result.",
+      "kind": "mechanism",
+      "speaker": "Kunal Girotra",
+      "at": "p0117",
+      "quote": "We would go and shave off that peak with home batteries with our software",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rapid implementation of FERC Order 2222 is Girotra's first policy request, because direct wholesale access would replace bespoke bilateral VPP programs that rely on utility and state funds; ISOs have implemented it to different degrees.",
+      "kind": "opinion",
+      "speaker": "Kunal Girotra",
+      "at": "p0125",
+      "quote": "the thing that I would want as a magic wand solution is rapid implementation of FERC 2222",
+      "concepts": [
+        "DER Aggregation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Girotra agrees that utilities owning and controlling home batteries is the logical endpoint, but says they have been hesitant behind the meter; he cites a PG&E request for information about rate-basing 5,000 batteries as a first step.",
+      "kind": "opinion",
+      "speaker": "Kunal Girotra",
+      "at": "p0132",
+      "quote": "there was an RFI by PG&E talking about rate-basing 5,000 batteries for the first time",
+      "concepts": [
+        "Rate Base",
+        "Behind-the-Meter Storage",
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The investment tax credit for home solar and storage remains until 2033 only when a company leases the system; individual buyers get none, which is why the industry is moving from sales to leases.",
+      "kind": "fact",
+      "speaker": "Kunal Girotra",
+      "at": "p0146",
+      "quote": "If you buy the system, you don't get those ITC rebates. If you lease a system, the leasing company gets that",
+      "concepts": [
+        "Investment Tax Credit",
+        "Third-Party-Owned Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lunar assembles in Georgia and Washington and says it is not a prohibited foreign entity, so lease owners can claim a credit of up to 50%, though Girotra admits a supply chain fully free of foreign content is hard.",
+      "kind": "fact",
+      "speaker": "Kunal Girotra",
+      "at": "p0144",
+      "quote": "Can you make 100% supply chain free of foreign content? That's hard",
+      "concepts": [
+        "Investment Tax Credit",
+        "Domestic Content Bonus",
+        "Prohibited Foreign Entity",
+        "Energy Community Bonus"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Lunar Energy funding round",
+      "value": "232 million",
+      "unit": "$",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "metric": "Home battery capacity Sunrun dispatched in California's DSGS program",
+      "value": "about 500",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Kunal Girotra",
+      "at": "p0097"
+    },
+    {
+      "metric": "Same measure one year earlier",
+      "value": "less than 100",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Kunal Girotra",
+      "at": "p0097"
+    },
+    {
+      "metric": "Same measure two years earlier",
+      "value": "5",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Kunal Girotra",
+      "at": "p0097"
+    },
+    {
+      "metric": "Part of the DSGS dispatch run on Lunar software",
+      "value": "about 130",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Kunal Girotra",
+      "at": "p0097"
+    },
+    {
+      "metric": "Extra customer savings over self-consumption, 20 kWh system, company figure",
+      "value": "380 to 450",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Kunal Girotra",
+      "at": "p0075"
+    },
+    {
+      "metric": "Lunar battery module size",
+      "value": "5",
+      "unit": "kWh",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Kunal Girotra",
+      "at": "p0024"
+    },
+    {
+      "metric": "Lunar storage range behind one 9.6 kW inverter",
+      "value": "10 to 30",
+      "unit": "kWh",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Kunal Girotra",
+      "at": "p0024"
+    },
+    {
+      "metric": "Cell-level energy density loss from NMC to LFP",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Kunal Girotra",
+      "at": "p0034"
+    },
+    {
+      "metric": "Energy gain of per-panel converters over a string inverter, vendor figure",
+      "value": "2 to 10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Kunal Girotra",
+      "at": "p0048"
+    },
+    {
+      "metric": "Home batteries Moixa controlled in Japan",
+      "value": "50,000",
+      "unit": "devices",
+      "as_of": null,
+      "region": "Japan",
+      "speaker": "Kunal Girotra",
+      "at": "p0012"
+    },
+    {
+      "metric": "Share of Sunrun sales that are leases",
+      "value": "99",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kunal Girotra",
+      "at": "p0107"
+    },
+    {
+      "metric": "Term of a home solar and storage lease",
+      "value": "25",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kunal Girotra",
+      "at": "p0109"
+    },
+    {
+      "metric": "Batteries in the PG&E request for information on rate-basing",
+      "value": "5,000",
+      "unit": "batteries",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Kunal Girotra",
+      "at": "p0132"
+    },
+    {
+      "metric": "Maximum investment tax credit for a leased system with both adders",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kunal Girotra",
+      "at": "p0144"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Apple on hardware, Android on software",
+      "explanation": "Keep the physical product closed and integrated so the homeowner sees one simple system, and keep the control software open to every maker's battery so aggregators and utilities can use it across fleets.",
+      "speaker": "Kunal Girotra",
+      "at": "p0009"
+    },
+    {
+      "name": "Take different amounts from different homes",
+      "explanation": "A fleet operator can ask every home for the same energy or look at each home's state of charge and load and take only what it can spare. The second approach gives more grid capacity for less disturbance to the household.",
+      "speaker": "Kunal Girotra",
+      "at": "p0091"
+    },
+    {
+      "name": "The channel sets the use case",
+      "explanation": "The same battery is sold as backup by an installer and run as a hedge by an energy retailer, so forecasts of battery behavior should start from who sold and who controls it.",
+      "speaker": "Kunal Girotra",
+      "at": "p0060"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "California home battery dispatch in virtual power plants could reach 1 GW in 2027, though Girotra notes that DSGS funding is in question.",
+      "speaker": "Kunal Girotra",
+      "at": "p0099",
+      "quote": "They could hit a gig next year easily",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Lunar will expand to eight more states in 2026, including Texas, Utah, Nevada and New Jersey, and sell nationwide in 2027.",
+      "speaker": "Kunal Girotra",
+      "at": "p0140",
+      "quote": "We're making plans, and we will be nationwide by next year",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Lunar will be among the companies that announce a deal in which a hyperscaler funds home batteries as grid capacity.",
+      "speaker": "Kunal Girotra",
+      "at": "p0115",
+      "quote": "I'm sure we will be one of the companies — who will announce something like this, hopefully soon",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether LFP is safer than NMC",
+      "position": "Safety comes from chemistry plus system design, and well-designed NMC systems are safe; LFP wins only on cost.",
+      "against": "The common market view that LFP batteries are inherently safer",
+      "speaker": "Kunal Girotra",
+      "at": "p0032"
+    },
+    {
+      "topic": "Whether home batteries will destroy their own arbitrage value",
+      "position": "Each battery installed reduces the arbitrage left, so companies like Base Power and Lunar could flatten the prices they depend on.",
+      "against": "Kunal Girotra's answer that the problem is so big it will take many years",
+      "speaker": "David Roberts",
+      "at": "p0102"
+    },
+    {
+      "topic": "Whether wholesale markets can absorb millions of homes",
+      "position": "Homes will come in through a small number of aggregators, so the ISO sees aggregate capacity and is not overloaded; he agrees a local market would be more efficient.",
+      "against": "David Roberts's concern that direct household participation would break wholesale markets",
+      "speaker": "Kunal Girotra",
+      "at": "p0129"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Lithium Iron Phosphate Battery",
+    "Behind-the-Meter Solar",
+    "Energy Arbitrage",
+    "Retail Electric Provider",
+    "Delivery Charge",
+    "Dynamic Pricing",
+    "Export Compensation Rate",
+    "Community Choice Aggregation",
+    "Resource Adequacy",
+    "DER Aggregation",
+    "Battery Cannibalization",
+    "Third-Party-Owned Solar",
+    "Data Center",
+    "Speed to Power",
+    "Rate Base",
+    "Distributed Capacity Procurement",
+    "Investment Tax Credit",
+    "Domestic Content Bonus",
+    "Prohibited Foreign Entity",
+    "Energy Community Bonus"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Capacity Procurement",
+      "definition": "A utility program that places and rate-bases batteries or other distributed resources at chosen points on its own distribution grid to supply capacity.",
+      "aliases": [
+        "DCP"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Lunar Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Kunal Girotra",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Moixa",
+      "kind": "company"
+    },
+    {
+      "name": "EnergyHub",
+      "kind": "company"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "CenterPoint Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Ava Community Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "Silicon Valley Clean Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "Peninsula Clean Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "California Energy Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Demand Side Grid Support",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Volts interview with the founders of Base Power, July 2024",
+      "author": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "kind": "report",
+      "title": "EnergyHub white paper on levels of VPP readiness and the Huels test",
+      "author": "EnergyHub",
+      "at": "p0088"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode on distributed capacity procurement with Pier LaFarge",
+      "author": "David Roberts",
+      "at": "p0133"
+    }
+  ],
+  "open_questions": [
+    "How much would Lunar's software save where rates are flat or change only a few times a day?",
+    "At what level of home battery adoption do Texas price swings become too small to pay for new batteries?",
+    "Who owns the battery and who receives the credit when a hyperscaler pays for home storage in a utility territory?",
+    "Will utilities connect home battery fleets to their control rooms, and what proof of delivery do they need first?",
+    "If utilities rate-base home batteries, what role is left for third-party aggregators?"
+  ]
+}

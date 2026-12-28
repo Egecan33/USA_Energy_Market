@@ -1,0 +1,575 @@
+{
+  "episode_id": "transmission-modo-2026-03-03-is-geothermal-the-next-evolution-in",
+  "one_liner": "Sage Geosystems CEO Cindy Taff says oil and gas drilling skills can open geothermal beyond rare geology and turn fractures into underground storage, but her first commercial plant still waits for a grid connection.",
+  "summary": "Alejandro de Diego interviews Cindy Taff, who spent 35 years at Shell and now runs Sage Geosystems, a developer of next-generation geothermal power and underground storage. All cost and performance figures are hers. She explains that conventional geothermal needs heat, water and permeable rock in one place, which she puts at about 2% of the world's geothermal potential. Next-generation projects drill for heat alone and create the reservoir by fracturing, which she says opens 50 to 60%. Sage targets 200 degrees Celsius at 20,000 feet or shallower, because ordinary oil and gas rigs reach that depth; the heat in the eastern US is deeper and would not be economic. Storage came from a field test in 2021 and 2022. Circulating water lost more fluid and pressure than expected, so the team let the fracture open and close like a lung, and saw that a shallower well could store energy without any heat. One well gives about 3 MW, for discharge longer than six hours, through a Pelton turbine that was spinning in under 60 seconds in commissioning tests. Taff says the storage beats a gas peaker when gas costs $5 to $6 per Mcf. She puts geothermal at 10 to 12 cents per kWh below about 150 MW of scale and under 10 cents above it. Her first commercial storage facility, at a coal plant, took about 13 months to build and is still waiting for its interconnection, which she calls the biggest obstacle. A Meta term sheet covers 150 MW, of which 4 to 8 MW is due by 2027. She thinks the company will probably be at 50 to 100 MW by 2030.",
+  "why_it_matters": "Taff gives concrete markers to test the technology against: cost by scale, the gas price at which storage beats a peaker, and megawatts by 2027, 2030 and 2035. They come from the developer's own models and commissioning tests, and its first storage plant was not yet running on the grid. She also describes a wait that has nothing to do with drilling, since the finished storage plant could not operate without its interconnection.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "storage-flexibility",
+    "project-finance-development",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Cindy Taff",
+      "role": "CEO and co-founder",
+      "org": "Sage Geosystems"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:06",
+      "title": "From Shell wells to geothermal",
+      "summary": "Taff ran unconventional well operations at Shell, whose geothermal projects she costed but never saw drilled."
+    },
+    {
+      "at": "00:05:22",
+      "title": "Conventional versus next-generation geothermal",
+      "summary": "Conventional sites need heat, water and permeability together; next-generation projects look mainly for heat."
+    },
+    {
+      "at": "00:11:37",
+      "title": "Where the heat is in the US",
+      "summary": "The West, Colorado, New Mexico, Texas and Louisiana are reachable at ordinary drilling depths; the East is not economic."
+    },
+    {
+      "at": "00:13:45",
+      "title": "Cost by scale",
+      "summary": "Sage models 10 to 12 cents per kWh below 150 MW and less than 10 cents above it."
+    },
+    {
+      "at": "00:14:48",
+      "title": "How a geothermal test became a battery",
+      "summary": "Water and friction losses led the team to operate the fracture like a lung, storing energy as pressure."
+    },
+    {
+      "at": "00:17:19",
+      "title": "Upside-down pumped storage",
+      "summary": "Well capacity, water volume, discharge duration, start time and lifetime of the storage system."
+    },
+    {
+      "at": "00:25:02",
+      "title": "Who pays for storage",
+      "summary": "Tolling agreements, arbitrage and ancillary services, with gas peakers as the benchmark."
+    },
+    {
+      "at": "00:28:01",
+      "title": "Interconnection and permits",
+      "summary": "The first facility was built in 13 months and waits for the grid; permits are slow mainly on federal land."
+    },
+    {
+      "at": "00:31:15",
+      "title": "The Meta term sheet",
+      "summary": "150 MW with an option for 200 MW more, starting with 4 to 8 MW by 2027."
+    },
+    {
+      "at": "00:33:21",
+      "title": "Resource size and milestones",
+      "summary": "A 5.5 TW resource estimate against company targets of tens to low hundreds of megawatts by 2035."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Conventional geothermal needs heat, water and permeable rock in the same place, which Taff says limits it to about 2% of the world's geothermal potential, while next-generation projects that need mainly heat could open 50 to 60%.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:05:22",
+      "quote": "because it's so unique, it only represents about 2% of the geothermal potential around the world",
+      "concepts": [
+        "Hydrothermal Geothermal Power",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Next-generation geothermal drills into hot dry rock, creates an artificial reservoir by fracturing to gain surface area, then pumps water down to collect the heat and bring it up for power or direct heating.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:09:34",
+      "quote": "We're engineering that geothermal by creating this artificial reservoir. We do it through fractures",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Hydraulic Fracturing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Geothermal supplies less than 1% of US electricity, and Taff thinks about 17 GW is installed worldwide, all of it conventional.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:07:30",
+      "quote": "it's less than one percent, definitely. It's it's uh, I think it's 17 gigawatts uh around the world right now",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sage looks for 200 degrees Celsius at 20,000 feet or shallower, because common oil and gas rigs can drill that deep without special equipment.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:11:37",
+      "quote": "We're targeting 200 degrees Celsius, and we're wanting to drill to that heat source at a depth of 20,000 feet or shallower",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the eastern US the heat lies at around 28,000 to 30,000 feet, which would need specialized rigs and would not be economic. Taff finds suitable heat at shallower depths in the West and in Colorado, New Mexico, Texas and Louisiana.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:12:45",
+      "quote": "to drill to those depths, you would need specialized rigs, and it would just mean that it wouldn't be economic",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sage's own models put its geothermal power at 10 to 12 cents per kWh at a scale below about 150 MW, and below 10 cents at 150 MW or more.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:13:45",
+      "quote": "you're looking at a cost of 10 to 12 cents a kilowatt-hour",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The energy used to push water through an engineered reservoir has to be subtracted from what the plant produces, and Taff names this parasitic load as one of the things next-generation geothermal must overcome.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:14:48",
+      "quote": "one of the things that next generation geothermal has to overcome is the amount of energy you're putting into the system",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sage's storage idea came from a problem: a 2021 and 2022 field test showed higher water and friction losses than expected, so the team held the fracture open with water pressure and let it close again, which returned water to the surface at high pressure.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:16:05",
+      "quote": "we noticed that we were having higher water losses than expected, as well as um friction losses",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sage's system works like pumped storage hydropower turned upside down: water is stored under pressure in a deep fracture, held by the elasticity of the rock, and drives a Pelton turbine when released, so no mountain is needed.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:17:19",
+      "quote": "our battery is deep in the earth and it's using the water pressure and the and the earth's elasticity to to store that water under pressure",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A single Sage storage well with casing of nine and five eighths or ten inches can provide about 3 MW of capacity, by the company's figures.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:17:19",
+      "quote": "we can get about a three megawatt capacity in the system",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sage aims its storage at discharge of more than six hours, cycling about 30,000 barrels of water, and says it does not try to compete with lithium-ion batteries at two to four hours.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:18:30",
+      "quote": "we are targeting discharge durations of greater than six hours because we are not trying to compete with lithium ion batteries",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In commissioning tests at Sage's first commercial storage facility, the turbine was spinning in less than 60 seconds. The plant had not yet operated on the grid when Taff spoke.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:20:34",
+      "quote": "we can get that pelt and turbine spinning in less than 60 seconds",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Taff says cycling does not degrade Sage's storage system as it does lithium-ion batteries, and the company models a life of 25 to 30 years. The lifetime is a model assumption, not operating experience.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:20:34",
+      "quote": "we're not having degradation because of cycling. We can cycle it as many times as we want",
+      "concepts": [
+        "Cycle Aging",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Sage's analysis finds its storage cheaper than running a gas peaker when natural gas costs $5 to $6 per Mcf. The interview does not cover the assumptions behind it.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:25:02",
+      "quote": "when gas prices are five to six dollars per MCF, our energy storage will be cheaper than running a gas peaker plant",
+      "concepts": [
+        "Peaking Power Plant",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Taff expects storage like Sage's to be sold mostly under tolling agreements: the asset owner receives fixed payments, and the utility earns from arbitrage, capacity and ancillary services.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:25:02",
+      "quote": "the contract is usually going to be a tolling agreement where the energy storage asset would earn revenue uh through kind of guaranteed fixed payments",
+      "concepts": [
+        "Tolling Agreement",
+        "Energy Arbitrage",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid interconnection is the biggest obstacle Taff names: Sage took about 13 months from funding to a finished storage facility at the San Miguel Electric Cooperative coal plant, and it still could not operate because the interconnection had not arrived.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:28:01",
+      "quote": "we were able to build it, Alex, in about 13 months. And that's from funding to dirt work to drilling the well to building the entire facility. We're still waiting on the grid interconnection",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Geothermal permits take one to three months from the Railroad Commission of Texas and about a year to a year and a half in California, by Taff's account, while Bureau of Land Management permits on federal land can take years.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:29:02",
+      "quote": "the the BLM permits are rather than months, can take years",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sage's term sheet with Meta covers 150 MW of geothermal power for data centers with an option for 200 MW more, and the first phase is 4 to 8 MW by 2027.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:31:15",
+      "quote": "the meta term sheet is for 150 megawatts of geothermal power for its data centers, with an option for an additional 200",
+      "concepts": [
+        "Data Center",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Taff cites a DOE study that puts the geothermal resource of the lower 48 states at about 40 GW for conventional and about 5.5 TW for next-generation projects. This is a resource estimate, not a build forecast.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:33:21",
+      "quote": "the resource for conventional geothermal, which was about 40 gigawatts, to the resource for next generation geothermal, which is about 5.5 terawatts",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Taff argues that storage placed at congested points on the grid could help with congestion and unmet peaks without new transmission lines, which take years to permit and build.",
+      "kind": "opinion",
+      "speaker": "Cindy Taff",
+      "at": "00:35:42",
+      "quote": "if you have storage that you can place strategically along the transmission where you have problems like congestion",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Installed geothermal capacity worldwide, as Taff recalls it",
+      "value": "17",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Cindy Taff",
+      "at": "00:07:30"
+    },
+    {
+      "metric": "Oil and gas wells drilled per year",
+      "value": "25,000 to 30,000",
+      "unit": "wells",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Cindy Taff",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Modeled geothermal cost below 150 MW of scale",
+      "value": "10 to 12",
+      "unit": "cents/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Cindy Taff",
+      "at": "00:13:45"
+    },
+    {
+      "metric": "Storage capacity per well",
+      "value": "about 3",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:17:19"
+    },
+    {
+      "metric": "Water cycled per storage well",
+      "value": "about 30,000",
+      "unit": "barrels",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:18:30"
+    },
+    {
+      "metric": "Gas price at which Sage says its storage beats a gas peaker",
+      "value": "5 to 6",
+      "unit": "$/Mcf",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:25:02"
+    },
+    {
+      "metric": "Modeled life of the storage system",
+      "value": "25 to 30",
+      "unit": "years",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:20:34"
+    },
+    {
+      "metric": "Time from funding to finished first storage facility",
+      "value": "about 13",
+      "unit": "months",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:28:01"
+    },
+    {
+      "metric": "Meta term sheet for geothermal power",
+      "value": "150",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Cindy Taff",
+      "at": "00:31:15"
+    },
+    {
+      "metric": "First phase of the Meta project",
+      "value": "4 to 8",
+      "unit": "MW",
+      "as_of": "2027",
+      "region": "United States",
+      "speaker": "Cindy Taff",
+      "at": "00:31:15"
+    },
+    {
+      "metric": "Sage storage capacity planned for 2026 to 2027, company target",
+      "value": "10 to 15",
+      "unit": "MW",
+      "as_of": "2027",
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:40:18"
+    },
+    {
+      "metric": "Capacity factor claimed for Sage's geothermal system",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:31:15"
+    },
+    {
+      "metric": "Next-generation geothermal resource in the lower 48, DOE study cited by Taff",
+      "value": "5.5",
+      "unit": "TW",
+      "as_of": null,
+      "region": "Lower 48",
+      "speaker": "Cindy Taff",
+      "at": "00:33:21"
+    },
+    {
+      "metric": "Conventional geothermal resource in the lower 48, DOE study cited by Taff",
+      "value": "40",
+      "unit": "GW",
+      "as_of": null,
+      "region": "Lower 48",
+      "speaker": "Cindy Taff",
+      "at": "00:33:21"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Upside-down pumped hydro",
+      "explanation": "Pumped storage needs height, and depth can replace it. Water forced into a deep fracture is squeezed back out by the rock, so the pressure underground does the work that a mountain lake does above ground.",
+      "speaker": "Cindy Taff",
+      "at": "00:17:19"
+    },
+    {
+      "name": "Engineer the reservoir instead of searching for it",
+      "explanation": "A resource that depends on several rare conditions stays small. If the missing conditions can be made by engineering, only the common one, here heat, has to be found, and the usable area grows.",
+      "speaker": "Cindy Taff",
+      "at": "00:09:34"
+    },
+    {
+      "name": "Energy expansion, not energy transition",
+      "explanation": "Taff frames new sources as additions to a growing system rather than replacements. In that view a buyer such as Meta adds geothermal beside gas, wind and solar instead of choosing between them.",
+      "speaker": "Cindy Taff",
+      "at": "00:41:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Sage's geothermal project for Meta will reach 4 to 8 MW by 2027.",
+      "speaker": "Cindy Taff",
+      "at": "00:31:15",
+      "quote": "metaphase one is four to eight megawatts by 2027",
+      "deadline": "2027"
+    },
+    {
+      "text": "Sage will probably have built 50 to 100 MW by 2030.",
+      "speaker": "Cindy Taff",
+      "at": "00:40:18",
+      "quote": "we're gonna be probably in the 50 to 100 megawatt range",
+      "deadline": "2030"
+    },
+    {
+      "text": "Sage will have built more than 150 to 200 MW by 2035.",
+      "speaker": "Cindy Taff",
+      "at": "00:41:21",
+      "quote": "2035 will definitely be uh above 150 or 200 megawatts",
+      "deadline": "2035"
+    },
+    {
+      "text": "Next-generation geothermal plants from several companies will start producing electricity within two to three years of early 2026.",
+      "speaker": "Cindy Taff",
+      "at": "00:13:45",
+      "quote": "in the next two to three years, you're gonna start seeing electricity production from those power plants",
+      "deadline": "2029-03"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Energy transition or energy expansion",
+      "position": "Society needs all sources and more of them, so expansion describes the task better than transition.",
+      "against": "The common framing of an energy transition from one set of sources to another",
+      "speaker": "Cindy Taff",
+      "at": "00:41:21"
+    }
+  ],
+  "concepts": [
+    "Enhanced Geothermal System",
+    "Hydrothermal Geothermal Power",
+    "Hydraulic Fracturing",
+    "Long-Duration Energy Storage",
+    "Pumped Storage Hydropower",
+    "Storage Duration",
+    "Cycle Aging",
+    "Peaking Power Plant",
+    "Tolling Agreement",
+    "Energy Arbitrage",
+    "Ancillary Service",
+    "Interconnection Queue",
+    "Data Center",
+    "Transmission Congestion",
+    "Capacity Factor"
+  ],
+  "new_concepts": [
+    {
+      "name": "Geopressured Energy Storage",
+      "definition": "Storage that pumps water into a deep underground fracture and recovers energy when the rock closes and pushes the water back through a turbine at the surface.",
+      "aliases": [
+        "underground pressure storage",
+        "subsurface pumped storage",
+        "EarthStore"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Sage Geosystems",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Ormat Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "Shell plc",
+      "kind": "company"
+    },
+    {
+      "name": "San Miguel Electric Cooperative",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Defense",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Railroad Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Bureau of Land Management",
+      "kind": "agency"
+    },
+    {
+      "name": "Cindy Taff",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "DOE study comparing conventional and next-generation geothermal resources in the lower 48",
+      "author": "US Department of Energy",
+      "at": "00:33:21"
+    }
+  ],
+  "open_questions": [
+    "What is the round-trip efficiency of Sage's storage system, and how much water does it lose per cycle?",
+    "What capital cost and running hours sit behind the claim that storage beats a peaker at $5 to $6 gas?",
+    "If power costs fall below 10 cents per kWh only at 150 MW or more, who pays the higher price for the first projects?",
+    "When will the San Miguel storage facility get its interconnection, and will grid operation confirm the commissioning tests?",
+    "How does the 150 MW Meta term sheet fit with a company target of 50 to 100 MW by 2030?"
+  ]
+}

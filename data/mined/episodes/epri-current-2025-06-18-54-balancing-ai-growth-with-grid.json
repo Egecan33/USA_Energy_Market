@@ -1,0 +1,382 @@
+{
+  "episode_id": "epri-current-2025-06-18-54-balancing-ai-growth-with-grid",
+  "one_liner": "EPRI and Google say data centers can cut load for short periods when the grid is stressed, and that the missing pieces are proof on live sites, utility programs and a common signal protocol.",
+  "summary": "EPRI's David Porter and Google's Briana Kobor explain DCFlex, an EPRI program to test whether data centers can act as flexible load. Both start from a timing mismatch: tech companies can build large sites much faster than utilities can serve them, while transmission needs, old equipment and crowded generation queues were already slowing the grid. Porter does not claim constant flexibility, only help at the times when the grid needs it. The program has four work streams: how different data centers can flex, utility programs and incentives, forecasting tools for planners, and supply options such as bridge power. The first five projects all run on production sites. Google will work with Duke Energy at Lenoir, North Carolina, using software alone to delay or move non-urgent computing. A site in Arizona aims to cut its load by 25%. Projects in France and Texas test ancillary services, and a fifth, at several US sites, tests hydrotreated vegetable oil in place of diesel in backup generators. Kobor traces Google's tool to its 2020 carbon-free energy goal and says it has already cut demand in Europe, Taiwan and three US regions, though today's requests often go by email and phone. She also states the limits: flexibility depends on what a site runs, and it is only part of the answer. No test results are given. The episode is EPRI's own show, Google is a participant in the program, and no utility, regulator or skeptic is heard.",
+  "why_it_matters": "It shows what stood between a promising idea and a planning resource in mid-2025: utility planners have tended to discount customer flexibility, and Google's own load cuts were still arranged by email and phone. For anyone counting on flexible data centers to free grid capacity, the tests to watch are the notice given, how long the cut lasts and whether customers' work suffers.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "David Porter",
+      "role": "Vice president of electrification and sustainable energy strategy",
+      "org": "Electric Power Research Institute"
+    },
+    {
+      "name": "Briana Kobor",
+      "role": "Head of energy market innovation",
+      "org": "Google"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:18",
+      "title": "A new kind of large customer",
+      "summary": "Older industrial loads could often be interrupted in emergencies; tech companies cannot simply switch off."
+    },
+    {
+      "at": "00:05:19",
+      "title": "The timing mismatch",
+      "summary": "Tech builds faster than the electric industry, whose older problems have become urgent."
+    },
+    {
+      "at": "00:06:28",
+      "title": "What DCFlex does",
+      "summary": "Four work streams cover data center design, utility programs, planning tools and supply options."
+    },
+    {
+      "at": "00:13:10",
+      "title": "The first five projects",
+      "summary": "Tests on live sites cover computing flexibility, ancillary services and a cleaner fuel for backup generators."
+    },
+    {
+      "at": "00:16:34",
+      "title": "Google's software approach",
+      "summary": "Non-urgent work is delayed or moved between sites in response to utility signals."
+    },
+    {
+      "at": "00:22:04",
+      "title": "What the next round must show",
+      "summary": "Shorter notice, common protocols and bridge power solutions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Large industrial customers could often interrupt their load in grid emergencies, but tech companies cannot simply switch operations off without affecting their product, so utilities need a new way of working with them.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:03:18",
+      "quote": "don't have that luxury to just turn their operations on and off without consideration for what they're delivering as a product",
+      "concepts": [
+        "Large Load",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center growth has not created the grid's slow transmission build, aging equipment and crowded generation queues, Kobor argues; it has made fixing those older problems more urgent.",
+      "kind": "opinion",
+      "speaker": "Briana Kobor",
+      "at": "00:05:19",
+      "quote": "now the urgency with which we need to take on those challenges is even greater",
+      "concepts": [
+        "Load Growth",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI's case is limited: data centers can be large flexible loads for the hours when the grid needs help meeting demand, not all the time and not across a whole year.",
+      "kind": "opinion",
+      "speaker": "David Porter",
+      "at": "00:07:33",
+      "quote": "Not all the time, not for an entire year, but in times when the grid really needs some assistance to meet the loads",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cloud and AI data centers have different load shapes and different scope to reduce computing, so flexibility has to be measured by type of site before a utility program can be designed around it.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:08:36",
+      "quote": "A cloud data center and the load profile there doesn't look the same as an AI data center",
+      "concepts": [
+        "Flexible Data Center",
+        "Computational Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utility planners have typically discounted customer flexibility in their planning, so part of the purpose of DCFlex's field tests is to show that data centers can deliver it.",
+      "kind": "fact",
+      "speaker": "David Porter",
+      "at": "00:08:36",
+      "quote": "that kind of thing has typically been discounted by utility planners over time",
+      "concepts": [
+        "Load Flexibility",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google's Kobor calls data center flexibility a critical tool but only part of the solution, because what a site can shift in time or place depends heavily on what it runs.",
+      "kind": "opinion",
+      "speaker": "Briana Kobor",
+      "at": "00:12:01",
+      "quote": "it's only going to be part of the picture for what we need to solve",
+      "concepts": [
+        "Flexible Data Center",
+        "Temporal Flexibility",
+        "Spatial Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "DCFlex's Arizona project, with Arizona Public Service, Salt River Project and Emerald AI, aims to scale a data center's load down by 25%. Porter gives several hundred megawatts as its size without saying whether that is the site or the cut, and reports no result yet.",
+      "kind": "fact",
+      "speaker": "David Porter",
+      "at": "00:13:10",
+      "quote": "we'll be able to scale down the full load on that data center by 25%",
+      "concepts": [
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "All of the first DCFlex projects run in production data centers, not in a laboratory, which makes the evidence stronger but puts the participating companies' operations at risk during tests.",
+      "kind": "fact",
+      "speaker": "David Porter",
+      "at": "00:14:16",
+      "quote": "These are all taking place in production facilities. We're not doing lab tests",
+      "concepts": [
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "DCFlex will test hydrotreated vegetable oil in backup generators because air rules treat it the same as diesel. If monitoring proves it cleaner, generators might be allowed to run for longer.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:15:24",
+      "quote": "We may be able to enable longer runtimes with that versus diesel",
+      "concepts": [
+        "Renewable Diesel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google's test with Duke Energy at Lenoir, North Carolina, uses software only, with no batteries or backup generators: non-urgent work such as processing YouTube videos is delayed or moved to other sites when the utility signals.",
+      "kind": "mechanism",
+      "speaker": "Briana Kobor",
+      "at": "00:17:40",
+      "quote": "nothing that we're doing in this demonstration is related to backup generators or batteries",
+      "concepts": [
+        "Temporal Flexibility",
+        "Spatial Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Google's demand flexibility grew out of its 2020 goal of matching use with carbon-free energy every hour: engineers built a tool to shift computing on a marginal emissions signal and later used it for grid needs.",
+      "kind": "fact",
+      "speaker": "Briana Kobor",
+      "at": "00:18:49",
+      "quote": "how can we start to flex our demand on an hourly basis in response to what was a marginal carbon emission signal",
+      "concepts": [
+        "Hourly Matching",
+        "Temporal Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Google says it cut data center demand daily at peak times across its European fleet in the winter of 2022-23, joins Taiwan Power's summer program, and has helped utilities in Oregon, Nebraska and the Southeast in extreme weather. It gives no megawatt figures.",
+      "kind": "fact",
+      "speaker": "Briana Kobor",
+      "at": "00:19:55",
+      "quote": "We are able to leverage this capability to reduce demand on a daily basis during peak periods",
+      "concepts": [
+        "Demand Response",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google's US load reductions for utilities were still arranged by email, phone and personal contact in mid-2025, which is why Kobor calls the practice unsophisticated and wants a designed program.",
+      "kind": "fact",
+      "speaker": "Briana Kobor",
+      "at": "00:19:55",
+      "quote": "a lot of this is really email based, phone call based, individual relationship based",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The first DCFlex tests give data centers a day's notice or more. Porter says later tests must shorten that, because grid emergencies do not always appear a day ahead.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:24:14",
+      "quote": "grid emergencies don't necessarily light up a day ahead of time so we can prepare for them",
+      "concepts": [
+        "Demand Response",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Global companies do not want a different signal format for every utility, so DCFlex aims to develop standard communication and control protocols that would let more kinds of large load take part.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:24:14",
+      "quote": "develop those standard protocols that then can work with Google and their peers and other large loads",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google is investing in enhanced geothermal and advanced nuclear, but Kobor says these are still a couple of years out and that energy efficiency and demand response are the only clean flexible resources available at scale today. She does not mention batteries.",
+      "kind": "opinion",
+      "speaker": "Briana Kobor",
+      "at": "00:27:31",
+      "quote": "the only clean, flexible resource that is available today at scale is energy efficiency and demand response",
+      "concepts": [
+        "Demand Response",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Companies taking part in DCFlex",
+      "value": "45",
+      "unit": "companies",
+      "as_of": "2025-06",
+      "region": null,
+      "speaker": "David Porter",
+      "at": "00:20:59"
+    },
+    {
+      "metric": "Initial DCFlex demonstration projects",
+      "value": "5",
+      "unit": "projects",
+      "as_of": "2025-06",
+      "region": "United States and France",
+      "speaker": "David Porter",
+      "at": "00:13:10"
+    },
+    {
+      "metric": "Planned load reduction at the Arizona data center",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "Arizona",
+      "speaker": "David Porter",
+      "at": "00:13:10"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three tests for flexible computing",
+      "explanation": "Ask whether the load really falls when called, whether customers still get their products on time while it does, and how long the cut can last. A site that passes only the first is not yet something a planner can rely on.",
+      "speaker": "David Porter",
+      "at": "00:15:24"
+    },
+    {
+      "name": "From favor to program",
+      "explanation": "Load cuts agreed by phone between people who know each other can help in one storm but cannot be planned around. Turning them into a resource takes fixed signals, contract terms and a role in the planners' models.",
+      "speaker": "Briana Kobor",
+      "at": "00:20:59"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether demand-side resources can be relied on",
+      "position": "The industry must find program and contract models that let planners count on flexible demand, because supply cannot be built at the scale and speed needed.",
+      "against": "Utilities that find it hard to rely on demand-side resources beside supply",
+      "speaker": "Briana Kobor",
+      "at": "00:12:01"
+    }
+  ],
+  "concepts": [
+    "Large Load",
+    "Demand Response",
+    "Load Growth",
+    "Interconnection Queue",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Computational Load",
+    "Long-Term Load Forecast",
+    "Temporal Flexibility",
+    "Spatial Flexibility",
+    "Renewable Diesel",
+    "Hourly Matching",
+    "Enhanced Geothermal System",
+    "Ancillary Service",
+    "Load Factor"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "DCFlex",
+      "kind": "organization"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Emerald AI",
+      "kind": "company"
+    },
+    {
+      "name": "Arizona Public Service",
+      "kind": "company"
+    },
+    {
+      "name": "Salt River Project",
+      "kind": "company"
+    },
+    {
+      "name": "Schneider Electric",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "David Porter",
+      "kind": "person"
+    },
+    {
+      "name": "Briana Kobor",
+      "kind": "person"
+    },
+    {
+      "name": "Samantha Gilman",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "EPRI Current episode on 24/7 carbon-free energy",
+      "author": "EPRI",
+      "at": "00:18:49"
+    }
+  ],
+  "open_questions": [
+    "Did the Arizona and North Carolina sites meet their targets, and did customers notice any delay in their work?",
+    "How many megawatts has Google actually shed for utilities, for how long and how often?",
+    "What notice period would a system planner need before counting data center flexibility as capacity?",
+    "Will regulators allow longer generator runtimes on hydrotreated vegetable oil?",
+    "How much can AI training or inference sites flex, compared with the mixed workloads in Google's own fleet?"
+  ]
+}

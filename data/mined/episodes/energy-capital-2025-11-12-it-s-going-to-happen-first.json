@@ -1,0 +1,575 @@
+{
+  "episode_id": "energy-capital-2025-11-12-it-s-going-to-happen-first",
+  "one_liner": "Nat Bullard expects Texas to show first how solar, batteries and gas turbines combine, and warns subsidized gas plants that they may open into a market already full of distributed storage.",
+  "summary": "In the second half of his talk with Doug Lewin, Nat Bullard, analyst and co-founder of the data company Halcyon, argues for watching what builders do instead of arguing about what they should do. Lewin opens with the Texas Energy Fund, where he puts about 85% of chosen projects as peakers, and asks whether batteries now do the same job. Bullard says the four-hour battery is a product of California's payment rules, not of technology, and that the largest developers see the quickest way to serve a 500 MW data center as mostly solar, then batteries, with a combustion turbine for the rest. Both men reject an either/or choice: batteries can cover the time it takes to fix a frozen gas plant, and gas can recharge batteries. The talk then moves to small systems. Lewin points to Base Power, to the 9.9 MW batteries that stay under a 10 MW threshold, and to a 90% storage attachment rate at one Houston installer. Bullard adds that Australia installed nearly 800 MWh of home batteries in two months under a new incentive. He asks what market the Energy Fund plants will face if Texas adds a gigawatt-hour of distributed storage a month, which he calls possible within four or five years. On solar, he treats manufacturing volume as settled and says the open question is demand and flexibility. Homes could act as thermal batteries, but only if programs respect that people want neither effort nor loss of control, and if houses are insulated. The episode closes on primary energy, a measure that Bullard says flatters fuels because most of their energy is lost as waste heat. Neither man offers cost figures for batteries against gas peakers, although Lewin asks for them.",
+  "why_it_matters": "The useful question for anyone investing in Texas gas plants is the one Bullard asks: what will the market look like on the day the plant opens, not on the day it was approved. Both speakers favor storage, and they do not test the case with costs or with a multi-day winter event, though Lewin does note that batteries run out.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "regional-markets",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Nat Bullard",
+      "role": "Co-founder and energy analyst",
+      "org": "Halcyon"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:06",
+      "title": "Batteries against gas peakers",
+      "summary": "Lewin asks if peakers and batteries do the same job in an energy-only market that pays for short bursts of high prices."
+    },
+    {
+      "at": "00:03:13",
+      "title": "The developer's stack",
+      "summary": "Solar first, then batteries, then a combustion turbine; four-hour duration is a regulatory artifact."
+    },
+    {
+      "at": "00:07:10",
+      "title": "Winter Storm Uri and design limits",
+      "summary": "Thermal plants froze because they were outside their design range; new assets are easier to specify for cold."
+    },
+    {
+      "at": "00:09:11",
+      "title": "Distributed batteries",
+      "summary": "Base Power, 9.9 MW projects, Australia's incentive and storage attached to Houston solar."
+    },
+    {
+      "at": "00:14:10",
+      "title": "What market will subsidized gas plants meet",
+      "summary": "The Texas Energy Fund's few large plants may arrive as distributed storage reaches a similar scale."
+    },
+    {
+      "at": "00:16:42",
+      "title": "Solar at terawatt scale",
+      "summary": "Manufacturing is abundant, so attention should move to demand and flexibility; exports electrify places without a grid."
+    },
+    {
+      "at": "00:24:25",
+      "title": "Flexible demand and homes as thermal batteries",
+      "summary": "ERCOT peaks have eased while minimums rise; household flexibility depends on behavior and insulation."
+    },
+    {
+      "at": "00:30:18",
+      "title": "Resistance heat and primary energy",
+      "summary": "Heat pumps could cut winter peaks, and primary energy counts waste heat as if it were useful."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 85% of the projects chosen for the Texas Energy Fund, the state's $7.2 billion subsidy for gas plants, are peakers, Lewin says, because an energy-only market rewards short bursts of very high prices.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:00:06",
+      "quote": "I think it actually is closer to 85%, were peaker plants",
+      "concepts": [
+        "Energy-Only Market",
+        "Peaking Power Plant",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lewin says one or two hours of battery duration covers 90% to 95% of the high-price periods in ERCOT, and that batteries of four to six hours or more are starting to cover the rest.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:00:06",
+      "quote": "an hour or two is enough for 90, 95% of the high prices in the market",
+      "concepts": [
+        "Storage Duration",
+        "Battery Energy Storage System",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The four-hour battery became standard because California's rules paid for four hours of storage, not because of any technical limit; developers optimized around the rule.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:03:13",
+      "quote": "that is largely an artifact of regulation, not of anything technical",
+      "concepts": [
+        "Storage Duration",
+        "Capacity Accreditation",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The largest developers tell Bullard that the quickest way to serve a 500 MW data center is probably mostly solar with many batteries, then a combustion turbine for what remains, and probably also at the lowest cost.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:03:13",
+      "quote": "the quickest path, the critical path is probably going to be mostly renewable electrons",
+      "concepts": [
+        "Speed to Power",
+        "Data Center",
+        "Hybrid Power Plant",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pairing a large data center with a similar amount of new generation is easier in Texas, where a developer who can find land for one can probably find it for the other, than in Pennsylvania or Maryland.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:03:13",
+      "quote": "It is less the case in, say, Pennsylvania or in Maryland",
+      "concepts": [
+        "Data Center",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas peakers and batteries can support each other: a battery can run while crews repair a gas plant in extreme cold, and a gas plant can recharge batteries that have run out. Lewin says every battery is limited by its duration at some point.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:05:51",
+      "quote": "Having a battery that can operate while you’re getting people to the site to figure out what’s going on with the gas plant",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Peaking Power Plant",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mostly thermal plants seized up in Texas during Winter Storm Uri, while plants in Saskatchewan kept running in deeper cold because it was within their design range. New assets are easier to design for cold than old ones are to retrofit.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:07:10",
+      "quote": "it’s a lot easier to parameterize brand new assets for something different than those that are already existing",
+      "concepts": [
+        "Winter Storm Uri",
+        "Extreme Cold Weather Temperature",
+        "Correlated Failure"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The fastest-growing distributed energy segment in ERCOT is batteries of 1 to 10 MW, which doubled from 2023 to 2024. Many are sized at 9.9 MW because crossing 10 MW changes their status and how they interconnect.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:09:11",
+      "quote": "There’s just tons of these 9.9-megawatt batteries",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Battery Energy Storage System",
+        "Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Base Power's Zach Dell said in 2025 that the company was installing 20 MW of home batteries a month in Texas; on October 8, 2025 it announced a $1 billion Series C round.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:09:11",
+      "quote": "he said they’re doing 20 megawatts per month at this point",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia installed just under 800 MWh of residential batteries in two months after a new incentive began in 2025, which Bullard uses to show how fast households buy storage once support is in place.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:12:00",
+      "quote": "just under 800 megawatt-hours of batteries residential only in two months",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ninety percent of the new solar systems that Freedom Solar, one of the largest Texas installers, puts in around Houston include storage, according to its CEO. Lewin links this to outages such as Hurricane Beryl.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:13:26",
+      "quote": "attachment rate in Houston right now is 90%",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas plants backed by the Texas Energy Fund may open into a market that is adding a gigawatt-hour of distributed storage a month, which Bullard calls entirely possible within four or five years, so their owners should watch home battery sales.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:15:38",
+      "quote": "Are they competing in a market that’s installing a gigawatt-hour of distributed storage a month in Texas?",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Merchant Generation",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Solar manufacturing is a race to stand still: factories depreciate so fast that a 15-year-old line has no value, so output keeps growing and buyers gain while manufacturers struggle to earn money.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:17:47",
+      "quote": "there’s no such thing as like a 15-year-old solar manufacturing line that I know of that anybody would pay anybody for",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "With solar supply abundant, the more interesting question for Bullard is how demand will adapt to very cheap but variable power, through flexible use, storage and smoothing, not how many panels will be made.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:17:47",
+      "quote": "that’s where flexibility on the demand side is to me, the more interesting question for the future",
+      "concepts": [
+        "Load Flexibility",
+        "Temporal Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar exports to sub-Saharan Africa mostly create electricity supply that did not exist before instead of displacing existing generation; displacement happens in places that already have a grid, such as Pakistan.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:17:47",
+      "quote": "that’s providing electricity that didn’t previously exist. It’s not displacing demand for electrons",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's summer peak eased from 85.5 GW in 2023 to about 85.1 GW in 2024 and 84 GW in 2025, while every monthly minimum in 2025 was higher, some by 20% to 25%. Lewin credits data centers, flexible demand and warmer nights.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:24:25",
+      "quote": "Every single minimum this year is higher, and some of them, some months 20 to 25% higher",
+      "concepts": [
+        "Peak Demand",
+        "Load Factor",
+        "Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Household demand flexibility is harder than crypto mining response because people want neither to set it up themselves nor to lose control, so programs need careful behavioral design, an opt-out and a reward that does not feel like surge pricing.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:27:06",
+      "quote": "There’s also no one who wants to have no control over things",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility",
+        "Cryptocurrency Mining Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Insulation decides whether a home can serve as a thermal battery: a well-insulated house can ride through a short cut in cooling, as an industrial freezer does, while a leaky house from the 1930s pays for it in comfort.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:27:06",
+      "quote": "your thermal envelope is going to be better and your thermal battery capability, so to speak, is also going to be much better",
+      "concepts": [
+        "Building Envelope",
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Primary energy understates solar because it counts the roughly 60% of fuel energy lost as waste heat. In a deeply decarbonized system with direct electrification, primary energy demand falls because that waste disappears.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:32:12",
+      "quote": "primary energy demand goes way down because you’re removing that waste heat rejection element of the equation",
+      "concepts": [
+        "Electrification",
+        "Primary Energy Fallacy"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Texas Energy Fund subsidies for gas plants",
+      "value": "7.2",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:00:06"
+    },
+    {
+      "metric": "Peaker share of projects chosen for the Texas Energy Fund",
+      "value": "closer to 85",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:00:06"
+    },
+    {
+      "metric": "Base Power installation pace, as stated by Zach Dell",
+      "value": "20",
+      "unit": "MW/month",
+      "as_of": "2025-10",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:09:11"
+    },
+    {
+      "metric": "Residential batteries installed in two months under a new incentive",
+      "value": "just under 800",
+      "unit": "MWh",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Nat Bullard",
+      "at": "00:12:00"
+    },
+    {
+      "metric": "Freedom Solar storage attachment rate on new systems",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Houston",
+      "speaker": "Doug Lewin",
+      "at": "00:13:26"
+    },
+    {
+      "metric": "Solar installed worldwide in one year",
+      "value": "about 600",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "World",
+      "speaker": "Doug Lewin",
+      "at": "00:16:42"
+    },
+    {
+      "metric": "Chinese solar manufacturing capacity",
+      "value": "over 1",
+      "unit": "TW/year",
+      "as_of": "2024",
+      "region": "China",
+      "speaker": "Doug Lewin",
+      "at": "00:16:42"
+    },
+    {
+      "metric": "Data center electricity demand in Texas",
+      "value": "about 22",
+      "unit": "TWh",
+      "as_of": "2023",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:24:25"
+    },
+    {
+      "metric": "ERCOT peak demand",
+      "value": "85.5",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:24:25"
+    },
+    {
+      "metric": "ERCOT peak demand",
+      "value": "about 84",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:24:25"
+    },
+    {
+      "metric": "Rise in ERCOT minimum demand in some months of 2025",
+      "value": "20 to 25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:24:25"
+    },
+    {
+      "metric": "Solar share of global energy, Lewin's guess",
+      "value": "4 to 5",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Doug Lewin",
+      "at": "00:30:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Price the market on opening day",
+      "explanation": "Before backing a plant that takes years to build, ask what it will compete with when it opens, not what the market needs today. A few large projects can be overtaken by thousands of small ones that need far fewer approvals.",
+      "speaker": "Nat Bullard",
+      "at": "00:15:38"
+    },
+    {
+      "name": "Standards that are really rules",
+      "explanation": "When every project clusters at one size, look for the rule behind it. Four hours of battery duration came from a payment rule and 9.9 MW from an interconnection threshold, so both can change when the rule does.",
+      "speaker": "Nat Bullard",
+      "at": "00:12:00"
+    },
+    {
+      "name": "What do new technologies create",
+      "explanation": "Ask three questions of a cheaper distributed technology: what does it engage with first, what does it displace, and what new uses or business models does it create. The third is easy to miss when looking only at replacement.",
+      "speaker": "Nat Bullard",
+      "at": "00:32:12"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Distributed storage in Texas will probably match the instantaneous capacity of the Texas Energy Fund's gas plants, about 10 GW by Lewin's description of the target, by the time those plants are built.",
+      "speaker": "Nat Bullard",
+      "at": "00:15:38",
+      "quote": "we’ll see that much equivalent instantaneous storage capability deployed probably by the same time that the Texas Energy Fund plants have been built",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Solar's share of global energy",
+      "position": "Lewin says the comparison uses primary energy, which counts wasted heat as useful; Bullard would not bet against solar over a lifetime.",
+      "against": "Energy Secretary Chris Wright, who by Lewin's account doubts solar will reach 10% of global energy in his lifetime",
+      "speaker": "Doug Lewin",
+      "at": "00:30:18"
+    },
+    {
+      "topic": "Electrifying Africa",
+      "position": "Nobody is going to fund full central grids in countries such as Burkina Faso, but solar panels and batteries can be added one at a time.",
+      "against": "Fossil fuel advocates who say limiting fossil fuel production would leave Africa without electricity",
+      "speaker": "Doug Lewin",
+      "at": "00:20:48"
+    },
+    {
+      "topic": "Gas peakers or batteries",
+      "position": "Treat them as parts of a portfolio, since practical developers combine whatever gets to market.",
+      "against": "The either/or framing of batteries against gas",
+      "speaker": "Nat Bullard",
+      "at": "00:03:13"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Peaking Power Plant",
+    "Energy-Only Market",
+    "Scarcity Pricing",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Hybrid Power Plant",
+    "Combustion Turbine",
+    "Data Center",
+    "Load Flexibility",
+    "Demand Response",
+    "Winter Storm Uri",
+    "Peak Demand",
+    "Electrification",
+    "Primary Energy Fallacy",
+    "Building Envelope"
+  ],
+  "new_concepts": [
+    {
+      "name": "Primary Energy Fallacy",
+      "definition": "The error of comparing energy sources by primary energy, which counts the heat that fuels waste and so understates sources such as solar and wind that deliver electricity directly.",
+      "aliases": [
+        "primary energy problem"
+      ]
+    },
+    {
+      "name": "Building Envelope",
+      "definition": "Everything that separates the inside of a building from the outside, whose insulation and tightness set how much heating and cooling it needs and how long it can go without them.",
+      "aliases": [
+        "thermal envelope"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "Nat Bullard",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Halcyon",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Freedom Solar",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Annual decarbonization presentation",
+      "author": "Nat Bullard",
+      "at": "00:00:06"
+    },
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast with Bill McKibben",
+      "author": "Doug Lewin",
+      "at": "00:17:47"
+    },
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast with Bret Biggart of Freedom Solar",
+      "author": "Doug Lewin",
+      "at": "00:13:26"
+    },
+    {
+      "kind": "report",
+      "title": "Grid Strategies report on data center demand",
+      "author": "Grid Strategies",
+      "at": "00:24:25"
+    }
+  ],
+  "open_questions": [
+    "What prices and run hours will Texas Energy Fund plants see if distributed storage grows as fast as Bullard thinks possible?",
+    "How many hours of storage would replace a gas peaker in a multi-day winter event like Uri?",
+    "What offer would make households accept control of their heating and cooling without feeling surge priced?",
+    "How much of the rise in ERCOT minimum demand comes from data centers, and how much from warmer nights?",
+    "Would the 1 to 10 MW battery segment keep growing if the 10 MW interconnection threshold changed?"
+  ]
+}

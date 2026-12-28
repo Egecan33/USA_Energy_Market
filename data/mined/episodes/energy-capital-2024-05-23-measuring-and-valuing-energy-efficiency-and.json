@@ -1,0 +1,519 @@
+{
+  "episode_id": "energy-capital-2024-05-23-measuring-and-valuing-energy-efficiency-and",
+  "one_liner": "Carmen Best of Recurve argues that energy efficiency can count as a grid resource once savings are measured at the meter hour by hour, and that utilities should then pay any provider for measured results instead of running fixed programs.",
+  "summary": "Doug Lewin talks with Carmen Best, chief policy officer at Recurve, which sells the measurement software and market design she recommends. The problem she starts from is trust. Efficiency programs mostly count deemed savings, a fixed estimate for each device installed, so a grid operator cannot rely on them. Her answer is a counterfactual: use a building's past hourly meter data, adjusted for weather, to project what it would have used, then compare that with what it did use after the change. This shows when and where the change helped, which matters more than an annual total when a grid is short in the early evening. It also lets a program pay by result. A utility or regulator posts a price for avoided cost, adds extra for location or low-income customers, and any contractor can compete; ratepayers pay only for what shows up. Best says efficiency and demand response belong together. One is like pruning trees and the other like building the fire station, and a heat pump can do both jobs. Lewin applies this to Texas, where regulators had just opened a docket on efficiency and he expected ERCOT to seek demand response to relieve a south-to-north transmission limit. Both favor a small market beside the existing utility programs, which are said to return about $4 for each dollar spent. On ancillary services Best is unsure how large the role for demand is, but she would not close the door. She admits an earlier market of this kind did not meet all its obligations.",
+  "why_it_matters": "The argument gives a test for any demand-side claim: is it measured at the meter, by hour and place, or assumed from a table. It also shows how a regulator could buy load reduction without designing a program for each device. The case is made by a company that sells the tool, and the episode gives no data on how accurate the baselines are for single homes.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "regulation-institutions",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Carmen Best",
+      "role": "Chief Policy Officer",
+      "org": "Recurve"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "What Recurve does",
+      "summary": "Software to forecast where demand-side resources help, measure how they did and settle payment."
+    },
+    {
+      "at": "p0006",
+      "title": "Measuring a reduction",
+      "summary": "A counterfactual built from past meter data and weather shows what changed after an intervention."
+    },
+    {
+      "at": "p0011",
+      "title": "Beyond controllable devices",
+      "summary": "Efficiency acts as a base-load virtual power plant, with shape and location value."
+    },
+    {
+      "at": "p0015",
+      "title": "Efficiency and demand response",
+      "summary": "The fire station and tree pruning comparison, and paying for both kinds of value."
+    },
+    {
+      "at": "p0020",
+      "title": "Measurement as the default",
+      "summary": "Deemed savings hide quality; measured results reward good work and target the right hours."
+    },
+    {
+      "at": "p0028",
+      "title": "Benefit targets and open markets",
+      "summary": "Targets based on system benefit, an open price and payment for performance shift risk away from ratepayers."
+    },
+    {
+      "at": "p0038",
+      "title": "A pilot for Texas",
+      "summary": "A small market beside utility programs, with ideas for the San Antonio and Austin constraint and for resistance heat."
+    },
+    {
+      "at": "p0044",
+      "title": "Aggregated resources and ancillary services",
+      "summary": "The Texas task force moved fast, but minute-by-minute dispatch should not be the entry bar for every resource."
+    },
+    {
+      "at": "p0053",
+      "title": "Bills and shutoffs",
+      "summary": "Many Texans struggle to pay and shutoffs are not reported; price adders can direct work to low-income homes."
+    },
+    {
+      "at": "p0059",
+      "title": "Three policies",
+      "summary": "Measure everything, treat efficiency and demand response together, and use open markets."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A cut in electricity use can be measured by building a counterfactual: past hourly use at the utility meter, adjusted for weather, projects what a building would have used, and actual use after the change is compared with it.",
+      "kind": "mechanism",
+      "speaker": "Carmen Best",
+      "at": "p0006",
+      "quote": "We answer that by looking at past energy consumption and can make some assumptions about what energy usage would be in the future in a business as usual situation",
+      "concepts": [
+        "Measurement and Verification",
+        "Energy Efficiency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Meter-based savings estimates must correct for weather, and more recently for solar panels and electric vehicles on site, because each changes a building's use apart from the efficiency work.",
+      "kind": "mechanism",
+      "speaker": "Carmen Best",
+      "at": "p0008",
+      "quote": "So you're factoring in how people typically respond to heat or cool or cold because that is one of the main drivers of our energy usage",
+      "concepts": [
+        "Measurement and Verification",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Paying the same fixed amount for every device installed does not separate good projects from poor ones; measured results tie payment to what each project delivered.",
+      "kind": "mechanism",
+      "speaker": "Carmen Best",
+      "at": "p0021",
+      "quote": "it really doesn't differentiate between a quality project and a non-quality project",
+      "concepts": [
+        "Deemed Savings",
+        "Measurement and Verification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Efficiency and demand response should both be paid for, one for long-term avoided cost and the other for short-term load cuts, because a managed load needs fewer emergency cuts.",
+      "kind": "opinion",
+      "speaker": "Carmen Best",
+      "at": "p0016",
+      "quote": "wouldn't it be nice if you don't have to drop loads in an emergency, but rather you're managing loads on a more regular basis",
+      "concepts": [
+        "Energy Efficiency",
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A heat pump can serve as both efficiency and demand response: it lowers use all year and can also be controlled to drop or shift load, and insulation adds the ability to pre-cool.",
+      "kind": "mechanism",
+      "speaker": "Carmen Best",
+      "at": "p0015",
+      "quote": "as we're investing in energy efficiency, like a heat pump, you're also getting the control value",
+      "concepts": [
+        "Heat Pump",
+        "Energy Efficiency",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Efficiency policy should set targets for system benefits instead of energy saved, because at some hours using more electricity helps the grid; some states were starting to consider the change in 2024.",
+      "kind": "opinion",
+      "speaker": "Carmen Best",
+      "at": "p0028",
+      "quote": "some states are starting to consider moving away from savings targets and move into system benefit targets",
+      "concepts": [
+        "Energy Efficiency",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a pay-for-performance efficiency market, ratepayers pay only for reductions that show up at the meter; if the price is set too low, providers stay away and nothing is spent.",
+      "kind": "mechanism",
+      "speaker": "Carmen Best",
+      "at": "p0031",
+      "quote": "ratepayers are only on the hook for what's actually delivered",
+      "concepts": [
+        "Market Access Program",
+        "Measurement and Verification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Recurve says contractors in its markets usually need one or two payment cycles to learn which projects earn a return when they are paid on measured results.",
+      "kind": "fact",
+      "speaker": "Carmen Best",
+      "at": "p0022",
+      "quote": "it maybe takes one cycle, maybe two for them to figure out kind of what the right projects are going to be",
+      "concepts": [
+        "Market Access Program"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kansas and Louisiana recently adopted efficiency frameworks that measure savings by default, mainly to give ratepayers accountability.",
+      "kind": "fact",
+      "speaker": "Carmen Best",
+      "at": "p0033",
+      "quote": "There's two other states that are kind of interesting that recently took this measured by default approach",
+      "concepts": [
+        "Measurement and Verification",
+        "Energy Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas's existing utility efficiency programs are evaluated as returning about $4 of benefit for each dollar spent, so the call for a market is to improve programs that already pay off. The transcript credits the remark to Best, though it reads like Lewin.",
+      "kind": "number",
+      "speaker": "Carmen Best",
+      "at": "p0036",
+      "quote": "shows like $4 a benefit for every dollar spent",
+      "concepts": [
+        "Energy Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Recurve's FLEXmarket was launched quickly in response to summer reliability problems and began to deliver reductions within about six months, though Best says it did not meet all its obligations.",
+      "kind": "fact",
+      "speaker": "Carmen Best",
+      "at": "p0042",
+      "quote": "within about six months, it was starting to deliver impacts. Now, did it meet all those obligations? No",
+      "concepts": [
+        "Market Access Program",
+        "Non-Wires Alternative"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Following ERCOT's dispatch almost minute by minute deserves a higher price, but it should not be the entry bar for every demand-side resource, since hourly reductions are valuable and can reach larger volume.",
+      "kind": "opinion",
+      "speaker": "Carmen Best",
+      "at": "p0050",
+      "quote": "that is not the threshold that every demand response or energy efficiency service needs to be held to",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "Security-Constrained Economic Dispatch",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand-side resources should be able to earn from several services at once where each payment covers a different value, as long as nobody is paid twice for the same thing.",
+      "kind": "opinion",
+      "speaker": "Carmen Best",
+      "at": "p0052",
+      "quote": "We don't want people getting paid twice for the same thing",
+      "concepts": [
+        "Revenue Stacking",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A posted price can steer efficiency work by adding to it: one Recurve market paid double for work in low-income homes and extra for contractors based in the community, without a separate program.",
+      "kind": "mechanism",
+      "speaker": "Carmen Best",
+      "at": "p0056",
+      "quote": "If you're delivering to a customer that has a low income, you'll get a 2X incentive",
+      "concepts": [
+        "Market Access Program",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lewin says the cost of generation in Texas has fallen, but the cost of distribution has risen so much that it wiped out many of the savings on customers' bills. He calls it one reason among several.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "p0029",
+      "quote": "the cost of distribution has gone up a lot and has eliminated a lot of those savings",
+      "concepts": [
+        "Delivery Charge",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's south-to-north transmission limit makes load cuts valuable around San Antonio and Austin and less so toward Dallas, so Lewin suggests buying measured efficiency there as well as demand response.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "p0041",
+      "quote": "They could put something like this in place for those areas and not limit it to demand response",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Demand Response",
+        "Energy Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas does not publish how many electricity customers are disconnected each month, though utilities know because they carry out the disconnections remotely.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "p0053",
+      "quote": "the state of Texas does not even track utility shutoffs, or maybe it's tracked, but it's not reported",
+      "concepts": [
+        "Utility Disconnection"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Benefit per dollar spent on existing Texas utility efficiency programs",
+      "value": "about 4",
+      "unit": "$ of benefit per $",
+      "as_of": "2024-04",
+      "region": "Texas",
+      "speaker": "Carmen Best",
+      "at": "p0036"
+    },
+    {
+      "metric": "Texans surveyed who struggle to pay power bills, per the Texas Energy Poverty Research Institute",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "p0053"
+    },
+    {
+      "metric": "Texans struggling to pay energy bills, per the US Census",
+      "value": "45",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "p0053"
+    },
+    {
+      "metric": "Incentive multiplier for work in low-income homes in one Recurve market",
+      "value": "2",
+      "unit": "times base price",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carmen Best",
+      "at": "p0056"
+    },
+    {
+      "metric": "Time from launch to first results for a Recurve FLEXmarket",
+      "value": "about 6",
+      "unit": "months",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carmen Best",
+      "at": "p0042"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fire station and tree pruning",
+      "explanation": "Demand response is the fire station: costly readiness for a short emergency. Efficiency is pruning the trees: steady work that makes the emergency less likely. A system needs both, and more of the second lowers how often the first is called.",
+      "speaker": "Carmen Best",
+      "at": "p0015"
+    },
+    {
+      "name": "Buy the outcome, not the widget",
+      "explanation": "Decide what the grid needs, when and where, post a price for it and measure delivery. Any technology can compete, and a new one needs no new program, so the regulator designs one market instead of many incentives.",
+      "speaker": "Carmen Best",
+      "at": "p0061"
+    },
+    {
+      "name": "Demand donation",
+      "explanation": "When a grid asks customers to cut use without paying them, it is taking a donation. Naming it that way exposes the unpaid value and the case for compensation.",
+      "speaker": "Carmen Best",
+      "at": "p0016"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "A request for proposals for demand response, probably from ERCOT, will come out within a month or two of late April 2024.",
+      "speaker": "Doug Lewin",
+      "at": "p0053",
+      "quote": "it's gonna be coming out from a PUC or ERCOT, I guess it'd be from ERCOT sometime in the next month or two",
+      "deadline": "2024-06-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether efficiency undermines demand response",
+      "position": "Less load to drop is a gain for the system, and both can be paid for with one measurement method.",
+      "against": "People in the field who oppose efficiency because it leaves them less load to drop when called",
+      "speaker": "Carmen Best",
+      "at": "p0016"
+    },
+    {
+      "topic": "How efficiency should be bought",
+      "position": "An open market with measured results brings more ideas and more accountability than programs built around chosen technologies.",
+      "against": "Utility programs that rely on fixed incentives and deemed savings",
+      "speaker": "Carmen Best",
+      "at": "p0030"
+    },
+    {
+      "topic": "Whether only push-button resources count",
+      "position": "A regulator needs the demand reduction, and a measured saving can be relied on even if nobody dispatches it.",
+      "against": "The grid operator habit of trusting only resources that can be dispatched",
+      "speaker": "Doug Lewin",
+      "at": "p0060"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "Demand Response",
+    "Load Flexibility",
+    "Virtual Power Plant",
+    "Aggregate Distributed Energy Resource",
+    "Security-Constrained Economic Dispatch",
+    "Revenue Stacking",
+    "Ancillary Service",
+    "Avoided Cost",
+    "Energy Affordability",
+    "Delivery Charge",
+    "Utility Disconnection"
+  ],
+  "new_concepts": [
+    {
+      "name": "Energy Efficiency",
+      "definition": "Delivering the same service with less energy, or using energy at better times, through equipment, insulation and controls; often bought through utility programs.",
+      "aliases": [
+        "efficiency measures"
+      ]
+    },
+    {
+      "name": "Measurement and Verification",
+      "definition": "Methods for proving how much energy a change saved, usually by comparing metered use with a weather-adjusted baseline of what would have been used.",
+      "aliases": [
+        "M&V",
+        "EM&V",
+        "meter-based savings"
+      ]
+    },
+    {
+      "name": "Deemed Savings",
+      "definition": "A fixed estimate of the energy each installed device saves, used in efficiency programs in place of measurement.",
+      "aliases": [
+        "stipulated savings",
+        "deemed savings estimate"
+      ]
+    },
+    {
+      "name": "Market Access Program",
+      "definition": "A program that posts a price for load changes measured at the meter and pays any qualified provider for what is delivered, instead of a set incentive for each device.",
+      "aliases": [
+        "FLEXmarket",
+        "pay-for-performance efficiency"
+      ]
+    },
+    {
+      "name": "Heat Pump",
+      "definition": "An electric device that moves heat instead of making it, used for heating and cooling with far less electricity than resistance heat.",
+      "aliases": [
+        "electric heat pump",
+        "air source heat pump"
+      ]
+    },
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Local demand reduction, storage or generation used to defer or replace a transmission or distribution upgrade.",
+      "aliases": [
+        "NWA",
+        "non-wires solution"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Recurve",
+      "kind": "company"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Texas Senate Bill 1699",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Oncor Electric Delivery",
+      "kind": "company"
+    },
+    {
+      "name": "CenterPoint Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Mission:data Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas Energy Poverty Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Carmen Best",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast interview with ERCOT chief executive Pablo Vegas",
+      "author": "Doug Lewin",
+      "at": "p0009"
+    },
+    {
+      "kind": "report",
+      "title": "Community Voices in Energy Survey: Texas Statewide Report",
+      "author": "Texas Energy Poverty Research Institute",
+      "at": "p0053"
+    },
+    {
+      "kind": "other",
+      "title": "Smart thermostat pilot filing by Texas transmission and distribution utilities",
+      "author": "Oncor, CenterPoint, AEP Texas and TNMP",
+      "at": "p0044"
+    }
+  ],
+  "open_questions": [
+    "How accurate are meter-based baselines for a single home, and how many homes must be grouped before the measured savings can be trusted?",
+    "Who pays the upfront cost of a retrofit when payment arrives only after savings are measured?",
+    "Which obligations did the first FLEXmarket fail to meet, and why?",
+    "Should a market for demand flexibility in Texas sit with the utilities, the retailers or ERCOT?",
+    "Would measured efficiency in Central Texas deliver more relief per dollar than demand response during the south-to-north constraint?"
+  ]
+}

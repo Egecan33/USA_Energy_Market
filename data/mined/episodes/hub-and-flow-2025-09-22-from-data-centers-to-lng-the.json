@@ -1,0 +1,71 @@
+{
+  "episode_id": "hub-and-flow-2025-09-22-from-data-centers-to-lng-the",
+  "one_liner": "NGI's Leticia Gonzales says US gas demand is set to rise from LNG and data centers, but the data center part is so uncertain, and pipeline space so tight, that forward prices may not carry all the upside risk.",
+  "summary": "NGI's markets editor Kevin Dobbs and pricing director Leticia Gonzales review the September 2025 LDC Gas Forums conference in Chicago. Estimates there had data center gas demand growing from a little over 1 Bcf/d to between 4 and 8 Bcf/d by the end of the decade, on top of about 15 Bcf/d of expected LNG growth over five years. Gonzales says data centers choose gas because they need round-the-clock service that renewables and batteries cannot match at the same cost. How much demand arrives is another matter. Projections over the past year and a half ran from 3 to 20 Bcf/d. Developers at the conference called firm pipeline capacity critical, yet many projects sit in Appalachia, Virginia or West Texas, where there is little to spare, and that could hold demand near the low end. Counting is also unreliable: developers shop one project around several states, while others are not announced until construction is well under way. On supply, one analyst said production would need to reach about 111 Bcf/d in 2026, from near 107 in September 2025. Gonzales expects the Permian to grow by less than 1 Bcf/d in 2026 after more than 2 in 2025, the Haynesville to add nearly 2.5 by an East Daley estimate, and Appalachia close to half. Weather decides how much of that appears, since a warm winter would weaken the price that Haynesville producers respond to. NGI's Henry Hub curve for the start of the 2026 injection season had risen from a little over $3 to about $3.50 in a year, and she thinks some upside risk is still not priced.",
+  "why_it_matters": "The episode shows how wide the range of data center gas demand still was in late 2025 and why: duplicate projects, unannounced ones and missing firm pipeline capacity. It is a short talk between two colleagues at a price publisher, resting on conference estimates and NGI's own curve, so its value is as a dated snapshot to compare with what happened.",
+  "signal": 3,
+  "pillars": ["natural-gas", "demand-load-growth", "trading-risk"],
+  "guests": [
+    { "name": "Leticia Gonzales", "role": "Managing director of North American natural gas pricing", "org": "Natural Gas Intelligence" }
+  ],
+  "sections": [
+    { "at": "00:01:15", "title": "Data centers and LNG", "summary": "Conference estimates put data center gas demand at 4 to 8 Bcf/d by the end of the decade, beside about 15 Bcf/d of LNG growth." },
+    { "at": "00:03:24", "title": "Why the data center number is uncertain", "summary": "Pipeline capacity, duplicate projects and unannounced projects push the estimate both ways." },
+    { "at": "00:06:35", "title": "Where supply will come from", "summary": "Permian growth slows, the Haynesville leads in 2026 and Appalachia adds a little." },
+    { "at": "00:08:42", "title": "What the forward curve says", "summary": "Summer 2026 prices rose over the year, and Gonzales sees upside risk that is not priced in." }
+  ],
+  "claims": [
+    { "text": "Estimates at the September 2025 LDC Gas Forums conference had US data center gas demand growing from a little over 1 Bcf/d to between 4 and 8 Bcf/d by the end of the decade.", "kind": "forecast", "speaker": "Kevin Dobbs", "at": "00:01:15", "quote": "growing from a little over one BCF per day now to between four and eight BCF per day by the end of the decade", "concepts": ["Data Center", "Power Burn", "Load Growth"], "confidence": "medium" },
+    { "text": "Projections of data center gas demand made over roughly the year and a half before September 2025 ranged from as little as 3 Bcf/d to as much as 20 Bcf/d.", "kind": "number", "speaker": "Leticia Gonzales", "at": "00:03:24", "quote": "those have ranged from as little as three BCF per day to as much as 20 BCF per day", "concepts": ["Data Center", "Long-Term Load Forecast"], "confidence": "high" },
+    { "text": "Gonzales says data centers choose natural gas because they need round-the-clock service that renewables and batteries cannot provide at the same level of cost.", "kind": "opinion", "speaker": "Leticia Gonzales", "at": "00:02:21", "quote": "they need 24-7 service that isn't possible with renewables and batteries, at least not at the same level of cost that natural gas offers", "concepts": ["Data Center", "Power Burn"], "confidence": "medium" },
+    { "text": "Data center developers at the conference called firm pipeline capacity critical, but many projects are planned where little is spare, such as Appalachia, Virginia and West Texas; that could keep gas demand near the low end of forecasts.", "kind": "mechanism", "speaker": "Leticia Gonzales", "at": "00:03:24", "quote": "firm transport capacity on these natural gas pipelines is critical for these facilities", "concepts": ["Firm Transportation", "Takeaway Capacity", "Data Center"], "confidence": "medium" },
+    { "text": "Counts of planned data centers can be too high because developers shop the same project around several states and localities, so analysts cannot tell whether pending projects are unique.", "kind": "mechanism", "speaker": "Kevin Dobbs", "at": "00:05:30", "quote": "They're shopping around in multiple states and in multiple locales within states", "concepts": ["Duplicate Load Request", "Speculative Load"], "confidence": "medium" },
+    { "text": "Counts of planned data centers can also be too low, because some projects are not announced until they are well under construction.", "kind": "fact", "speaker": "Leticia Gonzales", "at": "00:05:30", "quote": "there's some projects that aren't even announced until they're well under construction", "concepts": ["Data Center", "Long-Term Load Forecast"], "confidence": "medium" },
+    { "text": "Lower 48 gas production was near 107 Bcf/d in September 2025, close to record levels, and one conference analyst said it would probably need to reach about 111 Bcf/d in 2026 to keep pace with demand.", "kind": "number", "speaker": "Kevin Dobbs", "at": "00:06:35", "quote": "production probably need to reach about 111 BCF per day next year", "concepts": ["Dry Natural Gas Production"], "confidence": "medium" },
+    { "text": "Permian associated gas grew by more than 2 Bcf/d in 2025, but NGI expected growth of less than 1 Bcf/d in 2026 as rigs left the basin.", "kind": "forecast", "speaker": "Leticia Gonzales", "at": "00:06:35", "quote": "we're looking at growth of less than one BCF per day in 2026", "concepts": ["Associated Natural Gas", "Rig Count"], "confidence": "medium" },
+    { "text": "Jack Weixel of East Daley Analytics estimated that Haynesville gas production would grow by nearly 2.5 Bcf/d in 2026, helped by new pipelines, with Appalachia adding close to another half.", "kind": "forecast", "speaker": "Leticia Gonzales", "at": "00:07:39", "quote": "he estimated that Haynesville production would grow by nearly two and a half BCF per day in 2026", "concepts": ["Dry Natural Gas Production", "Takeaway Capacity"], "confidence": "medium" },
+    { "text": "A warm winter can cut next year's gas supply growth: less gas leaves storage, prices fall short of the forward curve and producers in areas like the Haynesville hold back, which Gonzales says is what happened in 2025.", "kind": "mechanism", "speaker": "Leticia Gonzales", "at": "00:07:39", "quote": "if we get a warm winter, we could see less gas being withdrawn from storage", "concepts": ["Withdrawal Season", "Forward Curve", "Producer Curtailment"], "confidence": "medium" },
+    { "text": "NGI's Henry Hub forward price for the start of the 2026 injection season rose from a little over $3 to around $3.50 between September 2024 and September 2025, which Gonzales puts down largely to LNG buildout and partly to data centers.", "kind": "number", "speaker": "Leticia Gonzales", "at": "00:09:47", "quote": "that April, May timeframe at a little more than $3", "concepts": ["Forward Curve", "Injection Season"], "confidence": "high" },
+    { "text": "Gonzales judges that the Henry Hub curve in September 2025, which peaked in summer 2026, probably did not price in all the upside risk.", "kind": "opinion", "speaker": "Leticia Gonzales", "at": "00:09:47", "quote": "there's probably some upside risk that's not currently being priced into the market", "concepts": ["Forward Curve"], "confidence": "medium" }
+  ],
+  "numbers": [
+    { "metric": "Data center gas demand, conference estimate", "value": "a little over 1", "unit": "Bcf/d", "as_of": "2025-09", "region": "United States", "speaker": "Kevin Dobbs", "at": "00:01:15" },
+    { "metric": "Data center gas demand by the end of the decade, conference estimates", "value": "4 to 8", "unit": "Bcf/d", "as_of": "2030", "region": "United States", "speaker": "Kevin Dobbs", "at": "00:01:15" },
+    { "metric": "Expected growth in LNG gas demand over about five years", "value": "about 15", "unit": "Bcf/d", "as_of": "2030", "region": "United States", "speaker": "Kevin Dobbs", "at": "00:02:21" },
+    { "metric": "Range of data center gas demand projections over the prior year and a half", "value": "3 to 20", "unit": "Bcf/d", "as_of": "2025-09", "region": "United States", "speaker": "Leticia Gonzales", "at": "00:03:24" },
+    { "metric": "Lower 48 gas production", "value": "near 107", "unit": "Bcf/d", "as_of": "2025-09", "region": "Lower 48", "speaker": "Kevin Dobbs", "at": "00:05:30" },
+    { "metric": "Production needed in 2026, one conference analyst", "value": "about 111", "unit": "Bcf/d", "as_of": "2026", "region": "Lower 48", "speaker": "Kevin Dobbs", "at": "00:06:35" },
+    { "metric": "Permian associated gas growth", "value": "more than 2", "unit": "Bcf/d", "as_of": "2025", "region": "Permian Basin", "speaker": "Leticia Gonzales", "at": "00:06:35" },
+    { "metric": "Permian associated gas growth, expected", "value": "less than 1", "unit": "Bcf/d", "as_of": "2026", "region": "Permian Basin", "speaker": "Leticia Gonzales", "at": "00:06:35" },
+    { "metric": "Haynesville production growth, East Daley estimate", "value": "nearly 2.5", "unit": "Bcf/d", "as_of": "2026", "region": "Haynesville", "speaker": "Leticia Gonzales", "at": "00:07:39" },
+    { "metric": "Appalachia production growth, expected", "value": "close to 0.5", "unit": "Bcf/d", "as_of": "2026", "region": "Appalachia", "speaker": "Leticia Gonzales", "at": "00:07:39" },
+    { "metric": "Henry Hub forward price for the start of the 2026 injection season, NGI curve", "value": "around 3.50", "unit": "$/MMBtu", "as_of": "2025-09", "region": "Henry Hub", "speaker": "Leticia Gonzales", "at": "00:09:47" }
+  ],
+  "mental_models": [
+    { "name": "Demand counts err in both directions", "explanation": "A pipeline of announced projects can overcount, because one project is shopped in several places, and undercount, because others stay unannounced until construction. Check both before trusting a total.", "speaker": "Leticia Gonzales", "at": "00:04:26" }
+  ],
+  "predictions": [
+    { "text": "Permian associated gas production growth will be less than 1 Bcf/d in 2026, down from more than 2 Bcf/d in 2025.", "speaker": "Leticia Gonzales", "at": "00:06:35", "quote": "we're looking at growth of less than one BCF per day in 2026", "deadline": "2026-12-31" },
+    { "text": "Haynesville gas production will grow by nearly 2.5 Bcf/d in 2026, an estimate by Jack Weixel of East Daley Analytics that Gonzales relays.", "speaker": "Leticia Gonzales", "at": "00:07:39", "quote": "he estimated that Haynesville production would grow by nearly two and a half BCF per day in 2026", "deadline": "2026-12-31" }
+  ],
+  "disagreements": [],
+  "concepts": ["Data Center", "Power Burn", "Load Growth", "Long-Term Load Forecast", "Firm Transportation", "Takeaway Capacity", "Duplicate Load Request", "Speculative Load", "Dry Natural Gas Production", "Associated Natural Gas", "Rig Count", "Withdrawal Season", "Injection Season", "Forward Curve", "Producer Curtailment", "Liquefied Natural Gas"],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Natural Gas Intelligence", "kind": "company" },
+    { "name": "East Daley Analytics", "kind": "company" },
+    { "name": "Leticia Gonzales", "kind": "person" },
+    { "name": "Kevin Dobbs", "kind": "person" },
+    { "name": "Jack Weixel", "kind": "person" },
+    { "name": "Henry Hub", "kind": "market" },
+    { "name": "Permian Basin", "kind": "market" },
+    { "name": "Haynesville Shale", "kind": "market" },
+    { "name": "LDC Gas Forums Mid-Continent Conference 2025", "kind": "event" }
+  ],
+  "references": [],
+  "open_questions": [
+    "How many of the data centers in interconnection queues are the same project filed in several places?",
+    "How much of the 4 to 8 Bcf/d can be served where data centers want to locate, given the lack of spare firm pipeline capacity?",
+    "Did 2026 production reach the roughly 111 Bcf/d that one analyst said demand would need?"
+  ]
+}

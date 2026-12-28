@@ -1,0 +1,750 @@
+{
+  "episode_id": "open-circuit-2026-03-13-iran-energy-shocks-and-the-case",
+  "one_liner": "The Iran war may push fuel importers past LNG to solar and storage, Jigar Shah argues, while Julia Hamm makes the case for hyperscalers funding home batteries and efficiency as a bridge to faster power.",
+  "summary": "Recorded on March 11, 2026, with the Strait of Hormuz shut and Qatar declaring force majeure on some LNG exports, the episode links two subjects. The first is the shock itself. Stephen Lacey, Jigar Shah and Julia Hamm expect uneven effects: Asia worst, Europe far less than in the Ukraine crisis so far, and within the United States New England and Hawaii more than other regions. Shah argues that the lasting damage is to trust. If the United States will not protect shipping lanes, countries weighing a costly switch from coal to gas may skip it and go straight to solar and batteries, keeping coal plants as rarely used capacity. Hamm is more cautious: a short war will be forgotten, and one senior industry contact fears gas-to-coal switching instead. Shah also thinks the United States will move more slowly than importers because it is a petrostate. The second subject is bring your own distributed capacity, in which a large customer such as a data center pays for batteries, heat pumps and efficiency in homes near a constraint to free up room on the grid. Hamm, whose firm wrote a paper on it with the Alliance to Save Energy, says it will not supply all the capacity a hyperscaler needs. A Brattle study put demand response and efficiency at up to 18% of one Midwestern utility's 2030 seasonal peak, while Rewiring America claims household upgrades could cover all data center demand growth. Adoption is early: Google put $50 million into Xcel's program in Minnesota, but Nevada regulators sent a similar NV Energy plan back. Shah says the missing piece is a shared story about grid utilization, and that Duke openly resists it. Lacey doubts that environmental groups and industry will agree on serving AI load.",
+  "why_it_matters": "The useful part is the early evidence on bring your own distributed capacity: who has funded it, which regulator rejected it, and how far apart the potential estimates are, from 18% of one utility's peak to all data center growth. All three speakers favor distributed resources, and two work in the industry, so the Nevada setback and the gap between those estimates deserve as much weight as the enthusiasm.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "natural-gas",
+    "oil-refined-products",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Julia Hamm",
+      "role": "Partner; former CEO of SEPA",
+      "org": "Ad Hoc Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:53",
+      "title": "Solar money against Chip Roy",
+      "summary": "A solar-backed political committee helped force the Texas congressman into a runoff; Shah supports more of this and Hamm wants it beside coalition work."
+    },
+    {
+      "at": "00:09:53",
+      "title": "The Hormuz shock",
+      "summary": "The strait carries about a fifth of oil and gas supply, and Qatar has declared force majeure on some LNG."
+    },
+    {
+      "at": "00:12:57",
+      "title": "Uneven effects",
+      "summary": "New England and Hawaii are the most exposed parts of the United States; Asia is hit hardest worldwide."
+    },
+    {
+      "at": "00:21:12",
+      "title": "China and the coal-to-LNG switch",
+      "summary": "China is stockpiled and electrifying, and Shah says the war undermines the case for gas in importing countries."
+    },
+    {
+      "at": "00:29:35",
+      "title": "Will the shock speed up solar and storage",
+      "summary": "Hamm says it depends on how long the war lasts; Shah says contracts abroad are already moving but the United States will lag."
+    },
+    {
+      "at": "00:34:58",
+      "title": "Drones and grid security",
+      "summary": "Utilities have planned for drone attacks for years, while their own drones mostly come from China."
+    },
+    {
+      "at": "00:38:34",
+      "title": "Bring your own distributed capacity",
+      "summary": "How large customers could fund demand-side resources, what the studies say and who benefits."
+    },
+    {
+      "at": "00:50:17",
+      "title": "Utilities, regulators and the first deals",
+      "summary": "Xcel and Google have started, Nevada asked for more proof, and Hamm wants all parties educated together."
+    },
+    {
+      "at": "00:52:24",
+      "title": "Grid utilization as the new narrative",
+      "summary": "Shah wants green groups to fund it; Hamm warns of unintended consequences, and Lacey doubts the coalition will hold."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Iran war shut the Strait of Hormuz, which carries about a fifth of the world's oil and gas supply, and Qatar, supplier of roughly 20% of world LNG, declared force majeure on some exports. Gas prices nearly doubled in some markets.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:09:53",
+      "quote": "forced Qatar, which supplies roughly 20% of the world's LNG, to declare force majeure on some exports",
+      "concepts": [
+        "Oil Supply Shock",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Within the United States, New England is among the most exposed to the 2026 LNG shock because it competes with the rest of the world for cargoes, and Hawaii because it relies heavily on imported oil. The effect will show in wholesale power prices.",
+      "kind": "mechanism",
+      "speaker": "Julia Hamm",
+      "at": "00:12:57",
+      "quote": "New England competes for LNG with the rest of the world",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "European gas (TTF) rose from about $31 to $44/MWh in the first weeks of the 2026 Iran war, a large percentage move but far below the $300/MWh Shah recalls from the Ukraine crisis.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:15:20",
+      "quote": "they've gone from $31 a megawatt hour to $44 a megawatt hour",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says Asian countries take 75% to 90% of their imported oil and LNG through the Strait of Hormuz, so they face far more pain than the United States, where the main effect is on affordability.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:15:20",
+      "quote": "between 75 and 90% of everything that they import on the LNG and oil side comes from the Straits of Hormuz",
+      "concepts": [
+        "Oil Supply Shock",
+        "Energy Security"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Part of US prosperity rests on foreign trust: Gulf states put surplus oil money into US Treasuries and banks. Shah questions whether they, or the Koreans and Japanese expected to fund new US nuclear plants, will keep doing so after the war.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:16:39",
+      "quote": "a lot of people trust us enough that they put a lot of their excess currency into US banks and the financial system",
+      "concepts": [
+        "Energy Security"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "China is well prepared for an oil and LNG cutoff: it overbought oil for a year to fill its reserves, LNG imports are about 6% of its energy, and it has pipeline gas from Russia.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:22:28",
+      "quote": "LNG imports are only 6% of their energy and so it's actually very small",
+      "concepts": [
+        "Energy Security",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Switching a country from coal to gas needs an import terminal plus thousands of miles of pipelines, a 50-year investment. Supply disruptions and a United States unwilling to guard shipping lanes weaken that case, so importers may skip to solar and batteries.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:23:58",
+      "quote": "we could just skip all the way to solar and battery storage",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Liquefied Natural Gas",
+        "Energy Security"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A senior electricity executive told Hamm that if foreign demand for US LNG cargoes rises drastically, the United States could see switching from gas back to coal, reversing recent years.",
+      "kind": "forecast",
+      "speaker": "Julia Hamm",
+      "at": "00:25:09",
+      "quote": "we could actually begin to see this drive from gas back to coal switching",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Coal plant construction is not the same as coal burning: Shah says India and China burned 3% less coal in 2025 than before even after building another 60 GW of coal plants, because solar, wind and storage are cheaper to run and coal serves as capacity.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:25:09",
+      "quote": "they burn 3% less coal last year than they did previous years even after building another 60 gigawatts of coal power plants",
+      "concepts": [
+        "Capacity Factor",
+        "Thermal Coal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah expects data centers' onsite gas plants to run very little because grid power is much cheaper, so in effect they give the grid free capacity. Lacey objects that building assets nobody uses is still bad for affordability.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:26:31",
+      "quote": "the grid is way cheaper to supply the power. They're just giving us all free capacity",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center",
+        "Heat Rate"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Whether the 2026 fuel shock speeds up US clean energy depends on its length: if the war ends in days or weeks, Hamm expects people to forget and return to what they were doing.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "00:30:59",
+      "quote": "people have very short memories, and I think we just sort of go back and keep doing what we've been doing",
+      "concepts": [
+        "Oil Supply Shock"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues the United States will move off fossil fuels more slowly than importing countries because it is a petrostate with an interest in keeping its old industry going, while importers are desperate for alternatives.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:33:51",
+      "quote": "we are going to transition more slowly than states that are desperate for solutions",
+      "concepts": [
+        "Energy Security"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities have worried about drones since the 2013 Metcalf attack, when they told the government that walls around substations would not stop them. Most drones, cameras and related gear that utilities themselves use still come from China.",
+      "kind": "fact",
+      "speaker": "Julia Hamm",
+      "at": "00:34:58",
+      "quote": "Big walls do not keep the drones out",
+      "concepts": [
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In bring your own distributed capacity, a large customer such as a hyperscaler funds heat pumps, rooftop solar, batteries and efficiency at homes and businesses. It can run through a utility program or through a bilateral deal with an aggregator.",
+      "kind": "mechanism",
+      "speaker": "Julia Hamm",
+      "at": "00:39:44",
+      "quote": "hyperscalers essentially creating the capacity headroom that they need",
+      "concepts": [
+        "Bring Your Own Distributed Capacity",
+        "Virtual Power Plant",
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bring your own distributed capacity is not meant to supply all of a hyperscaler's capacity. Hamm describes it as headroom that bridges the time until the utility can build the infrastructure, and in some places as a long-term solution.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "00:39:44",
+      "quote": "create a bridge to when the utility actually can get the necessary infrastructure",
+      "concepts": [
+        "Bring Your Own Distributed Capacity",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A Brattle study modeled demand response and energy efficiency for one Midwestern utility and found that together they could meet up to 18% of its 2030 seasonal peak load.",
+      "kind": "number",
+      "speaker": "Julia Hamm",
+      "at": "00:41:27",
+      "quote": "could meet up to 18% of that utilities 2030 seasonal peak load",
+      "concepts": [
+        "Demand Response",
+        "Energy Efficiency",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rewiring America estimates that household heat pumps, rooftop solar and storage could together provide capacity equal to all projected US electricity demand growth from data centers. Hamm calls this theoretical and guesses the real share lies between it and Brattle's 18%.",
+      "kind": "number",
+      "speaker": "Julia Hamm",
+      "at": "00:42:33",
+      "quote": "100% of projected electricity demand growth from data centers",
+      "concepts": [
+        "Bring Your Own Distributed Capacity",
+        "Virtual Power Plant",
+        "Heat Pump"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Data center money for home batteries and efficiency could cut a household's bills by about $700 to $1,000 a year, Hamm says, and should go to customers with a high energy burden near the data center and the grid constraint, not system-wide.",
+      "kind": "number",
+      "speaker": "Julia Hamm",
+      "at": "00:42:33",
+      "quote": "reducing their electricity bills anywhere from $700 to $1,000 a year",
+      "concepts": [
+        "Bring Your Own Distributed Capacity",
+        "Energy Burden",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Distributed capacity gives data center companies something visible to offer: a battery or air conditioner in the home answers local opposition better than a promise that rates will not rise.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:47:53",
+      "quote": "You have something in your garage that actually happened because the data center company came in",
+      "concepts": [
+        "Data Center Community Opposition",
+        "Bring Your Own Distributed Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google's agreement with Xcel Energy in Minnesota pairs large-scale wind, solar and storage with $50 million from Google for Xcel's Capacity Connect program of small batteries spread across the distribution system.",
+      "kind": "fact",
+      "speaker": "Julia Hamm",
+      "at": "00:50:17",
+      "quote": "$50 million being put in by Google specifically to Xcel's capacity connect program",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Bring Your Own Distributed Capacity",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nevada regulators declined to approve an NV Energy proposal similar to Xcel's distributed battery program and asked the utility for more proof that it is the right approach.",
+      "kind": "fact",
+      "speaker": "Julia Hamm",
+      "at": "00:51:17",
+      "quote": "Interesting concept. We're not ready to approve this yet",
+      "concepts": [
+        "Bring Your Own Distributed Capacity",
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia passed legislation requiring investor-owned utilities to assess and disclose grid utilization. Hamm sees real benefit but worries that policymakers who do not understand the system could write rules from the data with unintended consequences.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "00:55:39",
+      "quote": "put in place laws and regulation that actually have unintended consequences because they don't understand how the system really works",
+      "concepts": [
+        "Grid Utilization Metric",
+        "System Utilization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah reports that at a March 2026 conference Southern said it was deploying dynamic line ratings and about 6 GW of batteries, while Duke disparaged dynamic line ratings and was raising capital spending 18% to $103 billion.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:56:43",
+      "quote": "Duke was actively badmouthing dynamic line readings at the conference",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Capital Plan",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The story that data centers raise everyone's power prices reflects PJM, Hamm argues, and is not what is happening in most other parts of the country, so the industry should say explicitly how PJM differs.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "01:00:10",
+      "quote": "that's what's happening in PJM, but that's not what's currently happening in most other parts of the country",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Qatar's share of world LNG supply",
+      "value": "roughly 20",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "World",
+      "speaker": "Stephen Lacey",
+      "at": "00:09:53"
+    },
+    {
+      "metric": "Rise in Japanese power futures after the start of the war",
+      "value": "more than 30",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "Japan",
+      "speaker": "Stephen Lacey",
+      "at": "00:11:51"
+    },
+    {
+      "metric": "European TTF gas price before and after the start of the war",
+      "value": "31 to 44",
+      "unit": "$/MWh",
+      "as_of": "2026-03",
+      "region": "Europe",
+      "speaker": "Jigar Shah",
+      "at": "00:15:20"
+    },
+    {
+      "metric": "Natural gas share of US electricity, as stated",
+      "value": "43",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:32:09"
+    },
+    {
+      "metric": "Solar and battery share of US capacity additions, as stated",
+      "value": "83",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:06:26"
+    },
+    {
+      "metric": "US counties considering bans on solar and wind, as stated",
+      "value": "24",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:07:40"
+    },
+    {
+      "metric": "Total natural gas storage in South Korea",
+      "value": "9",
+      "unit": "days",
+      "as_of": "2026-03",
+      "region": "South Korea",
+      "speaker": "Jigar Shah",
+      "at": "00:26:31"
+    },
+    {
+      "metric": "Operating rate of Asian refineries",
+      "value": "25 to 50",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "Asia",
+      "speaker": "Jigar Shah",
+      "at": "00:26:31"
+    },
+    {
+      "metric": "Peak load that demand response and efficiency could meet at one Midwestern utility (Brattle)",
+      "value": "up to 18",
+      "unit": "percent of seasonal peak",
+      "as_of": "2030",
+      "region": "Midwestern United States",
+      "speaker": "Julia Hamm",
+      "at": "00:41:27"
+    },
+    {
+      "metric": "Yearly household bill savings from funded upgrades",
+      "value": "700 to 1,000",
+      "unit": "$/year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Julia Hamm",
+      "at": "00:42:33"
+    },
+    {
+      "metric": "Google funding for Xcel's Capacity Connect program",
+      "value": "50",
+      "unit": "$ million",
+      "as_of": "2026",
+      "region": "Minnesota",
+      "speaker": "Julia Hamm",
+      "at": "00:50:17"
+    },
+    {
+      "metric": "Battery size Carrier wants built into each new home air conditioner",
+      "value": "4",
+      "unit": "kW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:45:51"
+    },
+    {
+      "metric": "Duke capital plan after an 18% increase",
+      "value": "103",
+      "unit": "$ billion",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:56:43"
+    },
+    {
+      "metric": "Base Power contract with a rural electric cooperative",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:54:26"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fear the burning, not the building",
+      "explanation": "Judge a new coal or gas plant by how often it will run, not by its existence. If cheaper energy displaces it in most hours, it serves as capacity and insurance, though someone still pays for an asset that is rarely used.",
+      "speaker": "Jigar Shah",
+      "at": "00:26:31"
+    },
+    {
+      "name": "Skipping the gas step",
+      "explanation": "Moving a country from coal to gas is a decades-long infrastructure bet on secure fuel supply. When that security is in doubt, importers can compare the whole chain of terminal, pipelines and fuel with solar and batteries, and may leave the gas step out.",
+      "speaker": "Jigar Shah",
+      "at": "00:23:58"
+    },
+    {
+      "name": "Two levels of affordability",
+      "explanation": "Separate the system question (does this lower or defer utility spending for everyone) from the household question (does this lower the bill of a family with a high energy burden). Well-targeted distributed capacity could help on both.",
+      "speaker": "Julia Hamm",
+      "at": "00:44:17"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US gasoline prices will probably reach $4 a gallon because of the Iran war.",
+      "speaker": "Jigar Shah",
+      "at": "00:15:20",
+      "quote": "gasoline prices probably will touch $4 a gallon",
+      "deadline": null
+    },
+    {
+      "text": "Most of the capacity added to the US grid in 2026, and again in 2027, will be solar, wind and battery storage. Shah cites EIA projections.",
+      "speaker": "Jigar Shah",
+      "at": "00:32:09",
+      "quote": "most of everything that gets added to the grid this year will be solar, wind, and battery storage",
+      "deadline": "2027"
+    },
+    {
+      "text": "Asian refineries will run out of feedstock within days of March 11, 2026 and have to shut, and will then need three months to restart.",
+      "speaker": "Jigar Shah",
+      "at": "00:26:31",
+      "quote": "In the next few days, they're going to run out of feedstock",
+      "deadline": "2026-03"
+    },
+    {
+      "text": "Gas plants built by data centers will hardly run, because the grid supplies power more cheaply.",
+      "speaker": "Jigar Shah",
+      "at": "00:26:31",
+      "quote": "they're not going to run any of it",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Was the closure of Hormuz unforeseen",
+      "position": "The risk was discussed openly with allies and officials for weeks, so the failure was indifference, which Shah considers worse than incompetence.",
+      "against": "Stephen Lacey's view that the administration had not planned for a closure",
+      "speaker": "Jigar Shah",
+      "at": "00:18:20"
+    },
+    {
+      "topic": "Free capacity from onsite gas",
+      "position": "Building plants that nobody needs or uses is still bad for affordability.",
+      "against": "Jigar Shah's view that rarely used data center gas plants are free capacity for everyone",
+      "speaker": "Stephen Lacey",
+      "at": "00:26:31"
+    },
+    {
+      "topic": "Will environmental groups back grid utilization for AI load",
+      "position": "Their base is cynical about the AI build-out, so industry and environmental messages may never align.",
+      "against": "Jigar Shah, who says environmental justice groups are fully behind it and only a degrowth wing objects",
+      "speaker": "Stephen Lacey",
+      "at": "00:58:08"
+    },
+    {
+      "topic": "Where green groups should focus on utilities",
+      "position": "They should put donor money into grid utilization and distributed capacity.",
+      "against": "Large environmental groups that, in Shah's telling, mostly argue for lower utility returns on equity",
+      "speaker": "Jigar Shah",
+      "at": "00:56:43"
+    }
+  ],
+  "concepts": [
+    "Bring Your Own Distributed Capacity",
+    "Bring Your Own Capacity",
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "Demand Response",
+    "Energy Efficiency",
+    "Speed to Power",
+    "Data Center",
+    "Data Center Community Opposition",
+    "Energy Burden",
+    "Energy Affordability",
+    "Oil Supply Shock",
+    "Liquefied Natural Gas",
+    "Coal-Gas Switching",
+    "Energy Security",
+    "Behind-the-Meter Gas Generation",
+    "Dynamic Line Rating",
+    "Grid Utilization Metric",
+    "System Utilization"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bring Your Own Distributed Capacity",
+      "definition": "An arrangement in which a large new customer, such as a data center, pays for batteries, demand response and efficiency at other customers' homes or businesses, to free grid capacity near its site and connect sooner.",
+      "aliases": [
+        "BYODC",
+        "BYOCD"
+      ]
+    },
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a new large load pays for or supplies the capacity needed to serve it, from generation or demand-side resources.",
+      "aliases": [
+        "BYOC"
+      ]
+    },
+    {
+      "name": "Energy Security",
+      "definition": "Confidence that a country can get the energy it needs at tolerable cost despite supply shocks or hostile suppliers.",
+      "aliases": [
+        "security of supply"
+      ]
+    },
+    {
+      "name": "Energy Efficiency",
+      "definition": "Reducing the electricity or fuel needed for the same service, for example through better insulation or appliances.",
+      "aliases": [
+        "efficiency programs"
+      ]
+    },
+    {
+      "name": "Heat Pump",
+      "definition": "Equipment that moves heat instead of making it, used for heating and cooling with less electricity than resistance heating.",
+      "aliases": [
+        "electric heat pump"
+      ]
+    },
+    {
+      "name": "Data Center Community Opposition",
+      "definition": "Resistance by residents and local governments to data center projects, over bills, land, water or noise.",
+      "aliases": [
+        "data center backlash"
+      ]
+    },
+    {
+      "name": "System Utilization",
+      "definition": "How fully generation and network capacity built for peak demand is used across the year.",
+      "aliases": [
+        "grid utilization"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Julia Hamm",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Chip Roy",
+      "kind": "person"
+    },
+    {
+      "name": "Ad Hoc Group",
+      "kind": "company"
+    },
+    {
+      "name": "Alliance to Save Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "Rewiring America",
+      "kind": "organization"
+    },
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "Carrier",
+      "kind": "company"
+    },
+    {
+      "name": "National Association of Regulatory Utility Commissioners",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Paper on bring your own distributed capacity",
+      "author": "Ad Hoc Group and the Alliance to Save Energy",
+      "at": "00:39:44"
+    },
+    {
+      "kind": "report",
+      "title": "Study of demand response and energy efficiency potential at a Midwestern utility",
+      "author": "The Brattle Group",
+      "at": "00:41:27"
+    },
+    {
+      "kind": "report",
+      "title": "Homegrown Energy",
+      "author": "Rewiring America",
+      "at": "00:42:33"
+    },
+    {
+      "kind": "report",
+      "title": "The New Joule Order",
+      "author": "Carlyle",
+      "at": "00:15:20"
+    }
+  ],
+  "open_questions": [
+    "How will utilities verify and accredit capacity that a data center funds in other customers' homes?",
+    "What evidence would satisfy Nevada regulators on NV Energy's distributed battery proposal?",
+    "Where between 18% of one utility's peak and 100% of data center growth does realistic distributed potential lie?",
+    "Will importing countries really cancel gas infrastructure after the war, or return to LNG once prices fall?",
+    "Would higher LNG exports push US generation from gas back to coal?"
+  ]
+}

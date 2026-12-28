@@ -1,0 +1,474 @@
+{
+  "episode_id": "shift-key-2024-03-06-does-rooftop-solar-actually-help-the",
+  "one_liner": "Princeton's Jesse Jenkins argues that rooftop solar at scale mostly displaces cheaper utility-scale solar rather than fossil fuel, and that the real US problem is a price three to four times too high.",
+  "summary": "Robinson Meyer, Jesse Jenkins and Heatmap reporter Emily Pontecorvo ask whether putting solar on a home cuts emissions. Jenkins says the answer depends on the frame. In the short run a small change in demand usually moves a coal or gas plant, so a panel looks clean. When many people act, the question becomes what gets built or retired. Rooftop panels all produce at the same hours as solar farms, so they remove the demand that would have made cheaper projects profitable, and the region ends up with about the same amount of solar at a higher cost. He says owners should still install if it saves them money. The cost matters because electricity must stay affordable for people to switch cars and heating to it. He explains how others pay: a 30% federal credit, state subsidies on bills, and net metering, which lets owners avoid network charges that are billed by the kilowatt-hour although the wires are sized for the evening peak. Paying less for exports has led people to add home batteries, which he sees as another costly answer to a rate design problem. The others push back. Pontecorvo raises the value of distributed systems, and Meyer notes that rooftop solar avoids long interconnection queues. Jenkins agrees that earlier solar lowers cumulative emissions, and that avoided losses, congestion and land use could justify a premium of 20, 50 or even 100%. But US rooftop systems cost about $4 a watt, against about $1 at scale and little more than that in Australia, and he cannot justify that gap.",
+  "why_it_matters": "The episode separates two questions that studies often mix: which plant runs less today, and which plant gets built because of the choice. That changes how to read claims about avoided emissions from any distributed resource. It also turns the net metering dispute into a cost question: Jenkins would support rooftop solar broadly if US installation prices came near those abroad.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "generation",
+    "demand-load-growth",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Jesse Jenkins",
+      "role": "Co-host and professor of energy systems engineering",
+      "org": "Princeton University"
+    },
+    {
+      "name": "Emily Pontecorvo",
+      "role": "Founding staff writer",
+      "org": "Heatmap News"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:30",
+      "title": "The studies and the doubt",
+      "summary": "Reviews rank home solar among the best household actions, but Pontecorvo could not find studies behind it."
+    },
+    {
+      "at": "00:06:34",
+      "title": "Short-run effect on power plants",
+      "summary": "A small change in home demand usually changes the output of a coal or gas plant."
+    },
+    {
+      "at": "00:08:43",
+      "title": "Long-run effect on what gets built",
+      "summary": "At scale, rooftop solar takes demand away from cheaper solar farms."
+    },
+    {
+      "at": "00:11:52",
+      "title": "Who pays, and why cost matters",
+      "summary": "Subsidized adoption raises electricity costs, which slows the switch from fossil fuels elsewhere."
+    },
+    {
+      "at": "00:19:24",
+      "title": "Tax credits, net metering and the cost shift",
+      "summary": "Three support mechanisms and why flat volumetric rates move network costs to other customers."
+    },
+    {
+      "at": "00:26:58",
+      "title": "Batteries as a response to rate design",
+      "summary": "Lower export credits push owners to store expensive solar instead of cheap grid power."
+    },
+    {
+      "at": "00:30:14",
+      "title": "The value of location",
+      "summary": "Avoided losses, avoided network upgrades and spared land are real benefits of distributed resources."
+    },
+    {
+      "at": "00:33:20",
+      "title": "Speed, queues and cumulative emissions",
+      "summary": "Jenkins accepts that faster solar has climate value even if the final total is the same."
+    },
+    {
+      "at": "00:36:30",
+      "title": "The US price problem",
+      "summary": "Rooftop systems cost about four times as much per watt as large projects, unlike in Australia or Germany."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In the short run, using less electricity or adding home solar most of the time reduces output at a coal or gas plant, except when the grid already has more wind, solar or hydro than it can absorb. This is the short-run marginal emissions view.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:06:34",
+      "quote": "if I reduce my consumption, I reduce the operation of a coal or gas plant",
+      "concepts": [
+        "Marginal Emissions Rate",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When many households add rooftop solar, the effect is on investment rather than daily operation: it takes solar-shaped demand away from utility-scale projects, so it more likely displaces cheaper solar than fossil generation.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:46",
+      "quote": "You're basically destroying the demand that would otherwise be met profitably by utility scale solar projects",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jenkins argues that rooftop solar which does not raise the total clean supply in a regional grid has no climate effect, because it only substitutes one clean megawatt-hour for another at a higher price.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:09",
+      "quote": "it's null if you're not increasing the supply of clean energy overall, you're just substituting one clean megawatt-hour for another clean megawatt-hour",
+      "concepts": [
+        "Additionality",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rooftop solar competes directly with solar farms because all panels in a region follow the same sun and weather, so their output is strongly correlated.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:25:53",
+      "quote": "it's all of the solar panels that are producing there, they're all correlated very strongly by the local weather",
+      "concepts": [
+        "Market Value of Renewable Generation",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In early 2024 US rooftop solar cost about $4 per watt, within a range of $3 to $6, against about $1 per watt at megawatt scale, and Jenkins says rooftop prices had hardly fallen in recent years although modules became much cheaper.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:30",
+      "quote": "here it costs about a dollar a watt to build a project at megawatt scale. It costs $4 a watt to build a rooftop solar project",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home solar systems like those sold in the US cost not much more than $1 per watt in Australia, Germany or the UK, according to Jenkins, so he sees the US premium as a flaw in how the country installs solar.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:37:33",
+      "quote": "installed for not much more than a dollar a watt, right? Pretty close to the cost of our utility scale systems here",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jenkins could justify paying 20%, 50% or perhaps 100% more for distributed solar than for utility-scale solar because of its location, speed and land benefits, but not the 300 to 400% premium he sees in the US.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:30",
+      "quote": "I could justify paying 20%, 50%, maybe even 100% more for distributed solar",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Net metering shifts costs because network charges are billed per kilowatt-hour while the wires are sized for peak demand. Midday solar removes the charge but not the cost, which moves to other customers.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:23:47",
+      "quote": "you're offsetting all of the network costs, which don't actually go away unless you happen to be reducing the peak sizing of the system",
+      "concepts": [
+        "Net Energy Metering",
+        "Volumetric Rate",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The net metering cost shift can be very small at low solar penetration but becomes fairly significant as penetration grows.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:23:47",
+      "quote": "it can be very small when solar penetration is low",
+      "concepts": [
+        "Net Energy Metering",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Distribution network costs depend on the peak demand the wires must carry, which Jenkins places at 8 or 9 p.m. on hot summer days, when solar output is ending.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:22:41",
+      "quote": "the maximum size of the wire that you need to install, which is a function of the peak, you know, aggregate demand",
+      "concepts": [
+        "Volumetric Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New Jersey got about 5% of its electricity from solar and, as Jenkins recalled, spent about 20% of retail bills to pay for it, at several hundred dollars per MWh against $65 to $70 for larger projects in New York or Connecticut.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:11",
+      "quote": "I believe we pay about 20% of our retail electricity bill to cover that rooftop solar",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Expensive clean electricity works against decarbonization, because electric cars, heating and industry must compete on price with the fossil fuels they replace.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:18:21",
+      "quote": "we can't have the cost of electricity skyrocketing as we do that or it's going to make it very difficult to electrify everything",
+      "concepts": [
+        "Electrification",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California, Hawaii and Arizona cut the credit for exported solar, which led owners to add batteries. Jenkins calls this a partial fix, since homes store expensive rooftop power when midday grid power is often almost free.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:28:05",
+      "quote": "you wouldn't need to charge your battery off of an expensive solar system on your roof. You could just charge it off of the wholesale utility system",
+      "concepts": [
+        "Export Compensation Rate",
+        "Behind-the-Meter Storage",
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power produced at home avoids grid losses, which Jenkins puts at about 5% on average and 10 to 20% at times of very high consumption, so it is worth perhaps 5 to 20% more than power from a distant solar farm.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:31:14",
+      "quote": "production at your home is maybe worth five to twenty percent more than a kilowatt-hour produced at a utility scale solar farm",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The economic value of virtual power plants, distributed batteries and managed car charging comes from avoiding network upgrades and losses, Jenkins says, because only those parts of value depend on location.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:32:20",
+      "quote": "that all comes from avoiding network upgrades or avoiding losses, because those are the pieces that are location specific",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rooftop solar can cut cumulative emissions when it gets around interconnection queues or serves places without room for solar farms, even if it later displaces a project that would have been built. Jenkins accepts this point from Meyer and Pontecorvo.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:34:28",
+      "quote": "Even if in year three, I like displace a solar system that would have otherwise been built, like that will reduce total emissions, cumulative emissions",
+      "concepts": [
+        "Interconnection Queue",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pontecorvo reports that a 2020 review ranked buying or generating renewable energy near the top of household climate actions, but that she had trouble finding any studies that back this up for rooftop solar.",
+      "kind": "fact",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:04:30",
+      "quote": "I was looking for the studies that kind of back that up. And I was having trouble finding any",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Installed cost of rooftop solar",
+      "value": "about 4 (range 3 to 6)",
+      "unit": "$/W",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:30"
+    },
+    {
+      "metric": "Installed cost of megawatt-scale solar",
+      "value": "about 1",
+      "unit": "$/W",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:30"
+    },
+    {
+      "metric": "Share of electricity from rooftop solar",
+      "value": "something like 15",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Jesse Jenkins",
+      "at": "00:08:43"
+    },
+    {
+      "metric": "Share of electricity from solar",
+      "value": "about 5",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "New Jersey",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:11"
+    },
+    {
+      "metric": "Share of retail bills paying for solar, as Jenkins recalled",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "New Jersey",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:11"
+    },
+    {
+      "metric": "Price of solar in states with more utility-scale projects",
+      "value": "65 to 70",
+      "unit": "$/MWh",
+      "as_of": "2024",
+      "region": "New York and Connecticut",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:11"
+    },
+    {
+      "metric": "Federal tax credit for home solar",
+      "value": "30",
+      "unit": "percent of cost",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:19:24"
+    },
+    {
+      "metric": "Average loss moving power from a distant solar farm to a city",
+      "value": "maybe 5",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Jesse Jenkins",
+      "at": "00:30:14"
+    },
+    {
+      "metric": "Fall in advanced economies' emissions in 2023, IEA figure read by Meyer",
+      "value": "4.5",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Advanced economies",
+      "speaker": "Robinson Meyer",
+      "at": "00:46:22"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Short-run versus long-run marginal effect",
+      "explanation": "Ask two questions about any clean energy choice. Which existing plant runs less because of it? And which future plant gets built or retired because many people make it? The second answer can cancel the first.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:08:43"
+    },
+    {
+      "name": "The solar-shaped hole",
+      "explanation": "All solar in a region produces at the same hours, so there is a limited amount of demand worth serving with it. Each added panel fills part of the same hole, and an expensive one takes the place of a cheap one.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:46"
+    },
+    {
+      "name": "Price the premium by its parts",
+      "explanation": "Judge a costlier local resource by adding up what location provides: avoided losses, avoided grid upgrades, spared land and earlier delivery. If the sum is below the price gap, the money buys more elsewhere.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:35:29"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether home solar is an effective climate action",
+      "position": "At scale its effect is very small, if not zero, because it displaces other solar that would have been built.",
+      "against": "Reviews of household climate actions that rank home renewable energy near the top",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:09"
+    },
+    {
+      "topic": "Whether speed changes the answer",
+      "position": "Homeowners can add solar much faster than projects stuck in interconnection queues, so rooftop systems may cut emissions in the short run.",
+      "against": "Jesse Jenkins's long-run argument that total solar ends up the same",
+      "speaker": "Robinson Meyer",
+      "at": "00:33:20"
+    },
+    {
+      "topic": "Credit for distributed resources",
+      "position": "The discussion should give more weight to the value of distributed systems that can be built faster and placed where they are needed.",
+      "against": "Jesse Jenkins's focus on the higher cost of home solar and batteries",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:29:12"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Solar",
+    "Market Value of Renewable Generation",
+    "Additionality",
+    "Distributed Energy Resource",
+    "Net Energy Metering",
+    "Volumetric Rate",
+    "Cost Shifting",
+    "Energy Affordability",
+    "Electrification",
+    "Export Compensation Rate",
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "Interconnection Queue"
+  ],
+  "new_concepts": [
+    {
+      "name": "Marginal Emissions Rate",
+      "definition": "The change in grid emissions caused by a small change in demand or supply. The short-run rate looks only at how existing plants change output; the long-run rate also counts plants built or retired as a result.",
+      "aliases": [
+        "short-run marginal emissions rate",
+        "long-run marginal emissions rate",
+        "marginal emissions"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "Princeton University",
+      "kind": "organization"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Emily Pontecorvo",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "IEA report on global CO2 emissions in 2023",
+      "author": "International Energy Agency",
+      "at": "00:46:22"
+    },
+    {
+      "kind": "paper",
+      "title": "An analysis of residential PV system price differences between the United States and Germany (listed in the show notes)",
+      "author": "Seel, Barbose and Wiser",
+      "at": "00:37:33"
+    }
+  ],
+  "open_questions": [
+    "Why does rooftop solar cost three to four times as much in the US as in Australia, Germany or the UK?",
+    "How many years earlier must rooftop solar arrive to offset the solar farm it later displaces?",
+    "What would net metering look like if network costs were charged by peak use instead of by the kilowatt-hour?",
+    "In which US regions is utility-scale solar so limited by land or interconnection that rooftop solar adds to the total?"
+  ]
+}

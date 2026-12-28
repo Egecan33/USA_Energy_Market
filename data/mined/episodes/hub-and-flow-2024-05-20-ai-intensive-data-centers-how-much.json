@@ -1,0 +1,467 @@
+{
+  "episode_id": "hub-and-flow-2024-05-20-ai-intensive-data-centers-how-much",
+  "one_liner": "In May 2024 Enverus analyst Carson Kearl put US data center load at 34 GW by 2030 and 50 GW by 2035 in his base case, worth about 2 Bcf/d of extra gas by 2030 only if gas plants served all of it.",
+  "summary": "Carolyn Davis of NGI interviews Carson Kearl, lead data center analyst at Enverus Intelligence Research, about his team's first report on data center demand. The team built its database by hand from news, press releases and public sources, and counts roughly 2,000 facilities with about 20 GW of rated capacity in the lower 48. Kearl gives a conversion rule: 7 GW of load equals about 1 Bcf/d of gas if gas plants serve all of it. His base case adds 14 GW by 2030, or 2 Bcf/d on that rule. He offers three paths from 17 GW. Growth without AI reaches 25 GW in 2030 and 31 GW in 2035. The base case, limited by infrastructure and by utilities that turn large loads away, reaches 34 GW and 50 GW. The high case reaches 43 GW and 80 GW, which he calls the most one could expect. Gas benefits only if load grows faster than renewables, and some new sites may replace old industrial load and reuse its grid connection. As a check on bigger claims, he says 70 GW of new capacity would cost close to $700 billion by 2028. He expects that probably 80% to 85% of facilities will serve inference with a flat load, and sees more room for behind-the-meter gas at training sites, which can be placed more freely. Contracts were a gray area, with take-or-pay deals floated as one form. He lists reasons for caution: chip efficiency gets too little weight in other forecasts, servers are replaced about every three years, and commercial demand for AI was not yet proven. The largest obstacle he sees is a grid already heading toward poor reliability.",
+  "why_it_matters": "It is a dated forecast with numbers that can be scored: 34 GW in 2030 as base, 25 GW and 43 GW as the outer cases. The conversion rule is handy but only holds when gas serves all the load, and by this note's arithmetic the gas figures he gives for the high case are larger than that rule produces from the added gigawatts. Enverus sells energy data and analytics, and the capacity count comes from public announcements.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "natural-gas",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Carson Kearl",
+      "role": "Lead analyst for data centers and advanced energy technologies",
+      "org": "Enverus Intelligence Research"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:15",
+      "title": "The data center count",
+      "summary": "About 2,000 lower 48 facilities with roughly 20 GW of rated capacity, compiled from public sources."
+    },
+    {
+      "at": "00:04:20",
+      "title": "From gigawatts to gas demand",
+      "summary": "Seven gigawatts equals about 1 Bcf/d if gas serves all of it, and several things reduce that share."
+    },
+    {
+      "at": "00:06:32",
+      "title": "Three demand cases",
+      "summary": "Growth without AI, an infrastructure-limited base case and a high case to 2030 and 2035."
+    },
+    {
+      "at": "00:10:51",
+      "title": "The capital check",
+      "summary": "Seventy gigawatts would cost close to $700 billion, which makes the largest public claims hard to credit."
+    },
+    {
+      "at": "00:11:51",
+      "title": "Where and what kind",
+      "summary": "Texas, Virginia and Georgia lead; inference sites dominate, and training sites can move toward on-site gas."
+    },
+    {
+      "at": "00:14:56",
+      "title": "Utilities and contract forms",
+      "summary": "Infrastructure is both the opportunity and the obstacle, and take-or-pay deals have been floated."
+    },
+    {
+      "at": "00:17:09",
+      "title": "Efficiency and other brakes",
+      "summary": "Chip efficiency, a three-year refresh cycle and unproven commercial demand could slow growth."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Enverus counted roughly 2,000 data centers in the lower 48 states in 2024, with a rated capacity of about 20 GW, using news articles, press releases and other public sources.",
+      "kind": "number",
+      "speaker": "Carson Kearl",
+      "at": "00:02:18",
+      "quote": "those facilities have a rated capacity of roughly 20 gigawatts of power",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kearl's conversion rule is that 7 GW of load equals about 1 Bcf/d of gas demand if gas-fired plants serve all of it.",
+      "kind": "mechanism",
+      "speaker": "Carson Kearl",
+      "at": "00:04:20",
+      "quote": "roughly seven gigawatts of load is equivalent to an incremental BCF a day of gas demand",
+      "concepts": [
+        "Power Burn",
+        "Billion Cubic Feet per Day"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Enverus's 2024 base case adds 14 GW of US data center load by 2030, which equals about 2 Bcf/d of extra gas demand if gas served it all; Kearl says there are many reasons it might not.",
+      "kind": "forecast",
+      "speaker": "Carson Kearl",
+      "at": "00:04:20",
+      "quote": "there's 14 gigawatts by 2030, which is our base case of incremental data center load, that roughly equates to two BCF a day of incremental gas demand",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Power Burn"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some new data centers may replace industrial load and not add to it: developers can buy an underused industrial site and rebuild on its existing grid connection.",
+      "kind": "mechanism",
+      "speaker": "Carson Kearl",
+      "at": "00:05:23",
+      "quote": "buying an industrial site, turning it into a parking lot, and rebuilding a data center using the existing infrastructure",
+      "concepts": [
+        "Powered Land",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kearl put the timeline for a hyperscale data center above 100 MW at 18 to 24 months from entering the load interconnection queue to operation, as of May 2024.",
+      "kind": "number",
+      "speaker": "Carson Kearl",
+      "at": "00:05:23",
+      "quote": "for those 100 megawatt plus facilities you're looking at probably 18 to 24 month timelines",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Hyperscale Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On the pre-AI growth path, Enverus sees US data center load rising from 17 GW in 2022 to 25 GW in 2030 and 31 GW in 2035.",
+      "kind": "forecast",
+      "speaker": "Carson Kearl",
+      "at": "00:06:32",
+      "quote": "from 17 gigawatts in 2022 to uh 31 gigawatts in 2035 and 25 gigawatts in 2030",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Enverus's base case, limited by infrastructure, takes US data center load from 17 GW to 34 GW in 2030 and 50 GW in 2035.",
+      "kind": "forecast",
+      "speaker": "Carson Kearl",
+      "at": "00:07:42",
+      "quote": "we're looking at roughly a 17 gigawatt today to 34 in 2030 and 50 in 2035",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Supply-Constrained Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities frequently tell data center developers that they cannot supply the power requested at the reliability required, which is why the base case sits below unconstrained demand.",
+      "kind": "fact",
+      "speaker": "Carson Kearl",
+      "at": "00:07:42",
+      "quote": "frequently they will say no, we can't provide you with the amount of power you need at the reliability metric you need",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Realization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Enverus's high case is 43 GW of data center load by 2030 and 80 GW by 2035, which Kearl describes as the most to expect if things go the industry's way.",
+      "kind": "forecast",
+      "speaker": "Carson Kearl",
+      "at": "00:09:50",
+      "quote": "from that 17 to 80 gigawatts by 2035 and 43 gigawatts by 2030",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For the high case Kearl cites up to 5.8 Bcf/d of extra gas by 2030 and 10.5 Bcf/d by 2035. By this note's arithmetic, his own 7 GW rule applied to the added load gives about 3.7 and 9, so the figures do not fully reconcile.",
+      "kind": "number",
+      "speaker": "Carson Kearl",
+      "at": "00:09:50",
+      "quote": "roughly 10 and a half B's a day of incremental load by 2035 and 5.8 B's of incremental load by 2030",
+      "concepts": [
+        "Power Burn",
+        "Billion Cubic Feet per Day"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "For grid-connected data centers, gas demand rises only to the extent that total new load grows faster than new renewable supply.",
+      "kind": "mechanism",
+      "speaker": "Carson Kearl",
+      "at": "00:08:48",
+      "quote": "needs to outpace the supply build from renewables in order to see a positive outlook for gas burn",
+      "concepts": [
+        "Power Burn",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kearl uses capital cost to test large forecasts: 70 GW of new data centers would need close to $700 billion by 2028, enough by his comparison to buy nearly every energy company in the S&P 500.",
+      "kind": "number",
+      "speaker": "Carson Kearl",
+      "at": "00:10:51",
+      "quote": "You'd have to spend close to 700 billion dollars on these facilities between now and 2028",
+      "concepts": [
+        "Data Center",
+        "Load Realization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kearl expects 80% to 85% of data centers built to serve inference, with a relatively flat load, while training clusters are more flexible in location.",
+      "kind": "forecast",
+      "speaker": "Carson Kearl",
+      "at": "00:12:53",
+      "quote": "80% to 85% of the facilities built",
+      "concepts": [
+        "AI Inference Workload",
+        "AI Training Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Behind-the-meter gas has probably more opportunity at AI training sites than at inference sites connected to the public grid, because training can be located more freely.",
+      "kind": "opinion",
+      "speaker": "Carson Kearl",
+      "at": "00:13:55",
+      "quote": "there is probably a lot more opportunity for gas in behind the meter sighting on the training facilities",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "AI Training Workload",
+        "Spatial Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2024 contract forms for data center power were a gray area: renewable PPAs did not solve reliability, and one idea was a take-or-pay deal in which the data center pays for power it does not use.",
+      "kind": "mechanism",
+      "speaker": "Carson Kearl",
+      "at": "00:16:02",
+      "quote": "they could form almost take or pay agreements with the utilities",
+      "concepts": [
+        "Large Load Tariff",
+        "Minimum Billing Demand",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kearl says forecasters underweight chip efficiency: NVIDIA expects continued gains, and equipment in many data centers is replaced about every three years, so existing sites can do more computing without a new power request of the same size.",
+      "kind": "mechanism",
+      "speaker": "Carson Kearl",
+      "at": "00:18:14",
+      "quote": "you're really upgrading all of the IT in a lot of these facilities on roughly a three-year cycle",
+      "concepts": [
+        "IT Load",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The largest obstacle to data center growth in Kearl's view is a grid already heading toward weaker reliability, which new data center load could make worse, and not a lack of capital at the big technology companies.",
+      "kind": "opinion",
+      "speaker": "Carson Kearl",
+      "at": "00:20:25",
+      "quote": "this trend has the opportunity to exacerbate a lot of those challenges that the grid's currently facing",
+      "concepts": [
+        "Resource Adequacy",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data center facilities in the lower 48",
+      "value": "roughly 2,000",
+      "unit": "facilities",
+      "as_of": "2024-05",
+      "region": "US Lower 48",
+      "speaker": "Carson Kearl",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Rated capacity of lower 48 data centers",
+      "value": "roughly 20",
+      "unit": "GW",
+      "as_of": "2024-05",
+      "region": "US Lower 48",
+      "speaker": "Carson Kearl",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Load that equals 1 Bcf/d of gas if fully served by gas-fired generation",
+      "value": "roughly 7",
+      "unit": "GW per Bcf/d",
+      "as_of": "2024-05",
+      "region": "United States",
+      "speaker": "Carson Kearl",
+      "at": "00:04:20"
+    },
+    {
+      "metric": "Data center load in 2030, Enverus base case",
+      "value": "34",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "US Lower 48",
+      "speaker": "Carson Kearl",
+      "at": "00:07:42"
+    },
+    {
+      "metric": "Data center load in 2035, Enverus base case",
+      "value": "50",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "US Lower 48",
+      "speaker": "Carson Kearl",
+      "at": "00:07:42"
+    },
+    {
+      "metric": "Data center load in 2030, Enverus high case",
+      "value": "43",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "US Lower 48",
+      "speaker": "Carson Kearl",
+      "at": "00:09:50"
+    },
+    {
+      "metric": "Data center load in 2035, Enverus high case",
+      "value": "80",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "US Lower 48",
+      "speaker": "Carson Kearl",
+      "at": "00:09:50"
+    },
+    {
+      "metric": "Data center load in 2030, pre-AI growth path",
+      "value": "25",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "US Lower 48",
+      "speaker": "Carson Kearl",
+      "at": "00:06:32"
+    },
+    {
+      "metric": "Capital needed for 70 GW of new data centers by 2028",
+      "value": "close to 700",
+      "unit": "billion $",
+      "as_of": "2024-05",
+      "region": "United States",
+      "speaker": "Carson Kearl",
+      "at": "00:10:51"
+    },
+    {
+      "metric": "Time from load queue entry to operation for a data center above 100 MW",
+      "value": "18 to 24",
+      "unit": "months",
+      "as_of": "2024-05",
+      "region": "United States",
+      "speaker": "Carson Kearl",
+      "at": "00:05:23"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Price the forecast",
+      "explanation": "Turn a headline gigawatt forecast into the capital it requires and compare that with something familiar. If the sum looks out of reach by the stated date, the forecast is a ceiling or a wish and not a base case.",
+      "speaker": "Carson Kearl",
+      "at": "00:10:51"
+    },
+    {
+      "name": "Load growth is not gas growth",
+      "explanation": "Convert new load to gas at full gas service to get the upper bound, then subtract what renewables, nuclear deals, replaced industrial load and better chips will take. Only the remainder is gas demand.",
+      "speaker": "Carson Kearl",
+      "at": "00:04:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US data center load will be about 34 GW in 2030 in Enverus's base case, with 43 GW as the high case.",
+      "speaker": "Carson Kearl",
+      "at": "00:07:42",
+      "quote": "we're looking at roughly a 17 gigawatt today to 34 in 2030",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "US data center load will be about 50 GW in 2035 in Enverus's base case, with 80 GW as the high case.",
+      "speaker": "Carson Kearl",
+      "at": "00:07:42",
+      "quote": "to 34 in 2030 and 50 in 2035",
+      "deadline": "2035-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Size of the data center build-out",
+      "position": "Around 70 GW of new capacity by 2028 would need close to $700 billion, and infrastructure limits point to a much lower base case.",
+      "against": "High-end public statements from certain companies, which he does not name",
+      "speaker": "Carson Kearl",
+      "at": "00:10:51"
+    },
+    {
+      "topic": "Chip efficiency in demand forecasts",
+      "position": "Efficiency gains are continuing and should slow the need for new facilities.",
+      "against": "Other forecasters, who he says do not account for efficiency as much as they should",
+      "speaker": "Carson Kearl",
+      "at": "00:18:14"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Power Burn",
+    "Billion Cubic Feet per Day",
+    "Load Growth",
+    "Powered Land",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Hyperscale Data Center",
+    "Speed to Power",
+    "Supply-Constrained Load Forecast",
+    "Load Realization",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Behind-the-Meter Gas Generation",
+    "Spatial Flexibility",
+    "Large Load Tariff",
+    "Minimum Billing Demand",
+    "Power Purchase Agreement",
+    "IT Load",
+    "Resource Adequacy"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Enverus",
+      "kind": "company"
+    },
+    {
+      "name": "Carson Kearl",
+      "kind": "person"
+    },
+    {
+      "name": "Carolyn Davis",
+      "kind": "person"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Enverus Intelligence Research report on data center demand (2024)",
+      "author": "Enverus Intelligence Research",
+      "at": "00:01:15"
+    }
+  ],
+  "open_questions": [
+    "How does actual US data center load compare with the 2024 path from 17 GW to 34 GW in 2030?",
+    "Why are the high-case gas figures larger than the 7 GW per Bcf/d rule gives for the added load?",
+    "How much of new data center load replaces retired industrial load on the same connection?",
+    "How much do chip efficiency and three-year equipment refresh reduce requests for new power?"
+  ]
+}

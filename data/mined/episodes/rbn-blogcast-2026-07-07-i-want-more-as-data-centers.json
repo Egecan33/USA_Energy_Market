@@ -1,0 +1,172 @@
+{
+  "episode_id": "rbn-blogcast-2026-07-07-i-want-more-as-data-centers",
+  "one_liner": "RBN surveys data center plans outside Virginia and Ohio and argues that states such as Maryland and West Virginia could drive the Northeast's next gas demand, though many proposals are early and some will fail.",
+  "summary": "Lisa Scheidler of RBN Energy goes state by state through Northeast data center plans and the gas projects that could serve them. Her starting point is that the region's gas market is waking up after years in limbo: pipeline projects are moving, including into New York, New Jersey and New England, while coal retirements and data centers add demand. Maryland is a key up-and-coming market, with spillover from Northern Virginia and campuses in Frederick, Charles and Montgomery counties. Delaware shows the opposite: regulators ruled that a large diesel-backed campus counts as heavy industry banned by the state's Coastal Zone Act, and the ruling was upheld on appeal. Massachusetts interest is spreading beyond Boston, Connecticut's main project is a 300 MW campus near the Millstone nuclear plant, and Rhode Island, New Hampshire and Vermont have little. In Maine, lawmakers approved a pause on data centers above 20 MW and the governor vetoed it. The gas response in New England is modest: Algonquin projects of about 0.08 and 0.3 Bcf/d. The larger moves are in Appalachia, where TC Energy plans up to 0.8 Bcf/d at first and possibly 2 Bcf/d by 2030, and Mountain Valley's Boost project adds 0.6 Bcf/d by mid-2028. West Virginia is the wildcard, with an off-grid campus designed for 8 GW of gas-fired power. The post concludes that not every proposal will be built, but that together they point to lasting gas demand beyond the traditional growth centers.",
+  "why_it_matters": "It is a useful checklist of projects, pipeline sizes and state rules for a part of the gas market that gets less attention than Virginia and Ohio. It also shows state policy at work, from Delaware's coastal law to Maine's vetoed pause. The project sizes come from developers' announcements, RBN gives no probability for each, and it sells reports on the same market, so the list measures interest and not firm demand.",
+  "signal": 2,
+  "pillars": [
+    "natural-gas",
+    "demand-load-growth",
+    "regional-markets"
+  ],
+  "guests": [],
+  "sections": [
+    { "at": "00:01:08", "title": "The Northeast gas market wakes up", "summary": "Pipeline projects are moving again while coal retirements and data centers add gas demand." },
+    { "at": "00:02:49", "title": "Maryland and Delaware", "summary": "Maryland is becoming a secondary hub; Delaware's largest proposal is blocked by the Coastal Zone Act." },
+    { "at": "00:04:53", "title": "Southern New England", "summary": "Interest is spreading in western Massachusetts and near Millstone in Connecticut, supported by small pipeline projects." },
+    { "at": "00:06:58", "title": "Northern New England", "summary": "Maine's governor vetoed a pause on large data centers, while New Hampshire and Vermont have no large projects." },
+    { "at": "00:09:17", "title": "West Virginia and Appalachian pipelines", "summary": "An 8 GW off-grid gas campus and two pipeline expansions make the state a possible surprise." }
+  ],
+  "claims": [
+    {
+      "text": "Pipeline projects that link Appalachia to demand centers were moving forward in mid-2026 for the first time in years, including into New York, New Jersey and New England, which had been off limits.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:08",
+      "quote": "including into the previously off limits New York, New Jersey and New England market areas",
+      "concepts": ["Interstate Natural Gas Pipeline", "Takeaway Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN expects pipeline expansions to relieve Appalachian bottlenecks and shift regional gas flows, deepening seasonal patterns, while coal retirements and new data centers add demand.",
+      "kind": "forecast",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:08",
+      "quote": "Regional flow dynamics are poised to shift as expansions debottleneck production",
+      "concepts": ["Takeaway Capacity", "Planned Coal Retirement", "Power Burn"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Maryland is turning from a niche data center market into a possible secondary hub, helped by spillover from Northern Virginia and projects such as a planned 1,000 MW campus in Charles County.",
+      "kind": "opinion",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:49",
+      "quote": "These could change Maryland from a niche market to a secondary data center hub",
+      "concepts": ["Hyperscale Data Center", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Delaware regulators ruled that a proposed 6 million square foot data center campus is prohibited heavy industry under the state's 1971 Coastal Zone Act because of its diesel-heavy design, and the ruling was upheld on appeal.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:51",
+      "quote": "the site's diesel-heavy design constitutes prohibited heavy industry in the coastal zone, a decision now affirmed on appeal",
+      "concepts": ["Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Maine lawmakers approved what RBN calls a first-of-its-kind statewide pause on new data centers above 20 MW in 2026, but Governor Janet Mills vetoed it and set up an advisory council to recommend legislation by early 2027.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:58",
+      "quote": "Governor Janet Mills vetoed the moratorium",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "high"
+    },
+    {
+      "text": "Connecticut's data center load is probably in the tens of megawatts, while its flagship proposal is a 300 MW campus near the Millstone nuclear plant.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:53",
+      "quote": "its current data center load is likely in the tens of megawatts rather than the hundreds",
+      "concepts": ["Data Center", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Algonquin's Project Beacon would add about 0.3 Bcf/d of gas pipeline capacity into New England, just under 10% of the system's existing capacity; a smaller Algonquin upgrade would add about 0.08 Bcf/d for peak days.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:08:03",
+      "quote": "would increase New England's capacity by around 0.3 BCF per day, just under 10% of Algonquin's existing capacity",
+      "concepts": ["Interstate Natural Gas Pipeline"],
+      "confidence": "high"
+    },
+    {
+      "text": "The off-grid Monarch Compute Campus in West Virginia, owned by Nscale, is designed as an 8 GW gas-powered project, with the first 2 GW targeted for 2028 and full build-out by 2031.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:09:17",
+      "quote": "is designed as an 8 Gigawatts natural gas powered project",
+      "concepts": ["Off-Grid Data Center", "Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "West Virginia is a logical site for combined data center and gas plant complexes because it has abundant gas, legacy coal and gas infrastructure, high-voltage lines and major pipelines, even though its data center footprint is still modest.",
+      "kind": "opinion",
+      "speaker": "Lisa Scheidler",
+      "at": "00:09:17",
+      "quote": "Those fundamentals make it a logical candidate for Greenfield Data Center plus gas plant complexes",
+      "concepts": ["Behind-the-Meter Gas Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "TC Energy's $1.5 billion Appalachia supply project would add up to 0.8 Bcf/d to its Columbia Gas system at first, and possibly 2 Bcf/d by 2030, explicitly to serve new data centers and power projects.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:10:17",
+      "quote": "would add up to 800 million cubic feet per day initially, and possibly as much as 2 BCF per day by 2030",
+      "concepts": ["Interstate Natural Gas Pipeline", "Takeaway Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Not every Northeast data center proposal will be built, but RBN expects the sector as a whole to drive pipeline expansion and long-term gas demand well beyond the traditional growth centers.",
+      "kind": "opinion",
+      "speaker": "Lisa Scheidler",
+      "at": "00:10:17",
+      "quote": "Not every proposal will reach the finish line, but together they underscore a broader trend",
+      "concepts": ["Speculative Load", "Load Growth"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Aligned Data Centers campus under construction in Frederick County", "value": "roughly 264", "unit": "MW", "as_of": "2026-07", "region": "Maryland", "speaker": "Lisa Scheidler", "at": "00:01:08" },
+    { "metric": "Planned TeraWulf campus in Charles County", "value": "1,000", "unit": "MW", "as_of": "2026-07", "region": "Maryland", "speaker": "Lisa Scheidler", "at": "00:01:08" },
+    { "metric": "Planned data center campus near the Millstone nuclear plant", "value": "300", "unit": "MW", "as_of": "2026-07", "region": "Connecticut", "speaker": "Lisa Scheidler", "at": "00:05:55" },
+    { "metric": "Central Maine Power allocation for the former Androscoggin paper mill site", "value": "82", "unit": "MW", "as_of": "2026-07", "region": "Maine", "speaker": "Lisa Scheidler", "at": "00:06:58" },
+    { "metric": "Incremental capacity of Algonquin's enhancement project", "value": "about 75", "unit": "MMcf/d", "as_of": "2026-07", "region": "New England", "speaker": "Lisa Scheidler", "at": "00:05:55" },
+    { "metric": "Incremental capacity of Algonquin's Project Beacon", "value": "around 0.3", "unit": "Bcf/d", "as_of": "2026-07", "region": "New England", "speaker": "Lisa Scheidler", "at": "00:08:03" },
+    { "metric": "Designed size of the Monarch Compute Campus", "value": "8", "unit": "GW", "as_of": "2026-07", "region": "West Virginia", "speaker": "Lisa Scheidler", "at": "00:09:17" },
+    { "metric": "Cost of TC Energy's Appalachia supply project", "value": "1.5 billion", "unit": "$", "as_of": "2026-07", "region": "Appalachia", "speaker": "Lisa Scheidler", "at": "00:10:17" },
+    { "metric": "Mountain Valley Pipeline capacity after the Boost project, up from 2 Bcf/d", "value": "2.6", "unit": "Bcf/d", "as_of": "2028", "region": "West Virginia and Virginia", "speaker": "Lisa Scheidler", "at": "00:10:17" }
+  ],
+  "mental_models": [],
+  "predictions": [
+    {
+      "text": "The Boost project will raise Mountain Valley Pipeline's capacity from 2 Bcf/d to 2.6 Bcf/d by mid-2028.",
+      "speaker": "Lisa Scheidler",
+      "at": "00:10:17",
+      "quote": "which will raise MVP's capacity from 2 BCF per day to 2.6 BCF per day by mid 200028",
+      "deadline": "2028-07"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Interstate Natural Gas Pipeline", "Takeaway Capacity", "Planned Coal Retirement", "Power Burn", "Hyperscale Data Center",
+    "Load Growth", "Data Center", "Data Center Moratorium", "Off-Grid Data Center", "Behind-the-Meter Gas Generation", "Speculative Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "RBN Energy", "kind": "company" },
+    { "name": "Appalachian Basin", "kind": "market" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "ISO New England", "kind": "market" },
+    { "name": "Algonquin Gas Transmission", "kind": "company" },
+    { "name": "TC Energy", "kind": "company" },
+    { "name": "Mountain Valley Pipeline", "kind": "company" },
+    { "name": "Nscale", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "Central Maine Power", "kind": "company" },
+    { "name": "Delaware Coastal Zone Act", "kind": "law" },
+    { "name": "Janet Mills", "kind": "person" },
+    { "name": "Lisa Scheidler", "kind": "person" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Wake Me Up, RBN drill-down report on the Northeast gas market", "author": "RBN Energy", "at": "00:00:02" }
+  ],
+  "open_questions": [
+    "Which of the proposed campuses have signed customers and power supply? The post gives sizes but few commitments.",
+    "Will Project Washington be redesigned without heavy diesel backup to pass Delaware's Coastal Zone Act?",
+    "Are New England's pipeline additions of about 0.08 and 0.3 Bcf/d enough if several large data centers are built?",
+    "What will Maine's advisory council recommend by early 2027?"
+  ]
+}

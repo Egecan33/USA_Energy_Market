@@ -1,0 +1,554 @@
+{
+  "episode_id": "volts-2025-01-22-what-s-the-deal-with-pumped",
+  "one_liner": "Developer Erik Steimle makes the case for closed-loop pumped hydro as century-long storage, but concedes high upfront cost, an 8 to 10 year timeline, no expected cost decline and a shallow market for long duration.",
+  "summary": "David Roberts interviews Erik Steimle, chief development officer of Rye Development, which is developing closed-loop pumped storage in Kentucky, Oregon and Washington. The US has 43 pumped storage plants with 23 GW, but the last major one was built more than 30 years ago. Closed-loop projects use two lined artificial reservoirs and a pipe, filled once, so they need no river or dam and only a few hundred acre-feet of water a year. They do need a hill, usually 500 to 2,000 feet of height difference, plus high-voltage transmission, and former mine sites can suit them. Steimle says costs are mostly concrete, steel and labor: most projects under study cost $1 to 3 billion, last more than 100 years and have a levelized cost of $70 to $170 per MWh by the Department of Energy's figures. Roberts keeps testing the economics. Capital is not patient for a century, lithium-ion keeps getting cheaper and stretching to longer durations, and few buyers pay for long duration today. Steimle agrees that the long-duration market is shallow, that lithium-ion wins at two to four hours and that pumped storage costs are stable but not falling. His answer is that utilities will want diversity, little degradation and local jobs, and that long-term tolling contracts now replace pure arbitrage. The biggest obstacle is time: federal licensing takes about five years, the same process as for a large dam, and a project needs 8 to 10 years in total. A proposal to cut closed-loop permitting to three years failed in the last Congress.",
+  "why_it_matters": "It sets out honestly what has to be true for pumped storage to compete: a utility that plans decades ahead, a long contract and a price for durations beyond 10 hours. Steimle sells these projects, and the $70 to $170 per MWh range for new projects comes partly from his own company's work for Lazard. No US project of this new wave was under construction when he spoke, so the cost claims were untested there.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Erik Steimle",
+      "role": "Chief Development Officer",
+      "org": "Rye Development"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0006",
+      "title": "The existing fleet and closed loop",
+      "summary": "43 plants from an earlier era, and a new design with two artificial reservoirs."
+    },
+    {
+      "at": "p0016",
+      "title": "Water and siting",
+      "summary": "Small yearly water needs; the limits are hills, transmission and geology."
+    },
+    {
+      "at": "p0036",
+      "title": "Capital cost and lifespan",
+      "summary": "Billion-dollar projects that last a century but need patient capital."
+    },
+    {
+      "at": "p0050",
+      "title": "Pipeline and efficiency",
+      "summary": "More than 90 proposals, mostly early stage, with 75% to 80% round-trip efficiency."
+    },
+    {
+      "at": "p0080",
+      "title": "Levelized cost and the lithium-ion question",
+      "summary": "Steimle cites $70 to $170 per MWh; Roberts asks what lithium-ion will cost in ten years."
+    },
+    {
+      "at": "p0088",
+      "title": "A thin market for long duration",
+      "summary": "Projects are designed for 8 to 12 hours because that is what utilities ask for."
+    },
+    {
+      "at": "p0096",
+      "title": "Revenue and cost trends",
+      "summary": "Long-term tolling contracts replace arbitrage, and costs are stable but not falling."
+    },
+    {
+      "at": "p0108",
+      "title": "Eight to ten years to build",
+      "summary": "Federal licensing treats closed-loop projects like large dams."
+    },
+    {
+      "at": "p0138",
+      "title": "Project size",
+      "summary": "Rye focuses on 300 to 700 MW; its 1,200 MW Goldendale project is the largest example discussed."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The US has 43 operating pumped storage projects with 23 GW of capacity, and the last major one was built more than 30 years ago.",
+      "kind": "fact",
+      "speaker": "Erik Steimle",
+      "at": "p0006",
+      "quote": "There are 43 pumped storage projects that are in operation in the US — 23 gigawatts",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Steimle says pumped storage accounts for over 90% of US utility-scale storage. This looks out of date for early 2025: from outside knowledge, battery capacity in the US had already passed pumped storage in gigawatts by then.",
+      "kind": "number",
+      "speaker": "Erik Steimle",
+      "at": "p0006",
+      "quote": "Pumped storage accounts for currently over 90% of the country's utility-scale storage",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Closed-loop pumped storage moves one fill of water between two lined artificial reservoirs, so it does not disturb a river, is typically easier to permit and can be built in more places than traditional hydropower.",
+      "kind": "mechanism",
+      "speaker": "Erik Steimle",
+      "at": "p0012",
+      "quote": "the water is just moving back and forth between two artificial ponds based on the demands of the grid",
+      "concepts": [
+        "Closed-Loop Pumped Storage",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A closed-loop pumped storage project typically needs a couple of hundred acre-feet of water a year to replace seepage and evaporation, usually bought from a municipality or local district.",
+      "kind": "number",
+      "speaker": "Erik Steimle",
+      "at": "p0016",
+      "quote": "we're typically talking about a couple hundred acre-feet of water per year to operate a project",
+      "concepts": [
+        "Closed-Loop Pumped Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rye looks for 500 to 2,000 vertical feet between the two reservoirs, close to a high-voltage transmission corridor, and these projects face the same interconnection constraints as other storage or new generation.",
+      "kind": "mechanism",
+      "speaker": "Erik Steimle",
+      "at": "p0022",
+      "quote": "we're typically looking for 500 vertical feet of relief between the two artificial ponds",
+      "concepts": [
+        "Closed-Loop Pumped Storage",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Former coal mine sites can suit pumped storage because they often have elevation change, transmission access, water and a local workforce; Rye's Lewis Ridge project in Bell County, Kentucky uses such a site.",
+      "kind": "opinion",
+      "speaker": "Erik Steimle",
+      "at": "p0028",
+      "quote": "a lot of former mine sites offer ideal conditions, including elevation changes, access to transmission",
+      "concepts": [
+        "Closed-Loop Pumped Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most US pumped storage projects under study cost between $1 billion and $3 billion, with concrete, steel and labor as the largest items; high upfront cost is a disadvantage against lithium-ion.",
+      "kind": "number",
+      "speaker": "Erik Steimle",
+      "at": "p0036",
+      "quote": "projects that range from, I would say, 1 to 3 billion dollars",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New pumped storage is expected to last well over 100 years, which Steimle says makes its lifetime cost lower than any other storage; Roberts objects that no capital is patient for 100 years.",
+      "kind": "opinion",
+      "speaker": "Erik Steimle",
+      "at": "p0038",
+      "quote": "The lifespan, or expected lifespan, for new pumped storage is well over a hundred years",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Levelized Cost of Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US Department of Energy put the levelized cost of pumped storage between $70 and $170 per MWh, in a report that Steimle thinks dates from 2023; he says Rye's own analysis for Lazard's 2025 report places new projects in the same range.",
+      "kind": "number",
+      "speaker": "Erik Steimle",
+      "at": "p0080",
+      "quote": "the DOE has pegged that between $70 and $170 per megawatt-hour",
+      "concepts": [
+        "Levelized Cost of Storage",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most pumped storage has a round-trip efficiency of about 75% to 80%, while some lithium-ion batteries exceed 80%.",
+      "kind": "number",
+      "speaker": "Erik Steimle",
+      "at": "p0056",
+      "quote": "Most pumped storage is somewhere in the 75 to 80% range in round trip efficiency",
+      "concepts": [
+        "Round-Trip Efficiency",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Steimle accepts that lithium-ion is a great solution for two and four hour storage and that pumped storage will not always win; he sees its place at 10, 12, 16 hours or more, with little degradation over decades.",
+      "kind": "opinion",
+      "speaker": "Erik Steimle",
+      "at": "p0084",
+      "quote": "does that mean that pumped storage is always going to be a winner over lithium-ion? Certainly not",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage",
+        "Cycle Aging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pumped storage plants are sized for 8, 10 or 12 hours because utilities' resource plans and requests for proposals ask for that; the same reservoir could store energy longer if run at lower output.",
+      "kind": "mechanism",
+      "speaker": "Erik Steimle",
+      "at": "p0088",
+      "quote": "Those are based on resource plans or RFPs or market analyses for individual utilities",
+      "concepts": [
+        "Storage Duration",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US market for long-duration storage was still pretty shallow in early 2025, because utilities buy short-duration and easier projects first.",
+      "kind": "opinion",
+      "speaker": "Erik Steimle",
+      "at": "p0090",
+      "quote": "But you're correct, the market today is pretty shallow",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pumped storage used to earn its money from arbitrage, while Rye's most mature West Coast projects are planned around long-term tolling-type contracts in which a utility pays a price and operates the plant as it sees fit.",
+      "kind": "mechanism",
+      "speaker": "Erik Steimle",
+      "at": "p0096",
+      "quote": "they're essentially entering into a tolling type arrangement for a price and can use the facility as they see fit",
+      "concepts": [
+        "Tolling Agreement",
+        "Energy Arbitrage",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pumped storage costs are predictable but not expected to fall, since the technology is mature; Steimle confirms that a fifth project would not be substantially cheaper than the first.",
+      "kind": "opinion",
+      "speaker": "Erik Steimle",
+      "at": "p0098",
+      "quote": "there isn't an expectation that the prices are going to continue to fall for pumped storage",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More than 90 pumped storage projects totaling over 50 GW were proposed at the Federal Energy Regulatory Commission in early 2025, but many were at an early design stage and aimed at needs in the 2030s.",
+      "kind": "number",
+      "speaker": "Erik Steimle",
+      "at": "p0050",
+      "quote": "there's over 90 pumped storage projects that are proposed in the FERC queue",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A US pumped storage project takes 8 to 10 years from concept to operation: four to five years of federal permitting, before the developer commits large sums, and then four to five more years.",
+      "kind": "mechanism",
+      "speaker": "Erik Steimle",
+      "at": "p0120",
+      "quote": "you're looking at a four to five-year permitting timeframe and then a four to five-year period of time after permitting",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Federal Permitting Nexus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Federal regulators assess closed-loop pumped storage through the same process as a large dam on a river, although its impacts are much smaller, according to Steimle; he says this is why permitting takes so long.",
+      "kind": "mechanism",
+      "speaker": "Erik Steimle",
+      "at": "p0116",
+      "quote": "They are still assessed the same way. You still have to go through the same process",
+      "concepts": [
+        "Closed-Loop Pumped Storage",
+        "Federal Permitting Nexus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An effort in the previous Congress to cut closed-loop pumped storage permitting to three years failed together with wider permitting reform.",
+      "kind": "fact",
+      "speaker": "Erik Steimle",
+      "at": "p0124",
+      "quote": "its potential to reduce that total permitting timeline to three years",
+      "concepts": [
+        "Closed-Loop Pumped Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rye's Goldendale project in Washington State is designed for 1,200 MW and 12 hours with two 60-acre ponds; Steimle says that could supply every residence in Seattle for 12 hours.",
+      "kind": "number",
+      "speaker": "Erik Steimle",
+      "at": "p0142",
+      "quote": "this is a 1200 megawatt, 12-hour project. The largest features are just two 60-acre ponds",
+      "concepts": [
+        "Closed-Loop Pumped Storage",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pumped storage projects above roughly 500 to 1,000 MW probably need several utilities as participants, which makes them more complicated, so Rye mostly targets 300 to 700 MW.",
+      "kind": "mechanism",
+      "speaker": "Erik Steimle",
+      "at": "p0138",
+      "quote": "you're talking about probably multiple utilities that would need to participate in the project",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Operating US pumped storage projects",
+      "value": "43",
+      "unit": "projects",
+      "as_of": "2025-01",
+      "region": "United States",
+      "speaker": "Erik Steimle",
+      "at": "p0006"
+    },
+    {
+      "metric": "Operating US pumped storage capacity",
+      "value": "23",
+      "unit": "GW",
+      "as_of": "2025-01",
+      "region": "United States",
+      "speaker": "Erik Steimle",
+      "at": "p0006"
+    },
+    {
+      "metric": "Proposed US pumped storage",
+      "value": "over 50",
+      "unit": "GW",
+      "as_of": "2025-01",
+      "region": "United States",
+      "speaker": "Erik Steimle",
+      "at": "p0050"
+    },
+    {
+      "metric": "Cost of a typical proposed pumped storage project",
+      "value": "1 to 3",
+      "unit": "$ billion",
+      "as_of": "2025-01",
+      "region": "United States",
+      "speaker": "Erik Steimle",
+      "at": "p0036"
+    },
+    {
+      "metric": "Levelized cost of pumped storage (DOE range)",
+      "value": "70 to 170",
+      "unit": "$/MWh",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Erik Steimle",
+      "at": "p0080"
+    },
+    {
+      "metric": "Round-trip efficiency of most pumped storage",
+      "value": "75 to 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Erik Steimle",
+      "at": "p0056"
+    },
+    {
+      "metric": "Concept to operation for a US pumped storage project",
+      "value": "8 to 10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Erik Steimle",
+      "at": "p0108"
+    },
+    {
+      "metric": "Federal permitting process for new pumped storage",
+      "value": "roughly 5",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Erik Steimle",
+      "at": "p0114"
+    },
+    {
+      "metric": "Department of Energy grant for the Lewis Ridge project",
+      "value": "81",
+      "unit": "$ million",
+      "as_of": "2025-01",
+      "region": "Kentucky",
+      "speaker": "Erik Steimle",
+      "at": "p0118"
+    },
+    {
+      "metric": "Construction jobs at Lewis Ridge, as Roberts reads from project material",
+      "value": "1,500",
+      "unit": "jobs",
+      "as_of": "2025-01",
+      "region": "Kentucky",
+      "speaker": "David Roberts",
+      "at": "p0127"
+    },
+    {
+      "metric": "Permanent jobs at a pumped storage plant",
+      "value": "a couple of dozen",
+      "unit": "jobs",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Erik Steimle",
+      "at": "p0128"
+    },
+    {
+      "metric": "Goldendale project capacity",
+      "value": "1,200",
+      "unit": "MW",
+      "as_of": "2025-01",
+      "region": "Washington",
+      "speaker": "Erik Steimle",
+      "at": "p0142"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Asset life against capital patience",
+      "explanation": "A plant that lasts a century looks cheapest over its whole life, but investors value only the years their capital can wait for. The useful comparison is cost over the contract or financing period, not over the physical life.",
+      "speaker": "David Roberts",
+      "at": "p0041"
+    },
+    {
+      "name": "Compete with the future price of the rival",
+      "explanation": "A project that needs ten years to build does not compete with today's battery, but with the battery on sale when it opens. A slow, mature technology therefore has to win against a forecast and not against a current quote.",
+      "speaker": "David Roberts",
+      "at": "p0083"
+    },
+    {
+      "name": "Duration is a contract choice",
+      "explanation": "For a reservoir, hours of storage depend on how fast the operator releases the water. The stated duration tells you what the buyer asked for in its resource plan, not the physical limit of the plant.",
+      "speaker": "Erik Steimle",
+      "at": "p0088"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US pumped storage projects that begin construction in the next couple of years would come online late this decade or in the 2030s with a levelized cost of $70 to $170 per MWh.",
+      "speaker": "Erik Steimle",
+      "at": "p0082",
+      "quote": "projects that would be online late this decade or in the 2030s, are right within that range",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether pumped storage can stay ahead of lithium-ion",
+      "position": "Lithium-ion has moved from 4 to 10 or even 12 economic hours and keeps getting cheaper, so a plant finished in ten years may meet a much cheaper rival.",
+      "against": "Steimle's view that utilities will still need pumped storage for long duration, reliability and storage diversity",
+      "speaker": "David Roberts",
+      "at": "p0083"
+    },
+    {
+      "topic": "Whether job creation is an advantage",
+      "position": "An economist would count high labor needs as a demerit, because lithium-ion gives more storage with less labor.",
+      "against": "Steimle's argument that no lithium-ion project matches the domestic jobs of pumped storage",
+      "speaker": "David Roberts",
+      "at": "p0093"
+    }
+  ],
+  "concepts": [
+    "Pumped Storage Hydropower",
+    "Closed-Loop Pumped Storage",
+    "Long-Duration Energy Storage",
+    "Battery Energy Storage System",
+    "Interconnection Queue",
+    "Levelized Cost of Storage",
+    "Round-Trip Efficiency",
+    "Storage Duration",
+    "Cycle Aging",
+    "Integrated Resource Plan",
+    "Tolling Agreement",
+    "Energy Arbitrage",
+    "Power Purchase Agreement",
+    "Federal Permitting Nexus"
+  ],
+  "new_concepts": [
+    {
+      "name": "Closed-Loop Pumped Storage",
+      "definition": "Pumped storage that cycles a fixed volume of water between two artificial reservoirs with no continuous link to a natural river or lake, so that siting depends on height difference and transmission and not on a waterway.",
+      "aliases": [
+        "closed-loop pumped hydro",
+        "off-river pumped storage",
+        "closed loop pumped storage hydropower"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Rye Development",
+      "kind": "company"
+    },
+    {
+      "name": "Erik Steimle",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Lazard",
+      "kind": "company"
+    },
+    {
+      "name": "Climate Adaptive Infrastructure",
+      "kind": "company"
+    },
+    {
+      "name": "rPlus Energies",
+      "kind": "company"
+    },
+    {
+      "name": "Quidnet Energy",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Department of Energy analysis of levelized cost of storage (about 2023)",
+      "author": "US Department of Energy",
+      "at": "p0080"
+    },
+    {
+      "kind": "report",
+      "title": "Lazard's 2025 Levelized Cost of Storage report (upcoming at the time)",
+      "author": "Lazard",
+      "at": "p0082"
+    }
+  ],
+  "open_questions": [
+    "What will lithium-ion cost for 12 hours or more when the first new pumped storage plants open in the 2030s?",
+    "Which US utility will sign the first long-term contract that lets a closed-loop project start construction?",
+    "Would a three-year permit process be enough, when the years after permitting take as long again?",
+    "Who opposes these projects? Steimle names no opponents; from outside knowledge, the Yakama Nation has objected to Goldendale because of cultural sites.",
+    "How does the levelized cost compare with lithium-ion over a 20 to 30 year contract and not over 100 years?"
+  ]
+}

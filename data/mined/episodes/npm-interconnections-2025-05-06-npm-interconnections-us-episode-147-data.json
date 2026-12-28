@@ -1,0 +1,632 @@
+{
+  "episode_id": "npm-interconnections-2025-05-06-npm-interconnections-us-episode-147-data",
+  "one_liner": "Data center owners and a renewables developer say speed to power now outranks price and green goals, but the premium holds for only a few years, and both generation and load are stuck behind slow, opaque utility queues.",
+  "summary": "Todd Glass of Wilson Sonsini moderates a New York forum panel with Vantage, Aligned, Blackstone, Blue Owl and Longroad Energy. All of them earn money from data center or power growth. Judith Judson of Vantage, Michael Diverio of Blackstone and Colton Brown of Aligned call the demand real, but Brown adds that much of the load queue will not materialize, and no public list of load requests exists to check against. The bottlenecks come in order. Lauren Edelman of Longroad puts interconnection first, with 2017 queue entries only now starting construction, and says faster study results could cut development time by about 40%. Others add equipment, surprise network upgrades and, in three to four years, generation itself. Diverio describes a mismatch of timelines: customers ask for 2027, a building takes 18 to 24 months, and connections in top markets take five to seven years. On priorities, Judson ranks speed, then cost, then green. A panelist, by context Brown, says they will pay more for quick power, but only for two to five years, not 10 to 30. On site generation is seen as a bridge. Edelman says a project behind the meter has a single point of failure, its one customer, which makes project finance hard, so both sides want their own grid connection. One panelist warns that large upfront payments with no delivery date push data centers behind the meter. Judson argues that steady load can lower rates, and accepts longer commitments and minimum bills if the timing works. Brown asks utilities to say exactly how many hours of flexibility they need. Storage interests the group but has not yet proved its economics at hyperscale sites. Asked what success by 2032 would require, most answer with alignment between utilities, customers and capital, not a technology.",
+  "why_it_matters": "It shows what buyers of power said they would and would not pay for in spring 2025: a premium for early delivery that fades once the grid connection arrives. That limits how much long-lived on-site generation the premium can support. The panel has no utility or consumer voice, so the claim that data centers can lower rates was challenged only by the moderator.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Judith Judson",
+      "role": "Senior vice president of energy; former utility regulator",
+      "org": "Vantage Data Centers"
+    },
+    {
+      "name": "Colton Brown",
+      "role": "Vice president of strategy and development",
+      "org": "Aligned Data Centers"
+    },
+    {
+      "name": "Lauren Edelman",
+      "role": "Director of corporate development",
+      "org": "Longroad Energy"
+    },
+    {
+      "name": "Michael Diverio",
+      "role": "Senior managing director, infrastructure",
+      "org": "Blackstone"
+    },
+    {
+      "name": "Nate Serota",
+      "role": "Vice president, digital infrastructure",
+      "org": "Blue Owl Capital"
+    },
+    {
+      "name": "Todd Glass",
+      "role": "Moderator",
+      "org": "Wilson Sonsini"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:29",
+      "title": "Who is on the panel",
+      "summary": "Four data center owners or investors and one renewables developer describe portfolios measured in gigawatts."
+    },
+    {
+      "at": "00:13:16",
+      "title": "How real is the load",
+      "summary": "Demand is real, but the load queue is inflated and there is no public way to check it."
+    },
+    {
+      "at": "00:20:30",
+      "title": "The bottlenecks",
+      "summary": "Interconnection results, long-lead equipment, surprise upgrades and later generation supply."
+    },
+    {
+      "at": "00:27:04",
+      "title": "Timelines that do not match",
+      "summary": "Customers want 2027 while connections in top markets take five to seven years."
+    },
+    {
+      "at": "00:29:21",
+      "title": "Speed, cost, green",
+      "summary": "Speed wins for now, and buyers would pay a premium for a few years, not decades."
+    },
+    {
+      "at": "00:34:48",
+      "title": "Owning generation or partnering",
+      "summary": "Investors prefer asset-level partnerships and separate grid connections over merged companies."
+    },
+    {
+      "at": "00:39:30",
+      "title": "Behind the meter",
+      "summary": "A single customer is a single point of failure for project finance; islanding is a bridge."
+    },
+    {
+      "at": "00:44:02",
+      "title": "Payments, cost shifts and rates",
+      "summary": "Judson defends data centers as good for rates and asks that commitments match delivery timing."
+    },
+    {
+      "at": "00:48:27",
+      "title": "Flexibility needs a definition",
+      "summary": "Developers would design for curtailment if utilities stated the hours required."
+    },
+    {
+      "at": "00:57:59",
+      "title": "Audience questions",
+      "summary": "A public load queue, upfront upgrade payments and storage at data centers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Aligned's Colton Brown says data center demand is real but a large part of what sits in utility load queues will not materialize.",
+      "kind": "opinion",
+      "speaker": "Colton Brown",
+      "at": "00:18:22",
+      "quote": "a whole lot of demand uh in the queue on the in the load queue uh that will not materialize",
+      "concepts": [
+        "Speculative Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of spring 2025 there was no public counterpart to generation queues for large loads, so developers pieced together the load queue from utility conversations and earnings reports.",
+      "kind": "fact",
+      "speaker": "Colton Brown",
+      "at": "00:18:22",
+      "quote": "There is no equivalent on the load side",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Interconnection Queue",
+        "Speculative Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "One unnamed utility reported over 100 load requests above 500 MW each in 2024, though it served only about 10 data centers totaling perhaps 150 MW, according to Brown, who calls that impossible.",
+      "kind": "number",
+      "speaker": "Colton Brown",
+      "at": "00:19:24",
+      "quote": "over a hundred uh load requests of over 500 megawatts each",
+      "concepts": [
+        "Speculative Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Longroad names interconnection queues as the biggest bottleneck to serving data centers with renewables: buyers want projects for 2028, while some of its projects that entered queues in 2017 are only starting construction in 2025.",
+      "kind": "fact",
+      "speaker": "Lauren Edelman",
+      "at": "00:20:30",
+      "quote": "We have projects that were submitted into queue in 2017 that are just starting construction this year",
+      "concepts": [
+        "Interconnection Queue",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A renewables developer cannot offer a data center a firm power price without reliable interconnection results, because the cost of network upgrades is unknown until then.",
+      "kind": "mechanism",
+      "speaker": "Lauren Edelman",
+      "at": "00:21:39",
+      "quote": "actually offer a price for power to a data center that we can hold",
+      "concepts": [
+        "Network Upgrade",
+        "Cluster Study",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Edelman estimates off the cuff that projects could be developed about 40% faster if interconnection results came back in hours instead of months or years; her company was still waiting on first-phase MISO results for a 2022 submission.",
+      "kind": "number",
+      "speaker": "Lauren Edelman",
+      "at": "00:22:42",
+      "quote": "I think 40% faster",
+      "concepts": [
+        "Interconnection Queue",
+        "Cluster Study"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The bottleneck for data centers moves over time: long-lead equipment and surprise network upgrades over the next 12 to 24 months, then the availability of generation at 36 to 48 months.",
+      "kind": "forecast",
+      "speaker": "Unclear speaker",
+      "at": "00:23:47",
+      "quote": "Over the coming 36 to 48 months, I think the bottleneck is really going to be more uh generation resource availability",
+      "concepts": [
+        "Network Upgrade",
+        "Resource Adequacy",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A turbine supplier told one data center panelist that no gas turbines were sold in 2022, and that by 2025 supply was sold out through 2029.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:25:58",
+      "quote": "now they're sold out through 2029",
+      "concepts": [
+        "Combustion Turbine",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Interconnection for data centers that used to take one to two years takes five to seven in certain top markets, against 18 to 24 months to build the data center, while customers ask for 2027 delivery; he calls it a misalignment of timelines.",
+      "kind": "number",
+      "speaker": "Michael Diverio",
+      "at": "00:27:04",
+      "quote": "historically that was one to two years, and certain tier one markets, that's five to seven years now",
+      "concepts": [
+        "Large Load Interconnection",
+        "Speed to Power",
+        "Powered Land"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 50 MW data center can cost as much as $700 million to build, and the computing equipment inside costs about two and a half times that and is replaced every three to five years by the hyperscaler.",
+      "kind": "number",
+      "speaker": "Michael Diverio",
+      "at": "00:27:04",
+      "quote": "that could be as much as a $700 million dollar build-out",
+      "concepts": [
+        "Data Center",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vantage ranks customer priorities as speed to power first, then cost, then green attributes, though customers still hold sustainability goals and the order varies between them.",
+      "kind": "opinion",
+      "speaker": "Judith Judson",
+      "at": "00:33:36",
+      "quote": "I would say speed, cost, and then green",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers will pay a premium for fast power for two, three or five years until full grid service arrives, but customers are not signing for a premium over 10, 15 or 30 years.",
+      "kind": "mechanism",
+      "speaker": "Colton Brown",
+      "at": "00:33:36",
+      "quote": "that premium can only be sustained for so long",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar developers cannot charge data centers a speed premium, Edelman says, because they do not deliver round-the-clock power, and there is hesitancy in some markets to contract intermittent renewables at $90 or more.",
+      "kind": "fact",
+      "speaker": "Lauren Edelman",
+      "at": "00:31:28",
+      "quote": "intermittent renewable power in the $90 plus range",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Placing a renewable project worth up to $1 billion behind a data center's meter gives it a single point of failure, the one customer, which makes it hard to raise project debt and tax equity against a 35 to 40 year life.",
+      "kind": "mechanism",
+      "speaker": "Lauren Edelman",
+      "at": "00:40:34",
+      "quote": "you kind of all of a sudden have a single point of failure for that asset, which is the data center offtake",
+      "concepts": [
+        "Project Finance",
+        "Co-Location",
+        "Tax Equity",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Blue Owl prefers partnerships on specific assets over combining data center and power companies, because the value comes from shared location, development skill, transmission rights and local relationships.",
+      "kind": "opinion",
+      "speaker": "Nate Serota",
+      "at": "00:38:28",
+      "quote": "each of those projects to have their own independent path to monetization",
+      "concepts": [
+        "Co-Location",
+        "Independent Power Producer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Blackstone's QTS keeps to data centers and sells grid power rather than building its own generation, although Blackstone also owns gas pipelines, utilities and a large stake in Invenergy.",
+      "kind": "fact",
+      "speaker": "Michael Diverio",
+      "at": "00:36:09",
+      "quote": "We do not build, you know, power islands",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large upfront payments to utilities without a guaranteed connection date push data centers behind the meter: a developer facing a $1 billion payment and at least five years of waiting will put the money into a project it can finish now.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:41:42",
+      "quote": "if the barrier's too high, I mean that's what happens",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Large Load Interconnection",
+        "Contribution in Aid of Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Judson argues round-the-clock data center load can lower consumer rates, since transmission cost is set by peak and a steady user pays toward the wires in all hours.",
+      "kind": "opinion",
+      "speaker": "Judith Judson",
+      "at": "00:46:20",
+      "quote": "it actually has the potential to build infrastructure and lower rates for consumers",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vantage's Judson puts 1.5 GW of power supply for a 1 GW data center at about $1.5 billion on average, against $10 billion for the data center itself, and argues an owner would not make that investment and then fail to show up.",
+      "kind": "number",
+      "speaker": "Judith Judson",
+      "at": "00:46:20",
+      "quote": "That same data center is 10 billion dollars",
+      "concepts": [
+        "Large Load",
+        "Minimum Billing Demand",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center developers say they could design for curtailment if utilities specified the need, for example 10, 50 or 500 hours a year, but every utility uses the word differently.",
+      "kind": "opinion",
+      "speaker": "Colton Brown",
+      "at": "00:49:27",
+      "quote": "It means something different to every single utility",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A renewables developer would rather own storage near a data center as a separate project earning capacity, arbitrage and grid service revenue than let batteries sit behind the load for about 500 curtailment hours a year.",
+      "kind": "opinion",
+      "speaker": "Lauren Edelman",
+      "at": "01:03:13",
+      "quote": "versus have them sit behind a data center load",
+      "concepts": [
+        "Co-Located Storage",
+        "Revenue Stacking",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Publishing a load queue would have a cost for data center developers: they already pay far more for land than solar or battery developers, and disclosure would distort land prices near the named grid points.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "01:02:07",
+      "quote": "some really funky things start to happen to land prices",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Powered Land"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Hyperscaler investment committed to data centers in the year",
+      "value": "over 300 billion",
+      "unit": "$",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Todd Glass",
+      "at": "00:12:12"
+    },
+    {
+      "metric": "Data center electricity use today, about 4% of the grid",
+      "value": "170",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Diverio",
+      "at": "00:16:56"
+    },
+    {
+      "metric": "Forecast data center electricity use, roughly 12% of the grid, year not given",
+      "value": "closer to 600",
+      "unit": "TWh",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Michael Diverio",
+      "at": "00:16:56"
+    },
+    {
+      "metric": "Vantage capacity in operation",
+      "value": "just under 3",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Judith Judson",
+      "at": "00:11:10"
+    },
+    {
+      "metric": "Vantage capacity in development",
+      "value": "close to 6",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Judith Judson",
+      "at": "00:11:10"
+    },
+    {
+      "metric": "Blackstone data center assets",
+      "value": "around 85 billion",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "US, Europe and Asia-Pacific",
+      "speaker": "Michael Diverio",
+      "at": "00:06:32"
+    },
+    {
+      "metric": "QTS capacity leased and developed over three and a half years",
+      "value": "north of 3.2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Diverio",
+      "at": "00:06:32"
+    },
+    {
+      "metric": "Aligned development pipeline on sites it owns",
+      "value": "5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Colton Brown",
+      "at": "00:04:29"
+    },
+    {
+      "metric": "Longroad pipeline (4 GW owned and operated)",
+      "value": "about 30",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Lauren Edelman",
+      "at": "00:03:29"
+    },
+    {
+      "metric": "Time to build a data center",
+      "value": "18 to 24",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Diverio",
+      "at": "00:28:20"
+    },
+    {
+      "metric": "Data center interconnection time in certain tier one markets",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Diverio",
+      "at": "00:27:04"
+    },
+    {
+      "metric": "Cost of a gigawatt data center (IT load)",
+      "value": "10 billion",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Judith Judson",
+      "at": "00:46:20"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The speed premium has a shelf life",
+      "explanation": "A buyer pays extra for power only until the cheaper permanent source arrives. Compare the premium with the length of the wait, not with the life of the plant, before financing on-site generation.",
+      "speaker": "Colton Brown",
+      "at": "00:33:36"
+    },
+    {
+      "name": "Independent paths to revenue",
+      "explanation": "When two long-lived assets share a site, give each its own grid connection. Then either can keep earning if the other fails, and each can be financed on its own.",
+      "speaker": "Lauren Edelman",
+      "at": "00:39:30"
+    },
+    {
+      "name": "Ask who can build, not who applied",
+      "explanation": "Sort a load queue by track record, scale and capital backing. Large projects are built after a lease is signed, so an applicant without a tenant or funding is less likely to go ahead.",
+      "speaker": "Michael Diverio",
+      "at": "00:51:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Forecasts seen by Blackstone show AI demand growing at least threefold over the next five years, and by 50% more than that if power and transmission were not limits.",
+      "speaker": "Michael Diverio",
+      "at": "00:51:34",
+      "quote": "all the forecasts that we've seen are sort of a 3x plus of demand over the next you know five years",
+      "deadline": "2030-04-30"
+    },
+    {
+      "text": "Many load projects in utility queues will drop out, though there will still be material load growth.",
+      "speaker": "Colton Brown",
+      "at": "00:19:24",
+      "quote": "a lot of load projects will fall out, uh a lot will advance and there will be material growth",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Cheap or clean",
+      "position": "Low long-term cost and clean power often sit in the same places, so choosing between them is partly a false dichotomy.",
+      "against": "The moderator's ranking question, which treats green power and location as competing priorities",
+      "speaker": "Nate Serota",
+      "at": "00:30:27"
+    },
+    {
+      "topic": "Cost risk to ratepayers",
+      "position": "Data centers bring private investment and steady load, and would not spend $10 billion and then fail to use the grid built for them.",
+      "against": "Utilities and regulators who fear cost shifts and stranded investment",
+      "speaker": "Judith Judson",
+      "at": "00:46:20"
+    },
+    {
+      "topic": "Publishing the load queue",
+      "position": "Disclosure would raise land prices around the named sites.",
+      "against": "An audience member from a developer who asked for a public load queue",
+      "speaker": "Unclear speaker",
+      "at": "01:02:07"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Speculative Load",
+    "Load Interconnection Queue",
+    "Interconnection Queue",
+    "Large Load Interconnection",
+    "Large Load",
+    "Large Load Rate Impact",
+    "Network Upgrade",
+    "Cluster Study",
+    "Power Purchase Agreement",
+    "Combustion Turbine",
+    "Powered Land",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Behind-the-Meter Generation",
+    "Off-Grid Data Center",
+    "Co-Location",
+    "Co-Located Storage",
+    "Project Finance",
+    "Tax Equity",
+    "Contribution in Aid of Construction",
+    "Minimum Billing Demand",
+    "Stranded Cost",
+    "Transmission Cost Allocation",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Revenue Stacking"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Vantage Data Centers",
+      "kind": "company"
+    },
+    {
+      "name": "Aligned Data Centers",
+      "kind": "company"
+    },
+    {
+      "name": "Longroad Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Blackstone",
+      "kind": "company"
+    },
+    {
+      "name": "QTS",
+      "kind": "company"
+    },
+    {
+      "name": "Blue Owl Capital",
+      "kind": "company"
+    },
+    {
+      "name": "Invenergy",
+      "kind": "company"
+    },
+    {
+      "name": "Edison Electric Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Data Center Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "National Association of Regulatory Utility Commissioners",
+      "kind": "organization"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Utility Dive opinion piece by the moderator",
+      "author": "Todd Glass",
+      "at": "00:42:48"
+    }
+  ],
+  "open_questions": [
+    "How much of the load in utility queues is real, and could it be disclosed without moving land prices?",
+    "What mix of upfront payment, minimum bill and credit support protects ratepayers without pushing data centers behind the meter?",
+    "How many hours of curtailment do utilities actually need from a data center?",
+    "Can batteries at hyperscale data centers earn enough to be worth the capital, given the diesel backup already on site?",
+    "What happens to on-site generation once the speed premium ends and the grid connection arrives?"
+  ]
+}

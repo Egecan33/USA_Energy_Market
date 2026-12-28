@@ -1,0 +1,322 @@
+{
+  "episode_id": "usea-power-sector-2024-10-11-usea-power-sector-podcast-episode-84",
+  "one_liner": "Former ERCOT market monitor Beth Garza explains that the operating reserve demand curve began as a cheap stand-in for real-time co-optimization and has become a lever Texas regulators move to seek outcomes.",
+  "summary": "Herman Trabish asks Beth Garza, who led ERCOT's independent market monitor and is now a senior fellow at R Street, whether scarcity pricing secures enough supply in Texas. She starts with the design. Other regions clear a capacity auction or make load-serving entities show that they have capacity; ERCOT requires no installed capacity and lets energy prices rise high enough to pay for new entry. In its early years, she says, the market was never going to produce enough extra revenue to do that. The operating reserve demand curve came in 2014. It puts a value on reserves in every interval and adds the same amount to prices across ERCOT, from zero when reserves are ample up to the system-wide offer cap when they are scarce. She corrects the host's premise that it sets reserve margins: it was meant as a quick and easy version of co-optimizing energy and ancillary services in real time, which ERCOT did not do in October 2024. Because it can be changed within about a month, commissioners have adjusted it several times, including after Winter Storm Uri. The changes brought more reserves online, but as more generators responded, each earned less than hoped. Asked whether that is good, she says only that it is a thing. She compares reliability to a fixed-rate mortgage, where people pay more for certainty. Texans had little tolerance for paying for it openly, and since Uri they pay for perceived certainty in several ways. She would like consumers to choose their own level of reliability, homes and businesses to be treated differently, and winter emergencies to be handled differently from summer ones.",
+  "why_it_matters": "It explains in plain terms how an administrative adder shapes ERCOT prices, and why part of the scarcity revenue that investors rely on depends on commission decisions that can change quickly. The feedback Garza describes, in which a more generous curve draws more reserves and so lowers the payment to each, is a caution for anyone who projects revenue from such a change. The description of dispatch is a record of October 2024; ERCOT has since adopted real-time co-optimization, which is outside knowledge.",
+  "signal": 3,
+  "pillars": [
+    "wholesale-design",
+    "capacity-adequacy",
+    "regional-markets",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Beth Garza",
+      "role": "Senior fellow, energy and environmental policy; former director of ERCOT's independent market monitor",
+      "org": "R Street Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:15",
+      "title": "Three ways to secure supply",
+      "summary": "Capacity auctions, capacity showings and ERCOT's reliance on high energy prices."
+    },
+    {
+      "at": "00:03:32",
+      "title": "Why ERCOT added the reserve curve",
+      "summary": "Early ERCOT prices could not support new entry; the operating reserve demand curve arrived in 2014."
+    },
+    {
+      "at": "00:05:22",
+      "title": "How the adder works",
+      "summary": "The curve values real-time reserves in each interval and adds one ERCOT-wide amount to the dispatch price."
+    },
+    {
+      "at": "00:07:43",
+      "title": "A quick version of co-optimization",
+      "summary": "The curve approximated real-time co-optimization and proved easy for regulators to adjust."
+    },
+    {
+      "at": "00:11:09",
+      "title": "Did the changes work",
+      "summary": "Shifting the curve brought more reserves but smaller payments for each, and a new ancillary service raised prices in 2023."
+    },
+    {
+      "at": "00:14:34",
+      "title": "Paying for certainty",
+      "summary": "Garza compares reliability to a fixed-rate mortgage and says Texans have not liked paying for it directly."
+    },
+    {
+      "at": "00:16:56",
+      "title": "Choice of reliability and winter risk",
+      "summary": "She wants consumers to choose their reliability level and winter emergencies to be planned differently from summer ones."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT has no installed capacity requirement; its concept is to let energy prices rise high enough that the extra revenue pays for sufficient new resources, in place of a capacity market or a capacity showing.",
+      "kind": "mechanism",
+      "speaker": "Beth Garza",
+      "at": "00:02:19",
+      "quote": "there's no requirement for installed capacity",
+      "concepts": [
+        "Energy-Only Market",
+        "Scarcity Pricing",
+        "Missing Money",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's original market structure was never going to yield enough scarcity revenue to support new entry, Beth Garza says, which is the background to the operating reserve demand curve added in 2014.",
+      "kind": "opinion",
+      "speaker": "Beth Garza",
+      "at": "00:03:32",
+      "quote": "there never was going to be enough revenue in that quote extra revenue to support new entry",
+      "concepts": [
+        "Energy-Only Market",
+        "Missing Money",
+        "Operating Reserve Demand Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's operating reserve demand curve sets a value for operating reserves in every real-time interval, and that value is added on top of the nodal prices produced by security-constrained economic dispatch.",
+      "kind": "mechanism",
+      "speaker": "Beth Garza",
+      "at": "00:05:22",
+      "quote": "that curve establishes a value of operating reserves at for every interval, and that value is added to the it added to the price",
+      "concepts": [
+        "Operating Reserve Demand Curve",
+        "Security-Constrained Economic Dispatch"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The ERCOT reserve adder is the same across the whole system with no locational difference: it is zero when reserves are plentiful and can rise as high as the system-wide offer cap when they are scarce.",
+      "kind": "mechanism",
+      "speaker": "Beth Garza",
+      "at": "00:06:28",
+      "quote": "that adder price can rise as high as the system-wide offer cap",
+      "concepts": [
+        "Operating Reserve Demand Curve",
+        "System-Wide Offer Cap",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The operating reserve demand curve was adopted in ERCOT as a cheap and easy substitute for co-optimizing energy and ancillary services in real time, which ERCOT did not yet do in October 2024 and which Garza believes all other regions do.",
+      "kind": "fact",
+      "speaker": "Beth Garza",
+      "at": "00:07:43",
+      "quote": "ORDC was implemented as a cheap and easy version of real time co optimization",
+      "concepts": [
+        "Operating Reserve Demand Curve",
+        "Real-Time Co-Optimization",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas commissioners have changed the shape of the operating reserve demand curve multiple times, and such a change can go from order to live market in about a month.",
+      "kind": "fact",
+      "speaker": "Beth Garza",
+      "at": "00:08:55",
+      "quote": "commissioners ordering change to it being implemented in the market um uh within a month",
+      "concepts": [
+        "Operating Reserve Demand Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Raising the value of reserves on ERCOT's demand curve draws more generators online, which increases reserves and lowers the adder, so each extra megawatt may earn less than its owner hoped. Garza says this was seen in late 2021 and into 2022.",
+      "kind": "mechanism",
+      "speaker": "Beth Garza",
+      "at": "00:11:09",
+      "quote": "now you end up with more reserves and the value of each of those reserves is lower",
+      "concepts": [
+        "Operating Reserve Demand Curve",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A new ERCOT ancillary service introduced in 2023 raised real-time energy prices significantly because of how it was introduced without co-optimization. Garza does not name it; the date matches ERCOT Contingency Reserve Service, which is outside knowledge.",
+      "kind": "fact",
+      "speaker": "Beth Garza",
+      "at": "00:11:09",
+      "quote": "had the effect of raising real-time energy prices significantly",
+      "concepts": [
+        "ERCOT Contingency Reserve Service",
+        "Real-Time Co-Optimization",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Beth Garza's view the operating reserve demand curve has become a dial that the Texas commission turns to pursue particular outcomes, which frustrates market purists who want it to do its original job.",
+      "kind": "opinion",
+      "speaker": "Beth Garza",
+      "at": "00:11:09",
+      "quote": "the operating reserve demand curve has just clearly become uh a dial or a lever",
+      "concepts": [
+        "Operating Reserve Demand Curve",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas historically showed very little tolerance for paying directly for resource adequacy, but since Winter Storm Uri it has been paying for what Garza calls perceived certainty in a variety of ways.",
+      "kind": "opinion",
+      "speaker": "Beth Garza",
+      "at": "00:15:38",
+      "quote": "in the aftermath of URI, we certainly are paying for perceived certainty in a variety of ways",
+      "concepts": [
+        "Resource Adequacy",
+        "Winter Storm Uri",
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because Texas has retail competition, end users could in principle choose the level of reliability they are willing to pay for, Beth Garza suggests, though homes and businesses have very different needs that current policy tends to blur.",
+      "kind": "opinion",
+      "speaker": "Beth Garza",
+      "at": "00:16:56",
+      "quote": "you could conceive of them selecting their level of reliability that they're willing to pay for",
+      "concepts": [
+        "Retail Choice",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Winter outages are a larger and harder risk in Texas than summer ones: in August people can go somewhere with air conditioning, while winter peaks usually come with bad weather that traps people at home, as in Uri.",
+      "kind": "mechanism",
+      "speaker": "Beth Garza",
+      "at": "00:19:33",
+      "quote": "those cold um high demand days on the electric system generally come with bad weather",
+      "concepts": [
+        "Winter Storm Uri",
+        "Winter Peaking",
+        "Firm Load Shed"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Year the operating reserve demand curve was added to the ERCOT market",
+      "value": "2014",
+      "unit": "year",
+      "as_of": "2014",
+      "region": "ERCOT",
+      "speaker": "Beth Garza",
+      "at": "00:03:32"
+    },
+    {
+      "metric": "Time from a commission order to a live change in the reserve curve",
+      "value": "within a month",
+      "unit": "time",
+      "as_of": "2024-10",
+      "region": "ERCOT",
+      "speaker": "Beth Garza",
+      "at": "00:08:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Reliability as a fixed-rate mortgage",
+      "explanation": "Certainty has a premium. A fixed rate costs more on average than a floating one, but people pay to avoid the bad years. A resource adequacy policy should state how much premium customers pay for certainty and whether they would choose it.",
+      "speaker": "Beth Garza",
+      "at": "00:14:34"
+    },
+    {
+      "name": "Follow the incentive one step further",
+      "explanation": "After raising a price to attract supply, ask what the new supply does to that price. If everybody responds, the quantity goal may be met while the revenue each provider expected does not appear.",
+      "speaker": "Beth Garza",
+      "at": "00:11:09"
+    },
+    {
+      "name": "The easy lever gets pulled",
+      "explanation": "A mechanism that is quick to implement is also quick to change. Regulators find it attractive to adjust, so it can drift from its original purpose. Garza calls the speed sometimes good and sometimes bad.",
+      "speaker": "Beth Garza",
+      "at": "00:07:43"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "What the operating reserve demand curve does",
+      "position": "It prices real-time operating reserves and was meant to approximate co-optimization; it does not itself set reserve margins.",
+      "against": "Herman Trabish's premise that ERCOT uses the curve to create reserve margins",
+      "speaker": "Beth Garza",
+      "at": "00:03:32"
+    },
+    {
+      "topic": "Using the reserve curve as a policy lever",
+      "position": "Garza declines to call it good or bad and says it depends on how committed one is to a pure energy-only market.",
+      "against": "Market purists who want the curve kept to its original purpose",
+      "speaker": "Beth Garza",
+      "at": "00:14:34"
+    }
+  ],
+  "concepts": [
+    "Energy-Only Market",
+    "Scarcity Pricing",
+    "Missing Money",
+    "Resource Adequacy",
+    "Operating Reserve Demand Curve",
+    "Security-Constrained Economic Dispatch",
+    "System-Wide Offer Cap",
+    "Real-Time Co-Optimization",
+    "Ancillary Service",
+    "ERCOT Contingency Reserve Service",
+    "Winter Storm Uri",
+    "Winter Peaking",
+    "Firm Load Shed",
+    "Retail Choice",
+    "Capacity Market"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "R Street Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "United States Energy Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Beth Garza",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much of the extra supply that followed Uri came from changes to the reserve curve?",
+    "Can residential customers be protected while other customers choose their own level of reliability?",
+    "What should an emergency plan for a winter shortage contain that a summer plan does not?",
+    "Is a scarcity price that regulators can reshape within a month a sound basis for long-lived investment?"
+  ]
+}

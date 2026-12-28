@@ -1,0 +1,521 @@
+{
+  "episode_id": "hub-and-flow-2023-05-25-u-s-underground-natural-gas-storage",
+  "one_liner": "NGI's Patrick Rau argues in May 2023 that US gas storage has barely grown while demand rose over 40% since 2013, and that rates, though rising, may still be too low to justify enough new capacity.",
+  "summary": "Patrick Rau of Natural Gas Intelligence, speaking alone, asks why US gas storage is suddenly in demand and whether more will be built. Working gas capacity in the lower 48 rose from 4.75 Tcf in 2013 to 4.80 Tcf in 2021, while demand has grown more than 40% since 2013, so storage fell from 63 days of demand to 47. He blames the shale boom, which erased forward price spreads and made supply feel safe. After a primer on depleted fields, aquifers and salt caverns, he sets out why demand for storage has returned. Summer to winter spreads at Henry Hub were 94 cents per MMBtu against a usual 25 cents. Annualized price volatility passed 100% in 2022 against a median of 44%, and storage gains value with volatility as any option does. Extreme weather, LNG exports, Mexican demand and backup for wind and solar add to the need, which he sees as structural. Supply looks thin. EQT, the largest US gas producer, says 400 Bcf more is needed; NGI has not made its own estimate but has no reason to doubt it. Federal data shows only 48 Bcf planned or on hold, none before 2025, plus about 60 Bcf of idled capacity that may not be recoverable. The main obstacle is price: Kinder Morgan, the largest storage owner, says rates still do not justify new building, though a Texas salt cavern developer says they are catching up. Rau concludes that buyers are acquiring existing storage instead, and expects tight capacity to support rates for the rest of the decade.",
+  "why_it_matters": "It gives a compact baseline for US gas storage before the next wave of LNG plants: capacity by type and owner, the size of the claimed shortfall, and the reason price signals had not yet produced construction. The spread and volatility figures date from May 2023. The 400 Bcf need comes from a gas producer and the claim that rates are too low comes from the largest storage owner, so both speak with an interest.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "storage-flexibility",
+    "trading-risk"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:10",
+      "title": "Storage is interesting again",
+      "summary": "Market rates rose 40 to 100% in a year while capacity had barely moved in a decade."
+    },
+    {
+      "at": "00:03:27",
+      "title": "Primer on capacity and field types",
+      "summary": "Base and working gas, depleted fields, aquifers and salt caverns."
+    },
+    {
+      "at": "00:05:29",
+      "title": "Who can use it and who owns it",
+      "summary": "Merchant and cost-of-service capacity, and market shares overall and in salt."
+    },
+    {
+      "at": "00:08:50",
+      "title": "Why demand is rising",
+      "summary": "Wide seasonal spreads, higher volatility, weather, LNG, Mexico, renewables and possibly hydrogen."
+    },
+    {
+      "at": "00:14:09",
+      "title": "How much is needed and planned",
+      "summary": "EQT's 400 Bcf against 48 Bcf on the federal list and some smaller expansions."
+    },
+    {
+      "at": "00:17:25",
+      "title": "Why building lags",
+      "summary": "Rates may not cover new construction, caverns take time to leach, and permitting is slow."
+    },
+    {
+      "at": "00:19:34",
+      "title": "Buying instead of building",
+      "summary": "A run of storage and pipeline deals, and a view that rates stay firm for the decade."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Working gas storage capacity in the lower 48 rose only about 1% between 2013 and 2021, from 4.75 to 4.80 Tcf, while US gas demand has grown more than 40% since 2013.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:01:11",
+      "quote": "inching from 4.75 TCF in 2013 to just 4.80 TCF in 2021",
+      "concepts": [
+        "Working Gas",
+        "Working Gas Design Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US working gas capacity fell from 63 days of demand in 2013 to 47 days in 2021, by NGI's calculation from federal data.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:01:11",
+      "quote": "down from 63 days in 2013 to 47 days in 2021",
+      "concepts": [
+        "Working Gas",
+        "Days of Supply"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The shale boom discouraged storage building in the 2010s: rapid production growth, financed with cheap debt, flattened forward price spreads and removed worries about supply.",
+      "kind": "mechanism",
+      "speaker": "Patrick Rau",
+      "at": "00:02:18",
+      "quote": "There just wasn't as much urgency to put gas in the ground when so much was coming out of it",
+      "concepts": [
+        "Seasonal Spread",
+        "Dry Natural Gas Production",
+        "Working Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Several publicly traded storage operators reported that market storage rates rose 40 to 100% year over year in the first quarter of 2023, with longer contract terms.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:01:11",
+      "quote": "year-over-year increases in market rates for storage between 40 and 100% during the first quarter",
+      "concepts": [
+        "Working Gas",
+        "Recontracting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Salt caverns hold only about 10% of lower 48 working gas capacity but can inject and withdraw fastest and turn over several times a year, which suits power plants, trading and LNG. About 98% of salt capacity is in Texas, Louisiana, Mississippi and Alabama.",
+      "kind": "mechanism",
+      "speaker": "Patrick Rau",
+      "at": "00:04:27",
+      "quote": "they have the highest deliverability and injection rates, enabling them to provide several complete cycles of turns per year",
+      "concepts": [
+        "Salt Cavern Storage",
+        "Nonsalt Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NGI estimates that perhaps two-thirds of lower 48 working gas capacity is open to third parties, with about 60% of the total behind pipelines, 25% behind utilities and 15% at independent hubs. Rau calls the two-thirds figure a rough calculation.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:06:36",
+      "quote": "perhaps two-thirds of total L48 working gas capacity is accessible to the open market",
+      "concepts": [
+        "Merchant Storage",
+        "Working Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In May 2023 the spread between summer and winter forward prices at Henry Hub was 94 cents per MMBtu, against an average or median of about 25 cents since 2009, which raises the intrinsic value of holding storage.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:08:50",
+      "quote": "the Ford Henry summer winter spread is 94 cents for the rest of the summer",
+      "concepts": [
+        "Seasonal Spread",
+        "Storage Intrinsic Value",
+        "Contango"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Median annualized volatility of Henry Hub prices was 44% from 2010 to 2021 and more than 100% in 2022. NGI points to links with world gas prices through LNG, restrained production growth and the lack of new storage.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:10:57",
+      "quote": "The median annualized volatility for Henry Hub prices between 2010 and 2021 was 44%",
+      "concepts": [
+        "Historical Volatility",
+        "Liquefied Natural Gas",
+        "Capital Discipline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage works like an option contract: the more volatile gas prices are, the more it is worth to be able to inject or withdraw later.",
+      "kind": "mechanism",
+      "speaker": "Patrick Rau",
+      "at": "00:10:57",
+      "quote": "storage is a form of an option contract, and all financial options increase in value the greater the volatility of the underlying benchmark",
+      "concepts": [
+        "Extrinsic Value",
+        "Historical Volatility",
+        "Storage Intrinsic Value"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Growing LNG exports raise the need for storage because weather, maintenance or cargo cancellations can halt a plant, and the gas flowing to it then has to go somewhere, as the Freeport outage in 2022 showed.",
+      "kind": "mechanism",
+      "speaker": "Patrick Rau",
+      "at": "00:12:03",
+      "quote": "can stop the real-time LNG production chain. And that feed gas needs to go somewhere",
+      "concepts": [
+        "Feedgas",
+        "Liquefied Natural Gas",
+        "Working Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mexico has almost no gas storage of its own, and a plan for five days of supply was never carried out, so its growing use of US pipeline gas also leans on US storage.",
+      "kind": "fact",
+      "speaker": "Patrick Rau",
+      "at": "00:13:06",
+      "quote": "Several years ago, the country intended to develop five days' worth, but those plans never materialized",
+      "concepts": [
+        "Working Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EQT, the largest US gas producer, said in its first-quarter 2023 earnings call that the country needs 400 Bcf more storage for the LNG capacity due from 2024. NGI has no reason to doubt it but made no estimate of its own.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:14:09",
+      "quote": "believes the United States needs 400 BCF of additional storage capacity to handle the next wave of LNG capacity",
+      "concepts": [
+        "Working Gas",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal data in May 2023 listed only 48 Bcf of new US working gas capacity, all planned or on hold and none due before 2025, with no guarantee that any would be built.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:15:12",
+      "quote": "a grand total of 48 BCF of working gas that's on the books that wouldn't enter service until 2025 at the earliest",
+      "concepts": [
+        "Working Gas Design Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 60 Bcf of US working gas capacity sat idle in 2023. Rau could not say whether it could return, since it may have closed for lack of demand or for geological or regulatory reasons.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:16:20",
+      "quote": "reactivate idled working capacity, which EAA data show totals approximately 60 BCF",
+      "concepts": [
+        "Working Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even after recent gains, US storage rates may not justify building new capacity. Kinder Morgan, the largest US storage owner, held that view in early 2023, while a Texas cavern developer said rates were quickly catching up.",
+      "kind": "opinion",
+      "speaker": "Patrick Rau",
+      "at": "00:17:25",
+      "quote": "they still may not be high enough to justify new build capacity",
+      "concepts": [
+        "Working Gas",
+        "Salt Cavern Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Permitting reform, even if it succeeded, would probably come too late to help storage serve the next round of gas demand. Leaching a salt cavern also takes time.",
+      "kind": "opinion",
+      "speaker": "Patrick Rau",
+      "at": "00:19:34",
+      "quote": "it will likely be too little too late to help support the next tranche of U.S. natural gas demand",
+      "concepts": [
+        "Salt Cavern Storage",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The slow pace of new storage has led companies to buy existing assets instead, including deals by Berkshire Hathaway, Energy Transfer, Williams and Enbridge.",
+      "kind": "opinion",
+      "speaker": "Patrick Rau",
+      "at": "00:19:34",
+      "quote": "it's led to a buying spree of storage and pipelines in general",
+      "concepts": [
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Working gas storage capacity, lower 48",
+      "value": "4.80",
+      "unit": "Tcf",
+      "as_of": "2021",
+      "region": "US lower 48",
+      "speaker": "Patrick Rau",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Working gas capacity as days of demand",
+      "value": "47",
+      "unit": "days",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "Patrick Rau",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Working gas capacity as days of demand",
+      "value": "63",
+      "unit": "days",
+      "as_of": "2013",
+      "region": "United States",
+      "speaker": "Patrick Rau",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Share of working gas capacity in depleted fields (NGI estimate)",
+      "value": "81",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "US lower 48",
+      "speaker": "Patrick Rau",
+      "at": "00:03:27"
+    },
+    {
+      "metric": "Share of working gas capacity in salt caverns (NGI estimate)",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "US lower 48",
+      "speaker": "Patrick Rau",
+      "at": "00:04:27"
+    },
+    {
+      "metric": "Kinder Morgan share of working gas capacity (NGI estimate)",
+      "value": "about 14",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "US lower 48",
+      "speaker": "Patrick Rau",
+      "at": "00:06:36"
+    },
+    {
+      "metric": "Hartree share of salt cavern working gas capacity (NGI estimate)",
+      "value": "about 25",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "Patrick Rau",
+      "at": "00:07:42"
+    },
+    {
+      "metric": "Henry Hub summer to winter forward spread",
+      "value": "0.94",
+      "unit": "$/MMBtu",
+      "as_of": "2023-05",
+      "region": "Henry Hub",
+      "speaker": "Patrick Rau",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "Median summer to winter spread across NGI's 73 forward curves",
+      "value": "1.37",
+      "unit": "$/MMBtu",
+      "as_of": "2023-05",
+      "region": "North America",
+      "speaker": "Patrick Rau",
+      "at": "00:09:55"
+    },
+    {
+      "metric": "Annualized Henry Hub price volatility",
+      "value": "more than 100",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "Henry Hub",
+      "speaker": "Patrick Rau",
+      "at": "00:10:57"
+    },
+    {
+      "metric": "Storage sendout in peak weather events (Kinder Morgan, as cited)",
+      "value": "40 to 50",
+      "unit": "Bcf/d",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Patrick Rau",
+      "at": "00:12:03"
+    },
+    {
+      "metric": "US pipeline gas exports to Mexico",
+      "value": "5.7",
+      "unit": "Bcf/d",
+      "as_of": "2022",
+      "region": "United States and Mexico",
+      "speaker": "Patrick Rau",
+      "at": "00:13:06"
+    },
+    {
+      "metric": "Additional storage needed for new LNG, as stated by EQT",
+      "value": "400",
+      "unit": "Bcf",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Patrick Rau",
+      "at": "00:14:09"
+    },
+    {
+      "metric": "New working gas capacity planned or on hold in federal data",
+      "value": "48",
+      "unit": "Bcf",
+      "as_of": "2023-05",
+      "region": "United States",
+      "speaker": "Patrick Rau",
+      "at": "00:15:12"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage as an option",
+      "explanation": "A storage contract is a right to move gas through time. Its intrinsic value is the seasonal price spread it can lock in, and like any option it is worth more when the underlying price is more volatile.",
+      "speaker": "Patrick Rau",
+      "at": "00:10:57"
+    },
+    {
+      "name": "Days of cover, not volume",
+      "explanation": "Measure storage against the demand it has to serve. A total that looks steady can hide a shrinking cushion when consumption and exports grow around it.",
+      "speaker": "Patrick Rau",
+      "at": "00:01:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Salt caverns will lead growth in US storage capacity over the next five to ten years, to the extent that storage grows meaningfully at all.",
+      "speaker": "Patrick Rau",
+      "at": "00:05:29",
+      "quote": "we believe salt caverns will lead the growth in US storage capacity over the next five to 10 years",
+      "deadline": "2033"
+    },
+    {
+      "text": "NGI thinks LNG will rise from 10% of US gas demand in 2022 to 20% by the end of the decade.",
+      "speaker": "Patrick Rau",
+      "at": "00:13:06",
+      "quote": "we think that gets to 20% by the end of the decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "US working gas capacity will keep falling relative to average demand for at least the next four to five years.",
+      "speaker": "Patrick Rau",
+      "at": "00:20:49",
+      "quote": "for the ratio of working gas capacity to average demand to continue to decline for the next four to five years at a minimum",
+      "deadline": "2027"
+    },
+    {
+      "text": "Growing demand and limited new supply should support lower 48 storage rates for the rest of the decade.",
+      "speaker": "Patrick Rau",
+      "at": "00:20:49",
+      "quote": "Growing demand and muted supply increases should support L48 storage rates",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Working Gas",
+    "Base Gas",
+    "Working Gas Design Capacity",
+    "Salt Cavern Storage",
+    "Nonsalt Storage",
+    "Merchant Storage",
+    "Seasonal Spread",
+    "Storage Intrinsic Value",
+    "Extrinsic Value",
+    "Historical Volatility",
+    "Contango",
+    "Days of Supply",
+    "Liquefied Natural Gas",
+    "Feedgas",
+    "Line Pack",
+    "Pipeline Open Season",
+    "Capital Discipline",
+    "Dry Natural Gas Production",
+    "Injection Season",
+    "Withdrawal Season"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Natural Gas Intelligence",
+      "kind": "company"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Kinder Morgan",
+      "kind": "company"
+    },
+    {
+      "name": "EQT Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "TC Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Berkshire Hathaway Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Transfer",
+      "kind": "company"
+    },
+    {
+      "name": "Williams",
+      "kind": "company"
+    },
+    {
+      "name": "Enbridge",
+      "kind": "company"
+    },
+    {
+      "name": "Hartree Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Gulf Coast Midstream Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Patrick Rau",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "EIA underground natural gas storage capacity data, 2021",
+      "author": "US Energy Information Administration",
+      "at": "00:03:27"
+    }
+  ],
+  "open_questions": [
+    "What storage rate would justify building a new salt cavern, and how far below it were rates in 2023?",
+    "How was EQT's 400 Bcf estimate made, and does it hold up in an independent study?",
+    "Why was the roughly 60 Bcf of idle capacity taken out of use, and can any of it return?",
+    "Will firms that bought existing storage expand it, or only collect higher rates?"
+  ]
+}

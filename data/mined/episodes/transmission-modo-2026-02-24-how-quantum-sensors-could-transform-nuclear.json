@@ -1,0 +1,358 @@
+{
+  "episode_id": "transmission-modo-2026-02-24-how-quantum-sensors-could-transform-nuclear",
+  "one_liner": "EPRI's Emma Wong argues that faster, drift-free quantum sensing could cut nuclear inspection downtime and raise output from existing plants for less than new capacity costs, though pilots have yet to show it.",
+  "summary": "Alejandro de Diego interviews Emma Wong, who leads nuclear innovation at the Electric Power Research Institute, a research body that works with utilities. She came to quantum technology through computing, judged it too far off to use now, and turned to sensors. Conventional sensors measure indirectly and drift, so they need regular calibration. One kind of quantum sensor reads the photon an electron gives off when it falls back to its lowest energy state, and because that energy is fixed by the atom, the sensor itself does not drift, although its leads and electronics still can. The diamond version is not yet tuned to particular uses. She is more excited about quantum LiDAR, which sees through dark, murky water and which she expects to be demonstrated within a year to a year and a half. Her use cases are practical. Debris on a cooling water intake forces any thermal plant to cut output, and weld and tank inspections move at a snail's pace. She puts average downtime at about $1 million a day for a nuclear plant, and says US outages once lasted up to two months and are now sometimes a week. A fast first pass could send the slow, precise tool only where it is needed. EPRI is discussing with unnamed utilities whether more sensitive sensors could justify more capacity, which would cost far less than a new plant, but she promises no result. She also sees quantum algorithms picking the parameters that AI models should examine. On nuclear, she says grids need dependable baseload until storage is much larger, and that newer designs add passive safety. She ends on energy access: at a G20 nuclear meeting the questions were about public acceptance, and on a rural road in South Africa she was shown lampposts stripped and sold to buy food.",
+  "why_it_matters": "It frames better inspection as a source of capacity: days of avoided outage and small output gains at plants that already exist. The evidence is early. The speaker works for the institute that is starting the pilot program, names no utility and gives no test results, and her outage and cost figures are rules of thumb, so this is a pointer to watch EPRI's sensor pilots rather than proof of savings.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "reliability-resilience",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Emma Wong",
+      "role": "Nuclear principal lead for innovation, quantum technologies and international engagement",
+      "org": "Electric Power Research Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:04",
+      "title": "EPRI and the path to quantum",
+      "summary": "Wong describes EPRI's public mission, its utility users and how she moved from quantum computing to quantum sensing."
+    },
+    {
+      "at": "00:09:12",
+      "title": "Why a quantum sensor does not drift",
+      "summary": "A fixed atomic energy level replaces indirect measurement, though cost and tuning are still problems."
+    },
+    {
+      "at": "00:15:32",
+      "title": "Quantum LiDAR under water",
+      "summary": "Wong's favorite near-term use is seeing through dark and murky water, with demonstrations expected soon."
+    },
+    {
+      "at": "00:18:45",
+      "title": "Intakes, welds and outage days",
+      "summary": "Clogged intakes and slow inspections cost output; faster first passes could shorten outages worth about $1 million a day."
+    },
+    {
+      "at": "00:25:11",
+      "title": "Pilots with utilities",
+      "summary": "EPRI is in talks to use more sensitive sensors to raise plant capacity, with no promise of results."
+    },
+    {
+      "at": "00:26:14",
+      "title": "Quantum and AI together",
+      "summary": "Quantum algorithms could triage which parameters matter before AI models do the heavy work."
+    },
+    {
+      "at": "00:35:51",
+      "title": "Nuclear's role and safety",
+      "summary": "Wong wants baseload of some kind until storage is larger, and explains negative reactivity and passive safety."
+    },
+    {
+      "at": "00:46:39",
+      "title": "Energy access in Africa",
+      "summary": "Public acceptance and basic needs, more than technology, decide whether new infrastructure survives."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Conventional sensors measure indirectly and drift, so they must be recalibrated. A quantum sensor based on an electron returning to its lowest energy state emits a photon of known energy, so the atom itself gives a reading that does not drift.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:11:14",
+      "quote": "Well, how do you recalibrate an atom? You don't have to",
+      "concepts": ["Quantum Sensing"],
+      "confidence": "high"
+    },
+    {
+      "text": "A no-drift quantum sensor is not a drift-free instrument: its leads and electronics can still drift and have to be managed.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:11:14",
+      "quote": "The sensor itself will still have leads and electronics to it. So you always have to think about how those might drift",
+      "concepts": ["Quantum Sensing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Quantum sensors are very expensive now because each is close to one of a kind. Wong expects scale to bring the price down, and says lab-grown diamond used in one type is not that expensive.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:12:20",
+      "quote": "your first of a kind is the only one in its being, it's very expensive",
+      "concepts": ["Quantum Sensing", "Learning Rate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Diamond-based quantum sensors are less ready than quantum LiDAR, because the best diamond arrangement for many applications is not yet known.",
+      "kind": "fact",
+      "speaker": "Emma Wong",
+      "at": "00:16:39",
+      "quote": "We're not really sure for a lot of the applications yet",
+      "concepts": ["Quantum Sensing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Quantum LiDAR can tell which returning photon it sent out, which gives it longer range and clearer images in darkness, haze and murky water. Wong is most interested in underwater use, which is harder to do with current tools.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:15:32",
+      "quote": "when you send out a photon, and that photon comes back, you know which photon that was",
+      "concepts": ["Quantum Sensing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Debris that clogs a cooling water intake forces any power plant that needs cooling water, nuclear or not, to reduce output until the intake is cleared, usually by a diver.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:19:47",
+      "quote": "because you have less cooling water, you actually have to downpower",
+      "concepts": ["Forced Outage Rate"],
+      "confidence": "high"
+    },
+    {
+      "text": "Current tools can find weld cracks that the eye cannot see, but they are very slow. Wong wants a fast first pass that finds suspect spots, so the slow precise tool covers only a small area.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:20:54",
+      "quote": "doing speeds of inspections are um something that we're looking at to do a first pass",
+      "concepts": ["Quantum Sensing", "Refueling Outage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wong's rule of thumb is that downtime costs a nuclear plant about $1 million a day on average, depending on size, so three extra outage days cost about $3 million.",
+      "kind": "number",
+      "speaker": "Emma Wong",
+      "at": "00:21:59",
+      "quote": "the estimate usually is if you're down for any reason, it's about a million dollars a day",
+      "concepts": ["Refueling Outage", "Planned Outage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wong says US nuclear maintenance outages, held every fuel cycle of about 18 months to two years, once ran up to two months and are now sometimes down to a week. She gives no source, and one week describes the best cases, not the average.",
+      "kind": "number",
+      "speaker": "Emma Wong",
+      "at": "00:23:03",
+      "quote": "But now they've gotten it down to sometimes down to a week because you have improved sensors",
+      "concepts": ["Refueling Outage"],
+      "confidence": "low"
+    },
+    {
+      "text": "Keeping an existing plant online longer through better inspection adds energy to the grid without building a new plant, provided the inspection quality holds.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:23:03",
+      "quote": "if you can keep anything online longer, but still get the quality inspection you need",
+      "concepts": ["Refueling Outage", "Quantum Sensing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI is in discussions with a few unnamed utilities on using more sensitive sensors to change plant models and raise capacity. Wong says she cannot promise a result, but that success would be far cheaper than any new plant.",
+      "kind": "fact",
+      "speaker": "Emma Wong",
+      "at": "00:25:11",
+      "quote": "how we might be able to increase uh the sensitivity of some of their sensors in order to change some of their models to increase the capacity",
+      "concepts": ["Nuclear Power Uprate", "Quantum Sensing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Quantum algorithms could help AI in the near term by choosing which parameters deserve attention, a triage step that cuts the data a model must process. Wong says they are not good at the heavy computation itself.",
+      "kind": "opinion",
+      "speaker": "Emma Wong",
+      "at": "00:28:21",
+      "quote": "quantum algorithms aren't really good at like doing the work part, but they can help you do that triage",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Quantum computing is further from use in power plants than quantum sensing, in Wong's assessment, so her work there is small projects that train EPRI researchers.",
+      "kind": "opinion",
+      "speaker": "Emma Wong",
+      "at": "00:07:07",
+      "quote": "it's a little bit further away than that I can implement today",
+      "concepts": ["Quantum Sensing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New technology in energy fails when vendors start from the device. Wong wants end users to state the problems they need solved first, and points to supercomputing advances that never found the right users.",
+      "kind": "opinion",
+      "speaker": "Emma Wong",
+      "at": "00:33:39",
+      "quote": "they didn't find the right users for anything, so it never gets adopted",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wong does not say a high-renewables grid must have nuclear, but that it needs some dependable baseload, such as nuclear or geothermal, until storage has much more capacity than it does now.",
+      "kind": "opinion",
+      "speaker": "Emma Wong",
+      "at": "00:35:51",
+      "quote": "I'm not sure you're I'm gonna say you need nuclear, but you definitely need a source of base power",
+      "concepts": ["Clean Firm Power", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reactors should be built with negative reactivity, so that the chain reaction dies down on its own if nothing is done, unlike a design where it can run away.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:42:29",
+      "quote": "You always want to build a power plant with negative reactivity",
+      "concepts": ["Passive Safety"],
+      "confidence": "high"
+    },
+    {
+      "text": "Passive safety systems let a plant look after itself for about 72 hours with no human action. Wong calls the current fleet already safe, so the gain is a margin of assurance plus lower staffing costs.",
+      "kind": "mechanism",
+      "speaker": "Emma Wong",
+      "at": "00:43:30",
+      "quote": "You don't have to touch it for like 72 hours, you don't really have to worry about it",
+      "concepts": ["Passive Safety"],
+      "confidence": "medium"
+    },
+    {
+      "text": "At a G20 nuclear energy ministerial, the questions put to Wong were about public and community acceptance more than the state of the technology, and much of the discussion was about Africa.",
+      "kind": "fact",
+      "speaker": "Emma Wong",
+      "at": "00:47:53",
+      "quote": "it's more about public acceptance. Are people going to accept the technology?",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Where people lack basic necessities, new grid equipment is dismantled for its metal. Wong saw lampposts in rural South Africa that a colleague said are stripped and sold for food as soon as they go up.",
+      "kind": "fact",
+      "speaker": "Emma Wong",
+      "at": "00:51:04",
+      "quote": "As soon as they go up, they come down and they're sold because that's how they can buy food",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Cost of downtime at an average nuclear plant, rule of thumb",
+      "value": "about 1",
+      "unit": "million $/day",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Emma Wong",
+      "at": "00:21:59"
+    },
+    {
+      "metric": "Length of US nuclear maintenance outages in the past, upper end",
+      "value": "up to 2",
+      "unit": "months",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Emma Wong",
+      "at": "00:23:03"
+    },
+    {
+      "metric": "Length of US nuclear maintenance outages now, best cases as stated",
+      "value": "sometimes 1",
+      "unit": "week",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Emma Wong",
+      "at": "00:23:03"
+    },
+    {
+      "metric": "Nuclear fuel cycle length between outages",
+      "value": "about 18 to 24",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Emma Wong",
+      "at": "00:23:03"
+    },
+    {
+      "metric": "Time a plant with passive safety can go without human action",
+      "value": "about 72",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Emma Wong",
+      "at": "00:43:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fast first pass, slow second look",
+      "explanation": "Split an inspection in two: a quick, coarse scan covers the whole area and marks suspect spots, then the slow precise tool measures only those. Total time falls without giving up accuracy where it matters.",
+      "speaker": "Emma Wong",
+      "at": "00:20:54"
+    },
+    {
+      "name": "Start from the user's problem, not the device",
+      "explanation": "A new technology is adopted when end users state the problem to be solved, vendors match a tool to it and funders follow. Starting with a clever machine and looking for something to do with it leaves the work unused.",
+      "speaker": "Emma Wong",
+      "at": "00:33:39"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Quantum LiDAR will be demonstrated, with commercial use able to follow, within a year to a year and a half.",
+      "speaker": "Emma Wong",
+      "at": "00:16:39",
+      "quote": "this is all coming within the next year, year and a half",
+      "deadline": "2027-08"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What blocks global energy security",
+      "position": "The industry asks the wrong questions about energy security for all. Power supply alone does not help communities that see no benefit from the infrastructure or cannot yet meet basic needs.",
+      "against": "The energy industry's usual focus on supplying power and on its own backyard",
+      "speaker": "Emma Wong",
+      "at": "00:54:06"
+    }
+  ],
+  "concepts": [
+    "Quantum Sensing",
+    "Learning Rate",
+    "Forced Outage Rate",
+    "Refueling Outage",
+    "Planned Outage",
+    "Nuclear Power Uprate",
+    "Clean Firm Power",
+    "Battery Energy Storage System",
+    "Passive Safety"
+  ],
+  "new_concepts": [
+    {
+      "name": "Quantum Sensing",
+      "definition": "Measurement that uses fixed quantum properties of atoms or light, such as electron energy levels or tagged photons, to get more sensitive readings that need little or no recalibration.",
+      "aliases": ["quantum sensor", "quantum sensors", "quantum LiDAR"]
+    },
+    {
+      "name": "Passive Safety",
+      "definition": "Reactor design features that shut down the chain reaction and remove heat through physics and natural forces, with no operator action or external power for a set period.",
+      "aliases": ["passive safety system", "passive nuclear safety", "passive reactor safety"]
+    }
+  ],
+  "entities": [
+    { "name": "Electric Power Research Institute", "kind": "organization" },
+    { "name": "International Atomic Energy Agency", "kind": "organization" },
+    { "name": "Eskom", "kind": "company" },
+    { "name": "Modo Energy", "kind": "company" },
+    { "name": "Emma Wong", "kind": "person" },
+    { "name": "Alejandro de Diego", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "EPRI introductory paper on quantum sensors, 30 to 40 pages (title not given on air)",
+      "author": "Electric Power Research Institute",
+      "at": "00:53:05"
+    }
+  ],
+  "open_questions": [
+    "Will more sensitive sensors be accepted as grounds to raise a nuclear plant's output, and by how much?",
+    "How many outage days would a fast first-pass inspection save at a real plant?",
+    "At what price and volume do quantum sensors compete with conventional ones that are recalibrated on schedule?",
+    "How can grid projects show direct benefit to communities whose first need is food or cooking fuel?"
+  ]
+}

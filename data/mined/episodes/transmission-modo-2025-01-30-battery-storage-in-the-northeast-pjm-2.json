@@ -1,0 +1,443 @@
+{
+  "episode_id": "transmission-modo-2025-01-30-battery-storage-in-the-northeast-pjm-2",
+  "one_liner": "Battery developer Paul Reed bets that queue reform, rising PJM capacity prices and state incentives will bring storage back to the Northeast, with stalled projects coming up for sale first.",
+  "summary": "Quentin Scrimshire of Modo Energy, which sells data to storage investors, interviews Paul Reed, founder of RSunrise Energy. Reed is raising capital to buy and build batteries in the Northeast, so his case for the region is also his pitch. He says PJM had some of the first grid batteries, then fell behind Texas and California. For years, filing for a connection was cheap and refundable, so developers used the grid operators as a free study service and flooded the queues until PJM and New York paused them. After FERC's queue reform, deposits are harder to get back, and he expects distressed projects to change hands over the next 18 months. The pause also helped raise PJM capacity prices, which he reads as a signal to build. On policy, federal tax credits now cover standalone storage, and states compete with upfront payments, as in Illinois and New Jersey, or steadier revenue, as in New York's index storage credit. Reed values that credit mainly because it covers debt payments in a bad year. Growth in Texas and California also moved the main risk from technology to insurance, warranties and finance. He wants few hands in operations, with the control software and the trading desk in one company; Scrimshire replies that specialists elsewhere can arguably earn as much or more. For Reed, revenue certainty is only a fifth of the work, next to zoning, permitting and local relationships. Many of his figures are recalled and some he doubts himself.",
+  "why_it_matters": "It records how a small developer read the Northeast in January 2025, before that year's federal tax law (outside knowledge): a buyer's market for queue positions, capacity prices as the draw and state programs as debt cover. The logic on queue behavior and debt coverage is reusable. The program figures are not reliable, since Reed says he must check the New Jersey ones and guesses at New York's targets.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "transmission-interconnection",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Paul Reed",
+      "role": "Founder and CEO",
+      "org": "RSunrise Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:09",
+      "title": "From early PJM batteries to a lagging region",
+      "summary": "Reed traces his path through Viridity, Ormat and a large greenfield developer to his own firm."
+    },
+    {
+      "at": "00:03:13",
+      "title": "Queue reform and distressed projects",
+      "summary": "Cheap, refundable filings clogged the queues; new deposits should push weaker owners to sell."
+    },
+    {
+      "at": "00:08:33",
+      "title": "Federal and state incentives",
+      "summary": "Tax credits set a national base, and states add upfront payments or revenue certainty."
+    },
+    {
+      "at": "00:09:36",
+      "title": "New York's index storage credit",
+      "summary": "A bid tied to a four-hour top-bottom spread gives a floor that can cover annual debt payments."
+    },
+    {
+      "at": "00:16:57",
+      "title": "How the IRA changed the storage credit",
+      "summary": "Batteries no longer have to charge from solar, and tax credits can be sold more easily."
+    },
+    {
+      "at": "00:22:10",
+      "title": "Who should run the battery",
+      "summary": "Reed wants software and market operations inside one firm; Scrimshire points to specialists abroad."
+    },
+    {
+      "at": "00:27:47",
+      "title": "Developing as if you will own it",
+      "summary": "Good software, local consultants and local relationships matter more than a large staff."
+    },
+    {
+      "at": "00:30:06",
+      "title": "Why the Northeast now",
+      "summary": "Reed contrasts Texas volatility with PJM's steadier market and the capacity price jump due in June 2025."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Interconnection queues filled up because filing was cheap, refundable and at one time did not need land control, so developers used the grid operators' studies to learn what a location could connect.",
+      "kind": "mechanism",
+      "speaker": "Paul Reed",
+      "at": "00:04:15",
+      "quote": "folks would kind of just leverage the ISOs to do that for them because it was cheap and refundable",
+      "concepts": [
+        "Interconnection Queue",
+        "Site Control",
+        "Serial Interconnection Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM and New York paused their interconnection queues for a couple of years, which stopped new development there and sent developers to ERCOT, SPP, the West and MISO.",
+      "kind": "fact",
+      "speaker": "Paul Reed",
+      "at": "00:05:20",
+      "quote": "So folks all gravitated elsewhere",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reed links the queue pause to higher PJM capacity prices, which now act as a signal for developers to return.",
+      "kind": "mechanism",
+      "speaker": "Paul Reed",
+      "at": "00:05:20",
+      "quote": "those pauses lead to higher capacity prices clearing in PJM, for example, that triggers a bit of a signal to to come back",
+      "concepts": [
+        "Capacity Market",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under FERC's queue reform, deposits and letters of credit are less refundable, so developers short of capital will have to sell projects or let land options lapse. Reed is a buyer of such projects.",
+      "kind": "forecast",
+      "speaker": "Paul Reed",
+      "at": "00:05:20",
+      "quote": "a lot will not be as refundable as it was",
+      "concepts": [
+        "Commercial Readiness Deposit",
+        "First-Ready First-Served Process",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 10% of projects that filed for a queue position have actually reached notice to proceed, by Reed's estimate.",
+      "kind": "number",
+      "speaker": "Paul Reed",
+      "at": "00:06:20",
+      "quote": "this hit rate of about 10% of projects actually reach NTP from Q filing",
+      "concepts": [
+        "Interconnection Queue",
+        "Notice to Proceed"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York's index storage credit measures storage revenue against a four-hour top-bottom spread, and developers bid the total they would need to be made whole.",
+      "kind": "mechanism",
+      "speaker": "Paul Reed",
+      "at": "00:09:36",
+      "quote": "you kind of set up like a make hole number that you would want and need",
+      "concepts": [
+        "Index Storage Credit",
+        "Top-Bottom Spread"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State revenue support for batteries matters mostly for debt: it covers the annual payment in a weak year, and the owner then looks for equity that is comfortable with the merchant upside.",
+      "kind": "mechanism",
+      "speaker": "Paul Reed",
+      "at": "00:10:39",
+      "quote": "it's about a revenue certainty, but for the purpose of debt coverage, really",
+      "concepts": [
+        "Index Storage Credit",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Growth in California and Texas has lowered technology risk for batteries, so deals now turn on insurance, warranties, guarantees and finance.",
+      "kind": "opinion",
+      "speaker": "Paul Reed",
+      "at": "00:12:44",
+      "quote": "it's about the boring stuff now insurance, warranties, guarantees, and finance",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Illinois pays $250 per kilowatt-hour up front for batteries, as Reed recalls it. Scrimshire calls that pretty high next to a ballpark build cost of $500, which he states per kilowatt, so the two may not share a unit.",
+      "kind": "number",
+      "speaker": "Paul Reed",
+      "at": "00:15:57",
+      "quote": "Illinois, it's 250 per uh kilowatt-hour up front",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Before the Inflation Reduction Act, a battery needed to charge from solar to earn the 30% tax credit, lost value for each percent of other charging and lost all of it below a cutoff. Reed says 70%; the rule was 75% (outside knowledge).",
+      "kind": "mechanism",
+      "speaker": "Paul Reed",
+      "at": "00:17:59",
+      "quote": "if you were charging less than 70% from PV, you would lose your full, you know, storage ITC",
+      "concepts": [
+        "Investment Tax Credit",
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Inflation Reduction Act let standalone batteries earn a tax credit of 30% to 50% of capital cost and widened the group of buyers through credit transfers, where a few large financial houses had dominated before.",
+      "kind": "fact",
+      "speaker": "Paul Reed",
+      "at": "00:17:59",
+      "quote": "fully able to earn 30, 40, 50% ITC",
+      "concepts": [
+        "Standalone Storage",
+        "Investment Tax Credit",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Without much searching, Reed says he found more than 5 GW of standalone battery projects of 100 MW and up in the Northeast, much of it in PJM, among people who hold land and potential queue positions.",
+      "kind": "number",
+      "speaker": "Paul Reed",
+      "at": "00:22:10",
+      "quote": "barely shook a tree, and it's five plus gigawatts of of good looking standalone projects",
+      "concepts": [
+        "Standalone Storage",
+        "Interconnection Queue"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Reed wants battery software and market operations inside one firm, because splitting them over three companies and three contracts costs upside.",
+      "kind": "opinion",
+      "speaker": "Paul Reed",
+      "at": "00:23:18",
+      "quote": "not spread across three different companies with three different contracts because that's the recipe for not to say disaster, but a lack of upside",
+      "concepts": [
+        "Optimization Agreement",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US battery firms tend to integrate development, ownership and trading, while firms in other markets hand parts to specialists, who Scrimshire says can arguably earn the same or better returns.",
+      "kind": "opinion",
+      "speaker": "Quentin Scrimshire",
+      "at": "00:25:25",
+      "quote": "the same, if not better, returns by doing that by being highly specialized",
+      "concepts": [
+        "Optimization Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Revenue certainty is about one fifth of what makes a battery project work, in Reed's judgment; environmental work, zoning, permits and local relationships are easily neglected and need a local presence.",
+      "kind": "opinion",
+      "speaker": "Paul Reed",
+      "at": "00:28:58",
+      "quote": "revenue certainty, to me that's kind of one fifth of the overall solution",
+      "concepts": [
+        "Site Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM capacity charges on retail bills could rise several times over from June 1, 2025, even for customers whose use during the five coincident peaks has not changed, which strengthens the case for demand-side cost avoidance.",
+      "kind": "forecast",
+      "speaker": "Paul Reed",
+      "at": "00:31:07",
+      "quote": "may not have changed much, that dollar amount is you know possible to spike quite a bit",
+      "concepts": [
+        "Five Coincident Peak",
+        "Capacity Market",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Reed wants states to be able to override some townships that in his view act unreasonably, while he puts the duty to be local and engaged on developers.",
+      "kind": "opinion",
+      "speaker": "Paul Reed",
+      "at": "00:33:37",
+      "quote": "there does need to be a healthy balance of states coming in to you know help override certain townships",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Projects that reach notice to proceed after filing for a queue position, estimate",
+      "value": "about 10",
+      "unit": "percent",
+      "as_of": "2025-01",
+      "region": "United States",
+      "speaker": "Paul Reed",
+      "at": "00:06:20"
+    },
+    {
+      "metric": "New York storage target, as recalled",
+      "value": "6",
+      "unit": "GW by 2030",
+      "as_of": "2025-01",
+      "region": "New York",
+      "speaker": "Paul Reed",
+      "at": "00:11:43"
+    },
+    {
+      "metric": "Illinois upfront battery incentive, as recalled",
+      "value": "250",
+      "unit": "$/kWh",
+      "as_of": "2025-01",
+      "region": "Illinois",
+      "speaker": "Paul Reed",
+      "at": "00:15:57"
+    },
+    {
+      "metric": "Battery build cost, host's ballpark, stated per kilowatt",
+      "value": "500",
+      "unit": "$/kW as spoken",
+      "as_of": "2025-01",
+      "region": "United States",
+      "speaker": "Quentin Scrimshire",
+      "at": "00:15:57"
+    },
+    {
+      "metric": "Standalone battery projects Reed says he found in the Northeast",
+      "value": "more than 5",
+      "unit": "GW",
+      "as_of": "2025-01",
+      "region": "Northeast US, mostly PJM",
+      "speaker": "Paul Reed",
+      "at": "00:22:10"
+    },
+    {
+      "metric": "Reed's own storage goal for the next few years",
+      "value": "1.5 to 2",
+      "unit": "GW",
+      "as_of": "2025-01",
+      "region": "Northeast US",
+      "speaker": "Paul Reed",
+      "at": "00:21:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A cheap option gets overused",
+      "explanation": "When a queue position costs little and is refundable, it works as free information and everyone files. Making part of the money non-refundable turns the filing into a commitment, and those who only held an option have to sell or leave.",
+      "speaker": "Paul Reed",
+      "at": "00:04:15"
+    },
+    {
+      "name": "Cover the debt, then sell the upside",
+      "explanation": "Split battery revenue in two. Use policy support, hedges or capacity contracts for the amount the lender must receive every year, and give up some upside for it. Leave the rest to equity that wants market exposure.",
+      "speaker": "Paul Reed",
+      "at": "00:11:43"
+    },
+    {
+      "name": "Develop as if you will own it",
+      "explanation": "Make each design choice as the long-term operator would, even if the plan is to sell. The better component is then worth the extra cost, and the project is better overall.",
+      "speaker": "Paul Reed",
+      "at": "00:27:47"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Stricter queue rules will create a market for battery project sales, especially in PJM, over the 18 months from January 2025.",
+      "speaker": "Paul Reed",
+      "at": "00:05:20",
+      "quote": "there's gonna be a bit of a market for transactions in the next call, 18 months",
+      "deadline": "2026-07-31"
+    },
+    {
+      "text": "PJM capacity costs will rise by several multiples across the whole region when the new delivery year starts on June 1, 2025.",
+      "speaker": "Paul Reed",
+      "at": "00:31:07",
+      "quote": "the price of capacity in PJM is gonna spike RTO wide",
+      "deadline": "2025-06-01"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the Northeast is too complicated for storage",
+      "position": "PJM offers a steadier long-term market than Texas, where volatility fell in 2024, and capacity prices are now rising.",
+      "against": "The common narrative, put to him by the host, that Northeast queues are stuck and capital is easier to deploy in Texas and California",
+      "speaker": "Paul Reed",
+      "at": "00:30:06"
+    },
+    {
+      "topic": "Separate optimizers or in-house operation",
+      "position": "Keep software and the round-the-clock market desk together, because operators must be able to decide fast when conditions turn.",
+      "against": "The specialist model common in Europe, which Scrimshire says can arguably return as much or more",
+      "speaker": "Paul Reed",
+      "at": "00:39:34"
+    }
+  ],
+  "concepts": [
+    "Interconnection Queue",
+    "Site Control",
+    "Serial Interconnection Study",
+    "First-Ready First-Served Process",
+    "Commercial Readiness Deposit",
+    "Notice to Proceed",
+    "Capacity Market",
+    "Index Storage Credit",
+    "Top-Bottom Spread",
+    "Merchant Storage",
+    "Battery Energy Storage System",
+    "Standalone Storage",
+    "Co-Located Storage",
+    "Investment Tax Credit",
+    "Tax Credit Transfer",
+    "Domestic Content Bonus",
+    "Optimization Agreement",
+    "Five Coincident Peak",
+    "Demand Response"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Paul Reed",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    },
+    {
+      "name": "RSunrise Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Ormat Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How many PJM storage projects were sold or dropped after the new deposit rules took effect?",
+    "Will New York's index storage credit clear at prices that lenders accept as debt cover?",
+    "Do integrated battery owners in the US earn more than owners who hire a separate optimizer?",
+    "How much of PJM's capacity price rise came from the queue pause, and how much from load growth, retirements and rule changes?"
+  ]
+}

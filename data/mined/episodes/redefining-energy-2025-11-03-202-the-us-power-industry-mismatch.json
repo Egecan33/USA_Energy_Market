@@ -1,0 +1,451 @@
+{
+  "episode_id": "redefining-energy-2025-11-03-202-the-us-power-industry-mismatch",
+  "one_liner": "JP Morgan's Bryan Long says US power forward prices in late 2025 barely support new gas plants despite data center demand, so either curves must rise or subsidies and contracts must fill the gap.",
+  "summary": "Laurent Segalen and Gerard Reid ask Bryan Long, who works on wholesale power deals at JP Morgan, why US power prices do not pay for the capacity that data centers seem to need. Long starts with liquidity. Trading is deep out to about three months, but the curve from one to ten years is thin because credit and collateral keep parties away, and he agrees that financing from forward prices is hard now. Segalen gives a rough sum: a combined-cycle plant at $2.5 million per MW with $5 gas needs about $90 per MWh, while Texas trades around $30 and PJM at $50 to $60. Long agrees that the market does not support it. He says curves have discounted data center growth because nobody knows how much is real, though even 20% or 30% of the requests would be a very large load. Meanwhile other tools fill in, such as Texas's subsidized loans, PJM capacity rule changes and long-term contracts like those that built California's batteries. Companies are buying existing plants because they cost less than new ones, which also gives them supply to sell to hyperscalers. New plants get clearer dates, but he names 2027 or 2028, perhaps behind the load, and expects volatility in the gap to reward owners and traders. For 2030 he sees little new nuclear, renewables growing at their recent pace and thin reserve margins in some areas. After the interview the hosts disagree in tone. Reid reads high generator share prices as a sign that power prices will rise; Segalen sees too much announcement and perhaps a gigantic bubble.",
+  "why_it_matters": "It frames the investment problem as one of tenor and price: short-term markets are active, but the long end of the curve is thin, and by Segalen's sum prices are well below what a new gas plant needs. Anyone reading generator share prices as proof of future power prices should note that, by this account, forward curves did not agree at the time. Long earns a living from trading and hedging power and says he favors competitive markets, so his preference for a price-led answer is a stated view, and the break-even sum is Segalen's own simple model.",
+  "signal": 3,
+  "pillars": [
+    "wholesale-design",
+    "trading-risk",
+    "project-finance-development",
+    "demand-load-growth",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Bryan Long",
+      "role": "Executive director, commodities group",
+      "org": "JP Morgan"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:01",
+      "title": "Uncertain demand, weak signal",
+      "summary": "Large loads raise forward demand expectations, but nobody knows how much will be financed and built."
+    },
+    {
+      "at": "00:03:13",
+      "title": "Where the liquidity is",
+      "summary": "Trading is active out to about three months and thin from one to ten years because of credit and collateral."
+    },
+    {
+      "at": "00:06:31",
+      "title": "Can markets finance new plants",
+      "summary": "Capacity prices at record highs and forward curves still fall short, so loans and contracts step in."
+    },
+    {
+      "at": "00:11:04",
+      "title": "The gas plant sum",
+      "summary": "Segalen's break-even of $90 per MWh compares with prices of about $30 in Texas and $50 to $60 in PJM."
+    },
+    {
+      "at": "00:14:07",
+      "title": "Buying instead of building",
+      "summary": "Generators consolidate because existing plants cost less than new ones and can serve hyperscalers now."
+    },
+    {
+      "at": "00:20:16",
+      "title": "What 2030 looks like",
+      "summary": "Little new nuclear, steady renewables, aging plants and small margin for error."
+    },
+    {
+      "at": "00:24:29",
+      "title": "Hosts' debrief",
+      "summary": "Reid and Segalen weigh high generator valuations against speculation and possible bubble."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US power trading is liquid in real-time and daily markets and out to about three months. The forward curve from one to ten years is thin, largely because credit and collateral requirements reduce the number of counterparties.",
+      "kind": "mechanism",
+      "speaker": "Bryan Long",
+      "at": "00:05:06",
+      "quote": "The long term market is sort of challenged based on this credit and collateral requirements that are required of participants",
+      "concepts": [
+        "Forward Curve",
+        "Liquidity Risk",
+        "Collateral Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's capacity market cleared at record prices in 2025 and still did not send a signal high enough to bring in new generation, and power forward curves barely support building combustion turbines.",
+      "kind": "opinion",
+      "speaker": "Bryan Long",
+      "at": "00:07:12",
+      "quote": "the price signal isn't quite high enough to incent generation to come in",
+      "concepts": [
+        "Capacity Market",
+        "Forward Curve",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A June 2025 heat event on the East Coast pushed PJM load above the highs of the previous decade, and Long says data center growth visibly affected prices and volatility that day.",
+      "kind": "fact",
+      "speaker": "Bryan Long",
+      "at": "00:07:12",
+      "quote": "there was peak load event in the PGAM market in which the load sort of exceeded highs from the previous decade",
+      "concepts": [
+        "Peak Demand",
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulated programs, capacity payments and government loans will not cover all the generation needed for large loads, so long-dated power prices will have to change enough to support new plants.",
+      "kind": "opinion",
+      "speaker": "Bryan Long",
+      "at": "00:09:01",
+      "quote": "There's going to have to be some kind of change and evolution in the price structure of the power forward curves",
+      "concepts": [
+        "Forward Curve",
+        "Missing Money"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California built its battery fleet on long-term contracts: a state program had load-serving entities sign ten-year deals for a share of their peak load. Long says a large pool of capital wants such a contract, while some will finance on merchant price expectations.",
+      "kind": "mechanism",
+      "speaker": "Bryan Long",
+      "at": "00:09:36",
+      "quote": "load entities contracted for a certain amount of their peak load share in terms of ten year contracts",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Resource Adequacy",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center interconnection requests include duplicates and will not all be built, but if even 20% to 30% materialized the added demand would be very large for the US grid.",
+      "kind": "opinion",
+      "speaker": "Bryan Long",
+      "at": "00:09:36",
+      "quote": "even if twenty percent or thirty percent of that load were to materialized",
+      "concepts": [
+        "Speculative Load",
+        "Duplicate Load Request",
+        "Load Realization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new combined-cycle plant does not pay at late 2025 prices on Segalen's simple model: at $2.5 million per MW, $5 gas, about 50% load factor and 10% cost of capital it needs $90/MWh, against about $30 in Texas and $50 to $60 in PJM.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:11:04",
+      "quote": "how can I justify building a new CCGT with two day prices",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Cost of New Entry",
+        "Missing Money"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power forward curves in late 2025 discounted the data center growth that could happen. Long expects them to move as load becomes more certain.",
+      "kind": "opinion",
+      "speaker": "Bryan Long",
+      "at": "00:11:52",
+      "quote": "forward curves have discounted the data center growth rate that's possible to materialize",
+      "concepts": [
+        "Forward Curve",
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large US generators are buying operating plants, as in the NRG and LS Power, Constellation and Calpine, and Vistra and Energy Harbor deals, because existing assets cost less than new ones and give them supply for large load contracts.",
+      "kind": "mechanism",
+      "speaker": "Bryan Long",
+      "at": "00:16:14",
+      "quote": "get operating assets at these I call it discounted rates relative to building something new themselves",
+      "concepts": [
+        "Independent Power Producer",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Developers now know better when new plants can be connected, but Long names 2027 or 2028, possibly later than the large loads. The gap should bring volatility and thin reserves that favor owners of existing generation and traders.",
+      "kind": "forecast",
+      "speaker": "Bryan Long",
+      "at": "00:17:35",
+      "quote": "the load that's going to manifest is going to create volatility and reserve margin constraints across the systems",
+      "concepts": [
+        "Planning Reserve Margin",
+        "Independent Power Producer",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas and nuclear plants that arrive after 2030 carry a market risk of their own, because companies racing in AI want power now and may not wait five or ten years.",
+      "kind": "opinion",
+      "speaker": "Gerard Reid",
+      "at": "00:14:07",
+      "quote": "having to wait ten years or even five years to bring a power plant online, that's not what Google want",
+      "concepts": [
+        "Speed to Power",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some US regions are heading toward a reserve margin problem because coal and steam plants are aging, some 70 to 80 years old, while load and weather swings grow and the margin for error is small.",
+      "kind": "forecast",
+      "speaker": "Bryan Long",
+      "at": "00:22:13",
+      "quote": "You're heading towards some kind of reserve margin crisis in certain areas of the power markets",
+      "concepts": [
+        "Planning Reserve Margin",
+        "Resource Adequacy",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Share prices of independent power producers rose sharply in 2025 while wholesale forward prices did not. Reid reads this as investors expecting higher power prices and being willing to finance generation, and calls it a paradox and a real risk.",
+      "kind": "opinion",
+      "speaker": "Gerard Reid",
+      "at": "00:25:18",
+      "quote": "the investors are really expecting power prices to go going forward",
+      "concepts": [
+        "Independent Power Producer",
+        "Forward Curve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New gas capacity may be financed by side deals well above market prices. Segalen cites a Vistra gas expansion in Texas that, he says Jigar Shah reports, was priced above $100/MWh.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:24:43",
+      "quote": "he said the deed is done above one hundred dollars",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Capital cost of a new combined-cycle plant used in Segalen's sum, source name garbled in the transcript, probably NextEra",
+      "value": "2.5 million",
+      "unit": "$/MW",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Laurent Segalen",
+      "at": "00:11:04"
+    },
+    {
+      "metric": "Break-even price for a new combined-cycle plant, Segalen's simple model",
+      "value": "90",
+      "unit": "$/MWh",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Laurent Segalen",
+      "at": "00:11:04"
+    },
+    {
+      "metric": "Wholesale power price in Texas, as stated",
+      "value": "about 30",
+      "unit": "$/MWh",
+      "as_of": "2025-11",
+      "region": "ERCOT",
+      "speaker": "Laurent Segalen",
+      "at": "00:11:04"
+    },
+    {
+      "metric": "Wholesale power price in PJM, as stated",
+      "value": "50 to 60",
+      "unit": "$/MWh",
+      "as_of": "2025-11",
+      "region": "PJM",
+      "speaker": "Laurent Segalen",
+      "at": "00:11:04"
+    },
+    {
+      "metric": "Hyperscaler deal at Vistra's Comanche Peak nuclear plant, as stated",
+      "value": "1,200",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Bryan Long",
+      "at": "00:13:21"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Something has to give",
+      "explanation": "When the price a plant needs is far above the market price and demand is still expected, only a few things can close the gap: higher prices, lower building costs, subsidies or side contracts, or demand that does not appear. List them and ask which party moves first.",
+      "speaker": "Laurent Segalen",
+      "at": "00:18:22"
+    },
+    {
+      "name": "Liquid short end, thin long end",
+      "explanation": "A market can be active for daily operation and still be a weak basis for financing, because long tenors need credit and collateral that few parties will post.",
+      "speaker": "Bryan Long",
+      "at": "00:05:06"
+    },
+    {
+      "name": "Equity against the forward curve",
+      "explanation": "Generator share prices and the forward curve can disagree about future power prices. Reid calls this a paradox: rising valuations show willingness to finance generation before wholesale prices justify it, which is a risk.",
+      "speaker": "Gerard Reid",
+      "at": "00:25:18"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Little new US nuclear generation will be online by 2030; SMR and nuclear development gets firmer only into the middle of the 2030s.",
+      "speaker": "Bryan Long",
+      "at": "00:20:47",
+      "quote": "in twenty thirty, I don't think you're going to have a lot new nuclear generation online by then",
+      "deadline": "2030"
+    },
+    {
+      "text": "US renewable deployment will continue to 2030 at about the average pace of the last two to three years.",
+      "speaker": "Bryan Long",
+      "at": "00:20:47",
+      "quote": "renewable development and deployment will continue at paces that we've observed on average over the last two to three years",
+      "deadline": "2030"
+    },
+    {
+      "text": "The US will not add the equivalent of 250 nuclear plants for data centers in the next five years.",
+      "speaker": "Laurent Segalen",
+      "at": "00:25:56",
+      "quote": "they're not going to add the equivalent of two hundred and fifty nuclear plants the next five years",
+      "deadline": "2030-11"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What high valuations say about power prices",
+      "position": "Much of the build-out is speculation and announcement, perhaps a gigantic bubble, and companies such as Oklo and Fermi have large values without revenue.",
+      "against": "Gerard Reid's reading that capital markets are signaling higher power prices",
+      "speaker": "Laurent Segalen",
+      "at": "00:27:18"
+    },
+    {
+      "topic": "How to pay for new capacity",
+      "position": "A price-led answer in competitive forward markets is preferable, with regulated or subsidized support as the alternative if prices do not adjust.",
+      "against": "Reid's suggestion that power markets are not how such plants get financed and that buyers simply need long-term contracts",
+      "speaker": "Bryan Long",
+      "at": "00:11:52"
+    }
+  ],
+  "concepts": [
+    "Forward Curve",
+    "Liquidity Risk",
+    "Collateral Requirement",
+    "Combined-Cycle Gas Turbine",
+    "Combustion Turbine",
+    "Cost of New Entry",
+    "Missing Money",
+    "Capacity Market",
+    "Power Purchase Agreement",
+    "Project Finance",
+    "Load Growth",
+    "Data Center",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Load Realization",
+    "Independent Power Producer",
+    "Planning Reserve Margin",
+    "Resource Adequacy",
+    "Speed to Power",
+    "Small Modular Reactor",
+    "Battery Energy Storage System"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "JPMorgan Chase",
+      "kind": "company"
+    },
+    {
+      "name": "Bryan Long",
+      "kind": "person"
+    },
+    {
+      "name": "Laurent Segalen",
+      "kind": "person"
+    },
+    {
+      "name": "Gerard Reid",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Vistra",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "LS Power",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation-Calpine Merger",
+      "kind": "event"
+    },
+    {
+      "name": "2025 PJM June Heat Wave",
+      "kind": "event"
+    },
+    {
+      "name": "Global Infrastructure Partners",
+      "kind": "company"
+    },
+    {
+      "name": "AES Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "Fermi America",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Connected",
+      "author": "Simon Flowers and the CEO of Wood Mackenzie",
+      "at": "00:19:00"
+    }
+  ],
+  "open_questions": [
+    "Who moves first: forward prices, turbine and construction costs, or the size of the planned data center load?",
+    "Would lower collateral or a public counterparty make the one to ten year power curve liquid enough to finance plants?",
+    "Are generator share prices ahead of the forward curve, or is the forward curve behind the load?",
+    "What price do large loads really accept in private contracts for new gas capacity?"
+  ]
+}

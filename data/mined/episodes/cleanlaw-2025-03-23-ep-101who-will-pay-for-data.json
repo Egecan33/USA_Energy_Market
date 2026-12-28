@@ -1,0 +1,459 @@
+{
+  "episode_id": "cleanlaw-2025-03-23-ep-101who-will-pay-for-data",
+  "one_liner": "Ari Peskoe and Eliza Martin of Harvard argue that secret utility contracts, state cost allocation and regional transmission rules can move data center costs and risks onto other ratepayers, though the size cannot be seen.",
+  "summary": "Ari Peskoe and Eliza Martin of Harvard's Electricity Law Initiative present their paper on how utility customers may be paying for Big Tech's power. They begin with incentives. Utilities earn returns on what they build, so they gain from forecasting and serving large growth, and some now project that sales will double or triple in five to ten years. Rate cases first set the total a utility may collect and then divide it among customer classes, in a contested process where the utility holds the information and state commissions are short of money and open to political pressure. Past growth was broad, so everyone shared its cost; now one kind of customer drives it. The authors describe several channels. The first is special contracts, often redacted, that bypass normal rate setting. Their sharpest example is Louisiana, where Entergy plans more than 2 GW of gas plants for a Meta data center and says it need not file the contract, which leaves open who pays if Meta leaves. The second is regional transmission: residential customers in Virginia and Maryland will help pay for $5.1 billion of PJM lines that the authors say are mostly driven by data centers. The third is co-location at nuclear plants, which could raise market prices. Martin's first remedy is to end special contracts. Peskoe's is to make data centers buy from independent generators, so that ratepayers are outside the deal. They admit limits: there is no public accounting of gains or losses, and a Virginia study found data centers roughly covering their costs so far, though it expected that to end. No utility or data center company answers the criticism.",
+  "why_it_matters": "The episode turns a general worry about data centers and bills into specific places to look: contract filings, cost allocation between customer classes, regional transmission charges and exit terms if a large customer leaves. It also shows that the evidence is thin because the contracts are hidden, so the claim of a subsidy is an argument from incentives and past cases, not a measured result.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "demand-load-growth",
+    "regulation-institutions",
+    "utilities-finance",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Eliza Martin",
+      "role": "Legal fellow",
+      "org": "Environmental and Energy Law Program, Harvard Law School"
+    },
+    {
+      "name": "Ari Peskoe",
+      "role": "Director, Electricity Law Initiative; host and co-author",
+      "org": "Harvard Law School"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:09",
+      "title": "Growth forecasts and why utilities like them",
+      "summary": "Utilities project doubling or tripling loads and profit from building for them."
+    },
+    {
+      "at": "00:03:28",
+      "title": "How the public pays",
+      "summary": "Rate cases set a revenue requirement and then divide it among customer classes."
+    },
+    {
+      "at": "00:09:04",
+      "title": "Reasons for distrust",
+      "summary": "Utilities control the information, commissions are weak and politicized, and the Duke case shows how a discount can be shifted."
+    },
+    {
+      "at": "00:13:16",
+      "title": "Special contracts",
+      "summary": "Data centers sign confidential deals outside the normal rate process, with terms the public cannot see."
+    },
+    {
+      "at": "00:17:47",
+      "title": "Entergy and Meta in Louisiana",
+      "summary": "More than 2 GW of gas plants are planned for one customer whose contract is not filed with regulators."
+    },
+    {
+      "at": "00:21:17",
+      "title": "PJM transmission costs",
+      "summary": "Regional and state cost rules spread $5.1 billion of lines to residential customers in Virginia and Maryland."
+    },
+    {
+      "at": "00:24:41",
+      "title": "Co-location at nuclear plants",
+      "summary": "Taking a plant out of the market could raise prices, and it is disputed who should pay for the grid."
+    },
+    {
+      "at": "00:28:50",
+      "title": "Remedies and evidence",
+      "summary": "End special contracts or make data centers buy from independent generators; evidence of benefits or harm is limited."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Utilities have a reason to give high load forecasts: they earn profit on capital they invest, so projected data center growth justifies building more power lines and other assets.",
+      "kind": "mechanism",
+      "speaker": "Eliza Martin",
+      "at": "00:01:14",
+      "quote": "they have an incentive to project that there will be a lot of growth and then try to build that growth",
+      "concepts": ["Rate Base", "Long-Term Load Forecast", "Averch-Johnson Effect"],
+      "confidence": "high"
+    },
+    {
+      "text": "Some utilities expect data centers to multiply their size within about a decade: Indiana Michigan Power sees its system growing from about 2.8 GW to 7 GW, and Oncor in Texas reports about 82 GW of potential data center load.",
+      "kind": "number",
+      "speaker": "Eliza Martin",
+      "at": "00:00:09",
+      "quote": "they expect its system to rise from like 2.8 gigawatts to seven",
+      "concepts": ["Long-Term Load Forecast", "Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility rates are set in two steps: the state commission approves a revenue requirement, which includes a return on the undepreciated value of the utility's assets, and then divides that total among customer classes.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:04:39",
+      "quote": "that's just the value of the utility's capital assets",
+      "concepts": ["Revenue Requirement", "Rate Base", "General Rate Case"],
+      "confidence": "high"
+    },
+    {
+      "text": "Dividing utility costs among customer classes is subjective and rewards good lawyers: when one group argues its share down, another group's share goes up.",
+      "kind": "mechanism",
+      "speaker": "Eliza Martin",
+      "at": "00:06:46",
+      "quote": "you can end up reducing the amount of money that this group pays and then increasing another group",
+      "concepts": ["Cost-of-Service Study", "Cost Shifting"],
+      "confidence": "high"
+    },
+    {
+      "text": "In the 1950s and 1960s US electricity use grew about 10% a year across all sectors, so sharing the cost among everyone made sense; growth driven by data centers should be paid for by data centers under the cost causation principle.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:07:58",
+      "quote": "now, you know, we have this growth being driven by data centers, and that seems to change things a little bit",
+      "concepts": ["Cost Causation", "Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "State commissions struggle to test utility claims because the utility controls the cost data, commissions are generally underfunded, and they must decide on the evidence that parties put in the record.",
+      "kind": "mechanism",
+      "speaker": "Eliza Martin",
+      "at": "00:10:05",
+      "quote": "state public utility commissions are generally underfunded, I think is fair to say",
+      "concepts": ["General Rate Case", "Consumer Advocate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Duke Energy offered a large North Carolina municipal customer a $300 million discount to keep it from a cheaper gas-fired competitor, and internal documents showed a plan to shift that cost to other ratepayers; a 2024 Fourth Circuit decision covers the case.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:13:16",
+      "quote": "Duke had come up with a plan to shift the costs of that discount to other Duke rate payers",
+      "concepts": ["Cost Shifting", "Cross-Subsidization"],
+      "confidence": "high"
+    },
+    {
+      "text": "Special contracts were meant for large customers who could use spare capacity and so lower costs for everyone; data centers are so big that a utility must build to serve them, and any loss on the deal can be moved to captive customers.",
+      "kind": "mechanism",
+      "speaker": "Eliza Martin",
+      "at": "00:14:21",
+      "quote": "there's no way for a utility to serve these customers without having to build out their infrastructure",
+      "concepts": ["Special Contract", "Cost Shifting", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The size of any data center subsidy cannot be measured, because utilities claim confidentiality for special contracts and regulators in some states release them fully blacked out or without prices and load.",
+      "kind": "fact",
+      "speaker": "Eliza Martin",
+      "at": "00:16:39",
+      "quote": "we know that these exist, but it's really difficult to measure the wealth subsidy that's sort of being offered",
+      "concepts": ["Special Contract", "Cross-Subsidization"],
+      "confidence": "high"
+    },
+    {
+      "text": "Entergy planned more than 2 GW of gas-fired plants in Louisiana for a Meta data center, about twice New Orleans's peak summer demand, and took the position that it did not have to file the Meta contract with state regulators.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:18:51",
+      "quote": "Entergy has taken the position that it does not have to file this contract with the public service commission",
+      "concepts": ["Special Contract", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center deals can shift risk as well as cost: if Meta left Louisiana or used less power than planned, the public could be left paying for at least $3 billion of plants, and the contract terms that would settle this are unknown.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:20:04",
+      "quote": "we don't know the extent to which Meta is going to be on the hook for any of these costs",
+      "concepts": ["Stranded Cost", "Special Contract"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's cost rules spread the price of new high-voltage lines over many utilities on the premise that such lines benefit the whole region, even when the authors say the need comes mainly from data centers in Virginia.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:22:24",
+      "quote": "the premise behind the PJM cost allocation process is that new high voltage transmission is broadly beneficial",
+      "concepts": ["Transmission Cost Allocation", "Cost Causation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Of $5.1 billion in PJM transmission, Maryland utilities will pay about 10%, or $500 million, and residential customers will carry about two thirds of that, something like $300 million.",
+      "kind": "number",
+      "speaker": "Ari Peskoe",
+      "at": "00:23:27",
+      "quote": "the Maryland utilities will pay about 10% of that $5.1 billion, which is about $500 million",
+      "concepts": ["Transmission Cost Allocation", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "When a data center takes the full output of a nuclear plant that used to sell into a competitive market, costlier plants set the price, so consumers pay more and supply could fall short.",
+      "kind": "mechanism",
+      "speaker": "Eliza Martin",
+      "at": "00:25:41",
+      "quote": "if you remove that whole chunk of generation assets, then you have higher priced generation that will end up clearing the market",
+      "concepts": ["Co-Location", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers could lower bills for others if they pay part of the regional transmission system, but they also create the need for new lines, so the net effect on consumers is not clear.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:28:50",
+      "quote": "if data centers are paying for part of the regional transmission system, then perhaps that means the rest of us can pay somewhat less",
+      "concepts": ["Transmission Cost Allocation", "Co-Location"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators should stop approving special contracts for data centers and use open tariff proceedings, even though a tariff case still leaves a fight over cost allocation.",
+      "kind": "opinion",
+      "speaker": "Eliza Martin",
+      "at": "00:28:50",
+      "quote": "Get rid of special contracts for data centers",
+      "concepts": ["Special Contract", "Large Load Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Requiring data centers to buy from independent generators would keep ratepayers out of the deal, because the two companies would divide the cost and risk between them; utilities still dominate generation in about 35 states and resist this.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:30:55",
+      "quote": "we can protect consumers by requiring the data centers to sign contracts with a generation company that completely takes consumers out of the contract",
+      "concepts": ["Independent Power Producer", "Retail Choice"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A study for Virginia's legislature found that data centers were roughly covering their costs so far, but projected that this would stop being true as growth continues and that other customers would start to subsidize them.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:33:14",
+      "quote": "so far the data centers were paying for their energy costs, but they projected that that was no longer going to hold true in the immediate future",
+      "concepts": ["Cost Shifting", "Large Load Rate Impact"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Potential data center load reported by Oncor",
+      "value": "about 82",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Eliza Martin",
+      "at": "00:00:09"
+    },
+    {
+      "metric": "Expected growth of Indiana Michigan Power's system",
+      "value": "2.8 to 7",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Indiana",
+      "speaker": "Eliza Martin",
+      "at": "00:00:09"
+    },
+    {
+      "metric": "Growth of US electricity use in the 1950s and 1960s",
+      "value": "about 10",
+      "unit": "percent/year",
+      "as_of": "1960",
+      "region": "United States",
+      "speaker": "Ari Peskoe",
+      "at": "00:07:58"
+    },
+    {
+      "metric": "Discount Duke offered to keep a municipal customer",
+      "value": "300",
+      "unit": "$ million",
+      "as_of": null,
+      "region": "North Carolina",
+      "speaker": "Ari Peskoe",
+      "at": "00:12:14"
+    },
+    {
+      "metric": "Gas-fired capacity Entergy planned for the Meta data center",
+      "value": "more than 2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Louisiana",
+      "speaker": "Ari Peskoe",
+      "at": "00:17:47"
+    },
+    {
+      "metric": "Peak summer demand of New Orleans",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "New Orleans",
+      "speaker": "Ari Peskoe",
+      "at": "00:17:47"
+    },
+    {
+      "metric": "Cost of Entergy's infrastructure for the Meta data center",
+      "value": "at least 3",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "Louisiana",
+      "speaker": "Ari Peskoe",
+      "at": "00:20:04"
+    },
+    {
+      "metric": "PJM transmission built mostly for data centers, in the authors' example",
+      "value": "5.1",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Eliza Martin",
+      "at": "00:22:24"
+    },
+    {
+      "metric": "Maryland utilities' share of that transmission cost",
+      "value": "about 500",
+      "unit": "$ million",
+      "as_of": "2025",
+      "region": "Maryland",
+      "speaker": "Ari Peskoe",
+      "at": "00:23:27"
+    },
+    {
+      "metric": "Part of the Maryland share paid by residential customers",
+      "value": "something like 300",
+      "unit": "$ million",
+      "as_of": "2025",
+      "region": "Maryland",
+      "speaker": "Ari Peskoe",
+      "at": "00:23:27"
+    },
+    {
+      "metric": "Amazon data center investment that Mississippi's law was written to attract",
+      "value": "15",
+      "unit": "$ billion",
+      "as_of": "2024",
+      "region": "Mississippi",
+      "speaker": "Ari Peskoe",
+      "at": "00:29:53"
+    },
+    {
+      "metric": "States where utilities are still the dominant owners of power plants",
+      "value": "about 35",
+      "unit": "states",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Peskoe",
+      "at": "00:29:53"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Follow the discount",
+      "explanation": "When a regulated monopoly gives one customer a cheap deal, ask where the shortfall goes. If the utility can recover total costs from customers who cannot leave, a discount for a mobile customer becomes a charge on the captive ones.",
+      "speaker": "Ari Peskoe",
+      "at": "00:09:04"
+    },
+    {
+      "name": "Cost transfer and risk transfer",
+      "explanation": "A deal can be fair on price and still harm others if they carry the loss when the customer leaves or uses less than planned. Check exit terms and minimum payments, not only the rate.",
+      "speaker": "Ari Peskoe",
+      "at": "00:18:51"
+    },
+    {
+      "name": "The regulator as a veto point",
+      "explanation": "A commission that rules on one contract may in practice be asked to block an investment the governor has promoted. That pressure helps explain why review can be light even when the law allows more.",
+      "speaker": "Ari Peskoe",
+      "at": "00:11:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Federal regulators will probably issue a decision on co-location rules for PJM, perhaps in the summer of 2025.",
+      "speaker": "Ari Peskoe",
+      "at": "00:27:48",
+      "quote": "FERC is probably going to issue some decision about the rules of the road in PJM, perhaps over the summer",
+      "deadline": "2025-09-30"
+    },
+    {
+      "text": "Residential customers in Virginia will pay a substantial subsidy for data centers as growth continues, according to the state study as Peskoe describes it.",
+      "speaker": "Ari Peskoe",
+      "at": "00:34:23",
+      "quote": "residential ratepayers are going to be paying quite a substantial subsidy for data centers moving forward",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data center contracts should be confidential",
+      "position": "A public monopoly's terms for its largest customers should be open, because other ratepayers may be covering them.",
+      "against": "Utilities, which say that disclosure would let rivals undercut them and win the customer",
+      "speaker": "Eliza Martin",
+      "at": "00:15:37"
+    },
+    {
+      "topic": "Who should pay for PJM transmission driven by data centers",
+      "position": "Residential customers did not cause the need for these lines and should not have to fund them.",
+      "against": "The PJM cost allocation premise that high-voltage lines benefit the whole region",
+      "speaker": "Eliza Martin",
+      "at": "00:22:24"
+    }
+  ],
+  "concepts": [
+    "Rate Base",
+    "Long-Term Load Forecast",
+    "Averch-Johnson Effect",
+    "Load Growth",
+    "Data Center",
+    "Revenue Requirement",
+    "General Rate Case",
+    "Cost-of-Service Study",
+    "Cost Shifting",
+    "Cost Causation",
+    "Consumer Advocate",
+    "Cross-Subsidization",
+    "Special Contract",
+    "Stranded Cost",
+    "Transmission Cost Allocation",
+    "Co-Location",
+    "Resource Adequacy",
+    "Large Load Tariff",
+    "Large Load Rate Impact",
+    "Independent Power Producer",
+    "Retail Choice"
+  ],
+  "new_concepts": [
+    {
+      "name": "Special Contract",
+      "definition": "An agreement between a utility and one large customer that sets rates and terms outside the published tariffs, usually filed with the state commission under a claim of confidentiality and reviewed outside a normal rate case.",
+      "aliases": ["electric service agreement", "negotiated rate contract", "secret contract"]
+    }
+  ],
+  "entities": [
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "Entergy", "kind": "company" },
+    { "name": "Meta", "kind": "company" },
+    { "name": "Duke Energy", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "Oncor", "kind": "company" },
+    { "name": "Indiana Michigan Power", "kind": "company" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "FirstEnergy", "kind": "company" },
+    { "name": "Harvard Law School", "kind": "organization" },
+    { "name": "Ari Peskoe", "kind": "person" },
+    { "name": "Eliza Martin", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Extracting Profits from the Public: How Utility Ratepayers Are Paying for Big Tech's Power",
+      "author": "Eliza Martin and Ari Peskoe",
+      "at": "00:00:09"
+    },
+    {
+      "kind": "report",
+      "title": "Virginia legislature's study of data centers",
+      "author": "Commissioned by the Virginia legislature",
+      "at": "00:33:14"
+    }
+  ],
+  "open_questions": [
+    "How large is the subsidy, if any, in data center contracts that regulators keep confidential?",
+    "What does Meta owe Entergy if it cancels its Louisiana data center or uses less power than planned?",
+    "Would open large load tariffs protect other customers better than special contracts, given that cost allocation would still be disputed?",
+    "How much of PJM's $5.1 billion in transmission would have been needed without data center growth?"
+  ]
+}

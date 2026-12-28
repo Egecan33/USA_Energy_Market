@@ -1,0 +1,491 @@
+{
+  "episode_id": "hub-and-flow-2026-06-11-are-californias-low-natural-gas-prices",
+  "one_liner": "NGI's David Dutch says California's record-low spring 2026 gas prices came from three oversupplied basins, snowmelt and renewables at once, while Costa Azul LNG and AI load set up sharper spikes on very hot or cold days.",
+  "summary": "Chris Lenton asks David Dutch, a former basis trader who now works in client support at NGI, why California spot gas averaged record lows in the first five months of 2026. Dutch calls it a perfect storm. Spring is always soft: snowmelt hydro in the Sierra and Pacific Northwest displaces up to about 800,000 MMBtu of gas in a normal year, and April to June has the mildest national weather. This year the West also had almost no winter, so storage was good, and about 22,000 MW of renewables now runs in the state. On top of that, all three supply regions pushed gas west together: the Permian with negative prices, the Rockies after a mild winter, and Western Canada, where producers brought on wells too early for LNG Canada. He then argues the calm hides a fragile position. California's own gas output has fallen from close to 400,000 to around 112,000 MMBtu/d since about 2000, so it must outbid Arizona, the Rockies and the Pacific Northwest whenever they turn cold or hot. Sempra's Energia Costa Azul plant, built to import LNG and now reversed for export, will pull gas off El Paso just below San Diego. AI load is set to grow around Silicon Valley, while in his view the state has done little to improve pipelines or the PG&E grid. Two new pipelines work the other way: the Tallgrass line to Cheyenne should push western Rockies gas toward California, and Energy Transfer's line into Arizona may relieve some peak days, though he expects data centers to take almost all of it. On normal days he expects ample supply; on extreme days he expects much more upside volatility.",
+  "why_it_matters": "Dutch separates the average price from the tail: California can be oversupplied on most days and still spike when a neighboring region bids for the same gas. He gives a practical watch list for that tail, including Sumas, Rockies and Arizona border prices and Costa Azul's start. He speaks as an employee of NGI, which sells the price data he recommends, and most of his figures are quoted from memory.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "regional-markets",
+    "trading-risk"
+  ],
+  "guests": [
+    {
+      "name": "David Dutch",
+      "role": "Senior Vice President of Business Development and Client Support; former natural gas basis trader",
+      "org": "Natural Gas Intelligence"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:41",
+      "title": "Why spring 2026 prices hit record lows",
+      "summary": "Snowmelt hydro, a missing western winter, good storage and about 22,000 MW of renewables met three supply basins pushing gas to California."
+    },
+    {
+      "at": "00:03:01",
+      "title": "How gas reaches California",
+      "summary": "Dutch walks through the pipelines from the Permian, the Rockies and Western Canada and why each region was long gas."
+    },
+    {
+      "at": "00:06:27",
+      "title": "Costa Azul turns from import to export",
+      "summary": "Sempra's Baja terminal will draw gas from El Paso through North Baja and compete with California on high demand days."
+    },
+    {
+      "at": "00:09:00",
+      "title": "Why California is prone to basis spikes",
+      "summary": "Falling in-state production, intermittent renewables and dependence on neighbors leave the state exposed when other regions bid for gas."
+    },
+    {
+      "at": "00:13:53",
+      "title": "Forward curve and underbuilt infrastructure",
+      "summary": "Winter premiums over summer are growing, and Dutch faults the state for not improving its pipelines or grid."
+    },
+    {
+      "at": "00:16:21",
+      "title": "Permian takeaway and its effect on the West",
+      "summary": "New pipes should end negative Waha prices; a line to Cheyenne and one to Arizona are mildly bearish for California."
+    },
+    {
+      "at": "00:21:12",
+      "title": "Trading lessons",
+      "summary": "Dutch describes his best three trades and calls the current market one of the most structurally bullish he has seen."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Spring snowmelt in the Sierra and the Pacific Northwest raises hydroelectric output, which in a normal year displaces up to about 800,000 MMBtu of gas demand in April, May and into June.",
+      "kind": "mechanism",
+      "speaker": "David Dutch",
+      "at": "00:00:41",
+      "quote": "that displaces on a normal year up to about 800,000 MMBTUs of gas",
+      "concepts": [
+        "Conventional Hydropower",
+        "Power Burn"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California had around 22,000 MW of renewable energy in 2026, against about 7,000 to 8,000 MW fifteen years earlier, by David Dutch's estimate.",
+      "kind": "number",
+      "speaker": "David Dutch",
+      "at": "00:00:41",
+      "quote": "you've got around 22 thousand megawatts of renewable energy out in California today",
+      "concepts": [
+        "Power Burn"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "California's record-low gas prices in early 2026 came from West Texas, the Rockies and Western Canada all pushing surplus gas west at the same time, on top of snowmelt, strong storage after a mild winter, and renewables.",
+      "kind": "mechanism",
+      "speaker": "David Dutch",
+      "at": "00:05:20",
+      "quote": "the three major supply basins to California, all pushing gas out there",
+      "concepts": [
+        "Natural Gas Basis",
+        "Working Gas",
+        "Negative Gas Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Western Canadian producers brought on too many wells too early in anticipation of LNG exports from Canada's Pacific coast, which left the region heavily oversupplied in 2026.",
+      "kind": "opinion",
+      "speaker": "David Dutch",
+      "at": "00:05:20",
+      "quote": "they made a little mistake and uncapped too many of their wells too early",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Feedgas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most gas traders place their winter hedges in April and May, because weather is mildest and prices are lowest then.",
+      "kind": "fact",
+      "speaker": "David Dutch",
+      "at": "00:06:27",
+      "quote": "because we have the mildest weather and the lowest prices",
+      "concepts": [
+        "Seasonal Spread",
+        "Forward Curve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sempra built Energia Costa Azul in Baja California to import LNG and send gas north to California; it took only a couple of cargoes, was never needed for that, and has been turned into an export plant that was not yet fully running in June 2026.",
+      "kind": "fact",
+      "speaker": "David Dutch",
+      "at": "00:07:22",
+      "quote": "They brought a couple of cargoes in, but they never needed the gas",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Once fully running, Energia Costa Azul will take gas mainly off the El Paso system through the North Baja pipeline just below San Diego, so California will have to compete harder for supply on very hot or cold days.",
+      "kind": "mechanism",
+      "speaker": "David Dutch",
+      "at": "00:07:22",
+      "quote": "that's going to pull gas right off of El Paso pipeline and TW to a lesser extent",
+      "concepts": [
+        "Feedgas",
+        "Natural Gas Basis",
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California's in-state gas production fell from close to 400,000 MMBtu/d around 2000 to around 112,000 MMBtu/d in 2026, which raises its dependence on imports and its price volatility.",
+      "kind": "number",
+      "speaker": "David Dutch",
+      "at": "00:09:00",
+      "quote": "today that's down to around 112,000 MMBTUs a day",
+      "concepts": [
+        "Legacy Production Decline",
+        "Historical Volatility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California gas can spike even when the state itself has ample supply and normal weather: if the Pacific Northwest turns very cold and bids up Canadian and Rockies gas, California has to match those prices to keep its supply.",
+      "kind": "mechanism",
+      "speaker": "David Dutch",
+      "at": "00:11:29",
+      "quote": "California has to bid up to get that gas, otherwise they're going to be in trouble",
+      "concepts": [
+        "Natural Gas Basis",
+        "Citygate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When California restructured its power market around 2000 it required investor-owned utilities to divest 60% of their generating assets, which Dutch links to the state's reliance on out-of-state electricity.",
+      "kind": "fact",
+      "speaker": "David Dutch",
+      "at": "00:11:29",
+      "quote": "they required their investor-owned utilities to divest of of 60% of their generating assets",
+      "concepts": [
+        "Electricity Restructuring"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Forward prices at the SoCal border and SoCal Citygate for December to February carried very large and growing premiums over the summer months as of June 2026.",
+      "kind": "fact",
+      "speaker": "David Dutch",
+      "at": "00:13:53",
+      "quote": "those are incredibly large premiums to what's going on in the summer months",
+      "concepts": [
+        "Seasonal Spread",
+        "Contango",
+        "Forward Curve",
+        "Citygate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California has done very little to improve its natural gas pipelines or its electric grid, even as AI load is set to grow around Silicon Valley, so volatility should increase on hot and cold days.",
+      "kind": "opinion",
+      "speaker": "David Dutch",
+      "at": "00:13:53",
+      "quote": "they really have done very little to improve either the natural gas pipeline infrastructure and even their own electric grid",
+      "concepts": [
+        "Data Center",
+        "Historical Volatility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New Permian pipelines should help end negative Waha prices, and as of June 2026 the Waha forward curve was no longer negative after October.",
+      "kind": "fact",
+      "speaker": "David Dutch",
+      "at": "00:16:21",
+      "quote": "if you look out the Waha curve after we get through October, the curve is no longer negative",
+      "concepts": [
+        "Negative Gas Price",
+        "Takeaway Capacity",
+        "Forward Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "David Dutch said in June 2026 that he would short the positive October 2026 Waha basis if he were still trading.",
+      "kind": "opinion",
+      "speaker": "David Dutch",
+      "at": "00:16:21",
+      "quote": "if I was still trading, I would be shorting that positive",
+      "concepts": [
+        "Negative Gas Price",
+        "Basis Futures"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Tallgrass pipeline carrying cheap Waha gas to the Cheyenne hub would make it harder for western Rockies gas to flow east on Rockies Express, so more of that gas would head to California and the Pacific Northwest.",
+      "kind": "mechanism",
+      "speaker": "David Dutch",
+      "at": "00:18:44",
+      "quote": "make it really hard for Western Rockies gas to flow towards Chicago",
+      "concepts": [
+        "Takeaway Capacity",
+        "Natural Gas Basis",
+        "Natural Gas Market Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dutch expects a couple of large AI data centers to take almost all of the roughly 1.7 Bcf/d that Energy Transfer's new pipeline will bring to the Phoenix and Tucson area, leaving only modest peak-day relief for Southern California.",
+      "kind": "forecast",
+      "speaker": "David Dutch",
+      "at": "00:18:44",
+      "quote": "that's gonna be almost all gobbled up by the couple of big hyperscaler AI facilities",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Takeaway Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The El Paso South Mainline trading point on the California-Arizona border is an early warning for Southern California: a spike there means Arizona needs to keep the gas, and Southern California prices tend to follow.",
+      "kind": "mechanism",
+      "speaker": "David Dutch",
+      "at": "00:18:44",
+      "quote": "If that explodes to the upside, that tells you that Arizona really needs to keep the gas home",
+      "concepts": [
+        "Natural Gas Basis",
+        "Natural Gas Market Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Gas demand displaced by spring snowmelt hydro in a normal year",
+      "value": "up to about 800,000",
+      "unit": "MMBtu",
+      "as_of": null,
+      "region": "US West",
+      "speaker": "David Dutch",
+      "at": "00:00:41"
+    },
+    {
+      "metric": "Renewable capacity in California, as stated",
+      "value": "around 22,000",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "David Dutch",
+      "at": "00:00:41"
+    },
+    {
+      "metric": "Renewable capacity in California fifteen years earlier, as stated",
+      "value": "about 7,000 to 8,000",
+      "unit": "MW",
+      "as_of": "2011",
+      "region": "California",
+      "speaker": "David Dutch",
+      "at": "00:00:41"
+    },
+    {
+      "metric": "In-state natural gas production around 2000",
+      "value": "close to 400,000",
+      "unit": "MMBtu/d",
+      "as_of": "2000",
+      "region": "California",
+      "speaker": "David Dutch",
+      "at": "00:09:00"
+    },
+    {
+      "metric": "In-state natural gas production",
+      "value": "around 112,000",
+      "unit": "MMBtu/d",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "David Dutch",
+      "at": "00:09:00"
+    },
+    {
+      "metric": "New gas pipeline projects from West Texas",
+      "value": "5 to 10",
+      "unit": "Bcf/d",
+      "as_of": "2026",
+      "region": "Permian Basin",
+      "speaker": "David Dutch",
+      "at": "00:09:00"
+    },
+    {
+      "metric": "Announced Permian gas takeaway capacity through 2030",
+      "value": "10",
+      "unit": "Bcf/d",
+      "as_of": "2030",
+      "region": "Permian Basin",
+      "speaker": "Chris Lenton",
+      "at": "00:15:51"
+    },
+    {
+      "metric": "US Gulf Coast LNG exports",
+      "value": "about 20",
+      "unit": "Bcf/d",
+      "as_of": "2026",
+      "region": "US Gulf Coast",
+      "speaker": "David Dutch",
+      "at": "00:16:21"
+    },
+    {
+      "metric": "Further Gulf Coast LNG export capacity to be added",
+      "value": "another 10",
+      "unit": "Bcf/d",
+      "as_of": null,
+      "region": "US Gulf Coast",
+      "speaker": "David Dutch",
+      "at": "00:16:21"
+    },
+    {
+      "metric": "Capacity of Energy Transfer's new pipeline into Arizona",
+      "value": "about 1.7",
+      "unit": "Bcf/d",
+      "as_of": "2026",
+      "region": "Arizona",
+      "speaker": "David Dutch",
+      "at": "00:18:44"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Price the neighbors, not the state",
+      "explanation": "An importing market is priced by whoever else bids for the same molecules. California's own balance can be comfortable while a cold snap in the Northwest or heat in Arizona sets its marginal price, so a trader has to watch every region upstream.",
+      "speaker": "David Dutch",
+      "at": "00:11:29"
+    },
+    {
+      "name": "Average calm, violent tails",
+      "explanation": "Ample supply on a normal day and extreme volatility on a very hot or cold day can both be true. Low average prices do not show that the risk of spikes has gone.",
+      "speaker": "David Dutch",
+      "at": "00:21:42"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The first train at Energia Costa Azul LNG will start up in 2026.",
+      "speaker": "David Dutch",
+      "at": "00:06:27",
+      "quote": "I think we expect the first train to hit sometime this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Negative Waha gas prices will go away as new Permian pipeline projects and AI load in West Texas come online.",
+      "speaker": "David Dutch",
+      "at": "00:09:00",
+      "quote": "so those negative Waha prices will go away",
+      "deadline": null
+    },
+    {
+      "text": "California gas price volatility will keep increasing over time, especially on hot and cold days.",
+      "speaker": "David Dutch",
+      "at": "00:13:53",
+      "quote": "the volatility will do nothing but increase, especially on a hot day or a cold day",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether California's low gas prices show a secure market",
+      "position": "Low prices reflect a coincidence of mild weather and oversupplied basins; the market remains set up for extreme upside volatility on hot and cold days.",
+      "against": "The idea, raised in the episode's framing, that California's low gas prices are here to stay",
+      "speaker": "David Dutch",
+      "at": "00:21:42"
+    }
+  ],
+  "concepts": [
+    "Natural Gas Basis",
+    "Negative Gas Price",
+    "Takeaway Capacity",
+    "Seasonal Spread",
+    "Contango",
+    "Forward Curve",
+    "Citygate",
+    "Liquefied Natural Gas",
+    "Feedgas",
+    "Interstate Natural Gas Pipeline",
+    "Natural Gas Market Center",
+    "Conventional Hydropower",
+    "Power Burn",
+    "Working Gas",
+    "Historical Volatility",
+    "Basis Futures",
+    "Legacy Production Decline",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Electricity Restructuring"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Natural Gas Intelligence",
+      "kind": "company"
+    },
+    {
+      "name": "David Dutch",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Lenton",
+      "kind": "person"
+    },
+    {
+      "name": "Energia Costa Azul",
+      "kind": "company"
+    },
+    {
+      "name": "Sempra",
+      "kind": "company"
+    },
+    {
+      "name": "Waha Hub",
+      "kind": "market"
+    },
+    {
+      "name": "SoCal Border",
+      "kind": "market"
+    },
+    {
+      "name": "PG&E Citygate",
+      "kind": "market"
+    },
+    {
+      "name": "AECO Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Transfer",
+      "kind": "company"
+    },
+    {
+      "name": "Desert Southwest Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Tallgrass",
+      "kind": "company"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "California Electricity Crisis",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much feedgas will Energia Costa Azul take on a peak demand day, and how much of it would otherwise reach Southern California?",
+    "Will Arizona data centers really absorb almost all of Energy Transfer's new pipeline capacity, or will utilities hold enough of it to ease Southern California peaks?",
+    "How much more western Rockies gas will move toward California once Waha gas reaches the Cheyenne hub?",
+    "Would new storage or pipeline capacity inside California reduce peak-day spikes, and who would pay for it?"
+  ]
+}

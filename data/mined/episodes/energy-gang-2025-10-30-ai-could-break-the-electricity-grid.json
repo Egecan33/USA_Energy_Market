@@ -1,0 +1,114 @@
+{
+  "episode_id": "energy-gang-2025-10-30-ai-could-break-the-electricity-grid",
+  "one_liner": "Former FERC chairman Neil Chatterjee, KKR's Cecilio Velasco and NYU's Amy Myers Jaffe agree that swings in federal policy, more than any one fuel, threaten the investment the US grid needs.",
+  "summary": "In a live session at the Council on Foreign Relations, Neil Chatterjee opens with a confession. As a FERC commissioner he treated Energy Secretary Rick Perry's proposal to pay coal and nuclear plants for on-site fuel as a politician would, spoke about it publicly and moved markets before voting it down with his colleagues. He now sees both parties bending market rules toward favored fuels. His own answer is solar plus storage with gas peakers for balance, since gas turbines are backed up for years. Cecilio Velasco, who invests in infrastructure at KKR, says private capital can fund the build-out without government money if policy holds still, because projects take years to plan. Chatterjee adds that FERC was the stable agency, but it is becoming politicized, and he doubts investors will rely on Order 1920 if it might be undone. Asked about the Energy Department's July reliability report, he defends its authors and accepts keeping some plants open under Section 202(c), while calling Secretary Wright's remark on solar absurd. Amy Myers Jaffe reports student work showing PJM's outages several times higher than those of California or Texas, and argues that AI could save more energy than it uses. Velasco notes that data centers are less than half of demand growth and AI a small part of that. Questions from the floor cover the end of Chevron deference, permitting reform as a start for a lasting energy law, and wind, where Jaffe says safety and engineering must be settled before speed.",
+  "why_it_matters": "It records a former FERC chairman and a large infrastructure investor making the same argument: regulatory independence has a cash value, because long-lived assets cannot be planned around rules that reverse every four years. Read it with the speakers' positions in mind. Chatterjee works for a clean energy company and advises KKR, and most figures quoted on stage are from memory. No one on the panel argued the administration's case that adding wind and solar weakens the grid; only the host put it to them.",
+  "signal": 3,
+  "pillars": ["regulation-institutions", "reliability-resilience", "demand-load-growth", "transmission-interconnection", "project-finance-development"],
+  "guests": [
+    {"name": "Neil Chatterjee", "role": "Former FERC chairman; chief government affairs officer at a clean tech company and industry advisor at KKR", "org": "Palmetto"},
+    {"name": "Cecilio Velasco", "role": "Managing director, infrastructure", "org": "KKR"},
+    {"name": "Amy Myers Jaffe", "role": "Director, Energy, Climate Justice and Sustainability Lab", "org": "New York University"}
+  ],
+  "sections": [
+    {"at": "00:02:10", "title": "Politics in reliability policy", "summary": "Chatterjee recounts his own political handling of the Perry proposal and says later administrations also tilted markets."},
+    {"at": "00:06:29", "title": "Every available electron", "summary": "He asks the left to accept gas and the right to accept renewables, storage and demand-side resources."},
+    {"at": "00:10:56", "title": "Where outages are highest", "summary": "Jaffe's students find far more outages in PJM than in California or Texas over a decade."},
+    {"at": "00:15:16", "title": "The investor's view", "summary": "Velasco calls the moment an energy expansion and names policy uncertainty as one of the hardest problems."},
+    {"at": "00:19:52", "title": "FERC as a beacon of stability", "summary": "Staggered bipartisan terms gave investors confidence that Chatterjee sees eroding."},
+    {"at": "00:22:06", "title": "Order 1920 and who pays for lines", "summary": "Siting and cost allocation remain hard, and a rule that may be reversed does not attract capital."},
+    {"at": "00:25:23", "title": "The Energy Department's reliability report", "summary": "Chatterjee takes the report seriously, supports some plant retention and rejects claims against solar."},
+    {"at": "00:30:58", "title": "Regional solutions and nuclear", "summary": "KKR favors solar and storage in the Southwest, a mix elsewhere, and nuclear restarts ahead of new designs."},
+    {"at": "00:37:14", "title": "How large is AI demand", "summary": "The panel weighs efficiency gains, energy savings from AI and the uncertainty in data center forecasts."},
+    {"at": "00:42:58", "title": "Can Congress act", "summary": "Chatterjee hopes AI and national security will bring a durable energy law, starting with permitting."},
+    {"at": "00:51:55", "title": "Wind and safety", "summary": "Jaffe says offshore wind was already fragile and that the Nantucket turbine failure shows why engineering review matters."}
+  ],
+  "claims": [
+    {"text": "Chatterjee says his public comments as FERC commissioner on Rick Perry's proposal to pay coal and nuclear plants for on-site fuel moved markets, because investors acted on the thought that he might adopt it.", "kind": "fact", "speaker": "Neil Chatterjee", "at": "00:08:46", "quote": "I was opining the way a politician would opine about what the commission may or may not do", "concepts": ["Independent Regulatory Agency", "Resource Adequacy"], "confidence": "high"},
+    {"text": "Administrations of both parties have tried to tilt power markets toward favored resources: the first Trump term, Biden's FERC by holding down capacity prices, and the second Trump term with a different set of fuels.", "kind": "opinion", "speaker": "Neil Chatterjee", "at": "00:05:22", "quote": "artificially suppress capacity prices to accelerate the retirement of their sources of negative generation", "concepts": ["Capacity Market", "Minimum Offer Price Rule", "Independent Regulatory Agency"], "confidence": "medium"},
+    {"text": "The US cannot win the AI race or keep power affordable with fossil fuels alone, and cannot do without natural gas either, so each party has to accept resources it dislikes.", "kind": "opinion", "speaker": "Neil Chatterjee", "at": "00:07:40", "quote": "we cannot possibly win the AI race, meet this coming surge in demand and maintain affordability and reliability with fossil fuels alone", "concepts": ["Resource Adequacy", "Load Growth"], "confidence": "medium"},
+    {"text": "In outage data compiled by Jaffe's NYU students for the past decade, PJM's annual outages run three to five times higher than those of CAISO and ERCOT and are rising. The work is preliminary and annual only.", "kind": "number", "speaker": "Amy Myers Jaffe", "at": "00:12:06", "quote": "the PJM data, outage data, is three to four to five times higher over the entire period", "concepts": ["Distribution Reliability"], "confidence": "low"},
+    {"text": "Policy that changes abruptly is one of the hardest things for infrastructure investors, because projects take years to plan; it stalls or significantly delays them.", "kind": "mechanism", "speaker": "Cecilio Velasco", "at": "00:16:31", "quote": "when policy kind of changes quickly and abruptly, you know, in short periods of time, it makes it really difficult to plan and deliver on those projects", "concepts": ["Project Certainty", "Project Finance"], "confidence": "high"},
+    {"text": "Private capital can fund the US power build-out without depending on federal money, provided policy is stable; government capital could speed it up. The view comes from an infrastructure investor at KKR.", "kind": "opinion", "speaker": "Cecilio Velasco", "at": "00:18:40", "quote": "I don't think there is a need or a dependency that government capital needs to make it happen", "concepts": ["Project Finance", "Project Certainty"], "confidence": "medium"},
+    {"text": "FERC gave investors more stability than EPA because it has five commissioners, no more than three from one party, on staggered five-year terms that can outlast the president who appointed them.", "kind": "mechanism", "speaker": "Neil Chatterjee", "at": "00:19:52", "quote": "independent agency, five commissioners, no more than three that can be from one political party, each serving a staggered five-year term", "concepts": ["Independent Regulatory Agency", "For-Cause Removal Protection"], "confidence": "high"},
+    {"text": "FERC is becoming more politicized, and Chatterjee fears it will come to swing between administrations as EPA does, making it harder to deploy capital with confidence.", "kind": "opinion", "speaker": "Neil Chatterjee", "at": "00:20:57", "quote": "We're basically gonna turn FERC into EPA, and suddenly that beacon of stability will be lost", "concepts": ["Independent Regulatory Agency"], "confidence": "medium"},
+    {"text": "FERC Order 1920 will not by itself give the certainty needed to finance transmission, because investors will not commit money on a rule they are not confident will stay in place.", "kind": "opinion", "speaker": "Neil Chatterjee", "at": "00:25:23", "quote": "Who's gonna deploy capital based on 1920 if they're not confident that 1920 will be kept in place?", "concepts": ["Long-Term Regional Transmission Planning", "Regional Transmission Planning"], "confidence": "medium"},
+    {"text": "Charging customers in a state that a long line merely crosses is defensible, because they benefit from less congestion, but very hard politically: they neither generate nor use the power and still host and pay for the line.", "kind": "mechanism", "speaker": "Neil Chatterjee", "at": "00:24:19", "quote": "We're gonna build a transmission line through your backyard that you don't want, and we're gonna make you pay for part of it", "concepts": ["Transmission Cost Allocation", "Transmission Congestion"], "confidence": "high"},
+    {"text": "Some state regulators privately told Chatterjee they wished FERC would overrule them on transmission lines, because they could not approve the lines locally and would not say so in public.", "kind": "fact", "speaker": "Neil Chatterjee", "at": "00:23:17", "quote": "otherwise we can't get it approved in our community, but we don't want to say that out loud", "concepts": ["Backstop Siting Authority", "Federal-State Jurisdictional Divide"], "confidence": "medium"},
+    {"text": "The Energy Department's July 2025 reliability report, as Ed Crooks summarizes it, has about 100 GW of dispatchable plants retiring, mostly coal, while about 200 GW is added, of which only 20 GW is gas and about 120 GW solar.", "kind": "number", "speaker": "Ed Crooks", "at": "00:25:23", "quote": "of which only 20 gigawatts is natural gas, the great majority 120 gigawatts or so is solar", "concepts": ["Resource Adequacy", "Planned Coal Retirement"], "confidence": "medium"},
+    {"text": "Some plants held open under Section 202(c) in 2025 were dispatched during that summer's heat wave, which Chatterjee says supports the Energy Department's case that certain retiring plants are needed.", "kind": "fact", "speaker": "Neil Chatterjee", "at": "00:27:47", "quote": "were ultimately dispatched in the middle of the heat wave we had this summer", "concepts": ["Section 202(c) Emergency", "Stay-Open Order", "Retirement Deferral"], "confidence": "medium"},
+    {"text": "With gas turbine supply sold out for years, solar plus storage backed by gas peakers is the quickest capacity the US can add. Chatterjee, who says so, works for a clean energy company.", "kind": "opinion", "speaker": "Neil Chatterjee", "at": "00:28:51", "quote": "It's solar plus storage with gas peakers. That is the quickest thing that we can get onto the grid", "concepts": ["Speed to Power", "Hybrid Power Plant", "Peaking Power Plant", "Gas Turbine Lead Time"], "confidence": "medium"},
+    {"text": "Solar and storage suits the Desert Southwest, with cheap land, strong sun and little gas or water, but is probably not the most competitive choice in the snowy Northeast, so KKR sees no single best resource.", "kind": "opinion", "speaker": "Cecilio Velasco", "at": "00:30:58", "quote": "So solar and storage is a pretty easy, quick to deploy, applicable solution, like pretty competitive on a time and cost basis", "concepts": ["Hybrid Power Plant", "Battery Energy Storage System"], "confidence": "medium"},
+    {"text": "KKR's infrastructure money looks at operating or restarting nuclear plants alongside experienced operators, and leaves first-of-a-kind reactors to capital that takes venture-type risk.", "kind": "fact", "speaker": "Cecilio Velasco", "at": "00:35:10", "quote": "it would be a little more on, you know, operating, kind of restarting or whatnot", "concepts": ["Nuclear Plant Restart", "First-of-a-Kind Plant", "Small Modular Reactor"], "confidence": "high"},
+    {"text": "Independent power producers' shares fell sharply after the DeepSeek announcement in early 2025, which shows how much their valuations rest on expected AI power demand.", "kind": "mechanism", "speaker": "Neil Chatterjee", "at": "00:37:14", "quote": "their projected growth was predicated on this idea that there was this coming huge surge in demand coming", "concepts": ["Independent Power Producer", "Load Growth", "Data Center"], "confidence": "high"},
+    {"text": "Academic studies reviewed by Jaffe suggest AI might save more energy, through routing, new building materials and better controlled buildings, than AI itself uses.", "kind": "opinion", "speaker": "Amy Myers Jaffe", "at": "00:39:20", "quote": "we might actually see more energy savings from the AI than the AI itself actually uses", "concepts": ["Data Center", "Energy Efficiency"], "confidence": "medium"},
+    {"text": "Data centers are less than half of US power demand growth and most of that is cloud computing, with AI a small share, so ordinary commercial, industrial and residential demand carries much of the trend.", "kind": "opinion", "speaker": "Cecilio Velasco", "at": "00:49:54", "quote": "data centers are less than half. And of that, the majority of it is cloud, and you have more visibility", "concepts": ["Load Growth", "Data Center"], "confidence": "medium"},
+    {"text": "US energy policy since the Energy Policy Act of 2005 has mostly been made through the tax code and budget reconciliation, which Chatterjee calls an unstable basis for long-lived investment.", "kind": "opinion", "speaker": "Neil Chatterjee", "at": "00:45:30", "quote": "most energy policy has been done vis-a-vis the tax code or budget reconciliation, which is not stable", "concepts": ["Permitting Reform", "Investment Tax Credit"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Expected US power demand growth to the end of the decade, as recalled", "value": "about 2.5", "unit": "percent", "as_of": "2030", "region": "United States", "speaker": "Cecilio Velasco", "at": "00:15:16"},
+    {"metric": "PJM outages relative to CAISO and ERCOT over the past decade, student analysis", "value": "3 to 5", "unit": "times", "as_of": "2025", "region": "PJM", "speaker": "Amy Myers Jaffe", "at": "00:12:06"},
+    {"metric": "Dispatchable generation retiring in the Energy Department's July 2025 report", "value": "about 100", "unit": "GW", "as_of": "2025-07", "region": "United States", "speaker": "Ed Crooks", "at": "00:25:23"},
+    {"metric": "Generation being added in the same report, of which 20 GW gas and 120 GW solar", "value": "about 200", "unit": "GW", "as_of": "2025-07", "region": "United States", "speaker": "Ed Crooks", "at": "00:25:23"},
+    {"metric": "Earliest year for newly ordered gas turbines, with supply sold out through 2032", "value": "maybe 2029", "unit": "year", "as_of": "2025", "region": "United States", "speaker": "Neil Chatterjee", "at": "00:28:51"},
+    {"metric": "Size of the virtual power plant announced by NRG", "value": "1", "unit": "GW", "as_of": "2025", "region": "Texas", "speaker": "Amy Myers Jaffe", "at": "00:13:08"},
+    {"metric": "Power used by a ChatGPT query relative to a Google search, a rule of thumb", "value": "about 10", "unit": "times", "as_of": "2025", "region": null, "speaker": "Neil Chatterjee", "at": "00:38:18"}
+  ],
+  "mental_models": [
+    {"name": "Regulatory stability as an investment input", "explanation": "Long-lived assets are financed against rules expected to hold longer than one administration. The structure of an agency, such as staggered bipartisan terms, is therefore part of the cost of capital, and a rule with good content but an uncertain life attracts little money.", "speaker": "Neil Chatterjee", "at": "00:19:52"},
+    {"name": "State B problem", "explanation": "For a line from a resource-rich state to a load center, ask what the state in the middle gets. Diffuse benefits such as lower congestion may justify a cost share on paper, but the state that neither sells nor uses the power has the strongest reason to block it.", "speaker": "Neil Chatterjee", "at": "00:24:19"},
+    {"name": "Security, affordability, responsibility", "explanation": "Judge a resource mix on three tests at once: does it avoid reliance on one solution, does it fit the system at reasonable cost, and can the host community live with it. Different regions will weigh the three differently.", "speaker": "Cecilio Velasco", "at": "00:32:01"}
+  ],
+  "predictions": [
+    {"text": "New gas turbines probably cannot be built in the US before about 2029 because of supply chain limits.", "speaker": "Neil Chatterjee", "at": "00:28:51", "quote": "We probably can't get new gas turbines built before maybe 2029 at the earliest", "deadline": "2029"}
+  ],
+  "disagreements": [
+    {"topic": "The Energy Department's July 2025 reliability report", "position": "It was done by serious people, raises legitimate questions and should not be dismissed.", "against": "Critics who called it the work of political hacks aimed at a chosen outcome", "speaker": "Neil Chatterjee", "at": "00:26:45"},
+    {"topic": "How much solar can supply", "position": "The remark that covering the world in solar panels would give only about 20% of generation is absurd and nowhere near accurate.", "against": "Energy Secretary Chris Wright, as quoted by Chatterjee", "speaker": "Neil Chatterjee", "at": "00:29:55"},
+    {"topic": "AI's net effect on energy use", "position": "Research suggests savings from AI may exceed its own consumption.", "against": "The popular view that AI will drive a climate catastrophe", "speaker": "Amy Myers Jaffe", "at": "00:40:45"},
+    {"topic": "Weight of AI in demand growth", "position": "AI is a small share of demand growth and does not make or break the case for investment.", "against": "The framing, partly defended by Ed Crooks, that AI is what ended flat US demand", "speaker": "Cecilio Velasco", "at": "00:49:54"}
+  ],
+  "concepts": ["Independent Regulatory Agency", "Resource Adequacy", "Capacity Market", "Minimum Offer Price Rule", "Load Growth", "Distribution Reliability", "Project Certainty", "Project Finance", "Long-Term Regional Transmission Planning", "Transmission Cost Allocation", "Transmission Congestion", "Backstop Siting Authority", "Federal-State Jurisdictional Divide", "Section 202(c) Emergency", "Stay-Open Order", "Speed to Power", "Hybrid Power Plant", "Peaking Power Plant", "Gas Turbine Lead Time", "Nuclear Plant Restart", "First-of-a-Kind Plant", "Independent Power Producer", "Data Center", "Energy Efficiency", "Permitting Reform", "Chevron Deference", "Virtual Power Plant", "Offshore Wind Power", "Reconductoring"],
+  "new_concepts": [
+    {"name": "Gas Turbine Lead Time", "definition": "The wait between ordering a gas turbine and receiving it, which lengthens when manufacturers' order books fill.", "aliases": ["turbine backlog", "gas turbine shortage"]},
+    {"name": "Permitting Reform", "definition": "Changes to the rules and timelines by which governments approve infrastructure, meant to make decisions faster or more certain.", "aliases": ["permitting overhaul"]},
+    {"name": "Energy Efficiency", "definition": "Getting the same service from less energy, through better equipment, buildings or controls.", "aliases": ["efficiency measures"]}
+  ],
+  "entities": [
+    {"name": "Neil Chatterjee", "kind": "person"},
+    {"name": "Cecilio Velasco", "kind": "person"},
+    {"name": "Amy Myers Jaffe", "kind": "person"},
+    {"name": "Ed Crooks", "kind": "person"},
+    {"name": "Chris Wright", "kind": "person"},
+    {"name": "Rick Perry", "kind": "person"},
+    {"name": "Federal Energy Regulatory Commission", "kind": "agency"},
+    {"name": "US Department of Energy", "kind": "agency"},
+    {"name": "Environmental Protection Agency", "kind": "agency"},
+    {"name": "KKR", "kind": "company"},
+    {"name": "Palmetto", "kind": "company"},
+    {"name": "NRG Energy", "kind": "company"},
+    {"name": "Council on Foreign Relations", "kind": "organization"},
+    {"name": "PJM Interconnection", "kind": "market"},
+    {"name": "California Independent System Operator", "kind": "market"},
+    {"name": "Electric Reliability Council of Texas", "kind": "market"},
+    {"name": "FERC Order 1920", "kind": "law"},
+    {"name": "FERC Order 2222", "kind": "law"},
+    {"name": "Federal Power Act Section 202(c)", "kind": "law"},
+    {"name": "Loper Bright Enterprises v. Raimondo", "kind": "law"},
+    {"name": "One Big Beautiful Bill Act", "kind": "law"},
+    {"name": "Energy Policy Act of 2005", "kind": "law"}
+  ],
+  "references": [
+    {"kind": "report", "title": "US Department of Energy report on grid reliability, July 2025", "author": "US Department of Energy", "at": "00:25:23"},
+    {"kind": "other", "title": "Fox op-ed on politics in energy markets", "author": "Neil Chatterjee", "at": "00:05:22"},
+    {"kind": "other", "title": "Forthcoming Wall Street Journal piece on energy savings from AI", "author": "Amy Myers Jaffe", "at": "00:39:20"},
+    {"kind": "dataset", "title": "NYU student compilation of US outage data for the past decade", "author": "Amy Myers Jaffe's students", "at": "00:10:56"},
+    {"kind": "podcast", "title": "Political Climate episode with Amy Myers Jaffe and Neil Chatterjee", "author": null, "at": "00:42:58"}
+  ],
+  "open_questions": [
+    "Do PJM's higher outage counts reflect storms and distribution equipment, or anything to do with wholesale resource adequacy?",
+    "Would investors finance interregional lines on Order 1920 if Congress wrote its planning rules into law?",
+    "How many of the plants kept open under Section 202(c) were needed, and how many only ran because they were available?",
+    "Can AI's energy savings be measured well enough to compare with data center consumption?"
+  ]
+}

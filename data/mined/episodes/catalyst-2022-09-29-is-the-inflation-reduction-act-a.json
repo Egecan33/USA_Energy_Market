@@ -1,0 +1,247 @@
+{
+  "episode_id": "catalyst-2022-09-29-is-the-inflation-reduction-act-a",
+  "one_liner": "Sam Jaffe expects the Inflation Reduction Act to hurt US electric vehicle sales at first and probably build a North American battery supply chain later, while grid storage stays short of batteries and reliant on China.",
+  "summary": "Weeks after the Inflation Reduction Act was signed, Shayle Kann asks Sam Jaffe of E Source how its electric vehicle and battery credits work. The old $7,500 credit is split in two halves of $3,750, one tied to where battery components are made and one to where minerals are mined and processed, with thresholds that rise each year. Jaffe calls this demand pull. The 45X production credit is the push: $35 per kWh for US-made cells and, Kann adds, $10 for modules, against an average price near $140. With tariffs, Jaffe thinks this gives US cells a 30% to 40% price advantage over Chinese ones. Almost no US capacity exists, so everything depends on building fast inside a 10-year window, and he warns that companies may find the rules too complex to invest. In the near term he sees a net negative, because he says no vehicle qualifies and Hyundai loses the credit, though year-long waiting lists soften the blow. Later in the decade he expects more models to qualify. On supply, E Source forecasts more than 600 GWh of battery manufacturing onshoring over a decade, nearly all for cars. Stationary storage is a different business that uses iron phosphate cells. The new standalone investment tax credit turns break-even storage projects profitable, so availability of batteries, not project economics, becomes the limit, and imports from China are the likely answer. Treasury guidance on how the percentages are calculated, and on which Chinese companies count as foreign entities of concern, could still change the outcome.",
+  "why_it_matters": "It is a dated but clear account of how the 2022 law was expected to work before Treasury wrote its rules, and its forecasts for 2023 and 2024 can now be scored. The point that lasts is the split between car batteries and grid batteries, which left stationary storage dependent on Chinese cells. Jaffe advises companies planning these factories, and several of his descriptions of the credit rules are loose, so check any threshold against the statute.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "storage-flexibility",
+    "project-finance-development"
+  ],
+  "guests": [
+    { "name": "Sam Jaffe", "role": "Vice President of Battery Solutions", "org": "E Source" }
+  ],
+  "sections": [
+    { "at": "00:03:08", "title": "Two halves of the vehicle credit", "summary": "Jaffe explains the component and mineral halves, their rising thresholds and the open question of how value is counted." },
+    { "at": "00:11:30", "title": "Mining and processing", "summary": "Kann uses lithium to show that mining in partner countries is easier to satisfy than processing, most of which happens in China." },
+    { "at": "00:13:44", "title": "Is the signal strong enough", "summary": "Jaffe thinks the law probably works, but complexity and long construction times make it a race." },
+    { "at": "00:18:11", "title": "The 45X push", "summary": "A production credit for US-made cells and modules offsets a large part of battery cost." },
+    { "at": "00:22:23", "title": "Standalone storage gets the tax credit", "summary": "Projects waiting in interconnection queues become profitable, so battery supply becomes the constraint." },
+    { "at": "00:26:40", "title": "Two battery industries", "summary": "Car and grid batteries differ in chemistry, form and buyers, and nearly all new factories target cars." },
+    { "at": "00:32:09", "title": "Short-term pain, long-term gain for vehicles", "summary": "Few or no models qualify at first, waiting lists hide the effect, and more models qualify as supply chains form." },
+    { "at": "00:37:42", "title": "What Treasury still has to decide", "summary": "The calculation of percentages and the definition of foreign entities of concern could swing the results." }
+  ],
+  "claims": [
+    {
+      "text": "The Inflation Reduction Act splits the $7,500 electric vehicle credit into two all-or-nothing halves of $3,750, one for battery components and one for critical minerals, each with a threshold that rises over time.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:12:32",
+      "quote": "$3750 for the components with a threshold that increases over time, another 3750 for the minerals",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Jaffe says battery components qualify for the vehicle credit if made in North America or a US free trade partner, starting at 50% of value. Outside knowledge: the enacted law limits the component half to North America.",
+      "kind": "fact",
+      "speaker": "Sam Jaffe",
+      "at": "00:03:08",
+      "quote": "in North America or free trade partner country of the United States then you qualify for this tax credit",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Because the credit thresholds rise every year, an electric vehicle model can qualify for a half of the credit one year and lose it the next unless its supply chain keeps moving to approved countries.",
+      "kind": "mechanism",
+      "speaker": "Sam Jaffe",
+      "at": "00:12:32",
+      "quote": "you could qualify for it one year and then not get it the next year",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "The 45X production credit pays $35 per kWh for battery cells made in the United States, for vehicles or stationary storage, and Kann adds that a further $10 per kWh for modules can be stacked on top.",
+      "kind": "number",
+      "speaker": "Sam Jaffe",
+      "at": "00:19:13",
+      "quote": "we will give you $35 a kilowatt-hour to produce a battery in the United States",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "With average vehicle cells at about $140 per kWh in September 2022, the $35 production credit plus tariffs of 4.5% to 12% on Chinese cells gives US-made cells roughly a 30% to 40% price advantage, by Jaffe's estimate.",
+      "kind": "number",
+      "speaker": "Sam Jaffe",
+      "at": "00:21:20",
+      "quote": "somewhere around 30 to 40 percent price advantage",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vehicle credits pull demand by paying the buyer, while 45X pushes supply by paying the manufacturer; Jaffe says the United States had not subsidized manufacturing in this way before.",
+      "kind": "mechanism",
+      "speaker": "Sam Jaffe",
+      "at": "00:18:11",
+      "quote": "pulling that market demand this is the production push part of it",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jaffe thinks the incentives will probably build a US and partner-country battery supply chain, but sees a reasonable scenario in which companies judge the rules too complex and risky and do not build.",
+      "kind": "opinion",
+      "speaker": "Sam Jaffe",
+      "at": "00:14:46",
+      "quote": "It's overly complex, and people will analyze it and just say, you know what, there's too much risk involved",
+      "concepts": ["Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chemical plants and mines take five years or more to build, in Jaffe's estimate, so a 10-year incentive program leaves only about five years of benefit and rewards companies that start at once.",
+      "kind": "mechanism",
+      "speaker": "Sam Jaffe",
+      "at": "00:14:46",
+      "quote": "So you really have a five-year time frame to take advantage of this program",
+      "concepts": ["Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Allowing standalone storage to claim the investment tax credit turned many US grid battery projects from roughly break-even to very profitable, according to developers Jaffe spoke with.",
+      "kind": "fact",
+      "speaker": "Sam Jaffe",
+      "at": "00:23:29",
+      "quote": "we were pretty much break-even on most of the projects that we were proposing to do with the standalone ITC, we're gonna make a lot of money",
+      "concepts": ["Standalone Storage", "Investment Tax Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the standalone storage tax credit, the constraint on US grid batteries moved from project economics to getting hold of batteries; Kann adds that interconnection timelines could be the other limit.",
+      "kind": "mechanism",
+      "speaker": "Sam Jaffe",
+      "at": "00:24:34",
+      "quote": "It now becomes a battery availability problem, not a financial spreadsheet problem",
+      "concepts": ["Standalone Storage", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Car and grid batteries are now almost two industries: stationary storage uses lithium iron phosphate cells, cars use high-nickel cathodes, and form factors and decision makers differ.",
+      "kind": "fact",
+      "speaker": "Sam Jaffe",
+      "at": "00:26:40",
+      "quote": "in stationary storage, you're you're now almost entirely lithium iron phosphate batteries",
+      "concepts": ["Lithium Iron Phosphate Battery", "Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid storage developers in the US would rely on batteries imported from China, because nearly all new North American battery factories were planned for cars and few targeted iron phosphate cells for stationary use.",
+      "kind": "forecast",
+      "speaker": "Sam Jaffe",
+      "at": "00:29:55",
+      "quote": "we're gonna be importing a lot of batteries from China for stationary storage applications",
+      "concepts": ["Lithium Iron Phosphate Battery", "Standalone Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery factory takes about two years to build after the decision, financing and contractors are in place, and then about three more years to reach full output while workers learn to run it.",
+      "kind": "mechanism",
+      "speaker": "Sam Jaffe",
+      "at": "00:27:40",
+      "quote": "takes three years from the completion of that factory to get up to full optimization of that factory",
+      "concepts": ["Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery manufacturers told Jaffe that the main bottleneck to building more in North America was a shortage of workers with manufacturing experience.",
+      "kind": "fact",
+      "speaker": "Sam Jaffe",
+      "at": "00:28:41",
+      "quote": "bottleneck is labor availability for people with experience in manufacturing jobs",
+      "concepts": ["Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the short term the new vehicle credit is a net negative for US electric vehicle adoption because, Jaffe says, no model qualifies; Hyundai and Kia lose the credit until they can build in America, planned for 2024.",
+      "kind": "opinion",
+      "speaker": "Sam Jaffe",
+      "at": "00:33:09",
+      "quote": "Short term, it definitely hurts EV adoption",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Chinese-owned battery plant in the US, such as the $3 billion one Gotion announced for Michigan, could be a wasted investment if Treasury lists its owner as a foreign entity of concern.",
+      "kind": "opinion",
+      "speaker": "Sam Jaffe",
+      "at": "00:38:52",
+      "quote": "all of that becomes essentially a wasted investment",
+      "concepts": ["Prohibited Foreign Entity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jaffe believes the vehicle credits draw on a limited pool of about $30 billion and could run out before 2032. The statute's own spending limits should be checked, as he gives no source.",
+      "kind": "fact",
+      "speaker": "Sam Jaffe",
+      "at": "00:15:55",
+      "quote": "there is a chance that the money, the funds will dry up before 2032",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    { "metric": "Maximum federal credit for a new electric vehicle", "value": "7,500", "unit": "$", "as_of": "2022-09", "region": "United States", "speaker": "Sam Jaffe", "at": "00:03:08" },
+    { "metric": "45X credit for US-made battery cells", "value": "35", "unit": "$/kWh", "as_of": "2022-09", "region": "United States", "speaker": "Sam Jaffe", "at": "00:19:13" },
+    { "metric": "Additional 45X credit for US-made battery modules", "value": "10", "unit": "$/kWh", "as_of": "2022-09", "region": "United States", "speaker": "Shayle Kann", "at": "00:20:14" },
+    { "metric": "Average price of vehicle battery cells", "value": "about 140", "unit": "$/kWh", "as_of": "2022-09", "region": null, "speaker": "Sam Jaffe", "at": "00:21:20" },
+    { "metric": "Tariff on Chinese battery cells, depending on the cell", "value": "4.5 to 12", "unit": "percent", "as_of": "2022-09", "region": "United States", "speaker": "Sam Jaffe", "at": "00:21:20" },
+    { "metric": "Battery manufacturing expected to onshore over a decade", "value": "over 600", "unit": "GWh", "as_of": "2022-09", "region": "North America", "speaker": "Sam Jaffe", "at": "00:27:40" },
+    { "metric": "Grid batteries installed in California", "value": "about 5", "unit": "GWh", "as_of": "2022-09", "region": "California", "speaker": "Sam Jaffe", "at": "00:24:34" },
+    { "metric": "Time to build a battery factory after the investment decision", "value": "2", "unit": "years", "as_of": "2022-09", "region": "North America", "speaker": "Sam Jaffe", "at": "00:27:40" },
+    { "metric": "Further time for a new battery factory to reach full optimization", "value": "3", "unit": "years", "as_of": "2022-09", "region": "North America", "speaker": "Sam Jaffe", "at": "00:27:40" },
+    { "metric": "Planned size of the Honda and LG joint venture battery plant, as Jaffe recalls", "value": "40", "unit": "GWh", "as_of": "2022-09", "region": "United States", "speaker": "Sam Jaffe", "at": "00:31:04" },
+    { "metric": "Vehicle price cap for the credit, SUVs", "value": "80,000", "unit": "$", "as_of": "2022-09", "region": "United States", "speaker": "Shayle Kann", "at": "00:35:20" },
+    { "metric": "Vehicle price cap for the credit, cars", "value": "55,000", "unit": "$", "as_of": "2022-09", "region": "United States", "speaker": "Shayle Kann", "at": "00:35:20" }
+  ],
+  "mental_models": [
+    {
+      "name": "Pull and push subsidies",
+      "explanation": "Paying the buyer pulls demand, and paying the producer pushes supply. When a new industry has neither customers nor factories, look at whether policy funds both sides and whether the two arrive at the same time.",
+      "speaker": "Sam Jaffe",
+      "at": "00:18:11"
+    },
+    {
+      "name": "Subtract build time from program life",
+      "explanation": "The value of a time-limited incentive depends on what is left after construction. A 10-year program for plants that take five years to build is really a five-year program, so speed decides who benefits.",
+      "speaker": "Sam Jaffe",
+      "at": "00:14:46"
+    }
+  ],
+  "predictions": [
+    { "text": "More than 600 GWh of battery manufacturing will onshore in North America over the next decade, almost all of it for cars.", "speaker": "Sam Jaffe", "at": "00:27:40", "quote": "we expect over 600 gigawatt-hours worth of battery manufacturing uh to onshore in North America over the next decade", "deadline": "2032" },
+    { "text": "Total installed US energy storage capacity will double during 2023.", "speaker": "Sam Jaffe", "at": "00:24:34", "quote": "a doubling of the entire installed capacity of US energy storage in 2023 alone", "deadline": "2023-12-31" },
+    { "text": "Electric vehicles will reach about 6% of US new car sales by 2024.", "speaker": "Sam Jaffe", "at": "00:34:17", "quote": "We think that we're gonna get to about six percent by 2024", "deadline": "2024" },
+    { "text": "A wave of announcements across the battery supply chain, from mines to factories, will come by the end of 2022 or the first quarter of 2023.", "speaker": "Sam Jaffe", "at": "00:31:04", "quote": "by the end of the year or first quarter of next year, we will see a wave of announcements", "deadline": "2023-03-31" }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the vehicle credits help or hurt adoption",
+      "position": "Both are true at different times: they hurt in the short term because no vehicle qualifies, and help later in the decade as supply chains form.",
+      "against": "Press coverage, summarized by Kann, that says the law either rapidly speeds up electrification or is impossible to qualify for",
+      "speaker": "Sam Jaffe",
+      "at": "00:33:09"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System", "Reshoring", "Standalone Storage", "Investment Tax Credit",
+    "Interconnection Queue", "Lithium Iron Phosphate Battery", "Prohibited Foreign Entity"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "Advanced Manufacturing Production Credit", "kind": "law" },
+    { "name": "Clean Vehicle Credit", "kind": "law" },
+    { "name": "US Department of the Treasury", "kind": "agency" },
+    { "name": "E Source", "kind": "company" },
+    { "name": "Hyundai", "kind": "company" },
+    { "name": "Gotion", "kind": "company" },
+    { "name": "First Solar", "kind": "company" },
+    { "name": "Sam Jaffe", "kind": "person" },
+    { "name": "Shayle Kann", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "How would Treasury measure the value of battery components and minerals: one basket for the whole battery or item by item?",
+    "Which Chinese battery companies would be listed as foreign entities of concern, and would US plants they own lose access to the credits?",
+    "Who would build iron phosphate cell factories in North America for stationary storage?",
+    "Could enough skilled manufacturing workers be found to run 600 GWh of new plants?"
+  ]
+}

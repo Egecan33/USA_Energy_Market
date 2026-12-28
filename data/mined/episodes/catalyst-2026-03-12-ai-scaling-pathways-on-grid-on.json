@@ -1,0 +1,296 @@
+{
+  "episode_id": "catalyst-2026-03-12-ai-scaling-pathways-on-grid-on",
+  "one_liner": "Shayle Kann and Jake Elder compare grid, edge, off-grid and orbital data centers by their binding constraints, and are surprised that the industry talks of orbit before building many off-grid sites on Earth.",
+  "summary": "Shayle Kann and his Energy Impact Partners colleague Jake Elder assume demand for compute keeps growing and ask how it could be powered. Large grid-connected sites remain the default. Their constraints are the time to build transmission and supply, power quality and a weakening social license, with some projects pulled years after announcement. Kann separates two problems that are often merged: turbines and transformers take three to seven years, while a new interregional line takes, in recent US history, forever. Edge sites look attractive because of spare interconnection capacity, but both speakers think latency is a red herring for most uses, small sites are likely to cost more, and nobody has shown them that a hundred small sites is faster than one big one. Off-grid sites remove the grid and most siting conflicts, and a study they cite found over a terawatt of potential in the Southwest. Almost none is truly off-grid today, because an island must supply its own inertia, fault response and black start, and being the first mover with a $10 billion asset is a big risk. Orbital data centers offer free power and strong sun, yet energy is only 5 to 15% of an AI data center's cost, while maintenance, debris and launch cadence are hard. Both reject Elon Musk's claim that space will be cheapest in three to four years. Kann asks why the world would scale rocket launches before scaling turbines, solar, storage, geothermal or nuclear for off-grid sites. Elder adds that chip supply may bind first. In ten years he guesses 50 to 60% of compute is grid-connected hyperscale, 10 to 15% off-grid, about 15% edge and 5 to 10% orbital. Kann is a little more bullish on off-grid and less on edge.",
+  "why_it_matters": "It gives a way to test any data center power story: name the constraint the option removes and the one it adds. Off-grid removes transmission but keeps the equipment queue and adds reliability engineering. Kann and Elder work for a venture investor in energy technology, and their shares for ten years out are guesses that depend on how large compute demand becomes.",
+  "signal": 4,
+  "pillars": ["demand-load-growth", "transmission-interconnection", "generation", "reliability-resilience"],
+  "guests": [
+    { "name": "Jake Elder", "role": "Senior vice president of research and innovation", "org": "Energy Impact Partners" }
+  ],
+  "sections": [
+    { "at": "00:05:22", "title": "Limits of the grid-connected model", "summary": "Transmission time, power quality and social license constrain large hyperscale sites." },
+    { "at": "00:09:57", "title": "Hybrids are not off-grid", "summary": "Roughly 50 GW of behind-the-meter generation is planned at data centers, but almost all of it is paired with a grid connection." },
+    { "at": "00:11:09", "title": "Edge compute", "summary": "On-device, tiny and 20 MW versions differ; latency and cost do not make the case, and speed is unproven." },
+    { "at": "00:18:13", "title": "Off-grid data centers", "summary": "Land and siting get easier, but the site must build its own shock absorber and learn to run an island." },
+    { "at": "00:27:49", "title": "The supply chain follows you off-grid", "summary": "Smaller modular engines shorten the generation queue somewhat, while transformers and other equipment still bind." },
+    { "at": "00:28:54", "title": "Orbital data centers", "summary": "Heat rejection looks solvable; maintenance, debris and cost are harder." },
+    { "at": "00:35:51", "title": "Starship against turbines", "summary": "Kann asks which is easier to scale: rocket launches or power equipment on Earth." },
+    { "at": "00:38:39", "title": "Ten-year shares", "summary": "Elder gives his best guess of the split, and Kann moves some share from edge to off-grid." }
+  ],
+  "claims": [
+    {
+      "text": "Elder says building the transmission needed to connect gigawatt-scale data centers to new supply takes five to seven years in many US markets, far slower than the AI buildout wants.",
+      "kind": "number",
+      "speaker": "Jake Elder",
+      "at": "00:05:22",
+      "quote": "in many markets right that's running 5 to seven years now",
+      "concepts": ["Hyperscale Data Center", "Speed to Power", "Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann separates generation from transmission: turbines, transformers and switchgear come in roughly three to seven years, but a new US interregional or interstate line takes, in recent history, essentially forever.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:07:11",
+      "quote": "It is essentially infinite years in the United States, at least in recent history.",
+      "concepts": ["Gas Turbine Lead Time", "Transformer Lead Time", "Interregional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Community pushback is a growing limit on grid-connected data centers: Elder points to blanket bans on new development in many states and projects pulled years after they were announced.",
+      "kind": "fact",
+      "speaker": "Jake Elder",
+      "at": "00:05:22",
+      "quote": "we're seeing some developments get pulled you know years after announcement because of community push back",
+      "concepts": ["Data Center Moratorium", "Data Center Community Opposition"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 50 GW of behind-the-meter generation is in development at data centers, by a report Kann recalls without naming it, but he says close to none of it is truly off-grid: sites are grid-connected as well, or use the generation as a bridge until they connect.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:09:57",
+      "quote": "It's actually close to zero of those that are true off-grid data centers.",
+      "concepts": ["Behind-the-Meter Generation", "Off-Grid Data Center", "Bridge Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A grid-connected data center that brings its own power for a few hours a day can get around a transmission bottleneck without leaving the grid, a middle path Elder says is lost when the debate is all or nothing.",
+      "kind": "mechanism",
+      "speaker": "Jake Elder",
+      "at": "00:08:38",
+      "quote": "the data center brings some of its own power for a few hours in the day specifically to overcome that transmission bottleneck",
+      "concepts": ["Flexible Data Center", "Behind-the-Meter Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low latency is a weak reason to build edge data centers: Kann says very few applications need it, and autonomous vehicles, the classic example, do most of their computing inside the car.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:14:12",
+      "quote": "Not for zero applications, but for very few does it seem that you need such low latency",
+      "concepts": ["Edge Data Center", "AI Inference Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Free or cheap land does not make edge data centers cheaper, because land is a very small share of total cost and most spending is on GPUs, the building and labor, where small sites lose economies of scale.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:14:12",
+      "quote": "But if you look at the fully loaded cost of a data center, land is not a big portion of it.",
+      "concepts": ["Edge Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The speed case for edge data centers is unproven: using 3 MW of spare capacity at one site should be fast, but matching a 300 MW data center means finding and developing a hundred such sites.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:17:04",
+      "quote": "you then need to go find a hundred of those sites and develop a hundred of them",
+      "concepts": ["Edge Data Center", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Elder cites a study by Stripe, Paces and Scale Microgrids, about two years old, that found over a terawatt of off-grid data center potential in the US Southwest, with about 50% solar plus batteries at cost parity with all gas.",
+      "kind": "number",
+      "speaker": "Jake Elder",
+      "at": "00:18:13",
+      "quote": "they found over a terowatt of opportunity in the American Southwest alone",
+      "concepts": ["Off-Grid Data Center", "Hybrid Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An off-grid data center must build for itself what the grid normally supplies as a shared shock absorber: inertia, fault response and black start. Elder calls that expensive and complicated, with few people who can run a gigawatt-scale island.",
+      "kind": "mechanism",
+      "speaker": "Jake Elder",
+      "at": "00:18:13",
+      "quote": "you have to build the whole shock absorber yourself",
+      "concepts": ["Off-Grid Data Center", "Inertia", "Black Start Service", "Islanded Microgrid"],
+      "confidence": "high"
+    },
+    {
+      "text": "Kann says data he and Elder have seen shows that bridge power projects now running off-grid do not reach the usual five nines of reliability, though some AI workloads may not need it.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:20:15",
+      "quote": "as they are operating off-rid they are not operating at the normal 59s of reliability",
+      "concepts": ["Bridge Power", "Off-Grid Data Center", "AI Training Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lower uptime is tolerable for AI training only if outages are predictable: Elder thinks 90% could work if the operator knows when the 90% is, while random outages in long model runs could wreck the economics.",
+      "kind": "opinion",
+      "speaker": "Jake Elder",
+      "at": "00:22:16",
+      "quote": "you could make it work at 90% uptime if you know when that 90% is",
+      "concepts": ["AI Training Workload", "Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reaching five nines off-grid today means overbuilding generation and storage at significant cost, which matters to whoever finances a $10 billion asset at the top of the cost curve.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:24:31",
+      "quote": "the way to engineer yourself into 59's reliability off-grid right now is is to overinvest in both capacity and sort of and and storage",
+      "concepts": ["Off-Grid Data Center", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Off-grid data centers shift the constraint from transmission to equipment, but redundancy needs push them toward many small gas units such as 1 MW reciprocating engines, which Elder says partly shortcuts the generation backlog.",
+      "kind": "mechanism",
+      "speaker": "Jake Elder",
+      "at": "00:27:49",
+      "quote": "you can get a lot of 1 megawatt reciprocating engines today",
+      "concepts": ["Reciprocating Internal Combustion Engine", "Aeroderivative Gas Turbine", "Gas Turbine Lead Time", "Transformer Lead Time"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann says data center siting is spreading beyond tier-one markets such as Northern Virginia, Chicago, Phoenix and Atlanta toward places like West Texas because of speed to power, availability and scale.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:26:46",
+      "quote": "that's just because of speed to power and availability and scale",
+      "concepts": ["Speed to Power", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Free solar power does little for orbital data center economics, because energy is only 5 to 15% of an AI data center's total cost; chips cost the same in orbit and maintenance costs much more.",
+      "kind": "mechanism",
+      "speaker": "Jake Elder",
+      "at": "00:34:02",
+      "quote": "energy is only, you know, 5 to 15% of a AI focused data center, and chips and maintenance are the rest",
+      "concepts": ["Orbital Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann sees operations and maintenance as the hardest problem for orbital data centers: the owner must accept a loss rate or solve repair with very clever robotics. Elder adds that on Earth failed chips are replaced more or less in real time.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:32:26",
+      "quote": "data centers on land require a lot of maintenance and you can't really do a lot of complicated maintenance uh to a satellite",
+      "concepts": ["Orbital Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If launch capacity limits orbital compute and power equipment limits off-grid compute, Kann doubts that space scales better: adding 200 GW a year of turbine manufacturing, or going hard on solar, storage, geothermal or nuclear, looks no crazier than five Starship launches a day.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:35:51",
+      "quote": "it's not clear to me that like space is eminently more scalable",
+      "concepts": ["Orbital Data Center", "Off-Grid Data Center", "Gas Turbine Lead Time"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Elder expects chip supply to bind before power or land does if the world tries to build a couple hundred gigawatts of compute a year, because semiconductor fabrication capacity for that does not exist today.",
+      "kind": "opinion",
+      "speaker": "Jake Elder",
+      "at": "00:37:24",
+      "quote": "we probably end up bottlenecked by chips before we're really in a world where we can't build everything",
+      "concepts": ["Data Center", "Load Growth"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Time to build transmission for gigawatt-scale data center connections in many markets", "value": "5 to 7", "unit": "years", "as_of": "2026-03", "region": "United States", "speaker": "Jake Elder", "at": "00:05:22" },
+    { "metric": "Behind-the-meter generation in development at data centers, from a report Kann recalls", "value": "about 50", "unit": "GW", "as_of": "2026", "region": null, "speaker": "Shayle Kann", "at": "00:09:57" },
+    { "metric": "Off-grid data center potential in the Southwest, from a study Elder cites", "value": "over 1", "unit": "TW", "as_of": "2024", "region": "US Southwest", "speaker": "Jake Elder", "at": "00:18:13" },
+    { "metric": "Solar share of off-grid supply reachable without a meaningful cost increase, same study, as Elder recalls", "value": "80 or 90", "unit": "percent", "as_of": "2024", "region": "US Southwest", "speaker": "Jake Elder", "at": "00:18:13" },
+    { "metric": "Energy share of the total cost of an AI-focused data center", "value": "5 to 15", "unit": "percent", "as_of": "2026", "region": null, "speaker": "Jake Elder", "at": "00:34:02" },
+    { "metric": "Energy output per solar panel in orbit relative to Earth", "value": "5 to 10", "unit": "times", "as_of": "2026", "region": null, "speaker": "Jake Elder", "at": "00:34:02" },
+    { "metric": "Combined radiator and solar panel area for a 1 GW orbital data center, Elder's simple math", "value": "4", "unit": "square kilometers", "as_of": "2026", "region": null, "speaker": "Jake Elder", "at": "00:30:24" },
+    { "metric": "Elder's guess of the grid-connected hyperscale share of operating compute in 10 years", "value": "50 to 60", "unit": "percent", "as_of": "2036", "region": "Global", "speaker": "Jake Elder", "at": "00:38:39" },
+    { "metric": "Elder's guess of the off-grid share of operating compute in 10 years", "value": "10 to 15", "unit": "percent", "as_of": "2036", "region": "Global", "speaker": "Jake Elder", "at": "00:38:39" },
+    { "metric": "Elder's guess of the edge share of operating compute in 10 years", "value": "about 15", "unit": "percent", "as_of": "2036", "region": "Global", "speaker": "Jake Elder", "at": "00:38:39" },
+    { "metric": "Elder's guess of the orbital share of compute capacity in 10 years", "value": "5 to 10", "unit": "percent", "as_of": "2036", "region": "Global", "speaker": "Jake Elder", "at": "00:38:39" }
+  ],
+  "mental_models": [
+    {
+      "name": "Compare options by the constraint they swap",
+      "explanation": "Each way to power compute removes one binding constraint and accepts another. Grid sites face transmission and social license, edge faces scale, off-grid faces equipment and reliability, orbit faces launches and maintenance. The useful question is which new constraint is easier to scale.",
+      "speaker": "Shayle Kann",
+      "at": "00:35:51"
+    },
+    {
+      "name": "The grid as a shock absorber",
+      "explanation": "A large grid spreads any one site's faults, swings and restarts across everything connected to it. Leaving the grid means buying that whole service for a single load.",
+      "speaker": "Jake Elder",
+      "at": "00:18:13"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Orbital data centers will not be the cheapest source of new compute capacity within three or four years.",
+      "speaker": "Jake Elder",
+      "at": "00:28:54",
+      "quote": "I don't think it is going to be the cheapest source of new compute capacity in 3 or 4 years",
+      "deadline": "2030-03"
+    },
+    {
+      "text": "The US will not be building hundreds of gigawatts of compute infrastructure a year within three or four years.",
+      "speaker": "Jake Elder",
+      "at": "00:28:54",
+      "quote": "Nor do I think that we're going to be building hundreds of gigawatts of compute infrastructure per year in the US alone in three or four years",
+      "deadline": "2030-03"
+    },
+    {
+      "text": "In about ten years, hyperscale grid-connected sites will hold the majority of operating compute, probably 50 to 60%, with 10 to 15% off-grid, about 15% at the edge and 5 to 10% in orbit.",
+      "speaker": "Jake Elder",
+      "at": "00:38:39",
+      "quote": "I still think the majority of it's going to be in hypers scale data centers, and that's probably, you know, 50 to 60% of the total",
+      "deadline": "2036-03"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Cost of orbital data centers",
+      "position": "Space will not be the cheapest place for compute in three to four years; energy is a small share of cost, and chips and maintenance dominate.",
+      "against": "Elon Musk's claim that orbital data centers will be cheapest in three to four years",
+      "speaker": "Jake Elder",
+      "at": "00:28:54"
+    },
+    {
+      "topic": "Ten-year share of off-grid and edge compute",
+      "position": "Off-grid should take more, at the expense of edge and a little of grid-connected hyperscale.",
+      "against": "Jake Elder's guess of 10 to 15% off-grid and about 15% edge",
+      "speaker": "Shayle Kann",
+      "at": "00:41:19"
+    }
+  ],
+  "concepts": [
+    "Hyperscale Data Center", "Data Center", "Off-Grid Data Center", "Edge Data Center", "Orbital Data Center", "Speed to Power", "Interconnection",
+    "Gas Turbine Lead Time", "Transformer Lead Time", "Interregional Transmission Planning", "Data Center Moratorium", "Data Center Community Opposition",
+    "Behind-the-Meter Generation", "Bridge Power", "Flexible Data Center", "AI Inference Workload", "AI Training Workload", "Hybrid Power Plant", "Inertia",
+    "Black Start Service", "Islanded Microgrid", "Battery Energy Storage System", "Reciprocating Internal Combustion Engine", "Aeroderivative Gas Turbine", "Load Growth"
+  ],
+  "new_concepts": [
+    { "name": "Edge Data Center", "definition": "A small data center, from a few kilowatts to tens of megawatts, placed near users or spare grid capacity instead of at one large campus.", "aliases": ["distributed edge compute", "edge compute"] },
+    { "name": "Orbital Data Center", "definition": "Computing hardware placed in Earth orbit and powered by near-constant sunlight, which avoids land and grid limits but depends on launch capacity, heat rejection and maintenance in space.", "aliases": ["space-based data center", "orbital compute"] },
+    { "name": "Gas Turbine Lead Time", "definition": "The wait between ordering a large gas turbine and receiving it, which sets the earliest date new gas capacity can start.", "aliases": ["turbine backlog", "gas turbine shortage"] },
+    { "name": "Transformer Lead Time", "definition": "The wait between ordering and receiving a power transformer, which can limit how fast grids and large loads expand.", "aliases": ["transformer shortage"] },
+    { "name": "Data Center Community Opposition", "definition": "Local resistance to data center projects over rates, water, noise, secrecy and dislike of AI, expressed at hearings, in zoning decisions and in elections.", "aliases": ["data center backlash"] },
+    { "name": "Bridge Power", "definition": "Temporary on-site generation that serves a large load for the months or years until its grid connection is ready.", "aliases": ["bridging power", "bridge-to-grid power"] },
+    { "name": "Islanded Microgrid", "definition": "An on-site power system that serves its load with no electric connection to the utility grid, so its generation, storage and overbuild carry the full reliability burden.", "aliases": ["Fully islanded microgrid", "Off-grid microgrid"] }
+  ],
+  "entities": [
+    { "name": "Energy Impact Partners", "kind": "company" },
+    { "name": "SpaceX", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "NVIDIA", "kind": "company" },
+    { "name": "Tesla", "kind": "company" },
+    { "name": "Scale Microgrids", "kind": "company" },
+    { "name": "Jake Elder", "kind": "person" },
+    { "name": "Shayle Kann", "kind": "person" },
+    { "name": "Elon Musk", "kind": "person" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Off-grid solar microgrid study for data centers in the US Southwest (title not given on air)", "author": "Stripe, Paces and Scale Microgrids", "at": "00:18:13" },
+    { "kind": "other", "title": "Analysis of space debris risk for orbital data centers (title not given on air)", "author": "Thunder Said Energy", "at": "00:30:24" }
+  ],
+  "open_questions": [
+    "What uptime have the first bridge power data centers achieved, and what caused their outages?",
+    "Which lenders will finance the first gigawatt-scale data center that never plans to connect to the grid?",
+    "Can anyone show that a hundred 3 MW edge sites reach service sooner than one 300 MW site?",
+    "Would the public accept 200 GW a year of new gas capacity for data centers, or would off-grid growth have to come from solar, storage, geothermal and nuclear?"
+  ]
+}

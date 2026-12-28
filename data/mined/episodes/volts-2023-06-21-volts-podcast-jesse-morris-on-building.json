@@ -1,0 +1,467 @@
+{
+  "episode_id": "volts-2023-06-21-volts-podcast-jesse-morris-on-building",
+  "one_liner": "Energy Web's Jesse Morris argues that home batteries, EVs and solar are underused because grid operators cannot see or trust them, and that a shared open-source digital identity for each device should come before market design.",
+  "summary": "David Roberts interviews Jesse Morris, head of the nonprofit Energy Web, about a missing layer of software in the grid. Although published in June 2023, the conversation appears to date from 2022, since Morris refers to 2022 as the present. The problem is visibility. Utilities read a meter but do not know what sits behind it, so rooftop solar looks like falling demand and demand becomes harder to predict. In parts of Australia, operators need to switch off exporting solar systems and mostly lack a tool to do it. Meanwhile the devices earn little: Morris counts at least eight programs in California with no common protocol, and says batteries bought to cut demand charges sat unused 95% of the time. Energy Web's answer is a digital identity for each device, customer and company, like a passport, with a fingerprint of that identity stored on a blockchain so that rival organizations can trust it without one central database. Morris is modest about the technology, joking that the group found 200 ways not to use it. The lead project is a data exchange in Australia with the market operator and four aggregators, meant to let devices serve both the local network and the wholesale market without being counted twice. He concedes there is no five-year record. On market design, he says the software fits either model, but he leans toward local markets run at the distribution level over direct wholesale bidding by millions of devices, without claiming to know which will win. He also wants regulators to make utilities map the devices on their networks before writing resource plans. Regulation, which he says also has to change, gets little detail, and his group sells services built on the software it promotes.",
+  "why_it_matters": "It names a practical barrier behind the slow growth of virtual power plants and Order 2222 participation: no shared record of which device is enrolled where. The case for visibility does not rest on the blockchain, and Morris says he does not mind whether his group or another builds the shared system. Later results from the Australian pilot would be the real test.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "grid-fundamentals",
+    "data-analytics",
+    "wholesale-design",
+    "environmental-markets"
+  ],
+  "guests": [
+    {
+      "name": "Jesse Morris",
+      "role": "Chief executive",
+      "org": "Energy Web"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "What counts as a distributed resource",
+      "summary": "Any device that uses, stores or makes electricity and can be flexed, mostly out of the utility's sight."
+    },
+    {
+      "at": "p0010",
+      "title": "The cost of not seeing",
+      "summary": "Hidden devices make demand less predictable, and some operators cannot turn off surplus solar."
+    },
+    {
+      "at": "p0021",
+      "title": "Rules and technology both lag",
+      "summary": "Morris splits the barriers in two and works on the technology one."
+    },
+    {
+      "at": "p0035",
+      "title": "Digital identities",
+      "summary": "Each device, person and company gets a passport-like identity that others can check."
+    },
+    {
+      "at": "p0058",
+      "title": "What the blockchain is for",
+      "summary": "It anchors identities so that many organizations can trust them without a central database."
+    },
+    {
+      "at": "p0069",
+      "title": "Australia as the test case",
+      "summary": "A data exchange links distribution utilities, aggregators and the market operator."
+    },
+    {
+      "at": "p0098",
+      "title": "Certificates, bitcoin miners and hourly matching",
+      "summary": "The same tracking is applied to renewable certificates and 24/7 claims."
+    },
+    {
+      "at": "p0114",
+      "title": "Wholesale bidding or local markets",
+      "summary": "Millions of bidders may overwhelm wholesale clearing, which favors markets at the distribution level."
+    },
+    {
+      "at": "p0129",
+      "title": "Distributed or central",
+      "summary": "Morris wants utilities to count devices first and expects the mix to vary by region."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Generation and storage behind the meter make a utility's demand harder to predict, because solar output looks like falling demand and the utility cannot see batteries or shifted consumption.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0010",
+      "quote": "suddenly demand is just becoming less predictable for the utilities",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In parts of Australia so much rooftop solar is exported that grid operators need to signal inverters to shut off, and in most cases they lack the tool to do it.",
+      "kind": "fact",
+      "speaker": "Jesse Morris",
+      "at": "p0011",
+      "quote": "need a tool to be able to communicate directly with smart inverters and shut off those solar systems",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Renewable Curtailment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities have little reason to welcome customer-owned solar and batteries, because they earn by building infrastructure themselves and make nothing on what customers build.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0023",
+      "quote": "To the extent customers build it, utilities don't make any money off the building of it",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California had at least eight separate programs paying distributed resources for grid services, and none shared an underlying protocol or technology, by Energy Web's count.",
+      "kind": "fact",
+      "speaker": "Jesse Morris",
+      "at": "p0026",
+      "quote": "there are at least eight different programs for DER to provide some level of service",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Demand Response",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy Web gives every device, customer, aggregator and utility a digital identity, then adds facts such as who installed the device and which markets it may join, so that several operators can rely on the same record.",
+      "kind": "mechanism",
+      "speaker": "Jesse Morris",
+      "at": "p0035",
+      "quote": "basically every one of these DERs gets an identity",
+      "concepts": [
+        "Device Digital Identity",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In this design the blockchain holds only a digital thumbprint of each identity, not the data itself, which lets separate companies verify a device without sharing one central and hackable database.",
+      "kind": "mechanism",
+      "speaker": "Jesse Morris",
+      "at": "p0060",
+      "quote": "a digital thumbprint of that identity sits on the blockchain",
+      "concepts": [
+        "Device Digital Identity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sending data from 100 million devices every two seconds, as frequency regulation might need, runs into scaling limits, so most of Energy Web's applications use data shared every 5 to 15 minutes.",
+      "kind": "mechanism",
+      "speaker": "Jesse Morris",
+      "at": "p0037",
+      "quote": "100 million of those things need to send some data every 2 seconds to the California ISO",
+      "concepts": [
+        "Frequency Regulation",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aggregators of distributed resources differ widely in ability: some control devices through a close digital link, while others still send customers text messages.",
+      "kind": "fact",
+      "speaker": "Jesse Morris",
+      "at": "p0052",
+      "quote": "Other aggregators are still sending text messages",
+      "concepts": [
+        "DER Aggregation",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "RMI analysis that Morris worked on found that commercial batteries bought to avoid demand charges sat unused for 95% of the year, mainly because they were not allowed to earn money in other markets.",
+      "kind": "number",
+      "speaker": "Jesse Morris",
+      "at": "p0073",
+      "quote": "state of the art batteries were sitting unused for 95% of the year",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy Web was building a data exchange with Australia's market operator, distribution utilities and four aggregators so that devices can sell local network services and bid into the wholesale market without the two uses conflicting.",
+      "kind": "fact",
+      "speaker": "Jesse Morris",
+      "at": "p0071",
+      "quote": "We have four aggregators on board and we're working directly with AEMO",
+      "concepts": [
+        "DER Aggregation",
+        "Virtual Power Plant",
+        "Device Digital Identity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries bidding into Australia's frequency services were so successful that the services are no longer worth much; Roberts adds that such ancillary markets are shallow.",
+      "kind": "mechanism",
+      "speaker": "Jesse Morris",
+      "at": "p0083",
+      "quote": "the value of those services in Australia are not that high",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Frequency Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The proceedings behind FERC Order 2222 were almost entirely legal and regulatory, with little discussion of the technology needed to make distributed resources visible and trusted, in Morris's experience of contributing to them.",
+      "kind": "opinion",
+      "speaker": "Jesse Morris",
+      "at": "p0081",
+      "quote": "There's such little discussion of the technology, which I find really disappointing",
+      "concepts": [
+        "Distributed Energy Resource",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some US utilities resist relying on distributed resources by arguing that they are not reliable enough to balance a grid; Energy Web's strategy is to answer with near real-time visibility and, where customers allow it, control.",
+      "kind": "fact",
+      "speaker": "Jesse Morris",
+      "at": "p0021",
+      "quote": "a grid largely relying on DERs to help balance the grid, instead of centralized thermal plants, just isn't reliable enough",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Corporate claims of round-the-clock clean power are hard to check because the step that matches hourly load with hourly generation usually sits inside a private dashboard.",
+      "kind": "mechanism",
+      "speaker": "Jesse Morris",
+      "at": "p0107",
+      "quote": "the big thing that is very not transparent is the matching",
+      "concepts": [
+        "Hourly Matching",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center or bitcoin miner in California can buy unbundled renewable certificates from another US region and claim to be 100% renewable, whatever power it actually uses.",
+      "kind": "mechanism",
+      "speaker": "Jesse Morris",
+      "at": "p0102",
+      "quote": "buy a bunch of RECs that are totally unbundled from your actual power consumption",
+      "concepts": [
+        "Unbundled Renewable Energy Certificate",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If hundreds of millions of devices bid directly into a wholesale market, the market clearing calculation becomes a challenge, which is one reason Morris leans toward local markets run at the distribution level.",
+      "kind": "opinion",
+      "speaker": "Jesse Morris",
+      "at": "p0118",
+      "quote": "it feels like it is a better fit for the direction that the grid is evolving",
+      "concepts": [
+        "Distribution System Operator",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators should require utilities to count the distributed devices on their networks, and what each can provide, before they prepare an integrated resource plan.",
+      "kind": "opinion",
+      "speaker": "Jesse Morris",
+      "at": "p0130",
+      "quote": "you need to figure out how many DERs are on your network",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coordinated distributed resources should be able to cut 20 to 25% off peak demand, Morris suggests, though he says he does not have the specific numbers.",
+      "kind": "number",
+      "speaker": "Jesse Morris",
+      "at": "p0122",
+      "quote": "we should be able to shave 20% to 25% off of these peak moments",
+      "concepts": [
+        "Load Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "California programs that pay distributed resources for grid services, with no common protocol",
+      "value": "at least 8",
+      "unit": "programs",
+      "as_of": "2022",
+      "region": "California",
+      "speaker": "Jesse Morris",
+      "at": "p0026"
+    },
+    {
+      "metric": "Share of the year commercial demand-charge batteries sat unused, RMI analysis",
+      "value": "95",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jesse Morris",
+      "at": "p0073"
+    },
+    {
+      "metric": "Share of Australian homes with rooftop solar, as Morris recalls",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2022",
+      "region": "Australia",
+      "speaker": "Jesse Morris",
+      "at": "p0069"
+    },
+    {
+      "metric": "Interval of data sharing in most Energy Web applications",
+      "value": "5 to 15",
+      "unit": "minutes",
+      "as_of": "2022",
+      "region": null,
+      "speaker": "Jesse Morris",
+      "at": "p0039"
+    },
+    {
+      "metric": "Possible peak reduction from coordinated distributed resources, rough guess",
+      "value": "20 to 25",
+      "unit": "percent",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Jesse Morris",
+      "at": "p0122"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Protocol before market",
+      "explanation": "Settle how devices identify themselves and exchange data before arguing over which market design is best. Roberts cites the analogy from an Energy Web paper: the reverse order is like debating Gmail against Hotmail before email has a common protocol.",
+      "speaker": "David Roberts",
+      "at": "p0025"
+    },
+    {
+      "name": "One plus one equals two",
+      "explanation": "A device that serves both the local network and the wholesale market should be paid for both, but only for what it really delivers to each. A shared record is what prevents counting the same service twice.",
+      "speaker": "Jesse Morris",
+      "at": "p0067"
+    },
+    {
+      "name": "Start from fact",
+      "explanation": "Before debating distributed against central power, measure what is already connected and what it can do. Models can then find the best mix, which will differ by region.",
+      "speaker": "Jesse Morris",
+      "at": "p0130"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Combined battery capacity in electric vehicles will eventually far exceed that of home and commercial batteries.",
+      "speaker": "David Roberts",
+      "at": "p0076",
+      "quote": "the batteries in EVs are, cumulatively, going to absolutely dwarf any other kind of battery",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether distributed resources are reliable enough",
+      "position": "Near real-time visibility and permitted control can prove that they are.",
+      "against": "Key people at some utilities, especially in the US, who say a grid balanced largely by distributed resources is not reliable enough",
+      "speaker": "Jesse Morris",
+      "at": "p0021"
+    },
+    {
+      "topic": "What should come first for distributed resources",
+      "position": "A shared technical layer has to exist before programs and market rules can work.",
+      "against": "The California and FERC Order 2222 processes, which set rules first and left coordination for later",
+      "speaker": "Jesse Morris",
+      "at": "p0081"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Renewable Curtailment",
+    "Averch-Johnson Effect",
+    "Device Digital Identity",
+    "Frequency Regulation",
+    "Ancillary Service Saturation",
+    "Revenue Stacking",
+    "Hourly Matching",
+    "Renewable Energy Certificate",
+    "Unbundled Renewable Energy Certificate",
+    "Distribution System Operator",
+    "Integrated Resource Plan",
+    "Load Flexibility",
+    "Flex Alert"
+  ],
+  "new_concepts": [
+    {
+      "name": "Device Digital Identity",
+      "definition": "A verifiable digital record for one energy device, holding who owns and installed it, what it can do and which programs it is enrolled in, so that several grid and market operators can trust the same information.",
+      "aliases": [
+        "DER digital identity",
+        "DER passport"
+      ]
+    },
+    {
+      "name": "Distribution System Operator",
+      "definition": "An entity that runs a distribution network actively, coordinating or running a market for local devices and passing only a net position to the wholesale operator.",
+      "aliases": [
+        "DSO",
+        "local market operator"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Energy Web",
+      "kind": "organization"
+    },
+    {
+      "name": "RMI",
+      "kind": "organization"
+    },
+    {
+      "name": "Australian Energy Market Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Volkswagen",
+      "kind": "company"
+    },
+    {
+      "name": "Jesse Morris",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Amory Lovins",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What did the cost-benefit study of the Australian data exchange find, and did it become standard practice?",
+    "Would a shared registry without a blockchain do the same job at lower cost?",
+    "Who should run a common device registry in the US: utilities, grid operators, states or a nonprofit?",
+    "At how many devices does direct wholesale bidding become impractical to clear?"
+  ]
+}

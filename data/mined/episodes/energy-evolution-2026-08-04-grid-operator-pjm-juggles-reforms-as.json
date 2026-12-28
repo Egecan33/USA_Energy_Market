@@ -1,0 +1,529 @@
+{
+  "episode_id": "energy-evolution-2026-08-04-grid-operator-pjm-juggles-reforms-as",
+  "one_liner": "PJM's 2028/29 auction cleared at its $325/MW-day cap and still fell 6.8 GW short; LS Power's CEO blames the cap for lost confidence, while an S&P analyst says a higher price could not bring new plants in time.",
+  "summary": "S&P Global's Dan Testa and Darren Sweeney look at PJM's July 14, 2026 capacity auction for 2028/29. It cleared at the FERC-approved cap of $325/MW-day and fell more than 6,800 MW short of the reliability requirement. PJM said the price without a cap would have been $554.72. Paul Segal, CEO of the independent power producer LS Power, calls the cap a short-term political win that damages investor confidence and probably raises costs in the longer term. He says owners have many ways to get more from existing plants if price signals are allowed through, and he points to rising energy prices despite cheaper gas as a sign of real tightness. He expects most new supply for data centers to come through bilateral contracts, with PJM's planned backstop procurement as a push toward them. Utilities that want rate-regulated generation, he argues, may already compete and are really asking customers to carry the risk. Tanya Peevey, an analyst at S&P Global Energy CERA, agrees that lifting the cap would help in the long run but not soon, because plants cannot be built in time. She suggests that part of the 23 GW that did not offer may be waiting for the backstop, with its $550/MW-day cap and possible 15-year contracts. In the next two to three years she sees flexible large loads and grid-enhancing technology as the realistic tools. She adds that capacity markets, designed for plants that run on demand, were arguably not working as intended even before the cap. Segal's company owns PJM generation and gains from higher prices, and no utility, state or consumer voice answers him.",
+  "why_it_matters": "A capped price with a 6.8 GW gap means the auction alone no longer secures PJM's target, so attention moves to the backstop procurement, connect-and-manage rules for large loads and bilateral contracts. Peevey's reading also suggests that the backstop itself may draw supply away from the regular auction, which is worth checking in the next results.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "regional-markets",
+    "demand-load-growth",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Paul Segal",
+      "role": "CEO",
+      "org": "LS Power"
+    },
+    {
+      "name": "Tanya Peevey",
+      "role": "Senior principal analyst, North American power and renewables",
+      "org": "S&P Global Energy CERA"
+    },
+    {
+      "name": "Darren Sweeney",
+      "role": "Senior reporter",
+      "org": "S&P Global Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:03",
+      "title": "The auction result",
+      "summary": "Prices hit the cap for 2028/29 and procured capacity still fell short of the reliability requirement."
+    },
+    {
+      "at": "00:04:11",
+      "title": "Prices, politics and the utility dispute",
+      "summary": "Governors want relief, and utilities and merchant generators disagree over who should build."
+    },
+    {
+      "at": "00:06:29",
+      "title": "Segal on the price cap",
+      "summary": "The cap is a political win that weakens confidence, while energy prices already show a tighter market."
+    },
+    {
+      "at": "00:10:46",
+      "title": "Investment conditions in PJM",
+      "summary": "Segal wants regular three-year-forward auctions back and sees strong development potential."
+    },
+    {
+      "at": "00:15:22",
+      "title": "Bilateral contracts and rate-regulated plants",
+      "summary": "He expects bilateral deals to dominate and says utilities want to pass risk to customers."
+    },
+    {
+      "at": "00:18:38",
+      "title": "Peevey on what a higher price can do",
+      "summary": "Without the cap prices would have reached $554.72, but there is no time to build for the near term."
+    },
+    {
+      "at": "00:20:55",
+      "title": "Capacity that did not offer",
+      "summary": "Some of 23 GW may be waiting for the backstop auction's higher cap and longer contracts."
+    },
+    {
+      "at": "00:23:13",
+      "title": "Near-term tools and the future of the cap",
+      "summary": "Flexible loads and grid-enhancing technology can arrive in two to three years; the cap could be extended."
+    },
+    {
+      "at": "00:30:36",
+      "title": "What comes next",
+      "summary": "FERC's July 23 conference, the backstop auction and connect-and-manage rules."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM's capacity auction for the 2028/29 delivery year, released July 14, 2026, cleared at the FERC-approved cap of $325/MW-day, after a record $333.44/MW-day for 2027/28 in the December 2025 auction.",
+      "kind": "fact",
+      "speaker": "Darren Sweeney",
+      "at": "00:04:11",
+      "quote": "cleared at $325 per megawatt day, which is a cap that was approved by the Federal Energy Regulatory Commission",
+      "concepts": [
+        "Base Residual Auction",
+        "PJM Capacity Price Collar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The July 2026 PJM auction left a gap of more than 6,800 MW to the reliability requirement, which PJM plans to close with a reliability backstop auction if FERC approves it.",
+      "kind": "fact",
+      "speaker": "Darren Sweeney",
+      "at": "00:30:36",
+      "quote": "will be used to close the capacity shortfall of more than 6,800 megawatts in the July auction",
+      "concepts": [
+        "Reliability Requirement",
+        "Reliability Backstop Auction",
+        "Base Residual Auction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM said that its 2028/29 capacity auction would have cleared at $554.72/MW-day without the price cap.",
+      "kind": "number",
+      "speaker": "Darren Sweeney",
+      "at": "00:18:38",
+      "quote": "without the cap, prices would have risen to $554.72 cents per megawatt day",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Base Residual Auction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Segal, whose company LS Power owns generation in PJM, says the capacity price cap is a short-term political win that damages investor confidence and probably leads to higher costs in the longer term.",
+      "kind": "opinion",
+      "speaker": "Paul Segal",
+      "at": "00:06:29",
+      "quote": "the cap has been a short-term political win, but damaging to confidence in the underlying market",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM energy prices rose in 2026 although natural gas prices fell, which Segal reads as a sign that growing demand and fewer resources are pushing the market higher up the supply curve.",
+      "kind": "mechanism",
+      "speaker": "Paul Segal",
+      "at": "00:08:33",
+      "quote": "Because supply and demand are getting tighter, we're actually seeing higher energy prices",
+      "concepts": [
+        "Merit Order",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price signals can draw more output from existing plants, not only new ones: Segal lists new hot gas path parts, steam turbines added to peakers, wet compression and extra combustion turbines, next to demand response and batteries.",
+      "kind": "mechanism",
+      "speaker": "Paul Segal",
+      "at": "00:09:37",
+      "quote": "whether it means adding steam turbines at the back end of what were peaker plants",
+      "concepts": [
+        "Peaking Power Plant",
+        "Combustion Turbine",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Plants with lives of 20 to 40 years are financed on the auction rules more than on any single price, so political action that overrides the rules adds uncertainty and raises the cost of capital.",
+      "kind": "mechanism",
+      "speaker": "Paul Segal",
+      "at": "00:11:54",
+      "quote": "when the underlying rules are overridden by political action, that introduces uncertainty",
+      "concepts": [
+        "Capacity Market",
+        "Weighted Average Cost of Capital"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers can lower costs for other PJM customers if they pay for new generation, because their steady use spreads fixed grid costs over more volume, Segal argues.",
+      "kind": "opinion",
+      "speaker": "Paul Segal",
+      "at": "00:18:38",
+      "quote": "they disproportionately increase the denominator over which all of the costs of the grid get amortized",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Data Center",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Segal expects most deals between data centers and new PJM supply to be bilateral contracts, with the backstop auction acting mainly as a forcing function that pushes both sides to agree.",
+      "kind": "forecast",
+      "speaker": "Paul Segal",
+      "at": "00:15:22",
+      "quote": "much more likely to be bilateral than through a mandated auction",
+      "concepts": [
+        "Bilateral Capacity Contract",
+        "Reliability Backstop Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Segal, a competitor of the utilities, argues that utilities may already build generation in PJM with shareholder money, and that those asking for rate-regulated plants want customers to bear development and cost risk.",
+      "kind": "opinion",
+      "speaker": "Paul Segal",
+      "at": "00:17:37",
+      "quote": "They're welcome to compete today. They're choosing not to because they don't like the risk reward",
+      "concepts": [
+        "Independent Power Producer",
+        "Vertically Integrated Utility",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Executives of utilities such as Exelon, PPL and FirstEnergy have called for state policy changes that would let them build generation in PJM to meet demand growth.",
+      "kind": "fact",
+      "speaker": "Darren Sweeney",
+      "at": "00:05:22",
+      "quote": "very vocal about the need for state policy changes that would allow them to build generation in the market",
+      "concepts": [
+        "Independent Power Producer",
+        "Rate Base"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lifting PJM's capacity price cap would help in the long run but not in the near term, because new plants cannot be built in time to answer the signal.",
+      "kind": "mechanism",
+      "speaker": "Tanya Peevey",
+      "at": "00:19:45",
+      "quote": "There's not enough time for the generation to be built",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The capped PJM price matters less near shale gas in Ohio and western Pennsylvania, where costs are lower and more development is under way.",
+      "kind": "mechanism",
+      "speaker": "Tanya Peevey",
+      "at": "00:19:45",
+      "quote": "closer to shale gas extraction, like Ohio",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 23 GW of nameplate capacity did not offer into PJM's 2028/29 auction. Peevey suggests that one reason could be owners waiting for the backstop auction, with its $550/MW-day cap and possible 15-year contracts.",
+      "kind": "number",
+      "speaker": "Tanya Peevey",
+      "at": "00:20:55",
+      "quote": "23 gigawatts of nameplate capacity did not offer into the capacity market",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Base Residual Auction",
+        "Installed Capacity Rating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flexible large loads that accept curtailment and grid-enhancing technologies such as dynamic line rating are PJM's most realistic reliability tools for the next two to three years, in Peevey's view.",
+      "kind": "opinion",
+      "speaker": "Tanya Peevey",
+      "at": "00:24:16",
+      "quote": "both of these efforts can be done in that two to three year time period",
+      "concepts": [
+        "Load Flexibility",
+        "Connect and Manage",
+        "Grid-Enhancing Technology",
+        "Dynamic Line Rating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under PJM's connect-and-manage plan, large loads that do not bring their own supply would be curtailed during stressed grid conditions.",
+      "kind": "mechanism",
+      "speaker": "Darren Sweeney",
+      "at": "00:31:37",
+      "quote": "large loads that do not bring their own supply will be subject to contailment",
+      "concepts": [
+        "Connect and Manage",
+        "Large Load",
+        "Non-Firm Load Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Peevey expects political influence on PJM's auction to continue until prices start to fall, and sees potential for the price cap to be extended again if they do not.",
+      "kind": "forecast",
+      "speaker": "Tanya Peevey",
+      "at": "00:27:29",
+      "quote": "there's potential for it to continue if prices don't start to bend down a little bit",
+      "concepts": [
+        "PJM Capacity Price Collar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's capacity market was designed for plants that are available on demand and arguably had stopped working as intended before the cap, as intermittent and distributed resources grew.",
+      "kind": "opinion",
+      "speaker": "Tanya Peevey",
+      "at": "00:28:29",
+      "quote": "the capacity auction was developed originally with resources that were not intermittent",
+      "concepts": [
+        "Capacity Market",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM capacity clearing price and cap, 2028/29 delivery year",
+      "value": "325",
+      "unit": "$/MW-day",
+      "as_of": "2026-07-14",
+      "region": "PJM",
+      "speaker": "Darren Sweeney",
+      "at": "00:04:11"
+    },
+    {
+      "metric": "PJM capacity clearing price, 2027/28 delivery year",
+      "value": "333.44",
+      "unit": "$/MW-day",
+      "as_of": "2025-12",
+      "region": "PJM",
+      "speaker": "Darren Sweeney",
+      "at": "00:04:11"
+    },
+    {
+      "metric": "PJM estimate of the 2028/29 price without the cap",
+      "value": "554.72",
+      "unit": "$/MW-day",
+      "as_of": "2026-07",
+      "region": "PJM",
+      "speaker": "Darren Sweeney",
+      "at": "00:18:38"
+    },
+    {
+      "metric": "Capacity shortfall to the reliability requirement in the July 2026 auction",
+      "value": "more than 6,800",
+      "unit": "MW",
+      "as_of": "2026-07",
+      "region": "PJM",
+      "speaker": "Darren Sweeney",
+      "at": "00:30:36"
+    },
+    {
+      "metric": "Nameplate capacity that did not offer into the 2028/29 auction",
+      "value": "23",
+      "unit": "GW",
+      "as_of": "2026-07",
+      "region": "PJM",
+      "speaker": "Tanya Peevey",
+      "at": "00:20:55"
+    },
+    {
+      "metric": "Price cap for the reliability backstop auction",
+      "value": "550",
+      "unit": "$/MW-day",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Tanya Peevey",
+      "at": "00:20:55"
+    },
+    {
+      "metric": "Possible contract length in the reliability backstop auction",
+      "value": "15",
+      "unit": "years",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Tanya Peevey",
+      "at": "00:22:02"
+    },
+    {
+      "metric": "People served by PJM across 13 states",
+      "value": "more than 67",
+      "unit": "million",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Darren Sweeney",
+      "at": "00:02:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Rules carry more weight than one price",
+      "explanation": "For assets that last decades, investors discount a single high or low auction. What they finance is confidence that the rules will still apply, so a rule change can cost more than a bad price.",
+      "speaker": "Paul Segal",
+      "at": "00:11:54"
+    },
+    {
+      "name": "Backstop as a forcing function",
+      "explanation": "A mandatory procurement can matter even if little is bought in it, because its terms push buyers and sellers to settle their own contracts first.",
+      "speaker": "Paul Segal",
+      "at": "00:15:22"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Most contracting between data centers and new PJM supply will be bilateral, not through the backstop auction.",
+      "speaker": "Paul Segal",
+      "at": "00:15:22",
+      "quote": "much more likely to be bilateral than through a mandated auction",
+      "deadline": null
+    },
+    {
+      "text": "New generation interest in PJM will not be fully visible to ratepayers in the next two to three years, because supply for that period is largely fixed.",
+      "speaker": "Tanya Peevey",
+      "at": "00:22:02",
+      "quote": "Everything is fairly locked in on the generation side",
+      "deadline": "2029"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Rate-regulated generation in PJM states",
+      "position": "Utilities can already compete with shareholder money; rate-regulated plants would move risk to families and businesses.",
+      "against": "Utilities seeking to build regulated generation, among them Exelon, PPL and FirstEnergy as Sweeney names them",
+      "speaker": "Paul Segal",
+      "at": "00:16:26"
+    },
+    {
+      "topic": "Whether the price cap is the main problem",
+      "position": "The cap weakens the price signal, but the auction was arguably not working as intended before it, and time to build limits any near-term response.",
+      "against": "The view that removing the cap would bring the needed generation soon",
+      "speaker": "Tanya Peevey",
+      "at": "00:28:29"
+    }
+  ],
+  "concepts": [
+    "Base Residual Auction",
+    "PJM Capacity Price Collar",
+    "Capacity Market",
+    "Reliability Requirement",
+    "Reliability Backstop Auction",
+    "Bilateral Capacity Contract",
+    "Independent Power Producer",
+    "Vertically Integrated Utility",
+    "Connect and Manage",
+    "Large Load",
+    "Large Load Tariff",
+    "Load Flexibility",
+    "Load Growth",
+    "Data Center",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Resource Adequacy",
+    "Energy Affordability"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "2028-2029 Base Residual Auction",
+      "kind": "event"
+    },
+    {
+      "name": "2027-2028 Base Residual Auction",
+      "kind": "event"
+    },
+    {
+      "name": "Reliability Backstop Procurement",
+      "kind": "law"
+    },
+    {
+      "name": "Large Load Show-Cause Orders",
+      "kind": "law"
+    },
+    {
+      "name": "Ratepayer Protection Pledge",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "LS Power",
+      "kind": "company"
+    },
+    {
+      "name": "S&P Global",
+      "kind": "company"
+    },
+    {
+      "name": "Exelon",
+      "kind": "company"
+    },
+    {
+      "name": "PPL Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "FirstEnergy",
+      "kind": "company"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Paul Segal",
+      "kind": "person"
+    },
+    {
+      "name": "Tanya Peevey",
+      "kind": "person"
+    },
+    {
+      "name": "Darren Sweeney",
+      "kind": "person"
+    },
+    {
+      "name": "Dan Testa",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "PJM 2028/2029 Base Residual Auction results",
+      "author": "PJM Interconnection",
+      "at": "00:00:03"
+    }
+  ],
+  "open_questions": [
+    "How much of the 23 GW that did not offer is really waiting for the backstop auction, and what were the other reasons?",
+    "Will FERC approve the backstop auction, and at what price and contract length?",
+    "Sweeney says prices cleared at record highs for four auctions in a row, but $325 is below the $333.44 of the auction before. Is the July 2026 result better described as a price at the cap?",
+    "Would PJM extend the price cap again after the current extension ends?",
+    "How would utilities and consumer advocates answer Segal's claim about risk being passed to customers?"
+  ]
+}

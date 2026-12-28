@@ -1,0 +1,610 @@
+{
+  "episode_id": "energy-capital-2026-02-25-who-pays-for-texas-grid-growth",
+  "one_liner": "A Texas roundtable on who pays for load growth: ERCOT investors carry generation risk but customers pay for wires, so the hosts float refundable upgrade charges for large loads, performance pay and distributed resources.",
+  "summary": "Micalah Spenrath, Josh Rhodes and Matt Boms discuss who pays for Texas grid growth. Rhodes calls it a perfect storm: demand is rising just as every pole, wire, transformer and power plant costs far more than five years ago. Gas adds fuel price risk, and combined-cycle estimates have moved from about $1,000 to between $2,500 and $4,500 per kW. Spenrath cites Oncor's request for roughly $830 million more revenue, about 13%. Boms says ERCOT is lucky that investors, not ratepayers, carry generation risk, but wires are different: Texas utilities already spent about $9 billion a year before the current surge. For large loads the panel uses a driveway and highway test. A dedicated line is paid for by its user, a shared one by everyone. Rhodes would go further, as Alberta does for generators: charge a new load for both, then pay back the highway part over 10 to 15 years if it stays. He fears a rate shock, because costs reach the rate base faster than new sales can spread them. Boms cites a study by his own trade group: 2.5 GW of distributed resources could save each ratepayer about $1,850 over ten years. He and Spenrath want utilities paid for performance instead of capital spending. Rhodes pushes back that utilities are punished for wrong guesses about the future, and suggests larger pilots. He adds that ERCOT already has congestion prices that show where transmission is worth building, but applies an economic test that is too hard to pass. Boms speaks for an advanced energy trade group, and no utility or large load is present to answer.",
+  "why_it_matters": "The refundable highway deposit is a specific alternative to choosing between stranded grid costs and discouraging large loads in ERCOT, and it can be compared with what the Public Utility Commission of Texas adopts. The episode also locates the unprotected part of the ERCOT bill: competitive generation shifts risk to investors, while transmission and distribution spending is recovered from customers.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "utilities-finance",
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regional-markets"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:01:17",
+      "title": "Why costs are rising",
+      "summary": "Demand growth returns while equipment costs far more than five years ago."
+    },
+    {
+      "at": "00:03:16",
+      "title": "Gas dependence and fuel risk",
+      "summary": "Gas supplies about 45% of ERCOT electricity, prices can triple, and new gas plants cost several times the old rule of thumb."
+    },
+    {
+      "at": "00:07:05",
+      "title": "Oncor's request and who carries the risk",
+      "summary": "Oncor seeks about $830 million; in ERCOT, investors carry generation risk but ratepayers carry the wires."
+    },
+    {
+      "at": "00:12:08",
+      "title": "Driveway and highway costs",
+      "summary": "Dedicated infrastructure should be paid by its user; Rhodes proposes an Alberta-style charge that is refunded over time."
+    },
+    {
+      "at": "00:15:33",
+      "title": "Is load growth a pretext for capital spending",
+      "summary": "Wires spending was already high before data centers, and equipment inflation makes a short-term rate shock possible."
+    },
+    {
+      "at": "00:18:48",
+      "title": "Distributed resources and utility incentives",
+      "summary": "A trade group study puts the savings at $1,850 per ratepayer, but wires utilities have little reason to pursue them."
+    },
+    {
+      "at": "00:22:12",
+      "title": "Higher prices make customer-side power pay",
+      "summary": "Rising retail rates shorten solar payback and may offset the loss of federal tax credits."
+    },
+    {
+      "at": "00:28:15",
+      "title": "Reactive or adaptive utilities",
+      "summary": "Spenrath wants forward-looking resilience plans; Rhodes explains why utilities avoid bets they can be blamed for."
+    },
+    {
+      "at": "00:34:11",
+      "title": "Missing price signals for wires",
+      "summary": "Distribution has no local prices, and transmission has them but uses a test that blocks useful projects."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US electricity costs are rising from a combination of returning demand growth and equipment that costs far more than five years ago, after a long period in which utilities mostly replaced old or storm-damaged assets.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:01:17",
+      "quote": "everything that we need to buy to facilitate that now costs like way more than it did five years ago",
+      "concepts": [
+        "Load Growth",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT has long drawn about 45% of its electricity from natural gas, which exposes Texas customers to fuel shocks such as the one after Russia invaded Ukraine, when Rhodes says gas prices tripled over two years before falling back.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "00:03:16",
+      "quote": "ERCOT’s gotten about 45 % of electricity from natural gas",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Turbine makers and utilities were burned by overbuilding around 2000, when expected data center demand did not appear, so today they expand factories cautiously, on the order of 20% and not 120%.",
+      "kind": "opinion",
+      "speaker": "Josh Rhodes",
+      "at": "00:03:16",
+      "quote": "maybe we’ll output of this factory by 20%, but we’re not going to increase it by 120 %",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Combined-cycle gas plants that grid modelers once assumed at about $1,000 per kW are now put at $2,500 to $4,500 per kW depending on the study. At the top of that range, nuclear starts to look competitive in Rhodes's own modeling.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "00:06:21",
+      "quote": "2,500 and 4,500, depending on which study you’re looking at",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oncor asked Texas regulators for about $830 million more in annual revenue, roughly a 13% increase, mainly for resilience, reliability and grid expansion; no decision was known in February 2026.",
+      "kind": "number",
+      "speaker": "Micalah Spenrath",
+      "at": "00:07:05",
+      "quote": "looking at about a 13 % increase over their current annualized revenues",
+      "concepts": [
+        "General Rate Case",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In vertically integrated states a new gas plant goes into the utility's rate base and earns a return whatever happens to demand; in ERCOT the plant's builder carries that risk by bidding into the market.",
+      "kind": "mechanism",
+      "speaker": "Matt Boms",
+      "at": "00:08:27",
+      "quote": "in ERCOT, the company that builds the plant puts themselves at risk because they’re bidding into the market",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Rate Base",
+        "Merchant Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US utility rate increases come to almost $71 billion between early 2026 and 2028, a figure Rhodes recalls from background reading.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "00:09:41",
+      "quote": "almost 71 billion in rate increases between now and 2028",
+      "concepts": [
+        "General Rate Case",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta said it would pay the whole cost of a gas plant of about 366 MW in El Paso Electric's regulated territory to serve a data center, according to a news story Rhodes had just read.",
+      "kind": "fact",
+      "speaker": "Josh Rhodes",
+      "at": "00:11:10",
+      "quote": "they’re going to pay for the whole cost because it’s all going to go to support a data center",
+      "concepts": [
+        "Data Center",
+        "Cost Causation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Infrastructure dedicated to one customer is a driveway that customer should pay for, while shared infrastructure is a highway whose cost can be spread. On this view a technology company paying for its own plant follows cost causation and is not goodwill.",
+      "kind": "opinion",
+      "speaker": "Micalah Spenrath",
+      "at": "00:12:08",
+      "quote": "I interpret that as just aligning with cost causation principles",
+      "concepts": [
+        "Cost Causation",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Alberta makes new generators pay for the grid upgrades they cause and then repays them over time if they stay; Rhodes proposes the same for large ERCOT loads, which now pay only for the driveway, with the highway part refunded over 10 to 15 years.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:13:10",
+      "quote": "we could make you pay for the driveway and highway and then pay you back for the highway over time",
+      "concepts": [
+        "Cost Causation",
+        "Large Load Interconnection",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas transmission and distribution utilities were already spending about $9 billion a year on wires, roughly $5 billion on distribution and $4 billion on transmission, before the current load growth. Boms sums it to $80 billion over ten years.",
+      "kind": "number",
+      "speaker": "Matt Boms",
+      "at": "00:16:25",
+      "quote": "they’ve already been spending about $9 billion a year on poles and wires in Texas",
+      "concepts": [
+        "Transmission and Distribution Utility",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth may not hold rates down this time as past studies found, because it is faster than before and equipment costs have multiplied: Rhodes puts transformer inflation at 200%.",
+      "kind": "opinion",
+      "speaker": "Josh Rhodes",
+      "at": "00:17:01",
+      "quote": "The inflation on like transformers is 200%",
+      "concepts": [
+        "Load Growth",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes worries about a rate shock in Texas: more expensive assets are entering the rate base faster, and although growth may spread the cost in the long run, customers pay the near-term bill.",
+      "kind": "opinion",
+      "speaker": "Josh Rhodes",
+      "at": "00:18:23",
+      "quote": "there’s going to be more money quicker moving into that rate base and there could be a rate shock",
+      "concepts": [
+        "Rate Base",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A study by the Texas Advanced Energy Business Alliance, the trade group Boms represents, found that about 2.5 GW of distributed resources over ten years would save $1,850 per ratepayer, through deferred wires spending and wholesale market value.",
+      "kind": "number",
+      "speaker": "Matt Boms",
+      "at": "00:19:47",
+      "quote": "the total savings that we came up with was $1,850 per rate payer over 10 years",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT's wires-only utilities may not deal in storage, unlike integrated city utilities such as CPS Energy and Austin Energy, which Boms gives as the reason they leave distributed technologies unused.",
+      "kind": "mechanism",
+      "speaker": "Matt Boms",
+      "at": "00:19:47",
+      "quote": "if you’re a TDU in ERCOT, you’re just building out grid infrastructure",
+      "concepts": [
+        "Transmission and Distribution Utility",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rising retail electricity rates can shorten the payback on commercial solar by about a third, according to a Wood Mackenzie report Spenrath cites, which could offset part of the effect of losing federal tax credits.",
+      "kind": "number",
+      "speaker": "Micalah Spenrath",
+      "at": "00:24:07",
+      "quote": "increasing retail rate escalation can reduce payback periods by about a third for commercial systems",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT customers with batteries or flexible load are not paid for the local value they provide, for example at an overloaded Houston substation in August, because deferral value is not on offer and demand-side prices are settled by zone and not by node.",
+      "kind": "mechanism",
+      "speaker": "Matt Boms",
+      "at": "00:25:53",
+      "quote": "There’s so many layers of the value stack that are currently not accessible",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas utilities should be rewarded for reliability and customer savings instead of recovering all capital spending; Boms names Arizona, Georgia and Illinois as states that do this in some form.",
+      "kind": "opinion",
+      "speaker": "Matt Boms",
+      "at": "00:25:53",
+      "quote": "shouldn’t we reward utilities based on how reliable they are and how much money they save for their rate payers",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Utilities stay reactive on resilience because they are punished for forward-looking spending that turns out wrong, so proactive plans need prior agreement that some mistakes will be accepted.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:30:07",
+      "quote": "utilities are pretty sensitive on like spending money that they may get called out on so far in the future",
+      "concepts": [
+        "Grid Resilience",
+        "Prudence Review"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The resiliency plans of Oncor and CenterPoint, roughly $1 billion a year each and approved by Texas regulators, cover hardening and vegetation work but contain no distributed resources, demand response or energy efficiency.",
+      "kind": "fact",
+      "speaker": "Matt Boms",
+      "at": "00:34:11",
+      "quote": "there were no DERs in those resiliency plans",
+      "concepts": [
+        "System Resiliency Plan",
+        "Demand Response",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's congestion prices already show where new transmission would pay, but its economic test is so strict that few projects can pass: as Rhodes loosely puts it, benefits must cover the cost in about one year for assets that last decades.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:35:33",
+      "quote": "you have to be able to make up all of the costs in one year or something",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Market Efficiency Project",
+        "Congestion Revenue"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Long-run share of ERCOT electricity from natural gas",
+      "value": "about 45",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "00:03:16"
+    },
+    {
+      "metric": "Combined-cycle gas plant cost, older modeling assumption",
+      "value": "about 1,000",
+      "unit": "$/kW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Josh Rhodes",
+      "at": "00:06:21"
+    },
+    {
+      "metric": "Combined-cycle gas plant cost, range across current studies",
+      "value": "2,500 to 4,500",
+      "unit": "$/kW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Josh Rhodes",
+      "at": "00:06:21"
+    },
+    {
+      "metric": "Oncor requested revenue increase",
+      "value": "about 830",
+      "unit": "million $/year",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Micalah Spenrath",
+      "at": "00:07:05"
+    },
+    {
+      "metric": "Oncor requested increase over current annualized revenue",
+      "value": "about 13",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Micalah Spenrath",
+      "at": "00:07:05"
+    },
+    {
+      "metric": "US utility rate increases between early 2026 and 2028",
+      "value": "almost 71",
+      "unit": "billion $",
+      "as_of": "2028",
+      "region": "United States",
+      "speaker": "Josh Rhodes",
+      "at": "00:09:41"
+    },
+    {
+      "metric": "Gas plant Meta would pay for in El Paso Electric's territory",
+      "value": "about 366",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "El Paso, Texas",
+      "speaker": "Josh Rhodes",
+      "at": "00:11:10"
+    },
+    {
+      "metric": "Texas wires spending before the current load growth",
+      "value": "about 9",
+      "unit": "billion $/year",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "00:16:25"
+    },
+    {
+      "metric": "Texas wires spending over the past ten years",
+      "value": "80",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "00:16:25"
+    },
+    {
+      "metric": "Transformer price inflation, as stated",
+      "value": "200",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Josh Rhodes",
+      "at": "00:17:01"
+    },
+    {
+      "metric": "Savings from 2.5 GW of distributed resources over ten years, trade group study",
+      "value": "1,850",
+      "unit": "$/ratepayer",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "00:19:47"
+    },
+    {
+      "metric": "Texas storms costing over $1 billion each, inflation-adjusted, in the past 20 years",
+      "value": "27 or more",
+      "unit": "storms",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Josh Rhodes",
+      "at": "00:30:07"
+    },
+    {
+      "metric": "Resiliency plan spending, Oncor and CenterPoint each",
+      "value": "roughly 1",
+      "unit": "billion $/year",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:34:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Driveway and highway",
+      "explanation": "Ask whether an asset serves one customer or everyone. The user pays for the driveway and all share the highway. The hard cases are driveways presented as highways, which Boms and Rhodes joke about as the five-lane driveway.",
+      "speaker": "Micalah Spenrath",
+      "at": "00:12:08"
+    },
+    {
+      "name": "Pay first, earn it back by staying",
+      "explanation": "Charge a new user for the shared upgrades it causes and refund the money over the asset's payback period while the user remains. If the load leaves after two years, the unpaid refunds protect everyone else.",
+      "speaker": "Josh Rhodes",
+      "at": "00:13:10"
+    },
+    {
+      "name": "Bills are paid monthly, not on average",
+      "explanation": "Growth can lower rates in the long run and still cause a rate shock now, because costs enter the rate base before the new sales that will share them. Judge affordability by the path and not only the end point.",
+      "speaker": "Josh Rhodes",
+      "at": "00:18:23"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether utilities should plan for the future or react to events",
+      "position": "Reactive spending is understandable, since utilities are punished for wrong bets, and proactive plans need tolerance for mistakes.",
+      "against": "Micalah Spenrath, who calls many utility plans reactive and wants adaptation planning instead",
+      "speaker": "Josh Rhodes",
+      "at": "00:29:40"
+    },
+    {
+      "topic": "Whether wires utilities lack price signals",
+      "position": "Transmission does have good economic signals through congestion and locational prices; only distribution lacks them.",
+      "against": "Matt Boms, who says the good wholesale price signals do not exist for transmission and distribution utilities",
+      "speaker": "Josh Rhodes",
+      "at": "00:35:33"
+    },
+    {
+      "topic": "Whether load growth will lower rates",
+      "position": "This time may differ, because growth is faster and equipment costs two or three times as much.",
+      "against": "Those who cite a Lawrence Berkeley National Laboratory study linking load growth to slower price increases",
+      "speaker": "Josh Rhodes",
+      "at": "00:17:01"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Energy Affordability",
+    "Combined-Cycle Gas Turbine",
+    "Overnight Capital Cost",
+    "General Rate Case",
+    "Cost-of-Service Regulation",
+    "Performance-Based Regulation",
+    "Vertically Integrated Utility",
+    "Rate Base",
+    "Merchant Generation",
+    "Cost Causation",
+    "Transmission Cost Allocation",
+    "Data Center",
+    "Large Load Interconnection",
+    "Stranded Cost",
+    "Transmission and Distribution Utility",
+    "Distributed Energy Resource",
+    "Demand Response",
+    "Virtual Power Plant",
+    "Behind-the-Meter Solar",
+    "Investment Tax Credit",
+    "Locational Marginal Pricing",
+    "Congestion Revenue",
+    "Market Efficiency Project",
+    "Grid Resilience",
+    "System Resiliency Plan",
+    "Prudence Review"
+  ],
+  "new_concepts": [
+    {
+      "name": "Refundable Grid Upgrade Charge",
+      "definition": "An upfront charge to a new generator or load for the shared grid upgrades it causes, paid back over years while the user stays connected and performs, so that other customers are protected if it leaves.",
+      "aliases": [
+        "refundable interconnection contribution",
+        "generating unit owner's contribution"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Oncor Electric Delivery",
+      "kind": "company"
+    },
+    {
+      "name": "CenterPoint Energy",
+      "kind": "company"
+    },
+    {
+      "name": "CPS Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Austin Energy",
+      "kind": "company"
+    },
+    {
+      "name": "El Paso Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Advanced Energy Business Alliance",
+      "kind": "organization"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Micalah Spenrath",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "Matt Boms",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "The Value of Integrating Distributed Energy Resources in Texas",
+      "author": "Texas Advanced Energy Business Alliance and Advanced Energy United",
+      "at": "00:19:47"
+    },
+    {
+      "kind": "report",
+      "title": "Wood Mackenzie report on retail rates and commercial solar payback periods",
+      "author": "Wood Mackenzie",
+      "at": "00:24:07"
+    },
+    {
+      "kind": "paper",
+      "title": "Lawrence Berkeley National Laboratory study of load growth and electricity prices",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:17:01"
+    }
+  ],
+  "open_questions": [
+    "What did Texas regulators decide on Oncor's request for about $830 million?",
+    "Would large loads still come to ERCOT if they had to prepay shared transmission upgrades and earn the money back over 10 to 15 years?",
+    "Does rising retail cost bring enough distributed solar to offset the loss of federal tax credits? Rhodes says he has no data.",
+    "Are there limits in Texas rules on the size of utility pilot projects?",
+    "How would local prices for distribution work without making retail rates too complex?"
+  ]
+}

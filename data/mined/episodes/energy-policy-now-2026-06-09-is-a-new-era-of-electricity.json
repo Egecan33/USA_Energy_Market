@@ -1,0 +1,560 @@
+{
+  "episode_id": "energy-policy-now-2026-06-09-is-a-new-era-of-electricity",
+  "one_liner": "Brattle's Ryan Hledik says US power prices tracked inflation from 2019 to 2024 and outran it in 2025, driven mostly by grid replacement and gas; whether data centers raise rates next depends on what they pay in.",
+  "summary": "Andy Stone interviews Ryan Hledik of The Brattle Group about price research done with Lawrence Berkeley National Laboratory. Nationally, electricity prices rose with inflation from 2019, after what Hledik believes was a period of slower growth, and then outpaced it in 2025. The state picture is more surprising. The states with the most load growth, North Dakota first, had the largest declines in inflation-adjusted prices, because they had spare capacity and could spread fixed costs over more sales. Market-based wind and solar purchases put modest downward pressure on rates. Renewable portfolio standards added about a quarter of a cent per kilowatt-hour on average and up to about a cent, a result an MIT study using econometrics did not find. Net metering shifts costs to customers without solar, but the effect was material in only a couple of states. The largest driver over the period was grid investment unrelated to load growth: replacing old distribution equipment just as its cost rose faster than inflation. California's increases came mainly from wildfire costs. In 2025 the main cause was a rebound in gas prices, followed by capacity prices in markets such as PJM and continued distribution spending. Hledik attributes very little of the increase so far to data centers. Looking ahead he treats the rate as a fraction, total cost over kilowatt-hours sold, so large loads help or hurt depending on whether their payments exceed the costs they cause. He offers three ways to keep prices down: site load where capacity is spare, make data centers flexible, and have them pay other customers to be flexible. The last excites him most, and Brattle is working on it with Google. His worry is that regulators take years to settle the rules while the money goes into traditional infrastructure.",
+  "why_it_matters": "It gives a way to test claims about what raises power bills: the answer changes with the state and with the years chosen. The finding that load growth went with lower real prices held where there was spare capacity, and Hledik says those locations are running out, so it should not be carried forward to constrained markets without that condition. Note his stake in the flexibility proposal, since Brattle is working with Google on it.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "demand-load-growth",
+    "utilities-finance",
+    "storage-flexibility",
+    "environmental-markets"
+  ],
+  "guests": [
+    {
+      "name": "Ryan Hledik",
+      "role": "Principal; alumni policy advisor at the Kleinman Center for Energy Policy",
+      "org": "The Brattle Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:19",
+      "title": "The research and its headline finding",
+      "summary": "Brattle joined a Berkeley Lab study that found national electricity prices tracked inflation from 2019, then rose faster in 2025."
+    },
+    {
+      "at": "00:05:29",
+      "title": "Load growth went with lower real prices",
+      "summary": "States with the most load growth saw the largest real price declines, because spare capacity let fixed costs spread over more sales."
+    },
+    {
+      "at": "00:07:42",
+      "title": "Three answers on renewables",
+      "summary": "Market-based renewables lowered rates modestly, portfolio standards raised them modestly, and net metering shifted costs in a few states."
+    },
+    {
+      "at": "00:13:56",
+      "title": "The main driver: replacing the grid",
+      "summary": "Aging distribution equipment had to be replaced just as equipment costs rose faster than inflation."
+    },
+    {
+      "at": "00:17:14",
+      "title": "Regional differences",
+      "summary": "Wildfire costs drove California's increases, while natural gas and PJM capacity prices mattered in the East."
+    },
+    {
+      "at": "00:21:19",
+      "title": "Capacity prices in context",
+      "summary": "A fivefold capacity price increase may mean roughly a 10% bill increase, because capacity is a small part of the bill."
+    },
+    {
+      "at": "00:25:42",
+      "title": "What happened in 2025",
+      "summary": "Gas prices rebounded from a low 2024, PJM capacity prices rose and distribution investment continued; data centers contributed very little."
+    },
+    {
+      "at": "00:28:59",
+      "title": "Rates as a fraction and large load tariffs",
+      "summary": "Data centers raise both total cost and total sales, so the effect on others depends on what they pay."
+    },
+    {
+      "at": "00:33:13",
+      "title": "Three ways to moderate prices",
+      "summary": "Use spare grid locations, make data centers flexible, and have data centers fund flexibility from other customers."
+    },
+    {
+      "at": "00:37:32",
+      "title": "The opportunity and the regulatory risk",
+      "summary": "Hledik fears that years of rule questions will let the money flow into traditional infrastructure instead."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US electricity prices rose in nominal terms from 2019 to 2024 but not faster than the cost of other household goods, according to research by Lawrence Berkeley National Laboratory and Brattle.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:03:22",
+      "quote": "electricity prices have been rising in nominal terms, but they haven't been rising faster than other stuff",
+      "concepts": [
+        "Real Electricity Price",
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US electricity prices went through three phases relative to inflation: slower than inflation before 2019 (Hledik says he believes this, since it lies outside the study), in line with it from 2019, and faster than it in 2025.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:04:28",
+      "quote": "in just the past year, we've seen electricity prices start to rise more quickly than other other goods",
+      "concepts": [
+        "Real Electricity Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "From 2019, the US states with the most load growth were also the states with the largest declines in inflation-adjusted electricity prices.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:05:29",
+      "quote": "the states that experienced the most load growth over that period were also the states that experienced the most significant declines in inflation adjusted electricity prices",
+      "concepts": [
+        "Load Growth",
+        "Real Electricity Price",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load growth lowers rates when the system has spare capacity: the fixed cost of the existing grid is spread over more customers and megawatt-hours without much new infrastructure, as in North Dakota.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:06:36",
+      "quote": "take the fixed cost of the system that you've already invested in and spread that out across more customers or more megawatt-hours",
+      "concepts": [
+        "Load Growth",
+        "Large Load Rate Impact",
+        "System Headroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "States with rich wind and solar resources that bought them through competitive, market-based procurement did not see rates rise because of it, and the study identified modest downward pressure.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:08:43",
+      "quote": "we identified some modest downward pressure that resulted from the fact that those states have access to a more diverse, more cost competitive resource mix",
+      "concepts": [
+        "Average Retail Price",
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renewable portfolio standards that required purchases beyond what the market would support added on average about a quarter of a cent per kilowatt-hour to electricity prices, and up to about a cent in the most affected states, in the Berkeley Lab and Brattle analysis.",
+      "kind": "number",
+      "speaker": "Ryan Hledik",
+      "at": "00:09:46",
+      "quote": "It was about a quarter of a cent per kilowatt-hour",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An MIT study did not find that renewable portfolio standards raise prices. Hledik attributes the difference to method: MIT used econometrics, while his team relied on state studies of incremental compliance cost, partly approximated by renewable energy credit prices.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:11:55",
+      "quote": "Our analysis was largely based on studies that had been conducted in the states with those policies and their estimates of the incremental cost associated with those policies",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Renewable Energy Certificate",
+        "Net Compliance Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Net metering with a largely flat per-kilowatt-hour rate lets rooftop solar customers cut their bill nearly to zero while still using the grid, so its fixed cost is spread over fewer kilowatt-hours and other customers' rates can rise.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:12:56",
+      "quote": "you're spreading the fixed cost of the grid across fewer kilowatt-hours",
+      "concepts": [
+        "Net Energy Metering",
+        "Cost Shifting",
+        "Volumetric Rate",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rooftop solar's effect on rates was material in only a couple of US states, those with higher penetration, and those states have started to reform net metering.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:12:56",
+      "quote": "limited to a couple of states where that that rooftop solar penetration has been higher",
+      "concepts": [
+        "Net Energy Metering",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The category of cost that raised US electricity rates most over the study period was grid investment not necessarily related to load growth, such as replacing aging distribution equipment, parts of which are over 80 years old.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:13:56",
+      "quote": "investments that we have needed to make in the grid that weren't necessarily related to load growth",
+      "concepts": [
+        "Distribution Reliability",
+        "Rate Base Growth",
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The cost of some power equipment rose much faster than inflation over the last four or five years, partly from unresolved pandemic supply constraints, just as utilities had to replace old equipment.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:15:06",
+      "quote": "we have seen the cost of some of that equipment rising at a much faster rate than inflation over the last four or five years",
+      "concepts": [
+        "Distribution Reliability",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wildfire risk mitigation and repair is the number one explanation for California's electricity price increases, which Stone says ran at twice the national average in recent years.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:18:14",
+      "quote": "Definitely the number one explanatory driver of the price increases that we've seen in that state",
+      "concepts": [
+        "Grid Resilience",
+        "Storm Cost Recovery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Higher natural gas prices were the main driver of the 2025 increase in US electricity rates. Gas had been very cheap in 2024, and Hledik says close to half of the US generation fleet runs on it.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:25:42",
+      "quote": "Natural gas prices were very low in 2024 compared to historical period. They were higher in 2025",
+      "concepts": [
+        "Average Retail Price",
+        "Fuel Adjustment Clause"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity probably makes up only 10% to 20% of a household electricity bill in PJM, so a fivefold rise in the capacity price might raise the bill by about 10%. Hledik offers this as an illustration, not a measured result.",
+      "kind": "number",
+      "speaker": "Ryan Hledik",
+      "at": "00:21:19",
+      "quote": "capacity prices probably only account for 10 to 20% of a household electricity bill in PJM",
+      "concepts": [
+        "Capacity Market",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential customers pay more per kilowatt-hour than large customers partly because they use more of the grid: they need the distribution system, while many large customers, including data centers, connect directly to transmission.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:24:37",
+      "quote": "as residential customers, on a per kilowatt-hour basis, we are using more of the grid than some of the other larger customers",
+      "concepts": [
+        "Cost Causation",
+        "Cost-of-Service Study",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers account for very little of the US electricity price increase through 2025; Hledik says any material bill impact would come in the future, although he also lists PJM capacity prices, pushed up by sudden load growth, among the 2025 causes.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:27:52",
+      "quote": "Very little. If we're going to see material bill impacts from data centers, that's something that we'll see in the future",
+      "concepts": [
+        "Data Center",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An electricity rate is total cost divided by kilowatt-hours sold, and data centers raise both. Rates for others rise only if the revenue data centers pay in falls short of the new costs they impose.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:28:59",
+      "quote": "It's total costs that are being spent to provide electricity and deliver it divided by the kilowatt-hours of electricity they're being sold",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Large Load Tariff",
+        "Revenue Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center demand can raise equipment prices for every buyer, an indirect effect that is hard to put into a tariff. Agreements in Minnesota and with PPL in Pennsylvania, where data centers pay into funds for low-income customers, are one way to offset it.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:32:09",
+      "quote": "they also agree to pay into a fund that will benefit low-income customers",
+      "concepts": [
+        "Large Load Tariff",
+        "Energy Affordability",
+        "Cost Causation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers could connect faster by paying other customers to be flexible, for example with free or heavily subsidized home batteries that the utility can dispatch. Hledik's firm is working on this with Google, so he has a stake in the idea.",
+      "kind": "opinion",
+      "speaker": "Ryan Hledik",
+      "at": "00:35:22",
+      "quote": "we are going to offer a heavily subsidized or even free battery to any customer in the service territory that wants one",
+      "concepts": [
+        "Load Flexibility",
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Past Brattle studies identified about 200 GW of untapped demand flexibility potential in the United States, before counting newer models built on distributed batteries.",
+      "kind": "number",
+      "speaker": "Ryan Hledik",
+      "at": "00:36:32",
+      "quote": "studies we've done in the past have identified about 200 gigawatts of untapped demand flexibility potential nationally",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flexibility funded by data centers faces unsettled rules: how much of it is really incremental, how much can be credited to the data center, and what the incentive should be. Hledik worries that these will take years to answer.",
+      "kind": "opinion",
+      "speaker": "Ryan Hledik",
+      "at": "00:38:46",
+      "quote": "it's going to take years for us to work through some of the new regulatory questions that emerge around that",
+      "concepts": [
+        "Incrementality",
+        "Load Flexibility",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Average electricity price effect of renewable portfolio standards in states that have them",
+      "value": "about 0.25",
+      "unit": "cents/kWh",
+      "as_of": "2024",
+      "region": "US states with portfolio standards",
+      "speaker": "Ryan Hledik",
+      "at": "00:09:46"
+    },
+    {
+      "metric": "Electricity price effect of renewable portfolio standards in the most affected states",
+      "value": "up to about 1",
+      "unit": "cents/kWh",
+      "as_of": "2024",
+      "region": "US states with portfolio standards",
+      "speaker": "Ryan Hledik",
+      "at": "00:09:46"
+    },
+    {
+      "metric": "Age of the oldest portions of the distribution grid",
+      "value": "over 80",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ryan Hledik",
+      "at": "00:13:56"
+    },
+    {
+      "metric": "Annual PJM capacity cost, as described by the host",
+      "value": "12 to 14",
+      "unit": "billion $/year",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Andy Stone",
+      "at": "00:20:16"
+    },
+    {
+      "metric": "Rise in PJM capacity prices over a couple of years, depending on location",
+      "value": "five or six",
+      "unit": "times",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Ryan Hledik",
+      "at": "00:21:19"
+    },
+    {
+      "metric": "Capacity share of a household electricity bill, approximate",
+      "value": "10 to 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Ryan Hledik",
+      "at": "00:21:19"
+    },
+    {
+      "metric": "Utility rate increases proposed in 2025, as recalled by the host",
+      "value": "18",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Andy Stone",
+      "at": "00:26:52"
+    },
+    {
+      "metric": "Demand response capacity in the Google and Voltus agreement",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Ryan Hledik",
+      "at": "00:36:32"
+    },
+    {
+      "metric": "Untapped demand flexibility potential in past Brattle studies",
+      "value": "about 200",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Ryan Hledik",
+      "at": "00:36:32"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The rate as a fraction",
+      "explanation": "Treat the electricity rate as total cost over kilowatt-hours sold. A new large load raises both, so ask whether it pays in more than it adds in cost. Rooftop solar under net metering is the opposite case: sales shrink while fixed cost stays.",
+      "speaker": "Ryan Hledik",
+      "at": "00:28:59"
+    },
+    {
+      "name": "Three tiers of flexible connection",
+      "explanation": "Moderate prices in order of ease: put new load where the grid has spare capacity, ask the load to flex or run its own generation in constrained hours, then have the load pay other customers to flex.",
+      "speaker": "Ryan Hledik",
+      "at": "00:33:13"
+    },
+    {
+      "name": "Component price against bill",
+      "explanation": "Before reacting to a multiple on one component, multiply it by that component's share of the bill. A fivefold capacity price is not a fivefold bill, because energy and wires make up most of it.",
+      "speaker": "Ryan Hledik",
+      "at": "00:21:19"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Distribution system investment will remain a source of upward pressure on US electricity prices and is not likely to fade soon.",
+      "speaker": "Ryan Hledik",
+      "at": "00:27:52",
+      "quote": "it's not one that I see necessarily fading away anytime soon",
+      "deadline": null
+    },
+    {
+      "text": "More deals like the Google and Voltus agreement, in which a data center company brings new demand response capacity to a market, will appear in other places as well.",
+      "speaker": "Ryan Hledik",
+      "at": "00:36:32",
+      "quote": "that's one example, and we'll be seeing that happen elsewhere as well",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether renewable portfolio standards raise electricity prices",
+      "position": "Studies of compliance cost show a modest average increase, larger in a few states, even though market-based renewables lower prices.",
+      "against": "Research from MIT's Center for Energy and Environmental Policy Research, which Stone quotes as finding portfolio standards correlated with lower residential prices",
+      "speaker": "Ryan Hledik",
+      "at": "00:10:46"
+    },
+    {
+      "topic": "Whether renewables are the reason for high electricity prices",
+      "position": "It is not the case that any state dependent on renewables will see higher prices; cheap wind and solar bought on market terms did not raise rates.",
+      "against": "The common narrative, which Stone attributes to the Trump administration, that renewable energy drove prices up",
+      "speaker": "Ryan Hledik",
+      "at": "00:08:43"
+    }
+  ],
+  "concepts": [
+    "Real Electricity Price",
+    "Average Retail Price",
+    "Load Growth",
+    "Large Load Rate Impact",
+    "Large Load Tariff",
+    "Renewable Portfolio Standard",
+    "Renewable Energy Certificate",
+    "Net Energy Metering",
+    "Cost Shifting",
+    "Rate Design",
+    "Distribution Reliability",
+    "Capacity Market",
+    "Residential Electric Bill",
+    "Data Center",
+    "Load Flexibility",
+    "Demand Response",
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Incrementality",
+    "Cost Causation"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Ryan Hledik",
+      "kind": "person"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Voltus",
+      "kind": "company"
+    },
+    {
+      "name": "Google-Voltus Capacity Agreement",
+      "kind": "event"
+    },
+    {
+      "name": "PPL Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Ratepayer Protection Pledge",
+      "kind": "law"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Berkeley Lab and Brattle study of US retail electricity price trends, 2019 to 2024, with a later update on 2025 (title not given on air)",
+      "author": "Ryan Wiser and coauthors, Lawrence Berkeley National Laboratory and The Brattle Group",
+      "at": "00:02:19"
+    },
+    {
+      "kind": "paper",
+      "title": "MIT Center for Energy and Environmental Policy Research paper on renewables, portfolio standards and residential electricity prices (exact title not given on air)",
+      "author": "MIT Center for Energy and Environmental Policy Research",
+      "at": "00:10:46"
+    }
+  ],
+  "open_questions": [
+    "Can the North Dakota pattern, load growth with falling real prices, be repeated once spare grid capacity is used up?",
+    "Was the 2025 price increase a one-year rebound in gas prices or the start of faster growth?",
+    "How much customer flexibility paid for by a data center is truly incremental, and how much of it should count toward the data center's connection?",
+    "Why do econometric and compliance-cost methods disagree on the price effect of renewable portfolio standards?",
+    "How much do data centers raise equipment prices for all other grid users, and who should pay for that indirect effect?"
+  ]
+}

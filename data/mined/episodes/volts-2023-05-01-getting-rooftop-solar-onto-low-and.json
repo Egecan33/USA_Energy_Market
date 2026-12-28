@@ -1,0 +1,491 @@
+{
+  "episode_id": "volts-2023-05-01-getting-rooftop-solar-onto-low-and",
+  "one_liner": "Vero Bourg-Meyer says rooftop solar reaches low-income homes only when programs are designed for it, and points to Connecticut's state-backed lease, which used projected savings in place of credit scores.",
+  "summary": "Vero Bourg-Meyer of the Clean Energy States Alliance, which helps states design solar programs (part of her salary comes from DOE), answers David Roberts's opening challenge: why not simply give poor households money? She replies that low- and moderate-income homes spend almost four times the share of income on utility bills, so a monthly saving matters, and that many of the private developers who install solar are not interested in serving them. The barriers go beyond the roughly $25,000 cost of a system. Households lack credit scores or a tax bill to use credits against, roofs and wiring may need repair, developers see them as risky, and past scams have cost trust. She then goes through the Inflation Reduction Act in 2023: direct payment for nonprofits, a low-income credit bonus of 10 or 20 points capped at 1.8 GW a year, the EPA's $7 billion Solar for All fund, which also covers panel upgrades and roof repairs, and loan guarantees that no longer require innovation when a state finance body takes part. Many rules were still unclear. Her model is Connecticut's finished program, also called Solar for All. The Connecticut Green Bank worked with the company PosiGen on a fixed-payment lease with no money down, paired with efficiency work, higher incentives for qualifying incomes and state-backed marketing. PosiGen judged customers by expected savings, not credit scores. She cites a study showing savings of $1,300 a year, about $700 of it from solar. She accepts that leases give up some wealth creation compared with ownership, but argues they bring savings now. Her rule for funders is to supply capital, customers and capacity together.",
+  "why_it_matters": "The program design lessons outlast the federal money: underwrite to savings, stack efficiency with solar, keep the payment fixed and let a public body vouch for the offer. Outside knowledge: the EPA moved to end its Solar for All grants in 2025 and PosiGen stopped operating that year, so the financing and the lead vendor described here should be checked before reuse. The guest works with the states and vendor she praises.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "federal-policy-tax",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Vero Bourg-Meyer",
+      "role": "Works on state solar programs and foundation finance for low- and moderate-income solar",
+      "org": "Clean Energy States Alliance"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "Why solar and not cash",
+      "summary": "Utility bills take a much larger share of income in poorer homes, so lasting bill savings and backup power have extra value."
+    },
+    {
+      "at": "p0012",
+      "title": "Barriers beyond money",
+      "summary": "Credit, unusable tax credits, poor roofs, shared meters, developer bias and customer distrust all slow adoption."
+    },
+    {
+      "at": "p0039",
+      "title": "What the Inflation Reduction Act offers",
+      "summary": "Loan guarantees through state finance bodies, the EPA fund, a capped low-income bonus and direct payment for nonprofits."
+    },
+    {
+      "at": "p0078",
+      "title": "Connecticut's program",
+      "summary": "A lease with efficiency work, income-based incentives and subordinated debt to the vendor, now finished."
+    },
+    {
+      "at": "p0098",
+      "title": "Marketing and trust",
+      "summary": "Community marketing and official backing worked with much the same message as in wealthier areas."
+    },
+    {
+      "at": "p0110",
+      "title": "Rhode Island and what states need",
+      "summary": "Rhode Island asks bidders how extra tax credits are shared; states first need clear third-party ownership and net metering rules."
+    },
+    {
+      "at": "p0119",
+      "title": "Defining who qualifies and serving renters",
+      "summary": "Definitions of low-income communities differ by program; community solar is the main route for renters."
+    },
+    {
+      "at": "p0133",
+      "title": "Capital, customers and capacity",
+      "summary": "Foundations can offer guarantees or equity, but also need to fund neutral advice so that projects exist to finance."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Low- and moderate-income US households spend almost four times as large a share of income on utility bills as better-off households, so a steady bill saving from solar has an outsized effect.",
+      "kind": "number",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0006",
+      "quote": "they spend a much higher percentage of their income on their utility bills as the rest of us. About almost four times as much as you or me",
+      "concepts": [
+        "Energy Burden",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A typical US home solar system of about 7 kW at $3 to $4 per watt cost roughly $25,000 in 2023, which lower-income households often cannot finance because of low or missing credit scores.",
+      "kind": "number",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0012",
+      "quote": "the average cost between $3 and $4 per watt. So that's what? That's $25,000, roughly",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The investment tax credit did little for low-income solar because its value depends on owing tax: nonprofits could not use it before the Inflation Reduction Act, and homeowners who pay no income tax still cannot readily use it.",
+      "kind": "mechanism",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0016",
+      "quote": "You can't monetize the ITC if you don't have a tax basis",
+      "concepts": [
+        "Investment Tax Credit",
+        "Elective Pay"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Poor roofs, lead, asbestos and shared meters stop solar projects in older low-income housing even when financing is available.",
+      "kind": "mechanism",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0016",
+      "quote": "If you have issues of lead and asbestos in your house, it's really hard to get a contractor",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar developers avoid low-income customers because of perceived risk; Bourg-Meyer cites unnamed studies that show default rates about the same as on what the transcript calls ODA loans, probably auto loans.",
+      "kind": "opinion",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0023",
+      "quote": "There are studies out there showing about the same kind of default rates as ODA loans",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Since the 2021 infrastructure law, DOE's Title 17 program can guarantee loans to ordinary solar projects if a state energy finance institution supports them, which can lower a developer's borrowing cost.",
+      "kind": "mechanism",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0043",
+      "quote": "can access loan guarantees now from Title 17 from LPO without having to show that they're super fancy and innovative",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The EPA's Greenhouse Gas Reduction Fund had a $7 billion Solar for All part only for low- and moderate-income communities, open to states, municipalities and tribes, that also covered roof repairs and electrical panel upgrades.",
+      "kind": "fact",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0048",
+      "quote": "there's a $7 billion bucket for cold solar for all that will only apply for the benefit of LMI communities",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Inflation Reduction Act's low-income bonus adds 10 or 20 percentage points to the investment tax credit but is capped at 1.8 GW a year and must be applied for before a project is placed in service.",
+      "kind": "mechanism",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0068",
+      "quote": "that is capped at 1.8 gigawatt per year",
+      "concepts": [
+        "Low-Income Communities Bonus Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 2023 the application window for the low-income bonus was expected to be about 60 days a year, and projects could not be placed in service before it, which does not fit how residential solar companies normally work.",
+      "kind": "opinion",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0070",
+      "quote": "it doesn't quite fit a traditional residential solar business model",
+      "concepts": [
+        "Low-Income Communities Bonus Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers in Connecticut's Solar for All program saved about $1,300 a year per household, by a study Bourg-Meyer cites; about $700 came from solar and the rest from efficiency work.",
+      "kind": "number",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0080",
+      "quote": "we're talking $1,300 a year. That is ginormous",
+      "concepts": [
+        "Energy Affordability",
+        "Third-Party-Owned Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PosiGen, the vendor in Connecticut's program, did not use credit scores. It underwrote to savings: it estimated how much a customer would save and bet that this was enough to be repaid.",
+      "kind": "mechanism",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0096",
+      "quote": "they did not use FICO scores. So as a company, just generally speaking, they do what's called underwriting to savings",
+      "concepts": [
+        "Third-Party-Owned Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Connecticut Green Bank paired higher incentives for income-qualified homes with subordinated debt to PosiGen, then a new company in an untested market, so that public money was invested and repaid, not only granted.",
+      "kind": "mechanism",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0090",
+      "quote": "they offered subordinated debt to the company because at the time PosiGen was a new company, the market was untested",
+      "concepts": [
+        "Third-Party-Owned Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Leased solar gives the household less wealth than owning the panels, which Bourg-Meyer concedes, but it delivers savings right away; she favors adding an early path to ownership after about six or seven years, when tax investors exit.",
+      "kind": "opinion",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0084",
+      "quote": "you're not getting all the benefits, all of the wealth creation that happens with solar, which if you're looking purely financially that's true",
+      "concepts": [
+        "Third-Party-Owned Solar",
+        "Tax Equity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A fixed-payment lease suits very low-income households better than a power purchase agreement, whose monthly bill moves with sunshine and can surprise them where net metering is weak.",
+      "kind": "mechanism",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0108",
+      "quote": "A lease the big difference is that the payment is stable. It's always the same thing every month",
+      "concepts": [
+        "Third-Party-Owned Solar",
+        "Power Purchase Agreement",
+        "Net Energy Metering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "State backing answered the trust problem in Connecticut: the green bank co-branded the offer, vetted contractors, went to fairs and ran bulk purchasing campaigns.",
+      "kind": "mechanism",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0104",
+      "quote": "if the state is there to say, no, seriously, this is a good program, we stand behind it",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "A state that wants to copy Connecticut first needs law that clearly allows third-party ownership of solar, plus friendly solar rules such as net metering.",
+      "kind": "opinion",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0118",
+      "quote": "make sure that your legislation enables third party ownership very clearly",
+      "concepts": [
+        "Third-Party-Owned Solar",
+        "Net Energy Metering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Community solar is generally the way for renters to take part, with exceptions such as a Hawaii program that lets renters into solar leases through on-bill financing.",
+      "kind": "opinion",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0127",
+      "quote": "outside of exceptions like that of Hawaii, community solar is definitely the way to go",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Low- and moderate-income homes hold about 42% of US residential solar potential, according to NREL as cited by Bourg-Meyer.",
+      "kind": "number",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0146",
+      "quote": "The solar potential of low- and moderate-income household is about 40%, 42% to be precise, according to NREL",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Average US home solar system size",
+      "value": "about 7",
+      "unit": "kW",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0012"
+    },
+    {
+      "metric": "Average installed cost of home solar",
+      "value": "3 to 4",
+      "unit": "$/W",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0012"
+    },
+    {
+      "metric": "Upfront cost of an average home solar system",
+      "value": "roughly 25,000",
+      "unit": "$",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0012"
+    },
+    {
+      "metric": "Solar for All part of the Greenhouse Gas Reduction Fund",
+      "value": "7",
+      "unit": "$ billion",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0048"
+    },
+    {
+      "metric": "Clean investment part of the Greenhouse Gas Reduction Fund, 40% of it for low- and moderate-income communities",
+      "value": "14",
+      "unit": "$ billion",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0052"
+    },
+    {
+      "metric": "Part of the Greenhouse Gas Reduction Fund for community lenders",
+      "value": "6",
+      "unit": "$ billion",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0052"
+    },
+    {
+      "metric": "Annual cap on the low-income bonus tax credit",
+      "value": "1.8",
+      "unit": "GW/year",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0068"
+    },
+    {
+      "metric": "Annual savings per household in Connecticut's Solar for All program",
+      "value": "1,300",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "Connecticut",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0080"
+    },
+    {
+      "metric": "Part of those savings that came from solar",
+      "value": "about 700",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "Connecticut",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0082"
+    },
+    {
+      "metric": "Low- and moderate-income share of US residential solar potential, NREL",
+      "value": "42",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0146"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Capital, customers, capacity",
+      "explanation": "A clean energy program for underserved people needs all three. Money without educated customers and organizations able to develop projects finds nothing to finance.",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0133"
+    },
+    {
+      "name": "Underwrite to savings",
+      "explanation": "Judge a customer by how much the product will cut the bill, not by credit history. The lender is repaid out of the saving, so its interest is tied to the customer coming out ahead.",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0096"
+    },
+    {
+      "name": "Stack the programs",
+      "explanation": "Join incentives run by different bodies, such as utility efficiency funds and state solar incentives, in one visit to the home. The combined saving is larger than solar alone would bring.",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0082"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The EPA's $7 billion Solar for All money will open to applicants in summer 2023 and leave the agency within about a year.",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0056",
+      "quote": "they are opening in the summer and then the money has to be out of EPA within like a year, essentially",
+      "deadline": "2024-09"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Third-party ownership against home ownership of panels",
+      "position": "Use both: leases bring savings to families now, and programs can add a path to ownership later.",
+      "against": "Advocates who say leases deny low-income households the wealth that comes from owning solar",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0084"
+    },
+    {
+      "topic": "Whether to give poor households cash instead of solar",
+      "position": "Cash is not politically realistic, and it would not remove the other barriers, such as developers who avoid these customers and customers who distrust developers.",
+      "against": "The view Roberts attributes to policy wonks, that the best help for poor people is money",
+      "speaker": "Vero Bourg-Meyer",
+      "at": "p0008"
+    }
+  ],
+  "concepts": [
+    "Energy Burden",
+    "Energy Affordability",
+    "Behind-the-Meter Solar",
+    "Investment Tax Credit",
+    "Elective Pay",
+    "Federal Loan Guarantee",
+    "Low-Income Communities Bonus Credit",
+    "Third-Party-Owned Solar",
+    "Tax Equity",
+    "Power Purchase Agreement",
+    "Net Energy Metering"
+  ],
+  "new_concepts": [
+    {
+      "name": "Community Solar",
+      "definition": "A shared solar project whose output is credited to the utility bills of many subscribers, so renters and homes without a usable roof can take part.",
+      "aliases": [
+        "shared solar",
+        "community solar garden"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Clean Energy States Alliance",
+      "kind": "organization"
+    },
+    {
+      "name": "Vero Bourg-Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Connecticut Green Bank",
+      "kind": "organization"
+    },
+    {
+      "name": "PosiGen",
+      "kind": "company"
+    },
+    {
+      "name": "Greenhouse Gas Reduction Fund",
+      "kind": "organization"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Energize Your Impact (report on how foundations can support low- and moderate-income solar)",
+      "author": "Clean Energy States Alliance",
+      "at": "p0133"
+    },
+    {
+      "kind": "other",
+      "title": "It's the demand side, stupid (op-ed)",
+      "author": "Joe Evans",
+      "at": "p0140"
+    }
+  ],
+  "open_questions": [
+    "How many households did Connecticut's program serve, and what did it cost the state per dollar of customer savings?",
+    "Which studies compare solar default rates for low-income customers with other consumer loans?",
+    "Who gains when a project gets a larger tax credit: the household, the program or the solar company?",
+    "Can the lease model work in states with weak net metering, or without a green bank to lend to the vendor?"
+  ]
+}

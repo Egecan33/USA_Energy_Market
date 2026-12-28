@@ -1,0 +1,408 @@
+{
+  "episode_id": "uptime-wind-2025-10-28-ge-vernova-q3-results-offshore-wind",
+  "one_liner": "Wind hosts read GE Vernova's narrower wind loss and a 50 MW Chinese turbine plan with doubt: Rosemary Barnes argues makers save money by firing the engineers they need to fix blade problems.",
+  "summary": "This is a weekly news discussion among three people who work in wind, sponsored by a lightning protection vendor. It opens with the International Energy Agency cutting its five-year offshore wind growth forecast by 27%, Mitsubishi leaving projects in Japan after costs more than doubled, and Denmark moving from negative bidding to contracts for differences. Rosemary Barnes says it is still far from clear whether Australia needs or will get offshore wind. Asked whether countries will specialize in one power source, she argues that no single technology can run a deeply decarbonized grid. Allen Hall then points to AI training loads that swing from about 10% to 100% of capacity as a reason data centers are installing large batteries. On GE Vernova's third quarter of 2025, Hall reads a drop in wind losses to $61 million from $317 million a year earlier as a sign the turnaround is starting to work. Yolanda Padron thinks GE should look outside the United States until the market settles. Barnes is the skeptic. She says wind is getting more expensive in Australia, that nobody she knows of is free of blade problems, and that laying off engineers saves money this year at the risk of more warranty cost later. Her fix is fewer designs, sold repeatedly. The last part covers Ming Yang's two-headed 50 MW floating turbine, offered below $1,400 per kilowatt. Barnes sees three unproven ideas combined in one machine and thinks a gigawatt farm of them in 2028 is unrealistic, though building one is probably the fastest way to learn.",
+  "why_it_matters": "The useful part is Barnes's argument that turbine makers' cost cuts and their quality problems are linked, which is a question to put to any maker reporting better margins. Buyers can also reuse her test for new turbines: only the track record of the exact machine you are buying counts. The financial and forecast figures are news read on air, so check them at the source.",
+  "signal": 2,
+  "pillars": [
+    "generation",
+    "demand-load-growth"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "p0002",
+      "title": "Offshore wind pullback",
+      "summary": "The IEA cuts its forecast by 27% as projects are cancelled in several regions; Australia's plans remain uncertain."
+    },
+    {
+      "at": "p0004",
+      "title": "Can a country specialize",
+      "summary": "Barnes argues that each technology has a weakness that rules out relying on one."
+    },
+    {
+      "at": "p0007",
+      "title": "AI loads and batteries",
+      "summary": "Swinging training loads need a buffer, and a digression on off-peak water heaters shows demand has been shaped around supply before."
+    },
+    {
+      "at": "p0013",
+      "title": "GE Vernova's third quarter",
+      "summary": "Wind losses narrow and service work grows; the US onshore outlook is weak for now."
+    },
+    {
+      "at": "p0019",
+      "title": "Layoffs and blade quality",
+      "summary": "Barnes doubts savings that come from cutting engineers while blade problems are widespread."
+    },
+    {
+      "at": "p0024",
+      "title": "Ming Yang's 50 MW turbine",
+      "summary": "A two-rotor floating design at a low price raises certification, fatigue and safety questions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The International Energy Agency cut its five-year offshore wind growth forecast by 27% in October 2025, citing US policy shifts and project cancellations in Europe and Asia, as reported on air.",
+      "kind": "number",
+      "speaker": "Allen Hall",
+      "at": "p0002",
+      "quote": "27% citing policy shifts, obviously in the United States",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mitsubishi withdrew from offshore wind projects in Japan after its costs more than doubled, by its own account as relayed by Hall.",
+      "kind": "fact",
+      "speaker": "Allen Hall",
+      "at": "p0002",
+      "quote": "Mitsubishi pulling out a couple of projects there when costs, um, more than doubled according to them",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "No single technology can run a deeply decarbonized grid: solar needs batteries for the evening, wind has lulls even in windy countries, and nuclear sized for peak load would leave many reactors idle most of the time.",
+      "kind": "mechanism",
+      "speaker": "Rosemary Barnes",
+      "at": "p0005",
+      "quote": "It’s really hard to get very decarbonized grids if you specialize too much",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Onshore Wind Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI training loads can swing from about 10% to 100% of capacity instead of running flat, so projects such as the Colossus 2 site in Tennessee are adding large batteries between generation and the data center.",
+      "kind": "mechanism",
+      "speaker": "Allen Hall",
+      "at": "p0009",
+      "quote": "they’re being trained at their moving up and down from like 10% of capacity to a hundred percent",
+      "concepts": [
+        "AI Training Workload",
+        "Battery Energy Storage System",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia has long run electric water heaters on a separate, cheaper overnight circuit, because coal plants could be turned down only so far and needed something to use their output.",
+      "kind": "fact",
+      "speaker": "Rosemary Barnes",
+      "at": "p0012",
+      "quote": "this was a way that you could give a cheaper rate for people to heat their hot water",
+      "concepts": [
+        "Load Flexibility",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "GE Vernova's wind business cut its EBITDA loss to $61 million in the third quarter of 2025 from $317 million a year earlier, which the company tied to better pricing and smaller offshore contract losses.",
+      "kind": "number",
+      "speaker": "Allen Hall",
+      "at": "p0013",
+      "quote": "EBITDA losses narrowing to just $61 million from 317 million a year ago",
+      "concepts": [
+        "Onshore Wind Power",
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GE Vernova will need to look outside the United States for new onshore wind sales until the US market stabilizes, since its current US model leans on repairs more than new sites.",
+      "kind": "opinion",
+      "speaker": "Yolanda Padron",
+      "at": "p0015",
+      "quote": "until things for when stabilize a bit more in the US it’ll have to be outside of the us",
+      "concepts": [
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Barnes argues that turbine makers are answering warranty costs from late-2010s quality problems by cutting most of their engineers, which saves money this year and does nothing to prevent more warranty problems later.",
+      "kind": "opinion",
+      "speaker": "Rosemary Barnes",
+      "at": "p0019",
+      "quote": "really good way to save money this year, but it’s not very good way to make sure that you don’t have more warranty problems next year",
+      "concepts": [
+        "Wind Turbine Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Barnes, who once worked at blade maker LM, does not think any turbine maker is free of blade problems in late 2025, whereas quality trouble used to move from one manufacturer to another.",
+      "kind": "opinion",
+      "speaker": "Rosemary Barnes",
+      "at": "p0022",
+      "quote": "I don’t think there’s anybody not having, having problems at the moment",
+      "concepts": [
+        "Wind Turbine Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Turbine makers should cut engineering cost by supporting fewer designs and selling one platform many times before moving to a tested successor, not by keeping many designs with fewer engineers.",
+      "kind": "opinion",
+      "speaker": "Rosemary Barnes",
+      "at": "p0022",
+      "quote": "selling the same platform over and over and over again, so that it got really well known",
+      "concepts": [
+        "Wind Turbine Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Barnes says it is not accurate to call wind energy cheaper in Australia, where installing turbines costs more than it used to. She gives no figure.",
+      "kind": "fact",
+      "speaker": "Rosemary Barnes",
+      "at": "p0019",
+      "quote": "It’s costing more. To put turbines in in Australia than it used to",
+      "concepts": [
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ming Yang plans a floating offshore turbine with two rotors and 50 MW of capacity at less than $1,400 per kilowatt, which Hall puts about 20% below existing Chinese prices. None had been built.",
+      "kind": "number",
+      "speaker": "Allen Hall",
+      "at": "p0024",
+      "quote": "off of this tournament at below $1,400 per kilowatt",
+      "concepts": [
+        "Floating Offshore Wind",
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ming Yang's 50 MW design joins three things with little field history, very large offshore turbines, floating platforms and twin rotors, so failure modes of each are not well known before new ones appear from combining them.",
+      "kind": "mechanism",
+      "speaker": "Rosemary Barnes",
+      "at": "p0027",
+      "quote": "it’s three really big hard things or combined in one",
+      "concepts": [
+        "Floating Offshore Wind",
+        "Wind Turbine Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Small but unexpected loads in a new wind turbine design can take two, five or ten years to cause fatigue damage, and then the whole fleet can fail, which scale-model tests do not easily reveal.",
+      "kind": "mechanism",
+      "speaker": "Rosemary Barnes",
+      "at": "p0029",
+      "quote": "it can take two years, five years, 10 years. Um, but then you get fleet wide failure",
+      "concepts": [
+        "Wind Turbine Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A Chinese wind farm does not prove a turbine for European buyers, because makers change the design for different regions and certification rules; the track record has to belong to the exact turbine being bought.",
+      "kind": "opinion",
+      "speaker": "Rosemary Barnes",
+      "at": "p0034",
+      "quote": "needs to be for the turbine that you’re actually buying, not something that they’ve assured you is very similar",
+      "concepts": [
+        "Wind Turbine Reliability"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Cut to the IEA's five-year offshore wind growth forecast",
+      "value": "27",
+      "unit": "percent",
+      "as_of": "2025-10",
+      "region": "World",
+      "speaker": "Allen Hall",
+      "at": "p0002"
+    },
+    {
+      "metric": "GE Vernova wind EBITDA loss, third quarter 2025",
+      "value": "61 million",
+      "unit": "$",
+      "as_of": "2025-09",
+      "region": null,
+      "speaker": "Allen Hall",
+      "at": "p0013"
+    },
+    {
+      "metric": "GE Vernova wind EBITDA loss, third quarter 2024",
+      "value": "317 million",
+      "unit": "$",
+      "as_of": "2024-09",
+      "region": null,
+      "speaker": "Allen Hall",
+      "at": "p0013"
+    },
+    {
+      "metric": "Payment GE Vernova is waiting for from a cancelled offshore contract",
+      "value": "around 500 million",
+      "unit": "$",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Allen Hall",
+      "at": "p0014"
+    },
+    {
+      "metric": "Ming Yang two-rotor turbine capacity",
+      "value": "50",
+      "unit": "MW",
+      "as_of": "2025-10",
+      "region": "China",
+      "speaker": "Allen Hall",
+      "at": "p0024"
+    },
+    {
+      "metric": "Ming Yang two-rotor turbine planned price",
+      "value": "below 1,400",
+      "unit": "$/kW",
+      "as_of": "2025-10",
+      "region": "China",
+      "speaker": "Allen Hall",
+      "at": "p0024"
+    },
+    {
+      "metric": "Minimum time Hall expects for certification standards for a two-rotor turbine",
+      "value": "5",
+      "unit": "years",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Allen Hall",
+      "at": "p0028"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Much engineering or few designs",
+      "explanation": "A manufacturer can run many new designs with a large engineering team, or settle on a few proven designs and need fewer engineers. Cutting engineers while keeping many designs gives up the benefits of both.",
+      "speaker": "Rosemary Barnes",
+      "at": "p0023"
+    },
+    {
+      "name": "The track record must match the machine",
+      "explanation": "Evidence from a similar product, another region or a demonstration unit does not lower the risk of what you are buying, because each design change can bring its own failures.",
+      "speaker": "Rosemary Barnes",
+      "at": "p0034"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "GE Vernova expects to finish its Dogger Bank and Vineyard Wind offshore projects in 2026, as Hall relays it.",
+      "speaker": "Allen Hall",
+      "at": "p0014",
+      "quote": "they’re gonna close out Dogger bank and vineyard wind in 2026",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Ming Yang's 50 MW two-rotor turbine will start production in Guangdong in 2026, according to the company's plan as reported.",
+      "speaker": "Allen Hall",
+      "at": "p0024",
+      "quote": "production supposedly begins next year at a facility in Guangdong Province",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Nobody will have a gigawatt-scale wind farm of Ming Yang's 50 MW two-rotor turbines in 2028.",
+      "speaker": "Rosemary Barnes",
+      "at": "p0027",
+      "quote": "have a gigawatt wind farm with these put in and, you know, 2028. That’s not within this realm of reality",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "Many more planned Australian offshore wind projects will be cancelled, while at least a few will be built.",
+      "speaker": "Rosemary Barnes",
+      "at": "p0003",
+      "quote": "we’ll probably see many more cancellations and I think we’ll see at least a few offshore wind farms",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether turbine makers are becoming more efficient",
+      "position": "Recent savings come largely from cutting engineers while blade problems persist, so they may be followed by more warranty cost.",
+      "against": "Allen Hall, who says the industry is very efficient and turbine prices have dropped",
+      "speaker": "Rosemary Barnes",
+      "at": "p0019"
+    },
+    {
+      "topic": "National specialization in one energy source",
+      "position": "Going all in on one technology is never the sensible engineering choice, because each has gaps that others must fill.",
+      "against": "Allen Hall's suggestion that each country is settling on its own specialty",
+      "speaker": "Rosemary Barnes",
+      "at": "p0005"
+    }
+  ],
+  "concepts": [
+    "Offshore Wind Power",
+    "Onshore Wind Power",
+    "Battery Energy Storage System",
+    "AI Training Workload",
+    "Data Center",
+    "Load Flexibility",
+    "Time-of-Use Rate"
+  ],
+  "new_concepts": [
+    {
+      "name": "Floating Offshore Wind",
+      "definition": "Offshore turbines mounted on moored floating platforms instead of fixed foundations, used where the water is too deep for structures on the seabed.",
+      "aliases": [
+        "floating wind",
+        "floating wind turbine"
+      ]
+    },
+    {
+      "name": "Wind Turbine Reliability",
+      "definition": "How well turbines and their blades, bearings and gearboxes hold up over time, including serial defects that appear across a whole fleet and the warranty costs they create.",
+      "aliases": [
+        "blade failure",
+        "serial defect",
+        "fleet-wide failure"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Ming Yang Smart Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Vineyard Wind",
+      "kind": "company"
+    },
+    {
+      "name": "Allen Hall",
+      "kind": "person"
+    },
+    {
+      "name": "Rosemary Barnes",
+      "kind": "person"
+    },
+    {
+      "name": "Yolanda Padron",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much of GE Vernova's smaller wind loss comes from lasting improvement and how much from fewer offshore losses and lower engineering cost?",
+    "Which offshore customer owes GE Vernova the roughly $500 million cancellation payment?",
+    "Would Ming Yang's price of under $1,400 per kilowatt hold for a European project certified to international standards?",
+    "Can batteries installed to smooth AI loads also help balance a grid with more wind and solar?"
+  ]
+}

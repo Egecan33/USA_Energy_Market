@@ -1,0 +1,511 @@
+{
+  "episode_id": "energy-policy-now-2026-01-06-why-a-new-gas-power-boom",
+  "one_liner": "EDF's Mark Brownstein argues that methane losses from US gas are fixable and unevenly spread, and that Washington is suspending the rules just as Europe and Japan begin asking gas sellers for emissions data.",
+  "summary": "Andy Stone interviews Mark Brownstein of the Environmental Defense Fund (EDF), which campaigns on methane, built the MethaneSAT satellite and helped design the reporting programs he recommends. Stone starts from estimates of about 100 GW of new US gas plants in five years. Brownstein puts the demand down to retiring plants, decarbonization, data centers and electrification, and says the Trump administration has helped gas by blocking wind and solar while suspending EPA and federal land methane rules. He then explains where methane escapes: leaks along the chain, valves that vent by design, and gas that comes up with oil and is vented or flared when companies hurry to sell the oil. His main argument is that control is possible. EDF field studies found near-zero sites beside high-emitting ones, and its satellite showed New Mexico at less than half the emissions of West Texas, which he attributes to state regulation. Large global producers back rules because they need gas to be seen as cleaner than coal, but they produce only about a quarter of US oil and gas; independents produce the rest and have more political weight. Abroad, EU reporting on imported gas was due to begin in 2026 and a standard is due by the end of 2030, while a voluntary program covers Japan's major buyers. A scorecard of 116 companies found 70 with near-zero targets for 2030, but only about a quarter with reasonably good reporting or plans. Stone notes that US operators are seen as relatively clean in global terms. Brownstein answers that one national number hides large differences between basins, and closes by saying cleaner gas is no reason to neglect renewables.",
+  "why_it_matters": "For anyone selling US LNG, the useful point is the split between basins: if Europe sets an import standard, gas from the Marcellus and gas from the Permian may not be treated alike, and measured data will decide which is which. The EU standard, its level and its penalty were all still undecided at the time of recording. Brownstein is an advocate whose organization built several of the tools he cites, and nobody on air argued the industry's case against the rules.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "environmental-markets",
+    "regulation-institutions",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Mark Brownstein",
+      "role": "Senior Vice President for Energy Transition",
+      "org": "Environmental Defense Fund"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:13",
+      "title": "Why gas demand is back",
+      "summary": "Retirements, data centers and electrification raise demand, and federal obstacles to wind and solar leave more room for gas."
+    },
+    {
+      "at": "00:05:29",
+      "title": "Methane rules suspended",
+      "summary": "EPA oil and gas methane standards and federal land requirements were put on hold, with repeal feared."
+    },
+    {
+      "at": "00:08:40",
+      "title": "How methane escapes",
+      "summary": "Leaks, valves that vent by design, and venting or flaring of gas produced with oil."
+    },
+    {
+      "at": "00:11:50",
+      "title": "A solvable problem",
+      "summary": "Field studies and satellite data show clean and dirty operations side by side, and New Mexico far below West Texas."
+    },
+    {
+      "at": "00:14:54",
+      "title": "Who supports regulation and who does not",
+      "summary": "Large global producers want credible gas; many independents resist rules and carry local political weight."
+    },
+    {
+      "at": "00:19:24",
+      "title": "Europe and Japan ask for data",
+      "summary": "The EU moves from reporting to a standard by the end of 2030, while Japan and South Korea use voluntary disclosure."
+    },
+    {
+      "at": "00:27:14",
+      "title": "From estimates to measurement",
+      "summary": "OGMP 2.0 and satellites replace engineering estimates; super emitters turn out to be less than half of the total."
+    },
+    {
+      "at": "00:34:38",
+      "title": "US gas varies by basin",
+      "summary": "Marcellus and Permian footprints differ, so a single US figure misleads."
+    },
+    {
+      "at": "00:38:46",
+      "title": "Company pledges and the scorecard",
+      "summary": "Of 116 companies, most have targets but few report or plan well."
+    },
+    {
+      "at": "00:45:31",
+      "title": "What clean gas can and cannot do",
+      "summary": "Brownstein sees methane control as necessary for gas but not a substitute for renewables."
+    }
+  ],
+  "claims": [
+    {
+      "text": "New US gas plants of about 100 GW could be added over the five years from 2026, nearly three times the previous five years, according to estimates cited by Andy Stone.",
+      "kind": "forecast",
+      "speaker": "Andy Stone",
+      "at": "00:02:13",
+      "quote": "the U.S. could add about a hundred gigawatts of new natural gas fired power capacity over the next five years",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brownstein says the Trump administration's obstacles to wind and solar have created room for gas plants that would not otherwise exist, because renewables are cheaper than coal and gas in most circumstances.",
+      "kind": "opinion",
+      "speaker": "Mark Brownstein",
+      "at": "00:04:24",
+      "quote": "that is creating some opportunity for gas that otherwise wasn't there",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "By January 2026 the federal government had suspended methane requirements for oil and gas under EPA standards and for production on federal lands, which Brownstein thinks account for about 17% of US natural gas.",
+      "kind": "fact",
+      "speaker": "Mark Brownstein",
+      "at": "00:07:36",
+      "quote": "about 17% of natural gas is produced on federal lands",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Methane lost by the US oil and gas industry would supply the energy needs of roughly 10 to 20 percent of US households, by EDF's account.",
+      "kind": "number",
+      "speaker": "Mark Brownstein",
+      "at": "00:07:36",
+      "quote": "somewhere between 10 and 20 percent of U.S. households",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some methane emissions are designed in: high-bleed pneumatic valves at production sites run on gas pressure and release methane in normal operation. They can be replaced with valves driven by compressed air or electricity.",
+      "kind": "mechanism",
+      "speaker": "Mark Brownstein",
+      "at": "00:09:40",
+      "quote": "are designed to actually emit methane as a normal part of operation",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Permian methane pollution comes partly from the economics of oil: producers rush to sell the oil, care less about the gas that comes with it, and vent or flare that gas when there is no ready market.",
+      "kind": "mechanism",
+      "speaker": "Mark Brownstein",
+      "at": "00:10:44",
+      "quote": "if it can't find a ready market for that gas, the companies will uh either vent or flare it",
+      "concepts": [
+        "Associated Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EDF field studies more than ten years ago found Permian and other Texas sites with virtually zero methane emissions next to similar sites with very high emissions, which Brownstein takes as proof that low emissions are practical.",
+      "kind": "fact",
+      "speaker": "Mark Brownstein",
+      "at": "00:11:50",
+      "quote": "there were oil and gas operations where methane emissions were virtually zero. And right next door, we saw similar facilities where methane emissions were very high",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "EDF's satellite measured methane emissions in New Mexico at less than half of those in West Texas. Brownstein attributes the gap to New Mexico's state regulation, not to different companies or geology.",
+      "kind": "number",
+      "speaker": "Mark Brownstein",
+      "at": "00:13:52",
+      "quote": "emissions in New Mexico are roughly, well, less than half of what they are in West Texas",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large global producers such as Shell, Chevron, Exxon and BP account for roughly 25% of US oil and gas production. Close to 75% is in the hands of independent producers, many of them small, family owned or backed by private equity.",
+      "kind": "number",
+      "speaker": "Mark Brownstein",
+      "at": "00:17:09",
+      "quote": "Close to 75% of total oil and gas production in the United States is in the hands of what are known as independent producers",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The EU's methane law starts with reporting on emissions tied to imported oil and gas, due to begin in 2026, and foresees a standard by the end of 2030. As of January 2026 neither the level nor the penalty had been set.",
+      "kind": "fact",
+      "speaker": "Mark Brownstein",
+      "at": "00:22:47",
+      "quote": "That standard hasn't been set yet. And so it's an open question as to what that standard will be",
+      "concepts": [
+        "Methane Intensity",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many people assume the EU import standard will be near 0.2% of marketed gas, because the industry has discussed that level and many leading producers have already committed to it.",
+      "kind": "forecast",
+      "speaker": "Mark Brownstein",
+      "at": "00:23:47",
+      "quote": "many people assume that something like a 0.2% standard would be the one that Europe would adopt",
+      "concepts": [
+        "Methane Intensity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Japan and South Korea run a voluntary initiative in which gas buyers ask sellers to disclose methane emissions. All of Japan's major gas purchasers have signed up, though it is too early to say whether a standard will follow.",
+      "kind": "fact",
+      "speaker": "Mark Brownstein",
+      "at": "00:26:04",
+      "quote": "this is a voluntary initiative, but in Japan, all of the countries' major gas purchasers have signed up",
+      "concepts": [
+        "Methane Intensity",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Companies in the Oil and Gas Methane Partnership 2.0 agree to move within three years from engineering estimates to measured emissions for each asset. EDF helped set up the program, and well over a hundred companies have joined.",
+      "kind": "fact",
+      "speaker": "Mark Brownstein",
+      "at": "00:28:19",
+      "quote": "go from reporting their emissions based on engineering estimates to reporting their emissions based on emissions measurements on an asset by asset basis",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "About 18 months of MethaneSAT data showed that super emitters cause less than half of oil and gas methane worldwide. Over half comes from smaller, chronic sources, so finding only the largest leaks misses most of the problem.",
+      "kind": "number",
+      "speaker": "Mark Brownstein",
+      "at": "00:33:36",
+      "quote": "less than half of the total emissions coming from the global oil and gas industry are coming from these superemitters",
+      "concepts": [
+        "Super Emitter Program"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One methane figure for all US gas is misleading: Marcellus production is mainly about gas and wastes less, while Permian gas is largely a by-product of oil, so a national average hides poor performers and penalizes good ones.",
+      "kind": "opinion",
+      "speaker": "Mark Brownstein",
+      "at": "00:35:41",
+      "quote": "There is a substantial difference in the methane footprint of gas coming from the Marcellus in Western Pennsylvania versus gas coming from the Permian Basin",
+      "concepts": [
+        "Methane Intensity",
+        "Associated Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Of 116 oil and gas companies that produce roughly 80% of global output, 70 had methane targets essentially consistent with near-zero emissions by the end of 2030, in a November 2025 scorecard by EDF, the IEA and the UN Environment Program.",
+      "kind": "number",
+      "speaker": "Mark Brownstein",
+      "at": "00:41:18",
+      "quote": "Of the 116 companies, 70 of them, so roughly 60% of the total, have now methane targets",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Methane pledges run ahead of practice: only about a quarter of the 116 companies scored in 2025 reported emissions reasonably well, and about a quarter had reasonably good plans for cutting them.",
+      "kind": "number",
+      "speaker": "Mark Brownstein",
+      "at": "00:42:18",
+      "quote": "I'd say only a quarter of the 116 companies are you know doing a reasonably good job of emissions reporting",
+      "concepts": [],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New US gas-fired capacity that could be added over five years, as cited by the host",
+      "value": "about 100",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Andy Stone",
+      "at": "00:02:13"
+    },
+    {
+      "metric": "Share of US natural gas produced on federal lands",
+      "value": "about 17",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Mark Brownstein",
+      "at": "00:07:36"
+    },
+    {
+      "metric": "Share of US households that lost methane could supply",
+      "value": "10 to 20",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Mark Brownstein",
+      "at": "00:07:36"
+    },
+    {
+      "metric": "Share of current global warming driven by methane",
+      "value": "nearly a third",
+      "unit": null,
+      "as_of": "2026-01",
+      "region": "Global",
+      "speaker": "Mark Brownstein",
+      "at": "00:16:05"
+    },
+    {
+      "metric": "Share of methane emissions from oil and gas operations",
+      "value": "roughly 40",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "Global",
+      "speaker": "Mark Brownstein",
+      "at": "00:16:05"
+    },
+    {
+      "metric": "Share of US oil and gas production held by independent producers",
+      "value": "close to 75",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Mark Brownstein",
+      "at": "00:17:09"
+    },
+    {
+      "metric": "Methane standard discussed by industry, share of marketed gas",
+      "value": "0.2",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "Global",
+      "speaker": "Mark Brownstein",
+      "at": "00:23:47"
+    },
+    {
+      "metric": "Oil and gas production fields covered by MethaneSAT data",
+      "value": "roughly 80",
+      "unit": "percent",
+      "as_of": "2025-07",
+      "region": "Global",
+      "speaker": "Mark Brownstein",
+      "at": "00:29:25"
+    },
+    {
+      "metric": "Shortfall in earlier EPA methane estimates found by later studies, as recalled by the host",
+      "value": "about 60",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Andy Stone",
+      "at": "00:32:35"
+    },
+    {
+      "metric": "Companies with targets consistent with near-zero methane by the end of 2030",
+      "value": "70 of 116",
+      "unit": "companies",
+      "as_of": "2025-11",
+      "region": "Global",
+      "speaker": "Mark Brownstein",
+      "at": "00:41:18"
+    },
+    {
+      "metric": "Average company score in the 2025 methane scorecard",
+      "value": "9 of 25",
+      "unit": "points",
+      "as_of": "2025-11",
+      "region": "Global",
+      "speaker": "Andy Stone",
+      "at": "00:42:18"
+    },
+    {
+      "metric": "Top score in the 2025 methane scorecard, the Norwegian national oil company, as recalled by the host",
+      "value": "23 of 25",
+      "unit": "points",
+      "as_of": "2025-11",
+      "region": "Global",
+      "speaker": "Andy Stone",
+      "at": "00:43:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Radar gun and full traffic count",
+      "explanation": "A narrow sensor catches the worst offenders, like a radar gun catching the fastest cars. It says little about the many moderate sources that together make up more than half of the total. A program needs one tool to find and check large leaks and another to measure the whole.",
+      "speaker": "Mark Brownstein",
+      "at": "00:33:36"
+    },
+    {
+      "name": "Same product, different by-product incentives",
+      "explanation": "How carefully a producer handles gas depends on whether gas is the main product or comes with oil. Where oil pays, gas is wasted more easily, so emissions should be judged by basin and not by country.",
+      "speaker": "Mark Brownstein",
+      "at": "00:35:41"
+    },
+    {
+      "name": "Report first, then regulate",
+      "explanation": "Better field measurement makes reporting possible, and reporting is a first step toward a standard. Stone describes this order and Brownstein agrees, adding that measurement programs and satellites are what make the EU and Japanese requirements workable.",
+      "speaker": "Mark Brownstein",
+      "at": "00:27:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Methane reporting on gas sold into the European Union will begin during 2026.",
+      "speaker": "Mark Brownstein",
+      "at": "00:22:47",
+      "quote": "the reporting begins essentially will begin sometime this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "The EU methane standard, due by the end of 2030, is generally expected to work like a fee or tariff on imported gas whose emissions are above the limit.",
+      "speaker": "Mark Brownstein",
+      "at": "00:22:47",
+      "quote": "the general expectation is that the standard will sort of act as a as a fee or a tariff of sorts",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether suspending methane rules serves energy dominance",
+      "position": "Lost methane is a wasted product as well as pollution, so being indifferent to it contradicts the stated aim of getting value from US oil and gas.",
+      "against": "The Trump administration, which suspended the methane rules while promoting oil and gas",
+      "speaker": "Mark Brownstein",
+      "at": "00:07:36"
+    },
+    {
+      "topic": "How clean US gas is",
+      "position": "Performance varies so much between basins that a single US number is unfair to good operators and shelters bad ones.",
+      "against": "The general view, put by Andy Stone, that US operators are relatively clean in the global context",
+      "speaker": "Mark Brownstein",
+      "at": "00:36:41"
+    },
+    {
+      "topic": "An oil executive leading the UN climate conference",
+      "position": "EDF judged Sultan Al-Jaber sincere and worked with him on the Oil and Gas Decarbonization Charter, while checking results independently.",
+      "against": "People who thought the head of ADNOC should not chair the conference in Dubai",
+      "speaker": "Mark Brownstein",
+      "at": "00:38:46"
+    }
+  ],
+  "concepts": [
+    "Associated Natural Gas",
+    "Liquefied Natural Gas",
+    "Super Emitter Program",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Methane Intensity",
+      "definition": "The share of produced natural gas that escapes to the atmosphere as methane along a supply chain segment, expressed in percent and used to compare suppliers or set import standards.",
+      "aliases": [
+        "methane emissions intensity",
+        "MI score",
+        "methane intensity score"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Environmental Defense Fund",
+      "kind": "organization"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "United Nations Environment Programme",
+      "kind": "organization"
+    },
+    {
+      "name": "Oil and Gas Methane Standards",
+      "kind": "law"
+    },
+    {
+      "name": "EU Methane Regulation",
+      "kind": "law"
+    },
+    {
+      "name": "Oil and Gas Methane Partnership 2.0",
+      "kind": "organization"
+    },
+    {
+      "name": "Oil and Gas Decarbonization Charter",
+      "kind": "organization"
+    },
+    {
+      "name": "Carbon Mapper",
+      "kind": "organization"
+    },
+    {
+      "name": "Abu Dhabi National Oil Company",
+      "kind": "company"
+    },
+    {
+      "name": "EQT Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Equinor",
+      "kind": "company"
+    },
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Appalachian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Mark Brownstein",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Pledges to Progress 2025",
+      "author": "Environmental Defense Fund, International Energy Agency and UN Environment Programme",
+      "at": "00:41:18"
+    }
+  ],
+  "open_questions": [
+    "What methane level will the EU set, and what will a seller pay for missing it?",
+    "Will buyers accept emissions data by basin, so that Marcellus gas can be sold separately from Permian gas?",
+    "Will Japan and South Korea move from voluntary disclosure to a standard?",
+    "Who will supply global measurement now that MethaneSAT has stopped operating?",
+    "Will the suspended US methane rules be repealed outright?"
+  ]
+}

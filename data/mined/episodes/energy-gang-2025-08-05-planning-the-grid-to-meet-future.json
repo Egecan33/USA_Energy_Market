@@ -1,0 +1,548 @@
+{
+  "episode_id": "energy-gang-2025-08-05-planning-the-grid-to-meet-future",
+  "one_liner": "Former Xcel planning chief Alice Jackson says grid risk comes from retirements, new load and rising load factor arriving faster than planning can follow, and that planners need probabilistic tools they cannot yet run.",
+  "summary": "Ed Crooks discusses grid planning with Alice Jackson of Breakthrough Energy, who spent nearly 14 years at Xcel Energy, and Melissa Lott of Microsoft, both speaking personally. Jackson's team builds open-source planning tools, because she believes conflict, partly over the tools themselves, is a large part of why plans take so long. Grid assets last 50 to 60 years and the US average is around 55, so basic replacement coincides with growth. Planners must choose an end state early, since a decentralized distribution system is designed differently from a centralized one. The conversation turns to the July 2025 Department of Energy reliability report, which Crooks summarizes as about 100 GW of retirements against 200 GW of additions, only 22 GW of them dispatchable. Jackson agrees the risk is real but says retirements are only one cause. Data centers running at 97% load factor change how existing plants are used, and the change is coming faster than the planning behind the retirements. She expects more gas plants but not only gas, and lists flexible load, long-duration storage, advanced nuclear and better conductors. Crooks doubts such options matter within five years; both guests push back, pointing to visibility on distribution networks and sensors that measure inertia in real time. Jackson then explains modeling: everything starts from the load forecast, which should be tested by simulation like a retirement plan, but the computing power is out of reach for each utility. On queues, she recalls a 2024 Xcel tender closed to anyone not through interconnection by 2016. Lott adds that models must include real limits such as turbine lead times. Crooks ends on offshore wind, where he sees no new US projects after those now being built.",
+  "why_it_matters": "It gives a planner's account of why adding megawatts is not the same as replacing what a retiring plant did, and why a flat data center load is harder to match with variable energy. The Department of Energy report is discussed from memory and Crooks notes its analysis was challenged, so its numbers should be read in the original. Jackson's organization builds open-source planning tools and Lott works for a large power buyer, although both speak in a personal capacity.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "grid-fundamentals",
+    "demand-load-growth",
+    "transmission-interconnection",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Alice Jackson",
+      "role": "Vice President, Grid Modeling",
+      "org": "Breakthrough Energy"
+    },
+    {
+      "name": "Melissa Lott",
+      "role": "Partner, energy technologies",
+      "org": "Microsoft"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:07",
+      "title": "What Breakthrough's grids team does",
+      "summary": "Open-source planning tools and faster solvers, with work centered on India and the EU more than the US."
+    },
+    {
+      "at": "00:07:41",
+      "title": "Integrated planning at Xcel",
+      "summary": "Jackson led 200 to 250 people after Xcel merged transmission, distribution, generation and gas planning."
+    },
+    {
+      "at": "00:09:44",
+      "title": "The utility's view",
+      "summary": "Utilities own the consequence of outages, and long reliability has led customers to take the system for granted."
+    },
+    {
+      "at": "00:15:53",
+      "title": "Growth on an aging grid",
+      "summary": "Many demand drivers arrive together while replacement of assets near the end of life is due."
+    },
+    {
+      "at": "00:23:14",
+      "title": "Choosing an end state",
+      "summary": "Long asset lives force early choices on centralized or decentralized design, constrained by what is already built."
+    },
+    {
+      "at": "00:30:33",
+      "title": "Retirements and dispatchable power",
+      "summary": "Jackson sees real risk from retirements, load growth and higher load factor combined."
+    },
+    {
+      "at": "00:33:44",
+      "title": "Gas plants and other options",
+      "summary": "More gas is needed but not alone; visibility, sensors and flexibility can get more from existing systems."
+    },
+    {
+      "at": "00:41:14",
+      "title": "Inertia and system design",
+      "summary": "The grid was designed around rotating machines; a different mix requires rethinking each component."
+    },
+    {
+      "at": "00:49:37",
+      "title": "Load forecasts and probabilistic planning",
+      "summary": "Plans rest on average assumptions; many scenarios should be run, but computing power is the barrier."
+    },
+    {
+      "at": "00:54:02",
+      "title": "Queues, permits and transmission",
+      "summary": "Queue positions are held for resale or hope, and county opposition slows lines even when a project moves well."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The average age of US grid assets is around 55 years against a typical life of about 60, so baseline replacement has to be paid for at the same time as expansion.",
+      "kind": "number",
+      "speaker": "Alice Jackson",
+      "at": "00:18:00",
+      "quote": "it is average age across the US, around 55 years old",
+      "concepts": [
+        "Asset Condition Project",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lott says the American Society of Civil Engineers grades the US power system at about C minus. Outside this episode, the society's 2025 report card is reported as D plus for energy, so the figure should be checked.",
+      "kind": "fact",
+      "speaker": "Melissa Lott",
+      "at": "00:16:54",
+      "quote": "it's getting a pretty low grade, according to ASCESC minus",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Conflict, both between people and over modeling tools, adds much of the time in utility planning and approval, which is why Breakthrough Energy's grids team works on open-source, open-access models and faster solvers.",
+      "kind": "opinion",
+      "speaker": "Alice Jackson",
+      "at": "00:03:15",
+      "quote": "part of the biggest areas of where we have extensive time added to the process, we believe, is where conflict comes in",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Production Cost Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities usually plan transmission, distribution, generation and gas in separate departments; Xcel Energy merged these planning functions into one organization of roughly 200 to 250 people under Jackson.",
+      "kind": "fact",
+      "speaker": "Alice Jackson",
+      "at": "00:07:41",
+      "quote": "we pulled all of the planning functions into one organization",
+      "concepts": [
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Whether a distribution system will be centralized or decentralized has to be decided about 20 to 25 years ahead, because it changes voltage, transformer size, wire size and how many customers connect to a tap.",
+      "kind": "mechanism",
+      "speaker": "Alice Jackson",
+      "at": "00:25:19",
+      "quote": "If you want a decentralized system, you have to make that decision today",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Distribution Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Department of Energy's July 2025 grid reliability report assumed 50 GW of new demand from AI and another 51 GW from other uses, as Jackson recalls it.",
+      "kind": "number",
+      "speaker": "Alice Jackson",
+      "at": "00:23:14",
+      "quote": "they included 50 gigawatts associated with AI, and they included 51 incremental gigawatts",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Department of Energy's 2025 report counted about 100 GW of fossil generation retiring in five years against about 200 GW of additions, of which only 22 GW were dispatchable, as Crooks recalls it.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:30:33",
+      "quote": "only 22 gigawatts, as of the time they did the analysis were new dispatchable plants",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reliability risk in US power systems is not entirely due to retirements or to intermittent energy; it comes from both combined with load growth and a rising system load factor.",
+      "kind": "opinion",
+      "speaker": "Alice Jackson",
+      "at": "00:31:35",
+      "quote": "It's the combination of all of these things coming together along with the load growth that we are facing",
+      "concepts": [
+        "Resource Adequacy",
+        "Load Growth",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A system with a high load factor is harder to serve with intermittent energy than one with a low load factor, and data centers running at 97% load factor push systems that way.",
+      "kind": "mechanism",
+      "speaker": "Alice Jackson",
+      "at": "00:32:41",
+      "quote": "they operate at 97% load factor, meaning they turn on and they stay on",
+      "concepts": [
+        "Load Factor",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Good planning replaces the characteristics a retiring plant provided, not only its energy; the current problem is that system needs are changing faster than the planning done for those retirements.",
+      "kind": "mechanism",
+      "speaker": "Alice Jackson",
+      "at": "00:32:41",
+      "quote": "good planning means that you're replacing the characteristics of the system that you're losing that you need",
+      "concepts": [
+        "Resource Adequacy",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US will need more gas-fired plants, but Jackson does not see them as the only solution, naming flexible load, long-duration storage, advanced nuclear and carbon-core conductors as others.",
+      "kind": "opinion",
+      "speaker": "Alice Jackson",
+      "at": "00:34:45",
+      "quote": "we are going to have to have more gas-fired power plants, but I don't believe that it's the only solution",
+      "concepts": [
+        "Load Flexibility",
+        "Long-Duration Energy Storage",
+        "Advanced Conductor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand response tends to promise a lot and deliver little, and enhanced geothermal is at an early stage, so in Crooks's view neither will change the grid's balance much within five years.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "00:36:58",
+      "quote": "There always seems to be a lot promised and not so much delivered",
+      "concepts": [
+        "Demand Response",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many utilities, from large ones to cooperatives, lack visibility into their distribution networks and good software to optimize them, which keeps them from getting more out of existing systems.",
+      "kind": "fact",
+      "speaker": "Alice Jackson",
+      "at": "00:38:06",
+      "quote": "that don't have visibility into their distribution networks",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Distribution Reliability",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities know that distribution systems hold inertia but rarely can see it, so they cannot count on it; new sensors that give real-time inertia let operators run existing systems harder.",
+      "kind": "mechanism",
+      "speaker": "Alice Jackson",
+      "at": "00:38:06",
+      "quote": "rarely can you see it, so you can't count on it",
+      "concepts": [
+        "Inertia",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Resource planning runs in sequence from the load forecast to a capacity expansion model and then to a transmission check, and the forecast is usually built on average weather, utilization and production.",
+      "kind": "mechanism",
+      "speaker": "Alice Jackson",
+      "at": "00:49:37",
+      "quote": "The load forecast is the starting point for everything",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Processing power is the barrier to probabilistic planning: running each utility's plan through a wide range of scenarios would take computing on the scale of a national laboratory's supercomputer.",
+      "kind": "opinion",
+      "speaker": "Alice Jackson",
+      "at": "00:51:58",
+      "quote": "the barrier to doing that is actually processing",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnection queues mislead about real supply because some projects hold a position to sell it and others wait without an offtaker in the hope of becoming viable.",
+      "kind": "mechanism",
+      "speaker": "Alice Jackson",
+      "at": "00:55:13",
+      "quote": "some people have stayed in the queue just to be able to sell their cue slot",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a 2024 Xcel Energy tender, a project that had not cleared the interconnection queue by 2016 could not even submit a bid.",
+      "kind": "fact",
+      "speaker": "Alice Jackson",
+      "at": "00:56:13",
+      "quote": "unless you were done with the interconnection queue in 2016, you couldn't even submit a bid",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Colorado Power Pathway, a 560-mile, 345 kV line started in 2021, was under construction in mid 2025, which Jackson calls not terrible for a transmission project, although some counties along it objected.",
+      "kind": "fact",
+      "speaker": "Alice Jackson",
+      "at": "01:00:25",
+      "quote": "that project started in 2021 and is in construction today",
+      "concepts": [
+        "Right-of-Way",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power system models should include practical limits such as supply chain growth and how far ahead a gas turbine must be ordered, because these remove options that look available in theory.",
+      "kind": "mechanism",
+      "speaker": "Melissa Lott",
+      "at": "00:58:22",
+      "quote": "if we need to replace one, how far in advance do I need to order it",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Supply-Constrained Load Forecast"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Average age of US grid assets",
+      "value": "around 55",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Alice Jackson",
+      "at": "00:18:00"
+    },
+    {
+      "metric": "Data center load factor, as stated by Jackson",
+      "value": "97",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Alice Jackson",
+      "at": "00:32:41"
+    },
+    {
+      "metric": "New AI demand assumed in the DOE reliability report",
+      "value": "50",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Alice Jackson",
+      "at": "00:23:14"
+    },
+    {
+      "metric": "Other new demand assumed in the DOE reliability report",
+      "value": "51",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Alice Jackson",
+      "at": "00:23:14"
+    },
+    {
+      "metric": "Fossil retirements over five years in the DOE report, as recalled",
+      "value": "about 100",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:30:33"
+    },
+    {
+      "metric": "Dispatchable share of about 200 GW of additions in the DOE report",
+      "value": "22",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:30:33"
+    },
+    {
+      "metric": "Average outage hours a year in Louisiana, a few years before 2025, as recalled",
+      "value": "82 or 83",
+      "unit": "hours",
+      "as_of": null,
+      "region": "Louisiana",
+      "speaker": "Melissa Lott",
+      "at": "00:21:08"
+    },
+    {
+      "metric": "Length of the Colorado Power Pathway",
+      "value": "560",
+      "unit": "miles",
+      "as_of": "2025",
+      "region": "Colorado",
+      "speaker": "Alice Jackson",
+      "at": "01:00:25"
+    },
+    {
+      "metric": "US offshore wind expected to be installed by 2029, Wood Mackenzie",
+      "value": "5.9",
+      "unit": "GW",
+      "as_of": "2029",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "01:07:54"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Plan the grid like a retirement fund",
+      "explanation": "No adviser promises a single return; they simulate many paths and report the chance of reaching the goal. A grid plan should do the same with weather, data center timing and adoption, and change course when the probability is too low.",
+      "speaker": "Alice Jackson",
+      "at": "00:50:48"
+    },
+    {
+      "name": "Replace characteristics, not megawatts",
+      "explanation": "Before retiring a plant, list what it gave the system, then check that the replacement gives the parts still needed, while also asking whether the needs themselves have changed.",
+      "speaker": "Alice Jackson",
+      "at": "00:32:41"
+    },
+    {
+      "name": "Know what a model was built to do",
+      "explanation": "Read the methodology first. A model that tests hourly supply and demand says little about supply chains or permits, so its silence on those is a blind spot, not a finding.",
+      "speaker": "Melissa Lott",
+      "at": "00:29:27"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Just under 6 GW of offshore wind will be installed in the US by 2029, from projects already under way.",
+      "speaker": "Ed Crooks",
+      "at": "01:07:54",
+      "quote": "offshore wind capacity will be installed, we think in the US over the next four years or so by 2029",
+      "deadline": "2029"
+    },
+    {
+      "text": "No new US offshore wind projects will follow those under construction, at least until perhaps the 2030s.",
+      "speaker": "Ed Crooks",
+      "at": "01:07:54",
+      "quote": "But then after that, really there are no new projects coming",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether new technology can help within five years",
+      "position": "Visibility, sensors and software can get more out of existing systems in the near term, so these tools are not marginal.",
+      "against": "Ed Crooks, who argued that geothermal, demand response and similar options are marginal at best over five years",
+      "speaker": "Alice Jackson",
+      "at": "00:36:58"
+    },
+    {
+      "topic": "The cause of reliability risk",
+      "position": "Retirements add to the risk but do not explain it alone; load growth and load factor matter as well.",
+      "against": "A reading of the Department of Energy report that blames mainly plant retirements and calls for more dispatchable plants",
+      "speaker": "Alice Jackson",
+      "at": "00:31:35"
+    }
+  ],
+  "concepts": [
+    "Resource Adequacy",
+    "Load Growth",
+    "Load Factor",
+    "Data Center",
+    "Long-Term Load Forecast",
+    "Capacity Expansion Model",
+    "Production Cost Model",
+    "PLEXOS",
+    "Integrated Resource Plan",
+    "Interconnection Queue",
+    "Inertia",
+    "Virtual Inertia",
+    "Load Flexibility",
+    "Demand Response",
+    "Planned Coal Retirement",
+    "Long-Duration Energy Storage",
+    "Advanced Conductor",
+    "Advanced Metering Infrastructure",
+    "Distribution Reliability",
+    "Offshore Wind Power"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Breakthrough Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "American Society of Civil Engineers",
+      "kind": "organization"
+    },
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    },
+    {
+      "name": "Alice Jackson",
+      "kind": "person"
+    },
+    {
+      "name": "Melissa Lott",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Evaluating US Grid Reliability and Security",
+      "author": "US Department of Energy",
+      "at": "00:53:02"
+    },
+    {
+      "kind": "report",
+      "title": "Quarterly US clean energy monitor by Wood Mackenzie and the American Clean Power Association",
+      "author": "Wood Mackenzie",
+      "at": "01:06:49"
+    },
+    {
+      "kind": "other",
+      "title": "Gas Versus Induction Stoves: The Heated Debate (Serving Up Science)",
+      "author": "PBS",
+      "at": "01:04:39"
+    }
+  ],
+  "open_questions": [
+    "How much more output could utilities get from existing networks if they could see distribution-level load and inertia in real time?",
+    "How much computing would a probabilistic plan for one utility really need, and which shortcuts keep it valid?",
+    "Who should decide the end state, centralized or decentralized, that a distribution system is built for?",
+    "How does the Department of Energy's outage estimate change if flexible load and storage are modeled, which Crooks says the report raises but leaves blank?"
+  ]
+}

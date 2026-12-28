@@ -1,0 +1,94 @@
+{
+"episode_id": "energy-markets-podcast-2023-08-30-s3e17-epsa-s-todd-snitchler-discusses",
+"one_liner": "EPSA's Todd Snitchler argues that EPA's 2023 power plant carbon proposal leans on unproven capture timelines, spares the dirtiest peakers, and adds to a reliability strain that regulated and competitive regions share.",
+"summary": "Bryan Lee interviews Todd Snitchler, who represents merchant power producers, in August 2023. The first half covers EPA's proposed carbon rule for fossil plants. Snitchler leaves the legal arguments to others and focuses on reliability and technology readiness: he counts possibly one working carbon capture project in the country, while around a thousand gas plants might need retrofits within about a decade, along with pipelines, storage and workers. He says the rule lacks reliability offramps, and that its size and run-time thresholds fall on efficient combined-cycle plants while exempting peakers, which some call the highest emitters. He wants it read together with vehicle rules that raise demand. On reliability he points out that NERC, the New York ISO, PJM, MISO and SPP are warning too, and that replacing a dispatchable megawatt takes far more wind, solar or storage. The second half defends market design. He rejects the claim that competitive regions are the problem, since SPP and MISO, with integrated utilities and resource plans, face similar concerns. He defends the energy, capacity and ancillary services structure and doubts that separate baseload, mid-merit and peaking markets could work. Planning must move past a single contingency plus a 15% margin to wind droughts and cloud cover. On policy, he sees a trade in Congress that pairs transmission with gas pipelines, and repeats EPSA's preference for an economy-wide carbon price, which he calls politically elusive.",
+"why_it_matters": "It is a clear statement of the merchant generators' position in 2023, useful for checking against what happened later. The strongest point is that resource adequacy worries appeared in vertically integrated regions as well as restructured ones. The weakest is the claimed 9-to-1 or 10-to-1 replacement ratio, which cites an unnamed analysis and lumps batteries with wind and solar. Snitchler speaks for owners of the plants the rule would regulate.",
+"signal": 3,
+"pillars": ["federal-policy-tax", "capacity-adequacy", "wholesale-design", "reliability-resilience", "regulation-institutions"],
+"guests": [
+{"name": "Todd Snitchler", "role": "President and CEO", "org": "Electric Power Supply Association"}
+],
+"sections": [
+{"at": "p0004", "title": "EPA's proposed carbon rule", "summary": "Snitchler questions whether capture technology, pipelines and workers can be ready within the proposed timeline."},
+{"at": "p0011", "title": "Which plants the rule hits", "summary": "He says thresholds spare peakers and burden efficient combined-cycle units, the reverse of the goal."},
+{"at": "p0015", "title": "Who is for and against", "summary": "Generators of all business models object, environmental groups want more, and large buyers split."},
+{"at": "p0022", "title": "Retirements and replacement", "summary": "Grid operators and NERC warn of retirements outrunning replacements, and Snitchler cites a 9-to-1 to 10-to-1 replacement ratio."},
+{"at": "p0026", "title": "FERC and market reform", "summary": "He credits the FERC chairman's focus on reliability and says decisions need to match the talk."},
+{"at": "p0030", "title": "Do capacity markets belong", "summary": "Snitchler defends the three-part market and transparent stakeholder process against Commissioner Christie's doubts."},
+{"at": "p0039", "title": "Three separate markets", "summary": "Lee suggests baseload, mid-merit and peaking markets; Snitchler lists the incentive problems."},
+{"at": "p0044", "title": "Uri, Elliott and planning", "summary": "He argues that storms exposed weaknesses in all models and that planning standards must change."},
+{"at": "p0051", "title": "Permitting compromise and gas coordination", "summary": "He proposes pairing transmission with pipelines and describes incremental progress on gas-electric coordination."},
+{"at": "p0058", "title": "Carbon pricing", "summary": "EPSA prefers an economy-wide carbon price to subsidies and state programs."}
+],
+"claims": [
+{"text": "EPA's 2023 power plant proposal relied on carbon capture when, by Snitchler's count, there was possibly one working project in the US, and capture had not been tested on a gas fleet, leaving about a decade to deploy it.", "kind": "fact", "speaker": "Todd Snitchler", "at": "p0005", "quote": "there is possibly one current actively working carbon capture project in the United States", "concepts": ["Carbon Capture and Storage", "Best System of Emission Reduction"], "confidence": "medium"},
+{"text": "The proposed rule lacked reliability offramps: if carbon pipelines could not be sited, plants that depended on capture would have to go offline with no alternative path, the merchant generators' group argued.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "p0006", "quote": "there are also not sufficient reliability offramps that are included there", "concepts": ["Carbon Capture and Storage", "Resource Adequacy"], "confidence": "medium"},
+{"text": "Federal rules can compound one another: vehicle emission standards raise electricity demand while power plant standards cut supply, so judging each rule alone misses the combined effect on reliability.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "p0007", "quote": "if your supply and demand curves move in the wrong directions, you end up with a shortfall", "concepts": ["Electric Vehicle Charging Load", "Resource Adequacy"], "confidence": "medium"},
+{"text": "The proposed gas thresholds, 300 MW and about a 50% capacity factor, would have covered efficient combined-cycle plants and left peakers least affected, although some say peakers have the highest emissions.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "p0011", "quote": "the units that some say are the highest emitters are the ones least subject to the rule", "concepts": ["Combined-Cycle Gas Turbine", "Peaking Power Plant", "Capacity Factor"], "confidence": "medium"},
+{"text": "Large electricity buyers were splitting into two camps in 2023: technology companies and data centers leaned toward zero-emission supply, while traditional manufacturers wanted the lowest price to stay competitive globally.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "p0021", "quote": "data centers consume a ton of electricity, and they have a different mindset than perhaps your traditional manufacturing base", "concepts": ["Data Center", "Energy Affordability"], "confidence": "medium"},
+{"text": "Warnings that plants were retiring faster than replacements arrived came from NERC, PJM, MISO, SPP and the New York ISO, which reported New York City could soon be almost 500 MW short, not only from generators.", "kind": "fact", "speaker": "Todd Snitchler", "at": "p0023", "quote": "New York City could be almost 500 megawatts short of power in the near future", "concepts": ["Resource Adequacy", "Planned Coal Retirement"], "confidence": "medium"},
+{"text": "Snitchler cites an unnamed analysis that replacing 1,000 MW of fossil capacity takes 9,000 to 10,000 MW of wind, solar or batteries for roughly equal performance. He gives no source and treats the three technologies alike.", "kind": "number", "speaker": "Todd Snitchler", "at": "p0024", "quote": "an analysis has been done that shows you really need something closer to 9-1 to 10-1", "concepts": ["Capacity Accreditation", "Effective Load Carrying Capability"], "confidence": "low"},
+{"text": "Snitchler says power's share of US emissions fell from more than 50% to about 35% or 36% through fuel switching and investment; he gives no dates or source for the figures.", "kind": "number", "speaker": "Todd Snitchler", "at": "p0025", "quote": "They've dropped from 50-plus percent down into the 35%-36% range of all emissions in the country", "concepts": ["Coal-Gas Switching"], "confidence": "low"},
+{"text": "Resource adequacy trouble is not specific to restructured markets: MISO and SPP, where vertically integrated utilities file resource plans and earn on investment, also struggle to replace retiring plants in time.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "p0028", "quote": "it's not just a restructured markets problem, but it is a broader issue that is impacting virtually all of the country", "concepts": ["Resource Adequacy", "Integrated Resource Plan", "Vertically Integrated Utility"], "confidence": "medium"},
+{"text": "Past FERC decisions led generators to adjust investment and created the need for market reform in virtually every region, according to the merchant generators' group, with Winter Storm Elliott the final push for PJM's fast-track process.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "p0027", "quote": "most recently, Winter Storm Elliott I think was the final impetus to push them into the fast track process", "concepts": ["Winter Storm Elliott", "Minimum Offer Price Rule", "Capacity Market"], "confidence": "medium"},
+{"text": "Capacity markets belong beside energy and ancillary services, Snitchler argues; at a PJM forum with FERC, he says, no analyst wanted to abolish them although Commissioner Christie raised concerns.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "p0031", "quote": "energy, capacity and ancillary services – has been a very effective bedrock", "concepts": ["Capacity Market", "Ancillary Service", "Organized Wholesale Market"], "confidence": "medium"},
+{"text": "Grid operator markets were built to deliver least-cost power and did so; friction grew when some states began to ask the market for other outcomes, such as a particular resource mix.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "p0032", "quote": "Some states have changed what it is they're asking the market to deliver", "concepts": ["Regional Transmission Organization", "Federal-State Jurisdictional Divide"], "confidence": "medium"},
+{"text": "Splitting the market into baseload, mid-merit and peaking segments would require someone to decide how much of each is needed, and plants could change how they operate to land in the better paid segment.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "p0040", "quote": "do I then change my operating parameters to operate as a mid-merit because I might make more revenue", "concepts": ["Merit Order", "Price Formation", "Peaking Power Plant"], "confidence": "medium"},
+{"text": "Winter storms Uri and Elliott exposed weaknesses under both market models: during Uri, vertically integrated regions with problems took power from restructured markets, and during Elliott PJM kept the lights on.", "kind": "fact", "speaker": "Todd Snitchler", "at": "p0045", "quote": "taking power that was being wheeled from restructured markets", "concepts": ["Winter Storm Uri", "Winter Storm Elliott", "Vertically Integrated Utility"], "confidence": "medium"},
+{"text": "Planning for the loss of one large plant or line plus a 15% margin no longer suffices, because wind droughts lasting days, marine cloud cover and drought can remove large amounts of supply at once.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "p0049", "quote": "It's not as simple as, you know, 100,000 megawatts is our peak, let's add 15% and call it a day", "concepts": ["N-1 Criterion", "Planning Reserve Margin", "Correlated Failure"], "confidence": "high"},
+{"text": "Even studies with high renewable shares show a need for more gas plants that run less often, Snitchler says, so a permitting deal could pair transmission for renewables with gas pipelines and give both parties a win.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "p0053", "quote": "They're going to operate less frequently, but you're going to need to have access to them", "concepts": ["Interstate Natural Gas Pipeline", "Regional Transmission Planning", "Combined-Cycle Gas Turbine"], "confidence": "medium"},
+{"text": "Firm gas transportation alone does not guarantee fuel: a plant with interruptible service on several pipelines can be more reliable than one with firm service on a single pipe that fails, so no one rule fits every site.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "p0056", "quote": "You could have interruptible service and be on a redundant system where you have access from multiple pipes", "concepts": ["Firm Transportation", "Interruptible Transportation", "Gas-Electric Coordination"], "confidence": "high"},
+{"text": "EPSA favors an economy-wide carbon price; an E3 study it commissioned found that a relatively modest price in PJM would cut emissions without harming reliability, at far lower cost than separate state programs.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "p0059", "quote": "a relatively modest carbon price would actually result in lower emissions and not jeopardize reliability at a far cheaper cost", "concepts": ["Carbon Price"], "confidence": "medium"}
+],
+"numbers": [
+{"metric": "Gas plants that might need carbon capture retrofits under the proposal", "value": "around a thousand", "unit": "plants", "as_of": "2023", "region": "United States", "speaker": "Todd Snitchler", "at": "p0006"},
+{"metric": "Unit size threshold in the proposed gas rule", "value": "300", "unit": "MW", "as_of": "2023", "region": "United States", "speaker": "Todd Snitchler", "at": "p0011"},
+{"metric": "Americans who name reliability as their top power concern, source not given", "value": "95 or 96", "unit": "percent", "as_of": "2023", "region": "United States", "speaker": "Todd Snitchler", "at": "p0007"},
+{"metric": "Possible New York City capacity shortfall, per the New York ISO", "value": "almost 500", "unit": "MW", "as_of": "2023", "region": "New York City", "speaker": "Todd Snitchler", "at": "p0023"},
+{"metric": "Wind, solar or storage needed per MW of fossil capacity retired, unnamed analysis", "value": "9 to 10", "unit": "MW per MW", "as_of": "2023", "region": "United States", "speaker": "Todd Snitchler", "at": "p0024"},
+{"metric": "Power sector share of US emissions, as stated", "value": "35 to 36", "unit": "percent", "as_of": "2023", "region": "United States", "speaker": "Todd Snitchler", "at": "p0025"}
+],
+"mental_models": [
+{"name": "Read rules as a stack", "explanation": "Assess regulations together rather than one at a time. A rule that lifts demand and another that removes supply can each look workable and still produce a shortfall when they overlap.", "speaker": "Todd Snitchler", "at": "p0007"},
+{"name": "Control for the market model", "explanation": "Before blaming a market design for a reliability problem, check whether regions with the opposite design have the same problem. If both do, the cause lies elsewhere, such as fuel supply or the pace of retirements.", "speaker": "Todd Snitchler", "at": "p0045"},
+{"name": "Pair the losers' wins", "explanation": "A stalled policy can move if each side's priority is tied to the other's. Snitchler applies this to permitting: transmission for one party and gas pipelines for the other in a single deal.", "speaker": "Todd Snitchler", "at": "p0053"}
+],
+"predictions": [],
+"disagreements": [
+{"topic": "Whether industry reliability warnings are a red herring", "position": "The warnings now come from NERC and the grid operators as well, not only from generators.", "against": "A critic at a House subcommittee hearing who said industry always claims a reliability concern and always manages", "speaker": "Todd Snitchler", "at": "p0023"},
+{"topic": "Whether capacity markets should go away", "position": "Capacity is a necessary part of a three-part market, and reform rather than removal is the answer.", "against": "FERC Commissioner Mark Christie, who Lee says does not like capacity markets and would like to see them go", "speaker": "Todd Snitchler", "at": "p0031"},
+{"topic": "Whether SPP is the model to copy", "position": "SPP is itself very concerned about replacing resources in time, so its utility-planned model does not solve resource adequacy.", "against": "Advocates who present SPP as the preferred model for fixing eastern markets", "speaker": "Todd Snitchler", "at": "p0037"}
+],
+"concepts": ["Carbon Capture and Storage", "Best System of Emission Reduction", "Resource Adequacy", "Combined-Cycle Gas Turbine", "Peaking Power Plant", "Capacity Accreditation", "Capacity Market", "Ancillary Service", "Organized Wholesale Market", "Vertically Integrated Utility", "Integrated Resource Plan", "Minimum Offer Price Rule", "Winter Storm Elliott", "Winter Storm Uri", "N-1 Criterion", "Planning Reserve Margin", "Correlated Failure", "Gas-Electric Coordination", "Firm Transportation", "Interruptible Transportation", "Carbon Price", "Electricity Restructuring", "Independent Power Producer"],
+"new_concepts": [],
+"entities": [
+{"name": "Electric Power Supply Association", "kind": "organization"},
+{"name": "North American Electric Reliability Corporation", "kind": "organization"},
+{"name": "North American Energy Standards Board", "kind": "organization"},
+{"name": "Clean Energy Buyers Association", "kind": "organization"},
+{"name": "Environmental Protection Agency", "kind": "agency"},
+{"name": "Federal Energy Regulatory Commission", "kind": "agency"},
+{"name": "PJM Interconnection", "kind": "market"},
+{"name": "Southwest Power Pool", "kind": "market"},
+{"name": "MISO", "kind": "market"},
+{"name": "NYISO", "kind": "market"},
+{"name": "Electric Reliability Council of Texas", "kind": "market"},
+{"name": "Winter Storm Uri", "kind": "event"},
+{"name": "Winter Storm Elliott", "kind": "event"},
+{"name": "Mark Christie", "kind": "person"},
+{"name": "Willie Phillips", "kind": "person"},
+{"name": "Todd Snitchler", "kind": "person"},
+{"name": "Bryan Lee", "kind": "person"}
+],
+"references": [
+{"kind": "report", "title": "PJM's four Rs report on resource retirements and replacements", "author": "PJM", "at": "p0023"},
+{"kind": "report", "title": "Study of a carbon price across the PJM footprint, commissioned by EPSA", "author": "E3", "at": "p0059"},
+{"kind": "report", "title": "Gas-electric harmonization report", "author": "North American Energy Standards Board", "at": "p0056"}
+],
+"open_questions": [
+"What analysis produced the 9-to-1 or 10-to-1 replacement ratio, and how does it treat batteries separately from wind and solar?",
+"Will Western states settle on a full market with day-ahead trading and capacity, or stop at a real-time market?",
+"What should replace a peak-plus-15% planning rule, and who would set the weather scenarios?",
+"If retirements outpace replacements under both market models, how much is due to interconnection delays and how much to policy?"
+]
+}

@@ -1,0 +1,535 @@
+{
+  "episode_id": "open-circuit-2026-06-18-spacexs-ipo-is-an-energy-story",
+  "one_liner": "The hosts read SpaceX's June 2026 IPO as a sign that capital now rewards physical, asset-heavy bets, and warn that xAI's rule-breaking way of powering data centers could bring a political backlash on the whole industry.",
+  "summary": "Stephen Lacey, Jigar Shah and Caroline Golin discuss SpaceX within a week of its public debut. Shah says the financials do not support a $1.75 trillion valuation, but calls the achievement breathtaking: a NASA contract rescued the company, and launch costs fell from roughly $80,000 to under $2,000 a kilogram. Golin sees the price as geopolitics. Investors in the West, she argues, are betting on one corporation as the counterweight to China's hold on critical minerals and midstream manufacturing. Lacey frames the tension: heavy losses and a huge assumed market on one side, a new appetite for hard infrastructure on the other. Shah thinks that appetite is already spreading, because the IPO gave investors permission to fund rivals and other hard tech, though he expects about half of the climate venture funds to fail. The talk then turns to power. Golin says the whole economy, including energy, now rides on a handful of AI companies, and that a reckoning will come. She and Shah disagree about Google's clean energy deals: Shah says Google signs because it needs the capacity and its social contract, Golin says it chooses to. All three criticize how xAI built its data centers. Shah notes that its compute contracts can be ended on 90 days' notice, and he expects it to struggle to build new sites. On Elon Musk's master plan, Shah argues that solar and nuclear were never a climate choice but the only fuels that can scale. Golin, now at the power supplier NRG, says her real competitors are improvised behind-the-meter generators rather than Constellation or Vistra. Shah closes by linking public anger at data centers to the risk of heavy regulation.",
+  "why_it_matters": "For anyone who follows data center power, the useful part is the inside view of two people with a stake. An NRG executive says investors press every supplier to care only about data center deals, and names fast onsite generation as the true competitor. The hosts also argue that one company's shortcuts on permits can damage the social license of all of them. Most of the numbers are offhand remarks without a source, so check them before use.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "utilities-finance",
+    "regulation-institutions"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:04:11",
+      "title": "Reading the S-1",
+      "summary": "Shah credits a NASA contract and falling launch costs, while saying the financials do not support the valuation."
+    },
+    {
+      "at": "00:07:23",
+      "title": "A corporate answer to China",
+      "summary": "Golin argues that investors are funding a company to do what the US state will not do on minerals and supply chains."
+    },
+    {
+      "at": "00:10:38",
+      "title": "Story against financials",
+      "summary": "Lacey sets out the losses and the critics; Shah warns against shorting Musk; Golin says the story has no date attached."
+    },
+    {
+      "at": "00:17:06",
+      "title": "Permission to fund hard tech",
+      "summary": "Shah sees more money for hard tech companies and expects a shakeout among climate venture funds."
+    },
+    {
+      "at": "00:20:43",
+      "title": "An economy on a few coattails",
+      "summary": "Golin welcomes the turn to physical production but warns about dependence on a handful of AI companies."
+    },
+    {
+      "at": "00:22:55",
+      "title": "Why hyperscalers sign clean energy deals",
+      "summary": "Shah and Golin disagree about whether Google acts from need or choice, and discuss the social contract around data centers."
+    },
+    {
+      "at": "00:27:15",
+      "title": "xAI's way of building",
+      "summary": "Lacey and Golin call xAI one of the worst actors and see an industry-wide political risk."
+    },
+    {
+      "at": "00:29:23",
+      "title": "Is the master plan over?",
+      "summary": "Shah argues that clean power is a scaling necessity for Musk, not a climate goal."
+    },
+    {
+      "at": "00:32:56",
+      "title": "The supplier's view",
+      "summary": "Golin describes investor pressure to land data center deals and names behind-the-meter generation as the real competitor."
+    },
+    {
+      "at": "00:36:13",
+      "title": "Backlash",
+      "summary": "Shah expects public disconnection from the industry to risk heavy regulation."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Shah says the cost of putting mass in space fell from roughly $80,000 a kilogram to under $2,000 with SpaceX, and might reach a few hundred dollars if Starship works. He gives the starting figure from memory.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:05:17",
+      "quote": "We're now at less than $2,000 a kilogram to get stuff into space",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah, who admires what SpaceX has built, says its actual financials do not support a $1.75 trillion valuation.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:06:21",
+      "quote": "the actual like financials don't support a $1.75 trillion valuation",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tesla is not on track for the 20 million electric vehicles a year that Shah ties to its Master Plan Part 3, which he dates to about 2023.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:07:23",
+      "quote": "they're not on track to 20 million EVs per year being manufactured",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin reads the SpaceX valuation as geopolitical: Western investors are putting their hopes in a corporation as the challenger to China, which controls critical minerals and is tightening choke points in midstream manufacturing such as solar cells.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:08:35",
+      "quote": "the West is putting their money in a corporation and their hopes and dreams in a corporation as being that challenge",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Whether solar power collected in orbit can work depends directly on launch costs, and the energy would still have to be beamed to Earth by microwave or infrared, which Shah calls only possibly feasible.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:12:45",
+      "quote": "if launch costs go down, then orbital solar might work",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "The SpaceX IPO gave investors permission to back rivals too: Shah says competitors in launch, space data centers and orbital solar are now getting money.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:15:05",
+      "quote": "he also gave people permission to fund competitors",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Of more than 90 venture firms that invest in climate tech, Shah's sense is that half did not hold the right companies and will go out of business because they cannot raise another fund. He gives it as an impression, not a count.",
+      "kind": "forecast",
+      "speaker": "Jigar Shah",
+      "at": "00:18:21",
+      "quote": "my sense is half were not in the right names and they will go out of business",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Some venture firms now act like private equity in hard tech: they take a controlling interest and help the company build its first factory and arrange first-of-a-kind financing.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:18:21",
+      "quote": "we'll take a controlling interest in you but we'll also help you build your first manufacturing plant",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin, a former Google employee, says Google can make or break energy companies by whether it signs a letter of intent and then perhaps a power purchase agreement, which she says has very little teeth.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:21:48",
+      "quote": "now Google will set the tone and make or break companies based on whether or not they do an LOI",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues that hyperscalers such as Google sign deals with new energy companies because they desperately need the capacity, so the developers doing the hard work are in control, not the buyers.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:22:55",
+      "quote": "They're signing these contracts because they don't have a choice",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "xAI sells compute capacity to Anthropic and Google, but Shah says those contracts have a 90-day exit clause.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:23:56",
+      "quote": "those contracts have a 90-day out clause",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah expects xAI to have a hard time building new data centers because it did not follow the practices Google does, and says a number of governors are already in effect banning companies like it.",
+      "kind": "forecast",
+      "speaker": "Jigar Shah",
+      "at": "00:23:56",
+      "quote": "they are going to have a hard time building new data centers in the future",
+      "concepts": [
+        "Data Center",
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The social contract around data centers is breaking over water, noise, diesel generator pollution and disbelief in the AI future, not over a lack of clean energy, so clean energy deals alone will not repair it.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:25:09",
+      "quote": "The social contract is being broken because of water, because of noise, because of air pollution from diesel gen",
+      "concepts": [
+        "Data Center",
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin attributes xAI's speed over other hyperscalers mainly to a fear-based culture in which staff believe their jobs depend on monthly milestones, whereas nobody at Google thought one data center running a quarter late would sink the company.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:26:15",
+      "quote": "Elon runs all of his businesses as if they are going out of business at the end of the month",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "xAI installed unpermitted turbines without community input, and Lacey says this model could limit SpaceX's data center growth, a risk partly outlined in the S-1.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:27:15",
+      "quote": "They put in unpermitted turbines, they do it in the dark of night, so to speak, without any community input",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says one bad actor sets the bar for all data center builders whatever Google or Microsoft hold themselves to, and that data center moratoriums are the only thing uniting the right and the left in the United States.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:28:16",
+      "quote": "the only thing that's uniting the right and the left in this country right now is data center moratoriums",
+      "concepts": [
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues that coal, gas and other fossil fuels can grow only linearly, so a world that wants far more energy must use solar, nuclear or similar sources whatever its view of climate change.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:30:42",
+      "quote": "there is actually no exponential way to grow those fuels",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah does not fear the wave of new gas plants because they add capacity; he thinks building the pipelines to run them around the clock will not be cost effective, and says people quote seven years to get firm gas capacity.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:31:51",
+      "quote": "it's a seven year process to get firm gas capacity",
+      "concepts": [
+        "Firm Transportation",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin, NRG's chief growth and policy officer, says every investor tells power suppliers and investor-owned utilities that nothing matters except landing data center deals, not the retail book or innovation.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:32:56",
+      "quote": "nothing matters except landing data center deals",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says NRG's real competitors are not Constellation, Vistra or Talen but improvised behind-the-meter generation for data centers, which she calls insanely irresponsible. NRG, a power supplier, has a stake in that comparison.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:34:10",
+      "quote": "Our competitors are the behind the meter, recipe, jet engine fuel, insanely irresponsible approach to generating electrons",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Aeroderivative Gas Turbine",
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "SpaceX valuation that Shah says the financials do not support",
+      "value": "1.75",
+      "unit": "trillion $",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:06:21"
+    },
+    {
+      "metric": "Cost to put mass in space before SpaceX, from memory",
+      "value": "about 80,000",
+      "unit": "$/kg",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:05:17"
+    },
+    {
+      "metric": "Cost to put mass in space now",
+      "value": "less than 2,000",
+      "unit": "$/kg",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:05:17"
+    },
+    {
+      "metric": "Annual electric vehicle output that Shah says Tesla is not on track for",
+      "value": "20 million",
+      "unit": "vehicles/year",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:07:23"
+    },
+    {
+      "metric": "Venture firms that invest in climate tech",
+      "value": "90 plus",
+      "unit": "firms",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:18:21"
+    },
+    {
+      "metric": "Notice period in xAI's compute contracts with Anthropic and Google",
+      "value": "90",
+      "unit": "days",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:23:56"
+    },
+    {
+      "metric": "Time people quote to get firm gas capacity",
+      "value": "7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:31:51"
+    },
+    {
+      "metric": "Share of Americans who hate data centers, as stated without a source",
+      "value": "75",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:36:13"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Permission structure",
+      "explanation": "One very visible success lets investors justify a whole class of bets. The effect reaches competitors as well as the original company, in the same field and in neighboring ones.",
+      "speaker": "Jigar Shah",
+      "at": "00:15:05"
+    },
+    {
+      "name": "A promise with no date",
+      "explanation": "A company that sells a future state instead of quarterly results cannot be disproved by a missed quarter. Golin uses it to explain why normal investor tests do not bite on Musk's companies.",
+      "speaker": "Caroline Golin",
+      "at": "00:13:58"
+    },
+    {
+      "name": "Linear fuels and exponential demand",
+      "explanation": "Ask which sources can physically scale with the demand you expect. If demand multiplies and fuel supply chains can only add steadily, the scalable source wins whatever the motive of the buyer.",
+      "speaker": "Jigar Shah",
+      "at": "00:30:42"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Not all of the six large companies driving the AI boom will succeed.",
+      "speaker": "Caroline Golin",
+      "at": "00:22:55",
+      "quote": "All six companies will not succeed. There will be a reckoning",
+      "deadline": null
+    },
+    {
+      "text": "About half of the more than 90 venture firms in climate tech will go out of business because they cannot raise their next fund.",
+      "speaker": "Jigar Shah",
+      "at": "00:18:21",
+      "quote": "they will go out of business because they won't be able to raise their next fund",
+      "deadline": null
+    },
+    {
+      "text": "xAI will have a hard time building new data centers because of how it built its first ones.",
+      "speaker": "Jigar Shah",
+      "at": "00:23:56",
+      "quote": "they are going to have a hard time building new data centers in the future",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Why Google signs clean energy contracts",
+      "position": "Google does not have to do what it is doing, since many competitors do not; it is using its platform to do some good.",
+      "against": "Jigar Shah, who says Google signs because it desperately needs the capacity and could lose its social contract otherwise",
+      "speaker": "Caroline Golin",
+      "at": "00:22:55"
+    },
+    {
+      "topic": "Whether the AI boom will end",
+      "position": "It will end at some point, because not all six big companies can succeed.",
+      "against": "Jigar Shah, who doubts it will end",
+      "speaker": "Caroline Golin",
+      "at": "00:22:55"
+    },
+    {
+      "topic": "Whether Musk is abandoning the clean energy master plan",
+      "position": "There is nothing to abandon: Musk backs solar and electric vehicles because they are the only way to scale energy, not because of climate.",
+      "against": "The suggestion, raised by Stephen Lacey, that Musk is moving from sustainability to abundance at any cost",
+      "speaker": "Jigar Shah",
+      "at": "00:30:42"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Data Center Moratorium",
+    "Behind-the-Meter Gas Generation",
+    "Aeroderivative Gas Turbine",
+    "Reciprocating Internal Combustion Engine",
+    "Firm Transportation",
+    "First-of-a-Kind Plant",
+    "Power Purchase Agreement",
+    "Speed to Power",
+    "Load Growth",
+    "Electrification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Space-Based Solar Power",
+      "definition": "Collecting solar energy in orbit and beaming it to Earth by microwave or infrared; its economics depend directly on launch cost per kilogram.",
+      "aliases": [
+        "orbital solar",
+        "space solar"
+      ]
+    },
+    {
+      "name": "Orbital Data Center",
+      "definition": "A data center placed on satellites in orbit, powered by sunlight there, proposed as a way around power, land and permitting limits on Earth.",
+      "aliases": [
+        "space data center",
+        "data centers in space"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "SpaceX",
+      "kind": "company"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Anthropic",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Vistra",
+      "kind": "company"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Elon Musk",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "SpaceX S-1 registration statement",
+      "author": "SpaceX",
+      "at": "00:04:11"
+    },
+    {
+      "kind": "other",
+      "title": "Tesla Master Plan Part 3",
+      "author": "Tesla",
+      "at": "00:06:21"
+    }
+  ],
+  "open_questions": [
+    "Will the investor appetite for hard tech outlast SpaceX, or is it tied to Elon Musk alone?",
+    "How exposed is SpaceX's AI revenue if Anthropic or Google use the 90-day exit in their compute contracts?",
+    "Will state limits on data centers fall on the whole industry or only on companies that skip permits and community input?",
+    "Can regulated and independent power suppliers match the speed of onsite generation without the same shortcuts?"
+  ]
+}

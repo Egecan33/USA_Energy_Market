@@ -1,0 +1,321 @@
+{
+  "episode_id": "usea-power-sector-2024-03-28-usea-power-sector-podcast-episode-21",
+  "one_liner": "NERC chief engineer Mark Lauby says wind, solar and battery inverters mostly follow the grid's frequency, so as synchronous plants retire, new facilities and above all storage should add grid-forming inverters while pilots test them.",
+  "summary": "In a short interview recorded in November 2023, Herman K. Trabish asks Mark Lauby, chief engineer of the North American Electric Reliability Corporation, about the reliability risk from inverter-based resources. Lauby compares grid frequency to a heartbeat, one for each of four North American interconnections, at 60 cycles a second. Most inverters today, if not all, take their frequency from the grid and supply current. Some have dropped off just when the system needed support, in California, Texas and lately the Midwest. As synchronous machines leave, there is less of a heartbeat to follow. Grid-forming inverters can supply frequency and voltage themselves and imitate the response of spinning machines. The technology is not new, since isolated systems have used it for years, but it has not been run across a large network. Lauby declines to name a safe share of inverter-based resources: 50% can be fine in one place and 30% a problem in another, depending on which synchronous machines are online. He sees some urgency, first for new facilities and above all for storage, which can be dispatched at night and could also provide black start. A NERC technical committee has approved a guideline for storage. He calls a US pilot the next important step, because controls must be coordinated over a wide area and studies must model all three phases. He believes the added cost will not push wind, solar or storage out of the market, but he gives no figure. The harder question he leaves open is having enough energy through long, widespread weather events.",
+  "why_it_matters": "It is a clear statement from the North American reliability organization that the inverter problem depends on local conditions and not on one national percentage, and that batteries are the natural first place for a fix. It also separates two problems that are often merged: keeping frequency stable, which grid-forming controls address, and having enough energy for long events, which they do not. No cost figures or test results are given, and the interview was recorded in November 2023, four months before its release.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "grid-fundamentals",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Mark Lauby",
+      "role": "Senior Vice President and Chief Engineer",
+      "org": "North American Electric Reliability Corporation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:11",
+      "title": "The grid's heartbeat",
+      "summary": "Lauby explains frequency, the four interconnections and why most inverters follow the grid instead of leading it."
+    },
+    {
+      "at": "00:04:40",
+      "title": "What grid-forming inverters do",
+      "summary": "They supply frequency and voltage themselves and imitate the response of spinning machines; so far they serve mostly isolated systems."
+    },
+    {
+      "at": "00:07:49",
+      "title": "No safe percentage",
+      "summary": "The risk depends on which synchronous machines are running, so Lauby declines to give a single penetration limit."
+    },
+    {
+      "at": "00:08:51",
+      "title": "Why storage goes first",
+      "summary": "Batteries are dispatchable and can offer frequency support at night and black start if they are kept charged."
+    },
+    {
+      "at": "00:12:05",
+      "title": "Learning before scaling",
+      "summary": "Experience abroad, three-phase modeling and a US pilot are needed before wide use."
+    },
+    {
+      "at": "00:14:18",
+      "title": "Cost and the question left open",
+      "summary": "Lauby does not expect the cost to stop renewables, but energy supply in long events remains unsolved."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Most inverters on North American wind, solar and battery plants in 2023, if not all, were grid-following: they take their frequency from the grid and supply current and power.",
+      "kind": "fact",
+      "speaker": "Mark Lauby",
+      "at": "00:02:24",
+      "quote": "many of the inverters, if not all of them today, are followers",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Grid-Following Inverter"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Inverter-based resources have dropped off the system during disturbances just when support was needed, with multiple events in California, events in Texas and early signs in the Midwest by late 2023.",
+      "kind": "fact",
+      "speaker": "Mark Lauby",
+      "at": "00:03:31",
+      "quote": "just when we need uh power resource on the system supported, they kind of come off",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Retiring synchronous machines can create a real problem for a grid of following inverters, because they remove the source of frequency that the inverters need.",
+      "kind": "mechanism",
+      "speaker": "Mark Lauby",
+      "at": "00:03:31",
+      "quote": "start eliminating the leaders, synchronous machines, you could create a real issue on your system",
+      "concepts": [
+        "Grid-Following Inverter",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid-forming inverters respond to a change in frequency and imitate the support that synchronous machines give after a fault, which helps keep frequency from falling to a level where load must be dropped.",
+      "kind": "mechanism",
+      "speaker": "Mark Lauby",
+      "at": "00:05:43",
+      "quote": "kind of mimic the response that synchronous machines provide",
+      "concepts": [
+        "Grid-Forming Inverter",
+        "Primary Frequency Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid-forming inverters are not a new technology, since isolated systems have long used them; what is new is using them across a large interconnected grid, where experience is limited.",
+      "kind": "fact",
+      "speaker": "Mark Lauby",
+      "at": "00:04:40",
+      "quote": "what is new about it is to be able to use it in such an expansive way across North America",
+      "concepts": [
+        "Grid-Forming Inverter"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "There is no hard limit for a safe share of inverter-based resources: 50% may cause no real issue in one area while 30% is a problem in another, depending on which synchronous machines are online and on support from neighbors.",
+      "kind": "mechanism",
+      "speaker": "Mark Lauby",
+      "at": "00:07:49",
+      "quote": "it all comes down to the current operating regime of the system",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lauby sees urgency to put grid-forming inverters on new facilities, especially storage, because batteries are dispatchable and can support frequency at night when solar is not running.",
+      "kind": "opinion",
+      "speaker": "Mark Lauby",
+      "at": "00:08:51",
+      "quote": "there is a sense of urgency to start building out of grid forming inverters on new facilities, especially on storage",
+      "concepts": [
+        "Grid-Forming Inverter",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's Reliability and Security Technical Committee had by late 2023 approved a guideline on adding grid-forming technology to storage facilities.",
+      "kind": "fact",
+      "speaker": "Mark Lauby",
+      "at": "00:09:55",
+      "quote": "approved a guideline that talks about adding uh grid forming uh technologies to uh uh to uh storage facilities",
+      "concepts": [
+        "Grid-Forming Inverter",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries with grid-forming inverters could provide black start, but only if the restoration paths are designed around them and the batteries are kept charged for that purpose.",
+      "kind": "mechanism",
+      "speaker": "Mark Lauby",
+      "at": "00:09:55",
+      "quote": "those batteries need to be stored, be there and stored and for ready for use whenever I need them for black start capability",
+      "concepts": [
+        "Black Start Service",
+        "Grid-Forming Inverter",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Synchronous generators supplied energy, frequency, voltage and current as one package; an inverter-based grid splits these services, so planners must place the right inverter for each need.",
+      "kind": "mechanism",
+      "speaker": "Mark Lauby",
+      "at": "00:10:57",
+      "quote": "now we're breaking all that up into pieces and we need to be able to design the system",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Grid-Forming Inverter"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Studying a grid with many inverters means modeling all three phases, where many current studies use a single phase, which makes simulation and control coordination much more complicated.",
+      "kind": "mechanism",
+      "speaker": "Mark Lauby",
+      "at": "00:12:05",
+      "quote": "Now we have to really model all three phases",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lauby believes the cost of grid-forming inverters will not push solar, wind and storage out of the market and will help the transition, since fewer legacy machines would have to be kept; he gives no cost figure.",
+      "kind": "opinion",
+      "speaker": "Mark Lauby",
+      "at": "00:14:18",
+      "quote": "my belief is that it will not take uh solar and wind and storage out of the market",
+      "concepts": [
+        "Grid-Forming Inverter"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-forming controls do not solve energy supply: having dispatchable energy through long, widespread events that hit renewable output was still an open problem in late 2023.",
+      "kind": "opinion",
+      "speaker": "Mark Lauby",
+      "at": "00:14:18",
+      "quote": "making sure that we have energy for the long-term widespread events that could impact our renewable resources",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Normal grid frequency",
+      "value": "60",
+      "unit": "Hz",
+      "as_of": "2023",
+      "region": "North America",
+      "speaker": "Mark Lauby",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Synchronized interconnections in North America",
+      "value": "4",
+      "unit": "interconnections",
+      "as_of": "2023",
+      "region": "North America",
+      "speaker": "Mark Lauby",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Frequency at which problems with motors begin and load is dropped, as an example",
+      "value": "59",
+      "unit": "Hz",
+      "as_of": "2023",
+      "region": "North America",
+      "speaker": "Mark Lauby",
+      "at": "00:05:43"
+    },
+    {
+      "metric": "Inverter share that can be a problem in one place, against 50% that is fine in another",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "North America",
+      "speaker": "Mark Lauby",
+      "at": "00:07:49"
+    },
+    {
+      "metric": "Typical storage duration mentioned for frequency support",
+      "value": "4 to 5",
+      "unit": "hours",
+      "as_of": "2023",
+      "region": "North America",
+      "speaker": "Mark Lauby",
+      "at": "00:08:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Leaders and followers",
+      "explanation": "A synchronized grid needs some machines that set the heartbeat and can carry many that follow it. For Lauby the risk depends on how many leaders are running at the time, not on a fixed share of followers.",
+      "speaker": "Mark Lauby",
+      "at": "00:03:31"
+    },
+    {
+      "name": "Unbundling the generator",
+      "explanation": "A spinning plant delivered energy, voltage, current and frequency together. Once these are supplied by separate devices, the system has to be designed so that each need is met by the right one.",
+      "speaker": "Mark Lauby",
+      "at": "00:10:57"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Setting a maximum share of inverter-based resources",
+      "position": "A fixed percentage is the wrong measure, because the risk depends on what is running at the time and on neighboring systems.",
+      "against": "The idea in Trabish's question that there is a penetration level at which inverter-based resources become an immediate threat",
+      "speaker": "Mark Lauby",
+      "at": "00:07:49"
+    }
+  ],
+  "concepts": [
+    "Grid-Forming Inverter",
+    "Grid-Following Inverter",
+    "Inverter-Based Resource",
+    "Primary Frequency Response",
+    "Black Start Service",
+    "Battery Energy Storage System",
+    "Resource Adequacy"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Mark Lauby",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    },
+    {
+      "name": "United States Energy Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "NERC white papers and guideline on grid-forming inverters for storage",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:09:55"
+    }
+  ],
+  "open_questions": [
+    "What did the US pilot of grid-forming inverters show about coordinating controls over a wide area?",
+    "How much more does a grid-forming inverter cost for a new battery, and who should pay for the service it provides?",
+    "How should a battery be paid to stay charged for black start when it could earn more by trading energy?",
+    "What will supply energy in long, widespread events if synchronous plants keep retiring?"
+  ]
+}

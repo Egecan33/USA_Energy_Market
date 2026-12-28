@@ -1,0 +1,499 @@
+{
+  "episode_id": "energy-markets-podcast-2022-11-25-emp-s2e21-rep-sean-casten-nerds",
+  "one_liner": "Rep. Sean Casten, who ran an energy company before Congress, argues that subsidies and monopoly rules, not technology, keep US energy use inefficient, and that output-based emissions trading beats carbon pricing used to raise revenue.",
+  "summary": "Bryan Lee interviews Rep. Sean Casten, an Illinois Democrat, shortly after the 2022 midterms. Casten had written to FERC in support of limits on charging utility customers for trade association dues and political work, and he presents that as a pro-market position, one he calls the loneliest in Washington. Regulated monopolies built the grid quickly, he says, but firms with guaranteed profits now use them to keep out rivals. He argues the US gets far less output per unit of energy than the UK or Switzerland because fossil fuel subsidies hide the true price: health costs from coal plants, and shipping lane protection paid from income tax. He reads climate politics as energy consumers against energy producers, since cheaper clean power helps his district and hurts places that live from coal, oil and gas. That tension, he expects, will shape permitting reform and the fight over ESG investing. On markets, he credits the 1992 Energy Policy Act and FERC Order 888 with 200 GW of combined-cycle plants in a decade and with better nuclear performance. He does not want a fully free market, and says retail choice covers only a small part of the bill. He praises FERC Order 2222 for letting load cuts earn wholesale capacity revenue. On carbon, he favors tradable allowances tied to each unit of output, as he says the acid rain program used, and blames free allowances to incumbents for weak prices under Kyoto and RGGI. He ends with a New York model in which his former company returned half its profits above a target to customers.",
+  "why_it_matters": "Casten gives a compact case for why the design of allowances decides whether emissions trading changes behavior. He is also an interested party: he sponsors a bill built on this design, sits in Congress for a district of energy consumers and formerly ran an efficiency business. Several of his figures are quoted from memory or used as round illustrations.",
+  "signal": 3,
+  "pillars": [
+    "regulation-institutions",
+    "environmental-markets",
+    "wholesale-design",
+    "federal-policy-tax",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Sean Casten",
+      "role": "US Representative for Illinois's 6th district; former energy company executive",
+      "org": "US House of Representatives"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "Ratepayer money for politics",
+      "summary": "Casten explains the letter to FERC and why he treats it as a question of fair competition."
+    },
+    {
+      "at": "p0010",
+      "title": "Energy productivity and subsidies",
+      "summary": "He compares US output per unit of energy with the UK and Switzerland and blames fossil fuel subsidies."
+    },
+    {
+      "at": "p0013",
+      "title": "What COP27 can and cannot do",
+      "summary": "The conference sets goals and accountability but has no authority; the Inflation Reduction Act changed how others saw the US."
+    },
+    {
+      "at": "p0016",
+      "title": "Consumers against producers",
+      "summary": "He frames the partisan divide as a divide between places that use energy and places that extract it."
+    },
+    {
+      "at": "p0024",
+      "title": "What competition achieved and where it stops",
+      "summary": "Restructuring brought efficient gas plants and better nuclear output, but some safety net and wires monopoly will remain."
+    },
+    {
+      "at": "p0030",
+      "title": "Hidden subsidies",
+      "summary": "Health costs, zoning and shipping lane protection all hide the true price of energy."
+    },
+    {
+      "at": "p0033",
+      "title": "Designing emissions trading",
+      "summary": "Casten favors allowances per unit of output and blames free allocation for weak carbon markets."
+    },
+    {
+      "at": "p0040",
+      "title": "Monopoly after the assets are built",
+      "summary": "Monopoly helps build capital-heavy systems but gives no reason to run them well; he describes a profit-sharing model."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Utility customers should not have to pay for trade associations and political work that go against the public interest, Rep. Casten and two colleagues told FERC in a 2022 letter that the host read on air.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "p0004",
+      "quote": "ratepayers should not be saddled with paying fees to support industry groups that work against the public interest",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Natural Monopoly"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US energy productivity is about 20 cents of GDP per thousand Btu, from a $20 trillion economy using 100 quadrillion Btu, which Casten puts at half the UK's level and a third of Switzerland's.",
+      "kind": "number",
+      "speaker": "Sean Casten",
+      "at": "p0010",
+      "quote": "That is half as much economic productivity as the UK produces. It's a third as much as Switzerland produces",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low US energy productivity comes mainly from subsidies that reward fossil fuel extraction and hide the true cost of energy, in Casten's view.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "p0031",
+      "quote": "we don't let people see the true price of energy because we pay for it in other parts of our society",
+      "concepts": [
+        "Social Cost of Carbon"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US climate politics divides energy consumers from energy extractors more than Democrats from Republicans, because cheaper clean energy raises total wealth but moves it away from communities that live from coal, oil and gas.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "p0016",
+      "quote": "not as a Democrat versus Republican issue. But as an energy consumer versus energy extractor issue",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coal fell from about 50% to 25% of US power supply over the 15 years to 2022 because gas plants, then solar and efficiency, were cheaper, and not because of a top-down mandate.",
+      "kind": "fact",
+      "speaker": "Sean Casten",
+      "at": "p0016",
+      "quote": "not because of some top-down mandate, but because combined-cycle gas turbines were cheaper",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Of roughly 1,000 GW of generation waiting in US interconnection queues in 2022, about 950 GW was zero-carbon, which Casten cites as evidence that power lines are harder to permit than gas pipelines.",
+      "kind": "number",
+      "speaker": "Sean Casten",
+      "at": "p0020",
+      "quote": "Of the thousand gigawatts of generation that's currently stuck in interconnect queues around the country, 950 of it is zero-carbon generation",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Opening wholesale power to competition through the 1992 Energy Policy Act and FERC Order 888 led to about 200 GW of combined-cycle gas plants in a decade, because investors chose 50% efficient plants over 30% efficient ones.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "p0024",
+      "quote": "we built 200 gigawatts of combined cycle in a decade. We didn't build that because government said, thou shalt build combined cycle",
+      "concepts": [
+        "Electricity Restructuring",
+        "Combined-Cycle Gas Turbine",
+        "Merchant Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US nuclear plants went from about 60% to 90% capacity factor in ten years after the 1992 reforms, with the same plants and operators, because competition gave owners a reason to run their cheapest units first.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "p0042",
+      "quote": "went from running at like 60% capacity factor to 90% capacity factor in 10 years",
+      "concepts": [
+        "Capacity Factor",
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy will never be a fully free market, because people want protection when supply and demand swing to extremes; Casten credits Hal Harvey with the rule that markets suit 90% of cases and government guards the other 10%.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "p0025",
+      "quote": "markets are really good for 90% of the scenarios. And government's job is to protect against the other 10%",
+      "concepts": [
+        "Electricity Restructuring",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retail choice in US states is not real competition, because the delivery system remains a regulated monopoly and customers shop only for the small wholesale part of the bill.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "p0027",
+      "quote": "We still have regulated monopolies over the last mile",
+      "concepts": [
+        "Retail Choice",
+        "Natural Monopoly",
+        "Delivery Charge",
+        "Supply Charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A megawatt of load cut at a customer's site can save about 1.2 to 1.5 MW at a distant power plant on a hot day because of line losses, so the best state rules pay local reductions a multiple in the capacity market.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "p0028",
+      "quote": "if I cut the megawatt at my factory, that probably saves 1.2, 1.5 megawatts on a hot summer day upstream",
+      "concepts": [
+        "Demand Response",
+        "DER Aggregation",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Harvard public health study of five Massachusetts coal plants put their health cost at about $30 to $40 per MWh, as Casten recalls it, which he treats as a hidden subsidy that nuclear plants did not receive.",
+      "kind": "number",
+      "speaker": "Sean Casten",
+      "at": "p0030",
+      "quote": "the economic cost worked out to, if memory serves, about $30 or $40 per megawatt-hour of generation",
+      "concepts": [
+        "Social Cost of Carbon",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Emissions trading works best when allowances are given per unit of output, such as per megawatt-hour, not by historic emissions: cleaner producers earn revenue from dirtier ones, and the average customer cost barely moves, Casten argues.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "p0033",
+      "quote": "you got an allowance of sulfur per megawatt-hour that you produced, not based on your historic production",
+      "concepts": [
+        "Cap-and-Invest",
+        "Emission Allowance",
+        "Free Allocation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Returning carbon revenue to every household raises the price of energy but gives a clean power plant no new revenue stream, so it does little to change what gets built, in Casten's view.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "p0035",
+      "quote": "It's not obvious to me how that changes the incentive to build a clean-energy plant",
+      "concepts": [
+        "Carbon Price",
+        "Auction Revenue Recycling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kyoto-based carbon markets traded at $2 or $3 for a long time because regulators, pressed by incumbent companies, flooded them with free allowances; Casten says RGGI arguably made the same mistake.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "p0037",
+      "quote": "the initial regulators had so flooded those markets with free allowances that you were just always in a supply-long market",
+      "concepts": [
+        "Free Allocation",
+        "Emission Allowance",
+        "Allowance Banking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capital-heavy commodity systems such as power grids and railroads are hard to build without a monopoly or revenue guarantee, but once built the same regulation gives no incentive to run them efficiently.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "p0040",
+      "quote": "the same regulatory model that made it possible to build them gives you no incentive to efficiently operate them",
+      "concepts": [
+        "Natural Monopoly",
+        "Cost-of-Service Regulation",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under a lightly regulated monopoly model in New York, Casten's former company kept its obligation to serve but returned 50% of profits above a target return to customers each year, which rewarded efficiency and conservation.",
+      "kind": "fact",
+      "speaker": "Sean Casten",
+      "at": "p0041",
+      "quote": "give 50% of all our profits back to our customers at the end of every year after we hit a target capital return",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Primary energy use of the US economy",
+      "value": "100",
+      "unit": "quadrillion Btu/year",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "p0010"
+    },
+    {
+      "metric": "GDP per thousand Btu of primary energy",
+      "value": "about 20",
+      "unit": "cents",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "p0010"
+    },
+    {
+      "metric": "Coal share of power supply, as stated by Casten (the host says about 20%)",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "p0016"
+    },
+    {
+      "metric": "Zero-carbon generation among about 1,000 GW in interconnection queues",
+      "value": "950",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "p0020"
+    },
+    {
+      "metric": "Combined-cycle capacity built in the decade after wholesale competition opened",
+      "value": "200",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "p0024"
+    },
+    {
+      "metric": "Price of early Kyoto-compliant carbon allowances",
+      "value": "2 or 3",
+      "unit": "$",
+      "as_of": null,
+      "region": "Global",
+      "speaker": "Sean Casten",
+      "at": "p0037"
+    },
+    {
+      "metric": "Atmospheric carbon dioxide, as given by the host",
+      "value": "around 415",
+      "unit": "ppm",
+      "as_of": "2022",
+      "region": "Global",
+      "speaker": "Bryan Lee",
+      "at": "p0039"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Energy consumers against energy producers",
+      "explanation": "To predict positions on energy bills, ask if a district mainly uses energy or mainly extracts it. A change can raise national wealth and still be opposed by the places that lose, so a workable policy has to share the gain.",
+      "speaker": "Sean Casten",
+      "at": "p0017"
+    },
+    {
+      "name": "Monopoly to build, competition to run",
+      "explanation": "Guaranteed returns attract capital for assets that nobody would otherwise build. After they exist, the guarantee removes the reason to run them well, so the rules should change once the building phase is over.",
+      "speaker": "Sean Casten",
+      "at": "p0040"
+    },
+    {
+      "name": "Allowances per unit of output",
+      "explanation": "Give each producer allowances in line with what it produces. Those below the benchmark sell and those above buy, so the money moves toward cleaner plants inside the sector, unlike a household dividend.",
+      "speaker": "Sean Casten",
+      "at": "p0034"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "House Republicans will end the Select Committee on the Climate Crisis when they take the majority in the new Congress. Casten, a member, says this is already known.",
+      "speaker": "Sean Casten",
+      "at": "p0016",
+      "quote": "we already know that they're getting rid of the Select Committee on the Climate Crisis that I serve on",
+      "deadline": "2023"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How to use carbon revenue",
+      "position": "Carbon pricing should reward cleaner producers directly, through tradable output-based allowances, not raise money for dividends or other uses.",
+      "against": "Supporters of cap-and-dividend and others on the political left who, Casten says, see carbon payments as a source of revenue",
+      "speaker": "Sean Casten",
+      "at": "p0034"
+    },
+    {
+      "topic": "Whether cap-and-trade works",
+      "position": "The Montreal Protocol and acid rain programs worked very well; weak carbon markets reflect free allowances and other design choices.",
+      "against": "Several earlier podcast guests who, Lee says, question whether cap-and-trade programs work",
+      "speaker": "Sean Casten",
+      "at": "p0037"
+    },
+    {
+      "topic": "Whether COP27 was a failure",
+      "position": "The conference has no authority over countries; its job is to keep promises and ambition going beyond what is politically possible today.",
+      "against": "The criticism, put by Bryan Lee, that 27 years of meetings have not moved the ball forward",
+      "speaker": "Sean Casten",
+      "at": "p0013"
+    }
+  ],
+  "concepts": [
+    "Electricity Restructuring",
+    "Natural Monopoly",
+    "Cost-of-Service Regulation",
+    "Averch-Johnson Effect",
+    "Performance-Based Regulation",
+    "Retail Choice",
+    "Combined-Cycle Gas Turbine",
+    "Capacity Factor",
+    "Coal-Gas Switching",
+    "Interconnection Queue",
+    "Cap-and-Invest",
+    "Emission Allowance",
+    "Free Allocation",
+    "Carbon Price",
+    "Demand Response",
+    "DER Aggregation",
+    "Social Cost of Carbon"
+  ],
+  "new_concepts": [
+    {
+      "name": "Tradable Performance Standard",
+      "definition": "An emissions trading design that gives allowances per unit of output at a declining benchmark rate, so cleaner producers sell to dirtier ones without raising government revenue.",
+      "aliases": [
+        "output-based allocation",
+        "rate-based trading"
+      ]
+    },
+    {
+      "name": "Energy Productivity",
+      "definition": "Economic output per unit of primary energy used, such as dollars of GDP per thousand Btu; the inverse of energy intensity.",
+      "aliases": [
+        "energy intensity"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Sean Casten",
+      "kind": "person"
+    },
+    {
+      "name": "Bryan Lee",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Policy Act of 1992",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 888",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Regional Greenhouse Gas Initiative",
+      "kind": "market"
+    },
+    {
+      "name": "Acid Rain Program",
+      "kind": "law"
+    },
+    {
+      "name": "COP27",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Turning Off the Heat",
+      "author": "Thomas Casten",
+      "at": "p0039"
+    },
+    {
+      "kind": "paper",
+      "title": "Harvard School of Public Health study of health damage from five Massachusetts coal plants",
+      "author": "Harvard School of Public Health",
+      "at": "p0030"
+    },
+    {
+      "kind": "other",
+      "title": "Letter from Rep. Casten and two colleagues to FERC on ratepayer funding of trade associations and political activity",
+      "author": "Sean Casten and others",
+      "at": "p0004"
+    },
+    {
+      "kind": "other",
+      "title": "Tradable Performance Standard Act (bill)",
+      "author": "Sean Casten",
+      "at": "p0033"
+    }
+  ],
+  "open_questions": [
+    "What cost recovery rule would separate a utility's useful trade association work from lobbying paid for by customers?",
+    "Why were the designs used for ozone and acid rain dropped in the Kyoto talks?",
+    "Can permitting reform join clean transmission and fossil projects without weakening environmental review?",
+    "Would a profit-sharing monopoly like the New York example attract capital for a large utility?",
+    "How should communities that depend on coal, oil and gas share in the gains from cheaper energy?"
+  ]
+}

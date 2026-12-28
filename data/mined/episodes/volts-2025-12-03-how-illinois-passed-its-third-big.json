@@ -1,0 +1,664 @@
+{
+  "episode_id": "volts-2025-12-03-how-illinois-passed-its-third-big",
+  "one_liner": "Two advocates behind Illinois's 2025 grid act explain how a restructured state's legislature voted to give its regulator planning and procurement powers, and how they sold renewables and storage as bill relief, not climate policy.",
+  "summary": "Kady McFadden, the lobbyist for the Illinois Clean Jobs Coalition, and John Delurey of Vote Solar describe the Clean and Reliable Grid Affordability Act, the third large energy bill Illinois's legislature has passed in a decade. Both worked to pass it, and host David Roberts supports it, so the opponents' case appears only secondhand. The trigger was the capacity market. Downstate families paid $52 more a month after MISO prices jumped in 2022, and PJM prices followed. Delurey calls capacity markets reactive and punitive: they shock ratepayers to attract new plants that, in the case of gas, would arrive only after 2031. The act's answer is planning. The Illinois Commerce Commission and the Illinois Power Agency will run a state integrated resource plan, with no utility in charge of the modeling, and the commission can then shift renewable targets, buy more storage and possibly sign full power purchase agreements without new legislation. The legislature kept a veto over resulting rate increases, and the plan could also delay fossil plant closures, a risk McFadden accepts. The act sets a goal of 3 GW of bulk storage by 2030, starts virtual power plants with a simple scheduled dispatch of solar and batteries, requires time-of-use rates, and lifts the ban on large nuclear plants, which McFadden calls a political necessity. The politics rested on two questions from lawmakers: how does this lower bills, and where is organized labor. An Illinois Power Agency analysis put savings at $2 a month for ComEd customers and $10 for Ameren in 2030. Labor came on board after the union labor threshold for community solar fell from 5 MW to 3 MW. Data centers were left for a second bill.",
+  "why_it_matters": "It shows a restructured state adding central planning after advocates argued that capacity prices bring supply too late, a case that other PJM and MISO states may hear next. It also shows how the act was sold: with an agency's bill-savings estimate, not a climate goal. The savings, the 3 GW storage goal and the claim that planning will speed clean energy are the advocates' case and have not yet been tested.",
+  "signal": 4,
+  "pillars": [
+    "regulation-institutions",
+    "retail-affordability",
+    "capacity-adequacy",
+    "storage-flexibility",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Kady McFadden",
+      "role": "Founder and lobbyist for the Illinois Clean Jobs Coalition",
+      "org": "McFadden Strategies"
+    },
+    {
+      "name": "John Delurey",
+      "role": "Runs legislative and regulatory work",
+      "org": "Vote Solar"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0006",
+      "title": "From CEJA to a third energy act",
+      "summary": "Earlier acts built a renewable fleet; a MISO capacity price spike and rising bills created the opening for another."
+    },
+    {
+      "at": "p0014",
+      "title": "Who gets blamed for higher bills",
+      "summary": "Closures, grid operators and data centers all take blame; the advocates chose to work on what a state can control."
+    },
+    {
+      "at": "p0028",
+      "title": "Integrated planning in a restructured state",
+      "summary": "A state agency and the regulator, not the utilities, will run the resource plan."
+    },
+    {
+      "at": "p0049",
+      "title": "New powers for the commerce commission",
+      "summary": "The commission can change procurement levels and possibly sign PPAs, with a legislative veto on rate increases."
+    },
+    {
+      "at": "p0075",
+      "title": "Plant closures and the limits of capacity markets",
+      "summary": "The plan could delay fossil closures; Delurey argues capacity prices punish customers before supply can respond."
+    },
+    {
+      "at": "p0080",
+      "title": "Storage and virtual power plants",
+      "summary": "A 3 GW storage goal and a two-step path from scheduled dispatch to a full VPP program."
+    },
+    {
+      "at": "p0096",
+      "title": "Nuclear, efficiency, time-of-use rates and an RTO exit study",
+      "summary": "The nuclear ban ends as a political trade, and the state will study leaving PJM and MISO."
+    },
+    {
+      "at": "p0122",
+      "title": "The coalition and organized labor",
+      "summary": "Labor held the bill back until the union threshold for community solar was lowered."
+    },
+    {
+      "at": "p0158",
+      "title": "Selling the bill on affordability",
+      "summary": "Advocates promised protection from price spikes with an agency estimate of monthly savings."
+    },
+    {
+      "at": "p0168",
+      "title": "Data centers come next",
+      "summary": "A bring-your-own-clean-energy rule was dropped; a separate data center bill is planned."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Families in downstate Illinois paid $52 more a month because of MISO capacity prices after the 2022 spike, which pushed advocates to start on new energy legislation.",
+      "kind": "number",
+      "speaker": "John Delurey",
+      "at": "p0013",
+      "quote": "downstate Illinois families were paying $52 more per month because of capacity prices",
+      "concepts": [
+        "Capacity Market",
+        "Planning Resource Auction",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Delurey argues capacity markets are reactive and punitive: prices went from $5 to $600/MW-day in PJM and MISO to attract new entry, but a gas plant responding to a 2024 price spike would not arrive until well after 2031 or 2032, so ratepayers pay without new supply.",
+      "kind": "mechanism",
+      "speaker": "John Delurey",
+      "at": "p0077",
+      "quote": "A gas plant that was responding to a 2024 capacity price spike would not really emerge to help that auction until well after 2031, 2032",
+      "concepts": [
+        "Capacity Market",
+        "Cost of New Entry",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Illinois, a restructured state since 1997, is adding a state-run integrated resource plan covering mainly ComEd and Ameren, led by the Illinois Commerce Commission and the Illinois Power Agency instead of the utilities.",
+      "kind": "fact",
+      "speaker": "John Delurey",
+      "at": "p0044",
+      "quote": "primarily the Illinois Commerce Commission and the Illinois Power Agency collaborating to figure out what that energy roadmap looks like",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Electricity Restructuring",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because Illinois utilities are not vertically integrated, the state cannot order plants to be built; its resource plan works by adjusting incentives for merchant generators and developers toward a least-cost portfolio.",
+      "kind": "mechanism",
+      "speaker": "John Delurey",
+      "at": "p0032",
+      "quote": "We don’t get to decide what gets built when and where, but we do get to start incentivizing the right behaviors out of the merchant fleet",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Merchant Generation",
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under the 2025 act the Illinois Commerce Commission can raise renewable or storage procurement when its modeling supports it, without going back to the legislature for another bill.",
+      "kind": "mechanism",
+      "speaker": "John Delurey",
+      "at": "p0060",
+      "quote": "if the model says we need more storage by 2030 or 2035, they don’t have to go to Springfield and pass another bill",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Public Utility Commission",
+        "Renewable Portfolio Standard",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Illinois agencies may also start signing power purchase agreements for energy, capacity and environmental attributes on behalf of ratepayers, instead of buying only renewable energy credits; Delurey says the bill text on this is more ambiguous.",
+      "kind": "mechanism",
+      "speaker": "John Delurey",
+      "at": "p0060",
+      "quote": "can start procuring power purchase agreements themselves on behalf of ratepayers",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Renewable Energy Certificate",
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "McFadden says lawmakers accepted moving rate decisions to the commission partly because none of them wanted to vote on rate increases every three to four years, and the legislature kept a veto as a compromise.",
+      "kind": "fact",
+      "speaker": "Kady McFadden",
+      "at": "p0074",
+      "quote": "I did not have one lawmaker beg me to vote on rate increases every three to four years",
+      "concepts": [
+        "Public Utility Commission",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The planning power cuts both ways: the commission could find that Illinois should delay scheduled fossil plant closures. McFadden says advocates accept that risk because they expect the numbers to favor clean energy.",
+      "kind": "opinion",
+      "speaker": "Kady McFadden",
+      "at": "p0055",
+      "quote": "there is a chance that that is not what the numbers show in the future",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Resource Adequacy",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The fossil plant closures required by Illinois's 2021 law do not start until 2030, so they cannot have caused the price increases that Republicans blame on them.",
+      "kind": "fact",
+      "speaker": "John Delurey",
+      "at": "p0030",
+      "quote": "none of those have kicked in yet. They don’t start until 2030",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The 2025 Illinois act sets a goal of 3 GW of bulk storage by 2030; the state had not done its planning study yet, so the number leaned partly on analysis by members of the advocates' own coalition.",
+      "kind": "fact",
+      "speaker": "John Delurey",
+      "at": "p0081",
+      "quote": "we’re aiming for 3 gigawatts of bulk storage by 2030",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Standalone Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Illinois Power Agency suggests that the act's redirected renewable funding could lead to about 6 GW more wind and 4.8 GW more solar by 2035.",
+      "kind": "forecast",
+      "speaker": "John Delurey",
+      "at": "p0079",
+      "quote": "this could lead to about 6 additional gigawatts of wind and 4.8 gigawatts of solar by 2035",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Illinois will phase in virtual power plants: first a scheduled dispatch that shifts solar into 4 to 6 p.m. for homes and 4 to 7 p.m. for community solar with storage in summer peak months, then a utility-run VPP program a couple of years later.",
+      "kind": "mechanism",
+      "speaker": "John Delurey",
+      "at": "p0093",
+      "quote": "4 to 6 p.m. for residential users, 4 to 7 p.m. for community solar plus storage",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Delurey cites a ComEd filing to PJM showing that existing distributed generation has cut ComEd's capacity obligation by 479 MW, which his colleague's research values at about $47 million a year for ComEd customers at record capacity prices.",
+      "kind": "number",
+      "speaker": "John Delurey",
+      "at": "p0099",
+      "quote": "reduced their capacity obligation by 479 megawatts",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Solar",
+        "Peak Load Contribution"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Repeal of Illinois's ban on large nuclear plants was included to win labor and some legislators; McFadden does not expect plants over 300 MW to be built and says they would need ratepayer funding in any case.",
+      "kind": "opinion",
+      "speaker": "Kady McFadden",
+      "at": "p0097",
+      "quote": "I don’t believe we’re going to see large-scale, over 300-megawatt nuclear power plants being built here in Illinois",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Illinois will study leaving PJM and MISO for its own single-state grid operator; the guests describe the study as both worth doing and a way for the governor to put pressure on the two operators.",
+      "kind": "fact",
+      "speaker": "John Delurey",
+      "at": "p0107",
+      "quote": "I think it’s a nice little shot across the bow, as well as potentially a path forward",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Independent System Operator"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An Illinois Power Agency analysis used in lobbying put net savings from the 2025 act at $2 a month for ComEd customers and $10 a month for Ameren customers in 2030.",
+      "kind": "number",
+      "speaker": "Kady McFadden",
+      "at": "p0159",
+      "quote": "In ComEd, your constituents are going to save $2 a month, and in Ameren, they’re going to save $10 a month in 2030",
+      "concepts": [
+        "Energy Affordability",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "McFadden presented the act as protection from volatile regional price spikes, not a promise that bills will fall, after moderate legislators warned against claiming lower bills.",
+      "kind": "fact",
+      "speaker": "Kady McFadden",
+      "at": "p0161",
+      "quote": "don’t tell me this is going to be lowering people’s bills if it’s not going to lower people’s bills",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Organized labor's support decided the timing of the Illinois act: it failed to pass in January and May 2025 because labor was not yet on board, and passed in the fall.",
+      "kind": "fact",
+      "speaker": "Kady McFadden",
+      "at": "p0139",
+      "quote": "we had to come back a third time this fall was because labor was not yet supportive",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "The labor deal lowered the community solar size above which project labor agreements apply from 5 MW to 3 MW, against labor's request for 1 MW, in exchange for yearly funding to help equity-eligible contractors comply.",
+      "kind": "fact",
+      "speaker": "Kady McFadden",
+      "at": "p0149",
+      "quote": "It got lowered to 3. And in exchange, we were able to",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Illinois advocates conclude that clean energy policy should be sold on affordability rather than climate while bills are the most salient issue, because in their view the cheapest and fastest resources are also the clean ones.",
+      "kind": "opinion",
+      "speaker": "Kady McFadden",
+      "at": "p0165",
+      "quote": "I’m not convinced we ever needed to or should be talking about climate right now",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A requirement that data centers bring their own new clean energy was considered for the 2025 Illinois act and dropped because it was slowing the whole bill.",
+      "kind": "fact",
+      "speaker": "John Delurey",
+      "at": "p0174",
+      "quote": "It became clear that this was bogging down the momentum of the full bill",
+      "concepts": [
+        "Data Center",
+        "Large Load",
+        "Additionality"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Utility-scale wind and solar procured under Illinois's two earlier laws, last eight years or so",
+      "value": "about 8.6",
+      "unit": "GW",
+      "as_of": "2025-12",
+      "region": "Illinois",
+      "speaker": "John Delurey",
+      "at": "p0009"
+    },
+    {
+      "metric": "Local solar procured under Illinois's two earlier laws, last eight years or so",
+      "value": "3.3",
+      "unit": "GW",
+      "as_of": "2025-12",
+      "region": "Illinois",
+      "speaker": "John Delurey",
+      "at": "p0009"
+    },
+    {
+      "metric": "Distributed generation already energized",
+      "value": "1.1",
+      "unit": "GW",
+      "as_of": "2025-12",
+      "region": "Illinois",
+      "speaker": "John Delurey",
+      "at": "p0011"
+    },
+    {
+      "metric": "Added monthly cost to downstate families from capacity prices",
+      "value": "52",
+      "unit": "$/month",
+      "as_of": "2022",
+      "region": "Downstate Illinois (MISO)",
+      "speaker": "John Delurey",
+      "at": "p0013"
+    },
+    {
+      "metric": "Capacity price range cited for PJM and MISO",
+      "value": "5 to 600",
+      "unit": "$/MW-day",
+      "as_of": "2025",
+      "region": "PJM and MISO",
+      "speaker": "John Delurey",
+      "at": "p0077"
+    },
+    {
+      "metric": "Bulk storage goal for 2030",
+      "value": "3",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "Illinois",
+      "speaker": "John Delurey",
+      "at": "p0081"
+    },
+    {
+      "metric": "Additional wind by 2035, Illinois Power Agency estimate",
+      "value": "about 6",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "Illinois",
+      "speaker": "John Delurey",
+      "at": "p0079"
+    },
+    {
+      "metric": "Additional solar by 2035, Illinois Power Agency estimate",
+      "value": "4.8",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "Illinois",
+      "speaker": "John Delurey",
+      "at": "p0079"
+    },
+    {
+      "metric": "Reduction in ComEd's capacity obligation from distributed generation",
+      "value": "479",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "ComEd",
+      "speaker": "John Delurey",
+      "at": "p0099"
+    },
+    {
+      "metric": "Avoided capacity cost from distributed generation, Vote Solar estimate",
+      "value": "about 47",
+      "unit": "million $/year",
+      "as_of": "2025",
+      "region": "ComEd",
+      "speaker": "John Delurey",
+      "at": "p0101"
+    },
+    {
+      "metric": "Net bill savings in 2030, Illinois Power Agency analysis",
+      "value": "2",
+      "unit": "$/month",
+      "as_of": "2030",
+      "region": "ComEd",
+      "speaker": "Kady McFadden",
+      "at": "p0159"
+    },
+    {
+      "metric": "Net bill savings in 2030, Illinois Power Agency analysis",
+      "value": "10",
+      "unit": "$/month",
+      "as_of": "2030",
+      "region": "Ameren Illinois",
+      "speaker": "Kady McFadden",
+      "at": "p0159"
+    },
+    {
+      "metric": "Reduced cost per dollar invested under the act, as claimed by its advocates",
+      "value": "13",
+      "unit": "$ per $1",
+      "as_of": "2025",
+      "region": "Illinois",
+      "speaker": "Kady McFadden",
+      "at": "p0161"
+    },
+    {
+      "metric": "Customers of Illinois municipal utilities and cooperatives now required to plan",
+      "value": "over 1",
+      "unit": "million",
+      "as_of": "2025",
+      "region": "Illinois",
+      "speaker": "John Delurey",
+      "at": "p0048"
+    },
+    {
+      "metric": "Project size above which union labor agreements apply to community solar, new threshold",
+      "value": "3",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Illinois",
+      "speaker": "Kady McFadden",
+      "at": "p0149"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Goals without a pilot",
+      "explanation": "A state can have targets for renewables, closures and bills and still have nobody responsible for making them fit together. In a restructured market, someone has to fly the plane; Illinois gives that seat to its regulator so policy can adjust between big laws.",
+      "speaker": "Kady McFadden",
+      "at": "p0050"
+    },
+    {
+      "name": "Market carrots tuned by a plan",
+      "explanation": "A restructured state cannot order plants, but it can model the least-cost portfolio and then adjust incentives and procurement to move private developers toward it. Planning steers the market instead of replacing it.",
+      "speaker": "John Delurey",
+      "at": "p0032"
+    },
+    {
+      "name": "Ship the simple version first",
+      "explanation": "To avoid getting stuck at the regulator, start with a fixed daily schedule for batteries and solar that already exist, and build the full virtual power plant tariff while the simple program delivers savings.",
+      "speaker": "John Delurey",
+      "at": "p0090"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Illinois will have more than 2 GW of community solar by 2035.",
+      "speaker": "John Delurey",
+      "at": "p0090",
+      "quote": "by 2035, we will have over two gigs just of community solar",
+      "deadline": "2035"
+    },
+    {
+      "text": "Advocates will introduce an Illinois data center bill in January 2026.",
+      "speaker": "Kady McFadden",
+      "at": "p0176",
+      "quote": "we are getting ready to introduce something in January",
+      "deadline": "2026-01-31"
+    },
+    {
+      "text": "No nuclear plant larger than 300 MW will be built in Illinois despite the end of the state's ban.",
+      "speaker": "Kady McFadden",
+      "at": "p0097",
+      "quote": "I don’t believe we’re going to see large-scale, over 300-megawatt nuclear power plants being built here in Illinois",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What raised Illinois electricity bills",
+      "position": "The jump came from the capacity market; the closures in the 2021 law have not started.",
+      "against": "Illinois Republicans who blame the 2021 law, its renewable spending and its plant closures",
+      "speaker": "John Delurey",
+      "at": "p0030"
+    },
+    {
+      "topic": "Central planning in a restructured market",
+      "position": "A state plan can keep the affordability that came from markets while guiding the next steps of the energy transition.",
+      "against": "Unnamed opponents whose flyer to legislators attacked the integrated resource plan as central planning",
+      "speaker": "John Delurey",
+      "at": "p0032"
+    },
+    {
+      "topic": "Ambition of the virtual power plant program",
+      "position": "The two-step approach delivers early savings without getting stuck at the regulator.",
+      "against": "David Roberts, who calls the program a small first step given an RMI analysis that he recalls found VPPs could meet almost all expected new demand",
+      "speaker": "John Delurey",
+      "at": "p0090"
+    }
+  ],
+  "concepts": [
+    "Capacity Market",
+    "Planning Resource Auction",
+    "Energy Affordability",
+    "Cost of New Entry",
+    "Combined-Cycle Gas Turbine",
+    "Integrated Resource Plan",
+    "Electricity Restructuring",
+    "Public Utility Commission",
+    "Merchant Generation",
+    "Renewable Portfolio Standard",
+    "Battery Energy Storage System",
+    "Power Purchase Agreement",
+    "Renewable Energy Certificate",
+    "Planned Coal Retirement",
+    "Resource Adequacy",
+    "Standalone Storage",
+    "Onshore Wind Power",
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Peak Demand",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Solar",
+    "Peak Load Contribution",
+    "Regional Transmission Organization",
+    "Independent System Operator",
+    "Residential Electric Bill",
+    "Data Center",
+    "Large Load",
+    "Additionality"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Clean and Reliable Grid Affordability Act",
+      "kind": "law"
+    },
+    {
+      "name": "Illinois Climate and Equitable Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Future Energy Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Illinois Commerce Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Illinois Power Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "Commonwealth Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Ameren Illinois",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Vote Solar",
+      "kind": "organization"
+    },
+    {
+      "name": "Illinois Clean Jobs Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "Citizens Utility Board",
+      "kind": "organization"
+    },
+    {
+      "name": "RMI",
+      "kind": "organization"
+    },
+    {
+      "name": "JB Pritzker",
+      "kind": "person"
+    },
+    {
+      "name": "Kady McFadden",
+      "kind": "person"
+    },
+    {
+      "name": "John Delurey",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "RMI analysis of virtual power plants and new demand in Illinois",
+      "author": "RMI",
+      "at": "p0089"
+    },
+    {
+      "kind": "report",
+      "title": "Illinois Power Agency analysis of bill savings from the Clean and Reliable Grid Affordability Act",
+      "author": "Illinois Power Agency",
+      "at": "p0159"
+    },
+    {
+      "kind": "dataset",
+      "title": "Potential Energy poll on cost of living and clean energy prices",
+      "author": "Potential Energy",
+      "at": "p0025"
+    }
+  ],
+  "open_questions": [
+    "Will the first state plan keep the 2030 fossil closure schedule or recommend delays?",
+    "How far can the commission go in signing full power purchase agreements, given bill text its supporters call ambiguous?",
+    "What happens politically if bills keep rising for two or three years after an act that was sold on affordability?",
+    "What would it cost Illinois to leave PJM and MISO, and who would carry the existing transmission obligations?",
+    "Who will pay for transmission built for data centers under the planned second bill?"
+  ]
+}

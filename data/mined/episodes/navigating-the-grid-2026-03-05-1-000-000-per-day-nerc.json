@@ -1,0 +1,437 @@
+{
+  "episode_id": "navigating-the-grid-2026-03-05-1-000-000-per-day-nerc",
+  "one_liner": "Compliance executive Kellie Macpherson warns that from May 1, 2026 solar, wind and battery sites of 20 MW and up at 60 kV or higher fall under NERC rules, and that some older inverters cannot meet the required settings.",
+  "summary": "Russ Bates interviews Kellie Macpherson, who runs compliance and security at Radian Generation and sits on the board of the solar trade group SEIA. She starts with NERC's origin: a voluntary body from the 1970s whose standards became mandatory in June 2007, after the 2003 Northeast blackout led Congress to act. When registration rules were written, a coal plant had to register at 20 MW, but a solar or wind site only at 75 MW, because nobody expected such sites to grow large enough to matter. Grid events in which renewable plants responded badly, above all the Blue Cut fire, changed that. The new line is 20 MW at 60 kV or higher, a lower voltage than the 100 kV that still applies to conventional plants. She then turns to the work involved. Registration is the easy part; after it come audits, yearly self-certification, and proof that every inverter carries the right protection settings. By her rough estimate the equipment can meet the settings five times in six, or perhaps seven in ten. She worries most about sites built before 2018, and about manufacturers quoting $500,000 to $600,000 for changes that a small contract-bound project cannot absorb. Fines can reach $1 million per day per violation in law, though the first audits after 2007 ended in small fines. She adds a cybersecurity warning, with some sites seeing over 500 intrusion attempts a month, expects federal orders on the subject soon, and fears a tight list of permitted equipment. Her closing argument is political: compliance would remove the claim that renewables harm the grid.",
+  "why_it_matters": "Owners of 20 to 75 MW solar, wind and storage sites face a compliance cost that their contracts may not have priced, and older inverters may not be able to meet it. The speaker sells compliance services and speaks for the solar industry, so her urgency has a commercial side, and her own account of 2007 shows a gentler start than the title suggests. From outside the episode: some history is misstated, since the Blue Cut fire was in 2016, not 2018, and the reliability provision is section 215 of the Federal Power Act, not 205.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "regulation-institutions",
+    "generation",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Kellie Macpherson",
+      "role": "EVP of Compliance and Security; board member at the Solar Energy Industries Association",
+      "org": "Radian Generation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "How NERC became mandatory",
+      "summary": "Macpherson traces NERC from a voluntary body to mandatory standards in June 2007, after the 2003 blackout."
+    },
+    {
+      "at": "00:04:15",
+      "title": "Why renewables had a higher threshold",
+      "summary": "Solar and wind registered only at 75 MW because nobody expected large sites; the line now falls to 20 MW at 60 kV."
+    },
+    {
+      "at": "00:09:00",
+      "title": "What compliance involves",
+      "summary": "Audits, self-certification, and inverter protection settings that some older equipment cannot meet."
+    },
+    {
+      "at": "00:11:08",
+      "title": "Pre-2018 sites and retrofit cost",
+      "summary": "Older sites worry her most, and manufacturers have quoted $500,000 to $600,000 for changes."
+    },
+    {
+      "at": "00:14:25",
+      "title": "Late starters and penalties",
+      "summary": "Owners underestimate the work; penalties can legally reach $1 million a day, though early audits in 2007 were mild."
+    },
+    {
+      "at": "00:20:37",
+      "title": "Cybersecurity",
+      "summary": "Remote operation widens the attack surface, and she expects executive orders that could restrict foreign equipment."
+    }
+  ],
+  "claims": [
+    {
+      "text": "From May 1, 2026 US solar, wind and battery sites of 20 MW or more connected at 60 kV or higher must register with NERC and follow its standards. The earlier line for such sites was 75 MW at 100 kV.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:06:23",
+      "quote": "now if you're connected at 20 megawatts and then they did something really interesting it's at 60 kV or higher",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Inverter-Based Resource",
+        "Bulk Electric System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under NERC's 2007 criteria a coal plant at 100 kV had to register from 20 MW, but a solar or wind site only from 75 MW, because nobody then thought such sites could grow big enough to affect the grid.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:05:21",
+      "quote": "you only had to register if you're 75 megawatts and above because nobody ever thought the sites could get so big",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Bulk Electric System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some argue, Macpherson reports, that a solar site spread over separate sections lacks the single point of failure of a plant such as a hydro station, which is a case for a lighter registration rule than conventional generation has.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:05:21",
+      "quote": "they don't have that same that same, you know, singular point of failure",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Bulk Electric System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The new registration line is stricter on voltage for renewables than for conventional plants: 60 kV for inverter-based sites, while traditional generation stays at 100 kV.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:06:23",
+      "quote": "it was actually more scrutiny on renewables because traditional generation has still stayed connected at 100 kV",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Bulk Electric System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC lowered the threshold after grid events in which renewable plants did not respond correctly and made an outage worse, with the Blue Cut fire as the main example.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:06:23",
+      "quote": "a bunch of renewable plants didn't act correctly during a grid event",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Ride-Through"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC's standards became mandatory in June 2007, after Congress added a reliability provision to the Federal Power Act in 2005 in response to the 2003 Northeast blackout. There are over 200 standards, and what applies depends on the role a company plays.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:03:09",
+      "quote": "And then the standards became mandatory in June of 2007",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC registration opens a continuing process, not a one-time form: sites face yearly self-certification and an audit every three to five years, so they must keep a running file of evidence.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:09:00",
+      "quote": "it's closer to like the IRS audit situation where you're gonna be audited, you're gonna do self-certifications every year",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Three NERC protection standards set how a plant must trip and respond in a grid event, so owners must change inverter settings, record them with screenshots and keep the proof.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:10:03",
+      "quote": "those inverter settings have to get changed to be a good neighbor on the grid",
+      "concepts": [
+        "Ride-Through",
+        "Mandatory Reliability Standard",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Macpherson's rough estimate is that existing inverters can meet the required settings five times out of six, or maybe seven out of ten, which leaves a real minority that cannot.",
+      "kind": "number",
+      "speaker": "Kellie Macpherson",
+      "at": "00:10:03",
+      "quote": "I think we're seeing probably five out of six times they're capable, maybe seven out of ten times",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Ride-Through"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Old equipment can be impossible to update because the maker no longer supports it: a site from 2010 may have Eaton inverters, which Eaton is no longer available to change.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:09:00",
+      "quote": "Eaton isn't available to make changes to those inverters anymore",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sites built before 2018 carry the most risk under the new rules, in Macpherson's view, because manufacturers and developers changed protection settings and practice only after the Blue Cut fire findings.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:12:17",
+      "quote": "if you're anything pre-2018, I'm definitely get nervous about those sites",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Manufacturers have quoted $500,000 to $600,000 for inverter changes. Small sites on long fixed contracts have little room for that, and she says the maker has something of a monopoly.",
+      "kind": "number",
+      "speaker": "Kellie Macpherson",
+      "at": "00:13:21",
+      "quote": "we've seen OEMs come back with, you know, 500, 600,000 bills to make changes to the inverters",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Checking settings is slow even with no changes: a 50 MW site may have 48 inverters, each needing screenshots and validation, and some technologies need a technician at every unit.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:15:27",
+      "quote": "A 50 megawatt site, you know, 48 inverters that you need to pull screenshots for",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC penalties can legally reach $1 million per day per violation. That is the ceiling in law, not a level anyone on the show said had been charged to a renewable site.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:14:25",
+      "quote": "they could be a million dollars per day per violation",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When the standards took effect in 2007, regulators audited 12 generators about six months later as an example and fined them only a little. Macpherson says the audit schedule for the 2026 group is not known.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:17:33",
+      "quote": "they picked 12 generators as guinea pigs",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only a subset of NERC standards applies to the newly registered sites on May 1, 2026; more phase in later, and a couple allow extra time.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:16:32",
+      "quote": "it's a smaller subset of all of the standards to start with",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Remote operation of renewable sites widens the grid's cyber attack surface. Radian sees some sites with over 500 intrusion attempts a month, which Macpherson attributes to foreign adversaries.",
+      "kind": "number",
+      "speaker": "Kellie Macpherson",
+      "at": "00:21:39",
+      "quote": "We see sites with over 500 intrusion attempts a month",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If every renewable site meets the same reliability rules as a coal plant, Macpherson argues, utilities lose the claim that renewables harm the grid and the debate moves to cost and speed.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:18:34",
+      "quote": "if all these sites have to be compliant with NERC, that argument goes away",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New NERC registration threshold for inverter-based sites",
+      "value": "20",
+      "unit": "MW",
+      "as_of": "2026-05-01",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:06:23"
+    },
+    {
+      "metric": "New NERC registration voltage for inverter-based sites",
+      "value": "60 or higher",
+      "unit": "kV",
+      "as_of": "2026-05-01",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:06:23"
+    },
+    {
+      "metric": "Earlier NERC registration threshold for solar and wind",
+      "value": "75",
+      "unit": "MW",
+      "as_of": "2007",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:05:21"
+    },
+    {
+      "metric": "NERC standards in force",
+      "value": "over 200",
+      "unit": "standards",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "Legal maximum NERC penalty, as stated",
+      "value": "1 million",
+      "unit": "$ per day per violation",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:14:25"
+    },
+    {
+      "metric": "Manufacturer quotes for inverter changes at a site",
+      "value": "500,000 to 600,000",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:13:21"
+    },
+    {
+      "metric": "Inverters at a 50 MW site, example",
+      "value": "48",
+      "unit": "inverters",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:15:27"
+    },
+    {
+      "metric": "Intrusion attempts seen at some sites",
+      "value": "over 500",
+      "unit": "per month",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:21:39"
+    },
+    {
+      "metric": "Interval between NERC audits",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:10:03"
+    },
+    {
+      "metric": "Typical inverter life",
+      "value": "12 to 15",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Russ Bates",
+      "at": "00:12:17"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Regulation as proof of importance",
+      "explanation": "A technology escapes a rule while it is too small to matter and falls under it once it can affect the system. The new duty is then both a cost and a sign that the technology counts, and meeting it removes an argument from its critics.",
+      "speaker": "Kellie Macpherson",
+      "at": "00:07:52"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Federal policy will focus heavily on cybersecurity over the six months from March 2026, with executive orders that change daily operations for power sites.",
+      "speaker": "Kellie Macpherson",
+      "at": "00:21:39",
+      "quote": "We're gonna see a lot of federal policy over the next six months",
+      "deadline": "2026-09"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether renewables harm grid reliability",
+      "position": "Sites that meet NERC rules can be as good a neighbor as a coal plant, and the sector has corrected its settings since the Blue Cut fire.",
+      "against": "Utilities that, she says, have argued for three years that renewables ruin the grid",
+      "speaker": "Kellie Macpherson",
+      "at": "00:18:34"
+    }
+  ],
+  "concepts": [
+    "Category 2 Generator Owner",
+    "Inverter-Based Resource",
+    "Bulk Electric System",
+    "Ride-Through",
+    "Mandatory Reliability Standard",
+    "Critical Infrastructure Protection Standard",
+    "Power Purchase Agreement",
+    "Prohibited Foreign Entity",
+    "Speed to Power"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Radian Generation",
+      "kind": "company"
+    },
+    {
+      "name": "Solar Energy Industries Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Kellie Macpherson",
+      "kind": "person"
+    },
+    {
+      "name": "Russ Bates",
+      "kind": "person"
+    },
+    {
+      "name": "Northeast Blackout of 2003",
+      "kind": "event"
+    },
+    {
+      "name": "Blue Cut Fire",
+      "kind": "event"
+    },
+    {
+      "name": "Federal Power Act Section 215",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How many of the newly registered sites have inverters that cannot meet the protection settings, and what happens to them?",
+    "When will regulators start to audit the newly registered sites, and will they repeat the mild approach of 2007?",
+    "Who pays for inverter changes under existing fixed-price contracts: the owner, the buyer or the manufacturer?",
+    "What would a federal limit on Chinese-made equipment mean for sites that are already running?"
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "episode_id": "open-circuit-2026-04-03-have-we-run-out-of-big",
+  "one_liner": "Jane Flegal argues that hyperscalers' need for fast power is leverage to win commitments on the grid through a coordinated fund; Jigar Shah answers that the federal muscle and industry lobbying it needs are missing.",
+  "summary": "Jane Flegal of the Searchlight Institute presents her paper on using the data center buildout to modernize the grid. Her starting point is that hyperscalers are desperate for power on a timeline the grid cannot meet, and that this desperation is leverage. Today each load negotiates alone with a utility or commission, slowly and out of sight. She proposes a grid infrastructure fund that large loads needing big upgrades would pay into on standard terms: clear cost causation, an insurance pool against data centers that never arrive, pooled commitments to clean firm power, and possibly a duty to lobby for permitting and planning reform. She says the word fund is a bit of a misnomer, since the problem is coordination and incentives, not capital. Jigar Shah agrees with the aim but doubts the route. Transmission, he says, is approved in a process the big green groups are not part of, consumer advocates shrink it, and only a federal role like the highway system could fix it, which this administration does not want. Flegal replies that hyperscalers are a new counterweight to utilities, that states such as Virginia could tie tax abatements to good grid behavior, and that a federal permitting bill should be passed now. Both fault clean energy companies for weak political spending; Shah says transmission and advanced conductor firms want him to carry them. The last third turns to climate groups. Flegal says counting near-term tons, relying on EPA and working only with Democrats have produced policy that does not last. She wants capital on the side of climate policy, new institutions for the industry, and working relationships with Republicans.",
+  "why_it_matters": "It frames data center demand as bargaining power for public grid goals, and it lists concrete terms a state or federal body could ask for. The proposal is a conversation starter by its author's own account, and the sharpest objection comes from Shah: the federal government that would have to enforce it does not want to. Flegal also discloses, half joking, that she has funded Shah's work, and Shah, now co-managing partner at Multiplier, served in the Biden administration whose choices he describes.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "federal-policy-tax",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Jane Flegal",
+      "role": "Senior fellow, guest co-host",
+      "org": "Searchlight Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:03",
+      "title": "A coordination problem, not only a hardware problem",
+      "summary": "Lacey frames left and right responses to load growth as reactions to the same inability to plan and build."
+    },
+    {
+      "at": "00:05:08",
+      "title": "Speed to power as leverage",
+      "summary": "Flegal wants to move the debate from whether data centers get built to what the public can ask of them."
+    },
+    {
+      "at": "00:07:27",
+      "title": "Can it work without the federal government",
+      "summary": "Shah says strong federal action is the missing piece; Flegal says hyperscalers change the political economy."
+    },
+    {
+      "at": "00:11:45",
+      "title": "What the grid infrastructure fund would do",
+      "summary": "Standard terms, cost causation, an insurance pool, clean firm aggregation and possible federal financing."
+    },
+    {
+      "at": "00:15:02",
+      "title": "Why transmission gets cut down",
+      "summary": "Shah describes approval politics and proposes a highway-style federal role."
+    },
+    {
+      "at": "00:20:54",
+      "title": "Moratoriums, affordability and demand-side bias",
+      "summary": "Flegal rejects moratoriums but sees the threat as leverage, and warns against a focus on near-term bills alone."
+    },
+    {
+      "at": "00:26:32",
+      "title": "An industry that does not fight for itself",
+      "summary": "Both hosts say clean energy and transmission companies spend too little on politics."
+    },
+    {
+      "at": "00:33:07",
+      "title": "State tax abatements and a federal permitting bill",
+      "summary": "Flegal names two near-term places to use leverage; Shah doubts a single state can do it."
+    },
+    {
+      "at": "00:39:26",
+      "title": "Climate groups after 2024",
+      "summary": "Funding is leaving the US and the environmental model does not fit a problem that needs building."
+    },
+    {
+      "at": "00:51:22",
+      "title": "What durable climate politics means",
+      "summary": "Durability comes from economic interests that gain from the transition and from relations with both parties."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hyperscalers' desperation for speed to power gives the public leverage to win commitments on cost allocation, clean firm power and grid investment, instead of leaving utilities and hyperscalers to negotiate privately and put costs on ratepayers.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:06:21",
+      "quote": "their desperation for speed to power is leverage",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center",
+        "Cost Causation",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal's proposed grid infrastructure fund is aimed at coordination and incentives rather than money: large loads that need significant grid upgrades would pay in on standardized terms instead of negotiating one by one.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "00:08:30",
+      "quote": "the notion of a fund is a little bit of a misnomer because this is not a capital problem",
+      "concepts": [
+        "Large Load",
+        "Large Load Tariff",
+        "Cost Causation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bilateral talks between one large load and one utility or commission are slow and opaque, and each company pursues its own best terms, which is why Flegal wants standard requirements for what large loads pay.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "00:11:45",
+      "quote": "these like bilateral negotiations that take forever and often happen in the dark",
+      "concepts": [
+        "Large Load Tariff",
+        "Large Load Interconnection",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers could pay into an insurance pool that covers the cost of grid assets built for data centers that never materialize, which would take overbuilding risk off the table; Flegal offers this as a conversation starter, not a finished design.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:12:57",
+      "quote": "payment into an insurance pool by the hyperscalers",
+      "concepts": [
+        "Stranded Cost",
+        "Speculative Load",
+        "Load Realization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal's experience at Frontier, an advance market commitment for carbon removal, was that bringing tech companies together taught them the main barriers were policy barriers, which moved them into advocacy such as the Carbon Removal Alliance.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "00:09:39",
+      "quote": "they started to quickly understand that the primary barriers to scaling carbon removal are policy barriers",
+      "concepts": [
+        "Carbon Removal",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities in the states have repeatedly blocked transmission planning and permitting reform, and hyperscalers now form a political counterweight to them that did not exist before.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:10:44",
+      "quote": "what's different is we have a counterweight in the form of the hyperscalers and related interests",
+      "concepts": [
+        "Regional Transmission Planning",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah recalls that SPP had about $30 billion of transmission upgrades that would have paid for themselves, but announced about $11.6 billion, because consumer advocates and others wanted a smaller number before costs went to the states for rate base.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:15:02",
+      "quote": "the announcement was like 11.6 billion dollars for their projects",
+      "concepts": [
+        "Regional Transmission Planning",
+        "Transmission Cost Allocation",
+        "Rate Base",
+        "Transmission Benefit-Cost Ratio"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah argues that transmission planning cannot be left to ISOs and RTOs and needs a federal role like the highway system, where he says the federal government pays 90% of the cost and in exchange does the large-scale planning.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:16:03",
+      "quote": "the federal government just pays 90% of the costs of all these highways",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Transmission Cost Allocation",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says the Energy Department gained usable powers over national interest transmission corridors only in the last year of the Biden administration, that earlier officials were too timid to use them, and that he does not think the Trump administration wants to.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:17:06",
+      "quote": "I don't think this administration wants to use eminent domain powers",
+      "concepts": [
+        "National Interest Electric Transmission Corridor",
+        "Backstop Siting Authority"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Climate advocates did not take their own electrification load forecasts seriously, so data center growth is exposing a missing plan for a grid buildout that electrifying the economy would have needed anyway.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:18:15",
+      "quote": "we didn't totally take our own load forecast projections seriously for electrification",
+      "concepts": [
+        "Electrification",
+        "Load Growth",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal opposes data center moratoriums, but says the threat of losing state tax abatements and social license is part of what gives the public leverage over hyperscalers.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:21:58",
+      "quote": "social pushback to build out is part of what creates the leverage",
+      "concepts": [
+        "Data Center Moratorium",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A narrow focus on near-term affordability biases policy toward demand-side measures, which are cheaper and faster in theory but face sticky non-technical barriers and would not remove the need to build a lot of infrastructure for electrification.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:23:17",
+      "quote": "a narrow focus on near-term affordability alone is gonna bias us toward demand-side interventions",
+      "concepts": [
+        "Energy Affordability",
+        "Virtual Power Plant",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says only about 20% of the transmission miles rewired because of age use advanced conductors, and that utilities refused Google's offer to subsidize them because they want to put the cost in rate base.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:29:52",
+      "quote": "only about 20% of those miles are using advanced conductors",
+      "concepts": [
+        "Advanced Conductor",
+        "Reconductoring",
+        "Rate Base",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Clean energy and transmission companies spend almost nothing on winning permitting reform or on political consequences for those who block lines, Shah says, citing Missouri officials and the Grain Belt Express project.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:26:32",
+      "quote": "how much money they're putting into actually solving the permitting challenge on the hill, it's almost nothing",
+      "concepts": [
+        "Merchant Transmission",
+        "Right-of-Way"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "States such as Virginia, which Flegal says gives some data centers hundreds of millions of dollars in tax breaks, could make those abatements conditional on good grid behavior through legislation, ahead of any single rate case.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:33:07",
+      "quote": "make this tax abatement conditional on you being a good grid grid citizen",
+      "concepts": [
+        "Data Center",
+        "Large Load Tariff",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah doubts that one state can fix this alone: transmission projects are approved as a basket and paid for through a shared formula, and there is little precedent for a state adding its own money to get extra projects built.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:37:23",
+      "quote": "I don't think the state of Virginia can solve it on their own",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "State Agreement Approach",
+        "Regional Transmission Expansion Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah reads Energy Secretary Chris Wright's large load proposal to FERC as a deliberate choice of behind-the-meter generation over transmission as the way to serve data centers.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:36:17",
+      "quote": "I have chosen behind the meter generation as my preferred approach to doing this, not transmission",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A federal permitting bill that combines NEPA, Clean Water Act and Federal Power Act changes is worth taking now, Flegal argues, because reform is the only way to stop an administration from using permitting against wind and solar.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:35:17",
+      "quote": "the only way to actually constrain them is to do permitting reform",
+      "concepts": [
+        "Project Certainty",
+        "Federal Permitting Nexus",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says every decarbonization model that NREL has published finds clean firm power necessary, and that without it the grid would need three times more transmission.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:53:33",
+      "quote": "clean firm power generation is necessary to decarbonize the grid",
+      "concepts": [
+        "Clean Firm Power",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says climate policy lasts only when it grows the economic interests that gain from it; measures that look best on paper, such as a ban on combustion cars, achieve nothing if the next election reverses them.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:52:28",
+      "quote": "economic interests of people who stand to benefit from more ambitious climate action over time",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal was pleasantly surprised by how much of the Inflation Reduction Act survived given the president's push for full repeal, and blames the losses on a lost election and missing relationships with Republicans rather than on the law's theory of change.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:56:51",
+      "quote": "we don't have credible relationships with Republicans on clean energy",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "SPP transmission upgrades under discussion, as recalled by Shah",
+      "value": "about 30",
+      "unit": "billion $",
+      "as_of": null,
+      "region": "SPP",
+      "speaker": "Jigar Shah",
+      "at": "00:15:02"
+    },
+    {
+      "metric": "SPP transmission projects announced, as recalled by Shah",
+      "value": "about 11.6",
+      "unit": "billion $",
+      "as_of": null,
+      "region": "SPP",
+      "speaker": "Jigar Shah",
+      "at": "00:15:02"
+    },
+    {
+      "metric": "Federal share of highway costs under the highway trust fund",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:16:03"
+    },
+    {
+      "metric": "Share of replaced transmission miles using advanced conductors",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:29:52"
+    },
+    {
+      "metric": "Transmission needed to decarbonize without clean firm power, relative to with it",
+      "value": "three times more",
+      "unit": "ratio",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:53:33"
+    },
+    {
+      "metric": "Electricity subsidies as a share of the federal budget",
+      "value": "6",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Indonesia",
+      "speaker": "Jigar Shah",
+      "at": "00:48:01"
+    },
+    {
+      "metric": "Cost of Dominion's offshore wind farm, round figure",
+      "value": "10",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "Virginia",
+      "speaker": "Jigar Shah",
+      "at": "00:28:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Desperation is leverage",
+      "explanation": "When a wealthy buyer needs something faster than the normal process allows, that is the moment to set public terms. Standard terms set in advance keep each buyer from bargaining alone, and a credible threat to say no makes the terms hold.",
+      "speaker": "Jane Flegal",
+      "at": "00:06:21"
+    },
+    {
+      "name": "The interstate test for transmission",
+      "explanation": "If Amazon and Walmart each negotiated their own highway, the country would have short connectors and no road from New York to San Francisco. Private bargaining builds connections; a network needs a planner with authority and money.",
+      "speaker": "Jigar Shah",
+      "at": "00:17:06"
+    },
+    {
+      "name": "Durability over tons",
+      "explanation": "Judge a climate policy by whether it creates businesses that will defend it, not only by the near-term tons it counts. A strict rule that the next government reverses has cut nothing and may have made the politics worse.",
+      "speaker": "Jane Flegal",
+      "at": "00:52:28"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Fervo and next-generation geothermal, where Shah counts one major US project under construction, will not deliver even 5 GW by 2030, let alone 30 GW of potential.",
+      "speaker": "Jigar Shah",
+      "at": "00:25:26",
+      "quote": "No, I do not, or even five gigawatts by 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Data center moratoriums",
+      "position": "Opposing the buildout is the wrong policy answer; the demand should be used to win a better grid.",
+      "against": "Climate and environmental advocates who want to stop data centers because they use a lot of energy",
+      "speaker": "Jane Flegal",
+      "at": "00:21:58"
+    },
+    {
+      "topic": "Whether the fund is achievable now",
+      "position": "The current federal government does not want to push this, and advocates cannot stand in for it.",
+      "against": "Jane Flegal's view that hyperscalers' interests have changed the political calculation",
+      "speaker": "Jigar Shah",
+      "at": "00:07:27"
+    },
+    {
+      "topic": "Negotiating a permitting bill during the Trump administration",
+      "position": "Democrats should come to the table now, because a law is the only real limit on the misuse of permitting.",
+      "against": "Democrats who will not negotiate while wind and solar permits are being blocked",
+      "speaker": "Jane Flegal",
+      "at": "00:35:17"
+    },
+    {
+      "topic": "Clean firm power or virtual power plants",
+      "position": "Neither has been shown to solve the problem at the scale its supporters claim, so managing risk means trying both.",
+      "against": "Shah's choice to put his effort behind the VPP industry because it is willing to lobby and invest for itself",
+      "speaker": "Jane Flegal",
+      "at": "00:28:51"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Hyperscale Data Center",
+    "Cost Causation",
+    "Cost Shifting",
+    "Large Load",
+    "Large Load Tariff",
+    "Large Load Interconnection",
+    "Rate Design",
+    "Stranded Cost",
+    "Speculative Load",
+    "Load Realization",
+    "Carbon Removal",
+    "Regional Transmission Planning",
+    "Transmission Cost Allocation",
+    "Rate Base",
+    "Transmission Benefit-Cost Ratio",
+    "Interregional Transmission Planning",
+    "Regional Transmission Organization",
+    "National Interest Electric Transmission Corridor",
+    "Backstop Siting Authority",
+    "Electrification",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Data Center Moratorium",
+    "Energy Affordability",
+    "Virtual Power Plant",
+    "Advanced Conductor",
+    "Reconductoring",
+    "Averch-Johnson Effect",
+    "Merchant Transmission",
+    "Right-of-Way",
+    "Data Center",
+    "Load Flexibility",
+    "State Agreement Approach",
+    "Regional Transmission Expansion Plan",
+    "Behind-the-Meter Generation",
+    "Project Certainty",
+    "Federal Permitting Nexus",
+    "Clean Firm Power",
+    "Capacity Expansion Model",
+    "Technology-Neutral Clean Electricity Credit"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Searchlight Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Jane Flegal",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Invenergy",
+      "kind": "company"
+    },
+    {
+      "name": "Grain Belt Express",
+      "kind": "company"
+    },
+    {
+      "name": "Ratepayer Protection Pledge",
+      "kind": "law"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Natural Resources Defense Council",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Seizing the Data Center Build Out for Grid Modernization",
+      "author": "Jane Flegal, Searchlight Institute",
+      "at": "00:59:02"
+    },
+    {
+      "kind": "report",
+      "title": "Rewiring America report on a hyperscaler-funded home solar and battery program",
+      "author": "Rewiring America",
+      "at": "00:36:17"
+    },
+    {
+      "kind": "book",
+      "title": "The Death of Environmentalism",
+      "author": "Ted Nordhaus",
+      "at": "00:32:07"
+    }
+  ],
+  "open_questions": [
+    "Who would run the grid infrastructure fund, and what authority would make its terms binding on hyperscalers?",
+    "Would a state that ties tax abatements to grid behavior lose data centers to states that do not?",
+    "How large would an insurance pool have to be to cover grid assets built for data centers that never arrive?",
+    "Can hyperscalers be brought to lobby for transmission and permitting reform when behind-the-meter power solves their own problem?"
+  ]
+}

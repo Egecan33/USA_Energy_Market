@@ -1,0 +1,590 @@
+{
+  "episode_id": "npm-interconnections-2025-06-01-npm-interconnections-eur-episode-150-data",
+  "one_liner": "A May 2025 panel in Hamburg says grid access, at five to seven years in Germany, limits Europe's data centers, and that many remote sites sold as AI-ready have power plans but no customers.",
+  "summary": "This is a recorded panel from New Project Media's European finance forum, with speakers from CBRE, the German Datacenter Association, DataLogix, Greenfield and MetLife. They agree that demand is growing and led by hyperscalers, but describe a pause after DeepSeek and reports of Microsoft canceling contracts. Peter Pohlschröder and Nadine Gelke say German developers are gambling on huge AI sites where no demand has followed, and Gelke expects substantial losses. The main constraint is the grid. Germany quotes five to seven years for a connection, against two to three about six years ago, and generators compete with data centers for the same capacity. Fabio Spucches says some Spanish solar developers with stuck projects are passing their connections to data centers, while Milan's free reservation rules have filled the queue. Jochem Steman argues that a site designed today is outdated when power arrives, since AI hardware changes every 18 months, so operators turn to gas turbines, or in Amsterdam shave their own peaks in return for capacity. Pohlschröder calls on-site fuel cells and gas a costly ten-year bridge. The panel is skeptical of round-the-clock carbon-free supply: he expects renewables to cover about half of annual use. Spucches sees room for corporate power purchase agreements and private wires. On siting, he and Gelke are blunt that the industry follows others to established hubs and needs fiber, water, labor and airports as well as electricity. Kashif Khan of MetLife adds that lenders want a hyperscaler contract, permits and grid already in place. Most speakers sell sites, advice or capital in established markets, which is where they recommend building.",
+  "why_it_matters": "For US readers it is mainly a comparison: Europe shows long grid queues, traded connection rights and speculative sites in a more regulated market. Two practices are worth watching, giving capacity to loads that shave their own peaks and moving a stalled solar project's connection to a data center. The figures are speakers' estimates from May 2025, and the transcript is rough in places.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Nadine Gelke",
+      "role": "Head of Data Centre, Germany",
+      "org": "CBRE"
+    },
+    {
+      "name": "Peter Pohlschröder",
+      "role": "Vice Chairman",
+      "org": "German Datacenter Association"
+    },
+    {
+      "name": "Jochem Steman",
+      "role": "Founder",
+      "org": "DataLogix"
+    },
+    {
+      "name": "Fabio Spucches",
+      "role": "CEO",
+      "org": "Greenfield"
+    },
+    {
+      "name": "Kashif Khan",
+      "role": "Director",
+      "org": "MetLife Investment Management"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:21",
+      "title": "The size of the European opportunity",
+      "summary": "Hyperscaler-led growth, behind the US, spreading from saturated hubs to second-tier cities."
+    },
+    {
+      "at": "00:07:56",
+      "title": "Hype, speculation and a pause",
+      "summary": "Huge sites in Germany without matching demand, and a retreat toward established locations."
+    },
+    {
+      "at": "00:14:19",
+      "title": "Competition for the grid",
+      "summary": "Data centers and renewables want the same capacity; connections change hands in Spain."
+    },
+    {
+      "at": "00:18:39",
+      "title": "German connection times and land prices",
+      "summary": "Five to seven years for a grid connection, on-site power as a bridge, and land prices that depend on secured power."
+    },
+    {
+      "at": "00:23:52",
+      "title": "Permitting and rules by country",
+      "summary": "Italy's long permits and free grid reservations, and Amsterdam's offer of capacity for self-managed peaks."
+    },
+    {
+      "at": "00:30:19",
+      "title": "Clean power, small reactors and waste heat",
+      "summary": "Doubts about 24/7 carbon-free supply and about Germany's heat reuse law."
+    },
+    {
+      "at": "00:35:55",
+      "title": "PPAs and new technology",
+      "summary": "PPA demand is rising outside a few leading markets; hyperscalers will carry the risk of new fuels."
+    },
+    {
+      "at": "00:39:03",
+      "title": "Where to build, and where not to",
+      "summary": "No AI-ready plots seen in Germany; location, connectivity, labor and followers decide."
+    },
+    {
+      "at": "00:48:56",
+      "title": "Audience questions",
+      "summary": "Efficiency as an advantage, investor sustainability rules and private wire supply."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About three-quarters of the European data center market is driven by hyperscalers, with co-location providers making up much of the rest.",
+      "kind": "number",
+      "speaker": "Kashif Khan",
+      "at": "00:03:21",
+      "quote": "three-quarters of the market by driven by hyperscalers",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "German developers are proposing data center sites so large they would take decades to build, a gamble on expected AI demand; growth will be strong but by far slower in Germany than many expect.",
+      "kind": "opinion",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:08:57",
+      "quote": "by far slower at least in Germany than than expected by by many",
+      "concepts": [
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By May 2025 European data center operators had retreated toward established tier-one and tier-two locations after a period of more flexibility, while new entrants kept pitching remote sites.",
+      "kind": "fact",
+      "speaker": "Nadine Gelke",
+      "at": "00:11:37",
+      "quote": "concentrating more on established locations, which is tier one and tier two markets",
+      "concepts": [
+        "Data Center",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power access alone does not make a data center site: new entrants who bet on remote locations because electricity is available there will in some cases lose substantial amounts of money.",
+      "kind": "opinion",
+      "speaker": "Nadine Gelke",
+      "at": "00:11:37",
+      "quote": "there will be quite some parties losing substantial amounts of money",
+      "concepts": [
+        "Speculative Load",
+        "Powered Land"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For a debt investor such as MetLife, a data center becomes bankable once it has a hyperscaler contract, permits and grid; construction risk is then considered relatively low and returns are in line with other infrastructure.",
+      "kind": "opinion",
+      "speaker": "Kashif Khan",
+      "at": "00:11:37",
+      "quote": "construction risk we consider to be relatively low",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In many European markets generators and data centers compete for the same grid capacity, and a connection date of 2030 or 2032 can leave a data center design outdated and in need of new permits.",
+      "kind": "mechanism",
+      "speaker": "Fabio Spucches",
+      "at": "00:14:19",
+      "quote": "if I develop a data center and I have access to the grid in 2030, 2032, my technology and my design is already old",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some renewable developers in Spain are passing the grid connections of solar projects that will not be built to data centers, according to Spucches, whose firm is exploring that market.",
+      "kind": "fact",
+      "speaker": "Fabio Spucches",
+      "at": "00:15:24",
+      "quote": "transferring the connection to data centers",
+      "concepts": [
+        "Interconnection Queue",
+        "Point of Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI hardware changes about every 18 months, so a data center designed today is out of date before slow grid connections arrive, which pushes operators toward other power such as gas turbines.",
+      "kind": "mechanism",
+      "speaker": "Jochem Steman",
+      "at": "00:16:25",
+      "quote": "every 18 months, we have new technology",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators face a social choice between users: one Nordic operator told MetLife, an investor in grids, that it must weigh data centers against households that want electric cars and charging stations.",
+      "kind": "opinion",
+      "speaker": "Kashif Khan",
+      "at": "00:17:27",
+      "quote": "do you allocate energy or new energy to data centers or their population want Teslas and electric vehicles",
+      "concepts": [
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A German grid connection for a data center takes five to seven years if requested in 2025, up from two to three years about six or seven years earlier, and connection costs have risen strongly.",
+      "kind": "number",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:20:47",
+      "quote": "it took two to three years to get the grid extension and by now it's five to seven years",
+      "concepts": [
+        "Load Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Germany, gas or fuel cell power on site costs far more than grid power, so for the moment it is a bridging technology for the next ten years or so until grid power arrives.",
+      "kind": "opinion",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:19:45",
+      "quote": "from a gas power plant or from fuel cells is by far more expensive than from the grid",
+      "concepts": [
+        "Bridge Power",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center land prices are hard to compare because they depend on secured power, delivery date and building rights: plots around Frankfurt reach about 3,000 euros a square meter but fall fast when that work is unfinished.",
+      "kind": "mechanism",
+      "speaker": "Nadine Gelke",
+      "at": "00:22:49",
+      "quote": "in Frankfurt you see like 3,000 euros per square meter for a data center",
+      "concepts": [
+        "Powered Land"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Permits for Italian data centers above 50 MW take about 36 months because of ministry-level environmental review, against 12 to 15 months in the UK or Germany; Italy is trying to cut that to 18.",
+      "kind": "number",
+      "speaker": "Fabio Spucches",
+      "at": "00:23:52",
+      "quote": "development took approximately 36 months",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because a data center can reserve an Italian grid connection without paying, while a generator pays 30% of the cost, speculative applications have used up the capacity available in Milan.",
+      "kind": "mechanism",
+      "speaker": "Fabio Spucches",
+      "at": "00:25:57",
+      "quote": "you secure your virtual capacity into the grid without spending any money",
+      "concepts": [
+        "Speculative Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Amsterdam's grid operator is changing its rules to release capacity to data centers that shave their own peaks, because the network is short only at peak times.",
+      "kind": "fact",
+      "speaker": "Jochem Steman",
+      "at": "00:28:05",
+      "quote": "the capacity is there, only not on the peaks",
+      "concepts": [
+        "Load Flexibility",
+        "Non-Firm Load Service",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Round-the-clock carbon-free power for data centers is not realistic for now in Germany or probably elsewhere; renewables might cover about 50% of annual energy, with large batteries and on-site generation for the rest.",
+      "kind": "opinion",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:31:25",
+      "quote": "We need we need enormous battery energy storage systems",
+      "concepts": [
+        "Hourly Matching",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Germany's data center heat reuse rules are hard to meet because few low-temperature heat networks of 30 to 40 degrees Celsius exist and large sites have more heat than anyone nearby requests.",
+      "kind": "mechanism",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:33:28",
+      "quote": "no one's asking for for so much excess heat",
+      "concepts": [
+        "Waste Heat Recovery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most or all German sites marketed as AI-ready do not meet that description, and AI demand in Germany will not be significant because AI will be built mainly in the Nordics or the United States; co-location is the steadier growth market.",
+      "kind": "opinion",
+      "speaker": "Nadine Gelke",
+      "at": "00:40:23",
+      "quote": "I haven't seen any really AI ready plot yet",
+      "concepts": [
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand for corporate power purchase agreements from data centers is growing in Spain, the UK and Germany and could extend to mixed wind and solar deals, while Italy lags with few signed.",
+      "kind": "opinion",
+      "speaker": "Fabio Spucches",
+      "at": "00:35:55",
+      "quote": "a lot of space for PPA. There is a lot of requests of electricity",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The data center industry has followers, not first movers: once a major operator picks a city such as Zaragoza in Spain, others crowd in, so nearby players matter as much to a site as connectivity and grid.",
+      "kind": "mechanism",
+      "speaker": "Fabio Spucches",
+      "at": "00:42:28",
+      "quote": "there are no first mover, there are followers",
+      "concepts": [
+        "Powered Land",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Private wire supply from generators to data centers is already happening in the US, and developers are adding storage or solar so that sites curtailed at peak can still run.",
+      "kind": "fact",
+      "speaker": "Fabio Spucches",
+      "at": "00:53:36",
+      "quote": "they are putting storage or solar to have their base load",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Generation",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "MetLife Investment Management's exposure to data centers, across 14 transactions in the US and Europe",
+      "value": "probably 0.5",
+      "unit": "billion (currency not stated)",
+      "as_of": "2025-05",
+      "region": "US and Europe",
+      "speaker": "Kashif Khan",
+      "at": "00:02:12"
+    },
+    {
+      "metric": "Time to get a grid connection for a new data center in Germany",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2025-05",
+      "region": "Germany",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:19:45"
+    },
+    {
+      "metric": "Time to get a German grid connection about six or seven years earlier",
+      "value": "2 to 3",
+      "unit": "years",
+      "as_of": "2019",
+      "region": "Germany",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:20:47"
+    },
+    {
+      "metric": "Price of data center land under development in Frankfurt",
+      "value": "about 3,000",
+      "unit": "euros per square meter",
+      "as_of": "2025-05",
+      "region": "Germany",
+      "speaker": "Nadine Gelke",
+      "at": "00:22:49"
+    },
+    {
+      "metric": "Permitting time for large Italian data centers (Italian Data Center Association)",
+      "value": "about 36",
+      "unit": "months",
+      "as_of": "2025-05",
+      "region": "Italy",
+      "speaker": "Fabio Spucches",
+      "at": "00:23:52"
+    },
+    {
+      "metric": "Usual data center permitting time in the UK and Germany",
+      "value": "12 to 15",
+      "unit": "months",
+      "as_of": "2025-05",
+      "region": "UK and Germany",
+      "speaker": "Fabio Spucches",
+      "at": "00:23:52"
+    },
+    {
+      "metric": "Lead time for transformers",
+      "value": "up to 3",
+      "unit": "years",
+      "as_of": "2025-05",
+      "region": "Europe",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:24:55"
+    },
+    {
+      "metric": "Lead time for diesel generators",
+      "value": "up to 2",
+      "unit": "years",
+      "as_of": "2025-05",
+      "region": "Europe",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:24:55"
+    },
+    {
+      "metric": "Data center grid connection applications in Milan, as transcribed",
+      "value": "6",
+      "unit": "GW",
+      "as_of": "2025-05",
+      "region": "Italy",
+      "speaker": "Fabio Spucches",
+      "at": "00:25:57"
+    },
+    {
+      "metric": "Expansion that Microsoft alone is seeking in Amsterdam",
+      "value": "1.5",
+      "unit": "GW",
+      "as_of": "2025-05",
+      "region": "Netherlands",
+      "speaker": "Jochem Steman",
+      "at": "00:28:05"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Design life against connection time",
+      "explanation": "When the hardware cycle is about 18 months and the grid takes five years or more, a site's design expires before power arrives. Projects need either faster power or designs that can change without new permits.",
+      "speaker": "Jochem Steman",
+      "at": "00:16:25"
+    },
+    {
+      "name": "Free reservations fill the queue",
+      "explanation": "If reserving grid capacity costs nothing, applications reflect options and not projects, and real capacity looks exhausted. Charging a share of the cost, as generators in Italy pay, is the contrast Spucches draws.",
+      "speaker": "Fabio Spucches",
+      "at": "00:25:57"
+    },
+    {
+      "name": "Compare land only on secured attributes",
+      "explanation": "A price per square meter means little until you know whether power is secured, when it arrives and what may be built. Comparables that skip this mislead buyers and sellers.",
+      "speaker": "Nadine Gelke",
+      "at": "00:22:49"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "AI data centers will be built mostly in the Nordics or the United States, and AI demand will not move the needle for the German data center market.",
+      "speaker": "Nadine Gelke",
+      "at": "00:40:23",
+      "quote": "it won't move the needle because AI will far more happen in the Nordics or in the desert of the states",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether remote sites with ample power are good for data centers",
+      "position": "There is no point: sites need industrial infrastructure, water, fiber, skilled labor and easy access for US visitors.",
+      "against": "New entrants and landowners who market rural plots because power and space are available",
+      "speaker": "Fabio Spucches",
+      "at": "00:42:28"
+    },
+    {
+      "topic": "Whether 24/7 carbon-free power is a realistic goal",
+      "position": "It is not realistic for the moment; renewables may cover about half of annual energy.",
+      "against": "The industry goal of 24/7 carbon-free energy, raised by the moderator",
+      "speaker": "Peter Pohlschröder",
+      "at": "00:31:25"
+    },
+    {
+      "topic": "Whether Europe should be compared with or follow the US market",
+      "position": "The markets differ in size, regulation and sustainability rules, and Europe should not follow the US.",
+      "against": "The moderator's comparison of the two markets",
+      "speaker": "Nadine Gelke",
+      "at": "00:06:54"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Speculative Load",
+    "Powered Land",
+    "Load Interconnection Queue",
+    "Interconnection Queue",
+    "Point of Interconnection",
+    "Speed to Power",
+    "Bridge Power",
+    "Behind-the-Meter Gas Generation",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Storage",
+    "Load Flexibility",
+    "Non-Firm Load Service",
+    "Flexible Data Center",
+    "Permitting Reform",
+    "Hourly Matching",
+    "Battery Energy Storage System",
+    "Waste Heat Recovery",
+    "Power Purchase Agreement"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary supply used by a large load until its permanent grid connection or generation is ready.",
+      "aliases": [
+        "bridging power",
+        "bridge-to-grid power"
+      ]
+    },
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to law or procedure meant to shorten the approval of energy and infrastructure projects.",
+      "aliases": [
+        "permitting overhaul"
+      ]
+    },
+    {
+      "name": "Waste Heat Recovery",
+      "definition": "Capture of heat that a process or data center would otherwise release, for use in heating or power generation.",
+      "aliases": [
+        "waste heat",
+        "waste heat reuse"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "New Project Media",
+      "kind": "company"
+    },
+    {
+      "name": "CBRE",
+      "kind": "company"
+    },
+    {
+      "name": "MetLife Investment Management",
+      "kind": "company"
+    },
+    {
+      "name": "Greenfield",
+      "kind": "company"
+    },
+    {
+      "name": "DataLogix",
+      "kind": "company"
+    },
+    {
+      "name": "German Datacenter Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Equinix",
+      "kind": "company"
+    },
+    {
+      "name": "German Energy Efficiency Act",
+      "kind": "law"
+    },
+    {
+      "name": "Nadine Gelke",
+      "kind": "person"
+    },
+    {
+      "name": "Peter Pohlschröder",
+      "kind": "person"
+    },
+    {
+      "name": "Jochem Steman",
+      "kind": "person"
+    },
+    {
+      "name": "Fabio Spucches",
+      "kind": "person"
+    },
+    {
+      "name": "Kashif Khan",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much of the European data center queue is backed by a customer, and how much is speculative?",
+    "Would paid reservations free real capacity in Milan and similar hubs?",
+    "How often do rules allow a stalled generator's connection to be reused by a load, and who gains from the transfer?",
+    "Will Amsterdam's offer of capacity in return for peak shaving attract operators who could build elsewhere?"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "episode_id": "energy-capital-2024-02-07-opportunities-from-dispatchable-and-flexible-demand",
+  "one_liner": "In a free preview, Pecan Street's technology chief says second-by-second home data show electric vehicles are by far the most flexible load in houses, since most charging is short and spread through the day.",
+  "summary": "This is the free preview of a paid episode, and it stops after about 15 minutes, just as Doug Lewin asks for the main lessons on electric vehicles and heat pumps. Most of it introduces Pecan Street, a research organization in Austin whose networks are funded by the Department of Energy, the Department of Agriculture and family foundations. Its new CEO, Anissa Rodriguez Dickerman, came from education policy and stresses equity and a mix of solutions rather than one favorite technology. Chief Technology Officer Scott Hinson explains the data. Devices in the circuit breaker panel measure real and apparent power, current, voltage and distortion for as many circuits as possible every second, where a typical smart meter gives one real power reading every 15 minutes. One house can produce 12 to 13 million data points a day, and the whole set comes to about 14 to 15 billion records a day, from just over a thousand volunteer participants over the years. Hinson's main finding is that electric vehicles are an opportunity and not a threat. Charging events are short and scattered across the day, and the only firm pattern is that people want the car ready by about 6:30 or 7 in the morning. He accepts that managing charging has technical, human and attitude challenges. Rodriguez Dickerman adds that the organization now works in ten states, with participants chosen to vary by income, race, climate, housing type and home age; it began in one Austin development, which Lewin says had limits as a sample. The promised results on heat pumps, workforce, rural access and policy are not in the public part.",
+  "why_it_matters": "It gives one well-measured observation for demand planning: natural charging diversity leaves room to move vehicle load. The sample is a little over a thousand volunteers, so it may not describe all drivers, and the preview offers no figure for how much load can be shifted. For anyone who works with home energy data, the contrast between second-level circuit data and 15-minute meter data is the more useful part.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "data-analytics",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Anissa Rodriguez Dickerman",
+      "role": "CEO",
+      "org": "Pecan Street"
+    },
+    {
+      "name": "Scott Hinson",
+      "role": "Chief Technology Officer",
+      "org": "Pecan Street"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:30",
+      "title": "Who the guests are",
+      "summary": "Rodriguez Dickerman describes Pecan Street's mission and her path from education policy; Hinson describes his engineering background."
+    },
+    {
+      "at": "00:07:53",
+      "title": "What Pecan Street measures",
+      "summary": "Devices behind the meter record many electrical values per circuit every second, far more detail than a smart meter."
+    },
+    {
+      "at": "00:10:38",
+      "title": "Electric vehicles as flexible load",
+      "summary": "Charging is short and scattered, and the only regular pattern is the wish to be ready in the early morning."
+    },
+    {
+      "at": "00:12:41",
+      "title": "From one Austin neighborhood to ten states",
+      "summary": "Test sites now vary by income, race, climate, housing type and home age."
+    },
+    {
+      "at": "00:14:47",
+      "title": "No single solution",
+      "summary": "The CEO and Lewin agree that the transition needs many tools. The preview ends before the detailed findings."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Pecan Street's Scott Hinson calls electric vehicles one of the most flexible loads ever put into a home, far ahead of the next one, and so an opportunity for the grid rather than a threat.",
+      "kind": "opinion",
+      "speaker": "Scott Hinson",
+      "at": "00:08:57",
+      "quote": "we don't view electric vehicles as a threat to anything we see them as an opportunity",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Pecan Street's home data, electric vehicle charging events are short and spread across the day. The one reliable pattern is that people want the car ready by about 6:30 to 7 a.m., a window of about 30 minutes.",
+      "kind": "fact",
+      "speaker": "Scott Hinson",
+      "at": "00:10:38",
+      "quote": "I can't tell you when a vehicle is going to be charging because I just it just spreads out throughout the day",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Managing electric vehicle charging involves technical challenges, people challenges and attitude challenges, even though the flexibility is there, according to Pecan Street's technology chief.",
+      "kind": "opinion",
+      "speaker": "Scott Hinson",
+      "at": "00:10:38",
+      "quote": "there's technical challenges, there's people challenges, there's attitude challenges",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pecan Street measures up to every circuit in a home every second, including real and apparent power, current, voltage and distortion, while a smart meter gives one real power type of measurement every 15 minutes.",
+      "kind": "fact",
+      "speaker": "Scott Hinson",
+      "at": "00:08:57",
+      "quote": "instead of getting one real power type measurement every 15 minutes like a smart meter does",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Proprietary Sensor Network"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pecan Street processes about 14 to 15 billion records a day from a small sample: just over a thousand volunteer participants over the years, compared with a couple of hundred thousand meters at a utility.",
+      "kind": "number",
+      "speaker": "Scott Hinson",
+      "at": "00:08:57",
+      "quote": "we have to process something on the order of 14 to 15 billion records daily",
+      "concepts": [
+        "Proprietary Sensor Network"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pecan Street concentrates on homes because energy use in large commercial buildings is already better understood, as service companies help big customers save on bills.",
+      "kind": "opinion",
+      "speaker": "Scott Hinson",
+      "at": "00:07:53",
+      "quote": "that sort of whole segment is a lot more understood of where that energy is going",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pecan Street has research sites in ten states by its own count, including Puerto Rico, and deliberately varies participants by income, race, weather region, urban or rural setting, housing type and home age.",
+      "kind": "fact",
+      "speaker": "Anissa Rodriguez Dickerman",
+      "at": "00:12:41",
+      "quote": "we intentionally diversify the test beds that we have participants in by income, race",
+      "concepts": [
+        "Proprietary Sensor Network"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pecan Street's CEO says utilities and customers knew little about home energy use because there was no simple way to measure it, so the organization had to invent one.",
+      "kind": "opinion",
+      "speaker": "Anissa Rodriguez Dickerman",
+      "at": "00:13:41",
+      "quote": "that's because there was no simple way to measure it. So we had to invent one",
+      "concepts": [
+        "Proprietary Sensor Network"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pecan Street's CEO argues against going all in on one technology such as hydrogen, geothermal or nuclear, since the clean energy transition needs many different solutions.",
+      "kind": "opinion",
+      "speaker": "Anissa Rodriguez Dickerman",
+      "at": "00:14:47",
+      "quote": "We need to explore a myriad of different solutions",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data points generated by one monitored home",
+      "value": "12 to 13 million",
+      "unit": "data points/day",
+      "as_of": "2024-02",
+      "region": "United States",
+      "speaker": "Scott Hinson",
+      "at": "00:08:57"
+    },
+    {
+      "metric": "Records processed by Pecan Street",
+      "value": "14 to 15 billion",
+      "unit": "records/day",
+      "as_of": "2024-02",
+      "region": "United States",
+      "speaker": "Scott Hinson",
+      "at": "00:08:57"
+    },
+    {
+      "metric": "Volunteer participants over the years",
+      "value": "just over 1,000",
+      "unit": "participants",
+      "as_of": "2024-02",
+      "region": "United States",
+      "speaker": "Scott Hinson",
+      "at": "00:08:57"
+    },
+    {
+      "metric": "States with Pecan Street research sites, counting Puerto Rico",
+      "value": "10",
+      "unit": "states",
+      "as_of": "2024-02",
+      "region": "United States",
+      "speaker": "Anissa Rodriguez Dickerman",
+      "at": "00:12:41"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Variety is flexibility",
+      "explanation": "Loads that start at many different times are hard to predict one by one. That variety can be read as a problem or, as Hinson does, as a sign that there is room to move them, apart from the one time when most people need the car ready.",
+      "speaker": "Scott Hinson",
+      "at": "00:10:38"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether electric vehicles threaten the grid",
+      "position": "They are the most flexible load in a home and an opportunity, provided charging can be managed.",
+      "against": "A common view that vehicle charging is a threat; no one is named",
+      "speaker": "Scott Hinson",
+      "at": "00:08:57"
+    }
+  ],
+  "concepts": [
+    "Electric Vehicle Charging Load",
+    "Load Flexibility",
+    "Advanced Metering Infrastructure",
+    "Proprietary Sensor Network",
+    "Electrification"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Pecan Street",
+      "kind": "organization"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Agriculture",
+      "kind": "agency"
+    },
+    {
+      "name": "Anissa Rodriguez Dickerman",
+      "kind": "person"
+    },
+    {
+      "name": "Scott Hinson",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Pecan Street Dataport, residential circuit-level energy data",
+      "author": "Pecan Street",
+      "at": "00:13:41"
+    }
+  ],
+  "open_questions": [
+    "How much vehicle charging load can really be shifted, by how many hours and at what cost? The preview gives no figure.",
+    "Do charging patterns among volunteer participants hold for the general population of drivers?",
+    "What did Pecan Street learn about heat pumps and electric heating? The public part ends before the answer."
+  ]
+}

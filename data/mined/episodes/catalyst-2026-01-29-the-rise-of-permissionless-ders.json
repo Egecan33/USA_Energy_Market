@@ -1,0 +1,515 @@
+{
+  "episode_id": "catalyst-2026-01-29-the-rise-of-permissionless-ders",
+  "one_liner": "James McGinniss of David Energy argues that small plug-in batteries and solar can cut out permits, electricians and sales costs, which makes distributed energy a way to lower bills and not a premium backup product.",
+  "summary": "Shayle Kann asks James McGinniss, whose company David Energy installs plug-in batteries at small businesses in New York, whether this new class of device can matter. McGinniss separates two terms. Permissionless covers anything, small or large, that avoids an interconnection agreement. Plug-in is the consumer part of it: a battery or solar panel that uses an ordinary outlet, which he describes as an interconnection point that already exists. He calls the rules murky. Many certified products are allowed under the electrical code today, but exporting to the grid is a separate question, and bills in about 24 states would allow it, typically up to 1.2 kW. Some utility people want a permit even without export. The economic case is soft costs. Permits, labor and customer acquisition are half or more of a normal home installation, and he says plug-in devices can bring that close to zero, leaving hardware. Germany is his evidence: high prices led to about 4 million systems and more than a gigawatt in some four years, though Kann notes that this was mostly solar, not storage. Kann presses on scale, since a small battery shaves little, and on the cost of explaining bill savings to customers. McGinniss answers with renters, for whom a small device is a large part of the load, and with New York businesses, where a kilowatt shaved is worth about $50 a month. Kann's rough sum gives a payback under one year. McGinniss would not be surprised by tens of gigawatts in the US within 5 to 10 years, and he expects many new product shapes.",
+  "why_it_matters": "It shifts the question about home batteries from cell prices to everything around the cell. If an outlet removes the permit, the electrician and the salesperson, renters and small shops become possible customers. The case still depends on rules that are not settled, and most of the numbers come from a founder who sells these systems. The host, an investor at Energy Impact Partners, supplies the main doubt: a 100 MW data center would need at least 100,000 premises with these devices to match it.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "James McGinniss",
+      "role": "Co-founder and CEO",
+      "org": "David Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:08",
+      "title": "Permissionless versus plug-in",
+      "summary": "Permissionless means avoiding an interconnection agreement at any size; plug-in is the consumer version that uses an outlet."
+    },
+    {
+      "at": "00:08:17",
+      "title": "What the rules allow",
+      "summary": "Certified products can be plugged in today, export needs new laws, and utilities disagree about systems that never export."
+    },
+    {
+      "at": "00:13:17",
+      "title": "Affordability over resilience",
+      "summary": "McGinniss says removing soft costs turns the product from premium backup into bill savings."
+    },
+    {
+      "at": "00:18:07",
+      "title": "Is it big enough to save money",
+      "summary": "Kann doubts the savings from small batteries; McGinniss points to renters and to Germany."
+    },
+    {
+      "at": "00:21:27",
+      "title": "Small business economics in New York",
+      "summary": "Demand charges make each kilowatt shaved worth about $50 a month, which gives a short payback on Kann's rough math."
+    },
+    {
+      "at": "00:25:00",
+      "title": "Selling it and enrolling it",
+      "summary": "Online purchase cuts acquisition cost; demand response rules on minimum size differ by program."
+    },
+    {
+      "at": "00:28:06",
+      "title": "Can it reach gigawatts",
+      "summary": "McGinniss sees tens of gigawatts as possible; Kann works out the number of premises needed to serve a data center."
+    },
+    {
+      "at": "00:32:36",
+      "title": "New product shapes",
+      "summary": "Batteries may move from camping units into cooktops, fridges, heat pumps and infrastructure-grade boxes."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A normal wall outlet is an existing two-way connection point to the grid, so a plug-in battery can avoid the panel work that an electrician does in a traditional home installation.",
+      "kind": "mechanism",
+      "speaker": "James McGinniss",
+      "at": "00:05:52",
+      "quote": "we're basically doing an open heart surgery on the panel",
+      "concepts": [
+        "Plug-In Battery",
+        "Behind-the-Meter Storage",
+        "Soft Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The rules for plug-in batteries are murky: many UL-certified products are allowed under the electrical code, but local authorities or fire departments may have their own views on size and location.",
+      "kind": "fact",
+      "speaker": "James McGinniss",
+      "at": "00:09:34",
+      "quote": "at the sort of electrical code level, these are this is already allowed under the current guidance",
+      "concepts": [
+        "Plug-In Battery",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By January 2026, bills to allow small plug-in devices to export to the grid had been introduced in about 24 US states, and McGinniss expected perhaps 30 soon.",
+      "kind": "number",
+      "speaker": "James McGinniss",
+      "at": "00:09:34",
+      "quote": "I think it's up to 30 state or sorry 24 states with maybe 30 soon",
+      "concepts": [
+        "Plug-In Solar",
+        "Plug-In Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The state bills would typically let a home export up to 1.2 kW from a plug-in device, and they are written narrowly for consumers rather than businesses.",
+      "kind": "fact",
+      "speaker": "James McGinniss",
+      "at": "00:09:34",
+      "quote": "focusing on anything up to typically 1.2 2 kilowatts is you can export that amount from a meter from a home",
+      "concepts": [
+        "Plug-In Solar",
+        "Permissionless Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities object to unreported exports because line workers may not know that a line is energized during an outage; some utility people want a permit even for batteries that never export.",
+      "kind": "fact",
+      "speaker": "James McGinniss",
+      "at": "00:11:32",
+      "quote": "some utility people even say even if it's not exporting, there should be a permit",
+      "concepts": [
+        "Permissionless Distributed Energy Resource",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery plugged into the wall with an appliance plugged into it sends no power back to the circuit, so it does not seem to need an interconnection agreement if the product is certified.",
+      "kind": "mechanism",
+      "speaker": "James McGinniss",
+      "at": "00:13:17",
+      "quote": "You're just removing loads from the grid that doesn't seem to need an interconnection agreement",
+      "concepts": [
+        "Plug-In Battery",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Soft costs, mainly permitting, labor and customer acquisition, are typically half or more of a residential installation, and plug-in devices can bring them close to zero.",
+      "kind": "number",
+      "speaker": "James McGinniss",
+      "at": "00:14:22",
+      "quote": "soft costs are typically 50% or more of a residential install",
+      "concepts": [
+        "Soft Cost",
+        "Plug-In Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As solar and storage hardware gets cheaper, a traditional installation keeps its soft costs, while a plug-in product's cost floor is close to the hardware alone.",
+      "kind": "mechanism",
+      "speaker": "James McGinniss",
+      "at": "00:15:28",
+      "quote": "in permissionless, your floor your floor is like all the way down to just the the hardware costs",
+      "concepts": [
+        "Soft Cost",
+        "Plug-In Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Outside places such as California, where net metering rules reward adding storage to solar, US households buy batteries almost only for backup, because bill savings at home scale are still small.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:18:07",
+      "quote": "it's basically entirely a resiliency value proposition because the economics if you're just trying to save money on your bill of having a battery aren't a residential scale are not that great yet",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Net Energy Metering",
+        "Net Billing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Germany adopted about 4 million balcony solar systems in some four years, more than 1 GW, as retail prices of 40 to 50 cents per kilowatt-hour made self-supply attractive without export payments.",
+      "kind": "number",
+      "speaker": "James McGinniss",
+      "at": "00:19:27",
+      "quote": "they've seen 4 million of these systems adopted",
+      "concepts": [
+        "Plug-In Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For a renter in a one-bedroom apartment, a battery of about one kilowatt can cover a decent part of the load, which opens a market that rooftop solar and large home batteries do not reach.",
+      "kind": "opinion",
+      "speaker": "James McGinniss",
+      "at": "00:19:27",
+      "quote": "just a tenant buying one of these and having access now",
+      "concepts": [
+        "Plug-In Battery",
+        "Plug-In Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In New York City, David Energy sees about $50 a month in savings for each kilowatt of peak demand a small business shaves, because commercial customers pay demand charges that apartments basically do not.",
+      "kind": "number",
+      "speaker": "James McGinniss",
+      "at": "00:21:27",
+      "quote": "it's about $50 per month per kilowatt shaved, which to a a small business actually can mean a lot",
+      "concepts": [
+        "Retail Demand Charge",
+        "Plug-In Battery",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann's rough sum: $50 a month is $600 a year, so a 1 kWh plug-in battery at an assumed $400, half the $800/kWh he guesses for a normal home battery, pays back in under a year. This is mental arithmetic, not measured data.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:22:59",
+      "quote": "you're paying $400 for the thing, pays itself back in less than a year, basically on just that like that rough math",
+      "concepts": [
+        "Retail Demand Charge",
+        "Plug-In Battery"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In David Energy's commercial work, installation has cost less than 10 percent of system cost, closer to zero, according to its chief executive.",
+      "kind": "number",
+      "speaker": "James McGinniss",
+      "at": "00:22:59",
+      "quote": "in the commercial application installed costs of like less than 10% of system costs",
+      "concepts": [
+        "Soft Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand response programs differ in how small a device may be: an aggregator may need about 100 kW in total while each meter needs almost nothing, and Massachusetts enrolls the device itself, not the meter.",
+      "kind": "fact",
+      "speaker": "James McGinniss",
+      "at": "00:26:35",
+      "quote": "an aggregator needs this uh minimum threshold say of like 100 kilowatts but then at the device level like per meter enrolled it's a minimum of 100 watts",
+      "concepts": [
+        "Demand Response",
+        "DER Aggregation",
+        "Curtailment Service Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "To match a 100 MW data center with 1 kW home batteries, a developer would need at least 100,000 premises, and probably several hundred thousand once capacity accreditation is counted.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:29:36",
+      "quote": "you would have to deploy that at a 100,000 premises",
+      "concepts": [
+        "Virtual Power Plant",
+        "Data Center",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many early plug-in batteries were camping products used at home; newer companies design them as infrastructure that a virtual power plant could rely on.",
+      "kind": "fact",
+      "speaker": "James McGinniss",
+      "at": "00:32:36",
+      "quote": "a lot of the early plug-in stuff was using uh what is normally for like camping setups",
+      "concepts": [
+        "Plug-In Battery",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US states with bills on small plug-in export",
+      "value": "24, maybe 30 soon",
+      "unit": "states",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "James McGinniss",
+      "at": "00:09:34"
+    },
+    {
+      "metric": "Typical export limit per home in the state bills",
+      "value": "1.2",
+      "unit": "kW",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "James McGinniss",
+      "at": "00:09:34"
+    },
+    {
+      "metric": "Soft cost share of a residential installation",
+      "value": "50 or more",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "James McGinniss",
+      "at": "00:14:22"
+    },
+    {
+      "metric": "German retail price that made balcony solar attractive",
+      "value": "40 to 50",
+      "unit": "cents per kWh",
+      "as_of": null,
+      "region": "Germany",
+      "speaker": "James McGinniss",
+      "at": "00:19:27"
+    },
+    {
+      "metric": "Balcony solar systems adopted in Germany in about four years",
+      "value": "4 million",
+      "unit": "systems",
+      "as_of": "2026",
+      "region": "Germany",
+      "speaker": "James McGinniss",
+      "at": "00:19:27"
+    },
+    {
+      "metric": "Balcony solar capacity installed in Germany",
+      "value": "over 1",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Germany",
+      "speaker": "James McGinniss",
+      "at": "00:19:27"
+    },
+    {
+      "metric": "Monthly saving per kilowatt of peak shaved",
+      "value": "about 50",
+      "unit": "$/kW-month",
+      "as_of": "2026",
+      "region": "New York City",
+      "speaker": "James McGinniss",
+      "at": "00:21:27"
+    },
+    {
+      "metric": "Installed cost of a typical home battery, Kann's guess",
+      "value": "800",
+      "unit": "$/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:22:59"
+    },
+    {
+      "metric": "Installation cost as a share of system cost in commercial plug-in projects",
+      "value": "less than 10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "New York City",
+      "speaker": "James McGinniss",
+      "at": "00:22:59"
+    },
+    {
+      "metric": "Smallest total a demand response aggregator may need, as an example",
+      "value": "100",
+      "unit": "kW",
+      "as_of": "2026",
+      "region": "New York",
+      "speaker": "James McGinniss",
+      "at": "00:26:35"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Use the connection that already exists",
+      "explanation": "When a new connection is slow and costly, look for one that is already approved and unused. A wall outlet is a small version of this; any product that fits an existing connection skips the queue, the permit and the specialist.",
+      "speaker": "James McGinniss",
+      "at": "00:05:52"
+    },
+    {
+      "name": "Small is relative to the load",
+      "explanation": "A one kilowatt battery is a toy in a large house and a big share of the load in a small apartment. Judge device size against the customer, not against the largest product in the market.",
+      "speaker": "James McGinniss",
+      "at": "00:19:27"
+    },
+    {
+      "name": "Soft costs set the floor",
+      "explanation": "When hardware prices fall, the costs that do not fall become most of the price. A smaller, less efficient product can win if it removes permits, labor and selling cost.",
+      "speaker": "James McGinniss",
+      "at": "00:15:28"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Tens of gigawatts of plug-in distributed energy could be deployed in the US in the next 5 to 10 years; McGinniss says this would not shock him.",
+      "speaker": "James McGinniss",
+      "at": "00:28:06",
+      "quote": "It wouldn't shock me to see tens of gigawatts deployed in the next 5 to 10 years in the US",
+      "deadline": "2036-01"
+    },
+    {
+      "text": "Small plug-in systems could reach 10 percent or more of peak load on large US grids.",
+      "speaker": "James McGinniss",
+      "at": "00:30:48",
+      "quote": "I I think we could see like 10% or more which is wild to think about in these small systems",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What a home battery is for",
+      "position": "The main value of plug-in systems is lower bills, not backup power.",
+      "against": "The industry's usual resilience pitch, and Shayle Kann's point that home battery economics outside California rest on backup",
+      "speaker": "James McGinniss",
+      "at": "00:13:17"
+    },
+    {
+      "topic": "Whether non-exporting plug-in batteries need permission",
+      "position": "A certified plug-in battery that never exports can be used under current code without an interconnection agreement.",
+      "against": "Some utility people who say that any such device is interconnected and needs a permit",
+      "speaker": "James McGinniss",
+      "at": "00:11:32"
+    }
+  ],
+  "concepts": [
+    "Plug-In Battery",
+    "Plug-In Solar",
+    "Permissionless Distributed Energy Resource",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Soft Cost",
+    "Virtual Power Plant",
+    "Net Energy Metering",
+    "Net Billing",
+    "Retail Demand Charge",
+    "Demand Response",
+    "DER Aggregation",
+    "Curtailment Service Provider",
+    "Data Center",
+    "Capacity Accreditation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Plug-In Battery",
+      "definition": "A small battery that connects through an ordinary wall outlet, without an electrician or panel work, to back up an appliance or reduce a bill.",
+      "aliases": [
+        "plug-in storage",
+        "plug-and-play battery"
+      ]
+    },
+    {
+      "name": "Permissionless Distributed Energy Resource",
+      "definition": "A distributed battery, solar or load device of any size that can be deployed without a utility interconnection agreement or with a much lighter process.",
+      "aliases": [
+        "permissionless DER",
+        "permissionless DERs"
+      ]
+    },
+    {
+      "name": "Soft Cost",
+      "definition": "The part of an installed energy system's price that is not hardware, mainly permitting, labor, design and customer acquisition.",
+      "aliases": [
+        "soft costs"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "David Energy",
+      "kind": "company"
+    },
+    {
+      "name": "James McGinniss",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Impulse Labs",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Consolidated Edison",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Catalyst: Is now the time for DERs to scale?",
+      "author": "Latitude Media",
+      "at": "00:28:06"
+    },
+    {
+      "kind": "podcast",
+      "title": "Catalyst episode with Zach Dell of Base Power on its one billion dollar raise",
+      "author": "Latitude Media",
+      "at": "00:01:07"
+    }
+  ],
+  "open_questions": [
+    "Will the state bills that allow export of up to 1.2 kW also cover small businesses?",
+    "Does a plug-in battery that never exports need utility permission, and who decides?",
+    "How much accredited capacity would thousands of one-kilowatt batteries earn?",
+    "How much of the $50 a month per kilowatt can a one-hour battery capture reliably, given that peaks can last longer?",
+    "Can German balcony solar growth repeat in places with lower retail prices?"
+  ]
+}

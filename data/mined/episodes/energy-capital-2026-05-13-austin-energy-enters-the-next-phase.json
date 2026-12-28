@@ -1,0 +1,538 @@
+{
+  "episode_id": "energy-capital-2026-05-13-austin-energy-enters-the-next-phase",
+  "one_liner": "Austin Energy's leaders argue that after retiring 725 MW of local gas units, new local peakers and batteries are needed to pull down its load zone price so that distant renewable contracts work as a hedge again.",
+  "summary": "Josh Rhodes talks with Stuart Reilly, general manager of Austin Energy, and Lisa Martin, its chief operating officer. The city utility owns generation, wires and retail service, yet it sells all its output into ERCOT and buys all its load back at its own load zone. That makes generation a hedge, not a profit source. Reilly says the hedge has weakened. Austin retired two gas steam units at Decker Creek, 725 MW in total, in 2020 and 2022, and its load zone price then began to separate from the rest of the market when import lines were tight. In his example, a West Texas solar contract that earns $50/MWh does not cover load bought at $850 at 9 PM. So he and Martin want gas peakers in the 2035 resource plan. In their view peakers would collapse the local price at critical hours, cover long events and provide black start, and by restoring the hedge they would let the city sign more renewable contracts. They say this does not conflict with the target of 100% carbon-free generation by 2035, because the target counts carbon-free energy as a share of load and does not ban other resources. Other tools run in parallel: about $100 million a year of transmission import projects, a 100 MW four-hour battery with Jupiter Power, a 40 MW distributed battery deal under negotiation with Base Power, and payments to customers who share their batteries. Load growth matters, but Reilly puts plausible new load at about 500 MW on a 3,000 MW system and says most of it is not data centers. New customers must pay the cost to serve them.",
+  "why_it_matters": "It shows from inside a utility how a load pocket turns a renewable portfolio into a poor hedge, and why a city with a 2035 carbon-free target is asking for gas peakers. The case comes from the staff who recommend the plan, and the host is a member of the city's Electric Utility Commission. No opponent of the peakers speaks, and nobody gives their size, cost or expected running hours.",
+  "signal": 4,
+  "pillars": [
+    "utilities-finance",
+    "regional-markets",
+    "generation",
+    "storage-flexibility",
+    "trading-risk"
+  ],
+  "guests": [
+    {
+      "name": "Stuart Reilly",
+      "role": "General manager",
+      "org": "Austin Energy"
+    },
+    {
+      "name": "Lisa Martin",
+      "role": "Chief operating officer",
+      "org": "Austin Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "A vertically integrated city utility inside ERCOT",
+      "summary": "Austin Energy never opted in to retail competition, but it sells its generation to ERCOT and buys its load at its own zone."
+    },
+    {
+      "at": "p0011",
+      "title": "Load growth and how much of it is real",
+      "summary": "About 500 MW of likely new load on a 3,000 MW system, mostly not data centers, plus growth outside the city that still affects prices."
+    },
+    {
+      "at": "p0017",
+      "title": "Who pays for new infrastructure",
+      "summary": "New loads get a study, a timeline and a cost, and policies make them pay for the upgrades they need."
+    },
+    {
+      "at": "p0020",
+      "title": "Load zone price separation",
+      "summary": "Retiring 725 MW at Decker Creek left Austin dependent on limited import capacity, and its zone price started to diverge."
+    },
+    {
+      "at": "p0026",
+      "title": "When a power contract stops hedging",
+      "summary": "A distant solar farm earning $50 does not offset load bought at $850, so more remote contracts add cost instead of protection."
+    },
+    {
+      "at": "p0031",
+      "title": "Gas peakers and the carbon-free goal",
+      "summary": "Martin and Reilly argue peakers fit the goal, prevent local outages, provide black start and make room for more renewables."
+    },
+    {
+      "at": "p0040",
+      "title": "Explaining trade-offs to the community",
+      "summary": "The utility tries to build a shared set of facts and hears that customers want reliability put first."
+    },
+    {
+      "at": "p0046",
+      "title": "Utility-scale and distributed batteries",
+      "summary": "Deals with Jupiter Power and Base Power, a customer battery program, and what they mean for transformers and siting."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Austin Energy is vertically integrated, yet it sells all of its generation into the ERCOT market and buys all the power for its customers from that market at the Austin Energy load zone price.",
+      "kind": "mechanism",
+      "speaker": "Stuart Reilly",
+      "at": "p0005",
+      "quote": "we buy all the load to serve our customers out of the ERCOT market at the Austin Energy Load Zone",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Public Power Utility",
+        "Non-Opt-In Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Austin Energy retired two gas-fired steam units at Decker Creek, about 300 MW in 2020 and 425 MW in 2022, and its load zone price then began to separate from the rest of ERCOT.",
+      "kind": "fact",
+      "speaker": "Stuart Reilly",
+      "at": "p0022",
+      "quote": "once that happened, we started to see our load zone price separate from the rest of the market",
+      "concepts": [
+        "Load Zone Price Separation",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A remote renewable contract stops working as a hedge when the buyer's load zone separates: in Reilly's example a West Texas solar farm earns $50/MWh at its node while Austin pays $850 at 9 PM on a summer evening.",
+      "kind": "mechanism",
+      "speaker": "Stuart Reilly",
+      "at": "p0026",
+      "quote": "that distant renewable that’s earning $50 versus what we’re paying at our load zone, it’s not acting as a hedge anymore",
+      "concepts": [
+        "Load Zone Price Separation",
+        "Power Purchase Agreement",
+        "Hub-to-Node Basis",
+        "Basis Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Austin Energy argues that local gas peakers would let it buy more renewables, because a unit that runs when the load zone separates can collapse the local price and restore the hedge value of distant contracts.",
+      "kind": "mechanism",
+      "speaker": "Stuart Reilly",
+      "at": "p0037",
+      "quote": "Having a resource that can turn on at the time when our load zone has separated from the rest of the market can immediately collapse that market price",
+      "concepts": [
+        "Peaking Power Plant",
+        "Load Zone Price Separation",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Austin Energy last signed a large renewable power contract around 2016 or 2017; since then prices have become less favorable, fewer projects seek buyers, and the contracts hedge its load poorly.",
+      "kind": "fact",
+      "speaker": "Stuart Reilly",
+      "at": "p0034",
+      "quote": "I think it’s been 2016, 2017 is about the last time when we did a large renewable energy PPA for Austin Energy",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Austin Energy's goal of 100% carbon-free generation by 2035 is measured as a percentage of load, so owning gas peakers does not by itself break it.",
+      "kind": "fact",
+      "speaker": "Lisa Martin",
+      "at": "p0031",
+      "quote": "one of our goals is to be 100 % carbon-free generation as a percentage of load by 2035",
+      "concepts": [
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load zone price separation is ERCOT's market signalling a local reliability problem: if Austin cannot import or generate enough, it risks controlled outages at home while the rest of ERCOT is fine.",
+      "kind": "mechanism",
+      "speaker": "Lisa Martin",
+      "at": "p0031",
+      "quote": "That’s literally the ERCOT market telling us that we have a reliability issue",
+      "concepts": [
+        "Load Zone Price Separation",
+        "Firm Load Shed"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Austin Energy wants new gas peakers partly for black start: the units it has that can restart a dark grid are aging, and Martin would not want to rely on them for long.",
+      "kind": "fact",
+      "speaker": "Lisa Martin",
+      "at": "p0033",
+      "quote": "You have to have certain units that can start up from nothing. And we have some, but they’re aging",
+      "concepts": [
+        "Black Start Service",
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Austin Energy plans about $100 million a year for five years on projects that raise its transmission import capacity, but the bottleneck could simply move upstream, outside its control.",
+      "kind": "fact",
+      "speaker": "Stuart Reilly",
+      "at": "p0022",
+      "quote": "about a hundred million dollars worth of projects per year for the next five years on our CIP plan to increase our transmission import capacity",
+      "concepts": [
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Austin Energy counts roughly 500 MW of new large load as really likely over the next few years, on a system that peaks near 3,000 MW.",
+      "kind": "number",
+      "speaker": "Stuart Reilly",
+      "at": "p0013",
+      "quote": "roughly we’ve got about 500 megawatts worth over the next few years. And that’s on a 3000 megawatt peaking system",
+      "concepts": [
+        "Large Load",
+        "Load Growth",
+        "Load Realization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Austin's expected load growth is a mix of government, universities, technology firms and infrastructure such as the Project Connect transit system, not mainly data centers.",
+      "kind": "fact",
+      "speaker": "Stuart Reilly",
+      "at": "p0015",
+      "quote": "people jump to the conclusion that it must be data centers and it’s really not",
+      "concepts": [
+        "Load Growth",
+        "Electrification",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers outside Austin Energy's territory still affect it, because regional load growth changes power flows, scarcity and prices that the utility and its customers face.",
+      "kind": "mechanism",
+      "speaker": "Stuart Reilly",
+      "at": "p0012",
+      "quote": "Even if they aren’t within our service territory, they still pose a challenge for us in terms of how we’re operating in the market",
+      "concepts": [
+        "Data Center",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Austin Energy's policies make new loads responsible for the infrastructure cost of serving them, to protect existing customers.",
+      "kind": "fact",
+      "speaker": "Lisa Martin",
+      "at": "p0017",
+      "quote": "making the new loads responsible for the cost it takes to serve them",
+      "concepts": [
+        "Cost Causation",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During Winter Storm Uri in 2021, Austin Energy's running plants earned net revenues of over $100 million that went back to customers; Martin says older gas units since retired contributed a significant part of that.",
+      "kind": "number",
+      "speaker": "Lisa Martin",
+      "at": "p0042",
+      "quote": "it ended up being net revenues of over $100 million that we ended up passing back to our customers",
+      "concepts": [
+        "Public Power Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Austin Energy has contracted a 100 MW, four-hour battery with Jupiter Power and, as of May 2026, was still negotiating an approved 40 MW distributed battery deal with Base Power.",
+      "kind": "fact",
+      "speaker": "Stuart Reilly",
+      "at": "p0046",
+      "quote": "we had a contract that we executed with Jupiter Power for 100 megawatt, four hour battery",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Distributed batteries trade a siting problem for a customer problem: they avoid the space and interconnection hurdles of a 100 MW site, but 40 MW takes something like 2,000 or more sites, which is why Austin turned to Base Power for outreach.",
+      "kind": "mechanism",
+      "speaker": "Stuart Reilly",
+      "at": "p0049",
+      "quote": "it’s easier from a siting perspective, but from a customer outreach perspective, it’s a lot of different customer relationships",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A utility that recovers only its costs has little reason to like batteries that force transformer upgrades, while an investor-owned utility that earns a return on capital might welcome them.",
+      "kind": "opinion",
+      "speaker": "Stuart Reilly",
+      "at": "p0049",
+      "quote": "I might like that a battery was sized such that I need to change out a transformer",
+      "concepts": [
+        "Public Power Utility",
+        "Rate Base",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electric vehicles are about 13% of new vehicle registrations in Austin, and the transformer overloads the utility once feared have not materialized, which Reilly credits partly to charging at the right times.",
+      "kind": "fact",
+      "speaker": "Stuart Reilly",
+      "at": "p0056",
+      "quote": "13 % of all new vehicle registrations in Austin are EVs and we’re not seeing those impacts",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Austin Energy customer accounts",
+      "value": "580,000",
+      "unit": "accounts",
+      "as_of": "2026",
+      "region": "Austin, Texas",
+      "speaker": "Stuart Reilly",
+      "at": "p0005"
+    },
+    {
+      "metric": "Likely new large load over the next few years",
+      "value": "about 500",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0013"
+    },
+    {
+      "metric": "Austin Energy system peak",
+      "value": "about 3,000",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0013"
+    },
+    {
+      "metric": "Local gas steam generation retired at Decker Creek in 2020 and 2022",
+      "value": "725",
+      "unit": "MW",
+      "as_of": "2022",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0022"
+    },
+    {
+      "metric": "Planned spending on transmission import capacity, each year for five years",
+      "value": "about 100 million",
+      "unit": "$/year",
+      "as_of": "2026",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0022"
+    },
+    {
+      "metric": "Carbon-free generation target as a share of load",
+      "value": "100",
+      "unit": "percent",
+      "as_of": "2035",
+      "region": "Austin Energy",
+      "speaker": "Lisa Martin",
+      "at": "p0031"
+    },
+    {
+      "metric": "Net revenues during Winter Storm Uri passed back to customers",
+      "value": "over 100 million",
+      "unit": "$",
+      "as_of": "2021",
+      "region": "Austin Energy",
+      "speaker": "Lisa Martin",
+      "at": "p0042"
+    },
+    {
+      "metric": "Jupiter Power battery contract, four-hour duration",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0046"
+    },
+    {
+      "metric": "Base Power distributed battery deal, still in negotiation",
+      "value": "40",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0046"
+    },
+    {
+      "metric": "Further two-hour battery being brought for authorization to negotiate",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0046"
+    },
+    {
+      "metric": "Batteries already installed in the service territory, from memory",
+      "value": "17",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0047"
+    },
+    {
+      "metric": "Yearly performance payment for a customer battery, after a $500 rebate",
+      "value": "300",
+      "unit": "$/year",
+      "as_of": "2026",
+      "region": "Austin Energy",
+      "speaker": "Stuart Reilly",
+      "at": "p0047"
+    },
+    {
+      "metric": "Electric vehicle share of new vehicle registrations",
+      "value": "13",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Austin, Texas",
+      "speaker": "Stuart Reilly",
+      "at": "p0056"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A hedge must sit where the load pays",
+      "explanation": "A generation contract protects a buyer only while the price it earns moves with the price the buyer pays. Once the load zone separates from the generator's node, more contracts of the same kind add cost without adding protection.",
+      "speaker": "Stuart Reilly",
+      "at": "p0026"
+    },
+    {
+      "name": "Paying the premium twice",
+      "explanation": "A load pocket buyer can pay above market for a remote renewable contract and then pay a high zone price for its own load. Adding contracts under those conditions runs into the affordability goal, so the local price has to be fixed first.",
+      "speaker": "Stuart Reilly",
+      "at": "p0037"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The ERCOT grid will not quadruple by 2032, as a reported forecast suggested; Reilly says it physically cannot.",
+      "speaker": "Stuart Reilly",
+      "at": "p0015",
+      "quote": "with the report of the ERCOT grid quadrupling by 2032, I mean, we all know that’s not going to happen",
+      "deadline": "2032-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether gas peakers contradict a carbon-free goal",
+      "position": "Peakers do not count against a goal measured as carbon-free energy over load, and by lowering the local price they can enable more renewable contracts.",
+      "against": "The intuitive view, put by Josh Rhodes as counterintuitive to answer, that building gas works against clean energy targets",
+      "speaker": "Stuart Reilly",
+      "at": "p0037"
+    },
+    {
+      "topic": "What is driving load growth in Austin",
+      "position": "Austin's likely new load is a healthy mix that includes transit and other beneficial electrification, not mostly data centers.",
+      "against": "People who assume that load growth at Austin Energy must mean data centers",
+      "speaker": "Stuart Reilly",
+      "at": "p0015"
+    }
+  ],
+  "concepts": [
+    "Vertically Integrated Utility",
+    "Public Power Utility",
+    "Non-Opt-In Entity",
+    "Load Zone Price Separation",
+    "Transmission Congestion",
+    "Power Purchase Agreement",
+    "Hub-to-Node Basis",
+    "Basis Risk",
+    "Peaking Power Plant",
+    "Black Start Service",
+    "Firm Load Shed",
+    "Large Load",
+    "Load Growth",
+    "Load Realization",
+    "Data Center",
+    "Electrification",
+    "Cost Causation",
+    "Battery Energy Storage System",
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Rate Base",
+    "Electric Vehicle Charging Load"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Opt-In Entity",
+      "definition": "A Texas municipal utility or electric cooperative that has not opted in to retail competition, so it keeps its own customers while taking part in the ERCOT wholesale market.",
+      "aliases": [
+        "NOIE",
+        "non-opt-in utility"
+      ]
+    },
+    {
+      "name": "Load Zone Price Separation",
+      "definition": "The gap that opens between the price paid at one load zone and prices elsewhere in the market when import limits bind and local generation is short, which weakens hedges located outside the zone.",
+      "aliases": [
+        "load zone separation",
+        "zonal price separation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Austin Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Jupiter Power",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Stuart Reilly",
+      "kind": "person"
+    },
+    {
+      "name": "Lisa Martin",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Austin Energy Resource, Generation and Climate Protection Plan to 2035",
+      "author": "Austin Energy",
+      "at": "p0007"
+    }
+  ],
+  "open_questions": [
+    "How large would the proposed gas peakers be, what would they cost, and how many hours a year would they run?",
+    "Could the planned batteries and import upgrades collapse the load zone price often enough without new gas units?",
+    "Once transmission import capacity rises, where does the bottleneck move and who controls it?",
+    "Will Austin sign new large renewable contracts after the peakers are built, as Reilly suggests it could?"
+  ]
+}

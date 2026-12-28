@@ -1,0 +1,324 @@
+{
+  "episode_id": "factor-this-2025-10-31-this-week-in-cleantech-10-31",
+  "one_liner": "Shannon Osaka explains a Berkeley Lab study in which US states with the fastest load growth saw real electricity prices fall, because fixed grid costs were spread over more sales, with PJM as a recent exception.",
+  "summary": "This weekly news roundup is most useful for its last part, when Shannon Osaka of The Washington Post explains a Lawrence Berkeley National Laboratory study of electricity prices from 2019 to 2024. The study found that load growth does not necessarily raise prices. In the states with the highest growth, prices fell after inflation, because much of a bill pays for fixed costs such as poles and wires, and more sales spread those costs more widely. Osaka limits the point: it depends on place and time. In the PJM region, data center load has begun to outrun new supply and has added to rates since about the summer of 2024. She also reports that rates rose more in some states with renewable portfolio standards than in states without them, and that serious people do argue that rooftop solar subsidies raise other customers' bills, though analysts do not say this about large wind and solar plants. Before that, hosts Paul Gerke and Mike Casey of Tigercomm read four stories: an Energy Department letter asking FERC to speed the connection of large loads, a claim that simpler rules for rooftop solar could save Americans $1.2 trillion, an $80 billion reactor deal between the government and Westinghouse, and a report on canceled clean energy projects. The hosts comment openly from the clean energy side, and Casey says he once worked on renewable standards himself. The figures in the news items come from other outlets, a nonprofit that campaigns for fewer solar rules and the group E2, and nobody checks them on air.",
+  "why_it_matters": "The simple arithmetic of fixed cost over sales is a good test for claims that data centers must raise bills. On Osaka's account it stops working where load grows faster than supply can be built, as she says is now happening in PJM. The study covers 2019 to 2024, so it does not settle what later growth will do.",
+  "signal": 2,
+  "pillars": [
+    "retail-affordability",
+    "demand-load-growth",
+    "federal-policy-tax",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Shannon Osaka",
+      "role": "Reporter",
+      "org": "The Washington Post"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:17",
+      "title": "Faster connection for large loads",
+      "summary": "The Energy Department asked FERC to speed up large load interconnection, with priority for flexible projects."
+    },
+    {
+      "at": "00:05:26",
+      "title": "The cost of rooftop solar rules",
+      "summary": "A nonprofit says simpler permits could bring US costs closer to those in Germany and Australia."
+    },
+    {
+      "at": "00:07:33",
+      "title": "The Westinghouse reactor deal",
+      "summary": "An $80 billion plan would fund large reactors with money from a US and Japan trade agreement; Casey recalls Vogtle."
+    },
+    {
+      "at": "00:10:56",
+      "title": "Canceled clean energy projects",
+      "summary": "A report counts billions in canceled investment, most of it in Republican districts."
+    },
+    {
+      "at": "00:12:58",
+      "title": "Why electricity prices are rising",
+      "summary": "Osaka explains why load growth lowered real prices in many states and why PJM is different."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US states with the highest load growth from 2019 to 2024 saw electricity prices fall after inflation, according to a Lawrence Berkeley National Laboratory study described by Osaka.",
+      "kind": "fact",
+      "speaker": "Shannon Osaka",
+      "at": "00:13:58",
+      "quote": "states with the highest load growth actually were seeing real drops in electricity prices that is adjusted for inflation",
+      "concepts": ["Real Electricity Price", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "Load growth can lower electricity rates because much of the cost is fixed in poles, wires and transmission lines; spread over more kilowatt-hours, each one costs less. If costs and sales grow at the same speed, rates do not change.",
+      "kind": "mechanism",
+      "speaker": "Shannon Osaka",
+      "at": "00:13:58",
+      "quote": "when you're spreading those fixed costs around more kilowatt-hours, more megawatt-hours, your rates are actually going to go down",
+      "concepts": ["Fixed Cost Offset", "Average Retail Price", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM is an exception to the finding that load growth lowers rates: since about the summer of 2024, data center demand there has grown faster than supply can be built and has added cost to electricity rates.",
+      "kind": "fact",
+      "speaker": "Shannon Osaka",
+      "at": "00:15:03",
+      "quote": "they are reaching the point where their data center load is outpacing how quickly they can build",
+      "concepts": ["Load Growth", "Data Center", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "California shows that data centers alone do not decide load or prices: the state has many of them, yet its total load has been going down.",
+      "kind": "fact",
+      "speaker": "Shannon Osaka",
+      "at": "00:16:10",
+      "quote": "California has a bunch of data centers. Their load has actually been going down overall",
+      "concepts": ["Data Center", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity rates rose more in some states with renewable portfolio standards than in states without them, according to the Berkeley Lab study; Osaka thinks policymakers there may accept that as the price of lower emissions.",
+      "kind": "fact",
+      "speaker": "Shannon Osaka",
+      "at": "00:18:13",
+      "quote": "states with standards have seen rates raise more than states without those renewable standards",
+      "concepts": ["Renewable Portfolio Standard", "Average Retail Price"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Serious analysts do argue that rooftop solar subsidies such as net metering can raise prices for other customers in some places, but they do not say that large wind and solar plants raise prices.",
+      "kind": "opinion",
+      "speaker": "Shannon Osaka",
+      "at": "00:17:13",
+      "quote": "there are serious people who make arguments about, for example, rooftop solar and net metering increasing prices in some locations",
+      "concepts": ["Net Energy Metering", "Cost Shifting", "Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Net metering can hold down costs for utilities and other ratepayers because it reduces wear on the grid, argues Casey, a clean energy commentator who says he once worked on state renewable standards.",
+      "kind": "opinion",
+      "speaker": "Mike Casey",
+      "at": "00:19:17",
+      "quote": "there is also a very cogent argument that net metering is good for utilities and good for other ratepayers because it holds down costs",
+      "concepts": ["Net Energy Metering"],
+      "confidence": "low"
+    },
+    {
+      "text": "The Energy Department asked FERC in October 2025 to speed up the connection of large loads such as data centers, including how those customers would pay for the grid upgrades they need.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:03:17",
+      "quote": "it's not interconnection of generation, it's interconnection of large loads, data centers",
+      "concepts": ["Large Load Interconnection", "Data Center", "Cost Causation"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Energy Department's large load proposal favors a fast track for projects that can cut or shift their power use, but industry and analysts say it sets out only broad principles and leaves key details open.",
+      "kind": "fact",
+      "speaker": "Mike Casey",
+      "at": "00:04:21",
+      "quote": "encourages FERC to fast track projects that are curtailable and dispatchable",
+      "concepts": ["Large Load Interconnection", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 7 kW rooftop solar system costs about $28,000 in the United States, against about $4,000 in Australia and $10,000 in Germany, a gap that the nonprofit Permit Power blames largely on state and local permitting and inspection rules.",
+      "kind": "number",
+      "speaker": "Mike Casey",
+      "at": "00:05:26",
+      "quote": "it costs about 28 K to put a seven kilowatt system on your rooftop",
+      "concepts": ["Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US government and Westinghouse's owners agreed on an $80 billion plan for eight AP1000 reactors or a mix with smaller ones, funded from a US and Japan trade agreement, and Washington could receive up to 20% of the company.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:08:34",
+      "quote": "The deal includes a profit sharing mechanism that could give Washington up to a 20% stake in Westinghouse",
+      "concepts": ["Federal Loan Guarantee"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Vogtle reactors in Georgia are a warning for new AP1000 projects: they ran years late, cost more than twice their budget and pushed Westinghouse into bankruptcy in 2017.",
+      "kind": "opinion",
+      "speaker": "Mike Casey",
+      "at": "00:09:42",
+      "quote": "costs a climb to more than twice the original hundred fourteen billion dollar budget, forcing Westinghouse into chapter 11 bankruptcy in 2017",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clean energy project cancellations in 2025 cost Republican districts about $14.6 billion in investment, compared with $7.8 billion in Democratic ones, according to a report by the group E2.",
+      "kind": "number",
+      "speaker": "Mike Casey",
+      "at": "00:11:56",
+      "quote": "project cancellations have hit Republican districts hardest, costing them about $14.6 billion in investment",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Cost of a 7 kW rooftop solar system in the United States",
+      "value": "about 28,000",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Mike Casey",
+      "at": "00:05:26"
+    },
+    {
+      "metric": "Cost of a rooftop solar system in Germany",
+      "value": "10,000",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "Germany",
+      "speaker": "Mike Casey",
+      "at": "00:05:26"
+    },
+    {
+      "metric": "Cost of a rooftop solar system in Australia",
+      "value": "around 4,000",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Mike Casey",
+      "at": "00:05:26"
+    },
+    {
+      "metric": "National savings claimed for simpler rooftop solar rules",
+      "value": "1.2",
+      "unit": "$ trillion",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Mike Casey",
+      "at": "00:06:30"
+    },
+    {
+      "metric": "Size of the US government and Westinghouse reactor deal",
+      "value": "80",
+      "unit": "$ billion",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Paul Gerke",
+      "at": "00:08:34"
+    },
+    {
+      "metric": "Federal goal for US nuclear capacity by 2050",
+      "value": "400",
+      "unit": "GW",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "Mike Casey",
+      "at": "00:09:42"
+    },
+    {
+      "metric": "Canceled EV, battery and renewable projects counted by E2 this year",
+      "value": "more than 24",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:10:56"
+    },
+    {
+      "metric": "Canceled clean energy investment in Republican districts",
+      "value": "about 14.6",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Mike Casey",
+      "at": "00:11:56"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Numerator and denominator of a rate",
+      "explanation": "A rate is total system cost divided by kilowatt-hours sold. For any claim about load growth, ask which of the two grows faster. New demand that uses existing wires lowers the rate; demand that forces fast new building raises it.",
+      "speaker": "Shannon Osaka",
+      "at": "00:13:58"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether data centers explain rising electricity prices",
+      "position": "Nationally, from 2019 to 2024, load growth did not necessarily raise prices; the effect of data centers depends on the region.",
+      "against": "Headlines that blame AI data centers for higher electricity prices in general",
+      "speaker": "Shannon Osaka",
+      "at": "00:16:10"
+    },
+    {
+      "topic": "Whether renewables raise rates",
+      "position": "Some serious people make that case for rooftop solar and net metering in certain places, though not for utility-scale wind and solar.",
+      "against": "Mike Casey's suggestion that no serious person says renewables drive up costs",
+      "speaker": "Shannon Osaka",
+      "at": "00:17:13"
+    }
+  ],
+  "concepts": [
+    "Real Electricity Price",
+    "Average Retail Price",
+    "Load Growth",
+    "Fixed Cost Offset",
+    "Data Center",
+    "Large Load Rate Impact",
+    "Renewable Portfolio Standard",
+    "Net Energy Metering",
+    "Cost Shifting",
+    "Cost Causation",
+    "Behind-the-Meter Solar",
+    "Large Load Interconnection",
+    "Flexible Data Center",
+    "Federal Loan Guarantee"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "Large Load Interconnection Rulemaking", "kind": "law" },
+    { "name": "Westinghouse Electric Company", "kind": "company" },
+    { "name": "Brookfield Asset Management", "kind": "company" },
+    { "name": "Cameco", "kind": "company" },
+    { "name": "E2", "kind": "organization" },
+    { "name": "Permit Power", "kind": "organization" },
+    { "name": "Chris Wright", "kind": "person" },
+    { "name": "Shannon Osaka", "kind": "person" },
+    { "name": "Paul Gerke", "kind": "person" },
+    { "name": "Mike Casey", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Study of US electricity prices from 2019 to 2024",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:13:58"
+    },
+    {
+      "kind": "other",
+      "title": "The real reason electricity prices are rising, and it's not data centers",
+      "author": "Shannon Osaka, The Washington Post",
+      "at": "00:12:58"
+    },
+    {
+      "kind": "other",
+      "title": "Simpler Solar Regulations Would Save Americans $1.2 Trillion",
+      "author": "Alexander Kaufman, Heatmap News",
+      "at": "00:05:26"
+    }
+  ],
+  "open_questions": [
+    "Does the link between load growth and lower real prices still hold in data after 2024, when data center demand grew faster?",
+    "How much of PJM's recent rate increase comes from data center load, and how much from other causes?",
+    "The episode cites savings of about $1,600 a year and $56,000 over 25 years for a home with solar. Which price growth assumption links the two figures?",
+    "Which loads would count as curtailable in the Energy Department's fast track, and who would check it?"
+  ]
+}

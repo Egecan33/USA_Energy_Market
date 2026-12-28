@@ -1,0 +1,647 @@
+{
+  "episode_id": "open-circuit-2026-02-13-are-investors-losing-faith-in-big",
+  "one_liner": "Golin reads the February 2026 tech sell-off as a demand for outside capital discipline in data center building; Shah reads it as a reaction to hype and to ignored communities.",
+  "summary": "Stephen Lacey opens with the numbers: the largest tech companies plan about $650 billion of capital spending in 2026, 60% more than last year, and four of them lost $950 billion of market value in a week. Caroline Golin, formerly at Google, says investors are learning that these firms fell into building infrastructure out of need. They self-financed data centers as one-off snowflakes with an internal cost of capital of 18 to 19%, and the market now wants outside capital with the discipline used for ports and bridges. Jigar Shah blames the companies' own messaging. Saying they are short of compute, without saying how much must be in large campuses, feeds speculative powered-land developers and local anger. Golin adds a tension: handing projects to third parties removes the accountability that comes with a famous brand. She ranks the risks as most hyperscalers see them, power first until about 2029 or 2030, then capital, then politics. In her reading, Shah would put politics first. On Elon Musk's plan for 100 GW of data centers in orbit, Golin expects attempts and thinks the motive is to escape politics and regulation more than a power shortage. Shah calls sizable orbital compute within 15 years nuts, and Lacey raises latency, cooling, repair and launch counts. The last part turns to solar. Shah praises Tesla's energy team but says US solar lacks market pull and needs a $100 million campaign, while Lacey doubts the Tesla brand after Musk's political work. A Trump pollster finds majority Republican support for solar. Shah wants the industry to attack the president over bills; Lacey can see why it courts him instead, and Golin hopes the administration will ease up.",
+  "why_it_matters": "It frames data center growth as a financing and political question as well as a power question. If Golin is right, more projects may come from third-party developers with less brand accountability, which matters to utilities and communities judging who stands behind a load request. Shah's gap between about 25 GW needed for training and 300 GW of powered-land projects is a rough personal estimate, but it is a useful prompt for testing load forecasts. All three speakers work in or around this market, and the show's sponsors include VPP companies.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "project-finance-development",
+    "generation",
+    "federal-policy-tax"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:05:18",
+      "title": "Tech earnings and the sell-off",
+      "summary": "Record capital spending plans met a $950 billion loss in value across four companies."
+    },
+    {
+      "at": "00:08:48",
+      "title": "Is the industry feeding the frenzy",
+      "summary": "Shah says vague compute claims mislead everyone; Golin says the companies do not know the cap and misjudged the supply chain."
+    },
+    {
+      "at": "00:16:18",
+      "title": "Snowflake data centers and outside discipline",
+      "summary": "Self-financed one-off builds are giving way to debt and partners from traditional infrastructure."
+    },
+    {
+      "at": "00:21:00",
+      "title": "The political pillar",
+      "summary": "Community pushback, proposed state bans and White House attention become part of the stock story."
+    },
+    {
+      "at": "00:26:21",
+      "title": "Accountability versus third-party developers",
+      "summary": "Moving projects off the balance sheet also moves them away from a brand with something to lose."
+    },
+    {
+      "at": "00:30:40",
+      "title": "Ranking the constraints",
+      "summary": "Power first, capital second, politics third for most hyperscalers; Shah disagrees with the order."
+    },
+    {
+      "at": "00:38:16",
+      "title": "Data centers in orbit",
+      "summary": "Musk's 100 GW idea is judged feasible in small tests, impractical at scale, and partly a way around politics."
+    },
+    {
+      "at": "00:51:13",
+      "title": "Tesla's solar plan and market pull",
+      "summary": "A new panel, a 100 GW factory goal, and the missing consumer demand for rooftop solar."
+    },
+    {
+      "at": "00:58:48",
+      "title": "Republican voters and solar strategy",
+      "summary": "A Trump pollster finds support for solar; the hosts argue over deal-making versus public pressure."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The largest US technology companies plan around $650 billion of capital spending in 2026, about 60% more than in 2025.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:05:18",
+      "quote": "around $650 billion. That's a 60% increase over last year",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Google, Microsoft, Amazon and Meta together lost about $950 billion of market value in the week after their fourth-quarter 2025 earnings, after years in which investors rewarded their record spending.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:05:18",
+      "quote": "those four companies lost $950 billion in value last week",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Golin says tech companies became reluctant infrastructure companies out of need, and that sophisticated capital partners should take that burden from them, because they were never designed to build infrastructure.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:07:34",
+      "quote": "stronger capital partners with sophistication for the tech companies to take the burden off of them becoming these infrastructure companies",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tech companies built 50 to 70 data centers with their own money, each one a one-off design, with no outside discipline and no market penalty; Golin puts their internal cost of capital at about 18 to 19%.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:17:44",
+      "quote": "highly undisciplined infrastructure players who have an internal cost of capital of like 18, 19% because they're tech companies",
+      "concepts": [
+        "Weighted Average Cost of Capital",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Third-party capital for data centers now resembles the capital long used for ports, bridges and hospitals: a campus needing $30 billion to $40 billion must raise debt on lenders' terms, which is new for the tech industry.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:16:18",
+      "quote": "if you're if you're gonna need 30, 40 billion dollars to build a campus, then you're going to need to raise that debt",
+      "concepts": [
+        "Project Finance",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah estimates that training large language models needs only about 25 GW of large campuses, because inference can run in much smaller sites, such as 5 MW data centers or 100 kW units at telecom towers.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:09:49",
+      "quote": "It's like maybe 25,000 megawatts. And I think we're fine building 25,000 megawatts of thousand megawatt data centers",
+      "concepts": [
+        "Data Center",
+        "Load Forecast"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah argues that hyperscaler executives who say on earnings calls that they are short of compute signal early-stage capital to fund powered-land developers, who approach communities through opaquely named companies.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:29:40",
+      "quote": "that is sending a signal to early stage capital to give to powered land developers",
+      "concepts": [
+        "Powered Land",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says about 300 GW of US powered-land projects are being promoted, while the next 10 to 25 GW of data centers would be fairly straightforward to build with care over transformers, location and community relations.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:31:49",
+      "quote": "right now you have 300 gigawatts worth of powered land developers like running around",
+      "concepts": [
+        "Powered Land",
+        "Speculative Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Golin says leaders at AI companies started the race without a clear understanding of how long infrastructure takes; she saw this inside Google, where the time needed to get 5, 10 or 15 GW was not understood.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:12:01",
+      "quote": "there just wasn't a clear understanding of how quickly we could get five, 10, 15 gigawatts",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Moving data centers to third-party developers lowers hyperscaler capital spending but also removes accountability, because a developer has no consumer brand to protect in the community where it builds.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:27:27",
+      "quote": "There is more accountability there than if it's a third party",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Powered Land"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says most hyperscalers rank power as the biggest risk to building, raising capital on consistent and scalable contract terms second, and political risk third.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:32:58",
+      "quote": "The second biggest risk is raising capital and doing it in a way where contract terms are consistent and scalable across an entire fleet",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says the quickest way to stop AI progress is to regulate its infrastructure, because a company that cannot build cannot train its models.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:24:15",
+      "quote": "the quickest way to stop the progression of AI is through the regulation of its infrastructure",
+      "concepts": [
+        "Data Center Moratorium",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says six US states are passing laws to ban data centers at state level, as communities push back against building them.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:23:14",
+      "quote": "We have six states now that are passing laws that are banning data centers at the state level",
+      "concepts": [
+        "Data Center Moratorium"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Golin says no US state needs new legislation for its utilities, municipal utilities or co-ops to ring-fence data center costs and assign them to the data centers.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:25:16",
+      "quote": "There isn't a single state in the country that needs to pass legislation to allow its utilities",
+      "concepts": [
+        "Large Load Tariff",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin thinks the main reason for putting data centers in space is to escape regulation and politics on Earth, more than a shortage of power in the US.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:46:04",
+      "quote": "the ultimate motivation has less to do with we can't get enough power in the US",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Because latency is higher in space, orbital data centers would suit batch processing and model training, not inference or consumer applications, and they would still face temperature control, repair and launch constraints.",
+      "kind": "mechanism",
+      "speaker": "Stephen Lacey",
+      "at": "00:47:05",
+      "quote": "we're talking about batch processing and model training, not inference or other consumer applications",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US rooftop solar has market push but no market pull: Shah says it sells through door-to-door salespeople who earn $5,000 to $10,000 in commission, not through customers asking for it.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:54:28",
+      "quote": "gets paid five to ten thousand dollars in commissions to convince you to do solar",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tesla sells most of its solar panels and Powerwalls through local installers instead of its own website, so the Tesla brand does not yet create direct consumer demand for its solar, according to Shah.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:56:39",
+      "quote": "the vast majority of their sales are B2B through like a local solar installer",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A February 2026 poll by the chief pollster of Donald Trump's campaigns found about 51% of GOP-aligned voters in favor of utility-scale and rooftop solar, rising to 70% if panels are made in the US and not tied to China.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:58:48",
+      "quote": "jumps to 70% if the panels are made in the United States and not tied to China",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah argues that the clean power trade group ACP has relied on appeasement and backroom deals, and that the industry should instead publicly blame the president for higher bills, as the oil lobby API did with Biden.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "01:03:05",
+      "quote": "I've been very disappointed by the tact that's been taken by you know, like ACP and others around appeasement",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Planned capital spending by the largest tech companies",
+      "value": "around 650",
+      "unit": "$ billion",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:05:18"
+    },
+    {
+      "metric": "Increase in planned tech capital spending over the prior year",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:05:18"
+    },
+    {
+      "metric": "Market value lost by Google, Microsoft, Amazon and Meta in one week",
+      "value": "950",
+      "unit": "$ billion",
+      "as_of": "2026-02",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:05:18"
+    },
+    {
+      "metric": "Data center capacity needed for model training, Shah's rough estimate",
+      "value": "maybe 25",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:09:49"
+    },
+    {
+      "metric": "Powered-land projects being promoted, Shah's rough estimate",
+      "value": "300",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:31:49"
+    },
+    {
+      "metric": "Tech companies' internal cost of capital",
+      "value": "18 to 19",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Caroline Golin",
+      "at": "00:17:44"
+    },
+    {
+      "metric": "Capital needed for one large data center campus",
+      "value": "30 to 40",
+      "unit": "$ billion",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Caroline Golin",
+      "at": "00:16:18"
+    },
+    {
+      "metric": "Duke Energy rate increase in North Carolina, as Shah describes it",
+      "value": "15",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "North Carolina",
+      "speaker": "Jigar Shah",
+      "at": "00:20:59"
+    },
+    {
+      "metric": "Orbital data center capacity Elon Musk says he wants",
+      "value": "100",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "Earth orbit",
+      "speaker": "Stephen Lacey",
+      "at": "00:39:17"
+    },
+    {
+      "metric": "Solar manufacturing capacity Tesla intends to build",
+      "value": "100",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:13"
+    },
+    {
+      "metric": "Installation time cut Tesla claims for its new panel and mounting system",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:13"
+    },
+    {
+      "metric": "Share of US rooftops with solar, Shah's recollection",
+      "value": "about 6",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:57:39"
+    },
+    {
+      "metric": "Residential solar systems sold per year, Shah's rough figure",
+      "value": "500,000",
+      "unit": "systems/year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:57:39"
+    },
+    {
+      "metric": "GOP-aligned voters in favor of utility-scale and rooftop solar",
+      "value": "about 51",
+      "unit": "percent",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:58:48"
+    },
+    {
+      "metric": "GOP-aligned voters in favor if panels are US-made and not tied to China",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:58:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Snowflake builds versus fleet discipline",
+      "explanation": "A rich builder can self-finance every project as a one-off, but nobody forces it to standardize. Outside lenders bring repeatable contracts, designs and oversight, so financing structure shapes how well projects are built as well as what they cost.",
+      "speaker": "Caroline Golin",
+      "at": "00:16:18"
+    },
+    {
+      "name": "The off-balance-sheet accountability trade",
+      "explanation": "Handing a contested project to a third party relieves the balance sheet but also removes the reputation that made the owner careful with neighbors. Check whether the capital provider takes on the political responsibility along with the asset.",
+      "speaker": "Caroline Golin",
+      "at": "00:28:33"
+    },
+    {
+      "name": "Market push versus market pull",
+      "explanation": "A product that must be sold door to door has push but no pull. Cheaper hardware or bigger factories do not fix that; demand has to be created by a brand or a campaign that makes customers ask for the product.",
+      "speaker": "Jigar Shah",
+      "at": "00:54:28"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "There will be no sizable amount of computing capacity in space within the next 15 years.",
+      "speaker": "Jigar Shah",
+      "at": "00:49:09",
+      "quote": "I don't think that you will have any sort of real, like sizable compute and space within the next 15 years",
+      "deadline": "2041-02"
+    },
+    {
+      "text": "Companies will put some data center capacity in space, at least as an attempt.",
+      "speaker": "Caroline Golin",
+      "at": "00:46:04",
+      "quote": "So I do think it'll happen. I do think companies will try",
+      "deadline": null
+    },
+    {
+      "text": "Power will remain the number one constraint on US data center construction until 2029 or 2030.",
+      "speaker": "Caroline Golin",
+      "at": "00:30:40",
+      "quote": "It's power until 2029, 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "Elon Musk's companies will build 100 GW of solar manufacturing, with the panels used on US rooftops and utility-scale sites, not in space.",
+      "speaker": "Jigar Shah",
+      "at": "00:41:31",
+      "quote": "do I think that Elon's really gonna build 100 gigawatts of solar manufacturing? Yes",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Why tech stocks fell after earnings",
+      "position": "The correction is also about political and community backlash that executives feed with vague claims of unlimited need.",
+      "against": "Golin's reading that it is mainly about capital structure and the lack of outside discipline",
+      "speaker": "Jigar Shah",
+      "at": "00:26:21"
+    },
+    {
+      "topic": "Whether hyperscalers inflate compute demand on purpose",
+      "position": "They are not inflating the number; they do not know the cap because one race triggers the next, and they misjudged the supply chain.",
+      "against": "Shah's charge that they are deliberately fanning the hype cycle",
+      "speaker": "Caroline Golin",
+      "at": "00:10:56"
+    },
+    {
+      "topic": "Whether Tesla's brand can create demand for solar",
+      "position": "Musk's work in the administration and on X has probably damaged the brand enough to hurt its pull with likely solar buyers.",
+      "against": "Shah and Golin, who say MAGA voters and people seeking independence from rising costs are also a market",
+      "speaker": "Stephen Lacey",
+      "at": "00:57:39"
+    },
+    {
+      "topic": "How the clean power industry should handle Trump",
+      "position": "Build power by making the president own higher bills, because being feared works better than being factually right.",
+      "against": "ACP's quiet deal-making, whose logic Lacey says he can understand",
+      "speaker": "Jigar Shah",
+      "at": "01:04:05"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Powered Land",
+    "Speculative Load",
+    "Project Finance",
+    "Weighted Average Cost of Capital",
+    "Speed to Power",
+    "Load Forecast",
+    "Data Center Moratorium",
+    "Large Load Tariff",
+    "Cost Shifting",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Orbital Data Center",
+      "definition": "Computing hardware placed in Earth orbit and powered by near-constant sunlight, which avoids land and grid limits but depends on launch capacity, heat rejection and maintenance in space.",
+      "aliases": [
+        "space-based data center",
+        "orbital compute"
+      ]
+    },
+    {
+      "name": "Data Center Community Opposition",
+      "definition": "Local resistance to data center projects over rates, water, noise, secrecy and dislike of AI, expressed at hearings, in zoning decisions and in elections.",
+      "aliases": [
+        "data center backlash",
+        "local opposition to data centers"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "SpaceX",
+      "kind": "company"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "Verrus",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "American Petroleum Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Elon Musk",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Dwarkesh Patel's podcast interview with Elon Musk on space data centers",
+      "author": "Dwarkesh Patel",
+      "at": "00:47:05"
+    },
+    {
+      "kind": "other",
+      "title": "Latitude Media story by Maeve Allsup on Tesla's new solar panel",
+      "author": "Maeve Allsup",
+      "at": "00:52:13"
+    },
+    {
+      "kind": "paper",
+      "title": "Tesla Energy paper on what is required to reach $2 per watt solar",
+      "author": "Tesla",
+      "at": "00:52:13"
+    },
+    {
+      "kind": "other",
+      "title": "Poll of GOP-aligned voters on solar by the chief pollster of Donald Trump's campaigns",
+      "author": null,
+      "at": "00:58:48"
+    }
+  ],
+  "open_questions": [
+    "How much of planned AI compute really needs campuses near 1,000 MW, and how much could run in 5 to 10 MW distributed sites?",
+    "What metric should investors use for a tech company that builds infrastructure: capital spending, earnings per share or something else?",
+    "Will infrastructure lenders and third-party developers take on community and political responsibility, or leave it to nobody?",
+    "How would computing in orbit be regulated, and by whom?",
+    "Which six states does Shah mean, and did any statewide data center ban become law?",
+    "Will Republican support for US-made solar change federal permitting at the Interior Department?"
+  ]
+}

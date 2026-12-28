@@ -1,0 +1,112 @@
+{
+  "episode_id": "volts-2025-04-18-how-is-decarbonization-going-in-the",
+  "one_liner": "Lucy Yu of the Centre for Net Zero, founded by Octopus Energy, says the UK pushed out coal but lags on heat pumps, and that without market reform gas will keep setting its single power price.",
+  "summary": "David Roberts asks Lucy Yu, who runs the Centre for Net Zero, a nonprofit research body set up by the retailer Octopus Energy Group, how UK decarbonization is going. She starts with demand. Heat pumps sit in about 1 to 2% of homes, while the government's climate advisers say as many as 600,000 installations a year are needed by 2028. The upgrade subsidy works, by her center's own analysis, but levies on electricity that gas does not carry make a heat pump dearer to run than a boiler. Electric cars are further along, at about 20% of new sales, backed by a rising mandate on manufacturers. On supply, coal left after a sequence of policies: a renewables obligation, European carbon trading, the 2008 Climate Change Act, a carbon price floor in 2013 and contracts for difference that gave offshore wind long-term certainty. The Clean Power 2030 plan now wants large increases in solar and in offshore and onshore wind. Yu points to a queue of people asking Octopus for a local turbine as a sign that shared benefits can win consent. Her main theme is price. Britain has one national electricity price, and gas sets it as much as 97% of the time by a figure she attributes to Mario Draghi. The government is weighing zonal pricing against a lighter reform of the national price; she describes a trade-off between investment signals and efficient operation. Flexible demand is the other tool. Early results from a public charging trial show a 40% price cut doubling charging. Curtailment is rising and its cost ends up on bills. Yu rejects the Conservative leader's claim that renewables mean paying for two systems, and thinks public support is stronger than the media suggest. Roberts repeatedly raises the counterweight: high prices make a backlash easier.",
+  "why_it_matters": "It is a compact outside comparison for US readers: policy sequence removed coal, but a single price zone hides the value of cheap wind and of flexible demand. (Outside the episode: US nodal markets already price by location.) Yu's center was founded by Octopus, which sells the tariffs, EV charging and heat pumps she describes, and the pricing decision was still open in April 2025.",
+  "signal": 3,
+  "pillars": ["wholesale-design", "storage-flexibility", "retail-affordability", "environmental-markets", "generation"],
+  "guests": [
+    {"name": "Lucy Yu", "role": "Head of the Centre for Net Zero; member of the UK's Clean Power 2030 commission", "org": "Centre for Net Zero (founded by Octopus Energy Group)"}
+  ],
+  "sections": [
+    {"at": "p0007", "title": "Heating and heat pumps", "summary": "Adoption is very low; subsidies help, but installers, awareness and the levies on electricity hold it back."},
+    {"at": "p0023", "title": "Electric vehicles", "summary": "EVs are about 4% of the fleet and 20% of new sales, with a rising sales mandate; drivers without home parking lag."},
+    {"at": "p0031", "title": "Industry and the national price", "summary": "Industry pays high power prices under a single national price that gas usually sets."},
+    {"at": "p0036", "title": "How coal left the system", "summary": "Liberalization, the renewables obligation, carbon trading, the Climate Change Act, a carbon price floor and contracts for difference acted in sequence."},
+    {"at": "p0050", "title": "The political consensus", "summary": "Support was shared across parties until recently; Yu disputes the claim that renewables require two systems."},
+    {"at": "p0056", "title": "Clean Power 2030 and local consent", "summary": "Large targets for solar and wind, the end of the onshore wind moratorium and community benefits."},
+    {"at": "p0072", "title": "Great British Energy, grid and nuclear", "summary": "A new public company starts small; connection queues are being reformed; nuclear relies on life extensions and Hinkley Point C."},
+    {"at": "p0100", "title": "Market reform and flexibility", "summary": "Zonal pricing versus a reformed national price, and trial evidence that cheap hours raise EV charging."},
+    {"at": "p0114", "title": "Data centers", "summary": "Hyperscalers want to build, but Yu says future AI demand involves a good deal of guesswork."},
+    {"at": "p0125", "title": "Affordability", "summary": "Curtailment and other system costs end up on bills; automated flexibility is one way to lower them."}
+  ],
+  "claims": [
+    {"text": "Only about 1 to 2% of UK homes have heat pumps, against something like 60% in Norway by Yu's recollection; most UK homes heat with gas boilers.", "kind": "number", "speaker": "Lucy Yu", "at": "p0008", "quote": "it's around about 1 to 2% of all UK housing stock", "concepts": ["Heat Pump", "Electrification"], "confidence": "medium"},
+    {"text": "The UK's Climate Change Committee says meeting net zero needs as many as 600,000 heat pump installations a year by 2028.", "kind": "number", "speaker": "Lucy Yu", "at": "p0012", "quote": "we need to be installing as many as 600,000 installations per year by 2028", "concepts": ["Heat Pump"], "confidence": "high"},
+    {"text": "UK levies are charged on each kilowatt-hour of electricity but not on gas, which makes a heat pump more expensive to run than a gas boiler and slows adoption.", "kind": "mechanism", "speaker": "Lucy Yu", "at": "p0020", "quote": "the cost of operating a heat pump is more expensive than the cost of operating a gas boiler", "concepts": ["Heat Pump", "Electricity-to-Gas Price Ratio"], "confidence": "high"},
+    {"text": "The UK's heat pump subsidy, the Boiler Upgrade Scheme, returns £1.24 of social benefit per £1 spent, and up to £1.90 if it also lowers industry costs through learning, by the Centre for Net Zero's own estimate.", "kind": "number", "speaker": "Lucy Yu", "at": "p0014", "quote": "generating £1.24 in benefits to society for every £1 the government was spending", "concepts": ["Heat Pump", "Learning Rate"], "confidence": "medium"},
+    {"text": "The UK's zero emission vehicle mandate requires manufacturers to raise the electric share of new sales each year, to 80% by 2030 and an intended 100% by 2035; the share was around 20% in the latest figures Yu had seen.", "kind": "fact", "speaker": "Lucy Yu", "at": "p0024", "quote": "by 2030, that percentage is 80%. And by 2035, the intention is that 100% of new vehicles sold would be electric", "concepts": ["Electric Vehicle Charging Load"], "confidence": "high"},
+    {"text": "Britain has a single national wholesale electricity price, so industry and other customers near cheap Scottish wind pay the same as everyone else and do not see the benefit of cheap local supply.", "kind": "mechanism", "speaker": "Lucy Yu", "at": "p0032", "quote": "we currently have a single national price for electricity in the UK", "concepts": ["Zonal Electricity Market"], "confidence": "high"},
+    {"text": "Gas set the UK electricity price as much as 97% of the time, according to a September 2024 report that Yu attributes to Mario Draghi, which she gives as the reason UK power is among Europe's most expensive.", "kind": "number", "speaker": "Lucy Yu", "at": "p0035", "quote": "gas was setting the price of electricity as much as 97% of the time", "concepts": ["Zonal Electricity Market"], "confidence": "medium"},
+    {"text": "UK coal power was pushed out by a sequence of measures rather than one: the 2002 Renewables Obligation, the EU trading system in 2005, the 2008 Climate Change Act and the 2013 carbon price floor.", "kind": "mechanism", "speaker": "Lucy Yu", "at": "p0041", "quote": "if we look in the 2010s, that's when we really started to see coal phase out", "concepts": ["Carbon Price", "Renewable Portfolio Standard"], "confidence": "medium"},
+    {"text": "The UK's carbon price floor of 2013 held the cost of carbon at a level that drove low-carbon investment, at a time when EU trading prices were too low to do so.", "kind": "mechanism", "speaker": "Lucy Yu", "at": "p0043", "quote": "the carbon price floor, you're absolutely right, effectively managed to achieve something that the EU Emissions Trading Scheme has not been able to achieve", "concepts": ["Carbon Price", "Cap-and-Invest"], "confidence": "medium"},
+    {"text": "UK contracts for difference sped up offshore wind by guaranteeing a fixed strike price for each unit generated, whatever the market price, typically for around 15 years, which gives developers and lenders certainty.", "kind": "mechanism", "speaker": "Lucy Yu", "at": "p0043", "quote": "effectively guarantee a fixed price. It's called the strike price", "concepts": ["Contract for Differences", "Offshore Wind Power"], "confidence": "high"},
+    {"text": "The argument that renewables force a country to pay for two power systems compares only upfront construction cost and ignores the fuel cost of running fossil plants, Yu says in reply to the Conservative leader.", "kind": "opinion", "speaker": "Lucy Yu", "at": "p0055", "quote": "this is conflating the kind of the upfront CapEx with the total system costs", "concepts": ["Energy Affordability"], "confidence": "medium"},
+    {"text": "The UK's Clean Power 2030 plan aims to lift solar from about 17 to 47 GW, offshore wind from about 15 to 50 GW and onshore wind from about 14 to 28 GW by 2030.", "kind": "number", "speaker": "Lucy Yu", "at": "p0061", "quote": "going from about 15 gigawatts of installed capacity of offshore wind today to around 50 by 2030", "concepts": ["Offshore Wind Power", "Onshore Wind Power"], "confidence": "high"},
+    {"text": "Octopus Energy has had over 20,000 requests for a local wind turbine since 2021, when it began discounting power for customers near its turbines at windy times; Yu, whose center Octopus founded, reads this as support for wind that shares benefits.", "kind": "number", "speaker": "Lucy Yu", "at": "p0065", "quote": "over 20,000 individual requests for people asking for a local wind turbine in their community", "concepts": ["Local Co-Ownership of Renewables", "Onshore Wind Power"], "confidence": "medium"},
+    {"text": "UK market reform is a choice between zonal pricing, which sets prices by regional supply and demand, and a lighter change to national pricing; the debate weighs signals for new investment against efficient operation of the system.", "kind": "mechanism", "speaker": "Lucy Yu", "at": "p0103", "quote": "it's a trade-off between the optimal signals for investment and the efficient operation of the system", "concepts": ["Zonal Electricity Market"], "confidence": "high"},
+    {"text": "In a Centre for Net Zero trial on public EV chargers, a 40% price cut brought a 100% increase in charging and created new demand at times of excess renewable output; the full analysis had not been published.", "kind": "number", "speaker": "Lucy Yu", "at": "p0109", "quote": "when we dropped the price by 40%, we saw a 100% increase in charging", "concepts": ["Electric Vehicle Charging Load", "Load Flexibility"], "confidence": "medium"},
+    {"text": "The Clean Power 2030 plan looks for consumer-led flexibility in Britain to grow from about 3 GW to 10 to 12 GW by 2030, with much of it expected from smart charging of electric vehicles.", "kind": "number", "speaker": "Lucy Yu", "at": "p0107", "quote": "This is what's called consumer-led flexibility. 10 to 12 gigawatts by 2030", "concepts": ["Load Flexibility", "Electric Vehicle Charging Load"], "confidence": "high"},
+    {"text": "UK wind curtailment is rising because windy Scotland is far from demand in London and the southeast, and the cost of curtailing is spread over all customers' bills.", "kind": "mechanism", "speaker": "Lucy Yu", "at": "p0126", "quote": "every time we are curtailing renewables in that way, there are costs to the system", "concepts": ["Renewable Curtailment", "Energy Affordability"], "confidence": "high"},
+    {"text": "DeepSeek's efficiency gains suggested that forecasts of AI power demand involve a degree of guesswork, and Yu thinks nobody can state future data center demand with confidence; Roberts counters that efficiency may just raise use.", "kind": "opinion", "speaker": "Lucy Yu", "at": "p0122", "quote": "it's very difficult for anybody to really confidently assert what the future energy demand from AI and data centers will be", "concepts": ["Data Center", "Jevons Paradox"], "confidence": "medium"},
+    {"text": "Over 30 UK electricity retailers left the market in a short time after the invasion of Ukraine, many of them small firms that had not hedged effectively against the rise in energy prices.", "kind": "fact", "speaker": "Lucy Yu", "at": "p0138", "quote": "there were a number of retailers that maybe hadn't hedged effectively", "concepts": ["Retail Choice"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Share of UK homes with heat pumps", "value": "1 to 2", "unit": "percent", "as_of": "2025-04", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0008"},
+    {"metric": "Heat pump installations needed per year by 2028, Climate Change Committee", "value": "as many as 600,000", "unit": "installations/year", "as_of": "2028", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0012"},
+    {"metric": "Additional heat pump installers needed by 2028, Centre for Net Zero model estimate", "value": "25,000 to 30,000", "unit": "installers", "as_of": "2028", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0016"},
+    {"metric": "Electric share of all cars", "value": "around 4", "unit": "percent", "as_of": "2025-04", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0024"},
+    {"metric": "Electric share of new car purchases", "value": "around 20", "unit": "percent", "as_of": "2025-04", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0024"},
+    {"metric": "Share of time gas sets the electricity price, as attributed to Draghi", "value": "as much as 97", "unit": "percent", "as_of": "2024-09", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0035"},
+    {"metric": "Installed solar, April 2025 and 2030 goal", "value": "from around 17 to around 47", "unit": "GW", "as_of": "2030", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0061"},
+    {"metric": "Installed offshore wind, April 2025 and 2030 goal", "value": "from about 15 to around 50", "unit": "GW", "as_of": "2030", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0061"},
+    {"metric": "Installed onshore wind, April 2025 and 2030 goal", "value": "from around 14 to 28", "unit": "GW", "as_of": "2030", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0061"},
+    {"metric": "Community and locally owned energy, April 2025 level and 2030 ambition", "value": "from about 0.9 to at least 10", "unit": "GW", "as_of": "2030", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0065"},
+    {"metric": "Great British Energy's first announced investment, solar on schools and hospitals", "value": "180", "unit": "million £", "as_of": "2025-04", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0075"},
+    {"metric": "Hinkley Point C capacity under construction", "value": "3.2", "unit": "GW", "as_of": "2025", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0091"},
+    {"metric": "Consumer-led flexibility, April 2025 level and 2030 goal", "value": "from around 3 to between 10 and 12", "unit": "GW", "as_of": "2030", "region": "Great Britain", "speaker": "Lucy Yu", "at": "p0107"},
+    {"metric": "Increase in public EV charging after a 40% price cut, preliminary trial result", "value": "100", "unit": "percent", "as_of": "2025-04", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0109"},
+    {"metric": "Public support for green policies, as recalled from polls", "value": "around 76", "unit": "percent", "as_of": "2025", "region": "United Kingdom", "speaker": "Lucy Yu", "at": "p0144"}
+  ],
+  "mental_models": [
+    {"name": "Subsidize until critical mass, then stop", "explanation": "Upfront support is for building the first group of adopters, installers and suppliers. Yu says the UK is past that point for electric cars, whose supply subsidies have ended, and not yet there for heat pumps.", "speaker": "Lucy Yu", "at": "p0030"},
+    {"name": "Total system cost, not installation cost", "explanation": "Compare power systems on construction plus fuel and operation over time. Looking only at the capital cost of renewables leaves out the fuel a fossil system must keep buying.", "speaker": "Lucy Yu", "at": "p0055"},
+    {"name": "New demand or moved demand", "explanation": "When cheap prices raise use at windy hours, check whether the demand is new or just shifted from another place. The two have different effects on the system.", "speaker": "Lucy Yu", "at": "p0109"}
+  ],
+  "predictions": [
+    {"text": "The first solar installations on UK schools and hospitals funded by Great British Energy are due by the end of summer 2025.", "speaker": "Lucy Yu", "at": "p0077", "quote": "the first installations are due to be by the end of this summer", "deadline": "2025-09"},
+    {"text": "The UK's decision on its small modular reactor competition, with four contenders left, is expected within a few months of April 2025.", "speaker": "Lucy Yu", "at": "p0097", "quote": "that decision is expected to be announced in the next few months", "deadline": null}
+  ],
+  "disagreements": [
+    {"topic": "Whether renewables mean paying for two power systems", "position": "The argument is flawed because it counts installation cost and ignores the cost of fuel for fossil plants.", "against": "Conservative leader Kemi Badenoch, as described by Yu", "speaker": "Lucy Yu", "at": "p0053"},
+    {"topic": "Public attitude to onshore wind", "position": "Many communities want local turbines when benefits are shared; the image of public hostility is a filtered view.", "against": "Roberts's suggestion that everyone seems to hate onshore wind", "speaker": "Lucy Yu", "at": "p0063"},
+    {"topic": "Whether AI efficiency lowers power demand", "position": "Efficiency gains tend to be used up by expanded use, by conventional wisdom.", "against": "Yu's view that software and hardware gains make demand forecasts uncertain", "speaker": "David Roberts", "at": "p0123"}
+  ],
+  "concepts": ["Heat Pump", "Electrification", "Electricity-to-Gas Price Ratio", "Learning Rate", "Electric Vehicle Charging Load", "Zonal Electricity Market", "Carbon Price", "Cap-and-Invest", "Renewable Portfolio Standard", "Contract for Differences", "Offshore Wind Power", "Onshore Wind Power", "Local Co-Ownership of Renewables", "Interconnection Queue", "Small Modular Reactor", "Load Flexibility", "Time-of-Use Rate", "Renewable Curtailment", "Energy Affordability", "Retail Choice", "Virtual Power Plant", "Data Center", "Jevons Paradox"],
+  "new_concepts": [
+    {"name": "Heat Pump", "definition": "Electric device that moves heat instead of making it, used to replace gas boilers or resistance heating in buildings.", "aliases": ["heat pumps", "air source heat pump"]},
+    {"name": "Electricity-to-Gas Price Ratio", "definition": "Retail price of electricity divided by that of gas per unit of energy; together with heat pump efficiency it decides whether a heat pump is cheaper to run than a gas boiler.", "aliases": ["electricity to gas price ratio", "spark gap"]},
+    {"name": "Zonal Electricity Market", "definition": "Market design that divides a country into price zones, each cleared on its own supply and demand, instead of one national price or prices at every node.", "aliases": ["zonal pricing", "bidding zone market"]},
+    {"name": "Local Co-Ownership of Renewables", "definition": "Arrangements in which nearby residents own part of a renewable project or share its revenue or discounts, used to build local consent.", "aliases": ["community ownership", "local ownership", "community energy"]},
+    {"name": "Jevons Paradox", "definition": "The tendency for efficiency gains to raise total use of a resource because each unit of output becomes cheaper.", "aliases": ["rebound effect"]}
+  ],
+  "entities": [
+    {"name": "Lucy Yu", "kind": "person"},
+    {"name": "David Roberts", "kind": "person"},
+    {"name": "Kemi Badenoch", "kind": "person"},
+    {"name": "Mario Draghi", "kind": "person"},
+    {"name": "Centre for Net Zero", "kind": "organization"},
+    {"name": "Octopus Energy", "kind": "company"},
+    {"name": "Great British Energy", "kind": "company"},
+    {"name": "EDF", "kind": "company"},
+    {"name": "Climate Change Committee", "kind": "agency"},
+    {"name": "National Wealth Fund", "kind": "agency"},
+    {"name": "Climate Change Act 2008", "kind": "law"},
+    {"name": "Review of Electricity Market Arrangements", "kind": "law"},
+    {"name": "European Union Emissions Trading System", "kind": "market"},
+    {"name": "Hinkley Point C", "kind": "event"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Report by Mario Draghi on gas and electricity prices (September 2024, title not given)", "author": "Mario Draghi", "at": "p0035"},
+    {"kind": "report", "title": "Clean Power 2030 Action Plan", "author": "UK government", "at": "p0061"},
+    {"kind": "other", "title": "Welfare analysis of the Boiler Upgrade Scheme", "author": "Centre for Net Zero", "at": "p0014"},
+    {"kind": "podcast", "title": "Volts episode on New York's public utility building renewables (title not given)", "author": "David Roberts", "at": "p0072"}
+  ],
+  "open_questions": [
+    "Will the UK adopt zonal pricing or keep a reformed national price, and what does either do to the cost of the next wind auctions?",
+    "Does the charging response in the trial hold at larger scale once the full analysis is published?",
+    "Who should pay the levies now charged on electricity if they are moved off heat pump users?",
+    "How much of the interest in local turbines survives once specific sites and permits are proposed?",
+    "How would spending on defense affect the clean energy money available from the National Wealth Fund?"
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "episode_id": "ai-energy-climate-2026-01-21-power-prices-data-centers-and-the",
+  "one_liner": "Brattle's Peter Fox-Penner says data centers raise or lower rates depending on spare grid capacity and cost allocation, and that the January 2026 PJM principles leave the allocation to the states.",
+  "summary": "David Sandalow interviews Peter Fox-Penner, principal and former chair of the Brattle Group, days after the Trump administration and 13 governors announced principles for the PJM region in January 2026. Fox-Penner starts with prices: up about 19% in four years, with the largest rises on the coasts and in the Midwest, while most interior states have not outpaced inflation. Citing a report by Lawrence Berkeley National Laboratory and Brattle, he lists gas price swings, extreme weather and wildfires, aging infrastructure and supply chain costs as drivers, and says market-purchased wind and solar lowered prices, while special state renewable programs and rooftop solar credits raised them in a handful of states. Data centers can cut either way. More sales spread fixed costs, so filling spare capacity lowers rates; needing new plants and lines raises them, and the final layer is how the costs are allocated. He thinks it likely that data centers raised prices in PJM, but says the amount is a real question and that Brattle has not studied it directly. On the principles, he explains that an existing backstop auction would be brought forward with 15-year contracts signed by utilities, not data centers, so only state commissions can send the cost to data centers. PJM's board answered with a letter that largely commits to speeding up that auction and adds faster interconnection, connect and manage, and co-location. He sees arguments on both sides of extending the price cap of about $325/MW-day, and warns that a capped and an uncapped auction could draw supply away from each other. He expects little price relief while supply chains stay tight, though he argues that wind, solar and better transmission planning would help.",
+  "why_it_matters": "It separates three questions that the public debate runs together: does new load use spare capacity, who is assigned the cost, and which body can assign it. The answer to the last one, the states, means that the January 2026 announcement protects no household by itself. Fox-Penner notes that Brattle does a lot of work on PJM's capacity auction, and he also has a senior role at an energy investment firm.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "capacity-adequacy",
+    "regional-markets",
+    "demand-load-growth",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Peter Fox-Penner",
+      "role": "Principal and former board chair; also a senior role at Energy Impact Partners",
+      "org": "The Brattle Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:11",
+      "title": "How much prices have risen, and where",
+      "summary": "About 19% in four years, concentrated on the coasts and in the Midwest."
+    },
+    {
+      "at": "00:05:19",
+      "title": "What drives the increases",
+      "summary": "Gas prices, weather, wildfires, aging grids and supply chains; market wind and solar pull the other way."
+    },
+    {
+      "at": "00:07:26",
+      "title": "Do data centers raise rates",
+      "summary": "It depends on spare capacity and on cost allocation, and the spare capacity is being used up."
+    },
+    {
+      "at": "00:15:33",
+      "title": "PJM and its capacity auction",
+      "summary": "What PJM does, how the capacity obligation works and why the auction hit its cap."
+    },
+    {
+      "at": "00:24:07",
+      "title": "The statement of principles",
+      "summary": "An expedited backstop auction, 15-year contracts and governors' promise to seek cost allocation to data centers."
+    },
+    {
+      "at": "00:31:06",
+      "title": "PJM's own letter",
+      "summary": "The board backs the auction and adds faster interconnection, connect and manage, and co-location."
+    },
+    {
+      "at": "00:34:28",
+      "title": "Extending the price cap",
+      "summary": "A contested step that could move supply between auctions, compared with California in 2000."
+    },
+    {
+      "at": "00:37:53",
+      "title": "Outlook for prices",
+      "summary": "Supply chains and tariffs keep prices up; planning reform, renewables and electrification could help."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US power prices rose about 19% in the four years to January 2026, and since about 2019 electricity has risen faster than every household expense except housing, Fox-Penner says. Natural gas has recently risen even faster.",
+      "kind": "number",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:02:11",
+      "quote": "Power prices are up something like 19% since uh in the last four years",
+      "concepts": [
+        "Average Retail Price",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "From about 2019 the very large US power price increases were on the coasts and in the Midwest. Nominal prices rose everywhere, but in most interior states no faster than inflation. Fox-Penner thinks that pattern is now changing.",
+      "kind": "fact",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:04:14",
+      "quote": "it is primarily a coastal and Midwestern phenomenon, the very, very large price increases",
+      "concepts": [
+        "Real Electricity Price",
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lawrence Berkeley National Laboratory and Brattle name gas price variability, extreme weather and wildfires, aging infrastructure, new transmission and supply chain costs as the main drivers of US power price increases.",
+      "kind": "fact",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:05:19",
+      "quote": "natural gas price variability, which turns out to be uh a bigger issue than many of us realize",
+      "concepts": [
+        "Average Retail Price",
+        "Revenue Requirement",
+        "Storm Cost Recovery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wind and solar bought in the market lowered US power prices, the Berkeley Lab and Brattle report finds, while renewable portfolio standards with special provisions and net metering for rooftop solar raised them in a handful of states.",
+      "kind": "fact",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:06:23",
+      "quote": "Market procured wind and solar, they are the cheapest forms of energy one can buy today in the United States",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Net Energy Metering",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New load can lower electricity rates because the industry has high fixed costs: where the grid has surplus capacity, data centers spread those costs over more sales; where new generation and transmission must be built, they push costs up.",
+      "kind": "mechanism",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:08:32",
+      "quote": "spreading fixed costs over more sales tends to lower rates",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Data Center",
+        "System Headroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center developers seek places with surplus grid capacity because connection there is quicker, and in doing so they use the surplus up, so some places where data centers lowered rates may soon need new capacity, as PJM does.",
+      "kind": "forecast",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:14:31",
+      "quote": "that surplus capacity is being used up",
+      "concepts": [
+        "System Headroom",
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fox-Penner thinks it likely that data centers raised power prices in PJM but says the size is a real question that Brattle has not studied directly. PJM's market monitor calculated a somewhat significant effect.",
+      "kind": "opinion",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:17:45",
+      "quote": "I think it is likely to be true. Um how much is a real question",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Independent Market Monitor",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM requires every load-serving entity to buy enough capacity in advance to cover its customers, because one that ran short would threaten reliability for all. The capacity auction exists to let sellers and these buyers meet that rule.",
+      "kind": "mechanism",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:18:51",
+      "quote": "you have to have bought enough supply to supply all of your customers",
+      "concepts": [
+        "Capacity Market",
+        "Load-Serving Entity",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's capacity auction cleared at its price cap, about $325/MW-day by Fox-Penner's recollection, because demand that included data centers exceeded supply. Because the auction runs ahead of delivery, it signals a shortage before it happens.",
+      "kind": "mechanism",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:20:53",
+      "quote": "if an auction has a price cap and demand exceeds supply, the auction price will hit the cap",
+      "concepts": [
+        "Base Residual Auction",
+        "PJM Capacity Price Collar",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The January 2026 principles signed by 13 governors and two cabinet secretaries ask PJM to hold its reliability backstop auction at once. The tariff already allows it, but only under extremely unusual and long-term conditions.",
+      "kind": "fact",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:26:47",
+      "quote": "take this backstop reliability auction and hold it right away on an expedited basis",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fifteen-year contracts in PJM's backstop auction, compared with one to three years in usual capacity auctions, should bring out more supply at less volatile and often lower prices, because builders get more certainty of recovering their investment.",
+      "kind": "mechanism",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:27:50",
+      "quote": "a longer term commitment brings out more supply and tends to create a little less volatile and often lower prices",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Capacity Market",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities, not data centers, would sign the 15-year contracts from PJM's backstop auction, and PJM cannot charge the cost to data centers. State commissions decide the allocation, so the governors promised to seek it there.",
+      "kind": "mechanism",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:28:55",
+      "quote": "the PJM doesn't have the power to do that because it's the states that determine once the utility signs that 15-year contract, how's that cost allocated",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Cost Causation",
+        "Federal-State Jurisdictional Divide",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's board went beyond the January 2026 principles by directing staff to speed interconnection, offer connect and manage, in which new load or generation connects early and is turned down in tight hours, and study co-location.",
+      "kind": "fact",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:32:06",
+      "quote": "speeding up, they directed their staff to speed up the interconnection process, and that includes a technique called connect and manage",
+      "concepts": [
+        "Connect and Manage",
+        "Co-Location",
+        "Interconnection Queue",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Running a capped capacity auction beside an uncapped one with 15-year contracts could pull generators out of the market where capacity is most wanted. Fox-Penner still sees a case for keeping the cap for a few years while supply chains are strained.",
+      "kind": "mechanism",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:36:48",
+      "quote": "they may migrate capacity away from the market where we most want it into the other auction",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Reliability Backstop Auction",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lack of proactive regional and interregional transmission planning is, for Fox-Penner, a bigger bottleneck to national energy goals than the PJM capacity problem, and it needs the same cooperation between federal, state and regional bodies.",
+      "kind": "opinion",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:25:38",
+      "quote": "The bottleneck is the lack of progress on doing uh regional and interregional transmission planning",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US power prices are unlikely to fall while steel, aluminum, copper and equipment costs stay high, which tariffs make worse. Relief could come from factory expansion, slower data center building, faster interconnection and better transmission planning.",
+      "kind": "forecast",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:39:11",
+      "quote": "As long as that continues, it's difficult to see how anyone can get around that",
+      "concepts": [
+        "Energy Affordability",
+        "Generator Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Decarbonization and lower power prices go together in the United States, Fox-Penner argues, since wind and solar look to stay cheaper than gas while turbine prices have more than doubled, with a five-year wait. He says this requires more transmission.",
+      "kind": "opinion",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:42:25",
+      "quote": "turbine prices have more than doubled, and there's a five-year wait for them",
+      "concepts": [
+        "Gas Turbine Lead Time",
+        "Energy Affordability",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Rise in US power prices over four years",
+      "value": "about 19",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:02:11"
+    },
+    {
+      "metric": "Natural gas share of US electricity",
+      "value": "roughly 40",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:05:19"
+    },
+    {
+      "metric": "PJM capacity price cap, from memory",
+      "value": "about 325",
+      "unit": "$/MW-day",
+      "as_of": "2026-01",
+      "region": "PJM",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:21:59"
+    },
+    {
+      "metric": "Contract length proposed for the PJM backstop auction",
+      "value": "15",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": "PJM",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:27:50"
+    },
+    {
+      "metric": "Governors joining the January 2026 PJM principles",
+      "value": "13",
+      "unit": "governors",
+      "as_of": "2026-01",
+      "region": "PJM",
+      "speaker": "David Sandalow",
+      "at": "00:00:05"
+    },
+    {
+      "metric": "Customers PJM serves, as stated",
+      "value": "almost 70",
+      "unit": "million",
+      "as_of": "2026-01",
+      "region": "PJM",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:15:33"
+    },
+    {
+      "metric": "PJM share of the US power grid",
+      "value": "close to 15",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "PJM",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:15:33"
+    },
+    {
+      "metric": "Wait for a new gas turbine",
+      "value": "5",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:42:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three layers of the data center rate question",
+      "explanation": "First ask if more sales spread fixed costs. Then ask if the region has spare capacity or must build at today's high prices. Finally ask how regulators allocate the cost. The same data center can lower bills in one place and raise them in another.",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:10:00"
+    },
+    {
+      "name": "Follow the power to allocate",
+      "explanation": "An announcement about who should pay means little until you know which body can assign the cost. In PJM the operator runs the auction and utilities sign the contracts, but state commissions decide which customers pay.",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:28:55"
+    },
+    {
+      "name": "Two auctions compete for one supply",
+      "explanation": "When the same plants can sell into a capped market or into a second market with longer contracts and no cap, the terms of one change supply in the other.",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:36:48"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data center building will moderate in a few years, which would ease US power prices. Fox-Penner says only that he sees signs of it.",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:39:11",
+      "quote": "I think there are signs that that will happen in a few years",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Do wind and solar raise power prices",
+      "position": "Market-purchased wind and solar lowered prices; only special state programs and net metering in a handful of states raised them.",
+      "against": "The common criticism that renewable energy drives up power bills",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:06:23"
+    },
+    {
+      "topic": "How far data centers raised PJM prices",
+      "position": "The direction is probably right, but the effect may be far smaller than people think.",
+      "against": "The perception of politicians in the region, and the PJM market monitor's figures, which Fox-Penner is not sure he can follow",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:17:45"
+    }
+  ],
+  "concepts": [
+    "Large Load Rate Impact",
+    "Data Center",
+    "Capacity Market",
+    "Base Residual Auction",
+    "PJM Capacity Price Collar",
+    "Reliability Backstop Auction",
+    "Connect and Manage",
+    "Co-Location",
+    "Cost Causation",
+    "Federal-State Jurisdictional Divide",
+    "Load-Serving Entity",
+    "System Headroom",
+    "Interregional Transmission Planning",
+    "Average Retail Price",
+    "Energy Affordability",
+    "Gas Turbine Lead Time",
+    "Net Energy Metering",
+    "Renewable Portfolio Standard"
+  ],
+  "new_concepts": [
+    {
+      "name": "Gas Turbine Lead Time",
+      "definition": "The wait from order to delivery for a gas turbine, which lengthened sharply in the mid-2020s as many buyers competed for limited manufacturing capacity.",
+      "aliases": [
+        "turbine backlog"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Peter Fox-Penner",
+      "kind": "person"
+    },
+    {
+      "name": "David Sandalow",
+      "kind": "person"
+    },
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "organization"
+    },
+    {
+      "name": "California Electricity Crisis",
+      "kind": "event"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Report on state electricity price increases and their drivers",
+      "author": "Lawrence Berkeley National Laboratory and The Brattle Group",
+      "at": "00:03:12"
+    },
+    {
+      "kind": "other",
+      "title": "Statement of principles on PJM by the White House and 13 governors, January 2026",
+      "author": null,
+      "at": "00:24:07"
+    },
+    {
+      "kind": "other",
+      "title": "PJM board letter on large loads and the backstop auction, January 2026",
+      "author": "PJM Board of Managers",
+      "at": "00:31:06"
+    },
+    {
+      "kind": "book",
+      "title": "We Are Eating the Earth (named on air as Eating the Earth)",
+      "author": "Michael Grunwald",
+      "at": "00:45:31"
+    },
+    {
+      "kind": "book",
+      "title": "Tyranny of the Minority",
+      "author": "Steven Levitsky and Daniel Ziblatt",
+      "at": "00:46:40"
+    },
+    {
+      "kind": "book",
+      "title": "Gangsters of Capitalism",
+      "author": "Jonathan Katz",
+      "at": "00:46:40"
+    }
+  ],
+  "open_questions": [
+    "Which PJM states will assign backstop contract costs to data centers, and through what kind of tariff?",
+    "How much of PJM's capacity price increase comes from data centers, by a method that both the market monitor and Brattle would accept?",
+    "Will generators leave the capped capacity auction for 15-year backstop contracts?",
+    "How many places with surplus grid capacity remain, and when does each one run out?",
+    "Who carries the cost of a 15-year contract if the data center it was signed for is never built?"
+  ]
+}

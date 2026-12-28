@@ -1,0 +1,341 @@
+{
+  "episode_id": "catalyst-2025-02-04-are-utilities-ready-to-fully-harness",
+  "one_liner": "GridX's Scott Engstrom argues in a sponsored episode that utilities should pair a mild default time-of-use rate with sharper optional rates, so flexible customers shift load without punishing those who cannot.",
+  "summary": "This is a branded episode made with GridX, which sells rate analytics to utilities. Latitude Media's Stephen Lacey interviews GridX co-founder and chief customer officer Scott Engstrom, who has worked on rate design for almost 30 years.\n\nEngstrom opens with a result from California's September 2022 heat wave: Southern California Edison measured 75 MW of load reduction from its time-of-use rate alone. He says utilities still neglect demand flexibility because engineers know power plants best and because replacing a coal plant is easy to see and measure. As solar and wind replace plants that operators could turn up and down, grids will need predictable, firm flexibility from customers, and most utilities are only at the pilot stage.\n\nHis design advice is several rates, not one. Regulators keep the gap between peak and off-peak prices small to avoid bill shock, so savings can be only $5 or $10 a month. A modest default rate protects inflexible customers, such as people who depend on medical equipment, while optional rates with a high peak price reward electric vehicle owners and some businesses. On fairness, he says smart meter data give no uniform answer: in some places low-income customers do better on time-of-use rates without changing anything, in others they do not.\n\nTexas is the warning. Retail plans that passed wholesale prices straight through produced bills of thousands of dollars during Winter Storm Uri. He thinks the better versions let customers choose how much of the bill is exposed, or let an intermediary carry the risk. In his view the future of hourly prices lies in devices that respond by themselves, not in people watching a website.",
+  "why_it_matters": "It gives a practical rate structure for utilities that fear the politics of time-varying prices, and an honest reading that the effect on low-income customers varies by utility. The speaker's company earns money when utilities adopt complex rates, and the evidence on air is one measured example and general statements about clients.",
+  "signal": 2,
+  "pillars": [
+    "retail-affordability",
+    "storage-flexibility",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Scott Engstrom",
+      "role": "Co-founder and chief customer officer",
+      "org": "GridX"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "The 2022 California heat wave",
+      "summary": "An emergency alert and time-of-use rates both cut demand, and Edison measured the effect of its rate."
+    },
+    {
+      "at": "00:04:30",
+      "title": "Why flexibility gets less attention than supply",
+      "summary": "Power plants are familiar and easy to measure; flexibility needs a new mindset and is still in pilots."
+    },
+    {
+      "at": "00:10:02",
+      "title": "Complex rate analytics",
+      "summary": "Old billing systems and monthly meter reads left utilities and customers unable to judge new rates."
+    },
+    {
+      "at": "00:12:20",
+      "title": "Several time-of-use rates",
+      "summary": "A mild default rate is paired with optional rates that reward customers who can shift."
+    },
+    {
+      "at": "00:16:47",
+      "title": "Low-income customers",
+      "summary": "Meter data show different outcomes in different places, and education affects the result."
+    },
+    {
+      "at": "00:19:00",
+      "title": "Uri and wholesale pass-through plans",
+      "summary": "Customers exposed to wholesale prices got bills of thousands of dollars; later designs add a form of insurance."
+    },
+    {
+      "at": "00:23:28",
+      "title": "Prices to devices",
+      "summary": "Automation could let homes respond to hourly and local prices without constant attention."
+    }
+  ],
+  "claims": [
+    {
+      "text": "During the September 2022 heat wave in California, Southern California Edison measured 75 MW of load reduction from customers responding, actively or passively, to higher on-peak prices under its time-of-use rate.",
+      "kind": "number",
+      "speaker": "Scott Engstrom",
+      "at": "00:02:05",
+      "quote": "they got 75 megawatts of load reduction just as a result of customers who either actively or passively reacted",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For decades utilities' incentive has been to sell customers more electricity, so using targeted demand flexibility to manage the grid is new to them.",
+      "kind": "opinion",
+      "speaker": "Scott Engstrom",
+      "at": "00:03:18",
+      "quote": "the utilities' incentive has been to sell customers more of their product",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility decarbonization plans focus on supply partly because replacing a coal plant with solar and wind is easy to measure and explain, while the demand flexibility needed to run that supply is still in the pilot stage.",
+      "kind": "opinion",
+      "speaker": "Scott Engstrom",
+      "at": "00:04:30",
+      "quote": "changing the carbon content of the generation assets is pretty, I think much more easy to measure",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As wind and solar replace plants that operators can turn up and down, grids will need predictable, firm levels of demand flexibility, and markets are still learning whether demand response can count toward capacity.",
+      "kind": "mechanism",
+      "speaker": "Scott Engstrom",
+      "at": "00:06:45",
+      "quote": "can we use demand response resources as a source of capacity, as a source of resource adequacy",
+      "concepts": [
+        "Demand Response",
+        "Resource Adequacy",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Smart meters, common from about 15 years ago, made time-of-use rates possible by recording hourly use, but many utility billing systems had been built for one meter reading a month and could not support them.",
+      "kind": "mechanism",
+      "speaker": "Scott Engstrom",
+      "at": "00:10:02",
+      "quote": "with the emergence of smart meters about 15 years ago, that enabled time of use rates",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Before new analytics, utilities could not easily tell whether a time-of-use rate would raise or lower their revenue, and most customers did not know if they used much energy at peak times.",
+      "kind": "fact",
+      "speaker": "Scott Engstrom",
+      "at": "00:11:20",
+      "quote": "if you asked a customer, are you someone who uses a lot of energy on peak or off peak? Most customers wouldn't be able to answer that question",
+      "concepts": [
+        "Rate Design",
+        "General Rate Case"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators keep the ratio of on-peak to off-peak prices low because they fear bill shock and political backlash, which limits customer savings to perhaps $5 or $10 a month and weakens the reason to respond.",
+      "kind": "mechanism",
+      "speaker": "Scott Engstrom",
+      "at": "00:13:33",
+      "quote": "regulators are really nervous about setting on peak to off-peak prices",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Engstrom recommends a default time-of-use rate with a modest peak premium, plus one or two optional rates with a sharper difference, so inflexible customers are not punished and flexible ones can save more.",
+      "kind": "opinion",
+      "speaker": "Scott Engstrom",
+      "at": "00:14:44",
+      "quote": "then you couple that with either one or two other rates that do allow those customers who have flexibility to take advantage of their flexibility",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers who say they oppose time-of-use rates may have no problem signing up for an electric vehicle rate, which is typically a time-of-use rate, because they can choose when to charge.",
+      "kind": "opinion",
+      "speaker": "Scott Engstrom",
+      "at": "00:15:45",
+      "quote": "may have no issues at all with signing up for an EV rate, even though an EV rate typically is a time of use rate",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Smart meter data from utilities GridX works with show no uniform effect of time-of-use rates on low-income customers: in some places they do better on the whole without changing their usage, in others they do not.",
+      "kind": "fact",
+      "speaker": "Scott Engstrom",
+      "at": "00:16:47",
+      "quote": "low-income customers do better without making any changes to their usage",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Energy Burden"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas retail plans that passed wholesale prices directly to households left customers with bills of thousands of dollars in a month during Winter Storm Uri, and that kind of plan has largely died in the state.",
+      "kind": "fact",
+      "speaker": "Scott Engstrom",
+      "at": "00:21:15",
+      "quote": "passed those prices directly to retail customers to end up with bills that are thousands of dollars in a month",
+      "concepts": [
+        "Dynamic Pricing",
+        "Retail Electric Provider",
+        "Winter Storm Uri"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Safer real-time pricing lets customers nominate what part of their bill is exposed to wholesale prices and hedges the rest, so they keep the benefit of very low prices, for example to charge a car.",
+      "kind": "mechanism",
+      "speaker": "Scott Engstrom",
+      "at": "00:21:15",
+      "quote": "nominate what part of their bill would be at risk for these wholesale price swings",
+      "concepts": [
+        "Dynamic Pricing",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hourly prices are not a rate that people can follow by hand; Engstrom expects thermostats, water heaters and car chargers to respond to price signals within limits that customers set.",
+      "kind": "opinion",
+      "speaker": "Scott Engstrom",
+      "at": "00:23:28",
+      "quote": "give those devices the latitude to constantly be pinging some other price signal to find out when a price goes low enough",
+      "concepts": [
+        "Dynamic Pricing",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dynamic prices could also be local, telling devices in one neighborhood to respond when electrification there causes congestion, which would help avoid local outages.",
+      "kind": "opinion",
+      "speaker": "Scott Engstrom",
+      "at": "00:25:37",
+      "quote": "There may be different neighborhoods that have uh embrace electrification, and so at different times of the day, more congestion there",
+      "concepts": [
+        "Dynamic Pricing",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even some large US utilities, particularly in the Northeast, were only just deploying smart meters in early 2025, so time-varying rates remain at an early stage nationally.",
+      "kind": "fact",
+      "speaker": "Scott Engstrom",
+      "at": "00:26:47",
+      "quote": "particularly say in the Northeast, are just now getting their smart meters deployed",
+      "concepts": [
+        "Advanced Metering Infrastructure"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Load reduction measured by Southern California Edison from its time-of-use rate, as stated",
+      "value": "75",
+      "unit": "MW",
+      "as_of": "2022-09",
+      "region": "California",
+      "speaker": "Scott Engstrom",
+      "at": "00:02:05"
+    },
+    {
+      "metric": "Monthly savings often quoted by customers who object to time-of-use rates",
+      "value": "5 or 10",
+      "unit": "$/month",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Scott Engstrom",
+      "at": "00:13:33"
+    },
+    {
+      "metric": "Hours a day with higher prices under a time-of-use rate",
+      "value": "3 to 4",
+      "unit": "hours/day",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Scott Engstrom",
+      "at": "00:17:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Mild default, sharp options",
+      "explanation": "Set a default price signal that is fair to people who cannot respond, then offer stronger optional signals to those who can. Customers who can shift save the most and help the grid, and those who cannot are not penalized.",
+      "speaker": "Scott Engstrom",
+      "at": "00:14:44"
+    },
+    {
+      "name": "Choose your exposure",
+      "explanation": "Real-time pricing need not be all or nothing. A customer can expose part of the bill to wholesale prices and insure the rest, or let an intermediary that can hedge carry the volatility.",
+      "speaker": "Scott Engstrom",
+      "at": "00:21:15"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether time-of-use rates hurt low-income customers",
+      "position": "The answer is not uniform, and smart meter data let each utility measure it instead of assuming harm.",
+      "against": "The initial assumption in several states that these rates will disproportionately hurt low-income customers",
+      "speaker": "Scott Engstrom",
+      "at": "00:16:47"
+    }
+  ],
+  "concepts": [
+    "Time-of-Use Rate",
+    "Dynamic Pricing",
+    "Rate Design",
+    "Load Flexibility",
+    "Demand Response",
+    "Resource Adequacy",
+    "Advanced Metering Infrastructure",
+    "General Rate Case",
+    "Energy Burden",
+    "Electric Vehicle Charging Load",
+    "Retail Electric Provider",
+    "Winter Storm Uri",
+    "Electrification",
+    "Duck Curve",
+    "Negative Pricing"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "GridX",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Scott Engstrom",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What makes low-income customers better off under time-of-use rates in some utilities and worse off in others?",
+    "How large must the gap between peak and off-peak prices be to get a dependable response?",
+    "Can load reduction from rates be made firm enough to count toward resource adequacy?",
+    "How much would optional high-ratio rates shift costs onto customers who stay on the default rate?"
+  ]
+}

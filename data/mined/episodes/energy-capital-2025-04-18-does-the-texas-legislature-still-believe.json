@@ -1,0 +1,278 @@
+{
+  "episode_id": "energy-capital-2025-04-18-does-the-texas-legislature-still-believe",
+  "one_liner": "Doug Lewin uses ERCOT chief Pablo Vegas's April 2025 testimony to argue that Texas's market can meet a 75% rise in demand by itself, and that bills limiting renewables would block supply that new gas alone cannot replace by 2030.",
+  "summary": "This is a short solo commentary by Doug Lewin, built around clips from an April 9, 2025 hearing of the Texas House State Affairs Committee. ERCOT had just raised its outlook, with a high case that would triple demand and a midline case of 75% growth in five years. Representative Rafael Anchía asks ERCOT chief executive Pablo Vegas whether market forces can meet the load forecast without heavy government involvement. Vegas says the market as structured today is very well suited, thanks to light regulation. He also agrees that every resource will be needed, from new generation to efficiency and transmission. Lewin then turns to timing. In a hypothetical that takes the high end of 8 to 10 GW of new gas, Vegas places the supply in the later years, around 2029 and 2030, because of build time and supply chain limits. Lewin sets 10 GW against 44 GW of midline load growth and asks where the other 34 GW will come from. That gap is his case against Senate Bills 819, 388 and 715, which he says would restrict new supply. Vegas expects data centers and power suppliers to sign bilateral contracts that bring supply. Lewin builds on this: technology companies have the balance sheets to bring generation with them, so the Texas Energy Fund's completion bonus of $80,000 per MW is tiny against a cost of $2 to 3 million per MW. He closes by asking whether the legislature's conservatives trust competition, and warns that forcing outcomes will push the results they want further away.",
+  "why_it_matters": "It gives a compact version of the market side in the 2025 Texas session, with the simple arithmetic Lewin used: 44 GW of expected growth against about 10 GW of gas. The argument is one-sided. Lewin plays no clip from the bills' sponsors and gives no reason for them, and his 34 GW gap counts nameplate gas against load without saying how much wind, solar or storage would count at peak.",
+  "signal": 2,
+  "pillars": [
+    "regional-markets",
+    "wholesale-design",
+    "demand-load-growth",
+    "regulation-institutions"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "From doubling to tripling",
+      "summary": "ERCOT's new projections and the question whether the present market can respond."
+    },
+    {
+      "at": "00:01:52",
+      "title": "Bills that would change the market",
+      "summary": "Lewin says three Senate bills would make it harder to add supply, while Anchía and Vegas agree every resource is needed."
+    },
+    {
+      "at": "00:03:08",
+      "title": "When new gas can arrive",
+      "summary": "Vegas puts scaled thermal supply around 2029 and 2030; Lewin computes a gap of 34 GW."
+    },
+    {
+      "at": "00:05:47",
+      "title": "Bilateral contracts instead of subsidies",
+      "summary": "Data centers can pay suppliers directly, which Lewin contrasts with the Texas Energy Fund's bonus."
+    },
+    {
+      "at": "00:07:09",
+      "title": "Do lawmakers trust markets",
+      "summary": "Lewin challenges conservative leaders to leave the market structure alone."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT's midline projection in April 2025 showed 75% growth in electricity demand over five years, below a higher projection in which demand might triple.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:00:00",
+      "quote": "still shows a 75% growth in the next 5 years",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT chief executive Pablo Vegas told a Texas House committee on April 9, 2025 that today's market structure is very well suited to support the expected load growth, because light regulation lets businesses put their capital to work.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "00:00:00",
+      "quote": "very well suited to support the growth trajectories that we're seeing",
+      "concepts": [
+        "Energy-Only Market",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas Senate Bills 819, 715 and 388 would make it harder for new generation to get online in ERCOT, according to Doug Lewin, who opposes them.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:01:52",
+      "quote": "make it harder for new generation sources to get online",
+      "concepts": [
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New gas generation in ERCOT is expected at scale only around 2029 and 2030, because of normal construction time plus supply chain constraints, Pablo Vegas said in April 2025.",
+      "kind": "forecast",
+      "speaker": "Pablo Vegas",
+      "at": "00:03:08",
+      "quote": "2029 2030 that's when we're looking at getting more gas onto the system",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If ERCOT load grows by 44 GW and at most about 10 GW of new gas arrives by 2030, some 34 GW must come from elsewhere, so limiting renewables would limit the Texas economy, in Doug Lewin's arithmetic.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:04:34",
+      "quote": "we might get 10 by 2030. Where's the other 34 coming from?",
+      "concepts": [
+        "Load Growth",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's Pablo Vegas expects data centers and power suppliers to sign bilateral contracts that bring new supply to the grid, because the data centers have the money and want speed to market.",
+      "kind": "forecast",
+      "speaker": "Pablo Vegas",
+      "at": "00:05:47",
+      "quote": "arrangements between the the the data centers and the power suppliers",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Texas Energy Fund's completion bonus of $80,000 per MW is a tiny share of the $2 to 3 million per MW that a gas plant costs, so large data center companies do not need it to bring generation, Doug Lewin argues.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:05:47",
+      "quote": "You don't need the state to put an $80,000 a megawatt completion bonus",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "There was fairly broad agreement in the Texas power industry in 2025, including groups that represent thermal generators, against changing the ERCOT market structure in that legislative session, says Doug Lewin.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:07:09",
+      "quote": "pretty broad consensus across the industry, including organizations that represent thermal generators",
+      "concepts": [
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Midline projected growth in ERCOT demand over five years",
+      "value": "75",
+      "unit": "%",
+      "as_of": "2025-04",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Midline projected ERCOT load growth by about 2030",
+      "value": "44",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:04:34"
+    },
+    {
+      "metric": "New gas capacity discussed as a rule of thumb at the hearing",
+      "value": "8 to 10",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "ERCOT",
+      "speaker": "Rafael Anchía",
+      "at": "00:03:08"
+    },
+    {
+      "metric": "Texas Energy Fund completion bonus",
+      "value": "80,000",
+      "unit": "USD/MW",
+      "as_of": "2025-04",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:05:47"
+    },
+    {
+      "metric": "Cost of a new gas turbine plant, as stated",
+      "value": "2 to 3 million",
+      "unit": "USD/MW",
+      "as_of": "2025-04",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:05:47"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The solution is within the problem",
+      "explanation": "When the customers that cause a shortage are also wealthy and in a hurry, let them contract for new supply directly. A public subsidy that is small against the plant's cost changes little for them.",
+      "speaker": "Doug Lewin",
+      "at": "00:05:47"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "More gas generation will reach the ERCOT system at scale in about 2029 and 2030, not earlier.",
+      "speaker": "Pablo Vegas",
+      "at": "00:03:08",
+      "quote": "it's definitely in the 28 29 2030 years",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Texas should change its market rules to secure supply",
+      "position": "Leave the market structure alone, because forcing outcomes will push the desired results further away.",
+      "against": "Texas lawmakers backing Senate Bills 819, 715 and 388",
+      "speaker": "Doug Lewin",
+      "at": "00:07:09"
+    },
+    {
+      "topic": "Gas as the answer to load growth",
+      "position": "Gas is hard to get now and cannot be scaled before about 2030, so renewables, efficiency and demand-side resources are needed.",
+      "against": "People who see gas as a panacea; no one is named",
+      "speaker": "Doug Lewin",
+      "at": "00:03:08"
+    }
+  ],
+  "concepts": [
+    "Energy-Only Market",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Resource Adequacy",
+    "Data Center",
+    "Speed to Power",
+    "Combined-Cycle Gas Turbine"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    },
+    {
+      "name": "Rafael Anchía",
+      "kind": "person"
+    },
+    {
+      "name": "Texas House State Affairs Committee",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 819",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 715",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 388",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Texas House State Affairs Committee hearing, April 9, 2025, testimony of Pablo Vegas",
+      "author": null,
+      "at": "00:00:00"
+    }
+  ],
+  "open_questions": [
+    "How much of the 34 GW gap can wind, solar, storage and efficiency cover at the hours of highest need?",
+    "What case did the sponsors of Senate Bills 819, 715 and 388 make? The episode does not present it.",
+    "How much of the 44 GW of projected load growth will actually connect by 2030?"
+  ]
+}

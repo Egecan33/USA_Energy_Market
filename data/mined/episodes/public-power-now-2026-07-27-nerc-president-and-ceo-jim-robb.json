@@ -1,0 +1,666 @@
+{
+  "episode_id": "public-power-now-2026-07-27-nerc-president-and-ceo-jim-robb",
+  "one_liner": "NERC's Jim Robb says data center loads that vanish in a voltage dip need mandatory reliability rules like generators have, and NERC is trying to do three to four years of standards work in 2026.",
+  "summary": "Jim Robb, president and CEO of NERC, talks to Paul Ciampoli of the American Public Power Association. He starts with the 2026 summer assessment, which he calls a risk assessment and not a forecast. Solar and batteries have cut summer risk in California, the Southwest and Texas, while the Northwest and New England remain energy constrained. Plants kept open by Department of Energy 202(c) orders, roughly 3 GW by his uncertain recollection, ran during Winter Storm Fern and the July heat, but 90-day orders give owners no reason to invest, and availability of older fossil plants is falling. Winter is the harder problem: solar does nothing at 6 a.m., and power plants stand behind gas utilities for fuel. The core of the interview is large loads. Robb sorts the issues into three buckets, power supply, interconnection terms and operating behavior, and says NERC focuses on the third. Two Virginia events dropped about 1,700 MW and 1,500 MW of data center load after routine grid disturbances, which he compares with inverter-based generation tripping. NERC has issued a Level 3 alert on commissioning, is writing criteria to register loads for the first time, and hopes to pass a first set of standards on the first ballot. Ride-through and other duties on data centers themselves come later, under a work plan due to FERC in February 2027. He is relaxed about the exact size of the 225 GW load outlook, because the policy problems are the same at 100 GW. The rest covers a wildfire action plan, a faster standards process due for board approval in February 2027, and security rules for low-impact assets, cloud services and AI-driven attacks.",
+  "why_it_matters": "Robb gives the regulator's own timetable for the first mandatory reliability duties tied to data center loads: registration criteria and commissioning standards for utilities by the end of 2026, then ride-through and modeling duties on the data centers themselves under a later work plan. Anyone siting, serving or financing a large load can read from it which obligations arrive first and on whom. He speaks for the body writing the rules, so the dates are NERC's goals and not settled outcomes.",
+  "signal": 4,
+  "pillars": [
+    "reliability-resilience",
+    "demand-load-growth",
+    "regulation-institutions",
+    "natural-gas"
+  ],
+  "guests": [
+    {
+      "name": "Jim Robb",
+      "role": "President and CEO",
+      "org": "North American Electric Reliability Corporation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:09",
+      "title": "Summer 2026 risk outlook",
+      "summary": "Solar and batteries lowered summer risk in the Southwest, California and Texas; the Northwest, New England and parts of West Texas stay exposed."
+    },
+    {
+      "at": "00:04:35",
+      "title": "202(c) orders and an aging fossil fleet",
+      "summary": "Emergency orders kept useful plants available, but short terms discourage investment while older plants become less available."
+    },
+    {
+      "at": "00:06:46",
+      "title": "Gas delivery as the weak link",
+      "summary": "Production is ample, but pipelines are tight and strained by the swings of gas plants that balance solar."
+    },
+    {
+      "at": "00:13:42",
+      "title": "Why winter is the harder season",
+      "summary": "Winter peaks fall in the dark and compete with heating for gas; Con Edison came close to shutting down its gas system in Winter Storm Elliott."
+    },
+    {
+      "at": "00:18:05",
+      "title": "Three buckets of data center issues",
+      "summary": "Supply, connection terms and operating performance; NERC works on the last."
+    },
+    {
+      "at": "00:25:55",
+      "title": "Alerts, registration and standards",
+      "summary": "A Level 2 survey found no consistent practice, so NERC issued a Level 3 alert and began registration criteria and commissioning standards in parallel."
+    },
+    {
+      "at": "00:35:44",
+      "title": "How good is the load forecast",
+      "summary": "NERC aggregates utility submissions to about 225 GW of new load and thinks the total is reasonable but the regional split is uncertain."
+    },
+    {
+      "at": "00:39:02",
+      "title": "Interconnection queues",
+      "summary": "Queue processes built for a few large plants were swamped by many small ones; expedited studies help but are not fast enough."
+    },
+    {
+      "at": "00:42:17",
+      "title": "Wildfire action plan",
+      "summary": "Vegetation rules below 200 kV, shutoff coordination, agency coordination and an independent risk rating tied to insurance."
+    },
+    {
+      "at": "00:50:14",
+      "title": "Faster standards and new security rules",
+      "summary": "A stakeholder task force redesigned the standards process; low-impact assets, cloud use and AI-driven attacks are next."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NERC's summer assessments are risk assessments, not forecasts: they describe conditions that could lead to a blackout, not whether one will happen.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:00:09",
+      "quote": "it's a risk assessment, it's not a forecast",
+      "concepts": [
+        "Reliability Standard Assessment",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's summer risk outlook has improved over several years largely because most new capacity has been solar and batteries, which suit summer peaks in California, the Southwest and Texas, with batteries covering the evening ramp.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:01:09",
+      "quote": "that's particularly solar and batteries, which have been the lion's share of new additions",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Net Load Ramp",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Northwest is an area of significant concern to NERC because of a limited gas system, several years of drought and pressure to remove certain dams; New England is exposed because it depends on gas and on imports from a drought-hit Quebec.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:03:21",
+      "quote": "the Northwest is an area of of significant concern",
+      "concepts": [
+        "Resource Adequacy",
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb estimates that about 3 GW of generation was available in 2026 only because of DOE 202(c) orders, and says many of those plants ran in Winter Storm Fern and in the July 2026 heat. He warns that the figure may not be right beyond its order of magnitude.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:04:35",
+      "quote": "I think there's a total of like three gigawatts of generation. I'm that number may not be right, but it's on on that order of magnitude",
+      "concepts": [
+        "Stay-Open Order",
+        "Section 202(c) Emergency",
+        "Retirement Deferral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Section 202(c) orders last 90 days, so even when renewed they do not give a plant owner the certainty needed for major work such as replacing boiler tubes at a coal plant.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:05:38",
+      "quote": "that doesn't really give an investor the kind of certainty that they would need to go out and do, say, a major turnaround",
+      "concepts": [
+        "Stay-Open Order",
+        "Retirement Deferral"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's 2026 State of Reliability report found a pronounced decline in the availability of some older fossil plants in 2025. NERC attributes it to reduced maintenance spending, though Robb says other factors could contribute.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:05:38",
+      "quote": "I think reduced maintenance spending is starting to take its toll on this older fleet",
+      "concepts": [
+        "Forced Outage Rate",
+        "Generating Availability Data System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas plants that balance solar swing their fuel use beyond what pipelines can absorb with line pack, which is causing operating problems on at least one pipeline serving the mid-Atlantic. Robb thinks it is Williams' Transco.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:07:56",
+      "quote": "the natural gas ramping associated with balancing solar, creating operational challenges",
+      "concepts": [
+        "Line Pack",
+        "Gas-Electric Coordination",
+        "Net Load Ramp"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb is confident in the ability of the United States to produce natural gas but less confident in its ability to deliver it, and wants gas treated as part of the bulk power system. He sees very little political will for the policy change this needs.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:09:05",
+      "quote": "we need to be increasingly thinking about the natural gas system as part of the bulk power system",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Bulk Power System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Winter has two demand peaks, around 5 to 6 a.m. and 7 to 8 p.m., when solar produces nothing, so a fleet that adds mostly solar and batteries improves summer reliability far more than winter reliability.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:14:51",
+      "quote": "solar's not doing anything for you uh in the winter at uh 6 a.m.",
+      "concepts": [
+        "Winter Peaking",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During Winter Storm Elliott, falling pipeline pressure brought Consolidated Edison very close to shutting down its New York City gas system. Robb calls it a canary in the coal mine for more gas infrastructure and steadier gas production in extreme cold.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:15:55",
+      "quote": "were very, very close to having to start to shut down their natural gas system",
+      "concepts": [
+        "Winter Storm Elliott",
+        "Freeze-Off",
+        "Firm Fuel",
+        "Local Distribution Company"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb divides data center issues into three: where the power and fuel come from, the terms and cost shares for connecting, and how the load behaves in operation. He leaves the second to FERC and state regulators and focuses NERC on the third.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:19:18",
+      "quote": "there's this third issue where we're highly focused, which is, you know, the operating performance of the data center",
+      "concepts": [
+        "Computational Load",
+        "Large Load Interconnection",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A failed lightning arrestor on a Virginia transmission line caused a voltage disturbance that made about 1,700 MW of load disappear, all of it data centers; about six months later a second event dropped about 1,500 MW. Robb gives both figures from memory.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:21:25",
+      "quote": "It was all data centers. And I think we lost like 1700 megawatts of load",
+      "concepts": [
+        "Large Load Loss Event",
+        "Data Center",
+        "Load Ride-Through"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers act as inverter-based load: their power electronics see a routine disturbance as a threat and drop off at once, while the motors that used to make up most load ramp down slowly through inertia. It mirrors solar plants tripping on faults in the Southwest.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:22:31",
+      "quote": "we kind of use the term inverter-based load, because they act the same way",
+      "concepts": [
+        "Computational Load",
+        "Inverter-Based Resource",
+        "Inertia",
+        "Load Ride-Through"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's Level 2 alert asked utilities how they commission large loads and did not find the consistency it had hoped for, so in 2026 NERC issued a Level 3 alert, only the third in its history after power plant winterization and inverter performance.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:25:55",
+      "quote": "a level three alert, we've only done three of these in uh in our history",
+      "concepts": [
+        "NERC Level 3 Alert",
+        "Computational Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC is writing criteria to register data center loads under its mandatory reliability framework. It has never registered a load before, and Robb says their scale and behavior call for mandatory operating commitments to the grid.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:26:59",
+      "quote": "we don't go into this space lightly because we've never registered a load before",
+      "concepts": [
+        "Computational Load Entity",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's first draft registration criteria risked capturing universities, chemical plants and pulp mills that cause no problem, so a second draft was due in early to mid August 2026.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:29:11",
+      "quote": "we might be bringing in a whole bunch of universities and their their computing centers",
+      "concepts": [
+        "Computational Load Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC wants NERC's data center registration criteria and a first suite of commissioning standards in place by the end of 2026, and a work plan by February 2027 for the rest, including voltage and frequency ride-through, AI training swings, security and modeling.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:31:14",
+      "quote": "They wanted to make sure that we had the registration criteria solved this year and this first suite of standards in place by the end of the year",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Load Ride-Through",
+        "AI Training Workload"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC does not make its own load forecast. It adds up data from load-serving entities, asks them to submit only projects they think are real, and got about 225 GW of new load over five to ten years, not all of it data centers.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:35:44",
+      "quote": "I think the number was 225 gigawatts of uh new load",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Speculative Load",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb thinks NERC's aggregate load outlook is close to other analysts and to DOE's estimate from chip sales, but he cannot say it is right by region, because a data center not built in Ohio may be built in Indiana or Texas.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:35:44",
+      "quote": "Now whether we have it regionally distributed correctly that's another matter",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Duplicate Load Request"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnection queues jammed because grid operators had built processes to study a few large plants, such as a 750 MW gas unit, and then faced hundreds of small projects, some queued only to hold a place.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:39:02",
+      "quote": "they stuck a project in the queue just to reserve a space, whether they intended to develop it or not",
+      "concepts": [
+        "Interconnection Queue",
+        "Generator Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO's expedited study process identified about 30 GW of projects in 2025. A number have dropped out over upgrade costs and supply chain problems, but Robb says many will go ahead faster than they would have without it.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:40:02",
+      "quote": "last year they identified some 30 gigawatts of what they call ERAS projects",
+      "concepts": [
+        "Expedited Resource Addition Study",
+        "Interconnection Queue",
+        "Network Upgrade"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 79 utilities, mostly in the West, now use public safety power shutoffs, up from a couple, which raises the question of whether grid operators have the models and communications to run the system with so many lines out of service.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:44:30",
+      "quote": "now I think the numbers up to like 79 across mostly across the West",
+      "concepts": [
+        "Public Safety Power Shutoff",
+        "Operating Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC floated an INPO-style independent body that would rate each utility's wildfire risk and mitigation, with ratings feeding insurance premiums, and a utility-funded mutual insurer. Robb calls it a neat idea with no formal proposal and no savings estimate.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:46:36",
+      "quote": "have an independent body that would do something similar to what INPO does for nuclear",
+      "concepts": [
+        "Customer-Funded Self-Insurance",
+        "Grid Resilience"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Robb argues that settling disputes among stakeholders before a NERC standard is approved avoids the years of court litigation that often follow executive agency rules, and says the redesigned process keeps that stakeholder voice while moving faster.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:51:15",
+      "quote": "we litigate all the issues with our requirements prior to them being approved",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC is considering user authentication and protected communications for low-impact grid assets, many owned by public power utilities, because third parties often maintain them remotely over the public internet.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:54:51",
+      "quote": "there are a lot of people who get access to these facilities",
+      "concepts": [
+        "Low-Impact BES Cyber System",
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Generation available because of 202(c) orders, order of magnitude",
+      "value": "about 3",
+      "unit": "GW",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Jim Robb",
+      "at": "00:04:35"
+    },
+    {
+      "metric": "Length of a DOE 202(c) order",
+      "value": "90",
+      "unit": "days",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jim Robb",
+      "at": "00:05:38"
+    },
+    {
+      "metric": "Share of the US power fleet fueled by natural gas",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jim Robb",
+      "at": "00:10:09"
+    },
+    {
+      "metric": "Data center load lost in the first Virginia event",
+      "value": "about 1,700",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Virginia",
+      "speaker": "Jim Robb",
+      "at": "00:21:25"
+    },
+    {
+      "metric": "Load lost in a second Virginia event about six months later",
+      "value": "about 1,500",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Virginia",
+      "speaker": "Jim Robb",
+      "at": "00:21:25"
+    },
+    {
+      "metric": "Largest planned data center campus Robb has heard of",
+      "value": "15",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jim Robb",
+      "at": "00:20:18"
+    },
+    {
+      "metric": "Level 3 alerts issued in NERC's history",
+      "value": "3",
+      "unit": "alerts",
+      "as_of": "2026-07",
+      "region": "North America",
+      "speaker": "Jim Robb",
+      "at": "00:25:55"
+    },
+    {
+      "metric": "New load in NERC's aggregated outlook over the next five to ten years",
+      "value": "about 225",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "North America",
+      "speaker": "Jim Robb",
+      "at": "00:35:44"
+    },
+    {
+      "metric": "Projects identified in MISO's expedited process (ERAS)",
+      "value": "about 30",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "MISO",
+      "speaker": "Jim Robb",
+      "at": "00:40:02"
+    },
+    {
+      "metric": "Voltage at and above which NERC's vegetation management standard applies",
+      "value": "200",
+      "unit": "kV",
+      "as_of": "2026",
+      "region": "North America",
+      "speaker": "Jim Robb",
+      "at": "00:43:18"
+    },
+    {
+      "metric": "Utilities using public safety power shutoffs",
+      "value": "about 79",
+      "unit": "utilities",
+      "as_of": "2026",
+      "region": "Mostly the western United States",
+      "speaker": "Jim Robb",
+      "at": "00:44:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The cardiologist, not the fortune teller",
+      "explanation": "A reliability assessment works like a cardiologist's advice. It names the conditions that raise the chance of a catastrophe and what to change; it does not say the event will come next Tuesday, so a season without a blackout does not prove it wrong.",
+      "speaker": "Jim Robb",
+      "at": "00:01:09"
+    },
+    {
+      "name": "Three buckets for large load issues",
+      "explanation": "Split any large load question into supply (who provides power and fuel), terms (who pays for what to connect) and behavior (how it acts during a disturbance). Robb puts each with different parties: developers, utilities and regulators; FERC and the states; and NERC.",
+      "speaker": "Jim Robb",
+      "at": "00:18:05"
+    },
+    {
+      "name": "Magnitude before precision",
+      "explanation": "When the need is far beyond what the system is prepared for, a national planner does not need the exact total. Siting, permitting and infrastructure policy face the same issues at 100 GW or 200 GW, and local approval sorts out which projects are real.",
+      "speaker": "Jim Robb",
+      "at": "00:36:53"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "NERC's first data center commissioning standards, split into three families, will pass on their first stakeholder ballot after posting in August 2026. Robb states this as a hope.",
+      "speaker": "Jim Robb",
+      "at": "00:31:14",
+      "quote": "we're actually hoping with all the outreach that we've done on this, that we'll be able to get that passed on the first ballot",
+      "deadline": "2026"
+    },
+    {
+      "text": "NERC will submit a work plan to FERC by the end of February 2027 covering ride-through, modeling, security and other duties for data centers.",
+      "speaker": "Jim Robb",
+      "at": "00:31:14",
+      "quote": "we'll submit a work plan to FERC and at the end of uh February",
+      "deadline": "2027-02"
+    },
+    {
+      "text": "NERC's board will approve the redesigned standards process in February 2027, with real implementation starting by the middle of 2027 if FERC approves. Robb states this as the goal.",
+      "speaker": "Jim Robb",
+      "at": "00:52:29",
+      "quote": "we'll be able to start, you know, real implementation, you know, by mid next year",
+      "deadline": "2027-07"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Priority of heating customers over power plants for gas",
+      "position": "Giving gas utilities priority is probably good policy, given the economic and social cost of losing a gas distribution system such as New York City's.",
+      "against": "The frustration, which Robb admits to at times, that power is too essential to rank behind gas distribution",
+      "speaker": "Jim Robb",
+      "at": "00:15:55"
+    },
+    {
+      "topic": "Wildfire risk assessment",
+      "position": "Insurers and utilities hold very different views of the same wildfire risk, which argues for a standardized or independent assessment. Robb does not say which side is right.",
+      "against": "The current practice in which utilities and insurers such as Munich Re assess risk separately",
+      "speaker": "Jim Robb",
+      "at": "00:46:36"
+    }
+  ],
+  "concepts": [
+    "Computational Load",
+    "Computational Load Entity",
+    "Large Load Loss Event",
+    "Load Ride-Through",
+    "NERC Level 3 Alert",
+    "Mandatory Reliability Standard",
+    "Inverter-Based Resource",
+    "Stay-Open Order",
+    "Section 202(c) Emergency",
+    "Gas-Electric Coordination",
+    "Line Pack",
+    "Winter Peaking",
+    "Resource Adequacy",
+    "Long-Term Load Forecast",
+    "Expedited Resource Addition Study",
+    "Interconnection Queue",
+    "Public Safety Power Shutoff",
+    "Vegetation Management",
+    "Low-Impact BES Cyber System",
+    "Critical Infrastructure Protection Standard"
+  ],
+  "new_concepts": [
+    {
+      "name": "Vegetation Management",
+      "definition": "Inspecting, trimming and clearing trees and plants near power lines to prevent outages and fires. NERC has a mandatory standard for higher-voltage transmission lines.",
+      "aliases": [
+        "tree trimming"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Jim Robb",
+      "kind": "person"
+    },
+    {
+      "name": "Paul Ciampoli",
+      "kind": "person"
+    },
+    {
+      "name": "American Public Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Consolidated Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Institute of Nuclear Power Operations",
+      "kind": "organization"
+    },
+    {
+      "name": "Munich Re",
+      "kind": "company"
+    },
+    {
+      "name": "US Forest Service",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "2026 Summer Reliability Assessment",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:00:09"
+    },
+    {
+      "kind": "report",
+      "title": "State of Reliability report (2026)",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:05:38"
+    },
+    {
+      "kind": "report",
+      "title": "National Petroleum Council gas-electric study, December 2025",
+      "author": "National Petroleum Council",
+      "at": "00:06:46"
+    },
+    {
+      "kind": "report",
+      "title": "NERC wildfire action plan filed with FERC",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:42:17"
+    }
+  ],
+  "open_questions": [
+    "Where will NERC set the registration threshold so that it catches risky data centers but leaves out universities and process plants?",
+    "Who pays for ride-through equipment at data centers once standards apply to the loads themselves?",
+    "If 202(c) orders stay at 90 days, how will older fossil plants get the maintenance spending they need?",
+    "Should NERC's vegetation standard extend down to 100 or 115 kV lines, given that most ignitions start on the distribution system?",
+    "Would an independent wildfire risk rating lower insurance premiums enough to fund cameras and sensors?"
+  ]
+}

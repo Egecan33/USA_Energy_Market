@@ -1,0 +1,714 @@
+{
+  "episode_id": "open-circuit-2026-03-27-grid-utilization-vs-expansion-the-100",
+  "one_liner": "Cloverleaf's Brian Janous and NRG's Caroline Golin back Brattle's 100 GW utilization estimate as a bridge to new plants, not a substitute, and blame planning rules and missing price signals for leaving it unused.",
+  "summary": "Stephen Lacey asks Brian Janous of Cloverleaf Infrastructure and co-host Caroline Golin, two weeks into a job at NRG, about a Brattle report that says better use of the existing grid could unlock 100 GW and save $100 billion over a decade. Both start from their time buying power for Microsoft and Google: in the 2010s capacity was an afterthought, and tech firms' two-year load plans never matched power's 30-year cycles. Janous finds the 100 GW credible and says rates must rise if utilization does not. Golin calls it the right ballpark but harder to reach than models suggest, since nothing obliges utilities to use their assets well. They reject the charge that this is small ball. Utilities earn on capital, but Janous argues that saying yes sooner to customers brings load growth and later investment. New plants and lines still get built, only fewer. Golin fears wasted grid spending and improvised behind-the-meter plants on 15-year contracts, chosen because transmission is late. Janous doubts that 60 to 80 GW of announced mega projects can be financed without customers signing 20-year offtake. Lacey raises the main counterargument, that a gigawatt saved elsewhere on the distribution system may not relieve a data center's local constraint. Janous agrees it is partly true and answers with siting; Golin says it also excuses the lack of capacity value for virtual power plants. A closing round covers coal, gas, small reactors and cost: buyers will pay heavily for two years of speed, Janous says, but not $150/MWh for 30 years. Both work for companies with a stake in the answer, and no skeptic of the report is on the show.",
+  "why_it_matters": "It reframes the utilization debate around time: cheap grid measures compete with rushed on-site generation for the next two years, not with new power plants. It also names what stands in the way, namely resource plans and markets that give aggregated distributed resources no capacity value. The support comes from a powered land developer and an executive at NRG, which builds gas plants, and the locational objection is only partly answered.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "retail-affordability",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Brian Janous",
+      "role": "Co-founder and chief commercial officer",
+      "org": "Cloverleaf Infrastructure"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:04",
+      "title": "From buying megawatt-hours to needing capacity",
+      "summary": "Janous and Golin recall the cloud years, when capacity was plentiful, and the mismatch between tech and power planning cycles."
+    },
+    {
+      "at": "00:08:23",
+      "title": "The conversation turns local",
+      "summary": "At CERAWeek, Golin sees the focus move from global carbon strategy to local impacts; Janous describes winning over rural communities."
+    },
+    {
+      "at": "00:15:00",
+      "title": "Is the 100 GW real?",
+      "summary": "Janous and Golin accept Brattle's figure as a ballpark; Golin stresses the barriers between the model and delivery."
+    },
+    {
+      "at": "00:19:48",
+      "title": "Small ball or building block",
+      "summary": "Why utilities prefer capital projects, and the case that load growth pays them more in the long run."
+    },
+    {
+      "at": "00:27:31",
+      "title": "Mega projects and the Frankenstein grid",
+      "summary": "Doubts over financing announced giga-projects and over long contracts for improvised on-site generation."
+    },
+    {
+      "at": "00:31:04",
+      "title": "Can distributed resources serve a one-gigawatt site?",
+      "summary": "The locational objection, answered by better siting and by market signals for virtual power plants."
+    },
+    {
+      "at": "00:41:37",
+      "title": "Real or vibes: coal and gas",
+      "summary": "Coal is hanging on rather than coming back; the gas question is baseload plants against peakers."
+    },
+    {
+      "at": "00:44:46",
+      "title": "Real or vibes: renewables, small reactors and cost",
+      "summary": "Solar and storage in real capacity stacks, and why price insensitivity applies only to short-term capacity."
+    },
+    {
+      "at": "00:50:04",
+      "title": "Can America still build big?",
+      "summary": "Lost practice, friction and a shortage of skilled labor."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Through the 2010s cloud build-out, large tech buyers focused on procuring megawatt-hours, largely through virtual power purchase agreements, because the grid had excess capacity; capacity and time to market were an afterthought.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:06:17",
+      "quote": "Capacity was an afterthought",
+      "concepts": [
+        "Virtual Power Purchase Agreement",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tech companies can see their load about two years ahead at best while power is planned over 30-year cycles, so the two planning systems do not match.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:07:20",
+      "quote": "we get a two-year planning cycle for where we're going with load",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Brattle's report finds the grid is used only about half the time and that better utilization could unlock 100 GW of capacity and potentially save $100 billion over a decade, as Lacey summarizes it.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:00",
+      "quote": "this could unlock another 100 gigawatts of capacity and potentially save 100 billion dollars over a decade",
+      "concepts": [
+        "System Utilization",
+        "System Headroom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brattle's 100 GW utilization estimate is consistent with earlier work by Tyler Norris and colleagues: a couple of percent more flexibility in the system allows much more load to be added.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:16:00",
+      "quote": "just a couple of percent more flexibility in the system",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Load Flexibility",
+        "System Utilization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "With current capital costs and inflation, US electric rates will face upward pressure however costs are allocated among customer classes unless the utilization of grid assets improves.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:16:00",
+      "quote": "the only answer to affordability is improving utilization",
+      "concepts": [
+        "Energy Affordability",
+        "System Utilization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 100 GW of unused grid capacity is probably the right ballpark but harder to capture than models suggest, because no regulation makes utilities treat existing wires as an asset that must be highly utilized and deliver speed to market.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:17:18",
+      "quote": "there are a lot of barriers between what we can like theoretically capture and some modeling and what we can actually drive",
+      "concepts": [
+        "System Utilization",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ring-fencing data center transmission and generation costs covers only about 40% of where energy costs will go over the next five years, Golin says, leaving rising distribution costs unaddressed. She gives no source for the share.",
+      "kind": "number",
+      "speaker": "Caroline Golin",
+      "at": "00:18:27",
+      "quote": "that's only 40% of where grid costs are gonna go",
+      "concepts": [
+        "Large Load Tariff",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Vertically integrated utilities resist line rating and virtual power plant projects because they earn on rate base, but such projects let them accept more customers sooner, and load growth brings the larger capital investment later.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:20:49",
+      "quote": "what you make money on is load growth long term",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Rate Base Growth",
+        "Dynamic Line Rating",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If a utility's answer to each new customer is a combined-cycle plant and a 500 kV upgrade, service is always five, seven or ten years away, while tech companies plan 18 to 24 months out.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:21:51",
+      "quote": "your answer is always gonna be five years out or seven years out or 10 years out",
+      "concepts": [
+        "Speed to Power",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Standalone storage, behind-the-meter assets at homes and businesses, dynamic line rating, grid-enhancing technologies and non-wires alternatives can supply bridge power and leave the grid better off, while new plants are built for the longer term.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:26:26",
+      "quote": "how do we get the most capacity and the most savings out of the existing system",
+      "concepts": [
+        "Bridge Power",
+        "Grid-Enhancing Technology",
+        "Dynamic Line Rating",
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Announced US energy mega projects quickly add up to 60 to 80 GW, but Janous doubts they are financeable because none shows a customer signed to a 20-year offtake.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:27:31",
+      "quote": "the one missing piece is the actual customer signing up for a 20-year off take",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Powered Land"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Improvised behind-the-meter generation meant as a short bridge is getting 15-year contracts because transmission into places like central Ohio will take longer than that.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:29:55",
+      "quote": "they're getting 15 year contracts because the timeline for building out transmission into central Ohio is longer than that",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Bridge Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Critics of the utilization case argue that capacity is not interchangeable: a one-gigawatt data center at one location is not necessarily served by cutting a gigawatt of load elsewhere on the distribution system.",
+      "kind": "mechanism",
+      "speaker": "Stephen Lacey",
+      "at": "00:32:06",
+      "quote": "you can't necessarily solve that by turning down a gigawatt of load somewhere else on the distribution system",
+      "concepts": [
+        "Virtual Power Plant",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Long waits for grid connection often reflect poor siting: Cloverleaf runs transmission load flow analysis on withdrawal points first and then studies the available resources, instead of choosing land and asking for power.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:33:12",
+      "quote": "we do transmission load flow analysis as we look at withdrawal points",
+      "concepts": [
+        "Power Flow Model",
+        "Powered Land",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some US capacity exists physically but not on paper, because load planning, resource adequacy rules and utilities' limited view of their own systems do not count it.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:34:13",
+      "quote": "there are real electrons out there, but they don't exist on paper",
+      "concepts": [
+        "Resource Adequacy",
+        "System Headroom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants lack a value signal in each US market type: vertically integrated resource plans give them no capacity value, PJM does not let aggregations play in a special auction, and ERCOT offers only an energy price. She says her side is working on that in ERCOT; her employer NRG has a stake in such a signal.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:35:13",
+      "quote": "there actually isn't a price signal for an aggregated VPP yet",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large energy campuses face low market barriers but are hard to finance and build, while virtual power plants face high market barriers but are easy to deploy, so developers crowd into the option that only looks easier.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:36:17",
+      "quote": "the market barriers around VPPs and other solutions are actually higher",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A multi-gigawatt project Golin discussed with a utility was blocked by a 200 MW shortfall until the utility said that upgrades at three distribution units might free it, an option never raised before in an interconnection talk.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:38:25",
+      "quote": "I think I could get you 200 megawatts",
+      "concepts": [
+        "Large Load Interconnection",
+        "Non-Wires Alternative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The useful question about US gas growth is whether it comes as combined-cycle plants that must run at high utilization or, with more system flexibility, as peaking plants for extreme events.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:42:37",
+      "quote": "are we building new baseload gas plants that we're gonna have to run at a high utilization",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Peaking Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cloverleaf's Wisconsin site, now the OpenAI and Oracle Stargate site, used 1,500 MW of wind, solar and storage in its capacity stack, which Janous offers as proof that renewables count toward serving large loads.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:44:46",
+      "quote": "That site leaned on 1,500 megawatts of wind solar storage as part of its capacity stack",
+      "concepts": [
+        "Large Load Interconnection",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large tech buyers are insensitive to price only for short-term capacity: they will pay a lot to bridge two years, but there is little appetite for $150/MWh power for 30 years.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:46:52",
+      "quote": "where they're price insensitive is around short-term capacity",
+      "concepts": [
+        "Speed to Power",
+        "Levelized Cost of Energy",
+        "Bridge Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Payments for utilization measures and virtual power plants are assumed at perhaps 5% above avoided cost, but large loads might pay far more for speed; no one has tested the real strike price.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:49:02",
+      "quote": "I think the strike price is much, much, much higher",
+      "concepts": [
+        "Virtual Power Plant",
+        "Avoided Cost",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Skilled labor, not capital, is the binding limit on building new US power plants, which strengthens the case for getting more from the existing system.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:51:06",
+      "quote": "Capital's not a problem, but you don't have enough skilled labor out there",
+      "concepts": [
+        "Skilled Trades Shortage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Twenty-five US utilities in 19 states have filed data center tariffs with long contracts, demand minimums and financial backstops, but according to Latitude's own white paper they are not really designed to capture data center flexibility.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:00",
+      "quote": "Twenty-five utilities across 19 states have already filed these data center-specific tariffs",
+      "concepts": [
+        "Large Load Tariff",
+        "Minimum Billing Demand",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Capacity that better grid utilization could unlock (Brattle modeling)",
+      "value": "100",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:00"
+    },
+    {
+      "metric": "Potential savings over a decade from better utilization (Brattle modeling)",
+      "value": "100",
+      "unit": "billion dollars",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:00"
+    },
+    {
+      "metric": "Share of time the grid is used, as Lacey describes Brattle's finding",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "Announced energy and data center mega projects, Janous's rough tally",
+      "value": "60 to 80",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:27:31"
+    },
+    {
+      "metric": "SB Energy project at Piketon, Ohio, announced cost for 9 GW",
+      "value": "33",
+      "unit": "billion dollars",
+      "as_of": "2026-03",
+      "region": "Ohio",
+      "speaker": "Brian Janous",
+      "at": "00:27:31"
+    },
+    {
+      "metric": "NextEra project in southwest Pennsylvania, announced cost for 4 GW, from memory",
+      "value": "17",
+      "unit": "billion dollars",
+      "as_of": "2026-03",
+      "region": "Pennsylvania",
+      "speaker": "Brian Janous",
+      "at": "00:27:31"
+    },
+    {
+      "metric": "Stated cost of the two mega projects per kilowatt, as Janous rounds it",
+      "value": "about 3,500",
+      "unit": "$/kW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:45:47"
+    },
+    {
+      "metric": "Wind, solar and storage in the capacity stack of Cloverleaf's Wisconsin site",
+      "value": "1,500",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Wisconsin",
+      "speaker": "Brian Janous",
+      "at": "00:44:46"
+    },
+    {
+      "metric": "Long-term power price for which Janous sees little appetite over 30 years",
+      "value": "150",
+      "unit": "$/MWh",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:46:52"
+    },
+    {
+      "metric": "Power cost large tech buyers were used to over the past five years, Golin's general figure",
+      "value": "10",
+      "unit": "cents/kWh",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "00:47:54"
+    },
+    {
+      "metric": "Utilities with data center tariffs filed, across 19 states",
+      "value": "25",
+      "unit": "utilities",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Match the tool to the length of the gap",
+      "explanation": "A two-year shortage of capacity should be bridged with something fast and temporary, whatever its unit price. Building a 40-year asset to cover two years solves the wrong problem and leaves a long-lived cost.",
+      "speaker": "Brian Janous",
+      "at": "00:46:52"
+    },
+    {
+      "name": "Easy to enter, hard to deliver",
+      "explanation": "Compare options on two separate barriers: how hard the market rules make it to start, and how hard it is to finance and build. Markets crowd into options with a low first barrier even when the second is much higher.",
+      "speaker": "Brian Janous",
+      "at": "00:36:17"
+    },
+    {
+      "name": "Real electrons and paper electrons",
+      "explanation": "Capacity that exists physically is useless for planning if load studies and adequacy rules do not count it, so better visibility and accounting can free supply without construction.",
+      "speaker": "Caroline Golin",
+      "at": "00:34:13"
+    },
+    {
+      "name": "Plan the grid you want, not the load forecast you fear",
+      "explanation": "Start from investments that are worthwhile whether data center demand turns out to be 30, 70 or 100 GW, so an erratic forecast does not drive the plan.",
+      "speaker": "Caroline Golin",
+      "at": "00:24:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "OpenAI and Helion will deliver less than the 100 GW by 2035 that Janous recalls being announced. The announced figure is from his memory.",
+      "speaker": "Brian Janous",
+      "at": "00:21:51",
+      "quote": "OpenAI and Helion doing 100 gigawatts by 2035. Great. Like maybe. Um, I'd take the under",
+      "deadline": "2035"
+    },
+    {
+      "text": "Gas plants will still be online in the US power system 50 years from now.",
+      "speaker": "Brian Janous",
+      "at": "00:42:37",
+      "quote": "50 years from now, we're still gonna have gas plants online",
+      "deadline": "2076"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the utilization agenda is too small",
+      "position": "It is a building block for large-scale transmission, since it bridges to the date when bigger capital projects can be delivered.",
+      "against": "Critics on energy Twitter, as Lacey describes them, who call utilization and distributed resources a small ball idea",
+      "speaker": "Brian Janous",
+      "at": "00:20:49"
+    },
+    {
+      "topic": "Whether distributed resources can serve large point loads",
+      "position": "The locational point is true but is also a cop-out for not investing in market signals; with a visible, interoperable system the trade may be two to one, if not one to one.",
+      "against": "The argument Lacey attributes to a research scientist, transcribed as Xiao Wang, that capacity is not interchangeable across locations",
+      "speaker": "Caroline Golin",
+      "at": "00:34:13"
+    },
+    {
+      "topic": "Whether solar and batteries are real capacity",
+      "position": "Projects in Minnesota and Wisconsin already use renewables and storage to enable gigawatt-scale connections.",
+      "against": "The view that they are not real capacity, which Janous says he has heard often from the current administration",
+      "speaker": "Brian Janous",
+      "at": "00:44:46"
+    }
+  ],
+  "concepts": [
+    "System Utilization",
+    "System Headroom",
+    "Curtailment-Enabled Headroom",
+    "Load Flexibility",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Dynamic Line Rating",
+    "Grid-Enhancing Technology",
+    "Non-Wires Alternative",
+    "Standalone Storage",
+    "Bridge Power",
+    "Behind-the-Meter Gas Generation",
+    "Speed to Power",
+    "Powered Land",
+    "Hyperscale Data Center",
+    "Large Load Interconnection",
+    "Large Load Tariff",
+    "Minimum Billing Demand",
+    "Flexible Data Center",
+    "Virtual Power Purchase Agreement",
+    "Energy Affordability",
+    "Rate Base Growth",
+    "Averch-Johnson Effect",
+    "Avoided Cost",
+    "Integrated Resource Plan",
+    "Resource Adequacy",
+    "Transmission Congestion",
+    "Power Flow Model",
+    "Combined-Cycle Gas Turbine",
+    "Peaking Power Plant",
+    "Levelized Cost of Energy",
+    "Battery Energy Storage System",
+    "Long-Term Load Forecast",
+    "Skilled Trades Shortage"
+  ],
+  "new_concepts": [
+    {
+      "name": "System Utilization",
+      "definition": "The share of a power system's capability that is used over time; raising it spreads fixed costs over more sales and can make room for new load.",
+      "aliases": [
+        "power system utilization",
+        "asset utilization",
+        "grid utilization"
+      ]
+    },
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary supply used by a large load until its permanent grid connection or generation is ready.",
+      "aliases": [
+        "bridging power",
+        "bridge-to-grid power"
+      ]
+    },
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Storage, demand response or other local resources used instead of a traditional wires upgrade.",
+      "aliases": [
+        "non-wire alternative",
+        "NWA"
+      ]
+    },
+    {
+      "name": "Skilled Trades Shortage",
+      "definition": "A lack of trained construction and craft workers that limits how fast power plants and grid projects can be built.",
+      "aliases": [
+        "craft labor shortage",
+        "construction labor shortage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Cloverleaf Infrastructure",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Utilize Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "SB Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NextEra Energy",
+      "kind": "company"
+    },
+    {
+      "name": "OpenAI",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Helion",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CERAWeek",
+      "kind": "event"
+    },
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    },
+    {
+      "name": "Brian Janous",
+      "kind": "person"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Brattle report on grid utilization and 100 GW of unlocked capacity",
+      "author": "The Brattle Group",
+      "at": "00:15:00"
+    },
+    {
+      "kind": "report",
+      "title": "Latitude Intelligence white paper on data center tariffs",
+      "author": "Latitude Intelligence",
+      "at": "00:00:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Work by Tyler Norris and team on load flexibility and system headroom",
+      "author": "Tyler Norris",
+      "at": "00:16:00"
+    },
+    {
+      "kind": "other",
+      "title": "New York Times article on Brian Janous as a modern day landman",
+      "author": "The New York Times",
+      "at": "00:01:00"
+    }
+  ],
+  "open_questions": [
+    "How much of the 100 GW sits where large loads want to connect, and how much is stranded by local constraints?",
+    "What would a data center pay per kilowatt for capacity freed by a virtual power plant or a line rating project if a utility offered it?",
+    "Which regulatory mechanism would make utilities prove that existing wires are well used before adding rate base?",
+    "How many of the announced multi-gigawatt projects have a customer signed to long-term offtake?"
+  ]
+}

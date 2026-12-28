@@ -1,0 +1,565 @@
+{
+  "episode_id": "along-those-lines-2026-04-20-unpacking-the-surge-in-u-s",
+  "one_liner": "EPRI's David Porter projects US power demand growing 2% to 3.5% a year, led first by data centers and later by electric vehicles, and says the tighter limit is wires and transformers more than generation.",
+  "summary": "This is the podcast of the electric cooperatives' own trade group, NRECA. Host Molly Christian asks David Porter of EPRI and NRECA's Lidija Sekaric how fast demand will grow and how co-ops should prepare. Porter says growth was under 1% a year for five years and is now projected at 2% to maybe 3.5%, with data centers possibly taking as much as 9% to 17% of US electric energy by 2030. The load is concentrated: Virginia is already above 20% and could reach 30% to 40%. By 2050, though, EPRI's projections show transport electrification using more energy than data centers, and Porter likes that load because charging is manageable and mobile. Sekaric adds that co-op growth has been lumpy too, with about half of industrial growth in the last 10 years at three co-ops, largely from oil and gas electrification. On planning, she points to contract structure, matching the contract term to the asset's life, and how the build-out is funded. Porter argues for flexibility as the least-cost tool and describes Flex Mosaic, a five-level framework for large loads to tell utilities what they can do and for how long. Both see hardware as a bottleneck: combustion turbines are sold out, and Porter thinks transformers may be worse. Sekaric calls the near term painful but expects manufacturers to catch up. They differ on what could upset the forecasts. Porter expects more efficient chips and warm-water cooling to flatten growth. Sekaric agrees chips will improve but expects efficiency to spread use, with robotics and autonomous cars needing more computing, and notes that high gasoline prices could speed up EV adoption.",
+  "why_it_matters": "It puts EPRI's demand ranges beside the cooperative view, where a single large customer can move a small utility into a different regulatory category. The range for data centers by 2030 is wide, 9% to 17%, and Porter calls this one of the more difficult times to be a utility planner. Both speakers work for organizations that serve utilities, and the forecasts are stated without their assumptions, so the EPRI reports they cite are the place to check them.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "David Porter",
+      "role": "Vice President of Electrification and Sustainable Energy Strategy",
+      "org": "Electric Power Research Institute"
+    },
+    {
+      "name": "Lidija Sekaric",
+      "role": "Vice President of Innovation and Emerging Technology",
+      "org": "National Rural Electric Cooperative Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:16",
+      "title": "How fast demand will grow",
+      "summary": "Porter gives EPRI's growth range and the data center share of US electricity by 2030."
+    },
+    {
+      "at": "00:03:20",
+      "title": "Data centers now, vehicles later",
+      "summary": "Growth comes from many sources, and by 2050 transport is projected to use more energy than data centers."
+    },
+    {
+      "at": "00:05:36",
+      "title": "Where the load is landing",
+      "summary": "Tax incentives, fiber and grid capacity steer data centers to certain states; co-op industrial growth is concentrated in a few utilities."
+    },
+    {
+      "at": "00:08:44",
+      "title": "Electric vehicles as flexible load",
+      "summary": "Porter calls charging very manageable; Sekaric points to fleets, vehicle-to-grid tests and better visibility on distribution grids."
+    },
+    {
+      "at": "00:11:52",
+      "title": "Planning under uncertain forecasts",
+      "summary": "Contract terms, build-out funding and flexibility are the tools utilities control."
+    },
+    {
+      "at": "00:16:12",
+      "title": "Flexibility tiers and new hardware",
+      "summary": "EPRI's Flex Mosaic framework for large loads, plus advanced conductors and dynamic ratings on existing lines."
+    },
+    {
+      "at": "00:19:33",
+      "title": "What cooperatives need",
+      "summary": "Few co-ops have served large loads, and one large customer can change a small utility's regulatory status."
+    },
+    {
+      "at": "00:21:38",
+      "title": "Supply chain bottlenecks",
+      "summary": "Turbines are sold out and transformers may be the more severe limit; joint purchasing and refurbishment help."
+    },
+    {
+      "at": "00:25:17",
+      "title": "What could break the forecast",
+      "summary": "Chip efficiency and warm-water cooling on one side, wider AI use and high gasoline prices on the other."
+    }
+  ],
+  "claims": [
+    {
+      "text": "EPRI projects US electricity demand growing at least 2% a year, and maybe as much as 3.5%, over the next five or more years, after annual growth of less than 1% over the last five.",
+      "kind": "forecast",
+      "speaker": "David Porter",
+      "at": "00:01:16",
+      "quote": "we're projecting that to be at least 2% a year, maybe as much as 3.5% a year",
+      "concepts": [
+        "Load Growth",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI projects that data centers could use as much as 9% to 17% of total US electric energy by 2030.",
+      "kind": "forecast",
+      "speaker": "David Porter",
+      "at": "00:02:17",
+      "quote": "data centers can be as much as nine to 17% of the total electric energy consumption in the U.S. by 2030",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As a rough equivalence, a 1 GW load is about the size of one of the new Vogtle nuclear units in Georgia and uses about as much energy as 800,000 households.",
+      "kind": "number",
+      "speaker": "David Porter",
+      "at": "00:02:17",
+      "quote": "It's also equivalent to about 800,000 households in terms of energy consumption",
+      "concepts": [
+        "Large Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI's projections show transportation electrification using more electric energy than data centers by 2050, because of the number of light, medium and heavy duty electric vehicles on the road by then.",
+      "kind": "forecast",
+      "speaker": "David Porter",
+      "at": "00:04:30",
+      "quote": "Transportation electrification will require more energy by the time we reach 2050 than the data centers do",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Electrification",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center growth follows economic development tools such as tax incentives, with Northern Virginia, South Carolina, Georgia and the Pacific Northwest among the regions affected, while industrial growth is probably spread across the country.",
+      "kind": "mechanism",
+      "speaker": "Lidija Sekaric",
+      "at": "00:05:36",
+      "quote": "tax incentives for data center development have driven data center development in specific regions",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia already sends more than 20% of its electric energy to data centers, and the share is projected at 30% to 40% by 2030.",
+      "kind": "number",
+      "speaker": "David Porter",
+      "at": "00:06:42",
+      "quote": "Virginia currently has more than 20% of their electric energy going to data centers",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Porter says seven other states will have more than 20% of their electric energy going to data centers by 2030, though he then names eight: Oregon, Nevada, Arizona, Texas, Wyoming, Nebraska, Iowa and Indiana.",
+      "kind": "forecast",
+      "speaker": "David Porter",
+      "at": "00:06:42",
+      "quote": "there'll be seven other states in the U.S. that will have more than 20% of their electric energy going to data centers",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sekaric cites a statistic that about 50% of the industrial growth at electric cooperatives in the last 10 years was at just three co-ops, largely driven by electrification of oil and gas extraction.",
+      "kind": "number",
+      "speaker": "Lidija Sekaric",
+      "at": "00:07:43",
+      "quote": "about 50% of industrial growth that co-ops have seen has been concentrated among three co-ops in the last 10 years",
+      "concepts": [
+        "Electric Cooperative",
+        "Oil and Gas Electrification",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Porter argues that vehicle charging offers flexibility no other load can really provide, because it is very manageable and the vehicles are mobile.",
+      "kind": "opinion",
+      "speaker": "David Porter",
+      "at": "00:08:44",
+      "quote": "charging is a very manageable load",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When a large customer arrives, a utility can manage its risk through how contracts are structured, how the infrastructure build-out is funded, how offtake is negotiated, and by matching the contract term to the life of the asset, since the power asset typically outlives the load.",
+      "kind": "mechanism",
+      "speaker": "Lidija Sekaric",
+      "at": "00:13:00",
+      "quote": "there's certainly a set of tools they can use in how the contracts are structured",
+      "concepts": [
+        "Electric Service Agreement",
+        "Large Load",
+        "Stranded Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Porter says the biggest US challenge in meeting load growth is transmission capacity: it is less about generation than about moving electricity to the load points.",
+      "kind": "opinion",
+      "speaker": "David Porter",
+      "at": "00:14:10",
+      "quote": "the biggest challenges in the US are transmission capacity",
+      "concepts": [
+        "Transmission Congestion",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If large equipment built for forecast load ends up underused or stranded, the cost falls back on the utility's wider group of customers, which is why flexibility is attractive as a lower-cost alternative.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:15:11",
+      "quote": "then that falls back across the broader group of customers that are connected for that utility",
+      "concepts": [
+        "Stranded Cost",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI's DCFlex initiative launched Flex Mosaic, a five-level framework that lets data centers and industrial sites tell their utility what flexibility they can offer and for how long; some of these loads can come off the grid for up to 24 hours. The transcript skips part of this passage.",
+      "kind": "fact",
+      "speaker": "David Porter",
+      "at": "00:16:12",
+      "quote": "a new framework that we've called Flex Mosaic, which is a five-level tiered flexibility structure",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers are somewhat less sensitive to the price of electricity than traditional industrial loads, so faster access to the grid may be the incentive that gets them to flex their demand.",
+      "kind": "opinion",
+      "speaker": "Lidija Sekaric",
+      "at": "00:17:30",
+      "quote": "there are, I think, incentives in accessing the grid a little bit faster if these new loads actually agreed to be able to flex their demand",
+      "concepts": [
+        "Flexible Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only a small fraction of NRECA's nearly 900 members have historically served large loads, and a number of them have yet to meet their first large customer.",
+      "kind": "fact",
+      "speaker": "Lidija Sekaric",
+      "at": "00:19:33",
+      "quote": "It is a small fraction that has historically served large loads",
+      "concepts": [
+        "Electric Cooperative",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Serving one large load can push a small cooperative into a different regulatory category, with different business and technology requirements.",
+      "kind": "mechanism",
+      "speaker": "Lidija Sekaric",
+      "at": "00:20:36",
+      "quote": "once you start serving a large load, you're no longer a small utility",
+      "concepts": [
+        "Electric Cooperative",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Combustion turbine makers have sold out their capacity for quite some time, but Porter thinks transformers and other wires hardware may be the more severe bottleneck for serving load growth.",
+      "kind": "opinion",
+      "speaker": "David Porter",
+      "at": "00:21:38",
+      "quote": "all the transformer hardware in particular that go with that, those are where the potential bottlenecks are maybe a bit more severe",
+      "concepts": [
+        "Combustion Turbine",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Porter says each new chip generation may raise power density by around 40% but its ability to run or train AI by a factor of four, so less energy is needed overall for the work. He expects this to help flatten demand growth over time.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:25:17",
+      "quote": "their ability to execute in AI, whether it's training or execution of the model or building a model, increases by a factor of four",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The newest NVIDIA chip can be cooled with 41 degree Celsius inlet water, which removes the need for mechanical cooling and so takes away one of the other major loads inside a data center.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:26:18",
+      "quote": "it uses 41 degree inlet water and 45 degree outlet water",
+      "concepts": [
+        "Data Center",
+        "Power Usage Effectiveness"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sekaric argues that more efficient AI spreads its use instead of cutting demand, and that physical AI such as robotics and autonomous cars will need a lot more computing power.",
+      "kind": "opinion",
+      "speaker": "Lidija Sekaric",
+      "at": "00:27:24",
+      "quote": "with greater efficiency, you get just greater ubiquity and use of technologies",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sekaric cites an estimate she saw that at $5 a gallon for gasoline, an electric vehicle costs half as much to operate as a gasoline car, a price shift that recent load forecasts did not include.",
+      "kind": "number",
+      "speaker": "Lidija Sekaric",
+      "at": "00:27:24",
+      "quote": "we're looking at half the cost of operating a vehicle with an ED relative to a gasoline car",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Annual US electricity demand growth over the last five years",
+      "value": "less than 1",
+      "unit": "percent per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Porter",
+      "at": "00:01:16"
+    },
+    {
+      "metric": "Projected annual US electricity demand growth, next five or more years",
+      "value": "2 to 3.5",
+      "unit": "percent per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Porter",
+      "at": "00:01:16"
+    },
+    {
+      "metric": "Projected data center share of electric energy",
+      "value": "9 to 17",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "David Porter",
+      "at": "00:02:17"
+    },
+    {
+      "metric": "Households with energy use equal to a 1 GW load",
+      "value": "about 800,000",
+      "unit": "households",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Porter",
+      "at": "00:02:17"
+    },
+    {
+      "metric": "Data center share of electric energy in Virginia, current",
+      "value": "more than 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Virginia",
+      "speaker": "David Porter",
+      "at": "00:06:42"
+    },
+    {
+      "metric": "Data center share of electric energy in Virginia, projected",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "Virginia",
+      "speaker": "David Porter",
+      "at": "00:06:42"
+    },
+    {
+      "metric": "Share of cooperative industrial growth concentrated in three co-ops over the last 10 years",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Lidija Sekaric",
+      "at": "00:07:43"
+    },
+    {
+      "metric": "NRECA members",
+      "value": "nearly 900",
+      "unit": "cooperatives",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Lidija Sekaric",
+      "at": "00:19:33"
+    },
+    {
+      "metric": "Increase in AI capability per chip generation, against about 40% more power density",
+      "value": "4",
+      "unit": "times",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "David Porter",
+      "at": "00:25:17"
+    },
+    {
+      "metric": "Inlet cooling water temperature for the newest NVIDIA chip",
+      "value": "41",
+      "unit": "degrees Celsius",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "David Porter",
+      "at": "00:26:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Match contract length to asset life",
+      "explanation": "The power asset typically outlives the customer's asset, so a utility should compare the two timelines before it builds and use contract terms, funding and offtake to cover the gap.",
+      "speaker": "Lidija Sekaric",
+      "at": "00:13:00"
+    },
+    {
+      "name": "Efficiency can flatten demand or spread it",
+      "explanation": "Better chips cut the energy per task, which lowers growth if the work stays the same. If cheaper computing brings new uses, total demand can still rise. A forecast has to say which effect it assumes.",
+      "speaker": "Lidija Sekaric",
+      "at": "00:27:24"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US electricity demand will grow by at least 2% a year, and maybe as much as 3.5% a year, over the next five or more years.",
+      "speaker": "David Porter",
+      "at": "00:01:16",
+      "quote": "we're projecting that to be at least 2% a year, maybe as much as 3.5% a year",
+      "deadline": "2031"
+    },
+    {
+      "text": "Data centers could be as much as 9% to 17% of total US electric energy consumption by 2030.",
+      "speaker": "David Porter",
+      "at": "00:02:17",
+      "quote": "data centers can be as much as nine to 17% of the total electric energy consumption in the U.S. by 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "Data centers will use between 30% and 40% of the electric energy consumed in Virginia by 2030.",
+      "speaker": "David Porter",
+      "at": "00:06:42",
+      "quote": "somewhere between 30 and 40% of the energy consumption in the state",
+      "deadline": "2030"
+    },
+    {
+      "text": "Seven states besides Virginia will have more than 20% of their electric energy going to data centers by 2030.",
+      "speaker": "David Porter",
+      "at": "00:06:42",
+      "quote": "there'll be seven other states in the U.S. that will have more than 20% of their electric energy going to data centers",
+      "deadline": "2030"
+    },
+    {
+      "text": "Transportation electrification will use more electric energy than data centers in the United States by 2050.",
+      "speaker": "David Porter",
+      "at": "00:04:30",
+      "quote": "Transportation electrification will require more energy by the time we reach 2050 than the data centers do",
+      "deadline": "2050"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether chip efficiency will slow data center demand",
+      "position": "Chips will get more efficient, but wider use and physical AI will still need more computing power.",
+      "against": "David Porter's view that efficiency gains and warm-water cooling will probably help flatten growth over time",
+      "speaker": "Lidija Sekaric",
+      "at": "00:27:24"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Data Center",
+    "Large Load",
+    "Electrification",
+    "Electric Vehicle Charging Load",
+    "Oil and Gas Electrification",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Speed to Power",
+    "Electric Cooperative",
+    "Electric Service Agreement",
+    "Stranded Cost",
+    "Transmission Congestion",
+    "Advanced Conductor",
+    "Dynamic Line Rating",
+    "Reconductoring",
+    "Combustion Turbine",
+    "Power Usage Effectiveness"
+  ],
+  "new_concepts": [
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Using the batteries of parked electric vehicles, such as school buses, to send power back to the grid as well as to charge.",
+      "aliases": [
+        "V2G"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "National Rural Electric Cooperative Association",
+      "kind": "organization"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "David Porter",
+      "kind": "person"
+    },
+    {
+      "name": "Lidija Sekaric",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "EPRI powering AI report (most recent edition, as named on air)",
+      "author": "Electric Power Research Institute",
+      "at": "00:03:20"
+    },
+    {
+      "kind": "paper",
+      "title": "Win-win watts paper on electricity affordability (as named on air)",
+      "author": "Electric Power Research Institute",
+      "at": "00:03:20"
+    },
+    {
+      "kind": "other",
+      "title": "Flex Mosaic flexibility framework",
+      "author": "Electric Power Research Institute, DCFlex initiative",
+      "at": "00:16:12"
+    },
+    {
+      "kind": "report",
+      "title": "Forthcoming NRECA study of a cooperative's vehicle-to-grid test with school buses",
+      "author": "National Rural Electric Cooperative Association",
+      "at": "00:09:44"
+    }
+  ],
+  "open_questions": [
+    "What assumptions separate the 9% and 17% ends of EPRI's data center range for 2030?",
+    "Which of the eight states Porter lists is not among his seven?",
+    "How many large customers will accept the most flexible tiers of Flex Mosaic, and what do they get in return?",
+    "At what load size does a small cooperative move into a different regulatory category, and what does that cost its other members?"
+  ]
+}

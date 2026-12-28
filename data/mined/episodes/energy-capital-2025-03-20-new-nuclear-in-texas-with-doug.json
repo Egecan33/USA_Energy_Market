@@ -1,0 +1,517 @@
+{
+  "episode_id": "energy-capital-2025-03-20-new-nuclear-in-texas-with-doug",
+  "one_liner": "Natura Resources, holding an NRC construction permit for a 1 MW molten salt research reactor in Abilene, says a commercial unit before 2030 is defensible and that capital, not licensing, is now its main constraint.",
+  "summary": "Doug Lewin interviews Doug Robison, founder and president of Natura Resources, and Rusty Towell of Abilene Christian University, in March 2025. Towell explains the design: fuel is dissolved in molten salt, which runs very hot at low pressure, so heat can serve industry, no thick pressure vessel or containment dome is needed, and the fuel can drain out by gravity to stop the reaction. The Nuclear Regulatory Commission issued a construction permit in September 2024 for a 1 MW thermal research reactor on campus, which Robison expects to start at the end of 2026 or early 2027. The commercial version would be 100 MW electric and 250 MW thermal, sized to travel on a truck and fueled with LEU plus because HALEU is not commercially available. Two projects are announced: desalinating produced water in the Permian and power at Texas A&M's RELLIS campus. Robison calls deployment before 2030 defensible, but will not promise a commercial license within four years. He argues that building the university reactor first means the first commercial unit will not really be a first of a kind. Capital has replaced licensing as the slowest step, in his view, though banks have become interested since hyperscalers began asking for nuclear power; utilities lag. On policy, he served on the governor's nuclear working group and favors state support tied to performance. He notes the group was told not to discuss the grid, and that much advanced nuclear output may go to data centers and leave the grid problem unsolved. Towell predicts an all-nuclear future within decades; Lewin answers that a mix of resources works better. No cost per MWh or per kW is offered.",
+  "why_it_matters": "It sets out dated, checkable milestones for one of only two US advanced reactor projects with a construction permit at the time, and separates what has been achieved, a permit for a 1 MW research unit, from what is planned, a reactor 250 times more powerful. Both guests have a direct interest, and Robison helped write the state recommendations behind incentives his company could use. Readers should note that cost is discussed only in general terms.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "federal-policy-tax",
+    "coal-nuclear-fuel",
+    "demand-load-growth",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Doug Robison",
+      "role": "Founder and president",
+      "org": "Natura Resources"
+    },
+    {
+      "name": "Rusty Towell",
+      "role": "Founding director, NEXT Lab, and professor of engineering and physics",
+      "org": "Abilene Christian University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:15",
+      "title": "How a liquid-fueled molten salt reactor works",
+      "summary": "High temperature at low pressure, with fuel dissolved in the salt and drained by gravity to shut down."
+    },
+    {
+      "at": "00:07:29",
+      "title": "Permit, timeline and the NRC",
+      "summary": "The research reactor is due around the turn of 2027 and commercial units before 2030; Robison defends strict safety review."
+    },
+    {
+      "at": "00:13:09",
+      "title": "Size and first commercial projects",
+      "summary": "A 100 MW electric unit that fits on a truck, with one heat project and one power project announced."
+    },
+    {
+      "at": "00:18:22",
+      "title": "Texas policy and competition for the industry",
+      "summary": "The governor's working group, House Bill 14 and the case for Texas as a manufacturing center."
+    },
+    {
+      "at": "00:24:54",
+      "title": "Can nuclear get a learning curve",
+      "summary": "Factory-built modules and a repeated design are the route to lower cost, helped by the university reactor."
+    },
+    {
+      "at": "00:30:19",
+      "title": "Flexibility and steady demand",
+      "summary": "The reactor can ramp, but pairing power with desalination would keep it running steadily."
+    },
+    {
+      "at": "00:39:36",
+      "title": "Capital, utilities and hyperscalers",
+      "summary": "Finance is showing interest, utilities are slow, and data centers may take much of the output."
+    },
+    {
+      "at": "00:47:47",
+      "title": "What support should look like",
+      "summary": "Towell wants credit for reliability; Robison wants loans and conditions, and mentions cost overrun insurance."
+    },
+    {
+      "at": "00:56:38",
+      "title": "Mission and lessons from oil and gas",
+      "summary": "Water, medicine and poverty as motives, and a warning about reactor companies that promise without delivering."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A molten salt reactor uses liquid salt in place of water to move heat, which allows very high temperature at low pressure, and dissolves the fuel in that salt so it can be added, reused or drained.",
+      "kind": "mechanism",
+      "speaker": "Rusty Towell",
+      "at": "00:03:15",
+      "quote": "Take salt, melt it, use that as your coolant",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Natura's reactor is described by its research partner as walk-away safe: if power or operators are lost, gravity drains the liquid fuel out of the core and the reaction stops without control rods.",
+      "kind": "mechanism",
+      "speaker": "Rusty Towell",
+      "at": "00:05:48",
+      "quote": "as long as gravity works, it can shut itself down",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Operating near zero pressure removes the need for the very large forgings and containment domes of light water reactors, which Natura says helps both safety and cost and allows parts to be made in Texas.",
+      "kind": "mechanism",
+      "speaker": "Doug Robison",
+      "at": "00:07:29",
+      "quote": "You remove pressure and everything changes",
+      "concepts": [
+        "Small Modular Reactor",
+        "Pressurized Water Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The NRC granted a construction permit in September 2024 for Natura's research reactor at Abilene Christian University, the first for a liquid-fueled reactor and only the second for any advanced reactor.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:01:20",
+      "quote": "This is the first construction permit for a liquid-fueled advanced reactor",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Natura's founder will not promise a commercial reactor license within four years, though he calls deployment before 2030 defensible and hopes low-pressure designs will open shorter licensing paths at the NRC.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:10:18",
+      "quote": "I can't sit here today and say we're going to license a reactor, commercial reactor in the next four years",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The strict safety standard of the NRC is a strength to be leaned into, not an obstacle, in the view of Natura's founder: a company that cannot meet it should perhaps not build reactors.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:08:54",
+      "quote": "a very, very high safety standard should be the norm",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "By early 2025 Natura saw capital, not NRC licensing, as the slowest step to deploying advanced reactors; how many units it builds after the first is, in its founder's words, a function of capital.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:11:47",
+      "quote": "I now think that the long pole in the tent is actually the capital",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Natura's planned commercial reactor is 100 MW electric and 250 MW thermal, limited by what fits on a semi trailer, and is designed for LEU plus because HALEU is not commercially available.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:14:42",
+      "quote": "we're using LEU plus because of the shortage of HALU",
+      "concepts": [
+        "Low-Enriched Uranium Plus",
+        "High-Assay Low-Enriched Uranium",
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Natura has announced two commercial projects: one supplies heat to desalinate Permian produced water, which is about three times as salty as seawater and too salty for membranes, and one supplies power at Texas A&M's RELLIS campus.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:15:38",
+      "quote": "the salinity of produced water is triple that of seawater, membrane technology really doesn't function at that",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Running above 600 degrees Celsius, molten salt reactors would turn the same heat into almost 50% more electricity than water-cooled reactors, according to Rusty Towell, whose university hosts Natura's test reactor.",
+      "kind": "number",
+      "speaker": "Rusty Towell",
+      "at": "00:17:32",
+      "quote": "We'll produce almost 50 % more electricity from the same amount of thermal energy",
+      "concepts": [
+        "Heat Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nuclear could gain a learning curve if one licensed design is mass-produced as modules in a factory, unlike Vogtle, which Towell says took 15 years and a workforce of more than 9,000 and ran far over budget.",
+      "kind": "mechanism",
+      "speaker": "Rusty Towell",
+      "at": "00:25:33",
+      "quote": "we mass produce the modules in a factory and we get a single design that we licensed once",
+      "concepts": [
+        "Learning Rate",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Natura privately funded a university research reactor to work through design, licensing and supplier contracts first, and argues that its first commercial unit will therefore not really be a first of a kind.",
+      "kind": "mechanism",
+      "speaker": "Doug Robison",
+      "at": "00:29:12",
+      "quote": "Our first of a kind is going to be sitting about 50 feet from where Dr. Tao is sitting right now",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Molten salt reactors can follow load, but industrial users prefer steady output, so Towell suggests pairing them with desalination: electricity when demand is high and water, which stores easily, when it is low.",
+      "kind": "mechanism",
+      "speaker": "Rusty Towell",
+      "at": "00:33:43",
+      "quote": "at night, when we need less electricity, let's start desalinating water",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Banks became interested in advanced nuclear only after large power users such as Microsoft and Google said they needed huge amounts of carbon-free power, while utilities, which are not early adopters, still lag, says Natura's founder.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:42:43",
+      "quote": "Utilities are not early adopters",
+      "concepts": [
+        "Data Center",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Texas governor's advanced nuclear working group was told not to discuss the grid, and one of its leaders warns that much advanced nuclear output may go to data centers and industry, leaving ERCOT's reliability problem to the legislature.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:45:29",
+      "quote": "we were told, do not discuss the grid",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Co-Location",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "State money for advanced nuclear should come with performance conditions and be withdrawn from companies that miss their goals, says Natura's founder, who served on the Texas working group that proposed the support.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:50:35",
+      "quote": "If you're not performing, if you're not moving forward, meeting your goals, then you shouldn't have that those funds available to you",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal nuclear loans may arrive too late to help young developers: Natura had put close to $100 million of private money into its demonstration project over nearly five years and still asked at what point it would qualify.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:52:49",
+      "quote": "At what point do you qualify for those loans?",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many of the dozens of announced reactor projects are more promotion than performance, warns Natura's founder, himself a competitor, and the noise makes it hard to see which companies are real.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:58:08",
+      "quote": "We have a lot of pretenders out there right now",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Thermal power of the Abilene Christian University research reactor",
+      "value": "1",
+      "unit": "MW thermal",
+      "as_of": "2025-03",
+      "region": "Texas",
+      "speaker": "Doug Robison",
+      "at": "00:13:59"
+    },
+    {
+      "metric": "Planned electric output of Natura's commercial reactor",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2025-03",
+      "region": "Texas",
+      "speaker": "Doug Robison",
+      "at": "00:14:42"
+    },
+    {
+      "metric": "Planned thermal output of Natura's commercial reactor",
+      "value": "250",
+      "unit": "MW thermal",
+      "as_of": "2025-03",
+      "region": "Texas",
+      "speaker": "Doug Robison",
+      "at": "00:14:42"
+    },
+    {
+      "metric": "Operating temperature of the molten salt reactor",
+      "value": "above 600",
+      "unit": "degrees Celsius",
+      "as_of": "2025-03",
+      "region": null,
+      "speaker": "Doug Robison",
+      "at": "00:17:17"
+    },
+    {
+      "metric": "Private spending on the demonstration project",
+      "value": "approaching 100 million",
+      "unit": "$",
+      "as_of": "2025-03",
+      "region": "Texas",
+      "speaker": "Doug Robison",
+      "at": "00:52:49"
+    },
+    {
+      "metric": "ERCOT requests for new connections, as cited by Robison",
+      "value": "80, of which 60 from data centers",
+      "unit": "GW",
+      "as_of": "2025-03",
+      "region": "ERCOT",
+      "speaker": "Doug Robison",
+      "at": "00:37:25"
+    },
+    {
+      "metric": "ERCOT load expected within six years, as cited by Robison",
+      "value": "150 or more",
+      "unit": "GW",
+      "as_of": "2031",
+      "region": "ERCOT",
+      "speaker": "Doug Robison",
+      "at": "00:35:58"
+    },
+    {
+      "metric": "Funding House Bill 14 aimed to put toward advanced nuclear in Texas",
+      "value": "2 billion",
+      "unit": "$",
+      "as_of": "2025-03",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:01:20"
+    },
+    {
+      "metric": "Incentive cap in House Bill 14 as first read by the host",
+      "value": "up to 200 million",
+      "unit": "$",
+      "as_of": "2025-03",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:38:31"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "No more dry holes",
+      "explanation": "Capital poured into shale once new technology made each well a near-certain success. Robison expects the same in nuclear when a license for a repeated design becomes routine and the outcome is no longer a gamble.",
+      "speaker": "Doug Robison",
+      "at": "00:39:36"
+    },
+    {
+      "name": "Remove one constraint and the design changes",
+      "explanation": "Taking high pressure out of a reactor also takes out thick vessels, giant forgings and containment domes. Look for the single condition that forces most of a system's cost.",
+      "speaker": "Doug Robison",
+      "at": "00:07:29"
+    },
+    {
+      "name": "The industry goes where it is manufactured",
+      "explanation": "Oil and gas wealth depends on having the right rock. Advanced nuclear does not depend on geology, so it will favor whichever state becomes the center for making the reactors.",
+      "speaker": "Doug Robison",
+      "at": "00:21:38"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Natura's 1 MW research reactor at Abilene Christian University will go critical at the end of 2026 or in early 2027.",
+      "speaker": "Doug Robison",
+      "at": "00:08:54",
+      "quote": "scheduled to become critical or go online the end of 2026, early 2027",
+      "deadline": "2027-03"
+    },
+    {
+      "text": "Natura will deploy a commercial molten salt reactor before 2030; its founder calls this a defensible pathway and says his certainty is rising.",
+      "speaker": "Doug Robison",
+      "at": "00:08:54",
+      "quote": "we have a defensible pathway to deploy commercial reactors before 2030",
+      "deadline": "2029-12-31"
+    },
+    {
+      "text": "Within a couple of decades nobody will build new wind turbines or solar panels, because nuclear will be preferred on a level playing field, says Rusty Towell.",
+      "speaker": "Rusty Towell",
+      "at": "00:48:30",
+      "quote": "in a couple of decades, no one will ever build a windmill again or a solar panel again",
+      "deadline": "2045"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "All nuclear or a mix of resources",
+      "position": "A diverse system in which wind, solar and always-on sources work together is generally better than a single technology.",
+      "against": "Rusty Towell's view that Texas will be all nuclear in a few decades",
+      "speaker": "Doug Lewin",
+      "at": "00:49:19"
+    },
+    {
+      "topic": "Whether the NRC is the problem",
+      "position": "A very high safety bar is right for nuclear, and the licensing agency is moving towards new approaches for advanced designs.",
+      "against": "Common criticism that the NRC's requirements hold back new reactors",
+      "speaker": "Doug Robison",
+      "at": "00:08:54"
+    }
+  ],
+  "concepts": [
+    "Small Modular Reactor",
+    "Pressurized Water Reactor",
+    "First-of-a-Kind Plant",
+    "Learning Rate",
+    "Low-Enriched Uranium Plus",
+    "High-Assay Low-Enriched Uranium",
+    "Spent Nuclear Fuel",
+    "Heat Rate",
+    "Load Flexibility",
+    "Behind-the-Meter Generation",
+    "Co-Location",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Federal Loan Guarantee",
+    "Production Tax Credit",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Molten Salt Reactor",
+      "definition": "A nuclear reactor cooled by liquid salt at high temperature and low pressure, in some designs with the fuel dissolved in the salt.",
+      "aliases": [
+        "MSR",
+        "liquid-fueled molten salt reactor"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Natura Resources",
+      "kind": "company"
+    },
+    {
+      "name": "Abilene Christian University",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas A&M University",
+      "kind": "organization"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas House Bill 14",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "X-energy",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Doug Robison",
+      "kind": "person"
+    },
+    {
+      "name": "Rusty Towell",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Nuclear? Perhaps! (Volts, with Jigar Shah)",
+      "author": "David Roberts",
+      "at": "00:30:19"
+    },
+    {
+      "kind": "report",
+      "title": "Recommendations of the Texas Advanced Nuclear Reactor Working Group",
+      "author": "Texas Advanced Nuclear Reactor Working Group",
+      "at": "00:19:55"
+    }
+  ],
+  "open_questions": [
+    "What will Natura's power or heat cost per unit? The guests claim good economics but give no figure.",
+    "Does a 1 MW thermal research reactor remove enough risk for a unit 250 times more powerful?",
+    "When will LEU plus be available in the volumes a commercial fleet would need?",
+    "If advanced reactors mainly serve data centers behind the meter, how does ERCOT get the dispatchable power the governor asked for?",
+    "Could a state insure lenders against nuclear cost overruns, as Robison says has been suggested?"
+  ]
+}

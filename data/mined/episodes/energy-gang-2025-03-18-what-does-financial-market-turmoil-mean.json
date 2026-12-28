@@ -1,0 +1,685 @@
+{
+  "episode_id": "energy-gang-2025-03-18-what-does-financial-market-turmoil-mean",
+  "one_liner": "Lazard's Shanu Mathew and NYU's Amy Myers Jaffe question the rush to gas: few deals are signed, plants take years, and Mathew wants those betting on load growth, not ratepayers, to carry the overbuild risk.",
+  "summary": "In March 2025 Ed Crooks asks why capital has left low-carbon energy and where it is going. Shanu Mathew, a portfolio manager at Lazard Asset Management, says the weakness is years old: over five years a global clean energy index gained a low single digit percent while the S&P 500 returned about 80%. Electrical equipment, storage and the gas chain still attract money. Amy Myers Jaffe of NYU adds her own count of acquisitions: oil companies put $56 billion into clean technology from 2005 to 2024, and clean technology investment falls when oil prices do. The core of the show is the rush to gas. Mathew says turbine orders and plant costs have jumped, and that load growth needs all options. Jaffe answers that new plants cannot arrive in two to three years, that high returns assume 30 years of full use, and that the industry always overbuilds. Mathew wants the risk of overbuilding placed on those who bet on it, and would let hyperscalers pay a premium and cover upgrades. Jaffe warns that a data center can close and leave the bill with ratepayers. Mathew reads the shortage of announced deals as a sign of caution and cites Constellation's chief executive talking down the crisis. He also explains why data centers resist flexibility: chips are more than half the cost and last three to five years, while energy is under 10%. Faster connection could change that. Jaffe says some hyperscalers do not trust oil companies to add carbon capture later. The show ends on oil: Jaffe is bearish, sees recession risk and thinks low prices would hurt oil, LNG and clean energy together.",
+  "why_it_matters": "It offers practical tests for demand claims: count signed deals, ask what utilization a gas plant's return assumes, and ask who pays if the load leaves. The chip cost argument explains why cheap power alone will not buy flexibility from a data center, while an earlier connection might. The market figures date from March 2025 and are often rounded.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "utilities-finance",
+    "retail-affordability",
+    "oil-refined-products"
+  ],
+  "guests": [
+    {
+      "name": "Shanu Mathew",
+      "role": "Senior vice president and portfolio manager",
+      "org": "Lazard Asset Management"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Director of the Energy, Climate Justice and Sustainability Lab",
+      "org": "New York University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:06",
+      "title": "Clean energy's poor performance",
+      "summary": "Fund losses, two serious accidents and weak execution explain the mood as well as policy does."
+    },
+    {
+      "at": "00:07:38",
+      "title": "Who buys clean technology companies",
+      "summary": "Jaffe's count of oil company acquisitions and the finding that they move with the oil price."
+    },
+    {
+      "at": "00:14:04",
+      "title": "What still attracts capital",
+      "summary": "Electrical equipment, storage and power infrastructure, with ERCOT batteries as the example."
+    },
+    {
+      "at": "00:20:20",
+      "title": "Is gas the quick answer?",
+      "summary": "Turbine orders and costs are up, but timelines and utilization assumptions are in doubt."
+    },
+    {
+      "at": "00:26:42",
+      "title": "Who carries the overbuild risk",
+      "summary": "Competitive markets, special contracts with hyperscalers and the danger of leaving ratepayers with the bill."
+    },
+    {
+      "at": "00:33:13",
+      "title": "Lowering the temperature",
+      "summary": "Constellation's measured remarks, long-term emissions liability and utilities studying their few tight hours."
+    },
+    {
+      "at": "00:39:33",
+      "title": "Trust, flexibility and data center economics",
+      "summary": "Hyperscalers doubt promises of later carbon capture, and chip costs explain round-the-clock use."
+    },
+    {
+      "at": "00:49:33",
+      "title": "Big Oil changes course",
+      "summary": "BP and Shell cut back on power; the guests differ on whether strategy or execution was at fault."
+    },
+    {
+      "at": "00:57:00",
+      "title": "Oil prices and the energy economy",
+      "summary": "Policy, OPEC, the Ukraine war talks and recession risk point to lower prices in Jaffe's view."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Low-carbon energy exchange traded funds fell about 20% in the 12 months to March 2025, while the S&P 500 was up about 9%.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:01:06",
+      "quote": "have fallen about 20% over the past 12 months",
+      "concepts": [
+        "Total Shareholder Return"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clean energy's market weakness is not recent: Mathew says that over five years a global clean energy index rose only a low single digit percent, while the S&P 500 returned about 80% and broad energy funds kept up with it.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:04:13",
+      "quote": "a global clean energy index up a low single digit percent, so dramatic underperformance",
+      "concepts": [
+        "Total Shareholder Return"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By Jaffe's count of PitchBook data, the 12 biggest oil company investors spent $56 billion on clean technology acquisitions from 2005 through 2024, led by Shell at $18.5 billion, Total at $9.7 billion and BP at $8.5 billion.",
+      "kind": "number",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:08:40",
+      "quote": "the actual company that did the most was Shell, investing $18.5 billion",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Jaffe's study finds that clean technology investment moves with the oil price: in years when oil prices fall sharply, clean technology investment falls too.",
+      "kind": "mechanism",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:10:44",
+      "quote": "this investing in clean tech was actually pro-cyclical with oil",
+      "concepts": [
+        "Capital Discipline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries supplied about 5 GW of a 50 GW load in ERCOT at one point in the day in March 2025, a momentary 10% share, after the fleet grew from around 4 GW to around 9 GW.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:16:10",
+      "quote": "it's contributing five gigawatts on a 50 gigawatt peak",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As batteries grow and let more renewables onto a grid, they erode the economics of gas plants, at least for baseload use.",
+      "kind": "mechanism",
+      "speaker": "Shanu Mathew",
+      "at": "00:16:10",
+      "quote": "that kind of erodes the economics for a NAT gas plant, at least on a base load basis",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Combined-Cycle Gas Turbine",
+        "Capacity Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mathew puts global gas turbine orders at about 100 GW a year in the early 2000s, 40 GW two years before the show and 60 GW in 2024, with makers booking backlog into 2030.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:22:21",
+      "quote": "down to 40 gigawatts two years ago, 60 gigawatts last year",
+      "concepts": [
+        "Combustion Turbine",
+        "Slot Reservation Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jaffe argues that new gas plants cannot solve a two to three year US capacity problem, because a developer without a plant already planned and equipment secured cannot build one in that time.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:21:21",
+      "quote": "If you don't have a plant already on the books with the equipment, you can't build the natural gas plant",
+      "concepts": [
+        "Combustion Turbine",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High projected returns on new gas plants depend on assuming full utilization for 30 to 35 years, which Jaffe calls really unlikely.",
+      "kind": "mechanism",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:23:23",
+      "quote": "I'm planning on keeping my plant at full utilization for 30 years or 35 years",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Capacity Factor",
+        "Unlevered Internal Rate of Return"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The cost of a fully installed combined-cycle gas plant rose from about $1,000 to $1,500 per kW to more than $2,000, with some quoting $2,400, which lengthens the payback period.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:25:39",
+      "quote": "from like a thousand to fifteen hundred dollars a kilowatt to two thousand plus now",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An independent power producer (apparently NRG; the transcript says \"energy\") told investors it could get $70 to $90/MWh for new supply against market prices of $40 to $60. Mathew asks why no such deal has been announced if demand is unlimited.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:25:39",
+      "quote": "70 to 90 dollars per megawatt-hour compared to market prices call it in the forty to sixty range",
+      "concepts": [
+        "Independent Power Producer",
+        "Power Purchase Agreement",
+        "Forward Curve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mathew argues that anyone betting on five to 10 years of scarcity should carry the capital risk, perhaps through competitive or bespoke deals, so that ratepayers of a regulated utility do not pay for an overbuild.",
+      "kind": "opinion",
+      "speaker": "Shanu Mathew",
+      "at": "00:26:42",
+      "quote": "make sure the capital risk is to the folks that are taking that bet",
+      "concepts": [
+        "Stranded Cost",
+        "Merchant Generation",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mathew says regulators should let utilities sign flexible contracts under which hyperscalers pay a premium price or buy down cost inflation for other customers, because hyperscalers, unlike most industry, can afford it.",
+      "kind": "opinion",
+      "speaker": "Shanu Mathew",
+      "at": "00:28:49",
+      "quote": "give utilities a little bit more flexibility in how they arrange contracts",
+      "concepts": [
+        "Large Load Tariff",
+        "Electric Service Agreement",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If technology cuts data center power needs and a hyperscaler closes its site, the cost of the plants built for it can fall back on ratepayers, as with nuclear plants that some customers are still paying for.",
+      "kind": "mechanism",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:31:05",
+      "quote": "Then it winds up with us the ratepayer again",
+      "concepts": [
+        "Stranded Cost",
+        "Large Load",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Constellation's chief executive, who runs the largest US nuclear fleet, talked down an immediate power crisis in March 2025 and saw hyperscalers potentially scaling back, while still expecting a long-term need for new supply.",
+      "kind": "fact",
+      "speaker": "Shanu Mathew",
+      "at": "00:33:13",
+      "quote": "He actually sees hyperscalers potentially scaling back and being a little bit more measured",
+      "concepts": [
+        "Load Growth",
+        "Load Realization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some hyperscalers hold back from gas deals because they do not trust oil companies' promises to add carbon capture after the plant is built and paid for.",
+      "kind": "mechanism",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:40:39",
+      "quote": "it's one of the things that's holding up some of these deals is actually a trust issue",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One major utility in a region with many data centers told Jaffe, under Chatham House rules, that its shortfall is about 15 hours a year. She questions building a gas plant to run for 30 years to cover that.",
+      "kind": "number",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:42:42",
+      "quote": "they have a 15-hour a year problem",
+      "concepts": [
+        "Peak Demand",
+        "Load Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crooks cites a Duke University study that finds room for about 100 GW of new US load without expanding generation, as long as the load can avoid the hours of highest grid strain.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:42:42",
+      "quote": "there's headroom on the grid to add about a hundred gigawatts of new load without expanding power generation at all",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers run around the clock because chips are over 50% of the roughly $20 billion cost of a 1 GW site and last three to five years, while energy is less than 10% of cost, so cheap power is a weak reason to be flexible.",
+      "kind": "mechanism",
+      "speaker": "Shanu Mathew",
+      "at": "00:46:16",
+      "quote": "over 50% of that is the chips, and the chips have a useful life of like three to five years",
+      "concepts": [
+        "Data Center",
+        "Data Center Utilization",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An offer to connect in two years with some flexible hours, against five years for full service, could make a data center accept flexibility, because the value of being online sooner may exceed the cost of idle chips.",
+      "kind": "mechanism",
+      "speaker": "Shanu Mathew",
+      "at": "00:47:17",
+      "quote": "the time to power value of the opportunity cost of not being online faster may supersede the overall cost of chips",
+      "concepts": [
+        "Speed to Power",
+        "Flexible Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Announced hyperscaler capital spending adds up to about $330 billion for 2025, and Mathew watches that total most closely because a cut of 20% to 40% in 2027 or 2028 would crash the expected new demand.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:48:23",
+      "quote": "are gonna spend 330 billion at Capac this year, predominantly on AI",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jaffe argues that the failures of oil companies in offshore wind may show poor execution and shifting strategy, especially at BP, and do not prove that oil companies should stay out of alternatives.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:51:45",
+      "quote": "did they make a mistake or did they have poor execution",
+      "concepts": [
+        "Offshore Wind Power",
+        "Capital Discipline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US integrated oil majors outperformed European ones by about 100 percentage points and trade at about twice their multiples, which Mathew reads partly as investor preference for companies that stayed with molecules over those that moved into power.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:54:54",
+      "quote": "The US counterparts trade at like 2x, their European counterparts",
+      "concepts": [
+        "Total Shareholder Return",
+        "Capital Discipline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jaffe sees low oil prices as basically bad for the whole energy sector: clean technology investment falls, shale profits thin, and rival LNG priced against oil becomes more competitive with US cargoes.",
+      "kind": "mechanism",
+      "speaker": "Amy Myers Jaffe",
+      "at": "01:02:17",
+      "quote": "low oil prices is basically bad for everyone",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Crude Oil Benchmark"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Clean technology acquisitions by the 12 biggest oil company investors, 2005 to 2024",
+      "value": "56",
+      "unit": "$ billion",
+      "as_of": "2024",
+      "region": "global",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:09:44"
+    },
+    {
+      "metric": "Investment by the top eight clean technology investors, 2005 to 2024",
+      "value": "90.6",
+      "unit": "$ billion",
+      "as_of": "2024",
+      "region": "global",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:09:44"
+    },
+    {
+      "metric": "Clean technology acquisition spending in its peak year, in Jaffe's data",
+      "value": "19",
+      "unit": "$ billion",
+      "as_of": "2021",
+      "region": "global",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:09:44"
+    },
+    {
+      "metric": "ERCOT battery output at one point in the day, on a load of 50 GW",
+      "value": "5",
+      "unit": "GW",
+      "as_of": "2025-03",
+      "region": "ERCOT",
+      "speaker": "Shanu Mathew",
+      "at": "00:16:10"
+    },
+    {
+      "metric": "Global gas turbine orders, last year",
+      "value": "60",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "global",
+      "speaker": "Shanu Mathew",
+      "at": "00:22:21"
+    },
+    {
+      "metric": "Installed cost of a combined-cycle gas plant",
+      "value": "2,000 or more, some quoting 2,400",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Shanu Mathew",
+      "at": "00:25:39"
+    },
+    {
+      "metric": "Price an independent power producer says it can get for new supply",
+      "value": "70 to 90",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Shanu Mathew",
+      "at": "00:25:39"
+    },
+    {
+      "metric": "Annual hours of shortfall at one major utility with many data centers",
+      "value": "15",
+      "unit": "hours per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:42:42"
+    },
+    {
+      "metric": "New load the US grid could take without new generation if it is flexible (Duke study)",
+      "value": "about 100",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:42:42"
+    },
+    {
+      "metric": "Cost of a hyperscale data center (round figure)",
+      "value": "20",
+      "unit": "$ million per MW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Shanu Mathew",
+      "at": "00:46:16"
+    },
+    {
+      "metric": "Energy's share of the total cost of a data center",
+      "value": "less than 10, maybe less than 5",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Shanu Mathew",
+      "at": "00:46:16"
+    },
+    {
+      "metric": "Hyperscaler capital spending announced for the year",
+      "value": "330",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "global",
+      "speaker": "Shanu Mathew",
+      "at": "00:48:23"
+    },
+    {
+      "metric": "BP's announced cut in renewables spending",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2025-02",
+      "region": "global",
+      "speaker": "Ed Crooks",
+      "at": "00:49:33"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Where are the deals?",
+      "explanation": "Test a scarcity story by looking for signed contracts. If buyers are desperate and sellers can earn a large premium, announcements should follow quickly; when they do not, one side doubts the demand or the price.",
+      "speaker": "Shanu Mathew",
+      "at": "00:25:39"
+    },
+    {
+      "name": "Put the overbuild risk on the one making the bet",
+      "explanation": "Nobody knows the final load number, so choose the structure that holds up if it is wrong: whoever profits from scarcity or causes the build should pay for the asset if demand disappears.",
+      "speaker": "Shanu Mathew",
+      "at": "00:26:42"
+    },
+    {
+      "name": "Compare energy cost with what sits idle",
+      "explanation": "A load is flexible only if the saving beats the cost of idle equipment. With short-lived chips dominating data center cost, a price discount rarely does, but earlier access to power can.",
+      "speaker": "Shanu Mathew",
+      "at": "00:46:16"
+    },
+    {
+      "name": "Go back to old forecasts",
+      "explanation": "Jaffe revisits her scenarios with clients about five years later, separating errors of analysis from outside shocks, and uses the result to prepare for the next surprise.",
+      "speaker": "Amy Myers Jaffe",
+      "at": "01:12:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Corporate acquisitions of clean technology companies will fall again in 2025, continuing the decline from the 2021 peak (Jaffe calls this a guess).",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:10:44",
+      "quote": "same thing's gonna trend in 25",
+      "deadline": "2025"
+    },
+    {
+      "text": "ERCOT will add another five to 10 GW of batteries after reaching around 9 GW.",
+      "speaker": "Shanu Mathew",
+      "at": "00:15:05",
+      "quote": "They're gonna bring on another, you know, call it another five to ten gigawatts",
+      "deadline": null
+    },
+    {
+      "text": "The energy sector might be going into a period of low oil prices.",
+      "speaker": "Amy Myers Jaffe",
+      "at": "01:02:17",
+      "quote": "we might be going into a period of low oil prices",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether gas solves the near-term capacity problem",
+      "position": "New plants cannot arrive in two to three years, and their returns rest on unlikely utilization, so batteries, demand management and better use of wires may serve better.",
+      "against": "Shanu Mathew's view that gas has a viable near-term role and that load growth needs all available options",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:21:21"
+    },
+    {
+      "topic": "Whether the energy transition is over",
+      "position": "The global transition continues with government support in many countries; the claim that it is over is a US industry mantra.",
+      "against": "Statements at CERAWeek, including one she attributes to Saudi Aramco's leadership, that switching to immature alternatives has been self-destructive",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:18:11"
+    },
+    {
+      "topic": "Why European oil majors lagged",
+      "position": "Investors penalized the move into power and renewables and rewarded companies that stayed with what they know.",
+      "against": "Jaffe's emphasis on management quality and execution at each company, whatever its region",
+      "speaker": "Shanu Mathew",
+      "at": "00:54:54"
+    }
+  ],
+  "concepts": [
+    "Total Shareholder Return",
+    "Capital Discipline",
+    "Battery Energy Storage System",
+    "Combined-Cycle Gas Turbine",
+    "Combustion Turbine",
+    "Slot Reservation Agreement",
+    "Overnight Capital Cost",
+    "Capacity Factor",
+    "Independent Power Producer",
+    "Merchant Generation",
+    "Power Purchase Agreement",
+    "Stranded Cost",
+    "Rate Base",
+    "Large Load Tariff",
+    "Hyperscale Data Center",
+    "Flexible Data Center",
+    "Curtailment-Enabled Headroom",
+    "Speed to Power",
+    "Load Growth",
+    "Load Realization",
+    "Virtual Power Plant",
+    "Reconductoring",
+    "Carbon Capture and Storage",
+    "Liquefied Natural Gas"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Lazard Asset Management",
+      "kind": "company"
+    },
+    {
+      "name": "New York University",
+      "kind": "organization"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Intersect Power",
+      "kind": "company"
+    },
+    {
+      "name": "BP",
+      "kind": "company"
+    },
+    {
+      "name": "Shell plc",
+      "kind": "company"
+    },
+    {
+      "name": "TotalEnergies",
+      "kind": "company"
+    },
+    {
+      "name": "ExxonMobil",
+      "kind": "company"
+    },
+    {
+      "name": "Saudi Aramco",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Moss Landing Battery Fire",
+      "kind": "event"
+    },
+    {
+      "name": "CERAWeek",
+      "kind": "event"
+    },
+    {
+      "name": "Shanu Mathew",
+      "kind": "person"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Duke University study on grid headroom for flexible load (title not given)",
+      "author": "Duke University",
+      "at": "00:42:42"
+    },
+    {
+      "kind": "other",
+      "title": "NYU analysis of clean technology acquisitions, 2005 to 2024, using PitchBook data",
+      "author": "Amy Myers Jaffe",
+      "at": "00:08:40"
+    },
+    {
+      "kind": "report",
+      "title": "Shell Scenarios, 1993 edition",
+      "author": "Shell",
+      "at": "01:09:50"
+    },
+    {
+      "kind": "report",
+      "title": "J.P. Morgan global energy storage outlook (title not given)",
+      "author": "JPMorgan Chase",
+      "at": "00:15:05"
+    }
+  ],
+  "open_questions": [
+    "What utilization do developers assume in the returns they quote for new gas plants, and what happens at half of it?",
+    "What contract terms would make a hyperscaler pay in full if it closes a data center early?",
+    "Will hyperscaler capital spending hold in 2027 and 2028, the years Mathew names as the risk?",
+    "How many utilities have a shortfall as small as 15 hours a year, and what would it cost to cover it without a new plant?"
+  ]
+}

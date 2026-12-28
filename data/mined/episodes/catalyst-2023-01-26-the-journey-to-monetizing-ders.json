@@ -1,0 +1,517 @@
+{
+  "episode_id": "catalyst-2023-01-26-the-journey-to-monetizing-ders",
+  "one_liner": "CPower's Mathew Sachs says monetizing distributed energy is held back by data access, static interconnection rules and slow market reform, not technology, so load reduction stays the main product for now.",
+  "summary": "Shayle Kann asks Mathew Sachs of CPower, an aggregator that sells distributed flexibility to grids, why the long-promised market for small devices has been slow. Sachs defines a distributed resource as anything on the distribution grid that stores, uses or makes electricity and can respond to a signal, and says demand response has moved from phone calls to automated dispatch and from seasonal peaks to many grid services. An aggregator earns its place by spreading fixed costs, reducing performance risk across thousands of sites and combining pieces that could not qualify alone, such as summer thermostats with winter industrial load in PJM. Kann doubts that a thermostat earns enough to support several middlemen. Sachs answers that shipped smart thermostats have cut installation cost and that more controllable devices per home spread the cost of winning a customer. He says technology is not the barrier. The barriers are meter data that arrives a day late, paper consent forms and distribution grids planned for the worst hour of the year, which blocks devices from injecting power. FERC Order 2222 lets mixed aggregations into wholesale markets, but in January 2023 only New York and California had approved plans, MISO wanted to wait until 2029 and some operators wanted aggregation limited to one node. Until injection is solved, reducing load remains the largest product; batteries, thermostats and similar devices are about a sixth of CPower's portfolio. He is confident in managed electric vehicle charging today and sees value in vehicles feeding the grid later, despite warranty problems. Kann notes that the sector is behind what people expected ten years earlier.",
+  "why_it_matters": "It separates the parts of the distributed energy problem that technology has solved from those that need utilities, regulators and market operators to agree, which is where a developer's time will go. Its forecasts come from a company that sells this service, and Kann is a venture investor in the sector, so the growth figures for 2030 are best read as an aggregator's expectation to be checked against actual enrollment.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "wholesale-design",
+    "regulation-institutions",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Mathew Sachs",
+      "role": "Senior Vice President, Strategic Planning and Business Development",
+      "org": "CPower"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:16",
+      "title": "Defining distributed resources and demand response",
+      "summary": "A resource is anything on the distribution grid that can respond to a signal; demand response is one way to be paid for it."
+    },
+    {
+      "at": "00:05:36",
+      "title": "From manual to optimized",
+      "summary": "Signals became automatic, regulators more supportive, and uses spread beyond seasonal peaks."
+    },
+    {
+      "at": "00:07:40",
+      "title": "What an aggregator does",
+      "summary": "It spreads fixed cost, pools performance risk and joins pieces that could not qualify alone."
+    },
+    {
+      "at": "00:11:54",
+      "title": "Is there enough value to share",
+      "summary": "Kann doubts home devices can support many middlemen; Sachs points to lower install cost and more watts per customer."
+    },
+    {
+      "at": "00:17:09",
+      "title": "Barriers in data and grid rules",
+      "summary": "Late meter data, paper consent and worst-hour interconnection studies limit participation."
+    },
+    {
+      "at": "00:24:02",
+      "title": "FERC Order 2222 status",
+      "summary": "Two plans approved and four pending, with disputes over delay and single-node aggregation."
+    },
+    {
+      "at": "00:30:20",
+      "title": "What takes part today",
+      "summary": "Load dominates; devices are about a sixth of CPower's portfolio and growing fast."
+    },
+    {
+      "at": "00:33:52",
+      "title": "Electric vehicles",
+      "summary": "Managed charging works now, especially with school buses; feeding the grid faces warranty and interconnection limits."
+    },
+    {
+      "at": "00:41:40",
+      "title": "Whack-a-mole pricing",
+      "summary": "Markets designed for central plants make it hard to predict where value will appear."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sachs defines distributed energy resources as anything on the distribution grid that stores, consumes or generates electricity and can respond to a signal, which includes a connected refrigerator as well as a battery.",
+      "kind": "fact",
+      "speaker": "Mathew Sachs",
+      "at": "00:02:16",
+      "quote": "located in the distribution grid and B can respond to a signal",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Aggregators add value in three ways: they spread fixed costs for technology, measurement and compliance over many sites, lower performance risk through numbers, and combine loads that could not meet a program's rules alone.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:08:41",
+      "quote": "if you have 17,000 resources connected to the grid, there's some mitigation of that risk of performance",
+      "concepts": [
+        "DER Aggregation",
+        "Curtailment Service Provider"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An aggregator can pair summer thermostat load with excess winter industrial load in PJM to make a full-season product that qualifies for the capacity market.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:09:46",
+      "quote": "taking summer heavy thermostats and say PJM, combining it with excess winter industrial load in PJM",
+      "concepts": [
+        "DER Aggregation",
+        "Capacity Market",
+        "Demand Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The revenue from controlling one home thermostat is too small to pay three separate intermediaries between the customer and the grid.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:11:54",
+      "quote": "it's not enough to allow for, you know, three different intermediaries to take a slice of the pie",
+      "concepts": [
+        "DER Aggregation",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home demand response became cheaper because a mailed smart thermostat replaced a truck visit to install a switch; Sachs guesses install cost fell 80 to 90%, using rough figures he says he is unsure of.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:12:58",
+      "quote": "So their their cost went down 80, 90 percent",
+      "concepts": [
+        "Direct Load Control",
+        "Demand Response"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Customer acquisition cost per watt falls as more devices in one home can be controlled, since electric vehicles, water heaters, refrigerators and thermostats raise the watts gained with each customer.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:14:02",
+      "quote": "you're getting more watts per customer acquired",
+      "concepts": [
+        "DER Aggregation",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home and business load complement each other in a late-day peak: when California's evening ramp ends around nine o'clock, much commercial load has gone and demand has moved into homes.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:15:07",
+      "quote": "by putting that Resi and C and I load, they naturally complement each other",
+      "concepts": [
+        "Duck Curve",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aggregators often have to install their own meters even where a utility smart meter exists, because without real-time access they get data the next day, which is no use for real-time programs and never pays in homes.",
+      "kind": "fact",
+      "speaker": "Mathew Sachs",
+      "at": "00:18:15",
+      "quote": "we have to often put in our own meter, even when there's an AMI deployed",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many utilities in 2023 still required a signed letter, sometimes a wet signature, before sharing a customer's energy data, while a credit check needs only a ticked box.",
+      "kind": "fact",
+      "speaker": "Mathew Sachs",
+      "at": "00:19:23",
+      "quote": "for many utilities, you still need a wet signature",
+      "concepts": [
+        "Advanced Metering Infrastructure"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities decide whether a battery or solar system may inject power by looking at the most loaded hour of the year on that line, so as few as one to three hours out of 8,760 can block it.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:20:30",
+      "quote": "they're gonna look at the worst hour or when the most demand was on that line of the entire year",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand response is the easiest entry for distributed resources because it only changes load and injects nothing, so it avoids the interconnection limits that hold back batteries and microgrids.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:20:30",
+      "quote": "demand response is modulating load there is no injection for that",
+      "concepts": [
+        "Demand Response",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of January 2023 all six market operators had filed plans under FERC Order 2222; those of the New York and California operators were approved and four were pending.",
+      "kind": "fact",
+      "speaker": "Mathew Sachs",
+      "at": "00:27:06",
+      "quote": "All six ISOs and RTO proposals have been filed with FERC",
+      "concepts": [
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO asked FERC to delay its Order 2222 implementation until 2029, which Sachs lists among the issues slowing distributed resources.",
+      "kind": "fact",
+      "speaker": "Mathew Sachs",
+      "at": "00:27:06",
+      "quote": "MISO wants to delay implementation till 2029",
+      "concepts": [
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Limiting an aggregation to a single node removes many of its benefits, and Sachs argues it contradicts Order 2222, which called for aggregation as broad as possible.",
+      "kind": "opinion",
+      "speaker": "Mathew Sachs",
+      "at": "00:28:09",
+      "quote": "this removes many of the the benefits of aggregations",
+      "concepts": [
+        "DER Aggregation",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About a sixth of CPower's portfolio in early 2023 was devices such as backup generators, microgrids, batteries and thermostats; the vast majority of participation was still load reduction.",
+      "kind": "number",
+      "speaker": "Mathew Sachs",
+      "at": "00:31:44",
+      "quote": "just around a sixth of our portfolio is these assets",
+      "concepts": [
+        "Demand Response",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shutting down an industrial process suits one to three dispatches a year, while some CPower programs dispatched about 60 times a year, so frequent grid services need automated load.",
+      "kind": "number",
+      "speaker": "Mathew Sachs",
+      "at": "00:31:44",
+      "quote": "good for one, two, maybe three dispatches a year, where where we have some programs that are dispatching 60 times a year",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Managed charging lets more electric vehicles share the same local wires, by taking turns or charging at half rate, and CPower was already doing it in 2023, mainly with school bus fleets.",
+      "kind": "fact",
+      "speaker": "Mathew Sachs",
+      "at": "00:34:54",
+      "quote": "we could take turns or we could both charge at 50%",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vehicles feeding power back to the grid face manufacturer warranties that could be voided and the same worst-hour interconnection limits that stationary batteries face.",
+      "kind": "fact",
+      "speaker": "Mathew Sachs",
+      "at": "00:36:00",
+      "quote": "from manufacturer warranties that could be voided to to the same dynamic versus static grid",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resource aggregation had not lived up by 2023 to what its supporters expected a decade earlier, which Kann attributes partly to how slowly electricity regulation changes.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:39:28",
+      "quote": "DER aggregation has to date not lived up entirely to the promise of a decade ago",
+      "concepts": [
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Market rules written for central power plants make the value of distributed resources hard to predict, because it moves between capacity, energy and ancillary services and between regions.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:41:40",
+      "quote": "market design that was set up for central station assets and kind of shoehorning all these distributed technologies into that",
+      "concepts": [
+        "Revenue Stacking",
+        "Ancillary Service",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of CPower's portfolio from devices rather than load reduction",
+      "value": "about one sixth",
+      "unit": "share",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:31:44"
+    },
+    {
+      "metric": "Grid services from distributed resources by 2030, CPower expectation",
+      "value": "around 100 or more",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:37:19"
+    },
+    {
+      "metric": "Electric vehicle share of that contribution by 2030, CPower expectation",
+      "value": "20 to 25",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:37:19"
+    },
+    {
+      "metric": "MISO's requested Order 2222 implementation date",
+      "value": "2029",
+      "unit": "year",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "Mathew Sachs",
+      "at": "00:27:06"
+    },
+    {
+      "metric": "Dispatches a year in some CPower programs",
+      "value": "60",
+      "unit": "dispatches/year",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:31:44"
+    },
+    {
+      "metric": "Coal capacity still to retire through 2030, as Sachs recalls reading",
+      "value": "about 50",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:42:42"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The flexibility sandwich",
+      "explanation": "Customers with devices supply flexibility on one side and the grid buys it on the other. Each layer in between must earn its share by cutting fixed cost, pooling risk or making small pieces qualify; too many layers and nothing is left.",
+      "speaker": "Mathew Sachs",
+      "at": "00:07:40"
+    },
+    {
+      "name": "Static versus dynamic grid",
+      "explanation": "A grid planned for its worst hour refuses anything that could hurt in that hour. A grid with visibility and dispatch rights can accept the same device and use it to relieve that hour, but only if customer, utility and market operator coordinate.",
+      "speaker": "Mathew Sachs",
+      "at": "00:20:30"
+    },
+    {
+      "name": "Use the problem to solve the problem",
+      "explanation": "Electric vehicles overload local wires if all charge at once, and managing the same vehicles removes the overload. Look for flexibility inside the new load before building for it.",
+      "speaker": "Mathew Sachs",
+      "at": "00:36:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US grid services from distributed resources will about triple by 2030, to around 100 GW or more.",
+      "speaker": "Mathew Sachs",
+      "at": "00:37:19",
+      "quote": "we believe that grid services will more than triple by 2030 to well north of 100 gigawatts",
+      "deadline": "2030"
+    },
+    {
+      "text": "Electric vehicles will supply between a fifth and a quarter of grid services from distributed resources by 2030.",
+      "speaker": "Mathew Sachs",
+      "at": "00:37:19",
+      "quote": "EVs will make up somewhere between a fifth and a quarter to that contribution",
+      "deadline": "2030"
+    },
+    {
+      "text": "Three or four US market regions will install more than one gigawatt-hour each of commercial and industrial behind-the-meter batteries within about five years.",
+      "speaker": "Mathew Sachs",
+      "at": "00:38:24",
+      "quote": "projected to install over a gigawatt-hour over the the next in five years",
+      "deadline": "2028"
+    },
+    {
+      "text": "New York will probably lead California in megawatts at first under FERC Order 2222, because it can transfer resources already in its ancillary service program.",
+      "speaker": "Mathew Sachs",
+      "at": "00:29:18",
+      "quote": "New York will likely lead in in megawatts",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether home devices earn enough to support aggregation",
+      "position": "Lower installation cost and more controllable devices per home are making residential programs competitive with commercial ones.",
+      "against": "Shayle Kann, who says the economics are too thin for several intermediaries",
+      "speaker": "Mathew Sachs",
+      "at": "00:12:58"
+    },
+    {
+      "topic": "How narrow an aggregation may be",
+      "position": "Aggregations should be as broad as possible, as Order 2222 intended.",
+      "against": "Market operators that asked FERC to limit aggregations to a single node",
+      "speaker": "Mathew Sachs",
+      "at": "00:28:09"
+    },
+    {
+      "topic": "Value of simple managed charging",
+      "position": "One-way managed charging already solves much of the local problem that electric vehicles create.",
+      "against": "People who dismiss it as old compared with vehicles feeding the grid",
+      "speaker": "Mathew Sachs",
+      "at": "00:36:00"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Demand Response",
+    "Demand Resource",
+    "Curtailment Service Provider",
+    "Direct Load Control",
+    "Advanced Metering Infrastructure",
+    "Behind-the-Meter Storage",
+    "Capacity Market",
+    "Ancillary Service",
+    "Revenue Stacking",
+    "Duck Curve",
+    "Electric Vehicle Charging Load",
+    "Load Flexibility"
+  ],
+  "new_concepts": [
+    {
+      "name": "Managed Charging",
+      "definition": "Control of when and how fast electric vehicles charge, without sending power back to the grid, so that more vehicles fit on the same wires and load moves away from peaks.",
+      "aliases": [
+        "V1G",
+        "smart charging"
+      ]
+    },
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Use of an electric vehicle's battery to inject power into the grid through a bi-directional charger.",
+      "aliases": [
+        "V2G",
+        "bi-directional charging"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "CPower Energy",
+      "kind": "company"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 745",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Mathew Sachs",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Who pays for giving aggregators real-time access to utility smart meter data?",
+    "What visibility and dispatch rights would a utility need before it stops judging connections by the worst hour of the year?",
+    "Does single-node aggregation protect reliability enough to justify the value it removes?",
+    "Will vehicle makers change warranties to allow regular discharge to the grid?",
+    "How close did distributed grid services get to the path toward 100 GW by 2030?"
+  ]
+}

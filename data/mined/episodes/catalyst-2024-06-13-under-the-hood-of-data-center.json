@@ -1,0 +1,493 @@
+{
+  "episode_id": "catalyst-2024-06-13-under-the-hood-of-data-center",
+  "one_liner": "Former Microsoft energy chief Brian Janous says data center demand is real even after removing zombie requests, and that data centers can connect sooner by using on-site assets to stay off the system peak.",
+  "summary": "Shayle Kann talks with Brian Janous, who ran energy at Microsoft for almost 12 years and co-founded Cloverleaf Infrastructure, which develops sites for large power users. Janous describes how the question changed after 2022. A cloud region used to need a few hundred megawatts, while AI training must sit on one campus or close together, so companies began looking for single points on the grid that could supply a gigawatt. That led them to AEP and its 765-kilovolt lines. He says AEP's queue of 80 to 90 GW is far above real demand, but that the real part almost certainly exceeds 10 GW, which is still huge. The binding problem is peak: 10 GW of firm load needs at least 10 GW of new peak capacity plus reserves. Janous doubts that training will be widely curtailed, because expensive servers need high utilization, though avoiding a few peak hours a year may be possible. He rejects going off-grid this decade, since that mostly means moving from the power grid to the gas grid. He prefers two other routes. Data centers already own generators and batteries that could serve the grid, as in Dublin, where new data centers must be dispatchable to get a connection. Utilities can also get more from existing lines, which goes against their habit of growing rate base but helps them win customers. On climate, he says the hyperscalers' targets are probably not achievable on the timelines they set and that clean power now ranks behind getting power at all. More efficient chips will not help, he argues, because companies will use the savings to build more powerful models at the same site.",
+  "why_it_matters": "It frames large load connection as a peak problem that can be negotiated, with Dublin as a working case of dispatchability in return for a connection. The recording is from June 2024, so its queue and forecast figures are a dated snapshot. Janous now develops sites for large loads and talks with utilities about these solutions, which gives him an interest in the view that flexibility and better use of existing lines are the answer.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "transmission-interconnection",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Brian Janous",
+      "role": "Co-founder; former vice president of energy at Microsoft",
+      "org": "Cloverleaf Infrastructure"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:09",
+      "title": "Inside Microsoft as AI arrived",
+      "summary": "Janous recalls how questions about data center size changed in 2022 and power became the main worry."
+    },
+    {
+      "at": "00:08:32",
+      "title": "From cloud regions to gigawatt campuses",
+      "summary": "Training models need low latency inside one site, which forces very large loads onto single grid points."
+    },
+    {
+      "at": "00:11:44",
+      "title": "Zombie requests and AEP",
+      "summary": "Queues overstate demand, but the real part is still very large and concentrated along AEP's 765-kilovolt lines."
+    },
+    {
+      "at": "00:17:01",
+      "title": "Why data centers need such high availability",
+      "summary": "Cloud applications sit in a physical region; diesel backup standards date from smaller sites."
+    },
+    {
+      "at": "00:21:18",
+      "title": "Can AI training be curtailed",
+      "summary": "Training is a batch process, but the cost of servers pushes operators toward constant use."
+    },
+    {
+      "at": "00:26:42",
+      "title": "Three options for getting power sooner",
+      "summary": "Janous dismisses going off-grid and favors on-site assets that serve the grid and better use of the utility system."
+    },
+    {
+      "at": "00:33:03",
+      "title": "Utility incentives",
+      "summary": "Spending less runs against rate base growth, but faster connection helps a utility win large customers."
+    },
+    {
+      "at": "00:35:34",
+      "title": "Climate targets against speed",
+      "summary": "Targets set before AI and queue delays are probably out of reach on time, and power now comes before clean power."
+    },
+    {
+      "at": "00:40:52",
+      "title": "Why efficiency will not reduce demand",
+      "summary": "A better chip means a more powerful data center at the same site, not a smaller one."
+    }
+  ],
+  "claims": [
+    {
+      "text": "AEP's reported 80 to 90 GW of large load requests in 2024 was far above real demand because many were zombie requests, but Janous judged the real demand to be almost certainly above 10 GW.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:13:50",
+      "quote": "there is still an extraordinarily large amount of demand inside of that system, and it is in excess of 10 gigawatts almost certainly",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The forecast of data center demand in AEP's territory for 2030 rose from about 4 GW in January 2024 to nearly 15 GW by May 2024.",
+      "kind": "number",
+      "speaker": "Brian Janous",
+      "at": "00:14:53",
+      "quote": "PJM had roughly four gigawatts of anticipated data center demand for AEP by 2030. And by May, AEP revised that up to closer to 15",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Adjustment",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hyperscalers clustered along AEP's 765-kilovolt lines because it was the place in the US that could most easily supply a gigawatt to a single site; other developers followed and swelled the queue.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:13:50",
+      "quote": "everyone sort of went to the one place in the country that could most easily support that. And that of course is AEP",
+      "concepts": [
+        "765-Kilovolt Transmission",
+        "Hyperscale Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI training pushed demand toward gigawatt-scale single sites because a training model needs very low latency and has to run in one building, one campus or sites very close together.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:10:38",
+      "quote": "you can't have a training model that exists across multiple regions because there's a very low latency requirement for that model",
+      "concepts": [
+        "AI Training Workload",
+        "Hyperscale Data Center",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microsoft moved to a power-first approach to choosing data center sites about two years before generative AI took off, because yearly additions had grown from tens or hundreds of megawatts toward gigawatts.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:06:10",
+      "quote": "we had really shifted our strategy towards a power, sort of power first approach to how we thought about siding",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The standard of 48 hours of diesel backup at data centers is partly a relic of small sites on distribution lines; most large data centers now connect at very high voltage, where supply is more reliable, so there is probably some room to flex.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:18:03",
+      "quote": "that backup is probably a bit of a relic because when we first started building these data centers 15 years ago, most of them were relatively small",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI training is a batch process that could in theory pause, but servers cost so much that operators want very high utilization, so training may avoid a few peak hours a year and will not follow wind or solar output.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:22:21",
+      "quote": "they're not curtailable loads in the sense of you're gonna follow the sun with a training model",
+      "concepts": [
+        "AI Training Workload",
+        "Temporal Flexibility",
+        "Data Center Utilization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI inference needs high availability much like search or other cloud services, because users expect an immediate answer, so it offers less flexibility than training.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:22:21",
+      "quote": "those applications are still going to require a very high availability, similar to what what you would expect in normal cloud applications",
+      "concepts": [
+        "AI Inference Workload",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The utility's problem is peak, not energy: connecting 10 GW of firm around-the-clock load raises system peak by 10 GW and requires that much new peak capacity plus a reserve margin.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:25:39",
+      "quote": "it needs 10 gigawatts of new peak capacity to support their because they just increased their system peak by 10 gigawatts",
+      "concepts": [
+        "Peak Demand",
+        "Planning Reserve Margin",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Taking a large data center off-grid this decade is not a real solution: it usually means a gas plant, which swaps the power grid for a gas grid with its own constraints and questions about firm supply.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:27:43",
+      "quote": "I'm gonna go from connecting to the power grid to connecting to the gas grid, which in and of itself also has constraints on it",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Gas Generation",
+        "Firm Fuel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers are already microgrids with generators and battery backup, but as of 2024 using those assets to serve the grid had been done without becoming normal practice.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:29:46",
+      "quote": "it hasn't become normalized that data center behind the meter assets really become grid assets",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Generation",
+        "Flexible Data Center",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Dublin's grid operator was moving toward a data center moratorium, and industry persuaded it to require dispatchability in exchange for a connection, so new data centers there install gas generators behind the meter to stay off the peak.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:30:49",
+      "quote": "require data centers to be dispatchable in exchange for a grid connection",
+      "concepts": [
+        "Data Center Moratorium",
+        "Flexible Data Center",
+        "Behind-the-Meter Gas Generation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities have been motivated to spend as much as possible on infrastructure to grow rate base, so low-cost upgrades to existing lines go against habit. The incentive to accept them is winning large customers faster than other utilities.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:33:03",
+      "quote": "utilities have been motivated to spend as much money as possible on infrastructure because they want to put that in a rate base and make money at it",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Rate Base Growth",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many utilities have no tariff for dispatchable large load, so attracting multi-gigawatt customers requires regulatory innovation in service levels and in how the utility recovers its costs.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:34:08",
+      "quote": "not every utility has a dispatchable tariff, right",
+      "concepts": [
+        "Large Load Tariff",
+        "Non-Firm Load Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reducing data centers' contribution to peak demand is probably the best way to avoid more fossil fuel plants, since utilities were revising resource plans to add or extend them in order to meet peak.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:38:45",
+      "quote": "if there are a way to reduce that contribution to peak demand, that's probably the best way to avoid further additions",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Peak Demand",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers' order of priorities changed: a few years before 2024, zero-carbon energy from the first day was becoming non-negotiable; now they need power first and a line of sight to clean supply later. Janous had left Microsoft and calls this his perception.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:40:52",
+      "quote": "we need power now and we need a path to get lots of it",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "More efficient chips will not cut data center power demand: a company that finds a 3 GW site would use a chip twice as efficient to build a data center twice as powerful, not a 1.5 GW one.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:41:54",
+      "quote": "They're gonna build a three gigawatt data center that is twice as powerful as the one they thought they were gonna build",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "AI Training Workload"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Large load requests in AEP's queue, as cited in the conversation",
+      "value": "80 to 90",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "AEP territory",
+      "speaker": "Brian Janous",
+      "at": "00:12:46"
+    },
+    {
+      "metric": "AEP data center demand expected by 2030, January 2024 forecast",
+      "value": "about 4",
+      "unit": "GW",
+      "as_of": "2024-01",
+      "region": "AEP territory, PJM",
+      "speaker": "Brian Janous",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "AEP data center demand expected by 2030, May 2024 revision",
+      "value": "closer to 15",
+      "unit": "GW",
+      "as_of": "2024-05",
+      "region": "AEP territory, PJM",
+      "speaker": "Brian Janous",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Total US data center load, approximate and possibly a year or two old",
+      "value": "about 20",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:15:54"
+    },
+    {
+      "metric": "Size of a big cloud region at the end of the 2010s",
+      "value": "a few hundred",
+      "unit": "MW",
+      "as_of": "2019",
+      "region": "Global",
+      "speaker": "Brian Janous",
+      "at": "00:08:32"
+    },
+    {
+      "metric": "Diesel backup standard at early data centers",
+      "value": "48",
+      "unit": "hours",
+      "as_of": null,
+      "region": null,
+      "speaker": "Brian Janous",
+      "at": "00:19:12"
+    },
+    {
+      "metric": "Data center share of Ireland's electricity",
+      "value": "almost 20",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Ireland",
+      "speaker": "Brian Janous",
+      "at": "00:30:49"
+    },
+    {
+      "metric": "Increase in Microsoft's emissions since its climate commitment",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Global",
+      "speaker": "Shayle Kann",
+      "at": "00:35:34"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Queue, haircut, still huge",
+      "explanation": "Discount a load queue heavily for speculative requests, then compare what remains with the system it must connect to. AEP's likely 10 GW was about one eighth of its queue and still about half of all US data center load at the time.",
+      "speaker": "Shayle Kann",
+      "at": "00:14:53"
+    },
+    {
+      "name": "High capital cost means high utilization",
+      "explanation": "Any asset with a very high upfront cost, such as a nuclear plant, an electrolyzer or a GPU cluster, will be run as much as possible. Expect flexibility from it only in a few hours, or when the alternative is years of waiting.",
+      "speaker": "Brian Janous",
+      "at": "00:24:35"
+    },
+    {
+      "name": "A data center is a power plant with servers attached",
+      "explanation": "Look at a data center as generation and storage that happen to sit beside computers. The question then becomes what those assets could do for the grid in the hours when it is short.",
+      "speaker": "Brian Janous",
+      "at": "00:28:46"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "AEP will not connect 90 GW of requested large load within ten years of June 2024.",
+      "speaker": "Brian Janous",
+      "at": "00:12:46",
+      "quote": "There's no reason to believe that AEP is gonna connect 90 gigawatts in the next 10 years",
+      "deadline": "2034"
+    },
+    {
+      "text": "The major tech companies will probably miss the climate targets they set for around 2030.",
+      "speaker": "Brian Janous",
+      "at": "00:37:44",
+      "quote": "those targets are probably not achievable in the time horizons that they had all set",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether chip efficiency will erase data center demand growth",
+      "position": "Efficiency gains go into more computing at the same site, so they will not reduce power demand in this case.",
+      "against": "Skeptics, described by Kann, who say efficiency will erase most of the growth",
+      "speaker": "Brian Janous",
+      "at": "00:41:54"
+    },
+    {
+      "topic": "Whether AI training is a highly curtailable load",
+      "position": "The idea is somewhat overblown, because the cost of servers rules out running only when wind or solar is available.",
+      "against": "The common argument that training models, like crypto mining, can be switched off at will",
+      "speaker": "Brian Janous",
+      "at": "00:22:21"
+    },
+    {
+      "topic": "Whether data centers should go off-grid",
+      "position": "There is no true off-grid option at 500 MW to 1 GW this decade; gas still depends on a grid, and nuclear will not arrive within two to four years.",
+      "against": "The frequent suggestion that data centers should simply make their own power",
+      "speaker": "Brian Janous",
+      "at": "00:27:43"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "765-Kilovolt Transmission",
+    "Peak Demand",
+    "Planning Reserve Margin",
+    "Flexible Data Center",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Data Center Moratorium",
+    "Large Load Tariff",
+    "Grid-Enhancing Technology",
+    "Averch-Johnson Effect",
+    "Speed to Power",
+    "Long-Term Load Forecast"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Cloverleaf Infrastructure",
+      "kind": "company"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Brian Janous",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption",
+      "author": "Electric Power Research Institute",
+      "at": "00:02:04"
+    }
+  ],
+  "open_questions": [
+    "How many hours a year would operators of training clusters accept shutting down in return for a connection years earlier?",
+    "Could a US utility copy Dublin's rule of dispatchability in exchange for a connection?",
+    "What return would make a utility prefer squeezing more from existing lines over building a new plant?",
+    "How much of the diesel backup at data centers connected at high voltage is still needed?",
+    "If zero-carbon supply comes later than the load, who tracks whether it arrives?"
+  ]
+}

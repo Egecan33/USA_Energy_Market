@@ -1,0 +1,411 @@
+{
+  "episode_id": "usea-power-sector-2026-05-07-usea-power-sector-podcast-episode-240",
+  "one_liner": "Former New York regulator and AEMO chief Audrey Zibelman says distributed resources scale when planners model the least-cost outcome first and regulators then pay utilities for capital productivity instead of capital spend.",
+  "summary": "Herman Trabish interviews Audrey Zibelman, who co-chaired the advisory council behind a new Pew Charitable Trusts playbook on distributed energy. She once ran New York's utility commission and Australia's grid operator AEMO, and now chairs Landis+Gyr and sits on the boards of the wind and storage developer Squadron and of Emirates Water and Electric Company. Zibelman wants good utility practice redefined so that the best utilities are those that use customer-side assets to keep the system reliable at lower cost. Aggregation is what makes this work: 500 kilowatts from a small customer cannot replace a generator, but many such customers at the right point, known to the operator, can be relied on beyond the peak. She then turns to incentives. Utilities listen to regulators because, by her figure, 90% of their revenue comes from retail rate cases, so New York's Reforming the Energy Vision tried to reward deferring capital instead of spending it, through non-wires alternatives, efficiency and demand response. Asked whether it worked, she says New York has made a lot of progress, then moves to Australia, where rooftop solar went from rare to about one in three people. She credits two things: AEMO replaced backward-looking load growth with scenarios that asked what a far more distributed grid would cost, and governments made permitting and installation easy. Trabish doubts that this transfers, since no US body plans the whole country. Zibelman answers that Australia is also a federation, that its states ran the programs and competed, and that US states need a larger role, starting from modeling everyone trusts. On data centers, she says flexible demand lets a system built for rare peaks and failures connect load faster and avoid some investment. The show is sponsored by EnergyHub, a virtual power plant vendor, and the talk gives no measured savings.",
+  "why_it_matters": "It gives a usable order of steps for distributed energy policy from someone who has regulated utilities and run grids: model the least-cost mix, change what utilities earn on, then remove friction for customers. It is also advocacy for a report she helped lead, on a show sponsored by a vendor in the field, by the chair of Landis+Gyr, which makes electricity meters (outside knowledge), who is also a director of a wind and storage developer. The episode offers no evidence of what New York's reform saved, and the best counterpoint comes from the host, who notes that no US planner has the reach AEMO has.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "regulation-institutions",
+    "utilities-finance",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Audrey Zibelman",
+      "role": "Board chair; non-executive director of Squadron and of Emirates Water and Electric Company; former chair of the New York Public Service Commission and former CEO of the Australian Energy Market Operator; advisory council co-chair of the Pew playbook",
+      "org": "Landis+Gyr"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:05",
+      "title": "The Pew playbook and its co-chair",
+      "summary": "Trabish introduces the report on distributed energy and Zibelman's posts, past and present."
+    },
+    {
+      "at": "00:02:13",
+      "title": "From demand response to virtual power plants",
+      "summary": "Zibelman wants customer-based assets built into how systems are designed and run, and explains why aggregation makes them dependable."
+    },
+    {
+      "at": "00:05:42",
+      "title": "Utility earnings and New York's REV",
+      "summary": "She explains why regulation is the lever for utility behavior and what REV tried to reward."
+    },
+    {
+      "at": "00:11:27",
+      "title": "New York's progress and Australia's solar surge",
+      "summary": "New York moved toward a goal, while in Australia rooftop solar spread fast."
+    },
+    {
+      "at": "00:13:40",
+      "title": "Scenario planning at AEMO",
+      "summary": "AEMO asked what the least-cost system would look like under very different shares of distributed and renewable supply."
+    },
+    {
+      "at": "00:18:26",
+      "title": "Why adoption took off",
+      "summary": "Easy permitting, trusted installers and good economics normalized rooftop solar until it was at times the largest resource."
+    },
+    {
+      "at": "00:21:31",
+      "title": "Does the model fit the United States?",
+      "summary": "Trabish points to divided US authority; Zibelman says states can lead if the modeling is trusted."
+    },
+    {
+      "at": "00:23:54",
+      "title": "Data centers and affordability",
+      "summary": "Zibelman argues that flexible demand uses an inefficient system better, so load connects sooner with less investment."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Zibelman would redefine good utility practice so that the best utilities are those that use customer-based assets to keep the system reliable and efficient at much lower cost than the alternative.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:02:13",
+      "quote": "really good utilities are the ones that use their customer-based assets to keep the system reliable",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small customer loads cannot replace a power plant one by one, but when they are aggregated at the right point on the grid and the utility knows they are available, it can rely on them for daily operation as well as for peak demand.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:04:34",
+      "quote": "if you aggregate all those in the the right point and the utility knows they're available, suddenly you can start relying on those resources",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's introduction of spinning reserves from the demand side showed that load reduction that does not hurt the customer is a very reliable resource, according to Zibelman, a former PJM executive.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:04:34",
+      "quote": "we learned this back at PJM when we introduced spinning reserves from the demand side",
+      "concepts": [
+        "Synchronized Reserve",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulation is the most effective way to change a utility's business model, because about 90% of utility revenue is set in retail rate cases, by Zibelman's estimate.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:06:52",
+      "quote": "the most effective way to exchange utility business models is to change regulatory models because 90% of utility revenues come out of the rate retail rate cases",
+      "concepts": [
+        "General Rate Case",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York's Reforming the Energy Vision had three aims: a more resilient grid after Hurricane Sandy, affordability, and letting customers benefit from new technology.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:07:56",
+      "quote": "we needed to make the system in New York more resilient. This was after Hurricane Sandy",
+      "concepts": [
+        "Grid Resilience",
+        "Reforming the Energy Vision"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If aggregated customer resources can do the job of a substation far more cheaply, the utility should be rewarded for choosing them, and customers gain from the deferral even if growing load eventually requires the substation.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:09:01",
+      "quote": "even if eventually you're going to have to build that substation because load is going to continue to grow, the value of deferring capital to consumers is fantastic",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "REV applied its new utility incentives to non-wires alternatives, energy efficiency and demand response, and Zibelman says New York has continued to do that.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:10:15",
+      "quote": "we did it with non-wires alternatives as well as energy efficiency and demand response",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Demand Response",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During Zibelman's time at AEMO, rooftop solar in Australia went from very few homes to about one in three Australians.",
+      "kind": "number",
+      "speaker": "Audrey Zibelman",
+      "at": "00:11:27",
+      "quote": "by the time I left it was became like one out of three Australians",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AEMO, which planned both of Australia's interconnected systems, moved from extending past load growth to scenario planning: it asked what the cost of service would be if, for example, distributed resources were 30% of the grid instead of 4% or 5%.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:15:58",
+      "quote": "what would happen in a system if if we were able to move to a much more distributed architecture and and it was 30% of the grid, not the four or five",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Zibelman argues that energy policy should worry less about a green premium and more about the risk premium that uncertainty puts into market prices, which governments can reduce.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:17:22",
+      "quote": "It's the risk premium that's being priced into the market that we should look to eliminate",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rooftop solar spread quickly in Australia because permitting and installation were easy, people trusted the installers and the economics worked, not because of customers' politics.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:18:26",
+      "quote": "the government made it so easy to get permitting, so easy to add solar on the roof",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar in Australia grew from a small share of supply to at times the largest resource on the system, which AEMO and the utilities had to learn to manage.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:19:42",
+      "quote": "solar was a small portion of the grid to significant enough that at times it was the largest resource on the system",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Australia now has so much rooftop solar that electricity is given away for free in the afternoon, according to Zibelman.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:12:28",
+      "quote": "they have so much solar on the roof, they give away electricity for free in the afternoon",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australian states, not the national operator, drove solar permitting, incentives and information programs, and in a way competed to have the best ones. Zibelman concludes that US states need to take a much larger role.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:22:42",
+      "quote": "the states were the ones who were driving the permitting programs, the various incentives, the information programs",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Trabish doubts that Australia's path fits the United States, because AEMO could plan the whole country while US authority is split state by state and FERC lacks that control.",
+      "kind": "opinion",
+      "speaker": "Herman K. Trabish",
+      "at": "00:21:31",
+      "quote": "So, AEMO could plan the whole system. We can't really do that in the US",
+      "concepts": [
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The electric system is inefficient by design, because it must hold enough capacity for a few peak hours a year and for equipment failures. Fast, secure distributed resources can avoid some of that investment and let data centers connect sooner.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:25:13",
+      "quote": "avoid having to make investments just to deal with the what ifs of the world",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Virtual Power Plant",
+        "Data Center",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of utility revenue set in retail rate cases, guest's estimate",
+      "value": "90",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Audrey Zibelman",
+      "at": "00:06:52"
+    },
+    {
+      "metric": "Australians with rooftop solar when Zibelman left AEMO",
+      "value": "about 1 in 3",
+      "unit": "people",
+      "as_of": null,
+      "region": "Australia",
+      "speaker": "Audrey Zibelman",
+      "at": "00:11:27"
+    },
+    {
+      "metric": "Coal share in Australia, as stated",
+      "value": "60",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Australia",
+      "speaker": "Audrey Zibelman",
+      "at": "00:14:49"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Move the cheese",
+      "explanation": "Utilities go where the regulator puts the reward. If the return sits on capital spend they build; if it moves to capital productivity they look for the cheaper way to meet the same reliability need.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:10:15"
+    },
+    {
+      "name": "Plan backward from the best outcome",
+      "explanation": "Instead of projecting today's growth rate, model the system at several very different end points, compare cost to consumers, and only then design the policy that leads to the best one. Politics comes after the engineering and economics.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:15:58"
+    },
+    {
+      "name": "Normalization beats targets",
+      "explanation": "Once a technology is easy to buy, trusted and pays for itself, people adopt it as an ordinary purchase, as they did mobile phones, and adoption can move faster than any government target.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:19:42"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether Australia's distributed energy path can be copied in the United States",
+      "position": "Australia is also a federation whose states ran the programs, so US states can get there with transparent modeling and better coordination.",
+      "against": "Herman Trabish's point that no US body can plan the whole system the way AEMO does",
+      "speaker": "Audrey Zibelman",
+      "at": "00:22:42"
+    },
+    {
+      "topic": "How utilities should plan for demand-side resources",
+      "position": "Plan for what distributed resources could become under a least-cost scenario, then build programs to get there.",
+      "against": "The practice of projecting current growth and saying demand-side resources cannot be counted on",
+      "speaker": "Audrey Zibelman",
+      "at": "00:17:22"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Demand Response",
+    "Synchronized Reserve",
+    "General Rate Case",
+    "Cost-of-Service Regulation",
+    "Performance-Based Regulation",
+    "Averch-Johnson Effect",
+    "Non-Wires Alternative",
+    "Reforming the Energy Vision",
+    "Grid Resilience",
+    "Behind-the-Meter Solar",
+    "Integrated Resource Plan",
+    "Load Factor",
+    "Data Center",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Use of demand response, storage, efficiency or distributed generation to defer or avoid a grid investment such as a substation.",
+      "aliases": [
+        "NWA",
+        "non-wires solution"
+      ]
+    },
+    {
+      "name": "Reforming the Energy Vision",
+      "definition": "New York's utility regulation reform of the 2010s, which tried to reward utilities for using distributed resources and deferring capital instead of only earning on capital spent.",
+      "aliases": [
+        "New York REV"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Audrey Zibelman",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    },
+    {
+      "name": "New York State Public Service Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Australian Energy Market Operator",
+      "kind": "organization"
+    },
+    {
+      "name": "Pew Charitable Trusts",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Landis+Gyr",
+      "kind": "company"
+    },
+    {
+      "name": "EnergyHub",
+      "kind": "company"
+    },
+    {
+      "name": "Hurricane Sandy",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Distributed Energy Can Unleash the Resilient, Affordable Grid of the Future; A policy playbook for bringing critical technology resources to scale across the U.S.",
+      "author": "Commissioned by the Pew Charitable Trusts",
+      "at": "00:00:05"
+    },
+    {
+      "kind": "podcast",
+      "title": "USEA Power Sector Podcast episode with Pat Wood on the same Pew project",
+      "author": "Herman K. Trabish",
+      "at": "00:26:22"
+    }
+  ],
+  "open_questions": [
+    "What did New York's non-wires and performance incentives actually save customers?",
+    "Which US state or regional body could run a least-cost scenario plan that covers generation, transmission and distribution together?",
+    "How would a performance reward be set so that utilities do not claim credit for deferrals that would have happened anyway?",
+    "How do operators keep the system stable when rooftop solar is at times the largest resource?"
+  ]
+}

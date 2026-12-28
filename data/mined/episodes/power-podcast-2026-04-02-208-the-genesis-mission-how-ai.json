@@ -1,0 +1,391 @@
+{
+  "episode_id": "power-podcast-2026-04-02-208-the-genesis-mission-how-ai",
+  "one_liner": "DOE's Dario Gil says AI models trained on trusted simulations can run up to 10,000 times faster, which could shorten fusion design and grid studies, while AI's own growth is now limited by the supply of energy.",
+  "summary": "Aaron Larson interviews Dario Gil, DOE Under Secretary for Science and director of the Genesis Mission, a federal program launched in November 2025. Its stated aim is to double the productivity of US research and development within a decade, through a shared computing platform, a set of national challenges and changes in university teaching. Gil explains the central method with fusion. Physicists have simulation codes that match experiments well but take days to months to run. A neural network trained on their output, called a surrogate model, can give predictions 1,000 to 10,000 times faster, so engineers could test designs in hours. He then gives two grid examples. Grid operators told DOE that 80 to 90% of interconnection applications are deficient, and a DOE program is developing AI agents to correct them before submission, which it estimates could let studies begin up to a year earlier. At Brookhaven, an emulator called GridFM could cut a planning study of the Texas grid from 20 years of computing to about two months. Larson asks how this fits with AI's own power demand. Gil answers that energy now sets the pace of AI. He lists better use of the grid, firm generation, on-site power for data centers, nuclear energy, later fusion, and more efficient chips. New AI clusters at Argonne and Oak Ridge, built with companies such as NVIDIA, Oracle and AMD, were due to run in 2026, with a much larger one at Argonne in 2027. Success for him would mean 50 to 100 advances comparable to AlphaFold in three to five years. He speaks for the program he runs, and most of the gains he describes are expected, not yet achieved.",
+  "why_it_matters": "For power markets the useful part is narrow. If 80 to 90% of interconnection requests arrive with errors, some of the queue delay may come from paperwork that software could fix. The faster grid model matters for a similar reason, since planners today can test only one or two locations for a large load. Both results were estimates from the agency behind the projects, with no independent test cited, and Larson did not press on what happens if an emulator is wrong.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "transmission-interconnection",
+    "generation",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Dario Gil",
+      "role": "Under Secretary for Science and Director of the Genesis Mission",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:14",
+      "title": "What the Genesis Mission is",
+      "summary": "A computing platform, a set of national challenges and new university curricula, led by DOE and its laboratories."
+    },
+    {
+      "at": "00:04:25",
+      "title": "Surrogate models for fusion",
+      "summary": "Neural networks trained on validated simulations could turn months of computing into hours."
+    },
+    {
+      "at": "00:08:36",
+      "title": "Interconnection and grid planning",
+      "summary": "AI agents to correct deficient applications, and an emulator for power flow studies."
+    },
+    {
+      "at": "00:12:14",
+      "title": "Energy for AI and AI for energy",
+      "summary": "Data centers have reached gigawatt scale, and Gil calls energy the rate-limiting step for AI."
+    },
+    {
+      "at": "00:15:49",
+      "title": "New supercomputers and industry partners",
+      "summary": "Clusters at Argonne and Oak Ridge are due in 2026, with a 100,000 GPU system at Argonne in 2027."
+    },
+    {
+      "at": "00:22:20",
+      "title": "What success would look like",
+      "summary": "Gil uses AlphaFold as the yardstick and compares the platform with the early internet."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Genesis Mission, led by the US Department of Energy, aims to double the productivity and impact of the roughly $1 trillion a year that America spends on research and development within a decade.",
+      "kind": "fact",
+      "speaker": "Dario Gil",
+      "at": "00:01:14",
+      "quote": "we seek to double the productivity and impact of America's trillion-dollar a year research and development engine within a decade",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "A surrogate model is a neural network trained on the output of a validated physics simulation. It gives predictions 1,000 to 10,000 times faster than the simulation, so designs can be tested in hours instead of days or months.",
+      "kind": "mechanism",
+      "speaker": "Dario Gil",
+      "at": "00:05:34",
+      "quote": "the surrogate model can be 1,000, 10,000 times faster than what we can obtain with the simulations in high-performance computing",
+      "concepts": [
+        "Surrogate Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fusion suits AI acceleration because its high-performance simulation codes already match experiments closely, which gives trusted data on which to train faster models.",
+      "kind": "mechanism",
+      "speaker": "Dario Gil",
+      "at": "00:04:25",
+      "quote": "these high-performance computing simulation codes really matched the observations that we have with experiments",
+      "concepts": [
+        "Fusion Energy",
+        "Surrogate Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI is also used to adjust the operating parameters of fusion plasma, in work involving Google DeepMind and Commonwealth Fusion Systems.",
+      "kind": "fact",
+      "speaker": "Dario Gil",
+      "at": "00:07:35",
+      "quote": "you're using AI to optimize the operating parameters of the plasma, of the reactor itself",
+      "concepts": [
+        "Fusion Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators told the US Department of Energy that 80 to 90% of generator interconnection applications are deficient when they are submitted.",
+      "kind": "number",
+      "speaker": "Dario Gil",
+      "at": "00:08:36",
+      "quote": "80 to 90% of interconnection applications are deficient",
+      "concepts": [
+        "Generator Interconnection",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "DOE estimates that AI agents which correct interconnection applications before submission could let studies begin up to a year earlier. The program, Artificial Intelligence for Interconnection, was still being developed in April 2026.",
+      "kind": "forecast",
+      "speaker": "Dario Gil",
+      "at": "00:08:36",
+      "quote": "we would expect the interconnection studies to begin up to a year before it would have been possible without those tools",
+      "concepts": [
+        "Generator Interconnection",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid planners typically test only one or two locations when they study expansion for a large load, because existing power flow solvers are too slow for more.",
+      "kind": "mechanism",
+      "speaker": "Dario Gil",
+      "at": "00:10:01",
+      "quote": "it's typically limited to like one to two location scenarios due to computational constraints of the existing power flow solvers",
+      "concepts": [
+        "Power Flow Model",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Texas grid study with 2,000 nodes, over 1,000 connection points, 4,000 contingencies and 10 daily load scenarios at 5-minute steps needs about 10 billion power flow runs, which would take 20 years with current methods.",
+      "kind": "number",
+      "speaker": "Dario Gil",
+      "at": "00:11:12",
+      "quote": "you basically end up with something like 10 billion power flow simulations. And in today's method, it would take you 20 years",
+      "concepts": [
+        "Power Flow Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brookhaven National Laboratory's GridFM emulator is said to speed up power flow calculations about 100 times, which would cut a 20-year Texas grid study to about two months. This is DOE's own estimate for a study its team is still exploring.",
+      "kind": "number",
+      "speaker": "Dario Gil",
+      "at": "00:11:12",
+      "quote": "With AI emulation, instead of 20 years, it's going to be done in two months of calculations",
+      "concepts": [
+        "Power Flow Model",
+        "Surrogate Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy has become the rate-limiting step for progress in AI: a DOE supercomputer once drew 30 to 50 MW, while planned data centers reach one to ten gigawatts.",
+      "kind": "opinion",
+      "speaker": "Dario Gil",
+      "at": "00:12:14",
+      "quote": "the rate-limiting step of how fast AI can progress and the impact that it will have in all our lives is going to be dependent on energy",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gil lists the administration's answers to AI power demand as better use of the existing grid, more firm generation, behind-the-meter plants built by data center operators, and faster nuclear construction, with fusion later.",
+      "kind": "fact",
+      "speaker": "Dario Gil",
+      "at": "00:13:15",
+      "quote": "allow data center operators to build their own generation behind the meter",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center",
+        "Fusion Energy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Public laboratories and technology companies cooperate in the Genesis Consortium of 27 firms because each lacks something: the laboratories hold scientific data, expertise and unique instruments, and the companies bring computing systems and AI models.",
+      "kind": "mechanism",
+      "speaker": "Dario Gil",
+      "at": "00:21:12",
+      "quote": "the national laboratories possess both the domain expertise in the physical sciences, unique scientific data sets, and unique user facilities",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gil's measure of success for the Genesis Mission is 50 to 100 advances comparable to AlphaFold across the sciences within three to five years, plus a lasting AI computing platform for researchers.",
+      "kind": "opinion",
+      "speaker": "Dario Gil",
+      "at": "00:24:56",
+      "quote": "we have 50 to 100 AlphaFold examples across all domains of science",
+      "concepts": [],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Interconnection applications that are deficient, as reported to DOE by grid operators",
+      "value": "80 to 90",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Dario Gil",
+      "at": "00:08:36"
+    },
+    {
+      "metric": "Speed-up of power flow calculations with the GridFM emulator, DOE estimate",
+      "value": "100",
+      "unit": "times",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Dario Gil",
+      "at": "00:10:01"
+    },
+    {
+      "metric": "Power flow runs in the Texas grid planning example",
+      "value": "about 10 billion",
+      "unit": "simulations",
+      "as_of": "2026-04",
+      "region": "ERCOT",
+      "speaker": "Dario Gil",
+      "at": "00:11:12"
+    },
+    {
+      "metric": "Power use of an earlier large DOE supercomputer",
+      "value": "30 to 50",
+      "unit": "MW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Dario Gil",
+      "at": "00:12:14"
+    },
+    {
+      "metric": "Size of the Argonne AI cluster due to operate in 2026",
+      "value": "about 10,000",
+      "unit": "GPUs",
+      "as_of": "2026",
+      "region": "Illinois",
+      "speaker": "Dario Gil",
+      "at": "00:16:53"
+    },
+    {
+      "metric": "Size of the Argonne AI cluster planned for 2027",
+      "value": "100,000",
+      "unit": "GPUs",
+      "as_of": "2027",
+      "region": "Illinois",
+      "speaker": "Dario Gil",
+      "at": "00:16:53"
+    },
+    {
+      "metric": "Industrial partners in the Genesis Consortium",
+      "value": "27",
+      "unit": "companies",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Dario Gil",
+      "at": "00:15:49"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Slow and exact trains fast and approximate",
+      "explanation": "Where a trusted but slow simulation exists, run it enough times to create training data, then use the trained network to explore many options. The method depends on how well the simulation matched reality in the first place.",
+      "speaker": "Dario Gil",
+      "at": "00:05:34"
+    },
+    {
+      "name": "Count the scenarios before trusting the study",
+      "explanation": "Multiply locations, contingencies, load days and time steps to see how many cases a full planning study needs. If the solver can handle only a few, the plan reflects computing limits as well as engineering.",
+      "speaker": "Dario Gil",
+      "at": "00:11:12"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "An AI cluster of about 10,000 GPUs built by NVIDIA and Oracle will be operating at Argonne National Laboratory in 2026.",
+      "speaker": "Dario Gil",
+      "at": "00:16:53",
+      "quote": "will be operational this year to uh deploy a system with about 10,000 state-of-the-art GPUs",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Argonne National Laboratory will have a 100,000 GPU cluster in 2027, the largest science-oriented cluster in the world.",
+      "speaker": "Dario Gil",
+      "at": "00:16:53",
+      "quote": "to stand up a 100,000 GPU cluster in 2027 in Argonne",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Interconnection Queue",
+    "Generator Interconnection",
+    "Large Load Interconnection",
+    "Power Flow Model",
+    "Data Center",
+    "Load Growth",
+    "Behind-the-Meter Generation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Surrogate Model",
+      "definition": "A machine learning model trained on the output of a slower physics simulation so that it can give approximate answers many times faster, used for example in fusion design and power flow studies.",
+      "aliases": [
+        "AI emulator",
+        "simulation surrogate"
+      ]
+    },
+    {
+      "name": "Fusion Energy",
+      "definition": "Power generation from fusing light nuclei, which needs plasma at 100 million degrees or more held away from cold walls by electromagnetic fields until more energy comes out than went in.",
+      "aliases": [
+        "Fusion Power",
+        "Nuclear Fusion",
+        "Commercial Fusion"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Genesis Mission",
+      "kind": "event"
+    },
+    {
+      "name": "Argonne National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Oak Ridge National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Brookhaven National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "AMD",
+      "kind": "company"
+    },
+    {
+      "name": "Google DeepMind",
+      "kind": "company"
+    },
+    {
+      "name": "Commonwealth Fusion Systems",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Dario Gil",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Protein Data Bank",
+      "author": "Started at Brookhaven National Laboratory",
+      "at": "00:22:20"
+    }
+  ],
+  "open_questions": [
+    "How accurate is GridFM compared with conventional power flow solvers in rare or stressed conditions?",
+    "How much of interconnection delay comes from deficient applications, and how much from studies and network upgrades?",
+    "Will AI's own energy savings keep pace with the demand from gigawatt-scale data centers?",
+    "Which of the 50 to 100 hoped-for advances would be in energy?"
+  ]
+}

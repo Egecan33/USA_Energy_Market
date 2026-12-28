@@ -1,0 +1,95 @@
+{
+"episode_id": "transmission-modo-2024-12-12-hydropower-and-long-duration-energy-storage",
+"one_liner": "Kate Gilmartin of the British Hydropower Association argues that Britain can build pumped hydro again, but only if a cap and floor contract gives investors the revenue floor that private projects have lacked.",
+"summary": "This episode is about Great Britain. Ed Porter of Modo Energy interviews Kate Gilmartin, who runs the trade association for UK hydropower. She sorts the technology into run of river, reservoir hydro, pumped storage and tidal range. The four existing pumped storage plants, all built over 50 years ago under state ownership, hold 26 GWh behind 2.8 GW and now cycle far more often than when they balanced coal and nuclear. At least 11 projects, nearly 10 GW and about 200 GWh, hope to use a planned cap and floor scheme. It would work like the one for interconnectors: consumers top up revenue below a floor, and developers pay back above a cap, over an expected 25 years. She says the missing revenue support has been the main barrier, since these are costly projects with long development. SSE has committed about £100 million to ground investigation at Coire Glas and still has no final investment decision. She expects nothing to be commissioned before 2030. The two disagree on batteries. Gilmartin thinks batteries should not compete in this longer-duration space, because their operation over decades is less certain, while Porter prefers to define the system need and let technologies compete. She adds that reservoir hydro holds about 900 GWh that could be used more flexibly, and that levelized cost is too blunt a metric to judge tidal range, where she sees 20 GW of potential.",
+"why_it_matters": "It shows how one country proposes to finance assets with long lives and high up-front cost that private investors have not built in Britain so far: a revenue floor paid by consumers with a cap on profits. The debate over whether support should be technology neutral or reserved for long-lived assets is reusable elsewhere, though nobody on air draws a US comparison. Gilmartin represents hydropower developers, so her view that batteries should stay out of this segment is an interested one.",
+"signal": 3,
+"pillars": ["storage-flexibility", "generation", "project-finance-development"],
+"guests": [
+{"name": "Kate Gilmartin", "role": "Chief Executive", "org": "British Hydropower Association"}
+],
+"sections": [
+{"at": "00:02:00", "title": "Four kinds of hydropower", "summary": "Gilmartin separates run of river, reservoir, pumped storage and tidal range."},
+{"at": "00:03:03", "title": "Pumped storage then and now", "summary": "Plants built to balance coal and nuclear now cycle more often to follow variable renewables."},
+{"at": "00:06:08", "title": "The overlooked reservoir fleet", "summary": "Existing reservoir hydro holds about 900 GWh and could be operated more flexibly."},
+{"at": "00:09:22", "title": "Capacity factor, age and value", "summary": "Kinlochleven and the 1950s Scottish schemes illustrate long life and high output hours."},
+{"at": "00:12:32", "title": "Inertia and scale", "summary": "Spinning turbines give stability, and some planned schemes reach 1.8 GW."},
+{"at": "00:13:33", "title": "Why nothing has been built since the 1980s", "summary": "Earlier plants were state funded; private investors need price stabilization and planning consent."},
+{"at": "00:16:46", "title": "How the cap and floor would work", "summary": "Gilmartin explains the floor, the cap, the expected 25-year term and the two application streams."},
+{"at": "00:18:54", "title": "Batteries or pumped hydro", "summary": "Porter argues for competition against a defined system need, Gilmartin for keeping batteries out of the longer-duration segment."},
+{"at": "00:26:21", "title": "Timetable and supply chain", "summary": "Applications were hoped for by the end of 2025, no plant is expected before 2030, and global supply chains are a constraint."},
+{"at": "00:32:53", "title": "Tidal range and local energy", "summary": "Gilmartin criticizes levelized cost as a metric and argues that distribution-level generation is neglected."}
+],
+"claims": [
+{"text": "Great Britain's four pumped storage plants, all built over 50 years ago, were designed to pump with cheap night power from coal and nuclear and generate at the early evening peak.", "kind": "fact", "speaker": "Kate Gilmartin", "at": "00:03:03", "quote": "we'd use that cheaper electricity to pump water up into the upper reservoir", "concepts": ["Pumped Storage Hydropower", "Energy Arbitrage"], "confidence": "high"},
+{"text": "Britain's pumped storage plants cycle much more often than 40 years ago because they now meet peaks and also absorb surplus generation from variable renewables.", "kind": "mechanism", "speaker": "Kate Gilmartin", "at": "00:04:04", "quote": "they cycle a lot more often now because they are there to pick up those peak demands and also to pump when we've got surplus generation", "concepts": ["Pumped Storage Hydropower", "Renewable Curtailment"], "confidence": "medium"},
+{"text": "Britain has 2.8 GW of pumped storage holding 26 GWh, and a pipeline of at least 11 projects of nearly 10 GW with about 200 GWh that hope to use a cap and floor scheme.", "kind": "number", "speaker": "Kate Gilmartin", "at": "00:04:04", "quote": "in the pipeline, there's nearly 10 gigawatts with about 200 gigawatt-hours of storage", "concepts": ["Pumped Storage Hydropower", "Long-Duration Energy Storage", "Development Pipeline"], "confidence": "medium"},
+{"text": "Storage duration depends on how a plant is run: a 1.5 GW pumped hydro scheme run at a third of its capacity delivers for three times as long.", "kind": "mechanism", "speaker": "Kate Gilmartin", "at": "00:05:08", "quote": "you could run that at a third capacity and then you'd have three times as much storage", "concepts": ["Storage Duration", "Pumped Storage Hydropower"], "confidence": "high"},
+{"text": "Britain's conventional reservoir hydro holds about 900 GWh, far more than its 26 GWh of pumped storage, and digitization could let it complement wind and solar better than its fixed morning and evening peak operation.", "kind": "number", "speaker": "Kate Gilmartin", "at": "00:06:08", "quote": "we've got about 900 gigawatt-hours of storage, which is a huge amount when you think of the current pump storage hydro capacity", "concepts": ["Conventional Hydropower", "Long-Duration Energy Storage"], "confidence": "medium"},
+{"text": "Installed capacity understates hydropower: Gilmartin equates Britain's 2 GW fleet to about 8 GW of solar in annual output, with generation in winter and at the evening peak.", "kind": "number", "speaker": "Kate Gilmartin", "at": "00:07:09", "quote": "comparative to solar, that's actually kind of more like eight gigawatt in terms of actual generation", "concepts": ["Capacity Factor", "Conventional Hydropower"], "confidence": "medium"},
+{"text": "Research commissioned by the British Hydropower Association credits the existing hydro fleet with saving UK consumers £1.1 billion on bills in the 2022 energy crisis.", "kind": "number", "speaker": "Kate Gilmartin", "at": "00:11:31", "quote": "it's actually saved us consumers 1.1 billion on our bills", "concepts": ["Conventional Hydropower", "Energy Affordability"], "confidence": "low"},
+{"text": "Pumped hydro supplies inertia because its turbines are large rotating masses, a grid stability service that comes with the technology.", "kind": "mechanism", "speaker": "Kate Gilmartin", "at": "00:12:32", "quote": "these are solid lumps of metal at spin", "concepts": ["Inertia", "Pumped Storage Hydropower"], "confidence": "high"},
+{"text": "No pumped storage has been added in Britain since the 1980s, when plants were funded and organized by the state; Gilmartin says the main barrier since then has been the lack of a price stabilization mechanism that secures investors' return.", "kind": "mechanism", "speaker": "Kate Gilmartin", "at": "00:14:40", "quote": "the main barrier has been the price stabilization mechanism that actually allows the investors to have a secure rate of return", "concepts": ["Cap and Floor Regime", "Pumped Storage Hydropower"], "confidence": "medium"},
+{"text": "Under a cap and floor, consumers pay the developer when returns fall below a floor and the developer pays consumers when profits exceed a cap; Britain already uses it for interconnectors, and a 25-year term is expected for storage.", "kind": "mechanism", "speaker": "Kate Gilmartin", "at": "00:16:46", "quote": "if the rates of return drop below a certain threshold, then the consumer will pay the developer", "concepts": ["Cap and Floor Regime", "Floor and Revenue Share"], "confidence": "high"},
+{"text": "The draft British scheme had two streams, both for at least six hours: one for proven technology over 100 MW, and one for less mature technology of up to 50 MW. Eligibility rules were not final in December 2024.", "kind": "fact", "speaker": "Kate Gilmartin", "at": "00:17:51", "quote": "stream one will be for projects over a hundred megawatts with capacity for six hours", "concepts": ["Cap and Floor Regime", "Storage Duration"], "confidence": "medium"},
+{"text": "Gilmartin argues that batteries should not compete with pumped hydro for longer-duration support, because nobody can guarantee how they will operate over decades, while pumped hydro's long-run behavior is known.", "kind": "opinion", "speaker": "Kate Gilmartin", "at": "00:24:09", "quote": "I don't think batteries should be playing in that sphere really", "concepts": ["Battery Energy Storage System", "Pumped Storage Hydropower", "Long-Duration Energy Storage"], "confidence": "low"},
+{"text": "Porter argues that planners should state the need, for example six to eight hours of storage, and then let pumped hydro, batteries or interconnectors compete, since that is better for consumer cost.", "kind": "opinion", "speaker": "Ed Porter", "at": "00:25:13", "quote": "maybe system need and then open markets feels to me to be a good a good mix", "concepts": ["Long-Duration Energy Storage", "Storage Duration"], "confidence": "medium"},
+{"text": "Location matters for long-duration storage: a cluster of pumped hydro sites in the Scottish Great Glen could hold up to about 200 GWh near offshore wind and new north-south links, a job batteries are unlikely to do there.", "kind": "opinion", "speaker": "Kate Gilmartin", "at": "00:25:13", "quote": "we've got a big cluster around the Great Glen", "concepts": ["Transmission Congestion", "Pumped Storage Hydropower", "Offshore Wind Power"], "confidence": "low"},
+{"text": "SSE committed £100 million to a 1.2 km exploratory tunnel at its Coire Glas pumped hydro site to test the geology, and the project still had no final investment decision, which waits on cap and floor terms.", "kind": "number", "speaker": "Kate Gilmartin", "at": "00:29:24", "quote": "they had committed, you know, 100 million to doing the access tunnel", "concepts": ["Development Capital", "Final Investment Decision", "Pumped Storage Hydropower"], "confidence": "high"},
+{"text": "Pumped hydro depends on a global supply chain, workforce and capital, so British projects compete with ones in Canada and Australia, and moving too many projects at once risks cost inflation.", "kind": "mechanism", "speaker": "Kate Gilmartin", "at": "00:29:24", "quote": "we don't want to overheat that supply chain and see cost escalation and cost inflation", "concepts": ["Pumped Storage Hydropower"], "confidence": "medium"},
+{"text": "Levelized cost of energy is too blunt a basis for rejecting tidal range, Gilmartin argues, because it leaves out external costs, the variability of renewables and the grid reinforcement that offshore wind requires.", "kind": "opinion", "speaker": "Kate Gilmartin", "at": "00:32:53", "quote": "levelised cost of energy as a metric is too blunt an instrument to make these decisions on", "concepts": ["Levelized Cost of Energy", "System Levelized Cost of Energy"], "confidence": "medium"}
+],
+"numbers": [
+{"metric": "Existing pumped storage power capacity", "value": "2.8", "unit": "GW", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:04:04"},
+{"metric": "Existing pumped storage energy capacity", "value": "26", "unit": "GWh", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:04:04"},
+{"metric": "Pumped storage pipeline, power", "value": "nearly 10", "unit": "GW", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:04:04"},
+{"metric": "Pumped storage pipeline, energy", "value": "about 200", "unit": "GWh", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:04:04"},
+{"metric": "Energy storage in conventional reservoir hydro", "value": "about 900", "unit": "GWh", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:06:08"},
+{"metric": "Conventional hydropower capacity", "value": "2", "unit": "GW", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:07:09"},
+{"metric": "Further hydropower potential, per Birmingham University", "value": "1", "unit": "GW", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:07:09"},
+{"metric": "Capacity factor of the Kinlochleven hydro scheme, built in 1919", "value": "95", "unit": "percent", "as_of": "2024", "region": "Scotland", "speaker": "Kate Gilmartin", "at": "00:09:22"},
+{"metric": "Expected length of a storage cap and floor contract", "value": "25", "unit": "years", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:16:46"},
+{"metric": "Potential annual transmission constraint costs in 2030", "value": "six to eight", "unit": "billion GBP per year", "as_of": "2030", "region": "Great Britain", "speaker": "Ed Porter", "at": "00:28:24"},
+{"metric": "Spending on the Coire Glas exploratory tunnel before final investment decision", "value": "100", "unit": "million GBP", "as_of": "2024", "region": "Scotland", "speaker": "Kate Gilmartin", "at": "00:29:24"},
+{"metric": "Tidal range potential", "value": "20", "unit": "GW", "as_of": "2024", "region": "Great Britain", "speaker": "Kate Gilmartin", "at": "00:32:53"}
+],
+"mental_models": [
+{"name": "Trade power for hours", "explanation": "Duration is not fixed: running a storage plant below full power stretches its energy over more hours. Porter applies the same point to batteries, where two six-hour units can serve a ten-hour need at lower output.", "speaker": "Kate Gilmartin", "at": "00:05:08"},
+{"name": "Name the need, then open the market", "explanation": "The planner states how much energy, for how many hours and where, then lets any technology bid to supply it. The planner does not have to guess which technology will still want the job in ten years.", "speaker": "Ed Porter", "at": "00:25:13"}
+],
+"predictions": [
+{"text": "No new pumped storage hydro plant will be commissioned in Great Britain before 2030.", "speaker": "Kate Gilmartin", "at": "00:29:24", "quote": "We we won't see any commissioned until at least 2030", "deadline": "2029-12-31"},
+{"text": "The industry hopes that the application window for the storage cap and floor scheme will open at the end of 2025.", "speaker": "Kate Gilmartin", "at": "00:27:24", "quote": "We're hoping that the application window will be open at the end of 2025", "deadline": "2025-12-31"}
+],
+"disagreements": [
+{"topic": "Whether batteries belong in long-duration support", "position": "Batteries should not play in this segment because their long-run operation cannot be guaranteed, while pumped hydro's can.", "against": "Ed Porter's preference for an open market in which any technology can meet a stated system need", "speaker": "Kate Gilmartin", "at": "00:24:09"},
+{"topic": "Use of levelized cost to judge tidal range", "position": "The metric ignores grid, variability and external costs, so decisions based on it should be revisited.", "against": "Past government decisions that dismissed tidal range for its high levelized cost", "speaker": "Kate Gilmartin", "at": "00:32:53"}
+],
+"concepts": ["Pumped Storage Hydropower", "Long-Duration Energy Storage", "Conventional Hydropower", "Storage Duration", "Energy Arbitrage", "Capacity Factor", "Inertia", "Cap and Floor Regime", "Floor and Revenue Share", "Battery Energy Storage System", "Development Capital", "Final Investment Decision", "Transmission Congestion", "Levelized Cost of Energy", "System Levelized Cost of Energy", "Electrification"],
+"new_concepts": [
+{"name": "Cap and Floor Regime", "definition": "A regulated contract in which consumers top up a project's revenue when it falls below a floor and receive the surplus above a cap, used in Great Britain for interconnectors and planned there for long-duration storage.", "aliases": ["cap and floor", "cap and floor scheme"]},
+{"name": "Tidal Range Power", "definition": "Generation from the height difference between high and low tide, using a barrage or lagoon with low-head turbines, with output that follows a known timetable.", "aliases": ["tidal lagoon", "tidal barrage", "tidal range"]}
+],
+"entities": [
+{"name": "British Hydropower Association", "kind": "organization"},
+{"name": "National Energy System Operator", "kind": "organization"},
+{"name": "Ofgem", "kind": "agency"},
+{"name": "Department for Energy Security and Net Zero", "kind": "agency"},
+{"name": "SSE", "kind": "company"},
+{"name": "Modo Energy", "kind": "company"},
+{"name": "LCP Delta", "kind": "company"},
+{"name": "Kate Gilmartin", "kind": "person"},
+{"name": "Ed Porter", "kind": "person"}
+],
+"references": [
+{"kind": "report", "title": "Report finding a long-duration storage cap and floor a no-regrets decision", "author": "LCP Delta", "at": "00:28:24"},
+{"kind": "report", "title": "Study of remaining UK hydropower potential", "author": "Birmingham University", "at": "00:07:09"},
+{"kind": "report", "title": "Clean Power 2030, cited for constraint costs", "author": null, "at": "00:28:24"}
+],
+"open_questions": [
+"Will the final eligibility rules let stacked batteries of six hours or more compete with pumped hydro for cap and floor contracts?",
+"How large a floor payment would consumers face over 25 years if pumped hydro revenue falls short?",
+"Could Britain's 900 GWh of reservoir hydro be made more flexible without harming water management or output?",
+"How will the storage version of the cap and floor handle the construction and ground risk that Gilmartin says makes pumped hydro harder than interconnectors?"
+]
+}

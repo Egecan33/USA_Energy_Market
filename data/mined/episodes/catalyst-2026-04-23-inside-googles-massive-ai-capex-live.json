@@ -1,0 +1,507 @@
+{
+  "episode_id": "catalyst-2026-04-23-inside-googles-massive-ai-capex-live",
+  "one_liner": "Google's AI infrastructure chief Amin Vahdat says very high data center reliability is not intrinsic but a cost choice, and points to a gigawatt of demand response agreed with utilities.",
+  "summary": "Shayle Kann interviews Amin Vahdat, Google's chief technologist for AI infrastructure, live at Transition-AI in San Francisco, after Google said it would spend $175 to $185 billion on capital projects in 2026. They begin with scale. Training wants the newest and largest cluster about every year, so gigawatt sites that lose that role will probably serve inference. Inference does not strictly need a gigawatt, or even 100 MW, and as models get faster users will want it closer. Vahdat still expects a medium number of medium-sized data centers plus a few large ones, because very many small sites carry management overhead. He then argues that high reliability is not intrinsic. It made sense when compute was a small share of service cost and could be over-provisioned. Now that compute is scarce, he says internal customers would very often take two nines and twice the capacity over four nines and half. The same willingness underlies agreements with utilities for a gigawatt of demand response, in which Google reduces load in the peak week so the utility need not build for it. Google would rather be grid connected and uses on-site power mainly to start sooner, perhaps with mobile equipment. Kann presses on over-provisioning and stranded generation; Vahdat says he would love to have the problem of excess energy and does not expect it in the next few years. He calls microgrid software underinvested. He refuses to rank power, chips and labor as limits, since all are at their maximum. He closes on cost: buildings designed for one type of rack save money but give up flexibility, and that trade now pays because accelerators may draw about 100 times the power of storage racks.",
+  "why_it_matters": "If a large buyer of power says two nines can be acceptable for some computing, the assumption that every data center needs the highest reliability weakens. Vahdat draws the consequence for utilities himself: with demand response they need not provision for their worst week. The evidence is one company's account of itself. Vahdat gives no detail on which workloads run at lower reliability, which utilities signed, or how often Google would be called to reduce load.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "reliability-resilience",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Amin Vahdat",
+      "role": "Chief technologist for AI infrastructure",
+      "org": "Google"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "How big the spending is",
+      "summary": "Kann compares Google's planned 2026 capital spending with US transmission investment, the Vogtle nuclear plant and NASA's budget."
+    },
+    {
+      "at": "00:02:09",
+      "title": "Scale for training and for inference",
+      "summary": "Training clusters turn over about yearly and pass to serving; inference can run at much smaller sites."
+    },
+    {
+      "at": "00:07:21",
+      "title": "Locality and the size of future sites",
+      "summary": "Faster models make distance matter; Vahdat expects a medium number of medium-sized sites plus a few large ones."
+    },
+    {
+      "at": "00:09:37",
+      "title": "Why reliability is so high, and why it can fall",
+      "summary": "Over-provisioning made sense when compute was cheap relative to the service; scarcity changes the choice."
+    },
+    {
+      "at": "00:11:56",
+      "title": "Behind-the-meter power and demand response",
+      "summary": "Google prefers grid power, uses on-site supply to start sooner and has agreed a gigawatt of demand response."
+    },
+    {
+      "at": "00:16:08",
+      "title": "Stranded generation and microgrids",
+      "summary": "Vahdat does not foresee excess energy soon and calls the control software underinvested."
+    },
+    {
+      "at": "00:19:15",
+      "title": "Vertical integration",
+      "summary": "Designing chips, racks, buildings, power and models together adds small gains that multiply."
+    },
+    {
+      "at": "00:21:17",
+      "title": "What limits growth",
+      "summary": "Vahdat will not choose between labor, power and chips."
+    },
+    {
+      "at": "00:23:27",
+      "title": "Physical AI and the edge",
+      "summary": "Safety-critical computing is likely to sit on the device, though shared factory deployments remain possible."
+    },
+    {
+      "at": "00:27:44",
+      "title": "Lowering the cost per megawatt",
+      "summary": "Purpose-built buildings cut wasted space but limit reuse."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Google said with its fourth quarter 2025 earnings that it intended to spend $175 to $185 billion on capital projects in 2026, not all of it for AI infrastructure.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02",
+      "quote": "somewhere between 175 and 185 billion dollars in CapEx this year",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Google's planned 2026 capital spending is five to seven times what the United States spends on electricity transmission in a year, which Kann puts at roughly $25 to $35 billion.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:01:06",
+      "quote": "We spend about 25 or 35 billion dollars a year in CapEx on transmission",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Whoever trains leading AI models wants the newest cluster essentially every year, so a gigawatt site used for training will probably move to serving inference after about one or two years.",
+      "kind": "mechanism",
+      "speaker": "Amin Vahdat",
+      "at": "00:04:10",
+      "quote": "Now you got a gigawatt of capacity that used to be used for training. What are you gonna do with it? Probably gonna serve on it.",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI inference does not strictly need a gigawatt data center and probably not even 100 MW, although the largest models run on many chips at once and need compute, storage and networking located together.",
+      "kind": "fact",
+      "speaker": "Amin Vahdat",
+      "at": "00:04:10",
+      "quote": "You probably don't even need 100 megawatts of capacity",
+      "concepts": [
+        "AI Inference Workload",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As AI models become more efficient and interactive, network distance will become noticeable to users, so inference will want geographic locality; Vahdat says that point has not been reached.",
+      "kind": "forecast",
+      "speaker": "Amin Vahdat",
+      "at": "00:07:21",
+      "quote": "You're going to want to have geographic locality",
+      "concepts": [
+        "AI Inference Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google has generally found a smaller number of larger data centers easier to build than many small ones, because a thousand sites each with 0.1% of capacity bring management overhead, although too much concentration hurts fault tolerance and locality.",
+      "kind": "mechanism",
+      "speaker": "Amin Vahdat",
+      "at": "00:08:27",
+      "quote": "it's easier to build a smaller number of larger sites",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vahdat expects the future AI fleet to be a medium number of medium-sized data centers plus a small number of large ones, and he apologizes for the lack of precision.",
+      "kind": "forecast",
+      "speaker": "Amin Vahdat",
+      "at": "00:08:27",
+      "quote": "medium number of medium-sized data centers augmented with a small number of large data centers",
+      "concepts": [
+        "Data Center",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The very high power reliability of data centers is not intrinsic to computing, and the industry should be thinking about lower reliability power delivery overall.",
+      "kind": "opinion",
+      "speaker": "Amin Vahdat",
+      "at": "00:10:40",
+      "quote": "no, it is not intrinsic, and we should be thinking about lower reliability",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers were built for very high availability because compute was a small share of the cost of a software service, so over-provisioning was cheap; once compute is scarce and a much larger share, that logic reverses.",
+      "kind": "mechanism",
+      "speaker": "Amin Vahdat",
+      "at": "00:10:40",
+      "quote": "a much larger fraction of your overall service cost is in the compute",
+      "concepts": [
+        "Data Center",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Asked to choose between four nines of availability with half the capacity and two nines with twice the capacity, Google's internal customers very often, though not always, would take the extra capacity.",
+      "kind": "fact",
+      "speaker": "Amin Vahdat",
+      "at": "00:11:56",
+      "quote": "Very often, not always, very often they'll say, Oh my gosh, give me two extra capacity",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vahdat says trading reliability for capacity is already happening at Google, but he declines to give details.",
+      "kind": "fact",
+      "speaker": "Amin Vahdat",
+      "at": "00:11:56",
+      "quote": "Without saying too much, it's happening",
+      "concepts": [
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google prefers grid-connected capacity to behind-the-meter power, because a site that supplies itself has to provision for its whole reliability level alone.",
+      "kind": "opinion",
+      "speaker": "Amin Vahdat",
+      "at": "00:12:57",
+      "quote": "If you're behind the meter, you're gonna have to do all that provisioning uh yourself",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Google reached agreements with utilities for one gigawatt of demand response across its fleet in March 2026.",
+      "kind": "fact",
+      "speaker": "Amin Vahdat",
+      "at": "00:12:57",
+      "quote": "agreements with utilities for a gigawatt of demand response across our fleet",
+      "concepts": [
+        "Demand Response",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When a data center agrees to reduce load in the utility's peak week, the utility no longer has to provision for its worst week of the year, which Vahdat says means more available power and less cost for Google and for ratepayers in the region.",
+      "kind": "mechanism",
+      "speaker": "Amin Vahdat",
+      "at": "00:14:01",
+      "quote": "that allows them to provision not for their worst, coldest, hottest, whatever it is, uh, week of the year",
+      "concepts": [
+        "Demand Response",
+        "Flexible Data Center",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google accepts behind-the-meter generation when it brings capacity up fastest, as bridge power that could be mobile, while it invests with utilities in transmission that may arrive a year or two later.",
+      "kind": "fact",
+      "speaker": "Amin Vahdat",
+      "at": "00:14:01",
+      "quote": "we like behind the meter if it means that we get the capacity up most quickly",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bridge power that must meet even two nines of reliability without the grid needs heavy over-provisioning on site, which raises the question of what happens to that equipment once the grid connection arrives.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:15:06",
+      "quote": "You end up over provisioning really heavily, and then eventually you get the grid connection, and now what do you do with all this stuff?",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Stranded Cost",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The software that controls data center microgrids is underinvested: in a demand response event a site may give up 20 to 40% of its load, and software must decide which workloads move, slow down or stop.",
+      "kind": "opinion",
+      "speaker": "Amin Vahdat",
+      "at": "00:18:14",
+      "quote": "maybe we need to give up 20%, 30%, 40% of our capacity",
+      "concepts": [
+        "Microgrid",
+        "Demand Response",
+        "Spatial Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vahdat will not rank power, chips and labor as limits on AI growth, and he widens labor to data center construction and its supply chain; he says all of them are at the edge of what Google can do and none is easier to scale.",
+      "kind": "opinion",
+      "speaker": "Amin Vahdat",
+      "at": "00:22:23",
+      "quote": "every single one of those is at the limit of what we can do for the envelope that we have",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Buildings designed for one kind of equipment, such as GPUs, TPUs or disks, cut cost but lose fungibility: a disk building later filled with accelerators would leave a lot of empty space.",
+      "kind": "mechanism",
+      "speaker": "Amin Vahdat",
+      "at": "00:29:53",
+      "quote": "this building is gonna be a GPU building, that building is gonna be a TPU building, and that building is gonna be a disk building",
+      "concepts": [
+        "Data Center",
+        "Data Center Utilization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The power gap between storage and compute used to be at most tenfold, while the gap between storage and accelerators is approaching a hundredfold and widening because accelerators draw more power each generation.",
+      "kind": "number",
+      "speaker": "Amin Vahdat",
+      "at": "00:30:54",
+      "quote": "The difference between storage and accelerators are approaching 100x",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The same accelerator can draw up to about twice as much power from the utility or batteries for one workload as for another, with training and serving showing very different profiles.",
+      "kind": "number",
+      "speaker": "Amin Vahdat",
+      "at": "00:31:54",
+      "quote": "for one workload versus another, could be a factor of two",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload",
+        "Computational Load"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Google planned capital spending",
+      "value": "175 to 185",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "US annual electricity transmission investment, as stated by Kann",
+      "value": "about 25 to 35",
+      "unit": "billion $/year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:01:06"
+    },
+    {
+      "metric": "Cost of the Vogtle nuclear plant, as stated by Kann",
+      "value": "about 30",
+      "unit": "billion $",
+      "as_of": null,
+      "region": "Georgia",
+      "speaker": "Shayle Kann",
+      "at": "00:01:06"
+    },
+    {
+      "metric": "Size of Google's first data center in The Dalles, Oregon",
+      "value": "10",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Oregon",
+      "speaker": "Amin Vahdat",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "Google demand response agreements with utilities",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "Amin Vahdat",
+      "at": "00:12:57"
+    },
+    {
+      "metric": "Downtime a year at 99% availability",
+      "value": "3.65",
+      "unit": "days",
+      "as_of": null,
+      "region": null,
+      "speaker": "Amin Vahdat",
+      "at": "00:11:56"
+    },
+    {
+      "metric": "Share of site load that might be given up in a demand response event, illustrative",
+      "value": "20 to 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Amin Vahdat",
+      "at": "00:18:14"
+    },
+    {
+      "metric": "Power density ratio of accelerator racks to disk racks",
+      "value": "approaching 100",
+      "unit": "times",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Amin Vahdat",
+      "at": "00:30:54"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Reliability follows the cost share of compute",
+      "explanation": "How many nines to buy depends on what an idle or failed unit costs. When compute is a small part of service cost, over-provision and demand high availability. When compute is scarce and dominant, accept more downtime for more capacity.",
+      "speaker": "Amin Vahdat",
+      "at": "00:10:40"
+    },
+    {
+      "name": "Training sites age into serving sites",
+      "explanation": "Because training chases the newest chips about every year, the large sites built for it become the supply for inference. Judge a gigawatt campus by its second use as well as its first, much as search capacity shifted from building the index to serving it.",
+      "speaker": "Amin Vahdat",
+      "at": "00:04:10"
+    },
+    {
+      "name": "Optimization costs fungibility",
+      "explanation": "A building matched to one power density wastes less but cannot be repurposed cheaply. The more unequal the equipment types become and the larger compute's share of cost, the more specialization pays.",
+      "speaker": "Amin Vahdat",
+      "at": "00:30:54"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "There will not be too much energy or excess generating capacity in the next few years.",
+      "speaker": "Amin Vahdat",
+      "at": "00:17:12",
+      "quote": "I don't think it's the next few years where we have too much",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Data center reliability requirements",
+      "position": "Four or five nines is not intrinsic; many workloads would trade availability for capacity.",
+      "against": "The long-held industry view, described by Kann as gospel, that data centers require the highest reliability",
+      "speaker": "Amin Vahdat",
+      "at": "00:10:40"
+    },
+    {
+      "topic": "The single limit on AI growth",
+      "position": "Labor, power and chips all bind at once and none can be singled out.",
+      "against": "Public arguments that name either chips or power as the rate limiter",
+      "speaker": "Amin Vahdat",
+      "at": "00:22:23"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Flexible Data Center",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Demand Response",
+    "Load Flexibility",
+    "Spatial Flexibility",
+    "Behind-the-Meter Generation",
+    "Speed to Power",
+    "Microgrid",
+    "Stranded Cost",
+    "Computational Load",
+    "Data Center Utilization",
+    "Large Load Interconnection",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Microgrid",
+      "definition": "A local group of loads, generation and storage with its own controls that can balance power on site and decide which loads to serve, connected to the grid or separate from it.",
+      "aliases": [
+        "micro-grid",
+        "campus microgrid"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Waymo",
+      "kind": "company"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "Amin Vahdat",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Which Google workloads already run at lower reliability, and how much backup equipment does that avoid?",
+    "How often and for how long can utilities call on Google's gigawatt of demand response, and at which sites?",
+    "What happens to bridge generation once the grid connection arrives, given that it must be over-provisioned to work alone?",
+    "Can operators without Google's control of chips, models and buildings offer the same flexibility?",
+    "Will it be easier in three to five years to connect one gigawatt site or fifty sites of 20 MW?"
+  ]
+}

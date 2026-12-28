@@ -1,0 +1,761 @@
+{
+  "episode_id": "open-circuit-2026-07-10-plug-in-solar-meets-the-grid",
+  "one_liner": "Plug-in solar and a 16 GW home battery alliance both aim at a strained grid, but the hosts argue that export rules, meter data access and accreditation decide whether either one becomes paid capacity.",
+  "summary": "Stephen Lacey, Jigar Shah and Caroline Golin start with plug-in solar, small panels of up to about 1,200 watts that connect to a normal outlet. Germany has about 4 million systems and New Jersey has just become the tenth US state to allow them. Golin reads the demand as defensive: people cannot fix food or medical costs, but they can buy this. She says it may fade if inflation falls. Shah disagrees and calls it a ten-year reaction to broken promises on smart meters, rooftop solar service and prices. For him the savings matter less than the legal change, because a right to export 800 watts without permission breaks a long-standing rule and forces utilities to watch the grid edge. The second half turns to the July 2026 heat dome. PJM hit a record of 166 GW against a summer forecast of 156 GW. Shah says PJM got through it, but large loads did not know whether running their backup diesels was legal, and PJM officials had to phone them one by one. Sunrun, Tesla and Renew Home then announced a plan for 16 GW of flexible capacity. Golin calls the number opportunistic on paper but likes the shift from shaving peaks to selling capacity. Shah works through an example in which 10,000 MW at $250,000 per MW-year is worth $25 billion over ten years, and says almost none of it can reach homes in PJM today because utilities will not release smart meter data for settlement and because home batteries cost far more per kWh than commercial ones. He adds that polling favours home batteries as the benefit that wins local support for data centers, and complains that the industry will not spend $5 million to make that case.",
+  "why_it_matters": "It separates announced distributed capacity from capacity that can be accredited, settled and paid in PJM, and names what stands in between: meter data, accreditation law, home battery cost and lobbying effort. Golin works for NRG, which partners with Sunrun and Renew Home, and Shah invests in clean energy, so both have a stake in distributed capacity. Many figures were given from memory, and the $25 billion is Shah's own worked example, not a market estimate.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "capacity-adequacy",
+    "demand-load-growth",
+    "regional-markets"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:03:15",
+      "title": "What plug-in solar is",
+      "summary": "Small panels with a microinverter that plug into an outlet, already common in Germany and spreading across US states."
+    },
+    {
+      "at": "00:06:38",
+      "title": "Pakistan and the utility risk",
+      "summary": "Shah tells how a lost LNG cargo and blackouts set off a consumer solar boom that is now draining the revenue of Pakistan's utility system."
+    },
+    {
+      "at": "00:09:48",
+      "title": "Affordability and distrust as drivers",
+      "summary": "Golin sees a defensive purchase in a high-inflation economy; Shah sees anger at utilities and installers."
+    },
+    {
+      "at": "00:14:10",
+      "title": "UL 3700 and the backlash",
+      "summary": "A safety standard that needs an electrician-installed plug collides with the do-it-yourself point of the product."
+    },
+    {
+      "at": "00:24:45",
+      "title": "Export without permission",
+      "summary": "Shah argues that an 800-watt export right is the real regulatory change and will force utilities to monitor the grid edge."
+    },
+    {
+      "at": "00:29:03",
+      "title": "Aggregating homes with businesses",
+      "summary": "Golin wants residential load management matched with commercial and industrial load as complementary shapes."
+    },
+    {
+      "at": "00:32:10",
+      "title": "The July 2026 heat dome",
+      "summary": "PJM set a demand record well above its forecast while confusion reigned over the use of backup generators."
+    },
+    {
+      "at": "00:40:00",
+      "title": "The 16 GW alliance",
+      "summary": "Sunrun, Tesla and Renew Home move from peak reduction to selling capacity; how much is real stays open."
+    },
+    {
+      "at": "00:42:12",
+      "title": "Why homes cannot reach the capacity money",
+      "summary": "Shah's arithmetic on capacity payments, meter data barriers and battery cost gaps in PJM."
+    },
+    {
+      "at": "00:49:09",
+      "title": "Data centers, polling and free batteries",
+      "summary": "Polling favours home batteries over tax promises, but the industry is not funding the campaign to get there."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Plug-in solar in the US is typically a panel or a few panels of up to 1,200 watts with a microinverter that plugs into an ordinary outlet and offsets power the home would otherwise draw, with no electrician or lengthy installation.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:15",
+      "quote": "you plug it directly into an outlet and it offsets whatever electricity you'd otherwise draw from the grid",
+      "concepts": [
+        "Plug-In Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Plug-in solar is easier to do safely in Europe than in the United States because the safety mechanism there sits largely in the plug, as with the fuse in a UK plug, while in the US it sits in the breaker panel.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:05:23",
+      "quote": "in Europe, the safety mechanisms are largely built into the home plug",
+      "concepts": [
+        "Plug-In Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pakistan's solar boom ran outside the official utility system after a 2022 LNG cargo was outbid by Europe and blackouts followed; Shah says the utility system is now close to bankrupt because revenue has disappeared, and he would not advise a developing country to copy it.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:08:47",
+      "quote": "the utility system in Pakistan is basically going bankrupt right now",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US interest in plug-in solar in 2026 is driven mainly by price and by distrust of institutions: households face rising costs they cannot control, and this is one they can try to control.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:10:55",
+      "quote": "They can control this, they're gonna try to control it",
+      "concepts": [
+        "Plug-In Solar",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin warns that plug-in solar can create unintended consequences because the US distribution grid was not designed for two-way power flow or for awareness of what customers are injecting.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:10:55",
+      "quote": "our grid wasn't designed to be a two-way power flow",
+      "concepts": [
+        "Plug-In Solar",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "UL standard 3700 allowed plug-in solar only through a specialty plug installed by an electrician that carries the safety features; some states wrote it into their rules, which set off an uproar from people who wanted to avoid professional installation.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:14:10",
+      "quote": "some states have actually written UL 3700 into their standard",
+      "concepts": [
+        "Plug-In Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ten US states allowed plug-in solar by early July 2026, with New Jersey the tenth; Utah acted in 2025 and Republican legislators have backed it, so it is not only a blue-state policy.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:12",
+      "quote": "We've got 10 states that allow it",
+      "concepts": [
+        "Plug-In Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Golin thinks the fervor for plug-in solar could peter out if inflation and other household costs fall, because the purchase is a response to general cost pressure and not an isolated energy choice.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:18:25",
+      "quote": "if inflation comes down and other things come down, you might see this peter out",
+      "concepts": [
+        "Plug-In Solar",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says the main change in balcony solar laws is not the panel but the right to export about 800 watts without utility permission, which reverses the earlier rule that customers could act freely only if they exported nothing.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:25:47",
+      "quote": "you now have the ability to export 800 watts without actually getting permission from the grid",
+      "concepts": [
+        "Plug-In Solar",
+        "Permissionless DER",
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says utilities believe permissionless export is unsafe but have not equipped themselves to know: most have no information below the substation, while a customer's inverter produces far better data that could be shared.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:28:00",
+      "quote": "the quality of the data coming out of my inverter is way higher than what the utility has on their distribution system",
+      "concepts": [
+        "Permissionless DER",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Plug-in solar may save a household a couple of hundred dollars a year, which can matter to a family but does not remove the electricity bill.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:23:45",
+      "quote": "these systems might save someone a couple hundred bucks a year",
+      "concepts": [
+        "Plug-In Solar",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin, whose employer NRG sells to these customers, says the larger virtual power plant opportunity is to match residential load management with commercial and industrial load as complementary shapes, something no one in the market has done.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:30:08",
+      "quote": "we don't think about creating complementary uses of power",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM set an all-time demand record of 166 GW on July 2, 2026, about 10 GW above its 156 GW summer peak forecast.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:32:10",
+      "quote": "It had predicted summer peak demand at 156 gigawatts, and the actual number came in at 166 gigawatts",
+      "concepts": [
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah traces PJM's load forecasting problem to method: the forecast is a bottom-up aggregation of individual utility forecasts, not a top-down view.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:38:59",
+      "quote": "the way PJM does load forecasts is just an aggregation of the individual utility forecasts",
+      "concepts": [
+        "Bottom-Up Load Forecast",
+        "Top-Down Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During the July 2026 heat event, Shah says from first-hand conversations, PJM officials had to call individual large loads to reassure them that running their backup generators was legal, because EPA had not issued general guidance.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:35:30",
+      "quote": "had to call individual large loads to reassure them that dispatching their backup generators was legal",
+      "concepts": [
+        "Section 202(c) Emergency",
+        "Large Load",
+        "Emergency Use of Back-up Generators"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many data center diesel generators hold permits for 100 hours of operation, and some, particularly in Loudoun County, Virginia, for 720 hours.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:33:19",
+      "quote": "Some of them are permitted for 720 hours of operation, particularly in Loudoun County",
+      "concepts": [
+        "Data Center",
+        "Emergency Use of Back-up Generators"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Golin's experience, including at Google, grid operators coordinate well with large loads ahead of hurricanes and cold snaps but not ahead of heat waves, and she does not know why.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:35:30",
+      "quote": "grid operators seem to be more comfortable in coordinating with large loads when there is an extreme weather event",
+      "concepts": [
+        "Load Flexibility",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 16 GW of flexible capacity announced by Sunrun, Tesla and Renew Home is, in Golin's words, opportunistic on paper; the companies cited 300 MW of distributed capacity ready to deploy in Northern Virginia.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:40:00",
+      "quote": "I think the 16 gigawatts is opportunistic on paper, right?",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin reads the Sunrun, Tesla and Renew Home alliance as a change of market: instead of competing for a small sliver of money for peak reduction, they want to compete together for capacity payments and load growth.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:41:08",
+      "quote": "we're not going to compete on just being a peak load modifier anymore",
+      "concepts": [
+        "Virtual Power Plant",
+        "Capacity Market",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah's worked example: a hyperscaler paying $250,000 per MW-year for PJM capacity owes $250 million a year for 1,000 MW, so 10,000 MW is $2.5 billion a year or $25 billion over ten years.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:43:15",
+      "quote": "Multiply that by 10 years, that's 25 billion dollars, right?",
+      "concepts": [
+        "Capacity Market",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A PJM capacity payment is made on accredited megawatts: Shah cites 58% for a four-hour battery in front of the meter and 92% for a behind-the-meter solution, which he says PJM is trying to change.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:43:15",
+      "quote": "So if you have a four-hour battery, you have a 58% ELCC",
+      "concepts": [
+        "Capacity Accreditation",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Almost none of the hyperscaler capacity money can go to home battery companies in PJM, Shah says, citing Mission:data, because revenue must be settled at the smart meter and utilities will not release the smart meter data.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:43:15",
+      "quote": "they won't release the smart meter data",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "DER Aggregation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says Tesla could sell a home battery at $350/kWh on component cost but the price is $900/kWh, so the same capacity payment earns investors a better return on a battery at a Walmart or church than in a house.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:50:15",
+      "quote": "sell a battery for your home at $350 a KWH, right? But it's $900 a KWH",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Polling Shah attributes to the Centre for Net Zero, Octopus Energy's nonprofit, finds that promised property tax cuts do not make residents more favourable to a data center, while a home battery or rooftop solar system lifts approval to 64%.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:49:09",
+      "quote": "then it goes up to a 64% approval rating for that data center",
+      "concepts": [
+        "Data Center",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says an RFP or RFI she ran at Google drew one answer from distributed capacity vendors: they could deliver only if accreditation rules changed, whether in a utility's resource plan or in RTO settlement.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:45:39",
+      "quote": "if you can help us change the laws around accreditation",
+      "concepts": [
+        "Capacity Accreditation",
+        "Integrated Resource Plan",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says electricity forward curves do not yet reflect the scarcity discussed in the industry, and that this has discouraged hyperscalers and data center developers from paying for capital-intensive grid solutions.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:56:57",
+      "quote": "it has actually become a disincentive for um hyperscalers and the data center community",
+      "concepts": [
+        "Forward Curve",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Plug-in solar systems in Germany",
+      "value": "roughly 4 million",
+      "unit": "systems",
+      "as_of": "2026",
+      "region": "Germany",
+      "speaker": "Stephen Lacey",
+      "at": "00:04:16"
+    },
+    {
+      "metric": "Price of a plug-in solar kit at IKEA",
+      "value": "around 250",
+      "unit": "EUR",
+      "as_of": "2026",
+      "region": "Germany",
+      "speaker": "Stephen Lacey",
+      "at": "00:04:16"
+    },
+    {
+      "metric": "US states that allow plug-in solar",
+      "value": "10",
+      "unit": "states",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:12"
+    },
+    {
+      "metric": "Household savings from plug-in solar",
+      "value": "a couple hundred",
+      "unit": "$/year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:23:45"
+    },
+    {
+      "metric": "Export allowed without utility permission under balcony solar laws, as described by Shah",
+      "value": "about 800",
+      "unit": "W",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:24:45"
+    },
+    {
+      "metric": "PJM summer 2026 peak demand forecast",
+      "value": "156",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Stephen Lacey",
+      "at": "00:32:10"
+    },
+    {
+      "metric": "PJM record demand on July 2",
+      "value": "166",
+      "unit": "GW",
+      "as_of": "2026-07-02",
+      "region": "PJM",
+      "speaker": "Stephen Lacey",
+      "at": "00:32:10"
+    },
+    {
+      "metric": "People who lost power in the heat and storms",
+      "value": "1.3 million",
+      "unit": "people",
+      "as_of": "2026-07",
+      "region": "Midwest to Northeast",
+      "speaker": "Stephen Lacey",
+      "at": "00:32:10"
+    },
+    {
+      "metric": "Flexible capacity planned by Sunrun, Tesla and Renew Home",
+      "value": "16",
+      "unit": "GW",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:32:10"
+    },
+    {
+      "metric": "Distributed capacity the three companies say is ready to deploy",
+      "value": "300",
+      "unit": "MW",
+      "as_of": "2026-07",
+      "region": "Northern Virginia",
+      "speaker": "Stephen Lacey",
+      "at": "00:40:00"
+    },
+    {
+      "metric": "Capacity price in Shah's worked example",
+      "value": "250,000",
+      "unit": "$/MW-year",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:42:12"
+    },
+    {
+      "metric": "ELCC of a four-hour front-of-the-meter battery, as cited",
+      "value": "58",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:43:15"
+    },
+    {
+      "metric": "ELCC of a behind-the-meter solution, as cited",
+      "value": "92",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:43:15"
+    },
+    {
+      "metric": "Home battery price, as cited",
+      "value": "900",
+      "unit": "$/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:50:15"
+    },
+    {
+      "metric": "Home battery price Shah says Tesla could reach on component cost",
+      "value": "350",
+      "unit": "$/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:50:15"
+    },
+    {
+      "metric": "Data center approval when homes get a battery or solar system",
+      "value": "64",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:49:09"
+    },
+    {
+      "metric": "Capacity Shah says PJM needs by the end of 2029",
+      "value": "10,000",
+      "unit": "MW",
+      "as_of": "2029",
+      "region": "PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:55:41"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Look for the rule hidden in the product",
+      "explanation": "Judge a small consumer product by the legal precedent it sets, not by its kilowatt-hours. Shah treats balcony solar as the carrier of a new right to export a small amount without permission, which could later apply to larger home systems.",
+      "speaker": "Jigar Shah",
+      "at": "00:25:47"
+    },
+    {
+      "name": "Peak sliver versus capacity pool",
+      "explanation": "A flexible resource sold as peak reduction competes for a small budget. The same resource sold as capacity to serve load growth competes for a much larger one, so the framing decides the size of the market.",
+      "speaker": "Caroline Golin",
+      "at": "00:41:08"
+    },
+    {
+      "name": "Fixed payment, falling return",
+      "explanation": "When a capacity payment per megawatt-year is the same for every site, capital goes to the cheapest installed battery. Homes lose to churches and big stores unless their installed cost falls or someone pays for the community benefit.",
+      "speaker": "Jigar Shah",
+      "at": "00:50:15"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "More US states will legalize plug-in solar beyond the ten that allowed it in July 2026.",
+      "speaker": "Jigar Shah",
+      "at": "00:16:18",
+      "quote": "I would suggest that the states will sign on",
+      "deadline": null
+    },
+    {
+      "text": "New natural gas plants will not deliver gigawatts into PJM before 2031 or 2032.",
+      "speaker": "Jigar Shah",
+      "at": "00:45:39",
+      "quote": "They cannot deliver gigawatts until 2031, 2032 into PJM",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Hyperscaler demand for capacity will create about $25 billion of revenue over the ten years from 2026, a figure that rests on Shah's own worked example of 10,000 MW.",
+      "speaker": "Jigar Shah",
+      "at": "00:49:09",
+      "quote": "I think you're gonna have $25 billion worth of revenue over the next 10 years",
+      "deadline": "2036-07"
+    },
+    {
+      "text": "If data center groups do not coordinate soon, state legislatures will face dozens of competing proposals on data center terms in the fall of 2026.",
+      "speaker": "Caroline Golin",
+      "at": "00:53:37",
+      "quote": "you're gonna have 45 different proposals at the legislature this fall moving into session",
+      "deadline": "2026-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether plug-in solar demand lasts",
+      "position": "It has been building for ten years as a reaction to high US solar costs and lost trust in utilities, so it is going to happen.",
+      "against": "Caroline Golin's view that it is an empowerment purchase that could fade when inflation falls",
+      "speaker": "Jigar Shah",
+      "at": "00:19:25"
+    },
+    {
+      "topic": "Moving installation from solar firms to home stores and handymen",
+      "position": "She doubts it, because many people order smart thermostats and leave them in the garage; a white-glove service is needed.",
+      "against": "Jigar Shah's view that plug-in solar lets buyers bypass the solar workforce through Home Depot",
+      "speaker": "Caroline Golin",
+      "at": "00:16:18"
+    },
+    {
+      "topic": "Whether FERC's large load action helps distributed capacity",
+      "position": "It is not directed at this solution, and without explicit federal direction governors lack political cover to order utilities to act.",
+      "against": "The view that the FERC move does not have to name distributed capacity to help it",
+      "speaker": "Caroline Golin",
+      "at": "00:48:07"
+    },
+    {
+      "topic": "Funding a campaign for home batteries",
+      "position": "If the three companies spend alone, it becomes another fight over what the solution is; the data center side also has to coordinate.",
+      "against": "Jigar Shah's call for Sunrun, Tesla and Renew Home to spend $5 million to own the narrative",
+      "speaker": "Caroline Golin",
+      "at": "00:52:29"
+    }
+  ],
+  "concepts": [
+    "Plug-In Solar",
+    "Behind-the-Meter Solar",
+    "Energy Affordability",
+    "Distributed Energy Resource",
+    "Permissionless DER",
+    "Net Energy Metering",
+    "Residential Electric Bill",
+    "Virtual Power Plant",
+    "Load Flexibility",
+    "Peak Demand",
+    "Top-Down Load Forecast",
+    "Bottom-Up Load Forecast",
+    "Section 202(c) Emergency",
+    "Large Load",
+    "Data Center",
+    "DER Aggregation",
+    "Capacity Market",
+    "Demand Response",
+    "Capacity Accreditation",
+    "Behind-the-Meter Storage",
+    "Advanced Metering Infrastructure",
+    "Integrated Resource Plan",
+    "Forward Curve",
+    "Speed to Power",
+    "Emergency Use of Back-up Generators"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permissionless DER",
+      "definition": "A small distributed device, such as plug-in solar, a plug-in battery or a battery built into an appliance, that a customer can connect and use without utility interconnection approval.",
+      "aliases": [
+        "permissionless distributed energy resource",
+        "permissionless DERs"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Renew Home",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Walmart",
+      "kind": "company"
+    },
+    {
+      "name": "Mission:data Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "Centre for Net Zero",
+      "kind": "organization"
+    },
+    {
+      "name": "Permit Power",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "UL 3700",
+      "kind": "law"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Catalyst interview with James McGuinness of David Energy on permissionless DERs",
+      "author": null,
+      "at": "00:24:45"
+    },
+    {
+      "kind": "report",
+      "title": "Liftoff report on virtual power plants, cited for 20% of peak demand by 2030",
+      "author": null,
+      "at": "00:24:45"
+    },
+    {
+      "kind": "report",
+      "title": "Centre for Net Zero polling on data center approval",
+      "author": "Centre for Net Zero",
+      "at": "00:49:09"
+    }
+  ],
+  "open_questions": [
+    "How much of the 16 GW announced by Sunrun, Tesla and Renew Home exists today, and how much is planned?",
+    "Will states write UL 3700, with its electrician-installed plug, into plug-in solar laws or drop it?",
+    "Can utilities show from data whether 800 watts of unpermitted export per home is safe on their feeders?",
+    "How much backup generation was needed, and how much ran, during the July 2026 PJM heat event?",
+    "Who would pay the extra cost of putting batteries in homes when the same capacity is cheaper at commercial sites?"
+  ]
+}

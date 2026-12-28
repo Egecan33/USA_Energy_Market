@@ -1,0 +1,632 @@
+{
+  "episode_id": "energy-gang-2025-09-16-data-centers-for-ai-will-need",
+  "one_liner": "Emerald AI's founder argues that data centers can cut power on request without hurting their users, while the panel sees a faster grid connection as the incentive that would bring companies to the table.",
+  "summary": "Ed Crooks, Amy Myers Jaffe and Shanu Mathew of Lazard question Varun Sivaram, founder and CEO of Emerald AI, which sells software that makes data centers flexible. Sivaram starts from Tyler Norris's Duke paper (Norris advises his company): modest, short reductions could free about 100 GW on existing systems. He describes a meeting of an immovable object, utilities bound to firm service, and an unstoppable force, a tech industry used to near-perfect uptime. Mathew explains the hesitation: a one-gigawatt training center costs $30 to 40 billion and its chips last perhaps two to four years, so every idle hour hurts. He adds that real use is lower and more erratic than requested, citing an ERCOT study that found about 50% of requested megawatts in use. Crooks objects that this slack does not help an operator who can neither see nor control it. Jaffe points to the Texas law that lets the operator cut large loads off, and Sivaram answers that this is a reason to offer graceful reductions first. His evidence is one test in Phoenix, a 25% cut for three hours, and a simulation of California's August 2020 blackouts. Moving work between sites would strengthen the case, but spreading a training run across sites is still research. Crooks's strongest objection is political: if homes go dark while data centers run, their economic value will not matter. On PJM's proposal for non-capacity-backed load, Mathew says it offered no faster connection in return, so companies saw it as discrimination against large loads. Sivaram asks for more demonstrations, faster interconnection for flexible loads and better technology. On demand, he expects AI to outrun efficiency gains; Mathew sees relative exuberance in the financing but declines to call a bubble.",
+  "why_it_matters": "The episode shows what separates flexibility as a theory from flexibility as a contract: the grid needs control and visibility, and the data center needs something in return, above all time to power. The technical proof offered on air is one field test and one simulation, both presented by the company that sells the product, so the scale-up claims still need independent evidence.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "reliability-resilience",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Varun Sivaram",
+      "role": "Founder and CEO; Senior Fellow, Council on Foreign Relations",
+      "org": "Emerald AI"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Director, Energy, Climate Justice and Sustainability Lab",
+      "org": "New York University"
+    },
+    {
+      "name": "Shanu Mathew",
+      "role": "Portfolio Manager and Research Analyst",
+      "org": "Lazard Asset Management"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:53",
+      "title": "AI as a grid ally",
+      "summary": "Sivaram describes Emerald AI's pitch: data centers that reduce power when the grid is stressed."
+    },
+    {
+      "at": "00:05:10",
+      "title": "Energy Secretary Wright's view",
+      "summary": "Wright calls the state of the grid very concerning and generation capacity the largest impediment to AI."
+    },
+    {
+      "at": "00:08:49",
+      "title": "The case for flexible loads",
+      "summary": "Norris's argument that flexible data centers can connect sooner, possibly as an interim step to firm service."
+    },
+    {
+      "at": "00:13:15",
+      "title": "Why tech companies hesitate",
+      "summary": "Mathew sets out the capital at stake and why idle hours damage the economics."
+    },
+    {
+      "at": "00:15:24",
+      "title": "The Texas shut-off law",
+      "summary": "The threat of forced disconnection gives data centers a reason to offer softer options."
+    },
+    {
+      "at": "00:19:48",
+      "title": "Swings, slack and control",
+      "summary": "Real loads are lower and more volatile than requested, which helps planners only if it is visible and controllable."
+    },
+    {
+      "at": "00:24:16",
+      "title": "Time scales and the Phoenix test",
+      "summary": "Different tools suit milliseconds, minutes and hours; one test cut an AI cluster by 25% for three hours."
+    },
+    {
+      "at": "00:28:28",
+      "title": "Politics, prices and blackouts",
+      "summary": "Household bills and the risk of dark neighborhoods outweigh arguments about economic value."
+    },
+    {
+      "at": "00:36:08",
+      "title": "Is demand real",
+      "summary": "Computing demand grows faster than efficiency, but the financing shows some exuberance."
+    },
+    {
+      "at": "00:42:44",
+      "title": "PJM's non-capacity-backed load idea",
+      "summary": "The proposal met broad resistance; Mathew says it offered no benefit such as faster interconnection."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sivaram, summarizing Tyler Norris's Duke University paper, says about 100 GW of unused capacity on US power systems could be unlocked if data centers cut consumption by 25% for two hours at a time, up to 200 hours a year.",
+      "kind": "number",
+      "speaker": "Varun Sivaram",
+      "at": "00:11:07",
+      "quote": "a hundred gigawatts of available stranded capacity on today's electric power systems could be unlocked by just modestly flexible data centers",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flexibility may be only an interim arrangement: a data center accepts reductions to get connected sooner and becomes a fully firm load once transmission, distribution and generation upgrades are finished.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:08:49",
+      "quote": "implement flexibility to get online and interconnected more quickly until the the upgrades are done",
+      "concepts": [
+        "Flexible Data Center",
+        "Speed to Power",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Big hyperscalers will spend close to half a trillion dollars in 2025, up 50% on the year, with about half going to chips and IT equipment and half to land and physical facilities.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:13:15",
+      "quote": "we'll spend on the order of close to you know half a trillion dollars this year, just from the big hyperscalers",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tech companies resist curtailment because a single one-gigawatt training center costs $30 to 40 billion and its chips have a useful life of about two to four years, so losing operating hours sharply reduces net present value.",
+      "kind": "mechanism",
+      "speaker": "Shanu Mathew",
+      "at": "00:14:17",
+      "quote": "being told that you can't run that for every maximum hour is a really negative NPV type of calculation",
+      "concepts": [
+        "Flexible Data Center",
+        "AI Training Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Limits on power, real estate and density are already pushing AI companies to spread computing across several data centers, so some load flexibility will arrive as a by-product of how the technology develops.",
+      "kind": "opinion",
+      "speaker": "Shanu Mathew",
+      "at": "00:14:17",
+      "quote": "that's happening just naturally because of these constraints around power, around real estate",
+      "concepts": [
+        "Spatial Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas passed a law that lets ERCOT cut power to data centers if that is needed to prevent blackouts for residential customers, which gives operators a reason to offer gentler load reductions before an emergency.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:17:42",
+      "quote": "proactively come up with more graceful solutions than simply getting shut off",
+      "concepts": [
+        "Flexible Data Center",
+        "Firm Load Shed"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI chips can idle at 30 to 40% of maximum thermal capacity and then jump to 100 or 110%, and utilities are starting to cap how much such loads may swing because the swings make frequency harder to manage.",
+      "kind": "mechanism",
+      "speaker": "Shanu Mathew",
+      "at": "00:20:54",
+      "quote": "operate at 30 to 40% of their max thermal capacity and then spike up to a hundred to a hundred and ten percent",
+      "concepts": [
+        "AI Training Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An ERCOT study of data center loads from 2022 to 2024 found that they used only 50% of the megawatts originally requested.",
+      "kind": "number",
+      "speaker": "Shanu Mathew",
+      "at": "00:21:55",
+      "quote": "they actually only use 50% of the megawatts that they were initially requested",
+      "concepts": [
+        "Data Center Utilization",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Unused data center capacity does not help a grid operator that cannot predict or control it, because the load may jump to its full size at the moment of greatest stress; the operator must therefore plan for the worst case.",
+      "kind": "mechanism",
+      "speaker": "Ed Crooks",
+      "at": "00:21:55",
+      "quote": "if you can't predict when that spare capacity is going to be available, and most importantly, it's not controllable by you",
+      "concepts": [
+        "Data Center Utilization",
+        "System Headroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI affects the grid on several time scales that need different tools: hardware, software and batteries for swings of milliseconds and seconds, and load reduction or shifting for peaks that last hours. No single fix covers all of them.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:24:16",
+      "quote": "Across all of these timescales, different solutions will be needed, and there isn't one single silver bullet",
+      "concepts": [
+        "Load Flexibility",
+        "Temporal Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a field test at an Oracle data center in Phoenix, Emerald AI cut the consumption of an AI cluster by 25% for three hours at a moment of peak demand.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:26:17",
+      "quote": "we reduced consumption of the AI cluster by 25% for three hours at a moment of peak demand",
+      "concepts": [
+        "Flexible Data Center",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spreading an AI training run over many sites, so that single workers could pause without stopping the run, was still a research direction in September 2025; large runs used synchronized chips in one facility.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:33:53",
+      "quote": "this is still a research direction. Today, a large training run is done in the same facility with synchronized GPUs",
+      "concepts": [
+        "AI Training Workload",
+        "Spatial Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If communities lose power while data centers keep running, the argument that AI is the most economically valuable use of electricity will not hold, because regulators' hard constraint is to keep the lights on.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "00:28:28",
+      "quote": "economically valuable work that could be done, is not really going to cut it, right?",
+      "concepts": [
+        "Firm Load Shed",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sivaram says the average annual household bill in Columbus, Ohio rose by $240 and attributes the whole increase to data centers; he gives no source on air.",
+      "kind": "number",
+      "speaker": "Varun Sivaram",
+      "at": "00:29:29",
+      "quote": "on average, went up 240 dollars, directly attributable to data centers",
+      "concepts": [
+        "Large Load Rate Impact"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "AI computing demand grows more than fourfold a year while efficiency improves more slowly, so AI electricity use at least doubles each year, unlike the internet boom, when efficiency gains kept data center use at about 4% of US electricity.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:37:11",
+      "quote": "the net result is a 2x or more increase in energy every year",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mathew sees relative exuberance in the financing of AI infrastructure, comparable to earlier cycles, but declines to call it a bubble; owners of power assets that can sell into deregulated markets have a fallback if AI demand disappoints.",
+      "kind": "opinion",
+      "speaker": "Shanu Mathew",
+      "at": "00:39:34",
+      "quote": "at least we're at a relative level of exuberance that you know does mirror at least prior cycles",
+      "concepts": [
+        "Merchant Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's 2025 proposal for non-capacity-backed load would let the operator cut off new large loads that do not bring their own capacity, in the way Texas law allows.",
+      "kind": "fact",
+      "speaker": "Ed Crooks",
+      "at": "00:43:51",
+      "quote": "they want to reserve the capacity to shut you off when they think they need to because of strain on the grid",
+      "concepts": [
+        "Connect and Manage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's non-capacity-backed load proposal drew resistance because it spared participants the capacity charge but offered no faster interconnection, and time to power is worth far more to a data center.",
+      "kind": "mechanism",
+      "speaker": "Shanu Mathew",
+      "at": "00:44:55",
+      "quote": "you wouldn't pay the capacity, you know, functions or premiums, but you don't get any like speed for interconnect",
+      "concepts": [
+        "Connect and Manage",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three steps would move data center flexibility forward: many more and larger demonstrations, faster interconnection as the reward for flexible loads, and better technology for shifting work between sites.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:47:07",
+      "quote": "we're willing to do flexibility if we can get faster time to power for a new data center",
+      "concepts": [
+        "Flexible Data Center",
+        "Speed to Power",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Capacity that modestly flexible data centers could unlock, per the Duke paper as cited",
+      "value": "100",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Varun Sivaram",
+      "at": "00:11:07"
+    },
+    {
+      "metric": "Hyperscaler capital spending",
+      "value": "close to half a trillion",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Shanu Mathew",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Cost of a one-gigawatt training data center",
+      "value": "30 to 40 billion",
+      "unit": "$",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Shanu Mathew",
+      "at": "00:14:17"
+    },
+    {
+      "metric": "Useful life of AI chips",
+      "value": "2 to 4",
+      "unit": "years",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Shanu Mathew",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Share of requested megawatts that data centers actually used, 2022 to 2024",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "ERCOT",
+      "speaker": "Shanu Mathew",
+      "at": "00:21:55"
+    },
+    {
+      "metric": "Power reduction in the Phoenix test, held for three hours",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Phoenix, Arizona",
+      "speaker": "Varun Sivaram",
+      "at": "00:26:17"
+    },
+    {
+      "metric": "Annual household bill increase that Sivaram attributes to data centers",
+      "value": "240",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": "Columbus, Ohio",
+      "speaker": "Varun Sivaram",
+      "at": "00:29:29"
+    },
+    {
+      "metric": "Growth in AI computation",
+      "value": "more than 4",
+      "unit": "times per year",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Varun Sivaram",
+      "at": "00:37:11"
+    },
+    {
+      "metric": "Growth in AI power demand",
+      "value": "2 or more",
+      "unit": "times per year",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Varun Sivaram",
+      "at": "00:37:11"
+    },
+    {
+      "metric": "Annual efficiency gain of AI computing, from the paper Mathew cites",
+      "value": "30 to 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Shanu Mathew",
+      "at": "00:38:28"
+    },
+    {
+      "metric": "Data center share of US electricity use today",
+      "value": "4",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Varun Sivaram",
+      "at": "00:38:28"
+    },
+    {
+      "metric": "Distance at which labs are testing distributed training",
+      "value": "15 to 50",
+      "unit": "miles",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Shanu Mathew",
+      "at": "00:35:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Immovable object, unstoppable force",
+      "explanation": "Utilities owe firm service and tech companies promise near-perfect uptime. Each side can keep its core promise if both accept a small exception, limited hours of reduced power in exchange for a much earlier connection.",
+      "speaker": "Varun Sivaram",
+      "at": "00:12:13"
+    },
+    {
+      "name": "Yellow light, not red light",
+      "explanation": "Flexible resources should act at the first sign of danger, before an emergency is declared. A gradual early response replaces an abrupt forced shut-off. Sivaram credits the thought to ERCOT's chief executive, Pablo Vegas.",
+      "speaker": "Varun Sivaram",
+      "at": "00:18:43"
+    },
+    {
+      "name": "The group project",
+      "explanation": "If a training run is split among workers in different places that share results only now and then, any one of them can pause when its local grid is stressed and the project still finishes on time.",
+      "speaker": "Varun Sivaram",
+      "at": "00:33:53"
+    },
+    {
+      "name": "Slack only counts if it can be dispatched",
+      "explanation": "Average under-use of a connection is not spare capacity for a planner. It becomes useful only when the operator can see it, predict it and control it at the peak.",
+      "speaker": "Ed Crooks",
+      "at": "00:21:55"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data centers will grow from 4% of US electricity use to 12% by 2030.",
+      "speaker": "Varun Sivaram",
+      "at": "00:38:28",
+      "quote": "4% of American energy to 12% by 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "AI may reach about 25% of US electricity use around the middle of the 2030s and become the largest consumer.",
+      "speaker": "Varun Sivaram",
+      "at": "00:38:28",
+      "quote": "to maybe 25% sometime mid-next decade, where AI becomes the biggest consumer of electricity",
+      "deadline": "2035"
+    },
+    {
+      "text": "Data center flexibility will make real progress toward large commercial scale, and then toward several linked data centers, within 12 months of September 2025.",
+      "speaker": "Varun Sivaram",
+      "at": "00:48:24",
+      "quote": "there's a real forward progress over the next 12 months to scale up data center flexibility to large commercial scale",
+      "deadline": "2026-09"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether AI endangers the grid",
+      "position": "AI data centers could become a potent ally of the grid if they can reduce power during stress.",
+      "against": "The common view that AI strains the grid and raises electricity prices",
+      "speaker": "Varun Sivaram",
+      "at": "00:03:53"
+    },
+    {
+      "topic": "What AI needs first",
+      "position": "More generation is needed, but flexible AI could sidestep some of the infrastructure increases.",
+      "against": "Energy Secretary Chris Wright, reported as saying that generation capacity is the single largest impediment to building AI",
+      "speaker": "Varun Sivaram",
+      "at": "00:07:43"
+    },
+    {
+      "topic": "Whether economic value justifies keeping data centers on",
+      "position": "Blackouts for homes while data centers run would be politically intolerable whatever the value of the computing.",
+      "against": "Sivaram's argument that AI is the most economically valuable work per unit of energy",
+      "speaker": "Ed Crooks",
+      "at": "00:28:28"
+    },
+    {
+      "topic": "PJM's non-capacity-backed load proposal",
+      "position": "Without a benefit such as faster interconnection it simply discriminates against large loads; with one, companies seem constructive.",
+      "against": "PJM's original 2025 proposal",
+      "speaker": "Shanu Mathew",
+      "at": "00:45:58"
+    }
+  ],
+  "concepts": [
+    "Flexible Data Center",
+    "Speed to Power",
+    "Connect and Manage",
+    "Curtailment-Enabled Headroom",
+    "Large Load Interconnection",
+    "Hyperscale Data Center",
+    "AI Training Workload",
+    "Spatial Flexibility",
+    "Firm Load Shed",
+    "Data Center Utilization",
+    "Large Load",
+    "System Headroom",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Demand Response",
+    "Resource Adequacy",
+    "Large Load Rate Impact",
+    "Load Growth",
+    "Data Center",
+    "Merchant Generation"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Emerald AI",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Salt River Project",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Varun Sivaram",
+      "kind": "person"
+    },
+    {
+      "name": "Shanu Mathew",
+      "kind": "person"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "kind": "person"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Duke University paper on flexible large loads and US power system headroom (title not given on air)",
+      "author": "Tyler Norris",
+      "at": "00:11:07"
+    },
+    {
+      "kind": "paper",
+      "title": "Power stabilization for AI training data centers",
+      "author": "Microsoft researchers",
+      "at": "00:20:54"
+    },
+    {
+      "kind": "report",
+      "title": "ERCOT study of data center loads, 2022 to 2024",
+      "author": "ERCOT",
+      "at": "00:21:55"
+    },
+    {
+      "kind": "paper",
+      "title": "EPRI and Epoch AI paper on the power demand of AI (title not given on air)",
+      "author": "EPRI and Epoch AI",
+      "at": "00:37:11"
+    },
+    {
+      "kind": "paper",
+      "title": "DiLoCo distributed training protocol",
+      "author": "Google DeepMind",
+      "at": "00:31:40"
+    },
+    {
+      "kind": "other",
+      "title": "Heatmap newsletter on PJM's plan to manage data center power use",
+      "author": "Heatmap",
+      "at": "00:43:51"
+    },
+    {
+      "kind": "book",
+      "title": "Taming the Sun",
+      "author": "Varun Sivaram",
+      "at": "00:02:36"
+    }
+  ],
+  "open_questions": [
+    "Can a 25% reduction be repeated at commercial scale for the 100 to 200 hours a year that Sivaram talks about, with customers still satisfied?",
+    "Which grid operators will give flexible data centers a faster connection, and how will they verify the promised reduction?",
+    "How much of the gap between requested and used megawatts remains at the system peak?",
+    "What evidence links the $240 bill increase in Columbus, Ohio to data centers?"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "episode_id": "usea-power-sector-2026-04-03-usea-power-sector-podcast-episode-228",
+  "one_liner": "Former FERC commissioner Allison Clements says the nearest-term check on rising bills is spare capacity in the existing grid, and lists four state policies: AI planning, grid-enhancing technology, VPPs and large load tariffs.",
+  "summary": "Herman Trabish interviews Allison Clements, a former FERC commissioner who now runs the consultancy 804 Advisory, about a Utility Dive editorial she wrote with Lori Bird of the World Resources Institute. Clements splits the affordability problem into the short term and everything after it. New infrastructure is paid for through customer bills, not a public treasury, so in the short term she wants states to use the efficiency already sitting in the grid. First, states should require integrated planning assisted by AI, because planning models and load forecasts often do not talk to each other. Second, they should push advanced transmission technologies. Her image is a carpool: a parent with one extra child a few days a year uses the middle seat rather than buying a bigger car, but the grid is planned on the new car model, for the few hottest and coldest days. She says barriers are integration difficulty, a utility incentive to build, and an operating culture that is cautious for fair reasons. Third, virtual power plants can add grid capability sooner and at relatively lower cost than new plants and wires, once states fix metering, settlement and access rules. Fourth, large load tariffs should protect households and small businesses. Clements says data center customers want to pay their fair share, but defining that share across state and federal rules is the hard part. She supports a federal role in connecting large loads to the transmission system for the sake of standardization, and still wants states involved, because retail bills and distribution connections stay under their authority. She concedes that big grid spending will be needed later. Clements discloses work with data center developers and end users, with the AI planning group Tapestry, and as co-chair of the New Jersey governor's energy transition team. The series sponsor, EnergyHub, sells VPP software.",
+  "why_it_matters": "It is a compact statement of the affordability agenda a former federal regulator is taking to the states, including New Jersey. The case is qualitative: apart from one study she recalls from Rewiring America, no savings are quantified, and she works with an AI planning group and with data center companies that have a stake in the policies.",
+  "signal": 2,
+  "pillars": ["retail-affordability", "regulation-institutions", "transmission-interconnection", "demand-load-growth", "storage-flexibility"],
+  "guests": [
+    {"name": "Allison Clements", "role": "Principal; former FERC commissioner", "org": "804 Advisory"}
+  ],
+  "sections": [
+    {"at": "00:01:17", "title": "AI-assisted integrated planning", "summary": "Planning models and forecasts sit in separate systems; Clements says AI can join them quickly and help find efficiency in the existing grid."},
+    {"at": "00:05:19", "title": "Why grid costs land on bills", "summary": "Unlike roads or water pipes, generation and wires are paid for by utility customers, which makes building and affordability pull against each other."},
+    {"at": "00:07:20", "title": "Advanced transmission technologies", "summary": "The middle seat analogy, and the incentive and cultural barriers that slow adoption."},
+    {"at": "00:12:16", "title": "Virtual power plants", "summary": "Customer devices can add capability sooner than new plants; the barriers are regulatory, technical and operational."},
+    {"at": "00:16:49", "title": "New Jersey and the state role", "summary": "Clements co-chaired the New Jersey governor's energy transition team and describes the rate freeze as a political commitment, not the end of policy."},
+    {"at": "00:19:43", "title": "Large load tariffs and jurisdiction", "summary": "Data centers say they will pay their share; state and federal authority overlap in defining it."}
+  ],
+  "claims": [
+    {"text": "The quickest way to limit near-term bill increases is to use spare efficiency already in the existing grid, across wires, substations and control rooms, instead of paying for new infrastructure, Clements argues.", "kind": "opinion", "speaker": "Allison Clements", "at": "00:02:23", "quote": "there is latent efficiency to be harnessed and monetized within our existing grid infrastructure", "concepts": ["Energy Affordability", "Grid-Enhancing Technology"], "confidence": "medium"},
+    {"text": "Utility and regional planning models often do not share data, so changes such as a revised load forecast must be entered by hand and can be missed; Clements, who works with the AI planning group Tapestry, says AI can bridge them faster.", "kind": "mechanism", "speaker": "Allison Clements", "at": "00:02:23", "quote": "the load forecast has changed in this one, and we forgot about this one", "concepts": ["Integrated Resource Plan"], "confidence": "medium"},
+    {"text": "Grid investment is paid for by utility customers through their bills, while roads and water pipes are paid from a public treasury, so building the grid and keeping power affordable pull against each other.", "kind": "mechanism", "speaker": "Allison Clements", "at": "00:05:19", "quote": "that payment comes from utility customers buy their electricity bill", "concepts": ["Energy Affordability", "Revenue Requirement"], "confidence": "high"},
+    {"text": "The US grid is sized for the hottest and coldest days, so by Clements's rough figure there is ample room on 95% of days, and advanced transmission technologies can help manage the few stressed days without big spending.", "kind": "mechanism", "speaker": "Allison Clements", "at": "00:08:21", "quote": "So 95% of the days of the year, there's lots of room on the grid", "concepts": ["Grid-Enhancing Technology", "Load Factor"], "confidence": "medium"},
+    {"text": "Grid-enhancing technologies do not remove the need for a larger grid: Clements says big investment is still coming, especially with data center load, and that these tools are the fastest option for the immediate term.", "kind": "opinion", "speaker": "Allison Clements", "at": "00:08:21", "quote": "Now, that doesn't mean we're not going to ever need big spend. We're going to have to invest in our grid", "concepts": ["Grid-Enhancing Technology", "Load Growth"], "confidence": "high"},
+    {"text": "Utilities are slow to adopt advanced transmission technology because their economic incentive is to build new infrastructure, and because operators who answer for blackouts are cautious about changing how the system runs.", "kind": "mechanism", "speaker": "Allison Clements", "at": "00:09:34", "quote": "frankly, the utility incentive is to build new infrastructure", "concepts": ["Averch-Johnson Effect", "Grid-Enhancing Technology"], "confidence": "high"},
+    {"text": "Virtual power plants can add grid capability sooner and at relatively lower cost than new power plants and wires, because using less frees room for others and stored rooftop power can be sold back.", "kind": "mechanism", "speaker": "Allison Clements", "at": "00:12:16", "quote": "This is something that in the nearer term at a relatively lower cost can be harnessed to provide grid capability", "concepts": ["Virtual Power Plant", "Distributed Energy Resource"], "confidence": "medium"},
+    {"text": "Clements cites a Rewiring America study as finding that all new data center demand in PJM's 13 states could be met by combinations of virtual power plant resources; she gives no assumptions or cost.", "kind": "fact", "speaker": "Allison Clements", "at": "00:13:33", "quote": "literally all of the new data center man demand across the 13 mid-Atlantic states", "concepts": ["Virtual Power Plant", "Data Center"], "confidence": "low"},
+    {"text": "State fixes that would enable virtual power plants include switching on installed advanced meters and using their data, settling customers on actual use instead of a utility-wide average, and giving utilities incentives to let third parties take part.", "kind": "mechanism", "speaker": "Allison Clements", "at": "00:14:49", "quote": "based on their actual use and not some kind of utilitywide average", "concepts": ["Virtual Power Plant", "Advanced Metering Infrastructure"], "confidence": "high"},
+    {"text": "New Jersey's rate freeze under Governor Sherrill was a political commitment and is not meant to be the end of the policy, according to Clements, who co-chaired the transition team's energy work; the longer aim includes community energy and VPPs.", "kind": "fact", "speaker": "Allison Clements", "at": "00:16:49", "quote": "they announced a rate freeze as kind of a political commitment", "concepts": ["Rate Freeze", "Virtual Power Plant"], "confidence": "medium"},
+    {"text": "Large data center users say they are willing to pay their fair share of grid costs, and the hard part is defining that share when state and federal regulators each set parts of the bill, says Clements, who works with data center developers and users.", "kind": "opinion", "speaker": "Allison Clements", "at": "00:20:46", "quote": "The problem is what does it mean to pay your fair share in such a complicated structure", "concepts": ["Large Load Tariff", "Cost Causation", "Federal-State Jurisdictional Divide"], "confidence": "medium"},
+    {"text": "States have set the rules for connecting large loads, but data centers now connect to the federally regulated high-voltage system, so states are pushing back on a federal proposal that Clements sees as a useful source of standardization.", "kind": "opinion", "speaker": "Allison Clements", "at": "00:21:48", "quote": "really from my perspective it's a pretty good idea to create some standardization and some efficiency", "concepts": ["Large Load Interconnection", "Federal-State Jurisdictional Divide"], "confidence": "medium"},
+    {"text": "Even with a federal rule for large loads on the transmission system, states keep authority over data centers connected to distribution lines and over the retail rates that protect residential customers, unless Congress steps in, which Clements finds hard to imagine.", "kind": "fact", "speaker": "Allison Clements", "at": "00:21:48", "quote": "the ones hooking up to the distribution system, the small grid will still be state jurisdictional", "concepts": ["Federal-State Jurisdictional Divide", "Large Load Tariff"], "confidence": "high"}
+  ],
+  "numbers": [
+    {"metric": "Share of days with ample room on the US grid, rough figure used in an analogy", "value": "95", "unit": "percent of days", "as_of": "2026", "region": "United States", "speaker": "Allison Clements", "at": "00:08:21"}
+  ],
+  "mental_models": [
+    {"name": "Use the middle seat before buying a new car", "explanation": "A parent with an extra passenger a few days a year uses the middle seat rather than buying a bigger car. When a system is sized for rare peaks, first ask what can be squeezed from it on those few days before paying for permanent capacity.", "speaker": "Allison Clements", "at": "00:07:20"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "Federal role in connecting large loads", "position": "A federal rule for large loads on the high-voltage grid is a pretty good idea because it brings standardization and efficiency, though states should stay involved.", "against": "States that are pushing back against the federal proposal", "speaker": "Allison Clements", "at": "00:21:48"},
+    {"topic": "Whether data centers avoid paying their way", "position": "None of the large end users wants to do anything other than pay a fair share; the difficulty is working out what that share is.", "against": "The concern, raised by Trabish, that hyperscalers will impose costs on other electricity customers", "speaker": "Allison Clements", "at": "00:20:46"}
+  ],
+  "concepts": ["Energy Affordability", "Grid-Enhancing Technology", "Advanced Conductor", "Integrated Resource Plan", "Revenue Requirement", "Load Factor", "Load Growth", "Averch-Johnson Effect", "Virtual Power Plant", "Distributed Energy Resource", "Data Center", "Advanced Metering Infrastructure", "Rate Freeze", "Large Load Tariff", "Large Load Interconnection", "Cost Causation", "Federal-State Jurisdictional Divide"],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Allison Clements", "kind": "person"},
+    {"name": "Herman K. Trabish", "kind": "person"},
+    {"name": "Lori Bird", "kind": "person"},
+    {"name": "Mikie Sherrill", "kind": "person"},
+    {"name": "Jennifer Granholm", "kind": "person"},
+    {"name": "804 Advisory", "kind": "company"},
+    {"name": "Tapestry", "kind": "company"},
+    {"name": "EnergyHub", "kind": "company"},
+    {"name": "Federal Energy Regulatory Commission", "kind": "agency"},
+    {"name": "World Resources Institute", "kind": "organization"},
+    {"name": "Rewiring America", "kind": "organization"},
+    {"name": "PJM Interconnection", "kind": "market"},
+    {"name": "Large Load Interconnection Rulemaking", "kind": "law"}
+  ],
+  "references": [
+    {"kind": "other", "title": "Utility Dive opinion piece on four state policies to address rising electricity costs", "author": "Allison Clements and Lori Bird", "at": "00:01:17"},
+    {"kind": "report", "title": "Rewiring America study on meeting PJM data center demand with virtual power plant resources (title not given)", "author": "Rewiring America", "at": "00:13:33"}
+  ],
+  "open_questions": [
+    "How much would grid-enhancing technologies and virtual power plants actually take off bills, and by when?",
+    "What did the Rewiring America study assume about customer participation, cost and hours of data center demand?",
+    "How should a data center's fair share be calculated when state and federal regulators each set part of the bill?",
+    "Which utility incentive changes would make a utility prefer the middle seat to a new line?"
+  ]
+}

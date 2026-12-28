@@ -1,0 +1,397 @@
+{
+  "episode_id": "currents-2021-05-11-ep158-long-duration-energy-storage-with",
+  "one_liner": "Highview Power's chief executive pitches liquid air storage as cheaper than lithium-ion beyond about six hours, trading lower efficiency for long life and real inertia, but says nobody has yet settled who pays for long storage.",
+  "summary": "Todd Alexander interviews Javier Cavada, chief executive of Highview Power, in May 2021, so the claims are a vendor's. The technology cools and compresses ordinary air until it turns liquid at about minus 196 degrees Celsius, keeps it in low-pressure tanks, then lets it warm and expand through a turbine to make power. All the equipment is standard in the oil and gas industry. Cavada's main economic point is that power and duration are bought separately. The turbine is a fixed cost and more hours only need more tanks, so cost per megawatt-hour falls with size, while lithium-ion cost rises in a straight line. He puts the crossover at about six hours. The price is efficiency: 50 to 70% of the energy comes back, against 80 to 90% for batteries. In exchange he offers a 30 to 40 year life without degradation, no fire risk, a smaller site and spinning machines that supply inertia, which batteries can only imitate. He says the technology was proven about ten years earlier but had no market until wind and solar grew. He says every utility and operator wants such storage, yet asks who will pay to absorb energy and deliver it later, and calls on policymakers for a mechanism that makes projects bankable. Highview had raised a little over $70 million, planned a raise about ten times larger that summer, and had projects under development in four US states, none in construction. He also claims storage would have prevented the February 2021 Texas crisis, without explaining how.",
+  "why_it_matters": "It is a clear 2021 statement of the case for long-duration storage and of the gap that held it back: the service was wanted but no market paid for it. The crossover at six hours and the efficiency range give two numbers to test against today's battery prices. No cost per megawatt-hour is given for either technology.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "grid-fundamentals"
+  ],
+  "guests": [
+    {
+      "name": "Javier Cavada",
+      "role": "Chief Executive Officer",
+      "org": "Highview Power"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:13",
+      "title": "How liquid air storage works",
+      "summary": "Air is liquefied with surplus power, stored in tanks and expanded through a turbine to generate."
+    },
+    {
+      "at": "00:04:34",
+      "title": "Cost and duration",
+      "summary": "Cost per megawatt-hour falls as storage grows, with a claimed crossover against lithium-ion at six hours."
+    },
+    {
+      "at": "00:06:45",
+      "title": "Size and expansion",
+      "summary": "Units start at 20 MW and typical projects at 50 MW and six hours; more tanks add more hours."
+    },
+    {
+      "at": "00:08:55",
+      "title": "Efficiency and life",
+      "summary": "A 50 to 70% round trip is traded for no degradation and a 30 to 40 year life."
+    },
+    {
+      "at": "00:13:10",
+      "title": "Location and grid services",
+      "summary": "Plants can sit at congestion points, and rotating machines supply inertia and voltage support."
+    },
+    {
+      "at": "00:17:27",
+      "title": "Texas and reliability",
+      "summary": "Cavada says storage would have avoided the February 2021 crisis."
+    },
+    {
+      "at": "00:21:44",
+      "title": "Company, projects and capital",
+      "summary": "Highview has raised money and is developing projects, but revenue mechanisms are missing."
+    },
+    {
+      "at": "00:28:31",
+      "title": "Business model",
+      "summary": "A technology company that takes minority stakes in projects and also licenses."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Liquid air storage uses power to cool and compress air until it liquefies at about minus 196 degrees Celsius, then warms it with ambient air so that it expands and drives a turbine and generator.",
+      "kind": "mechanism",
+      "speaker": "Javier Cavada",
+      "at": "00:02:26",
+      "quote": "We liquefy and we use that liquefied air as a vector to transport energy",
+      "concepts": [
+        "Liquid Air Energy Storage",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Liquid air storage gets cheaper per megawatt-hour as it gets larger, and Highview's chief executive says it undercuts lithium-ion above about six hours of storage. He gives no cost figures.",
+      "kind": "opinion",
+      "speaker": "Javier Cavada",
+      "at": "00:04:34",
+      "quote": "there's a point of inflection where your costs are gonna be way lower than lithium ion",
+      "concepts": [
+        "Liquid Air Energy Storage",
+        "Storage Duration"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Storage hours can be added to a liquid air plant at any time by installing more tanks, without changing the power equipment, while each extra hour of lithium-ion costs about as much as the last.",
+      "kind": "mechanism",
+      "speaker": "Javier Cavada",
+      "at": "00:07:52",
+      "quote": "you can increase your storage in a modular way today, tomorrow, next year, 10 years later, 20 years later",
+      "concepts": [
+        "Liquid Air Energy Storage",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Highview puts the round-trip efficiency of liquid air storage at 50 to 70%, which it calls similar to pumped hydro, compared with 80% and in some cases 90% for batteries.",
+      "kind": "number",
+      "speaker": "Javier Cavada",
+      "at": "00:08:55",
+      "quote": "you input 100 megabat, you will get from 50 to 70",
+      "concepts": [
+        "Round-Trip Efficiency",
+        "Liquid Air Energy Storage",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Liquid air plants do not lose capacity with use, because the storage is the volume of a steel tank, and are expected to serve 30 to 40 years as standard, according to Highview.",
+      "kind": "mechanism",
+      "speaker": "Javier Cavada",
+      "at": "00:10:00",
+      "quote": "they don't degrade because this the storage is inside of the tanks, it's a volumetric storage",
+      "concepts": [
+        "Liquid Air Energy Storage",
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because liquid air plants use rotating turbines and generators, they supply real inertia and voltage support, which inverter-based batteries can only provide in synthetic form.",
+      "kind": "mechanism",
+      "speaker": "Javier Cavada",
+      "at": "00:13:10",
+      "quote": "When you have inverter based technologies, you can provide some synthetic inertia",
+      "concepts": [
+        "Inertia",
+        "Virtual Inertia",
+        "Liquid Air Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Highview claims that a 100 MW, four-hour lithium-ion plant takes about three times the land of its own plant, and that its site does not grow when hours are doubled.",
+      "kind": "number",
+      "speaker": "Javier Cavada",
+      "at": "00:17:27",
+      "quote": "100 megawatt four hours of lithium ion is occupying around three times more",
+      "concepts": [
+        "Liquid Air Energy Storage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Liquid air storage was proven in an English pilot about ten years before 2021 but had no buyers, because long storage is wanted only once wind and solar make a grid unreliable.",
+      "kind": "fact",
+      "speaker": "Javier Cavada",
+      "at": "00:22:48",
+      "quote": "this technology is only demanded when you have a big integration of renewables",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Liquid Air Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities and grid operators told Highview they want long-duration storage, but no market mechanism yet paid for absorbing energy and delivering it many hours later, which held projects back in 2021.",
+      "kind": "opinion",
+      "speaker": "Javier Cavada",
+      "at": "00:23:52",
+      "quote": "who's gonna pay to absorb energy and deploy it later",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Missing Money"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In May 2021 Highview was developing projects in California, Arizona, Texas and Vermont, but had not started construction on any of them.",
+      "kind": "fact",
+      "speaker": "Javier Cavada",
+      "at": "00:23:52",
+      "quote": "We didn't start construction yet",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Highview raised a little more than $70 million in a round launched in 2020, above a target of $40 to $50 million, with Sumitomo Heavy Industries as a strategic investor.",
+      "kind": "number",
+      "speaker": "Javier Cavada",
+      "at": "00:24:52",
+      "quote": "We we close it with 70, a bit more than 70 million",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lithium-ion made up less than about 2% of global storage measured in megawatt-hours in 2021, and pumped hydro about 98%, in Cavada's rough figures.",
+      "kind": "number",
+      "speaker": "Javier Cavada",
+      "at": "00:15:24",
+      "quote": "still 98% of the megawatt-hours or are pump hydro today",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cavada claims a mix of lithium-ion, liquid air and pumped hydro storage would have prevented the three-day Texas power crisis of February 2021. He sells storage and gives no calculation.",
+      "kind": "opinion",
+      "speaker": "Javier Cavada",
+      "at": "00:19:38",
+      "quote": "we would not have gone through that crisis",
+      "concepts": [
+        "Winter Storm Uri",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Temperature at which air is liquefied",
+      "value": "minus 196",
+      "unit": "degrees Celsius",
+      "as_of": null,
+      "region": null,
+      "speaker": "Javier Cavada",
+      "at": "00:01:13"
+    },
+    {
+      "metric": "Round-trip efficiency of liquid air storage, vendor figure",
+      "value": "50 to 70",
+      "unit": "percent",
+      "as_of": "2021-05",
+      "region": null,
+      "speaker": "Javier Cavada",
+      "at": "00:08:55"
+    },
+    {
+      "metric": "Round-trip efficiency of batteries, as stated by a competitor",
+      "value": "80 to 90",
+      "unit": "percent",
+      "as_of": "2021-05",
+      "region": null,
+      "speaker": "Javier Cavada",
+      "at": "00:10:00"
+    },
+    {
+      "metric": "Smallest commercial size of a Highview unit",
+      "value": "20",
+      "unit": "MW",
+      "as_of": "2021-05",
+      "region": null,
+      "speaker": "Javier Cavada",
+      "at": "00:06:45"
+    },
+    {
+      "metric": "Typical Highview project size",
+      "value": "50",
+      "unit": "MW",
+      "as_of": "2021-05",
+      "region": null,
+      "speaker": "Javier Cavada",
+      "at": "00:06:45"
+    },
+    {
+      "metric": "Shortest storage duration Highview offers",
+      "value": "6",
+      "unit": "hours",
+      "as_of": "2021-05",
+      "region": null,
+      "speaker": "Javier Cavada",
+      "at": "00:07:52"
+    },
+    {
+      "metric": "Standard service life of a liquid air plant, vendor figure",
+      "value": "30 to 40",
+      "unit": "years",
+      "as_of": "2021-05",
+      "region": null,
+      "speaker": "Javier Cavada",
+      "at": "00:10:00"
+    },
+    {
+      "metric": "Capital raised by Highview Power",
+      "value": "a bit more than 70 million",
+      "unit": "$",
+      "as_of": "2021-05",
+      "region": null,
+      "speaker": "Javier Cavada",
+      "at": "00:24:52"
+    },
+    {
+      "metric": "Highview projects in its Spanish portfolio",
+      "value": "11",
+      "unit": "projects",
+      "as_of": "2021-05",
+      "region": "Spain",
+      "speaker": "Javier Cavada",
+      "at": "00:28:31"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Buy power and hours separately",
+      "explanation": "Split storage cost into the machine that sets power and the reservoir that sets hours. Where the reservoir is cheap, long storage costs little more than short; where every hour needs another cell, cost rises in a straight line. The crossover between them decides which wins.",
+      "speaker": "Javier Cavada",
+      "at": "00:16:25"
+    },
+    {
+      "name": "Demand without a payer",
+      "explanation": "Everyone can want a service and no one build it, if no market rule turns the need into revenue. Ask who pays before believing a pipeline of projects.",
+      "speaker": "Javier Cavada",
+      "at": "00:23:52"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Highview Power will launch a capital raise in summer 2021 about ten times larger than its last one, mostly for projects.",
+      "speaker": "Javier Cavada",
+      "at": "00:24:52",
+      "quote": "we are launching a new capital rate this summer uh that is around 10 times larger than what we did last year",
+      "deadline": "2021-09"
+    },
+    {
+      "text": "Scotland will have 10 GW of offshore wind before 2030, up from 1 GW in 2021, an expectation Cavada attributes to the country.",
+      "speaker": "Javier Cavada",
+      "at": "00:26:20",
+      "quote": "They expect to have 10 gigawatt of offshore wind before the end of this decade in Scotland",
+      "deadline": "2029-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether batteries alone can support a renewable grid",
+      "position": "Lithium-ion suits short services of up to about four hours, and a grid run on wind and solar also needs long-duration mechanical storage.",
+      "against": "The idea that lithium-ion can meet all storage needs",
+      "speaker": "Javier Cavada",
+      "at": "00:16:25"
+    }
+  ],
+  "concepts": [
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Round-Trip Efficiency",
+    "Pumped Storage Hydropower",
+    "Cycle Aging",
+    "Inertia",
+    "Virtual Inertia",
+    "Battery Energy Storage System",
+    "Missing Money",
+    "Winter Storm Uri"
+  ],
+  "new_concepts": [
+    {
+      "name": "Liquid Air Energy Storage",
+      "definition": "Storage that uses electricity to cool air into a liquid, keeps it in insulated tanks, and later expands it through a turbine to generate power, with hours set by tank size.",
+      "aliases": [
+        "LAES",
+        "cryogenic energy storage",
+        "CRYOBattery"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Highview Power",
+      "kind": "company"
+    },
+    {
+      "name": "Sumitomo Heavy Industries",
+      "kind": "company"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Javier Cavada",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Alexander",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Do falling lithium-ion prices since 2021 push the crossover well past six hours?",
+    "What market design would pay for storage of ten hours or more: a capacity value, a long contract or a cap and floor?",
+    "How would plants with 6 to 12 hours of storage have covered an outage that Cavada says lasted about three days?",
+    "Which of the US projects in California, Arizona, Texas and Vermont were ever built?"
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "episode_id": "transmission-modo-2025-11-04-from-ira-to-obbba-navigating-us-2",
+  "one_liner": "Tax lawyer Keith Martin explains how the 2025 tax law set off a race to start construction, which deadlines matter for solar, wind and batteries, and how tax credits are now financed, sold and insured.",
+  "summary": "Alejandro de Diego of Modo Energy interviews Keith Martin, who heads US project finance at Norton Rose Fulbright. Martin says the One Big Beautiful Bill Act turned a tailwind into a headwind, yet deal pace has doubled as developers rush to start construction. Large developers are partly insulated, because most started construction on pipelines before the end of 2024. He lists four deadlines: September 1, 2025, when construction-start rules got tougher for wind and solar; the end of 2025, to escape the limits on Chinese equipment; July 4, 2026, for wind and solar to keep four years to finish; and the end of 2033 for other technologies to start and earn full credits. Batteries have the longest runway but the most exposure to foreign entity rules and tariffs. He tells developers to keep intellectual property rights out of supply contracts and to split future tariffs up to a cap. On finance, he describes tax equity, hybrid partnerships that sell credits, preferred equity used to raise the credit basis, bridge loans against credit sales, and loans before construction starts, with at least 80 lenders competing. Credits sell for about 91 to 95 cents per dollar and usually need insurance, which has recently become harder to fill while insurers may be waiting for the Alta Wind ruling. The pressure also shows as consolidation and three notable bankruptcies in June 2025. He sees little chance of permitting reform given the ill will in Congress. He expects the electricity shortage to keep the sector busy, and notes that a combined-cycle turbine ordered now would not arrive before 2030. His contrarian view is that the US went overboard on 100% renewables, although economics still favor them.",
+  "why_it_matters": "It is a dated map of the US clean energy finance market at the end of 2025, from a lawyer who sees a large share of the deals: the deadlines, the going price of credits, advance rates on bridge loans and the first signs of strain in tax insurance. Martin's firm earns fees from this rush and advises manufacturers on foreign entity status, so treat his optimism about workable rules with that in mind. Guidance on foreign entities was still pending when he spoke.",
+  "signal": 4,
+  "pillars": [
+    "federal-policy-tax",
+    "project-finance-development",
+    "storage-flexibility",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Keith Martin",
+      "role": "Partner and head of US project finance",
+      "org": "Norton Rose Fulbright"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:09",
+      "title": "From tailwind to headwind",
+      "summary": "Deal pace has doubled as developers rush, and big developers hold safe-harbored pipelines."
+    },
+    {
+      "at": "00:05:12",
+      "title": "Shortage and rising prices",
+      "summary": "Martin links price growth to data center demand and a congested grid."
+    },
+    {
+      "at": "00:07:27",
+      "title": "Four deadlines",
+      "summary": "Construction-start dates for wind, solar and other technologies, and the limits on Chinese equipment."
+    },
+    {
+      "at": "00:09:40",
+      "title": "Pending guidance and effects on the ground",
+      "summary": "Foreign entity rules are still awaited; the market shows a contract rush, consolidation and bankruptcies."
+    },
+    {
+      "at": "00:13:15",
+      "title": "Batteries, wind repowering and procurement terms",
+      "summary": "Batteries face foreign entity and tariff exposure; contract clauses handle both."
+    },
+    {
+      "at": "00:19:48",
+      "title": "How deals are financed",
+      "summary": "Tax equity, credit sales, hybrid partnerships, preferred equity, bridge loans, pre-construction loans and private credit."
+    },
+    {
+      "at": "00:25:01",
+      "title": "Transfer market and tax insurance",
+      "summary": "Volumes hold, but excess insurance layers are harder to fill ahead of a court ruling."
+    },
+    {
+      "at": "00:28:11",
+      "title": "States, agencies and permitting",
+      "summary": "States do not add obstacles, while federal agencies pile on; ill will blocks permitting reform."
+    },
+    {
+      "at": "00:33:40",
+      "title": "Advice and opportunities",
+      "summary": "Start construction, check suppliers, and look at LNG, data centers, small reactors, fuel cells and microgrids."
+    },
+    {
+      "at": "00:41:12",
+      "title": "A contrarian view",
+      "summary": "Too much emphasis on 100% renewables, yet their growth is driven by economics."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Most large US renewable developers started construction on project pipelines by the end of 2024, which insulates about four years of projects from the tax credit rollback in the One Big Beautiful Bill Act.",
+      "kind": "fact",
+      "speaker": "Keith Martin",
+      "at": "00:04:11",
+      "quote": "Most of the large renewable energy developers started construction of pipelines of projects by the end of last year",
+      "concepts": [
+        "Safe-Harbored Pipeline",
+        "Beginning of Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal tax credits pay from 30% to 70% of the cost of a renewable energy project, and before the 2025 law they were not expected to start phasing out until the mid-2040s.",
+      "kind": "number",
+      "speaker": "Keith Martin",
+      "at": "00:07:27",
+      "quote": "Federal tax credits pay anywhere from 30 to 70 percent of the cost of renewable energy projects",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit",
+        "Technology-Neutral Credit Phase-Out"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the One Big Beautiful Bill Act, solar and wind projects that start construction by July 4, 2026 have four years to finish and claim tax credits; projects that start later must be finished by the end of 2027.",
+      "kind": "mechanism",
+      "speaker": "Keith Martin",
+      "at": "00:08:30",
+      "quote": "If they don't get under construction by July 4 next year, they must finish by the end of 2027",
+      "concepts": [
+        "Wind and Solar Credit Termination",
+        "Beginning of Construction",
+        "Continuity Safe Harbor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Technologies other than solar and wind, including batteries, have until the end of 2033 to start construction and lock in full federal tax credits.",
+      "kind": "fact",
+      "speaker": "Keith Martin",
+      "at": "00:08:30",
+      "quote": "the end of 2033 for everything other than solar and wind to start construction and lock in entitlement to full tax credits",
+      "concepts": [
+        "Technology-Neutral Credit Phase-Out",
+        "Beginning of Construction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Projects of every technology that started construction by the end of 2025 are exempt from the limits on Chinese equipment in the foreign entity rules, but not from all of those rules.",
+      "kind": "mechanism",
+      "speaker": "Keith Martin",
+      "at": "00:33:40",
+      "quote": "You will not escape all of fiak, but at least you escape that part",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Material Assistance Cost Ratio",
+        "Beginning of Construction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A right to use intellectual property that is signed or modified in a supplier contract on or after July 4, 2025 is automatically treated as giving that supplier effective control over the project, which ends its tax credit eligibility. Martin gives this as advice for contracts of battery developers.",
+      "kind": "mechanism",
+      "speaker": "Keith Martin",
+      "at": "00:15:30",
+      "quote": "the contract is automatically considered to give the supplier effective control over your project",
+      "concepts": [
+        "Effective Control",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery deals were strong in 2025, but because batteries rely on Chinese technology, Martin expects them to run into the foreign entity limits from 2026; unpredictable tariffs on imported equipment add to the strain.",
+      "kind": "forecast",
+      "speaker": "Keith Martin",
+      "at": "00:14:22",
+      "quote": "they will run afoul of the fiak restrictions very quickly. We're going to start to see that happening next year",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Late 2025 supply contracts put known tariffs in the equipment price and split future tariffs between supplier and customer in a set ratio, such as 50/50 or 20/80, up to a cap, after which the customer can walk away without penalty.",
+      "kind": "mechanism",
+      "speaker": "Keith Martin",
+      "at": "00:16:33",
+      "quote": "up to a cap, after which the customer can just walk away without having to pay a penalty",
+      "concepts": [
+        "Change-in-Law Clause"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Martin sees no scenario in which gas and coal fill the US need for power in 2027 and 2028, because a gas turbine ordered in late 2025 for a combined-cycle plant would not arrive before 2030.",
+      "kind": "opinion",
+      "speaker": "Keith Martin",
+      "at": "00:10:53",
+      "quote": "if you order a gas turbine today for a combined cycle plant, you will not get it before 2030",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Smaller US developers are short of capital to hold interconnection queue positions and face penalties under power contracts if they are late, which drove consolidation and three notable bankruptcies in June 2025: Sunnova, Powin and Mosaic.",
+      "kind": "fact",
+      "speaker": "Keith Martin",
+      "at": "00:12:14",
+      "quote": "The smaller developers are having trouble raising the capital they need to hold their positions in line to connect to the grid",
+      "concepts": [
+        "Interconnection Queue",
+        "Commercial Readiness Deposit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most US wind activity in 2025 was repowering of existing wind farms to renew ten years of production tax credits before they disappear, because federal obstacles make new wind projects harder.",
+      "kind": "fact",
+      "speaker": "Keith Martin",
+      "at": "00:14:22",
+      "quote": "rebuild the projects in order to renew the 10 years of tax credits on the electricity output",
+      "concepts": [
+        "Wind Repowering",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US tax equity market runs at about $20 billion a year, while companies that sell credits directly generally receive 91 to 95 cents per dollar of tax credit.",
+      "kind": "number",
+      "speaker": "Keith Martin",
+      "at": "00:20:51",
+      "quote": "getting generally 91, 92, up to 94, 95 cents per dollar of tax credit",
+      "concepts": [
+        "Tax Equity",
+        "Tax Credit Transfer",
+        "Tax Credit Transfer Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a hybrid partnership flip, a bank or insurer owns the project with the developer and keeps the depreciation, while the partnership sells the tax credits to another company for cash.",
+      "kind": "mechanism",
+      "speaker": "Keith Martin",
+      "at": "00:21:55",
+      "quote": "these partnerships are leaving the depreciation with the tax equity investor, but they're selling the tax credits to another company for cash",
+      "concepts": [
+        "Hybrid Tax Equity Transfer",
+        "Tax Equity",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In preferred equity structures, a developer first sells the project into a partnership with a cash investor, and the partnership then sells the credits, so that credits can be calculated on fair market value at the end of construction and not on cost.",
+      "kind": "mechanism",
+      "speaker": "Keith Martin",
+      "at": "00:21:55",
+      "quote": "to allow the tax credits to be calculated on the fair market value of the project at the end of construction rather than the bare cost",
+      "concepts": [
+        "Preferred Equity",
+        "Tax Basis Risk",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Banks lend against future tax credit sales: covered bridge loans, with a buyer already signed, reach 95% to 98% of expected proceeds, while uncovered loans reach about 70% to 75% of projected proceeds, assuming a price of 90 cents on the dollar.",
+      "kind": "mechanism",
+      "speaker": "Keith Martin",
+      "at": "00:22:58",
+      "quote": "Uncovered are about 70 to 75% of the projected sale proceeds, assuming 90 cents on the dollar",
+      "concepts": [
+        "Tax Credit Bridge Loan",
+        "Advance Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "At least 80 lenders compete in US renewable project finance, and this pushes some to take development risk through loans made before notice to proceed with construction, which lenders used to refuse.",
+      "kind": "mechanism",
+      "speaker": "Keith Martin",
+      "at": "00:22:58",
+      "quote": "the lenders have been unwilling to lend before construction starts",
+      "concepts": [
+        "Pre-NTP Loan",
+        "Notice to Proceed",
+        "Private Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The market will buy any tax credit that has insurance behind it, but in autumn 2025 brokers found excess layers harder to fill and some developers reported they could not find insurance.",
+      "kind": "fact",
+      "speaker": "Keith Martin",
+      "at": "00:25:01",
+      "quote": "the market will buy any tax credit that has insurance behind it",
+      "concepts": [
+        "Tax Credit Insurance",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tax insurers may have pulled back in autumn 2025 to wait for the Alta Wind ruling from the US Court of Federal Claims, which could affect credits claimed on a fair market value stepped up from cost.",
+      "kind": "opinion",
+      "speaker": "Keith Martin",
+      "at": "00:26:05",
+      "quote": "The insurers may be pulling back a little bit to wait to hear to see what the court says",
+      "concepts": [
+        "Tax Credit Insurance",
+        "Tax Basis Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Several federal agencies are making it harder for solar and wind to advance: Interior requires the secretary's personal approval for use of federal land, Agriculture has cut back solar incentive programs and Transportation is imposing larger turbine setbacks.",
+      "kind": "fact",
+      "speaker": "Keith Martin",
+      "at": "00:29:29",
+      "quote": "unless the Secretary of the Interior personally approves",
+      "concepts": [
+        "Federal Permitting Nexus",
+        "FAA Obstruction Review"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Permitting reform is unlikely for now, because both parties accept the need for it but there is too much ill will between Democrats and Republicans in Congress, in Martin's judgment.",
+      "kind": "opinion",
+      "speaker": "Keith Martin",
+      "at": "00:33:40",
+      "quote": "There's a general recognition something needs to be done, but there's too much ill will",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Martin says electricity prices near data center concentrations rose 267% on average in the last year. The period looks doubtful: from outside knowledge, a widely reported 2025 analysis used the same figure for a change over five years.",
+      "kind": "number",
+      "speaker": "Keith Martin",
+      "at": "00:05:12",
+      "quote": "the electricity prices on average are increasing 267% in the last year",
+      "concepts": [
+        "Data Center",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Martin thinks the US went overboard in pushing renewables to the exclusion of everything else, but says the steady rise of renewable capacity additions since 2005 reflects economics and not US incentives.",
+      "kind": "opinion",
+      "speaker": "Keith Martin",
+      "at": "00:41:12",
+      "quote": "I think the U.S. went overboard on 100% renewable, just pushing renewables to the exclusion of everything else",
+      "concepts": [
+        "Clean Energy Standard"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Increase in PJM wholesale electricity prices, first seven months of 2025",
+      "value": "41",
+      "unit": "percent",
+      "as_of": "2025-07",
+      "region": "PJM",
+      "speaker": "Keith Martin",
+      "at": "00:05:12"
+    },
+    {
+      "metric": "Data center share of US electricity demand",
+      "value": "about 4",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:06:21"
+    },
+    {
+      "metric": "Data center share of US electricity demand, US government projection",
+      "value": "8 to 12",
+      "unit": "percent",
+      "as_of": "2028",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:06:21"
+    },
+    {
+      "metric": "Share of project cost paid by federal tax credits",
+      "value": "30 to 70",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:07:27"
+    },
+    {
+      "metric": "US tax equity market size",
+      "value": "about 20",
+      "unit": "$ billion per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:19:48"
+    },
+    {
+      "metric": "Price paid for transferred tax credits",
+      "value": "91 to 95",
+      "unit": "cents per dollar of credit",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:20:51"
+    },
+    {
+      "metric": "Tax credit sales handled by Norton Rose Fulbright in 27 months",
+      "value": "10.7",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:20:51"
+    },
+    {
+      "metric": "Norton Rose Fulbright's share of the tax credit sale market, by its own count",
+      "value": "about 25 to 31",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:20:51"
+    },
+    {
+      "metric": "Advance rate on covered tax credit bridge loans",
+      "value": "95 to 98",
+      "unit": "percent of expected sale proceeds",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:21:55"
+    },
+    {
+      "metric": "Advance rate on uncovered tax credit bridge loans, assuming 90 cents per dollar",
+      "value": "about 70 to 75",
+      "unit": "percent of projected sale proceeds",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:22:58"
+    },
+    {
+      "metric": "Lenders competing in the market",
+      "value": "at least 80",
+      "unit": "lenders",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:22:58"
+    },
+    {
+      "metric": "Possible relaxation of bank tier one capital requirements",
+      "value": "perhaps about 14",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:24:01"
+    },
+    {
+      "metric": "Insurers that write tax insurance",
+      "value": "at least 17 or 18",
+      "unit": "insurers",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:25:01"
+    },
+    {
+      "metric": "States with renewable portfolio standards",
+      "value": "at least 29",
+      "unit": "states",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Keith Martin",
+      "at": "00:28:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A deadline pulls work forward before it cuts it",
+      "explanation": "When a subsidy gets an end date, the first effect is a boom: everyone tries to start at once, lawyers and contractors are overloaded, and weaker developers sell or fail. A busy market just before a deadline therefore says little about the years after it.",
+      "speaker": "Keith Martin",
+      "at": "00:10:53"
+    },
+    {
+      "name": "Covered or uncovered decides the advance rate",
+      "explanation": "A lender against future credit sales prices one question: is the buyer already signed? If yes, it lends close to the full proceeds; if not, it assumes a low price and lends about three quarters. The same logic helps in reading other bridge loans.",
+      "speaker": "Keith Martin",
+      "at": "00:22:58"
+    },
+    {
+      "name": "Share unknown tariffs, cap them, then allow exit",
+      "explanation": "Put known duties in the price, split future ones by a fixed ratio, set a cap and let the buyer leave beyond it. Each side then knows its worst case without having to forecast policy.",
+      "speaker": "Keith Martin",
+      "at": "00:16:33"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "A decision of the US Court of Federal Claims in the Alta Wind case is expected in November 2025, or perhaps December at the latest.",
+      "speaker": "Keith Martin",
+      "at": "00:26:05",
+      "quote": "a decision that's expected in November, perhaps December at the latest",
+      "deadline": "2025-12-31"
+    },
+    {
+      "text": "Treasury's proposed regulations on foreign entities of concern are not expected until spring 2026, though a shorter notice may come first.",
+      "speaker": "Keith Martin",
+      "at": "00:09:40",
+      "quote": "those are not expected until the spring next year",
+      "deadline": "2026-06"
+    },
+    {
+      "text": "Small modular reactors will not appear in great numbers until some time between 2032 and 2035.",
+      "speaker": "Keith Martin",
+      "at": "00:37:01",
+      "quote": "until sometime between 2032 and 2035",
+      "deadline": "2035"
+    },
+    {
+      "text": "Battery projects will start to run into the foreign entity restrictions in 2026.",
+      "speaker": "Keith Martin",
+      "at": "00:14:22",
+      "quote": "We're going to start to see that happening next year",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the foreign entity rules can work",
+      "position": "Law firms are getting more comfortable with the language, and Treasury will probably find a way to make it work, as it did with the construction-start rules.",
+      "against": "Renewables advocates who feared during the bill's passage that the rules were a maze no one could get out of",
+      "speaker": "Keith Martin",
+      "at": "00:17:35"
+    },
+    {
+      "topic": "Whether renewables are finished under the Trump administration",
+      "position": "They are not, because the trend of capacity additions is driven by economics, even though the US went too far in pushing only renewables.",
+      "against": "Both the view that renewables are down and out and the 100% renewables agenda",
+      "speaker": "Keith Martin",
+      "at": "00:41:12"
+    }
+  ],
+  "concepts": [
+    "Beginning of Construction",
+    "Tax Credit Transfer",
+    "Tax Equity",
+    "Prohibited Foreign Entity",
+    "Safe-Harbored Pipeline",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Technology-Neutral Credit Phase-Out",
+    "Wind and Solar Credit Termination",
+    "Continuity Safe Harbor",
+    "Material Assistance Cost Ratio",
+    "Effective Control",
+    "Battery Energy Storage System",
+    "Change-in-Law Clause",
+    "Combined-Cycle Gas Turbine",
+    "Speed to Power",
+    "Interconnection Queue",
+    "Commercial Readiness Deposit",
+    "Wind Repowering",
+    "Tax Credit Transfer Price",
+    "Hybrid Tax Equity Transfer",
+    "Preferred Equity",
+    "Tax Basis Risk",
+    "Tax Credit Bridge Loan",
+    "Advance Rate",
+    "Pre-NTP Loan",
+    "Notice to Proceed",
+    "Private Credit",
+    "Tax Credit Insurance",
+    "Federal Permitting Nexus",
+    "FAA Obstruction Review",
+    "Project Certainty",
+    "Data Center",
+    "Energy Affordability",
+    "Clean Energy Standard"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Keith Martin",
+      "kind": "person"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Alta Wind I Owner Lessor C v. United States",
+      "kind": "law"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Interior",
+      "kind": "agency"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Sunnova",
+      "kind": "company"
+    },
+    {
+      "name": "Powin",
+      "kind": "company"
+    },
+    {
+      "name": "Sheldon Whitehouse",
+      "kind": "person"
+    },
+    {
+      "name": "Martin Heinrich",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Burgum",
+      "kind": "person"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Data on renewable and fossil capacity additions, 2005 to 2024",
+      "author": "International Energy Agency",
+      "at": "00:41:12"
+    },
+    {
+      "kind": "book",
+      "title": "Abundance (referred to on air as abundance theory)",
+      "author": "Ezra Klein",
+      "at": "00:31:31"
+    }
+  ],
+  "open_questions": [
+    "What will the market look like in 2027 and 2028, once safe-harbored pipelines are partly built?",
+    "Will tax insurers return after the Alta Wind decision, and on what terms for a stepped-up basis?",
+    "How much of the battery supply chain can pass the foreign entity tests from 2026?",
+    "What will Treasury's guidance on foreign entities say about effective control and intellectual property licenses?",
+    "If private credit takes more development risk, who bears the losses when projects miss their deadlines?"
+  ]
+}

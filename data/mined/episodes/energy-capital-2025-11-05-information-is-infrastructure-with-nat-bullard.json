@@ -1,0 +1,471 @@
+{
+  "episode_id": "energy-capital-2025-11-05-information-is-infrastructure-with-nat-bullard",
+  "one_liner": "Nat Bullard argues that public filings already hold the answers on load and gas plant cost: Texas utilities forecast 78 GW of data center load by 2030 against ERCOT's 22, and disclosed gas costs understate current quotes.",
+  "summary": "Doug Lewin talks with Nat Bullard, co-founder of Halcyon, a company that sells AI search and data drawn from energy filings. Bullard's opening point is that regulatory information is public but unusable at volume, a denial of service attack on getting work done, and that language models can now read it, compare jurisdictions and keep a running record of changes. He then applies this to Texas. ERCOT expects about 22 GW of new data center load by 2030 while transmission service providers expect 78 GW, a figure equal to about 90% of the current summer peak. Bullard thinks the utilities' number is probably too high because they have an incentive to build, and because developers keep several sites alive at once, so the same compute is counted more than once. Both forecasts are official and must in the end collapse into one reality. Lewin explains that Texas Senate Bill 6 led to dockets on load forecasting and financial assurance, with a duty to disclose multiple sites, and Bullard hopes other regulators copy the forced disclosure of duplicates. A long middle section covers China's auto industry, now about 40% of world production, and doubts about whether the US can take part without Chinese or Korean partners. Back on power, Bullard sees no easing in gas turbine supply: demand far exceeds it, and makers remember the last bust. The Halcyon and GridLab cost data show combined-cycle plants averaging over $2,000 per kW. He says these are regulatory disclosures and lower than what buyers are now quoted, and asks what else could provide power if a combined-cycle plant costs $2,500 per kW. This is part one of two.",
+  "why_it_matters": "The gap between 22 and 78 GW in the same state, both official, shows how much a load forecast reflects the role of whoever makes it. For gas costs, Bullard's caution cuts against common use of the data: figures taken from approved filings are verified but trail the market, so a comparison based on them flatters new gas. Halcyon sells this kind of data, and Bullard is its co-founder.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "demand-load-growth",
+    "generation",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Nat Bullard",
+      "role": "Co-founder",
+      "org": "Halcyon"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:19",
+      "title": "Why Halcyon reads filings",
+      "summary": "Bullard describes public energy filings as too large to read by hand and AI as a way to extract prices, changes and forecasts."
+    },
+    {
+      "at": "00:07:06",
+      "title": "Comparing across jurisdictions",
+      "summary": "One place for all states, plus a monthly tracker of gas plants with disclosed costs and dates."
+    },
+    {
+      "at": "00:10:51",
+      "title": "22 GW or 78 GW in Texas",
+      "summary": "ERCOT and the transmission providers publish very different data center forecasts, each shaped by its role."
+    },
+    {
+      "at": "00:14:41",
+      "title": "Regulators clean up the queue",
+      "summary": "Senate Bill 6 leads to load forecasting and financial assurance dockets and disclosure of duplicate sites."
+    },
+    {
+      "at": "00:19:57",
+      "title": "How the annual deck is made",
+      "summary": "Bullard collects material without categories, adds themes late and looks for facts that are not widely known."
+    },
+    {
+      "at": "00:23:40",
+      "title": "China's auto industry",
+      "summary": "China leads in making and exporting cars and EVs; Lewin and Bullard weigh what that means for US manufacturing and Tesla."
+    },
+    {
+      "at": "00:34:16",
+      "title": "Gas turbine supply and cost",
+      "summary": "Elevated prices, reused turbines and disclosed costs that run below current quotes."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Useful numbers in utility regulation, such as a price or a changed forecast, often exist only inside documents like the third response to an information request, with no record of what changed.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:03:19",
+      "quote": "you would find it in say the third response to a request for information in this part of a proceeding in that state without any change log",
+      "concepts": [
+        "General Rate Case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US energy regulators and grid institutions publish on the order of hundreds of thousands of pages a week, by Bullard's rough estimate, more than specialists can read by hand.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:03:19",
+      "quote": "on the order of probably hundreds of thousands of pages a week of information",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Specialists know one market or service territory well but have almost no ability to compare across jurisdictions, which Bullard presents as the gap Halcyon's single database fills.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:07:06",
+      "quote": "their ability to compare across jurisdiction, service territories, whatever it might be, is essentially nil",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT expected about 22 GW of new data center load by 2030, while Texas transmission service providers expected 78 GW, nearly four times as much.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:10:51",
+      "quote": "The TSPs on the other hand say we expect 78 gigawatts",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Texas transmission providers' forecast implies that data centers alone would reach about 90% of ERCOT's current summer peak, 85.5 GW, by 2030.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:12:03",
+      "quote": "we're going to reach 90% of the current summer peak load just from data centers by 2030",
+      "concepts": [
+        "Peak Demand",
+        "Long-Term Load Forecast",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load forecasts reflect the forecaster's incentives: companies that build transmission gain from assuming more growth, while the grid operator aims for the lowest cost and the highest reliability.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:12:03",
+      "quote": "there are incentives in place for those who build infrastructure to want to build more to accommodate more growth",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bullard thinks the Texas transmission providers' data center forecast is probably too high, though he allows that ERCOT's could be too low.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:12:03",
+      "quote": "I would wager that the transmission service provider's forecast is probably too high",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility load forecasts probably count the same project more than once, because good developers keep several sites live at once on the assumption that not all will come through.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:12:03",
+      "quote": "the same finite amount of compute is being planned in multiple places",
+      "concepts": [
+        "Duplicate Load Request",
+        "Speculative Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After Texas Senate Bill 6, the Public Utility Commission of Texas opened one docket on load forecasting and another on financial assurance that will require developers to put down money and report whether they are pursuing several sites.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:14:41",
+      "quote": "they have to report to your point Nat, if they are investigating multiple sites",
+      "concepts": [
+        "Collateral Requirement",
+        "Duplicate Load Request",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Companies cannot fix duplicate load requests by themselves; a regulator has to force disclosure, and Bullard expects Texas to go first because of its size and hopes others follow.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:16:26",
+      "quote": "the forced disclosure of duplication is fascinating",
+      "concepts": [
+        "Duplicate Load Request",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China makes about 40% of the world's vehicles, up from less than 5% at the beginning of the century, and is the largest maker and exporter of both cars and electric vehicles.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:23:40",
+      "quote": "China makes something like 40% of the world's vehicles",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "US combined-cycle gas plants averaged over $2,000 per kW and combustion turbines about $1,200 to $1,400 per kW in the cost data Halcyon compiled with GridLab, as Lewin reads it from Bullard's slides.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:34:16",
+      "quote": "basically averaging over $2,000 per kilowatt",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Combustion Turbine",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas turbine supply is not about to ease: demand is far above supply, complex parts such as rotor castings take time, and makers are cautious after badly oversupplying the market in the past.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:35:52",
+      "quote": "the demand is way in excess of supply and even Mitsubishi's commitment",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aeroderivative turbines that makers used to sell through their oil and gas groups, for offshore and field use, are now serving as primary power, and used plants are being bought and moved, a source Bullard thinks is limited in the long run.",
+      "kind": "fact",
+      "speaker": "Nat Bullard",
+      "at": "00:36:27",
+      "quote": "Now being used as primary power production. There's a move to buy used plant and move it around",
+      "concepts": [
+        "Aeroderivative Gas Turbine",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The gas plant costs in the Halcyon and GridLab data are the ones disclosed in certificate proceedings or their equivalent, and Bullard says he knows they are lower than what buyers are being quoted.",
+      "kind": "fact",
+      "speaker": "Nat Bullard",
+      "at": "00:37:26",
+      "quote": "In fact, I know they're lower than what people are getting quoted",
+      "concepts": [
+        "Certificate of Public Convenience and Necessity",
+        "Combined-Cycle Gas Turbine",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "At $2,500 per kW for a combined-cycle gas plant, the question becomes which other options can provide power; Bullard raises it without answering in this part.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:37:26",
+      "quote": "at a $2,500 a kilowatt cost for a combined cycle gas plant. What other competing options are there for providing power?",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "ERCOT's own forecast of new data center load by 2030",
+      "value": "about 22",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Nat Bullard",
+      "at": "00:10:51"
+    },
+    {
+      "metric": "Transmission service providers' forecast of data center load by 2030",
+      "value": "78",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Nat Bullard",
+      "at": "00:10:51"
+    },
+    {
+      "metric": "ERCOT summer peak load",
+      "value": "85.5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:12:00"
+    },
+    {
+      "metric": "Highest ERCOT projection as Lewin recalls it, scope not stated",
+      "value": "138",
+      "unit": "GW",
+      "as_of": "2031",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:14:41"
+    },
+    {
+      "metric": "Average disclosed combined-cycle plant cost",
+      "value": "over 2,000",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Doug Lewin",
+      "at": "00:34:16"
+    },
+    {
+      "metric": "Disclosed combustion turbine plant cost",
+      "value": "1,200 to 1,400",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Doug Lewin",
+      "at": "00:34:16"
+    },
+    {
+      "metric": "Share of world vehicles made in China",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Nat Bullard",
+      "at": "00:23:40"
+    },
+    {
+      "metric": "BYD share of Singapore car market",
+      "value": "0.1",
+      "unit": "percent",
+      "as_of": "2021-12",
+      "region": "Singapore",
+      "speaker": "Nat Bullard",
+      "at": "00:29:03"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two official forecasts, one reality",
+      "explanation": "When two bodies publish different forecasts of the same thing, neither is simply wrong; each serves a purpose. Ask what each forecaster gains from the number, then track approved energizations and studies to see which one has to expand or contract.",
+      "speaker": "Nat Bullard",
+      "at": "00:12:03"
+    },
+    {
+      "name": "Revealed cost versus quoted cost",
+      "explanation": "Costs disclosed to a regulator are verified but lag, and quotes are current but unverified. Bullard publishes only the first and says openly that they run low, so a user should treat them as a floor rather than today's price.",
+      "speaker": "Nat Bullard",
+      "at": "00:37:26"
+    },
+    {
+      "name": "Well priced and less well priced information",
+      "explanation": "Facts everybody already knows, like the cost of a solar module, add little. Value lies in adjacent facts that few have noticed, such as trade flows of Chinese modules into Africa.",
+      "speaker": "Nat Bullard",
+      "at": "00:19:57"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Texas large load queue will come down to more realistic levels, with load still growing rapidly but probably not doubling within three to five years.",
+      "speaker": "Doug Lewin",
+      "at": "00:14:41",
+      "quote": "But probably not doubling in the space of three to five years",
+      "deadline": "2030"
+    },
+    {
+      "text": "The transmission service providers' forecast of 78 GW of data center load by 2030 will probably prove too high.",
+      "speaker": "Nat Bullard",
+      "at": "00:12:03",
+      "quote": "I would wager that the transmission service provider's forecast is probably too high",
+      "deadline": "2030"
+    },
+    {
+      "text": "The US auto industry will most likely stay protectionist and sell mainly to its home market for the next 10 to 15 years.",
+      "speaker": "Doug Lewin",
+      "at": "00:27:25",
+      "quote": "That's probably what happens, honestly, for the next 10, 15 years",
+      "deadline": "2040"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How much data center load Texas will see by 2030",
+      "position": "78 GW is probably too high, since it equals about 90% of the current peak, though ERCOT's 22 GW could also be too low.",
+      "against": "Texas transmission service providers, whose forecasts assume 78 GW",
+      "speaker": "Nat Bullard",
+      "at": "00:12:03"
+    },
+    {
+      "topic": "Whether published gas plant costs are too low",
+      "position": "The figures are right for what they are, disclosed and verified costs, even if current quotes are higher.",
+      "against": "An unnamed builder who said his prices were about three times higher but would not show them",
+      "speaker": "Nat Bullard",
+      "at": "00:36:27"
+    }
+  ],
+  "concepts": [
+    "Long-Term Load Forecast",
+    "Data Center",
+    "Load Growth",
+    "Peak Demand",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Load Interconnection Queue",
+    "Large Load Interconnection",
+    "Collateral Requirement",
+    "Combined-Cycle Gas Turbine",
+    "Combustion Turbine",
+    "Aeroderivative Gas Turbine",
+    "Overnight Capital Cost",
+    "Certificate of Public Convenience and Necessity",
+    "General Rate Case",
+    "Speed to Power"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Halcyon",
+      "kind": "organization"
+    },
+    {
+      "name": "GridLab",
+      "kind": "organization"
+    },
+    {
+      "name": "Oncor Electric Delivery",
+      "kind": "company"
+    },
+    {
+      "name": "Mitsubishi Heavy Industries",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "BYD",
+      "kind": "company"
+    },
+    {
+      "name": "Nat Bullard",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "GridLab white paper with Halcyon on natural gas turbine costs",
+      "author": "GridLab and Halcyon",
+      "at": "00:37:26"
+    },
+    {
+      "kind": "report",
+      "title": "Discontinuity, Disparity, Data (New York Climate Week presentation)",
+      "author": "Nat Bullard",
+      "at": "00:34:16"
+    },
+    {
+      "kind": "podcast",
+      "title": "Odd Lots episode on the Stargate facility",
+      "author": null,
+      "at": "00:34:16"
+    }
+  ],
+  "open_questions": [
+    "How much of the 78 GW in the transmission providers' forecast is the same compute counted at more than one site?",
+    "How far below current quotes are the disclosed gas plant costs, and how long is the lag?",
+    "Which resources would replace a combined-cycle plant that costs $2,500 per kW, and at what level of reliability?",
+    "Will other states adopt a rule that forces developers to disclose duplicate load requests?"
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "episode_id": "catalyst-2026-06-18-enter-the-electric-supercycle",
+  "one_liner": "Andy Lubershane of Energy Impact Partners argues that today's grid supply crunch is the tight start of a decades-long electric supercycle, in which solar, batteries, EVs and power electronics keep scaling each other.",
+  "summary": "Shayle Kann and Andy Lubershane, partners at the venture firm Energy Impact Partners, start with the bad news. The power sector is in what they call the electricity gauntlet: surging demand on one side, supply bottlenecks at every level on the other. Lubershane says most grid equipment ordered today probably takes three or more years, gas turbines more like five, and probably costs two to three times what it did five years ago. Retail prices have so far roughly tracked inflation, but he is highly confident they will now outrun it, because equipment costs reach bills with a lag. They are bullish anyway. Data centers are the largest source of new demand but, to Lubershane, the least certain one beyond about five years, while electrification of transport, heating and manufacturing has clearer long-run support. Kann adds that electricity is only about 20% of final energy in countries like the United States, so most of the share is still to be won. The core of the argument is a set of feedback loops between four building blocks: solar, lithium-ion batteries, electric vehicles and power electronics. Solar raises the value of storage; early solar spending on wide-bandgap semiconductors helped EVs; EV volume scaled silicon carbide, which is now coming back to grid equipment. They extend the pattern to microgrid controls, autonomous vehicles, robots and military drones, where defense buyers may pay for better batteries first. Asked for the single rate limiter, Lubershane picks transmission, specifically new lines and corridors, because public tolerance for large infrastructure has no technology fix. If the data center boom lasts a decade or more, he sees no option besides large off-grid supply, ideally solar, gas and batteries together.",
+  "why_it_matters": "It gives a way to separate the near-term crunch from the long-run trend: equipment lead times and prices are leading indicators for retail bills, and demand from electrification does not depend on the AI boom lasting. Both speakers invest in this sector for a living, and Kann discloses that the firm holds Heron Power, so the bullish case is also their book.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "retail-affordability",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Andy Lubershane",
+      "role": "Partner and head of research",
+      "org": "Energy Impact Partners"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "The electricity gauntlet",
+      "summary": "Demand is surging while equipment at every level of the grid takes three to five years and costs two to three times more than five years ago."
+    },
+    {
+      "at": "00:03:43",
+      "title": "Affordability is a lagging problem",
+      "summary": "Retail prices have tracked inflation so far, but equipment costs reach customers with a delay."
+    },
+    {
+      "at": "00:06:48",
+      "title": "Why be bullish anyway",
+      "summary": "Electrification of transport, heating and manufacturing has steadier long-run support than data centers."
+    },
+    {
+      "at": "00:12:21",
+      "title": "Four building blocks and their feedback loops",
+      "summary": "Solar, batteries, EVs and power electronics share supply chains and raise each other's value."
+    },
+    {
+      "at": "00:17:15",
+      "title": "Microgrid controls from campuses to data centers",
+      "summary": "Controls developed for small sites are being scaled to data centers and could move on to EV charging hubs."
+    },
+    {
+      "at": "00:19:27",
+      "title": "Autonomy and robots as new load",
+      "summary": "Autonomous machines run on batteries and power electronics; a household humanoid would use a few refrigerators' worth of power."
+    },
+    {
+      "at": "00:26:50",
+      "title": "Drones and defense as first buyers",
+      "summary": "Military demand could pay for very dense batteries that the EV market would not fund."
+    },
+    {
+      "at": "00:30:14",
+      "title": "The rate limiter is transmission",
+      "summary": "New corridors face public resistance that no technology has solved, which pushes some load toward off-grid supply."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Lubershane says most grid equipment ordered in mid-2026 will probably take three or more years to arrive, and gas turbines probably about five.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:02:26",
+      "quote": "anything you want to order today is probably going to take three plus years",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Turbines, transformers, conductor and switchgear ordered in mid-2026 probably cost two to three times as much as five years earlier, by Lubershane's estimate, because demand kept surging after the COVID supply shock instead of letting prices ease.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:02:26",
+      "quote": "probably cost two to three times as much as it did five years ago",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Higher prices for grid equipment reach retail electricity bills only after a lag, so current equipment costs are a leading indicator of future rates.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:04:43",
+      "quote": "There's a lag between when these prices of things increase and then the effect on retail rates",
+      "concepts": [
+        "Energy Affordability",
+        "Real Electricity Price",
+        "Regulatory Lag"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Average US retail electricity prices rose roughly in line with overall inflation over the five years to mid-2026, so they were up in nominal terms but not much in real terms, with wide variation by region and rate class.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:04:43",
+      "quote": "electricity prices have risen pretty much in line with inflation",
+      "concepts": [
+        "Real Electricity Price",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because electricity is an input to most of the economy, rising power prices are also a driver of general inflation, not only a result of it.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:05:45",
+      "quote": "electricity is sort of a foundational good for the economy",
+      "concepts": [
+        "Real Electricity Price",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers are by far the largest source of new power demand in 2026, but Lubershane considers them the least certain source five, ten or fifteen years out, compared with electrification.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:08:01",
+      "quote": "they're the least certain form of demand, in my opinion, when you think five, 10, 15 years out",
+      "concepts": [
+        "Data Center",
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity supplies something like 20% of final energy demand in Western countries such as the United States, which leaves about 80% that electrification could still win, before counting new AI load.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:09:02",
+      "quote": "accounts for something like 20% of final energy demand",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The AI boom both hinders and helps other electrification: it takes sites with 100 MW of available power away from industrial users, but it also brings money for infrastructure upgrades that may later serve them.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:10:11",
+      "quote": "good luck finding a site that can host 100 megawatts of power that isn't already taken by a data center developer",
+      "concepts": [
+        "Data Center",
+        "Electrification",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Citing recent IEA data, Lubershane says electric vehicles added almost exactly as much electricity demand worldwide in 2025 as data centers did, though he says that will probably not hold in 2026 or 2027.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:11:15",
+      "quote": "almost exactly as much electricity demand growth around the world from electric vehicles as there were from data centers",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Adding solar to a power system raises the value of storage, because batteries can take surplus solar for a few hours and serve peak hours when supply is short, which creates a market for more batteries.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:13:38",
+      "quote": "as you deploy more solar into power systems around the world, the value of energy storage increases",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electric vehicles benefited from the solar industry's early investment in power electronics made with wide-bandgap semiconductors, whose higher-voltage, higher-frequency switching helped batteries run traction motors and charge fast.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:13:38",
+      "quote": "electric vehicles themselves benefited from early investments from the solar industry",
+      "concepts": [
+        "Grid Power Electronics"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Silicon carbide power electronics scaled up in EVs are now being brought back to the grid for solar inverters and transformer replacements, by companies including Heron Power, in which Energy Impact Partners is an investor.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:14:55",
+      "quote": "taking that technology that was scaled up in EVs and then bringing it back to the grid",
+      "concepts": [
+        "Grid Power Electronics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Controls first built for hospital and campus microgrids are what data centers now need at far larger scale, because on-site generation and storage used as bridge power must later be coordinated with a grid connection.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:18:19",
+      "quote": "scale up what people were doing at hospitals and campuses",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Off-Grid Data Center",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lubershane's back-of-the-envelope estimate is that a household humanoid robot working five or six hours a day would use three to four times the yearly electricity of a typical refrigerator, or maybe a fifth of a typical EV driver's use.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:22:33",
+      "quote": "consume roughly three to four times as much electricity per year as your typical refrigerator does today",
+      "concepts": [
+        "Load Growth",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Kann could imagine industrial robots adding much more grid load in aggregate than household humanoids, though he says the number of such systems is hard to predict.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:24:37",
+      "quote": "you end up with much more demand coming from industrial robotics than like humanoids in the home",
+      "concepts": [
+        "Load Growth",
+        "Electrification"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A large semiconductor fabrication plant could draw from tens of megawatts up to about 100 MW, an order-of-magnitude figure Lubershane uses to show that advanced manufacturing is already highly electrified.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:24:37",
+      "quote": "could be tens of megawatts up to like a hundred megawatts of power demand potentially",
+      "concepts": [
+        "Load Growth",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Military drones could pay for the first very dense batteries, because added density is worth so much in a weapon, and high unit volume could then justify mass production for uses like heavy trucking.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:29:09",
+      "quote": "the military will pay for coming down the cost curve because it's so valuable to have that increase in power density in a drone",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Electric transmission, specifically new lines and corridors, is the hardest part of the power system to scale, because large towers run into limits on public willingness to pay and to accept infrastructure, and no technology has solved that.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:30:14",
+      "quote": "the thing that is the biggest rate limiter is electric transmission",
+      "concepts": [
+        "Right-of-Way",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the data center boom proves to be a trend of a decade or more, Lubershane sees no option besides large-scale off-grid supply, and he hopes for hybrids of solar, gas and batteries instead of gas alone.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:31:26",
+      "quote": "I don't see any other option besides going to something like large-scale off-grid",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Hybrid Power Plant",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Delivery time for most power grid equipment ordered now",
+      "value": "3 or more",
+      "unit": "years",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:02:26"
+    },
+    {
+      "metric": "Delivery time for gas turbines ordered now",
+      "value": "probably about 5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:02:26"
+    },
+    {
+      "metric": "Grid equipment cost compared with five years earlier",
+      "value": "probably 2 to 3",
+      "unit": "times",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:02:26"
+    },
+    {
+      "metric": "Electricity share of final energy demand",
+      "value": "something like 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States and other Western countries",
+      "speaker": "Shayle Kann",
+      "at": "00:09:02"
+    },
+    {
+      "metric": "Yearly electricity use of a household humanoid robot, back-of-the-envelope",
+      "value": "3 to 4",
+      "unit": "times a typical refrigerator",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:22:33"
+    },
+    {
+      "metric": "Power demand of a large semiconductor fab, order of magnitude",
+      "value": "tens to about 100",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:24:37"
+    },
+    {
+      "metric": "Battery energy density target of an earlier ARPA-E program",
+      "value": "1000",
+      "unit": "Wh/kg",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:28:00"
+    },
+    {
+      "metric": "Battery energy density target of a Defense Department initiative",
+      "value": "2000",
+      "unit": "Wh/kg",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:28:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The electricity gauntlet",
+      "explanation": "The power sector walks a narrow path between a wall of surging demand and supply bottlenecks at every level. Anyone who can deliver equipment that relieves a bottleneck does well while the path stays tight.",
+      "speaker": "Andy Lubershane",
+      "at": "00:01:08"
+    },
+    {
+      "name": "Seed, scale, return",
+      "explanation": "One part of the electric stack pays for a technology early, a second part with high unit volume scales it, and the cheaper product then comes back to the first. Kann's example is wide-bandgap semiconductors going from solar to EVs and back to grid equipment.",
+      "speaker": "Shayle Kann",
+      "at": "00:14:55"
+    },
+    {
+      "name": "Who pays for the first thousand",
+      "explanation": "For a new hardware technology, ask which buyer values performance enough to fund the first small batch, and separately who supplies the volume that brings cost down. Defense can play the first role where the EV market would not.",
+      "speaker": "Shayle Kann",
+      "at": "00:29:09"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US retail electricity prices will rise faster than overall inflation from mid-2026 onward, unlike the previous five years.",
+      "speaker": "Andy Lubershane",
+      "at": "00:05:45",
+      "quote": "prices are going to rise faster than inflation",
+      "deadline": null
+    },
+    {
+      "text": "The boom in data center power demand will continue for the next three to five years from mid-2026.",
+      "speaker": "Andy Lubershane",
+      "at": "00:06:48",
+      "quote": "I'm pretty confident is going to continue to be happening for the next three to five years",
+      "deadline": "2031-06"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What drives long-run electricity demand",
+      "position": "Data centers dominate the conversation but are the least certain source of demand beyond about five years; electrification of transport, heating and manufacturing has clearer support.",
+      "against": "The US-focused view that treats the demand story as a data center story",
+      "speaker": "Andy Lubershane",
+      "at": "00:08:01"
+    },
+    {
+      "topic": "Whether the supply crunch is bearish for electricity",
+      "position": "Bottlenecks and rising prices are the tightest point of an early supercycle, not a reason to doubt long-run growth.",
+      "against": "A bearish reading of clogged supply chains and rising retail prices",
+      "speaker": "Shayle Kann",
+      "at": "00:05:45"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Electrification",
+    "Data Center",
+    "Energy Affordability",
+    "Real Electricity Price",
+    "Average Retail Price",
+    "Regulatory Lag",
+    "Speed to Power",
+    "Electric Vehicle Charging Load",
+    "Battery Energy Storage System",
+    "Energy Arbitrage",
+    "Grid Power Electronics",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Hybrid Power Plant",
+    "Learning Rate",
+    "Right-of-Way",
+    "Regional Transmission Planning"
+  ],
+  "new_concepts": [
+    {
+      "name": "Grid Power Electronics",
+      "definition": "Semiconductor-based converters used on the power system, such as inverters and solid-state transformers, that change voltage, frequency or current type by fast switching, increasingly with wide-bandgap materials such as silicon carbide.",
+      "aliases": [
+        "power electronics",
+        "wide-bandgap power electronics"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Heron Power",
+      "kind": "company"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Andy Lubershane",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Riding the Electric Supercycle",
+      "author": "Andy Lubershane",
+      "at": "00:00:02"
+    },
+    {
+      "kind": "dataset",
+      "title": "IEA data on global electricity demand growth in 2025",
+      "author": "International Energy Agency",
+      "at": "00:11:15"
+    }
+  ],
+  "open_questions": [
+    "How fast, and through which rate mechanisms, will equipment costs that doubled or tripled reach US retail bills?",
+    "What would data center demand look like beyond the next five years, the horizon past which Lubershane loses confidence?",
+    "How much grid load could industrial robotics add, given that the number of high-power systems is hard to predict?",
+    "Is there any policy or technology that shortens the time to win acceptance for new transmission corridors?"
+  ]
+}

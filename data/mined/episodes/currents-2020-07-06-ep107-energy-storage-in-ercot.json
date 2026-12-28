@@ -1,0 +1,525 @@
+{
+  "episode_id": "currents-2020-07-06-ep107-energy-storage-in-ercot",
+  "one_liner": "In mid-2020 ERCOT had only about 160 MW of storage; advisers and lawyers explain why equity investors, not lenders, were funding the next 800 MW, betting on ancillary services and a few high-priced hours.",
+  "summary": "Todd Alexander of the law firm Norton Rose Fulbright hosts his colleague Sam Porter and two consultants from AB Power Advisors, Caitlin Smith and Matthew Berend, in July 2020. Porter begins with the puzzle: ERCOT gets about a quarter of its power from intermittent sources such as wind, yet has only 160 MW of storage in 16 projects, mostly under 10 MW and chasing ancillary services. He gives three reasons: past cost, no capacity payments in an energy-only market, and a rule that wires utilities cannot own storage because it counts as generation. Smith adds that the market sits outside FERC, that small projects still face studies, and that a new fast frequency response product and real-time co-optimization, planned for June 2024, should help storage. Alexander doubts that historical ancillary prices can support a long-term deal. Smith thinks the plan is probably viable; Berend expects value to rise with more wind and solar but calls it very hard to forecast. Berend then compares the solar and storage queues. ERCOT's report shows about 950 MW of storage by summer 2021, which he expects to be exceeded, as solar beat its own forecast. Solar is financed with tax equity and debt behind a long-term buyer, while storage had no offtake structure that worked for lenders, so well-capitalized owners take the risk, perhaps earning most of their money in 2% or 3% of hours. The speakers see several ways towards project finance: ancillary service hedges, tolling contracts with retailers or public power, and batteries paired with solar to sell a later-day product. A law letting utilities contract for storage failed in 2019 and was uncertain for 2021.",
+  "why_it_matters": "It records ERCOT storage at 160 MW with about 800 MW expected behind it, which makes it a useful baseline for testing later claims about saturation, tolling and debt. The core problem described here is revenue concentrated in a few hours with no contract behind it, and the hedges and tolls discussed are attempts to solve it. All market sizes and expectations are from July 2020, and the speakers advise the developers and investors they describe.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Caitlin Smith",
+      "role": "Vice president",
+      "org": "AB Power Advisors"
+    },
+    {
+      "name": "Matthew Berend",
+      "role": "Co-founder",
+      "org": "AB Power Advisors"
+    },
+    {
+      "name": "Sam Porter",
+      "role": "Senior counsel",
+      "org": "Norton Rose Fulbright"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "Why ERCOT had so little storage",
+      "summary": "Cost, no capacity payments and a ban on utility ownership kept the fleet at 160 MW."
+    },
+    {
+      "at": "00:05:26",
+      "title": "Rules that shape storage",
+      "summary": "No FERC jurisdiction, studies even for small projects, scarcity pricing and planned market changes."
+    },
+    {
+      "at": "00:07:44",
+      "title": "Can ancillary services carry a deal",
+      "summary": "Smith sees new opportunities, while Berend says the forecasts are bets made by equity investors."
+    },
+    {
+      "at": "00:13:10",
+      "title": "What the queue shows",
+      "summary": "Solar beat its three-year forecast, and storage is forecast to pass 900 MW by summer 2021."
+    },
+    {
+      "at": "00:16:16",
+      "title": "Storage and solar are financed differently",
+      "summary": "Storage spends little early and nearly everything at once on batteries, with no lender-ready contract."
+    },
+    {
+      "at": "00:20:21",
+      "title": "Towards project finance",
+      "summary": "Hedges and tolls could bring in debt; a bill on utility storage contracts had failed in 2019."
+    },
+    {
+      "at": "00:26:23",
+      "title": "Tolls and solar pairing",
+      "summary": "Berend expects tolling deals and solar-plus-storage products shaped for the evening."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT had only 160 MW of grid storage across 16 projects in July 2020, and its largest was a 34 MW project from 2011.",
+      "kind": "number",
+      "speaker": "Sam Porter",
+      "at": "00:02:12",
+      "quote": "as of today, there are 160 megawatts across 16 storage projects",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage grew slowly in ERCOT before 2020 for three reasons, says Sam Porter: batteries had been expensive, an energy-only market makes no capacity payments, and wires utilities were barred from owning storage.",
+      "kind": "mechanism",
+      "speaker": "Sam Porter",
+      "at": "00:02:12",
+      "quote": "ERCOT is an energy only market, and so for the unfamiliar, that means that there are no capacity payments",
+      "concepts": [
+        "Energy-Only Market",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas transmission and distribution utilities could not own storage as of 2020, because it was treated as generation in law and regulation even when it would support the wires.",
+      "kind": "fact",
+      "speaker": "Sam Porter",
+      "at": "00:03:23",
+      "quote": "TDUs can't own storage assets because it's considered generation",
+      "concepts": [
+        "Transmission and Distribution Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many early ERCOT batteries were sized at up to 9.9 MW because projects connected at distribution level avoided the full interconnection study process.",
+      "kind": "mechanism",
+      "speaker": "Sam Porter",
+      "at": "00:04:26",
+      "quote": "they typically go up to 9.9 megawatts in size",
+      "concepts": [
+        "Interconnection Queue",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Distribution-level projects of 1 to 10 MW do connect faster in ERCOT, but they still need studies and a process with the local wires utility, which some developers underestimate, warns Caitlin Smith.",
+      "kind": "fact",
+      "speaker": "Caitlin Smith",
+      "at": "00:06:34",
+      "quote": "You you still have to go through studies and you still have to go through a process with the TDU",
+      "concepts": [
+        "Transmission and Distribution Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT added fast frequency response as a subset of responsive reserve on March 1, 2020, which Caitlin Smith sees as good for storage because it pays for speed that some other resources lack.",
+      "kind": "fact",
+      "speaker": "Caitlin Smith",
+      "at": "00:08:54",
+      "quote": "add a subsection of responsive reserve called fast frequency response",
+      "concepts": [
+        "Fast Frequency Response",
+        "Responsive Reserve Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's planned real-time co-optimization would buy ancillary services every five minutes together with energy, in place of buying them all a day ahead.",
+      "kind": "mechanism",
+      "speaker": "Caitlin Smith",
+      "at": "00:07:44",
+      "quote": "they'll be procured every five minutes and co-optimized with energy in real time",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A finance lawyer doubts that past ancillary service prices are a fair guide for a five- or 20-year storage deal in ERCOT, because more batteries entering the market will change those prices.",
+      "kind": "opinion",
+      "speaker": "Todd Alexander",
+      "at": "00:07:44",
+      "quote": "historical numbers they're showing are not really relevant for a 20-year deal or even a five-year deal",
+      "concepts": [
+        "Ancillary Service",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ancillary services should become more needed and probably more valuable in ERCOT as wind and solar grow, but the actual price is very hard to forecast, says Matthew Berend; investors' figures are bets on a forward view.",
+      "kind": "opinion",
+      "speaker": "Matthew Berend",
+      "at": "00:12:03",
+      "quote": "ancillary services are going to be more needed and and probably the value of those services will will increase over time",
+      "concepts": [
+        "Ancillary Service"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT's May 2020 capacity report showed about 950 MW of operating storage expected by summer 2021, up from 160 MW; in 2017 planned storage did not even have its own line.",
+      "kind": "number",
+      "speaker": "Matthew Berend",
+      "at": "00:15:13",
+      "quote": "So total we'll have 950 megs of operating storage projects uh in summer 21",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar in ERCOT beat its forecast: a 2017 report expected 2,400 MW by 2020, and about 3,700 MW was operating by mid-June 2020.",
+      "kind": "number",
+      "speaker": "Matthew Berend",
+      "at": "00:14:13",
+      "quote": "three years ago we thought there'd be 2400 for this summer, we're really around 3700-ish",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar in 2020 was typically financed with about 25% sponsor equity, 40% tax equity and 35% debt, because an offtaker took the price risk for 10 to 15 years; storage had no offtake structure that worked for lenders.",
+      "kind": "mechanism",
+      "speaker": "Matthew Berend",
+      "at": "00:17:21",
+      "quote": "there's no off-take structure that works right now for lenders",
+      "concepts": [
+        "Capital Stack",
+        "Tax Equity",
+        "Power Purchase Agreement",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage developers needed deeper pockets than solar developers in 2020: little is spent early, then most of the money goes at once into the battery, which was about 90% of capital cost against 45% for solar modules.",
+      "kind": "mechanism",
+      "speaker": "Matthew Berend",
+      "at": "00:18:30",
+      "quote": "that battery is actually costing about 90% of the overall uh capital cost",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Capital Stack"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT storage owners may earn about 80% of their money in 2% or 3% of the hours, by Matthew Berend's rough guess, which makes the business a bet on energy and ancillary price spikes.",
+      "kind": "number",
+      "speaker": "Matthew Berend",
+      "at": "00:18:30",
+      "quote": "three percent of the hours or two percent of the hours they make 80% of their money",
+      "concepts": [
+        "Energy Arbitrage",
+        "Merchant Storage",
+        "Scarcity Pricing"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A hedge in which a financial institution commits to buy a battery's ancillary services for a set period could make ERCOT storage financeable with debt, though few had been seen by July 2020.",
+      "kind": "mechanism",
+      "speaker": "Sam Porter",
+      "at": "00:20:21",
+      "quote": "you're actually getting a financial institution to commit to taking the ancillary services off of the project for some period of time",
+      "concepts": [
+        "Project Finance",
+        "Ancillary Service",
+        "Virtual Toll"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 2019 Texas bill would have let transmission providers sign long-term contracts for storage that supports reliability; it was cut back to 40 MW and then died.",
+      "kind": "fact",
+      "speaker": "Sam Porter",
+      "at": "00:22:47",
+      "quote": "it got whittled back to 40 megawatts and then it ultimately died",
+      "concepts": [
+        "Transmission and Distribution Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pairing a battery with solar lets a project use its existing interconnection to sell power in the evening, and a buyer may pay more for that later shape; Berend's example is a 75 MW, 300 MWh battery beside 150 MW of solar.",
+      "kind": "mechanism",
+      "speaker": "Matthew Berend",
+      "at": "00:26:23",
+      "quote": "you could basically still use that 150 megawatt interconnection queue or interconnection agreement that you have",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Co-Located Storage",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "To claim the solar tax credit in 2020, a paired battery had to charge mostly from the solar farm, a threshold Matthew Berend recalls as 75%, which he calls a small obstacle to flexible operation.",
+      "kind": "fact",
+      "speaker": "Matthew Berend",
+      "at": "00:27:39",
+      "quote": "I think there's a 75% rule",
+      "concepts": [
+        "Investment Tax Credit",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Operating grid storage in ERCOT",
+      "value": "160",
+      "unit": "MW",
+      "as_of": "2020-07",
+      "region": "ERCOT",
+      "speaker": "Sam Porter",
+      "at": "00:02:12"
+    },
+    {
+      "metric": "Operating storage in ERCOT three years earlier",
+      "value": "37",
+      "unit": "MW",
+      "as_of": "2017-05",
+      "region": "ERCOT",
+      "speaker": "Matthew Berend",
+      "at": "00:15:13"
+    },
+    {
+      "metric": "Storage forecast to be operating by summer 2021, ERCOT report",
+      "value": "950",
+      "unit": "MW",
+      "as_of": "2021",
+      "region": "ERCOT",
+      "speaker": "Matthew Berend",
+      "at": "00:15:13"
+    },
+    {
+      "metric": "ERCOT record peak demand",
+      "value": "about 75",
+      "unit": "GW",
+      "as_of": "2020-07",
+      "region": "ERCOT",
+      "speaker": "Sam Porter",
+      "at": "00:00:05"
+    },
+    {
+      "metric": "Operating solar in ERCOT, June 16, 2020",
+      "value": "3,700",
+      "unit": "MW",
+      "as_of": "2020-06-16",
+      "region": "ERCOT",
+      "speaker": "Matthew Berend",
+      "at": "00:14:13"
+    },
+    {
+      "metric": "Yearly size of ERCOT's ancillary services market, recalled on air as possibly dated",
+      "value": "roughly 500 million",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Unclear speaker",
+      "at": "00:12:03"
+    },
+    {
+      "metric": "Battery share of storage capital cost",
+      "value": "about 90",
+      "unit": "percent",
+      "as_of": "2020",
+      "region": "ERCOT",
+      "speaker": "Matthew Berend",
+      "at": "00:18:30"
+    },
+    {
+      "metric": "Module share of solar project cost",
+      "value": "about 45",
+      "unit": "percent",
+      "as_of": "2020",
+      "region": "ERCOT",
+      "speaker": "Matthew Berend",
+      "at": "00:18:30"
+    },
+    {
+      "metric": "Typical solar capital stack: sponsor equity, tax equity, debt",
+      "value": "25, 40, 35",
+      "unit": "percent",
+      "as_of": "2020",
+      "region": "ERCOT",
+      "speaker": "Matthew Berend",
+      "at": "00:17:21"
+    },
+    {
+      "metric": "Storage with signed interconnection agreements and posted security, 2020 to 2021",
+      "value": "upwards of 800",
+      "unit": "MW",
+      "as_of": "2020-07",
+      "region": "ERCOT",
+      "speaker": "Sam Porter",
+      "at": "00:20:21"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Who takes the variability risk decides the capital",
+      "explanation": "Lenders and tax equity follow a creditworthy buyer who absorbs price swings. Where nobody has agreed to do that, as in ERCOT storage in 2020, only equity willing to bet on its own price view will fund projects.",
+      "speaker": "Matthew Berend",
+      "at": "00:17:21"
+    },
+    {
+      "name": "The spending curve picks the developer",
+      "explanation": "Solar spends slowly over a long development, so thinly funded developers can compete. Storage spends little and then almost everything at once, which favors companies with deep pockets.",
+      "speaker": "Matthew Berend",
+      "at": "00:16:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Operating storage in ERCOT will probably exceed the forecast of around 1 GW for summer 2021.",
+      "speaker": "Matthew Berend",
+      "at": "00:16:16",
+      "quote": "we'll probably exceed that uh goal",
+      "deadline": "2021-09"
+    },
+    {
+      "text": "ERCOT will move to real-time co-optimization in June 2024.",
+      "speaker": "Caitlin Smith",
+      "at": "00:07:44",
+      "quote": "in June of 2024, we will be moving to real-time co-optimization",
+      "deadline": "2024-06"
+    },
+    {
+      "text": "Tolling contracts between batteries and retailers or public power buyers will become more common in ERCOT within 12 to 24 months of July 2020.",
+      "speaker": "Matthew Berend",
+      "at": "00:26:23",
+      "quote": "12 to 24 months, I could see more and more of that happen",
+      "deadline": "2022-07"
+    },
+    {
+      "text": "Several deals combining solar and storage under new offtake structures will be signed in ERCOT over the next couple of years.",
+      "speaker": "Matthew Berend",
+      "at": "00:28:56",
+      "quote": "we will see uh several of these type of transactions uh get executed in the ERCOT market",
+      "deadline": "2022-07"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether ancillary service revenue can support a storage investment",
+      "position": "It is probably viable and may do better than history suggests, because of fast frequency response and real-time co-optimization.",
+      "against": "Todd Alexander's concern that historical prices say little about a five- or 20-year deal once more storage arrives",
+      "speaker": "Caitlin Smith",
+      "at": "00:08:54"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Energy-Only Market",
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "Fast Frequency Response",
+    "Responsive Reserve Service",
+    "Real-Time Co-Optimization",
+    "Scarcity Pricing",
+    "Energy Arbitrage",
+    "Merchant Storage",
+    "Capital Stack",
+    "Tax Equity",
+    "Power Purchase Agreement",
+    "Project Finance",
+    "Battery Toll",
+    "Virtual Toll",
+    "Hybrid Power Plant",
+    "Co-Located Storage",
+    "Storage Duration",
+    "Investment Tax Credit",
+    "Transmission and Distribution Utility",
+    "Interconnection Queue"
+  ],
+  "new_concepts": [
+    {
+      "name": "Storage as a Transmission Resource",
+      "definition": "Use of a battery to support the wires network, with its cost recovered through regulated rates, which raises the question of whether a wires utility may own or contract for it.",
+      "aliases": [
+        "storage as a transmission asset"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "AB Power Advisors",
+      "kind": "company"
+    },
+    {
+      "name": "Key Capture Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Broad Reach Power",
+      "kind": "company"
+    },
+    {
+      "name": "Todd Alexander",
+      "kind": "person"
+    },
+    {
+      "name": "Caitlin Smith",
+      "kind": "person"
+    },
+    {
+      "name": "Matthew Berend",
+      "kind": "person"
+    },
+    {
+      "name": "Sam Porter",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Capacity, Demand and Reserves report, May 2017 and May 2020 editions",
+      "author": "ERCOT",
+      "at": "00:13:10"
+    },
+    {
+      "kind": "other",
+      "title": "Article on financing storage in the June 2020 Project Finance NewsWire",
+      "author": "Deanne Barrow",
+      "at": "00:20:21"
+    }
+  ],
+  "open_questions": [
+    "How far would ancillary service prices fall once batteries supply most of the service?",
+    "Would banks offer ancillary service hedges long enough and on terms good enough to support debt?",
+    "Should Texas wires utilities be allowed to contract for or own storage used for reliability?",
+    "What premium would buyers really pay for solar output shifted to hours 17 to 20?"
+  ]
+}

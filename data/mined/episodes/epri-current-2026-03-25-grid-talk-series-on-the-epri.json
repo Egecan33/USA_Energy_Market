@@ -1,0 +1,635 @@
+{
+  "episode_id": "epri-current-2026-03-25-grid-talk-series-on-the-epri",
+  "one_liner": "Portland General Electric's CEO says line sensors and hourly AI analysis have enabled 400 MW of new transmission capability, and a separate, higher data center rate is meant to make growth pay for growth.",
+  "summary": "Marty Rosenberg interviews Maria Pope, chief executive of Portland General Electric (PGE), and EPRI's David Porter adds a short comment. Pope describes a utility with about a million customers that expects demand to rise 30 to 50 percent by the end of the decade. Her first answer is to get more from the existing grid. Dynamic line rating sensors and an hourly analysis of their data have enabled 400 MW of new transmission capability, which lets data centers connect sooner, some with their own batteries and some agreeing to be curtailed in extreme events. Storage is the second tool: more than 500 MW today, to be doubled in the next couple of years, with four-hour batteries leaving hydropower free for longer needs. The third is pricing. Oregon's Power Act of 2025 let PGE put data centers in their own customer class. Charges to them first rose by about 25 percent, and a growth modifier adds contributions as they expand, mainly for transmission. Pope says this has had a dampening effect on residential and small business prices, but gives no figures for it. She expects data centers to go from about 6 to about 20 percent of energy use by the end of the decade. Porter then names three sources of flexibility inside a data center: compute workloads, cooling and other auxiliary systems, and backup power. EPRI demonstrations have cut compute load by up to 25 percent in some sites without affecting output. Looking to 2050, he expects transport to need far more electricity than data centers. The machine transcript is poor in places, and nobody challenges the utility's own figures.",
+  "why_it_matters": "PGE is a working example of three ideas often discussed separately: grid-enhancing technology that speeds up large load connections, a legislated data center rate class, and batteries paired with hydro. The results are the company's own account, so the 400 MW figure and the effect on household bills should be checked in Oregon regulatory filings.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Maria Pope",
+      "role": "President and Chief Executive Officer",
+      "org": "Portland General Electric"
+    },
+    {
+      "name": "David Porter",
+      "role": "Vice President of Electrification and Sustainable Energy Strategy, executive lead for DCFlex",
+      "org": "Electric Power Research Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:17",
+      "title": "Getting more from the existing grid",
+      "summary": "Sensors, dynamic line rating and hourly analysis enabled 400 MW of new transmission capability."
+    },
+    {
+      "at": "00:03:24",
+      "title": "Why data centers come to Portland",
+      "summary": "Semiconductor industry, subsea cable landings and faster connection for customers with backup or curtailment terms."
+    },
+    {
+      "at": "00:05:40",
+      "title": "Capital plan, storage and solar",
+      "summary": "Transmission spending of 200 to 450 million dollars a year, two renewable projects worth about a billion dollars, and storage set to double."
+    },
+    {
+      "at": "00:09:09",
+      "title": "Hydropower, Bonneville and the day-ahead market",
+      "summary": "Hydro conditions rebounded this year after two years at about 80 percent of normal, and earlier melt shifts their timing; PGE is joining CAISO's day-ahead market."
+    },
+    {
+      "at": "00:11:31",
+      "title": "Demand forecast to 2030",
+      "summary": "Demand up 30 to 50 percent, with the data center share going from about 6 to about 20 percent."
+    },
+    {
+      "at": "00:13:46",
+      "title": "Renewables and a flexible distribution system",
+      "summary": "Storage and solar are added at wind sites, and distribution-connected capacity is to reach 25 percent by 2030."
+    },
+    {
+      "at": "00:19:04",
+      "title": "The Power Act and growth paying for growth",
+      "summary": "A separate data center class starts with a rate increase of about 25 percent and adds a growth modifier."
+    },
+    {
+      "at": "00:26:34",
+      "title": "EPRI's take on flexible loads",
+      "summary": "Porter covers compute, auxiliary and backup flexibility, then argues that transport electrification will be the larger resource."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Portland General Electric says line sensors and an hourly analysis of their data have already enabled 400 MW of new transmission capability on its existing system. Pope does not say how the figure is measured.",
+      "kind": "number",
+      "speaker": "Maria Pope",
+      "at": "00:02:22",
+      "quote": "we've already enabled 400 megawatts of new transmission",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission capability freed by grid-enhancing technology lets Portland General Electric connect new data centers faster, helped by customers that bring their own battery backup or accept curtailment during extreme events.",
+      "kind": "mechanism",
+      "speaker": "Maria Pope",
+      "at": "00:03:24",
+      "quote": "Some allow us to be able to curtail them during extreme events",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Speed to Power",
+        "Flexible Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Portland became a data center hub because of its semiconductor and technology base and because Pacific subsea cables land there, as Atlantic cables do in Virginia.",
+      "kind": "mechanism",
+      "speaker": "Maria Pope",
+      "at": "00:03:24",
+      "quote": "we're also the terminus point for the sub-seed cables underneath the Pacific",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Portland General Electric's data center segment has grown about 10% a year, compounded, and grew about 14% in the latest year.",
+      "kind": "number",
+      "speaker": "Maria Pope",
+      "at": "00:04:27",
+      "quote": "our data center customer segment grow about 10% compounded annually. This last year, that segment grew about 14%",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under Oregon's Power Act, passed in 2025, Portland General Electric can treat data centers as their own customer class. Working with the state commission, it first raised what it charges them by about 25% and added a modifier that brings further contributions as they grow.",
+      "kind": "fact",
+      "speaker": "Maria Pope",
+      "at": "00:20:12",
+      "quote": "at first just increase the amount that we're charging data centers by about 25%",
+      "concepts": [
+        "Large Load Tariff",
+        "Cost Causation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The extra contributions from Portland General Electric's data center class go mainly to transmission and also to distribution, and the company is discussing additional contributions to generation.",
+      "kind": "fact",
+      "speaker": "Maria Pope",
+      "at": "00:20:12",
+      "quote": "it is actually primarily for transmission and also for distribution",
+      "concepts": [
+        "Large Load Tariff",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pope says the separate data center rate class has had a dampening effect on prices for residential and especially small business customers. She gives no figures.",
+      "kind": "opinion",
+      "speaker": "Maria Pope",
+      "at": "00:05:40",
+      "quote": "dampening effect on customer pricing features for both residential and especially small businesses",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Portland General Electric plans transmission capital spending of between $200 million and $450 million a year.",
+      "kind": "number",
+      "speaker": "Maria Pope",
+      "at": "00:06:49",
+      "quote": "anywhere between 200 to 450 million dollars per year",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Portland General Electric has over 500 MW of battery storage, which Pope calls one of the largest installations outside California, and plans to double it in the next couple of years.",
+      "kind": "number",
+      "speaker": "Maria Pope",
+      "at": "00:06:49",
+      "quote": "over 500 megawatts of battery storage, and we're going to double that in the next couple of years",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Four-hour batteries strengthen a hydro-heavy system: they cover short needs and leave hydropower available for needs that last a day, a week or a month.",
+      "kind": "mechanism",
+      "speaker": "Maria Pope",
+      "at": "00:06:49",
+      "quote": "we're able to use the four hours batteries very effectively leaving the hydro",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Conventional Hydropower",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Installed rooftop and other solar capacity on Portland General Electric's system is doubling about every four to five years and supplies several percentage points of energy use, despite the region's cloud cover.",
+      "kind": "number",
+      "speaker": "Maria Pope",
+      "at": "00:08:06",
+      "quote": "we're essentially doubling our install capacity about every four to five years",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pacific Northwest snowpack is melting somewhat earlier, so more hydropower arrives in late spring and early summer, not around July as it did a decade ago, as hydro conditions rebound from two years at about 80% of normal.",
+      "kind": "fact",
+      "speaker": "Maria Pope",
+      "at": "00:09:09",
+      "quote": "we have seen it melting off a little bit earlier, and therefore we're getting higher amounts of hydropower uh earlier in the summertime and in the late spring",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Portland General Electric is one of two companies moving into the California grid operator's day-ahead market in 2026, and Pope expects more benefits from the governance change under the Pathways Initiative.",
+      "kind": "fact",
+      "speaker": "Maria Pope",
+      "at": "00:10:25",
+      "quote": "two companies that are currently moving into uh going live this year uh with the day ahead energy market",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Portland General Electric expects demand to grow 30% to 50% by the end of the decade.",
+      "kind": "forecast",
+      "speaker": "Maria Pope",
+      "at": "00:12:45",
+      "quote": "We're looking at 30 to 50 percent demand growth by the end of the decade",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pope expects data centers to rise from about 6% of Portland General Electric's energy use to about 20% by the end of the decade. Her stated growth of 10% to 15% a year would not reach that share by this extraction's own arithmetic, so the two statements do not fit together.",
+      "kind": "forecast",
+      "speaker": "Maria Pope",
+      "at": "00:12:45",
+      "quote": "they will go from about six percent of our total energy usage where they are today, to about 20 percent",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Portland General Electric adds solar and battery storage at sites that already have wind so that it can use the same transmission more fully.",
+      "kind": "mechanism",
+      "speaker": "Maria Pope",
+      "at": "00:14:46",
+      "quote": "where we have wind generation, we are adding solar, we're also adding battery storage, so we can maximize the usage of that transmission",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Co-Located Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More than 20% of Portland General Electric's customers pay a little more for 100% clean energy, and Pope calls the company first in the country for voluntary renewable payments.",
+      "kind": "number",
+      "speaker": "Maria Pope",
+      "at": "00:16:57",
+      "quote": "over 20% of our customers pay a little bit more uh for 100% clean energy",
+      "concepts": [
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Portland General Electric uses demand response every week and almost every day, together with standby generation and distributed solar and storage.",
+      "kind": "fact",
+      "speaker": "Maria Pope",
+      "at": "00:18:03",
+      "quote": "We call on it every week, almost every day",
+      "concepts": [
+        "Demand Response",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Being both a vertically integrated utility and a balancing authority helped Portland General Electric turn dynamic line rating data into operating decisions, because it is itself responsible for reliability.",
+      "kind": "mechanism",
+      "speaker": "Maria Pope",
+      "at": "00:23:21",
+      "quote": "because we are a balancing authority and we are the ones responsible for reliability",
+      "concepts": [
+        "Balancing Authority",
+        "Vertically Integrated Utility",
+        "Dynamic Line Rating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI demonstrations have cut compute load by as much as 25% in some data centers without affecting the output delivered to customers.",
+      "kind": "number",
+      "speaker": "David Porter",
+      "at": "00:26:34",
+      "quote": "reduce that compute workload by as much as 25% in some data centers",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI training offers more room to shift load than running a finished model, and AI facilities make up most of today's data center growth, so part of the new load is inherently flexible.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:26:34",
+      "quote": "training the model in particular, less flexibility in the execution of the model",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers typically hold backup power for 100% of their load, and EPRI is studying ways to run it for longer periods as a grid resource.",
+      "kind": "fact",
+      "speaker": "David Porter",
+      "at": "00:27:37",
+      "quote": "All data centers have uh significant backup, typically 100%",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries that replace some backup generators at data centers can provide ancillary services as well as backup, which creates more value for the grid than flexibility alone.",
+      "kind": "mechanism",
+      "speaker": "David Porter",
+      "at": "00:28:40",
+      "quote": "it can provide uh ancillary services to the grid uh as well, which creates more value to the grid than just the flexibility alone",
+      "concepts": [
+        "Ancillary Service",
+        "Battery Energy Storage System",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New transmission capability enabled by sensors and analysis at Portland General Electric",
+      "value": "400",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:02:22"
+    },
+    {
+      "metric": "Data center segment growth, compounded",
+      "value": "about 10",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:04:27"
+    },
+    {
+      "metric": "Data center segment growth, latest year",
+      "value": "about 14",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:04:27"
+    },
+    {
+      "metric": "Planned transmission capital spending",
+      "value": "200 to 450",
+      "unit": "million $/year",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:06:49"
+    },
+    {
+      "metric": "Investment in two announced build-outs at existing renewable sites",
+      "value": "about 1",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:06:49"
+    },
+    {
+      "metric": "Battery storage on the Portland General Electric system",
+      "value": "over 500",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:06:49"
+    },
+    {
+      "metric": "Hydro conditions over the previous two years relative to normal",
+      "value": "about 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Pacific Northwest",
+      "speaker": "Maria Pope",
+      "at": "00:09:09"
+    },
+    {
+      "metric": "Expected demand growth by the end of the decade",
+      "value": "30 to 50",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:12:45"
+    },
+    {
+      "metric": "Data center share of energy use today",
+      "value": "about 6",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:12:45"
+    },
+    {
+      "metric": "Data center share of energy use expected by the end of the decade",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:12:45"
+    },
+    {
+      "metric": "Share of capacity connected to the distribution system today",
+      "value": "about 13",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:14:46"
+    },
+    {
+      "metric": "Current aggregate data center demand, as put by the host and confirmed by Pope",
+      "value": "600 to 800",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Marty Rosenberg",
+      "at": "00:18:03"
+    },
+    {
+      "metric": "First increase in charges to the data center class",
+      "value": "about 25",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:20:12"
+    },
+    {
+      "metric": "Customers paying extra for 100 percent clean energy",
+      "value": "over 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Maria Pope",
+      "at": "00:16:57"
+    },
+    {
+      "metric": "Compute load reduction in EPRI demonstrations, upper end",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "David Porter",
+      "at": "00:26:34"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Growth pays for growth",
+      "explanation": "Put fast-growing large loads in their own customer class and charge them for how fast they grow, not only for how they use energy, so that new infrastructure is not spread over customers who did not cause it.",
+      "speaker": "Maria Pope",
+      "at": "00:19:04"
+    },
+    {
+      "name": "Three places to find data center flexibility",
+      "explanation": "Look first at the compute workload, then at the auxiliary systems such as cooling, whose load also falls when compute falls, and last at the backup systems, which usually cover the full site.",
+      "speaker": "David Porter",
+      "at": "00:26:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Portland General Electric's demand will grow 30% to 50% by the end of the decade (base year not stated).",
+      "speaker": "Maria Pope",
+      "at": "00:12:45",
+      "quote": "We're looking at 30 to 50 percent demand growth by the end of the decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "Data centers will account for about 20% of Portland General Electric's energy use by the end of the decade, up from about 6%.",
+      "speaker": "Maria Pope",
+      "at": "00:12:45",
+      "quote": "to about 20 percent uh by the end of the decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "Capacity connected to Portland General Electric's distribution system will reach 25% of its total by 2030, up from about 13%.",
+      "speaker": "Maria Pope",
+      "at": "00:14:46",
+      "quote": "2030 hitting 25%, which is our goal, is easily achievable",
+      "deadline": "2030"
+    },
+    {
+      "text": "Portland General Electric will double its more than 500 MW of battery storage in the next couple of years.",
+      "speaker": "Maria Pope",
+      "at": "00:06:49",
+      "quote": "we're going to double that in the next couple of years",
+      "deadline": null
+    },
+    {
+      "text": "By 2050, transportation will require far more electric energy than data centers.",
+      "speaker": "David Porter",
+      "at": "00:29:50",
+      "quote": "the electric energy required for transportation will be far greater than what's required for data centers",
+      "deadline": "2050"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Dynamic Line Rating",
+    "Grid-Enhancing Technology",
+    "Speed to Power",
+    "Flexible Data Center",
+    "Large Load Interconnection",
+    "Data Center",
+    "Load Growth",
+    "Large Load Tariff",
+    "Cost Causation",
+    "Transmission Cost Allocation",
+    "Large Load Rate Impact",
+    "Energy Affordability",
+    "Battery Energy Storage System",
+    "Conventional Hydropower",
+    "Storage Duration",
+    "Behind-the-Meter Solar",
+    "Hybrid Power Plant",
+    "Co-Located Storage",
+    "Voluntary Green Power Procurement",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "Balancing Authority",
+    "Vertically Integrated Utility",
+    "Load Flexibility",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Ancillary Service",
+    "Electrification",
+    "Electric Vehicle Charging Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Portland General Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Bonneville Power Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Extended Day-Ahead Market",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Imbalance Market",
+      "kind": "market"
+    },
+    {
+      "name": "Oregon POWER Act",
+      "kind": "law"
+    },
+    {
+      "name": "Oregon Public Utility Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "DCFlex",
+      "kind": "organization"
+    },
+    {
+      "name": "Maria Pope",
+      "kind": "person"
+    },
+    {
+      "name": "David Porter",
+      "kind": "person"
+    },
+    {
+      "name": "Marty Rosenberg",
+      "kind": "person"
+    },
+    {
+      "name": "Samantha Gilman",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Study of data center growth over the next five to ten years by EPRI and others (title not given on air)",
+      "author": "Electric Power Research Institute",
+      "at": "00:11:31"
+    },
+    {
+      "kind": "podcast",
+      "title": "Earlier Grid Talk interview with Elliot Mainzer of the California ISO",
+      "author": "Marty Rosenberg",
+      "at": "00:10:25"
+    }
+  ],
+  "open_questions": [
+    "How is Portland General Electric's 400 MW of new transmission capability measured, and in how many hours of the year is it available?",
+    "How much of the rise in Portland General Electric's costs do residential customers still carry after the data center rate class and its growth modifier?",
+    "Will data centers pay for new generation as well as transmission and distribution under Oregon's Power Act?",
+    "How often could data center backup generators run for longer periods under air quality rules, which the episode does not discuss?"
+  ]
+}

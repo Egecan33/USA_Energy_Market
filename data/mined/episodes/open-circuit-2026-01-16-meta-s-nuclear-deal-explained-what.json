@@ -1,0 +1,681 @@
+{
+  "episode_id": "open-circuit-2026-01-16-meta-s-nuclear-deal-explained-what",
+  "one_liner": "Jigar Shah and Caroline Golin credit Meta's 6.6 GW nuclear package for funding uprates at existing plants, but split over its small reactor partners and over who should carry the risk of new plants.",
+  "summary": "The hosts start with affordability, after President Trump said tech companies must pay their own way for power. Caroline Golin, who led energy work at Google, says hyperscalers never sought subsidized rates but accept the standard industrial tariff to move fast, and that fixing it is a job for utilities and regulators. They then take apart Meta's 6.6 GW of nuclear by 2035. Golin sees three parts: a 20-year Vistra contract for existing plants, a TerraPower deal for possible co-location, and an Oklo deal she reads as a response to political pressure. Jigar Shah says the Vistra plants were never at risk, given power prices and tax credits, but gives Meta full credit for the uprates, since a contract price above the plants' need can carry upgrades that would not pay alone. He is scathing about the reactor choices: designers do not build plants, and he believes Oklo and TerraPower will fail. Golin replies that Meta is spending its own money on long-term options, and that critics such as Jesse Jenkins overlook the gas it is arranging for the near term. Jenkins's point, as Stephen Lacey puts it, is that contracting existing plants while adding city-scale demand raises prices in a tight PJM market. The sharpest split is over what comes next. Shah wants light-water reactors, chiefly the AP1000, copied at scale as China does. Golin agrees on the technology but says few balance sheets can carry the risk, and hyperscalers will pay a premium without becoming lenders of last resort. Both find the federal Westinghouse plan unclear on who pays for cost overruns. Shah calls the nuclear revival certain; Golin says it depends on two small reactor companies producing power.",
+  "why_it_matters": "It separates a headline of 6.6 GW into parts with very different certainty: a contract with operating plants, uprates that needed a buyer, and two reactor designs without full approval at the time. It also explains why corporate demand alone has not produced AP1000 orders, since neither host can name a party that will take the cost overruns. Both main speakers have a stake: Golin backed Kairos, a rival reactor company, at Google, and Shah says he is deeply involved in the VC Summer restart.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "demand-load-growth",
+    "retail-affordability",
+    "project-finance-development",
+    "federal-policy-tax"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:02:05",
+      "title": "Who pays for data center power",
+      "summary": "Trump and Microsoft promise that data centers will not raise consumer bills; both co-hosts say little of it is new."
+    },
+    {
+      "at": "00:06:28",
+      "title": "Tariffs, regulators and utilities",
+      "summary": "Hyperscalers sign standard tariffs under time pressure, regulators avoid long dockets, and utilities such as AEP start to require minimum contracts."
+    },
+    {
+      "at": "00:18:09",
+      "title": "What is in Meta's 6.6 GW",
+      "summary": "A Vistra contract with uprates, a TerraPower option and an Oklo deal serve three different purposes."
+    },
+    {
+      "at": "00:22:43",
+      "title": "Tents and faster ramps",
+      "summary": "Meta's tent buildings shorten the build and the load ramp, which leaves utilities less time for transmission."
+    },
+    {
+      "at": "00:23:45",
+      "title": "Additionality and uprates",
+      "summary": "Shah says the plants were safe from closure, but that Meta's contract makes otherwise uneconomic uprates possible."
+    },
+    {
+      "at": "00:27:01",
+      "title": "Reactor companies do not build",
+      "summary": "Shah argues that design firms lack construction and finance skills and would have picked other partners."
+    },
+    {
+      "at": "00:29:08",
+      "title": "Regulatory and political risk",
+      "summary": "Golin worries about a changing NRC and an administration that values deals over consistent process."
+    },
+    {
+      "at": "00:42:43",
+      "title": "The Jenkins critique",
+      "summary": "Contracting existing nuclear in a tight PJM raises prices unless new supply follows; the hosts dispute how fair that is to Meta."
+    },
+    {
+      "at": "00:50:22",
+      "title": "Light-water reactors or advanced designs",
+      "summary": "Shah wants proven large reactors; Golin explains why balance sheets and siting push hyperscalers to small ones."
+    },
+    {
+      "at": "00:57:46",
+      "title": "The Westinghouse plan and the revival question",
+      "summary": "Neither host can say who would bear cost overruns in the federal AP1000 plan, and they end with different degrees of confidence."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Meta's announced 6.6 GW of nuclear by 2035 combines three different things: a 20-year contract with Vistra for existing plants and uprates, a TerraPower deal without a named site, and an Oklo deal aimed at its Ohio data centers.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:20:22",
+      "quote": "It's a 20-year PPA. It's pretty cut and dry",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Small Modular Reactor",
+        "Nuclear Power Uprate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin reads Meta's Oklo deal as a response to political pressure from the Trump administration, unlike the Vistra deal, which supports existing plants, and the TerraPower deal, which seeks a co-location partner.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:23:45",
+      "quote": "they are responding to political pressures and working with the administration. And that's where Oaklo comes in",
+      "concepts": [
+        "Small Modular Reactor",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta's tent buildings in Ohio cut construction from two to four years to 12 to 24 months, and the full load ramp from three to six years to 18 months to three years. That gives a utility less time to build transmission.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:22:43",
+      "quote": "cuts the ramp schedule down from 18 months to three years",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah rejects the idea that Meta's contract saved the Vistra reactors. The closures planned around 2018 and 2019 came from overcapacity, and since the Ukraine war higher power prices plus federal tax credits have made the plants very profitable.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:24:50",
+      "quote": "wholesale power power prices are high enough that like these nuclear power plants are in the money",
+      "concepts": [
+        "Additionality",
+        "Zero-Emission Nuclear Power Production Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US nuclear plants could add roughly 10 GW through uprates, because newer components can draw about 10 to 14 percent more power from the same footprint.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:24:50",
+      "quote": "you do have 10 gigawatts or so of upgrades that we can do to existing power plants",
+      "concepts": [
+        "Nuclear Power Uprate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A long contract can finance uprates that do not pay alone. In Shah's example, some uprates need 10 or 11 cents/kWh. If a buyer pays 7 cents instead of 5 cents on all of a plant's output, the extra 2 cents on every kilowatt-hour covers the expensive increment.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:25:53",
+      "quote": "That extra two cents a kilowatt-hour is being paid on all kilowatt-hours",
+      "concepts": [
+        "Nuclear Power Uprate",
+        "Power Purchase Agreement",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reactor companies such as TerraPower, Oklo, X-energy and Westinghouse design reactors and take them through licensing but do not build or finance plants, so Shah judges a project by whether an experienced builder such as Bechtel or Hyundai has joined it.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:27:01",
+      "quote": "people don't really understand that reactor companies don't build anything",
+      "concepts": [
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says only NuScale's design and Westinghouse's AP1000 had US approval in January 2026, while TerraPower, Oklo, X-energy, Holtec and the GE Hitachi BWRX-300 did not. Golin says TerraPower is close to approval. Outside the episode, the NRC has certified a few other large designs that have no US orders, so his count is too low.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:27:01",
+      "quote": "the only two people who've gotten approved are New Scale and the AP 1000",
+      "concepts": [
+        "Small Modular Reactor",
+        "Light-Water Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah, who says his job once involved studying 15 reactor designs, names Oklo and TerraPower as the two that he and colleagues were most confident would never work. He says Bill Gates would not take TerraPower's overrun risk and that the NRC rejected an Oklo application.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:35:07",
+      "quote": "the two that we were most confident would never work were Oaklo and Terrapower",
+      "concepts": [
+        "Small Modular Reactor",
+        "Advanced Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says the NRC has, as far as she can tell, lost about 10 percent of its workforce. She sees the largest risk to any nuclear deal in not knowing how the NRC's process will now differ from past practice, because one badly failed plant could undermine the whole industry.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:30:30",
+      "quote": "it's lost about 10% of its workforce, a lot of really great people",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers usually accept a utility's standard industrial tariff because time is short, then hope to improve it while the data center is built. If that tariff shifts cost to households, Golin argues, the fix belongs mainly to the utility and its regulator.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:07:31",
+      "quote": "you sign whatever the standard industrial tariff is and hope that in the next two years",
+      "concepts": [
+        "Large Load Tariff",
+        "Cost Shifting",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says Microsoft offered to pay the transmission costs its data centers caused in Maryland, but the regulator spread them across all rate classes, because that approval takes two weeks and a new docket takes nine months.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:08:36",
+      "quote": "in Maryland, Microsoft offered to pay for all of the transmission costs that were coming through",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Cost Causation",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Utilities such as AEP in Ohio are getting ahead of the cost question by requiring loads above about 200 MW to sign minimum contracts and take on some of the risk.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:11:52",
+      "quote": "you're a large load over 200 megawatts, basically meaning you're a data center, then you have to take a minimum contract",
+      "concepts": [
+        "Large Load Tariff",
+        "Minimum Billing Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers often buy sites that a developer has already designed and supplied with power, so corporate pledges on water, clean energy or rates may not reach those projects. Shah cites a 2.9 GW off-grid site in Utah.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:04:09",
+      "quote": "the data center companies don't often develop their own data centers, right? So they buy powered land",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lacey summarizes Jesse Jenkins's critique: much of Meta's deal contracts existing nuclear power, and adding city-scale demand without much new supply raises prices in a tight market like PJM.",
+      "kind": "mechanism",
+      "speaker": "Stephen Lacey",
+      "at": "00:42:43",
+      "quote": "a huge part of this is contracting for existing nuclear power",
+      "concepts": [
+        "Additionality",
+        "Large Load Rate Impact",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the Vistra deal the plants keep selling into the PJM market and Meta buys from the market, which Shah prefers to the arrangement Amazon proposed with Talen. He puts the new part, the uprates, at only about 15 percent of the capacity.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:43:47",
+      "quote": "The deal that they signed with Vistra is not the same deal that Amazon put forward with Talon",
+      "concepts": [
+        "Co-Location",
+        "Nuclear Power Uprate",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Golin's experience of planning growth in Ohio, the harder limit was transmission capacity rather than access to generation in PJM, which strengthens the case for resources on the distribution system.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:46:59",
+      "quote": "a lot of the problem was transmission capacity, more so than it was being able to access generation in PJM",
+      "concepts": [
+        "Transmission Congestion",
+        "Large Load Interconnection",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers will pay a premium, in Golin's words twice the wholesale price, for nuclear deals but will not act as lender of last resort. Their best use of capital is chips, and few US companies have a balance sheet that can carry AP1000 construction risk.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:56:45",
+      "quote": "we'll pay twice what we could pay on the wholesale market for a deal. But we're not going to be the lender of last resort",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Light-Water Reactor",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For hyperscalers the main appeal of small reactors is siting. They can be placed next to a data center, which avoids waiting for transmission capacity and market rules.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:57:46",
+      "quote": "the thing you can do with SMRs is you can place them where you want them",
+      "concepts": [
+        "Small Modular Reactor",
+        "Co-Location",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says people who have worked in nuclear power for decades see light-water reactors such as the AP1000, BWRX-300 and Holtec's 300 MW design as the only confident path, because they use ordinary uranium fuel and have been built before.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:50:22",
+      "quote": "the only confident way of moving forward are AP 1000s and lay water reactors",
+      "concepts": [
+        "Light-Water Reactor",
+        "Advanced Reactor",
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nobody Shah has spoken to can explain how the federal plan for Westinghouse reactors would work. Japanese investors told him they will not absorb cost overruns, and he sees no clear authority for the US Treasury to do so.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "01:00:04",
+      "quote": "when there's a cost overrun, who eats it",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Light-Water Reactor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Nuclear power Meta says it has lined up",
+      "value": "6.6",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "PJM",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "Nuclear commitments by Microsoft, Google, Amazon and Meta together over about two years",
+      "value": "around 8",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:18:09"
+    },
+    {
+      "metric": "Size of Meta's Prometheus data center cluster",
+      "value": "2",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "Ohio",
+      "speaker": "Caroline Golin",
+      "at": "00:21:37"
+    },
+    {
+      "metric": "Potential for uprates at existing US nuclear plants",
+      "value": "about 10",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:24:50"
+    },
+    {
+      "metric": "Extra output from an uprate",
+      "value": "10 to 14",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:24:50"
+    },
+    {
+      "metric": "Price needed for the more expensive uprates",
+      "value": "10 to 11",
+      "unit": "cents/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:25:53"
+    },
+    {
+      "metric": "People trained to build the Vogtle reactors",
+      "value": "more than 10,000",
+      "unit": "people",
+      "as_of": null,
+      "region": "Georgia",
+      "speaker": "Jigar Shah",
+      "at": "00:25:53"
+    },
+    {
+      "metric": "Share of the Vistra capacity that is new",
+      "value": "about 15",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:43:47"
+    },
+    {
+      "metric": "New capacity payments by PJM customers",
+      "value": "16",
+      "unit": "billion $ per year",
+      "as_of": "2026-01",
+      "region": "PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:44:58"
+    },
+    {
+      "metric": "Reactors under construction in China",
+      "value": "30",
+      "unit": "reactors",
+      "as_of": "2026-01",
+      "region": "China",
+      "speaker": "Jigar Shah",
+      "at": "00:53:28"
+    },
+    {
+      "metric": "Federal support announced for Westinghouse AP1000 construction",
+      "value": "80",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:57:46"
+    },
+    {
+      "metric": "Time to build a new large reactor under the federal plan",
+      "value": "7 to 10",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "01:03:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask who eats the overrun",
+      "explanation": "A nuclear announcement becomes a project only when a named party accepts the risk of cost overruns. If investors, the buyer and the government each decline it, the plan is still unfinished, whatever its headline value.",
+      "speaker": "Jigar Shah",
+      "at": "01:00:04"
+    },
+    {
+      "name": "Spread the increment across the whole contract",
+      "explanation": "A costly addition can be financed by raising the price slightly on a plant's full output instead of charging the full cost to the added output. A small premium on every kilowatt-hour then pays for an uprate that looks uneconomic alone.",
+      "speaker": "Jigar Shah",
+      "at": "00:25:53"
+    },
+    {
+      "name": "Split the portfolio by purpose",
+      "explanation": "Read a large corporate energy package as separate bets: what supports existing plants, what buys a future siting option, and what answers political pressure. Each part has its own odds and should not be added into one figure.",
+      "speaker": "Caroline Golin",
+      "at": "00:23:45"
+    },
+    {
+      "name": "Highest and best use of capital",
+      "explanation": "An AI company puts its capital into chips first and into removing obstacles such as energy second. It will pay a premium for power but will not carry construction risk for an industry, which sets the limit on what corporate buyers can do for new reactors.",
+      "speaker": "Caroline Golin",
+      "at": "00:54:38"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "No advanced reactor design will overtake light-water reactors in the ten years from January 2026.",
+      "speaker": "Jigar Shah",
+      "at": "01:05:31",
+      "quote": "it is most certainly not going to be an advanced reactor that overtakes the light water reactor during this next 10 years",
+      "deadline": "2036-01"
+    },
+    {
+      "text": "Large tech companies will sharply raise spending on marketing and communications about data centers in 2026.",
+      "speaker": "Jigar Shah",
+      "at": "00:17:09",
+      "quote": "my prediction for this year is they're gonna spend a crap load of money",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Holtec will go public in 2026.",
+      "speaker": "Jigar Shah",
+      "at": "00:52:27",
+      "quote": "they'll go public sometime this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "The reactor projects of Oklo and TerraPower that Meta is backing will fail.",
+      "speaker": "Jigar Shah",
+      "at": "00:37:12",
+      "quote": "they picked the two people that I know for sure are gonna fail",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Meta's choice of reactor partners",
+      "position": "Choosing Oklo and TerraPower does not help the US learn to build reactors; stronger options such as X-energy, Holtec or AP1000 units were available.",
+      "against": "Caroline Golin, who says Meta is spending its own money on future options and should not be attacked for it",
+      "speaker": "Jigar Shah",
+      "at": "00:41:41"
+    },
+    {
+      "topic": "Whether contracting existing nuclear harms consumers",
+      "position": "The academic critique does not lead to a plan that lowers PJM capacity costs, and the Vistra deal keeps the power in the market.",
+      "against": "Jesse Jenkins of Princeton University, who says new demand without much new supply raises prices",
+      "speaker": "Jigar Shah",
+      "at": "00:44:58"
+    },
+    {
+      "topic": "Whether AP1000s will be built at scale soon",
+      "position": "The technology is right, but the financial risk is too large for almost any company, so momentum will be hard to build.",
+      "against": "Jigar Shah, who wants light-water reactors built at the pace China sets",
+      "speaker": "Caroline Golin",
+      "at": "00:56:45"
+    },
+    {
+      "topic": "Responsibility for data center rate impacts",
+      "position": "Utilities and regulators should redesign industrial tariffs; it should not be left to the customer.",
+      "against": "The view, raised by Stephen Lacey, that this absolves tech companies of responsibility",
+      "speaker": "Caroline Golin",
+      "at": "00:07:31"
+    }
+  ],
+  "concepts": [
+    "Nuclear Power Uprate",
+    "Small Modular Reactor",
+    "Light-Water Reactor",
+    "Advanced Reactor",
+    "First-of-a-Kind Plant",
+    "Nuclear Plant Restart",
+    "High-Assay Low-Enriched Uranium",
+    "Zero-Emission Nuclear Power Production Credit",
+    "Power Purchase Agreement",
+    "Co-Location",
+    "Additionality",
+    "Hyperscale Data Center",
+    "Off-Grid Data Center",
+    "Large Load Tariff",
+    "Large Load Rate Impact",
+    "Large Load Interconnection",
+    "Minimum Billing Demand",
+    "Cost Shifting",
+    "Cost Causation",
+    "Rate Design",
+    "Transmission Cost Allocation",
+    "Transmission Congestion",
+    "Distributed Energy Resource",
+    "Energy Affordability",
+    "Speed to Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Light-Water Reactor",
+      "definition": "A nuclear reactor that uses ordinary water as coolant and moderator and low-enriched uranium as fuel, the type used by the existing US fleet and by the AP1000.",
+      "aliases": [
+        "LWR",
+        "light water reactor",
+        "AP1000"
+      ]
+    },
+    {
+      "name": "Advanced Reactor",
+      "definition": "A reactor design that departs from conventional light-water technology, for example by using liquid sodium, molten salt or gas as coolant.",
+      "aliases": [
+        "advanced nuclear reactor",
+        "non-light-water reactor"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Vistra",
+      "kind": "company"
+    },
+    {
+      "name": "TerraPower",
+      "kind": "company"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "Kairos Power",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Brookfield Asset Management",
+      "kind": "company"
+    },
+    {
+      "name": "Holtec International",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova Hitachi Nuclear Energy",
+      "kind": "company"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Microsoft blog post on data center electricity costs and community commitments",
+      "author": "Brad Smith",
+      "at": "00:02:05"
+    }
+  ],
+  "open_questions": [
+    "Who would bear cost overruns under the federal plan for new Westinghouse AP1000 reactors?",
+    "What will it cost to restart construction at VC Summer?",
+    "How much of Meta's 6.6 GW will be new supply, and by which year?",
+    "How will the NRC's review process differ from past practice after its staff losses and change of leadership?",
+    "Will state regulators open new dockets to assign data center transmission costs directly, given how long that takes?"
+  ]
+}

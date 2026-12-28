@@ -1,0 +1,555 @@
+{
+  "episode_id": "volts-2025-09-10-the-debate-over-renewable-energy-certificates",
+  "one_liner": "Two market insiders argue that making hourly, local matching of renewable certificates mandatory could push companies away from the long-term contracts that get projects built, and want impact disclosed instead.",
+  "summary": "David Roberts discusses the first major revision in a decade of the Greenhouse Gas Protocol's electricity rules with Michael Leggett of Ever.green, which sells renewable energy certificates (RECs), and Peggy Kellen of the Center for Resource Solutions, who sits on the working group in her own capacity. The voluntary US market is large: Leggett puts it at over 300,000 buyers. About 800 of them use long-term contracts, and those account for about half the volume and, in his view, most of the impact. Spot purchases, by contrast, do little to get anything new built. Critics call the system inaccurate because a certificate can come from any time and place. Both guests reply that nobody can claim physical delivery, so finer matching does not make a usage claim true, and that accuracy should be about emissions. The 24/7 camp led by Google would match each certificate to the hour and grid of use. Leggett says this makes long contracts harder, because a company could no longer pool load across regions and would hold surplus certificates in some hours, so buyers would wait for the spot market. He argues that models showing lower emissions assume additionality and high participation that the draft does not require. Kellen says a mandate now might push important voluntary buyers out, though she supports more granular data. The rival idea, emissionality, would credit certificates by emissions avoided. The working group backed taking that forward by a wider margin than hourly matching, yet the protocol's board dropped it from the public draft, which Leggett calls an enormous mistake. Both prefer disclosure of time, place and impact, with recognition programs built on top.",
+  "why_it_matters": "The rule decides what counts as clean power in corporate reports, and through that which contracts companies sign. The practical test the episode offers is whether a rule makes long-term offtake easier or harder, since that is what lenders to new projects look at. Leggett's company earns its living from long-term certificate deals, and no one from the 24/7 side was on the episode; Roberts presented that case himself.",
+  "signal": 4,
+  "pillars": [
+    "environmental-markets",
+    "project-finance-development",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Michael Leggett",
+      "role": null,
+      "org": "Ever.green"
+    },
+    {
+      "name": "Peggy Kellen",
+      "role": "Greenhouse gas accounting policy specialist; member of the Scope 2 technical working group in an individual capacity",
+      "org": "Center for Resource Solutions"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0006",
+      "title": "Voluntary certificates, compliance markets and offsets",
+      "summary": "Kellen separates voluntary purchases from state mandates, and Roberts separates both from carbon offsets."
+    },
+    {
+      "at": "p0021",
+      "title": "Where the protocol revision stands",
+      "summary": "A public draft is expected around October 2025, with a first set of rules final in early to mid-2026."
+    },
+    {
+      "at": "p0029",
+      "title": "Market size and two ways to buy",
+      "summary": "A few hundred large buyers with long-term contracts account for about half of the voluntary volume."
+    },
+    {
+      "at": "p0044",
+      "title": "Is the system inaccurate",
+      "summary": "The guests say physical use can never be claimed, so accuracy should mean emissions impact."
+    },
+    {
+      "at": "p0058",
+      "title": "Additionality",
+      "summary": "Buying new or impactful certificates is possible but is not a default feature of the system."
+    },
+    {
+      "at": "p0062",
+      "title": "The case for 24/7 matching",
+      "summary": "Roberts presents the arguments: accuracy, demand for firm power and pressure for local policy; the guests doubt each."
+    },
+    {
+      "at": "p0082",
+      "title": "Why hourly matching could weaken long contracts",
+      "summary": "Contracts are large, long and risky, and local hourly rules would stop companies from pooling load."
+    },
+    {
+      "at": "p0090",
+      "title": "Emissionality and the working group votes",
+      "summary": "Impact accounting won more support in the group than hourly matching but was left out of the public draft."
+    },
+    {
+      "at": "p0100",
+      "title": "Disclosure instead of a winner",
+      "summary": "Both guests favor showing time, place and impact for each certificate, with programs that reward ambition."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Renewable energy certificates serve two US markets: compliance, where utilities retire them to meet state portfolio standards, and voluntary, where companies buy beyond what is required. In most states surplus certificates can go to voluntary buyers.",
+      "kind": "mechanism",
+      "speaker": "Peggy Kellen",
+      "at": "p0013",
+      "quote": "in many states, most states, there are opportunities for the voluntary market to layer on top of compliance programs",
+      "concepts": [
+        "Renewable Energy Certificate",
+        "Renewable Portfolio Standard",
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US voluntary certificate market had over 300,000 corporate buyers in data for 2023 and has grown about 15% to 30% a year for around ten years, according to Leggett, who sells into it.",
+      "kind": "number",
+      "speaker": "Michael Leggett",
+      "at": "p0029",
+      "quote": "usually 15 to 30% year over year for the last 10 years or so",
+      "concepts": [
+        "Voluntary Green Power Procurement",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only about 800 US companies buy renewable certificates through long-term forward contracts, but they make up about half of the voluntary market's volume. Leggett calls this about half a percent of 300,000 buyers, although 800 is closer to 0.3%.",
+      "kind": "number",
+      "speaker": "Michael Leggett",
+      "at": "p0039",
+      "quote": "They make up about half of the volume of the voluntary market through these long-term contracts",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A company's most useful act in the certificate market is to reduce project risk: a 10 to 20 year commitment to buy at agreed terms helps lenders and investors decide to fund a 25 to 30 year asset, while a one-time spot purchase does much less.",
+      "kind": "mechanism",
+      "speaker": "Michael Leggett",
+      "at": "p0037",
+      "quote": "I will buy this over the next 10, 15, 20 years at an agreed-upon price or agreed-upon kind of terms if you'll go build the project",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Additionality",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Estimates that Leggett has seen link as much as 200 GW of new solar and wind worldwide, and 100 GW in the US, to long-term corporate commitments.",
+      "kind": "number",
+      "speaker": "Michael Leggett",
+      "at": "p0037",
+      "quote": "as high as 200 gigawatts of new solar and wind have been connected to these long-term commitments across the world and 100 gigawatts in the US",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Certificates exist because no physical chain from a generator to a grid customer can be proven; they create a unique, exclusive claim, so criticism that a company did not physically use the power misreads the market.",
+      "kind": "mechanism",
+      "speaker": "Peggy Kellen",
+      "at": "p0050",
+      "quote": "There's no physical chain that can be proven, and that is the reason that the certificate markets were invented",
+      "concepts": [
+        "Energy Attribute Certificate",
+        "Renewable Energy Certificate",
+        "Market-Based Method"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Local matching can lower the climate benefit of a purchase: a certificate from a dirtier neighboring grid may avoid more emissions than one from the buyer's own clean grid, and many buyers are based in California.",
+      "kind": "mechanism",
+      "speaker": "Michael Leggett",
+      "at": "p0052",
+      "quote": "saying you have to go local and support what is local inhibits you from saying",
+      "concepts": [
+        "Hourly Matching",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the Greenhouse Gas Protocol a certificate carries only the generator's direct emissions rate, typically zero, into a company's inventory; there is no agreed way to count the emissions the project avoided.",
+      "kind": "mechanism",
+      "speaker": "Peggy Kellen",
+      "at": "p0055",
+      "quote": "there have not been blessed accounting measures for how you count the impact piece and how that fits into an inventory",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Market-Based Method",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Requiring hourly, local matching now might push important voluntary buyers out of the market and make some kinds of procurement much harder, says Kellen, who still supports building the systems for hourly data.",
+      "kind": "opinion",
+      "speaker": "Peggy Kellen",
+      "at": "p0066",
+      "quote": "it might have an unintended consequence of pushing a lot of those important voluntary buyers out of the market",
+      "concepts": [
+        "Hourly Matching",
+        "Granular Certificate",
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hourly matching may show demand for clean power at night without getting firm projects built, because geothermal or storage developers need long-term certainty and the rule would make companies less able to give it.",
+      "kind": "opinion",
+      "speaker": "Michael Leggett",
+      "at": "p0070",
+      "quote": "that demand may not show up in a way that's consequential to building those projects",
+      "concepts": [
+        "Hourly Matching",
+        "Clean Firm Power",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Models that show lower system emissions from 24/7 matching assume additionality and high participation, such as 30% of commercial and industrial load, that the proposed accounting rule does not require, Leggett argues.",
+      "kind": "opinion",
+      "speaker": "Michael Leggett",
+      "at": "p0078",
+      "quote": "they're assuming high levels of participation of like 30% C&I participation",
+      "concepts": [
+        "Hourly Matching",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three things keep companies out of renewable power purchase agreements: the contracts are very large, often 12 to 20 years long, and risky. Developers prefer one investment-grade buyer to ten small ones.",
+      "kind": "mechanism",
+      "speaker": "Michael Leggett",
+      "at": "p0082",
+      "quote": "The three big impediments to doing PPAs are the contracts are very large, they're very long, and they can be quite risky",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Investment Grade",
+        "Counterparty Credit Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a virtual power purchase agreement the cost of each certificate floats inversely with the wholesale power price, so it can be negative, zero, or as high as $100 or $200.",
+      "kind": "mechanism",
+      "speaker": "Michael Leggett",
+      "at": "p0084",
+      "quote": "virtual power purchase agreements where the price you pay floats inversely with the wholesale price for energy",
+      "concepts": [
+        "Virtual Power Purchase Agreement",
+        "Contract for Differences"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Local hourly rules would weaken long-term contracts in two ways: a retailer could no longer pool load across states to reach contract size, and it would hold surplus certificates in some hours, so waiting for the spot market becomes simpler.",
+      "kind": "mechanism",
+      "speaker": "Michael Leggett",
+      "at": "p0085",
+      "quote": "I'll go to the spot market and I'll buy what I need. Why do a PPA",
+      "concepts": [
+        "Hourly Matching",
+        "Power Purchase Agreement",
+        "Unbundled Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google's 24/7 approach does not represent the market, because Google has very large loads in few places and signs local wind and solar contracts, sometimes with storage, on top of its long-term deals.",
+      "kind": "opinion",
+      "speaker": "Michael Leggett",
+      "at": "p0076",
+      "quote": "I don't think Google is emblematic of what other companies can or will do",
+      "concepts": [
+        "Hourly Matching",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In several US regions an unbundled certificate is the only way for a company to buy renewable power attributes, because the market structure does not allow other procurement.",
+      "kind": "fact",
+      "speaker": "Peggy Kellen",
+      "at": "p0087",
+      "quote": "in several, the only option for procurement in that region is an unbundled REC attribute",
+      "concepts": [
+        "Unbundled Renewable Energy Certificate",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hourly matching and maximizing avoided emissions overlap only narrowly: both work at once when a company operates on a dirty grid and also buys there in the same hours.",
+      "kind": "mechanism",
+      "speaker": "Peggy Kellen",
+      "at": "p0091",
+      "quote": "it's possible to do both, but it's a very small overlap and it depends on where your operations are",
+      "concepts": [
+        "Hourly Matching",
+        "Scope 2 Emissions"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The protocol's working group voted 73% to 14% to put consequential impact accounting out for public comment and 63% to 37% for hourly matching, but its standards board advanced only hourly matching, as Leggett recounts it.",
+      "kind": "fact",
+      "speaker": "Michael Leggett",
+      "at": "p0095",
+      "quote": "That got more support than the hourly matching, which was 63% in favor and 37% opposed",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ever.green tests impact by asking whether certificate revenue is a material part of a project's investor return or cost of capital over about the first 20 years, and by requiring the developer to attest it could not build without it.",
+      "kind": "mechanism",
+      "speaker": "Michael Leggett",
+      "at": "p0100",
+      "quote": "I want to know that the revenue coming from my REC contract is a material piece of the investor's return or of the cost of capital",
+      "concepts": [
+        "Additionality",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Corporate finance chiefs have little reason to approve long-term contracts, since cheap spot certificates count the same in the accounts, so growth in such contracts has come with very little incentive.",
+      "kind": "opinion",
+      "speaker": "Michael Leggett",
+      "at": "p0110",
+      "quote": "the spot market RECs count just the same. So what's in it for me",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Unbundled Renewable Energy Certificate",
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Companies buying renewable energy certificates",
+      "value": "over 300,000",
+      "unit": "companies",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Michael Leggett",
+      "at": "p0029"
+    },
+    {
+      "metric": "Volume of the voluntary certificate market (one certificate is one MWh)",
+      "value": "over 300 million",
+      "unit": "certificates per year",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Michael Leggett",
+      "at": "p0029"
+    },
+    {
+      "metric": "Companies buying through long-term forward commitments",
+      "value": "about 800",
+      "unit": "companies",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Michael Leggett",
+      "at": "p0039"
+    },
+    {
+      "metric": "Share of voluntary volume bought through long-term contracts",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Michael Leggett",
+      "at": "p0039"
+    },
+    {
+      "metric": "Solar and wind linked to long-term corporate commitments, high estimate",
+      "value": "100",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Leggett",
+      "at": "p0037"
+    },
+    {
+      "metric": "Working group votes to send consequential impact accounting to public comment",
+      "value": "73",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Michael Leggett",
+      "at": "p0095"
+    },
+    {
+      "metric": "Working group votes in favor of hourly matching",
+      "value": "63",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Michael Leggett",
+      "at": "p0095"
+    },
+    {
+      "metric": "Usual length of a renewable power purchase agreement",
+      "value": "12 to 20",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Leggett",
+      "at": "p0084"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "What you buy and how you buy it",
+      "explanation": "Judge a clean power purchase on two axes. What: the technology, location and hour. How: a one-time spot purchase or a long commitment that helps finance a project. Accounting rules on the first axis can quietly change behavior on the second.",
+      "speaker": "Michael Leggett",
+      "at": "p0053"
+    },
+    {
+      "name": "Disclosure standard below, recognition program above",
+      "explanation": "Keep the accounting standard as a neutral record that covers everyone, and put tiers, badges and rewards in separate programs built on it. Mixing them risks losing data on purchases that do not qualify.",
+      "speaker": "Peggy Kellen",
+      "at": "p0104"
+    },
+    {
+      "name": "A nutrition label for certificates",
+      "explanation": "Instead of choosing one definition of quality, show hourly match, location and impact side by side, so a buyer can score well on one, leave another blank and be judged openly.",
+      "speaker": "Michael Leggett",
+      "at": "p0100"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Greenhouse Gas Protocol will finalize a first set of revised Scope 2 issues, including certificate matching, in early to mid-2026, after a public comment draft around October 2025. Kellen describes this as the working timeline.",
+      "speaker": "Peggy Kellen",
+      "at": "p0025",
+      "quote": "working towards a finalization of a first set of issues, of which the one we are talking about today is one, in early to mid-2026",
+      "deadline": "2026-07"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether hourly matching makes certificates more accurate",
+      "position": "It only makes an impossible usage claim look less absurd; accuracy should mean emissions impact, which hourly matching does not measure.",
+      "against": "The 24/7 coalition, including Google and Microsoft, as presented by David Roberts",
+      "speaker": "Michael Leggett",
+      "at": "p0068"
+    },
+    {
+      "topic": "Whether local matching pulls companies into policy advocacy",
+      "position": "The accounting method will not necessarily change advocacy, as long as companies get credit for clean supply they already fund through utility bills.",
+      "against": "The 24/7 argument that buyers forced to buy locally will work to clean up their own grid",
+      "speaker": "Peggy Kellen",
+      "at": "p0074"
+    },
+    {
+      "topic": "Leaving impact accounting out of the public draft",
+      "position": "Dropping the consequential impact proposal is an enormous mistake, since it had more working group support than hourly matching.",
+      "against": "The protocol's standards board, which voted not to advance it",
+      "speaker": "Michael Leggett",
+      "at": "p0095"
+    }
+  ],
+  "concepts": [
+    "Renewable Energy Certificate",
+    "Energy Attribute Certificate",
+    "Unbundled Renewable Energy Certificate",
+    "Voluntary Green Power Procurement",
+    "Hourly Matching",
+    "Granular Certificate",
+    "Scope 2 Emissions",
+    "Market-Based Method",
+    "Additionality",
+    "Power Purchase Agreement",
+    "Virtual Power Purchase Agreement",
+    "Renewable Portfolio Standard",
+    "Renewable Energy Certificate Tracking System",
+    "Clean Firm Power",
+    "Project Finance",
+    "Counterparty Credit Risk"
+  ],
+  "new_concepts": [
+    {
+      "name": "Emissionality",
+      "definition": "Choosing or crediting clean power purchases by how much greenhouse gas they avoid, instead of by when and where the buyer uses power.",
+      "aliases": [
+        "emissions-first procurement",
+        "impact matching"
+      ]
+    },
+    {
+      "name": "Consequential Emissions Accounting",
+      "definition": "Accounting that estimates what changed because of a purchase or project, in contrast to attributional accounting, which assigns an emission factor to each unit of consumption.",
+      "aliases": [
+        "consequential accounting",
+        "consequential impact"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Greenhouse Gas Protocol",
+      "kind": "organization"
+    },
+    {
+      "name": "Ever.green",
+      "kind": "company"
+    },
+    {
+      "name": "Center for Resource Solutions",
+      "kind": "organization"
+    },
+    {
+      "name": "Michael Leggett",
+      "kind": "person"
+    },
+    {
+      "name": "Peggy Kellen",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "RE100",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Volts story package on 24/7 carbon-free energy (2021)",
+      "author": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "kind": "dataset",
+      "title": "NREL data on voluntary green power buyers and volumes",
+      "author": "National Renewable Energy Laboratory",
+      "at": "p0039"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode with Emma and Jacob of Tierra Climate on storage and emissions",
+      "author": "David Roberts",
+      "at": "p0076"
+    },
+    {
+      "kind": "other",
+      "title": "Ever.green's published standard for certificate impact",
+      "author": "Ever.green",
+      "at": "p0100"
+    }
+  ],
+  "open_questions": [
+    "Would mandatory hourly matching reduce the volume of long-term corporate contracts, and by how much?",
+    "Do the emissions benefits in 24/7 modeling hold without an additionality requirement and with low participation?",
+    "Can avoided emissions be measured with a method that every buyer and auditor trusts?",
+    "How should a single global standard treat grids with 1% or 2% wind and solar next to grids with a high share?",
+    "How would a company match hourly in a state where most local certificates go to compliance?"
+  ]
+}

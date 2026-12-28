@@ -1,0 +1,513 @@
+{
+  "episode_id": "energy-markets-podcast-2021-02-24-s1e2-all-eyes-are-upon-texas",
+  "one_liner": "Soon after the February 2021 Texas blackout, former FERC chairman Jon Wellinghoff calls it a regulatory failure to require weatherization, not a market failure, and argues for more competition at every level of the grid.",
+  "summary": "Bryan Lee, who once worked in FERC's press office, talks with former FERC chairman Jon Wellinghoff shortly after the Texas outages. Wellinghoff rejects the claim that the market failed. Prices rose as they should when supply disappears. Supply disappeared because generators and gas facilities had not followed the advice given by FERC and NERC after a cold-weather outage in 2011. He therefore blames regulators, who should have ordered weatherization and made sure it was paid for, since higher prices alone may or may not have done it. Renewables were a small part of the shortfall, he says, and many small units are more robust than a few large ones. The event did change his mind on one point. He had come to like the energy-only design, but now leans toward some resource adequacy rule, such as California's requirement that each supplier show it has capacity. The rest is an agenda for reform. FERC should spread regional grid operators and one standard market design across the country, which he sees as necessary for a clean grid by 2035. It should end the option for states to bar their customers from selling demand response, which he now regrets allowing. It should complete Order 2222, and revive competition in transmission, which Order 1000 promised but exceptions and state laws blocked. He supports the constitutional challenge to Minnesota's law favoring local utilities. He also wants independent operators for distribution grids, with utilities reduced to wires companies. On consumers he is less sure of open markets: exposing households to wholesale prices, with bills of thousands of dollars, was unconscionable because customers did not understand the risk.",
+  "why_it_matters": "It captures the argument over Texas in its first days, from someone with direct knowledge of the 2011 warning. The distinction he draws still helps: a price signal can show scarcity and yet fail to make anyone prepare for a rare event, so weatherization needed a rule. He is an advocate of organized markets who had a large technology company as a client at the time, and his account of causes came before any official review of the 2021 event.",
+  "signal": 4,
+  "pillars": [
+    "reliability-resilience",
+    "wholesale-design",
+    "regulation-institutions",
+    "transmission-interconnection",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Jon Wellinghoff",
+      "role": "Former chairman, Federal Energy Regulatory Commission",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0013",
+      "title": "Is baseload a dinosaur?",
+      "summary": "Wellinghoff repeats his old view that inflexible central plants no longer fit the grid."
+    },
+    {
+      "at": "p0019",
+      "title": "Market failure or regulatory failure",
+      "summary": "He blames missing weatherization and missing oversight, not market prices, for the Texas outages."
+    },
+    {
+      "at": "p0026",
+      "title": "Who is responsible for adequacy",
+      "summary": "FERC and NERC oversee transmission reliability, while enough generation is mostly a state matter."
+    },
+    {
+      "at": "p0029",
+      "title": "The role of renewables",
+      "summary": "Wind froze in part, but gas was the much larger loss."
+    },
+    {
+      "at": "p0037",
+      "title": "Does Texas need a capacity market?",
+      "summary": "He leans away from pure energy-only design toward a resource adequacy requirement."
+    },
+    {
+      "at": "p0040",
+      "title": "State subsidies and market design",
+      "summary": "He wants state clean energy policy accommodated without distorting capacity prices, and grid operators everywhere."
+    },
+    {
+      "at": "p0058",
+      "title": "Demand response",
+      "summary": "He explains aggregation, defends Order 745 and wants the state opt-out removed."
+    },
+    {
+      "at": "p0087",
+      "title": "Transmission planning and technology",
+      "summary": "Regional planning and grid-enhancing tools should cut the cost of new lines."
+    },
+    {
+      "at": "p0095",
+      "title": "Distribution and consumer protection",
+      "summary": "He proposes independent distribution operators and criticizes household exposure to wholesale prices."
+    },
+    {
+      "at": "p0108",
+      "title": "Right of first refusal",
+      "summary": "Exceptions and state laws have undone the competition that Order 1000 was meant to create."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The February 2021 Texas blackout was not a market failure: prices rose sharply because supply collapsed, and supply collapsed because generators and others had not weatherized after the 2011 cold-weather outage.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0020",
+      "quote": "generators and other entities did not take the advice of FERC in 2011",
+      "concepts": [
+        "Scarcity Pricing",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wellinghoff calls the 2021 Texas outages a regulatory failure, because the 2011 event had already shown that gas wellheads, delivery systems and power plants there could freeze.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0025",
+      "quote": "it was absolutely a regulatory failure",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Higher market prices alone may not make plants weatherize, so regulators should require proof of weatherization as a condition of supplying power, together with a way to pay for it.",
+      "kind": "mechanism",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0036",
+      "quote": "higher market prices may or may not have incentivized those plants to do the right thing",
+      "concepts": [
+        "Resource Adequacy",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC and NERC oversee the reliability of the transmission system even in Texas, but they have no authority over whether there is enough generation, which is largely a state responsibility.",
+      "kind": "fact",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0027",
+      "quote": "if there’s not enough generators around to put those electrons on, that’s not directly under FERC’s jurisdiction",
+      "concepts": [
+        "Resource Adequacy Jurisdiction",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Renewables were a very small part of the February 2021 Texas shortfall and gas plants a much larger one, by Wellinghoff's early reading; turbines in Canada and Minnesota show that wind can be weatherized.",
+      "kind": "fact",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0032",
+      "quote": "it was the natural gas plants that was a much larger component that didn’t show up",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many small generators fail less abruptly than one large one: a 1,000 MW plant can go offline all at once, but a thousand 1 MW turbines are unlikely to.",
+      "kind": "mechanism",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0032",
+      "quote": "if you have a thousand wind turbines that are all a megawatt apiece, they’re not all going to go offline like that",
+      "concepts": [
+        "Most Severe Single Contingency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the 2021 blackout Wellinghoff moved away from favoring an energy-only market and toward some resource adequacy construct, such as California's rule that each supplier must show it holds enough capacity.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0038",
+      "quote": "if not for capacity market, at least for some resource adequacy construct",
+      "concepts": [
+        "Energy-Only Market",
+        "Capacity Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electric heating in many new Texas homes was a large contributor to the demand spike behind the February 2021 outages, which is why controllable thermostats could have eased the stress.",
+      "kind": "mechanism",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0065",
+      "quote": "the electric heat in those homes was one of the large contributing factors to the spike that caused the outages there",
+      "concepts": [
+        "Winter Peaking",
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wellinghoff argues the United States cannot decarbonize its grid by 2035 without regional grid operators everywhere and one standard market structure, reviving Pat Wood's proposal from the George W. Bush years.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0049",
+      "quote": "without a standard, a standard market structure without RTOs everywhere I don't think we can get to decarbonisation by 2035",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Standard Market Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wellinghoff cites an unnamed study finding that a regional grid operator in the US Southeast would save consumers $19 billion a year.",
+      "kind": "number",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0049",
+      "quote": "you would save consumers $19 billion a year",
+      "concepts": [
+        "Regional Transmission Organization"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Large technology companies want the same market rules across the United States because that would speed their move to clean power, says Wellinghoff, who had one of the largest as a client at the time.",
+      "kind": "fact",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0053",
+      "quote": "it would be much, much easier for them if it was a standard market across the U.S.",
+      "concepts": [
+        "Standard Market Design",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Order 745 requires wholesale markets to pay demand reductions the same price as generation, and the US Supreme Court upheld FERC's authority after generators challenged it.",
+      "kind": "fact",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0074",
+      "quote": "you should get paid the same amount that if a generator was putting in that same amount of increased energy",
+      "concepts": [
+        "Demand Response",
+        "Economic Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wellinghoff regrets that FERC let states bar customers from selling demand response, calls it a political convenience rather than a legal right, and says FERC could remove it as it did for storage and energy efficiency.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0075",
+      "quote": "it was a political convenience that FERC in essence gave to the states",
+      "concepts": [
+        "Demand Response",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response sold in wholesale markets works only if the local utility knows about it, because otherwise the utility buys power for load that will not appear; Order 2222 requires that data exchange.",
+      "kind": "mechanism",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0084",
+      "quote": "they’re going to go procure too much energy",
+      "concepts": [
+        "DER Aggregation",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wellinghoff says smart meters have not delivered on the billions spent on them; devices he bought himself give him better and cheaper data than his PG&E meter.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0095",
+      "quote": "smart meters have not really achieved the promise that they were purported to provide",
+      "concepts": [
+        "Advanced Metering Infrastructure"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Passing wholesale prices straight to Texas households in February 2021 produced bills reported as high as $16,000, which Wellinghoff calls unconscionable because customers did not understand the risk.",
+      "kind": "fact",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0097",
+      "quote": "I saw one guy who had a bill of $16,000",
+      "concepts": [
+        "Retail Choice",
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission competition under FERC Order 1000 never took hold in part because exceptions to the ban on utilities' right of first refusal became the rule and states such as Minnesota and Texas passed laws restoring it.",
+      "kind": "mechanism",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0108",
+      "quote": "the exceptions have now become the rule",
+      "concepts": [
+        "Right of First Refusal",
+        "Competitive Transmission Process"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wellinghoff, who joined a Supreme Court brief on the case, believes Minnesota's law reserving transmission for local utilities violates the Commerce Clause because the lines carry interstate commerce.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0109",
+      "quote": "it violates the Commerce Clause of the U.S. Constitution, which I firmly believe that it in fact does",
+      "concepts": [
+        "Right of First Refusal",
+        "Competitive Transmission Process"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Consumer savings from a regional grid operator in the Southeast, per an unnamed study",
+      "value": "19",
+      "unit": "billion $/year",
+      "as_of": "2021",
+      "region": "US Southeast",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0049"
+    },
+    {
+      "metric": "Household bill reported after exposure to wholesale prices in the Texas freeze",
+      "value": "16,000",
+      "unit": "$",
+      "as_of": "2021-02",
+      "region": "Texas",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0097"
+    },
+    {
+      "metric": "Typical household payment that rose to about $3,000 a month in the Texas freeze",
+      "value": "30",
+      "unit": "$/month",
+      "as_of": "2021-02",
+      "region": "Texas",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0097"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Price signal or instruction",
+      "explanation": "Prices can reveal a shortage while it happens, but they may not make owners prepare for a rare disaster. For low-frequency, high-damage risks, combine a direct requirement with a way to recover the cost.",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0036"
+    },
+    {
+      "name": "Risk in the gaps of jurisdiction",
+      "explanation": "Where wholesale, retail, federal and state powers meet, each body can assume that another one covers a risk. After a failure, look first for the duty that nobody clearly held.",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0028"
+    },
+    {
+      "name": "Smallest necessary monopoly",
+      "explanation": "Keep monopoly only where duplication makes no sense, which for Wellinghoff is the distribution wires, and open everything else to competition with strong oversight.",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0101"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Demand response will grow very quickly in the United States if the state opt-out is ended and Order 2222 is fully implemented.",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0076",
+      "quote": "if those two things are done demand response I think will really explode in this country",
+      "deadline": null
+    },
+    {
+      "text": "Large corporate energy buyers will lobby Congress for organized markets across the United States.",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0057",
+      "quote": "Yes, I think they will",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the Texas market design caused the blackout",
+      "position": "The market priced scarcity as expected; the failure was that nobody required weatherization.",
+      "against": "A New York Times article that blamed the market and deregulation, and Austin mayor Steve Adler as described by the host",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0020"
+    },
+    {
+      "topic": "Whether renewables caused the blackout",
+      "position": "They were a small part of the problem, and gas plants a much larger part.",
+      "against": "The first public story after the event, which blamed wind and other renewables",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0032"
+    },
+    {
+      "topic": "Whether states may block demand response",
+      "position": "The opt-out was a political concession that FERC can and should withdraw.",
+      "against": "States such as Louisiana, Kentucky, Indiana and Michigan that opted out, and utilities that said they could not tell how much load to serve",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0075"
+    }
+  ],
+  "concepts": [
+    "Scarcity Pricing",
+    "Resource Adequacy",
+    "Resource Adequacy Jurisdiction",
+    "Energy-Only Market",
+    "Capacity Market",
+    "Minimum Offer Price Rule",
+    "Regional Transmission Organization",
+    "Demand Response",
+    "Economic Demand Response",
+    "DER Aggregation",
+    "Load Flexibility",
+    "Winter Peaking",
+    "Most Severe Single Contingency",
+    "Advanced Metering Infrastructure",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Dynamic Pricing",
+    "Retail Choice",
+    "Right of First Refusal",
+    "Competitive Transmission Process"
+  ],
+  "new_concepts": [
+    {
+      "name": "Standard Market Design",
+      "definition": "FERC's early 2000s proposal to put regional grid operators and one common set of wholesale market rules across the United States, dropped after opposition from the Southeast and the Pacific Northwest.",
+      "aliases": [
+        "SMD"
+      ]
+    },
+    {
+      "name": "Independent Distribution Operator",
+      "definition": "A neutral body that would run a local distribution grid and open it to competing service providers, as independent system operators do for transmission, while the utility keeps only the wires.",
+      "aliases": [
+        "distribution system operator",
+        "IDSO"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jon Wellinghoff",
+      "kind": "person"
+    },
+    {
+      "name": "Bryan Lee",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "FERC Order 745",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 719",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1000",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 841",
+      "kind": "law"
+    },
+    {
+      "name": "FERC v. Electric Power Supply Association",
+      "kind": "law"
+    },
+    {
+      "name": "Electric Power Supply Association",
+      "kind": "organization"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "LS Power",
+      "kind": "company"
+    },
+    {
+      "name": "Corporate Energy Buyers Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Richard Glick",
+      "kind": "person"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "FERC and NERC report on the 2011 cold weather outages in Texas",
+      "author": "FERC and NERC",
+      "at": "p0036"
+    },
+    {
+      "kind": "other",
+      "title": "New York Times article blaming the Texas market for the blackout, February 2021",
+      "author": "The New York Times",
+      "at": "p0020"
+    },
+    {
+      "kind": "other",
+      "title": "Amicus brief to the US Supreme Court on Minnesota's transmission right of first refusal",
+      "author": "Jon Wellinghoff and others",
+      "at": "p0105"
+    }
+  ],
+  "open_questions": [
+    "Which study found $19 billion a year in savings from a regional grid operator in the Southeast, and how was it calculated?",
+    "Would a resource adequacy requirement have kept Texas supplied when the gas system itself froze?",
+    "Can FERC end the state opt-out for demand response without new legislation?",
+    "Who would run and pay for an independent distribution operator?"
+  ]
+}

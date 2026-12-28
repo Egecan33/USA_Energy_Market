@@ -1,0 +1,513 @@
+{
+  "episode_id": "energy-markets-podcast-2021-05-19-s1e6-frank-lacey-explains-how-utilities",
+  "one_liner": "Frank Lacey, a consultant to competitive retailers, argues that utility default service is subsidized and slow to follow the market, which skews price comparisons and deters retailers from long-term investment outside Texas.",
+  "summary": "Bryan Lee talks with Frank Lacey, a consultant whose clients include the Retail Energy Supply Association, about retail electricity competition outside Texas. Lee, once the association's media consultant, is openly sympathetic. Lacey first attacks studies showing that customers of competitive suppliers overpay. Utility default service, he says, passes through wholesale cost while billing, credit, staff and office costs sit in distribution rates. He puts that subsidy at one to two cents per kilowatt-hour, says a retailer's margin is definitely below two cents, and thinks that adding the subsidy back would show the lion's share of customers saving money. In New York the comparison also sets a hedged price against a spot price. His second point is about investment. Maryland's default price is built from contracts laddered over two years, so it trails the market. A retailer that invests in a multi-year asset and waits for prices to rise loses its customers to the utility exactly when the investment should pay. In Texas the utilities are wires companies and one commission oversees wholesale and retail, and there he sees storage, solar and efficiency products sold without mandates. He rejects blaming competition for the February 2021 blackout, but accepts that holding prices at the $9,000 cap for a week was a design problem, since the cap was meant for short signals. He also argues that co-op customers will carry storm debt that fixed-price retail customers will not. His paper with Rob Gramlich, 'Who's the Buyer?', gives the PJM states failing grades on incentives for long-term renewable investment. His remedy is to make the utility neutral, not to favor retailers.",
+  "why_it_matters": "It sets out the retailers' case that a cheaper default price can be the product of cost allocation and timing and not of lower cost, which matters for any study comparing retail and utility prices. The subsidy figure is Lacey's own analysis, he works for retailers, and nobody in the episode speaks for utilities, consumer advocates or the attorneys general who criticize retail suppliers. The conversation dates from May 2021.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "regulation-institutions",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Frank Lacey",
+      "role": "President and founder",
+      "org": "Electric Advisors Consulting"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "Who Lacey works for",
+      "summary": "He advises retailers, storage and solar companies, and the Retail Energy Supply Association is a client."
+    },
+    {
+      "at": "p0010",
+      "title": "Do competitive customers overpay",
+      "summary": "Lacey says default service is subsidized through distribution rates, so simple price comparisons mislead."
+    },
+    {
+      "at": "p0023",
+      "title": "Hedging and who carries the risk",
+      "summary": "Retailers carry the result of a bad hedge; default service is riskless for the utility."
+    },
+    {
+      "at": "p0033",
+      "title": "Why Texas is different",
+      "summary": "Texas utilities only run wires, and retailers sell products without mandates."
+    },
+    {
+      "at": "p0043",
+      "title": "The lag that kills investment",
+      "summary": "Default prices trail the market, so customers leave when a retailer's investment starts to pay."
+    },
+    {
+      "at": "p0057",
+      "title": "Split regulation",
+      "summary": "Outside Texas, federal and state regulators design wholesale and retail markets separately."
+    },
+    {
+      "at": "p0067",
+      "title": "The 2021 Texas blackout",
+      "summary": "Lacey defends the competitive market but faults a price cap that held for a week after the system had physically failed."
+    },
+    {
+      "at": "p0090",
+      "title": "Municipal utilities and co-ops",
+      "summary": "They have cheaper funding, and their customers have little say and no exit."
+    },
+    {
+      "at": "p0107",
+      "title": "What restructuring achieved",
+      "summary": "Lacey credits competition with plant efficiency, lower gas prices and lower emissions."
+    },
+    {
+      "at": "p0113",
+      "title": "Who's the Buyer?",
+      "summary": "The paper grades PJM states on incentives for retailers to invest in renewables and calls for a neutral utility."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Studies that compare utility default service prices with competitive retail prices mislead, because default service is a pass-through of wholesale cost while the cost of serving the customer is recovered in distribution rates.",
+      "kind": "mechanism",
+      "speaker": "Frank Lacey",
+      "at": "p0016",
+      "quote": "The cost to serve the customer, not the cost of the electricity, but everything else, the cost to serve the customer is paid for by distribution rates",
+      "concepts": [
+        "Default Service",
+        "Cost Shifting",
+        "Price to Compare"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lacey says his own analyses, done four or five times, put the subsidy to utility default service at one to two cents per kilowatt-hour.",
+      "kind": "number",
+      "speaker": "Frank Lacey",
+      "at": "p0013",
+      "quote": "that subsidy is anywhere between one and two cents per kilowatt-hour",
+      "concepts": [
+        "Default Service",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lacey thinks that adding the default service subsidy back into price comparisons would show most competitive supply customers saving money, since a retailer's margin is definitely below two cents per kilowatt-hour.",
+      "kind": "opinion",
+      "speaker": "Frank Lacey",
+      "at": "p0020",
+      "quote": "they would show the lion’s share of customers are saving money, not paying more than default service",
+      "concepts": [
+        "Default Service",
+        "Retail Choice",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "New York default service passes through real-time wholesale prices, so comparing it with a fixed retail offer compares a spot price with a hedged one, and price certainty costs more.",
+      "kind": "mechanism",
+      "speaker": "Frank Lacey",
+      "at": "p0014",
+      "quote": "New York literally is a pass-through of real-time wholesale energy costs",
+      "concepts": [
+        "Default Service",
+        "Retail Choice"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Default service is riskless for the utility, because wholesale suppliers carry the price risk, while a competitive retailer that hedges badly carries the loss itself.",
+      "kind": "mechanism",
+      "speaker": "Frank Lacey",
+      "at": "p0030",
+      "quote": "they’re putting all of their risk on the wholesale supplier that’s delivering it to them",
+      "concepts": [
+        "Default Service",
+        "Full-Requirements Contract",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the competitive part of Texas the utilities only run wires and do not sell energy; Lacey compares them to a delivery company and the retailers to the shop.",
+      "kind": "fact",
+      "speaker": "Frank Lacey",
+      "at": "p0034",
+      "quote": "in Texas the utilities are not in the electricity business. The utilities are strictly wires companies",
+      "concepts": [
+        "Transmission and Distribution Utility",
+        "Retail Electric Provider"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lacey says Texas retailers sell efficiency, thermostat, solar and storage products that other states are still waiting for, without state mandates or regulatory incentives.",
+      "kind": "opinion",
+      "speaker": "Frank Lacey",
+      "at": "p0042",
+      "quote": "There’s no regulatory incentives in Texas to build storage, or to build solar, or to build wind",
+      "concepts": [
+        "Retail Choice",
+        "Retail Electric Provider"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Maryland default service prices trail the market because the supply contracts are laddered over two years, so a rise in market prices reaches the utility's price late.",
+      "kind": "mechanism",
+      "speaker": "Frank Lacey",
+      "at": "p0044",
+      "quote": "it lags the market in timing because they have this crazy two-year laddering of contracts",
+      "concepts": [
+        "Laddered Procurement",
+        "Default Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The lag in default service deters retailers from multi-year investments: when market prices rise and the asset would pay, customers move back to the utility's cheaper, older price.",
+      "kind": "mechanism",
+      "speaker": "Frank Lacey",
+      "at": "p0050",
+      "quote": "As soon as the market becomes favorable to me in the recovery of my investment, in earning a return on my investment, the customer leaves",
+      "concepts": [
+        "Default Service",
+        "Laddered Procurement",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Maryland utilities earn a small return for providing default service; Lacey's analysis of the rate case projected $8.3 million for Baltimore Gas and Electric in the first year after it.",
+      "kind": "number",
+      "speaker": "Frank Lacey",
+      "at": "p0056",
+      "quote": "BG&E was poised to make $8.3 million the first year after their rate case",
+      "concepts": [
+        "Default Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One regulator over both wholesale and retail markets lets Texas align their incentives, while elsewhere states design retail markets in a vacuum, with wholesale participants hardly ever involved.",
+      "kind": "mechanism",
+      "speaker": "Frank Lacey",
+      "at": "p0060",
+      "quote": "the state levels are designing retail markets and they’re kind of designing those in a vacuum",
+      "concepts": [
+        "Electricity Restructuring",
+        "Retail Choice"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's $9,000/MWh offer cap was meant to send short price signals, but in February 2021 prices stayed there for a week after the system had physically broken. Lacey says the rule should adjust when the market breaks.",
+      "kind": "opinion",
+      "speaker": "Frank Lacey",
+      "at": "p0078",
+      "quote": "the market stayed pegged at $9,000 for a week. It was never intended to do that",
+      "concepts": [
+        "System-Wide Offer Cap",
+        "Scarcity Pricing",
+        "Winter Storm Uri"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After the February 2021 storm, customers of a Texas co-op, Brazos as Lacey recalls, would have to repay billions of dollars of debt, while retail customers on fixed-price contracts would not, because their supplier has nobody to pass a hedging loss to.",
+      "kind": "mechanism",
+      "speaker": "Frank Lacey",
+      "at": "p0080",
+      "quote": "they have billions of dollars in debt they have to pay now. And customers of retail suppliers have zero debt to pay",
+      "concepts": [
+        "Electric Cooperative",
+        "Winter Storm Uri",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Municipal utilities can borrow with tax-free bonds and co-ops are heavily funded by the federal government, so their prices are not a like-for-like comparison with competitive retail prices.",
+      "kind": "mechanism",
+      "speaker": "Frank Lacey",
+      "at": "p0096",
+      "quote": "The co-ops are still heavily subsidized by the federal government",
+      "concepts": [
+        "Public Power Utility",
+        "Electric Cooperative",
+        "Municipal Revenue Bond"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lacey says restructuring saves consumers billions of dollars a year, partly through better plant efficiency, and cites nuclear capacity factors rising from 40% or 50% to the upper 90s. No source was given for either figure.",
+      "kind": "opinion",
+      "speaker": "Frank Lacey",
+      "at": "p0108",
+      "quote": "Nuclear plants used to operate at 40% or 50% capacity factors. Now they’re in the upper 90% capacity factors annually",
+      "concepts": [
+        "Electricity Restructuring",
+        "Capacity Factor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The paper 'Who's the Buyer?' gives PJM states failing grades on encouraging retailers to make long-term renewable investments, and asks for a neutral utility, not for favored treatment of retailers.",
+      "kind": "opinion",
+      "speaker": "Frank Lacey",
+      "at": "p0122",
+      "quote": "the premise of the paper is not to give favored treatment to retail suppliers. It’s to make the utility neutral",
+      "concepts": [
+        "Retail Choice",
+        "Default Service",
+        "Electricity Restructuring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities and the generation companies split off from them share leadership and act in unison before regulators, Lacey says, so some generators take positions that make no sense for a competitive company.",
+      "kind": "opinion",
+      "speaker": "Frank Lacey",
+      "at": "p0120",
+      "quote": "On the regulatory front, they act in unison",
+      "concepts": [
+        "Electricity Restructuring",
+        "Functional Unbundling"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "FERC Order 2222, which lets aggregators bring distributed resources into regional wholesale markets, could make customers more aware of what they can do, in Lacey's view. Lee notes that it does not help regions without a regional market.",
+      "kind": "opinion",
+      "speaker": "Frank Lacey",
+      "at": "p0128",
+      "quote": "is really going to awaken customers to the abilities that are out there",
+      "concepts": [
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Subsidy to utility default service, Lacey's own analysis",
+      "value": "1 to 2",
+      "unit": "cents/kWh",
+      "as_of": "2021",
+      "region": "US retail choice states outside Texas",
+      "speaker": "Frank Lacey",
+      "at": "p0013"
+    },
+    {
+      "metric": "Yearly auction cost that is included in the default service price",
+      "value": "10,000 to 15,000",
+      "unit": "$/year",
+      "as_of": "2021",
+      "region": "US retail choice states outside Texas",
+      "speaker": "Frank Lacey",
+      "at": "p0013"
+    },
+    {
+      "metric": "Projected first-year return to Baltimore Gas and Electric from default service",
+      "value": "8.3",
+      "unit": "million $",
+      "as_of": "2020",
+      "region": "Maryland",
+      "speaker": "Frank Lacey",
+      "at": "p0056"
+    },
+    {
+      "metric": "ERCOT offer cap",
+      "value": "9,000",
+      "unit": "$/MWh",
+      "as_of": "2021",
+      "region": "ERCOT",
+      "speaker": "Frank Lacey",
+      "at": "p0074"
+    },
+    {
+      "metric": "Offer cap in other US markets, as stated",
+      "value": "1,000",
+      "unit": "$/MWh",
+      "as_of": "2021",
+      "region": "US markets outside Texas",
+      "speaker": "Frank Lacey",
+      "at": "p0076"
+    },
+    {
+      "metric": "Time that ERCOT prices stayed at the cap",
+      "value": "1",
+      "unit": "week",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Frank Lacey",
+      "at": "p0078"
+    },
+    {
+      "metric": "States with a restructured retail market in and near the Northeast, in addition to Washington, DC",
+      "value": "12",
+      "unit": "states",
+      "as_of": "2021",
+      "region": "Northeast US, Ohio and Illinois",
+      "speaker": "Frank Lacey",
+      "at": "p0116"
+    },
+    {
+      "metric": "Nuclear capacity factors after restructuring, as stated, up from 40 or 50",
+      "value": "upper 90s",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "Frank Lacey",
+      "at": "p0108"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Compare full costs, not posted prices",
+      "explanation": "Before calling one supplier cheaper, ask where each one recovers billing, credit, staff and office costs, and whether the price is hedged. A price that leaves those costs in another charge is not a lower cost.",
+      "speaker": "Frank Lacey",
+      "at": "p0016"
+    },
+    {
+      "name": "A lagging default price is a free exit option",
+      "explanation": "When customers can always return to a price set from older contracts, a competitor keeps them only while market prices fall and loses them when prices rise. That takes away the upside that would pay for a long-term asset.",
+      "speaker": "Frank Lacey",
+      "at": "p0048"
+    },
+    {
+      "name": "The wires company as a parcel service",
+      "explanation": "In Texas the utility delivers and the retailer sells, like UPS and Amazon. The test for a restructured market is whether the delivery company also competes for the sale.",
+      "speaker": "Frank Lacey",
+      "at": "p0036"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether customers of competitive suppliers overpay",
+      "position": "The comparison is wrong because default service is subsidized and often unhedged.",
+      "against": "The Wall Street Journal and critics in New York, Massachusetts, Connecticut and Maryland who compare posted prices",
+      "speaker": "Frank Lacey",
+      "at": "p0013"
+    },
+    {
+      "topic": "Whether competition caused the February 2021 blackout in Texas",
+      "position": "The competitive market did not freeze gas wells or wind turbines; the failure was physical, and full regulation would probably not have prevented it.",
+      "against": "Austin mayor Steve Adler, who blamed the competitive market at least in part",
+      "speaker": "Frank Lacey",
+      "at": "p0070"
+    },
+    {
+      "topic": "Whether public ownership is the better model",
+      "position": "Co-op and municipal customers pay for every investment, have little say in rates and cannot leave.",
+      "against": "The suggestion, put by the host, that the for-profit industry could be replaced by public utilities",
+      "speaker": "Frank Lacey",
+      "at": "p0098"
+    }
+  ],
+  "concepts": [
+    "Default Service",
+    "Cost Shifting",
+    "Price to Compare",
+    "Retail Choice",
+    "Competitive Retail Supplier",
+    "Full-Requirements Contract",
+    "Transmission and Distribution Utility",
+    "Retail Electric Provider",
+    "Laddered Procurement",
+    "Electricity Restructuring",
+    "System-Wide Offer Cap",
+    "Scarcity Pricing",
+    "Winter Storm Uri",
+    "Electric Cooperative",
+    "Public Power Utility",
+    "Municipal Revenue Bond",
+    "Capacity Factor",
+    "Functional Unbundling",
+    "DER Aggregation"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Retail Energy Supply Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Advisors Consulting",
+      "kind": "company"
+    },
+    {
+      "name": "Baltimore Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Brazos Electric Power Cooperative",
+      "kind": "company"
+    },
+    {
+      "name": "Tri-State Generation and Transmission Association",
+      "kind": "company"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Frank Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Bryan Lee",
+      "kind": "person"
+    },
+    {
+      "name": "Rob Gramlich",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Who's the Buyer?",
+      "author": "Rob Gramlich and Frank Lacey",
+      "at": "p0051"
+    },
+    {
+      "kind": "other",
+      "title": "Wall Street Journal article comparing competitive supplier and utility prices",
+      "author": null,
+      "at": "p0011"
+    }
+  ],
+  "open_questions": [
+    "What does an independent study find once billing, credit and office costs are added to default service prices?",
+    "Would shorter contract ladders for default service bring retailer investment, and what price swings would customers then face?",
+    "How much did Texas retailers' products add to storage, solar and efficiency, apart from the state's wind and solar resources?",
+    "How should an energy price cap change once a grid has physically failed?"
+  ]
+}

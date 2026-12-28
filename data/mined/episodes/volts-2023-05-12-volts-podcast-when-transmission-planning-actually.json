@@ -1,0 +1,578 @@
+{
+  "episode_id": "volts-2023-05-12-volts-podcast-when-transmission-planning-actually",
+  "one_liner": "Attorney Lauren Azar explains how MISO approved a $10 billion long-range transmission plan: plan for 20-year scenarios, settle cost sharing early, and expect resistance from utilities whose own plants would run less.",
+  "summary": "Lauren Azar, a former Wisconsin utility commissioner who has worked with the environmental sector in MISO's process, explains the first tranche of its Long Range Transmission Plan: 18 lines, about 2,000 miles and $10 billion. MISO builds hypothetical worlds 20 years out and looks for lines that serve both a mild and an aggressive one, though this portfolio used only the mildest, which disappointed her. She sorts opponents into four groups. Integrated utilities lose money when cheaper imports idle their plants. Some utilities prefer costly generators to cheap lines because profit follows rate base. Large consumers want low costs now. Others object on political grounds. Supporters include transmission-only companies, developers, environmental groups and, this time, state regulators. On cost, MISO reused the rule from its 2011 Multi-Value Projects, a postage stamp that spreads cost by usage, and each zone is estimated to save at least $2.1 for every dollar over 20 years. MISO South wants cost matched to specific benefits, which she thinks suits small lines but is less accurate for regional ones. Only about $1 billion is likely to go to competitive bidding, which she accepts as a trade for speed, since approvals and land take most of the ten years a US line needs. She is confident in the lines because nearly all of the 2011 projects are in service, but notes that MISO South has long pushed back on regional lines. She ends by calling US transmission rules a patchwork that only Congress can replace.",
+  "why_it_matters": "It is a clear account, from someone who led the earlier cost allocation work, of why utilities can oppose lines that save their customers money and why agreeing the cost rule early matters. Azar advocates for transmission and works with the environmental sector, and the opponents she describes were not on the show. Remarks in the episode place it in 2022, soon after the plan was approved, although the catalog date is May 2023, so its timetable for later tranches and for the federal rule should be read from that year.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "regional-markets",
+    "regulation-institutions",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Lauren Azar",
+      "role": "Attorney and consultant; former commissioner, Wisconsin Public Service Commission; former senior adviser to the US Secretary of Energy; former president, Organization of MISO States",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "What MISO does",
+      "summary": "MISO runs the grid and energy market from Manitoba to Louisiana and must plan transmission."
+    },
+    {
+      "at": "p0007",
+      "title": "Planning with futures",
+      "summary": "Scenarios 20 years out bound the plan; the first tranche used only the mildest one, and three more tranches follow."
+    },
+    {
+      "at": "p0017",
+      "title": "Who opposes new lines",
+      "summary": "Four groups: utilities protecting plants, utilities protecting rate base, large consumers and political opponents."
+    },
+    {
+      "at": "p0043",
+      "title": "Who supports them",
+      "summary": "Transmission owners, developers, environmental groups and state regulators backed this portfolio."
+    },
+    {
+      "at": "p0047",
+      "title": "Competition against speed",
+      "summary": "About a tenth of the cost is likely to be bid out, which Azar accepts as a middle road."
+    },
+    {
+      "at": "p0055",
+      "title": "Who pays",
+      "summary": "MISO reused the postage stamp rule of its Multi-Value Projects; MISO South wants a finer split."
+    },
+    {
+      "at": "p0074",
+      "title": "From plan to lines",
+      "summary": "Utilities now seek state approvals; many veto points remain, but the 2011 projects set a good record."
+    },
+    {
+      "at": "p0084",
+      "title": "Later tranches and MISO South",
+      "summary": "Tranche 2 repeats the north, Tranche 3 meets southern resistance and Tranche 4 links the two."
+    },
+    {
+      "at": "p0102",
+      "title": "Beyond MISO",
+      "summary": "Joint planning with SPP, a federal rule on scenario planning and the need for action by Congress."
+    }
+  ],
+  "claims": [
+    {
+      "text": "MISO's first long-range transmission tranche calls for some 2,000 miles of new lines at $10 billion, and MISO expects it could unlock more than 50 GW of renewable energy.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0001",
+      "quote": "$10 billion worth of investment in some 2,000 miles of new transmission lines, which MISO anticipates could unlock more than 50 gigawatts",
+      "concepts": [
+        "Long Range Transmission Planning",
+        "Generator Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO plans long-range transmission by building hypothetical worlds 20 years out, usually one mild and one aggressive, and then designing lines that would work in both.",
+      "kind": "mechanism",
+      "speaker": "Lauren Azar",
+      "at": "p0007",
+      "quote": "you try to then design solutions that would work in both of those bookends",
+      "concepts": [
+        "Long Range Transmission Planning",
+        "Scenario Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO's first long-range tranche was based only on Future 1, the scenario in which utilities and states meet their stated goals. Azar found that disappointing.",
+      "kind": "fact",
+      "speaker": "Lauren Azar",
+      "at": "p0009",
+      "quote": "the portfolio that was approved last week, unfortunately, was only based on \"Future 1\"",
+      "concepts": [
+        "Long Range Transmission Planning",
+        "Scenario Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities that own both plants and lines can lose from new regional transmission, because cheaper outside power is chosen in the energy market and leaves their less efficient coal and gas units idle.",
+      "kind": "mechanism",
+      "speaker": "Lauren Azar",
+      "at": "p0017",
+      "quote": "if they have inefficient generators, those generators do not run because lower cost, as an example, renewables will be selected",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some utilities prefer generators to transmission because profit follows rate base and generators cost more to build. Better regional links also weaken their case to regulators for new plants of their own.",
+      "kind": "mechanism",
+      "speaker": "Lauren Azar",
+      "at": "p0027",
+      "quote": "So they want to build the expensive generators. They don't want the cheap transmission",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Rate Base",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large power consumers often resist new transmission because they judge it by cost today and not by savings after a line is built in ten years. Azar suspects, without having studied it, that pressure for short-term profit plays a part.",
+      "kind": "opinion",
+      "speaker": "Lauren Azar",
+      "at": "p0031",
+      "quote": "mostly interested in ensuring costs stay low today, even if it's going to save the money tomorrow",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission-only utilities such as ITC and ATC in MISO have no plants to protect, so they lack the conflict of interest that integrated utilities have over new regional lines.",
+      "kind": "mechanism",
+      "speaker": "Lauren Azar",
+      "at": "p0049",
+      "quote": "they do not have that misalignment of interest, that we had talked about earlier, because all they're doing is transmission",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Azar understands, subject to checking, that about $1 billion of the $10 billion in MISO's first tranche would go to competitive bidding. She sees this as a fair trade, since bidding out everything would slow the build.",
+      "kind": "number",
+      "speaker": "Lauren Azar",
+      "at": "p0049",
+      "quote": "about $1 billion of the $10 billion in costs for the LRTP Tranche 1 would be put out to competitive bid",
+      "concepts": [
+        "Competitive Transmission Process",
+        "Long Range Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A US transmission line takes about ten years from announcement to service, but only two to three of them are construction. The rest goes to regulatory approvals and land.",
+      "kind": "mechanism",
+      "speaker": "Lauren Azar",
+      "at": "p0053",
+      "quote": "Once you get all the approvals you needed and all the land that you need, it takes two to three years to build these lines",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO worked on cost allocation alongside the plan from 2020, and FERC approved using the rule from its 2011 Multi-Value Projects for the new lines with one change.",
+      "kind": "fact",
+      "speaker": "Lauren Azar",
+      "at": "p0055",
+      "quote": "MISO got approval from FERC to apply the MVP tariff",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Multi-Value Project"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under a postage stamp rule the cost of a regional line is spread over all beneficiaries by their share of electricity use, so a utility with more load pays more.",
+      "kind": "mechanism",
+      "speaker": "Lauren Azar",
+      "at": "p0062",
+      "quote": "the costs are spread broadly based on usage",
+      "concepts": [
+        "Postage Stamp Allocation",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Every one of the seven MISO zones that share the cost of the first tranche is estimated to save $2.1 to $4.4 for each dollar spent, counted over 20 years, while the lines last 60 to 80.",
+      "kind": "number",
+      "speaker": "Lauren Azar",
+      "at": "p0064",
+      "quote": "So for every $1 spent in that zone, they will save $2.1. The highest every dollar spent will save $4.4",
+      "concepts": [
+        "Transmission Benefit-Cost Ratio",
+        "Long Range Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO South prefers to charge for transmission by each area's specific benefits. Azar says that fits small lines built to relieve congestion, but for large regional lines a finer split gives a less accurate result.",
+      "kind": "opinion",
+      "speaker": "Lauren Azar",
+      "at": "p0072",
+      "quote": "going more granular in your cost allocation actually leads to less accurate cost allocation",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Cost Causation",
+        "Postage Stamp Allocation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "All but one of the roughly 17 Multi-Value Projects that MISO approved in 2011 were in service when Azar spoke, and the last was under construction and in litigation.",
+      "kind": "fact",
+      "speaker": "Lauren Azar",
+      "at": "p0080",
+      "quote": "all but one of them are already in service, and the one that's not in service is under construction but is in litigation",
+      "concepts": [
+        "Multi-Value Project"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Whether a transmission line can acquire land depends on the state: in Iowa it relies heavily on local approvals, while in Wisconsin state approval alone is enough.",
+      "kind": "fact",
+      "speaker": "Lauren Azar",
+      "at": "p0080",
+      "quote": "In Wisconsin, you only have to get the state approval in order to obtain the land that you need",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC allows only one cost allocation method for each transmission project type, so any new rule agreed with MISO South would also have to apply in MISO North for long-range projects.",
+      "kind": "mechanism",
+      "speaker": "Lauren Azar",
+      "at": "p0098",
+      "quote": "for any specific single project type, you can only have the same cost allocation",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Long Range Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Azar argues that MISO South needs transmission more than the rest of MISO because of its extreme weather, and that more lines would have saved lives in Winter Storm Uri.",
+      "kind": "opinion",
+      "speaker": "Lauren Azar",
+      "at": "p0096",
+      "quote": "if they had more transmission, they would not have lost as many lives",
+      "concepts": [
+        "Grid Resilience",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A stronger link between northern and southern MISO would let southern solar balance northern wind, and Azar says some southern regulators already recognize this.",
+      "kind": "mechanism",
+      "speaker": "Lauren Azar",
+      "at": "p0100",
+      "quote": "their development of solar in MISO South will be nicely balanced by the wind in MISO North",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnection queue delays along the seam between MISO and SPP, which crosses some of the best US wind areas, pushed the two operators into serious joint planning, and they agreed to repeat it at least every two years.",
+      "kind": "fact",
+      "speaker": "Lauren Azar",
+      "at": "p0106",
+      "quote": "started doing serious interregional transmission planning based on their interconnection queue delays",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Market Seam",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US transmission policy is a patchwork that needs action by Congress, in Azar's view. Unless federal money pays for much of it, states must be at the table, because power cost affects their economic development.",
+      "kind": "opinion",
+      "speaker": "Lauren Azar",
+      "at": "p0124",
+      "quote": "it just continues to be a patchwork, and we just continue to put new patches on it",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Cost of MISO's first long-range transmission tranche",
+      "value": "10 billion",
+      "unit": "$",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "David Roberts",
+      "at": "p0001"
+    },
+    {
+      "metric": "Length of new lines in the first tranche",
+      "value": "some 2,000",
+      "unit": "miles",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "David Roberts",
+      "at": "p0001"
+    },
+    {
+      "metric": "Renewable capacity the first tranche could unlock, MISO view",
+      "value": "more than 50",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "David Roberts",
+      "at": "p0001"
+    },
+    {
+      "metric": "Lines in the first tranche",
+      "value": "18",
+      "unit": "lines",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "Lauren Azar",
+      "at": "p0074"
+    },
+    {
+      "metric": "Total benefits of the first tranche, recalled from memory",
+      "value": "something like 26 billion",
+      "unit": "$",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "David Roberts",
+      "at": "p0063"
+    },
+    {
+      "metric": "Savings per dollar spent, lowest zone, over 20 years",
+      "value": "2.1",
+      "unit": "$ per $",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "Lauren Azar",
+      "at": "p0064"
+    },
+    {
+      "metric": "Savings per dollar spent, highest zone, over 20 years",
+      "value": "4.4",
+      "unit": "$ per $",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "Lauren Azar",
+      "at": "p0064"
+    },
+    {
+      "metric": "Life of a transmission line",
+      "value": "60 to 80",
+      "unit": "years",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Lauren Azar",
+      "at": "p0066"
+    },
+    {
+      "metric": "Construction time once approvals and land are secured",
+      "value": "2 to 3",
+      "unit": "years",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Lauren Azar",
+      "at": "p0053"
+    },
+    {
+      "metric": "Part of the first tranche open to competitive bids",
+      "value": "about 1 billion",
+      "unit": "$",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "Lauren Azar",
+      "at": "p0049"
+    },
+    {
+      "metric": "Stakeholder sectors in MISO",
+      "value": "11",
+      "unit": "sectors",
+      "as_of": "2022",
+      "region": "MISO",
+      "speaker": "Lauren Azar",
+      "at": "p0015"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Plausible bookends",
+      "explanation": "When the future is too uncertain to forecast, describe a mild and an aggressive version that are both believable and choose investments that work in each. Later plans can then add to earlier ones as the path becomes clearer.",
+      "speaker": "Lauren Azar",
+      "at": "p0007"
+    },
+    {
+      "name": "Sort opponents by what they would lose",
+      "explanation": "Resistance to a project with clear net benefits is easier to understand by asking what each group stands to lose: running hours for its plants, future rate base, cash today or a political position. Each calls for a different answer.",
+      "speaker": "Lauren Azar",
+      "at": "p0017"
+    },
+    {
+      "name": "Match the cost rule to the purpose",
+      "explanation": "Trace costs to specific beneficiaries when a line solves a local problem, and spread them widely when it supports a whole region. Precision on benefits that are shared and hard to assign can make the split less accurate.",
+      "speaker": "Lauren Azar",
+      "at": "p0072"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "MISO's second long-range transmission tranche will be approved in December 2023.",
+      "speaker": "Lauren Azar",
+      "at": "p0009",
+      "quote": "the next one is going to come out and be approved in December 2023",
+      "deadline": "2023-12-31"
+    },
+    {
+      "text": "MISO's third long-range tranche, for MISO South, is planned for December 2024.",
+      "speaker": "Lauren Azar",
+      "at": "p0009",
+      "quote": "Tranche 3 in December 2024, and we hope December 25 will result in Tranche 4",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "FERC will probably finalize its rule requiring 20-year scenario planning by the end of the year in which Azar spoke, which remarks in the episode place in 2022.",
+      "speaker": "Lauren Azar",
+      "at": "p0118",
+      "quote": "that will probably be finalized I think by the end of this year",
+      "deadline": "2022-12-31"
+    },
+    {
+      "text": "The lines in MISO's first long-range tranche will get built.",
+      "speaker": "Lauren Azar",
+      "at": "p0082",
+      "quote": "I have some strong confidence that we'll get these done",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How to share the cost of regional lines",
+      "position": "Large regional lines should be paid for broadly by usage, because their reliability benefits cannot be traced accurately to single areas.",
+      "against": "MISO South stakeholders, who want each area charged for its specific benefits",
+      "speaker": "Lauren Azar",
+      "at": "p0072"
+    },
+    {
+      "topic": "Whether regional transmission is a renewables project",
+      "position": "Cost, customer choice and extreme weather drive the change in the industry, not a preference for renewables.",
+      "against": "Opponents who reject new lines as a renewables play",
+      "speaker": "Lauren Azar",
+      "at": "p0039"
+    },
+    {
+      "topic": "How much should be competitively bid",
+      "position": "Bidding out about a tenth is a reasonable middle road when speed matters.",
+      "against": "Critics, cited by David Roberts, who say too little of the plan is open to competition",
+      "speaker": "Lauren Azar",
+      "at": "p0051"
+    }
+  ],
+  "concepts": [
+    "Long Range Transmission Planning",
+    "Regional Transmission Planning",
+    "Regional Transmission Organization",
+    "Scenario Planning",
+    "Vertically Integrated Utility",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Competitive Transmission Process",
+    "Transmission Cost Allocation",
+    "Multi-Value Project",
+    "Postage Stamp Allocation",
+    "Cost Causation",
+    "Transmission Benefit-Cost Ratio",
+    "Grid Resilience",
+    "Interregional Transmission Planning",
+    "Market Seam",
+    "Interconnection Queue",
+    "Generator Interconnection",
+    "Long-Term Regional Transmission Planning"
+  ],
+  "new_concepts": [
+    {
+      "name": "Scenario Planning",
+      "definition": "Planning investments against several plausible long-term futures, often a mild and an aggressive one, and favoring choices that hold up in all of them.",
+      "aliases": [
+        "strategic foresight process",
+        "MISO futures",
+        "plausible bookends"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Lauren Azar",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Wisconsin Public Service Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Organization of MISO States",
+      "kind": "organization"
+    },
+    {
+      "name": "American Transmission Company",
+      "kind": "company"
+    },
+    {
+      "name": "ITC Holdings",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "MISO Long Range Transmission Planning Tranche 1 portfolio",
+      "author": "MISO",
+      "at": "p0001"
+    },
+    {
+      "kind": "other",
+      "title": "FERC Notice of Proposed Rulemaking on long-term regional transmission planning",
+      "author": "Federal Energy Regulatory Commission",
+      "at": "p0118"
+    }
+  ],
+  "open_questions": [
+    "Can MISO North and MISO South agree on one cost allocation rule for long-range projects, and would it weaken the postage stamp?",
+    "How would the first tranche have differed if it had been designed for the more aggressive futures as well?",
+    "Did bidding out about a tenth of the work save time, and what did it cost compared with full competition?",
+    "What would lead utilities with their own plants to support lines that reduce those plants' running hours?"
+  ]
+}

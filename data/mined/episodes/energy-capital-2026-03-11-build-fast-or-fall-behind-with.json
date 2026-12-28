@@ -1,0 +1,709 @@
+{
+  "episode_id": "energy-capital-2026-03-11-build-fast-or-fall-behind-with",
+  "one_liner": "Michael Webber argues the US grid is short of power for only a few hours of a few days a year, so flexible load is the fastest supply, while load now gets built faster than plants, and plants faster than lines.",
+  "summary": "Josh Rhodes interviews Michael Webber, a University of Texas professor who is also his research-group lead and business partner at IdeaSmiths. Webber opens with a rule: energy moves fast when policy, markets and engineering point the same way, as they did for shale after 2005, a shift that government forecasts and some very large companies missed. He then stands by predictions he published in April 2025 about January 2029. He expects national energy use to fall because efficiency, notably in vehicles, outruns data centers. Gasoline exports will rise as refineries keep running for diesel and jet fuel while domestic gasoline demand shrinks. Gas production and LNG exports will grow, although falling oil drilling could cut the associated gas that West Texas produces. Little geothermal will arrive before 2029, but he expects a geothermal decade after that, helped by drilling advances, bipartisan support and data center buyers. Nuclear's revival feels stickier to him than the earlier ones he has watched. On the grid, he separates energy from power: energy is plentiful, and scarcity is confined to a few hours. Data centers that turn down at peak would spread the cost of a system used less than half the time across more kilowatt-hours, which he thinks could lower costs in three to five years, after a painful period of rising rates. The harder problem is timing. A new load takes two years or less, gas plants perhaps five, and Texas transmission about six, and the spare capacity that hid the mismatch is running out. His advice to policymakers is to respect the scale of the investment wave, stop fighting over favored fuels, and accept a few regretted projects as the price of building fast enough.",
+  "why_it_matters": "It gives dated, public forecasts that can be checked in January 2029, and a clear order of build times that explains why flexibility and quick resources come first. The claim that data centers will lower everyone's costs rests on them actually being flexible at peak, which Webber states as a condition, not as something already happening at scale. The conversation is between business partners, so his views meet little challenge.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "storage-flexibility",
+    "natural-gas",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Michael Webber",
+      "role": "Professor holding the Sid Richardson chair at the LBJ School and the Cockrell Family chair in mechanical engineering; founding partner of IdeaSmiths; former CTO of Energy Impact Partners and former chief science and technology officer of Engie",
+      "org": "University of Texas at Austin"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:14",
+      "title": "The energy three-body problem",
+      "summary": "Policy, markets and engineering rarely align, but when they do, as with shale, change is fast."
+    },
+    {
+      "at": "00:04:16",
+      "title": "Shale and forecasting misses",
+      "summary": "Early-2000s forecasts missed efficiency, fuels and trade direction, and even ExxonMobil had to buy its way into shale."
+    },
+    {
+      "at": "00:09:06",
+      "title": "2029 predictions: falling energy use",
+      "summary": "Webber expects efficiency to outweigh population, economic and data center growth."
+    },
+    {
+      "at": "00:13:37",
+      "title": "Gasoline, gas and Texas exports",
+      "summary": "Surplus gasoline and natural gas go abroad, while lower oil drilling threatens associated gas in West Texas."
+    },
+    {
+      "at": "00:18:13",
+      "title": "Electrifying the oil patch",
+      "summary": "Cheap grid power makes Permian production more productive and cleaner."
+    },
+    {
+      "at": "00:19:45",
+      "title": "Geothermal and nuclear",
+      "summary": "Both have bipartisan backing and data center buyers, but arrive later than wind, solar and batteries."
+    },
+    {
+      "at": "00:26:27",
+      "title": "A three-part transition",
+      "summary": "Expand access, clean up the system and run it in a warmer world, whatever name is politically acceptable."
+    },
+    {
+      "at": "00:33:30",
+      "title": "Scarcity and flexibility",
+      "summary": "The shortage is of power at peak, not energy, so flexible load can fill the gap quickly."
+    },
+    {
+      "at": "00:36:47",
+      "title": "Mismatched build times",
+      "summary": "Load is built faster than supply, and supply faster than transmission, with backlogs in transformers, turbines and pipelines."
+    },
+    {
+      "at": "00:39:11",
+      "title": "Advice to policymakers",
+      "summary": "Recognize a historic capital wave, ease permitting and tolerate some projects that will be regretted."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US energy change comes fastest when policy, markets and innovation point the same way; shale took off when the 2005 Energy Policy Act, high gas prices and fracking with horizontal drilling lined up.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:01:51",
+      "quote": "things work best when policies and markets and innovation are all aligned",
+      "concepts": [
+        "Hydraulic Fracturing",
+        "Horizontal Well"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EIA forecasts from about 2001 to 2007 were wrong on total US energy use, on fuels and on whether the country would import or export, and they missed the effect of efficiency in lighting and cars.",
+      "kind": "fact",
+      "speaker": "Michael Webber",
+      "at": "00:05:09",
+      "quote": "it was a uniquely bad era when it comes to EIA forecasting",
+      "concepts": [
+        "Annual Energy Outlook",
+        "Forecast Bias"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Webber puts the US shale industry at basically zero dollars in 2008 and $150 billion a year in 2019.",
+      "kind": "number",
+      "speaker": "Michael Webber",
+      "at": "00:06:29",
+      "quote": "from basically a zero dollar industry in 2008 to $150 billion a year in 2019",
+      "concepts": [
+        "Hydraulic Fracturing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over the last 25 years US energy consumption has been level or lower while population grew 20% and the economy doubled or tripled, in real or nominal terms, which Webber credits mainly to efficiency.",
+      "kind": "number",
+      "speaker": "Michael Webber",
+      "at": "00:11:07",
+      "quote": "our energy consumption has been level or dropped, but our population has grown 20 % and the economy has doubled or tripled",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "US gasoline consumption peaked in 2018 and should keep dropping because of hybrid and electric drivetrains and remote work, even though policy is unfriendly to electric cars.",
+      "kind": "forecast",
+      "speaker": "Michael Webber",
+      "at": "00:11:07",
+      "quote": "our gasoline consumption will drop. It actually peaked in 2018, will continue to drop",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US refineries were tuned for a century to make roughly half gasoline, so rising diesel and jet fuel demand keeps them running, leaves surplus gasoline, and pushes it into export markets at low prices.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:13:45",
+      "quote": "The American refineries have been tuned for a hundred years to produce more gasoline",
+      "concepts": [
+        "Refinery Yield",
+        "Export Arbitrage",
+        "Middle Distillate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The rollback of EPA's endangerment finding slows the move to cleaner energy but does not stop it, Webber argues: coal plants still face ash, NOx, SOx and mercury rules, and gas, wind, solar and batteries are cheaper.",
+      "kind": "opinion",
+      "speaker": "Michael Webber",
+      "at": "00:12:04",
+      "quote": "it slows down the progress, but doesn’t stop the progress",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most West Texas gas is associated gas, so if oil drilling keeps falling, gas output there falls too, which could raise gas prices and make US exports less competitive.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:16:19",
+      "quote": "if we... drill less for oil or produce less oil, we will eventually have less natural gas in West Texas",
+      "concepts": [
+        "Associated Natural Gas",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By early 2026 oil drilling was down roughly 20% in Texas while US gas drilling was up about 10%, mostly in places like Pennsylvania; Webber gives the figures loosely.",
+      "kind": "number",
+      "speaker": "Michael Webber",
+      "at": "00:16:19",
+      "quote": "oil drilling is down 20 % or something in Texas. gas drilling is up 10 % nationally",
+      "concepts": [
+        "Rig Count",
+        "Associated Natural Gas"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Webber sees the US entering a natural gas era: gas may have overtaken oil in US consumption in 2025 or probably will in 2026, and he expects a good run for it over the next 5 to 15 years. He gives no data for the crossover.",
+      "kind": "forecast",
+      "speaker": "Michael Webber",
+      "at": "00:15:03",
+      "quote": "Natural gas might have overtaken oil in terms of consumption in the United States last year",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Webber believes the Permian is the most electrified large oil field in the world, and that cheap grid power raises its productivity while cutting venting and flaring in some cases.",
+      "kind": "opinion",
+      "speaker": "Michael Webber",
+      "at": "00:18:32",
+      "quote": "is the most electrified oil field in the world at any significant scale",
+      "concepts": [
+        "Oil and Gas Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Geothermal competes with nuclear, gas and carbon capture, not with wind and solar, because buyers such as data centers want clean power around the clock, and it can probably come online sooner than nuclear.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:19:59",
+      "quote": "Geothermal doesn’t really compete with wind and solar. It competes with nuclear",
+      "concepts": [
+        "Clean Firm Power",
+        "Enhanced Geothermal System",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Geothermal can ride the cost curve of oil and gas drilling because it uses technology the oil industry paid to develop, but good sites are mostly limited to places such as Nevada, Utah, California and Hawaii, with a few pockets in Texas.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:21:26",
+      "quote": "The geothermal industry can ride that cost curve down",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The current nuclear revival, the third Webber has watched in 20 years, feels stickier because environmentalists have come around, younger people promote it, and city, state and federal politics are lining up.",
+      "kind": "opinion",
+      "speaker": "Michael Webber",
+      "at": "00:23:52",
+      "quote": "feel like this is my third nuclear renaissance I’ve watched in the last 20 years",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Trump administration tried to cancel five offshore wind projects that were operating or close to it, and Webber says it has lost every resulting lawsuit, but a new offshore wind farm will now be hard to build.",
+      "kind": "fact",
+      "speaker": "Michael Webber",
+      "at": "00:30:27",
+      "quote": "He’s lost every one of those lawsuits. All five of those wind farms will operate or are operational",
+      "concepts": [
+        "Offshore Wind Power",
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center developers are rich, in a hurry and demanding on reliability: they can pay for geothermal and nuclear later, but the resources that arrive in time are wind, solar and batteries.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:32:40",
+      "quote": "if you’re in a hurry, it’s going to be wind, solar and batteries",
+      "concepts": [
+        "Speed to Power",
+        "Data Center",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US grid is short of power, not energy: scarcity lasts only a few hours of a few days a year, and the rest of the year there is spare capacity.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:33:37",
+      "quote": "The scarcity is only a few hours of a few days of the year",
+      "concepts": [
+        "Peak Demand",
+        "Load Flexibility",
+        "System Headroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Flexibility, meaning loads such as data centers, crypto mines, water treatment plants and steel smelters turning down at peak, is the fastest way to get more power, according to Webber.",
+      "kind": "opinion",
+      "speaker": "Michael Webber",
+      "at": "00:33:37",
+      "quote": "the fastest way to get more power is through flexibility",
+      "concepts": [
+        "Load Flexibility",
+        "Flexible Data Center",
+        "Demand Response",
+        "Cryptocurrency Mining Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because the multi-trillion-dollar US power sector is used less than half the time, new loads that avoid peaks spread the same assets over more kilowatt-hours and lower the cost of each one. Webber makes this conditional on data centers being flexible.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:35:23",
+      "quote": "dividing the same trillions over more kilowatt hours, that’s a lower cost per kilowatt hour",
+      "concepts": [
+        "Load Factor",
+        "Load Flexibility",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New load takes two years or less to build, wind or solar a couple of years, gas maybe five, geothermal or nuclear four to ten, and transmission historically six in Texas and twenty elsewhere, so load outruns supply and supply outruns wires.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:36:54",
+      "quote": "transmission historically is six years in Texas, say, but 20 years elsewhere",
+      "concepts": [
+        "Speed to Power",
+        "Large Load Interconnection",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US got away with mismatched build times because the grid and power plants had excess capacity, and that cushion is now running out.",
+      "kind": "mechanism",
+      "speaker": "Michael Webber",
+      "at": "00:36:54",
+      "quote": "we’ve gotten away with this tiny mismatch because of excess capacity in the grid",
+      "concepts": [
+        "System Headroom",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In early 2026 Webber puts waits at two to five years for transformers, three to five years for gas turbines, and perhaps four to six years for a gas pipeline hookup.",
+      "kind": "number",
+      "speaker": "Michael Webber",
+      "at": "00:38:25",
+      "quote": "We’re all waiting two to five years for transformers and three to five years for turbines",
+      "concepts": [
+        "Speed to Power",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After about 20 years with little growth, the US power sector is being pushed to grow 5 to 10% a year, and Webber says it has lost the muscle memory for fast approvals, finance and construction that it last used in the 1980s.",
+      "kind": "opinion",
+      "speaker": "Michael Webber",
+      "at": "00:38:25",
+      "quote": "causing it to grow five to 10 % a year",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "It is better to build some things that will be regretted than to build too little and miss a major economic and security opportunity, Webber argues, so policymakers should ease permitting and stop fighting over favored fuels.",
+      "kind": "opinion",
+      "speaker": "Michael Webber",
+      "at": "00:39:24",
+      "quote": "err on the side of build too many things we regret than build too few capabilities",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Webber says today's wave of energy capital spending exceeds the interstate highways of the 1950s, rural broadband around 2000 and the railroads and canals of the late 1800s. He gives no figures and allows that there might be a bubble.",
+      "kind": "opinion",
+      "speaker": "Michael Webber",
+      "at": "00:39:24",
+      "quote": "we’re going through a capex wave, a capital expenditures wave that is at really rare levels",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US shale industry annual value, as stated",
+      "value": "150 billion",
+      "unit": "$/year",
+      "as_of": "2019",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:06:29"
+    },
+    {
+      "metric": "US population growth over the last 25 years while energy use stayed level or fell",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:11:07"
+    },
+    {
+      "metric": "Year US gasoline consumption peaked",
+      "value": "2018",
+      "unit": "year",
+      "as_of": "2018",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:11:07"
+    },
+    {
+      "metric": "Decline in oil drilling in Texas",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Michael Webber",
+      "at": "00:16:19"
+    },
+    {
+      "metric": "Increase in US gas drilling",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:16:19"
+    },
+    {
+      "metric": "Average utilization of the US power system",
+      "value": "less than 50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:35:23"
+    },
+    {
+      "metric": "Time to build a new large load",
+      "value": "2 or less",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:36:54"
+    },
+    {
+      "metric": "Time to build a new gas plant",
+      "value": "maybe 5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:36:54"
+    },
+    {
+      "metric": "Time to build transmission in Texas",
+      "value": "6",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Michael Webber",
+      "at": "00:36:54"
+    },
+    {
+      "metric": "Time to build transmission outside Texas",
+      "value": "20",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States outside Texas",
+      "speaker": "Michael Webber",
+      "at": "00:36:54"
+    },
+    {
+      "metric": "Transformer wait",
+      "value": "2 to 5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:38:25"
+    },
+    {
+      "metric": "Gas turbine wait",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:38:25"
+    },
+    {
+      "metric": "Gas pipeline hookup wait",
+      "value": "4 to 6",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:38:25"
+    },
+    {
+      "metric": "Annual growth the US power sector is being pushed to deliver, as stated",
+      "value": "5 to 10",
+      "unit": "percent per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Webber",
+      "at": "00:38:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The energy three-body problem",
+      "explanation": "Policy, markets and engineering pull on each other and cannot be solved exactly, but when all three point the same way change is sudden. To judge a technology, ask which of the three is still out of line.",
+      "speaker": "Michael Webber",
+      "at": "00:01:51"
+    },
+    {
+      "name": "Short of power, not short of energy",
+      "explanation": "Separate annual energy, which is plentiful, from capacity in a few peak hours, which is not. If the gap is only a few hours, shifting load can be cheaper and faster than building supply for the whole year.",
+      "speaker": "Michael Webber",
+      "at": "00:33:37"
+    },
+    {
+      "name": "Order the build times",
+      "explanation": "Line up how long load, generation and transmission take to build. When the fastest is demand and the slowest is wires, spare capacity is the only buffer, and trouble shows up once it is gone.",
+      "speaker": "Michael Webber",
+      "at": "00:36:54"
+    },
+    {
+      "name": "Three-part energy transition",
+      "explanation": "Judge the energy system on three jobs at once: expand access for people who lack modern energy, clean up the impacts of those who have it, and operate in a warmer world with assets designed for different weather.",
+      "speaker": "Michael Webber",
+      "at": "00:26:27"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US national energy consumption will be lower in January 2029 than when Webber published his forecast in April 2025, mainly because of efficiency.",
+      "speaker": "Michael Webber",
+      "at": "00:09:42",
+      "quote": "is that national energy consumption will decrease",
+      "deadline": "2029-01-20"
+    },
+    {
+      "text": "Not much new geothermal power will come online in the US before January 2029, though there will be some.",
+      "speaker": "Michael Webber",
+      "at": "00:19:59",
+      "quote": "I don’t think a whole lot of new geothermal will come online before January 2029",
+      "deadline": "2029-01"
+    },
+    {
+      "text": "The US will export more gasoline as domestic demand falls, one of Webber's published predictions for January 2029.",
+      "speaker": "Michael Webber",
+      "at": "00:13:45",
+      "quote": "I expect we’ll dump cheap gasoline on the world markets to other customers around the world",
+      "deadline": "2029-01-20"
+    },
+    {
+      "text": "US natural gas production and LNG exports will be higher in January 2029, one of Webber's published predictions as Josh Rhodes restates it on air; Webber answers that there are many customers for gas globally.",
+      "speaker": "Michael Webber",
+      "at": "00:14:54",
+      "quote": "you predict natural gas production will increase and LNG exports will increase",
+      "deadline": "2029-01-20"
+    },
+    {
+      "text": "Higher use of the grid will bring higher performance, lower emissions and lower cost within three to five years, but not within one to three.",
+      "speaker": "Michael Webber",
+      "at": "00:35:23",
+      "quote": "I think we’ll get there within three to five years. I don’t think we’ll get there in one to three years",
+      "deadline": "2031-03"
+    },
+    {
+      "text": "US electricity rates will stay a political problem that costs incumbents their offices for another couple of years.",
+      "speaker": "Michael Webber",
+      "at": "00:35:23",
+      "quote": "politicians paying the price, losing office because rates have gone up. So I think that will continue for another couple of years",
+      "deadline": "2028-03"
+    },
+    {
+      "text": "West Texas oil production might drop in 2026 because investment in new drilling sites is down, which could also lower gas output there.",
+      "speaker": "Michael Webber",
+      "at": "00:16:19",
+      "quote": "you can anticipate that in 2026 oil production in West Texas might drop",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers are a problem for other customers",
+      "position": "They are an opportunity that can lower costs for everybody, provided they and other loads are flexible at peak.",
+      "against": "The public fear, which Webber describes, that data centers raise rates and use too much land and water",
+      "speaker": "Michael Webber",
+      "at": "00:35:23"
+    },
+    {
+      "topic": "Whether the US faces energy scarcity",
+      "position": "Turbine backlogs look like scarcity, but there is plenty of energy and flexibility will resolve the few tight hours.",
+      "against": "The reading of equipment backlogs as a sign of coming scarcity",
+      "speaker": "Michael Webber",
+      "at": "00:33:37"
+    },
+    {
+      "topic": "Offshore wind and an energy expansion agenda",
+      "position": "An administration that believes in energy expansion should expand everything, so the campaign against offshore wind does not make sense.",
+      "against": "The Trump administration's energy dominance policy",
+      "speaker": "Michael Webber",
+      "at": "00:30:27"
+    }
+  ],
+  "concepts": [
+    "Hydraulic Fracturing",
+    "Horizontal Well",
+    "Annual Energy Outlook",
+    "Forecast Bias",
+    "Electric Vehicle Charging Load",
+    "Refinery Yield",
+    "Export Arbitrage",
+    "Middle Distillate",
+    "Associated Natural Gas",
+    "Liquefied Natural Gas",
+    "Rig Count",
+    "Oil and Gas Electrification",
+    "Clean Firm Power",
+    "Enhanced Geothermal System",
+    "Speed to Power",
+    "Learning Rate",
+    "Offshore Wind Power",
+    "Project Certainty",
+    "Data Center",
+    "Peak Demand",
+    "Load Flexibility",
+    "System Headroom",
+    "Flexible Data Center",
+    "Demand Response",
+    "Cryptocurrency Mining Load",
+    "Load Factor",
+    "Large Load Rate Impact",
+    "Large Load Interconnection",
+    "Regional Transmission Planning",
+    "Load Growth",
+    "Combined-Cycle Gas Turbine"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "University of Texas at Austin",
+      "kind": "organization"
+    },
+    {
+      "name": "IdeaSmiths",
+      "kind": "company"
+    },
+    {
+      "name": "ExxonMobil",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Siemens Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Zanskar",
+      "kind": "company"
+    },
+    {
+      "name": "Michael Webber",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "Greg Abbott",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Policy Act of 2005",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Annual Energy Outlook",
+      "author": "EIA",
+      "at": "00:04:16"
+    },
+    {
+      "kind": "other",
+      "title": "LinkedIn post of April 19, 2025 with energy predictions for January 2029",
+      "author": "Michael Webber",
+      "at": "00:09:42"
+    }
+  ],
+  "open_questions": [
+    "Will data centers accept being turned down at peak in enough volume to raise grid utilization above 50%?",
+    "How far will associated gas output in West Texas fall if oil drilling stays down, and what would that do to Texas power prices?",
+    "Can efficiency gains keep total US energy use falling if data center growth is faster than Webber assumed in April 2025?",
+    "Who pays for the grid in the painful years before higher utilization lowers cost per kilowatt-hour?"
+  ]
+}

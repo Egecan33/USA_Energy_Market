@@ -1,0 +1,550 @@
+{
+  "episode_id": "volts-2024-12-18-should-we-put-utilities-in-charge",
+  "one_liner": "Sparkfund CEO Pier LaFarge argues that, with demand growing, utilities should plan, capitalize and dispatch distributed batteries and solar like any other grid asset, paying customers to host them.",
+  "summary": "David Roberts opens with the usual complaint: investor-owned utilities earn on big spending, so they resist distributed energy. Pier LaFarge, whose company Sparkfund sells the service he describes, turns that around. When demand was flat, he says, distributed energy rarely fit the utility's mandate. Now that he expects the grid to double, it does, because they can be built faster than large ones and placed where they avoid distribution upgrades. His model, Distributed Capacity Procurement, has three layers. The utility decides how much is needed and where, and earns its regulated return on it. A deployment company signs up buildings to host equipment for a payment. Local installers then bid to build tranches. Legal title matters less than who capitalizes and dispatches. Most of the grid value is in batteries, with solar as a supplement. Roberts presses him. Would this end private aggregation of customers? Largely yes, LaFarge says, though suppliers would still compete. Would one large battery at the substation be cheaper? He answers that space is short, that injecting everything at one point forces upgrades, and that transformers also need relief. Would utilities overspend? Here he leans on claims about cheap utility capital and lower rates in non-restructured states, and asks listeners to check the second. He says no new law is needed, only commission approval in a resource or distribution plan, and cites filings by Xcel in Minnesota and Southern Company. His boldest view is that restructured markets will return to vertically integrated utilities by 2050.",
+  "why_it_matters": "It is an early, detailed statement of the utility-led alternative to third-party virtual power plants, from the person selling it. It frames the choices regulators face: who owns the customer relationship, who earns the return, and whether the avoided distribution spending is real. The cost ratios he gives are illustrations, not measurements, and his account of utility returns should be checked before reuse.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "utilities-finance",
+    "regulation-institutions",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Pier LaFarge",
+      "role": "CEO and founder",
+      "org": "Sparkfund"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "From consumer choice to infrastructure",
+      "summary": "LaFarge splits the energy transition into a consumer-driven first chapter and an infrastructure-driven second one set off by demand growth."
+    },
+    {
+      "at": "p0019",
+      "title": "What Distributed Capacity Procurement is",
+      "summary": "Utilities would plan and buy distributed capacity the way they buy other resources, siting it where the grid needs it."
+    },
+    {
+      "at": "p0037",
+      "title": "How it works for a customer",
+      "summary": "The utility plans and pays, a middle company recruits host buildings, and local installers bid to build."
+    },
+    {
+      "at": "p0055",
+      "title": "What happens to private aggregators",
+      "summary": "LaFarge sees the model as a utility-run virtual power plant and criticizes door-to-door aggregation."
+    },
+    {
+      "at": "p0071",
+      "title": "The market objection",
+      "summary": "Roberts raises competition, regulator capacity and price signals; LaFarge keeps competition at the supplier level."
+    },
+    {
+      "at": "p0095",
+      "title": "Restructured markets and the value of batteries",
+      "summary": "Distribution utilities can treat batteries as grid assets; solar mainly improves the batteries."
+    },
+    {
+      "at": "p0128",
+      "title": "The case for reintegration and utility returns",
+      "summary": "He predicts restructured states will go back to integrated utilities and defends the regulated return."
+    },
+    {
+      "at": "p0159",
+      "title": "Regulators and the substation battery question",
+      "summary": "No new law is needed, he says; Roberts asks why not put one large battery at the substation."
+    },
+    {
+      "at": "p0193",
+      "title": "Planning and operating many small devices",
+      "summary": "LaFarge thinks planning is manageable and that two-way power flow makes operations the harder part."
+    },
+    {
+      "at": "p0211",
+      "title": "Early examples and potential scale",
+      "summary": "Xcel, Southern Company and Green Mountain Power are cited, followed by a rough estimate of 250 GW in ten years."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Distributed Capacity Procurement means a utility puts distributed resources into its core planning, says where and how many are needed, and buys them to offset spending on distribution network upgrades.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0024",
+      "quote": "utilities can incorporate distributed energy resources into their core planning",
+      "concepts": [
+        "Distributed Capacity Procurement",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Sparkfund's version of the model, a middle company recruits building owners to host utility assets for an ongoing payment instead of selling them equipment, and then coordinates the local installers who bid to build.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0044",
+      "quote": "we ask a customer to host a utility asset",
+      "concepts": [
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Legal title to the equipment is flexible in LaFarge's model. What is fixed is that the utility capitalizes the asset, earns on it, plans its location and type, and dispatches it.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0051",
+      "quote": "the utility has to capitalize it, recover, and earn on that capital, be able to plan where and what type, and then dispatch and control the asset",
+      "concepts": [
+        "Distributed Capacity Procurement",
+        "Rate Base"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With flat electricity demand, every unit of new renewable energy displaces something already on the grid. With growing demand, buyers need more power whether or not they care about climate.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0013",
+      "quote": "every bit you're pushing renewables on the grid, you have to take something else off",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "LaFarge treats the unit price of power as infrastructure cost divided by electrons sold, so a grid doubled in capacity that carries three to four times the energy would lower the price if done well.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0031",
+      "quote": "the cost of the infrastructure divided by how many electrons you sell equals the cost of electrons",
+      "concepts": [
+        "Load Growth",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many small energy projects can be built faster than a few very large ones, mainly because large projects run into permitting, local opposition and political limits.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0026",
+      "quote": "you can build lots of small things faster than you can build a few very big things",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge argues that very cheap wind and solar can still raise bills, because feeders and substations must be upgraded to handle growth in power and its intermittency.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0034",
+      "quote": "you have to upgrade feeders and substations to handle the intermittency",
+      "concepts": [
+        "Energy Affordability",
+        "Delivery Charge"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Batteries supply most of the grid value of distributed resources. Solar mainly keeps them charged and adds some energy value, and LaFarge does not think that case extends to homes.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0108",
+      "quote": "batteries are the lion's share of the grid value of DERs",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge illustrates the savings with $1 billion of well-placed batteries avoiding a $5 billion distribution upgrade. The ratio is a hypothetical, not a measured result.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0100",
+      "quote": "I could put a billion dollars of batteries in exactly these places and avoid that $5 billion upgrade",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Under a utility-led model the utility becomes the aggregator and private aggregators largely lose that role, while equipment suppliers gain a wholesale buyer at gigawatt scale that does not exist today. He still sees a place for aggregators of thermostats, water heaters and cars.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0068",
+      "quote": "it creates a wholesale buyer at gigawatt scale, which doesn't exist today",
+      "concepts": [
+        "DER Aggregation",
+        "Virtual Power Plant",
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge says utilities and regulators have had a pretty bad experience with aggregator-led virtual power plants, partly because several companies pitch the same customer. His own company offers the alternative.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0057",
+      "quote": "regulators' experience with aggregator-led VPPs has been pretty bad",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A single large battery at a substation captures part of the value but has limits, in LaFarge's non-engineer view: many substations lack space, and discharging that much energy at one point can force the upgrade it was meant to avoid.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0177",
+      "quote": "it's too much energy in one place and you have to upgrade the substation just to make it go the other way",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts raises the strongest cost objection: splitting one large substation battery into a thousand small ones in buildings seems to add cost without adding grid benefit, which would be hard to defend as least cost before a regulator.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0165",
+      "quote": "spreading them out over a thousand different buildings seems to be introducing a bunch of extra cost for no extra benefit to the grid",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities need no new legislation for Distributed Capacity Procurement, LaFarge says. They can propose it in an integrated resource plan or distribution capital plan, which the state commission must then approve.",
+      "kind": "fact",
+      "speaker": "Pier LaFarge",
+      "at": "p0160",
+      "quote": "you can drop a Distributed Capacity Procurement right into an IRP or a distribution capital plant",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Xcel Energy filed comments in Minnesota on August 9, 2024 on a distributed capacity procurement of 400 to 1,000 MW of batteries and solar, with a tariff filing due in October 2025 under a draft settlement.",
+      "kind": "fact",
+      "speaker": "Pier LaFarge",
+      "at": "p0221",
+      "quote": "Xcel Minnesota on August 9th filed a distributed capacity procurement comment talking about 400 megawatts to 1,000 megawatts of battery and solar in Minnesota",
+      "concepts": [
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Southern Company received permission for a 250 MW distributed energy program in its last integrated resource plan as of December 2024, by LaFarge's account.",
+      "kind": "fact",
+      "speaker": "Pier LaFarge",
+      "at": "p0219",
+      "quote": "in its last IRP, filed and received permission for a 250-megawatt DER program",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Green Mountain Power's program of utility-owned batteries hosted by customers grew to ten times the size of its older bring-your-own-device program in about a year after a cap was lifted, LaFarge says.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0225",
+      "quote": "They took the cap off their utility-owned, \"Hey, would you host this?\" program, and in like a year, it's now 10 times the size of the other program",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Planning for large numbers of distributed devices is manageable with existing software, but operating them is harder because batteries both absorb and inject power.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0195",
+      "quote": "the hardest part of what I'm proposing is actually the fact that the DERs go both directions",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Distributed Energy Resource Management System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge says a 9% regulated return is a gross figure from which operating costs are paid, leaving investors a dividend of about 3.2%. Utility rates normally recover operating costs separately from the return on equity (outside knowledge), so this likely understates what shareholders earn.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0148",
+      "quote": "that's a 9% gross return that is then tariffed by all the operating costs",
+      "concepts": [
+        "Authorized Return on Equity"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "LaFarge believes states with integrated investor-owned utilities have cheaper power and more industrial growth than restructured states over the last 20 years, but says he is only pretty sure and asks for a fact-check.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0146",
+      "quote": "IOUs on average have cheaper power and more industrial growth and more economic growth in their states",
+      "concepts": [
+        "Electricity Restructuring",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "As a thought experiment, 50 utilities each adding 500 MW of distributed capacity a year for ten years would reach 250 GW, which LaFarge puts at 20% of the US grid.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0245",
+      "quote": "you would end up with 250 gigawatts of power, which is 20% of the US electric grid",
+      "concepts": [
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A utility could sell a distributed capacity program to a data center company as an offtake. LaFarge's example is matching Three Mile Island's 800 MW with 1 MW of accredited capacity on each of 800 buildings, which would take more than 1 MW of equipment each.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0241",
+      "quote": "build accredited capacity of 1 megawatt in 800 buildings",
+      "concepts": [
+        "Capacity Accreditation",
+        "Distributed Capacity Procurement",
+        "Data Center"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Xcel Minnesota distributed capacity procurement under discussion",
+      "value": "400 to 1,000",
+      "unit": "MW",
+      "as_of": "2024-08-09",
+      "region": "Minnesota",
+      "speaker": "Pier LaFarge",
+      "at": "p0221"
+    },
+    {
+      "metric": "Southern Company distributed energy program approved in its last integrated resource plan",
+      "value": "250",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Southern Company territory",
+      "speaker": "Pier LaFarge",
+      "at": "p0219"
+    },
+    {
+      "metric": "Size of Green Mountain Power's hosted battery program relative to its bring-your-own-device program",
+      "value": "10",
+      "unit": "times",
+      "as_of": "2024",
+      "region": "Vermont",
+      "speaker": "Pier LaFarge",
+      "at": "p0225"
+    },
+    {
+      "metric": "Distributed capacity after ten years in LaFarge's 50-utility thought experiment",
+      "value": "250",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Pier LaFarge",
+      "at": "p0245"
+    },
+    {
+      "metric": "Illustrative monthly payment to a household hosting equipment, against a $100 bill",
+      "value": "30 to 50",
+      "unit": "$/month",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Pier LaFarge",
+      "at": "p0189"
+    },
+    {
+      "metric": "Returns LaFarge says private power producers need",
+      "value": "9 to high teens",
+      "unit": "percent IRR",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Pier LaFarge",
+      "at": "p0148"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Chapter one, chapter two",
+      "explanation": "In a flat-demand grid, clean energy advances by consumer choice, subsidy and displacement. In a growing grid it advances as infrastructure, so the institution built to finance and plan infrastructure becomes the natural buyer. Ask which chapter a market is in before judging who should lead.",
+      "speaker": "Pier LaFarge",
+      "at": "p0011"
+    },
+    {
+      "name": "Smart sponge instead of smart grid",
+      "explanation": "Rather than enlarging every wire and transformer for peak flows, place storage along the network to soak up power and release it when needed, and compare its cost with the specific upgrade it defers.",
+      "speaker": "Pier LaFarge",
+      "at": "p0018"
+    },
+    {
+      "name": "Host, do not sell",
+      "explanation": "Selling a customer equipment needs credit, attention and trust. Paying a customer to host an asset someone else owns removes those barriers and lets the system size the asset for the grid, not for the building's own use.",
+      "speaker": "Pier LaFarge",
+      "at": "p0126"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "By 2050, US power markets that were restructured in the 1990s will have returned to vertically integrated investor-owned utilities. LaFarge excludes municipal utilities and cooperatives and calls this his spiciest take.",
+      "speaker": "Pier LaFarge",
+      "at": "p0128",
+      "quote": "By 2050, every power market in the United States will be an IOU again",
+      "deadline": "2050"
+    },
+    {
+      "text": "Over the 20 years from 2024, investor-owned utilities in Republican-led states will be the ones that bring clean energy and distributed resources to grid scale.",
+      "speaker": "Pier LaFarge",
+      "at": "p0217",
+      "quote": "for the next 20 years, it's going to be IOUs in red states that drive clean energy and DERs to grid scale",
+      "deadline": "2044-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether a utility buyer removes useful competition",
+      "position": "Competition over design, components and price survives, because suppliers still bid on each tranche; only aggregation and the customer pitch move to the utility.",
+      "against": "The market view, voiced by David Roberts, that new technology needs open competition and that regulators cannot replace it",
+      "speaker": "Pier LaFarge",
+      "at": "p0072"
+    },
+    {
+      "topic": "Granular price signals as the way to direct distributed energy",
+      "position": "Prices guide poorly when customers do not want to pay attention, and the wealthiest and most engaged customers end up with much of the value.",
+      "against": "Advocates of second-by-second, location-specific pricing",
+      "speaker": "Pier LaFarge",
+      "at": "p0090"
+    },
+    {
+      "topic": "Motives of residential solar advocacy",
+      "position": "Parts of the residential solar industry defend a business model they are used to, backed mainly by its financing side, and do not argue openly about what is best for the climate or the grid.",
+      "against": "Parts of the residential solar industry",
+      "speaker": "Pier LaFarge",
+      "at": "p0116"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "Rate Base",
+    "Load Growth",
+    "Energy Affordability",
+    "Speed to Power",
+    "Delivery Charge",
+    "Battery Energy Storage System",
+    "Behind-the-Meter Solar",
+    "DER Aggregation",
+    "Virtual Power Plant",
+    "Integrated Resource Plan",
+    "Behind-the-Meter Storage",
+    "Authorized Return on Equity",
+    "Electricity Restructuring",
+    "Vertically Integrated Utility",
+    "Capacity Accreditation",
+    "Data Center",
+    "Distributed Capacity Procurement",
+    "Distributed Energy Resource Management System"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Capacity Procurement",
+      "definition": "A model in which a utility plans, capitalizes and dispatches batteries and other distributed resources at chosen points on its grid, usually hosted by customers for a payment, to add capacity and defer upgrades.",
+      "aliases": [
+        "DCP"
+      ]
+    },
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Utility software that monitors, groups and dispatches distributed resources and can sit above other aggregators' systems.",
+      "aliases": [
+        "DERMS"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Sparkfund",
+      "kind": "company"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Green Mountain Power",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "NineDot Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Minnesota Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Pier LaFarge",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Xcel Energy distributed capacity procurement comments, Minnesota PUC docket, August 9, 2024",
+      "author": "Xcel Energy",
+      "at": "p0221"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts conversation on distributed energy with Lorenzo Kristov",
+      "author": "David Roberts",
+      "at": "p0115"
+    }
+  ],
+  "open_questions": [
+    "What does measured data show about distribution spending avoided per dollar of utility-placed batteries?",
+    "How would a commission compare many building-scale batteries with one large battery at the substation on a least-cost basis?",
+    "Will enough customers agree to host equipment for the payments utilities can justify?",
+    "In restructured states, will regulators let distribution utilities own batteries as distribution assets?",
+    "Are average rates really lower in states with integrated utilities once fuel mix and geography are taken into account?"
+  ]
+}

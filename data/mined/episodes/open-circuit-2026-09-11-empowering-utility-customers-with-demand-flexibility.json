@@ -1,0 +1,341 @@
+{
+  "episode_id": "open-circuit-2026-09-11-empowering-utility-customers-with-demand-flexibility",
+  "one_liner": "In sponsored content, OG&E says Bidgely's usage analytics cut its estimate of shiftable EV load from about 50 MW to 3 MW and exposed about 900 peak-pricing customers using power at the wrong hours.",
+  "summary": "This is partner content paid for by Bidgely, whose software Oklahoma Gas & Electric uses, so both guests have a stake in the story. Kirby Brinlee, OG&E's director of customer experience, says customers now expect personal advice and want to know what load growth means for their bill. She gives two examples. First, OG&E believed electric vehicles would soon strain the grid and assumed roughly 50 MW of shiftable EV load. Bidgely's Analytics Workbench put the impact closer to 3 MW, and customers were not plugging in at 5 or 6 p.m. as expected, so the utility avoided moving resources to a problem that was not urgent. Second, around 900 customers on the variable peak pricing rate were doing the opposite of what the rate intends, using more energy in the 2 to 7 p.m. peak. Targeted messages showing them the effect on their bills were followed by what she calls a 70% reduction in that peak energy use, a swing of around 9 MW. Abhay Gupta, Bidgely's CEO, argues that the bill is what moves the vast majority of people, that software can profile appliances and homes without asking the customer, and that offers should be matched to each profile. Demand response can influence perhaps 10 to 15% of use on hot days, he says, while EV charging is far more movable. He expects the grid to need customers as a buffer for at least five to ten years while capacity is built. Brinlee adds that demand-side resources count in resource planning only if they are dependable, that OG&E is still building generation, and that it wants to protect customers from the cost of serving large data centers. Gupta closes on staffing: the tool worked because one or two dedicated people learned to use it.",
+  "why_it_matters": "It is a concrete utility example that signing customers up for a time-based rate does not by itself change when they use power, and that an assumed EV load can be far larger than the one found in usage data. Treat the figures as vendor and client claims: the episode describes no control group, measurement method or independent review.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "data-analytics",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Kirby Brinlee",
+      "role": "Director of customer experience",
+      "org": "Oklahoma Gas & Electric"
+    },
+    {
+      "name": "Abhay Gupta",
+      "role": "Founder and CEO",
+      "org": "Bidgely"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Load growth and more demanding customers",
+      "summary": "Faster demand growth and new choices such as solar, EVs and time-based rates make customers want personal advice about their bills."
+    },
+    {
+      "at": "00:04:25",
+      "title": "The EV load that was not there",
+      "summary": "OG&E assumed about 50 MW of shiftable EV load; the analytics tool suggested about 3 MW and little charging at peak."
+    },
+    {
+      "at": "00:06:40",
+      "title": "Peak pricing customers doing the opposite",
+      "summary": "About 900 customers on variable peak pricing used more in peak hours; targeted messages were followed by a swing of about 9 MW."
+    },
+    {
+      "at": "00:09:41",
+      "title": "Why personal messages work",
+      "summary": "Gupta argues that bills drive behavior and that software can profile homes and match them with rebates."
+    },
+    {
+      "at": "00:14:06",
+      "title": "From customer experience to resource planning",
+      "summary": "Demand-side resources have planning value only if they are dependable, and customers can serve as a buffer while the grid is built."
+    },
+    {
+      "at": "00:18:31",
+      "title": "Lessons for other utilities",
+      "summary": "Tie customer experience to core strategy, and staff the technology with people who learn to use it."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Oklahoma Gas & Electric assumed it had roughly 50 MW of shiftable load from electric vehicles, but Bidgely's Analytics Workbench indicated an impact closer to 3 MW.",
+      "kind": "number",
+      "speaker": "Kirby Brinlee",
+      "at": "00:04:25",
+      "quote": "we uncovered that really the impact was going to be closer to three megawatts",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "OG&E expected EV owners to plug in at 5 or 6 p.m. when they came home, but its usage data showed they mostly were not charging during peak hours.",
+      "kind": "fact",
+      "speaker": "Kirby Brinlee",
+      "at": "00:05:30",
+      "quote": "our customers weren't charging during peak hours, right",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Better usage data protects affordability because a utility that wrongly assumes EVs will strain the grid may overinvest, and that spending is passed on in customer bills over the following years.",
+      "kind": "mechanism",
+      "speaker": "Abhay Gupta",
+      "at": "00:05:30",
+      "quote": "if it's not going to create a problem, then that overinvesting ultimately is passed on to consumers",
+      "concepts": [
+        "Energy Affordability",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Around 900 customers in OG&E's variable peak pricing program were doing the exact opposite of what a time-based rate intends.",
+      "kind": "number",
+      "speaker": "Kirby Brinlee",
+      "at": "00:06:40",
+      "quote": "we noticed around 900 customers were doing the exact opposite of what they should be doing during a time-based rate",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Dynamic Pricing",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Enrolling customers in a time-based rate does not by itself mean their behavior will change; the utility has to find out who misunderstands the rate and coach them.",
+      "kind": "mechanism",
+      "speaker": "Kirby Brinlee",
+      "at": "00:07:40",
+      "quote": "Enrollment in the rate alone does not mean behavior is going to change",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Demand Response",
+        "Customer Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After OG&E sent targeted messages to the variable peak pricing customers who were using more in the 2 to 7 p.m. peak, it reports a 70% reduction in that peak energy use, a swing of around 9 MW. The episode does not say how this was measured.",
+      "kind": "number",
+      "speaker": "Kirby Brinlee",
+      "at": "00:08:41",
+      "quote": "it was 70% reduction in that peak energy use, which was around nine megawatts of a swing",
+      "concepts": [
+        "Peak Demand",
+        "Demand Response",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For the vast majority of electricity customers a financial incentive, meaning the bill, is what changes behavior, more than environmental motives.",
+      "kind": "opinion",
+      "speaker": "Abhay Gupta",
+      "at": "00:09:41",
+      "quote": "ultimately it's the bill that matters to the vast majority of people",
+      "concepts": [
+        "Rate Design",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Usage analytics can infer a customer's appliances, behavior and building envelope without the customer reporting them, so a utility can match each household with a fitting rebate, such as weatherization for a low-income home.",
+      "kind": "mechanism",
+      "speaker": "Abhay Gupta",
+      "at": "00:10:52",
+      "quote": "the technology allows us to understand each customer's both behavior, appliances, home, home envelope",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Energy Burden"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand-side resources have value in an integrated resource plan only if the utility can depend on them, so OG&E uses customer data to decide how to structure future demand response programs.",
+      "kind": "opinion",
+      "speaker": "Kirby Brinlee",
+      "at": "00:14:06",
+      "quote": "They only have value if we can depend on them",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Air conditioning gives limited flexibility, since demand response can influence perhaps 10 to 15% of use on hot days, while EV charging can be moved to different times of day, which he calls a huge source of flexibility.",
+      "kind": "mechanism",
+      "speaker": "Abhay Gupta",
+      "at": "00:15:14",
+      "quote": "you can influence 10-15% through demand response on the hot days",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "It will take almost a decade to raise grid capacity, so utilities need customer flexibility for at least five to ten years as a buffer while they build.",
+      "kind": "opinion",
+      "speaker": "Abhay Gupta",
+      "at": "00:16:14",
+      "quote": "we need consumers for the next, I would say at least five to ten years to give us that buffer in building that grid",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "OG&E says it wants to shield its customers from the cost of serving large data centers, and believes that data centers can help affordability if handled the right way.",
+      "kind": "opinion",
+      "speaker": "Kirby Brinlee",
+      "at": "00:17:28",
+      "quote": "We want to protect our customers from the cost to serve the large data center customers",
+      "concepts": [
+        "Data Center",
+        "Large Load Rate Impact",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Buying analytics software does not deliver results by itself: OG&E had one or two dedicated people who became experts in the tool, and Gupta credits them for the 9 MW peak reduction.",
+      "kind": "opinion",
+      "speaker": "Abhay Gupta",
+      "at": "00:19:33",
+      "quote": "You need to actually have people who spend time on that",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "OG&E's assumed shiftable EV load before using the analytics tool",
+      "value": "roughly 50",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Oklahoma Gas & Electric service territory",
+      "speaker": "Kirby Brinlee",
+      "at": "00:04:25"
+    },
+    {
+      "metric": "EV impact indicated by Bidgely's Analytics Workbench",
+      "value": "closer to 3",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Oklahoma Gas & Electric service territory",
+      "speaker": "Kirby Brinlee",
+      "at": "00:04:25"
+    },
+    {
+      "metric": "Variable peak pricing customers using power opposite to the rate's intent",
+      "value": "around 900",
+      "unit": "customers",
+      "as_of": null,
+      "region": "Oklahoma Gas & Electric service territory",
+      "speaker": "Kirby Brinlee",
+      "at": "00:06:40"
+    },
+    {
+      "metric": "Reported reduction in peak energy use after targeted messages",
+      "value": "70",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Oklahoma Gas & Electric service territory",
+      "speaker": "Kirby Brinlee",
+      "at": "00:08:41"
+    },
+    {
+      "metric": "Reported peak swing after targeted messages",
+      "value": "around 9",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Oklahoma Gas & Electric service territory",
+      "speaker": "Kirby Brinlee",
+      "at": "00:08:41"
+    },
+    {
+      "metric": "Share of use on hot days that demand response can influence, Gupta's estimate",
+      "value": "10 to 15",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Abhay Gupta",
+      "at": "00:15:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Enrollment is not response",
+      "explanation": "Count a rate or demand response program by what customers do in the peak hours, not by how many signed up. OG&E found the group moving the wrong way and corrected it with targeted messages, which it calls a low-cost effort.",
+      "speaker": "Kirby Brinlee",
+      "at": "00:07:40"
+    },
+    {
+      "name": "Buying the tool versus using the tool",
+      "explanation": "Adopting a technology and getting results from it are two separate steps. The second needs named people with time to learn it and a budget for change management.",
+      "speaker": "Abhay Gupta",
+      "at": "00:19:33"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Urgency of EV load on the OG&E grid",
+      "position": "Usage data showed an EV impact near 3 MW with little peak-hour charging, so it was not an urgent problem.",
+      "against": "OG&E's own earlier view that EV adoption would create an urgent grid issue with about 50 MW of shiftable load",
+      "speaker": "Kirby Brinlee",
+      "at": "00:04:25"
+    }
+  ],
+  "concepts": [
+    "Time-of-Use Rate",
+    "Demand Response",
+    "Load Flexibility",
+    "Electric Vehicle Charging Load",
+    "Virtual Power Plant",
+    "Integrated Resource Plan",
+    "Peak Demand",
+    "Energy Affordability",
+    "Advanced Metering Infrastructure"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Oklahoma Gas & Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Bidgely",
+      "kind": "company"
+    },
+    {
+      "name": "Kirby Brinlee",
+      "kind": "person"
+    },
+    {
+      "name": "Abhay Gupta",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How was the 70% reduction and 9 MW swing measured, and against what baseline or control group?",
+    "If the 9 MW came only from the roughly 900 customers, it would be about 10 kW each (our arithmetic). Are they homes, businesses or both?",
+    "Did the changed behavior last beyond the first season of messages?",
+    "How much of this flexibility does OG&E count as capacity in its integrated resource plan?"
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "episode_id": "energy-capital-2026-04-08-who-pays-for-the-new-grid",
+  "one_liner": "ERCOT chief Pablo Vegas explains why Texas is moving large loads to yearly batch studies that reserve transmission, and why he takes a 230 GW load forecast for about 2030 with a grain of salt.",
+  "summary": "ERCOT chief executive Pablo Vegas talks with Josh Rhodes and Matt Boms at a SXSW event in Austin. He says more than 60 GW of supply has been added since Winter Storm Uri, mostly solar and batteries, and that the risk of emergencies is lower than three or five years ago at today's load. The question is what comes next. Last year's forecast was 230 GW for around 2030, against a peak of about 85 GW. Vegas doubts it, because joining the large load queue takes little more than an online form: over half of the 200-plus GW has done nothing further, and about 70 GW more lacks finished planning studies. The number still matters, since it drives transmission that lasts 30 to 50 years, generator outage scheduling and ERCOT's own budget. The old one-by-one study process now loops: a site approved two years ago must be restudied when ten neighbors arrive. The answer is a batch study, starting with Batch Zero, which studies projects together and holds transmission for them, then repeats each year. Data centers also change reliability planning, because a gigawatt-scale load can trip offline and become the largest contingency. Vegas reports that real-time co-optimization with batteries, live since December 5, 2025, is expected to save more than $3 billion a year at wholesale level. He defends Texas's short batteries, wants aggregated home resources and residential demand response to grow, and says ERCOT is working on a transmission test that adds up economic, reliability and resiliency benefits. Despite the title, the talk says little about who pays for the new lines.",
+  "why_it_matters": "It is the grid operator's own account of how ERCOT will separate real from speculative load and who gets a held share of transmission. The inclusion rules being written in early 2026 decide which projects enter the batch study and the planning forecast. Vegas is describing his own organization's programs, so the savings and success claims are ERCOT's and are not tested in the conversation.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regional-markets",
+    "storage-flexibility",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Pablo Vegas",
+      "role": "President and CEO",
+      "org": "ERCOT"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:40",
+      "title": "From utility to grid operator",
+      "summary": "Vegas contrasts a utility's focus on its customers with ERCOT's task of balancing many market participants under Texas-only policy."
+    },
+    {
+      "at": "00:05:58",
+      "title": "What changed since Uri",
+      "summary": "Over 60 GW of new supply, mostly solar and storage, has lowered the risk of emergencies in summer and winter at current load."
+    },
+    {
+      "at": "00:10:00",
+      "title": "How much of the load forecast is real",
+      "summary": "A 230 GW forecast shrinks quickly once projects with no studies are removed, and the rules for inclusion are being written."
+    },
+    {
+      "at": "00:14:21",
+      "title": "Load as the largest contingency and the batch study",
+      "summary": "Gigawatt-scale sites change contingency planning, and serial studies are giving way to Batch Zero and yearly batches with held transmission."
+    },
+    {
+      "at": "00:23:19",
+      "title": "Distributed resources and aggregation",
+      "summary": "Vegas wants competition extended to the distribution level through aggregated home and business resources."
+    },
+    {
+      "at": "00:27:25",
+      "title": "Real-time co-optimization with batteries",
+      "summary": "How the new design moves resources between energy and reserves, how it behaved in a winter storm and why short batteries suit Texas."
+    },
+    {
+      "at": "00:33:56",
+      "title": "Residential demand response",
+      "summary": "ERCOT could add an incentive on top of retailer and municipal programs and improve it after launch."
+    },
+    {
+      "at": "00:37:51",
+      "title": "AI inside ERCOT",
+      "summary": "People-led use of AI for forecasting, study preparation and coding."
+    },
+    {
+      "at": "00:42:35",
+      "title": "A better test for new transmission",
+      "summary": "Rhodes criticizes the one-year economic test and Vegas describes work on a multi-value approach."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT received a load forecast in 2025 of 230 GW for about 2030, against a peak of around 85 GW. Its chief executive takes the forecast with a grain of salt.",
+      "kind": "number",
+      "speaker": "Pablo Vegas",
+      "at": "00:10:00",
+      "quote": "we got a load forecast that was 230 gigawatts for about the 2030 time period",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Speculative Load",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More than half of the 200-plus GW in ERCOT's large load queue has done nothing beyond submitting an application, because entering the queue takes only a computer and a fairly simple form.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "00:10:00",
+      "quote": "over half of it, hasn’t begun any process at all with formally interconnecting into the grid, other than just submitting an application",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Beyond the half of ERCOT's large load queue that is only an application, about 70 GW more has started some process but has no planning studies ready, which leaves a much smaller group of serious projects.",
+      "kind": "number",
+      "speaker": "Pablo Vegas",
+      "at": "00:11:25",
+      "quote": "another 70 gigawatts that’s out there that has some start process started but has not advanced far enough",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Load Realization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rules being written in early 2026 on which loads count will decide both who is studied in ERCOT's batch process and what enters the planning forecast that justifies transmission lasting 30 to 50 years.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "00:11:25",
+      "quote": "It’s going to drive the inclusion in the planning forecast, which is used for transmission planning",
+      "concepts": [
+        "Batch Study",
+        "Long-Term Load Forecast",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's load forecast does more than plan wires: it sets the windows in which generators may take outages and the basis for ERCOT's own budget.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "00:12:49",
+      "quote": "We use the load forecast to create the space for generators to take outages in the future",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Planned Outage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "One-at-a-time large load studies in ERCOT now feed a restudy loop: a project approved two years ago must be studied again because many other projects in the same area have changed the grid around it.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "00:18:11",
+      "quote": "the planning study you just had approved has changed materially because the entire transmission system in your geography has changed",
+      "concepts": [
+        "Large Load Interconnection",
+        "Batch Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's Batch Zero will study projects expected online in the next few years together and allocate transmission that is held for them. Later large loads are then studied in batches each year around those commitments.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "00:18:11",
+      "quote": "It will then create an allocation of transmission that’ll be held for those projects",
+      "concepts": [
+        "Batch Study",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vegas says no US operator has historically held transmission for a project: a study is approved, the customer builds, and everyone assumes the capacity will still be there.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "00:19:40",
+      "quote": "Nobody in the US holds transmission for a project",
+      "concepts": [
+        "Large Load Interconnection",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center sites of one to four gigawatts can trip offline and exceed the loss ERCOT has planned reserves around, which was a nuclear unit of a bit over one gigawatt. Reserve planning must now cover sudden loss of load as well as loss of supply.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "00:14:21",
+      "quote": "You now have loads that have the same risk where they could trip offline and they’re larger than your otherwise previously defined single contingency",
+      "concepts": [
+        "Most Severe Single Contingency",
+        "Large Load Loss Event",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers drop off the grid during a fault by design: backup power systems switch over at once to protect costly chips and reconnect cycles later. ERCOT needs to know when that happens and set performance requirements for it.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "00:21:13",
+      "quote": "they’ve got UPS systems that they can flip to instantly when they see something like that to protect those assets",
+      "concepts": [
+        "Load Ride-Through",
+        "Uninterruptible Power Supply Transfer",
+        "Large Load Loss Event"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More than 60 GW of supply has been added to the ERCOT grid since Winter Storm Uri, over 16 GW of it in 2025, with solar and storage making up most of it.",
+      "kind": "number",
+      "speaker": "Pablo Vegas",
+      "at": "00:05:58",
+      "quote": "Last year, we helped connect a record amount of generation supply to the Earth Hydrate, over 16 gigawatts in one year",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Generator Interconnection",
+        "Winter Storm Uri"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two years after the hot summer of 2023, when ERCOT issued conservation calls, Texas saw similar demand without scarcity. Vegas credits the solar and storage added in between.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "00:05:58",
+      "quote": "we’ve had similar levels of demand and have not seen any kind of scarcity issues related to that",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Resource Adequacy",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's risk of grid emergencies is lower than three or five years ago on a probabilistic view, but only for today's load and resource mix; Vegas warns that load growth could reverse it.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "00:08:17",
+      "quote": "we are more reliable in terms of the risk of emergencies today than we were five years ago or three years ago",
+      "concepts": [
+        "Resource Adequacy",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's real-time co-optimization decides at every market interval whether a resource serves energy or reserves, sends the cheaper one to energy and holds the more expensive one in reserve, without cutting the total amount of reserves. Before, day-ahead reserve commitments were held all day.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "00:27:25",
+      "quote": "we take the lowest cost resource, move it into the energy service space so that the dispatch comes down in its cost",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT forecasts that real-time co-optimization, live since December 5, 2025, will save more than $3 billion a year in the wholesale market. Vegas says results so far are following that path but gives no measured total.",
+      "kind": "forecast",
+      "speaker": "Pablo Vegas",
+      "at": "00:27:25",
+      "quote": "We are forecasting to be able to save at the wholesale power market level more than $3 billion a year",
+      "concepts": [
+        "Real-Time Co-Optimization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Co-optimization also eases congestion: during Winter Storm Fern it called on energy resources north of a constrained line that feeds the San Antonio area from the Valley.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "00:29:17",
+      "quote": "activate some of the energy resources north of that constraint to alleviate that transmission congestion",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Short batteries fit ERCOT's peak better than a uniform four-hour rule, Vegas argues: for the same stored energy, a one-hour battery can release everything within an evening ramp of one and a half to two hours, while a four-hour battery is limited by its inverter.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "00:31:51",
+      "quote": "if they were under the California model, they have to all have four hours of energy behind them and they can’t dump all that energy in a one or two hour period",
+      "concepts": [
+        "Storage Duration",
+        "Battery Energy Storage System",
+        "Net Load Ramp"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries now face lighter duration rules in ERCOT reserves: the contingency reserve product became a one-hour product, and real-time co-optimization reads each battery's reported state of charge at every interval before assigning it.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "00:30:28",
+      "quote": "it knows what is available in the state of charge because it has to get updated and reported by those resources at every interval",
+      "concepts": [
+        "ERCOT Contingency Reserve Service",
+        "State of Charge",
+        "Real-Time Co-Optimization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT recently doubled the cap on its Aggregate Distributed Energy Resource program and wants to raise it further. Aggregated customer devices already supply energy and two reserve products there.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "00:23:19",
+      "quote": "We just recently doubled the cap on that program and we’re looking to increase it even further",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "DER Aggregation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A residential demand response program could run within months, much sooner than new plants or lines. Vegas would add an ERCOT incentive on top of retailer and municipal programs, launch it imperfect and improve it.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "00:35:48",
+      "quote": "we could create a demand response program in a matter of months and get it up and running",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's economic test asks a new line to pay for itself in about one year of savings although the asset lasts decades. Rhodes calls it the one thing Texas could do better, and asks Vegas to correct him if he has it wrong; Vegas calls it a good point.",
+      "kind": "opinion",
+      "speaker": "Josh Rhodes",
+      "at": "00:42:35",
+      "quote": "It essentially has to pay for itself in one year’s worth of savings",
+      "concepts": [
+        "Transmission Benefit-Cost Ratio",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT is working on a multi-value test for transmission that adds up reliability, economic and resiliency benefits, so a line can pass on the combination without clearing any single hurdle in full.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "00:43:13",
+      "quote": "the multi-value combined creates enough of the hurdle, overcomes the hurdle to pass the requirement to build that transmission",
+      "concepts": [
+        "Multi-Value Project",
+        "Transmission Benefit-Cost Ratio",
+        "Grid Resilience"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "ERCOT load forecast for about 2030, received in 2025",
+      "value": "230",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:10:00"
+    },
+    {
+      "metric": "ERCOT peak demand, set in summer 2023",
+      "value": "a little over 85",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:05:58"
+    },
+    {
+      "metric": "Large load in the ERCOT queue with some process started but no planning studies ready",
+      "value": "about 70",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:11:25"
+    },
+    {
+      "metric": "New supply added since Winter Storm Uri",
+      "value": "over 60",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:05:58"
+    },
+    {
+      "metric": "Generation supply connected in one year, a record",
+      "value": "over 16",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:05:58"
+    },
+    {
+      "metric": "Installed battery storage",
+      "value": "over 16",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:05:58"
+    },
+    {
+      "metric": "Typical duration of most installed batteries",
+      "value": "1.5 to 2",
+      "unit": "hours",
+      "as_of": "2026-03",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:05:58"
+    },
+    {
+      "metric": "Forecast wholesale savings from real-time co-optimization",
+      "value": "more than 3",
+      "unit": "billion $/year",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:27:25"
+    },
+    {
+      "metric": "Life of transmission investments",
+      "value": "30 to 50",
+      "unit": "years",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:11:25"
+    },
+    {
+      "metric": "Length of one batch study cycle",
+      "value": "6 to 12",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "00:19:40"
+    },
+    {
+      "metric": "Large load studies under way at one large transmission company, up from one about three years earlier",
+      "value": "100",
+      "unit": "studies",
+      "as_of": "2026-02",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "00:13:30"
+    },
+    {
+      "metric": "Savings per ratepayer over ten years from deferring transmission and distribution spending, from an unnamed study",
+      "value": "almost 2,000",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "00:42:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Strip the queue by effort shown",
+      "explanation": "Start with the full request total, remove projects that only filed a form, then remove those without completed studies. What is left is a more reasonable guide to real load than the headline total.",
+      "speaker": "Pablo Vegas",
+      "at": "00:11:25"
+    },
+    {
+      "name": "The moving baseline problem",
+      "explanation": "A study is valid only for the grid it assumed. When many projects in one area advance at the same time, serial approvals undo each other, so projects must be studied together and their share of capacity held.",
+      "speaker": "Pablo Vegas",
+      "at": "00:18:11"
+    },
+    {
+      "name": "Distributed capital, shared use",
+      "explanation": "As with Uber or Airbnb, consumers pay for home batteries, vehicles or solar for their own reasons, and the grid operator pays to use the same assets for services, without funding the asset itself.",
+      "speaker": "Pablo Vegas",
+      "at": "00:23:19"
+    },
+    {
+      "name": "Power before duration for short peaks",
+      "explanation": "When the hard period lasts one to two hours, the useful measure is how much stored energy can be released in that window. The same megawatt-hours behind a smaller inverter deliver less when it counts.",
+      "speaker": "Pablo Vegas",
+      "at": "00:31:51"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Real-time co-optimization plus batteries will save the ERCOT wholesale market more than $3 billion a year.",
+      "speaker": "Pablo Vegas",
+      "at": "00:27:25",
+      "quote": "We are forecasting to be able to save at the wholesale power market level more than $3 billion a year",
+      "deadline": null
+    },
+    {
+      "text": "After Batch Zero, ERCOT will run large load studies as a repeated yearly batch with a cycle of six to twelve months.",
+      "speaker": "Pablo Vegas",
+      "at": "00:19:40",
+      "quote": "do all of them together on a cycle of somewhere between six and 12 months and then each year rinse and repeat",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Battery duration requirements",
+      "position": "Flexible rules that attract one to two hour batteries serve Texas's short evening peak better than requiring four hours, although longer duration is welcome.",
+      "against": "The California model, in which batteries are held to four hours",
+      "speaker": "Pablo Vegas",
+      "at": "00:31:51"
+    },
+    {
+      "topic": "The economic test for transmission",
+      "position": "Requiring a line to pay for itself in about one year of savings undervalues an asset that lasts for decades.",
+      "against": "ERCOT's current economic test for new transmission",
+      "speaker": "Josh Rhodes",
+      "at": "00:42:35"
+    }
+  ],
+  "concepts": [
+    "Batch Study",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Long-Term Load Forecast",
+    "Real-Time Co-Optimization",
+    "Most Severe Single Contingency",
+    "Large Load Loss Event",
+    "Uninterruptible Power Supply Transfer",
+    "Storage Duration",
+    "Battery Energy Storage System",
+    "Aggregate Distributed Energy Resource",
+    "Demand Response",
+    "ERCOT Contingency Reserve Service",
+    "Multi-Value Project",
+    "Transmission Benefit-Cost Ratio",
+    "Winter Storm Uri"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "Matt Boms",
+      "kind": "person"
+    },
+    {
+      "name": "Batch Zero",
+      "kind": "event"
+    },
+    {
+      "name": "ERCOT RTC+B Go-Live",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Unnamed study on transmission and distribution deferral savings of almost $2,000 per Texas ratepayer over ten years",
+      "author": null,
+      "at": "00:42:19"
+    }
+  ],
+  "open_questions": [
+    "Which requirements will the 2026 rulemaking set for a large load to enter the batch study and the planning forecast?",
+    "Who pays for transmission that is held for a large load that is later delayed or cancelled?",
+    "How will ERCOT size reserves for the loss of a load of several gigawatts?",
+    "What savings has real-time co-optimization delivered when measured rather than forecast?",
+    "How much could a multi-value test change which Texas lines get built?"
+  ]
+}

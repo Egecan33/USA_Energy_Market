@@ -1,0 +1,677 @@
+{
+  "episode_id": "volts-2026-09-09-is-there-way-more-conventional-geothermal",
+  "one_liner": "Zanskar's founders argue US conventional geothermal stalled because people stopped looking, not because it ran out, and that better models plus cheap field tests can find far more of it, and more power per site.",
+  "summary": "David Roberts interviews Carl Hoiland and Joel Edwards, the co-founders, CEO and CTO of Zanskar, which finds and develops conventional geothermal fields, so the case comes from a company that profits if it is right. Good sites need hot rock and open pathways for water. Early explorers drilled along mapped faults, mostly missed, and concluded that systems were rare; investment moved elsewhere. Hoiland says the old resource estimates carried that belief forward and may be low by orders of magnitude. The evidence offered is Zanskar's hit rate across more than 5 million acres, old models that struggled in places such as the Snake River Plain, and sites that yield more than expected. At Lightning Dock in New Mexico one deeper well restored a failing plant to nameplate output and has run over 12 months without a temperature decline. At Pumpernickel the first well could not reach its target and a second site showed commercial conditions. Big Blind in Nevada had no surface signs or earlier wells, but its size at depth is still unknown. Edwards stresses that anyone can build a model; the hard part is the loop between predictions and field tests. He admits they have missed far more than they have hit, and that their models began to beat experts only in the last year or two. Hoiland argues that natural permeability makes conventional geothermal cheaper than enhanced geothermal today, and probably indefinitely. He then describes a development capital facility that funds a portfolio before project finance is available and recycles the money. The limits they accept are geography, since drilling cost keeps this mostly in the West for a decade or two, and dependence on federal land and its permitting.",
+  "why_it_matters": "If the founders are right, a clean firm resource that has barely grown could expand with existing drilling technology, and the constraint would be exploration and federal land access rather than new engineering. The claim is not independently tested here: the acreage data are private, the updated USGS assessment will not have them, and only one of the three named sites is producing power. The financing idea is the most transferable part, since it turns exploration risk into something a lender can price.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "project-finance-development",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Carl Hoiland",
+      "role": "Co-founder and CEO",
+      "org": "Zanskar"
+    },
+    {
+      "name": "Joel Edwards",
+      "role": "Co-founder and CTO",
+      "org": "Zanskar"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "Heat, permeability and how fields were found",
+      "summary": "Good sites need hot rock and open pathways. Early drilling along faults mostly missed and left a belief that systems were rare."
+    },
+    {
+      "at": "p0008",
+      "title": "Why conventional geothermal stalled",
+      "summary": "Hoiland says the industry stopped looking, and that the official estimates rest on assumptions about depth, number and productivity that are now out of date."
+    },
+    {
+      "at": "p0020",
+      "title": "Data, models and field testing",
+      "summary": "Sparse legacy data train probabilistic models, which are then tested with the cheapest drilling that can check a prediction."
+    },
+    {
+      "at": "p0030",
+      "title": "The case for a much larger resource",
+      "summary": "The founders cite a 5 million acre sample, weak older models in volcanic provinces and higher output per site, and explain why the USGS update will not see their data."
+    },
+    {
+      "at": "p0043",
+      "title": "Lightning Dock and drilling progress",
+      "summary": "A deeper, better targeted well with oil and gas tools restored a failing New Mexico plant."
+    },
+    {
+      "at": "p0067",
+      "title": "Pumpernickel, hit rates and permeability",
+      "summary": "The first well could not be completed to target. Natural permeability is presented as the reason conventional fields beat engineered ones on cost."
+    },
+    {
+      "at": "p0084",
+      "title": "Big Blind and improving models",
+      "summary": "A discovery with no surface signs or prior wells, and a frank account of misses and uneven model progress."
+    },
+    {
+      "at": "p0103",
+      "title": "Financing exploration",
+      "summary": "A development capital facility prices a portfolio of early projects and recycles capital as each becomes bankable."
+    },
+    {
+      "at": "p0117",
+      "title": "The NV Energy contract and demand",
+      "summary": "A 100 MW portfolio PPA can be served from any mix of sites. Data centers drive demand in Nevada, while New Mexico sales serve the utility's own needs."
+    },
+    {
+      "at": "p0126",
+      "title": "Skeptics, geography, policy and next steps",
+      "summary": "The founders answer the small pockets objection, accept a Western limit for now, explain federal land dependence and plan about six greenfield plants."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A conventional geothermal resource needs two things together: exceptionally hot rock and open pathways that let water circulate. Such convection cells are small targets inside broad favorable regions such as the Western United States.",
+      "kind": "mechanism",
+      "speaker": "Joel Edwards",
+      "at": "p0005",
+      "quote": "You need exceptionally hot rocks that have open pathways for fluids to flow",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Exploration in the 1970s and 1980s drilled along mapped young faults in the Western US and found that most had no predictable geothermal systems, which created a perception of rarity that Edwards says fed all later resource modeling.",
+      "kind": "mechanism",
+      "speaker": "Joel Edwards",
+      "at": "p0007",
+      "quote": "That perception has fed all the subsequent modeling",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The United States has about 36 operating geothermal fields with roughly 4 GW in total, only about 1 GW more than a decade earlier, according to host David Roberts.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0008",
+      "quote": "there are about 36 operating geothermal fields in the US, roughly 4 gigawatts total",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Conventional geothermal growth stalled mainly because the industry stopped exploring: early failures led to a belief that few fields were left, and investment shifted to other approaches such as engineered systems, in the view of Zanskar's CEO.",
+      "kind": "opinion",
+      "speaker": "Carl Hoiland",
+      "at": "p0009",
+      "quote": "maybe the simplest answer I’d have to that is that we stopped looking",
+      "concepts": [
+        "Hydrothermal Geothermal Power",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zanskar's CEO says the nearly 20-year-old US geothermal estimates probably understate the resource, maybe by orders of magnitude, because their assumptions about undiscovered systems, drillable depth and output per system are out of date.",
+      "kind": "opinion",
+      "speaker": "Carl Hoiland",
+      "at": "p0011",
+      "quote": "we were probably significantly underestimating the resource potential, maybe by orders of magnitude",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Zanskar often says that about half of the operating US geothermal fields were first found almost by accident, for example by a farmer drilling for water or a company drilling for gold, and the other half had hot water or steam at the surface.",
+      "kind": "fact",
+      "speaker": "Carl Hoiland",
+      "at": "p0013",
+      "quote": "half of them were almost found by accident",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building a probabilistic geothermal model is not the scarce skill, since labs, universities and other companies do it. The hard part is the repeated loop of testing predictions in the field and feeding the results back into the model.",
+      "kind": "mechanism",
+      "speaker": "Joel Edwards",
+      "at": "p0025",
+      "quote": "The hard part is pairing that model with the field piece of it",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Zanskar bases its higher resource estimate on its hit rate from testing more than 5 million acres over five years. The founders give neither the hit rate nor the data on air.",
+      "kind": "fact",
+      "speaker": "Joel Edwards",
+      "at": "p0031",
+      "quote": "we’ve tested over 5 million acres over the last five years",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The USGS update of its Great Basin hydrothermal assessment works with essentially the same legacy data as in 2008. Zanskar has not shared its data, because the agency must publish what it uses and that would reveal sites before they are leased.",
+      "kind": "fact",
+      "speaker": "Joel Edwards",
+      "at": "p0040",
+      "quote": "they have a mandate that whatever data they have in the model space, it needs to be published",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "At the underproducing Lightning Dock field in New Mexico, Zanskar's first deeper well brought the plant back to full nameplate capacity. Its CEO says the site's potential could be as much as 10 to 40 times the initial industry estimates.",
+      "kind": "fact",
+      "speaker": "Carl Hoiland",
+      "at": "p0032",
+      "quote": "just that first well that we drilled was enough to bring the plant back to its full nameplate capacity",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zanskar says its Lightning Dock well has run at full capacity for over 12 months with no temperature decline and delivers over 100 MW of thermal energy at the wellhead, more than any other pumped geothermal well in the country that it knows about.",
+      "kind": "number",
+      "speaker": "Carl Hoiland",
+      "at": "p0063",
+      "quote": "which is over 100 megawatts of thermal energy at the wellhead",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Automated rigs, better steering and longer-lasting PDC bits from the shale industry cut geothermal drilling time: a well that once took 40 to 60 days or more is now a matter of weeks, because crews pull the drill string out to change bits less often.",
+      "kind": "mechanism",
+      "speaker": "Joel Edwards",
+      "at": "p0057",
+      "quote": "would take 40, 50, 60 plus days to drill in geothermal, and now those timelines are collapsing down to, you know, weeks",
+      "concepts": [
+        "Hydrothermal Geothermal Power",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Better geothermal reservoirs tend to be harder to drill, because the open gaps that make a field productive also make drilling difficult. Zanskar's first Pumpernickel well was stopped short of its target depth for this reason.",
+      "kind": "mechanism",
+      "speaker": "Joel Edwards",
+      "at": "p0069",
+      "quote": "the better the resource, the harder the drilling",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zanskar's CEO says permeability created artificially in enhanced geothermal systems is at least an order of magnitude below natural permeability, so conventional fields get higher flow rates and lower costs. He questions where enhanced geothermal sits on the cost curve, not whether it works.",
+      "kind": "mechanism",
+      "speaker": "Carl Hoiland",
+      "at": "p0075",
+      "quote": "is an order of magnitude, and sometimes multiple orders of magnitude less than the type of natural permeability that we find in the Earth",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Big Blind, west of Tonopah, Nevada, had no surface signs and no prior well data. Zanskar made the initial discovery at the end of 2023 and later drilled into commercial reservoir conditions at about 2,000 to 3,000 feet; the resource's size and heat at depth are not yet known.",
+      "kind": "fact",
+      "speaker": "Joel Edwards",
+      "at": "p0086",
+      "quote": "we encountered commercial reservoir conditions at around 2,000 to 3,000 feet",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zanskar has missed far more often than it has hit, and its models, which started much worse than expert explorers, began to outperform experts only in the last year or two, according to its CTO.",
+      "kind": "fact",
+      "speaker": "Joel Edwards",
+      "at": "p0092",
+      "quote": "we’ve missed way more than we’ve hit",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By bringing data collection and drilling in-house, Zanskar says it cut the cost of some kinds of exploration data by 50% and sometimes 90%.",
+      "kind": "number",
+      "speaker": "Carl Hoiland",
+      "at": "p0102",
+      "quote": "in some areas, that we’ve seen significant cost declines, 50 to sometimes 90% cost declines",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Geothermal project finance traditionally required a completed well field, so exploration had to fund itself with expensive capital over long timelines, which added soft costs to the final levelized cost of electricity.",
+      "kind": "mechanism",
+      "speaker": "Carl Hoiland",
+      "at": "p0106",
+      "quote": "it ends up adding a lot of soft costs to the final levelized cost of electricity",
+      "concepts": [
+        "Project Finance",
+        "Levelized Cost of Energy",
+        "Development Capital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many financiers care more about whether exploration uncertainty can be robustly quantified than about the accuracy itself, because a quantified risk profile lets them price the capital.",
+      "kind": "mechanism",
+      "speaker": "Carl Hoiland",
+      "at": "p0108",
+      "quote": "as long as you can quantify the risk profile, then we can price the capital",
+      "concepts": [
+        "Development Capital",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zanskar's development capital facility funds a portfolio of projects before project finance is available, so successes cover failures. When a project becomes bankable, cheaper debt and tax equity replace the money, which is recycled into earlier-stage projects.",
+      "kind": "mechanism",
+      "speaker": "Carl Hoiland",
+      "at": "p0114",
+      "quote": "that capital can go back towards earlier stage projects to prove them out",
+      "concepts": [
+        "Development Capital",
+        "Tax Equity",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Zanskar's 100 MW contract with NV Energy is a portfolio PPA: the power may come from any one or any combination of a small basket of sites that the company has already discovered or characterized and leased.",
+      "kind": "fact",
+      "speaker": "Joel Edwards",
+      "at": "p0121",
+      "quote": "we can deliver the 100 megawatts from any of those sites or from a combination of any of those sites",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New hyperscaler demand for carbon-free baseload is one of the main reasons NV Energy sought geothermal power in Nevada, while Zanskar's sales to PNM in New Mexico serve the utility's own needs.",
+      "kind": "fact",
+      "speaker": "Carl Hoiland",
+      "at": "p0123",
+      "quote": "one of the primary reasons NV Energy was seeking out geothermal power is because of new hyperscaler demand in their geography",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Clean Firm Power",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zanskar's CEO says geothermal would already beat other power sources without subsidies, using current drilling technology and the company's own cost of capital, if developers knew exactly where to drill and never missed. That makes exploration risk the cost to remove.",
+      "kind": "opinion",
+      "speaker": "Carl Hoiland",
+      "at": "p0145",
+      "quote": "if you just knew exactly where to drill every time and you never missed, it would already be cheaper than all of those other power sources on an unsubsidized basis",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Geothermal growth depends on federal land policy. Roberts says 90% of identified resources are on public land, and Edwards says slow and outdated regulation by that single landlord is the frustration, although both recent administrations improved permitting.",
+      "kind": "fact",
+      "speaker": "Joel Edwards",
+      "at": "p0150",
+      "quote": "For geothermal to scale, it needs access to public lands",
+      "concepts": [
+        "Federal Permitting Nexus",
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Operating geothermal fields",
+      "value": "about 36",
+      "unit": "fields",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0008"
+    },
+    {
+      "metric": "Operating geothermal capacity",
+      "value": "roughly 4",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0008"
+    },
+    {
+      "metric": "Growth in geothermal capacity over the last decade",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0008"
+    },
+    {
+      "metric": "Factor by which Zanskar says older estimates are too low, as Roberts characterizes it",
+      "value": "something like 30",
+      "unit": "times",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0030"
+    },
+    {
+      "metric": "Area tested by Zanskar over five years",
+      "value": "over 5 million",
+      "unit": "acres",
+      "as_of": "2026",
+      "region": "Western United States",
+      "speaker": "Joel Edwards",
+      "at": "p0031"
+    },
+    {
+      "metric": "Lightning Dock potential relative to initial industry estimates, company view",
+      "value": "as much as 10 to 40",
+      "unit": "times",
+      "as_of": "2026",
+      "region": "New Mexico",
+      "speaker": "Carl Hoiland",
+      "at": "p0032"
+    },
+    {
+      "metric": "Thermal energy delivered by the Lightning Dock production well",
+      "value": "over 100",
+      "unit": "MW thermal",
+      "as_of": "2026",
+      "region": "New Mexico",
+      "speaker": "Carl Hoiland",
+      "at": "p0063"
+    },
+    {
+      "metric": "Time the Lightning Dock well has run at full capacity",
+      "value": "over 12",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "New Mexico",
+      "speaker": "Carl Hoiland",
+      "at": "p0061"
+    },
+    {
+      "metric": "Depth of the new Lightning Dock production well relative to the first set",
+      "value": "roughly 4",
+      "unit": "times deeper",
+      "as_of": "2026",
+      "region": "New Mexico",
+      "speaker": "Joel Edwards",
+      "at": "p0059"
+    },
+    {
+      "metric": "Operating production wells with published data used as the benchmark",
+      "value": "over 200",
+      "unit": "wells",
+      "as_of": "2026",
+      "region": "Nevada",
+      "speaker": "Joel Edwards",
+      "at": "p0064"
+    },
+    {
+      "metric": "Past drilling time for a geothermal well",
+      "value": "40 to 60 or more",
+      "unit": "days",
+      "as_of": null,
+      "region": null,
+      "speaker": "Joel Edwards",
+      "at": "p0057"
+    },
+    {
+      "metric": "Depth of commercial reservoir conditions at Big Blind",
+      "value": "around 2,000 to 3,000",
+      "unit": "feet",
+      "as_of": "2025",
+      "region": "Nevada",
+      "speaker": "Joel Edwards",
+      "at": "p0086"
+    },
+    {
+      "metric": "Decline in the cost of some exploration data at Zanskar",
+      "value": "50 to sometimes 90",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Carl Hoiland",
+      "at": "p0102"
+    },
+    {
+      "metric": "Zanskar portfolio PPA with NV Energy",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Nevada",
+      "speaker": "David Roberts",
+      "at": "p0117"
+    },
+    {
+      "metric": "Ormat geothermal contract with NV Energy, as Roberts recalls it",
+      "value": "150",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Nevada",
+      "speaker": "David Roberts",
+      "at": "p0122"
+    },
+    {
+      "metric": "Share of identified geothermal resources on public land",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0149"
+    },
+    {
+      "metric": "Depth reached by some conventional oil and gas well fields",
+      "value": "20,000",
+      "unit": "feet",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Joel Edwards",
+      "at": "p0143"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Rarity as an artifact of the search",
+      "explanation": "A resource can look scarce because the search method was poor. If known finds came by accident or from visible surface signs, the count measures how people looked, not how much exists.",
+      "speaker": "Carl Hoiland",
+      "at": "p0019"
+    },
+    {
+      "name": "Quantified uncertainty is financeable",
+      "explanation": "Financiers can price a risk they can measure, and many care more about that than about how accurate each prediction is. Enough trials give the statistics to size a portfolio in which successes pay for failures.",
+      "speaker": "Carl Hoiland",
+      "at": "p0108"
+    },
+    {
+      "name": "The model is only as good as its test loop",
+      "explanation": "Anyone can build a predictive model. The advantage comes from testing its predictions with the cheapest field method that can prove them wrong, then retraining on the result.",
+      "speaker": "Joel Edwards",
+      "at": "p0025"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Natural hydrothermal resources will probably stay cheaper to produce from than enhanced geothermal sites indefinitely.",
+      "speaker": "Carl Hoiland",
+      "at": "p0079",
+      "quote": "Definitely true today, and we think probably indefinitely into the future",
+      "deadline": null
+    },
+    {
+      "text": "Drilling costs will keep conventional geothermal development largely in the US West for the next decade or potentially two, after which cheaper drilling opens other regions.",
+      "speaker": "Carl Hoiland",
+      "at": "p0129",
+      "quote": "For the next decade or potentially two, that’s true primarily driven by drilling costs",
+      "deadline": null
+    },
+    {
+      "text": "Zanskar plans to bring about half a dozen greenfield geothermal projects to commissioning in the next few years.",
+      "speaker": "Carl Hoiland",
+      "at": "p0154",
+      "quote": "We plan to do that in the next few years with half a dozen and to grow from there quickly",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How much conventional geothermal is left in the US",
+      "position": "The best resources are more likely still ahead, as with oil, where the Ghawar field was found long after the first declarations of peak oil.",
+      "against": "The skeptical case, put by Roberts, that the big fields are found and only small pockets remain",
+      "speaker": "Carl Hoiland",
+      "at": "p0127"
+    },
+    {
+      "topic": "Conventional versus enhanced geothermal on cost",
+      "position": "Natural permeability gives higher flow and lower cost than anything engineered so far, so conventional sites sit lower on the cost curve.",
+      "against": "The view that enhanced geothermal is the main route to scale; no named opponent",
+      "speaker": "Carl Hoiland",
+      "at": "p0075"
+    }
+  ],
+  "concepts": [
+    "Hydrothermal Geothermal Power",
+    "Enhanced Geothermal System",
+    "Superhot Rock Geothermal",
+    "Clean Firm Power",
+    "Development Capital",
+    "Project Finance",
+    "Tax Equity",
+    "Levelized Cost of Energy",
+    "Power Purchase Agreement",
+    "Hyperscale Data Center",
+    "Load Growth",
+    "Federal Permitting Nexus"
+  ],
+  "new_concepts": [
+    {
+      "name": "Blind Geothermal System",
+      "definition": "A hydrothermal resource with no visible surface sign, such as hot springs or steam vents, so it can be found only by accident, by indirect data or by exploratory drilling.",
+      "aliases": [
+        "blind geothermal discovery",
+        "hidden geothermal system"
+      ]
+    },
+    {
+      "name": "Portfolio Power Purchase Agreement",
+      "definition": "A power purchase agreement that lets the seller meet the contracted volume from any one or any combination of several candidate sites, which spreads resource and development risk.",
+      "aliases": [
+        "portfolio PPA"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Zanskar",
+      "kind": "company"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    },
+    {
+      "name": "PNM",
+      "kind": "company"
+    },
+    {
+      "name": "Ormat",
+      "kind": "company"
+    },
+    {
+      "name": "Quaise",
+      "kind": "company"
+    },
+    {
+      "name": "KoBold Metals",
+      "kind": "company"
+    },
+    {
+      "name": "US Geological Survey",
+      "kind": "agency"
+    },
+    {
+      "name": "Bureau of Land Management",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Carl Hoiland",
+      "kind": "person"
+    },
+    {
+      "name": "Joel Edwards",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "USGS hydrothermal resource assessment (2008), being updated for the Great Basin",
+      "author": "US Geological Survey",
+      "at": "p0035"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode with KoBold Metals on using AI to find metals",
+      "author": "David Roberts",
+      "at": "p0006"
+    },
+    {
+      "kind": "other",
+      "title": "Zanskar Substack post on the Pumpernickel site and permeability",
+      "author": "Zanskar",
+      "at": "p0072"
+    }
+  ],
+  "open_questions": [
+    "What is Zanskar's actual hit rate per deep well and per surveyed acre, and how does it compare with earlier explorers?",
+    "Will the updated USGS Great Basin assessment raise its estimate, given that it lacks Zanskar's private data?",
+    "How large and hot is Big Blind at depth, and can it support a commercial plant?",
+    "Will other developers be able to raise capital through similar portfolio facilities, or does it depend on Zanskar's own statistics?",
+    "How does the cost of electricity from Zanskar's fields compare with enhanced geothermal? No figure was given."
+  ]
+}

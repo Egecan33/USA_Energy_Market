@@ -1,0 +1,429 @@
+{
+  "episode_id": "usea-power-sector-2025-07-22-usea-power-sector-podcast-episode-159",
+  "one_liner": "EPRI's Jeffery Preece says large gas turbine lead times have easily doubled in a year to five years or more and plant costs have risen steeply, though some orders may be for data center load that never comes.",
+  "summary": "Herman Trabish asks Jeffery Preece of EPRI why gas turbines are so hard to get. Preece says medium and large frames now take five years or more, perhaps seven, and smaller and aeroderivative units two to four. The wait has easily doubled in a year. Most of the delay sits in final assembly at the manufacturers, which are rearranging factories but remember the canceled orders that followed the boom around 2000. Demand is the other half. Industry and electrification are fairly certain, but AI data centers are shopping several regions at once, so some orders may never be filled, and dropped reservations could shorten the queue over the next year or two. He adds that the biggest delay he hears about is not turbines but transformers and grid connection. Costs have moved with the backlog: simple cycle plants from about $750 to nearly $1,500 per kW, combined cycle from about $1,500 to more than $2,500. Engineering and construction costs are up as well, for renewables too. Trabish asks whether the backlog will push buyers to other resources. Preece doubts it. Enhanced geothermal and advanced nuclear are unlikely to match today's options within five to 10 years: first commercial units may come in that window, with another decade or two needed to scale. Wind and solar supply cheap energy, but he expects higher capacity prices because gas is still the main backup. So the near-term answer is to keep existing plants running well, plan generation and wires together and communicate demand clearly. Trabish closes by saying that others he will interview value wind, solar and batteries more highly. The episode is sponsored by the Natural Gas Supply Association.",
+  "why_it_matters": "It gives mid-2025 lead times and plant costs from an institute that hears from both manufacturers and utilities, and it separates real scarcity from orders that may be speculative. The argument that gas stays central for the next five to 10 years comes from EPRI's fleet and fuels executive on a show sponsored by gas producers, and the host himself notes that others disagree.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "demand-load-growth",
+    "capacity-adequacy",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Jeffery Preece",
+      "role": "Vice President of Energy Supply for Fleet Development and Fuels",
+      "org": "Electric Power Research Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "How long the wait is",
+      "summary": "Five to seven years for larger frames and two to four for smaller units, about double a year earlier."
+    },
+    {
+      "at": "00:02:14",
+      "title": "Where the delay sits",
+      "summary": "Final assembly is the main constraint, and manufacturers are changing what each factory makes."
+    },
+    {
+      "at": "00:07:56",
+      "title": "Supply caution and uncertain demand",
+      "summary": "Manufacturers remember an earlier bust, and some data center orders may never turn into plants."
+    },
+    {
+      "at": "00:11:45",
+      "title": "Chips, transformers and off-grid power",
+      "summary": "Chip power density is rising while transformers and grid connection remain the biggest delay."
+    },
+    {
+      "at": "00:15:21",
+      "title": "What plants cost now",
+      "summary": "Simple cycle and combined cycle costs have risen steeply, with engineering and construction adding to equipment."
+    },
+    {
+      "at": "00:18:30",
+      "title": "Will the resource mix change?",
+      "summary": "Preece expects renewables plus gas, higher capacity prices and no large role for new technologies within five to 10 years."
+    },
+    {
+      "at": "00:21:48",
+      "title": "Sunk cost risk and the fix",
+      "summary": "New technologies need decades to scale, so existing assets and integrated planning carry the near term."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In mid-2025, lead times for medium to large frame gas turbines were around five years or more, and maybe up to seven for some, while smaller and aeroderivative units took two to four years.",
+      "kind": "number",
+      "speaker": "Jeffery Preece",
+      "at": "00:01:08",
+      "quote": "their lead times are starting to creep up around five plus years",
+      "concepts": [
+        "Combustion Turbine",
+        "Aeroderivative Gas Turbine",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas turbine lead times easily doubled in the year to mid-2025, by Preece's account.",
+      "kind": "number",
+      "speaker": "Jeffery Preece",
+      "at": "00:02:14",
+      "quote": "over the last year, I would say that number has easily doubled",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most gas turbine delays come from the last step of the supply chain, where the manufacturer assembles components into a finished unit, more than from forging or parts.",
+      "kind": "mechanism",
+      "speaker": "Jeffery Preece",
+      "at": "00:02:14",
+      "quote": "Most of the delays are driven by that last piece of the supply chain",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some gas turbine makers are repositioning factories to raise output, with some separating new unit production from parts and repair work.",
+      "kind": "fact",
+      "speaker": "Jeffery Preece",
+      "at": "00:05:32",
+      "quote": "some manufacturers have decided to uh host only the production side separate from the equipment and parts repair side",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Expanding turbine output takes billions of dollars, and manufacturers have been through a wave of canceled gas turbine projects after gas prices rose in the late 1990s and early 2000s.",
+      "kind": "mechanism",
+      "speaker": "Jeffery Preece",
+      "at": "00:07:56",
+      "quote": "the industry saw a lot of canceled projects for those gas turbines",
+      "concepts": [
+        "Combustion Turbine",
+        "Capital Discipline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Part of the gas turbine price rise may come from excess demand signaled to manufacturers that never materializes. If holders of reservations drop out, the queue could shorten over the next year or two.",
+      "kind": "mechanism",
+      "speaker": "Jeffery Preece",
+      "at": "00:08:58",
+      "quote": "maybe there's uh excess demand being signaled to those manufacturers",
+      "concepts": [
+        "Speculative Load",
+        "Slot Reservation Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI data center demand is far less certain than industrial demand because developers shop around different regions to see who can provide power first.",
+      "kind": "mechanism",
+      "speaker": "Jeffery Preece",
+      "at": "00:08:58",
+      "quote": "the data centers are largely shopping around different regions trying to figure out who's going to provide power first",
+      "concepts": [
+        "Duplicate Load Request",
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The biggest delay EPRI continues to hear about is in transmission assets, meaning transformers and grid connection, which is why some companies look at dedicated off-grid gas turbines as a bridge.",
+      "kind": "fact",
+      "speaker": "Jeffery Preece",
+      "at": "00:12:58",
+      "quote": "the biggest delay we continue to hear though is around the transmission assets",
+      "concepts": [
+        "Large Load Interconnection",
+        "Off-Grid Data Center",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The cost of a simple cycle gas turbine plant rose from about $750 per kW to nearly $1,500 per kW, according to EPRI's Preece in July 2025.",
+      "kind": "number",
+      "speaker": "Jeffery Preece",
+      "at": "00:15:21",
+      "quote": "a simple cycle gas turbine has gone from about $750 a kilowatt to uh nearly $1,500 per kilowatt",
+      "concepts": [
+        "Combustion Turbine",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The cost of a combined cycle plant rose from about $1,500 per kW to upwards of $2,500 per kW, according to EPRI's Preece in July 2025.",
+      "kind": "number",
+      "speaker": "Jeffery Preece",
+      "at": "00:15:21",
+      "quote": "from about $1,500 per kilowatt to upwards of $2,500 per kilowatt",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas plant costs are rising not only from turbines but from engineering, procurement and construction, because many orders compete for the companies able to install these plants.",
+      "kind": "mechanism",
+      "speaker": "Jeffery Preece",
+      "at": "00:15:21",
+      "quote": "we're seeing increasing cost around the engineering procurement and construction side as well",
+      "concepts": [
+        "Engineering Procurement and Construction Contract",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Engineering, procurement and construction costs are also increasing for renewable projects, so construction inflation is not limited to gas plants.",
+      "kind": "fact",
+      "speaker": "Jeffery Preece",
+      "at": "00:17:23",
+      "quote": "engineering procurement construction cost also increasing in the renewable space",
+      "concepts": [
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Preece argues that adding wind and solar to meet growing load will bring higher capacity prices, because the US still relies largely on gas when wind and sun are absent and new gas supply is limited.",
+      "kind": "opinion",
+      "speaker": "Jeffery Preece",
+      "at": "00:18:30",
+      "quote": "we know we're going to be challenged with higher capacity prices because we need it when the solar and wind can't",
+      "concepts": [
+        "Capacity Market",
+        "Resource Adequacy",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Enhanced geothermal and advanced nuclear are not likely to reach the commercial scale of renewables and gas turbines within the next five, maybe 10, years.",
+      "kind": "forecast",
+      "speaker": "Jeffery Preece",
+      "at": "00:18:30",
+      "quote": "they're not likely to achieve the commercial scale deployment that we have with renewables and gas turbines in that time frame",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Based on past technologies, advanced geothermal, long-duration storage and advanced nuclear would need another decade or two after their first commercial deployments to reach scale and bring costs down.",
+      "kind": "mechanism",
+      "speaker": "Jeffery Preece",
+      "at": "00:23:14",
+      "quote": "would likely take still another decade if not two to achieve the same type of scale cost factor cost reduction",
+      "concepts": [
+        "Learning Rate",
+        "First-of-a-Kind Plant",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over the near term, keeping existing gas, coal, nuclear and hydro units running reliably matters more for US supply than deploying a new technology.",
+      "kind": "opinion",
+      "speaker": "Jeffery Preece",
+      "at": "00:20:18",
+      "quote": "that is going to be a critical factor uh in the near term more so than deploying a new technology",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most US regions have more electricity than they need in some parts of the year, and the difficulty is confined to certain periods; the host puts it at 25 or 50 hours a year.",
+      "kind": "mechanism",
+      "speaker": "Jeffery Preece",
+      "at": "00:24:57",
+      "quote": "most regions in the US have more electricity than they need or really know what to do with in some parts of the year",
+      "concepts": [
+        "Peak Demand",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Lead time for medium to large frame gas turbines",
+      "value": "5 or more, some maybe up to 7",
+      "unit": "years",
+      "as_of": "2025-07",
+      "region": null,
+      "speaker": "Jeffery Preece",
+      "at": "00:01:08"
+    },
+    {
+      "metric": "Lead time for smaller and aeroderivative gas turbines",
+      "value": "2 to 4",
+      "unit": "years",
+      "as_of": "2025-07",
+      "region": null,
+      "speaker": "Jeffery Preece",
+      "at": "00:01:08"
+    },
+    {
+      "metric": "Simple cycle gas turbine cost, earlier level",
+      "value": "about 750",
+      "unit": "$/kW",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jeffery Preece",
+      "at": "00:15:21"
+    },
+    {
+      "metric": "Simple cycle gas turbine cost, current",
+      "value": "nearly 1,500",
+      "unit": "$/kW",
+      "as_of": "2025-07",
+      "region": null,
+      "speaker": "Jeffery Preece",
+      "at": "00:15:21"
+    },
+    {
+      "metric": "Combined cycle plant cost, earlier level",
+      "value": "about 1,500",
+      "unit": "$/kW",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jeffery Preece",
+      "at": "00:15:21"
+    },
+    {
+      "metric": "Combined cycle plant cost, current",
+      "value": "upwards of 2,500",
+      "unit": "$/kW",
+      "as_of": "2025-07",
+      "region": null,
+      "speaker": "Jeffery Preece",
+      "at": "00:15:21"
+    },
+    {
+      "metric": "Time for an emerging technology to scale after first commercial deployments",
+      "value": "10 to 20",
+      "unit": "years",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Jeffery Preece",
+      "at": "00:23:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Read the order book from both sides",
+      "explanation": "A backlog shows limited factories and also inflated demand. If the same project holds places in several queues, some orders vanish and the wait shortens for buyers with firm load.",
+      "speaker": "Jeffery Preece",
+      "at": "00:08:58"
+    },
+    {
+      "name": "First deployment is the start of the clock",
+      "explanation": "A technology's first commercial plant is not the date it matters to supply. Preece's reading of history is another decade or two of repeated projects before cost and scale match today's options.",
+      "speaker": "Jeffery Preece",
+      "at": "00:23:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Enhanced geothermal and advanced nuclear are not likely to reach the commercial scale of renewables and gas turbines within five to 10 years.",
+      "speaker": "Jeffery Preece",
+      "at": "00:18:30",
+      "quote": "they're not likely to achieve the commercial scale deployment that we have with renewables and gas turbines in that time frame",
+      "deadline": "2035"
+    },
+    {
+      "text": "Advanced geothermal, long-duration storage and advanced nuclear will see their first commercial deployments start the early part of their ramp-up over the next five to 10 years.",
+      "speaker": "Jeffery Preece",
+      "at": "00:23:14",
+      "quote": "over the next 5 to 10 years we will see the first commercial deployments",
+      "deadline": "2035"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "The value of wind, solar and batteries during the turbine shortage",
+      "position": "Some experts the host will interview believe wind, solar and batteries can be more valuable than Preece described.",
+      "against": "Jeffery Preece's view that gas backup stays critical and that adding wind and solar brings higher capacity prices",
+      "speaker": "Herman K. Trabish",
+      "at": "00:26:58"
+    }
+  ],
+  "concepts": [
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Aeroderivative Gas Turbine",
+    "Slot Reservation Agreement",
+    "Overnight Capital Cost",
+    "Engineering Procurement and Construction Contract",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Data Center",
+    "Speed to Power",
+    "Off-Grid Data Center",
+    "Large Load Interconnection",
+    "Resource Adequacy",
+    "Capacity Market",
+    "Enhanced Geothermal System",
+    "First-of-a-Kind Plant",
+    "Learning Rate",
+    "Long-Duration Energy Storage"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "United States Energy Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Natural Gas Supply Association",
+      "kind": "organization"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Siemens Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Mitsubishi Heavy Industries",
+      "kind": "company"
+    },
+    {
+      "name": "Jeffery Preece",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What share of turbine reservations is backed by firm load, and how fast will the rest be released?",
+    "Over what period did the quoted plant costs rise, and what size and scope do the per-kW figures cover?",
+    "How much of the need in the tight 25 to 50 hours a year could batteries or flexible load cover instead of new turbines?",
+    "Will manufacturers add capacity that outlasts the current boom, or hold back because of the earlier bust?"
+  ]
+}

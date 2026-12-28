@@ -1,0 +1,425 @@
+{
+  "episode_id": "currents-2023-07-07-ep213-community-solar-update",
+  "one_liner": "Developer Aaron Halimi argues that community solar carries less offtake risk than utility-scale solar because subscribers can be replaced, and that higher rates and margins per watt pay for its extra work.",
+  "summary": "Todd Alexander of Norton Rose Fulbright interviews Aaron Halimi, founder of Renewable Properties, which develops 1 to 20 MW solar projects. Halimi defines community solar as remote, distribution-connected projects whose output is sold by subscription to renters, small businesses and others who cannot put panels on a roof, usually at a discount of about 10%. His main argument is about offtake. A 5 MW project may have a thousand subscribers, and one who leaves can be replaced, while a utility-scale project often depends on one utility. Alexander presses him on the cost of finding and keeping subscribers. Halimi says rates tied to retail prices leave room for it, that specialist firms now carry the work, and that people leave early or not at all, much like customers opting out of community choice programs. On California, he expects a decision from the utilities commission by the third quarter of 2023 and wants consolidated billing, no small cap and fair pricing of solar and storage. He describes the Inflation Reduction Act bonuses for energy communities and for low-income subscribers. Permitting is somewhat easier for a 35-acre project than for hundreds of acres, but the same land use fights apply, often with fellow environmentalists, and California is the hardest of the 15 or so states where he works. Interconnection is usually faster at distribution level, though Massachusetts, Minnesota and New York are congested. Alexander notes that transaction costs do not shrink with project size. Halimi's answer is that not all megawatts are equal: a small project with a high margin can earn as much as a large one, if deals are standardized.",
+  "why_it_matters": "It shows how a small-project developer thinks about risk: many replaceable customers against one large buyer, and margin per watt against scale. It also records what the industry hoped for from California's program and the federal low-income bonus in mid-2023. Halimi says he may be biased, since this is his business, and he gives no churn or return data to support the main claim.",
+  "signal": 3,
+  "pillars": [
+    "project-finance-development",
+    "generation",
+    "retail-affordability",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Aaron Halimi",
+      "role": "Founder and president",
+      "org": "Renewable Properties"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:20",
+      "title": "What community solar is",
+      "summary": "Remote projects on the distribution grid sold by subscription at a discount to people without a suitable roof."
+    },
+    {
+      "at": "00:03:25",
+      "title": "The offtake argument",
+      "summary": "Replaceable subscribers and faster development are set against reliance on one utility buyer."
+    },
+    {
+      "at": "00:06:31",
+      "title": "Subscribers and churn",
+      "summary": "Third-party firms now find and manage customers, and most departures come early."
+    },
+    {
+      "at": "00:08:40",
+      "title": "California's second attempt",
+      "summary": "Hopes for consolidated billing, no small cap and a tariff based on avoided cost plus adders."
+    },
+    {
+      "at": "00:12:18",
+      "title": "Inflation Reduction Act bonuses",
+      "summary": "Location bonuses for energy communities and low-income areas, and a bonus tied to savings for low-income subscribers."
+    },
+    {
+      "at": "00:14:34",
+      "title": "Permitting and interconnection",
+      "summary": "Smaller sites help, but local opposition, California's rules and full distribution lines remain."
+    },
+    {
+      "at": "00:19:59",
+      "title": "Margin per watt against scale",
+      "summary": "Alexander raises transaction costs; Halimi answers with margin, volume and repeat partners."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Community solar lets people without a suitable roof, such as renters and small businesses in rented buildings, subscribe to a remote project on the distribution grid, usually saving about 10% on the solar they buy.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:03:25",
+      "quote": "on average it's about 10% of savings to those that subscribe with community solar projects",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Halimi argues that community solar has lower offtake risk than utility-scale solar: a 5 MW project might have a thousand subscribers who can be replaced one by one, while a utility-scale project in a regulated market often has a single utility buyer.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:04:27",
+      "quote": "You can just refill them with another subscriber very quickly and easily",
+      "concepts": [
+        "Community Solar",
+        "Power Purchase Agreement",
+        "Counterparty Credit Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Community solar programs are usually tied to a retail electricity rate or a value of solar rate, which is much higher than utility-scale solar prices and pays for acquiring and managing subscribers.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:06:31",
+      "quote": "community solar programs typically have some sort of peg to a retail rate of electricity",
+      "concepts": [
+        "Community Solar",
+        "Avoided Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Between about 2017 and 2023, community solar moved from vertically integrated developers to third-party firms that acquire subscribers, manage them and are contractually responsible for replacing those who leave.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:07:33",
+      "quote": "they're responsible for replacing those customers as people uh leave uh the program",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Halimi says community solar subscribers leave early, often after a project delay, or hardly at all, a pattern he compares with customers opting out of California's community choice programs. He gives no churn figures.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:08:40",
+      "quote": "they leave right when their bill changes or they don't leave at all",
+      "concepts": [
+        "Community Solar",
+        "Community Choice Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A good community solar program needs consolidated billing, as in New York, and a large or unlimited program size, because small caps cause repeated starts and stops in development.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:11:14",
+      "quote": "to avoid the inherent kind of start stops that occur when a program is has a small cap to start",
+      "concepts": [
+        "Community Solar",
+        "Community Choice Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The net value billing tariff proposed to California regulators in 2023 would pay community solar based on avoided cost plus additional environmental adders.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:11:14",
+      "quote": "really just based on avoided cost as well as some you know additional you know, environmental related adders",
+      "concepts": [
+        "Avoided Cost",
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the Inflation Reduction Act, solar projects in energy communities, such as brownfields, landfills and areas with a history of oil and gas activity, can earn a bonus 10% on the investment tax credit.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:12:18",
+      "quote": "you get a bonus 10% uh ITC",
+      "concepts": [
+        "Energy Community Bonus",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Halimi describes one route to the federal low-income bonus as committing at least 51% of a community solar project to low and moderate income subscribers with savings of, he believes, at least 20%.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:13:27",
+      "quote": "committing to subscribe to at least 51% of the project to low to moderate income subscribers",
+      "concepts": [
+        "Low-Income Communities Bonus Credit",
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Community solar projects top out at about 5 MW, or roughly 35 acres, against about 350 acres for 50 MW, which makes permitting a little easier; the land use, habitat and farmland issues are of the same kind.",
+      "kind": "number",
+      "speaker": "Aaron Halimi",
+      "at": "00:14:34",
+      "quote": "community solar projects uh top out at five megawatts. So call that 35 acres of land",
+      "concepts": [
+        "Community Solar",
+        "Site Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Among the roughly 15 states where Renewable Properties works, Halimi calls California the hardest place to permit, and says little has changed in 15 years to make it easier.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:16:51",
+      "quote": "California remains the toughest environment to permit in, uh, hands down",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Illinois passed a law requiring towns, townships and counties to have a solar ordinance and limiting how onerous it can be.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:17:51",
+      "quote": "requiring all towns, ships, and counties to have a solar ordinance",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many times the people opposing solar projects are fellow environmentalists or groups focused on conserving land and farmland.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:18:52",
+      "quote": "people standing in our way are or other fellow environmentalists",
+      "concepts": [
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distribution-level interconnection for community solar is generally quicker than transmission-level, but by mid-2023 Massachusetts and Minnesota had multi-year backlogs and New York had few sites with line capacity left.",
+      "kind": "fact",
+      "speaker": "Aaron Halimi",
+      "at": "00:18:52",
+      "quote": "you're doing distribution level interconnections, and those tend to be quicker than a transmission level interconnection",
+      "concepts": [
+        "Interconnection Queue",
+        "Community Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Transaction costs do not fall in proportion to project size, so a small solar project must carry a relatively larger share of legal, financing and engineering costs.",
+      "kind": "mechanism",
+      "speaker": "Todd Alexander",
+      "at": "00:19:59",
+      "quote": "the transaction cost for doing anything small is not proportional with how small the project is",
+      "concepts": [
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Halimi's worked example for small projects: a 100 MW project with a development margin of five cents a watt earns the same as a 5 MW project with a margin of one dollar a watt. The figures are illustrative, not market data.",
+      "kind": "mechanism",
+      "speaker": "Aaron Halimi",
+      "at": "00:21:06",
+      "quote": "go develop a five megawatt project with a dollar development margin",
+      "concepts": [
+        "Developer Fee",
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Usual community solar subscriber discount",
+      "value": "5 to 15, about 10 on average",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:02:20"
+    },
+    {
+      "metric": "Subscriber discount requested or required in California's program",
+      "value": "closer to 20",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Aaron Halimi",
+      "at": "00:02:20"
+    },
+    {
+      "metric": "Size range of projects developed by Renewable Properties",
+      "value": "1 to 20",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:00:04"
+    },
+    {
+      "metric": "Land for a 5 MW solar project",
+      "value": "35",
+      "unit": "acres",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:14:34"
+    },
+    {
+      "metric": "Land for a 100 MW solar project",
+      "value": "700",
+      "unit": "acres",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:15:35"
+    },
+    {
+      "metric": "Investment tax credit bonus for energy communities",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:12:18"
+    },
+    {
+      "metric": "Minimum share of low to moderate income subscribers for the low-income bonus, as stated",
+      "value": "51",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:13:27"
+    },
+    {
+      "metric": "States where Renewable Properties is active",
+      "value": "about 15",
+      "unit": "states",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Aaron Halimi",
+      "at": "00:16:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Not all megawatts are created equal",
+      "explanation": "Judge a development business by margin per watt times volume, not by megawatts. Small projects can match large ones in profit, but only if standard documents and repeat partners keep transaction costs from eating the margin.",
+      "speaker": "Aaron Halimi",
+      "at": "00:21:06"
+    },
+    {
+      "name": "Many replaceable customers against one strong one",
+      "explanation": "Offtake risk depends on how easily a lost buyer can be replaced as well as on the buyer's credit. A pool of small subscribers loses a little at a time, while a single buyer is an all or nothing event.",
+      "speaker": "Aaron Halimi",
+      "at": "00:04:27"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Halimi expects the California Public Utilities Commission to decide on a community solar program by the third quarter of 2023, with implementation hoped for before the end of the year.",
+      "speaker": "Aaron Halimi",
+      "at": "00:09:42",
+      "quote": "by Q3 of this year with hopeful program implementation before end of the year",
+      "deadline": "2023-09-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether small projects are worth the transaction cost",
+      "position": "Higher margin per watt, faster monetization and repeatable deals make up for the smaller size.",
+      "against": "Todd Alexander's challenge that transaction costs do not shrink with the project, so small projects carry more of them",
+      "speaker": "Aaron Halimi",
+      "at": "00:21:06"
+    }
+  ],
+  "concepts": [
+    "Power Purchase Agreement",
+    "Counterparty Credit Risk",
+    "Community Choice Aggregation",
+    "Avoided Cost",
+    "Investment Tax Credit",
+    "Energy Community Bonus",
+    "Low-Income Communities Bonus Credit",
+    "Interconnection Queue",
+    "Site Control",
+    "Project Certainty",
+    "Project Finance",
+    "Developer Fee"
+  ],
+  "new_concepts": [
+    {
+      "name": "Community Solar",
+      "definition": "A solar project, usually on the distribution grid, whose output is credited to many subscribers who do not host the panels, normally at a discount to their usual rate.",
+      "aliases": [
+        "shared solar",
+        "solar garden",
+        "community solar garden"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Renewable Properties",
+      "kind": "company"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Coalition for Community Solar Access",
+      "kind": "organization"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "California Environmental Quality Act",
+      "kind": "law"
+    },
+    {
+      "name": "Aaron Halimi",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Alexander",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "NPR article on environmentalists opposing renewable projects (title not given)",
+      "author": "NPR",
+      "at": "00:17:51"
+    }
+  ],
+  "open_questions": [
+    "What are actual churn rates in community solar portfolios, by state and by year of operation?",
+    "What did California regulators decide on the net value billing tariff, and did it allow projects to be financed?",
+    "How much do subscriber acquisition and management cost per watt compared with the higher rates that pay for them?",
+    "How will developers respond as distribution lines in New York, Massachusetts and Minnesota fill up?"
+  ]
+}

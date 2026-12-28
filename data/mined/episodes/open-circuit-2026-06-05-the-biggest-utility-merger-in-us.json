@@ -1,0 +1,566 @@
+{
+  "episode_id": "open-circuit-2026-06-05-the-biggest-utility-merger-in-us",
+  "one_liner": "Caroline Golin gives NextEra's bid for Dominion better than even odds, with Virginia politics the main test, and she and Jigar Shah split over how far AI demand is leaving gigawatt campuses for small grid-connected sites.",
+  "summary": "Stephen Lacey, Jigar Shah and Caroline Golin start with NextEra's all-stock offer that values Dominion at $120 billion. Golin reads it as the next step in a decade of attempts to grow NextEra's regulated business and doubts that there is a master plan. She puts the odds above 50% but says it is not locked down, because populist anger over energy and data centers is growing. She blames Dominion's weakness on the state clean energy law and tighter returns; Shah points to its share price, its unfinished offshore wind farm and slow use of grid-enhancing technology. Golin doubts that NextEra's renewables model shows it can turn Dominion around. Shah says capability is not the issue: earlier bids failed on bedside manner, and Virginia's governor will demand that the state's new energy laws be carried out. Both say NextEra is a different kind of buyer from infrastructure funds such as the one that bought Minnesota Power's owner. The second half is about compute. Shah argues that hyperscalers and AI labs, short of near-term capacity, now accept sites of 200 or 50 MW and consider 20 MW, and that they have little appetite for gigawatt projects beyond the 30 to 40 GW he says already reached final investment decision. Golin agrees that inference pulls compute closer to users and that the distribution grid can improve faster than transmission, but expects large training campuses to stay and says the pendulum has not fully swung. They end with home inference units, water heaters and wave-powered computing. The panel has stakes: Golin works for the power company NRG and used to work at Google, and Shah says he supports developers on the distributed side. Nobody speaks for NextEra or Dominion, and most of the data center figures are given without a source.",
+  "why_it_matters": "For anyone following the merger, the hosts name concrete things to watch: what Virginia's governor asks for in exchange for support, and whether bill credits are treated as enough. On load growth, the debate separates gigawatt projects that are already financed from those still looking for a customer, which Shah says are losing traction. His figures are unsourced and he has an interest in the distributed side.",
+  "signal": 3,
+  "pillars": [
+    "utilities-finance",
+    "demand-load-growth",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:03:05",
+      "title": "The NextEra offer for Dominion",
+      "summary": "Lacey sets out the deal terms; Golin sees a long effort to expand the regulated business, with better than even odds."
+    },
+    {
+      "at": "00:07:14",
+      "title": "Why Dominion was for sale",
+      "summary": "Shah cites the stock price, offshore wind and asset sales; Golin cites the clean energy law and tighter returns."
+    },
+    {
+      "at": "00:12:56",
+      "title": "Is NextEra a good fit",
+      "summary": "The hosts compare Dominion's slow grid technology rollout with ComEd's and ask whether a renewables developer can fix it."
+    },
+    {
+      "at": "00:17:15",
+      "title": "The path through Richmond",
+      "summary": "Shah expects the governor to demand that new state energy laws be implemented, beyond one-time bill credits."
+    },
+    {
+      "at": "00:20:39",
+      "title": "Who is buying utilities and why",
+      "summary": "Infrastructure funds bring cash to small utilities; NextEra is an outlier whose return model others may or may not copy."
+    },
+    {
+      "at": "00:27:31",
+      "title": "Gigawatt campus or distributed compute",
+      "summary": "Shah says buyers now sign for much smaller sites; Golin explains why training was concentrated and inference will not be."
+    },
+    {
+      "at": "00:36:42",
+      "title": "How many more gigawatt sites",
+      "summary": "The two argue over committed capacity, the failure of Fermi, project finance and forecasts attributed to Epoch AI."
+    },
+    {
+      "at": "00:46:04",
+      "title": "Home nodes, water heaters and wave power",
+      "summary": "Quick takes on SPAN's home compute unit, a UK server that heats water and an ocean-based data center."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NextEra proposed to buy Virginia-based Dominion in an all-stock deal that values Dominion at $120 billion; the combined company would serve 10 million customers, and executives cite a combined project pipeline of 130 GW.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:05",
+      "quote": "It's an all-stock deal that would value Virginia-based Dominion at $120 billion dollars",
+      "concepts": ["Investor-Owned Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NextEra's bid for Dominion is mainly about growing its regulated utility business and making use of its data center pipeline, in a state where Dominion behaves more like a traditional utility than most companies in PJM.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:05:08",
+      "quote": "it's looking to expand its regulated book",
+      "concepts": ["Investor-Owned Utility", "Rate Base", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Leaving aside PG&E and Hawaiian Electric, Dominion was the worst performing US utility stock since 2019, according to Shah, who describes those two as having gone bankrupt and gives no source or return figure.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:07:14",
+      "quote": "Dominion was the worst performing stock of any single utility company in the country",
+      "concepts": ["Investor-Owned Utility"],
+      "confidence": "low"
+    },
+    {
+      "text": "Two things hurt Dominion's cash flow at the same time: Virginia's clean energy law required it to build offshore wind and other resources that were probably not its best path, and state regulators tightened its returns.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:10:45",
+      "quote": "the commission started to pay a bit more attention to Dominion's returns and tighten the belt",
+      "concepts": ["Authorized Return on Equity", "Offshore Wind Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dominion has not fully deployed grid-enhancing technologies or advanced conductors despite what Shah calls an eight-year backlog of data centers, while he says ComEd is deploying them quickly and at scale.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:12:56",
+      "quote": "they still haven't deployed grid enhancing technologies fully",
+      "concepts": ["Grid-Enhancing Technology", "Advanced Conductor", "Dynamic Line Rating", "Load Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NextEra earned its renewables returns by using cheap scale in two simple ways: pricing below avoided cost in Southeastern utility programs, and meeting the price corporate buyers would pay for energy plus renewable certificates.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:13:57",
+      "quote": "it had the capital to meet the economies of scale needed to do one of two things",
+      "concepts": ["Avoided Cost", "Power Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NextEra's success in renewables does not show it can fix Dominion, because that business did not take full deliverability, capacity and supply risk, and its Florida utility does not operate in a wholesale market.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:16:15",
+      "quote": "whether or not they have the institutional knowledge and capability to turn around Dominion, I don't know",
+      "concepts": ["Investor-Owned Utility", "Independent Power Producer"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NextEra has failed in four earlier attempts to buy utilities, and Shah blames its manner with local leaders, so approval in Virginia depends on persuading Richmond, not on technical ability.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:16:15",
+      "quote": "there's four previous failures by Next Era, right? This is all about their bedside manner",
+      "concepts": ["Merger Condition"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia's governor is likely to ask for delivery of existing state policy as the price of any support: finish the offshore wind farm, deploy grid-enhancing technology, accept the grid utilization law and build the 300 MW virtual power plant written into law.",
+      "kind": "forecast",
+      "speaker": "Jigar Shah",
+      "at": "00:17:15",
+      "quote": "You have to agree to the grid utilization law that we passed. You've got to fully build out the 300 megawatt VPP",
+      "concepts": ["Merger Condition", "Grid Utilization Metric", "Virtual Power Plant", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NextEra offered $2.25 billion in bill credits, about $550 per customer, to win support for the Dominion merger; consumer advocates see it as a temporary measure.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:18:19",
+      "quote": "Next era is offering 2.25 billion dollars in bill credits, uh, about $550 per customer as a sweetener",
+      "concepts": ["Merger Condition", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah uses the Exelon purchase of Pepco as the example of a weak merger bargain: he recalls that Washington's mayor settled for a one-time $50 credit per customer.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:18:19",
+      "quote": "she just gave everybody a one-time $50 credit and just got rolled over by Exelon",
+      "concepts": ["Merger Condition"],
+      "confidence": "low"
+    },
+    {
+      "text": "Some smaller listed utilities, such as Minnesota Power's owner Allete and the New Mexico utility, cannot raise the cash that governors want spent on data centers and other needs, which is why a deep-pocketed infrastructure fund can be a useful owner.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:20:39",
+      "quote": "these utilities just don't have the ability to raise the amount of cash necessary to do the things that the governors want them to do",
+      "concepts": ["Investor-Owned Utility", "Utility Holding Company"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Traditional investors in independent power still want large central plants, long-term offtake and regulated load growth, so new return models for distributed resources or grid utilization will attract them only if someone like NextEra proves them first.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:23:04",
+      "quote": "The investment community does not want to evolve",
+      "concepts": ["Independent Power Producer", "Distributed Energy Resource", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large AI buyers have dropped their size requirements, taking data centers of 200 or 50 MW and considering 20 MW, because gigawatt sites will not come online in time for their compute needs. Shah supports developers on the distributed side, so he has a stake in this view.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:28:33",
+      "quote": "those data centers are not gonna come online in time to meet their compute needs",
+      "concepts": ["Distributed Compute", "Hyperscale Data Center", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nvidia chips bought for gigawatt data centers that are not yet running are being offered on the secondary market, and Shah says the distributed developers he supports are buying them.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:28:33",
+      "quote": "a lot of those chips are now available on the secondary market because the data centers that they're supposed to go into that were one gigawatt in size are not yet up and running",
+      "concepts": ["Hyperscale Data Center", "Distributed Compute"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI training was first concentrated in single campuses partly for engineering reasons: early runs caused harmonics and reliability problems and server failures, which are easier to fix at one site than across a hundred.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:29:36",
+      "quote": "if you try to work out the kinks of a new technology across a hundred different point sources, it makes very hard",
+      "concepts": ["AI Training Workload", "Hyperscale Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Inference pushes data centers toward users because AI earns money when it is built into cloud products, and cloud service depends on being near its end use, which in turn requires flexibility about location.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:32:32",
+      "quote": "integrating it at the cloud level requires proximity and that proximity requirement requires flexibility about where you put it",
+      "concepts": ["AI Inference Workload", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "A number of data center companies are finding that building and running their own power plants, off grid or behind the meter, is hard and is not their core competency.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:30:50",
+      "quote": "building power plants and operating power plants is hard",
+      "concepts": ["Behind-the-Meter Generation", "Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Improving the distribution system is the quickest way to serve new compute load, because distribution can advance far faster than transmission, which was built for one-way power flow.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:34:38",
+      "quote": "the distribution system has the ability to advance far quicker than transmission does",
+      "concepts": ["Distributed Energy Resource", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 30 to 40 GW of US data centers of one gigawatt or more have already reached final investment decision, by Shah's unsourced count, with some running months late.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:37:48",
+      "quote": "It's like 30 to 40 gigawatts of one gigawatt data centers, right?",
+      "concepts": ["Hyperscale Data Center", "Load Growth"],
+      "confidence": "low"
+    },
+    {
+      "text": "Most of the gigawatt-plus data center proposals still in development depend on project finance, and that structure is proving harder to assemble than their developers expected.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:38:50",
+      "quote": "that project finance structure is proving harder to put together than they thought",
+      "concepts": ["Project Finance", "Speculative Load", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers want options across every kind of site: a year earlier the plan was to concentrate compute in a few places, and that has broadened, but the shift to distributed sites is not complete.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:41:54",
+      "quote": "I don't think the pendulum has completely swung",
+      "concepts": ["Hyperscale Data Center", "Distributed Compute"],
+      "confidence": "medium"
+    },
+    {
+      "text": "SPAN's sales pitch is that it can spread about 100 MW of compute over 8,000 homes in six months at $3 million per megawatt, against several years and $15 million per megawatt for a 100 MW data center.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:18",
+      "quote": "it can deliver compute across 8,000 homes in six months at $3 million per megawatt",
+      "concepts": ["Distributed Compute", "Speed to Power"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Value of Dominion in the proposed NextEra all-stock deal",
+      "value": "120",
+      "unit": "$ billion",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:05"
+    },
+    {
+      "metric": "Customers of the combined NextEra and Dominion",
+      "value": "10",
+      "unit": "million",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:05"
+    },
+    {
+      "metric": "Combined project pipeline cited by company executives",
+      "value": "130",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:05"
+    },
+    {
+      "metric": "Bill credits offered by NextEra",
+      "value": "2.25",
+      "unit": "$ billion",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:18:19"
+    },
+    {
+      "metric": "Bill credit offered per customer",
+      "value": "about 550",
+      "unit": "$ per customer",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:18:19"
+    },
+    {
+      "metric": "Virtual power plant size written into Virginia law",
+      "value": "300",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Virginia",
+      "speaker": "Jigar Shah",
+      "at": "00:17:15"
+    },
+    {
+      "metric": "Dominion data center connection backlog, as described by Shah",
+      "value": "8",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "Virginia",
+      "speaker": "Jigar Shah",
+      "at": "00:13:57"
+    },
+    {
+      "metric": "New owners' investment in Allete's utility so far, from Shah's memory",
+      "value": "500",
+      "unit": "$ million",
+      "as_of": "2026",
+      "region": "Minnesota",
+      "speaker": "Jigar Shah",
+      "at": "00:20:39"
+    },
+    {
+      "metric": "Gigawatt-scale data centers past final investment decision, unsourced",
+      "value": "30 to 40",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:37:48"
+    },
+    {
+      "metric": "Fermi IPO proceeds, as recalled by Shah",
+      "value": "700",
+      "unit": "$ million",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:38:50"
+    },
+    {
+      "metric": "Power needed to train the largest language model in 2030, attributed to Epoch AI and Anthropic",
+      "value": "4",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:40:54"
+    },
+    {
+      "metric": "Inference share of all compute in 2030, attributed to Epoch AI",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:43:59"
+    },
+    {
+      "metric": "Monthly charge to the homeowner for electricity and internet with SPAN's home compute unit",
+      "value": "150",
+      "unit": "$/month",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:47:05"
+    },
+    {
+      "metric": "Monthly rent paid to early hosts of the home compute unit, according to Shah",
+      "value": "2,000",
+      "unit": "$/month",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:49:09"
+    },
+    {
+      "metric": "Cost of a 100 MW data center, in SPAN's pitch",
+      "value": "15",
+      "unit": "$ million/MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:18"
+    },
+    {
+      "metric": "Cost of compute spread over 8,000 homes, in SPAN's pitch",
+      "value": "3",
+      "unit": "$ million/MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Military base and outposts",
+      "explanation": "Think of AI infrastructure as a few large bases for training plus many outposts of any size placed where they are useful. The two serve different jobs, so growth in outposts does not mean that the bases disappear.",
+      "speaker": "Caroline Golin",
+      "at": "00:30:50"
+    },
+    {
+      "name": "Follow the revenue stream",
+      "explanation": "To judge where compute will be built, ask where the owner earns money. Golin argues that training alone never would, so the build-out had to move toward cloud and inference near users.",
+      "speaker": "Caroline Golin",
+      "at": "00:42:54"
+    },
+    {
+      "name": "Financial owner or strategic owner",
+      "explanation": "Utility takeovers fall into two kinds. An infrastructure fund brings cash to a small utility that cannot raise it; NextEra has more money than Dominion but is not seen as that kind of owner. Lessons from one do not carry over to the other.",
+      "speaker": "Jigar Shah",
+      "at": "00:20:39"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "NextEra's purchase of Dominion has a better than 50% chance of going through, though it is not locked down.",
+      "speaker": "Caroline Golin",
+      "at": "00:06:13",
+      "quote": "I give it more than a 50% chance that it goes through",
+      "deadline": null
+    },
+    {
+      "text": "Virginia's governor is probably going to be against the merger, though she might be persuaded by conditions.",
+      "speaker": "Jigar Shah",
+      "at": "00:17:15",
+      "quote": "my sense is she's probably gonna be against it, right?",
+      "deadline": null
+    },
+    {
+      "text": "Dominion's offshore wind farm will probably be completed in 2027.",
+      "speaker": "Jigar Shah",
+      "at": "00:08:16",
+      "quote": "the offshore wind farm that's still not completed and probably will be completed in 27",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "The more than 30 GW of gigawatt-scale data centers that Shah counts as under construction will be online by 2030.",
+      "speaker": "Jigar Shah",
+      "at": "00:45:01",
+      "quote": "they're already like under construction and will be online by 2030",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Inference will make up 90% of all compute in 2030, a forecast Shah attributes to Epoch AI.",
+      "speaker": "Jigar Shah",
+      "at": "00:43:59",
+      "quote": "they're saying 90% of all compute in 2030 will be inference",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "The future of the gigawatt data center campus",
+      "position": "Large campuses for training will stay, smaller than once expected in number but needed while chips and training methods keep changing.",
+      "against": "Jigar Shah, who says the age of new gigawatt projects is ending once the committed ones are finished",
+      "speaker": "Caroline Golin",
+      "at": "00:36:42"
+    },
+    {
+      "topic": "What decides the NextEra and Dominion deal",
+      "position": "It turns on whether NextEra can win over Virginia's leaders, not on its operating capabilities.",
+      "against": "Caroline Golin's focus on whether NextEra has the skills to turn Dominion around",
+      "speaker": "Jigar Shah",
+      "at": "00:16:15"
+    },
+    {
+      "topic": "Why Fermi failed",
+      "position": "Investors pulling out for lack of a hyperscaler customer is not the reason Fermi went under.",
+      "against": "Jigar Shah's account of Fermi as a gigawatt project that lost its investors",
+      "speaker": "Unclear speaker",
+      "at": "00:37:48"
+    }
+  ],
+  "concepts": [
+    "Investor-Owned Utility",
+    "Merger Condition",
+    "Rate Base",
+    "Authorized Return on Equity",
+    "Offshore Wind Power",
+    "Grid-Enhancing Technology",
+    "Advanced Conductor",
+    "Dynamic Line Rating",
+    "Load Interconnection Queue",
+    "Avoided Cost",
+    "Power Purchase Agreement",
+    "Independent Power Producer",
+    "Grid Utilization Metric",
+    "Virtual Power Plant",
+    "Energy Affordability",
+    "Utility Holding Company",
+    "Distributed Energy Resource",
+    "Data Center",
+    "Hyperscale Data Center",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Off-Grid Data Center",
+    "Behind-the-Meter Generation",
+    "Speed to Power",
+    "Project Finance",
+    "Speculative Load",
+    "Load Growth",
+    "Distributed Compute"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Compute",
+      "definition": "AI computing, mostly inference, spread over many small grid-connected sites, from a few kilowatts at a home to tens of megawatts, instead of a single gigawatt-scale campus.",
+      "aliases": ["distributed inference", "distributed data center", "micro data center"]
+    }
+  ],
+  "entities": [
+    { "name": "NextEra Energy", "kind": "company" },
+    { "name": "Dominion Energy", "kind": "company" },
+    { "name": "NextEra-Dominion Merger", "kind": "event" },
+    { "name": "Virginia Clean Economy Act", "kind": "law" },
+    { "name": "Virginia State Corporation Commission", "kind": "agency" },
+    { "name": "Abigail Spanberger", "kind": "person" },
+    { "name": "Commonwealth Edison", "kind": "company" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "Allete", "kind": "company" },
+    { "name": "Global Infrastructure Partners", "kind": "company" },
+    { "name": "Exelon", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Anthropic", "kind": "company" },
+    { "name": "NVIDIA", "kind": "company" },
+    { "name": "Fermi America", "kind": "company" },
+    { "name": "SPAN", "kind": "company" },
+    { "name": "Epoch AI", "kind": "organization" },
+    { "name": "NRG Energy", "kind": "company" },
+    { "name": "Stephen Lacey", "kind": "person" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Caroline Golin", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Catalyst episode with the chief executive of the wave-powered data center company",
+      "author": "Shayle Kann",
+      "at": "00:56:38"
+    }
+  ],
+  "open_questions": [
+    "What conditions will Virginia's governor and regulators attach to the merger, and will NextEra accept them?",
+    "Could the deal be split, with Dominion's South Carolina utility going to NextEra and Virginia staying separate, as Golin says would not shock her?",
+    "How many gigawatt-scale data centers have really reached final investment decision, and what source supports 30 to 40 GW?",
+    "Lacey says SPAN charges homeowners $150 a month, while Shah says early hosts are paid $2,000 a month. Which terms apply, and to whom?",
+    "How would insurers price commercial computing hardware installed on homes?"
+  ]
+}

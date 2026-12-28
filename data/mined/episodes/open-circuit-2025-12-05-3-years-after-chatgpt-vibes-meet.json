@@ -1,0 +1,653 @@
+{
+  "episode_id": "open-circuit-2025-12-05-3-years-after-chatgpt-vibes-meet",
+  "one_liner": "Stephen Lacey warns that decades-long grid investments rest on uncertain AI demand, and June 2025 panelists explain who carries that risk and why haste can favor fossil power over newer clean firm options.",
+  "summary": "Stephen Lacey hosts alone, three years after ChatGPT, and introduces two panels recorded at a Latitude Media conference in June 2025. His opening argument is a mismatch: AI changes in months, while utilities are using speculative data center requests as the basis for 20- or 30-year investments. He is bullish on compute but cites Ilya Sutskever's doubt that ever more scale will transform language models. In the first panel, Peter Nulsen of Generate Capital explains what is new for an energy lender or owner. The data center must actually arrive, and on time, so Generate wants a signed tenant agreement before construction starts. Contracts are also short: a 20-year asset behind a five-year contract needs three renewals. Former FERC commissioner Allison Clements says will-serve letters no longer mean anything, and that the rush for power boxes out new technologies because buyers avoid any first-of-a-kind risk, which often means fossil fuel. Nulsen agrees. Constrained sites often end up with off-grid gas, while flexible loads can go to solar and storage parks. The second panel is more hopeful, and its speakers all sell clean firm power. Mike Kramer says the Three Mile Island restart is on or ahead of its 2028 schedule. Dawn Owens of Fervo describes the clean transition tariff with Google and NV Energy, meant to let a large customer buy from a new plant without harming other ratepayers. Sam Simmons of Form Energy says AI has not changed the kind of customers it serves but has made firm capacity a familiar idea. Owens says buyers now put the value of firm, clean output at $15 to $20/MWh. Kramer asks for policy certainty and complains that spam in the interconnection queue distorts planning.",
+  "why_it_matters": "The first panel gives a practical list of what an energy investor must check when the customer is a data center: tenant contract, start date, contract length against asset life, type of load and credit. The two panels also disagree in effect: Clements sees haste pushing buyers to familiar fossil options, while the clean firm companies say it brought them attention and a price. The panels date from June 2025, so project status is older than the episode.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "project-finance-development",
+    "generation",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Allison Clements",
+      "role": "Data center and energy adviser, former FERC commissioner",
+      "org": "ASG"
+    },
+    {
+      "name": "Peter Nulsen",
+      "role": "Managing director",
+      "org": "Generate Capital"
+    },
+    {
+      "name": "Mike Kramer",
+      "role": null,
+      "org": "Constellation Energy"
+    },
+    {
+      "name": "Dawn Owens",
+      "role": null,
+      "org": "Fervo Energy"
+    },
+    {
+      "name": "Sam Simmons",
+      "role": null,
+      "org": "Form Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:11",
+      "title": "Cracks in the scaling story",
+      "summary": "Lacey sets out the spending plans of tech companies and utilities and the doubts about scaling language models."
+    },
+    {
+      "at": "00:03:37",
+      "title": "Energy planning on vibes",
+      "summary": "Speculative data center requests become the basis for investments that last 20 or 30 years."
+    },
+    {
+      "at": "00:09:06",
+      "title": "Financing load and power together",
+      "summary": "Clements and Nulsen describe the many parties, parallel capital stacks and stages of a data center project."
+    },
+    {
+      "at": "00:17:12",
+      "title": "Ranking the risks",
+      "summary": "Load arrival, tenant contract terms, renewals, workload type and AI company credit are new to energy investors."
+    },
+    {
+      "at": "00:20:25",
+      "title": "Does speed to power help new technology",
+      "summary": "Clements says it boxes out novel options; Nulsen separates fixed sites from flexible ones."
+    },
+    {
+      "at": "00:28:27",
+      "title": "Three Mile Island restart",
+      "summary": "Kramer reports hiring, equipment and interconnection progress toward a 2028 return."
+    },
+    {
+      "at": "00:31:17",
+      "title": "The clean transition tariff",
+      "summary": "Owens explains a rate structure that links a large customer, a new plant and the utility."
+    },
+    {
+      "at": "00:35:16",
+      "title": "Demand for multi-day storage",
+      "summary": "Simmons says the need for firm capacity predates AI, but orders and investor interest have accelerated."
+    },
+    {
+      "at": "00:43:06",
+      "title": "What firm power is worth",
+      "summary": "Panelists say buyers now accept longer contracts and a price for firm, clean attributes."
+    },
+    {
+      "at": "00:49:02",
+      "title": "One thing to fix",
+      "summary": "Kramer names policy certainty and speculative interconnection requests."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Utilities are swamped with speculative data center proposals that may never be built, yet these raise the load projections behind 20- or 30-year investments in grid, generation and rates.",
+      "kind": "mechanism",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:37",
+      "quote": "those projections become the foundation for 20 or 30-year investments in the grid, in generation, and in rates",
+      "concepts": [
+        "Speculative Load",
+        "Long-Term Load Forecast",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Top tech companies have lined up more than $1 trillion of capital spending on computing, and US utilities plan about another $1 trillion of grid upgrades over three years, much of it for AI data centers, according to Lacey in December 2025.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:01:11",
+      "quote": "Utilities are planning another trillion dollars to upgrade the grid over the next three years",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Generate Capital's reason for investing in data center energy changed from cost savings and load management in 2017 to speed to power in 2022 and 2023, through off-grid and bridge power projects.",
+      "kind": "fact",
+      "speaker": "Peter Nulsen",
+      "at": "00:10:50",
+      "quote": "it became speed to power and it became connecting data centers to the grid",
+      "concepts": [
+        "Speed to Power",
+        "Bridge Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Building a large data center and its power plant at the same time can involve seven or more separate companies, including contractors, developers, sponsors, investors and the tenant, who usually calls the shots.",
+      "kind": "mechanism",
+      "speaker": "Peter Nulsen",
+      "at": "00:10:50",
+      "quote": "if those are separate entities you're upwards of seven plus entities",
+      "concepts": [
+        "Data Center",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers and their power plants are usually financed in parallel capital stacks by separate specialists, so a joint venture helps settle who pays delay damages if the load or the generation fails to show up.",
+      "kind": "mechanism",
+      "speaker": "Peter Nulsen",
+      "at": "00:12:51",
+      "quote": "it comes down to who's going to wear the risk and of delay liquidated damages if the data center doesn't show up or vice versa",
+      "concepts": [
+        "Project Finance",
+        "Liquidated Damages",
+        "Tax Equity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Money in data center development can be made at three points: selling powered land, selling a shell-ready site and going vertical. Clements puts capital cost at perhaps $2 to $3 million per MW for powered land and $12 to $13 million per MW for building.",
+      "kind": "number",
+      "speaker": "Allison Clements",
+      "at": "00:14:45",
+      "quote": "the capital costs involved at the powered land might be $2 to $3 million a megawatt",
+      "concepts": [
+        "Powered Land",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clements says her firm's diligence cut about 500 proposed data center sites in the previous year down to 30 that might be good for development.",
+      "kind": "number",
+      "speaker": "Allison Clements",
+      "at": "00:14:45",
+      "quote": "we took last year 500 down to 30",
+      "concepts": [
+        "Speculative Load",
+        "Powered Land"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Generate Capital looks for an executed agreement between the data center developer and its hyperscaler or other customer before it gives notice to proceed on the power project, because the biggest new risk is that the load does not arrive or arrives late.",
+      "kind": "mechanism",
+      "speaker": "Peter Nulsen",
+      "at": "00:17:12",
+      "quote": "we're looking for an executed customer tenant agreement between the data center developer and the uh the hyperscaler",
+      "concepts": [
+        "Notice to Proceed",
+        "Project Finance",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An energy asset underwritten for 20 years behind a data center contract of five years depends on three renewals, which an infrastructure investor can accept less easily than one.",
+      "kind": "mechanism",
+      "speaker": "Peter Nulsen",
+      "at": "00:19:14",
+      "quote": "if they're signing a 5-year contract, okay, now I'm underwriting three renewals",
+      "concepts": [
+        "Project Finance",
+        "Counterparty Credit Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Generate Capital sees AI training load as a little riskier than inference for a long-term energy investor, because training data centers are changing faster.",
+      "kind": "opinion",
+      "speaker": "Peter Nulsen",
+      "at": "00:19:14",
+      "quote": "our view is that training is a little more risky",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility will-serve letters no longer give a data center real assurance. Even a completed study and a signed service agreement leave a risk that power is not available when and how the utility expects.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:20:25",
+      "quote": "even if you go through the process, you get the study done, you get an electricity service agreement signed up",
+      "concepts": [
+        "Will-Serve Letter",
+        "Electric Service Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In early-stage data center deals the rush for power shuts out novel energy technologies, because buyers avoid anything first of a kind or unfamiliar to the utility.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:21:35",
+      "quote": "it actually boxes out some of the novel solutions",
+      "concepts": [
+        "Speed to Power",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers tied to a fixed, constrained site often end up with off-grid gas generation, while loads that can move, often AI training, can be placed at existing renewables or new parks of solar, storage and sometimes a turbine.",
+      "kind": "mechanism",
+      "speaker": "Peter Nulsen",
+      "at": "00:24:44",
+      "quote": "the answer what we are seeing is is the type of off-grid and often natural gas input type resource",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Co-Location",
+        "Bridge Power",
+        "Spatial Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In June 2025 Constellation said its Three Mile Island restart was on or ahead of schedule for 2028, with more than 300 of about 600 staff hired and main transformers on the way.",
+      "kind": "fact",
+      "speaker": "Mike Kramer",
+      "at": "00:29:40",
+      "quote": "We've hired over 300 people, uh, out of a total that's closer to 600 at the site",
+      "concepts": [
+        "Nuclear Plant Restart"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A clean transition tariff lets a large customer contract with a specific generator through its utility, with the aim that other ratepayers are not harmed. Transmission cost was the part that had long held NV Energy's draft back.",
+      "kind": "mechanism",
+      "speaker": "Dawn Owens",
+      "at": "00:33:20",
+      "quote": "how do we make sure that the transmission part of this doesn't adversely impact rateayers",
+      "concepts": [
+        "Clean Transition Tariff",
+        "Clean Firm Power",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Owens says the clean transition tariff was recently approved by the California PUC. The tariff is NV Energy's, a Nevada utility, so the state she names looks like a slip; that correction is ours.",
+      "kind": "fact",
+      "speaker": "Dawn Owens",
+      "at": "00:33:20",
+      "quote": "recently approved by the California PUC",
+      "concepts": [
+        "Clean Transition Tariff"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "AI has made demand for firm capacity bigger and faster, but Simmons says it has not changed the nature of Form Energy's pipeline, much of which is utilities; the need for firm power existed before AI because of vehicles, heat pumps and general use.",
+      "kind": "fact",
+      "speaker": "Sam Simmons",
+      "at": "00:36:22",
+      "quote": "the last 12 months hasn't changed the nature of the pipeline that much",
+      "concepts": [
+        "Multi-Day Storage",
+        "Iron-Air Battery",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The restart, license extension and 20-year contracts now possible for nuclear plants follow from urgency about data center power; Kramer says buyers two years earlier would commit to two years of output, not 20.",
+      "kind": "mechanism",
+      "speaker": "Mike Kramer",
+      "at": "00:46:14",
+      "quote": "now you have 20-year PPAs being signed that keep these units around for a long time",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Nuclear Plant Restart"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo sees buyers putting the value of clean, firm, high-capacity-factor power at about $15 to $20/MWh. The figure comes from a seller of that power.",
+      "kind": "number",
+      "speaker": "Dawn Owens",
+      "at": "00:47:56",
+      "quote": "people now are valuing that somewhere between 15 and $20 per megawatt hour",
+      "concepts": [
+        "Clean Firm Power",
+        "Capacity Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Speculative requests in interconnection queues make regulators uneasy and distort planning: preparing for 30 GW when real demand is 5 GW causes problems the industry cannot easily solve alone. The two figures are Kramer's illustration.",
+      "kind": "opinion",
+      "speaker": "Mike Kramer",
+      "at": "00:50:03",
+      "quote": "making it at scales of of 30 gawatts instead of five causes all sorts of problems in terms of the planning process",
+      "concepts": [
+        "Interconnection Queue",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Planned utility grid upgrades over the next three years",
+      "value": "1",
+      "unit": "trillion $",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Capital cost at the powered land stage of a data center",
+      "value": "2 to 3",
+      "unit": "million $/MW",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Allison Clements",
+      "at": "00:14:45"
+    },
+    {
+      "metric": "Capital cost of going vertical on a data center",
+      "value": "12 to 13",
+      "unit": "million $/MW",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Allison Clements",
+      "at": "00:14:45"
+    },
+    {
+      "metric": "Proposed data center sites screened by Clements's firm, of which 30 might be good",
+      "value": "500",
+      "unit": "sites",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Allison Clements",
+      "at": "00:14:45"
+    },
+    {
+      "metric": "Efficiency of a reciprocating engine without heat use, against 80 to 90 with integrated cooling",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": null,
+      "speaker": "Peter Nulsen",
+      "at": "00:26:07"
+    },
+    {
+      "metric": "Capacity of the Three Mile Island unit to be restarted",
+      "value": "835",
+      "unit": "MW",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Mike Kramer",
+      "at": "00:31:17"
+    },
+    {
+      "metric": "Capacity factor of the Three Mile Island unit before it closed in 2019",
+      "value": "94 or more",
+      "unit": "percent",
+      "as_of": "2019",
+      "region": "PJM",
+      "speaker": "Mike Kramer",
+      "at": "00:29:40"
+    },
+    {
+      "metric": "Fervo project for Google under the clean transition tariff, due by 2030",
+      "value": "115",
+      "unit": "MW",
+      "as_of": "2030",
+      "region": "NV Energy territory",
+      "speaker": "Dawn Owens",
+      "at": "00:33:20"
+    },
+    {
+      "metric": "Form Energy's first project",
+      "value": "1.5",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Sam Simmons",
+      "at": "00:41:30"
+    },
+    {
+      "metric": "Contract price of a recent nuclear deal, which a panelist called an analyst estimate",
+      "value": "80",
+      "unit": "$/MWh",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:46:14"
+    },
+    {
+      "metric": "Value that buyers place on clean firm output, as Fervo sees it",
+      "value": "15 to 20",
+      "unit": "$/MWh",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Dawn Owens",
+      "at": "00:47:56"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Count the renewals you are underwriting",
+      "explanation": "Divide the life you need from the asset by the length of the customer's contract. A 20-year power plant behind a five-year contract rests on three renewals, and each one is a bet on that customer's future.",
+      "speaker": "Peter Nulsen",
+      "at": "00:19:14"
+    },
+    {
+      "name": "Generation to load or load to generation",
+      "explanation": "Ask whether the site or the power is fixed. A fixed site limits space and pushes toward compact, often gas-fired, onsite power; a movable load can go where solar, storage or existing plants already are.",
+      "speaker": "Peter Nulsen",
+      "at": "00:24:44"
+    },
+    {
+      "name": "Fast industry, slow industry",
+      "explanation": "When a customer industry changes every few months and its supplier invests for decades, today's requests are weak evidence of demand over the asset's life. Plan for the chance that the customers look very different in 5 or 10 years.",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:37"
+    },
+    {
+      "name": "Urgency narrows the choice",
+      "explanation": "A premium for speed does not automatically help new technology. Buyers in a hurry remove every unfamiliar risk first, so the premium may go to the most conventional option.",
+      "speaker": "Allison Clements",
+      "at": "00:21:35"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Three Mile Island reactor that Constellation is restarting will return to service by 2028.",
+      "speaker": "Mike Kramer",
+      "at": "00:31:17",
+      "quote": "by 2028 and I'd say we're on or ahead of that schedule",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "Fervo's 115 MW geothermal project for Google under the clean transition tariff will be online by 2030.",
+      "speaker": "Dawn Owens",
+      "at": "00:33:20",
+      "quote": "115 megawatts that will be online by 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "Form Energy's first multi-day battery, 1.5 MW, will come online in 2025.",
+      "speaker": "Sam Simmons",
+      "at": "00:41:30",
+      "quote": "we have a one and a half megawatt project coming on online native later this year",
+      "deadline": "2025-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether speed to power helps new clean technologies",
+      "position": "It boxes them out in early-stage deals, because developers avoid any new risk and fall back on familiar, often fossil, options.",
+      "against": "The moderator's suggestion that a price premium for speed opens the door to geothermal, microgrids and fuel cells",
+      "speaker": "Allison Clements",
+      "at": "00:21:35"
+    },
+    {
+      "topic": "Whether scaling language models leads to general intelligence",
+      "position": "The scaling story is showing cracks, so energy plans built on it are at risk, even if demand for computing stays strong.",
+      "against": "The belief, associated with Sam Altman, that scale is the only bottleneck",
+      "speaker": "Stephen Lacey",
+      "at": "00:01:11"
+    },
+    {
+      "topic": "Whether clean firm power sells at a premium",
+      "position": "Buyers are paying for attributes such as firmness and low emissions that the market had not priced, a correction he calls minor.",
+      "against": "Another panelist's description of a willingness to pay a premium",
+      "speaker": "Mike Kramer",
+      "at": "00:46:14"
+    }
+  ],
+  "concepts": [
+    "Speculative Load",
+    "Long-Term Load Forecast",
+    "Data Center",
+    "Load Growth",
+    "Speed to Power",
+    "Bridge Power",
+    "Project Finance",
+    "Liquidated Damages",
+    "Tax Equity",
+    "Powered Land",
+    "Notice to Proceed",
+    "Counterparty Credit Risk",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Will-Serve Letter",
+    "Electric Service Agreement",
+    "First-of-a-Kind Plant",
+    "Off-Grid Data Center",
+    "Co-Location",
+    "Spatial Flexibility",
+    "Nuclear Plant Restart",
+    "Clean Transition Tariff",
+    "Clean Firm Power",
+    "Cost Shifting",
+    "Multi-Day Storage",
+    "Iron-Air Battery",
+    "Power Purchase Agreement",
+    "Capacity Factor",
+    "Interconnection Queue"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary onsite generation that runs a large load until its grid connection arrives.",
+      "aliases": [
+        "bridge generation",
+        "bridging power"
+      ]
+    },
+    {
+      "name": "Clean Transition Tariff",
+      "definition": "A utility tariff that lets a large customer contract with a chosen clean firm generator through the utility, designed so that other ratepayers do not carry the cost.",
+      "aliases": [
+        "CTT",
+        "clean transition tariffs"
+      ]
+    },
+    {
+      "name": "Will-Serve Letter",
+      "definition": "A utility's written statement that it expects to be able to supply a proposed new customer, usually given before studies and a binding service agreement.",
+      "aliases": [
+        "will serve letter"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Generate Capital",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    },
+    {
+      "name": "OpenAI",
+      "kind": "company"
+    },
+    {
+      "name": "Crane Clean Energy Center Restart",
+      "kind": "event"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Allison Clements",
+      "kind": "person"
+    },
+    {
+      "name": "Peter Nulsen",
+      "kind": "person"
+    },
+    {
+      "name": "Mike Kramer",
+      "kind": "person"
+    },
+    {
+      "name": "Dawn Owens",
+      "kind": "person"
+    },
+    {
+      "name": "Sam Simmons",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Dwarkesh Podcast interview with Ilya Sutskever on the limits of scaling",
+      "author": "Dwarkesh Patel",
+      "at": "00:01:11"
+    }
+  ],
+  "open_questions": [
+    "How much of the planned $1 trillion of utility spending depends on data center requests that are not under contract?",
+    "How will lenders judge the 20-year credit of AI companies such as OpenAI and Anthropic?",
+    "Will other investor-owned utilities copy the clean transition tariff, and will it keep transmission costs away from other customers?",
+    "How large is the market for loads that can move to the power compared with loads tied to a site?",
+    "What rule would clear speculative requests from interconnection queues without blocking real projects?"
+  ]
+}

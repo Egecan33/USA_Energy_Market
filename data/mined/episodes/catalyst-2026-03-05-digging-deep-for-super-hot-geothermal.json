@@ -1,0 +1,529 @@
+{
+  "episode_id": "catalyst-2026-03-05-digging-deep-for-super-hot-geothermal",
+  "one_liner": "Quaise CEO Carlos Araque argues that 800°F rock gives about ten times the power per well, and that the first proof, a flow test in Oregon due by the end of 2026, depends on opening fractures and not on drilling.",
+  "summary": "Shayle Kann interviews Carlos Araque, CEO and co-founder of Quaise Energy, about superhot rock geothermal. Araque starts from temperature, not depth. He says about 800°F is the ideal for water as the heat carrier, because a well of the same size carries about ten times the power it would at 200°F, so a developer can afford a much more expensive well. That heat lies 3 to 12 miles down, depending on place, with the shallow end mostly around the Pacific Ring of Fire. Oil and gas rigs can reach great depth but not great heat. Permeability must be opened by injecting cold, dense water, which Araque expects physics to favor, though he concedes that nobody has done it at these conditions outside a laboratory. He ranks drilling as the harder risk overall. Kann then draws out a key point: for the first, shallower projects the drilling has precedent, with more than 50 wells drilled at 3 to 4 miles, so the open question is the fracture network. Quaise's millimeter wave drill is on a separate track, meant for deeper sites. On cost, Araque targets under $50/MWh for shallow systems and $100/MWh anywhere in the world, with drilling at 20 to 30% of the total instead of about half. Average drilling speed matters more to him than peak speed. The milestones are dated: a commercial-grade flow test in Oregon by the end of 2026, a supercritical one in 2028, and separate drilling tests in 2027 and 2028. Later projects would be spun out into project companies financed with debt.",
+  "why_it_matters": "It gives dated milestones that can be checked, and it separates two risks that are easily merged: opening permeability in hot rock, which decides the first project, and drilling cheaply at extreme temperature, which decides whether the resource works far from volcanic regions. The cost and output figures are the targets of a startup CEO who is raising money, with no flow test yet behind them. Kann raised the question of how fast output would decline, and Araque gave no decline rate.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Carlos Araque",
+      "role": "CEO and co-founder",
+      "org": "Quaise Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:26",
+      "title": "Conventional geothermal and its limits",
+      "summary": "Hydrothermal systems are shallow and need heat, water and permeability in one place, which keeps them geographically limited."
+    },
+    {
+      "at": "00:04:41",
+      "title": "Temperature as the target",
+      "summary": "Quaise aims for about 800°F, found 3 to 12 miles down; oil and gas is limited by heat, not by depth."
+    },
+    {
+      "at": "00:09:17",
+      "title": "Ten times the power per well",
+      "summary": "Water properties and conversion efficiency raise output per well about tenfold, which pays for a costlier well."
+    },
+    {
+      "at": "00:11:37",
+      "title": "Opening permeability in hot rock",
+      "summary": "Cold injected water is expected to open existing fractures, but this has been shown only in laboratories."
+    },
+    {
+      "at": "00:19:59",
+      "title": "Materials, precedent and the first site",
+      "summary": "Shallower systems reuse oil and gas equipment, and the Oregon site already has holes at the right temperature and depth."
+    },
+    {
+      "at": "00:27:35",
+      "title": "Unit economics",
+      "summary": "Drilling would fall to 20 to 30% of levelized cost, with targets of $50 to $100/MWh."
+    },
+    {
+      "at": "00:29:59",
+      "title": "Why average drilling speed matters",
+      "summary": "Non-productive time, not peak speed, drives drilling cost at depth."
+    },
+    {
+      "at": "00:31:35",
+      "title": "Milestones to watch",
+      "summary": "Flow tests in 2026 and 2028 run beside a separate drilling program, with projects spun out to project finance."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Quaise targets rock at roughly 800°F because, with water as the heat carrier, Araque says temperatures above that give diminishing returns and temperatures below it leave too much power on the table.",
+      "kind": "mechanism",
+      "speaker": "Carlos Araque",
+      "at": "00:04:41",
+      "quote": "We pick roughly 800 degrees Fahrenheit for a very clear reason",
+      "concepts": [
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rock at 800°F lies between 3 and 12 miles deep, depending on where in the world the well is drilled.",
+      "kind": "number",
+      "speaker": "Carlos Araque",
+      "at": "00:05:50",
+      "quote": "you'll find it anywhere between three miles to 12 miles deep depending on where you are in the world",
+      "concepts": [
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oil and gas drilling is limited by temperature and not by depth: mechanical systems have reached 8 to 9 miles in rock that is not hot, while most oil and gas work happens at 2 to 3 miles.",
+      "kind": "fact",
+      "speaker": "Carlos Araque",
+      "at": "00:06:58",
+      "quote": "So oil and gas systems are not depth limited. They are temperature limited",
+      "concepts": [
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A geothermal well of typical 8-inch diameter carries maybe 1 to 10 MW electric equivalent at 200°F and about ten times that at 800°F, because of water's density and viscosity and better conversion of heat to electricity.",
+      "kind": "mechanism",
+      "speaker": "Carlos Araque",
+      "at": "00:09:17",
+      "quote": "it will transfer maybe one to 10 megawws electric equivalent if it's flowing at 200° F",
+      "concepts": [
+        "Superhot Rock Geothermal",
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If a superhot well yields ten times the power, a developer can, to a first order, afford about ten times the drilling cost before the trade stops being worthwhile.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:10:21",
+      "quote": "to a first order 10x higher drilling cost that you can afford in order for that to be a worthwhile trade",
+      "concepts": [
+        "Superhot Rock Geothermal",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Araque expects cold, dense injected water to open existing fractures in superhot rock through the density difference between fluids, without the very high surface pumping pressure used in oil and gas fracturing.",
+      "kind": "mechanism",
+      "speaker": "Carlos Araque",
+      "at": "00:11:37",
+      "quote": "activating that permeability it's going to be uh favored by physics by differential density of fluids",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Superhot Rock Geothermal",
+        "Hydraulic Fracturing"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Nobody has opened a fracture network at superhot temperature and depth in the field. Araque says the closest evidence is laboratory work from EPFL and from Japanese researchers.",
+      "kind": "fact",
+      "speaker": "Carlos Araque",
+      "at": "00:14:11",
+      "quote": "Nobody's ever done it. The closest we've done to that is in the lab",
+      "concepts": [
+        "Superhot Rock Geothermal",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "For superhot geothermal as a whole, Araque considers drilling by far a bigger challenge than fracturing, because fracturing at these conditions happens in nature while drilling from the surface has no natural precedent.",
+      "kind": "opinion",
+      "speaker": "Carlos Araque",
+      "at": "00:16:11",
+      "quote": "The drilling by far outweighs",
+      "concepts": [
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For the shallower superhot sites, about 3 to 5 miles deep, drilling is already proven, so the remaining technical challenge is building the fracture network. Kann put this to Araque, who agreed.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:26:27",
+      "quote": "the remaining technical challenge is getting the fracture network built",
+      "concepts": [
+        "Superhot Rock Geothermal",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Materials for shallower superhot wells are an incremental step from oil and gas: steam-assisted gravity drainage already injects steam at up to 600°F, and high-temperature cements and rubber-free completions exist.",
+      "kind": "fact",
+      "speaker": "Carlos Araque",
+      "at": "00:19:59",
+      "quote": "steam at temperatures up to 600° Fahrenheit to to mobilize very heavy oils",
+      "concepts": [
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electronics are usually the hard limit in hot wells because they do not survive much above 200°C, or about 400°F, unless drilling fluid is circulated to keep them cool.",
+      "kind": "fact",
+      "speaker": "Carlos Araque",
+      "at": "00:19:59",
+      "quote": "Electronics don't survive to much higher temperatures than 200°C or 400 Fahrenheit",
+      "concepts": [
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Quaise chose an Oregon site that already has holes drilled to the right temperature and depth, because a startup's first project cannot carry technical gaps or it will run out of money.",
+      "kind": "mechanism",
+      "speaker": "Carlos Araque",
+      "at": "00:21:55",
+      "quote": "your first project, your first attempt cannot represent technical gaps because you're going to run out of money",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Quaise says it has a take-or-pay power purchase agreement for its Oregon location, which it credits to being able to point to precedent for each part of the project.",
+      "kind": "fact",
+      "speaker": "Carlos Araque",
+      "at": "00:21:55",
+      "quote": "in that location with a real take or pay PPA",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers looking for hydrothermal systems at the Oregon site in the 1980s and 1990s did not find them and stopped. Quaise hopes an enhanced geothermal approach, which opens permeability, makes the same hot rock usable.",
+      "kind": "fact",
+      "speaker": "Carlos Araque",
+      "at": "00:25:22",
+      "quote": "they didn't find them and therefore they didn't proceed by shifting from hydrothermal to EGS",
+      "concepts": [
+        "Hydrothermal Geothermal Power",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Araque counts more than 50 wells worldwide drilled in search of superhot hydrothermal systems at 3 to 4 miles and 600 to 800°F, some close to 1,000°F.",
+      "kind": "number",
+      "speaker": "Carlos Araque",
+      "at": "00:25:22",
+      "quote": "I can point to more than 50 wells drill in the world by people looking for super hot hydrothermal systems",
+      "concepts": [
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Drilling is very roughly half the cost of regular geothermal. Quaise expects it to be 20 to 30% of levelized cost for superhot systems, because the gain comes from more output per well and per plant.",
+      "kind": "mechanism",
+      "speaker": "Carlos Araque",
+      "at": "00:27:35",
+      "quote": "for us the drilling cost will be in the 20 to 30% of the LCOE",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Quaise projects a levelized cost of about $100/MWh anywhere in the world, including deep systems, and under $50/MWh for shallow superhot systems. These are company projections made before any flow test.",
+      "kind": "forecast",
+      "speaker": "Carlos Araque",
+      "at": "00:28:54",
+      "quote": "the LCOS will range in the $50 to $100 per mega hour",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Superhot Rock Geothermal",
+        "Clean Firm Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "At depth, drilling cost depends on average speed, including time spent replacing bits and moving pipe, more than on peak speed. Quaise aims for 3 to 5 meters per hour all in, which would reach 10 km within 100 days.",
+      "kind": "mechanism",
+      "speaker": "Carlos Araque",
+      "at": "00:29:59",
+      "quote": "non-productive time in drilling is what starts to take over your drilling economics",
+      "concepts": [
+        "Superhot Rock Geothermal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Araque says a recent Chinese 11 km hole took a year for the first 10 km and another year for the last kilometer, showing how steeply conventional drilling time grows with depth.",
+      "kind": "fact",
+      "speaker": "Carlos Araque",
+      "at": "00:29:59",
+      "quote": "The first 10 kilometers took a year to drill and the last one kilometer took another year to drill",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The flow test is the milestone to watch for superhot geothermal: two connected wells must produce steam at a steady temperature, pressure and flow rate, after which building the surface power plant is relatively straightforward.",
+      "kind": "mechanism",
+      "speaker": "Carlos Araque",
+      "at": "00:31:35",
+      "quote": "The flow test is the moment of truth",
+      "concepts": [
+        "Superhot Rock Geothermal",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Once a superhot project works, Quaise plans to spin projects out into separate companies capitalized with project-level financing and debt, while the parent company moves on to hotter and deeper systems.",
+      "kind": "fact",
+      "speaker": "Carlos Araque",
+      "at": "00:34:56",
+      "quote": "a project code that's capitalized with project level financing with debt vehicles with vendors",
+      "concepts": [
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Target rock temperature for superhot geothermal",
+      "value": "roughly 800",
+      "unit": "°F",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "Carlos Araque",
+      "at": "00:04:41"
+    },
+    {
+      "metric": "Depth at which 800°F is found",
+      "value": "3 to 12",
+      "unit": "miles",
+      "as_of": null,
+      "region": "Global",
+      "speaker": "Carlos Araque",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "Power per well at 800°F relative to 200°F",
+      "value": "10",
+      "unit": "times",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carlos Araque",
+      "at": "00:09:17"
+    },
+    {
+      "metric": "Power carried by an 8-inch well at 200°F",
+      "value": "maybe 1 to 10",
+      "unit": "MW electric equivalent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carlos Araque",
+      "at": "00:09:17"
+    },
+    {
+      "metric": "Wells drilled worldwide at 3 to 4 miles and 600 to 800°F",
+      "value": "more than 50",
+      "unit": "wells",
+      "as_of": "2026-03",
+      "region": "Global",
+      "speaker": "Carlos Araque",
+      "at": "00:25:22"
+    },
+    {
+      "metric": "Drilling share of cost in regular geothermal, very roughly",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carlos Araque",
+      "at": "00:27:35"
+    },
+    {
+      "metric": "Drilling share of LCOE for superhot systems (Quaise projection)",
+      "value": "20 to 30",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carlos Araque",
+      "at": "00:27:35"
+    },
+    {
+      "metric": "LCOE of superhot geothermal anywhere, shallow and deep (Quaise projection)",
+      "value": "100",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": "Global",
+      "speaker": "Carlos Araque",
+      "at": "00:27:35"
+    },
+    {
+      "metric": "LCOE of shallow superhot systems (Quaise projection)",
+      "value": "under 50",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carlos Araque",
+      "at": "00:28:54"
+    },
+    {
+      "metric": "Target average drilling speed, all in (Quaise)",
+      "value": "3 to 5",
+      "unit": "meters/hour",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carlos Araque",
+      "at": "00:29:59"
+    },
+    {
+      "metric": "Time to drill 10 km at the target speed (Quaise)",
+      "value": "within 100",
+      "unit": "days",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carlos Araque",
+      "at": "00:29:59"
+    },
+    {
+      "metric": "Planned output of the Oregon flow test",
+      "value": "25 to 30",
+      "unit": "MW electric equivalent",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Carlos Araque",
+      "at": "00:33:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Work on output, not only on cost",
+      "explanation": "Levelized cost can fall by raising output per well as well as by cutting spending. If a hotter well gives several times the power, a more expensive well can still produce cheaper energy.",
+      "speaker": "Carlos Araque",
+      "at": "00:27:35"
+    },
+    {
+      "name": "Limit the first project to one open risk",
+      "explanation": "Pick a first site where everything but one step has precedent, so investors and the power buyer can accept it. Prove that step, then use the revenue and credibility to take on the harder version.",
+      "speaker": "Carlos Araque",
+      "at": "00:23:44"
+    },
+    {
+      "name": "Average speed beats peak speed",
+      "explanation": "For a long, interrupted job such as deep drilling, the total time is set by stoppages. A slow method that rarely stops can beat a fast one that needs frequent bit changes.",
+      "speaker": "Carlos Araque",
+      "at": "00:29:59"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Quaise's Oregon project will complete a commercial-grade flow test of an injector and producer pair at about 3 miles, at 25 to 30 MW electric equivalent, by the end of 2026.",
+      "speaker": "Carlos Araque",
+      "at": "00:31:35",
+      "quote": "the project in Oregon gets that flow test by the end of this year by the end of 2026",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Quaise will run the first supercritical geothermal flow test, somewhat deeper and above about 400°C, at the Oregon site in 2028.",
+      "speaker": "Carlos Araque",
+      "at": "00:33:37",
+      "quote": "So in 28 we'll have the first ever super critical",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "Quaise's drill will reach 5 km in rock at 500°C or more by 2027.",
+      "speaker": "Carlos Araque",
+      "at": "00:33:37",
+      "quote": "by 27, we drill 5 kilometers, so three miles at 500° C or more",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Quaise's drill will reach 10 km in rock at 500°C or more at another location by 2028.",
+      "speaker": "Carlos Araque",
+      "at": "00:33:37",
+      "quote": "by 28, we do twice that, 10 km, so 6 miles at 500 degrees CC or more at at another location",
+      "deadline": "2028-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How to judge drilling technology",
+      "position": "Consistent average speed and low non-productive time matter more than instantaneous drilling rate.",
+      "against": "People who, in Araque's words, overemphasize instantaneous speed",
+      "speaker": "Carlos Araque",
+      "at": "00:29:59"
+    }
+  ],
+  "concepts": [
+    "Superhot Rock Geothermal",
+    "Enhanced Geothermal System",
+    "Hydrothermal Geothermal Power",
+    "Hydraulic Fracturing",
+    "Levelized Cost of Energy",
+    "Power Purchase Agreement",
+    "First-of-a-Kind Plant",
+    "Project Finance",
+    "Clean Firm Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Millimeter Wave Drilling",
+      "definition": "A drilling method that uses millimeter wave energy in place of a mechanical bit to vaporize rock, proposed for wells too hot or deep for conventional drilling.",
+      "aliases": [
+        "millimeter-wave drilling"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Quaise Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Nabors Industries",
+      "kind": "company"
+    },
+    {
+      "name": "EPFL",
+      "kind": "organization"
+    },
+    {
+      "name": "Carlos Araque",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "EPFL laboratory work on fracturing rock at superhot conditions (title not given)",
+      "author": "EPFL",
+      "at": "00:14:11"
+    }
+  ],
+  "open_questions": [
+    "Will the Oregon flow test happen by the end of 2026, and will temperature and flow hold over time?",
+    "What decline rate should be expected once a fracture network is opened in superhot rock?",
+    "How much would a deep, 10 to 12 mile superhot well cost, and how much of the $100/MWh target depends on the millimeter wave drill?",
+    "Can downhole electronics, steel and cement last for a plant's life in deep superhot wells, not only the shallower ones?",
+    "Who is the power buyer in Oregon, and what does the take-or-pay contract require if the flow test fails?"
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "episode_id": "energy-policy-now-2025-02-11-the-future-of-electricity-demand-in",
+  "one_liner": "Rob Gramlich says US load growth near 3% a year is half the pace of the 1950s and 60s, but the industry lost the habit of building for it, and firm payment commitments from large loads would help sort real demand from guesses.",
+  "summary": "Andy Stone interviews Rob Gramlich, president of the consultancy Grid Strategies, in early 2025. Gramlich's firm found that national load forecasts doubled and then doubled again, to about 130 GW of new demand in five years, or 3% a year after decades near half a percent. He stresses that the error bounds are still wide. The country grew twice as fast in the 1950s and 60s, so he thinks it can be done, but permitting is slower, equipment is short and the people who had a load growth mindset are gone. Load is concentrated in hot spots such as Northern Virginia, Dallas, Atlanta and Columbus, where requests exceed what the grid can take. Technology companies want speed, so co-location at nuclear plants appeals, yet few such sites exist, and he believes no large load truly wants to be off the grid, because any single source has outages. On cost, he says grid-connected loads will have to pay for transmission even if they rarely draw on it. Utilities in the hot spots are writing long-term financial commitments, which protect other customers and also show which load is real. He expects a bump in the road for decarbonization: delayed plant closures and some new gas. He would rather sign more interconnection agreements for renewables and storage, the most ready sources. He warns that letting gas jump the PJM queue under a dispatchable label could be unlawful discrimination and lead to years in court. He is cautiously optimistic that federal regulators will carry through the regional transmission planning rule.",
+  "why_it_matters": "It links two debates that are often held apart: who pays if data centers do not arrive, and how to forecast demand. In his account a binding payment commitment helps with both. It also gives an early 2025 argument against fuel-based queue priority, at a time when PJM's Reliability Resource Initiative was under debate. Gramlich runs a power sector consultancy and often testifies on grid issues, and the load figures are his own firm's roll-up of utility forecasts, which he says remain uncertain.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Rob Gramlich",
+      "role": "President",
+      "org": "Grid Strategies"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:09",
+      "title": "Forecasts that doubled twice",
+      "summary": "National five-year growth forecasts reached about 130 GW, or 3% a year, with large uncertainty."
+    },
+    {
+      "at": "00:04:20",
+      "title": "A grid with its spare room used up",
+      "summary": "The transmission surplus from the 1970s and 80s is gone, and slow interconnection has held back new generation."
+    },
+    {
+      "at": "00:06:29",
+      "title": "Where the load is landing",
+      "summary": "Northern Virginia, Dallas, Atlanta, Columbus and other hot spots get more requests than they can handle."
+    },
+    {
+      "at": "00:10:39",
+      "title": "Why it is harder than in the 1950s and 60s",
+      "summary": "Growth was twice as fast then; what has changed is permitting, equipment and lost experience."
+    },
+    {
+      "at": "00:14:57",
+      "title": "Co-location and the myth of going off-grid",
+      "summary": "Nuclear sites offer a shortcut for a few, but large loads still want the network."
+    },
+    {
+      "at": "00:19:50",
+      "title": "Who pays for grid and capacity",
+      "summary": "Connected loads should pay transmission costs, and generation owners in competitive regions may sell to whom they like."
+    },
+    {
+      "at": "00:23:02",
+      "title": "Protecting customers if demand does not come",
+      "summary": "Long-term financial commitments keep other ratepayers off the hook and improve load forecasts."
+    },
+    {
+      "at": "00:28:53",
+      "title": "Decarbonization and queue jumping",
+      "summary": "Gramlich expects delayed closures and new gas, and warns that favoring gas in the queue may be illegal."
+    },
+    {
+      "at": "00:35:24",
+      "title": "Transmission policy under a new administration",
+      "summary": "He is cautiously optimistic about the Department of Energy and about Order 1920-A at FERC."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Grid Strategies' roll-up of utility forecasts showed about 130 GW of new US electricity demand in five years as of late 2024, roughly 15% in total or 3% a year, after the national forecast had doubled twice.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:02:12",
+      "quote": "we're looking at something like 130 gigawatts of new demand in five years",
+      "concepts": [
+        "Load Growth",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US load growth of 3% a year is a sixfold increase on the roughly half a percent a year that came before, and matches rates last seen in the 1980s.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:02:12",
+      "quote": "we'd been kind of going along at a half a percent",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US electricity demand grew about twice as fast in the 1950s and 60s as the 3% a year forecast in 2025, which Gramlich takes as evidence that the country can meet it.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:11:41",
+      "quote": "only half as much as the 50s and 60s, and so we we can do it",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Meeting load growth is harder now than in the mid-20th century because permitting takes longer, electrical equipment and trained engineers are short, and the staff who built their careers on growth have left.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:11:41",
+      "quote": "I call it a a load growth mindset, which we haven't had for decades",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spare US transmission capacity built in the 1970s and 80s has been used up, so each new generator can trigger a large network upgrade that adds delay and cost to interconnection.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:04:20",
+      "quote": "there had been a huge grid build-out in the 70s and 80s",
+      "concepts": [
+        "Network Upgrade",
+        "Interconnection Queue",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center siting, once led by fiber networks, is now driven by available power as much or more, which opened up areas such as Atlanta, Texas, Arizona and Columbus, Ohio.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:07:31",
+      "quote": "it's really driven by by power as much or more than the fiber network",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Co-locating data centers at existing nuclear plants gives fast access to a large grid connection, but there are too few such sites for it to be a national answer to demand.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:15:58",
+      "quote": "there's just not that many opportunities for that",
+      "concepts": [
+        "Co-Location",
+        "Nuclear Plant Restart"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gramlich does not think any large load wants to stay off-grid, because every on-site source has forced outages or refueling, and the network lets each supply source back up the others.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:17:31",
+      "quote": "I really don't think any data center developer or any other large load for that matter wants to be off-grid",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Forced Outage Rate",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A co-located load that is connected to the grid and may draw large amounts of power from it has to pay its share of transmission cost, even if it does not rely on the grid most of the time.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:19:50",
+      "quote": "that's just not how cost responsibility works for the transmission system",
+      "concepts": [
+        "Co-Location",
+        "Cost Causation",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In regions with competitive generation, a nuclear owner can choose to sell to a data center instead of the wider market; states that object could have bought that power for ordinary customers years earlier.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:21:57",
+      "quote": "I wish they had asked that question three years ago, they could have procured it, right? It's power out on the market, nobody bought it",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long-term financial commitments from data centers protect other customers, because a load that never arrives or uses less energy still has to pay for the grid built for it.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:24:23",
+      "quote": "if they don't materialize or use the energy in the future they still are on the hook to pay",
+      "concepts": [
+        "Large Load Tariff",
+        "Stranded Cost",
+        "Minimum Billing Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Payment commitments also improve load forecasts: once large loads lock in contracts, utilities and transmission planners can separate certain demand from speculative demand.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:25:36",
+      "quote": "sort out the you know the the locked in certain load versus the uncertain, more speculative, and then we'll get better load forecasting",
+      "concepts": [
+        "Speculative Load",
+        "Long-Term Load Forecast",
+        "Large Load Tariff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New data center demand will slow the power sector's decarbonization, with some fossil plant closures delayed and some new gas plants and pipelines built, Gramlich expected in early 2025.",
+      "kind": "forecast",
+      "speaker": "Rob Gramlich",
+      "at": "00:30:02",
+      "quote": "unavoidably some you know delayed shutdowns of uh emitting plants",
+      "concepts": [
+        "Retirement Deferral",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM connected only a couple of gigawatts a year in the few years before 2025, and Gramlich thinks it could raise that about twentyfold by signing more agreements for renewables and storage.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:31:04",
+      "quote": "PJM only connected a couple gigawatts each year for the last few years",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Letting gas plants jump the PJM queue as dispatchable would be unlawful discrimination, Gramlich argues, since a solar and storage hybrid can have nearly the same capacity value; his example is 70% for gas against 69%.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:32:08",
+      "quote": "let's say solar and storage hybrid plants have a 69% capacity value",
+      "concepts": [
+        "Reliability Resource Initiative",
+        "Undue Discrimination",
+        "ELCC Class Rating",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A rushed queue policy that breaks the law would not add power sooner, because it would lead to years of litigation.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:32:08",
+      "quote": "in our zeal to connect things quickly, we might break the law, and that doesn't speed anything up",
+      "concepts": [
+        "Reliability Resource Initiative",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The appearance of DeepSeek's AI model in early 2025 did not change US power demand estimates with any confidence, in Gramlich's view, because of a rebound effect: AI firms still want all the power they can get.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:27:46",
+      "quote": "they still want to consume as much power as anybody can possibly provide",
+      "concepts": [
+        "Jevons Paradox",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "FERC Chairman Mark Christie, a skeptic on transmission, voted for Order 1920-A after winning a larger role for states, so Gramlich expected FERC to carry the regional planning rule through.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:36:31",
+      "quote": "He got some major changes to it to involve states",
+      "concepts": [
+        "Long-Term Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Forecast new US electricity demand over five years",
+      "value": "about 130",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:02:12"
+    },
+    {
+      "metric": "Forecast US electricity demand growth",
+      "value": "3",
+      "unit": "percent/year",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:02:12"
+    },
+    {
+      "metric": "Earlier typical US electricity demand growth",
+      "value": "about 0.5",
+      "unit": "percent/year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:02:12"
+    },
+    {
+      "metric": "Life of the assets needed to serve new load",
+      "value": "50 to 80",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Contract length for data centers in the AEP proposals, from press reports",
+      "value": "12",
+      "unit": "years",
+      "as_of": "2025-02",
+      "region": "Ohio and Indiana",
+      "speaker": "Andy Stone",
+      "at": "00:26:42"
+    },
+    {
+      "metric": "Generation PJM connected each year in recent years",
+      "value": "a couple",
+      "unit": "GW/year",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Rob Gramlich",
+      "at": "00:31:04"
+    },
+    {
+      "metric": "Capacity value of a gas combined-cycle plant, illustrative",
+      "value": "about 70",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Rob Gramlich",
+      "at": "00:32:08"
+    },
+    {
+      "metric": "Capacity value of a solar and storage hybrid, illustrative",
+      "value": "69",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Rob Gramlich",
+      "at": "00:32:08"
+    },
+    {
+      "metric": "Texas low-interest loans for new gas generation",
+      "value": "10 billion",
+      "unit": "$",
+      "as_of": "2025-02",
+      "region": "Texas",
+      "speaker": "Andy Stone",
+      "at": "00:33:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Commitment as a forecast filter",
+      "explanation": "Asking a large load to pay whether or not it arrives does two jobs. It moves the stranded cost risk away from other customers, and it reveals which requests are serious, so the forecast itself gets better.",
+      "speaker": "Rob Gramlich",
+      "at": "00:25:36"
+    },
+    {
+      "name": "The network is the backup",
+      "explanation": "Any single supply source fails or needs maintenance at times. The value of the grid is that every source covers for every other, which is why a site with its own power still wants a connection.",
+      "speaker": "Rob Gramlich",
+      "at": "00:18:42"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Small modular nuclear reactors are unlikely to come online in the US before about 2032.",
+      "speaker": "Rob Gramlich",
+      "at": "00:31:04",
+      "quote": "I don't think we're gonna see those before I don't know, 2032-ish",
+      "deadline": "2032"
+    },
+    {
+      "text": "New large loads will end up paying for the transmission component of grid cost, including when they are co-located with generation.",
+      "speaker": "Rob Gramlich",
+      "at": "00:19:50",
+      "quote": "these new large loads are gonna pay for that",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Off-grid data centers",
+      "position": "Large loads may cut their reliance on the grid for a short time, but he does not think any of them wants to stay disconnected for long.",
+      "against": "Press coverage that presents going off-grid as a major opportunity",
+      "speaker": "Rob Gramlich",
+      "at": "00:17:31"
+    },
+    {
+      "topic": "Queue priority for dispatchable generation",
+      "position": "The dispatchable label has no engineering meaning when a hybrid plant offers about the same capacity value, and using it to pick winners is discriminatory.",
+      "against": "Policies such as PJM's Reliability Resource Initiative that could move gas ahead in the queue",
+      "speaker": "Rob Gramlich",
+      "at": "00:32:08"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Data Center",
+    "Speed to Power",
+    "Co-Location",
+    "Off-Grid Data Center",
+    "Large Load Tariff",
+    "Minimum Billing Demand",
+    "Stranded Cost",
+    "Speculative Load",
+    "Cost Causation",
+    "Transmission Cost Allocation",
+    "Network Upgrade",
+    "Interconnection Queue",
+    "Transmission Congestion",
+    "Reliability Resource Initiative",
+    "Undue Discrimination",
+    "ELCC Class Rating",
+    "Hybrid Power Plant",
+    "Retirement Deferral",
+    "Nuclear Plant Restart",
+    "Forced Outage Rate",
+    "Power Purchase Agreement",
+    "Long-Term Regional Transmission Planning",
+    "Jevons Paradox"
+  ],
+  "new_concepts": [
+    {
+      "name": "Jevons Paradox",
+      "definition": "The tendency for efficiency gains to raise total use of a resource because each unit of output becomes cheaper.",
+      "aliases": [
+        "rebound effect"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Grid Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "Rob Gramlich",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Mark Christie",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "FERC Order 1920-A",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "The Era of Flat Power Demand Is Over",
+      "author": "Grid Strategies",
+      "at": "00:01:09"
+    },
+    {
+      "kind": "report",
+      "title": "Grid Strategies' late 2024 update of US load growth forecasts",
+      "author": "Grid Strategies",
+      "at": "00:02:12"
+    }
+  ],
+  "open_questions": [
+    "How much of the forecast 130 GW will be backed by binding payment commitments, and how much will turn out to be speculative?",
+    "Would a court agree that a queue priority for dispatchable plants is undue discrimination when hybrids have similar accreditation?",
+    "What contract length and minimum payment protect other customers without driving large loads elsewhere?",
+    "Will FERC hold regional operators to Order 1920-A once its membership changes?"
+  ]
+}

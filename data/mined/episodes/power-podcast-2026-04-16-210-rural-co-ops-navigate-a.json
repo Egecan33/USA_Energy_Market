@@ -1,0 +1,300 @@
+{
+  "episode_id": "power-podcast-2026-04-16-210-rural-co-ops-navigate-a",
+  "one_liner": "NRECA chief Jim Matheson says rural electric co-ops, whose consumer owners carry every cost, want to keep existing plants running, more federal loan authority and data center contracts that protect current members.",
+  "summary": "Aaron Larson interviews Jim Matheson, head of the national trade association for about 900 electric cooperatives, so the episode is the case the co-ops make in Washington. Matheson starts with the model. Co-ops are not-for-profit, owned and governed by the people they serve, and they cover 54% of US land and 92% of persistent poverty counties. With no shareholders, every cost increase reaches the consumer. Demand is rising after decades of little growth, first from electrification and factories and now from data centers, while public policy has closed plants early. He argues that no viable plant should shut before a replacement is in place, though he also says that cheap gas, and not only policy, drove coal retirements. He sorts resources by whether they are always available, and says wind and solar have value only as part of a portfolio. Small modular reactors have been a few years away for 20 years, in his words, but two co-ops have contracted for the full output of a closed Michigan nuclear plant that is being restarted. Batteries of about four hours shift load and do not replace a plant; 100 hours would change that. Prices are rising for everything from turbines to meters. His 2026 requests are lighter EPA rules, permitting reform, a higher cap on Rural Utilities Service lending, and a better FEMA process for storm recovery. On data centers he wants contracts that make them pay their fair share, rejects a single federal rule, and says that in some places the answer will be no. The interview does not test these positions, and Matheson gives no rate, cost or load forecast.",
+  "why_it_matters": "Co-ops serve 42 million people, and their position on data centers is conditional, not opposed: each deal must protect existing members, and some will be refused. The annual lending cap at the Rural Utilities Service is a financing limit they want Congress to lift. The views come from the head of an association that he says puts advocacy front and center, so they show priorities more than evidence.",
+  "signal": 2,
+  "pillars": [
+    "regulation-institutions",
+    "demand-load-growth",
+    "utilities-finance",
+    "retail-affordability",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Jim Matheson",
+      "role": "CEO",
+      "org": "National Rural Electric Cooperative Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "What electric co-ops are",
+      "summary": "About 900 consumer-owned utilities serve sparse and often poor areas in 48 states."
+    },
+    {
+      "at": "00:03:00",
+      "title": "Load growth and plant closures",
+      "summary": "Demand is rising from electrification, factories and data centers while plants have closed early."
+    },
+    {
+      "at": "00:04:53",
+      "title": "Always available or intermittent",
+      "summary": "Matheson judges resources by availability and wants local choice of fuel mix."
+    },
+    {
+      "at": "00:07:33",
+      "title": "Nuclear and storage",
+      "summary": "Small reactors remain unproven on cost, a Michigan restart has co-op buyers, and batteries manage load for a few hours."
+    },
+    {
+      "at": "00:11:21",
+      "title": "Rising costs under the co-op model",
+      "summary": "Equipment costs more at every level, and without shareholders the consumer pays all of it."
+    },
+    {
+      "at": "00:13:24",
+      "title": "Policy priorities for 2026",
+      "summary": "EPA rules, permitting, Rural Utilities Service lending and FEMA reform."
+    },
+    {
+      "at": "00:17:17",
+      "title": "Data centers",
+      "summary": "Very large loads arrive in one step, need local contracts and should not raise rates for others."
+    },
+    {
+      "at": "00:21:15",
+      "title": "Broadband",
+      "summary": "About 200 co-ops use their fiber networks to sell internet service in underserved areas."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 900 US electric cooperatives in 48 states cover roughly 54% of the country's land area and serve 42 million people, often in sparsely populated and difficult terrain.",
+      "kind": "number",
+      "speaker": "Jim Matheson",
+      "at": "00:00:00",
+      "quote": "We serve about 54% of all the land mass in this country",
+      "concepts": ["Electric Cooperative"],
+      "confidence": "high"
+    },
+    {
+      "text": "US electric cooperatives serve 92% of the country's persistent poverty counties, which Matheson gives as the reason affordability is central to their mission.",
+      "kind": "number",
+      "speaker": "Jim Matheson",
+      "at": "00:01:22",
+      "quote": "rural electric cooperatives serve 92% of all of the persistent poverty counties in the United States",
+      "concepts": ["Electric Cooperative", "Energy Affordability"],
+      "confidence": "high"
+    },
+    {
+      "text": "Electric co-ops are owned by the consumers they serve, who elect the board. They fund projects with debt and not by issuing stock, so with no shareholders the full effect of any cost falls on the consumer's bill.",
+      "kind": "mechanism",
+      "speaker": "Jim Matheson",
+      "at": "00:12:23",
+      "quote": "We fund our our projects with debt. We don't go to the stock market",
+      "concepts": ["Electric Cooperative", "Investor-Owned Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Viable power plants should not be shut before a suitable replacement has been identified and put in place, Matheson argues, because demand is rising while public policy closes plants before the end of their useful life.",
+      "kind": "opinion",
+      "speaker": "Jim Matheson",
+      "at": "00:04:53",
+      "quote": "we should not be shutting down viable power plants before an appropriate replacement has been identified",
+      "concepts": ["Planned Coal Retirement", "Retirement Deferral", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US coal plants closed for two reasons: public policy encouraged it, and natural gas was so cheap for the last 10 to 15 years that switching was the economic choice.",
+      "kind": "mechanism",
+      "speaker": "Jim Matheson",
+      "at": "00:04:53",
+      "quote": "natural gas has been so inexpensive over the last 10-15 years that the economic choice has been to shift from coal to gas",
+      "concepts": ["Coal-Gas Switching", "Planned Coal Retirement"],
+      "confidence": "high"
+    },
+    {
+      "text": "What matters most about a resource is whether it is always available, as Matheson describes coal, gas and nuclear, or intermittent, like wind and solar, which he says have value only as part of a portfolio.",
+      "kind": "opinion",
+      "speaker": "Jim Matheson",
+      "at": "00:06:06",
+      "quote": "That doesn't mean renewables have no value, but they need to be part of a portfolio",
+      "concepts": ["Resource Adequacy", "Integrated Resource Plan"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors have been described as a few years from ready for 20 years, and whether they will cost less than large nuclear plants remains to be seen.",
+      "kind": "opinion",
+      "speaker": "Jim Matheson",
+      "at": "00:07:33",
+      "quote": "everyone says oh we're a few years away from them being ready, we've been saying that for 20 years",
+      "concepts": ["Small Modular Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Two electric co-ops, one in Michigan and one in Indiana, signed a power purchase contract for the full output of a closed Michigan nuclear plant that a third-party firm is restarting.",
+      "kind": "fact",
+      "speaker": "Jim Matheson",
+      "at": "00:07:33",
+      "quote": "two electric co-ops signed a power purchase contract to take the full output of that nuclear plant",
+      "concepts": ["Nuclear Plant Restart", "Power Purchase Agreement", "Electric Cooperative"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries, with about four hours of output as a rule of thumb, shift load within a day but do not replace a plant that can run all the time. Storage of about 100 hours would be a game changer.",
+      "kind": "opinion",
+      "speaker": "Jim Matheson",
+      "at": "00:09:16",
+      "quote": "it's certainly not a a replacement for an always available power plant that can run 24/7",
+      "concepts": ["Battery Energy Storage System", "Storage Duration", "Multi-Day Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Prices are rising for every part of the electric system, from gas turbines down to poles, crossbars and meters, because supply chains are global, tariffs matter and demand jumped after a long flat period.",
+      "kind": "mechanism",
+      "speaker": "Jim Matheson",
+      "at": "00:11:21",
+      "quote": "all the way down to a pole or a crossbar or the meter you put on next to someone's house, everything is seeing upward price pressure",
+      "concepts": ["Load Growth", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Congress caps how much the USDA's Rural Utilities Service can lend each year. Co-ops want the cap raised because project costs are up, and Matheson says the program earns money for the Treasury since defaults are practically zero.",
+      "kind": "fact",
+      "speaker": "Jim Matheson",
+      "at": "00:15:36",
+      "quote": "there's a cap on how much USDA can lend each year",
+      "concepts": ["Electric Cooperative", "Federal Loan Guarantee"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because electric co-ops are not-for-profit, Congress decided through the Stafford Act that FEMA should help pay for their recovery from natural disasters. Co-ops support bills to make that aid more predictable.",
+      "kind": "fact",
+      "speaker": "Jim Matheson",
+      "at": "00:15:36",
+      "quote": "Because we're not for profit utilities, Congress made the decision that FEMA should help pay for recovery efforts from natural disasters",
+      "concepts": ["Electric Cooperative", "Storm Cost Recovery"],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center reaches a co-op as one large step in demand and not as gradual growth. Contracts can make it pay its fair share, but terms differ by place, a single federal rule would not work, and some requests will be refused.",
+      "kind": "opinion",
+      "speaker": "Jim Matheson",
+      "at": "00:18:22",
+      "quote": "it's going to come to a point where there isn't a deal, and the answer's going to be no",
+      "concepts": ["Large Load Interconnection", "Data Center", "Large Load Tariff", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roughly 200 US electric co-ops now sell broadband, because they already invest in fiber networks for their electric systems and for-profit companies do not find it worthwhile to serve sparse areas.",
+      "kind": "fact",
+      "speaker": "Jim Matheson",
+      "at": "00:21:15",
+      "quote": "we have roughly 200 of our members across the country are now in the broadband business",
+      "concepts": ["Electric Cooperative"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US electric cooperatives represented by NRECA",
+      "value": "roughly 900",
+      "unit": "cooperatives in 48 states",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Jim Matheson",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "People served by electric cooperatives",
+      "value": "42",
+      "unit": "million people",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Jim Matheson",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Share of US land area served by electric cooperatives",
+      "value": "about 54",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Jim Matheson",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Persistent poverty counties served by electric cooperatives",
+      "value": "92",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Jim Matheson",
+      "at": "00:01:22"
+    },
+    {
+      "metric": "Electric cooperatives in the broadband business",
+      "value": "roughly 200",
+      "unit": "cooperatives",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Jim Matheson",
+      "at": "00:21:15"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Who carries a cost when there is no shareholder",
+      "explanation": "In a consumer-owned utility there is one group that both decides and pays. Cost increases cannot be shared with investors, so a new large load or plant is judged by its effect on existing members' bills.",
+      "speaker": "Jim Matheson",
+      "at": "00:12:23"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Federal rules for generation and data centers",
+      "position": "Fuel choice and data center terms should be decided locally, because each co-op's situation differs.",
+      "against": "Federal mandates and one-size-fits-all rules",
+      "speaker": "Jim Matheson",
+      "at": "00:06:06"
+    },
+    {
+      "topic": "Early plant closures",
+      "position": "Regulation has forced the shutdown of many plants that should run until replacements exist, and this must stop.",
+      "against": "The EPA regulatory agenda of recent years",
+      "speaker": "Jim Matheson",
+      "at": "00:14:35"
+    }
+  ],
+  "concepts": [
+    "Electric Cooperative",
+    "Energy Affordability",
+    "Data Center",
+    "Large Load Interconnection",
+    "Load Growth",
+    "Planned Coal Retirement",
+    "Retirement Deferral",
+    "Coal-Gas Switching",
+    "Nuclear Plant Restart",
+    "Small Modular Reactor",
+    "Power Purchase Agreement",
+    "Battery Energy Storage System",
+    "Multi-Day Storage",
+    "Cost Shifting",
+    "Storm Cost Recovery"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "National Rural Electric Cooperative Association", "kind": "organization" },
+    { "name": "Rural Utilities Service", "kind": "agency" },
+    { "name": "Environmental Protection Agency", "kind": "agency" },
+    { "name": "Federal Emergency Management Agency", "kind": "agency" },
+    { "name": "Palisades Restart", "kind": "event" },
+    { "name": "Stafford Act", "kind": "law" },
+    { "name": "National Environmental Policy Act", "kind": "law" },
+    { "name": "Jim Matheson", "kind": "person" },
+    { "name": "Aaron Larson", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "What contract terms have co-ops actually used to keep data center costs away from existing members?",
+    "How large is the annual Rural Utilities Service lending cap, and how much demand for loans goes unmet?",
+    "How many co-op requests from data centers have ended with no deal?",
+    "How much generation that serves co-ops would retire if the EPA rules stayed in place?",
+    "How do co-ops protect members if a large data center leaves before the assets built for it are paid off?"
+  ]
+}

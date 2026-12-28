@@ -1,0 +1,441 @@
+{
+  "episode_id": "open-circuit-2025-06-06-how-tesla-bootstrapped-the-powerwall-2",
+  "one_liner": "Drew Baglino says Tesla built its home battery with a couple dozen engineers, reused car parts and leftover cells, and that supply given first to vehicles, not demand, held the Powerwall back.",
+  "summary": "This is a rerun from The Green Blueprint, in which Lara Pierpoint interviews Drew Baglino, who led powertrain and energy at Tesla until 2024 and now runs Heron Power. It is an insider's account, told by the person responsible, with no outside view. The Powerwall began with a market push. SolarCity saw net metering changes coming in Hawaii and California and needed a battery, so Tesla assembled the first Powerwall around a Model S module and made it work with several inverter brands. Outages then gave customers a second reason to buy. Baglino calls the work bootstrapping. From 2014 to 2019 Tesla's car business was not sustainably profitable, a couple dozen engineers did the energy work, and staff moved between car and battery lines as needed. Large utility contracts with hard deadlines, such as the Southern California Edison project of 2016 and Hornsdale in 2017, forced the module line to ramp. The limit was cells. When Panasonic struggled in 2017, vehicles came first, and Tesla told Panasonic to stop making the energy cell; semiconductors caused the same squeeze during COVID. Baglino thinks these were the right calls, but says they burned relationships and staff. The answer was a second supplier. LG's consumer electronics cell unit, losing laptop business to pouch cells, took the risk. He credits success to reuse of parts, software and people across products, and to attention to detail. He knew Powerwall 2 had worked when utilities copied the Green Mountain Power program, output reached 7,000 units a week, and the name came to mean any home battery.",
+  "why_it_matters": "It shows how a storage business can depend on a larger parent for cells, staff and cash, and how it is last in line when supply is short. For anyone assessing a battery supplier, the questions it raises are who gets the cells first and whether a second source exists.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Drew Baglino",
+      "role": "Former Senior Vice President of Powertrain and Energy at Tesla; founder",
+      "org": "Heron Power"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:39",
+      "title": "From an off-grid house to a product",
+      "summary": "A clumsy lead-acid system at a bachelor party convinced Baglino that Tesla could do home storage better."
+    },
+    {
+      "at": "00:06:12",
+      "title": "SolarCity, net metering and Powerwall 1",
+      "summary": "Net metering changes made a battery close to existential for SolarCity, and Tesla built one that worked with many inverters."
+    },
+    {
+      "at": "00:10:39",
+      "title": "Bootstrapping inside a larger company",
+      "summary": "A couple dozen engineers, hires from a restructuring solar industry and large contracts with penalties drove the work."
+    },
+    {
+      "at": "00:13:18",
+      "title": "Ramping the module line in Reno",
+      "summary": "Staff from every discipline were sent to Reno to reach 1,000 to 2,000 modules a week in 2016."
+    },
+    {
+      "at": "00:16:59",
+      "title": "Cells and chips go to vehicles first",
+      "summary": "Panasonic's slow ramp and later chip shortages cut the Powerwall build plan."
+    },
+    {
+      "at": "00:20:47",
+      "title": "Finding a second cell supplier",
+      "summary": "Tesla persuaded a unit of LG that needed a new market for cylindrical cells."
+    },
+    {
+      "at": "00:25:45",
+      "title": "Reuse as a platform",
+      "summary": "Superchargers, early Powerwalls and later products shared parts, software and teams."
+    },
+    {
+      "at": "00:28:25",
+      "title": "Signs of commercial success",
+      "summary": "Utility programs, Puerto Rico demand, weekly output and a brand name that became generic."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Expected cuts to net metering in markets such as Hawaii and California made a good battery offer close to existential for SolarCity, and that request led Tesla to build the first Powerwall.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:07:55",
+      "quote": "they knew that it was almost existential to them to have a great battery offering",
+      "concepts": [
+        "Net Energy Metering",
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tesla made the first Powerwall compatible with many inverter brands because SolarCity worked with several vendors and Tesla had neither the team nor the time to develop its own grid-interactive backup inverter.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:07:55",
+      "quote": "We didn't have the time to develop a grid interactive inverter that could back up a house",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Before the first Powerwall, Tesla and SolarCity put roughly a thousand improvised systems based on Model S battery modules into homes, in a trial tied to California's self-generation incentive.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:06:12",
+      "quote": "I think we did a thousand of these early systems with with Solar City",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Planned wildfire shutoffs in California turned the home battery into a backup power product as well as a way to use rooftop solar.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:09:14",
+      "quote": "but also about providing you some amount of energy resiliency, energy security",
+      "concepts": [
+        "Public Safety Power Shutoff",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tesla's early Powerwall and Powerpack products were engineered by a couple dozen people, at a time (2014 to 2019) when its car business was not sustainably profitable.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:10:39",
+      "quote": "this was like a couple dozen group of people that made that all happen on the engineering side",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Restructuring in the solar industry around 2016 let Tesla's energy group hire proven engineers from utility-scale solar and power electronics.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:11:58",
+      "quote": "a large sort of restructuring of the solar industry, the whole solar city acquisition. There was some talent available",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large storage contracts with financial consequences for delay gave Tesla's small energy team clear targets; the Southern California Edison project due by the end of 2016 sped up the battery module line.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:13:18",
+      "quote": "that commitment to deliver the Southern California Edison project by the end of 2016 really juiced the the module ramp",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When Panasonic's cell ramp fell short in 2017 and 2018, Tesla gave cells to vehicles and cut the Powerwall build plan, although a backlog was growing.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:16:59",
+      "quote": "we didn't have enough cells to go around between vehicles and energy",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The semiconductor shortage of the COVID period put Tesla's energy business behind vehicles again, because vehicles earned the money.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:16:59",
+      "quote": "vehicle's the bread winner energy, you know, you're going to have to get the scraps",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Creating demand in many markets and then failing to deliver Powerwalls burned relationships and staff, in Baglino's account, although he still thinks the allocation decisions were right.",
+      "kind": "opinion",
+      "speaker": "Drew Baglino",
+      "at": "00:18:28",
+      "quote": "it burned a lot of relationships. It burned a lot of people out in the team",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Tesla told Panasonic to stop making the energy storage cell so that it could ramp vehicle cells, which pushed the energy team to find a new source of supply.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:20:47",
+      "quote": "we simplified their life by telling them they didn't even need to make the energy cell anymore",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Tesla chose cylindrical cells because they were the only batteries built in high volume at the time, and storage needed cells that last 4,000 to 10,000 cycles and 10 to 20 years.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:22:05",
+      "quote": "they were the only batteries built in in high volume",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LG agreed to supply Tesla's home batteries through its IT cell unit, which needed a new market because laptops had moved from cylindrical to pouch cells.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:24:06",
+      "quote": "the laptop industry had sort of moved away from cylindrical cells at this point",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Panasonic took a very large risk on the Reno battery factory, which was planned to be bigger than all others combined, in a country where it had never made batteries, a state with no manufacturing base, and with a startup as its partner.",
+      "kind": "opinion",
+      "speaker": "Drew Baglino",
+      "at": "00:25:45",
+      "quote": "to build a single factory bigger than all other factories combined in a new country",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tesla saved resources by reusing technology across products: the first Superchargers used the Model S onboard charger, early Powerwalls used its battery module, and energy firmware used the car's software systems.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:27:24",
+      "quote": "I think that is the way to be efficient with resources is like how do you be strategic with reuse",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Baglino judged Powerwall 2 a commercial success when its virtual power plant use was requested worldwide, other utilities copied the Green Mountain Power program and sales partners kept asking for more.",
+      "kind": "opinion",
+      "speaker": "Drew Baglino",
+      "at": "00:28:25",
+      "quote": "When we saw the Green Mountain Power model be replicated with other utilities",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Puerto Rico may still be the largest single market for the Powerwall, after a hurricane left the grid out for a long period. Baglino is not certain of the ranking.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:28:25",
+      "quote": "I think that might be the single largest power wall market still",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tesla alone deployed 30 GWh of storage in 2024, while grid storage was close to zero in 2014, as Baglino puts it.",
+      "kind": "number",
+      "speaker": "Drew Baglino",
+      "at": "00:32:53",
+      "quote": "2024 Tesla alone did 30 gatt hours",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fixed grid infrastructure gives the most value when it is used in both directions and near capacity all day, which calls for storage both at the edge and at the center of the grid.",
+      "kind": "opinion",
+      "speaker": "Drew Baglino",
+      "at": "00:05:09",
+      "quote": "energy and storage really on both sides, both at the edge and and at the",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Powerwall 2 energy capacity",
+      "value": "14",
+      "unit": "kWh",
+      "as_of": "2016",
+      "region": null,
+      "speaker": "Lara Pierpoint",
+      "at": "00:03:40"
+    },
+    {
+      "metric": "Powerwall 2 power output",
+      "value": "7",
+      "unit": "kW",
+      "as_of": "2016",
+      "region": null,
+      "speaker": "Lara Pierpoint",
+      "at": "00:03:40"
+    },
+    {
+      "metric": "Early home battery systems installed with SolarCity before Powerwall 1",
+      "value": "about 1,000",
+      "unit": "systems",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Drew Baglino",
+      "at": "00:06:12"
+    },
+    {
+      "metric": "Battery module output targeted in the 2016 ramp for Powerwall 2 and Powerpack 2",
+      "value": "1,000 to 2,000",
+      "unit": "modules/week",
+      "as_of": "2016",
+      "region": "Reno, Nevada",
+      "speaker": "Drew Baglino",
+      "at": "00:13:18"
+    },
+    {
+      "metric": "Powerwall output reached in Reno",
+      "value": "7,000",
+      "unit": "units/week",
+      "as_of": null,
+      "region": "Reno, Nevada",
+      "speaker": "Drew Baglino",
+      "at": "00:28:25"
+    },
+    {
+      "metric": "Cycle life needed from cells for storage and vehicles",
+      "value": "4,000 to 10,000",
+      "unit": "cycles",
+      "as_of": "2017",
+      "region": null,
+      "speaker": "Drew Baglino",
+      "at": "00:22:05"
+    },
+    {
+      "metric": "Storage deployed by Tesla in the year",
+      "value": "30",
+      "unit": "GWh",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Drew Baglino",
+      "at": "00:32:53"
+    },
+    {
+      "metric": "Money raised by Heron Power to build solid-state transformers",
+      "value": "38",
+      "unit": "million $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Strategic reuse",
+      "explanation": "Build the next product from parts, software and processes already made for the last one. It saves money and people when both are scarce, and it works best when teams can see each other's work.",
+      "speaker": "Drew Baglino",
+      "at": "00:27:24"
+    },
+    {
+      "name": "Hard external deadlines as a ramp tool",
+      "explanation": "A signed contract with financial consequences gives a small team a clear problem and wins resources inside a larger company that has other priorities.",
+      "speaker": "Drew Baglino",
+      "at": "00:11:58"
+    },
+    {
+      "name": "Look for the supplier who needs a new market",
+      "explanation": "A buyer with little leverage can still win a strong partner by finding the unit whose old market is shrinking, because it has a reason to take a risk on a new product.",
+      "speaker": "Drew Baglino",
+      "at": "00:24:06"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Tesla's stationary storage deployments will grow 50% in 2025, as Lacey reports the company's expectation.",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:00",
+      "quote": "Tesla doubled its stationary storage deployments last year and expects 50% growth this year",
+      "deadline": "2025"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Net Energy Metering",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Public Safety Power Shutoff",
+    "Battery Energy Storage System",
+    "Cycle Aging",
+    "Virtual Power Plant",
+    "Grid Resilience",
+    "Net Billing"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "SolarCity",
+      "kind": "company"
+    },
+    {
+      "name": "Panasonic",
+      "kind": "company"
+    },
+    {
+      "name": "LG",
+      "kind": "company"
+    },
+    {
+      "name": "Heron Power",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Green Mountain Power",
+      "kind": "company"
+    },
+    {
+      "name": "Hornsdale Power Reserve",
+      "kind": "company"
+    },
+    {
+      "name": "Drew Baglino",
+      "kind": "person"
+    },
+    {
+      "name": "Lara Pierpoint",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Elon Musk",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "The Green Blueprint",
+      "author": "Latitude Media",
+      "at": "00:00:00"
+    }
+  ],
+  "open_questions": [
+    "How much did Tesla's vehicle business subsidize its energy business before the latter became profitable?",
+    "Would more secure cell supply have let Tesla sell far more Powerwalls in 2017 and 2018, and how large was the backlog?",
+    "How do storage makers that depend on a vehicle parent allocate cells today when supply is short?"
+  ]
+}

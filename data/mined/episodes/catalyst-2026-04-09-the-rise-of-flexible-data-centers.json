@@ -1,0 +1,607 @@
+{
+  "episode_id": "catalyst-2026-04-09-the-rise-of-flexible-data-centers",
+  "one_liner": "Emerald AI's CEO argues that data center flexibility is now held back less by AI workloads than by utilities, which rarely offer faster or larger connections in return for a few curtailed hours a year.",
+  "summary": "Shayle Kann talks with Varun Sivaram, chief executive of Emerald AI, a data center flexibility company in which Kann's firm had just led a $25 million round. Sivaram opens with forecasts: 224 GW of added summer peak from NERC, 94% of PJM's projected peak growth from data centers, and up to 17% of US power by 2030 from EPRI. Building for all of it risks higher rates and slower AI growth, he says, while a grid used at about 50% or less for most of the year has more than 100 GW of room if data centers ramp down partially in rare peak hours. His main point is a mismatch. AI companies now sell service tiers with different urgency, such as Google's flex and priority inference, but utilities mostly sell one firm service. Kann adds that curtailing chips to save on the power bill does not pay, because token revenue is so much larger, while a faster or bigger connection changes the sum entirely. Sivaram half disagrees: some inference can already be slowed cheaply, and falling token prices will make power cost matter more. He cites a paper led by his own chief scientist finding 18 to 55% power flexibility across workloads, and five demonstrations. Both also call coordination among owner, tenant, cloud provider, model server and end user complicated; Sivaram expects it to follow once the grid offers a reward. They then place workload flexibility at the cheap end of a small dispatch curve inside the data center, ahead of batteries and generators. Sivaram treats on-site power as a bridge to the grid, not a permanent island, and expects a 100 MW flexible facility later in 2026.",
+  "why_it_matters": "The episode moves the question from whether AI computing can bend to whether utilities will reward it with speed or size of connection. That gives a clear thing to watch: tariffs that trade 50 to 200 curtailed hours a year for earlier or larger service. Both speakers have money in the answer, since Sivaram runs Emerald AI and Kann's fund led its latest round, which equipment makers Siemens, Eaton and GE Vernova also joined. The flexibility range Sivaram cites comes from the company's own chief scientist.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "transmission-interconnection",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Varun Sivaram",
+      "role": "Chief executive officer",
+      "org": "Emerald AI"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Setup and disclosure",
+      "summary": "Kann explains why he came to believe data centers should be flexible and discloses that Energy Impact Partners led Emerald's $25 million round."
+    },
+    {
+      "at": "00:04:12",
+      "title": "Load forecasts and affordability",
+      "summary": "NERC, PJM and EPRI figures, and why affordability has moved to the front of the debate."
+    },
+    {
+      "at": "00:06:38",
+      "title": "The gap between compute tiers and utility tiers",
+      "summary": "AI providers now sell different levels of urgency; utilities mostly sell one firm service."
+    },
+    {
+      "at": "00:10:51",
+      "title": "What demand response leaves out",
+      "summary": "Existing programs pay for curtailment but do not offer a faster or larger connection."
+    },
+    {
+      "at": "00:15:05",
+      "title": "The economics of curtailing GPUs",
+      "summary": "Bill savings rarely justify lost tokens, but connection speed and size can."
+    },
+    {
+      "at": "00:19:39",
+      "title": "Which workloads can bend",
+      "summary": "An 18 to 55% range across workload types, and demonstrations of throttling and moving work."
+    },
+    {
+      "at": "00:24:07",
+      "title": "A problem with many parties",
+      "summary": "Owner, operator, tenant, inference service and end user all have to act together at the grid connection."
+    },
+    {
+      "at": "00:28:18",
+      "title": "On-site power and hybrid AI factories",
+      "summary": "Bridge power can be coordinated with compute flexibility and later serve the grid."
+    },
+    {
+      "at": "00:31:45",
+      "title": "A dispatch curve inside the data center",
+      "summary": "Workload flexibility first, then batteries and generators, in an order that changes over time."
+    },
+    {
+      "at": "00:36:58",
+      "title": "Charging batteries, and what comes next",
+      "summary": "Large on-site batteries themselves require load flexibility; a 100 MW flexible facility is planned for later in 2026."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sivaram cites a January 2026 NERC forecast of a 224 GW increase in summer peak demand, almost all from data centers, and puts that at between a quarter and a third of peak demand. He does not state the forecast period.",
+      "kind": "number",
+      "speaker": "Varun Sivaram",
+      "at": "00:04:12",
+      "quote": "a summer peak increase of 224 gigawatts, almost all of which will come from data centers",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers account for 94% of PJM's projected peak load growth, as cited by Emerald AI's chief executive in April 2026.",
+      "kind": "number",
+      "speaker": "Varun Sivaram",
+      "at": "00:04:12",
+      "quote": "Data centers now account for 94% of PJM's projected peak load growth",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers may not have caused past rate increases, and some data shows rates rose more slowly where data centers grew faster. Going forward, Sivaram argues, they could well cause affordability problems if they drive most peak growth and nothing offsets the grid build-out.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:05:19",
+      "quote": "in areas where data centers grew more quickly, rates actually increased more slowly",
+      "concepts": [
+        "Energy Affordability",
+        "Large Load Rate Impact",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US grid is used at roughly 50% or less during most of the year, which Emerald AI says leaves more than 100 GW that could serve data centers if they ramp down partially for a limited time at rare peaks.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:07:39",
+      "quote": "The grid is utilized at roughly 50% or less during most of the year",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "System Headroom",
+        "Flexible Data Center",
+        "Grid Utilization Metric"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI providers have begun to sell computing by urgency: Google's flex and priority inference tiers, announced in April 2026, and Anthropic's peak period with tighter rate limits. Sivaram believes such tiers will fairly soon let operators use workload differences to throttle power.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:08:46",
+      "quote": "Just earlier this week, Google announced its flex and priority inference tiers",
+      "concepts": [
+        "AI Inference Workload",
+        "Temporal Flexibility",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response pays for curtailment or lowers the bill. What data centers would value, and what Sivaram says does not generally exist as a product, is a larger or faster grid connection in exchange for occasional curtailment.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:10:51",
+      "quote": "That benefit is a larger power connection or faster access to the power grid",
+      "concepts": [
+        "Demand Response",
+        "Speed to Power",
+        "Non-Firm Load Service",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities have promised firm service for over a century, so a non-firm tier that lets a customer skip the line is largely missing and raises legal questions.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:11:52",
+      "quote": "there really isn't this non firm service tier that allows you to skip the line",
+      "concepts": [
+        "Non-Firm Load Service",
+        "Electric Service Obligation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google has contracted about 1 GW of flexible data center capacity across what Sivaram thinks are five utility territories, at least some of which offer benefits such as faster or larger connections.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:12:54",
+      "quote": "Google now uh has reached a gigawatt of contracted flexible capacity across, I think, five different utility territories",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Curtailing chips only to save on the electricity bill generally does not pay, because revenue per unit of power is far above the cost of power. Kann argues that a faster or larger connection is worth orders of magnitude more and reverses the conclusion.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:16:11",
+      "quote": "the economics of getting a data center connected larger or faster are orders of magnitude different",
+      "concepts": [
+        "Speed to Power",
+        "Demand Response",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Sivaram's example, raising a 200 MW data center to 230 MW a year ahead of schedule creates billions of dollars of value even after the cost of curtailing at rare peak hours. He gives no calculation.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:16:11",
+      "quote": "you create billions of dollars of value, even netting out the cost of some of the downtime",
+      "concepts": [
+        "Speed to Power",
+        "Flexible Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A lower utility service tier for data centers would mean curtailing for something like 50 to 200 hours a year, by Sivaram's rough estimate.",
+      "kind": "number",
+      "speaker": "Varun Sivaram",
+      "at": "00:15:05",
+      "quote": "call it 50 or 100 or 200 hours a year that you'd have to curtail",
+      "concepts": [
+        "Non-Firm Load Service",
+        "Curtailment-Enabled Headroom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chips can run at a different point on their power-performance curve, so that power falls by more than token output does. That makes temporary power cuts cheap for some inference workloads.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:17:25",
+      "quote": "I can reduce peak power by a larger amount than the token generation that I'm avoiding",
+      "concepts": [
+        "AI Inference Workload",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As the cost of generating tokens falls toward the cost of power, data centers will have more reason to respond to power prices, not only to the offer of a faster connection.",
+      "kind": "forecast",
+      "speaker": "Varun Sivaram",
+      "at": "00:17:25",
+      "quote": "the cost of token generation asymptotically approaches the cost of power",
+      "concepts": [
+        "AI Inference Workload",
+        "Economic Demand Response"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A March 2026 paper by Emerald AI's chief scientist, Boston University professor Ayse Coskun, and two co-authors found 18 to 55% power flexibility across representative training, inference and fine-tuning workloads. The authors have ties to the company selling the software.",
+      "kind": "number",
+      "speaker": "Varun Sivaram",
+      "at": "00:19:39",
+      "quote": "18 to 55% power flexibility opportunity across a range of different representative AI workloads",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a demonstration with Oracle, Emerald AI rerouted inference queries from Virginia to Chicago to meet a power limit during Dominion's winter peak, moving queries within milliseconds.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:21:43",
+      "quote": "we showcased migrating AI workloads from one location, Virginia, to another, Chicago",
+      "concepts": [
+        "Spatial Flexibility",
+        "AI Inference Workload",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A flexible data center needs its owner, operator, cloud tenant, inference service and end user to act together so that net withdrawal at the point of interconnection follows the grid signal. Sivaram says they will cooperate once the grid offers a real economic reward.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:26:12",
+      "quote": "all of those layers have to work together so that the data center at the point of common coupling",
+      "concepts": [
+        "Flexible Data Center",
+        "Point of Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sivaram argues data centers should not stay off-grid for good, because the system would lose what he calls its biggest source of anchor tenant revenue. He accepts on-site generation as rational bridge power in the near term.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:29:28",
+      "quote": "the system loses their biggest source of anchor tenant revenue",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Generation",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NVIDIA's DSX reference design for AI factories includes a flexibility element with Emerald AI as a software partner. Emerald and six large US power companies say sites with bridge power will be treated as hybrid AI factories that can serve the grid as one unit.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:30:34",
+      "quote": "even if you are putting on bridge power, we're gonna incorporate that into the DSX reference design",
+      "concepts": [
+        "Flexible Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Inside a data center, workload flexibility should be the first and cheapest resource used, as long as customer service levels hold. Kann says a cut of about 20% may be cheapest through workloads, while going to zero calls for an on-site generator sized to the whole load.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:33:51",
+      "quote": "if you need to flex down 20%, it actually might make more sense in most cases just to do the workload flex",
+      "concepts": [
+        "Merit Order",
+        "Flexible Data Center",
+        "Behind-the-Meter Generation",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 200 MW data center with a 200 MW connection cannot charge a large on-site battery at full load. It needs either a bigger connection or workload flexibility to make room for charging.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:36:58",
+      "quote": "you need to figure out how to be flexible on your power consumption from the data center",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Interconnection",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Forecast increase in summer peak demand (NERC, as cited)",
+      "value": "224",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "NERC footprint",
+      "speaker": "Varun Sivaram",
+      "at": "00:04:12"
+    },
+    {
+      "metric": "Data center share of PJM projected peak load growth",
+      "value": "94",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Varun Sivaram",
+      "at": "00:04:12"
+    },
+    {
+      "metric": "Upper forecast of data center share of US power (EPRI, as cited)",
+      "value": "up to 17",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Varun Sivaram",
+      "at": "00:04:12"
+    },
+    {
+      "metric": "Grid utilization during most of the year",
+      "value": "roughly 50 or less",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Varun Sivaram",
+      "at": "00:07:39"
+    },
+    {
+      "metric": "Unused grid capacity open to flexible data centers, as claimed",
+      "value": "more than 100",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Varun Sivaram",
+      "at": "00:07:39"
+    },
+    {
+      "metric": "Google's contracted flexible capacity",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Varun Sivaram",
+      "at": "00:12:54"
+    },
+    {
+      "metric": "Curtailment implied by a lower service tier, rough estimate",
+      "value": "50 to 200",
+      "unit": "hours per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Varun Sivaram",
+      "at": "00:15:05"
+    },
+    {
+      "metric": "Power flexibility across AI workload types, paper led by Emerald AI's chief scientist",
+      "value": "18 to 55",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "Varun Sivaram",
+      "at": "00:19:39"
+    },
+    {
+      "metric": "Power reduction shown in the London soccer halftime demonstration",
+      "value": "30 or 40",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United Kingdom",
+      "speaker": "Varun Sivaram",
+      "at": "00:20:40"
+    },
+    {
+      "metric": "Emerald AI funding round led by Energy Impact Partners",
+      "value": "25",
+      "unit": "$ million",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:01:03"
+    },
+    {
+      "metric": "Planned size of the first commercial-scale flexible AI facility",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Varun Sivaram",
+      "at": "00:39:05"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Pay for flexibility with speed, not savings",
+      "explanation": "When output is worth far more than the power behind it, a discount will not change behavior. A scarce good will: earlier access or a larger connection. Match the reward to what the customer is actually short of.",
+      "speaker": "Shayle Kann",
+      "at": "00:16:11"
+    },
+    {
+      "name": "The dispatch curve inside the data center",
+      "explanation": "Treat on-site options as a small merit order for meeting a grid request: workload flexibility first, then batteries, fuel cells or generators. Sivaram adds that the order moves constantly with battery limits, job mix and forecasts.",
+      "speaker": "Shayle Kann",
+      "at": "00:32:49"
+    },
+    {
+      "name": "Widen the closed system",
+      "explanation": "Data centers have been optimized as a closed system of chips and fiber. Putting the grid inside the boundary adds transmission congestion and generation shortage to the problem, and changes where and when it makes sense to compute.",
+      "speaker": "Varun Sivaram",
+      "at": "00:23:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Emerald AI, NVIDIA, Digital Realty, EPRI, Dominion and PJM will put together what Sivaram calls the world's first 100 MW commercial-scale, truly power-flexible AI facility later in 2026.",
+      "speaker": "Varun Sivaram",
+      "at": "00:39:05",
+      "quote": "we will put together the world's first uh 100 megawatt commercial scale AI factory that is truly power flexible",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What limits data center flexibility",
+      "position": "The main limit is now the lack of differentiated service from utilities, not the unwillingness or inability of AI workloads to bend.",
+      "against": "The common view, which Kann describes, that uptime and latency needs on the compute side are the main limiter",
+      "speaker": "Varun Sivaram",
+      "at": "00:15:05"
+    },
+    {
+      "topic": "Whether power cost alone can justify curtailing AI chips",
+      "position": "In some cases it already does, and it will more often as token prices fall toward the cost of power.",
+      "against": "Shayle Kann's view that curtailing only for bill savings generally does not pay",
+      "speaker": "Varun Sivaram",
+      "at": "00:17:25"
+    },
+    {
+      "topic": "Taking data centers off the grid",
+      "position": "Permanent off-grid supply is short-sighted because the system loses revenue from its largest new customers.",
+      "against": "People who say off-grid data centers would shield ratepayers from peak growth and bill increases",
+      "speaker": "Varun Sivaram",
+      "at": "00:28:18"
+    }
+  ],
+  "concepts": [
+    "Flexible Data Center",
+    "Data Center",
+    "Load Growth",
+    "Peak Demand",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Spatial Flexibility",
+    "Curtailment-Enabled Headroom",
+    "System Headroom",
+    "Grid Utilization Metric",
+    "Demand Response",
+    "Non-Firm Load Service",
+    "Speed to Power",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Energy Affordability",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Storage",
+    "Off-Grid Data Center",
+    "Merit Order",
+    "Point of Interconnection",
+    "Co-Location"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bit-Watt Spread",
+      "definition": "The gap between the revenue a data center earns from computing per unit of power and what that power costs. When it is wide, bill savings alone do not justify curtailing chips.",
+      "aliases": [
+        "bitwatt spread",
+        "watt-bit spread"
+      ]
+    },
+    {
+      "name": "Bridge Power",
+      "definition": "On-site generation or storage that serves a large load until its full grid connection is available, after which it can back up the site or support the grid.",
+      "aliases": [
+        "bridging power",
+        "interim on-site power"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Emerald AI",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Digital Realty",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Portland General Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Varun Sivaram",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "March 2026 paper on power flexibility across representative AI workloads (title not given on air)",
+      "author": "Ayse Coskun and two co-authors",
+      "at": "00:19:39"
+    },
+    {
+      "kind": "paper",
+      "title": "Nature Energy article on a 25 cents per watt installed solar cost target",
+      "author": "Varun Sivaram and Shayle Kann",
+      "at": "00:03:11"
+    }
+  ],
+  "open_questions": [
+    "Which utilities will offer a tariff that trades 50 to 200 curtailed hours a year for an earlier or larger connection, and will regulators accept a faster line for flexible loads?",
+    "Does the 18 to 55% flexibility range hold outside demonstrations, with paying customers and tight service agreements?",
+    "Who pays, and who is liable, when one layer of the owner, cloud, inference and end-user chain does not respond?",
+    "How much of the claimed 100 GW of unused capacity sits where data centers want to connect?",
+    "Will on-site bridge power join the grid later, or become permanent?"
+  ]
+}

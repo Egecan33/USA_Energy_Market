@@ -1,0 +1,533 @@
+{
+  "episode_id": "people-in-power-2026-08-27-ziad-alaywan-on-the-creation-of",
+  "one_liner": "Ziad Alaywan, who ran CAISO market operations in the California energy crisis, recalls how traders used rules built on goodwill, praises EDAM, and worries that its seam with Markets+ will be exploited too.",
+  "summary": "Jason Fordney interviews Ziad Alaywan, founder and CEO of ZGlobal, a firm that develops, interconnects and schedules projects and operates about 10,000 MW of generation and load in the market. Alaywan first describes the storage business: uncertainty over tariffs and tax credits led some buyers to start with four-hour batteries and leave room for four more, while eight-hour buyers are those who need them for state compliance, not for economics only. He then tells how CAISO was built. A PG&E system operator, he was assigned to implement AB 1890, hired by the state before the ISO existed, and told by interim CEO David Freeman that he had two years. PG&E signed the lease on the Folsom building because the ISO could not. The market went live in March 1998. In the first weeks of the energy crisis he saw power generated in Los Angeles leaving for Arizona while unusually large volumes arrived from the Northwest at a much higher price. He called it megawatt laundering. The rules allowed it, he says, and the ISO had relied on goodwill, perhaps naively; the courts later found it wrong. FERC was slow while the ISO spent $50 million to $100 million a day. That history shapes his view of today's Western markets. EDAM solves an old problem because owners can offer unused transmission and generation without joining the ISO fully, and he is relieved that Los Angeles, SMUD and the Imperial district are joining. He worries that the seam with Markets+ will create complexity that traders use. Early data suggests to him that PacifiCorp gains more than California so far, but he says one mild summer proves nothing.",
+  "why_it_matters": "This is a first-hand account of how the ISO's own market director first spotted crisis-era gaming: matching exports and imports in the same hour at different prices. Alaywan links that memory to the EDAM and Markets+ seam. He is not neutral, since his firm bids resources into the CAISO market, and his dates and dollar figures are from memory.",
+  "signal": 3,
+  "pillars": [
+    "regional-markets",
+    "wholesale-design",
+    "trading-risk",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Ziad Alaywan",
+      "role": "Founder and CEO; former director of market operations at CAISO",
+      "org": "ZGlobal"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:09",
+      "title": "What ZGlobal does",
+      "summary": "The firm develops, interconnects and schedules projects, and operates about 10,000 MW of generation and load in the market."
+    },
+    {
+      "at": "00:07:27",
+      "title": "Four-hour and eight-hour batteries",
+      "summary": "Tax credit and tariff uncertainty pushed buyers to four hours, with eight-hour demand tied to state compliance."
+    },
+    {
+      "at": "00:08:49",
+      "title": "From PG&E dispatcher to building the ISO",
+      "summary": "AB 1890 led to a stakeholder-run ISO that Alaywan joined before it legally existed."
+    },
+    {
+      "at": "00:13:17",
+      "title": "An empty building in Folsom",
+      "summary": "PG&E signed the ten-year lease at its own risk because the ISO did not exist yet."
+    },
+    {
+      "at": "00:15:59",
+      "title": "The energy crisis from the control room",
+      "summary": "Simultaneous exports to Arizona and imports from the Northwest gave away what Alaywan called megawatt laundering."
+    },
+    {
+      "at": "00:23:42",
+      "title": "Slow regulators and long litigation",
+      "summary": "FERC took months to act while daily costs ran to tens of millions of dollars, and litigation went on for more than a decade."
+    },
+    {
+      "at": "00:26:50",
+      "title": "Why EDAM works for asset owners",
+      "summary": "Owners can take part in day-ahead optimization without turning their assets over to the ISO."
+    },
+    {
+      "at": "00:32:25",
+      "title": "Markets+, seams and distrust of California",
+      "summary": "Alaywan worries that a seam between two Western markets will be exploited and sees politics behind the split."
+    },
+    {
+      "at": "00:40:15",
+      "title": "Early EDAM results",
+      "summary": "Regions outside California seem to be buying cheaper daytime power, but one mild summer is too short to judge."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Early in the California energy crisis, CAISO staff saw generators in Los Angeles exporting large amounts of power to Arizona in the same hours that unusually large volumes flowed in from the Northwest.",
+      "kind": "fact",
+      "speaker": "Ziad Alaywan",
+      "at": "00:19:16",
+      "quote": "we notice that we're exporting a large amount of power to Arizona",
+      "concepts": [
+        "Anti-Manipulation Rule",
+        "Balancing Authority"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The round trip mattered to CAISO because the price of the power coming back into California was much higher than the price of the power leaving; Alaywan called the pattern megawatt laundering.",
+      "kind": "mechanism",
+      "speaker": "Ziad Alaywan",
+      "at": "00:20:24",
+      "quote": "the price that you are getting it is much higher than the price that was leaving",
+      "concepts": [
+        "Anti-Manipulation Rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Alaywan says CAISO's original market rules allowed the crisis-era trading patterns, and that the ISO relied on the goodwill of participants not to take advantage, which he now calls perhaps a little naive.",
+      "kind": "opinion",
+      "speaker": "Ziad Alaywan",
+      "at": "00:21:26",
+      "quote": "the rules allow that, uh, but we kind of relied on the goodwill of people not to not to uh take advantage",
+      "concepts": [
+        "Anti-Manipulation Rule",
+        "Market Power Mitigation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many people challenge Alaywan to show where the ISO tariff said their crisis-era behavior was wrong; his answer is that it could hurt people and that the courts later determined it was wrong.",
+      "kind": "fact",
+      "speaker": "Ziad Alaywan",
+      "at": "00:22:37",
+      "quote": "where is it in the ISO tariff says that what I'm doing is wrong",
+      "concepts": [
+        "Anti-Manipulation Rule"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During the California crisis the ISO was spending roughly $50 million to $100 million a day, by Alaywan's recollection, while FERC took about nine months to react.",
+      "kind": "number",
+      "speaker": "Ziad Alaywan",
+      "at": "00:23:42",
+      "quote": "we were spending fifty, sixty, seventy, a hundred million dollars a day",
+      "concepts": [
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Alaywan says a lot of the money taken by parties that gamed the California market was eventually recovered, but that it took ten years or more.",
+      "kind": "fact",
+      "speaker": "Ziad Alaywan",
+      "at": "00:15:59",
+      "quote": "we got a lot of the money back eventually. It took 10 years or more",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "With PG&E bankrupt during the crisis, CAISO had to fax the state of California each morning with the amount of money needed to keep the lights on.",
+      "kind": "fact",
+      "speaker": "Ziad Alaywan",
+      "at": "00:15:59",
+      "quote": "we had to fax what is it, how much money we need to keep the lights on",
+      "concepts": [
+        "Counterparty Credit Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E signed the ten-year lease on CAISO's first Folsom building because the ISO did not legally exist, and accepted the cost if the ISO never happened.",
+      "kind": "fact",
+      "speaker": "Ziad Alaywan",
+      "at": "00:13:17",
+      "quote": "if the ISO happens great if it doesn't it'll be our cost",
+      "concepts": [
+        "Independent System Operator",
+        "Electricity Restructuring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Alaywan was moved out of PG&E and onto the state's payroll because stakeholders complained that utility staff were still running the day-to-day implementation of AB 1890, California's restructuring law.",
+      "kind": "fact",
+      "speaker": "Ziad Alaywan",
+      "at": "00:11:05",
+      "quote": "stakeholders start complaining that utility folks is still managing all the day-to-day implementation of AB 1890",
+      "concepts": [
+        "Electricity Restructuring",
+        "Independent System Operator"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A transmission line with many owners, some outside the ISO or in other balancing authorities, is very hard to model in a market, which is why balkanized ownership makes markets work badly.",
+      "kind": "mechanism",
+      "speaker": "Ziad Alaywan",
+      "at": "00:28:01",
+      "quote": "when you operate a system that is sort of balkanized and transmission is uh own and operate by different parties, it's very difficult to create a market that functions well",
+      "concepts": [
+        "Balancing Authority",
+        "Market Seam"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EDAM lets owners of transmission and generation keep control and use of their assets, and offer what they do not use into the CAISO day-ahead market, without becoming full ISO members.",
+      "kind": "mechanism",
+      "speaker": "Ziad Alaywan",
+      "at": "00:29:02",
+      "quote": "if you don't use it, can we just throw it into the ISO market, have everybody else use it, and you can benefit from it",
+      "concepts": [
+        "Day-Ahead Market",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The day-ahead market matters more than real-time balancing because it carries roughly 90% of the business, by Alaywan's estimate; real time mostly corrects for weather surprises and outages.",
+      "kind": "number",
+      "speaker": "Ziad Alaywan",
+      "at": "00:31:21",
+      "quote": "not a lot of transaction goes in real time in this business day ahead is your is your 90% basically",
+      "concepts": [
+        "Day-Ahead Market",
+        "Real-Time Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Alaywan worries that the seam between EDAM and SPP's Markets+ will create complexity with unintended consequences that participants use for their own benefit, a lesson he takes from the energy crisis.",
+      "kind": "opinion",
+      "speaker": "Ziad Alaywan",
+      "at": "00:32:25",
+      "quote": "anytime you have uh complexity or scenes, you create unintended consequences",
+      "concepts": [
+        "Market Seam"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Alaywan sees no operational case for Northwest utilities to join an SPP market, because they are electrically closer to California, and suspects the reason is political: they may not want to deal with California.",
+      "kind": "opinion",
+      "speaker": "Ziad Alaywan",
+      "at": "00:32:25",
+      "quote": "electrically they're more connected with uh California, and except maybe they don't want to deal with California, so it is political",
+      "concepts": [
+        "Market Seam",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Having California's own balancing authorities, Los Angeles, SMUD and the Imperial district, in EDAM matters more to Alaywan than any other membership, because their absence from the ISO undercut its pitch to the Northwest for years.",
+      "kind": "opinion",
+      "speaker": "Ziad Alaywan",
+      "at": "00:37:06",
+      "quote": "Particularly happy that LA and SMUD and and ID is joining the EDAM",
+      "concepts": [
+        "Balancing Authority",
+        "Day-Ahead Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early EDAM price data shows regions outside California buying cheaper daytime energy from California, and Alaywan's tentative reading is that PacifiCorp has gained more than California so far, in a mild summer with no big heat wave.",
+      "kind": "opinion",
+      "speaker": "Ziad Alaywan",
+      "at": "00:40:15",
+      "quote": "our friends in the Pacific Corps are benefiting more than California",
+      "concepts": [
+        "Day-Ahead Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Governance of a Western regional market has a built-in tension, because California holds about half of the region's load by Alaywan's count, yet other participants may not want California to rule the market.",
+      "kind": "opinion",
+      "speaker": "Ziad Alaywan",
+      "at": "00:34:56",
+      "quote": "the fact is, California has half of the load in the West",
+      "concepts": [
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uncertainty over tax credit rules, tariffs and the origin of battery cells led some storage buyers to contract four hours first, with the option to add another four hours later.",
+      "kind": "fact",
+      "speaker": "Ziad Alaywan",
+      "at": "00:07:27",
+      "quote": "let's do four hours, and then if we can, if it works out, we can augment it for another four hours",
+      "concepts": [
+        "Battery Augmentation",
+        "Storage Duration",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Buyers of eight-hour batteries in California are those that need them to comply with state law, not buyers acting on economics only, according to Alaywan, whose firm has worked on a couple of eight-hour projects.",
+      "kind": "fact",
+      "speaker": "Ziad Alaywan",
+      "at": "00:08:49",
+      "quote": "eight hours are the ones that need to do it for compliance purposes with state law not you know not because of economics only",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Storage Duration",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid batteries follow the same operating principle as pumped hydro, storing when the price is low and generating when it is high, but are much more complicated than solar.",
+      "kind": "mechanism",
+      "speaker": "Ziad Alaywan",
+      "at": "00:06:24",
+      "quote": "you pump water uh up the hill when the price is low and then generate when the price is high",
+      "concepts": [
+        "Energy Arbitrage",
+        "Pumped Storage Hydropower",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Generation and load ZGlobal operates in the market",
+      "value": "about 10,000",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Ziad Alaywan",
+      "at": "00:05:19"
+    },
+    {
+      "metric": "ZGlobal projects under construction for 2027",
+      "value": "about 300",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Ziad Alaywan",
+      "at": "00:05:19"
+    },
+    {
+      "metric": "Eight-hour battery project under construction",
+      "value": "60",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Ziad Alaywan",
+      "at": "00:07:27"
+    },
+    {
+      "metric": "Helms pumped storage capacity",
+      "value": "1200",
+      "unit": "MW",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Ziad Alaywan",
+      "at": "00:06:24"
+    },
+    {
+      "metric": "Share of the state of California inside CAISO",
+      "value": "about 80",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Ziad Alaywan",
+      "at": "00:18:16"
+    },
+    {
+      "metric": "California's summer need met by imports",
+      "value": "roughly 30",
+      "unit": "percent",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Ziad Alaywan",
+      "at": "00:18:16"
+    },
+    {
+      "metric": "Balancing authorities in the West, as recalled",
+      "value": "45 to 48",
+      "unit": "balancing authorities",
+      "as_of": null,
+      "region": "Western Interconnection",
+      "speaker": "Ziad Alaywan",
+      "at": "00:18:16"
+    },
+    {
+      "metric": "ISO daily spending during the energy crisis, as recalled",
+      "value": "50 to 100",
+      "unit": "million $/day",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Ziad Alaywan",
+      "at": "00:23:42"
+    },
+    {
+      "metric": "Size of CAISO's first stakeholder board",
+      "value": "20",
+      "unit": "members",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Ziad Alaywan",
+      "at": "00:12:16"
+    },
+    {
+      "metric": "Share of market business done day-ahead, as estimated",
+      "value": "90",
+      "unit": "percent",
+      "as_of": null,
+      "region": "CAISO",
+      "speaker": "Ziad Alaywan",
+      "at": "00:31:21"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Megawatt laundering test",
+      "explanation": "When a region exports and imports unusually large volumes in the same hour, compare the two prices. If power returns at a much higher price than it left, someone is probably being paid for the round trip and not for serving load.",
+      "speaker": "Ziad Alaywan",
+      "at": "00:20:24"
+    },
+    {
+      "name": "Seams invite gaming",
+      "explanation": "Every added boundary or layer of complexity between markets creates unintended consequences, and participants will explore them for their own benefit. Judge a new market border by how it can be exploited, not only by how it is meant to work.",
+      "speaker": "Ziad Alaywan",
+      "at": "00:32:25"
+    },
+    {
+      "name": "Participation without marriage",
+      "explanation": "Regional markets grow faster when joining is not all or nothing. Letting owners keep their assets and offer only what they do not use removes the reason many have to say no.",
+      "speaker": "Ziad Alaywan",
+      "at": "00:30:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "About 300 MW of ZGlobal projects under construction in 2026 will come online in 2027.",
+      "speaker": "Ziad Alaywan",
+      "at": "00:05:19",
+      "quote": "300 megawatt right now under construction to come out you know online uh in 2027",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether crisis-era trading was wrong if the tariff did not forbid it",
+      "position": "It was wrong because it could hurt people and gamed the system, even if the rules did not clearly prohibit it.",
+      "against": "People who tell him that nothing in the ISO tariff barred the behavior",
+      "speaker": "Ziad Alaywan",
+      "at": "00:22:37"
+    },
+    {
+      "topic": "Northwest utilities joining an SPP market",
+      "position": "It makes no sense operationally, because they are electrically closer to California than to SPP.",
+      "against": "Northwest entities that choose SPP's Markets+ over EDAM",
+      "speaker": "Ziad Alaywan",
+      "at": "00:32:25"
+    }
+  ],
+  "concepts": [
+    "Independent System Operator",
+    "Electricity Restructuring",
+    "Anti-Manipulation Rule",
+    "Market Power Mitigation",
+    "Balancing Authority",
+    "Market Seam",
+    "Day-Ahead Market",
+    "Real-Time Market",
+    "Regional Transmission Organization",
+    "Battery Energy Storage System",
+    "Battery Augmentation",
+    "Storage Duration",
+    "Long-Duration Energy Storage",
+    "Pumped Storage Hydropower",
+    "Energy Arbitrage",
+    "Price Formation",
+    "Counterparty Credit Risk",
+    "Resource Adequacy"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Extended Day-Ahead Market",
+      "kind": "market"
+    },
+    {
+      "name": "Markets+",
+      "kind": "market"
+    },
+    {
+      "name": "California Electricity Crisis",
+      "kind": "event"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "PacifiCorp",
+      "kind": "company"
+    },
+    {
+      "name": "Enron",
+      "kind": "company"
+    },
+    {
+      "name": "Los Angeles Department of Water and Power",
+      "kind": "company"
+    },
+    {
+      "name": "Sacramento Municipal Utility District",
+      "kind": "company"
+    },
+    {
+      "name": "Imperial Irrigation District",
+      "kind": "company"
+    },
+    {
+      "name": "Regional Organization for Western Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "ZGlobal",
+      "kind": "company"
+    },
+    {
+      "name": "Ziad Alaywan",
+      "kind": "person"
+    },
+    {
+      "name": "David Freeman",
+      "kind": "person"
+    },
+    {
+      "name": "California Assembly Bill 1890",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Will the seam between EDAM and Markets+ be exploited in the way Alaywan fears, and who will monitor trades that cross it?",
+    "Will California customers gain from EDAM once a summer with a regional heat wave is in the data?",
+    "How will Western market governance treat California if it keeps more than half of the regional market's load?",
+    "Would eight-hour batteries be bought in California without state compliance requirements?"
+  ]
+}

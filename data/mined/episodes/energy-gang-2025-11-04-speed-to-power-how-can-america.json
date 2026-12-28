@@ -1,0 +1,609 @@
+{
+  "episode_id": "energy-gang-2025-11-04-speed-to-power-how-can-america",
+  "one_liner": "Five speakers at ACORE's 2025 Grid Forum argue that permitting reform, proactive planning, local resources and new wires on existing lines are the ways to add grid capacity fast enough for load growth.",
+  "summary": "Ed Crooks of Wood Mackenzie interviews five people at a forum hosted by the American Council on Renewable Energy (ACORE), a renewables trade group. Each speaks for a cause or a product. Heather Reams, whose group works with Republicans on clean energy, says permitting reform is wanted by both parties and that wind and solar are what can be built now, while a gas turbine means a five-year wait. She finds the Interior Department's new barriers surprising and hopes for a bill before the 2026 midterms. Richard Kauffman, chair of the Coalition for Green Capital, says most utility capital spending goes to distribution, so local resources can avoid cost, but project finance was not designed for small projects. Public lenders can build the first deal structure, as the New York Green Bank did for community solar. Rob Gramlich of Grid Strategies says the crisis will bring action, but perhaps only enough for the old needs. He wants FERC's new commissioners to defend Order 1920 as a pure transmission rule and does not know if they will. He also warns that cutting transmission spending to lower bills raises energy costs. Theodore Paradise sells advanced conductors at CTC Global and says a carbon core can double a line's capacity just by changing the wire; he describes a joint project call with Google that drew about 35 responses. Ray Long of ACORE closes with a figure from Grid Strategies: 120 GW needed by 2030. By ACORE's own count, taking wind, solar and batteries away would leave a 109 GW deficit. He asks for technology-neutral permitting reform within a year.",
+  "why_it_matters": "It collects the main arguments of the US clean energy and transmission camp in late 2025, with the figures it uses. The most useful parts are the split between fast options, such as reconductoring and distributed resources, and slow ones, such as new lines, and Gramlich's open doubt about whether FERC will keep enforcing Order 1920. No utility, consumer advocate or administration official answers these claims, so the vendor and trade group numbers need checking elsewhere.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "federal-policy-tax",
+    "demand-load-growth",
+    "project-finance-development",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Heather Reams",
+      "role": "President",
+      "org": "Citizens for Responsible Energy Solutions"
+    },
+    {
+      "name": "Richard Kauffman",
+      "role": "Chair",
+      "org": "Coalition for Green Capital"
+    },
+    {
+      "name": "Rob Gramlich",
+      "role": "Founder and president",
+      "org": "Grid Strategies"
+    },
+    {
+      "name": "Theodore Paradise",
+      "role": "Chief policy and grid strategy officer",
+      "org": "CTC Global"
+    },
+    {
+      "name": "Ray Long",
+      "role": "President and CEO",
+      "org": "American Council on Renewable Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:02",
+      "title": "Heather Reams on the politics of permitting",
+      "summary": "Permitting reform has support in both parties; new federal barriers to wind and solar surprised the industry."
+    },
+    {
+      "at": "00:10:13",
+      "title": "Richard Kauffman on financing local resources",
+      "summary": "Distribution drives utility spending, and green banks can create the financing structures small projects lack."
+    },
+    {
+      "at": "00:23:03",
+      "title": "Rob Gramlich on planning and FERC",
+      "summary": "Order 1920 is the framework for proactive planning, but its future under new commissioners is unknown."
+    },
+    {
+      "at": "00:30:30",
+      "title": "Affordability and transmission spending",
+      "summary": "Congestion is expensive and large lines have economies of scale, yet cost pressure favors small ones."
+    },
+    {
+      "at": "00:33:36",
+      "title": "Theodore Paradise on advanced conductors",
+      "summary": "A carbon core in place of steel can double capacity on existing corridors, according to the manufacturer."
+    },
+    {
+      "at": "00:43:16",
+      "title": "The Google partnership",
+      "summary": "A request for information brought about 35 responses and commercial negotiations on reconductoring projects."
+    },
+    {
+      "at": "00:48:31",
+      "title": "Ray Long on the 2030 gap",
+      "summary": "Demand, buyers and capital are present, but permits and government bottlenecks hold projects back."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Heather Reams says Senator Manchin intended a permitting reform package to follow the Inflation Reduction Act, and that because it never passed, some of the act's benefits were not realized.",
+      "kind": "fact",
+      "speaker": "Heather Reams",
+      "at": "00:02:09",
+      "quote": "Well, we didn't get the permitting part",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reams argues that wind, solar and batteries should be used because they are available now, while waiting for a gas turbine takes about five years.",
+      "kind": "opinion",
+      "speaker": "Heather Reams",
+      "at": "00:04:26",
+      "quote": "we have to wait five years for supply chains to catch up for a gas turbine",
+      "concepts": [
+        "Speed to Power",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reams, who works with Republican lawmakers, says the new barriers to wind and solar, primarily from the Interior Department, surprised the industry because the first Trump administration did not impose them.",
+      "kind": "opinion",
+      "speaker": "Heather Reams",
+      "at": "00:06:41",
+      "quote": "We didn't see this in Trump one",
+      "concepts": [
+        "Federal Permitting Nexus",
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Two-thirds of utility capital spending in the US goes to distribution, according to Richard Kauffman, so local resources that avoid distribution upgrades can lower the part of the bill that is rising most.",
+      "kind": "mechanism",
+      "speaker": "Richard Kauffman",
+      "at": "00:13:15",
+      "quote": "two-thirds of the capital spending that utilities have relates to distribution",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Avoided Cost",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Project finance fits small distributed projects badly: few banks offer it, many of them European, and the structure was not designed for small projects, new technology or unusual revenue streams.",
+      "kind": "mechanism",
+      "speaker": "Richard Kauffman",
+      "at": "00:14:19",
+      "quote": "the structure itself really wasn't designed for small projects",
+      "concepts": [
+        "Project Finance",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New York Green Bank designed the financing structure for community solar, built a loan portfolio to show that the loans were creditworthy, and conventional lenders are now prepared to lend to such projects.",
+      "kind": "fact",
+      "speaker": "Richard Kauffman",
+      "at": "00:16:30",
+      "quote": "built a portfolio loans to demonstrate that these loans were credit worthy",
+      "concepts": [
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kauffman says the US grid is built for the hottest days but paid for all year, with average utilization a little above half, so many places have enough generation and are short of distribution capacity.",
+      "kind": "number",
+      "speaker": "Richard Kauffman",
+      "at": "00:17:32",
+      "quote": "average capacity utilization is a little bit more than half",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Load Factor",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rob Gramlich expects the load growth crisis to bring significant grid action, roughly on the scale that was needed before, while the needs themselves have now increased.",
+      "kind": "forecast",
+      "speaker": "Rob Gramlich",
+      "at": "00:23:03",
+      "quote": "we will get significant action on the order of sort of what we needed before, but now the needs have just increased",
+      "concepts": [
+        "Load Growth",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Almost every data center wants full network access to the grid, according to Gramlich, who cites Wood Mackenzie for a figure of about 6% looking at behind-the-meter options.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:26:12",
+      "quote": "6% of them are actually looking at behind the meter options",
+      "concepts": [
+        "Data Center",
+        "Behind-the-Meter Generation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gramlich argues that FERC Order 1920 is technology neutral and includes load growth as a planning factor, so commissioners appointed by Trump should treat it as a pure transmission rule and defend it; he does not know whether they will.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:27:17",
+      "quote": "they should just look at that as a pure transmission order and follow through",
+      "concepts": [
+        "Long-Term Regional Transmission Planning",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cutting transmission spending to help consumers can cost them more, because congestion means running higher-cost plants to serve load, and the extra energy cost replaces the savings on wires.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:30:30",
+      "quote": "you're having to dispatch higher cost units to serve load",
+      "concepts": [
+        "Transmission Congestion",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Transmission has large economies of scale: high-voltage lines cost much less per delivered megawatt, and some US regions are planning 765 kV networks for the first time in decades, but cost pressure pushes regulators toward smaller lines.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:31:32",
+      "quote": "the dollars per delivered megawatt is much less if you do the high voltage kind",
+      "concepts": [
+        "765-Kilovolt Transmission",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "CTC Global, which makes the product, says replacing the steel core of a power line with carbon composite allows more aluminum at the same weight and diameter and doubles the energy the line can move, though transformers and breakers may also be needed.",
+      "kind": "mechanism",
+      "speaker": "Theodore Paradise",
+      "at": "00:35:50",
+      "quote": "you are able to put more aluminum on it at the same weight and the same diameter",
+      "concepts": [
+        "Advanced Conductor",
+        "Reconductoring",
+        "Thermal Limit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CTC Global counts about 125,000 miles of its advanced conductor installed worldwide, 92% of it outside the US; in the US it is used by 55 utilities in over 30 states, but often for niche projects.",
+      "kind": "number",
+      "speaker": "Theodore Paradise",
+      "at": "00:38:00",
+      "quote": "92% of that is outside the US",
+      "concepts": [
+        "Advanced Conductor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US utilities have been slow to adopt advanced conductors because planning looks 10 to 20 years ahead and speed was never part of it, so the usual answers were a new line or a like-for-like replacement, says CTC Global's Theodore Paradise.",
+      "kind": "mechanism",
+      "speaker": "Theodore Paradise",
+      "at": "00:40:05",
+      "quote": "speed has never really been a component of that",
+      "concepts": [
+        "Advanced Conductor",
+        "Speed to Power",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google and CTC Global asked in June 2025 for reconductoring project ideas and received about 35 responses in under a month; the offer is that Google puts up money, which avoids the usual fight over cost allocation.",
+      "kind": "fact",
+      "speaker": "Theodore Paradise",
+      "at": "00:47:26",
+      "quote": "We got about 35 responses from investor owned utilities, co-ops, munis, states",
+      "concepts": [
+        "Reconductoring",
+        "Transmission Cost Allocation",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Paradise says reconductoring in an existing corridor does not trigger new permitting or siting and is not held back by supply chains. He speaks for the manufacturer.",
+      "kind": "opinion",
+      "speaker": "Theodore Paradise",
+      "at": "00:47:26",
+      "quote": "We don't trigger new permitting, we don't trigger new siting",
+      "concepts": [
+        "Reconductoring",
+        "Right-of-Way"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The US needs to add 120 GW of electricity output by 2030, an estimate that Ray Long attributes to Grid Strategies and compares with 12 New York Cities of new power in four years.",
+      "kind": "forecast",
+      "speaker": "Ray Long",
+      "at": "00:52:44",
+      "quote": "120 gigawatts is the equivalent of adding 12 New York Cities worth of new power on the grid",
+      "concepts": [
+        "Load Growth",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Permitting takes up to 17 years for a US transmission project and more than five years for a generation project, says Long, who thinks both should take about 24 months.",
+      "kind": "number",
+      "speaker": "Ray Long",
+      "at": "00:54:46",
+      "quote": "right now it takes up to 17 years to permit",
+      "concepts": [
+        "Right-of-Way",
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ACORE, a renewables trade group, calculates that because of equipment availability only wind, solar, storage and about 8% natural gas can be built in the US by 2030, and that without wind, solar and batteries the deficit would be 109 GW.",
+      "kind": "forecast",
+      "speaker": "Ray Long",
+      "at": "00:55:55",
+      "quote": "if we take wind solar and batteries off the chart, we'll wind up with a hundred and nine gigawatt deficit by 2030",
+      "concepts": [
+        "Load Growth",
+        "Resource Adequacy",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Capital deployed by the Coalition for Green Capital and its network of green banks over 15 years",
+      "value": "almost 25 billion",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Richard Kauffman",
+      "at": "00:11:14"
+    },
+    {
+      "metric": "Share of utility capital spending related to distribution",
+      "value": "two-thirds",
+      "unit": "share",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Richard Kauffman",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Average capacity utilization of the grid",
+      "value": "a little more than half",
+      "unit": "share",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Richard Kauffman",
+      "at": "00:17:32"
+    },
+    {
+      "metric": "Share of data centers looking at behind-the-meter options, citing Wood Mackenzie",
+      "value": "about 6",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:26:12"
+    },
+    {
+      "metric": "CTC Global advanced conductor installed worldwide, company figure",
+      "value": "about 125,000",
+      "unit": "miles",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Theodore Paradise",
+      "at": "00:36:54"
+    },
+    {
+      "metric": "Share of CTC Global conductor installed outside the US, company figure",
+      "value": "92",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Theodore Paradise",
+      "at": "00:38:00"
+    },
+    {
+      "metric": "Responses to the Google and CTC Global request for information",
+      "value": "about 35",
+      "unit": "responses",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Theodore Paradise",
+      "at": "00:47:26"
+    },
+    {
+      "metric": "Added electricity output needed by 2030, Grid Strategies estimate cited by Long",
+      "value": "120",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Ray Long",
+      "at": "00:52:44"
+    },
+    {
+      "metric": "Expected spending on generation technologies and grid upgrades over the next 12 months, source not named",
+      "value": "2.2 trillion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Ray Long",
+      "at": "00:53:45"
+    },
+    {
+      "metric": "Longest time to permit a transmission project",
+      "value": "up to 17",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ray Long",
+      "at": "00:54:46"
+    },
+    {
+      "metric": "Power deficit in 2030 without new wind, solar and batteries, ACORE calculation",
+      "value": "109",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Ray Long",
+      "at": "00:55:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Availability of financing, not its cost",
+      "explanation": "Some useful projects stall because no lender has done such a deal before, not because loans are dear. A public lender can write the first structure and prove repayment, and private banks then follow, as with community solar in New York.",
+      "speaker": "Richard Kauffman",
+      "at": "00:11:14"
+    },
+    {
+      "name": "Buyers can pay to skip the queue of arguments",
+      "explanation": "Corporate power purchase agreements let large buyers bring generation with their own money. Google's reconductoring call applies the same idea to wires: when one party that values time pays, the cost allocation dispute falls away.",
+      "speaker": "Theodore Paradise",
+      "at": "00:44:23"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "CTC Global and Google aim to have the first reconductoring projects from their 2025 request under contract by the end of 2025, with construction targeted to start in 2026.",
+      "speaker": "Theodore Paradise",
+      "at": "00:47:26",
+      "quote": "we'd like to have those projects under contract by the end of the year",
+      "deadline": "2025-12-31"
+    },
+    {
+      "text": "If the US does not add the capacity needed by 2030, electricity prices will keep rising and outages are likely.",
+      "speaker": "Ray Long",
+      "at": "00:55:55",
+      "quote": "prices are gonna continue to go up, supply and demand",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether wind and solar weaken the grid",
+      "position": "Every electron is needed, and wind, solar and batteries are the resources available now while gas turbines take years to get.",
+      "against": "The view, put by Crooks as held by people in the administration, that wind and solar undermine dispatchable plants",
+      "speaker": "Heather Reams",
+      "at": "00:04:26"
+    },
+    {
+      "topic": "Transmission spending and consumer bills",
+      "position": "Stopping transmission investment is a false saving, because consumers then pay more through congestion and energy costs.",
+      "against": "The idea that cutting or shrinking transmission projects protects consumers from higher bills",
+      "speaker": "Rob Gramlich",
+      "at": "00:30:30"
+    },
+    {
+      "topic": "Affordability against climate goals",
+      "position": "The trade-off is in many cases a false dichotomy, since many distributed solutions are both cheaper and cleaner and unaddressed climate change brings its own bill.",
+      "against": "The framing that affordability and emissions cuts must compete",
+      "speaker": "Richard Kauffman",
+      "at": "00:20:41"
+    }
+  ],
+  "concepts": [
+    "Project Certainty",
+    "Speed to Power",
+    "Combustion Turbine",
+    "Federal Permitting Nexus",
+    "Distributed Energy Resource",
+    "Avoided Cost",
+    "Energy Affordability",
+    "Project Finance",
+    "Grid Utilization Metric",
+    "Load Factor",
+    "Peak Demand",
+    "Load Growth",
+    "Regional Transmission Planning",
+    "Data Center",
+    "Behind-the-Meter Generation",
+    "Large Load Interconnection",
+    "Long-Term Regional Transmission Planning",
+    "Transmission Congestion",
+    "765-Kilovolt Transmission",
+    "Advanced Conductor",
+    "Reconductoring",
+    "Thermal Limit",
+    "Transmission Cost Allocation",
+    "Hyperscale Data Center",
+    "Right-of-Way",
+    "Resource Adequacy"
+  ],
+  "new_concepts": [
+    {
+      "name": "Green Bank",
+      "definition": "A public or nonprofit lender that finances clean energy projects private banks do not yet serve, often by creating the first deal structure and showing that the loans are repaid.",
+      "aliases": [
+        "state green bank",
+        "national green bank"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "American Council on Renewable Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "Citizens for Responsible Energy Solutions",
+      "kind": "organization"
+    },
+    {
+      "name": "Coalition for Green Capital",
+      "kind": "organization"
+    },
+    {
+      "name": "New York Green Bank",
+      "kind": "organization"
+    },
+    {
+      "name": "Grid Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "CTC Global",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Interior",
+      "kind": "agency"
+    },
+    {
+      "name": "National Energy Dominance Council",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Rob Gramlich",
+      "kind": "person"
+    },
+    {
+      "name": "Richard Kauffman",
+      "kind": "person"
+    },
+    {
+      "name": "Heather Reams",
+      "kind": "person"
+    },
+    {
+      "name": "Theodore Paradise",
+      "kind": "person"
+    },
+    {
+      "name": "Ray Long",
+      "kind": "person"
+    },
+    {
+      "name": "Laura Swett",
+      "kind": "person"
+    },
+    {
+      "name": "David LaCerte",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Will FERC's new commissioners defend and enforce Order 1920?",
+    "Will Congress pass technology-neutral permitting reform before the 2026 midterms, as Reams hopes, or by the next Grid Forum, as Long hopes?",
+    "How much US line mileage could be reconductored before substations, transformers or voltage limits become the constraint?",
+    "What assumptions produce ACORE's 109 GW deficit, and how do later gas turbine deliveries change it?"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "episode_id": "usea-power-sector-2025-04-24-usea-power-sector-podcast-episode-133",
+  "one_liner": "ISO New England's Anne George says offshore wind helps especially in winter by sparing scarce gas and oil, while the region shifts to a seasonal, closer-in capacity auction and seeks lines to reach northern Maine wind.",
+  "summary": "Herman Trabish interviews Anne George, vice president and chief external affairs officer of ISO New England, in a series on offshore wind. George expects electricity use in the region to grow about 17% over ten years after decades of flat demand. The cause is state policy that electrifies transport and heating, and not data centers, whose growth has been smaller than elsewhere. She frames planning as three moving parts: demand growth, retirements and the pace of new supply. Solar already produces a duck curve with midday minimum load and an evening ramp, and the operator's study of a clean energy transition found more variability and shifting peaks. The market response is under way: a move from an auction three years ahead to a seasonal one held closer to need, new ways to measure each resource's reliability contribution, and possibly new flexibility services. She stresses that capacity no longer guarantees energy, because pipelines are limited and more output depends on weather. Offshore wind fits because it runs well in winter and saves gas and oil for calm periods. ISO New England has built contracted projects into its planning. On cost she is measured: development is expensive and needs long-term state contracts, but built projects bid low or negative prices, which can also starve plants still needed for reliability. She says the operator is fuel and technology neutral. The last topic is a transmission request for proposals, developed with the states, that aims mostly at onshore wind in Maine.",
+  "why_it_matters": "It shows the operator's own reasoning for valuing offshore wind as winter fuel savings and not only clean energy, at a time when, as the host notes, the federal administration was making development difficult. The distinction between capacity and energy adequacy explains several New England reforms at once. The host argues for offshore wind and the series is sponsored by a law firm active in energy, so the case against it, mainly cost, is only touched on.",
+  "signal": 3,
+  "pillars": ["regional-markets", "capacity-adequacy", "generation", "transmission-interconnection", "reliability-resilience"],
+  "guests": [
+    {"name": "Anne George", "role": "Vice President and Chief External Affairs and Communications Officer", "org": "ISO New England"}
+  ],
+  "sections": [
+    {"at": "00:01:08", "title": "Demand grows again", "summary": "A 17% rise over ten years comes from electrified transport and heating, not data centers."},
+    {"at": "00:04:44", "title": "Studying a changing system", "summary": "Solar brings a duck curve, and scenario studies show more variability and shifting peaks."},
+    {"at": "00:07:10", "title": "Capacity market reform", "summary": "The region moves to a seasonal auction closer to delivery and new accreditation of resources."},
+    {"at": "00:08:35", "title": "Capacity is not energy", "summary": "Pipeline limits and weather-dependent output make energy adequacy a separate concern."},
+    {"at": "00:11:30", "title": "What offshore wind offers", "summary": "Strong winter output preserves gas and oil; costs come upfront and prices are low once built."},
+    {"at": "00:18:42", "title": "A transmission request for proposals", "summary": "A process created with the states seeks lines to move Maine wind south, with a winner expected in 2026."}
+  ],
+  "claims": [
+    {"text": "ISO New England projects electricity consumption to rise about 17% over the ten years from 2025, driven mainly by state policies that electrify transportation and heating.", "kind": "forecast", "speaker": "Anne George", "at": "00:01:08", "quote": "approximately 17% increase in electricity consumption", "concepts": ["Load Growth", "Electrification", "Long-Term Load Forecast"], "confidence": "high"},
+    {"text": "New England had not seen the data center load growth that other regions reported by April 2025.", "kind": "fact", "speaker": "Anne George", "at": "00:01:08", "quote": "we haven't seen the types of increases from data centers that other regions have seen recently", "concepts": ["Data Center", "Load Growth"], "confidence": "high"},
+    {"text": "Grid demand in New England stayed relatively flat for decades mainly because states invested in energy efficiency and behind-the-meter solar.", "kind": "mechanism", "speaker": "Anne George", "at": "00:02:10", "quote": "our demand has stayed flat primarily because the state's investments in energy efficiency and behind the meter solar", "concepts": ["Behind-the-Meter Solar", "Load Growth"], "confidence": "high"},
+    {"text": "New England now sees a duck curve: solar pushes minimum grid demand into the middle of the day and leaves a steep ramp when the sun sets.", "kind": "fact", "speaker": "Anne George", "at": "00:06:02", "quote": "your minimum load that you're going to have on the system now happening in the middle of the day", "concepts": ["Duck Curve", "Net Load Ramp", "Behind-the-Meter Solar"], "confidence": "high"},
+    {"text": "ISO New England is replacing its capacity auction held three years ahead with a seasonal market whose auction takes place closer to the time of need.", "kind": "fact", "speaker": "Anne George", "at": "00:07:10", "quote": "We're moving from a three-year forward capacity market to a a seasonal market", "concepts": ["Forward Capacity Market", "Prompt Capacity Auction", "Seasonal Capacity Product"], "confidence": "high"},
+    {"text": "ISO New England is changing how it measures each resource type's contribution to reliability and is considering added flexibility services, but said in April 2025 that the need for new market products was not yet dramatic.", "kind": "fact", "speaker": "Anne George", "at": "00:07:10", "quote": "changing how we measure the different resource types and the reliability contribution they make", "concepts": ["Capacity Accreditation"], "confidence": "high"},
+    {"text": "Having enough capacity no longer guarantees enough energy in New England, because gas pipelines are limited and more generation depends on weather; longer-duration batteries or stored fuel can fill the gap.", "kind": "mechanism", "speaker": "Anne George", "at": "00:09:45", "quote": "the resource to actually produce the energy, but you need to make sure that you have the energy", "concepts": ["Energy Adequacy", "Resource Adequacy", "Long-Duration Energy Storage"], "confidence": "high"},
+    {"text": "Offshore wind helps New England's winter reliability by saving fuel: strong winter output leaves limited gas and oil available for periods when the wind does not blow.", "kind": "mechanism", "speaker": "Anne George", "at": "00:13:32", "quote": "can help keep that natural gas available and and oil for for periods of time when the wind isn't there", "concepts": ["Offshore Wind Power", "Energy Adequacy", "Winter Peaking"], "confidence": "high"},
+    {"text": "ISO New England has built offshore wind projects with executed contracts into its planning assumptions and says the region is counting on them.", "kind": "fact", "speaker": "Anne George", "at": "00:13:32", "quote": "we've built that into our assumptions and our our planning studies", "concepts": ["Offshore Wind Power"], "confidence": "high"},
+    {"text": "Offshore wind needs long-term state contracts to cover high upfront costs, but once built it offers power at low or sometimes negative prices and should push down New England energy market costs.", "kind": "mechanism", "speaker": "Anne George", "at": "00:14:42", "quote": "they will be producing power at at, you know, low or sometimes negative pricing", "concepts": ["Offshore Wind Power", "Negative Pricing", "Power Purchase Agreement"], "confidence": "high"},
+    {"text": "Lower energy prices from offshore wind can also hurt reliability by cutting the revenue of existing plants that the system still needs.", "kind": "mechanism", "speaker": "Anne George", "at": "00:14:42", "quote": "you need to make sure that that resources can make the revenues in order to produce the electricity that the region needs", "concepts": ["Missing Money", "Offshore Wind Power"], "confidence": "high"},
+    {"text": "ISO New England calls itself fuel and technology neutral: its job is to let all resource types take part in markets and interconnect.", "kind": "fact", "speaker": "Anne George", "at": "00:17:42", "quote": "obviously we're we're fuel and technology neutral", "concepts": ["Offshore Wind Power"], "confidence": "high"},
+    {"text": "ISO New England and the states launched a transmission request for proposals in 2025 to relieve bottlenecks and move mainly onshore wind from Maine south to Massachusetts and beyond; George calls it kind of a first for a multi-state grid operator.", "kind": "fact", "speaker": "Anne George", "at": "00:20:44", "quote": "Maine in particular and moving it down to the southern part of the system", "concepts": ["Long-Term Regional Transmission Planning", "State-Requested Transmission Procurement"], "confidence": "high"}
+  ],
+  "numbers": [
+    {"metric": "Projected growth in electricity consumption over ten years", "value": "approximately 17", "unit": "percent", "as_of": "2025-04", "region": "ISO New England", "speaker": "Anne George", "at": "00:01:08"},
+    {"metric": "Forward period of the capacity auction being replaced", "value": "3", "unit": "years", "as_of": "2025-04", "region": "ISO New England", "speaker": "Anne George", "at": "00:07:10"}
+  ],
+  "mental_models": [
+    {"name": "Three variables of adequacy", "explanation": "Reliability in a growing system depends on the pace of three things together: demand growth, retirement of current supply and arrival of new supply. Trouble comes when one runs ahead of the others.", "speaker": "Anne George", "at": "00:02:10"},
+    {"name": "Wind as saved fuel", "explanation": "In a system short of winter fuel, value a wind farm by the gas and oil it leaves for calm days, and not only by its output at the peak hour.", "speaker": "Anne George", "at": "00:13:32"}
+  ],
+  "predictions": [
+    {"text": "Electricity consumption in New England will rise about 17% over ten years.", "speaker": "Anne George", "at": "00:01:08", "quote": "We're looking at approximately 17% increase in electricity consumption", "deadline": "2035"},
+    {"text": "ISO New England expects to be ready to announce the winner of its northern Maine transmission request for proposals in 2026.", "speaker": "Anne George", "at": "00:20:44", "quote": "So in 2026, we'll be ready to announce the winner of that proposal", "deadline": "2026-12-31"}
+  ],
+  "disagreements": [
+    {"topic": "The federal government's view of offshore wind", "position": "The technology is far more capable than a decade ago, so views formed then are out of date.", "against": "The Trump administration, whose view Trabish says may come from the president's experience over a decade ago", "speaker": "Herman K. Trabish", "at": "00:16:35"}
+  ],
+  "concepts": ["Load Growth", "Electrification", "Long-Term Load Forecast", "Data Center", "Behind-the-Meter Solar", "Duck Curve", "Net Load Ramp", "Forward Capacity Market", "Prompt Capacity Auction", "Seasonal Capacity Product", "Capacity Accreditation", "Energy Adequacy", "Resource Adequacy", "Long-Duration Energy Storage", "Offshore Wind Power", "Winter Peaking", "Negative Pricing", "Power Purchase Agreement", "Missing Money", "Long-Term Regional Transmission Planning", "State-Requested Transmission Procurement"],
+  "new_concepts": [
+    {"name": "Energy Adequacy", "definition": "Having enough fuel, stored energy and weather-driven output to serve load over days or weeks, as distinct from having enough installed capacity for a peak hour.", "aliases": ["energy security adequacy", "energy sufficiency"]},
+    {"name": "State-Requested Transmission Procurement", "definition": "A process in which states ask their regional grid operator to run a competitive solicitation for transmission that serves state policy goals, such as reaching remote wind.", "aliases": ["state-requested transmission RFP", "longer-term transmission planning RFP"]}
+  ],
+  "entities": [
+    {"name": "Anne George", "kind": "person"},
+    {"name": "Herman K. Trabish", "kind": "person"},
+    {"name": "ISO New England", "kind": "market"},
+    {"name": "United States Energy Association", "kind": "organization"},
+    {"name": "Bracewell", "kind": "company"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Economic Planning for the Clean Energy Transition", "author": "ISO New England", "at": "00:06:02"},
+    {"kind": "other", "title": "Congressional testimony of ISO New England's CEO on offshore wind", "author": "ISO New England", "at": "00:11:30"}
+  ],
+  "open_questions": [
+    "What does ISO New England's plan look like if contracted offshore wind projects do not get built?",
+    "How will plants needed for reliability earn enough if offshore wind pushes energy prices down?",
+    "What will the Maine transmission proposals cost, and how will the states share it?",
+    "How will offshore wind be credited under the new seasonal capacity rules?"
+  ]
+}

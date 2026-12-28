@@ -1,0 +1,413 @@
+{
+  "episode_id": "energy-capital-2025-06-13-the-senate-should-not-surrender",
+  "one_liner": "In a solo commentary, Doug Lewin urges the US Senate to undo the House bill's cuts to clean energy tax credits, arguing that they would slow new power supply while China builds far faster.",
+  "summary": "This is a solo episode in which Doug Lewin argues a position, using clips from the All-In podcast in place of a guest. He starts with investment data showing about $3 trillion of global energy spending in 2024, with $2 trillion going to power, grids, storage, nuclear and efficiency. China leads that shift, and he borrows the Financial Times term electrostate for a country that runs on electricity and controls the supply chains behind it. He then plays Interior Secretary Doug Burgum, who worries about China's coal building and says the fastest new US supply before 2030 will be \"LNG power plants\". Lewin says no such thing exists: export terminals consume power, 700 MW at one Texas site. He also corrects Burgum's coal figure and says China is developing five times as much renewable capacity as coal. Next he plays an All-In speaker who says private firms using transferable tax credits supplied 81% of new US energy last year and that the House changed the rules at the last minute. Another clip calls energy the gating factor for growth. Lewin links this to federal debt, saying growth needs power. He rejects an all-gas grid as expensive and exposed to correlated failure, notes that turbines are hard to get, and says exporting gas raises its price at home. His alternative is a mix of gas, wind, solar, storage, demand-side resources, geothermal and advanced nuclear. He does not discuss what the credits cost the budget or give any estimate of how much capacity the bill would remove.",
+  "why_it_matters": "It is a clear record of the competitiveness argument made for keeping clean energy credits in June 2025, when the House bill was before the Senate. It is advocacy by one speaker: the figures are quoted from articles, charts and podcast clips, several are rounded or misspoken, and the budget case for cutting the credits is not answered. Use it for the argument, and take numbers from the original sources.",
+  "signal": 2,
+  "pillars": [
+    "federal-policy-tax",
+    "generation",
+    "demand-load-growth",
+    "natural-gas"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "The bill and what is at stake",
+      "summary": "Lewin says the House-passed reconciliation bill affects the whole economy and not only renewable energy."
+    },
+    {
+      "at": "00:01:32",
+      "title": "Global investment and the electrostate",
+      "summary": "He cites investment and capacity data and a Financial Times article on China's electricity strategy."
+    },
+    {
+      "at": "00:05:51",
+      "title": "Burgum on China and coal",
+      "summary": "A clip of the Interior Secretary leads to a correction of his coal figure and a comparison with China's solar additions."
+    },
+    {
+      "at": "00:09:10",
+      "title": "The LNG power plant claim",
+      "summary": "Lewin rejects the idea that LNG plants will supply the grid, because export terminals are large consumers of power."
+    },
+    {
+      "at": "00:11:10",
+      "title": "Private capital and transferable credits",
+      "summary": "All-In speakers criticize the House changes; Lewin warns of a capacity crunch if the bill passes."
+    },
+    {
+      "at": "00:14:57",
+      "title": "Growth, debt and energy as the limit",
+      "summary": "A clip on abundance supports his point that debt can only be outgrown with enough power."
+    },
+    {
+      "at": "00:19:35",
+      "title": "Against an all-gas grid",
+      "summary": "He argues for a diversified mix on grounds of cost, turbine supply and correlated failure."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Global energy investment was about $3 trillion in 2024, with about $1 trillion in oil and gas and $2 trillion in power, a group that includes renewables, grids, storage, nuclear and efficiency.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:01:32",
+      "quote": "global investment in energy is about $3 trillion in 2024. 1 trillion in oil and gas and 2 trillion in power production",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lewin borrows the word electrostate from a May 2025 Financial Times article: a country whose energy comes increasingly from electricity and that has power over the markets for the materials behind it, as opposed to a petrostate.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:02:59",
+      "quote": "it's the first time that I have heard the phrase electrostate",
+      "concepts": [
+        "Electrification",
+        "Electrostate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Interior Secretary Doug Burgum said China brought on about 95 GW of coal power in 2024. Lewin replies that this was construction started, and that completed coal was somewhere between 30 and 50 GW.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:07:32",
+      "quote": "they commenced construction on 95, but what they actually built was about 30 or 40",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "China added 277 GW of solar in 2024, more than the roughly 180 GW of all generating resources in Texas.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:07:32",
+      "quote": "we have 180 gawatts of all resources combined. China built 277 gawatts of just solar in just 2024",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interior Secretary Doug Burgum said that between 2025 and 2030 much of the fastest new US power supply would come from \"LNG power plants\", with small modular nuclear arriving in the 2030s.",
+      "kind": "forecast",
+      "speaker": "Doug Burgum",
+      "at": "00:09:10",
+      "quote": "the fastest thing we can get online uh for more electricity generation is uh LG power plants",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "LNG export terminals consume grid power and do not produce it. A grid-connected terminal in Texas uses 700 MW, which Lewin compares to a city the size of Waco or Lubbock.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:09:10",
+      "quote": "It uses 700 megawatts of power roughly equal to the city of Waco",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In New England and the Upper Midwest, some gas is liquefied and stored for winter shortages where pipelines are too small, but it is turned back to gas before burning, so it is still an ordinary gas plant.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:09:10",
+      "quote": "where there's not enough pipeline capacity, they might liquefy some natural gas and then use it in the winter",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Winter Peaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An All-In podcast speaker said 81% of the energy added in the United States last year came from private firms using short-term power sources with a tax credit and a transfer market, a system large investors rely on to move capital.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:11:10",
+      "quote": "81% of the incremental energy that's generated in the United States last year came from private enterprises",
+      "concepts": [
+        "Tax Credit Transfer"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Lewin says passing the House version of the 2025 reconciliation bill would remove private capital's ability to invest in new power capacity just as a shortage approaches. He gives no estimate of the capacity lost.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:12:16",
+      "quote": "the bill that just moved through the House will take away the ability for private capital to invest in power capacity",
+      "concepts": [
+        "Tax Credit Transfer",
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "David Friedberg argued on the All-In podcast that energy is the gating factor for growth, because gains from automation and other new technology cannot happen without enough power.",
+      "kind": "opinion",
+      "speaker": "David Friedberg",
+      "at": "00:16:58",
+      "quote": "you can't have the labor savings without the energy and the productivity improvements without the energy",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An all-gas grid with a 20% margin would be very expensive and not especially reliable, Lewin argues, pointing to Winter Storm Uri and Winter Storm Elliott.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:19:35",
+      "quote": "it would not be a very reliable grid because we have seen during wintertorm Yuri, during wintertorm Elliot",
+      "concepts": [
+        "Winter Storm Uri",
+        "Winter Storm Elliott",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Relying on one fuel creates correlated risk, like holding a single stock: one failure hits everything. A grid is more reliable when sources with different weaknesses are combined.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:21:02",
+      "quote": "in a lot of key ways, it's less reliable because you have what you call correlated risk",
+      "concepts": [
+        "Correlated Failure"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Expanding gas exports raises the domestic price of gas, which works against a plan to power the whole US grid with gas while turbines are already hard to buy.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:21:02",
+      "quote": "you have a policy that is specifically going to drive up the cost of gas while you want to power your whole system with gas",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 100,000 people around New Orleans had rotating outages shortly before this 2025 recording, after a nuclear plant went down, in an area Lewin says has only 2 or 3% wind and solar.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:19:35",
+      "quote": "It was actually a a nuclear plant that went down, but they've only got two or 3% wind and solar",
+      "concepts": [
+        "Firm Load Shed"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Global energy investment",
+      "value": "about 3",
+      "unit": "trillion $",
+      "as_of": "2024",
+      "region": "World",
+      "speaker": "Doug Lewin",
+      "at": "00:01:32"
+    },
+    {
+      "metric": "Global investment in power, grids, storage, nuclear and efficiency",
+      "value": "2",
+      "unit": "trillion $",
+      "as_of": "2024",
+      "region": "World",
+      "speaker": "Doug Lewin",
+      "at": "00:01:32"
+    },
+    {
+      "metric": "Solar capacity added in China",
+      "value": "277",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "China",
+      "speaker": "Doug Lewin",
+      "at": "00:07:32"
+    },
+    {
+      "metric": "Coal capacity completed in China, range across sources",
+      "value": "30 to 50",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "China",
+      "speaker": "Doug Lewin",
+      "at": "00:07:32"
+    },
+    {
+      "metric": "Generating capacity in Texas, all resources",
+      "value": "180",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:07:32"
+    },
+    {
+      "metric": "Power use of one grid-connected LNG export terminal",
+      "value": "700",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:09:10"
+    },
+    {
+      "metric": "Forecast US power capacity cited in an All-In podcast clip, up from 1 TW",
+      "value": "2",
+      "unit": "TW",
+      "as_of": "2040",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:05:51"
+    },
+    {
+      "metric": "Forecast Chinese power capacity cited in an All-In podcast clip, up from 3 TW",
+      "value": "8",
+      "unit": "TW",
+      "as_of": "2040",
+      "region": "China",
+      "speaker": "Unclear speaker",
+      "at": "00:05:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Electrostate against petrostate",
+      "explanation": "Countries can seek energy security by owning fuel or by running the economy on electricity and controlling the equipment and materials that make it. The second path suits a country without oil of its own.",
+      "speaker": "Doug Lewin",
+      "at": "00:04:02"
+    },
+    {
+      "name": "A generation mix as an investment portfolio",
+      "explanation": "Every resource has a weakness. Holding only one means a single cause can take out the whole system, so value lies in combining sources that fail for different reasons.",
+      "speaker": "Doug Lewin",
+      "at": "00:21:02"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US power capacity is forecast to double from 1 to 2 TW by 2040 while China's grows from 3 to 8 TW, according to figures read by an All-In podcast speaker.",
+      "speaker": "Unclear speaker",
+      "at": "00:05:51",
+      "quote": "from one to two terowatts by 20 40 15 years from now. During that same period of time, China is going to go from 3 to 8 terowatt",
+      "deadline": "2040"
+    },
+    {
+      "text": "The United States could run into a power capacity problem by mid-2026, a warning by Elon Musk as relayed by an All-In podcast speaker.",
+      "speaker": "Unclear speaker",
+      "at": "00:12:16",
+      "quote": "we could be running into a power capacity issue by mid next year",
+      "deadline": "2026-06"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Where fast new US power will come from",
+      "position": "There is no such thing as an LNG power plant; export terminals consume power, and what is available right now is low-cost wind, solar, storage and demand-side resources.",
+      "against": "Interior Secretary Doug Burgum's statement that LNG power plants are the fastest supply to 2030",
+      "speaker": "Doug Lewin",
+      "at": "00:09:10"
+    },
+    {
+      "topic": "An all-gas grid",
+      "position": "It would cost far more and in key ways be less reliable than a mix, because failures would be correlated.",
+      "against": "People on the right, including commenters on his posts, who want a 100% gas grid with a 20% margin",
+      "speaker": "Doug Lewin",
+      "at": "00:19:35"
+    }
+  ],
+  "concepts": [
+    "Tax Credit Transfer",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Liquefied Natural Gas",
+    "Correlated Failure",
+    "Combined-Cycle Gas Turbine",
+    "Small Modular Reactor",
+    "Electrification",
+    "Load Growth",
+    "Planning Reserve Margin",
+    "Firm Load Shed",
+    "Winter Storm Uri",
+    "Winter Storm Elliott",
+    "Winter Peaking",
+    "Electrostate"
+  ],
+  "new_concepts": [
+    {
+      "name": "Electrostate",
+      "definition": "A country whose economy runs increasingly on electricity and that holds power over the supply chains for generating and using it, contrasted with a petrostate that relies on oil and gas.",
+      "aliases": [
+        "electro state",
+        "electro-state"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "National Energy Dominance Council",
+      "kind": "agency"
+    },
+    {
+      "name": "Freeport LNG",
+      "kind": "company"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Burgum",
+      "kind": "person"
+    },
+    {
+      "name": "David Friedberg",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "How Xi sparked China's electricity revolution",
+      "author": "Financial Times",
+      "at": "00:02:59"
+    },
+    {
+      "kind": "other",
+      "title": "China's head start on clean energy is shaping the debate on the Republicans' megabill",
+      "author": "Politico",
+      "at": "00:04:02"
+    },
+    {
+      "kind": "podcast",
+      "title": "All-In podcast episode with Doug Burgum",
+      "author": null,
+      "at": "00:05:51"
+    }
+  ],
+  "open_questions": [
+    "How much planned US capacity did the final law remove compared with the House version Lewin criticizes?",
+    "What does the 81% share of new US energy quoted from the All-In podcast measure, and what is its source?",
+    "How much do rising LNG exports lift the gas price paid by US power plants?",
+    "How would the cost of the tax credits to the federal budget compare with the growth Lewin says they support?"
+  ]
+}

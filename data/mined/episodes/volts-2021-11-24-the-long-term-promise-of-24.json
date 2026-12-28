@@ -1,0 +1,359 @@
+{
+  "episode_id": "volts-2021-11-24-the-long-term-promise-of-24",
+  "one_liner": "David Roberts reads Princeton modeling to show that 24/7 clean power buying cuts only modestly more emissions than annual matching at a much higher cost, though it could kickstart markets for clean firm technology.",
+  "summary": "David Roberts reads his own article, the last of three on buying carbon-free power for every hour. He works through a model from Princeton's ZERO Lab, funded by Google, which compares no voluntary buying, 100% annual matching and 24/7 matching, with 10% of commercial and industrial customers taking part in California and in PJM. Annual matching brings a buyer to a 75% hourly score in California, where the grid already gives 64%, and to 62% in PJM, where it gives 22%. Going further lowers the buyer's own emissions, to zero or near it at a 100% score. For the whole system, 24/7 beats annual matching only at high scores, about 88% in California and 90% in PJM, and not by a huge amount. The cost gap is large. With current technology 24/7 costs 64% more than annual matching in California and 139% more in PJM; with a full set of clean firm options it costs 39% and 54% more. Plants that burn fuel, such as gas with carbon capture, look cheapest for the last hours because they would run rarely. Roberts notes that the lab did not model a strategy built to cut the most carbon, and that the same money could cut more on dirtier grids. He admits to being torn. He worries that 24/7 draws attention to the last 10% to 20% before the first 80% is secured, but he values the push it would give clean firm technology, which the report says could reach several gigawatts by 2030. Some passages are missing from the audio transcript.",
+  "why_it_matters": "It gives concrete numbers for a choice that large power buyers still face: in the model annual matching costs less and gives up only a modest amount of system emission cuts, while hourly matching pays extra to create demand for clean firm supply. The figures are model results published in 2021, with buyers pooled as one group, and the study was paid for by Google. Use them for the shape of the trade-off, not as prices.",
+  "signal": 4,
+  "pillars": [
+    "environmental-markets",
+    "generation",
+    "storage-flexibility"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:09",
+      "title": "The question and the model",
+      "summary": "Three buying strategies are compared in California and PJM, with buyers pooling demand like a small balancing authority."
+    },
+    {
+      "at": "00:02:48",
+      "title": "What was left out, and the buyer's own emissions",
+      "summary": "No carbon-optimized strategy was modeled; hourly matching lowers a buyer's own emissions beyond annual matching."
+    },
+    {
+      "at": "00:06:05",
+      "title": "System emissions",
+      "summary": "A volume effect and a timing effect give 24/7 an edge, but only at high scores."
+    },
+    {
+      "at": "00:07:06",
+      "title": "The cost premium",
+      "summary": "The last 10% and above all the last 2% of hours are very expensive with current technology."
+    },
+    {
+      "at": "00:12:15",
+      "title": "Which technologies get built",
+      "summary": "Gas with carbon capture displaces geothermal and nuclear when allowed, and several gigawatts of clean firm capacity are deployed."
+    },
+    {
+      "at": "00:14:32",
+      "title": "Near-term cuts or long-term technology?",
+      "summary": "Roberts is torn between pushing cheap wind and solar now and seeding the technologies needed later."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Buying clean power equal to 100% of annual use still leaves many fossil hours: in the Princeton model it gives an hourly carbon-free score of 75% in California, up from 64% for any grid customer, and 62% in PJM, up from 22%.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:03:54",
+      "quote": "to match 100% of its annual consumption, its CFE score gets to 75%",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the Princeton model, 24/7 buying cuts more system emissions than 100% annual matching in California only once the buyers' collective hourly score passes 88%, with 10% of commercial and industrial customers taking part.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:06:05",
+      "quote": "starting at a collective CFE score of 88%",
+      "concepts": [
+        "Hourly Matching",
+        "Additionality"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hourly matching displaces more fossil generation than annual matching for two reasons: buyers must purchase more clean energy, and they choose resources that fit the shape of demand.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:06:05",
+      "quote": "Participants doing 24-7 matching procure resources that better match demand patterns, thus displacing more fossil generation",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On a fossil-heavy grid such as PJM's, the timing of clean power matters little, because the marginal generator is basically always fossil, so hourly matching cuts system emissions only a little more than annual matching there.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:07:06",
+      "quote": "The marginal generator is basically always fossil, and the net difference doesn't amount to much",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In California, 24/7 clean power is modeled to cost 64% more than annual matching with commercially available technology and 39% more with a full set of clean firm options.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:08:08",
+      "quote": "24-7 CFE is 64% more expensive than 100% annual matching",
+      "concepts": [
+        "Hourly Matching",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In PJM, 24/7 clean power is modeled to cost 139% more than annual matching with currently available technology and 54% more with a full set of clean firm options.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:09:19",
+      "quote": "the cost of 24-7 procurement is 139% higher than the cost of 100% annual matching",
+      "concepts": [
+        "Hourly Matching",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The cost of hourly matching climbs steeply at the end: moving from a 90% to a 100% hourly score, and above all the last 2%, is the most expensive part in the California case.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:07:06",
+      "quote": "getting from 90 to 100% CFE, sees costs rapidly escalate, especially for the last 2%",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "For the few hours that wind, solar and batteries cannot cover, plants with low fixed and high variable costs, such as gas with carbon capture or hydrogen turbines, are cheaper than nuclear, geothermal or long-duration storage, because they would run rarely.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:09:19",
+      "quote": "that turns out to be much cheaper when the sources are run at low utilization rates",
+      "concepts": [
+        "Clean Firm Power",
+        "Carbon Capture and Storage",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Princeton study did not test a strategy that aims for the largest carbon cut anywhere, because its funder, Google, did not ask for it. The comparison with that strategy therefore stays open.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:02:48",
+      "quote": "the lab did not model a procurement strategy optimized to reduce maximum carbon emissions",
+      "concepts": [
+        "Emissionality",
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under the emissionality view, a company could cut more emissions with the same money by buying clean power on dirtier grids, instead of matching its own hours or its own annual use.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:10:20",
+      "quote": "companies could reduce more emissions with the same amount of money by directing that money to dirtier grids",
+      "concepts": [
+        "Emissionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If 10% of commercial and industrial customers reached a 100% hourly score, the model deploys 1.9 to 2.3 GW of clean firm and long-duration storage capacity in California and 5.9 to 7.1 GW in PJM by 2030, which Roberts calls enough to kickstart those markets.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:13:18",
+      "quote": "1.9 to 2.3 gigawatts of clean firm generation and long duration energy storage capacity is deployed in California",
+      "concepts": [
+        "Clean Firm Power",
+        "Long-Duration Energy Storage",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts worries that 24/7 buying turns attention to the last 10% to 20% of grid decarbonization before the first 80% is secured with cheap wind and solar, though he adds that he does not worry about it too much.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:15:33",
+      "quote": "before we have the first 80% locked in",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Hourly carbon-free score of an average grid customer in the model",
+      "value": "64",
+      "unit": "percent",
+      "as_of": "2021-11",
+      "region": "California",
+      "speaker": "David Roberts",
+      "at": "00:03:54"
+    },
+    {
+      "metric": "Hourly carbon-free score of an average grid customer in the model",
+      "value": "22",
+      "unit": "percent",
+      "as_of": "2021-11",
+      "region": "PJM",
+      "speaker": "David Roberts",
+      "at": "00:05:00"
+    },
+    {
+      "metric": "Hourly carbon-free score reached by 100% annual matching",
+      "value": "75",
+      "unit": "percent",
+      "as_of": "2021-11",
+      "region": "California",
+      "speaker": "David Roberts",
+      "at": "00:03:54"
+    },
+    {
+      "metric": "Hourly carbon-free score reached by 100% annual matching",
+      "value": "62",
+      "unit": "percent",
+      "as_of": "2021-11",
+      "region": "PJM",
+      "speaker": "David Roberts",
+      "at": "00:05:00"
+    },
+    {
+      "metric": "Modeled cost premium of 24/7 over annual matching, current technology",
+      "value": "64",
+      "unit": "percent",
+      "as_of": "2021-11",
+      "region": "California",
+      "speaker": "David Roberts",
+      "at": "00:08:08"
+    },
+    {
+      "metric": "Modeled cost premium of 24/7 over annual matching, full technology set",
+      "value": "39",
+      "unit": "percent",
+      "as_of": "2021-11",
+      "region": "California",
+      "speaker": "David Roberts",
+      "at": "00:08:08"
+    },
+    {
+      "metric": "Modeled cost premium of 24/7 over annual matching, current technology",
+      "value": "139",
+      "unit": "percent",
+      "as_of": "2021-11",
+      "region": "PJM",
+      "speaker": "David Roberts",
+      "at": "00:09:19"
+    },
+    {
+      "metric": "Modeled cost premium of 24/7 over annual matching, full technology set",
+      "value": "54",
+      "unit": "percent",
+      "as_of": "2021-11",
+      "region": "PJM",
+      "speaker": "David Roberts",
+      "at": "00:09:19"
+    },
+    {
+      "metric": "Clean firm and long-duration storage deployed by 2030 if 10% of business customers reach 100% hourly matching",
+      "value": "5.9 to 7.1",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "PJM",
+      "speaker": "David Roberts",
+      "at": "00:13:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Volume effect and timing effect",
+      "explanation": "Split the gain from hourly matching in two: more clean energy bought in total, and energy bought at better hours. The timing part is small on grids where the marginal plant is almost always fossil.",
+      "speaker": "David Roberts",
+      "at": "00:06:05"
+    },
+    {
+      "name": "Match the cost structure to the running hours",
+      "explanation": "Supply that runs rarely should be cheap to build even if it is costly to run. Supply that is costly to build needs many hours to pay off. This explains why gas with carbon capture beats nuclear for the last few hours in the model.",
+      "speaker": "David Roberts",
+      "at": "00:08:08"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Hourly matching or maximum emission cuts",
+      "position": "Roberts stays torn but sees value in both, because hourly buyers also build wind and solar and give early demand to clean firm technology.",
+      "against": "The emissionality view that companies should cut the most carbon they can, regardless of place or time",
+      "speaker": "David Roberts",
+      "at": "00:14:32"
+    }
+  ],
+  "concepts": [
+    "Hourly Matching",
+    "Emissionality",
+    "Additionality",
+    "Clean Firm Power",
+    "Carbon Capture and Storage",
+    "Long-Duration Energy Storage",
+    "Power Purchase Agreement"
+  ],
+  "new_concepts": [
+    {
+      "name": "Emissionality",
+      "definition": "Choosing clean power purchases by how much carbon they avoid, wherever and whenever that is, instead of by matching the buyer's own use.",
+      "aliases": [
+        "emissions-first procurement",
+        "carbon-optimized procurement"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Princeton ZERO Lab",
+      "kind": "organization"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Princeton ZERO Lab modeling of 24/7 carbon-free electricity procurement in California and PJM",
+      "author": "Princeton ZERO Lab",
+      "at": "00:01:45"
+    },
+    {
+      "kind": "other",
+      "title": "Two earlier Volts articles on 24/7 carbon-free electricity",
+      "author": "David Roberts",
+      "at": "00:00:09"
+    }
+  ],
+  "open_questions": [
+    "How would a carbon-optimized buying strategy compare in cost and emissions with annual and hourly matching?",
+    "Do the results hold if companies buy on their own instead of pooling demand as one group?",
+    "Would real buyers accept gas with carbon capture as the cheapest way to cover the last hours?",
+    "How much would current cost data change the premium for hourly matching?"
+  ]
+}

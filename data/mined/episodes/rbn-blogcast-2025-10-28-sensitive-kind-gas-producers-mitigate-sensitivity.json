@@ -1,0 +1,398 @@
+{
+  "episode_id": "rbn-blogcast-2025-10-28-sensitive-kind-gas-producers-mitigate-sensitivity",
+  "one_liner": "RBN's gas price sensitivity metric shows that hedging and midstream or utility income cut the average exposure of 24 US producers from 50% to 29%, with Antero most exposed at 62%.",
+  "summary": "This RBN blog by Nick Cacchione, read aloud on October 28, 2025, introduces a metric for how much a producer's earnings and cash flow move with the natural gas price. It follows an earlier one for oil, made after the EIA forecast an average WTI price of $47.77 for 2026. RBN covers 37 public producers but leaves out the oil-weighted group, where gas matters little, and studies 24 gas-weighted and diversified companies. The metric starts with the share of gas in production, 50% on average. It then subtracts income that does not depend on commodity prices, such as a utility or pipelines, and the share of gas output hedged against benchmark prices. The average falls to 29%. National Fuel Gas drops from 100% to 8.2% because of its utility and hedges, and CNX from 93% to 13.6% because it hedges about 85%. Antero is highest at 62% and hedges only about 5%. The blog then sets sensitivity against debt. Comstock stands out with 51% debt to capital and 49% sensitivity. Antero and Range have low debt, which gives them the confidence to let cash flow move with prices, while CNX and Crescent have more debt and hedge heavily. The text also names the limits: hedging costs money, above all in lost upside, positions change over time, basis hedges are left out and the type of hedge is not considered. It ends with the EIA's higher 2025 production forecast of 107.3 Bcf/d, which it expects to raise questions about 2026 plans.",
+  "why_it_matters": "The metric offers a quick way to compare how a gas price move reaches different producers, and pairing it with debt shows who has the least room for a price fall. It is a snapshot of estimated 2025 hedges, so the ranking needs new hedge data before it is used for a later year.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "trading-risk"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Why measure gas price sensitivity",
+      "summary": "Long-term optimism about gas demand meets very volatile short-term prices."
+    },
+    {
+      "at": "00:01:08",
+      "title": "The earlier oil metric",
+      "summary": "Hedging and other income cut average oil price sensitivity from 65% to 41%."
+    },
+    {
+      "at": "00:02:13",
+      "title": "Three parts of the metric",
+      "summary": "Gas share of production, income from non-upstream assets, and hedged volume."
+    },
+    {
+      "at": "00:04:27",
+      "title": "What hedging costs and who does it",
+      "summary": "Companies with more debt or high costs tend to hedge more; low-cost or diverse producers hedge less."
+    },
+    {
+      "at": "00:05:33",
+      "title": "Results",
+      "summary": "Average sensitivity falls from 50% to 29%, with a range from about 8% to 62%."
+    },
+    {
+      "at": "00:06:41",
+      "title": "Sensitivity against debt",
+      "summary": "A four-part chart separates companies by leverage and exposure, with Comstock high on both."
+    }
+  ],
+  "claims": [
+    {
+      "text": "RBN measures a producer's gas price sensitivity from three components: the weight of gas in its production mix, revenue from non-upstream assets that does not follow commodity prices, and the share of gas output hedged against benchmark prices.",
+      "kind": "mechanism",
+      "speaker": "Nick Cacchione",
+      "at": "00:02:13",
+      "quote": "Three major components determine the impact of changes in natural gas realizations on earnings",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Across 24 gas-weighted and diversified US producers, RBN's average gas price sensitivity falls from 50% on production mix alone to 29% after adjusting for hedges and non-upstream income.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:33",
+      "quote": "The average sensitivity for the 24 public companies dropped from 50% to 29%",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "National Fuel Gas produces only natural gas but has a sensitivity of just 8.2% in RBN's metric, because its utility brings in about 75% of revenue and it hedges about two-thirds of its output.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:33",
+      "quote": "reduced their sensitivity to just 8.2% and 13.6%, respectively",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "CNX Resources hedges an estimated 85% of its gas output, which lowers its price sensitivity to 13.6% although gas is 93% of its production; RBN links the hedging to its 34% debt-to-capital ratio.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:08:56",
+      "quote": "we estimate it hedges 85% of its output against falling gas prices, yielding a 13.6% sensitivity ranking",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The nine gas-weighted producers in RBN's study have the highest average adjusted sensitivity, 35%, and Antero tops the list at 62%.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:33",
+      "quote": "had the highest average adjusted sensitivity at 35%, with Antero Petroleum topping the list at 62%",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Comstock Resources combines the two risks in RBN's chart: a 51% debt-to-capital ratio and a 49% gas price sensitivity, with output that is all gas and about half hedged.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:06:41",
+      "quote": "Comstock Resources, which has a 51% debt to capital ratio and a 49% sensitivity to natural gas prices",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Antero and Range hedge little, an estimated 5% and 25% of gas output. RBN credits their liquids production and their low debt-to-capital ratios of 10% and 19%, which let them accept cash flow that moves with the market.",
+      "kind": "mechanism",
+      "speaker": "Nick Cacchione",
+      "at": "00:07:55",
+      "quote": "give them the confidence to allow their earnings and cash flow to fluctuate with market prices",
+      "concepts": [
+        "Hedge Ratio",
+        "Natural Gas Liquid"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heavy hedgers are often producers with more debt or high operating costs, which put stable cash flow first to reassure lenders and investors. Two-thirds of the gas-weighted group protect more than half of their output.",
+      "kind": "mechanism",
+      "speaker": "Nick Cacchione",
+      "at": "00:04:27",
+      "quote": "ease the concerns of lenders and investors by prioritizing cash flow stability",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hedging gas output costs fees, margin collateral and option premiums, but the most significant cost is the revenue missed if gas prices rise unexpectedly.",
+      "kind": "mechanism",
+      "speaker": "Nick Cacchione",
+      "at": "00:04:27",
+      "quote": "most significantly, the opportunity costs of missing revenue if natural gas prices rise unexpectedly",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN's metric counts only hedges against Henry Hub or other price benchmarks. It leaves out basis hedges and does not distinguish swaps from options or collars, so it does not show regional price risk or partial protection.",
+      "kind": "mechanism",
+      "speaker": "Nick Cacchione",
+      "at": "00:03:18",
+      "quote": "We did not consider basis hedges, which protect against changes in price between two trading hubs",
+      "concepts": [
+        "Natural Gas Basis",
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large producers with wide geographic spread, such as ConocoPhillips and APA, disclose less about hedging and rely more on shifting investment between assets and on exploration to manage price risk.",
+      "kind": "opinion",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:33",
+      "quote": "generally relying on shifting investment allocation and more emphasis on exploration to mitigate commodity price risk",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "In October 2025 the EIA cut its January gas price forecast by 50 cents per MMBtu, citing as a major factor a higher 2025 US production forecast of 107.3 Bcf/d.",
+      "kind": "fact",
+      "speaker": "Nick Cacchione",
+      "at": "00:08:56",
+      "quote": "The EIA cited a rise in its 2025 gas production forecast to 107.3 BCF per day, as a major factor in its downward revision",
+      "concepts": [
+        "Dry Natural Gas Production"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN's companion analysis of more than three dozen producers found that hedging and non-upstream income cut average oil price sensitivity from 65% to 41%, after the EIA forecast WTI at $47.77 per barrel for 2026.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:01:08",
+      "quote": "dropped their average oil price sensitivity from 65% to 41%, although the results varied widely",
+      "concepts": [
+        "Hedge Ratio",
+        "New-Well Breakeven"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Average gas price sensitivity after adjustment, 24 producers",
+      "value": "29",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "Average gas share of production, 24 producers",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:02:13"
+    },
+    {
+      "metric": "Gas price sensitivity, National Fuel Gas",
+      "value": "8.2",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "Gas price sensitivity, CNX Resources",
+      "value": "13.6",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "Gas price sensitivity, Antero",
+      "value": "62",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "Gas price sensitivity, Expand Energy",
+      "value": "40.3",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:07:55"
+    },
+    {
+      "metric": "Gas output hedged by Expand Energy",
+      "value": "about 55",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:07:55"
+    },
+    {
+      "metric": "Debt-to-capital ratio, Comstock Resources",
+      "value": "51",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:06:41"
+    },
+    {
+      "metric": "Median gas price sensitivity, diversified producers",
+      "value": "24",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:06:41"
+    },
+    {
+      "metric": "EIA forecast of US gas production",
+      "value": "107.3",
+      "unit": "Bcf/d",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:08:56"
+    },
+    {
+      "metric": "EIA forecast of average WTI price in 2026",
+      "value": "47.77",
+      "unit": "$/bbl",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:01:08"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Adjusted price sensitivity",
+      "explanation": "Start with the commodity's share of output, take out income that does not follow its price, then take out the hedged part. Multiplying the three shares roughly reproduces RBN's results (miner's check): for CNX, 93% gas times 15% unhedged is about 14%.",
+      "speaker": "Nick Cacchione",
+      "at": "00:02:13"
+    },
+    {
+      "name": "Sensitivity against debt, in four boxes",
+      "explanation": "Plot price exposure on one axis and debt on the other. High on both means a price fall can hurt a company with little room to absorb it. Low debt with high exposure is a choice, and high debt with low exposure shows hedging at work.",
+      "speaker": "Nick Cacchione",
+      "at": "00:06:41"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Hedge Ratio",
+    "Natural Gas Basis",
+    "Natural Gas Liquid",
+    "Dry Natural Gas Production",
+    "New-Well Breakeven"
+  ],
+  "new_concepts": [
+    {
+      "name": "Commodity Price Sensitivity",
+      "definition": "The share of a producer's earnings or cash flow that moves with a commodity price, after removing income that does not depend on that price and volumes protected by hedges.",
+      "aliases": [
+        "gas price sensitivity",
+        "oil price sensitivity",
+        "adjusted price sensitivity"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Fuel Gas",
+      "kind": "company"
+    },
+    {
+      "name": "CNX Resources",
+      "kind": "company"
+    },
+    {
+      "name": "Antero Resources",
+      "kind": "company"
+    },
+    {
+      "name": "Range Resources",
+      "kind": "company"
+    },
+    {
+      "name": "Comstock Resources",
+      "kind": "company"
+    },
+    {
+      "name": "Expand Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Crescent Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Infinity Natural Resources",
+      "kind": "company"
+    },
+    {
+      "name": "EQT Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Nick Cacchione",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "EIA forecast with revised January gas price and 2026 WTI price",
+      "author": "Energy Information Administration",
+      "at": "00:01:08"
+    },
+    {
+      "kind": "other",
+      "title": "First blog in the RBN miniseries on oil price sensitivity",
+      "author": "RBN Energy",
+      "at": "00:01:08"
+    }
+  ],
+  "open_questions": [
+    "How would the ranking change if basis hedges and the type of hedge were included?",
+    "How much of each producer's 2026 gas output is hedged, compared with the 2025 positions used here?",
+    "If gas prices rise, how much revenue do heavy hedgers such as CNX give up compared with Antero?"
+  ]
+}

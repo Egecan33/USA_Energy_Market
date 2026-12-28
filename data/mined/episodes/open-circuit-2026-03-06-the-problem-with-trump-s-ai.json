@@ -1,0 +1,551 @@
+{
+  "episode_id": "open-circuit-2026-03-06-the-problem-with-trump-s-ai",
+  "one_liner": "The White House ratepayer pledge mostly restates what big tech already does, the hosts argue. Jigar Shah adds that data centers can pay their own way and bills still rise if utilities pass over cheaper tools.",
+  "summary": "Amazon, Google, Meta, Microsoft, OpenAI and Oracle signed a ratepayer protection pledge at the White House, saying their data centers will cover their own power and grid upgrade costs. Caroline Golin, formerly of Google and in her first week at NRG, says about 90% of it is what these companies already do. The new part is the idea that bringing your own power fixes the grid. She expects pressure to ring-fence costs caused by data centers, but no check on the core grid investment that she says drives about half of rising customer costs. Jigar Shah says the pledge will not lower bills: a data center can pay its way while the utility still chooses expensive options. The hosts then compare models. In Minnesota, Google and Xcel combine renewables, 300 MW of Form Energy long-duration storage and $50 million for Sparkfund's distributed battery program, using a version of the Clean Transition Tariff that Golin helped create in Nevada. She describes it as a contract for differences on capacity inside a utility's resource plan. Both praise it and both complain that each deal takes too long. The opposite case is xAI running unpermitted gas turbines near homes in Memphis and Southaven; Golin calls it a rogue outlier, while Shah sees others doing similar things. The third example is a $26.5 billion federal loan guarantee to Southern Company, which Shah helped prepare in the previous administration. He says it works by letting the utility borrow more cheaply at 80% debt, with all interest savings passed to customers. Golin accepts that turbines will and should be built, and warns that one bad actor can bring a moratorium that hits every developer. No one speaks for the White House, the utilities or xAI.",
+  "why_it_matters": "It separates two things that political pledges merge: who pays for a data center's connection, and whether total grid spending is efficient. It also explains two working structures, a capacity contract inside a utility plan and a federal loan that changes a utility's debt share. Both hosts have a stake: Golin helped invent the tariff she praises and now works for NRG, and Shah helped prepare the Southern loan and is now co-managing partner of Multiplier.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "retail-affordability",
+    "federal-policy-tax",
+    "utilities-finance",
+    "storage-flexibility"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:03:10",
+      "title": "Golin joins NRG",
+      "summary": "Golin becomes chief growth and policy officer and says suppliers, not customers, should now lead innovation."
+    },
+    {
+      "at": "00:07:45",
+      "title": "What the ratepayer pledge changes",
+      "summary": "Golin finds most of it old practice, with the bring-your-own-power idea as the only novelty."
+    },
+    {
+      "at": "00:12:35",
+      "title": "Paying your way while bills still rise",
+      "summary": "Shah says utilities refuse cheaper technologies; Golin says core grid investment continues either way."
+    },
+    {
+      "at": "00:21:30",
+      "title": "Google and Xcel in Minnesota",
+      "summary": "A Clean Transition Tariff variant funds long-duration storage and speeds up interconnection, but each deal is slow."
+    },
+    {
+      "at": "00:31:17",
+      "title": "Distributed capacity procurement",
+      "summary": "Xcel will own front-of-the-meter batteries on distribution circuits; solar developers object to utility ownership."
+    },
+    {
+      "at": "00:35:35",
+      "title": "xAI's unpermitted turbines",
+      "summary": "Golin calls it a rogue approach; Shah says others, such as the Joule project in Utah, are similar."
+    },
+    {
+      "at": "00:42:38",
+      "title": "The Southern Company loan guarantee",
+      "summary": "Shah explains how a $26.5 billion guaranteed loan lowers financing cost and what changed between administrations."
+    },
+    {
+      "at": "00:48:03",
+      "title": "Where the politics go",
+      "summary": "The hosts discuss moratoria, voter distrust and PJM's reluctance to push back on the White House."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Golin says about 90% of the community commitments in the March 2026 ratepayer protection pledge are things most of the large tech companies already did, and that many already exist in state regulation.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:10:19",
+      "quote": "90% of that do good is what these companies have been doing for a very, very long time",
+      "concepts": ["Bring Your Own Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The one novel part of the pledge is the administration's view that bringing your own power will fix the grid's problems. Tech companies used to buy at a market tariff and offset it with renewables, so procuring and developing power plants is a new task for them.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:11:34",
+      "quote": "the idea that you are now in charge of power procurement and power development and bringing power plants to the table, that is a new feat",
+      "concepts": ["Bring Your Own Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers can pay all the costs assigned to them and customers can still face large rate increases, if utilities do not use cheaper options such as advanced conductors, grid-enhancing technologies and small batteries spread through the community.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:19:14",
+      "quote": "say the data centers are paying their own way and end up with 9% rate increases for everybody if you don't do it the right way",
+      "concepts": ["Large Load Rate Impact", "Grid-Enhancing Technology", "Advanced Conductor", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin expects the pledge to push utilities and regulators to ring-fence costs directly caused by data centers, but to do nothing by itself about core grid investment, which she puts at about 50% of what is driving customer costs up.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:20:22",
+      "quote": "do nothing for a continued core investment model in the overall build out of the grid",
+      "concepts": ["Large Load Rate Impact", "Ring-Fencing", "Rate Base"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US utilities filed for $31 billion of rate increases over the previous 12 months, a figure Shah recalls from PowerLines and presents as the reason voters will not believe that data centers are paying their own way.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:19:14",
+      "quote": "When they get rate increases that are $31 billion, right?",
+      "concepts": ["Rate Request", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says utilities refused Google's public offer to pay for advanced conductors. Golin, who worked at Google then, confirms that the company tried hard to push the idea throughout PJM.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:13:43",
+      "quote": "Google like has announced that they want to pay for advanced conductors for utilities",
+      "concepts": ["Advanced Conductor", "Reconductoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin reads the pledge as possibly telling data centers to build their own islanded mini-grids, and warns that many small separate grids would endanger the reliability of the whole system.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:15:49",
+      "quote": "building a bunch of little microgrid loops is is dangerous for overall reliability",
+      "concepts": ["Off-Grid Data Center", "Bring Your Own Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google's first Minnesota data center, in Pine Island, is planned with Xcel around a couple of gigawatts of clean power including 300 MW of Form Energy long-duration storage, plus $50 million for a distributed battery and connected device program with Sparkfund.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:30",
+      "quote": "300 megawatts of long duration storage from form energy",
+      "concepts": ["Long-Duration Energy Storage", "Distributed Capacity Procurement", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under the Clean Transition Tariff the customer works with the utility's planners to pick a technology that helps the whole system, invests in it, and in return speeds up capacity for its own load. Google chose geothermal from Fervo in Nevada and long-duration storage in Minnesota.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:24:19",
+      "quote": "We'll be the catalytic investor in that. And in return, we get to accelerate capacity being brought on the grid to service our system",
+      "concepts": ["Clean Transition Tariff", "Clean Firm Power", "Long-Duration Energy Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Golin, who helped create the Clean Transition Tariff at Google, describes it as a contract for differences on capacity within a traditional utility's resource plan. The Minnesota tariff had not been filed when she spoke, so its exact math was not public.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:24:19",
+      "quote": "the CTT is really just a contract for differences on capacity within a traditional utilities resource plan",
+      "concepts": ["Clean Transition Tariff", "Contract for Differences", "Integrated Resource Plan"],
+      "confidence": "high"
+    },
+    {
+      "text": "The first Clean Transition Tariff, in Nevada, took about 18 months to negotiate and the Minnesota version about nine. Golin calls this too slow and blames regulatory calendars that differ slightly in every state.",
+      "kind": "number",
+      "speaker": "Caroline Golin",
+      "at": "00:27:51",
+      "quote": "this CTT in Nevada took uh 18 months. And I think this one took about nine",
+      "concepts": ["Clean Transition Tariff", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues that tariffs like Google's could fit 100 GW of new data centers at a fraction of current cost by paying to relieve a few choke points, on capacity that he says is available 99.7% of the time, citing Tyler Norris's work.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:26:51",
+      "quote": "you can structure tariffs like this to accommodate a hundred thousand megawatts of new data centers at a fraction of the cost",
+      "concepts": ["Curtailment-Enabled Headroom", "System Headroom", "Clean Transition Tariff"],
+      "confidence": "low"
+    },
+    {
+      "text": "Long-duration storage at a constrained substation can carry load through about 200 congested hours without an upgrade, which is how Shah explains the grid value of the Google and Xcel project.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:27:51",
+      "quote": "power through the 200 hours where it's like congested without upgrading it",
+      "concepts": ["Long-Duration Energy Storage", "System Headroom"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Xcel's distributed capacity procurement in Minnesota places utility-owned batteries in front of the meter on distribution circuits, to defer upgrades and free capacity. Shah says it is the first time a utility has accepted that distributed resources can do this.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:32:21",
+      "quote": "we can do that with strategically placed batteries front of the meter",
+      "concepts": ["Distributed Capacity Procurement", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar developers and others oppose Xcel owning the distributed batteries and want to be paid to respond to a signal, as with community solar. Shah says only phases one and two are approved, so later phases could still open to private owners.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:33:22",
+      "quote": "who just don't want to see utilities own infrastructure",
+      "concepts": ["Distributed Capacity Procurement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If RTOs do not find better ways to add capacity and ring-fence large-load costs, Golin warns that governors in restructured states may turn back to regulated utilities, because regulated states are already signing such deals. She calls this an existential threat to PJM.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:29:57",
+      "quote": "these governors are just gonna re-reg",
+      "concepts": ["Electricity Restructuring", "Vertically Integrated Utility", "Ring-Fencing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "xAI has run dozens of gas turbines on trailers in Memphis and Southaven, Mississippi, without permits, on the argument that temporary units are exempt. Lacey says thermal drone images show them running after the EPA said Clean Air Act rules apply.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:36:51",
+      "quote": "showing the turbines still burning after the EPA said these machines do actually require the Clean Air Act",
+      "concepts": ["Behind-the-Meter Gas Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin accepts that turbines will and should be built to meet load growth and expects Google to invest in them too. The distinction she draws is between a purposeful plant within a larger product and improvised units.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:41:33",
+      "quote": "there's going to be turbines and there should be turbines built to to meet this load growth",
+      "concepts": ["Behind-the-Meter Gas Generation", "Co-Location", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Badly run data center projects create a risk for careful developers, because a moratorium applies to everyone and Golin says about half of market development is started by third parties.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:42:38",
+      "quote": "You pass a moratorium, it's going to apply to everyone",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In late February 2026 the Energy Department's loan office closed a $26.5 billion loan guarantee for Southern Company's Georgia Power and Alabama Power, covering gas plants, batteries, grid-enhancing technologies, transmission, nuclear and hydropower.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:42:38",
+      "quote": "closed a very large loan guarantee, 26.5 billion dollars for Georgia Power and Alabama Power",
+      "concepts": ["Federal Loan Guarantee", "Energy Dominance Financing Program"],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah, who worked on the loan before leaving office, says it saves Southern's customers $7 billion over its life because the utility can finance with 80% debt instead of about 50%, at a rate about 75 basis points below Wall Street, with all interest savings passed on by law.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:45:56",
+      "quote": "the money out of Wall Street would have been 75 basis points more expensive",
+      "concepts": ["Federal Loan Guarantee", "Energy Dominance Financing Program", "Weighted Average Cost of Capital"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah's understanding is that the Southern loan was delayed by more than five months because the administration was unsure about including batteries, and that Southern refused to close without them.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:44:44",
+      "quote": "the loan was delayed by over five months because the administration wasn't sure that it wanted to include batteries",
+      "concepts": ["Federal Loan Guarantee", "Battery Energy Storage System"],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah says PJM will not let behind-the-meter batteries qualify in its special auction because it believes the White House does not want them, although they are the fastest batteries to deploy.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:52:43",
+      "quote": "they're not gonna allow like behind the meter batteries to qualify in the special auction",
+      "concepts": ["Reliability Backstop Auction", "Behind-the-Meter Storage"],
+      "confidence": "low"
+    },
+    {
+      "text": "Customer rates fall only if new spending is held down while many more kilowatt-hours are sold over the same network. Shah says behind-the-meter gas for data centers fails this test and that Google's Minnesota approach costs a tenth as much, a figure he does not support on air.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:50:32",
+      "quote": "you have to limit the amount of expense in the numerator and greatly expand the number of kilowatt-hour sales",
+      "concepts": ["Large Load Rate Impact", "Grid Utilization Metric", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia's legislature passed a measure under Governor Spanberger that week requiring Dominion to give its regulator grid utilization data, which Shah expects to push the utility to raise utilization by using data centers.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:19:14",
+      "quote": "they're demanding grid utilization, data being submitted by Dominion to the regulator",
+      "concepts": ["Grid Utilization Metric"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Utility rate increases filed over the previous 12 months, attributed to PowerLines",
+      "value": "31",
+      "unit": "billion $",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:19:14"
+    },
+    {
+      "metric": "Share of rising customer costs driven by core grid investment, Golin's estimate",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "00:20:22"
+    },
+    {
+      "metric": "Form Energy long-duration storage in the Google and Xcel project",
+      "value": "300",
+      "unit": "MW",
+      "as_of": "2026-03",
+      "region": "Minnesota",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:30"
+    },
+    {
+      "metric": "Google investment in the Sparkfund distributed battery and device program",
+      "value": "50",
+      "unit": "million $",
+      "as_of": "2026-03",
+      "region": "Minnesota",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:30"
+    },
+    {
+      "metric": "Time to put the Clean Transition Tariff in place in Nevada",
+      "value": "18",
+      "unit": "months",
+      "as_of": null,
+      "region": "Nevada",
+      "speaker": "Caroline Golin",
+      "at": "00:27:51"
+    },
+    {
+      "metric": "Time to put the Minnesota version in place",
+      "value": "about 9",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "Minnesota",
+      "speaker": "Caroline Golin",
+      "at": "00:27:51"
+    },
+    {
+      "metric": "Loan guarantee to Georgia Power and Alabama Power",
+      "value": "26.5",
+      "unit": "billion $",
+      "as_of": "2026-02",
+      "region": "Georgia and Alabama",
+      "speaker": "Stephen Lacey",
+      "at": "00:42:38"
+    },
+    {
+      "metric": "Customer savings over the life of the Southern loan",
+      "value": "7",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "Georgia and Alabama",
+      "speaker": "Jigar Shah",
+      "at": "00:43:40"
+    },
+    {
+      "metric": "Extra cost of Wall Street debt over the federal loan",
+      "value": "75",
+      "unit": "basis points",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:45:56"
+    },
+    {
+      "metric": "Planned gas turbine capacity of the Joule data center project",
+      "value": "2.9",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Utah",
+      "speaker": "Jigar Shah",
+      "at": "00:39:10"
+    },
+    {
+      "metric": "Households behind on at least one energy bill",
+      "value": "one in five",
+      "unit": "households",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:51:36"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Paying your way is not the same as least cost",
+      "explanation": "Cost allocation and system efficiency are separate tests. A data center can cover every dollar assigned to it while the utility still picks expensive options, so bills rise anyway. Ask both who pays and whether the total had to be that large.",
+      "speaker": "Jigar Shah",
+      "at": "00:13:43"
+    },
+    {
+      "name": "Fix the choke point and get connected",
+      "explanation": "Instead of building a private power plant, a large customer finds the few constraints that block interconnection and pays to relieve them, for example with storage at a substation. Its money then also improves the shared grid.",
+      "speaker": "Jigar Shah",
+      "at": "00:26:51"
+    },
+    {
+      "name": "Only as secure as the worst actor",
+      "explanation": "Moratoria do not separate careful developers from careless ones, so the social license of a whole industry depends on its worst projects.",
+      "speaker": "Caroline Golin",
+      "at": "00:42:38"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US electricity rates will rise over the next couple of years regardless of the ratepayer protection pledge.",
+      "speaker": "Caroline Golin",
+      "at": "00:21:30",
+      "quote": "completely disingenuous anywhere to say that rates are not going to go up over the next couple of years",
+      "deadline": "2028"
+    },
+    {
+      "text": "Running data centers on unpermitted trailer-mounted turbines, as xAI does, will not become the industry's dominant model.",
+      "speaker": "Caroline Golin",
+      "at": "00:36:51",
+      "quote": "I don't think it's gonna be a model that dominates",
+      "deadline": null
+    },
+    {
+      "text": "AI training campuses of around 5 GW will be built in remote places, run like their own municipality with perhaps one tie to the grid.",
+      "speaker": "Caroline Golin",
+      "at": "00:38:08",
+      "quote": "five gigawatt middle of nowhere training sites that just look like their own municipality",
+      "deadline": null
+    },
+    {
+      "text": "Google will invest in gas turbines, including co-located ones, as part of a larger power product.",
+      "speaker": "Caroline Golin",
+      "at": "00:41:33",
+      "quote": "I think the answer is yes. I think they will do it with a greater attention to a larger vision",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the ratepayer pledge will help customers",
+      "position": "It will not, because no one trusts it and it does nothing to make utilities choose the cheapest options.",
+      "against": "The Trump administration's claim that data centers paying their own way will protect ratepayers",
+      "speaker": "Jigar Shah",
+      "at": "00:18:11"
+    },
+    {
+      "topic": "How isolated the xAI approach is",
+      "position": "xAI's level of disregard is its own, but many others are doing something just as unwise, such as the Joule project in Utah.",
+      "against": "Caroline Golin's view that it is a rogue outlier that will not become a model",
+      "speaker": "Jigar Shah",
+      "at": "00:38:08"
+    },
+    {
+      "topic": "Who should own distributed batteries",
+      "position": "Accept utility ownership now, because the utility finally admits that distributed resources can defer upgrades; competition can come in later phases.",
+      "against": "Solar developers and others who want private ownership and a price signal",
+      "speaker": "Jigar Shah",
+      "at": "00:33:22"
+    },
+    {
+      "topic": "What Southern's use of a federal loan says about capital",
+      "position": "Southern could have raised the money on Wall Street; it took the loan because it is cheaper for customers.",
+      "against": "The reading, raised by Golin as a question, that Southern doubts its balance sheet can carry the build-out",
+      "speaker": "Jigar Shah",
+      "at": "00:45:56"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Load Growth",
+    "Large Load Rate Impact",
+    "Ring-Fencing",
+    "Cost Shifting",
+    "Energy Affordability",
+    "Rate Request",
+    "Grid-Enhancing Technology",
+    "Advanced Conductor",
+    "Reconductoring",
+    "Long-Duration Energy Storage",
+    "Contract for Differences",
+    "Integrated Resource Plan",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Gas Generation",
+    "Data Center Moratorium",
+    "Federal Loan Guarantee",
+    "Energy Dominance Financing Program",
+    "Weighted Average Cost of Capital",
+    "Reliability Backstop Auction",
+    "Grid Utilization Metric",
+    "Electricity Restructuring",
+    "System Headroom",
+    "Curtailment-Enabled Headroom",
+    "Speed to Power",
+    "Off-Grid Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Clean Transition Tariff",
+      "definition": "A utility tariff under which a large customer funds a new clean resource chosen with the utility's planners and is credited for its capacity, described by Golin as a contract for differences on capacity within a utility resource plan.",
+      "aliases": ["CTT", "Clean Energy Accelerator Charge"]
+    },
+    {
+      "name": "Bring Your Own Generation",
+      "definition": "A requirement or offer under which a large load supplies or pays for the power plants that serve it, instead of relying on existing grid supply.",
+      "aliases": ["bring your own power", "BYOG", "bring your own capacity"]
+    },
+    {
+      "name": "Distributed Capacity Procurement",
+      "definition": "A utility program that places batteries and other distributed devices at chosen points on distribution circuits to free grid capacity and defer upgrades.",
+      "aliases": ["DCP"]
+    }
+  ],
+  "entities": [
+    { "name": "Ratepayer Protection Pledge", "kind": "law" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "Meta Platforms", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "OpenAI", "kind": "company" },
+    { "name": "Oracle", "kind": "company" },
+    { "name": "NRG Energy", "kind": "company" },
+    { "name": "Xcel Energy", "kind": "company" },
+    { "name": "Form Energy", "kind": "company" },
+    { "name": "Sparkfund", "kind": "company" },
+    { "name": "xAI", "kind": "company" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "Office of Energy Dominance Financing", "kind": "agency" },
+    { "name": "Environmental Protection Agency", "kind": "agency" },
+    { "name": "PowerLines", "kind": "organization" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "Dominion Energy", "kind": "company" },
+    { "name": "Abigail Spanberger", "kind": "person" },
+    { "name": "Donald Trump", "kind": "person" },
+    { "name": "Caroline Golin", "kind": "person" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Stephen Lacey", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Tally of utility rate increase requests over the previous 12 months",
+      "author": "PowerLines",
+      "at": "00:19:14"
+    }
+  ],
+  "open_questions": [
+    "How will the Minnesota tariff calculate the credit and the charge once Xcel files it?",
+    "Which resources count as bringing your own power: only turbines and nuclear, or also batteries and flexible load?",
+    "How would a Clean Transition Tariff work in PJM, as Golin says it can, when she describes it as a contract inside a utility's resource plan?",
+    "Will Xcel's later phases open distributed battery ownership to private companies?",
+    "Does ring-fencing data center costs change anything about the core grid spending that Golin says drives half of rising bills?"
+  ]
+}

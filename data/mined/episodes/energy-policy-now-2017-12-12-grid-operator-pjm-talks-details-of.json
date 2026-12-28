@@ -1,0 +1,467 @@
+{
+  "episode_id": "energy-policy-now-2017-12-12-grid-operator-pjm-talks-details-of",
+  "one_liner": "PJM's Stu Bresler explains the grid operator's 2017 plan to let inflexible units it commits set energy prices, and defends it against the charge that it raises costs to help coal and nuclear plants.",
+  "summary": "In December 2017 the Department of Energy had asked FERC to guarantee cost recovery for plants with 90 days of fuel on site. Stu Bresler of PJM says there is no link between that fuel supply and avoided outages, and that the rule would take half of PJM's capacity out of market discipline. PJM offers price formation reform in its place. Christina Simeone of the Kleinman Center questions him closely. When PJM started locational marginal pricing in 1998, it assumed that units unable to change output could not set the price, because this was simple and any other method was too hard to compute. Costs that prices miss are paid as uplift, which market participants cannot predict. Demand growth and costly gas once hid the flaw; flat demand and cheap gas have exposed it. The proposal, an extended form of LMP using integer relaxation, would let every unit PJM commits set price and would include startup and no-load costs. Self-scheduled units stay excluded. Simeone presses on cost: uplift would fall by $80 million a year while energy payments rise by $440 million to $1.4 billion. Bresler says that is the wrong comparison, since the aim is the most accurate price. She asks why costly plants should not simply retire when reserves are 23%, and whether reform is premature. He agrees that uneconomic plants should retire and that PJM has no reliability problem, but says accurate prices are never premature. He argues that flexible plants would gain too, leaves a load-following product for later, and denies that the plan is a bailout.",
+  "why_it_matters": "It is a plain explanation, from the operator itself, of why an electricity price can fall below the cost of units needed to serve load, and of what changes when those units may set it. The trade is visible in the numbers: a modest cut in uplift against a much larger rise in energy payments, which consumers would bear and generators receive. Bresler was arguing for his own organization's proposal, and no consumer or independent economist was on air. This is a 2017 record, so later rule changes are not reflected.",
+  "signal": 4,
+  "pillars": [
+    "wholesale-design",
+    "regional-markets",
+    "federal-policy-tax",
+    "coal-nuclear-fuel"
+  ],
+  "guests": [
+    {
+      "name": "Stu Bresler",
+      "role": "Senior vice president for operations and markets",
+      "org": "PJM Interconnection"
+    },
+    {
+      "name": "Christina Simeone",
+      "role": "Director of policy and external affairs; guest interviewer",
+      "org": "Kleinman Center for Energy Policy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:12",
+      "title": "PJM's objections to the DOE proposal",
+      "summary": "On-site fuel is not tied to avoided outages, and guaranteed recovery would remove half of PJM's capacity from competition."
+    },
+    {
+      "at": "00:05:23",
+      "title": "Why price formation became urgent",
+      "summary": "Flat demand and cheap gas flattened the supply curve and exposed the effect of units that cannot set price."
+    },
+    {
+      "at": "00:09:40",
+      "title": "What extended LMP changes",
+      "summary": "All units PJM commits could set price, in place of flexible units only."
+    },
+    {
+      "at": "00:11:57",
+      "title": "The 1998 shortcut and uplift",
+      "summary": "Dispatch and pricing treated inflexible units as fixed, with uncovered costs paid through unpredictable uplift."
+    },
+    {
+      "at": "00:16:40",
+      "title": "Is the cost justified",
+      "summary": "Simeone sets an $80 million uplift saving against higher energy payments; Bresler rejects the comparison."
+    },
+    {
+      "at": "00:20:06",
+      "title": "Oversupply and retirement",
+      "summary": "With a 23% reserve margin, Simeone asks whether costly plants should simply retire and whether reform is premature."
+    },
+    {
+      "at": "00:24:29",
+      "title": "Flexibility and self-scheduled units",
+      "summary": "Self-scheduled units stay excluded; flexible units would earn more, and a load-following product is left for later."
+    },
+    {
+      "at": "00:32:57",
+      "title": "Politics and the bailout question",
+      "summary": "Bresler says competitive markets meet DOE's goals and that PJM is neutral on fuel."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM saw no connection between a 90-day on-site fuel supply, the condition for payment in the Energy Department's 2017 proposal, and preventing or limiting outages.",
+      "kind": "opinion",
+      "speaker": "Stu Bresler",
+      "at": "00:03:19",
+      "quote": "there is no connection between the availability of a 90 day on-site fuel supply and the possible prevention or mitigation of any outage or reliability issue",
+      "concepts": [
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the Energy Department's 2017 resilience proposal about half of all capacity in PJM would have been guaranteed cost recovery whatever its competitiveness, taking it out of market discipline, PJM said.",
+      "kind": "number",
+      "speaker": "Stu Bresler",
+      "at": "00:03:19",
+      "quote": "half of all the capacity in the PJM region would be removed from the discipline of competitive market forces",
+      "concepts": [
+        "Grid Resilience",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Excluding inflexible units that PJM has committed from setting price holds energy prices below the cost of the resources actually serving load.",
+      "kind": "mechanism",
+      "speaker": "Stu Bresler",
+      "at": "00:06:30",
+      "quote": "by not allowing inflexible units that are actually committed and dispatched by PGIM to set price has a suppressive effect on energy market prices",
+      "concepts": [
+        "Price Formation",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's pricing flaw was masked while demand grew and gas units on the margin were expensive. With flat demand, efficient turbines and cheap shale gas, the supply curve flattened and gas units became at times interchangeable with inflexible baseload units.",
+      "kind": "mechanism",
+      "speaker": "Stu Bresler",
+      "at": "00:08:38",
+      "quote": "this uh aspect of the energy market price formation has been masked in the past and it's becoming more obvious now",
+      "concepts": [
+        "Price Formation",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When PJM launched locational marginal pricing in 1998 it let only flexible units set price, because dispatch results could flow straight into the price calculation and any other method was extremely hard to compute every five minutes.",
+      "kind": "fact",
+      "speaker": "Stu Bresler",
+      "at": "00:14:11",
+      "quote": "to do anything else in the price calculation was extremely computationally intensive",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Pricing Run",
+        "Security-Constrained Economic Dispatch"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Uplift, the payment that makes committed units whole when prices do not cover their costs, harms a market because load and other participants cannot predict it, which adds risk.",
+      "kind": "mechanism",
+      "speaker": "Stu Bresler",
+      "at": "00:14:11",
+      "quote": "uplift is damaging to the market because it cannot be predicted by market participants",
+      "concepts": [
+        "Uplift"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's proposed method, integer relaxation, would let committed units that cannot adjust output set the price when they are needed, and would include startup and no-load costs in that price, so less cost is left to uplift.",
+      "kind": "mechanism",
+      "speaker": "Stu Bresler",
+      "at": "00:15:18",
+      "quote": "allow them to set price again when they are needed to serve load, and also incorporate other costs like startup costs and no load costs into that price",
+      "concepts": [
+        "Extended Locational Marginal Pricing",
+        "Price Formation",
+        "Start-Up Cost",
+        "Uplift"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM estimated that its 2017 price formation proposal would cut uplift by $80 million a year while raising energy market payments by $440 million to $1.4 billion a year, as Christina Simeone put it to PJM's Stu Bresler.",
+      "kind": "number",
+      "speaker": "Christina Simeone",
+      "at": "00:16:40",
+      "quote": "reduce uplift by eighty million dollars annually, but is estimated to increase energy market prices uh four hundred and forty million to 1.4 billion annually",
+      "concepts": [
+        "Uplift",
+        "Extended Locational Marginal Pricing",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Uplift can never be removed entirely, because generators have physical limits such as minimum output and minimum run times, but its size signals how far prices are from the full cost of serving load.",
+      "kind": "mechanism",
+      "speaker": "Stu Bresler",
+      "at": "00:17:41",
+      "quote": "eliminating uplift is not just unlikely, it's impossible",
+      "concepts": [
+        "Uplift",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Low uplift in PJM in 2017 partly reflected low fuel prices; when natural gas prices spiked in the winter of 2015, uplift costs quickly became extremely large, Stu Bresler says.",
+      "kind": "fact",
+      "speaker": "Stu Bresler",
+      "at": "00:19:02",
+      "quote": "uplift costs can very quickly get extremely large uh when um system conditions uh materialize that way",
+      "concepts": [
+        "Uplift"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Comparing lower uplift with higher total payments is the wrong test of a pricing reform, Bresler argues, since setting LMP to zero and paying everything through uplift could minimize payments yet give no useful signal for entry and exit.",
+      "kind": "opinion",
+      "speaker": "Stu Bresler",
+      "at": "00:20:06",
+      "quote": "hypothetically you could minimize total payments by just you know setting LMP to zero all the time and paying everything through uplift",
+      "concepts": [
+        "Uplift",
+        "Price Formation",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM had a near-record 23% reserve margin in late 2017, and Moody's linked its low energy prices to too much generation supply, Christina Simeone noted.",
+      "kind": "number",
+      "speaker": "Christina Simeone",
+      "at": "00:20:06",
+      "quote": "has a near record high twenty three percent reserve margin",
+      "concepts": [
+        "Planning Reserve Margin",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM said in December 2017 that it had no reliability problem and that its price formation proposal did not aim to keep plants open for reliability; the case rested on making prices as accurate as possible.",
+      "kind": "fact",
+      "speaker": "Stu Bresler",
+      "at": "00:23:25",
+      "quote": "I agree we do not have a reliability issue today",
+      "concepts": [
+        "Price Formation",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Units that schedule themselves in PJM would not have been able to set price under the 2017 proposal; eligibility covered units that PJM commits, flexible or not, in both the day-ahead and real-time markets.",
+      "kind": "fact",
+      "speaker": "Stu Bresler",
+      "at": "00:25:37",
+      "quote": "PJM is not proposing to allow self-scheduled units to set price",
+      "concepts": [
+        "Extended Locational Marginal Pricing",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under PJM's proposal, flexible units told to run below the level the LMP suggests would be paid lost opportunity cost, itself a form of uplift, but PJM's simulations showed make-whole payments falling by multiples of that amount.",
+      "kind": "mechanism",
+      "speaker": "Stu Bresler",
+      "at": "00:28:52",
+      "quote": "the make hole payment form of uplift would go down significantly by typically at least according to our simulations by multiples of this lost opportunity cost compensation",
+      "concepts": [
+        "Lost Opportunity Cost",
+        "Uplift"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A flexible unit is penalized under a rule where only flexible units set price, Bresler argues, because it sets a low price while a costlier inflexible unit also runs; pricing on the costlier unit would give the flexible one more inframarginal revenue.",
+      "kind": "mechanism",
+      "speaker": "Stu Bresler",
+      "at": "00:29:55",
+      "quote": "you can look at that as the flexible resource today being penalized for being flexible",
+      "concepts": [
+        "Inframarginal Rent",
+        "Price Formation",
+        "Extended Locational Marginal Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Other US grid operators had introduced extended LMP for inflexible but fast-responding units by 2017, but some economists held that it was not understood well enough for the market-wide use PJM planned.",
+      "kind": "fact",
+      "speaker": "Christina Simeone",
+      "at": "00:30:55",
+      "quote": "some economists believe that extended LMP is not yet well enough understood for the kind of wide-scale implementation envisioned by PJM",
+      "concepts": [
+        "Extended Locational Marginal Pricing",
+        "Fast-Start Pricing"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "On-site fuel supply required for cost recovery in the Energy Department proposal",
+      "value": "90",
+      "unit": "days",
+      "as_of": "2017-10",
+      "region": "United States",
+      "speaker": "Andy Stone",
+      "at": "00:00:07"
+    },
+    {
+      "metric": "PJM capacity that would leave market discipline under the Energy Department proposal, as PJM states",
+      "value": "half",
+      "unit": "share of capacity",
+      "as_of": "2017",
+      "region": "PJM",
+      "speaker": "Stu Bresler",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Simulated reduction in uplift from PJM's proposal, for calendar year 2016",
+      "value": "80 million",
+      "unit": "$/year",
+      "as_of": "2016",
+      "region": "PJM",
+      "speaker": "Stu Bresler",
+      "at": "00:19:02"
+    },
+    {
+      "metric": "Estimated increase in energy market payments from PJM's proposal",
+      "value": "440 million to 1.4 billion",
+      "unit": "$/year",
+      "as_of": "2017-11",
+      "region": "PJM",
+      "speaker": "Christina Simeone",
+      "at": "00:16:40"
+    },
+    {
+      "metric": "PJM reserve margin",
+      "value": "23",
+      "unit": "percent",
+      "as_of": "2017",
+      "region": "PJM",
+      "speaker": "Christina Simeone",
+      "at": "00:20:06"
+    },
+    {
+      "metric": "Year PJM introduced locational marginal pricing",
+      "value": "1998",
+      "unit": "year",
+      "as_of": "1998",
+      "region": "PJM",
+      "speaker": "Stu Bresler",
+      "at": "00:11:57"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Dispatch and price are two separate problems",
+      "explanation": "Dispatch must respect what plants can physically do. The price calculation may relax those limits to find a price that covers the units in use. Treating both the same way is a choice, and its cost appears as side payments.",
+      "speaker": "Stu Bresler",
+      "at": "00:13:01"
+    },
+    {
+      "name": "Uplift as a gauge of price quality",
+      "explanation": "Side payments are needed when the posted price does not cover the units that must run. A rising uplift bill is a sign that prices are missing real costs, though physical limits mean it never reaches zero.",
+      "speaker": "Stu Bresler",
+      "at": "00:17:41"
+    },
+    {
+      "name": "Questions to put to a pricing reform",
+      "explanation": "Ask how total payments change and not only the side payments, whether oversupply explains the low price, whether there is a present reliability need, and whether the rule rewards inflexibility. Simeone put each of these to PJM.",
+      "speaker": "Christina Simeone",
+      "at": "00:22:24"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "How to value fuel security and resilience",
+      "position": "Any approach should be fuel neutral and work through competitive prices, after FERC defines resilience and fuel security.",
+      "against": "The US Department of Energy's 2017 proposal to guarantee cost recovery for plants with 90 days of on-site fuel",
+      "speaker": "Stu Bresler",
+      "at": "00:03:19"
+    },
+    {
+      "topic": "Whether price reform is justified when supply is abundant",
+      "position": "It is never premature to make prices as accurate as possible, and present prices are partly an artifact of a rule.",
+      "against": "Christina Simeone's question whether low prices reflect oversupply that retirements would correct without reform",
+      "speaker": "Stu Bresler",
+      "at": "00:23:25"
+    },
+    {
+      "topic": "Whether the proposal is a bailout for coal and nuclear",
+      "position": "PJM is required to be independent and neutral on fuel, and the proposal is only about pricing electricity correctly.",
+      "against": "Critics who see it as a more complicated way to support struggling coal and nuclear plants",
+      "speaker": "Stu Bresler",
+      "at": "00:35:03"
+    }
+  ],
+  "concepts": [
+    "Price Formation",
+    "Extended Locational Marginal Pricing",
+    "Locational Marginal Pricing",
+    "Uplift",
+    "Grid Resilience",
+    "Cost-of-Service Regulation",
+    "Merit Order",
+    "Pricing Run",
+    "Security-Constrained Economic Dispatch",
+    "Start-Up Cost",
+    "Lost Opportunity Cost",
+    "Inframarginal Rent",
+    "Fast-Start Pricing",
+    "Planning Reserve Margin",
+    "Resource Adequacy",
+    "Scarcity Pricing"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Stu Bresler",
+      "kind": "person"
+    },
+    {
+      "name": "Christina Simeone",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    },
+    {
+      "name": "Rick Perry",
+      "kind": "person"
+    },
+    {
+      "name": "William Hogan",
+      "kind": "person"
+    },
+    {
+      "name": "Kleinman Center for Energy Policy",
+      "kind": "organization"
+    },
+    {
+      "name": "Moody's Ratings",
+      "kind": "company"
+    },
+    {
+      "name": "Grid Resiliency Pricing Rule",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "PJM white paper on enhanced price formation, November 2017",
+      "author": "PJM Interconnection",
+      "at": "00:08:38"
+    },
+    {
+      "kind": "report",
+      "title": "Staff report on electricity markets and reliability, August 2017",
+      "author": "US Department of Energy",
+      "at": "00:04:21"
+    },
+    {
+      "kind": "paper",
+      "title": "PJM paper on market signals for entry and exit, May 2016",
+      "author": "PJM Interconnection",
+      "at": "00:21:18"
+    }
+  ],
+  "open_questions": [
+    "How much of PJM's low energy price in 2017 came from the pricing rule and how much from oversupply?",
+    "Would letting inflexible units set price reward flexibility, as Bresler argues, or inflexibility, as critics fear?",
+    "Which plants would receive the added $440 million to $1.4 billion a year in energy payments?",
+    "Would a separate load-following product be needed as renewable output grows?"
+  ]
+}

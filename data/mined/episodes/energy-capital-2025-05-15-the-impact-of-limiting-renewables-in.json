@@ -1,0 +1,625 @@
+{
+  "episode_id": "energy-capital-2025-05-15-the-impact-of-limiting-renewables-in",
+  "one_liner": "Aurora's modeling finds that restricting new wind and solar in Texas would raise power prices 14% by 2035 and risk summer load shed of 2 to 3 GW, because gas plants cannot be built fast enough to replace them.",
+  "summary": "Doug Lewin interviews Olivier Beaufils of Aurora Energy Research about two ERCOT studies, recorded while the Texas legislature debated bills to restrict wind and solar. Beaufils says Aurora has no agenda and works for thermal, battery and renewable companies, banks and investors; Lewin opposes the bills. The first study compares Aurora's central case with a halfway and a fully restricted case for new wind and solar. Restriction raises prices because cheap energy at the bottom of the supply curve is replaced by older, costlier plants. Prices end up 14% higher in 2035, and 38% higher in 2050 in the full restriction case; a 100 MW industrial customer pays over $6 million more a year and an average household about $225. Reliability falls too, since extra gas capacity ordered now might not run until 2029, 2030 or later. The model shows 1.8 to 3.1 GW of load shed in tight summer hours, about 400,000 to 600,000 homes, even with a load forecast near 100 GW in 2030 against ERCOT's roughly 135 GW. Two limits matter: Aurora modeled lower investment, not the text of the bills, and left out possible retirements. The second study looks at demand. Demand response cuts average prices by $2 to $3/MWh, saving a household $87 a year even if it does not take part. Replacing resistance heat with heat pumps saves a household over $400 a year, and 50% adoption could remove about 6 GW of load shed in an Elliott-type storm in 2030. Beaufils adds that such a night still depends mainly on thermal plants. He concludes that a mix of everything is cheaper and more reliable, and that rules should reward wanted attributes rather than punish technologies.",
+  "why_it_matters": "It puts numbers on a policy question that is usually argued by slogan, and it names the mechanism: gas turbine lead times make any loss of near-term wind and solar a loss of summer capacity. All figures are model results from one consultancy, the episode does not say who paid for the studies, and the bills themselves were not modeled. The demand-side results are the less known part, above all resistance heating as a winter reliability problem.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "generation",
+    "regional-markets",
+    "storage-flexibility",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Olivier Beaufils",
+      "role": "Head of US Central",
+      "org": "Aurora Energy Research"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:13",
+      "title": "Why less renewable supply raises cost",
+      "summary": "Beaufils states Aurora's position and explains the supply curve effect of removing zero-fuel-cost generation."
+    },
+    {
+      "at": "00:05:47",
+      "title": "Turbine lead times and summer load shed",
+      "summary": "Replacement gas capacity would come years later, so restriction means fewer megawatts in the tightest summer hours."
+    },
+    {
+      "at": "00:13:27",
+      "title": "Price and bill effects",
+      "summary": "Prices rise 14% by 2035 and 38% by 2050 in the full restriction case, with added costs for industry and households."
+    },
+    {
+      "at": "00:18:29",
+      "title": "What the study does not model",
+      "summary": "Aurora modeled reduced investment instead of bill language, and excluded forced retirements."
+    },
+    {
+      "at": "00:21:48",
+      "title": "Texas as a supply state",
+      "summary": "Cheap energy kept demand-side work small; load growth now changes the case."
+    },
+    {
+      "at": "00:25:10",
+      "title": "Data centers, flexibility and load forecasts",
+      "summary": "Lewin and Beaufils discuss flexible data centers and why Aurora's forecast is well below ERCOT's."
+    },
+    {
+      "at": "00:31:48",
+      "title": "Demand response lowers prices for all",
+      "summary": "Cutting load in the most expensive hours lowers average prices, including for customers who do not take part."
+    },
+    {
+      "at": "00:35:46",
+      "title": "Heat pumps and winter reliability",
+      "summary": "Replacing resistance heat cuts winter peaks and household bills, with apartments as the overlooked case."
+    },
+    {
+      "at": "00:45:14",
+      "title": "Reward attributes, not technologies",
+      "summary": "Beaufils argues for paying for desired behavior and for a mix of all resources."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In Aurora's ERCOT model, restricting new wind and solar makes power prices 14% higher in 2035 than in its central case, because more expensive plants have to run more often.",
+      "kind": "forecast",
+      "speaker": "Olivier Beaufils",
+      "at": "00:14:22",
+      "quote": "Your power prices are 14 % higher",
+      "concepts": [
+        "Merit Order",
+        "Capacity Expansion Model",
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora's full restriction scenario puts ERCOT power prices 38% higher by 2050 than its central case.",
+      "kind": "forecast",
+      "speaker": "Doug Lewin",
+      "at": "00:13:27",
+      "quote": "Prices in the fully restrictable renewable scenario increased by 38 % by 2050",
+      "concepts": [
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora finds that restricting wind and solar while gas turbine supply is constrained leads to two to three gigawatts of ERCOT load shed in tight summer hours even in a standard weather year, equal to about 400,000 to 600,000 homes.",
+      "kind": "forecast",
+      "speaker": "Olivier Beaufils",
+      "at": "00:11:14",
+      "quote": "two to three gigawatts of load shed, which represents about 400 to 600,000 homes",
+      "concepts": [
+        "Firm Load Shed",
+        "Resource Adequacy",
+        "Expected Unserved Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The modeled ERCOT shortfall comes in the hours after sunset in summer, when solar output has fallen and wind has not yet picked up.",
+      "kind": "mechanism",
+      "speaker": "Olivier Beaufils",
+      "at": "00:11:14",
+      "quote": "when the sun sets before the wind generation has picked up",
+      "concepts": [
+        "Net Load",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A decision in 2025 to build about 5 GW of extra gas capacity in Texas might not bring it online until 2029, 2030 or later, because projects take three years or more and turbine makers had cut production capacity.",
+      "kind": "mechanism",
+      "speaker": "Olivier Beaufils",
+      "at": "00:06:50",
+      "quote": "you're not necessarily going to be able to put that online until 2029, 2030, probably even later",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Peaking Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind and solar sit at the bottom of the supply curve because their cost is mostly construction, paid in Texas by private capital; removing them means older, less efficient plants run more and average costs rise.",
+      "kind": "mechanism",
+      "speaker": "Olivier Beaufils",
+      "at": "00:05:08",
+      "quote": "you will have to turn on older, less efficient plants more often",
+      "concepts": [
+        "Merit Order",
+        "Short-Run Marginal Cost",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Aurora estimates that restricting new wind and solar would add over $6 million a year to the bill of a 100 MW baseload industrial customer in ERCOT and about $225 a year to an average household.",
+      "kind": "number",
+      "speaker": "Olivier Beaufils",
+      "at": "00:17:00",
+      "quote": "that represents about $225 a year in terms of their power bill",
+      "concepts": [
+        "Residential Electric Bill",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora did not model the text of the Texas bills, which were still changing; it modeled lower wind and solar investment, on the view that all the bills would discourage it.",
+      "kind": "fact",
+      "speaker": "Olivier Beaufils",
+      "at": "00:17:00",
+      "quote": "We decided to not model the language of the bills specifically",
+      "concepts": [
+        "Capacity Expansion Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Beaufils says complying with Texas Senate Bill 388 would require Aurora's fully restricted scenario, the only one with more than 50% dispatchable capacity by 2035.",
+      "kind": "fact",
+      "speaker": "Olivier Beaufils",
+      "at": "00:18:57",
+      "quote": "to comply with 388, you would have to be in that fully restricted renewable scenario",
+      "concepts": [
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora's restriction study leaves out possible retirements of existing wind and solar under Senate Bill 715 and House Bill 3356, which Beaufils says would make the shortfall worse.",
+      "kind": "fact",
+      "speaker": "Olivier Beaufils",
+      "at": "00:13:20",
+      "quote": "we didn't even include that at that impact of potential retirements",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Aurora forecasts ERCOT peak demand just above 100 GW by 2030, well below ERCOT's figure of about 135 GW; Beaufils thinks reality lies between the two and closer to Aurora's line.",
+      "kind": "forecast",
+      "speaker": "Olivier Beaufils",
+      "at": "00:11:14",
+      "quote": "I think we're right above a hundred gigawatts of forecast by 2030",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Growth",
+        "Adjusted Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora models demand response as cutting average ERCOT prices by $2 to $3/MWh in a market that averages $30 to $40, with most of the savings coming from the few hours when prices reach $4,000 or $5,000.",
+      "kind": "mechanism",
+      "speaker": "Olivier Beaufils",
+      "at": "00:32:08",
+      "quote": "most of the savings happen when prices are four or $5,000 per megawatt hour",
+      "concepts": [
+        "Demand Response",
+        "Price Responsive Demand",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Aurora's demand response case, a Texas household that does not take part still saves $87 a year, because lower peak demand lowers prices for everyone.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:33:41",
+      "quote": "even if you don't participate, you would get $87 a year in savings on your electric bill",
+      "concepts": [
+        "Demand Response",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heat pumps need about 64% less electricity than resistance heat at 30 degrees Fahrenheit, and the gap in demand grows as it gets colder, according to Aurora's study.",
+      "kind": "number",
+      "speaker": "Olivier Beaufils",
+      "at": "00:36:53",
+      "quote": "64 % more efficient than resistance heat when it's 30 degrees outside",
+      "concepts": [
+        "Electrification",
+        "Winter Peaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora finds that replacing 50% of resistance heat in Texas with heat pumps by 2030 could remove about 6 GW of load shed in a storm like Winter Storm Elliott; Lewin calls that level a big goal that would take time.",
+      "kind": "forecast",
+      "speaker": "Doug Lewin",
+      "at": "00:40:48",
+      "quote": "you could actually reduce that load shed by what about about six gigawatts",
+      "concepts": [
+        "Firm Load Shed",
+        "Winter Peaking",
+        "Winter Storm Elliott"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On a cold, still winter night in ERCOT, after solar stops and batteries are empty, the system relies mainly on thermal plants, so Beaufils says the study should not be read as a case for renewables alone.",
+      "kind": "mechanism",
+      "speaker": "Olivier Beaufils",
+      "at": "00:42:02",
+      "quote": "you have to rely primarily on your thermal generation",
+      "concepts": [
+        "Resource Adequacy",
+        "Winter Peaking",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lewin says about 80% of new Texas apartments are built with resistance heat as the primary heat, which adds to the winter peak that he sees as the biggest risk to the ERCOT system.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:38:05",
+      "quote": "Basically 80 % as my understanding of new apartments that are going in are built with resistance heat",
+      "concepts": [
+        "Winter Peaking"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Data center developers generally do not want to run backup generation or shut down on request, and without any response from them the capacity needed to serve them is too large to build quickly.",
+      "kind": "opinion",
+      "speaker": "Olivier Beaufils",
+      "at": "00:26:49",
+      "quote": "if you cannot have any sort of response on that data center load, then the amount of capacity you have to build to serve that is really large",
+      "concepts": [
+        "Flexible Data Center",
+        "Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas should pay for the attributes its grid needs, such as demand response or flexible thermal output, instead of punishing technologies for attributes it dislikes, Beaufils argues.",
+      "kind": "opinion",
+      "speaker": "Olivier Beaufils",
+      "at": "00:45:14",
+      "quote": "rather than try to punish certain technologies for having attributes that we don't like",
+      "concepts": [
+        "Energy-Only Market",
+        "Four Coincident Peak",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Power price increase from restricting new wind and solar, Aurora model",
+      "value": "14",
+      "unit": "percent",
+      "as_of": "2035",
+      "region": "ERCOT",
+      "speaker": "Olivier Beaufils",
+      "at": "00:14:22"
+    },
+    {
+      "metric": "Power price increase under full restriction of new wind and solar, Aurora model",
+      "value": "38",
+      "unit": "percent",
+      "as_of": "2050",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:13:27"
+    },
+    {
+      "metric": "Load shed across restriction cases, Aurora model",
+      "value": "1.8 to 3.1",
+      "unit": "GW",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:11:00"
+    },
+    {
+      "metric": "Homes that would lose power in the modeled summer load shed",
+      "value": "400,000 to 600,000",
+      "unit": "homes",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Olivier Beaufils",
+      "at": "00:11:14"
+    },
+    {
+      "metric": "Added yearly cost for a 100 MW industrial customer from restricting new wind and solar, Aurora model",
+      "value": "over 6",
+      "unit": "million $/year",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Olivier Beaufils",
+      "at": "00:17:00"
+    },
+    {
+      "metric": "Added yearly cost for an average household from restricting new wind and solar, Aurora model",
+      "value": "about 225",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Olivier Beaufils",
+      "at": "00:17:00"
+    },
+    {
+      "metric": "ERCOT load forecast for 2030, Aurora",
+      "value": "just above 100",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Olivier Beaufils",
+      "at": "00:11:14"
+    },
+    {
+      "metric": "ERCOT load forecast for 2030, ERCOT, as stated by Lewin",
+      "value": "135 or so",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:12:42"
+    },
+    {
+      "metric": "ERCOT peak demand growth rate, last three or four years",
+      "value": "5.2",
+      "unit": "percent/year",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:27:45"
+    },
+    {
+      "metric": "ERCOT peak demand growth rate from 2010 to a little beyond 2020",
+      "value": "about 1",
+      "unit": "percent/year",
+      "as_of": "2020",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:27:45"
+    },
+    {
+      "metric": "Data center electricity use",
+      "value": "22",
+      "unit": "TWh",
+      "as_of": "2023",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:29:11"
+    },
+    {
+      "metric": "Average price reduction from demand response, Aurora model",
+      "value": "2 to 3",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Olivier Beaufils",
+      "at": "00:32:08"
+    },
+    {
+      "metric": "Yearly savings for a household that does not take part in demand response, Aurora model",
+      "value": "87",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:33:41"
+    },
+    {
+      "metric": "Yearly savings for a 100 MW industrial customer from demand response, Aurora model",
+      "value": "2",
+      "unit": "million $/year",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:35:24"
+    },
+    {
+      "metric": "Electricity saved by a heat pump relative to resistance heat at 30 degrees Fahrenheit",
+      "value": "about 64",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Olivier Beaufils",
+      "at": "00:36:53"
+    },
+    {
+      "metric": "Yearly savings for a household replacing resistance heat with a heat pump, Aurora model",
+      "value": "424",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:48:50"
+    },
+    {
+      "metric": "Load shed avoided in an Elliott-type storm in 2030 with 50% heat pump adoption, Aurora model",
+      "value": "about 6",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:40:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Every blocked megawatt is a missing summer megawatt",
+      "explanation": "When replacement plants take years, compare a restriction with what can be online by the next tight summer, not with an ideal fleet. Until the lead time has passed, capacity taken out of the queue is simply absent.",
+      "speaker": "Olivier Beaufils",
+      "at": "00:08:10"
+    },
+    {
+      "name": "Pay for the attribute",
+      "explanation": "Decide which behavior the system needs, put a price on it, and let any technology compete to supply it. Penalties on a technology remove its useful attributes together with the unwanted ones.",
+      "speaker": "Olivier Beaufils",
+      "at": "00:45:14"
+    },
+    {
+      "name": "Demand response as a shared good",
+      "explanation": "Cutting load in the few most expensive hours lowers the market price for every customer. Participants get a direct payment or saving, and everyone else still gets a lower average price.",
+      "speaker": "Olivier Beaufils",
+      "at": "00:34:48"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT peak demand will be just above 100 GW by 2030, far less than ERCOT's own forecast of about 135 GW.",
+      "speaker": "Olivier Beaufils",
+      "at": "00:11:14",
+      "quote": "I think we're right above a hundred gigawatts of forecast by 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether restricting renewables improves reliability",
+      "position": "It lowers reliability and raises cost, because demand is growing and replacement thermal capacity cannot arrive in time.",
+      "against": "Supporters of Texas Senate Bills 819, 388 and 715 and House Bill 3356",
+      "speaker": "Olivier Beaufils",
+      "at": "00:03:13"
+    },
+    {
+      "topic": "How fast ERCOT demand will grow",
+      "position": "Aurora's lower forecast is probably closer to reality than ERCOT's.",
+      "against": "ERCOT's official load forecast",
+      "speaker": "Olivier Beaufils",
+      "at": "00:29:57"
+    },
+    {
+      "topic": "Heat pumps in extreme cold",
+      "position": "Current heat pumps beat resistance heat even at 10 degrees Fahrenheit, and they are being installed in New England.",
+      "against": "The common belief that heat pumps do not work well when it is very cold",
+      "speaker": "Olivier Beaufils",
+      "at": "00:36:53"
+    }
+  ],
+  "concepts": [
+    "Merit Order",
+    "Capacity Expansion Model",
+    "Price Formation",
+    "Firm Load Shed",
+    "Resource Adequacy",
+    "Expected Unserved Energy",
+    "Net Load",
+    "Combined-Cycle Gas Turbine",
+    "Peaking Power Plant",
+    "Short-Run Marginal Cost",
+    "Energy-Only Market",
+    "Residential Electric Bill",
+    "Energy Affordability",
+    "Long-Term Load Forecast",
+    "Load Growth",
+    "Adjusted Load Forecast",
+    "Demand Response",
+    "Price Responsive Demand",
+    "Scarcity Pricing",
+    "Electrification",
+    "Winter Peaking",
+    "Winter Storm Elliott",
+    "Storage Duration",
+    "Flexible Data Center",
+    "Data Center",
+    "Load Flexibility",
+    "Four Coincident Peak"
+  ],
+  "new_concepts": [
+    {
+      "name": "Electric Resistance Heating",
+      "definition": "Heating a building by passing current through a coil, which needs far more electricity per unit of heat than a heat pump and drives winter peak demand where it is common.",
+      "aliases": [
+        "resistance heat",
+        "resistance heating",
+        "electric strip heat"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Aurora Energy Research",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Olivier Beaufils",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Texas Senate Bill 819",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 388",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 715",
+      "kind": "law"
+    },
+    {
+      "name": "Texas House Bill 3356",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Impact of limiting solar and wind development in the ERCOT market",
+      "author": "Aurora Energy Research",
+      "at": "00:01:08"
+    },
+    {
+      "kind": "report",
+      "title": "Aurora study on demand response and energy efficiency in ERCOT",
+      "author": "Aurora Energy Research",
+      "at": "00:20:27"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University study on data center flexibility and grid headroom",
+      "author": "Tyler Norris and colleagues",
+      "at": "00:25:10"
+    }
+  ],
+  "open_questions": [
+    "Who commissioned the two Aurora studies, and how do results change with ERCOT's higher load forecast?",
+    "How much worse would prices and load shed be if the bills forced existing wind and solar to retire?",
+    "What program could reach 50% heat pump adoption in Texas homes and apartments by 2030?",
+    "What should replace the four coincident peak signal so industrial customers still respond in the tightest hours?"
+  ]
+}

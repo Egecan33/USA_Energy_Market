@@ -1,0 +1,481 @@
+{
+  "episode_id": "resources-radio-2025-07-08-large-loads-who-bears-the-costs",
+  "one_liner": "Wood Mackenzie's Ben Hertz-Shargel reviewed about 20 large load tariffs: none charges data centers enough to pay for the new gas plants expected to serve them, and almost all allow early exit.",
+  "summary": "Kristin Hayes asks Ben Hertz-Shargel, who leads grid edge research at Wood Mackenzie, who will pay for the infrastructure that data centers need. He starts with the bill. Households pay mostly by the kilowatt-hour, while large customers also pay a demand charge on their monthly peak that can be half of the bill or more. Utilities usually pool costs by customer class, but a data center can need as much infrastructure as everyone else together, so utilities are writing large load tariffs with minimum terms, collateral and ramp schedules. His team reviewed around 20. They have not converged: the size threshold runs from 5 to 200 MW, with Dominion proposing 25 MW and Georgia Power 100. Two gaps matter more. In every tariff the energy and demand charges add up to less than the cost of a new combined-cycle gas plant, a gap widened by the sharp rise in plant costs. Almost all also allow early exit for a penalty of up to about five years of charges, while energy assets are recovered over 20 to 30 years. Utilities would then need subsidies from other customers or separate payments outside the tariff. Consumers may notice only years later, as a line item in a rate case. Competitive markets face a different problem: forward prices do not pay for new plants, and if they rise enough to do so, everyone pays. His recommendation is to widen clean transition tariffs, in which a data center contracts with a competitive generator through the utility, so that private capital carries the stranded asset risk.",
+  "why_it_matters": "A large load tariff can look strict and still leave a hole, because its rates and term can both fall short of the plant it is meant to pay for. The two tests used here, total charges against new gas cost and contract length against asset life, can be applied to any tariff filing. The figures come from a Wood Mackenzie study that the interview only summarizes, and separate payments in the signed contracts could close part of the gap.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "retail-affordability",
+    "regulation-institutions",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Ben Hertz-Shargel",
+      "role": "Global head of grid edge research",
+      "org": "Wood Mackenzie"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:13",
+      "title": "How bills differ by customer size",
+      "summary": "Energy and delivery charges are common to all; large customers also pay for their monthly peak."
+    },
+    {
+      "at": "00:07:30",
+      "title": "Why affordability is a louder topic",
+      "summary": "Utilities earn a return on what they build, so more building raises both their earnings and bills."
+    },
+    {
+      "at": "00:11:37",
+      "title": "What a large load tariff is",
+      "summary": "Minimum terms, collateral and ramp schedules for customers too big for ordinary class averaging."
+    },
+    {
+      "at": "00:14:48",
+      "title": "No agreed definition of large",
+      "summary": "Thresholds run from 5 to 200 MW, and some utilities add a load factor test."
+    },
+    {
+      "at": "00:18:00",
+      "title": "Clean transition tariffs",
+      "summary": "A utility brokers a contract between a large customer and a competitive clean energy supplier."
+    },
+    {
+      "at": "00:20:04",
+      "title": "The rate gap",
+      "summary": "Charges in all of the reviewed tariffs fall short of the cost of a new combined-cycle plant."
+    },
+    {
+      "at": "00:22:16",
+      "title": "The duration gap",
+      "summary": "Exit terms of five years or so sit beside assets recovered over 20 to 30 years."
+    },
+    {
+      "at": "00:25:29",
+      "title": "Competitive markets spread the cost",
+      "summary": "Forward prices do not support new plants, and a rise would reach all customers."
+    },
+    {
+      "at": "00:26:35",
+      "title": "A proposal to move the risk",
+      "summary": "Extend clean transition tariffs so generators and data centers carry the build and exit risk."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In about 20 large load tariffs reviewed by Wood Mackenzie, the energy and demand charges together did not cover the levelized cost of a new combined-cycle gas plant; Hertz-Shargel says the gap was clear in all of them.",
+      "kind": "fact",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:20:04",
+      "quote": "don't add up to a big enough number to enable a utility to finance or to off take from a new gas plant",
+      "concepts": [
+        "Large Load Tariff",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If large load tariff revenue falls short of the cost of new gas plants, utilities must either be subsidized by other ratepayers or negotiate extra payments from the data center outside the tariff.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:21:09",
+      "quote": "either that they are gonna need to cross-subsidize these facilities from other ratepayers, or there will be some sort of additional, you know, negotiated upfront payment",
+      "concepts": [
+        "Large Load Tariff",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The gap between large load tariffs and gas plant costs has a timing cause as well: gas plant costs have risen sharply over the last few years, and some tariffs may have been designed when plants were cheaper.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:22:16",
+      "quote": "as that cost goes up, it's like that that gap is going to widen and maybe these things were developed back when the plants were cheaper",
+      "concepts": [
+        "Large Load Tariff",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Almost every large load tariff in the Wood Mackenzie review lets the customer leave early, often within five years, for a penalty that may reach five years of charges.",
+      "kind": "fact",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:22:16",
+      "quote": "you can exit a contract and you need to pay often a stiff penalty. It may be up to five years of charges",
+      "concepts": [
+        "Large Load Tariff",
+        "Exit Fee"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy infrastructure is recovered over 20 to 30 years, so a data center that leaves after paying for eight or ten years leaves the utility with a large unrecovered cost.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:23:17",
+      "quote": "energy infrastructure is recovered over 20 to 30 years",
+      "concepts": [
+        "Stranded Cost",
+        "Large Load Tariff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US utilities have no consensus on what counts as a large load: thresholds run from 5 MW to 200 MW, and 25 to 100 MW is the narrowest band Hertz-Shargel calls broadly representative.",
+      "kind": "number",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:14:48",
+      "quote": "we've seen values that are you know as low as five megawatts and some that are as high as 200 megawatts",
+      "concepts": [
+        "Large Load Tariff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two utilities with dense data center load chose very different thresholds for their large load terms in proposals current in mid-2025: Dominion Energy 25 MW and Georgia Power 100 MW.",
+      "kind": "fact",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:14:48",
+      "quote": "they want to use 25 megawatts. Whereas Georgia Power, which is another utility that is one of the most dense deployments of data centers anywhere, they are proposing 100",
+      "concepts": [
+        "Large Load Tariff",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A number of large load tariffs also use a load factor test, average consumption over the month divided by peak consumption, and count only customers above about 75% or 85%.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:15:50",
+      "quote": "it is the average electricity consumption over a month divided by the peak or the maximum consumption",
+      "concepts": [
+        "Load Factor",
+        "Large Load Tariff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large load tariffs exist because the usual practice of pooling costs by customer class breaks down when one customer needs infrastructure equivalent to that of all the others together.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:11:37",
+      "quote": "we have this new type of customer who is so big that they are just demanding infrastructure that's the kind of equivalent to all of us put together",
+      "concepts": [
+        "Large Load Tariff",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large load tariffs add terms beyond price: a minimum contract length of perhaps 10 to 20 years, collateral in case the customer walks away, and a deadline for ramping up to the contracted load.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:12:45",
+      "quote": "how much am I going to require that you give to me now so that if you were to walk away, I wouldn't, you know, kind of lose my shirt over these investments",
+      "concepts": [
+        "Large Load Tariff",
+        "Collateral Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Commercial customers pay a demand charge based on their highest use in the month, because local peak use drives the cost of the distribution system; it can be half or more of a large customer's bill.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:04:14",
+      "quote": "that can be half, if not more than half, of a large customer's bill",
+      "concepts": [
+        "Retail Demand Charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulated utilities earn an approved return on capital they invest, so the more they build the more they earn, and every class of ratepayer is charged for it.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:08:34",
+      "quote": "the more they build, the more they will earn a rate of return",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Authorized Return on Equity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In competitive markets such as ERCOT and PJM, forecast market prices in mid-2025 were not high enough for generators to build new plants for data centers, which Hertz-Shargel sees as a reliability risk in about five years.",
+      "kind": "fact",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:25:29",
+      "quote": "the market forecasted prices in those markets is not enough today to incent generators to build new power plants to fulfill data center needs",
+      "concepts": [
+        "Electricity Restructuring",
+        "Resource Adequacy",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If prices in a competitive power market rise enough to bring new supply for data centers, all customers pay them, whereas a regulated utility can in principle charge the data center alone.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:25:29",
+      "quote": "in a deregulated market, to make things work for data centers to get them powered, it's gonna cost everybody",
+      "concepts": [
+        "Electricity Restructuring",
+        "Cost Shifting",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A clean transition tariff lets a large customer of a vertically integrated utility buy from a competitive supplier, usually of clean energy, with the utility brokering the relationship.",
+      "kind": "mechanism",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:18:00",
+      "quote": "clean transition tariffs are designed so that a data center company or any large customer can work with a competitive supplier",
+      "concepts": [
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hertz-Shargel recommends extending clean transition tariffs to most generation, so that competitive generators and data center companies, not the utility and its other customers, carry the stranded asset risk.",
+      "kind": "opinion",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:27:40",
+      "quote": "the utility company doesn't need to pay for it, doesn't need to worry about a stranded asset if the data center company walks away",
+      "concepts": [
+        "Stranded Cost",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Consumers may learn of data center cost shifts only years later, when costs left by a departed customer appear as an allocated line item deep in a proceeding.",
+      "kind": "opinion",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:24:19",
+      "quote": "all of a sudden, silently, deep deep in a proceeding, you will see a line item of allocated to across customer classes",
+      "concepts": [
+        "Cost Shifting",
+        "General Rate Case"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The tariff may not be the final word on what a data center pays: the utility and the customer sign a separate contract, and a Harvard paper cited by Hertz-Shargel says commissions often appear to review such contracts only briefly.",
+      "kind": "fact",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:28:41",
+      "quote": "how utility commissions often appear to do a cursory review of them",
+      "concepts": [
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Large load tariffs reviewed by Wood Mackenzie",
+      "value": "around 20",
+      "unit": "tariffs",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:19:01"
+    },
+    {
+      "metric": "Range of size thresholds for a large load",
+      "value": "5 to 200",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:14:48"
+    },
+    {
+      "metric": "Large load threshold proposed by Dominion Energy",
+      "value": "25",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:14:48"
+    },
+    {
+      "metric": "Large load threshold proposed by Georgia Power",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Georgia",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:14:48"
+    },
+    {
+      "metric": "Load factor thresholds used in some tariffs",
+      "value": "75 or 85",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:15:50"
+    },
+    {
+      "metric": "Maximum early exit penalty seen in the tariffs",
+      "value": "up to 5",
+      "unit": "years of charges",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:22:16"
+    },
+    {
+      "metric": "Cost recovery period for energy infrastructure",
+      "value": "20 to 30",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:23:17"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two gaps: rate and duration",
+      "explanation": "Judge a large load deal on two separate tests. Do its charges cover the cost of the plant built for it, and does its term, including the exit penalty, last as long as the period over which the plant is paid off? Failing either leaves cost with others.",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:23:17"
+    },
+    {
+      "name": "Fenced costs versus shared prices",
+      "explanation": "A regulated utility can assign a cost to the customer who caused it. A competitive market has one price, so a rise large enough to bring new supply is paid by all. The same data center therefore creates different consumer risks in each system.",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:26:35"
+    },
+    {
+      "name": "Put the risk with those who chose the deal",
+      "explanation": "When demand from one customer is uncertain, let that customer and a private generator contract for the plant. If the load leaves, the loss stays with the two parties rather than with captive ratepayers.",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:27:40"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Who writes the large load tariff",
+      "position": "In Ohio, data center companies filed their own proposal against the utility's, a step Hertz-Shargel says somewhat shocked the industry.",
+      "against": "AEP Ohio's proposal, and the custom that only the utility proposes a tariff",
+      "speaker": "Ben Hertz-Shargel",
+      "at": "00:19:01"
+    }
+  ],
+  "concepts": [
+    "Large Load Tariff",
+    "Combined-Cycle Gas Turbine",
+    "Cost Shifting",
+    "Exit Fee",
+    "Stranded Cost",
+    "Data Center",
+    "Load Factor",
+    "Cost-of-Service Regulation",
+    "Collateral Requirement",
+    "Retail Demand Charge",
+    "Authorized Return on Equity",
+    "Electricity Restructuring",
+    "Resource Adequacy",
+    "Vertically Integrated Utility",
+    "General Rate Case"
+  ],
+  "new_concepts": [
+    {
+      "name": "Clean Transition Tariff",
+      "definition": "A utility tariff that lets a large customer contract with a competitive generator, usually for clean energy, through the incumbent utility, so the utility does not own or finance the plant.",
+      "aliases": [
+        "CTT",
+        "clean transition tariffs"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Resources for the Future",
+      "kind": "organization"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Georgia Power",
+      "kind": "company"
+    },
+    {
+      "name": "AEP Ohio",
+      "kind": "company"
+    },
+    {
+      "name": "Indiana Michigan Power",
+      "kind": "company"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Ben Hertz-Shargel",
+      "kind": "person"
+    },
+    {
+      "name": "Ari Peskoe",
+      "kind": "person"
+    },
+    {
+      "name": "Kristin Hayes",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Large load tariffs: a looming challenge for utilities",
+      "author": "Ben Hertz-Shargel, Wood Mackenzie",
+      "at": "00:10:36"
+    },
+    {
+      "kind": "other",
+      "title": "Large load tariffs have a problem. Clean transition tariffs are the solution.",
+      "author": "Ben Hertz-Shargel, Utility Dive",
+      "at": "00:28:41"
+    },
+    {
+      "kind": "paper",
+      "title": "Extracting Profits from the Public: How Utility Ratepayers Are Paying for Big Tech's Power",
+      "author": "Ari Peskoe and Eliza Martin",
+      "at": "00:28:41"
+    }
+  ],
+  "open_questions": [
+    "How large is the gap in dollars per megawatt-hour between large load tariffs and new combined-cycle gas in each of the reviewed utilities?",
+    "How much of the gap do upfront payments in the individual contracts close, given that those contracts are often not public?",
+    "Would data center companies and private generators accept the stranded asset risk that a wider clean transition tariff gives them?",
+    "How can competitive markets such as ERCOT and PJM bring new supply for data centers without raising prices for all customers?"
+  ]
+}

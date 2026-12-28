@@ -1,0 +1,719 @@
+{
+  "episode_id": "open-circuit-2026-06-12-americas-electricity-rage-is-here",
+  "one_liner": "Polls show anger at utilities and data centers; Jigar Shah blames the investor-owned model, Julia Hamm says the real crisis is low-income energy burden, and both want more use of the existing grid.",
+  "summary": "Stephen Lacey, Jigar Shah and guest co-host Julia Hamm read three polling indicators. First, 75% of Americans say energy costs have risen and a quarter call utility bills unaffordable. Hamm says utility CEOs understand the mood, since most now have bodyguards. Shah says their record rate requests and capital plans show they missed it, and contrasts investor-owned utilities with large public power systems whose rates he puts 30 to 40% lower. Hamm answers that municipal utilities and co-ops are also investing heavily in transmission and distribution, that customers have varied reasons for anger, and that the word crisis fits low-income households, whose energy burden is about 8.6% of income against about 3% for others. Shah replies that voters will not accept that distinction in a year with 36 governors' races. Second, a California poll from Shah's own group, Deploy Action, finds 83% think investor-owned utility profits are too high and 86% want executive pay tied to affordability. The talk turns to grid utilization: software firms have found hundreds of megawatts of unused capacity in utility territories, and Virginia will require utilization data. Hamm, who sits on Puget Sound Energy's board, says unaffordable rates will eventually hurt shareholders too. Third, 71% would oppose a data center near home. Lacey and Hamm call a moratorium a poor fix, and Lacey and Shah cite a Third Way poll in which it dropped to 15th of 17 options once alternatives were offered. Shah closes by predicting a ten-year fight over the utility business model; Hamm asks for binding contracts between utilities and hyperscalers in place of voluntary pledges.",
+  "why_it_matters": "The episode ties three things that are usually tracked apart: retail bills, the build-more-earn-more incentive and data center siting. Its useful finding is that support for a data center moratorium looks conditional, falling sharply when voters are offered cost protection and better grid use. Read the utility criticism with care: Shah co-founded the group that commissioned the California poll, no investor-owned utility executive was on air to answer him, though Hamm sits on the board of one such utility, and most of his rate comparisons came without a source.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "utilities-finance",
+    "demand-load-growth",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Julia Hamm",
+      "role": "Partner and guest co-host; board member of Puget Sound Energy",
+      "org": "Ad Hoc Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:19",
+      "title": "Indicator one: 75% say costs are up",
+      "summary": "Polls put utility bills beside housing and healthcare as unaffordable; Hamm and Shah differ on whether utility leaders have understood it."
+    },
+    {
+      "at": "00:06:29",
+      "title": "Public power against investor-owned utilities",
+      "summary": "Shah argues large public systems held rates down while serving new load; Hamm notes that they face the same grid investment needs."
+    },
+    {
+      "at": "00:09:35",
+      "title": "Whose crisis is affordability",
+      "summary": "Hamm wants the focus on low-income households with high energy burden; Shah says better-off voters are angry as well and will vote on it."
+    },
+    {
+      "at": "00:16:28",
+      "title": "NV Energy's demand charge and Rocky Mountain Power's batteries",
+      "summary": "Two neighboring investor-owned utilities handle peak demand in opposite ways, which Shah puts down to one internal champion."
+    },
+    {
+      "at": "00:19:48",
+      "title": "Indicator two: utility profits and executive pay",
+      "summary": "Pew and Deploy Action polls show customers blaming utility profits, with public power viewed far more favorably in California."
+    },
+    {
+      "at": "00:21:59",
+      "title": "Grid utilization and the investor case",
+      "summary": "Unused capacity found by software firms, a Virginia reporting law, and why quarterly earnings make utilization a hard sell."
+    },
+    {
+      "at": "00:29:18",
+      "title": "Where pressure will land",
+      "summary": "Shah points to newly engaged governors, hyperscalers and the fight over Duke's plans in North Carolina."
+    },
+    {
+      "at": "00:31:31",
+      "title": "Indicator three: 71% oppose a nearby data center",
+      "summary": "Support for moratoriums is strong alone and weak against alternatives; home-sited compute is raised as a small complement."
+    },
+    {
+      "at": "00:41:05",
+      "title": "Who pays for the grid and what comes next",
+      "summary": "Shah says utilities resist hyperscaler funding because they want rate base; Hamm asks for binding contracts."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A New York Times/Siena poll cited in June 2026 found that a quarter of Americans consider utility bills flat out unaffordable, placing them on a list with housing, healthcare and education.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:19",
+      "quote": "a quarter of Americans now consider utility bills flat out unaffordable",
+      "concepts": [
+        "Energy Affordability",
+        "Residential Electric Bill"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Julia Hamm says most utility CEOs now have bodyguards who escort them between home and office every day, which she reads as proof that they understand how angry customers are.",
+      "kind": "fact",
+      "speaker": "Julia Hamm",
+      "at": "00:04:19",
+      "quote": "Most of them have bodyguards that literally every day escort them from their home to the office and back",
+      "concepts": [
+        "Investor-Owned Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah says large public power utilities such as those in Los Angeles, Austin and San Antonio have kept rates at or below inflation since 2020 and charge 30 to 40% less than investor-owned utilities while also serving much data center load growth. He gave no source on air.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:06:29",
+      "quote": "their rates are 30 to 40% cheaper, and they're doing a lot of data center load growth",
+      "concepts": [
+        "Public Power Utility",
+        "Investor-Owned Utility",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Municipal utilities and co-ops are making significant transmission and distribution investments for the same reasons as investor-owned utilities, so the ownership model alone does not explain the cost pressure, Julia Hamm argues.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "00:07:31",
+      "quote": "co-ops are also doing pretty significant investment in the T and D system for all the same reasons that the investor owned utilities are",
+      "concepts": [
+        "Public Power Utility",
+        "Investor-Owned Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah says the vast majority of investor-owned utilities' rate increases come from distribution investment, not transmission, and that the utilities' own documents say so.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:07:31",
+      "quote": "the vast majority of their rate increases are coming from distribution investments",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Delivery Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah argues that the investor-owned model rewards executives who are good at managing their regulator, not executives driven to reduce rates for the people they serve. He calls it a fault of the system and not of the individuals.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:08:31",
+      "quote": "the system solves for people who are really, really good at managing their small number of clients, which is their regulator",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low-income US households carried an energy burden of about 8.6% of income in 2025, against about 3% for other households, according to National Energy Assistance Directors Association data that Julia Hamm cites. A burden above 6% of gross income is usually counted as high.",
+      "kind": "number",
+      "speaker": "Julia Hamm",
+      "at": "00:10:45",
+      "quote": "an energy burden of about 8.6 percent, which is triple what the burden is for non-low-income households",
+      "concepts": [
+        "Energy Burden",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Julia Hamm argues that electricity affordability is a crisis for low-income households with a high energy burden, not for the country in general, so programs should be aimed at them.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "00:10:45",
+      "quote": "The people that it's a crisis for are those low-income customers with high energy burden",
+      "concepts": [
+        "Energy Burden",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rocky Mountain Power's Wattsmart program puts batteries in homes, takes control of them in return for a bill discount and dispatches them up to four times a day in place of gas peakers, while neighboring NV Energy proposes a residential demand charge to shift use.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:16:28",
+      "quote": "they dispatch those batteries up to four times a day instead of natural gas peaker plants",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Retail Demand Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NV Energy says its planned demand charge would lower bills for most customers, while protesters call it air conditioning rationing for low-income people in a city that regularly passes 100 degrees. Stephen Lacey thinks both are partly right.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:16:28",
+      "quote": "The utility says it will lower bills for most customers. The protesters say it's air conditioning rationing for low-income people",
+      "concepts": [
+        "Retail Demand Charge",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility virtual power plant programs tend to exist because one internal champion pushes them, and good practice does not spread well between utilities, in Jigar Shah's experience.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:18:44",
+      "quote": "there's like generally like a champion in that particular utility",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a California poll from Deploy Action, the group Jigar Shah co-founded, 83% of voters said investor-owned utility profits are too high and 86% supported tying utility executive pay to bill affordability.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:19:48",
+      "quote": "83% of California voters think investor-owned utility profits are too high. They said greed and profit seeking were the top reasons for higher costs. 86% of those California voters support tying utility executive pay",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Energy Affordability",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The same California poll put investor-owned utilities at a net 41 points negative and public power at 22 points positive, which Jigar Shah reads as anger at captive private monopolies and not at electric utilities as such.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:20:57",
+      "quote": "the investor-owned utilities in California are net 41 negative, and the public power institutions in California are 22 points positive",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Public Power Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia legislation will require investor-owned utilities to give regulators detailed data on grid utilization and to propose programs that raise it.",
+      "kind": "fact",
+      "speaker": "Julia Hamm",
+      "at": "00:23:02",
+      "quote": "going to be required to provide very specific and detailed data to the regulators about grid utilization",
+      "concepts": [
+        "Grid Utilization Metric"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jigar Shah says the software firm GridCARE found 650 MW of unused capacity in National Grid's New York territory, which he takes as a sign that utilities keep the needed data in separate silos.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:24:04",
+      "quote": "grid care just magically found 650 megawatts of unused capacity in National Grids territory in New York",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Julia Hamm, a Puget Sound Energy board member, says rising rates will eventually break the system and hurt shareholders, and that a utility with six private owners can weigh this more easily than one judged on quarterly earnings.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "00:28:11",
+      "quote": "eventually affordability will break the system and that is what will not be good for the shareholders",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah says Duke Energy prefers combined-cycle gas plants to adding batteries at 7,200 MW of already interconnected solar in North Carolina, and that its plan means a 15% rate increase. Duke was not on air to respond.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:30:28",
+      "quote": "they want to just buy combined cycle gas turbines, and it's gonna be a 15% rate increase for everybody",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Co-Located Storage",
+        "Surplus Interconnection Service"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A poll commissioned by Heatmap found that 71% of Americans would oppose a data center near their home, a 49-point change in nine months.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:31:31",
+      "quote": "71%. That is the percentage of Americans who now say they would oppose a data center near their home, according to a poll commissioned by Heat Map that is a 49-point change in nine months",
+      "concepts": [
+        "Data Center",
+        "Data Center Moratorium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center moratorium would not lower bills and would only move the build-out to states or communities less able to stop it, Julia Hamm argues.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "00:33:34",
+      "quote": "it's just going to export the build out to states or other communities",
+      "concepts": [
+        "Data Center Moratorium",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a March 2026 Third Way poll, a data center moratorium fell from first place to 15th of 17 options once it was set beside choices such as building renewables, modernizing the grid and limiting utility profits.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:36:46",
+      "quote": "it fell from number one down to 15 of 17 options",
+      "concepts": [
+        "Data Center Moratorium",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jigar Shah says utilities have been blocking hyperscalers' offers to pay for grid upgrades because the utilities want to put the assets in rate base and earn a regulated return. He says NERC's CEO agreed with him in conversation.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:42:13",
+      "quote": "they've been blocking the hyperscalers' ability to pay for this stuff every day because they want to rate base it",
+      "concepts": [
+        "Rate Base",
+        "Averch-Johnson Effect",
+        "Hyperscale Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Hyperscalers' pledges to protect other customers from data center costs are largely voluntary, so Julia Hamm wants binding contracts with utilities that regulators and customers can rely on.",
+      "kind": "opinion",
+      "speaker": "Julia Hamm",
+      "at": "00:44:23",
+      "quote": "at this point really are voluntary, and they're only as strong as their enforcement",
+      "concepts": [
+        "Large Load Tariff",
+        "Hyperscale Data Center",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Americans who say their energy costs have gone up in the last few years",
+      "value": "75",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Americans who consider utility bills unaffordable (New York Times/Siena)",
+      "value": "a quarter",
+      "unit": "share of respondents",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Investor-owned utility capital spending plans against last year's projection, as Shah says EEI reports",
+      "value": "up 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Large public power rates relative to investor-owned utilities, as stated without a source",
+      "value": "30 to 40 lower",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:06:29"
+    },
+    {
+      "metric": "Energy burden threshold for a high burden",
+      "value": "more than 6",
+      "unit": "percent of gross income",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Julia Hamm",
+      "at": "00:10:45"
+    },
+    {
+      "metric": "Energy burden of low-income families (NEADA)",
+      "value": "about 8.6",
+      "unit": "percent of income",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Julia Hamm",
+      "at": "00:10:45"
+    },
+    {
+      "metric": "Energy burden of households that are not low-income (NEADA)",
+      "value": "about 3",
+      "unit": "percent of income",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Julia Hamm",
+      "at": "00:10:45"
+    },
+    {
+      "metric": "People reporting higher costs who blame utilities wanting to make more money (Pew)",
+      "value": "64",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:19:48"
+    },
+    {
+      "metric": "California voters who say investor-owned utility profits are too high (Deploy Action)",
+      "value": "83",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Stephen Lacey",
+      "at": "00:19:48"
+    },
+    {
+      "metric": "California voters who support tying utility executive pay to affordability (Deploy Action)",
+      "value": "86",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Stephen Lacey",
+      "at": "00:19:48"
+    },
+    {
+      "metric": "California voters who want proof of efficient grid use before new building is charged to customers",
+      "value": "86",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Stephen Lacey",
+      "at": "00:19:48"
+    },
+    {
+      "metric": "Unused capacity found by GridCARE in National Grid's New York territory",
+      "value": "650",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "New York",
+      "speaker": "Jigar Shah",
+      "at": "00:24:04"
+    },
+    {
+      "metric": "Unused capacity found with GridCARE at Portland General Electric",
+      "value": "450",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Jigar Shah",
+      "at": "00:24:04"
+    },
+    {
+      "metric": "Investor-owned utilities in the United States, as stated",
+      "value": "168",
+      "unit": "companies",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:25:05"
+    },
+    {
+      "metric": "Existing interconnected solar in North Carolina that could host batteries, as stated by Shah",
+      "value": "7,200",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "North Carolina",
+      "speaker": "Jigar Shah",
+      "at": "00:30:28"
+    },
+    {
+      "metric": "Americans who would oppose a data center near their home (Heatmap)",
+      "value": "71",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:31:31"
+    },
+    {
+      "metric": "Rank of a data center moratorium among policy options (Third Way)",
+      "value": "15 of 17",
+      "unit": "rank",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:36:46"
+    },
+    {
+      "metric": "Governors' elections in fall 2026",
+      "value": "36",
+      "unit": "races",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:14:08"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Test a protest policy against a menu",
+      "explanation": "Support for a blunt measure such as a moratorium should be measured twice, alone and beside alternatives. If it leads alone and drops to the bottom of a menu, the public wants a fix for the underlying cost worry and not the ban itself.",
+      "speaker": "Jigar Shah",
+      "at": "00:35:42"
+    },
+    {
+      "name": "The system solves for its real client",
+      "explanation": "A regulated monopoly's leaders are selected for what the structure rewards. If the structure rewards winning approvals from one regulator and earnings for shareholders, it will not produce people driven to lower rates, however decent they are.",
+      "speaker": "Jigar Shah",
+      "at": "00:08:31"
+    },
+    {
+      "name": "Enabler or protector",
+      "explanation": "A utility that promotes economic development and also serves captive customers will be judged by which side it seems to stand on. When large new loads raise cost fears, customers come to see it as an enabler of the newcomers unless it visibly protects them.",
+      "speaker": "Jigar Shah",
+      "at": "00:43:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Candidates for governor in fall 2026 who are not critical of utilities will probably lose, whichever party they belong to.",
+      "speaker": "Jigar Shah",
+      "at": "00:14:08",
+      "quote": "if you're not anti-utility, you're probably gonna lose your governor's race",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "Environmental groups will turn from closing coal plants to utility regulatory reform and make it a major line of work.",
+      "speaker": "Jigar Shah",
+      "at": "00:43:16",
+      "quote": "every one of them is going to have an entire business around regulatory reform",
+      "deadline": null
+    },
+    {
+      "text": "The 168 US investor-owned utilities will not all have signed up with a grid-capacity software service by the end of 2026.",
+      "speaker": "Julia Hamm",
+      "at": "00:25:05",
+      "quote": "No, things don't happen that fast",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether electricity affordability is a national crisis",
+      "position": "It is a crisis for low-income households with high energy burden, and policy should concentrate on them.",
+      "against": "Jigar Shah, who says households spending 3% are angry too, after a 47% rise in five years, and get no sense of value from their utility",
+      "speaker": "Julia Hamm",
+      "at": "00:10:45"
+    },
+    {
+      "topic": "Why utility rates are rising",
+      "position": "Public power and co-ops face the same transmission and distribution needs, so the investor-owned model is part of the problem but not the only one.",
+      "against": "Jigar Shah's view that public power faced the same aging grid without the rate increases",
+      "speaker": "Julia Hamm",
+      "at": "00:07:31"
+    },
+    {
+      "topic": "Data center moratoriums",
+      "position": "A moratorium is bad policy and a distraction from permitting reform and from commissions making utilities protect customers.",
+      "against": "Supporters of statewide moratoriums, including Steve Bannon and Bernie Sanders",
+      "speaker": "Stephen Lacey",
+      "at": "00:33:34"
+    }
+  ],
+  "concepts": [
+    "Energy Affordability",
+    "Energy Burden",
+    "Residential Electric Bill",
+    "Investor-Owned Utility",
+    "Public Power Utility",
+    "Average Retail Price",
+    "Delivery Charge",
+    "Cost-of-Service Regulation",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Performance-Based Regulation",
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Retail Demand Charge",
+    "Rate Design",
+    "Grid Utilization Metric",
+    "Data Center",
+    "Data Center Moratorium",
+    "Hyperscale Data Center",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Large Load Tariff",
+    "Cost Shifting",
+    "Speed to Power",
+    "Combined-Cycle Gas Turbine",
+    "Co-Located Storage",
+    "Surplus Interconnection Service"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Julia Hamm",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Jim Robb",
+      "kind": "person"
+    },
+    {
+      "name": "Edison Electric Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Deploy Action",
+      "kind": "organization"
+    },
+    {
+      "name": "Ad Hoc Group",
+      "kind": "company"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "Third Way",
+      "kind": "organization"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    },
+    {
+      "name": "PacifiCorp",
+      "kind": "company"
+    },
+    {
+      "name": "Puget Sound Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Portland General Electric",
+      "kind": "company"
+    },
+    {
+      "name": "GridCARE",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Span",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Pew poll on why Americans think their energy costs have risen",
+      "author": "Pew Research Center",
+      "at": "00:19:48"
+    },
+    {
+      "kind": "other",
+      "title": "Deploy Action and Embold Research poll of California voters on utilities",
+      "author": "Deploy Action",
+      "at": "00:45:24"
+    },
+    {
+      "kind": "other",
+      "title": "Heatmap poll on data centers near homes",
+      "author": "Heatmap",
+      "at": "00:31:31"
+    },
+    {
+      "kind": "other",
+      "title": "Third Way March 2026 poll on data center policy options",
+      "author": "Third Way",
+      "at": "00:36:46"
+    },
+    {
+      "kind": "book",
+      "title": "Catherine Blunt's book on PG&E (title not given on air)",
+      "author": "Catherine Blunt",
+      "at": "00:08:31"
+    },
+    {
+      "kind": "dataset",
+      "title": "Low-income energy burden data, 2025",
+      "author": "National Energy Assistance Directors Association",
+      "at": "00:10:45"
+    }
+  ],
+  "open_questions": [
+    "How much of the gap between public power and investor-owned rates comes from ownership, and how much from tax status, territory and past investment?",
+    "What drives opposition to a nearby data center: bill impact, general resistance to local building, or something else?",
+    "What is the investor case for higher grid utilization when earnings come from new capital spending?",
+    "Would investor-owned utilities accept hyperscaler money for grid upgrades that would then stay out of rate base?"
+  ]
+}

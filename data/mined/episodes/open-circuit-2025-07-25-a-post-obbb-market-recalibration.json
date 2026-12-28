@@ -1,0 +1,577 @@
+{
+  "episode_id": "open-circuit-2025-07-25-a-post-obbb-market-recalibration",
+  "one_liner": "Costa Samaras argues that the 2025 tax law's foreign entity rules are more dangerous to clean energy than the credits it removed, and the panel says a DOE blackout report draws the wrong remedy from its own numbers.",
+  "summary": "Stephen Lacey, Katherine Hamilton of 38 North Solutions and guest Costa Samaras of Carnegie Mellon take stock soon after the One Big Beautiful Bill Act passed. Hamilton lists outside projections: Rhodium sees clean capacity additions falling 57 to 62%, and Princeton's REPEAT project sees half a trillion dollars less investment by 2035. Yet the panel says the law is not a full teardown. Wind and solar credits end early, while credits for geothermal, hydropower, nuclear and manufacturing remain, along with transferability, leaving incentives better than before the Inflation Reduction Act. The bigger danger, says Samaras, is the foreign entity rules, because unclear guidance gives agencies a veto point outside legislation and pushes investors away. The panel expects a rush of deals and equipment buying before those rules start in 2026. Hamilton says start-of-construction tests may get tougher, though she thinks the Treasury staff writing them are not dogmatic. A new Interior Department review of wind and solar on federal lands adds another gate. The panel then takes on a DOE report that projects outage hours rising from 8 to 818 a year by 2030. Hamilton says its national method overstates risk and undervalues renewables. Samaras accepts that retirements and slow new supply are a real challenge, but says such a risk would call for batteries, solar and transmission at once, not old coal plants. He also faults the report for using historical weather. Finally he sets out a Grid New Deal of public investment, and AI fast lanes in which private and philanthropic money, through a DOE-linked foundation, would add to data center projects that bring clean supply or local grid upgrades. All three broadly agree, and nobody presents the administration's case.",
+  "why_it_matters": "For developers the message is that eligibility risk now sits in guidance and permits as much as in statute, so timing, supply chain records and start-of-construction evidence matter. The figures quoted are projections by other groups, read out on air. Note the stakes: Hamilton's firm advises clean energy companies and sells a policy newsletter, Samaras served in the Biden White House, and the sponsors supply the wind, solar and storage industry.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "reliability-resilience",
+    "demand-load-growth",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Costa Samaras",
+      "role": "Director, Scott Institute for Energy Innovation; former White House clean energy adviser",
+      "org": "Carnegie Mellon University"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "role": "Co-host; co-founder and chair",
+      "org": "38 North Solutions"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:36",
+      "title": "Framing the recalibration",
+      "summary": "The panel describes a market shaken by policy but with parts of the old picture still visible."
+    },
+    {
+      "at": "00:06:47",
+      "title": "Projected effects of the tax law",
+      "summary": "Hamilton cites outside estimates for capacity, investment, bills, emissions and jobs."
+    },
+    {
+      "at": "00:10:47",
+      "title": "What survived compared with before the IRA",
+      "summary": "Many credits remain; wind and solar end earlier and foreign entity rules are added."
+    },
+    {
+      "at": "00:15:06",
+      "title": "Foreign entity rules as a veto point",
+      "summary": "Unclear guidance, thin agency staff and discretion create uncertainty that can stop projects."
+    },
+    {
+      "at": "00:19:58",
+      "title": "Start of construction and federal land permits",
+      "summary": "Possible tighter safe harbor tests and an Interior Department review of wind and solar."
+    },
+    {
+      "at": "00:32:19",
+      "title": "The DOE blackout report",
+      "summary": "The panel challenges the report's assumptions and its preference for keeping old plants open."
+    },
+    {
+      "at": "00:42:08",
+      "title": "How a report becomes cover",
+      "summary": "Samaras warns that regulators may wave the report as authority, while another panelist points to rising bills."
+    },
+    {
+      "at": "00:44:11",
+      "title": "The Grid New Deal",
+      "summary": "Samaras compares the grid to the highway system and calls for public investment."
+    },
+    {
+      "at": "00:47:24",
+      "title": "Data centers and AI fast lanes",
+      "summary": "Timing mismatches, cost effects and a proposal to use philanthropic and private money to shape projects."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Rhodium Group projected that the 2025 tax law would cut US clean energy capacity additions by 57 to 62%, as read out by Hamilton. She says by 2025, which is probably a slip for a later year.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:06:47",
+      "quote": "a decrease in clean energy capacity additions um of 57 to 62%",
+      "concepts": [
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Princeton's REPEAT project projected that the 2025 tax law would reduce cumulative US clean energy and fuels investment by half a trillion dollars between 2025 and 2035, and clean generation by 820 TWh by 2035.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:06:47",
+      "quote": "reduced clean energy generation by 820 terowatt hours by 2035",
+      "concepts": [
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodium and Princeton projected that the 2025 tax law would raise household energy costs by about $80 to $300 a year, and Energy Innovation put it at about $170 a year by 2035.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:08:08",
+      "quote": "Energy Innovation says like $170 a year by 2035",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 tax law kept credits for geothermal, hydropower, nuclear and manufacturing and ends wind and solar credits early, so Hamilton judges incentives still far better than before the Inflation Reduction Act.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:13:06",
+      "quote": "generally we are still in way better situation than we were before the inflation reduction act",
+      "concepts": [
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Samaras considers the foreign entity rules a much more dangerous provision than the credits that were removed, because they let an administration disfavor technologies it does not like.",
+      "kind": "opinion",
+      "speaker": "Costa Samaras",
+      "at": "00:13:06",
+      "quote": "much more dangerous provision going forward than what was taken out",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uncertainty over foreign entity rules can stop clean energy projects by itself: agencies gain a veto point outside legislation, since their reading of the rules can make a project's components ineligible for the tax credit.",
+      "kind": "mechanism",
+      "speaker": "Costa Samaras",
+      "at": "00:17:51",
+      "quote": "it also provides another veto point outside of legislation",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Workable foreign entity guidance must say exactly which equipment is tracked and who must comply, but Treasury and the Department of Energy had far fewer staff in mid-2025 to write it than during the Inflation Reduction Act.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:16:20",
+      "quote": "We have so many fewer staff at DOE now",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Supplier Certification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Treasury could tighten the start-of-construction test by raising the 5% safe harbor to 10%, for which older tax code offers a precedent, or by checking that physical work continues.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:21:11",
+      "quote": "5% is the safe harbor number now, but there is precedent in previous tax code for 10%",
+      "concepts": [
+        "Beginning of Construction",
+        "Five Percent Safe Harbor",
+        "Physical Work Test"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some investors will weigh sourcing rules, permits and construction deadlines together and put their money elsewhere, because each gate lowers the odds of getting the tax credit that makes a project pay.",
+      "kind": "mechanism",
+      "speaker": "Costa Samaras",
+      "at": "00:22:44",
+      "quote": "I don't know if we're going to make it and they'll just put their money elsewhere",
+      "concepts": [
+        "Beginning of Construction",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new Interior Department directive in 2025 sends solar and wind projects on federal lands to Secretary Burgum for review, in a department where Hamilton says approvals were already hard to get.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:23:47",
+      "quote": "requires any solar and wind projects being developed on federal lands to go straight to Secretary Bergam for review",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Samaras argues that the climate community cannot leave permitting reform to others: the status quo will not build enough clean energy, transmission and storage to reach net zero, even apart from current policy.",
+      "kind": "opinion",
+      "speaker": "Costa Samaras",
+      "at": "00:26:56",
+      "quote": "the current status quo is untenable",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The DOE's 2025 reliability report assumed 104 GW of plant retirements by 2030 and 210 GW of new generation, only 22 GW of it firm, and projected annual outage hours rising from about 8 to 818.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:33:29",
+      "quote": "we would go from 8 hours a year to 818 hours a year",
+      "concepts": [
+        "Loss of Load Hours",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hamilton says the DOE report overstates blackout risk partly because it works at a national level, while reliability planning is done locally and regionally, and because it undervalues what renewables add.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:33:29",
+      "quote": "all of these things are done at very local and regional levels",
+      "concepts": [
+        "Resource Adequacy",
+        "Loss of Load Hours"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Samaras accepts that retiring fossil plants and slow new clean supply are a challenge, but says a real risk of that size would call for batteries, solar, transmission and virtual power plants at once, not old plants kept online.",
+      "kind": "opinion",
+      "speaker": "Costa Samaras",
+      "at": "00:35:32",
+      "quote": "we better go build a bunch of batteries and solar and transmission right away",
+      "concepts": [
+        "Virtual Power Plant",
+        "Reconductoring",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The DOE reliability report modeled the grid on historical weather, which Samaras says is not the weather the grid's assets will face over their 50-year lives.",
+      "kind": "opinion",
+      "speaker": "Costa Samaras",
+      "at": "00:37:32",
+      "quote": "that is not the weather that we have now or will have over the 50 years",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hamilton recalls that a reliability study in the first Trump term found base load to be an operating mode, not a type of plant, and named low gas prices and weak demand growth as principal causes of retirements.",
+      "kind": "fact",
+      "speaker": "Katherine Hamilton",
+      "at": "00:40:45",
+      "quote": "base load generation is an operational mode not a type of power plant",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Capacity Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers take about seven years from first steps to operation, with siting and power planning using the first two thirds, but Hamilton says new gas, nuclear or geothermal plants to serve them take longer than building a data center.",
+      "kind": "mechanism",
+      "speaker": "Katherine Hamilton",
+      "at": "00:47:24",
+      "quote": "data centers take about seven years from the initial steps of building to when they're operating",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Virginia data centers that draw on the existing grid without dedicated supply put upward pressure on prices for everybody else, according to Hamilton.",
+      "kind": "mechanism",
+      "speaker": "Katherine Hamilton",
+      "at": "00:49:28",
+      "quote": "that means it puts the the prices could go up for everybody else",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers use upwards of 25% of electricity in Virginia. Samaras sees their growth as a test: mishandling cost, pollution or water would turn the public against the electrification of cars, homes and industry.",
+      "kind": "opinion",
+      "speaker": "Costa Samaras",
+      "at": "00:50:28",
+      "quote": "data centers are already upwards of 25% of electricity demand",
+      "concepts": [
+        "Data Center",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Samaras proposes smart AI fast lanes: data center projects opt in, and private and philanthropic money, routed through a DOE-linked foundation, adds clean supply or community grid upgrades to what the developer builds.",
+      "kind": "opinion",
+      "speaker": "Costa Samaras",
+      "at": "00:54:31",
+      "quote": "Come to us with uh an opportunity to build a bunch of clean energy and we'll double it",
+      "concepts": [
+        "Connect and Manage",
+        "Flexible Data Center",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Projected cut in US clean energy capacity additions, Rhodium Group",
+      "value": "57 to 62",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:06:47"
+    },
+    {
+      "metric": "Projected reduction in clean energy and fuels investment, 2025 to 2035, Princeton REPEAT",
+      "value": "0.5",
+      "unit": "trillion $",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:06:47"
+    },
+    {
+      "metric": "Projected reduction in annual clean generation, Princeton",
+      "value": "820",
+      "unit": "TWh",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:06:47"
+    },
+    {
+      "metric": "Projected rise in household energy costs, Rhodium and Princeton",
+      "value": "80 to 300",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:08:08"
+    },
+    {
+      "metric": "Projected job losses, C2ES",
+      "value": "1.7",
+      "unit": "million jobs",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:08:08"
+    },
+    {
+      "metric": "Plant retirements by 2030 assumed in the DOE reliability report",
+      "value": "104",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:33:29"
+    },
+    {
+      "metric": "New generation by 2030 in the DOE reliability report, of which 22 GW firm",
+      "value": "210",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:33:29"
+    },
+    {
+      "metric": "Annual loss of load hours projected by the DOE report, up from 8",
+      "value": "818",
+      "unit": "hours/year",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:33:29"
+    },
+    {
+      "metric": "Virtual power plants that a Biden-era DOE report said could be built",
+      "value": "80 to 160",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:37:32"
+    },
+    {
+      "metric": "EIA estimate of growth in total electricity demand by 2030",
+      "value": "8",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:47:24"
+    },
+    {
+      "metric": "Data center share of Virginia electricity demand",
+      "value": "upwards of 25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Costa Samaras",
+      "at": "00:50:28"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Delay is also no",
+      "explanation": "A rule does not have to ban a project to stop it. If guidance is slow or open to interpretation, each gate becomes a possible veto, investors discount the project at every one, and money moves elsewhere.",
+      "speaker": "Costa Samaras",
+      "at": "00:17:51"
+    },
+    {
+      "name": "The waving document",
+      "explanation": "A federal report can shape decisions without legal force, because a regulator or utility can hold it up as authority. The recommendation then travels further than the analysis behind it.",
+      "speaker": "Costa Samaras",
+      "at": "00:42:08"
+    },
+    {
+      "name": "Policy must be doable",
+      "explanation": "Judge a policy on efficiency, effectiveness, equity and whether it can be administered. The last test is easy to forget, and a rule agencies cannot apply quickly fails even if it scores well on the others.",
+      "speaker": "Costa Samaras",
+      "at": "00:56:31"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The two quarters before the foreign entity rules take effect in 2026 will be a boom in deals and equipment purchases as developers rush to lock in eligibility.",
+      "speaker": "Unclear speaker",
+      "at": "00:18:57",
+      "quote": "The next two quarters are going to be a boom",
+      "deadline": "2025-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How to respond to projected shortfalls by 2030",
+      "position": "Build batteries, solar, transmission and flexible demand quickly; keeping old, dirty plants online is not the solution.",
+      "against": "The Department of Energy's 2025 reliability report, which the panel reads as a case for keeping fossil plants",
+      "speaker": "Costa Samaras",
+      "at": "00:35:32"
+    },
+    {
+      "topic": "How to measure blackout risk",
+      "position": "A single national method overstates the risk and undervalues solar and batteries, which ERCOT credits with better reliability.",
+      "against": "The Department of Energy's uniform methodology, ordered by the April 2025 executive order on grid reliability",
+      "speaker": "Katherine Hamilton",
+      "at": "00:33:29"
+    }
+  ],
+  "concepts": [
+    "Production Tax Credit",
+    "Investment Tax Credit",
+    "Tax Credit Transfer",
+    "Prohibited Foreign Entity",
+    "Supplier Certification",
+    "Beginning of Construction",
+    "Five Percent Safe Harbor",
+    "Physical Work Test",
+    "Energy Affordability",
+    "Loss of Load Hours",
+    "Resource Adequacy",
+    "Virtual Power Plant",
+    "Reconductoring",
+    "Planned Coal Retirement",
+    "Capacity Factor",
+    "Clean Firm Power",
+    "Data Center",
+    "Speed to Power",
+    "Large Load Rate Impact",
+    "Electrification",
+    "Connect and Manage",
+    "Flexible Data Center"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Executive Order 14262",
+      "kind": "law"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Interior",
+      "kind": "agency"
+    },
+    {
+      "name": "Rhodium Group",
+      "kind": "company"
+    },
+    {
+      "name": "Princeton ZERO Lab",
+      "kind": "organization"
+    },
+    {
+      "name": "Energy Innovation",
+      "kind": "organization"
+    },
+    {
+      "name": "Center for Climate and Energy Solutions",
+      "kind": "organization"
+    },
+    {
+      "name": "Foundation for Energy Security and Innovation",
+      "kind": "organization"
+    },
+    {
+      "name": "38 North Solutions",
+      "kind": "company"
+    },
+    {
+      "name": "Doug Burgum",
+      "kind": "person"
+    },
+    {
+      "name": "Costa Samaras",
+      "kind": "person"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Department of Energy report on grid reliability and blackout risk, 2025",
+      "author": "US Department of Energy",
+      "at": "00:32:19"
+    },
+    {
+      "kind": "other",
+      "title": "AI's energy impact is still small, but how we handle it is huge (MIT Technology Review)",
+      "author": "Costa Samaras and co-authors",
+      "at": "00:50:28"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke paper on data center flexibility",
+      "author": "Tyler Norris",
+      "at": "00:54:31"
+    },
+    {
+      "kind": "other",
+      "title": "Policy Pulse newsletter",
+      "author": "38 North Solutions",
+      "at": "00:26:56"
+    }
+  ],
+  "open_questions": [
+    "How strict will Treasury's foreign entity and start-of-construction guidance be, and will it apply only to future projects?",
+    "Who inside a project is responsible for proving that components comply with the foreign entity rules?",
+    "Would a regional version of the DOE study still show a large rise in outage hours? The panel offers no alternative estimate.",
+    "What would cover the gap if storage and transmission are not built in time and old plants retire anyway?",
+    "Would developers accept fees or conditions for AI fast lanes, and who would fund the added investment?"
+  ]
+}

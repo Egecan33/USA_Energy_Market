@@ -1,0 +1,633 @@
+{
+  "episode_id": "semianalysis-weekly-2026-08-20-ep-026-pjm-s-12b-modeling",
+  "one_liner": "SemiAnalysis's Robert Boswall argues PJM overbought capacity by an estimated $12 billion in two auctions because it rates plants on summer output and past winter failures, and may do it again in its emergency auction.",
+  "summary": "This is an in-house interview: Jordan Nanos of SemiAnalysis questions his colleague Robert Boswall about their newsletter on PJM. Boswall's case is that PJM's price increases come from auction design more than from data centers. PJM runs its capacity auction for the whole system, so a small price rise is multiplied across every megawatt, including fully paid-off plants. Supply is constrained because auctions were delayed and now run one to two years ahead, too late for a new plant, and because interconnection is slow. On that steep part of the supply curve, any extra demand moves price a lot. PJM adds to demand, he says, by underrating the plants it has. It rates them as if it were summer all year, although cold dense air makes gas turbines more efficient, and it scores winter reliability from past failures, so plants winterized after the 2014 polar vortex and Storm Elliott get no credit. SemiAnalysis estimates that $12 billion of $63 billion spent over four auctions was avoidable: $7 billion for 2025-26 and $5 billion for 2026-27. In the later two, price caps bound so tightly that the adjustment would not have changed much. He then turns to the emergency auction. PJM sees a 6.8 GW shortfall by 2028-29; his model says about 3 GW. PJM's board overrode a member-backed design and would sign long contracts itself, so if data centers do not take on the cost, existing ratepayers would. He calls PJM's governance too complex to function. The closing counterargument, raised by Nanos and spelled out by Boswall, is that shortfalls are worse than overpaying. He ends by noting that the auctions run only to 2029 and that load growth can still lower prices.",
+  "why_it_matters": "It splits PJM's capacity bill into a part caused by tight supply and a part that SemiAnalysis blames on how PJM rates existing plants, which is a rule that can be changed. The $12 billion and the 3 GW need are the firm's own model estimates, built on plant ratings that Boswall presents as a wide range, and he is openly sympathetic to data centers. The board's reason for overruling members, that their design would not procure enough, is the main case against his view.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "regional-markets",
+    "demand-load-growth",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Robert Boswall",
+      "role": "Co-author of the newsletter on PJM's capacity auctions",
+      "org": "SemiAnalysis"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:01",
+      "title": "What PJM is and why it drives the narrative",
+      "summary": "PJM covers 13 states and DC, 66 million people and Data Center Alley; Boswall blames auction design for its price increases."
+    },
+    {
+      "at": "00:03:07",
+      "title": "Why PJM's capacity auction magnifies price moves",
+      "summary": "The auction buys capacity from the whole fleet, not only new plants, so small price changes multiply."
+    },
+    {
+      "at": "00:05:13",
+      "title": "Constrained supply, inflated demand",
+      "summary": "Short lead times and slow interconnection keep supply out while PJM underrates what it already has."
+    },
+    {
+      "at": "00:07:15",
+      "title": "The $12 billion estimate",
+      "summary": "The avoidable cost sits in the 2025-26 and 2026-27 auctions; price caps bound in the later two."
+    },
+    {
+      "at": "00:09:25",
+      "title": "Winter output and winterization",
+      "summary": "Two modeling choices, summer ratings all year and backward-looking failure data, are said to understate existing plants."
+    },
+    {
+      "at": "00:12:33",
+      "title": "How plants get rated and paid",
+      "summary": "Capacity is paid for the ability to generate, at one clearing price, on a volume scaled by reliability rating."
+    },
+    {
+      "at": "00:18:56",
+      "title": "Data centers as a way to lower prices",
+      "summary": "High fixed costs mean more load should cut unit costs if supply is allowed to respond."
+    },
+    {
+      "at": "00:23:21",
+      "title": "Deliverability studies and copper plating",
+      "summary": "Studying delivery across the whole footprint slows interconnection and may lead to overbuilding."
+    },
+    {
+      "at": "00:26:42",
+      "title": "The emergency auction and who holds the risk",
+      "summary": "PJM would contract long term for a 6.8 GW shortfall without a committed counterparty."
+    },
+    {
+      "at": "00:29:54",
+      "title": "Governance and regulatory capture",
+      "summary": "The board overruled a member vote; Boswall sees PJM as a stack of contracts run by motivated industry players."
+    },
+    {
+      "at": "00:40:20",
+      "title": "The counterargument and the way out",
+      "summary": "Overpaying may beat a shortfall; the high prices expire with the auctions, and load growth can spread fixed costs."
+    }
+  ],
+  "claims": [
+    {
+      "text": "SemiAnalysis estimates that about $12 billion of the $63 billion spent in PJM's last four capacity auctions was avoidable, all of it in the first two.",
+      "kind": "number",
+      "speaker": "Robert Boswall",
+      "at": "00:07:15",
+      "quote": "over the last four auctions, they spent 63 billion dollars, and 12 of it we estimate was avoidable",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By SemiAnalysis's model, PJM would have saved $7 billion in the 2025-26 capacity auction and $5 billion in the 2026-27 auction had it counted winter output and winterization of existing plants.",
+      "kind": "number",
+      "speaker": "Robert Boswall",
+      "at": "00:08:16",
+      "quote": "2526 and 2627 would have saved um seven billion and five billion respectively",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the later two of PJM's last four capacity auctions, demand and supply were so far apart under the price caps that better plant ratings would not have changed the outcome much.",
+      "kind": "mechanism",
+      "speaker": "Robert Boswall",
+      "at": "00:07:15",
+      "quote": "were so constrained that even this modeling adjustment wouldn't have had enough of an effect",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's capacity auction takes bids from every power plant, including fully paid-off ones, so a small rise in the clearing price is multiplied across the whole fleet of the largest US grid.",
+      "kind": "mechanism",
+      "speaker": "Robert Boswall",
+      "at": "00:04:10",
+      "quote": "you have a small price increase on the um Y axis that's multiplied across the entire X-axis",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Every PJM capacity seller is paid the price of the last unit needed: a plant that bids $5/MW-day is still paid $300/MW-day if that is where supply meets demand, so a few megawatts at the end of the curve can move total cost sharply.",
+      "kind": "mechanism",
+      "speaker": "Robert Boswall",
+      "at": "00:14:34",
+      "quote": "you will still get paid $300 a megawatt day if that's what if that's what the last unit needs",
+      "concepts": [
+        "Base Residual Auction",
+        "Merit Order",
+        "Variable Resource Requirement Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's delayed auctions now give one to two years of warning before delivery, which Boswall says is too short to build a power plant; he thinks even the intended three years or so is a bit tight.",
+      "kind": "mechanism",
+      "speaker": "Robert Boswall",
+      "at": "00:09:25",
+      "quote": "these auctions should be run on kind of three years warning, and even that's a bit tight, in my opinion",
+      "concepts": [
+        "Base Residual Auction",
+        "Prompt Capacity Auction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Boswall says PJM rates power plants as if it were summer all year, although cold weather raises output, above all for gas turbines, because denser inlet air puts more mass through the machine and cools it.",
+      "kind": "mechanism",
+      "speaker": "Robert Boswall",
+      "at": "00:09:25",
+      "quote": "It just basically acts as if they have summer summer ratings of efficiencies",
+      "concepts": [
+        "Capacity Accreditation",
+        "Installed Capacity Rating",
+        "Seasonal Capacity Product"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Boswall says PJM's accreditation looks only at past plant failures and projects them forward, so generators that winterized after Storm Elliott are not recognized as more reliable and are not paid for it.",
+      "kind": "mechanism",
+      "speaker": "Robert Boswall",
+      "at": "00:11:31",
+      "quote": "they only look at when power plants have failed in the past and then extrapolate that out into the future",
+      "concepts": [
+        "Capacity Accreditation",
+        "Effective Load Carrying Capability",
+        "Correlated Failure",
+        "Generator Winterization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many components that froze in the 2014 polar vortex and Storm Elliott in 2022 failed within their rated operating margins, so proper winterization should have kept those plants online, Boswall argues.",
+      "kind": "fact",
+      "speaker": "Robert Boswall",
+      "at": "00:10:27",
+      "quote": "a lot of these components actually failed within their operational margins, so they should have been fine",
+      "concepts": [
+        "Winter Storm Elliott",
+        "Generator Winterization",
+        "Forced Outage Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Boswall concedes that winterization after Storm Elliott was not voluntary: regulators ordered it and plants that failed were fined, so owners already had a stick even without a payment for better ratings.",
+      "kind": "fact",
+      "speaker": "Robert Boswall",
+      "at": "00:16:39",
+      "quote": "The ones that failed during Storm uh Elliot were fined",
+      "concepts": [
+        "Generator Winterization",
+        "Mandatory Reliability Standard",
+        "Capacity Performance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "SemiAnalysis presents its corrected plant ratings for PJM as a wide range, not a recommended number; the point is that there is value in the margin that PJM could capture for ratepayers.",
+      "kind": "opinion",
+      "speaker": "Robert Boswall",
+      "at": "00:17:47",
+      "quote": "We're not kind of putting, we're not saying this should be the number",
+      "concepts": [
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM projects a 6.8 GW capacity shortfall by 2028-29, partly because capped auctions did not fully clear; SemiAnalysis estimates the need at about 3 GW once winter output and winterization are counted.",
+      "kind": "number",
+      "speaker": "Robert Boswall",
+      "at": "00:26:42",
+      "quote": "if you better took into account the cold weather uplift and the winterization, you would actually only need about three gigawatts",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Resource Adequacy",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In PJM's planned emergency auction, PJM would sign long-term capacity contracts without a committed buyer behind them, and since it holds only ratepayers' money, existing ratepayers would pay if data centers do not take on the cost.",
+      "kind": "mechanism",
+      "speaker": "Robert Boswall",
+      "at": "00:27:42",
+      "quote": "PGM just has ratepayers' money. It just kind of passes through these costs to ratepayers",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Cost Shifting",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The emergency auction's price cap is $555/MW-day, which Boswall says could total up to $21 billion over 15 years for the volume PJM wants to contract.",
+      "kind": "number",
+      "speaker": "Robert Boswall",
+      "at": "00:28:44",
+      "quote": "could be up to 21 billion dollars",
+      "concepts": [
+        "Reliability Backstop Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's members agreed, with the two-thirds vote required, on an emergency auction design in which data centers would take on the contracts directly, but PJM's board overrode it because it thought that design would not procure enough power.",
+      "kind": "fact",
+      "speaker": "Robert Boswall",
+      "at": "00:29:54",
+      "quote": "PGM's board overrode this because they thought that the alternative that was supported by the membership wouldn't procure enough power",
+      "concepts": [
+        "Sector-Weighted Voting",
+        "Reliability Backstop Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers should make electricity cheaper, because power systems have very high fixed costs that more demand can spread and because data centers can afford to invest in the system.",
+      "kind": "opinion",
+      "speaker": "Robert Boswall",
+      "at": "00:18:56",
+      "quote": "the more demand you have, the more you can spread that fixed cost out across everyone",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Energy Affordability",
+        "Grid Utilization Metric"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's interconnection studies are slow partly because they test whether a plant can deliver across a very large area; Boswall says many grids only require delivery to a large enough local area. He adds he is not certain that this leads PJM to overbuild wires.",
+      "kind": "mechanism",
+      "speaker": "Robert Boswall",
+      "at": "00:23:21",
+      "quote": "it does these deliverability studies that work across a very large area",
+      "concepts": [
+        "Capacity Deliverability",
+        "Interconnection Queue",
+        "Network Upgrade"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many of the voters in PJM's stakeholder process are existing generators that earn windfalls from constrained supply, though Boswall thinks a lot of them also want to build new plants.",
+      "kind": "opinion",
+      "speaker": "Robert Boswall",
+      "at": "00:32:05",
+      "quote": "They're getting windfalls off this kind of constrained uh supply and and increased price",
+      "concepts": [
+        "Sector-Weighted Voting",
+        "Inframarginal Rent"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 10% of PJM's system, made up of vertically integrated utilities that cover their own demand with their own supply, does not take part in the capacity auction.",
+      "kind": "number",
+      "speaker": "Robert Boswall",
+      "at": "00:37:04",
+      "quote": "like 10% of the system doesn't even participate in this auction",
+      "concepts": [
+        "Fixed Resource Requirement",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The case against SemiAnalysis's critique, stated by Boswall himself, is that overpaying for more capacity than needed is acceptable because electricity is too important to risk a shortfall.",
+      "kind": "opinion",
+      "speaker": "Robert Boswall",
+      "at": "00:40:20",
+      "quote": "the counterargument is uh you can't be too careful",
+      "concepts": [
+        "Resource Adequacy",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Total cost of PJM's last four capacity auctions",
+      "value": "63",
+      "unit": "billion $",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:07:15"
+    },
+    {
+      "metric": "Avoidable PJM capacity cost, SemiAnalysis estimate",
+      "value": "12",
+      "unit": "billion $",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:07:15"
+    },
+    {
+      "metric": "Avoidable cost in the 2025-26 auction, SemiAnalysis estimate",
+      "value": "7",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:08:16"
+    },
+    {
+      "metric": "Avoidable cost in the 2026-27 auction, SemiAnalysis estimate",
+      "value": "5",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:08:16"
+    },
+    {
+      "metric": "People served by PJM",
+      "value": "66",
+      "unit": "million",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "PJM's modeled capacity shortfall by 2028-29",
+      "value": "6.8",
+      "unit": "GW",
+      "as_of": "2028",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:26:42"
+    },
+    {
+      "metric": "Capacity needed by 2028-29 with winter output and winterization counted, SemiAnalysis estimate",
+      "value": "about 3",
+      "unit": "GW",
+      "as_of": "2028",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:26:42"
+    },
+    {
+      "metric": "Emergency auction price cap",
+      "value": "555",
+      "unit": "$/MW-day",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:28:44"
+    },
+    {
+      "metric": "Maximum contract cost of the emergency auction over 15 years, as stated by Boswall",
+      "value": "up to 21",
+      "unit": "billion $",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:28:44"
+    },
+    {
+      "metric": "Emergency auction contract length, depending on start date",
+      "value": "11 to 15",
+      "unit": "years",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:28:44"
+    },
+    {
+      "metric": "PJM members",
+      "value": "over 1,000",
+      "unit": "members",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:27:42"
+    },
+    {
+      "metric": "Share of votes needed to pass a PJM member proposal",
+      "value": "66",
+      "unit": "percent",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:27:42"
+    },
+    {
+      "metric": "Reliability rating of a nuclear plant, rough example",
+      "value": "93",
+      "unit": "percent",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:15:39"
+    },
+    {
+      "metric": "Share of the PJM system outside the capacity auction",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2026-08",
+      "region": "PJM",
+      "speaker": "Robert Boswall",
+      "at": "00:37:04"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Pay for the field, not the wheat",
+      "explanation": "A capacity payment is like paying a farmer for having a field instead of for the wheat it grows. It buys the ability to generate on the worst day, so the rating given to each field decides both what the farmer earns and how many fields the buyer thinks it needs.",
+      "speaker": "Robert Boswall",
+      "at": "00:12:33"
+    },
+    {
+      "name": "Underrated supply is inflated demand",
+      "explanation": "If a central buyer understates what its existing plants can do, it goes to market for more than it needs. On a steep supply curve that small error in quantity becomes a large error in total cost, because all sellers get the marginal price.",
+      "speaker": "Robert Boswall",
+      "at": "00:16:39"
+    },
+    {
+      "name": "A buyer with no money of its own",
+      "explanation": "When an institution signs long contracts but only passes costs through, ask who pays if the expected customer does not appear. For PJM's emergency auction Boswall's answer is the existing ratepayers.",
+      "speaker": "Robert Boswall",
+      "at": "00:28:44"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PJM will hold its emergency capacity auction in September or October 2026.",
+      "speaker": "Robert Boswall",
+      "at": "00:28:44",
+      "quote": "It's happening um September, October this year",
+      "deadline": "2026-10-31"
+    },
+    {
+      "text": "PJM capacity rates stay high for about three more years, through part of 2029, the period the completed auctions cover; Boswall says they can come down after that.",
+      "speaker": "Robert Boswall",
+      "at": "00:41:30",
+      "quote": "the auctions currently last until uh part way through 2029",
+      "deadline": "2029"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What drives PJM's price increases",
+      "position": "Auction design that constrains supply and overstates need is the cause; data centers are blamed because market design is a harder story to tell.",
+      "against": "News coverage, mostly sourced to PJM, that says data centers raise electricity rates",
+      "speaker": "Robert Boswall",
+      "at": "00:02:02"
+    },
+    {
+      "topic": "Who should sign the emergency auction contracts",
+      "position": "Data centers should take on the liability directly, as the member-backed design proposed, instead of PJM contracting and passing it on.",
+      "against": "PJM's board, which overrode the members because it thought their design would not procure enough power",
+      "speaker": "Robert Boswall",
+      "at": "00:29:54"
+    },
+    {
+      "topic": "Whether PJM's size is the problem",
+      "position": "Being large is good for a grid because it brings economies of scale; what cannot function is PJM's bureaucracy and governance.",
+      "against": "A simple reading of the FERC chair's remark that PJM is too big to function",
+      "speaker": "Robert Boswall",
+      "at": "00:33:05"
+    }
+  ],
+  "concepts": [
+    "Base Residual Auction",
+    "Capacity Market",
+    "Energy Affordability",
+    "Capacity Accreditation",
+    "PJM Capacity Price Collar",
+    "Merit Order",
+    "Variable Resource Requirement Curve",
+    "Prompt Capacity Auction",
+    "Installed Capacity Rating",
+    "Seasonal Capacity Product",
+    "Effective Load Carrying Capability",
+    "Correlated Failure",
+    "Generator Winterization",
+    "Winter Storm Elliott",
+    "Forced Outage Rate",
+    "Mandatory Reliability Standard",
+    "Capacity Performance",
+    "Reliability Backstop Auction",
+    "Resource Adequacy",
+    "Cost Shifting",
+    "Stranded Cost",
+    "Sector-Weighted Voting",
+    "Data Center",
+    "Load Growth",
+    "Grid Utilization Metric",
+    "Capacity Deliverability",
+    "Interconnection Queue",
+    "Network Upgrade",
+    "Inframarginal Rent",
+    "Fixed Resource Requirement",
+    "Vertically Integrated Utility",
+    "Planning Reserve Margin"
+  ],
+  "new_concepts": [
+    {
+      "name": "Generator Winterization",
+      "definition": "Work that protects power plant equipment and fuel supply from freezing, such as insulation and heat tracing, so that units stay available in extreme cold.",
+      "aliases": [
+        "winterization",
+        "weatherization of generators",
+        "plant winterization"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Board of Managers",
+      "kind": "organization"
+    },
+    {
+      "name": "SemiAnalysis",
+      "kind": "organization"
+    },
+    {
+      "name": "FERC",
+      "kind": "agency"
+    },
+    {
+      "name": "NERC",
+      "kind": "organization"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "Robert Boswall",
+      "kind": "person"
+    },
+    {
+      "name": "Jordan Nanos",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "2014 Polar Vortex",
+      "kind": "event"
+    },
+    {
+      "name": "2025-2026 Base Residual Auction",
+      "kind": "event"
+    },
+    {
+      "name": "2026-2027 Base Residual Auction",
+      "kind": "event"
+    },
+    {
+      "name": "Reliability Backstop Procurement",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "SemiAnalysis newsletter on $12 billion of US ratepayers' money wasted in PJM",
+      "author": "SemiAnalysis",
+      "at": "00:06:14"
+    }
+  ],
+  "open_questions": [
+    "How much of the claimed $12 billion comes from winter output and how much from winterization credit?",
+    "Would counting winter output help if PJM's riskiest hours are already in winter and are driven by fuel supply failures?",
+    "Will data centers sign up for the emergency auction's costs, and what happens to the contracts if they do not?",
+    "What evidence did PJM's board use to conclude that the member-backed design would procure too little?"
+  ]
+}

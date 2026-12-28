@@ -1,0 +1,416 @@
+{
+  "episode_id": "rbn-blogcast-2025-10-13-sensitive-kind-assessing-the-oil-price",
+  "one_liner": "RBN's Nick Cacchione builds a metric for how exposed US oil producers are to crude prices, adjusting production mix for other income and hedges, and sets it against debt as the EIA forecasts $47.77 WTI for 2026.",
+  "summary": "This is a read-aloud RBN Energy blog of October 13, 2025 by Nick Cacchione. The trigger is an Energy Information Administration forecast that WTI will average $47.77 a barrel in 2026, down 26%, below the $50 level often cited as the shale break-even point. Producers entered the period already weaker: pre-tax operating earnings for the 39 companies RBN follows fell 36% in the second quarter of 2025. Even so, dividends held at $3.6 billion while buybacks were cut by $1 billion.\n\nThe article then builds its metric for the 37 public companies. It starts with the share of oil and liquids in production, with a median of 65%. It removes income that does not follow commodity prices, such as pipelines or Occidental's chemicals business, and then volumes hedged against benchmark prices. Basis hedges and gas hedges are left out and the type of hedge is ignored. The median falls to 41%. Hedging changes the ranking most: Berry and California Resources produce mostly oil but score only 38% and 33%, while APA and Magnolia, with no oil hedges, score 68% and 69%.\n\nThe author stresses that hedging has costs, above all lost upside, and that positions change over time, so any reading is a snapshot. He then plots sensitivity against debt to capital. The corner with both high sensitivity and high debt is largely empty, which he reads as a sign of financial health. ConocoPhillips, EOG and Diamondback are sensitive but have room to adjust. He is more cautious about Vital Energy's sale to Crescent, where both carry above-average debt, than about Berry's merger with California Resources, where he expects savings.",
+  "why_it_matters": "It offers a repeatable way to compare producers' exposure to an oil price fall, beyond the share of oil in their output. One limit the article does not discuss: the hedges it counts cover 2025 output, while the price fall was forecast for 2026, so the scores do not show how much protection was left for that year.",
+  "signal": 3,
+  "pillars": [
+    "oil-refined-products",
+    "trading-risk"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "A forecast below break-even",
+      "summary": "The EIA expects WTI to average $47.77 in 2026, which threatens spending and dividends."
+    },
+    {
+      "at": "00:01:10",
+      "title": "Weaker second quarter results",
+      "summary": "Earnings and cash flow fell, dividends held and share repurchases were cut."
+    },
+    {
+      "at": "00:02:14",
+      "title": "Building the sensitivity metric",
+      "summary": "Liquids weighting is adjusted for income outside production and for hedges on benchmark prices."
+    },
+    {
+      "at": "00:04:25",
+      "title": "What hedging costs and who does it",
+      "summary": "Hedging gives stable cash flow at the cost of lost upside, and strategies vary widely."
+    },
+    {
+      "at": "00:05:31",
+      "title": "Results by peer group",
+      "summary": "The median falls from 65% to 41%, with large differences between similar producers."
+    },
+    {
+      "at": "00:06:35",
+      "title": "Sensitivity against debt",
+      "summary": "Few companies combine high exposure with high debt, and pending deals would shift several positions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Producer dividends looked hard to sustain in late 2025: RBN's 39 US producers held them at $3.6 billion in the second quarter while free cash flow declined and buybacks were cut by $1 billion to $2.6 billion.",
+      "kind": "opinion",
+      "speaker": "Nick Cacchione",
+      "at": "00:02:14",
+      "quote": "it is hard to see how the current dividend level can be sustained",
+      "concepts": [
+        "Capital Discipline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pre-tax operating earnings of the 39 US producers RBN follows fell 36% in the second quarter of 2025, to $9.48 from $14.81 per barrel of oil equivalent; the oil-weighted group fell 41%.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:01:10",
+      "quote": "fell 36% to $9.48 per BOE from $14.81 per BOE in Q1 2025",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "A WTI price below $50 a barrel is often cited as the critical break-even point for shale, so the EIA's 2026 forecast points to steep cuts in capital spending and dividends at the most exposed producers.",
+      "kind": "forecast",
+      "speaker": "Nick Cacchione",
+      "at": "00:00:02",
+      "quote": "often cited as the critical break-even point for shale profitability, portends steep cuts in capital investment and dividends",
+      "concepts": [
+        "New-Well Breakeven",
+        "Capital Discipline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "RBN measures a producer's oil price sensitivity in three steps: take the share of oil and liquids in output, reduce it for revenue that does not come from commodity prices, then reduce it for volumes hedged against WTI, Brent or another benchmark.",
+      "kind": "mechanism",
+      "speaker": "Nick Cacchione",
+      "at": "00:02:14",
+      "quote": "There are three major components that determine the impact of changes in oil realizations on earnings",
+      "concepts": [
+        "Commodity Price Sensitivity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN's oil sensitivity metric leaves out basis hedges and gas hedges and does not consider the type of hedge, whether futures, swaps, options or collars.",
+      "kind": "fact",
+      "speaker": "Nick Cacchione",
+      "at": "00:03:19",
+      "quote": "We also did not take into consideration the types of hedges put into place, i.e. futures, swaps, options, caps, floors, and collars",
+      "concepts": [
+        "Commodity Price Sensitivity",
+        "Producer Hedging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hedging oil output costs fees, margin and option premiums, but the largest cost is revenue missed when prices rise unexpectedly; the benefit is protection from volatility.",
+      "kind": "mechanism",
+      "speaker": "Nick Cacchione",
+      "at": "00:04:25",
+      "quote": "most significantly, the opportunity costs of missing revenue if oil prices rise unexpectedly",
+      "concepts": [
+        "Producer Hedging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Heavy hedgers among US oil producers are often companies with higher debt or high operating costs, which use stable cash flow to reassure lenders and investors.",
+      "kind": "mechanism",
+      "speaker": "Nick Cacchione",
+      "at": "00:04:25",
+      "quote": "Heavy hedgers, which are often the companies with higher leverage or high operating costs, ease the concerns of lenders and investors",
+      "concepts": [
+        "Producer Hedging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About half of the producers RBN follows had hedged 50% or more of their 2025 oil output, led by Berry and California Resources at 60%; Devon, Diamondback and Ovintiv protected about a quarter.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:04:25",
+      "quote": "About half the companies in our universe have hedged 50% or more of 2025 oil output",
+      "concepts": [
+        "Producer Hedging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After adjusting for other income and hedges, the median oil price sensitivity of 37 public US producers was 41%, down from 65% based on production mix alone.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:31",
+      "quote": "The median sensitivity for the 37 public companies dropped to 41% from 65%",
+      "concepts": [
+        "Commodity Price Sensitivity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Berry and California Resources produce 97% and 88% oil by RBN's figures, but strong hedging cuts their price sensitivity to 38% and 33%. The same article gives Berry's liquids weighting as 94% earlier.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:31",
+      "quote": "Their strong hedging programs reduce their sensitivity to just 38% and 33%, respectively",
+      "concepts": [
+        "Commodity Price Sensitivity",
+        "Producer Hedging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Occidental Petroleum had the highest sensitivity in RBN's oil-weighted group at 63%, and selling its chemicals business to Berkshire Hathaway for $10 billion would raise it to 73% because income not tied to oil leaves the company.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:31",
+      "quote": "That sensitivity will increase to 73% upon completion of the $10 billion sale of its chemicals unit",
+      "concepts": [
+        "Commodity Price Sensitivity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "APA and Magnolia, which had no oil hedges, scored 68% and 69%, while Granite Ridge and Infinity, which hedged most of their 2025 output, scored 20% in the same diversified group.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:06:35",
+      "quote": "both of which have no oil hedges, top the list at 68% and 69%, respectively",
+      "concepts": [
+        "Commodity Price Sensitivity",
+        "Producer Hedging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Being a gas producer does not mean being free of oil price risk: Range and Antero, with large liquids output and little liquids hedging, had oil sensitivities of 32% and 35%, while seven of nine gas-weighted producers had minimal exposure.",
+      "kind": "number",
+      "speaker": "Nick Cacchione",
+      "at": "00:06:35",
+      "quote": "Seven of the nine gas weighted producers have minimal exposure to oil slash liquids pricing",
+      "concepts": [
+        "Commodity Price Sensitivity",
+        "Natural Gas Liquid"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Few US producers combined high oil price sensitivity with high debt in late 2025, which Cacchione reads as a sign of relative financial health; those that do have less flexibility when prices fall.",
+      "kind": "opinion",
+      "speaker": "Nick Cacchione",
+      "at": "00:07:41",
+      "quote": "The relative current financial health of the industry is reflected by the largely empty upper right quadrant",
+      "concepts": [
+        "Commodity Price Sensitivity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vital Energy's sale to Crescent Energy may leave a debt problem if oil prices fall, because both have above-average debt and the deal lacks operating synergies. Berry's merger with California Resources should bring significant ones.",
+      "kind": "opinion",
+      "speaker": "Nick Cacchione",
+      "at": "00:08:43",
+      "quote": "The lack of operational synergies from the deal could make debt reduction a problem if oil prices fall",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "EIA forecast of the average WTI price",
+      "value": "47.77",
+      "unit": "$/barrel",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "Pre-tax operating earnings of 39 US producers",
+      "value": "9.48",
+      "unit": "$/BOE",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "Pre-tax operating cash flow of 39 US producers",
+      "value": "21.74",
+      "unit": "$/BOE",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "Realized price of 39 US producers, after a 14% decline",
+      "value": "33.03",
+      "unit": "$/BOE",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "Dividends paid by 39 US producers in the quarter",
+      "value": "3.6",
+      "unit": "billion $",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "Share repurchases by US producers in the quarter",
+      "value": "2.6",
+      "unit": "billion $",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:02:14"
+    },
+    {
+      "metric": "Median oil and liquids weighting of 37 public producers",
+      "value": "65",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:02:14"
+    },
+    {
+      "metric": "Median adjusted oil price sensitivity of 37 public producers",
+      "value": "41",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:31"
+    },
+    {
+      "metric": "Average adjusted sensitivity of 13 oil-weighted producers",
+      "value": "47",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:05:31"
+    },
+    {
+      "metric": "Occidental debt to capital ratio after planned debt reduction, from 31% now",
+      "value": "23",
+      "unit": "percent",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Nick Cacchione",
+      "at": "00:07:41"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Adjusted price sensitivity",
+      "explanation": "Do not judge a producer's exposure by its output mix alone. Start with the share of the commodity in production, take out income that does not follow the price, and take out hedged volumes. What is left is the part that moves with the market.",
+      "speaker": "Nick Cacchione",
+      "at": "00:02:14"
+    },
+    {
+      "name": "Exposure against debt",
+      "explanation": "Plot price sensitivity against leverage. High on both means little room to act when prices fall; high sensitivity with low debt means short-term pain that the company can absorb by adjusting investment and payouts.",
+      "speaker": "Nick Cacchione",
+      "at": "00:07:41"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The EIA, as cited by RBN, forecasts that WTI will average $47.77 a barrel in 2026, 26% lower.",
+      "speaker": "Nick Cacchione",
+      "at": "00:00:02",
+      "quote": "the EIA is forecasting a 26% plunge in the average 2026 price for WTI to only $47.77 per barrel",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Commodity Price Sensitivity",
+    "Producer Hedging",
+    "New-Well Breakeven",
+    "Capital Discipline",
+    "Natural Gas Liquid"
+  ],
+  "new_concepts": [
+    {
+      "name": "Commodity Price Sensitivity",
+      "definition": "The share of a producer's earnings or cash flow that moves with a commodity price, after removing income that does not depend on that price and volumes protected by hedges.",
+      "aliases": [
+        "oil price sensitivity",
+        "adjusted price sensitivity"
+      ]
+    },
+    {
+      "name": "Producer Hedging",
+      "definition": "The sale of future oil or gas output at agreed prices through futures, swaps, options or collars, which steadies cash flow and gives up part of the gain when prices rise.",
+      "aliases": [
+        "oil hedging",
+        "upstream hedging"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Occidental Petroleum",
+      "kind": "company"
+    },
+    {
+      "name": "APA Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Berry Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "California Resources Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "ConocoPhillips",
+      "kind": "company"
+    },
+    {
+      "name": "Diamondback Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Crescent Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Range Resources",
+      "kind": "company"
+    },
+    {
+      "name": "Vital Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Nick Cacchione",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Wrong Road Again (earlier RBN blog on second quarter 2025 producer results)",
+      "author": "RBN Energy",
+      "at": "00:01:10"
+    }
+  ],
+  "open_questions": [
+    "How much 2026 output had producers hedged by October 2025, compared with the 2025 volumes used in the metric?",
+    "Which producers would cut dividends first if WTI fell below $50 a barrel?",
+    "How would the scores change if the type of hedge, such as collars against swaps, were counted?"
+  ]
+}

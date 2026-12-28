@@ -1,0 +1,455 @@
+{
+  "episode_id": "energy-policy-now-2018-04-30-distributed-energy-s-cyber-risk",
+  "one_liner": "Two security experts say in 2018 that distributed energy adds entry points to a grid level that federal cyber standards do not cover, and that small utilities lack the people and money to close the gap.",
+  "summary": "Andy Stone talks with Bill Hederman of the Kleinman Center and Steve Kunsman, who works for ABB and chairs an IEEE cybersecurity subcommittee. Hederman says the threat has moved from hackers playing games to organized crime to nation states, in what he calls a hidden war. Kunsman gives the history: NERC's critical infrastructure standards from 2006, the Aurora generator test in 2007, Stuxnet in 2010, and the attack of December 2015 in Ukraine. There, attackers entered through phishing emails, watched for about six months, then opened breakers and cut power to more than 200,000 customers. Distribution is now more exposed because rooftop solar and demand response need control links that usually run over the internet, which widens the perimeter to defend. The gap is legal as well as technical. Kunsman argues that a posture like the NERC standards would have prevented much of the first Ukrainian attack, but notes that those standards would not have applied to a distribution utility. Hederman doubts there will ever be a national distribution standard. Oversight sits with state commissions, cooperative boards and cities, whose skill varies widely, and Kunsman adds that the small ones are not staffed for the work. Kunsman rejects cutting substations off from communications, since utilities need the data for reliability. He also explains why IT and operations staff disagree: IT puts confidentiality first, while a control room puts availability first. The two men are moderately optimistic. They point to IEEE technical standards and to DOE research that checks commands against the physics of the grid.",
+  "why_it_matters": "The jurisdiction problem it describes, federal standards for the bulk system and uneven state or local oversight below it, is the lasting part for anyone connecting home batteries, solar and flexible load at scale. The threat history and the state of the standards are from April 2018 and need updating. Kunsman's employer, ABB, sells grid automation and took part in the DOE project he praises, and neither guest gives any figure for the size or cost of distribution-level risk.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "regulation-institutions",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Bill Hederman",
+      "role": "Senior Fellow; former senior advisor to the US Secretary of Energy",
+      "org": "Kleinman Center for Energy Policy"
+    },
+    {
+      "name": "Steve Kunsman",
+      "role": "Chair, IEEE Cybersecurity Subcommittee; Director of Product Management and Applications at ABB",
+      "org": "ABB"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:19",
+      "title": "From hackers to nation states",
+      "summary": "Hederman describes persistent state-backed activity and the danger of entry through a small part of the system."
+    },
+    {
+      "at": "00:04:26",
+      "title": "A short history of grid attacks",
+      "summary": "Kunsman runs from the first NERC standards to Aurora, Stuxnet and the two Ukrainian attacks."
+    },
+    {
+      "at": "00:09:07",
+      "title": "Why distribution is exposed",
+      "summary": "Solar, smart inverters and demand response add internet-based control links and widen the perimeter."
+    },
+    {
+      "at": "00:10:26",
+      "title": "Training and technical fixes",
+      "summary": "The knowledge exists, but skilled people and funding are short."
+    },
+    {
+      "at": "00:12:41",
+      "title": "US preparedness and lessons from Ukraine",
+      "summary": "Bulk system standards helped, but would not have applied to a distribution utility."
+    },
+    {
+      "at": "00:18:00",
+      "title": "Who oversees distribution security",
+      "summary": "States, cooperatives and cities differ widely, and a national standard is unlikely."
+    },
+    {
+      "at": "00:22:40",
+      "title": "What IEEE standards add",
+      "summary": "NERC rules say what to do; technical standards say how."
+    },
+    {
+      "at": "00:24:45",
+      "title": "Air gaps, IT and operations",
+      "summary": "Disconnecting is not a solution, and control rooms rank availability above confidentiality."
+    },
+    {
+      "at": "00:28:15",
+      "title": "Physics as a defence",
+      "summary": "DOE research checks commands against grid conditions before they are carried out."
+    },
+    {
+      "at": "00:30:19",
+      "title": "Five years ahead",
+      "summary": "Hederman expects continued intrusion but no major success against Western grids; Kunsman sees security being built into new designs."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hederman says cyber threats to the power sector evolved from hackers playing games to organized crime to conflict between nation states, a period he calls a hidden war.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:02:19",
+      "quote": "we have entered a period of a hidden war, basically",
+      "concepts": [
+        "Grid Cybersecurity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An attacker can enter the grid through a small part of the system and use that foothold to reach other parts, up to the bulk grid where failures can cascade.",
+      "kind": "mechanism",
+      "speaker": "Bill Hederman",
+      "at": "00:03:25",
+      "quote": "you can start your attack entering in some small part of the system, which can give you access to other parts",
+      "concepts": [
+        "Grid Cybersecurity",
+        "Bulk Power System",
+        "Cascading Outage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The 2007 Aurora test at Idaho National Laboratory showed that a cyber attack can destroy physical grid equipment, in that case a diesel generator.",
+      "kind": "fact",
+      "speaker": "Steve Kunsman",
+      "at": "00:05:32",
+      "quote": "It demonstrated how a cyber attack could destroy physical components of the electric grid",
+      "concepts": [
+        "Grid Cybersecurity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Ukraine in December 2015, attackers who had watched operations for about six months opened breakers at several distribution substations remotely and left more than 200,000 customers without power.",
+      "kind": "fact",
+      "speaker": "Steve Kunsman",
+      "at": "00:07:00",
+      "quote": "resulted in over 200,000 customers being without power",
+      "concepts": [
+        "Grid Cybersecurity",
+        "Distribution Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The first Ukrainian grid attack began with phishing emails that installed key loggers, which gave attackers operator credentials and VPN access, so they could move from office systems to the control system.",
+      "kind": "mechanism",
+      "speaker": "Steve Kunsman",
+      "at": "00:08:05",
+      "quote": "once they had the credentials of each one of the the different components of the system",
+      "concepts": [
+        "Grid Cybersecurity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rooftop solar with smart inverters and demand response make distribution more vulnerable because they need control systems whose links are typically internet based, which expands the perimeter to defend.",
+      "kind": "mechanism",
+      "speaker": "Bill Hederman",
+      "at": "00:09:07",
+      "quote": "these then expand the perimeter that has to be defended",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Solar",
+        "Demand Response",
+        "Grid Cybersecurity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hederman says the knowledge to secure an old grid exists, and that what is missing is skilled people and funding.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:10:26",
+      "quote": "We don't necessarily have the resources to do it, either in terms of the talent or the funding",
+      "concepts": [
+        "Grid Cybersecurity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kunsman believes a NERC-style security posture would have prevented much of the impact of the first Ukrainian attack, but NERC standards would not have covered the victim because it was a distribution utility.",
+      "kind": "opinion",
+      "speaker": "Steve Kunsman",
+      "at": "00:14:49",
+      "quote": "they would have prevented a lot of the impact from uh the the Ukraine one incident",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC's authority over grid security does not reach the distribution level, which is generally overseen by states, so security there depends on state commissions, cooperative boards and municipal systems.",
+      "kind": "fact",
+      "speaker": "Andy Stone",
+      "at": "00:16:57",
+      "quote": "FERC's authority does not extend to the distribution level",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hederman doubts there will be a national cybersecurity standard for US electric distribution, and thinks national benchmarks around which states set their own rules are more likely.",
+      "kind": "forecast",
+      "speaker": "Bill Hederman",
+      "at": "00:18:00",
+      "quote": "I doubt there will be a national standard",
+      "concepts": [
+        "Public Utility Commission",
+        "Grid Cybersecurity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State action on distribution cybersecurity was uneven in 2018: New Jersey, Connecticut and New York had acted more formally, Georgia and California were paying serious attention, and some states did not see it as critical.",
+      "kind": "fact",
+      "speaker": "Bill Hederman",
+      "at": "00:20:28",
+      "quote": "Other states do not believe it's critically important to them",
+      "concepts": [
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large investor-owned utilities can carry security rules over from their transmission business, but many municipal utilities and cooperatives lack the staff and resources to put such policies in place.",
+      "kind": "opinion",
+      "speaker": "Steve Kunsman",
+      "at": "00:21:38",
+      "quote": "They don't have the resources to be able to uh facilitate uh a lot of these policy uh implementations",
+      "concepts": [
+        "Public Power Utility",
+        "Investor-Owned Utility",
+        "Grid Cybersecurity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC's critical infrastructure standards tell a utility what to achieve but not how, and technical standards from bodies such as IEEE are meant to supply the how.",
+      "kind": "mechanism",
+      "speaker": "Steve Kunsman",
+      "at": "00:22:40",
+      "quote": "it will tell you what you need to do, but not how to do it",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Cutting substations off from all communications, the air gap, is not a solution in Kunsman's view, because grid reliability depends on the data and automation that those links carry.",
+      "kind": "opinion",
+      "speaker": "Steve Kunsman",
+      "at": "00:24:45",
+      "quote": "We've come a long way from the perception that air gap is the solution because it's not",
+      "concepts": [
+        "Grid Cybersecurity",
+        "Operating Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "IT staff rank security goals as confidentiality, integrity, availability, while grid operators put availability first and confidentiality last, so an IT team would disconnect a system under attack that operators must keep running.",
+      "kind": "mechanism",
+      "speaker": "Steve Kunsman",
+      "at": "00:25:55",
+      "quote": "From an OT side, availability is our number one goal",
+      "concepts": [
+        "Grid Cybersecurity",
+        "Operating Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A DOE research project with ABB, Bonneville Power and Ameren Illinois, called collaborative defense, checks a command such as opening a breaker against the state of the power system to judge whether it is a threat or a real action.",
+      "kind": "mechanism",
+      "speaker": "Steve Kunsman",
+      "at": "00:30:19",
+      "quote": "the collaborative defense actually looks at the power system dynamics",
+      "concepts": [
+        "Grid Cybersecurity",
+        "Operating Reliability"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Customers without power after the December 2015 attack",
+      "value": "over 200,000",
+      "unit": "customers",
+      "as_of": "2015-12",
+      "region": "Ukraine",
+      "speaker": "Steve Kunsman",
+      "at": "00:07:00"
+    },
+    {
+      "metric": "Time attackers watched operations before acting",
+      "value": "approximately 6",
+      "unit": "months",
+      "as_of": "2015",
+      "region": "Ukraine",
+      "speaker": "Steve Kunsman",
+      "at": "00:07:00"
+    },
+    {
+      "metric": "Transmission voltage above which NERC security standards typically applied at the start, as recalled",
+      "value": "230",
+      "unit": "kV",
+      "as_of": "2006",
+      "region": "North America",
+      "speaker": "Steve Kunsman",
+      "at": "00:04:26"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Availability first",
+      "explanation": "Office IT protects secrets first and will unplug a system to do so. A control room must keep running with trustworthy data, and secrecy comes last. Security plans for grid equipment fail when they copy the office order.",
+      "speaker": "Steve Kunsman",
+      "at": "00:25:55"
+    },
+    {
+      "name": "The grid's immune system",
+      "explanation": "Instead of only blocking intruders, test each command against the physics of the network and resist those that would do harm, as a body's immune system resists infection.",
+      "speaker": "Bill Hederman",
+      "at": "00:28:15"
+    },
+    {
+      "name": "Every entrance opens the whole network",
+      "explanation": "A traveller can join the US air system from Maine, and an intruder can reach power systems from anywhere. A state or small utility that sees the risk as not its own is still part of the shared exposure.",
+      "speaker": "Bill Hederman",
+      "at": "00:20:28"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "No major cyber attack will succeed against Western power grids in the five years from April 2018, although penetration of systems will continue.",
+      "speaker": "Bill Hederman",
+      "at": "00:31:25",
+      "quote": "I do not expect any major uh uh success in in attacking the West's grids",
+      "deadline": "2023-04"
+    },
+    {
+      "text": "The US will not adopt a national cybersecurity standard for electric distribution.",
+      "speaker": "Bill Hederman",
+      "at": "00:18:00",
+      "quote": "I doubt there will be a national standard",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Air gapping substations",
+      "position": "Disconnecting removes the data that makes the grid reliable, so security has to allow communication instead of ending it.",
+      "against": "The early industry reaction to NERC standards, and the IT habit of unplugging a system under attack",
+      "speaker": "Steve Kunsman",
+      "at": "00:12:41"
+    },
+    {
+      "topic": "Whether attackers have the edge",
+      "position": "Defenders also have skilled hackers, new research and a changed culture, so attackers should not be given too much credit.",
+      "against": "Andy Stone's suggestion that nimble attackers outpace large utilities and agencies",
+      "speaker": "Bill Hederman",
+      "at": "00:27:07"
+    }
+  ],
+  "concepts": [
+    "Grid Cybersecurity",
+    "Bulk Power System",
+    "Cascading Outage",
+    "Critical Infrastructure Protection Standard",
+    "Mandatory Reliability Standard",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Solar",
+    "Demand Response",
+    "Distribution Reliability",
+    "Operating Reliability",
+    "Public Utility Commission",
+    "Public Power Utility",
+    "Investor-Owned Utility"
+  ],
+  "new_concepts": [
+    {
+      "name": "Grid Cybersecurity",
+      "definition": "The protection of power system control, communication and business systems against digital attack, at both the bulk and the distribution level.",
+      "aliases": [
+        "power system cybersecurity",
+        "electric grid cyber risk"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Homeland Security",
+      "kind": "agency"
+    },
+    {
+      "name": "National Association of Regulatory Utility Commissioners",
+      "kind": "organization"
+    },
+    {
+      "name": "Electricity Subsector Coordinating Council",
+      "kind": "organization"
+    },
+    {
+      "name": "Institute of Electrical and Electronics Engineers",
+      "kind": "organization"
+    },
+    {
+      "name": "Kleinman Center for Energy Policy",
+      "kind": "organization"
+    },
+    {
+      "name": "Idaho National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "ABB",
+      "kind": "company"
+    },
+    {
+      "name": "Bonneville Power Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Ameren Illinois",
+      "kind": "company"
+    },
+    {
+      "name": "2015 Ukraine Grid Cyberattack",
+      "kind": "event"
+    },
+    {
+      "name": "Bill Hederman",
+      "kind": "person"
+    },
+    {
+      "name": "Steve Kunsman",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Aurora generator test",
+      "author": "Idaho National Laboratory",
+      "at": "00:04:26"
+    }
+  ],
+  "open_questions": [
+    "Who pays for cybersecurity staff at small municipal utilities and cooperatives?",
+    "Will FERC take a position on the security of distributed energy resources that join wholesale markets?",
+    "What security must a maker of smart inverters or home batteries prove before its devices connect to a distribution grid?",
+    "Can checks based on grid physics run fast enough to stop a harmful command without blocking a real one?"
+  ]
+}

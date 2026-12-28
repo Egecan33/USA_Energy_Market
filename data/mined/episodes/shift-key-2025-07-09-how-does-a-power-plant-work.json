@@ -1,0 +1,510 @@
+{
+  "episode_id": "shift-key-2025-07-09-how-does-a-power-plant-work",
+  "one_liner": "Jesse Jenkins explains that nearly all non-wind, non-solar power comes from spinning magnets with a steam or gas turbine, and that stacking the two cycles is what let gas push coal aside in the US.",
+  "summary": "This is a teaching episode by the hosts, the second part of Shift Key Summer School. Jesse Jenkins of Princeton starts with the generator: apart from wind and solar, power plants turn some source of motion into the rotation of magnets inside copper coils. Alternating current won because its voltage is easy to raise for long-distance transport, and doubling the voltage cuts line losses to a quarter. He then explains the steam, or Rankine, cycle behind coal, nuclear and geothermal plants. Water absorbs a large amount of energy as it boils, and the steam gives part of it back in a turbine, usually only 30 to 40% of the heat put in. Bigger steam turbines are cheaper per unit, and he traces the early utility monopolies, and then their regulation, to that fact. Nuclear is the same cycle with a far denser fuel, so the waste volume is small too. The second machine is the combustion turbine, or Brayton cycle, which comes from the jet engine. It is cheap to build and burns costly fuel, so it serves peaks: about 4% of US electricity from 130 to 140 GW. Its exhaust is still near 600 degrees Celsius, hot enough to run a steam cycle behind it. That combined cycle reaches close to 60% efficiency. Because such plants were smaller and needed less capital, they helped open generation to competition by the early 2000s, and the shale boom then made them the largest source of US power while coal fell from about 50% to below 19%. Jenkins speaks from memory and several dates, names and figures are approximate or wrong.",
+  "why_it_matters": "It links plant physics to market facts that matter to anyone who follows US power: why steam plants led to regulated monopolies, why peakers have low fixed and high variable cost, and why combined cycles are now the bulk generator after nuclear, hydro and renewables. Use it for the logic and take exact figures from EIA, because the hosts say themselves that some numbers are rough.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "grid-fundamentals",
+    "coal-nuclear-fuel",
+    "natural-gas"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:02:13",
+      "title": "Spinning magnets: how generators work",
+      "summary": "Almost every conventional plant turns motion into rotation of a magnetic field, and the prime mover is what differs."
+    },
+    {
+      "at": "00:05:26",
+      "title": "Alternating current, three phases and high voltage",
+      "summary": "Three-phase power gives constant average power, and transformers allow high voltage with low losses."
+    },
+    {
+      "at": "00:09:45",
+      "title": "First power stations",
+      "summary": "From Cragside and Pearl Street to Niagara Falls, the first large alternating current plant."
+    },
+    {
+      "at": "00:15:26",
+      "title": "Why steam won",
+      "summary": "Boiling water absorbs much energy at a constant temperature, and expansion through a turbine gives part of it back."
+    },
+    {
+      "at": "00:22:46",
+      "title": "Economies of scale and utility monopoly",
+      "summary": "Bigger steam turbines lowered cost, favored one large utility and led to regulation."
+    },
+    {
+      "at": "00:28:06",
+      "title": "Nuclear as a way to boil water",
+      "summary": "A reactor feeds the same steam cycle; its difference is energy density and the small volume of fuel and waste."
+    },
+    {
+      "at": "00:33:41",
+      "title": "The jet engine on the grid",
+      "summary": "Combustion turbines are cheap to build and costly to run, so they serve peak hours near cities."
+    },
+    {
+      "at": "00:42:08",
+      "title": "Combined cycle and the end of coal's lead",
+      "summary": "Exhaust heat drives a second turbine; competition and shale gas then made these plants the US mainstay."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hydropower, coal, nuclear, gas and geothermal plants all generate electricity the same way: some source of energy is turned into rotation of magnets inside copper coils, while wind and solar connect to the grid through power electronics.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:02:13",
+      "quote": "converted into mechanical motion that spins around a hunk of magnets inside some electrical cable or coil",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The main reason the grid uses alternating current is that its voltage is easy to step up and down, so power can travel long distances at high voltage and be used at low voltage.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:08:44",
+      "quote": "The main reason though that we use alternating current is because it's very easy to step up and down the voltage",
+      "concepts": [
+        "High-Voltage Direct Current Transmission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Losses on a power line fall with the square of the voltage, so for the same power, doubling the voltage leaves one quarter of the losses.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:45",
+      "quote": "if you double the voltage, you have one-fourth the losses on that line",
+      "concepts": [
+        "Marginal Loss Component"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Three-phase power gives motors and large users a constant average supply and needs no large return wire, because the phases cancel out. Jenkins says the phases are 30 degrees apart; outside knowledge: the offset is 120 degrees.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:07:42",
+      "quote": "if you have three-phase power, you're getting a constant average mean from all three of those phases",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The work a heat engine can deliver depends on the difference between its hot and cold sides, so a hotter source, a colder sink or added pressure all raise the usable energy.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:29",
+      "quote": "the amount of work you can extract from that engine is proportionate to the difference in heat between your hot and your cold side",
+      "concepts": [
+        "Heat Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Steam suits power plants because boiling water absorbs about 2.26 megajoules per kilogram while staying at 100 degrees Celsius; adding the same energy to water vapor would heat it to about 727 degrees.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:18:32",
+      "quote": "you can actually stick a whole bunch of energy into water as it transitions from water to steam",
+      "concepts": [
+        "Heat Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Steam turbines usually turn only 30 to 40% of input heat into usable energy, partly because steam must leave the turbine before it condenses, since fast water droplets pit and corrode the blades.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:20:39",
+      "quote": "Usually only 30 to 40% of the energy that we dump in to the front end",
+      "concepts": [
+        "Heat Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Steam and coal were already old technologies when electric power began: factories and railways ran on them, so the new step in the 1880s was sending that energy through wires, says Robinson Meyer.",
+      "kind": "fact",
+      "speaker": "Robinson Meyer",
+      "at": "00:22:46",
+      "quote": "They were already using steam and coal in factories",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Economies of scale in steam turbines, together with the network effects of the grid, gave early electric utilities their natural monopoly character: a firm with larger turbines had lower average cost and could buy out or undercut its rivals.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:48",
+      "quote": "that is what gave rise to the early natural monopoly characteristics of the power grid",
+      "concepts": [
+        "Natural Monopoly",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US utilities were regulated to keep the lower cost of a single large supplier while preventing it from abusing its market power.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:25:58",
+      "quote": "we wanted to keep the benefits of the monopoly, but bring it under regulation",
+      "concepts": [
+        "Regulatory Compact",
+        "Natural Monopoly"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 70 to 75% of US electricity in 2025 still came from generators that use a steam cycle, counting combined-cycle gas plants, which make only part of their output from steam.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:04",
+      "quote": "we still get about 70 or 75% of our electricity from generators that use a rank and cycle",
+      "concepts": [
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "What sets nuclear apart is energy density, not how it makes electricity: the US fleet has used tens of thousands of tons of fuel in its whole history, while coal is burned by the billions of tons a year worldwide, so waste volume is small as well.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:31:36",
+      "quote": "The entire history of the US nuclear fleet has consumed tens of thousands of tons of nuclear fuel",
+      "concepts": [
+        "Spent Nuclear Fuel",
+        "Dry Cask Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A peaking plant should have low fixed cost and can accept high variable cost, because it runs only when electricity is very valuable. Open-cycle gas turbines fit: they are cheap to build, 30 to 40% efficient and burn a more expensive fuel than coal.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:50",
+      "quote": "what you want is a generator that has a low fixed cost, and you're fine with a high variable cost",
+      "concepts": [
+        "Peaking Power Plant",
+        "Combustion Turbine",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With large amounts of wind and solar, peaking plants run when demand minus wind and solar output is highest, which is not always when demand itself peaks.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:50",
+      "quote": "We run them at the time when the demand minus wind and solar is greatest",
+      "concepts": [
+        "Net Load",
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Open-cycle gas turbines are roughly 130 to 140 GW of US capacity but run below a 15% capacity factor on average and supply only about 4% of electricity, by Jenkins' rough figures.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:42:08",
+      "quote": "they generate only about 4% of our electricity",
+      "concepts": [
+        "Peaking Power Plant",
+        "Capacity Factor",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Peaking plants stand near cities because demand peaks are also when transmission into those areas is full, which raises local exposure; coal plants still do far more health damage overall, according to Jenkins.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:41:03",
+      "quote": "we also have to locate these peakers close to the point of demand",
+      "concepts": [
+        "Peaking Power Plant",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A combined-cycle plant sends gas turbine exhaust of about 600 degrees Celsius through a heat recovery steam generator to run a second turbine, so the best plants approach 60% efficiency against about 40% for either cycle alone.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:44:31",
+      "quote": "the most efficient combined cycle power plants are pushing 60% efficiency",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Heat Recovery Steam Generator",
+        "Heat Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Coal's share of US electricity fell from about 50% in the 2000s to below 19% by 2025, on par with nuclear, while combined-cycle gas rose to about 40%, by Jenkins' figures.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:45:39",
+      "quote": "whereas we got about 50% of our electricity from coal in the 2000s, that share is now down below 19%",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Combined-cycle plants helped open US generation to competition by the early 2000s, because they were smaller than coal or nuclear plants and needed less capital, so a company could enter without being a giant utility.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:49:53",
+      "quote": "you could enter the market without being a giant, super well capitalized utility",
+      "concepts": [
+        "Electricity Restructuring",
+        "Independent Power Producer",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The first US gas turbine boom peaked at almost 60 GW in a single year. Jenkins places it in 2005 or 2006; outside knowledge: the peak year was 2002. The plants ran little until shale gas made fuel cheap.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:51:01",
+      "quote": "a peak of almost 60 gigawatts of generators in a single year in like 2005 or 2006",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Electricity Restructuring"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shale production took US natural gas from $6 to $10 per MMBtu in the 2000s to $3 to $4 by the late 2010s, which let combined-cycle plants become the country's dominant generating technology.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:51:01",
+      "quote": "the cost of natural gas collapsed from $6 to $10 per MMBtu in the 2000s down to three to four dollars",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Hydraulic Fracturing"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of US electricity from generators that use a steam cycle, combined cycles included",
+      "value": "70 to 75",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:04"
+    },
+    {
+      "metric": "Efficiency of steam or open-cycle gas turbines",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:50"
+    },
+    {
+      "metric": "Efficiency of the best combined-cycle plants",
+      "value": "close to 60",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Jesse Jenkins",
+      "at": "00:44:31"
+    },
+    {
+      "metric": "Open-cycle gas turbine capacity, rough figure",
+      "value": "130 to 140",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:42:08"
+    },
+    {
+      "metric": "Average capacity factor of open-cycle gas turbines",
+      "value": "below 15",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:41:03"
+    },
+    {
+      "metric": "Share of electricity from open-cycle gas turbines",
+      "value": "about 4",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:42:08"
+    },
+    {
+      "metric": "Share of electricity from combined-cycle gas plants",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:44:31"
+    },
+    {
+      "metric": "Share of electricity from coal",
+      "value": "below 19",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:45:39"
+    },
+    {
+      "metric": "Typical size of a combined-cycle plant",
+      "value": "200 to 600",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:46:50"
+    },
+    {
+      "metric": "Size of the first combined-cycle plant, Austria",
+      "value": "75",
+      "unit": "MW",
+      "as_of": "1961",
+      "region": "Austria",
+      "speaker": "Jesse Jenkins",
+      "at": "00:48:53"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Exploit a gradient",
+      "explanation": "Every power source works because something wants to move from a high state to a low one: heat to cold, water downhill, high voltage to low. A power plant is a device placed in that path that takes out part of the flow as useful work.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:28"
+    },
+    {
+      "name": "Match cost structure to running hours",
+      "explanation": "A plant that runs rarely should be cheap to build even if its fuel is costly, and a plant that runs all the time can justify high capital cost for cheap energy. This explains why several plant types exist side by side.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:50"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether peaker plants are the most polluting power plants",
+      "position": "Peakers pollute more per megawatt-hour than combined-cycle plants and sit near people, but they run rarely, and coal plants are by far the worst polluters.",
+      "against": "The common impression, put by Robinson Meyer, that peakers are the most polluting type of plant",
+      "speaker": "Jesse Jenkins",
+      "at": "00:38:55"
+    }
+  ],
+  "concepts": [
+    "Inverter-Based Resource",
+    "High-Voltage Direct Current Transmission",
+    "Marginal Loss Component",
+    "Heat Rate",
+    "Natural Monopoly",
+    "Vertically Integrated Utility",
+    "Regulatory Compact",
+    "Combined-Cycle Gas Turbine",
+    "Spent Nuclear Fuel",
+    "Dry Cask Storage",
+    "Peaking Power Plant",
+    "Combustion Turbine",
+    "Merit Order",
+    "Net Load",
+    "Capacity Factor",
+    "Transmission Congestion",
+    "Heat Recovery Steam Generator",
+    "Coal-Gas Switching",
+    "Electricity Restructuring",
+    "Independent Power Producer",
+    "Hydraulic Fracturing"
+  ],
+  "new_concepts": [
+    {
+      "name": "Rankine Cycle",
+      "definition": "The closed steam cycle behind coal, nuclear, geothermal and oil steam plants: heat boils water, steam expands through a turbine, is condensed back to water and pumped into the boiler again.",
+      "aliases": [
+        "steam cycle",
+        "steam turbine cycle"
+      ]
+    },
+    {
+      "name": "Brayton Cycle",
+      "definition": "The open gas turbine cycle shared with jet engines: air is compressed, burned with fuel and expanded through a turbine that drives both the compressor and a generator, and the hot exhaust is vented.",
+      "aliases": [
+        "gas turbine cycle"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "Westinghouse Electric Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Samuel Insull",
+      "kind": "person"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "NYISO",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Powering the Dream: The History and Promise of Green Technology",
+      "author": "Alexis Madrigal",
+      "at": "00:15:26"
+    },
+    {
+      "kind": "other",
+      "title": "The Current War (film)",
+      "author": null,
+      "at": "00:12:01"
+    }
+  ],
+  "open_questions": [
+    "How many urban peaking plants could batteries replace now? Jenkins says many cases, without giving a number.",
+    "Will combined-cycle plants run fewer hours as wind and solar grow, and does their cost structure still work then?",
+    "Where will US spent nuclear fuel go, since no permanent site has been agreed?"
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "episode_id": "volts-2023-03-23-coal-plants-are-still-getting-financed",
+  "one_liner": "Bank pledges against coal mostly cover loans tied to a single plant, which paid for only about a fifth of the $850 billion spent on coal plants in a decade; general corporate finance pays for the rest and is much less restricted.",
+  "summary": "Ted Nace of Global Energy Monitor and Paddy McCully of Reclaim Finance, who both want coal finance to end, explain a paradox: public lenders and many banks have sworn off coal, yet plants are still built. Nace starts with the fleet. Coal made 37% of world electricity in 2021. Older OECD plants are retiring while newer Asian plants, half of them in China, keep the total growing. Retirements already exceed additions outside China, and he expects 2023 to be the first year the global fleet shrinks. McCully then lists which money has dried up: foreign public lending, including China's since President Xi's pledge, and much Western insurance. The answer to the paradox lies in the type of finance. Over a decade about $850 billion went into coal plants, and only about a fifth was lent for a named project. The rest came through loans, bonds or retained earnings of companies that then built plants. Nace admits he cannot prove that a given dollar reached a given plant, only that the funded companies are building them. Disclosure is poor, and full data costs tens of thousands of dollars. McCully rates policies on whether they cover corporate finance, how they define a coal company, whether they exclude developers, and whether they set phase-out dates of 2030 in the OECD and 2040 worldwide. He counts 65 institutions with strong project finance policies but 42 with strong corporate ones, nearly all European and mostly French. The UN-linked alliance of financial institutions is caught between tighter criteria and threats from US state attorneys general. Both guests see momentum, though Nace credits falling renewable costs more than activism. No bank, coal company or Asian government gives its view, and energy security or demand growth in Asia is hardly discussed.",
+  "why_it_matters": "It gives a checklist for reading any financial pledge on fossil fuels: project or corporate finance, the revenue threshold, treatment of developers, and phase-out dates. Outside knowledge, not from the episode: later Global Energy Monitor data showed the world's coal fleet still growing in 2023, so the forecast of a peak was too early.",
+  "signal": 3,
+  "pillars": [
+    "coal-nuclear-fuel",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Ted Nace",
+      "role": "Executive director",
+      "org": "Global Energy Monitor"
+    },
+    {
+      "name": "Paddy McCully",
+      "role": "Executive director",
+      "org": "Reclaim Finance"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "Two coal fleets",
+      "summary": "Old OECD plants retire while a newer Asian fleet, half of it Chinese, still adds capacity."
+    },
+    {
+      "at": "p0020",
+      "title": "Funding that has dried up",
+      "summary": "Public lenders and many Western insurers have withdrawn, and China pledged to stop funding plants abroad."
+    },
+    {
+      "at": "p0030",
+      "title": "Project finance and bottom-line finance",
+      "summary": "Only about a fifth of coal plant spending was tied to a named project; the rest ran through company accounts."
+    },
+    {
+      "at": "p0038",
+      "title": "Why the money is hard to trace",
+      "summary": "Databases are costly and incomplete, and corporate money cannot be matched to one plant."
+    },
+    {
+      "at": "p0045",
+      "title": "Loopholes in bank policies",
+      "summary": "Scope and revenue thresholds decide whether a pledge has any effect."
+    },
+    {
+      "at": "p0070",
+      "title": "Race to Zero, GFANZ and red states",
+      "summary": "Stricter UN criteria and threats from state attorneys general pull banks in opposite directions."
+    },
+    {
+      "at": "p0088",
+      "title": "What a good policy looks like",
+      "summary": "Crédit Agricole is the example: no project finance, limits on developers, a low threshold and phase-out dates."
+    },
+    {
+      "at": "p0106",
+      "title": "Existing plants and momentum",
+      "summary": "Investors should demand closure plans and block asset sales; the guests judge how fast finance is moving."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Coal produced 37% of the world's electricity in 2021, well ahead of gas at 23%.",
+      "kind": "number",
+      "speaker": "Ted Nace",
+      "at": "p0006",
+      "quote": "So in 2021, 37% of electricity came from coal",
+      "concepts": ["Thermal Coal"],
+      "confidence": "high"
+    },
+    {
+      "text": "The world has two coal fleets: OECD plants that are on average close to or past retirement age, and a non-OECD fleet mostly built since 2000, half of it in China. Age is one reason US coal plants have been fairly easy to retire.",
+      "kind": "fact",
+      "speaker": "Ted Nace",
+      "at": "p0010",
+      "quote": "the non-OECD coal fleet were mostly built since 2000. So half of that is in China",
+      "concepts": ["Planned Coal Retirement"],
+      "confidence": "high"
+    },
+    {
+      "text": "Leaving out China, the world's coal fleet had been shrinking for five years by early 2023, because retirements exceeded new plants everywhere else taken together.",
+      "kind": "fact",
+      "speaker": "Ted Nace",
+      "at": "p0016",
+      "quote": "if you look at the world without China, it’s been in decline for the last five years",
+      "concepts": ["Planned Coal Retirement"],
+      "confidence": "high"
+    },
+    {
+      "text": "About $850 billion was spent on building coal plants in the decade before 2023, and only about a fifth was finance explicitly tied to a coal project. The other four-fifths went through companies without being labeled for coal. Nace is unclear on whether the fifth is government or private lending.",
+      "kind": "number",
+      "speaker": "Ted Nace",
+      "at": "p0033",
+      "quote": "there’s been about $850,000,000,000 spent on building coal plants in the last decade",
+      "concepts": ["Project Finance", "Bottom-Line Coal Financing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coal plants are still built despite bank pledges because companies pay for them with retained earnings, general loans and bonds, and policies that exclude only project loans do not touch this money.",
+      "kind": "mechanism",
+      "speaker": "Ted Nace",
+      "at": "p0037",
+      "quote": "that’s how they’re building the coal plants. And that is what has not been stopped",
+      "concepts": ["Bottom-Line Coal Financing", "Project Finance"],
+      "confidence": "high"
+    },
+    {
+      "text": "Project-specific finance for coal fell steadily over the decade and was close to negligible by early 2023, so almost all coal money is now corporate finance. McCully credits campaigners for part of that shift.",
+      "kind": "fact",
+      "speaker": "Paddy McCully",
+      "at": "p0043",
+      "quote": "So it’s pretty negligible right now. It’s almost all now corporate finance",
+      "concepts": ["Project Finance", "Bottom-Line Coal Financing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nace says all major public lenders had stopped financing coal plants by early 2023. China is finishing projects abroad that were already signed, but McCully has seen basically no big new overseas coal plants with Chinese government money since President Xi's pledge.",
+      "kind": "fact",
+      "speaker": "Paddy McCully",
+      "at": "p0029",
+      "quote": "there’s basically no big new coal plants getting Chinese government money",
+      "concepts": ["Project Finance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Insurance has become a real limit on coal: McCully says 40% of the world's primary insurance market is closed to coal plants and 62% of reinsurance has withdrawn or reduced cover, and projects without insurance cannot get bank loans.",
+      "kind": "number",
+      "speaker": "Paddy McCully",
+      "at": "p0020",
+      "quote": "now 40% of the primary insurance market worldwide is now like closed off for coal plants",
+      "concepts": ["Project Finance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even researchers cannot trace corporate money to a coal plant. Global Energy Monitor can show that funded companies are building plants, but it cannot prove that a particular dollar went to one of them.",
+      "kind": "mechanism",
+      "speaker": "Ted Nace",
+      "at": "p0060",
+      "quote": "What we can’t do is prove that this dollar went there",
+      "concepts": ["Bottom-Line Coal Financing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Who finances coal is hard to find out: industry databases cost tens of thousands of dollars and still miss many deals, which McCully puts down to the secrecy of finance in general and not to coal in particular.",
+      "kind": "fact",
+      "speaker": "Paddy McCully",
+      "at": "p0039",
+      "quote": "there’s a lot of deals that are not reported there and that we’re missing",
+      "concepts": ["Bottom-Line Coal Financing"],
+      "confidence": "high"
+    },
+    {
+      "text": "The definition of a coal company decides how much a bank policy covers: some institutions exclude only companies with over 50% of revenue from coal, others set 5%. A diversified miner such as Glencore, one of the largest coal producers, escapes a high threshold.",
+      "kind": "mechanism",
+      "speaker": "Paddy McCully",
+      "at": "p0047",
+      "quote": "some coal policies only define coal companies as companies which have over 50% of the revenue from coal. Some of them are 5%",
+      "concepts": ["Bottom-Line Coal Financing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Reclaim Finance counted 65 private institutions with strong policies on coal project finance but only 42 with strong policies on corporate finance. Almost all of the 42 were French or otherwise European, and none was from the United States.",
+      "kind": "number",
+      "speaker": "Paddy McCully",
+      "at": "p0053",
+      "quote": "we also have 42 with strong corporate finance policies",
+      "concepts": ["Project Finance", "Bottom-Line Coal Financing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A strong coal policy, in McCully's ranking, bars project finance, excludes companies that develop new coal, sets a low or absolute threshold for coal activity and phases out all coal by 2030 in the OECD and 2040 worldwide.",
+      "kind": "mechanism",
+      "speaker": "Paddy McCully",
+      "at": "p0104",
+      "quote": "basically 2030 for all your investments in the OECD and 2040 worldwide",
+      "concepts": ["Planned Coal Retirement", "Bottom-Line Coal Financing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Investors should not let companies meet climate demands by selling coal assets, McCully argues, because emissions then move to another owner without falling. He wants dated closure plans instead.",
+      "kind": "mechanism",
+      "speaker": "Paddy McCully",
+      "at": "p0109",
+      "quote": "it’s just a shell game and the emissions are passed from one actor to another, but they don’t go down",
+      "concepts": ["Planned Coal Retirement"],
+      "confidence": "high"
+    },
+    {
+      "text": "About 600 institutions belonged to the Glasgow Financial Alliance for Net Zero in early 2023 and claimed roughly 40% of the world's private capital. Its member alliances apply the UN Race to Zero criteria to varying extents.",
+      "kind": "number",
+      "speaker": "Paddy McCully",
+      "at": "p0075",
+      "quote": "there’s now like 600 financial institutions in GFANZ",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nace credits the fast retreat from coal finance less to the environmental movement than to the steep fall in renewable costs. He adds that coal shares once lost 97% of their value, which should have warned investors.",
+      "kind": "opinion",
+      "speaker": "Ted Nace",
+      "at": "p0114",
+      "quote": "isn’t really the environmental movement at all, but it’s the dramatic reduction in renewables",
+      "concepts": ["Thermal Coal", "Stranded Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coal policies can reinforce one another: when a large bank tightens, investors expect the client to pay more for capital and sell, and insurers see a declining company that may spend less on safety as a worse risk.",
+      "kind": "mechanism",
+      "speaker": "Paddy McCully",
+      "at": "p0117",
+      "quote": "if this client is going to have to pay more and more for its capital, it’s probably not a good place for us to put our money",
+      "concepts": ["Weighted Average Cost of Capital", "Bottom-Line Coal Financing"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Coal share of world electricity",
+      "value": "37",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "Global",
+      "speaker": "Ted Nace",
+      "at": "p0006"
+    },
+    {
+      "metric": "Gas share of world electricity",
+      "value": "23",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "Global",
+      "speaker": "Ted Nace",
+      "at": "p0008"
+    },
+    {
+      "metric": "Spending on building coal plants over the last decade",
+      "value": "about 850",
+      "unit": "billion $",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Ted Nace",
+      "at": "p0033"
+    },
+    {
+      "metric": "Share of coal plant spending from finance tied to a named project",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Paddy McCully",
+      "at": "p0043"
+    },
+    {
+      "metric": "Primary insurance market closed to coal plants",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Paddy McCully",
+      "at": "p0020"
+    },
+    {
+      "metric": "Reinsurance market that has withdrawn or reduced coal cover",
+      "value": "62",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Paddy McCully",
+      "at": "p0021"
+    },
+    {
+      "metric": "Private financial institutions with strong coal project finance policies",
+      "value": "65",
+      "unit": "institutions",
+      "as_of": "2023-03",
+      "region": "Global",
+      "speaker": "Paddy McCully",
+      "at": "p0053"
+    },
+    {
+      "metric": "Private financial institutions with strong coal corporate finance policies",
+      "value": "42",
+      "unit": "institutions",
+      "as_of": "2023-03",
+      "region": "Global",
+      "speaker": "Paddy McCully",
+      "at": "p0053"
+    },
+    {
+      "metric": "Members of the Glasgow Financial Alliance for Net Zero",
+      "value": "about 600",
+      "unit": "institutions",
+      "as_of": "2023-03",
+      "region": "Global",
+      "speaker": "Paddy McCully",
+      "at": "p0075"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "All the pipes must close",
+      "explanation": "Money reaches a project by several channels: public loans, project loans, corporate loans and bonds, equity and insurance. Closing the most visible one moves the flow to the others, so a pledge should be judged by the channels it leaves open.",
+      "speaker": "Paddy McCully",
+      "at": "p0020"
+    },
+    {
+      "name": "Read the policy, not the headline",
+      "explanation": "Check scope, threshold and history. A bank can announce the end of coal project loans when it has made none for years and still lend large sums to coal companies.",
+      "speaker": "Paddy McCully",
+      "at": "p0045"
+    },
+    {
+      "name": "Finance moves as a herd",
+      "explanation": "Financial institutions are conservative and copy one another, so change looks slow until enough of them move, and then it is quick.",
+      "speaker": "Ted Nace",
+      "at": "p0120"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "2023 will probably be the first year in which the global coal fleet shrinks.",
+      "speaker": "Ted Nace",
+      "at": "p0018",
+      "quote": "So probably 2023 will be the first year that the global coal fleet starts to shrink",
+      "deadline": "2023-12-31"
+    },
+    {
+      "text": "Large US banks that stay in the Net-Zero Banking Alliance will work from the inside to keep its rules voluntary and slow it down.",
+      "speaker": "Paddy McCully",
+      "at": "p0087",
+      "quote": "They’re going to fight inside the alliance to really slow things down",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether ending project finance is enough",
+      "position": "Banks must also stop corporate finance, first of all for companies that are expanding coal.",
+      "against": "Financial institutions that present a project finance ban as an exit from coal",
+      "speaker": "Paddy McCully",
+      "at": "p0069"
+    },
+    {
+      "topic": "Whether banks can change policy quickly",
+      "position": "Several banks changed their policies within days of Russia's invasion of Ukraine, so slow action on climate shows low priority and not inability.",
+      "against": "Banks that say such policy changes are hard to make",
+      "speaker": "Ted Nace",
+      "at": "p0122"
+    },
+    {
+      "topic": "Whether banks belong in politics",
+      "position": "US banks have been tied to the political system since Alexander Hamilton, so the call for neutrality is not credible.",
+      "against": "Republican attorneys general who accuse banks of politicizing finance by joining net-zero alliances",
+      "speaker": "Paddy McCully",
+      "at": "p0124"
+    }
+  ],
+  "concepts": [
+    "Project Finance",
+    "Planned Coal Retirement",
+    "Thermal Coal",
+    "Stranded Cost",
+    "Weighted Average Cost of Capital"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bottom-Line Coal Financing",
+      "definition": "Money that reaches coal plants through a company's general loans, bonds, share issues or retained earnings, without being labeled for a coal project, and so outside policies that bar only project finance.",
+      "aliases": ["bottom-line financing", "corporate coal financing"]
+    }
+  ],
+  "entities": [
+    { "name": "Global Energy Monitor", "kind": "organization" },
+    { "name": "Reclaim Finance", "kind": "organization" },
+    { "name": "Urgewald", "kind": "organization" },
+    { "name": "Glasgow Financial Alliance for Net Zero", "kind": "organization" },
+    { "name": "Net-Zero Banking Alliance", "kind": "organization" },
+    { "name": "Race to Zero", "kind": "organization" },
+    { "name": "Crédit Agricole", "kind": "company" },
+    { "name": "JPMorgan Chase", "kind": "company" },
+    { "name": "BlackRock", "kind": "company" },
+    { "name": "Vanguard", "kind": "company" },
+    { "name": "Glencore", "kind": "company" },
+    { "name": "Ted Nace", "kind": "person" },
+    { "name": "Paddy McCully", "kind": "person" },
+    { "name": "David Roberts", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Opacity and Accountability: the Hidden Financial Pipelines Supporting New Coal",
+      "author": "Global Energy Monitor",
+      "at": "p0001"
+    },
+    {
+      "kind": "dataset",
+      "title": "Global Coal Exit List",
+      "author": "Urgewald",
+      "at": "p0039"
+    },
+    {
+      "kind": "report",
+      "title": "Banking on Climate Chaos",
+      "author": "Reclaim Finance, Rainforest Action Network, Sierra Club and others",
+      "at": "p0039"
+    },
+    {
+      "kind": "dataset",
+      "title": "Coal Policy Tool",
+      "author": "Reclaim Finance",
+      "at": "p0045"
+    }
+  ],
+  "open_questions": [
+    "How much of the four-fifths of coal spending that is not project finance comes from retained earnings, which no bank policy can reach?",
+    "Would tighter rules from Western banks stop plants in China and India, or move the business to domestic lenders?",
+    "What disclosure rule would let outsiders link corporate loans and bonds to new coal plants?",
+    "Do exclusion policies raise the cost of capital for coal companies by a measurable amount?"
+  ]
+}

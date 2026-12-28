@@ -1,0 +1,543 @@
+{
+  "episode_id": "columbia-energy-exchange-2026-02-17-alex-fitzsimmons-on-the-doe-s",
+  "one_liner": "Acting DOE Under Secretary Alex Fitzsimmons argues that the grid must be built for peak demand, and on that basis defends emergency orders for coal plants, use of backup power and a preference for dispatchable supply.",
+  "summary": "Jason Bordoff interviews Alex Fitzsimmons, acting under secretary at the US Department of Energy and head of its cybersecurity and emergency office. They start with security. Fitzsimmons says foreign states already hold access inside US energy networks and are waiting for a moment of their choosing, though none has caused a major disruption of the bulk power system. New solar, wind, batteries and grid parts widen the attack surface, most components go untested, and small municipal and cooperative utilities have few staff to defend themselves. He accepts that some trade-off between speed and security is hard to avoid. On supply, his argument is that the grid must be built for peak demand. He says gas, coal and nuclear gave 85% of the power delivered in the regions hit by Winter Storm Fern, and that grid operators credit wind and solar with only 5 to 25% of capacity. From this follow the emergency orders, which he says, together with discussions, kept 17 GW from retiring in 2025. Bordoff notes that some utilities and stakeholders call the orders costly or unnecessary; Fitzsimmons replies that a blackout costs more. He describes a new tool, a list of more than 35 GW of backup power at large sites, which Florida drew on in a cold spell after the storm. On transmission, he prefers upgrades that relieve congestion to long lines for variable generation. He sees data centers as able to lower rates if they pay their way, and nuclear as near a golden age. Asked about climate, he says it is real and human-caused but must not come before reliability and cost.",
+  "why_it_matters": "It sets out the reasoning behind federal emergency orders, loan choices and large load policy in the words of an official who helps run them, which helps in predicting what the department will fund: congestion relief, reconductoring, upgrades to existing plants and nuclear. It is an administration's case for itself. The department's outage study, the 17 GW figure and the storm analysis are its own numbers, and the claim that China emits most of the world's CO2 is wrong by outside data.",
+  "signal": 4,
+  "pillars": [
+    "federal-policy-tax",
+    "reliability-resilience",
+    "capacity-adequacy",
+    "transmission-interconnection",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Alex Fitzsimmons",
+      "role": "Acting Under Secretary of Energy and Director of the Office of Cybersecurity, Energy Security, and Emergency Response",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:13",
+      "title": "What the security office does",
+      "summary": "It passes threat information to industry, funds defensive research and helps with response across oil, gas and electricity."
+    },
+    {
+      "at": "00:00:21",
+      "title": "Adversaries inside the networks",
+      "summary": "Foreign states are placing access in energy systems for later use, and most assets are privately owned."
+    },
+    {
+      "at": "00:00:39",
+      "title": "Speed against security",
+      "summary": "A fast buildout with many connected devices widens the attack surface and calls for more component testing."
+    },
+    {
+      "at": "00:00:51",
+      "title": "Winter Storm Fern and peak demand",
+      "summary": "Fitzsimmons credits gas, coal and nuclear for most storm supply and argues for capacity that counts at peak."
+    },
+    {
+      "at": "00:01:05",
+      "title": "Emergency orders for coal plants",
+      "summary": "Bordoff raises cost complaints; Fitzsimmons cites outage risk and 17 GW kept in service."
+    },
+    {
+      "at": "00:01:11",
+      "title": "Which transmission to fund",
+      "summary": "The loan office favors upgrades that cut congestion over long lines for variable generation."
+    },
+    {
+      "at": "00:01:21",
+      "title": "Defining energy dominance",
+      "summary": "Stabilize, optimize and grow, including a national list of backup power for emergencies."
+    },
+    {
+      "at": "00:01:41",
+      "title": "Nuclear power",
+      "summary": "Load growth supplies a market signal; permits and fuel supply remain obstacles."
+    },
+    {
+      "at": "00:01:57",
+      "title": "Data centers and rates",
+      "summary": "Large loads that bring generation and pay for upgrades could lower rates, with Georgia and Florida as examples."
+    },
+    {
+      "at": "00:02:11",
+      "title": "Climate",
+      "summary": "He calls climate change real and human-caused but secondary to keeping the lights on."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Foreign state hackers are placing access inside US energy company networks, in both office and control systems, to use at a time of their choosing; there had been no major disruption of the US bulk power system by a state actor as of February 2026.",
+      "kind": "fact",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:21",
+      "quote": "foreign adversaries are pre-positioning inside of our networks, both on the IT and the OT side",
+      "concepts": [
+        "Bulk Power System",
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Small rural municipal utilities and cooperatives may have one person for all information technology and none full-time for security, yet they must defend their networks against foreign states.",
+      "kind": "fact",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:31",
+      "quote": "that may have one person that's working on it, let alone cybersecurity full-time",
+      "concepts": [
+        "Public Power Utility",
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The vast majority of new components being added to the US energy system are not tested for cyber weaknesses, even as perhaps 100 GW of new capacity may have to be built by 2030.",
+      "kind": "fact",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:31",
+      "quote": "Vast majority of those are not tested from a cyber standpoint",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Growth in wind, solar, batteries and other distributed resources expands the energy system's attack surface; the main worry is an intruder moving sideways from one entry point into larger control systems.",
+      "kind": "mechanism",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:39",
+      "quote": "the attack surface is expanding and there are just more points of entry for potential adversaries",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By the Department of Energy's own analysis, natural gas, coal and nuclear, in that order, supplied 85% of the electricity delivered in the regions affected by Winter Storm Fern in early 2026.",
+      "kind": "number",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:51",
+      "quote": "85% of the electricity that was delivered during winter storm fern among impacted regions came from three sources",
+      "concepts": [
+        "Resource Adequacy",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New England drew 30 to 40% of its electricity from oil during Winter Storm Fern, which Fitzsimmons blames on too little natural gas pipeline capacity.",
+      "kind": "number",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:51",
+      "quote": "they were getting 30 to 40% of their electricity from oil from fuel because they won't build enough natural gas pipeline capacity there",
+      "concepts": [
+        "Dual-Fuel Capability",
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retiring dispatchable plants and replacing them with resources that grid operators credit at only 5 to 25% of capacity leaves the system short at peak, especially when load grows quickly.",
+      "kind": "mechanism",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:51",
+      "quote": "non dispatchable resources that only get between five to 25% of their capacity accredited by the grid operators",
+      "concepts": [
+        "Capacity Accreditation",
+        "Resource Adequacy",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US electricity demand growth has moved from a historical rate of about 0.5% a year to 2% or more, which is very fast in utility planning terms.",
+      "kind": "number",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:57",
+      "quote": "historically about 0.5% compound annual growth rate in power sector from a load growth perspective, now we're looking at 2% CAGR or more",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Department of Energy study found that losing about 100 GW of dispatchable generation by 2030, while needing perhaps 100 GW of new supply, would raise loss-of-load hours 100-fold.",
+      "kind": "forecast",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:07",
+      "quote": "not 100%, 100 times more loss of load hours, more power outages by 2030",
+      "concepts": [
+        "Loss of Load Hours",
+        "Planned Coal Retirement",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Emergency orders under Section 202(c), together with other discussions, kept 17 GW of generation that was set to shut down in 2025 in service, according to the Department of Energy.",
+      "kind": "number",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:07",
+      "quote": "resulted in saving 17 gigawatts of reliable power that was set to shut down last year",
+      "concepts": [
+        "Section 202(c) Emergency",
+        "Stay-Open Order",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some utilities told to keep coal plants open past their planned retirement have worried about bearing added costs, and some stakeholders call the federal orders unnecessary or uneconomic.",
+      "kind": "fact",
+      "speaker": "Jason Bordoff",
+      "at": "00:01:05",
+      "quote": "even the utilities there have expressed concern that they were being asked to bear additional costs",
+      "concepts": [
+        "Stay-Open Order",
+        "Emergency Order Cost Recovery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Department of Energy built a list, by region and grid operator, of more than 35 GW of backup power at data centers and other large sites that operators can use as a last resort before cutting load.",
+      "kind": "fact",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:23",
+      "quote": "We're leveraging around more than 35 gigawatts of backup power at data centers and other major industrial sites",
+      "concepts": [
+        "Backup Generation Order",
+        "Section 202(c) Emergency",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Florida used backup power under a federal emergency order in the cold spell after Winter Storm Fern, and Fitzsimmons says it made the difference in keeping power on in parts of the state; PJM, Duke and New England had asked for such orders but did not have to use them.",
+      "kind": "fact",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:23",
+      "quote": "We issued a 202-C order for backup power in Florida, and they did leverage that backup power",
+      "concepts": [
+        "Backup Generation Order",
+        "Section 202(c) Emergency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Over 20 years US capital spending on generation fell while spending on transmission and distribution tripled, which Fitzsimmons puts down partly to necessary local hardening and in good part to lines meant for variable generation.",
+      "kind": "number",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:13",
+      "quote": "capital expenditures on transmission distribution have tripled",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The Department of Energy's loan office will favor upgrades on existing rights of way, such as reconductoring and grid-enhancing technology, because they add capacity faster and more cheaply than new lines and cut congestion cost.",
+      "kind": "opinion",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:13",
+      "quote": "dramatically expand the capacity of the line at much lower costs and much faster than it would take to build an entirely new line",
+      "concepts": [
+        "Reconductoring",
+        "Grid-Enhancing Technology",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large data centers can lower rates over time by spreading fixed grid costs over more sales; Fitzsimmons cites Georgia's three-year residential rate freeze and refunds at Duke Energy Florida.",
+      "kind": "mechanism",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:59",
+      "quote": "you can actually lower rates over time because you have a larger rate base for the investments that you're making",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Rate Freeze",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The administration is working toward a policy in which data center owners build or overbuild generation and pay the full network upgrade cost for their connection, so that residential customers bear none of it.",
+      "kind": "fact",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:59",
+      "quote": "They're going to pay for the full network upgrade costs of all the associated transmission that they might need",
+      "concepts": [
+        "Network Upgrade",
+        "Large Load Interconnection",
+        "Cost Causation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US oil and gas output grew strongly under the Biden administration, which Bordoff raises against the charge that it pursued energy subtraction.",
+      "kind": "opinion",
+      "speaker": "Jason Bordoff",
+      "at": "00:01:29",
+      "quote": "there was a lot of oil and gas growth in those four years",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fitzsimmons says climate change is real, caused by people and serious, but that cutting emissions cannot come at the expense of an affordable and reliable energy system.",
+      "kind": "opinion",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:02:13",
+      "quote": "I think climate change is real. It is caused by mankind",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Fitzsimmons says China represents the majority of CO2 emissions today. Outside data put China near a third of the world total, so it is the largest emitter but not the majority.",
+      "kind": "number",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:02:17",
+      "quote": "China represents the majority of CO2 emissions today",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of electricity from gas, coal and nuclear in regions hit by Winter Storm Fern, DOE analysis",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:51"
+    },
+    {
+      "metric": "Share of New England electricity from oil during Winter Storm Fern",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "New England",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:51"
+    },
+    {
+      "metric": "Generation kept in service by emergency orders and discussions, DOE figure",
+      "value": "17",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "Backup power listed at data centers and large industrial sites",
+      "value": "more than 35",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:23"
+    },
+    {
+      "metric": "Dispatchable generation set to be lost by 2030, DOE study",
+      "value": "about 100",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "DOE loan to AEP for transmission upgrades",
+      "value": "1.6",
+      "unit": "billion $",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:13"
+    },
+    {
+      "metric": "Capacity credit grid operators give non-dispatchable resources, as stated",
+      "value": "5 to 25",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:51"
+    },
+    {
+      "metric": "Rise in power prices over the previous four years, as stated",
+      "value": "20 to 30",
+      "unit": "percent",
+      "as_of": "2025-01",
+      "region": "United States",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "Power demand growth now being planned for",
+      "value": "2 or more",
+      "unit": "percent/year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:57"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Cost and value at peak",
+      "explanation": "Judge a resource by cost and also by how much of its capacity a grid operator will count when demand is highest, plus the transmission it needs. A cheap source that is absent at the winter peak has low value however low its fuel cost.",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:57"
+    },
+    {
+      "name": "Stabilize, optimize, grow",
+      "explanation": "The department's order of work: first stop losing capacity, then get more from existing plants and lines through upgrades, then add new supply. It helps predict which projects come first for federal support.",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:23"
+    },
+    {
+      "name": "Access held in reserve",
+      "explanation": "The absence of attacks is not evidence of security. An adversary that already has access may wait until the damage matters most.",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Department of Energy will put substantial grants and loans into relieving transmission congestion, with much of the need in PJM and MISO.",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:19",
+      "quote": "you will see a lot of investment on both the grant and the loan side, specifically targeting transmission system congestion",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Emergency orders that keep coal plants open",
+      "position": "The orders are needed because reserve margins are shrinking and a blackout is the most expensive outcome.",
+      "against": "Utilities worried about added cost and stakeholders who call the orders unnecessary or uneconomic, as put by Jason Bordoff",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:07"
+    },
+    {
+      "topic": "Whether every kind of new supply should be welcomed",
+      "position": "Solar and storage have a role, but policy should favor resources that count at peak demand.",
+      "against": "The all-of-the-above view raised by Bordoff, that a short system needs every electron, including offshore wind",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:00:57"
+    },
+    {
+      "topic": "Long lines for renewables",
+      "position": "Federal finance should go to lines that cut congestion and cost, not unconstrained building to connect variable generation.",
+      "against": "Supporters of projects such as Grain Belt Express, whose federal loan support was canceled",
+      "speaker": "Alex Fitzsimmons",
+      "at": "00:01:13"
+    }
+  ],
+  "concepts": [
+    "Section 202(c) Emergency",
+    "Stay-Open Order",
+    "Backup Generation Order",
+    "Emergency Order Cost Recovery",
+    "Planned Coal Retirement",
+    "Resource Adequacy",
+    "Capacity Accreditation",
+    "Peak Demand",
+    "Loss of Load Hours",
+    "Load Growth",
+    "Transmission Congestion",
+    "Reconductoring",
+    "Grid-Enhancing Technology",
+    "Critical Infrastructure Protection Standard",
+    "Bulk Power System",
+    "Data Center",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Network Upgrade",
+    "Rate Freeze"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Cybersecurity, Energy Security, and Emergency Response",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Grain Belt Express",
+      "kind": "company"
+    },
+    {
+      "name": "Alex Fitzsimmons",
+      "kind": "person"
+    },
+    {
+      "name": "Jason Bordoff",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Department of Energy grid reliability study projecting 100 times more loss-of-load hours by 2030",
+      "author": "US Department of Energy",
+      "at": "00:01:07"
+    }
+  ],
+  "open_questions": [
+    "Who pays the added cost of plants kept open by emergency order, and how large is it?",
+    "Of the 17 GW kept in service, how much ran during Winter Storm Fern, and what would have happened without it?",
+    "How many hours a year can diesel backup at data centers run before air permits or fuel supply become the limit?",
+    "Will hyperscalers really overbuild generation and pay full upgrade costs, or only say they are willing?",
+    "How would the department's outage estimate change if new solar, storage and flexible load were counted at grid operators' own capacity credits?"
+  ]
+}

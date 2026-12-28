@@ -1,0 +1,598 @@
+{
+  "episode_id": "political-climate-2026-05-11-governors-vs-rising-power-bills",
+  "one_liner": "Governors are fighting power bills with rate freezes, utility pressure and market reform, but Neil Chatterjee sees no relief for a couple of years in the hardest-hit regions and warns that price caps weaken the signal to build.",
+  "summary": "The three hosts survey what states are doing about power bills in the 2026 election year; there is no outside guest. After an opening on Iran, China and the California governor's debate, Julia Pyper sets the scene: 34 of 42 state addresses this year mentioned energy. She describes Pennsylvania, where PECO withdrew a rate request after meeting Governor Shapiro, who then declared the 20th century utility model broken and set three tests for future increases. Brandon Hurlbut likes the pressure but says a state-by-state patchwork will not work, and wants transmission paid for like interstate highways, outside the rate base. Neil Chatterjee, a former FERC chairman, calls utilities politically weaker than he has ever seen them, yet doubts the will for dramatic change, because nobody wants to be blamed for a blackout. He would use tools that already exist: competitive markets, FERC Order 2222 and demand response. On PJM he understands why Shapiro pushed for price caps, but says generators need the price signal. He also concedes that recent auctions brought very high prices and no new generation, so he sees promise in a backstop auction if batteries at businesses count as new supply. Pyper then lists other approaches: Virginia's grid utilization rules, Connecticut's nuclear contracts, New Jersey's freeze, the Texas loan fund and Kentucky's spreading of fuel costs. On data centers, Chatterjee thinks paying is the easy part, since large tech firms are not sensitive to price. The hard part is who gets power on the hottest day. Hurlbut adds that passing a law is not the same as delivering results, and that voters will judge by the bill.",
+  "why_it_matters": "It is a compact list of the tools states were using in spring 2026, and it separates measures that move cost around, such as freezes, funds and deferred fuel costs, from measures meant to add supply. The useful tension is in PJM, where high prices are said to be needed for new plants and yet did not bring any. The hosts work in the field they discuss. Chatterjee is at Palmetto, Pyper is at GoodLeap, Hurlbut invests in energy start-ups and is promoting a new clean energy political group, and ClearPath sponsors the show. Many of the state figures are read out from announcements and are not examined.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "regulation-institutions",
+    "capacity-adequacy",
+    "demand-load-growth",
+    "utilities-finance"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:02:06",
+      "title": "Iran, China and trust in the US",
+      "summary": "The hosts trade second-hand views on the closed Strait of Hormuz and a coming summit with China."
+    },
+    {
+      "at": "00:11:38",
+      "title": "How wide the state response is",
+      "summary": "Most state addresses mentioned energy, and NERC issued its highest alert over large loads."
+    },
+    {
+      "at": "00:12:41",
+      "title": "California's governor debate",
+      "summary": "Energy was central, and candidates ran against utilities and the state's own record."
+    },
+    {
+      "at": "00:17:47",
+      "title": "Shapiro against the utility model",
+      "summary": "PECO dropped a rate request and the governor set tests for financing, justification and returns."
+    },
+    {
+      "at": "00:20:05",
+      "title": "Can the business model change",
+      "summary": "Hurlbut wants federal action; Chatterjee prefers markets, Order 2222 and demand response."
+    },
+    {
+      "at": "00:26:29",
+      "title": "PJM price caps and the backstop auction",
+      "summary": "Chatterjee defends price signals but admits that high prices have not brought new supply."
+    },
+    {
+      "at": "00:29:33",
+      "title": "PJM's new queue",
+      "summary": "More than 800 projects entered under rules meant to screen out speculative ones, with gas the largest share."
+    },
+    {
+      "at": "00:32:40",
+      "title": "Virginia, Texas, Connecticut and Kentucky",
+      "summary": "States use utilization rules, loans, nuclear contracts and deferred fuel costs."
+    },
+    {
+      "at": "00:42:22",
+      "title": "Data centers paying their way",
+      "summary": "Paying for grid upgrades looks easier than guaranteeing supply at peak."
+    },
+    {
+      "at": "00:51:49",
+      "title": "What voters will see",
+      "summary": "Voters want lower bills, and Chatterjee does not expect them soon in the affected regions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In 2026, 34 of the 42 state-of-the-state addresses given by May explicitly mentioned energy, and governors in 26 states took an action on affordability in the second half of 2025.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:11:38",
+      "quote": "Of the 42 state-of-the-state addresses delivered just this year, 34 explicitly mentioned energy",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PECO withdrew a $110 million rate request in April 2026 after meeting Pennsylvania Governor Josh Shapiro. The filing sought 12.5% more for electricity and 11.4% more for gas, about $34 a month for some households.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:17:47",
+      "quote": "the utility withdrew their $110 million rate increase request",
+      "concepts": [
+        "General Rate Case",
+        "Rate Freeze"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Governor Shapiro told Pennsylvania utilities his administration would oppose rate increases that fail three tests: the cheapest financing, meaning debt over equity; investments justified with transparent data; and returns on equity in line with broader market benchmarks.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:17:47",
+      "quote": "keeping returns on equity in line with broader market benchmarks",
+      "concepts": [
+        "Authorized Return on Equity",
+        "General Rate Case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By Shapiro's count, 13 Pennsylvania utilities asked for $975 million in rate increases after earning $1.4 billion in profit in 2024.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:24:20",
+      "quote": "requested 975 million dollars in rate increases, but that those very same utilities had earned 1.4 billion dollars in profits in 2024",
+      "concepts": [
+        "General Rate Case",
+        "Earned Return on Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hurlbut argues that a patchwork of state fixes will not solve affordability, and that transmission should be taken out of the rate base and funded and built like the federal interstate highway system.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:20:05",
+      "quote": "We should take it out of the rate base and pay for it that way and build it out",
+      "concepts": [
+        "Rate Base",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulated utilities and states resist giving FERC authority over large load connections partly because it threatens the utility business model: if tech companies paid for transmission upgrades, utilities would lose the guaranteed return on that investment.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:21:11",
+      "quote": "that kind of undermines their business model of getting that guaranteed return on equity for our investing in those upgrades",
+      "concepts": [
+        "Large Load Interconnection",
+        "Authorized Return on Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee says monopoly utilities are politically weaker in 2026 than at any time in his career, but he is not certain there is the will for dramatic change, because officials fear being blamed if the power goes out.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:21:11",
+      "quote": "This is the weakest that I have seen, at least politically, monopoly utilities over the course of my career",
+      "concepts": [
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee says Congress need not reopen the Federal Power Act to decentralize supply, because FERC Order 2222 already allows distributed resources into wholesale markets, and market conditions may drive the change along with demand response.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:23:17",
+      "quote": "You don't have to open up the Federal Power Act. The tools are there, they're in place",
+      "concepts": [
+        "DER Aggregation",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee says price caps in PJM are understandable politics but work against new supply, because generators need uncapped capacity prices as the signal to invest.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:27:30",
+      "quote": "generators need the appropriate price signal to incentivize them to invest in building new generation",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM is pursuing an emergency backstop auction partly because its last few capacity auctions produced very high prices and, in Chatterjee's words, no new generation.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:27:30",
+      "quote": "the prices were through the roof, yet we got no new generation for it",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As designed in May 2026, PJM's backstop auction would not treat batteries installed at commercial and industrial sites as net new supply. Chatterjee, who works for a clean technology developer, calls them the most underused asset in PJM and wants that changed.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:28:32",
+      "quote": "They're not considered net new. That makes no sense to me",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When PJM reopened its interconnection queue, more than 800 projects entered: 106 GW of gas, 67 GW of storage, 18 GW of nuclear, 15 GW of solar, 9 GW of solar with storage and 5 GW of wind.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:31:39",
+      "quote": "106 gigawatts of gas fire generation, 67 gigawatts of storage, 18 gigawatts of nuclear, 15 gigawatts of solar",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Moving PJM's queue from first-come to first-ready screens out speculative projects, which had taken study time even when developers filed in several regions with no plan to build them all.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:30:38",
+      "quote": "going more to a first ready first serve approach is the right step to screen out these speculative projects",
+      "concepts": [
+        "First-Ready First-Served Process",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee considers Virginia's grid utilization requirement the most significant part of Governor Spanberger's affordability package, because it pushes Dominion and Appalachian Power to show they are getting the most from the existing grid. The utilities say the package will raise costs.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:32:40",
+      "quote": "She's putting the steps in place to kind of compel the big utilities dominion in Appalachia Power to show that you know they're maximizing utilization",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connecticut's regulator approved temporary measures worth about $30 a month for many customers, using the state's Millstone and Seabrook nuclear contracts. The governor claims savings of more than $250 million in 2025 and over $200 million so far in 2026.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:35:01",
+      "quote": "The governor said this would save ratepayers more than 250 million dollars in 2025",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A bipartisan 2026 Kentucky law lets the state's Public Service Commission spread fuel cost recovery over time, which softens bill spikes after extreme weather.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:37:07",
+      "quote": "this gives the Kentucky Public Service Commission authority to spread out costs of fuel recovery",
+      "concepts": [
+        "Fuel Adjustment Clause",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee thinks getting data centers to pay for grid upgrades is the easy part, because large tech companies are not sensitive to price. The harder question is whose power is cut when supply is short on the hottest or coldest day.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:45:35",
+      "quote": "I actually think the paying for the system is the easy part because I do think that these hyperscalers are not sensitive to price",
+      "concepts": [
+        "Data Center",
+        "Resource Adequacy",
+        "Cost Causation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Maine came close to the first outright state ban on data centers in 2026, but Governor Janet Mills vetoed it. At least 12 other states have introduced similar bills.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:42:22",
+      "quote": "Maine would have implemented the first outright ban on data centers, but Janet Mills actually vetoed that",
+      "concepts": [
+        "Data Center Moratorium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Passing a reform is not the same as lower costs. Hurlbut cites Ezra Klein's point that California housing construction had not risen in the months after the state reformed its environmental review law, because labor and capital costs still held projects back.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:40:14",
+      "quote": "a lot of these politicians, these governors, they declare victory when the bill is passed",
+      "concepts": [
+        "Permitting Reform",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "State-of-the-state addresses that mentioned energy",
+      "value": "34 of 42",
+      "unit": "addresses",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:11:38"
+    },
+    {
+      "metric": "States whose governors acted on affordability in the second half of 2025",
+      "value": "26",
+      "unit": "states",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:11:38"
+    },
+    {
+      "metric": "PECO rate request withdrawn",
+      "value": "110 million",
+      "unit": "$",
+      "as_of": "2026-04",
+      "region": "Pennsylvania",
+      "speaker": "Julia Pyper",
+      "at": "00:17:47"
+    },
+    {
+      "metric": "Rate increases requested by 13 Pennsylvania utilities",
+      "value": "975 million",
+      "unit": "$",
+      "as_of": "2026-04",
+      "region": "Pennsylvania",
+      "speaker": "Julia Pyper",
+      "at": "00:24:20"
+    },
+    {
+      "metric": "Profits of the same utilities",
+      "value": "1.4 billion",
+      "unit": "$",
+      "as_of": "2024",
+      "region": "Pennsylvania",
+      "speaker": "Julia Pyper",
+      "at": "00:24:20"
+    },
+    {
+      "metric": "Gas-fired capacity entering PJM's reopened queue",
+      "value": "106",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Julia Pyper",
+      "at": "00:31:39"
+    },
+    {
+      "metric": "Storage entering PJM's reopened queue",
+      "value": "67",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Julia Pyper",
+      "at": "00:31:39"
+    },
+    {
+      "metric": "Consumer savings credited to the PJM price cap settlement",
+      "value": "more than 21 billion",
+      "unit": "$",
+      "as_of": "2026-05",
+      "region": "PJM",
+      "speaker": "Julia Pyper",
+      "at": "00:26:29"
+    },
+    {
+      "metric": "Maryland money for clean energy, storage and bill relief under the Utility Relief Act",
+      "value": "more than 200 million",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "Maryland",
+      "speaker": "Julia Pyper",
+      "at": "00:31:39"
+    },
+    {
+      "metric": "Kentucky utility assistance fund proposed by Governor Beshear",
+      "value": "75 million",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "Kentucky",
+      "speaker": "Julia Pyper",
+      "at": "00:37:07"
+    },
+    {
+      "metric": "US counties that have banned solar, as claimed",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:55:53"
+    },
+    {
+      "metric": "US gasoline price",
+      "value": "more than 4.50",
+      "unit": "$/gallon",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:02:06"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The blackout veto",
+      "explanation": "Reform of a monopoly utility stalls because the cost of a failure falls on whoever changed the rules. When a utility answers a proposal by warning about reliability, officials back off, and the model survives even when it is unpopular.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:22:15"
+    },
+    {
+      "name": "Paying is easier than sharing",
+      "explanation": "Separate two questions about large loads: who pays for the wires, and who goes short at the peak. Chatterjee thinks large tech firms will pay for the first. The second, about scarce supply on the hottest or coldest day, is the one he expects to anger the public.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:46:35"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "In the regions where power bills have risen, they will not come down before the November 2026 election or in the next couple of years.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:51:49",
+      "quote": "I just don't see a scenario in which bills come down, not just before the election, but in the next couple of years, at least in certain regions of the country",
+      "deadline": "2028-05"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "PJM price caps",
+      "position": "Capacity prices have to be allowed to rise, or generators will not build.",
+      "against": "Governor Josh Shapiro's push to extend price caps in PJM",
+      "speaker": "Neil Chatterjee",
+      "at": "00:27:30"
+    },
+    {
+      "topic": "Federal or state action",
+      "position": "State measures are mostly tweaking; the federal government has to step in with bigger changes, transmission above all.",
+      "against": "Reliance on state experiments; Julia Pyper asks whether energy policy is not inherently driven by states",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:20:05"
+    },
+    {
+      "topic": "Who pays for transmission upgrades for data centers",
+      "position": "Spreading the cost across all customers may fit legal precedent, but it is a very hard sell politically.",
+      "against": "The utilities' argument that upgrades benefit everyone, so everyone should pay",
+      "speaker": "Neil Chatterjee",
+      "at": "00:45:35"
+    }
+  ],
+  "concepts": [
+    "Energy Affordability",
+    "General Rate Case",
+    "Rate Freeze",
+    "Rate Base",
+    "Authorized Return on Equity",
+    "Earned Return on Equity",
+    "Cost-of-Service Regulation",
+    "Transmission Cost Allocation",
+    "Large Load Interconnection",
+    "DER Aggregation",
+    "Demand Response",
+    "PJM Capacity Price Collar",
+    "Capacity Market",
+    "Base Residual Auction",
+    "Reliability Backstop Auction",
+    "Behind-the-Meter Storage",
+    "Interconnection Queue",
+    "First-Ready First-Served Process",
+    "Grid Utilization Metric",
+    "Fuel Adjustment Clause",
+    "Power Purchase Agreement",
+    "Data Center",
+    "Data Center Moratorium",
+    "Resource Adequacy",
+    "Cost Causation",
+    "Performance-Based Regulation",
+    "NERC Level 3 Alert",
+    "Permitting Reform"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Legislative changes intended to speed federal and other approvals for energy infrastructure such as transmission, clean generation and fossil projects.",
+      "aliases": [
+        "federal permitting reform"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Julia Pyper",
+      "kind": "person"
+    },
+    {
+      "name": "Brandon Hurlbut",
+      "kind": "person"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "Abigail Spanberger",
+      "kind": "person"
+    },
+    {
+      "name": "Mikie Sherrill",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Beshear",
+      "kind": "person"
+    },
+    {
+      "name": "Tom Steyer",
+      "kind": "person"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "PECO Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Appalachian Power",
+      "kind": "company"
+    },
+    {
+      "name": "Palmetto",
+      "kind": "company"
+    },
+    {
+      "name": "GoodLeap",
+      "kind": "company"
+    },
+    {
+      "name": "ClearPath",
+      "kind": "organization"
+    },
+    {
+      "name": "PECO Rate Case Withdrawal",
+      "kind": "event"
+    },
+    {
+      "name": "Reliability Backstop Procurement",
+      "kind": "event"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Open letter from Governor Josh Shapiro to Pennsylvania utility executives (April 2026)",
+      "author": "Josh Shapiro",
+      "at": "00:17:47"
+    },
+    {
+      "kind": "other",
+      "title": "New York Times opinion article on paying for transmission outside the rate base",
+      "author": "Robinson Meyer",
+      "at": "00:20:05"
+    },
+    {
+      "kind": "podcast",
+      "title": "Ezra Klein episode one year after the book Abundance",
+      "author": "Ezra Klein",
+      "at": "00:39:11"
+    }
+  ],
+  "open_questions": [
+    "Why did very high PJM capacity prices bring no new generation, if price is the signal that matters?",
+    "Will PJM count batteries at commercial and industrial sites as new supply in its backstop auction?",
+    "What happened between Governor Shapiro and PECO before the rate request was withdrawn?",
+    "Do rate freezes and deferred fuel costs lower what customers pay in the end, or only move it to later bills?",
+    "Who is cut first when supply is short and large data centers are on the same grid as homes?"
+  ]
+}

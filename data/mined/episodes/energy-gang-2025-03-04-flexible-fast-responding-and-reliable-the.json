@@ -1,0 +1,534 @@
+{
+  "episode_id": "energy-gang-2025-03-04-flexible-fast-responding-and-reliable-the",
+  "one_liner": "An RWE developer says cheaper lithium-ion and solar arbitrage drive the battery boom and that losing US tax credits would slow, not reverse, it; an industry council says long-duration storage needs new markets and metrics.",
+  "summary": "Ed Crooks hosts Swetha Sundaram of the developer RWE, Julia Souder of the Long Duration Energy Storage Council, an industry group, and Melissa Lott of Microsoft, one of the council's members. Crooks says installed battery storage grew from about 17 GW in 2021 to about 160 GW by the end of 2024, and that Wood Mackenzie expects 1,100 GW of all storage by 2030. Sundaram credits solar growth, costs that have roughly halved in four or five years, and tax credits. Developers earn from energy arbitrage, grid services and utility capacity contracts, and mostly pair batteries with solar. The guests differ on terms: Lott reserves long duration for storage beyond 100 hours, while Souder's council starts at eight. Whether batteries displace gas peakers depends on place and policy, Sundaram says, although they cost less to operate and avoid local air pollution. Lott reminds listeners that storage does not generate energy and suits a mix of resources. On data centers, storage offers backup, peak shaving and speed, since a new gas plant ordered in early 2025 might not run before 2030. On policy, Sundaram thinks the industry is mature enough to survive the loss of the investment tax credit and higher tariffs, with higher prices and slower growth. Souder argues that long-duration storage has no single dominant supplier, but is not paid for services such as inertia and black start, and that levelized cost of storage misjudges it. The conversation is friendly and rarely tests the vendors' figures.",
+  "why_it_matters": "It records what a developer and a trade group expected in March 2025, before the outcome of the tax credit debate was known, so later data can be held against it. The disagreement over what counts as long duration also matters in practice, because targets and tenders depend on the definition. Most cost and market size figures come from parties who sell or promote storage.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "demand-load-growth",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Swetha Sundaram",
+      "role": "Vice President, Solar and BESS Hybrid Systems; co-author of The BESS Book",
+      "org": "RWE"
+    },
+    {
+      "name": "Julia Souder",
+      "role": "Chief Executive Officer",
+      "org": "Long Duration Energy Storage Council"
+    },
+    {
+      "name": "Melissa Lott",
+      "role": "Partner General Manager, Energy Technologies",
+      "org": "Microsoft"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:09",
+      "title": "How fast storage is growing",
+      "summary": "Batteries went from a small share of world storage to about half in three years."
+    },
+    {
+      "at": "00:07:27",
+      "title": "What counts as long duration",
+      "summary": "Lott draws the line above 100 hours, Souder at eight hours, across four technology families."
+    },
+    {
+      "at": "00:12:45",
+      "title": "How batteries earn money",
+      "summary": "Arbitrage, ancillary services and utility capacity procurement make up the revenue."
+    },
+    {
+      "at": "00:18:27",
+      "title": "Co-location and peaker replacement",
+      "summary": "Solar pairing dominates; replacing peakers depends on region, policy and local air quality."
+    },
+    {
+      "at": "00:24:54",
+      "title": "Cost comparisons",
+      "summary": "Souder and Sundaram quote thermal storage and battery costs against gas peakers; Lott adds context."
+    },
+    {
+      "at": "00:31:11",
+      "title": "Data centers and time to power",
+      "summary": "Storage is offered as backup, peak shaving and a faster option than new gas."
+    },
+    {
+      "at": "00:38:31",
+      "title": "Tax credits and tariffs",
+      "summary": "Sundaram expects slower growth and higher prices, not a reversal, if support is cut."
+    },
+    {
+      "at": "00:45:06",
+      "title": "What long duration needs in the US",
+      "summary": "Payment for grid services, state targets and better metrics than levelized cost."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Installed battery storage worldwide rose from about 17 GW in 2021 to about 160 GW by the end of 2024, by Crooks's figures, taking batteries from about 10% to about 50% of all storage power capacity.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:04:11",
+      "quote": "By the end of 2024, that's risen roughly tenfold, about I think 160 gigawatts or thereabouts",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sundaram says the cost of building a lithium-ion storage system has roughly halved compared with four or five years before 2025, apart from a small rise in 2022 tied to supply chain disruption.",
+      "kind": "number",
+      "speaker": "Swetha Sundaram",
+      "at": "00:06:19",
+      "quote": "the costs have really halved uh for building uh a battery energy storage system compared to like four or five years ago",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The main revenue for batteries in many markets is energy arbitrage: charge on surplus afternoon solar when prices are low and discharge in the evening when demand is high and the sun is down.",
+      "kind": "mechanism",
+      "speaker": "Swetha Sundaram",
+      "at": "00:13:46",
+      "quote": "charge when it's cheap, when energy is abundant, and discharge when the energy is needed a lot",
+      "concepts": [
+        "Energy Arbitrage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sundaram says almost every utility request for proposals RWE sees either prefers solar paired with batteries or buys storage separately, which gives batteries a capacity role beside arbitrage and ancillary services.",
+      "kind": "fact",
+      "speaker": "Swetha Sundaram",
+      "at": "00:13:46",
+      "quote": "they want or they prefer it to be paired with the battery system",
+      "concepts": [
+        "Co-Located Storage",
+        "Ancillary Service",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "RWE develops most of its batteries alongside solar. Sundaram says pairing batteries with wind had not yet worked financially in an effective way as of early 2025.",
+      "kind": "fact",
+      "speaker": "Swetha Sundaram",
+      "at": "00:19:33",
+      "quote": "the wind plus battery system combination hasn't yet penciled out in an effective manner",
+      "concepts": [
+        "Co-Located Storage",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The storage industry does not agree on what long duration means. The LDES Council counts eight hours or more, while Lott counts storage beyond 100 hours and treats a 100-hour battery as short duration.",
+      "kind": "fact",
+      "speaker": "Julia Souder",
+      "at": "00:09:37",
+      "quote": "when we define long duration energy storage, we're defining it as eight-hour plus",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Storage Duration",
+        "Multi-Day Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lott argues that the shift from pumped hydro to batteries is also a shift from longer storage to very short storage, which helps for brief periods but does not bridge seasons.",
+      "kind": "mechanism",
+      "speaker": "Melissa Lott",
+      "at": "00:08:31",
+      "quote": "a shift from mostly long-duration energy storage that we might use differently versus really short things",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries can do the job of a gas peaker with lower operating costs and faster response, but whether they replace one depends on region, site, incentives and politics, according to Sundaram.",
+      "kind": "opinion",
+      "speaker": "Swetha Sundaram",
+      "at": "00:21:41",
+      "quote": "it heavily depends on you know the the region we're talking about, the location of the facility",
+      "concepts": [
+        "Peaking Power Plant",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Souder says thermal energy storage in Europe costs less than $50/MWh and needs no subsidy where gas is expensive. She names no source, and the figure may describe heat rather than electricity, so it is not a like-for-like match with a gas peaker.",
+      "kind": "number",
+      "speaker": "Julia Souder",
+      "at": "00:24:54",
+      "quote": "For thermal energy storage in Europe, it's less than $50 a megawatt-hour",
+      "concepts": [
+        "Thermal Energy Storage",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Average upfront cost for a US battery system was about $200 to $250 per kWh in early 2025, before any tax credit, according to Sundaram. Crooks recalls a Wood Mackenzie average of $320 for 2023.",
+      "kind": "number",
+      "speaker": "Swetha Sundaram",
+      "at": "00:25:54",
+      "quote": "now we're talking on average 200, 250 dollars per kilowatt-hour",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage does not generate energy, so its cost cannot be read alone. Lott says an affordable and reliable low-carbon system mixes variable renewables, firm sources and storage, each at a different price and role.",
+      "kind": "mechanism",
+      "speaker": "Melissa Lott",
+      "at": "00:26:56",
+      "quote": "when you're storing energy that doesn't mean you're generating energy you still need to have the energy to go into a system",
+      "concepts": [
+        "Clean Firm Power",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage growth is fastest where variable renewables produce very low or negative prices for part of the day, as with midday solar in California and wind in Texas.",
+      "kind": "mechanism",
+      "speaker": "Ed Crooks",
+      "at": "00:29:02",
+      "quote": "energy storage markets are growing the fastest where you have a lot of variable renewables",
+      "concepts": [
+        "Negative Pricing",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery at an electric vehicle charging site can stand in for a wire upgrade: it stores enough for a couple of cars where the local distribution line cannot deliver full power all the time.",
+      "kind": "mechanism",
+      "speaker": "Melissa Lott",
+      "at": "00:34:21",
+      "quote": "I could put a battery here and actually have a couple cars worth of electricity right on site",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A lithium-ion storage project can be built in about a year because containerized systems are standardized, Sundaram says, though transformers and other high-voltage equipment can hold it up.",
+      "kind": "fact",
+      "speaker": "Swetha Sundaram",
+      "at": "00:37:29",
+      "quote": "one year you could have an energy storage system",
+      "concepts": [
+        "Speed to Power",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sundaram expects that cutting the US investment tax credit and raising tariffs would lift battery prices and slow growth without reversing the trend, because the industry has reached scale.",
+      "kind": "forecast",
+      "speaker": "Swetha Sundaram",
+      "at": "00:40:49",
+      "quote": "I don't think we'll see an extreme reversal of trends by any means",
+      "concepts": [
+        "Investment Tax Credit",
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Souder says long-duration storage in the US is not paid for services it can give, such as black start, load following, frequency response and inertia, and that paying for them would lower project risk.",
+      "kind": "opinion",
+      "speaker": "Julia Souder",
+      "at": "00:45:06",
+      "quote": "all these components do not get paid for their services today",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Black Start Service",
+        "Inertia",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Souder argues that levelized cost of storage should not be used to judge long-duration storage and that effective load carrying capability is an imperfect measure too. She offers no replacement metric.",
+      "kind": "opinion",
+      "speaker": "Julia Souder",
+      "at": "00:46:07",
+      "quote": "levelized cost of storage does not work for long-duration storage",
+      "concepts": [
+        "Levelized Cost of Storage",
+        "Effective Load Carrying Capability",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Battery storage installed worldwide",
+      "value": "17",
+      "unit": "GW",
+      "as_of": "2021",
+      "region": "Global",
+      "speaker": "Ed Crooks",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "All energy storage installed worldwide, mostly pumped hydro",
+      "value": "about 180",
+      "unit": "GW",
+      "as_of": "2021",
+      "region": "Global",
+      "speaker": "Ed Crooks",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "Battery storage installed worldwide",
+      "value": "about 160",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "Global",
+      "speaker": "Ed Crooks",
+      "at": "00:04:11"
+    },
+    {
+      "metric": "Growth of US battery storage over the past four to five years, as stated by Sundaram",
+      "value": "about fivefold",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Swetha Sundaram",
+      "at": "00:05:18"
+    },
+    {
+      "metric": "Long-duration storage target for 2040 promoted by the LDES Council",
+      "value": "8",
+      "unit": "TW",
+      "as_of": "2040",
+      "region": "Global",
+      "speaker": "Julia Souder",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "Annual customer savings the LDES Council attributes to long-duration storage",
+      "value": "540",
+      "unit": "$ billion/year",
+      "as_of": null,
+      "region": "Global",
+      "speaker": "Julia Souder",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "Average US battery system cost, Wood Mackenzie",
+      "value": "320",
+      "unit": "$/kWh",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:26:56"
+    },
+    {
+      "metric": "Cost of power from a gas peaker, Crooks's rough estimate",
+      "value": "well over 100",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Ed Crooks",
+      "at": "00:24:54"
+    },
+    {
+      "metric": "China's share of world lithium-ion cell output, as stated by Crooks",
+      "value": "80 plus",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Ed Crooks",
+      "at": "00:39:35"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Horses for courses",
+      "explanation": "Match the storage type to the job: site size, hours needed, heat or power, and the constraint it relieves. An eight-hour battery and seasonal storage cannot replace each other.",
+      "speaker": "Melissa Lott",
+      "at": "00:18:27"
+    },
+    {
+      "name": "Storage as the midfield",
+      "explanation": "Think of variable renewables, firm plants and storage as positions on one team. Storage links the others, so its value depends on what it connects and not on its own cost per megawatt-hour.",
+      "speaker": "Melissa Lott",
+      "at": "00:27:59"
+    },
+    {
+      "name": "Store heat when heat is what you need",
+      "explanation": "Turning waste heat into electricity and back loses energy. If a factory uses heat, storing it directly may be the simpler choice, though it gets less attention than batteries.",
+      "speaker": "Melissa Lott",
+      "at": "00:48:12"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Total energy storage worldwide will reach about 1,100 GW by 2030, two thirds of it batteries and one third pumped storage, according to a Wood Mackenzie forecast.",
+      "speaker": "Ed Crooks",
+      "at": "00:04:11",
+      "quote": "by 2030, total storage, that's batteries plus pumped storage, will be at about 1100 gigawatts",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "A new US gas-fired power plant ordered in early 2025 will not be running before 2030.",
+      "speaker": "Ed Crooks",
+      "at": "00:36:27",
+      "quote": "if you decide tomorrow that you want a new gas-fired power plant, 2030 is the absolute earliest",
+      "deadline": "2030-01-01"
+    },
+    {
+      "text": "US battery storage growth will slow and prices will rise if tax credits are cut and tariffs increased, but the industry will keep growing.",
+      "speaker": "Swetha Sundaram",
+      "at": "00:41:51",
+      "quote": "we will see like higher prices and maybe slower growth of the industry compared to last few years for sure",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Where long duration begins",
+      "position": "Long duration means storage beyond 100 hours, up to months and seasons; a 100-hour battery is still short duration.",
+      "against": "Julia Souder and the LDES Council, who start at eight hours",
+      "speaker": "Melissa Lott",
+      "at": "00:08:31"
+    },
+    {
+      "topic": "How to value long-duration storage",
+      "position": "Levelized cost of storage compares apples to zebras, and new metrics are needed to capture the benefits.",
+      "against": "The use of levelized cost of storage to compare technologies; no person is named",
+      "speaker": "Julia Souder",
+      "at": "00:46:07"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Pumped Storage Hydropower",
+    "Learning Rate",
+    "Energy Arbitrage",
+    "Co-Located Storage",
+    "Ancillary Service",
+    "Revenue Stacking",
+    "Hybrid Power Plant",
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Multi-Day Storage",
+    "Peaking Power Plant",
+    "Clean Firm Power",
+    "Negative Pricing",
+    "Behind-the-Meter Storage",
+    "Electric Vehicle Charging Load",
+    "Speed to Power",
+    "Investment Tax Credit",
+    "Standalone Storage",
+    "Black Start Service",
+    "Inertia",
+    "Levelized Cost of Storage",
+    "Effective Load Carrying Capability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Thermal Energy Storage",
+      "definition": "Storing energy as heat or cold in materials such as rock, salt, brick or water, for later use as heat, steam or electricity.",
+      "aliases": [
+        "TES",
+        "heat storage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "RWE",
+      "kind": "company"
+    },
+    {
+      "name": "Long Duration Energy Storage Council",
+      "kind": "organization"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "Swetha Sundaram",
+      "kind": "person"
+    },
+    {
+      "name": "Julia Souder",
+      "kind": "person"
+    },
+    {
+      "name": "Melissa Lott",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "The BESS Book",
+      "author": "Swetha Sundaram, Drew Lebowitz and Sean Daly",
+      "at": "00:49:13"
+    },
+    {
+      "kind": "book",
+      "title": "Threat Multiplier: Climate, Military Leadership, and the Fight for Global Security",
+      "author": "Sherri Goodman",
+      "at": "00:51:23"
+    },
+    {
+      "kind": "report",
+      "title": "LDES Council annual report",
+      "author": "Long Duration Energy Storage Council",
+      "at": "00:52:28"
+    },
+    {
+      "kind": "other",
+      "title": "Annual energy transition slide deck",
+      "author": "Nat Bullard",
+      "at": "00:52:28"
+    }
+  ],
+  "open_questions": [
+    "What metric should replace levelized cost of storage for assets that run for eight hours to several months?",
+    "How does lithium-ion storage compare with a gas peaker on total cost of ownership? Sundaram says RWE had not done that comparison.",
+    "Which long-duration technology, if any, will reach commercial scale in the US first?",
+    "Does the thermal storage cost below $50/MWh hold outside Europe, where gas is cheaper?"
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "episode_id": "catalyst-2026-09-03-what-comes-after-the-data-center",
+  "one_liner": "Cloverleaf's Brian Janous says local data center grievances can be fixed but dislike of AI cannot be fixed site by site, and that pushing load behind the meter may worsen the equipment inflation people complain about.",
+  "summary": "Shayle Kann opens by splitting the data center backlash in two. Some grievances are specific and negotiable, such as rates, water and secrecy. The other is a dislike of AI and the companies building it, which no site design can answer. Brian Janous, co-founder of the developer Cloverleaf Infrastructure, says communities went from red carpet to pitchforks quickly. One reason is scale: Quincy, Washington took almost 20 years to approach a gigawatt, and developers now propose that in about 18 months. He thinks the industry argued with facts and missed the emotion, and he points to monthly surveys that he says fell off a cliff from September 2025 with no obvious trigger. On power prices, Kann relays a colleague's point that a data center may lower local rates while the national build-out raises the cost of transformers, turbines and gas. Janous agrees, but argues that growth lowers rates in the long run and that the industry has money to shield people meanwhile. Both are wary of state pushes for bring your own capacity if that means behind the meter. Reliable onsite supply must be overbuilt, one gigawatt campus reportedly needs 2.6 GW of equipment, and it takes load away from the shared grid. They differ on what comes next. Kann thinks remote off-grid sites are the more plausible fallback than the sea or space; Janous answers that off-grid does not solve community acceptance. Janous still expects the vast majority of data centers to be large and on land, but scarcity has made him more open to underwater, foreign and edge options, because a marginal megawatt is now worth much more.",
+  "why_it_matters": "It gives a clean test for bring-your-own-capacity rules: does the policy make the large load fund capacity for the grid, or does it push the load behind the meter, where both speakers think equipment demand rises and no fixed grid costs are shared? It also warns that rate and water concessions may not win approvals if the objection is to AI itself. Janous develops grid-connected sites and his firm had just taken an NVIDIA investment, and Kann is a venture investor, so both have a stake in the answer.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "retail-affordability",
+    "generation",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Brian Janous",
+      "role": "Co-founder and chief commercial officer",
+      "org": "Cloverleaf Infrastructure"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Two backlashes in one jacket",
+      "summary": "Kann separates fixable local grievances from a values fight over AI."
+    },
+    {
+      "at": "00:03:09",
+      "title": "From red carpets to pitchforks",
+      "summary": "Scale, water extrapolations and dislike of AI turned communities that used to welcome projects."
+    },
+    {
+      "at": "00:06:23",
+      "title": "Secrecy and its limits",
+      "summary": "Cloverleaf signs no NDAs with officials, but transparency does not win over people who dislike the end user."
+    },
+    {
+      "at": "00:11:28",
+      "title": "When the facts do not matter",
+      "summary": "Sentiment fell from September 2025 without a clear trigger, and election politics now reinforce it."
+    },
+    {
+      "at": "00:17:05",
+      "title": "Micro benefits, macro inflation",
+      "summary": "A data center can lower local rates while the build-out raises equipment and gas costs for everyone."
+    },
+    {
+      "at": "00:21:19",
+      "title": "What bring your own capacity means",
+      "summary": "Funding new capacity for the utility is different from building it behind the meter, which both speakers see as worse for the system."
+    },
+    {
+      "at": "00:26:50",
+      "title": "Worse before better",
+      "summary": "Kann sees no political reward for backing data centers; Janous points to stories of local tax and job gains."
+    },
+    {
+      "at": "00:31:02",
+      "title": "Off grid, off land or off planet",
+      "summary": "Janous recounts Microsoft's underwater trials and doubts the scale; Kann argues remote off-grid sites are the smaller step."
+    },
+    {
+      "at": "00:38:18",
+      "title": "Edge compute under scarcity",
+      "summary": "High marginal value makes small sites worth another look, though both expect aggregation to be a hard business."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The data center backlash is two issues: negotiable local grievances such as substation costs, water draw and cross-subsidy, which siting and tariffs can fix, and a fight over AI itself that would exist even if a facility lowered rates and used no water.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02",
+      "quote": "there are two separate issues, kind of wearing the same jacket",
+      "concepts": [
+        "Data Center Community Opposition",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Part of the opposition comes from pace: Quincy, Washington grew to roughly a gigawatt of data centers over almost 20 years, while developers now propose to build that much in about 18 months, which makes water and power use a bigger target.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:04:10",
+      "quote": "what they did in 20 years in uh in 18 months",
+      "concepts": [
+        "Data Center",
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Janous argues that public estimates of data center water use are inflated because people multiply the use of old facilities by today's scale, ignoring that newer ones largely use closed-loop cooling. He is a data center developer and gives no usage figures.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:04:10",
+      "quote": "it doesn't take into account the fact that the technology's changed substantially",
+      "concepts": [
+        "Data Center",
+        "Closed-Loop Data Center Cooling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers face a double objection that a car factory does not: residents see harm in the building and also dislike the product, AI, so they have no reason to support the project.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:06:23",
+      "quote": "I don't like the building and I don't like what they're doing in the building",
+      "concepts": [
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cloverleaf Infrastructure does not sign non-disclosure agreements with government officials, and Janous supports rules like those he attributes to Governor Shapiro in Pennsylvania that ban such NDAs and require disclosure of the cooling system.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:07:24",
+      "quote": "we don't sign NDAs with government officials",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Full transparency has a limit for early-stage data center developers: they often do not know who the end user will be, and communities can read that as concealment.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:08:26",
+      "quote": "we're developing a project without necessarily knowing who the end user is going to be",
+      "concepts": [
+        "Powered Land",
+        "Data Center Community Opposition"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Presenting facts about rates, water and jobs does not change many local fights, because opponents have already decided that they do not like data centers.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:11:28",
+      "quote": "it doesn't seem to move the needle in in a lot of instances",
+      "concepts": [
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Public perception of data centers was steady in both parties until about September 2025 and then dropped sharply in monthly surveys, without an obvious triggering event. Janous describes the polling, which he credits to Politico, from memory and gives no numbers.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:15:56",
+      "quote": "it started in September, and they're they're doing these surveys every month, and it's just like we're just falling off this cliff",
+      "concepts": [
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers can lower rates where they locate, because utility deals are now designed to do that, and still raise power prices broadly, because the build-out creates shortages of transformers and gas turbines and lifts natural gas demand. Kann credits the point to a colleague.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:18:13",
+      "quote": "it may be true that at the micro level, rates are lower if you get a data center near you",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Energy Affordability",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth should lower electricity rates in the long run, as it did when the grid expanded in the past. Today's growth hurts first because supply chains shrank during years of flat demand and must be rebuilt.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:19:16",
+      "quote": "we have to rebuild supply chains that aren't there, right?",
+      "concepts": [
+        "Load Growth",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bring your own capacity can mean two different things. Janous means that the data center funds all the capacity it makes necessary and delivers it through the utility; he thinks most people hear it as private generation behind the meter.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:22:19",
+      "quote": "you just have to make sure that you're funding all necessary capacity additions",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In an Oklahoma project with a small municipal utility, Cloverleaf is sourcing all of the generation capacity, including wind, solar and storage, and handing it to the utility, which then delivers it to the data center.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:22:19",
+      "quote": "we're doing like a hundred percent of the sourcing of all the generation capacity of the wind, solar storage and everything",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Public Power Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Behind-the-meter supply does not relieve rate inflation if the cause is the cost of equipment, because the data center still buys the same scarce turbines and gear, and needs more of them than a grid-connected site would.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:23:25",
+      "quote": "just buying that equipment and put it behind your meter doesn't do anything but provide more upward pressure",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One gigawatt-scale data center supplied behind the meter is having to build 2.6 GW of generation, batteries and other capacity, according to what a GE Vernova contact told Janous.",
+      "kind": "number",
+      "speaker": "Brian Janous",
+      "at": "00:23:25",
+      "quote": "they're having to build 2.6 gigawatts of capacity across generation and batteries and everything else",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A fully self-supplied data center does not add to grid costs, but it also takes away load over which fixed grid costs could be spread, so other customers lose a possible rate benefit.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:25:38",
+      "quote": "if you believe that a larger denominator is actually good for lowering electricity rates over time",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Large Load Rate Impact",
+        "System Headroom"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Onsite generation can add to local opposition: Kann describes a Texas town hearing where residents focused on the data center's gas stacks and nitrogen oxide emissions.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:26:50",
+      "quote": "They were saying things about how polluting the gas stacks are and all the nitrous oxides coming out of the gas stacks",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before the 2026 midterms, candidates saw no gain in being pro data center, and Republicans and Democrats each tried to pin that label on the other side.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:26:50",
+      "quote": "there is no political advantage to being the pro data center candidate at the moment",
+      "concepts": [
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microsoft built two underwater data centers, one off California and a larger megawatt-scale one in the North Sea. The idea went no further, because building on land is easier and technicians do not need scuba training.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:32:03",
+      "quote": "you can also build them on land, it's a lot easier, and then your techs don't have to be a scuba trained",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If the binding constraint is community consent and wires, not generation, remote off-grid data centers are a smaller and more plausible step than data centers at sea or in space, whose main advantage is free energy.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:37:17",
+      "quote": "off-grid to me just feels like a smaller step that's like more plausible",
+      "concepts": [
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Going off grid does not remove the main barrier if that barrier is community acceptance, since the project still needs a permitted site.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:34:09",
+      "quote": "if the biggest barrier today is actually the community acceptance, off-grid doesn't solve that problem at all",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many data centers planned in the US will not be built, and the constraint on new capacity will not end in 2027 or 2028: Janous expects the same tight market in 2029 and 2030 and possibly into the early 2030s.",
+      "kind": "forecast",
+      "speaker": "Brian Janous",
+      "at": "00:36:17",
+      "quote": "You have the same constraint in 29 and 30 and possibly into the early 2030s",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Scarcity changes which compute sites are economic: when the market is short, the marginal megawatt is worth much more than two or three years ago, so ideas that failed on breakeven, such as distributed edge sites, may now work.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:39:24",
+      "quote": "a bunch of things that don't make sense in an unconstrained world might make a lot of sense in a constrained world",
+      "concepts": [
+        "Edge Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even buyers who are desperate for capacity want size: the smallest site Janous has heard them accept is 50 MW, and he expects most computation to stay in data centers of 100 MW or more.",
+      "kind": "number",
+      "speaker": "Brian Janous",
+      "at": "00:41:31",
+      "quote": "The lowest I've ever heard is like it's but it's got to be 50 megawatts",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Edge Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Microsoft data center capacity in Quincy, Washington, rough guess",
+      "value": "close to 1",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Washington",
+      "speaker": "Brian Janous",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "Unemployment rate in Quincy, Washington, before and after data center growth, as recalled from a news story",
+      "value": "29 to 6",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Washington",
+      "speaker": "Brian Janous",
+      "at": "00:04:10"
+    },
+    {
+      "metric": "Capacity being built to supply a 1 GW behind-the-meter data center, second-hand from GE Vernova",
+      "value": "2.6",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:23:25"
+    },
+    {
+      "metric": "Smallest site size that capacity buyers told Janous they would take",
+      "value": "50",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:41:31"
+    },
+    {
+      "metric": "Janous's threshold for a large data center",
+      "value": "100 or more",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:40:31"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Negotiable grievance or values fight",
+      "explanation": "Sort opposition to a project into complaints a developer can fix with siting, payments or tariff design, and objections to what the project stands for. Site-level concessions work only on the first kind.",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    },
+    {
+      "name": "Micro truth, macro truth on power prices",
+      "explanation": "The effect of one large load on its utility's rates and the effect of the whole build-out on equipment and fuel prices can have opposite signs. A claim about data centers and bills needs to say which level it means.",
+      "speaker": "Shayle Kann",
+      "at": "00:18:13"
+    },
+    {
+      "name": "Scarcity revives rejected ideas",
+      "explanation": "As with oil wells that pay only at a high price, a rising value for the marginal megawatt of compute makes once uneconomic options worth pricing again.",
+      "speaker": "Brian Janous",
+      "at": "00:39:24"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The data center market will stay constrained in 2029 and 2030, not only in 2027 and 2028.",
+      "speaker": "Brian Janous",
+      "at": "00:36:17",
+      "quote": "You have the same constraint in 29 and 30 and possibly into the early 2030s",
+      "deadline": "2030"
+    },
+    {
+      "text": "Terrestrial data centers will still be the vast majority of data centers built by 2030, with sea and space only a small share.",
+      "speaker": "Brian Janous",
+      "at": "00:33:09",
+      "quote": "terrestrial data centers are still going to be like the vast majority of the way we build data centers",
+      "deadline": "2030"
+    },
+    {
+      "text": "Opposition to data centers will get worse before it gets better over the next couple of years.",
+      "speaker": "Shayle Kann",
+      "at": "00:26:50",
+      "quote": "I would bet on this being the case for the next couple of years, that it gets worse before it gets better",
+      "deadline": "2028"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Off-grid sites as a fallback",
+      "position": "If grid-connected growth hits a ceiling, remote off-grid sites are easier to scale than data centers at sea or in space, because removing the grid constraint opens empty land.",
+      "against": "Brian Janous, who says off-grid does not fix community acceptance and expects some sea and space projects instead",
+      "speaker": "Shayle Kann",
+      "at": "00:34:09"
+    },
+    {
+      "topic": "Bring your own generation mandates",
+      "position": "Requiring onsite generation does not fix price inflation and can make it worse, because it adds equipment demand and takes load off the shared grid.",
+      "against": "State proposals, attributed on air to Texas and Pennsylvania governors, when read as behind-the-meter requirements",
+      "speaker": "Brian Janous",
+      "at": "00:24:30"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Data Center Community Opposition",
+    "Bring Your Own Capacity",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Edge Data Center",
+    "Large Load Rate Impact",
+    "Large Load Tariff",
+    "Energy Affordability",
+    "Load Growth",
+    "Speed to Power",
+    "Hyperscale Data Center",
+    "Public Power Utility",
+    "Powered Land",
+    "System Headroom",
+    "Closed-Loop Data Center Cooling",
+    "AI Inference Workload"
+  ],
+  "new_concepts": [
+    {
+      "name": "Data Center Community Opposition",
+      "definition": "Local resistance to data center projects over rates, water, noise, secrecy and dislike of AI, expressed at hearings, in zoning decisions and in elections.",
+      "aliases": [
+        "data center backlash"
+      ]
+    },
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a large load funds or supplies the generation capacity its demand makes necessary, either delivered through the utility or built behind the meter.",
+      "aliases": []
+    },
+    {
+      "name": "Edge Data Center",
+      "definition": "A small data center, from a few kilowatts to tens of megawatts, placed near users or spare grid capacity and often aggregated with others into one portfolio.",
+      "aliases": [
+        "distributed edge compute"
+      ]
+    },
+    {
+      "name": "Closed-Loop Data Center Cooling",
+      "definition": "Data center cooling that recirculates the same liquid and rejects heat without evaporating large amounts of water.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {
+      "name": "Cloverleaf Infrastructure",
+      "kind": "company"
+    },
+    {
+      "name": "Brian Janous",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Panthalassa",
+      "kind": "company"
+    },
+    {
+      "name": "Greg Abbott",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "2026 Midterm Elections",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Politico monthly surveys on public sentiment toward data centers",
+      "author": "Politico",
+      "at": "00:14:53"
+    },
+    {
+      "kind": "other",
+      "title": "Piece on power prices, data centers and community opposition by Kann's colleague Andy",
+      "author": null,
+      "at": "00:17:05"
+    }
+  ],
+  "open_questions": [
+    "Do state bring-your-own-capacity proposals require generation behind the meter, or only that the large load pays for new capacity?",
+    "Would credits on residential power bills funded by data centers change local votes, or is the objection to AI too strong?",
+    "How large a share of new compute can small edge sites carry once floor loading, financing and aggregation costs are counted?",
+    "What did the sharp fall in public sentiment from September 2025 respond to, if there was no single event?"
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "episode_id": "catalyst-2023-02-16-strong-opinions-on-smrs",
+  "one_liner": "Reactor developer Bret Kugelmass argues that most SMRs are neither small nor modular, that 2023's licensing headlines mean little, and that old incentives and US regulation, not physics, made nuclear expensive.",
+  "summary": "Shayle Kann interviews Bret Kugelmass, CEO of the reactor developer Last Energy and host of the podcast Titans of Nuclear, in February 2023. Kann warns that his guest throws grenades and that he does not agree with all of them. Kugelmass starts with labels: designs sold as small modular reactors have grown to 300 MW and more and rely mostly on traditional construction, so they lose the learning that small, repeated units were meant to bring. He calls almost everything outside traditional reactors public relations. Designs with proven technology might be built in five to ten years, while those that change chemistry, fuel or materials will come in the mid-2030s, if ever, because one new alloy means new welding codes, insurance standards and training. He dismisses NuScale's design certificate as having no legal weight and covering an abandoned 50 MW version, but gives some credit to Ontario Power Generation's contract with GE Hitachi. He blames the Nuclear Regulatory Commission's structure, not its people: a safety-only mandate cannot weigh benefits against risk. The deeper cause, in his account, is cost-plus regulation, which from 1968 to 1978 rewarded slow and costly building and raised prices tenfold. He points to Wisconsin's Point Beach plant, built in three years for under $1,000 per kW, as proof of what is possible. He is pessimistic about the United States, hopeful about Poland, and pitches his own answer: a 20 MW plant of standard parts costing under $100 million. Nearly all of this is one developer's view of his rivals and his regulator. Kann questions the labels but not the cost history, and nobody speaks for the NRC or for the safety gains that added cost may have bought.",
+  "why_it_matters": "It is a sharp statement of the case that nuclear's problem is delivery and incentives, not reactor design, and it gives a test for any SMR headline: is it a license or a certificate, is the design proven, and is the plant really small. Kugelmass competes with the companies he criticizes, and several of his figures are rounded or absolute, so treat them as an argument to check and not as data.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "regulation-institutions",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Bret Kugelmass",
+      "role": "CEO and founder; host of the podcast Titans of Nuclear",
+      "org": "Last Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:18",
+      "title": "What counts as small and modular",
+      "summary": "Kugelmass would call under 50 MW small; many designs with the label have grown to several hundred."
+    },
+    {
+      "at": "00:08:43",
+      "title": "What is really being built",
+      "summary": "Only traditional reactors, mainly in China; the rest is announcements."
+    },
+    {
+      "at": "00:11:04",
+      "title": "Proven technology against advanced designs",
+      "summary": "New materials and chemistry trigger codes, insurance and training that kill projects."
+    },
+    {
+      "at": "00:16:31",
+      "title": "GE Hitachi in Ontario",
+      "summary": "A real commercial deal, but he doubts the Canadian regulator will let it move."
+    },
+    {
+      "at": "00:17:31",
+      "title": "NuScale's certificate and the licensing process",
+      "summary": "A design certificate is not a license, which takes years and hundreds of millions of dollars more."
+    },
+    {
+      "at": "00:23:50",
+      "title": "Why the NRC did not streamline",
+      "summary": "Congress asked for speed and got more pages; he blames a safety-only mandate."
+    },
+    {
+      "at": "00:29:06",
+      "title": "Momentum and Poland",
+      "summary": "Public support turned around 2021; Poland combines coal, EU rules and security fears."
+    },
+    {
+      "at": "00:32:15",
+      "title": "Why nuclear became expensive",
+      "summary": "Point Beach was cheap; cost-plus incentives and rent seeking then raised costs tenfold."
+    },
+    {
+      "at": "00:37:49",
+      "title": "Last Energy's plan and microreactors",
+      "summary": "A shrunken standard design at 20 MW, built in a factory and scaled up later."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Kugelmass says many reactors sold as small modular reactors are neither: they started at 200 to 300 MW, have grown to 400, 500 or 700 MW and use mostly traditional construction. He would call less than about 50 MW small.",
+      "kind": "opinion",
+      "speaker": "Bret Kugelmass",
+      "at": "00:05:31",
+      "quote": "now those very models have climbed up to 400, 500, 700 megawatts, and they're still calling themselves SMRs",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The economic case for small modular reactors is repetition: units made more like products than engineering projects should get cheaper with volume, as solar and batteries did. Kann finds that hard to imagine at 500 MW and more, and Kugelmass agrees.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:06:36",
+      "quote": "they're more manufacturable than they are engineering projects",
+      "concepts": [
+        "Small Modular Reactor",
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In early 2023 virtually nothing but traditional reactors was being built anywhere in the world, Kugelmass says; almost all news on new nuclear designs was announcements and memoranda with little substance.",
+      "kind": "fact",
+      "speaker": "Bret Kugelmass",
+      "at": "00:08:43",
+      "quote": "almost everything in the new nuclear sector is just PR announcements with very little substance behind it",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Government backing, which the nuclear industry insists on, usually removes commercial incentives and lets projects drag on, Kugelmass argues; with complex construction, he sees this as the reason there is not ten times as much nuclear, not public dislike.",
+      "kind": "opinion",
+      "speaker": "Bret Kugelmass",
+      "at": "00:09:59",
+      "quote": "usually the backing by governments, which the industry insists upon, ends up removing all like true commercial incentives",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Reactors that change physics, chemistry or materials will probably not come online until the mid-2030s, if ever, by their developers' own admission, while designs using proven technology could be built within five to ten years.",
+      "kind": "forecast",
+      "speaker": "Bret Kugelmass",
+      "at": "00:11:04",
+      "quote": "by their own admission, probably won't come online until the 20 mid-2030s, if ever",
+      "concepts": [
+        "Advanced Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One new steel alloy can sink a reactor project: it needs new welding codes, insurance standards for them and trained welders, and a small flaw may cause corrosion years later. Utilities know this, Kugelmass says, and refuse such changes.",
+      "kind": "mechanism",
+      "speaker": "Bret Kugelmass",
+      "at": "00:13:12",
+      "quote": "even one small change to chemistry or material science, absolutely fundamentally destroys your business proposition",
+      "concepts": [
+        "Advanced Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ontario Power Generation's 2023 contract with GE Hitachi for an SMR has real substance, Kugelmass concedes, but he does not see how it gets through Canada's nuclear regulator, which he calls more conservative than the US one.",
+      "kind": "opinion",
+      "speaker": "Bret Kugelmass",
+      "at": "00:16:31",
+      "quote": "This actually does have real substance to it. They are gonna move forward",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NuScale's 2023 NRC approval was a design certificate, not a license to build. Kugelmass says it has no legal standing and that a license was still four to ten years and at least $500 million away. As outside context, a certificate does settle design questions for later applications.",
+      "kind": "opinion",
+      "speaker": "Bret Kugelmass",
+      "at": "00:21:44",
+      "quote": "you're still at least 500 million dollars and four to ten years away from actually getting a license",
+      "concepts": [
+        "Reactor Design Certification",
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The design NuScale had certified in 2023 was a 50 MW reactor it no longer planned to build; it had moved to 77 MW, which needs a new certificate or its own license application.",
+      "kind": "fact",
+      "speaker": "Bret Kugelmass",
+      "at": "00:22:47",
+      "quote": "They've shifted up to a 77 megawatt reactor, and they gotta go through this whole process again",
+      "concepts": [
+        "Reactor Design Certification",
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kugelmass says no reactor had gone through NRC licensing from start to operation in the agency's 48 years, that Vogtle would be the first, and that no license had cost under $1 billion, though he quotes $500 million as a floor elsewhere. Older plants, he says, came in under the Atomic Energy Commission.",
+      "kind": "fact",
+      "speaker": "Bret Kugelmass",
+      "at": "00:20:40",
+      "quote": "no one in the entire history of the NRC has gone through the whole process from start to finish and turned on a reactor in 48 years",
+      "concepts": [
+        "Combined Operating License"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Congress told the NRC to streamline rules for new reactor designs, and the NRC kept the old regulations and added 1,200 pages, in Kugelmass's account.",
+      "kind": "fact",
+      "speaker": "Bret Kugelmass",
+      "at": "00:25:55",
+      "quote": "then they added 1200 pages of new regulations",
+      "concepts": [
+        "Nuclear Licensing Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The NRC was set up with safety as its single mandate, unlike the FDA, which may weigh a drug's benefits against its harm, so Kugelmass argues it can only say no and that Congress telling it to hurry will not help without a change of mandate.",
+      "kind": "mechanism",
+      "speaker": "Bret Kugelmass",
+      "at": "00:25:55",
+      "quote": "The NRC, the way it's set up was a single mandate organization",
+      "concepts": [
+        "Nuclear Licensing Reform",
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Support for nuclear reached a tipping point around 2021, which Kugelmass credits more to energy security than to climate, and to slower progress than promised in other technologies.",
+      "kind": "opinion",
+      "speaker": "Bret Kugelmass",
+      "at": "00:29:06",
+      "quote": "social and political support for nuclear has never been stronger",
+      "concepts": [
+        "Energy Security"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Poland is where Kugelmass sees the most new nuclear activity: it burns mostly coal, pays for that under EU rules, borders Ukraine and is industrializing. Westinghouse, NuScale, GE and his own company, Last Energy, all have projects there.",
+      "kind": "opinion",
+      "speaker": "Bret Kugelmass",
+      "at": "00:31:12",
+      "quote": "I think the most activity that we've seen anywhere, like once again, including with our own company, is in Poland",
+      "concepts": [
+        "Energy Security"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Point Beach 1 and 2 in Wisconsin, two units of about 550 MW, were built in three years for $733 million in 2020 dollars, under $1,000 per kW, and still run. Kugelmass uses them as proof that nuclear can be cheap.",
+      "kind": "number",
+      "speaker": "Bret Kugelmass",
+      "at": "00:33:24",
+      "quote": "in 2020 was 733 million dollars. That's less than a thousand dollars a kilowatt",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cost-plus regulation made US nuclear expensive, Kugelmass argues: companies earned a fixed percentage on what they built, so from 1968 to 1978 the price of the same product rose tenfold, and then 200 contracts were canceled.",
+      "kind": "mechanism",
+      "speaker": "Bret Kugelmass",
+      "at": "00:36:43",
+      "quote": "what you saw from 1968 to 1978 was a tenfold increase in price for the exact same product delivered",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Last Energy plans to shrink a standard reactor design to 20 MW, build it in a factory for under $100 million so that early overruns are tolerable, and raise unit size only after building many.",
+      "kind": "fact",
+      "speaker": "Bret Kugelmass",
+      "at": "00:37:49",
+      "quote": "because we've reduced the capex to under 100 million dollars, those are like tolerable overruns",
+      "concepts": [
+        "Microreactor",
+        "First-of-a-Kind Plant",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microreactors can start in remote and defense markets, where power sells at higher prices, so they can earn a margin without the economies of scale of a large plant.",
+      "kind": "mechanism",
+      "speaker": "Bret Kugelmass",
+      "at": "00:39:58",
+      "quote": "even though you're smaller and might not have the same economies of scale of size, that's okay",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Size below which Kugelmass would call a reactor small",
+      "value": "about 50",
+      "unit": "MW",
+      "as_of": "2023-02",
+      "region": "World",
+      "speaker": "Bret Kugelmass",
+      "at": "00:05:31"
+    },
+    {
+      "metric": "Reactor projects under construction worldwide, rough recollection",
+      "value": "30 to 50",
+      "unit": "projects",
+      "as_of": "2023-02",
+      "region": "World",
+      "speaker": "Bret Kugelmass",
+      "at": "00:08:43"
+    },
+    {
+      "metric": "Expected time to obtain a license for a certified design, as stated",
+      "value": "5 to 10",
+      "unit": "years",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Bret Kugelmass",
+      "at": "00:19:35"
+    },
+    {
+      "metric": "Expected cost to license a certified design before construction, as stated",
+      "value": "500 to 1,000",
+      "unit": "$ million",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Bret Kugelmass",
+      "at": "00:19:35"
+    },
+    {
+      "metric": "New pages of regulation the NRC added when told to streamline, as stated",
+      "value": "1,200",
+      "unit": "pages",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Bret Kugelmass",
+      "at": "00:25:55"
+    },
+    {
+      "metric": "Point Beach 1 and 2 construction cost in 2020 dollars",
+      "value": "733",
+      "unit": "$ million",
+      "as_of": null,
+      "region": "Wisconsin",
+      "speaker": "Bret Kugelmass",
+      "at": "00:33:24"
+    },
+    {
+      "metric": "Point Beach 1 and 2 combined capacity",
+      "value": "about 1,100",
+      "unit": "MW",
+      "as_of": "2023-02",
+      "region": "Wisconsin",
+      "speaker": "Bret Kugelmass",
+      "at": "00:33:24"
+    },
+    {
+      "metric": "Power cost with Point Beach capital cost and 1960s operating cost, Kugelmass's estimate",
+      "value": "15",
+      "unit": "$/MWh",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Bret Kugelmass",
+      "at": "00:34:30"
+    },
+    {
+      "metric": "Last Energy plant size",
+      "value": "20",
+      "unit": "MW",
+      "as_of": "2023-02",
+      "region": "World",
+      "speaker": "Bret Kugelmass",
+      "at": "00:38:50"
+    },
+    {
+      "metric": "Last Energy target capital cost per plant",
+      "value": "under 100",
+      "unit": "$ million",
+      "as_of": "2023-02",
+      "region": "World",
+      "speaker": "Bret Kugelmass",
+      "at": "00:37:49"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "License or certificate",
+      "explanation": "Read a nuclear announcement by its legal weight. A certificate or a memorandum shows progress with paperwork; only a license lets a company build, so ask what is left between the headline and a construction start.",
+      "speaker": "Bret Kugelmass",
+      "at": "00:18:32"
+    },
+    {
+      "name": "Single mandate or dual mandate",
+      "explanation": "An agency told to consider only safety has no way to weigh the cost of saying no. An agency allowed to compare benefit and harm can approve an imperfect option. To predict a regulator, look at what its law lets it count.",
+      "speaker": "Bret Kugelmass",
+      "at": "00:25:55"
+    },
+    {
+      "name": "Keep the first failure affordable",
+      "explanation": "First units overrun. If each unit is small enough that an overrun is survivable, a company can repeat, learn and grow the size later. A large first unit puts the whole company or customer at risk.",
+      "speaker": "Bret Kugelmass",
+      "at": "00:37:49"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Reactors that rely on new chemistry, fuel or materials will probably not be online before the mid-2030s, if ever.",
+      "speaker": "Bret Kugelmass",
+      "at": "00:11:04",
+      "quote": "probably won't come online until the 20 mid-2030s, if ever",
+      "deadline": "2035"
+    },
+    {
+      "text": "NuScale's license application, not yet started in February 2023, will take five to ten years and cost $500 million to $1 billion.",
+      "speaker": "Bret Kugelmass",
+      "at": "00:19:35",
+      "quote": "it'll go on for five to ten years, and it'll cost them between $500 million and one billion dollars",
+      "deadline": null
+    },
+    {
+      "text": "Poland will probably lead the world in deploying next-generation nuclear.",
+      "speaker": "Bret Kugelmass",
+      "at": "00:32:15",
+      "quote": "I think Poland will probably lead the way",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Meaning of the 2023 SMR milestones",
+      "position": "They are close to insignificant and do not signal that nuclear building is about to take off.",
+      "against": "Press coverage, and Shayle Kann's opening view that a first certified SMR design and a Canadian contract are big milestones",
+      "speaker": "Bret Kugelmass",
+      "at": "00:28:03"
+    },
+    {
+      "topic": "Why nuclear is expensive",
+      "position": "Regulation is the immediate cause, but the root is an industry that gained from high cost and shaped the rules to keep it.",
+      "against": "The common view, put by Kann, that the regulatory process alone drives the cost",
+      "speaker": "Bret Kugelmass",
+      "at": "00:33:24"
+    }
+  ],
+  "concepts": [
+    "Small Modular Reactor",
+    "Microreactor",
+    "Advanced Reactor",
+    "First-of-a-Kind Plant",
+    "Learning Rate",
+    "Overnight Capital Cost",
+    "Reactor Design Certification",
+    "Combined Operating License",
+    "Nuclear Licensing Reform",
+    "Independent Regulatory Agency",
+    "Averch-Johnson Effect",
+    "Cost-of-Service Regulation",
+    "Energy Security"
+  ],
+  "new_concepts": [
+    {
+      "name": "Advanced Reactor",
+      "definition": "A reactor design that departs from conventional light-water technology, for example by using liquid sodium, molten salt or gas as coolant.",
+      "aliases": [
+        "advanced nuclear reactor"
+      ]
+    },
+    {
+      "name": "Reactor Design Certification",
+      "definition": "NRC approval of a reactor design independent of any site, so that later applications can focus on site-specific questions. It does not allow construction.",
+      "aliases": [
+        "NRC design certification"
+      ]
+    },
+    {
+      "name": "Combined Operating License",
+      "definition": "A single NRC approval under Part 52 to build and operate a reactor, as opposed to the two-step Part 50 route.",
+      "aliases": [
+        "COL",
+        "Part 52 license"
+      ]
+    },
+    {
+      "name": "Nuclear Licensing Reform",
+      "definition": "Changes to how the Nuclear Regulatory Commission reviews reactors, such as deadlines, streamlined rules for new designs or a wider mandate.",
+      "aliases": [
+        "NRC reform"
+      ]
+    },
+    {
+      "name": "Energy Security",
+      "definition": "Confidence that a country can get the energy it needs at tolerable cost despite supply shocks or hostile suppliers.",
+      "aliases": [
+        "security of supply"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bret Kugelmass",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Last Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NuScale Power",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova Hitachi Nuclear Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Ontario Power Generation",
+      "kind": "company"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Vogtle Units 3 and 4 Completion",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Titans of Nuclear",
+      "author": "Bret Kugelmass",
+      "at": "00:02:17"
+    }
+  ],
+  "open_questions": [
+    "How much of the cost rise from 1968 to 1978 came from cost-plus incentives, and how much from new safety rules, inflation and larger designs?",
+    "Could a plant like Point Beach be licensed today, and what would it cost with current labor and safety requirements?",
+    "Can a 20 MW reactor compete on price outside remote and defense markets?",
+    "What would a dual mandate for the NRC look like, and who would judge the trade-off between safety and benefit?"
+  ]
+}

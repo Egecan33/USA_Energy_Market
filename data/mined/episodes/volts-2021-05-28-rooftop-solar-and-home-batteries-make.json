@@ -1,0 +1,431 @@
+{
+  "episode_id": "volts-2021-05-28-rooftop-solar-and-home-batteries-make",
+  "one_liner": "David Roberts reports a 2020 Vibrant Clean Energy model in which rooftop solar and home batteries cut the cost of a 95 percent cleaner US grid by $473 billion through 2050, mainly by flattening demand.",
+  "summary": "This is a read-aloud essay by David Roberts, with no guest, about a December 2020 study by Christopher Clack's firm Vibrant Clean Energy. The usual view is that rooftop solar is a luxury because it costs about 2.5 times as much as utility-scale solar. Roberts says that comparison looks at cost and misses value. Clack's model was changed to see local distribution grids and plan them together with transmission, which Clack believes nobody had done before. Four scenarios compare business as usual with a 95 percent emissions cut, each with and without distributed resources as an option. The model picks large amounts of them. Business as usual becomes $301 billion cheaper through 2050, the clean case $473 billion cheaper, and the clean case with distributed resources ends $88 billion below business as usual. The reason is demand: 20 to 25 percent of US capacity serves about 3 percent of yearly energy, and local solar and batteries shave peaks, so fewer rarely used plants are needed, other assets run more steadily and less renewable output is wasted. The clean case then builds more large wind and solar, not less. There are costs: these scenarios are slightly more expensive for about ten years, and power markets, which the model says will largely collapse in 10 to 20 years without reform, would fail sooner. Roberts concludes that solar homeowners should be paid more, not less. He presents one modeling firm's results with strong enthusiasm, quotes no critic, does not say who paid for the study and does not examine who bears the cost of net metering.",
+  "why_it_matters": "It sets out the argument that small resources should be valued by their effect on the whole system and not by their cost per kilowatt-hour, the point at issue in net metering fights. All the savings are outputs of one firm's 2020 model, in which the grid operator can call on local solar and batteries, so they show what coordinated planning could be worth, not what rooftop solar has delivered.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "data-analytics",
+    "generation",
+    "wholesale-design"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:09",
+      "title": "The case against small-scale energy",
+      "summary": "Roberts states the usual view that distributed resources cost too much, and defines local and long-distance grids."
+    },
+    {
+      "at": "00:05:02",
+      "title": "A model that sees distribution grids",
+      "summary": "Clack's team added local grids to its planning model and compared four scenarios to 2050."
+    },
+    {
+      "at": "00:10:17",
+      "title": "The cost results",
+      "summary": "Savings of $301 billion and $473 billion through 2050, after about ten years of slightly higher spending."
+    },
+    {
+      "at": "00:12:22",
+      "title": "Flattening the demand curve",
+      "summary": "Why shaving rare peaks lowers the need for idle plants and makes other assets work better."
+    },
+    {
+      "at": "00:16:39",
+      "title": "Room for more large renewables",
+      "summary": "Flexible local demand reduces wasted output and falling value, so the model builds more large wind and solar."
+    },
+    {
+      "at": "00:20:00",
+      "title": "Jobs and power markets",
+      "summary": "A job estimate Roberts treats with caution, and a warning that unreformed markets would fail sooner."
+    },
+    {
+      "at": "00:22:02",
+      "title": "Electrification, other benefits and net metering",
+      "summary": "The value roughly doubles in an electrified economy, and Roberts draws conclusions for utilities and solar pay."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Residential solar cost roughly 2.5 times as much per kilowatt-hour as utility-scale solar around 2021, according to NREL figures cited by Roberts, which is why many analysts prefer large projects.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:00:09",
+      "quote": "Residential solar is roughly 2.5 times as expensive as utility scale solar, according to NREL",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vibrant Clean Energy changed its planning model so that it sees local distribution grids and optimizes them together with transmission. Its head, Christopher Clack, believes no earlier model had done this.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:07:07",
+      "quote": "it could bring transmission and distribution systems together in one system and co-optimize them",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Vibrant Clean Energy's 2020 model, a US power system that cuts emissions 95 percent by 2050 is $473 billion cheaper through 2050 when distributed solar and storage are an option.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:10:17",
+      "quote": "CEDER is $473 billion dollars cheaper than CE",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even without a climate goal, the same model finds business as usual $301 billion cheaper through 2050 when distributed resources are included.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:10:17",
+      "quote": "BAU DER is $301 billion cheaper through 2050 than BAU",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 95 percent clean scenario with distributed resources costs $88 billion less through 2050 than business as usual without them in Vibrant Clean Energy's model, before counting health benefits.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:10:17",
+      "quote": "CEDER is $88 billion cheaper than BAU",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clean scenarios with distributed resources cost slightly more for about the first ten years, because the building of local solar and storage comes early and the system savings come later.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:11:19",
+      "quote": "scenarios that decarbonize using DERs are a smidgen more expensive for the first 10 years or so",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clack says about 20 to 25 percent of US generating capacity, some 300 to 350 GW, serves around 3 percent of yearly energy load, because systems are sized for rare peaks.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:13:26",
+      "quote": "roughly 20 to 25% of generation capacity on the US grid, some 300 to 350 gigawatts covers around 3% of the energy load each year",
+      "concepts": [
+        "Peak Demand",
+        "Peaking Power Plant",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the model, distributed resources lower peak demand by an average of 17 percent across the country and reduce the need for utility-scale energy in 80 percent of the hours of the year.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:14:28",
+      "quote": "Not only can DERs shave the peak by an average of 17% nationwide",
+      "concepts": [
+        "Peak Demand",
+        "Load Flexibility",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A flatter demand curve saves money in four ways: fewer plants kept for peaks, steadier running of the rest, less transmission congestion, and the option to move demand to match variable supply.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:14:28",
+      "quote": "a more level demand curve means that all generators on the system will run more consistently with fewer ramps up and down",
+      "concepts": [
+        "Load Flexibility",
+        "Transmission Congestion",
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rooftop solar can be worth more than cheaper large-scale solar, since the model values where and when it helps the system and not only its cost per kilowatt-hour, Roberts argues.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:15:37",
+      "quote": "even though rooftop solar may cost more than centralized solar on a per kilowatt-hour basis, its value is greater",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resources increase large-scale renewables in the model: the clean scenario with them builds 800 GW each of utility wind and solar, while the one without them builds 60 GW less wind and 50 GW less solar.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:17:50",
+      "quote": "CE builds 60 gigawatts less wind and 50 less solar, though slightly more batteries",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Local storage and flexible demand virtually end the waste of surplus renewable output through 2045 in Vibrant's model, and slow the fall in value that comes when many wind and solar plants produce at the same hours.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:16:39",
+      "quote": "DERs virtually eliminate curtailment or discarding of renewable energy due to temporary oversupply through 2045",
+      "concepts": [
+        "Renewable Curtailment",
+        "Market Value of Renewable Generation",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resources would speed the failure of today's power markets, because they cut the peak prices that pay generators and bring in more plants that can bid at zero.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:21:01",
+      "quote": "they will reduce demand peaks, which produce a great deal of value in current markets",
+      "concepts": [
+        "Missing Money",
+        "Short-Run Marginal Cost",
+        "Peaking Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When the whole economy is electrified and decarbonized, the value of distributed resources to the grid about doubles in the model, saving a trillion dollars compared with a plan without them.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:22:02",
+      "quote": "An economy-wide decarbonization scenario that makes use of DERs saves a trillion dollars relative to one that doesn't",
+      "concepts": [
+        "Electrification",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clack says the change to his model was only four paragraphs of code, kept simple so that others could copy it. He expects other models to show similar trends, though perhaps smaller savings.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:23:02",
+      "quote": "Maybe they wouldn't show as much savings as we do because of different model logic",
+      "concepts": [
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts reads the results as evidence against cutting net metering pay: solar homeowners lower costs for all ratepayers and, if anything, should be paid more.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:24:11",
+      "quote": "Vibrance modeling shows that if anything, they should be paid more",
+      "concepts": [
+        "Net Energy Metering",
+        "Cost Shifting",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Modeled saving from distributed resources in a 95 percent clean US power system, through 2050",
+      "value": "473",
+      "unit": "billion $",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:10:17"
+    },
+    {
+      "metric": "Modeled saving from distributed resources under business as usual, through 2050",
+      "value": "301",
+      "unit": "billion $",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:10:17"
+    },
+    {
+      "metric": "Modeled saving of the clean scenario with distributed resources against business as usual without them, through 2050",
+      "value": "88",
+      "unit": "billion $",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:10:17"
+    },
+    {
+      "metric": "Cost of residential solar relative to utility-scale solar, per NREL",
+      "value": "roughly 2.5",
+      "unit": "times",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:00:09"
+    },
+    {
+      "metric": "Generating capacity that serves about 3 percent of yearly energy load",
+      "value": "300 to 350",
+      "unit": "GW",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:13:26"
+    },
+    {
+      "metric": "Average modeled peak reduction from distributed resources",
+      "value": "17",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:14:28"
+    },
+    {
+      "metric": "Distributed solar added through 2025 in the clean scenario with distributed resources",
+      "value": "75",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:11:19"
+    },
+    {
+      "metric": "Distributed storage added through 2025 in the clean scenario with distributed resources",
+      "value": "27",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:11:19"
+    },
+    {
+      "metric": "Additional jobs per year in scenarios with distributed resources, a figure Roberts says he is unsure about",
+      "value": "1 million",
+      "unit": "jobs per year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:20:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Cost is not value",
+      "explanation": "Compare resources by what they save the whole system, not by cost per kilowatt-hour. A dearer unit at the right place and time can be worth more than a cheaper one far from demand.",
+      "speaker": "David Roberts",
+      "at": "00:18:59"
+    },
+    {
+      "name": "What the model cannot see gets no value",
+      "explanation": "Planning models that treat local grids as fixed demand will never choose resources located there. Before trusting a result that leaves an option out, check whether the model was able to pick it.",
+      "speaker": "David Roberts",
+      "at": "00:06:04"
+    },
+    {
+      "name": "Complements, not rivals",
+      "explanation": "Small local resources steady demand, which lets the grid absorb more variable output from large plants. A choice framed as one or the other can miss that each raises the value of the other.",
+      "speaker": "David Roberts",
+      "at": "00:05:02"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US electricity markets will basically collapse within 10 to 20 years of 2021 if they are not reformed, according to Vibrant Clean Energy's modeling as reported by Roberts.",
+      "speaker": "David Roberts",
+      "at": "00:20:00",
+      "quote": "current electricity markets, if they are not reformed, basically collapse in the next 10 to 20 years",
+      "deadline": "2041"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "The value of distributed resources",
+      "position": "Their value to the whole system exceeds their higher unit cost, so they lower total cost instead of diverting money from large projects.",
+      "against": "The common view among energy analysts that public money is better spent on utility-scale energy",
+      "speaker": "David Roberts",
+      "at": "00:00:09"
+    },
+    {
+      "topic": "Pay for rooftop solar exports",
+      "position": "Homeowners should be paid more, if anything, because they help lower rates for everyone.",
+      "against": "Utilities, in California and elsewhere, that want to reduce net metering payments",
+      "speaker": "David Roberts",
+      "at": "00:24:11"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Capacity Expansion Model",
+    "Levelized Cost of Energy",
+    "Peak Demand",
+    "Peaking Power Plant",
+    "Load Flexibility",
+    "Renewable Curtailment",
+    "Market Value of Renewable Generation",
+    "Net Energy Metering",
+    "Electrification",
+    "Missing Money"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Christopher Clack",
+      "kind": "person"
+    },
+    {
+      "name": "Vibrant Clean Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Renewable Energy Laboratory",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "A New Roadmap for the Lowest Cost Grid",
+      "author": "Vibrant Clean Energy",
+      "at": "00:05:02"
+    },
+    {
+      "kind": "podcast",
+      "title": "The Energy Transition Show, interview with Christopher Clack",
+      "author": "Chris Nelder",
+      "at": "00:18:59"
+    }
+  ],
+  "open_questions": [
+    "How much of the modeled saving remains if home batteries follow owners' preferences and not the grid operator's needs?",
+    "Have other planning models that include distribution grids found savings of similar size?",
+    "How should solar homeowners be paid so that system savings reach customers without solar?",
+    "What market design would pay for reliability when most supply bids at zero?"
+  ]
+}

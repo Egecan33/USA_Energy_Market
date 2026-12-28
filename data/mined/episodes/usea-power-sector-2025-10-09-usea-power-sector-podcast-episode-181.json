@@ -1,0 +1,67 @@
+{
+  "episode_id": "usea-power-sector-2025-10-09-usea-power-sector-podcast-episode-181",
+  "one_liner": "Exelon's COO says PJM's capacity market cannot by itself bring the new plants that data center demand needs, and argues for regulated generation as one of several tools, a role his wires-only company would support.",
+  "summary": "Herman Trabish interviews Mike Innocenzo, chief operating officer of Exelon, whose utilities serve about 10.7 million customers in cities including Chicago, Philadelphia, Baltimore and Washington. Innocenzo names three drivers of grid investment: load growth, a changing mix of power plants and an old network that must be renewed. For large data centers, speed matters most, so Exelon first uses spare capacity and then seeks faster permitting and siting. On bills, he says the recent pressure comes largely from the cost of supply, which a wires-only company passes through, and only partly from utility investment, which has run at a similar level for 10 to 15 years. Data centers that bring their own generation would help, but so would flexible demand, batteries and energy efficiency, because the grid has plenty of room on a 70 degree day and needs every resource on a 95 degree one. Rate design must make large loads pay a fair share, so that new demand spreads fixed costs. Exelon has also put up a $50 million relief fund paid by shareholders, which he calls short-term help. On PJM, he argues that a capacity price works to keep existing plants available but is hard to use for an asset that takes five to seven years to build and runs for 30. States and regulators will need to step in, possibly with regulated generation. Trabish raises managed electric vehicle charging at Baltimore Gas and Electric as one way to shift demand. Innocenzo closes with an all of the above view of supply, including nuclear and natural gas.",
+  "why_it_matters": "A senior executive of a group with six regulated utilities says on record that the PJM market will need help from states, and names regulated generation as an option. The company has a stake in that position, since it supplies no power today and says it would support such a model. His split between supply cost and wires cost is also the utility's own reading, and the interview does not test it.",
+  "signal": 2,
+  "pillars": ["utilities-finance", "retail-affordability", "demand-load-growth", "capacity-adequacy"],
+  "guests": [
+    {"name": "Mike Innocenzo", "role": "Chief Operating Officer and Executive Vice President", "org": "Exelon"}
+  ],
+  "sections": [
+    {"at": "00:01:11", "title": "Three drivers of grid investment", "summary": "Load growth, a changing supply mix and an aging network each call for spending, and projects should serve all three."},
+    {"at": "00:04:36", "title": "Connecting large loads", "summary": "Data centers want speed, so Exelon uses spare capacity first and asks for permitting and siting reform."},
+    {"at": "00:06:47", "title": "What is raising bills", "summary": "Innocenzo points mostly to supply cost, and lists own generation, flexible demand, rate design and customer aid as tools."},
+    {"at": "00:13:06", "title": "Limits of the PJM capacity market", "summary": "A three-year price suits existing plants but not a new one with a 30-year life, so states may need to act."},
+    {"at": "00:15:17", "title": "Smoothing demand", "summary": "The grid runs at 50 to 60 percent on mild days, so shifting load with price signals and storage has value."},
+    {"at": "00:17:35", "title": "Long-term planning", "summary": "A more flexible and resilient grid, smart meters, automation and all types of supply."}
+  ],
+  "claims": [
+    {"text": "Exelon's COO says recent bill increases come largely from the price of the electricity commodity and only partly from grid spending, which he says has run at the same level for 10 to 15 years while bills stayed moderate.", "kind": "opinion", "speaker": "Mike Innocenzo", "at": "00:06:47", "quote": "we've started to see pressures on the customer bill largely due to the price of commodity", "concepts": ["Residential Electric Bill", "Supply Charge", "Delivery Charge"], "confidence": "medium"},
+    {"text": "Exelon owns only wires, so the cost of generation is a pass-through on its customers' bills.", "kind": "fact", "speaker": "Mike Innocenzo", "at": "00:06:47", "quote": "we're a company that is a wires only company", "concepts": ["Supply Charge", "Delivery Charge"], "confidence": "high"},
+    {"text": "A capacity price suits existing plants better than new ones, says Exelon's COO: a price set for three years is hard to use for a plant that takes five to seven years to build and must run for 30.", "kind": "mechanism", "speaker": "Mike Innocenzo", "at": "00:13:06", "quote": "it's hard to use a three year capacity price to encourage a build of a new asset that's going to take five to seven years to build", "concepts": ["Capacity Market", "Base Residual Auction", "Resource Adequacy"], "confidence": "medium"},
+    {"text": "Exelon believes PJM's current tools will not be adequate to meet new demand, although it says PJM is managing as well as it can.", "kind": "opinion", "speaker": "Mike Innocenzo", "at": "00:13:06", "quote": "the current tools that PJM has in the current system is not going to be adequate", "concepts": ["Capacity Market", "Resource Adequacy", "Load Growth"], "confidence": "medium"},
+    {"text": "Exelon is advocating that some new demand may need to be met by regulated generation, with states and regulators stepping in beside the PJM market. A regulated plant would be a new business for a wires-only utility group.", "kind": "opinion", "speaker": "Mike Innocenzo", "at": "00:13:06", "quote": "maybe some need for a regulated generation to meet some of that demand as well", "concepts": ["Utility-Owned Generation", "Rate Base"], "confidence": "high"},
+    {"text": "Grid stress is a matter of a few hot days: Exelon's COO says the system has plenty of capacity on a 70 degree day and may use only 50 to 60 percent of it, while a 95 degree day needs every resource.", "kind": "number", "speaker": "Mike Innocenzo", "at": "00:15:17", "quote": "we might only be using 50 to 60 percent capacity on the grid", "concepts": ["Load Flexibility", "Grid Utilization Metric"], "confidence": "medium"},
+    {"text": "Data centers that bring their own generation would help affordability in some cases, but flexible demand, peak shaving and batteries can also cover the hottest days, according to Exelon's COO.", "kind": "opinion", "speaker": "Mike Innocenzo", "at": "00:06:47", "quote": "that's certainly one tool um that would be very helpful uh in some cases but it does it's not the only tool", "concepts": ["Load Flexibility", "Data Center"], "confidence": "medium"},
+    {"text": "New large loads can lower costs for everyone only with the right rate design, because then they spread fixed grid costs over more customers and more megawatts.", "kind": "mechanism", "speaker": "Mike Innocenzo", "at": "00:09:49", "quote": "new load and new demand can help spread those fixed costs over more customers and over more megawatts", "concepts": ["Large Load Tariff", "Rate Design", "Large Load Rate Impact"], "confidence": "medium"},
+    {"text": "Exelon says its rates are about 21% below the average of 20 major US cities.", "kind": "number", "speaker": "Mike Innocenzo", "at": "00:08:46", "quote": "Exelon's rates are about 21% lower than the average of those major 20 cities", "concepts": ["Average Retail Price"], "confidence": "medium"},
+    {"text": "Exelon set up a $50 million customer relief fund paid by shareholders in 2025 to help with higher energy costs, and its COO says it is not a long-term plan.", "kind": "fact", "speaker": "Mike Innocenzo", "at": "00:09:49", "quote": "which is a $50 million payment paid for our shareholders", "concepts": ["Energy Affordability"], "confidence": "high"},
+    {"text": "Large data center customers care about speed of connection as well as size, so Exelon uses existing spare capacity first and works on faster permitting, siting and connection where it must build.", "kind": "fact", "speaker": "Mike Innocenzo", "at": "00:04:36", "quote": "speed to market is is really important for a lot of these suppliers", "concepts": ["Speed to Power", "Large Load Interconnection"], "confidence": "high"},
+    {"text": "Nearly all of Exelon's 10.7 million customers have smart meters, which the company uses to manage the grid.", "kind": "fact", "speaker": "Mike Innocenzo", "at": "00:18:43", "quote": "we now have just about all of our 11 million, 10.7 million customers all on smart meters", "concepts": ["Advanced Metering Infrastructure"], "confidence": "high"}
+  ],
+  "numbers": [
+    {"metric": "Exelon utility customers", "value": "10.7", "unit": "million", "as_of": "2025-10", "region": "Exelon service areas", "speaker": "Mike Innocenzo", "at": "00:18:43"},
+    {"metric": "Exelon rates against the average of 20 major cities, company figure", "value": "about 21 lower", "unit": "percent", "as_of": "2025", "region": "Exelon service areas", "speaker": "Mike Innocenzo", "at": "00:08:46"},
+    {"metric": "Exelon customer relief fund", "value": "50", "unit": "million $", "as_of": "2025", "region": "Exelon service areas", "speaker": "Mike Innocenzo", "at": "00:09:49"},
+    {"metric": "Share of grid capacity in use on a mild day, rough estimate", "value": "50 to 60", "unit": "percent", "as_of": "2025-10", "region": "Philadelphia area", "speaker": "Mike Innocenzo", "at": "00:15:17"},
+    {"metric": "Time to build a new generation asset", "value": "5 to 7", "unit": "years", "as_of": "2025-10", "region": "PJM", "speaker": "Mike Innocenzo", "at": "00:13:06"}
+  ],
+  "mental_models": [
+    {"name": "Match the price term to the asset life", "explanation": "A price signal set for a few years can keep an existing plant available, but it is weak support for an asset that needs years to build and decades to pay back. New build needs another design or a different source of certainty.", "speaker": "Mike Innocenzo", "at": "00:13:06"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "Whether the capacity market can bring new supply", "position": "Capacity prices encourage existing resources to show up, but states and regulators will need to add other designs, possibly regulated generation, to get new plants built.", "against": "Reliance on PJM's market alone to meet data center demand", "speaker": "Mike Innocenzo", "at": "00:13:06"}
+  ],
+  "concepts": ["Capacity Market", "Base Residual Auction", "Resource Adequacy", "Load Growth", "Data Center", "Load Flexibility", "Large Load Tariff", "Large Load Interconnection", "Large Load Rate Impact", "Rate Design", "Time-of-Use Rate", "Energy Affordability", "Residential Electric Bill", "Supply Charge", "Delivery Charge", "Advanced Metering Infrastructure", "Grid-Enhancing Technology", "Rate Base", "Speed to Power"],
+  "new_concepts": [
+    {"name": "Utility-Owned Generation", "definition": "Power plants owned by a regulated utility and paid for through its rates, including proposals to let wires-only utilities in restructured states build plants again.", "aliases": ["regulated generation", "rate-based generation"]}
+  ],
+  "entities": [
+    {"name": "Exelon", "kind": "company"},
+    {"name": "Mike Innocenzo", "kind": "person"},
+    {"name": "Herman K. Trabish", "kind": "person"},
+    {"name": "PJM Interconnection", "kind": "market"},
+    {"name": "PECO Energy", "kind": "company"},
+    {"name": "Baltimore Gas and Electric", "kind": "company"},
+    {"name": "Commonwealth Edison", "kind": "company"},
+    {"name": "United States Energy Association", "kind": "organization"}
+  ],
+  "references": [],
+  "open_questions": [
+    "Would regulated generation owned by Exelon lower customer bills, or add utility returns on top of market costs?",
+    "What share of recent bill increases at each Exelon utility came from supply and what share from grid spending?",
+    "How much peak demand could managed charging, storage and flexible data centers remove on the hottest days?"
+  ]
+}

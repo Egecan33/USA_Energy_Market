@@ -1,0 +1,586 @@
+{
+  "episode_id": "catalyst-2024-02-08-2024-trends-batteries-transferable-tax-credits",
+  "one_liner": "Nat Bullard's 2024 data deck shows solar and storage still accelerating, while financing, not hardware, now decides project cost, and small tax credit sales trade at far deeper discounts than large ones.",
+  "summary": "Shayle Kann walks through selected slides from analyst Nat Bullard's 200-page decarbonization deck, the first of two parts. They start with what is going well. Global solar installations rose from 252 GW in 2022 to about 440 GW in 2023 amid heavy module oversupply, LEDs passed half of global residential lighting sales, and grid storage additions jumped to about 100 GWh. Kann notes that module prices matter less than ever to US solar costs, since power purchase prices rose while modules got cheaper. The finance section explains why. In a renewable project, financing is about a quarter of total cost at a 4% cost of capital and about 60% at 12%, and developers cannot influence the risk-free rate. The new market for tax credit transfers is young but behaves sensibly: deals under $1 million clear at 84 to 86 cents on the dollar, and those around $50 million at 94 to 96 cents. Bullard welcomes this as a move toward a more open market. A trade that was long clean energy and short traditional energy made large gains to 2020 and then lost heavily, and both warn against assuming that one side must fall for the other to rise. On batteries, Asia makes about 94% of cells, and LFP went from 5% to 42% of electric vehicle batteries in four years, mainly in China. California's cut to net metering shrank rooftop solar but made batteries common. Lithium prices rose tenfold and then collapsed. Kann closes with a warning for recyclers: announced capacity of about 10 million tons by 2030 against about 2 million tons of material. Kann invests in climate companies, and the data come from sources Bullard compiled.",
+  "why_it_matters": "It gives early price points for the tax credit transfer market, with discounts that depend on deal size, and a simple picture of how interest rates drive renewable costs. The California battery shift shows how removing an incentive reshapes a market. The figures date from early 2024 and cover 2023 or before, so treat them as a baseline and not as current levels.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "storage-flexibility",
+    "project-finance-development",
+    "federal-policy-tax",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Nat Bullard",
+      "role": "Independent climate technology analyst and writer; formerly at BloombergNEF",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:03",
+      "title": "Emissions per person since 1973",
+      "summary": "Greenhouse gas emissions per capita peaked in the 1970s and have been roughly flat since."
+    },
+    {
+      "at": "00:04:06",
+      "title": "Solar's growth and module prices",
+      "summary": "Installations jumped in 2023 amid oversupply, and modules became both cheaper and more efficient."
+    },
+    {
+      "at": "00:12:09",
+      "title": "LED lighting and land use",
+      "summary": "LEDs passed half of residential lighting sales; Amazon deforestation and land use emissions fell."
+    },
+    {
+      "at": "00:18:14",
+      "title": "Grid storage",
+      "summary": "Storage additions in 2023 beat forecasts by a wide margin."
+    },
+    {
+      "at": "00:20:14",
+      "title": "Transferable tax credits",
+      "summary": "First-year pricing shows deeper discounts on small deals."
+    },
+    {
+      "at": "00:26:19",
+      "title": "Cost of capital",
+      "summary": "Financing grows from a quarter to well over half of project cost as rates rise."
+    },
+    {
+      "at": "00:28:20",
+      "title": "Long clean, short dirty",
+      "summary": "A paired equity strategy that won big and then lost, and why the two sides are not mirror images."
+    },
+    {
+      "at": "00:34:24",
+      "title": "Who makes batteries, and which kind",
+      "summary": "Asian dominance and the rapid shift to LFP."
+    },
+    {
+      "at": "00:40:27",
+      "title": "California rooftop solar and lithium prices",
+      "summary": "Batteries attach once net metering is cut; lithium's price swing reaches battery makers."
+    },
+    {
+      "at": "00:44:28",
+      "title": "Battery recycling",
+      "summary": "Announced capacity far exceeds the material expected by 2030."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Global solar installations rose from 252 GW in 2022 to an estimated 440 GW in 2023, a growth rate that does not suggest a maturing market.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:06:07",
+      "quote": "went from 252 gaw in 2022 to 440 in 2023",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar module prices had crashed by early 2024 because makers were heavily oversupplied even with record installations, a cycle that Bullard says tends to push the market to grow further.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:08:09",
+      "quote": "module prices have crashed because we are currently super oversupplied",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Module cost now matters less to the price of solar power than ever, because no other part of a project's cost has fallen as fast; US solar contract prices rose over the period in which modules got cheaper.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:12:09",
+      "quote": "solar module prices have continued to decline while on the other hand at least in the United States the cost of solar ppas has increased",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Typical solar module efficiency rose from about 15% in 2012 to 21%, roughly a 40% relative gain, while module prices also fell steeply.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:08:09",
+      "quote": "it's now 21% efficiency that's pretty extraordinary",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "LEDs made up more than half of global residential lighting sales in 2022, from about 1% in 2010, helping to cut lighting's share of world electricity use to barely over 10%.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:12:09",
+      "quote": "more than 50% of all Global residential lighting sales in 2022 were light emitting diodes",
+      "concepts": [
+        "Energy Efficiency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 100 GWh of storage was added to grids worldwide in 2023, up from about 30 GWh in 2022, and BloombergNEF raised its projection by 30% to 40% as Bullard recalls.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:20:14",
+      "quote": "about 100 gwatt hours of Total storage",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Inflation Reduction Act lets developers sell tax credits for cash; before it, they had to use the credits themselves or bring in a tax equity investor as a part owner of the project.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:20:14",
+      "quote": "for the first time you can transfer your tax Equity credits",
+      "concepts": [
+        "Tax Credit Transfer",
+        "Tax Equity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the first year of US tax credit transfers, deals under $1 million sold at 84 to 86 cents on the dollar, a 16% to 19% return for the buyer, and deals near $50 million at 94 to 96 cents, a 4% to 6% return, per Basis Climate.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:22:15",
+      "quote": "you're getting like an 84 to 86 Cent price",
+      "concepts": [
+        "Tax Credit Transfer Price",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tax credit buyers demand bigger discounts on small deals because of aggregation work and the risks of smaller assets, while large deals compete with tax equity and near risk-free assets such as Treasury bills.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:22:15",
+      "quote": "the smaller the transaction the deeper the discount to par value is",
+      "concepts": [
+        "Tax Credit Transfer Price",
+        "Tax Equity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a renewable project, financing is about 25% of total cost at a 4% cost of capital and about 60% at 12%, because nearly all spending is upfront.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:26:19",
+      "quote": "if you're up in the 12% cost of capital range now 60% of your total all-in project cost is your financing",
+      "concepts": [
+        "Weighted Average Cost of Capital",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Renewable developers have almost no control over the biggest driver of their capital cost, the risk-free rate, and project returns must sit above it, with extra for currency or sovereign risk in markets such as India or South Africa.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:28:20",
+      "quote": "the single biggest never could have to move that is the risk-free rate itself",
+      "concepts": [
+        "Weighted Average Cost of Capital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A strategy long a clean energy fund and short a traditional energy fund earned excess returns in 2018 to 2020, 160% in the last year, then lost about 77% in 2021 and kept losing through September 2023, per Bernstein.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:30:22",
+      "quote": "kind of Unwound so it would have really stung in 2021",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gains in clean energy shares do not require losses in fossil fuel shares: in some periods both did well, and money leaving oil and gas may go to real estate or technology for yield or liquidity instead of clean energy.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:32:22",
+      "quote": "false sense of correlation between if long this then short that",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "All ten of the largest battery cell makers are in Asia, which has about 94% of world production; unlike solar, the business is not only Chinese, since South Korean and Japanese firms still rank in the top five.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:34:24",
+      "quote": "all 10 of the top 10 largest battery cell manufacturers are now in Asia",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lithium iron phosphate went from about 5% of electric vehicle batteries in 2019 to 42% in 2023, largely because of the Chinese market.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:36:25",
+      "quote": "lfp went from 5% of EV batteries in 2019",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery chemistries are likely to split by use, with nickel-based cells for high performance, LFP for mainstream cars and some role for sodium, unlike solar, where one design tended to displace the rest.",
+      "kind": "forecast",
+      "speaker": "Nat Bullard",
+      "at": "00:38:26",
+      "quote": "some separation based on use cases",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Sodium-Ion Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California's cut to net metering sharply shrank residential solar volumes but lifted battery attachment from a couple of percent of new systems in mid-2023 to almost 25% by early 2024, since solar without a battery rarely made economic sense.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:40:27",
+      "quote": "it was like a couple of percent of systems had a battery attached in the middle of 2023 and now like almost 25% do",
+      "concepts": [
+        "Net Energy Metering",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lithium prices rose about tenfold from January 2020 to late 2022 and then collapsed, which should lower battery prices over time but weakens the signal to open new mines.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:42:28",
+      "quote": "went up by like a factor of about 10 over the course of two and a half years",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Announced battery recycling capacity for 2030 is about 10 million tons a year against about 2 million tons of end-of-life batteries and production scrap, so plants would run at about 20% on average, per Circular Energy Storage data.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:46:30",
+      "quote": "2 million tons per year of combined end of life batteries and production scrap",
+      "concepts": [
+        "Battery Recycling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The supply of batteries for recycling depends on when a battery's life ends: many may be driven on in other countries or reused off grid, which uses materials more efficiently but starves recyclers.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:46:30",
+      "quote": "you're competing in that end of life category",
+      "concepts": [
+        "Battery Recycling",
+        "Second-Life Battery"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Global solar installations",
+      "value": "about 440",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "World",
+      "speaker": "Shayle Kann",
+      "at": "00:04:06"
+    },
+    {
+      "metric": "Global solar installations",
+      "value": "252",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "World",
+      "speaker": "Nat Bullard",
+      "at": "00:06:07"
+    },
+    {
+      "metric": "Solar installations in China",
+      "value": "over 200",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "China",
+      "speaker": "Nat Bullard",
+      "at": "00:06:07"
+    },
+    {
+      "metric": "Grid storage additions",
+      "value": "about 100",
+      "unit": "GWh",
+      "as_of": "2023",
+      "region": "World",
+      "speaker": "Nat Bullard",
+      "at": "00:20:14"
+    },
+    {
+      "metric": "Tax credit transfer price, deals under $1 million",
+      "value": "84 to 86",
+      "unit": "cents per dollar of credit",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:22:15"
+    },
+    {
+      "metric": "Tax credit transfer price, deals around $50 million",
+      "value": "94 to 96",
+      "unit": "cents per dollar of credit",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:22:15"
+    },
+    {
+      "metric": "Buyer's return on investment, tax credit deals under $1 million",
+      "value": "16 to 19",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:22:15"
+    },
+    {
+      "metric": "Financing share of total renewable project cost at a 4% cost of capital",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:26:19"
+    },
+    {
+      "metric": "Financing share of total renewable project cost at a 12% cost of capital",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:26:19"
+    },
+    {
+      "metric": "Asia's share of battery cell production",
+      "value": "about 94",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Asia",
+      "speaker": "Shayle Kann",
+      "at": "00:34:24"
+    },
+    {
+      "metric": "LFP share of electric vehicle batteries",
+      "value": "42",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "World",
+      "speaker": "Shayle Kann",
+      "at": "00:36:25"
+    },
+    {
+      "metric": "Share of new California residential solar systems with a battery",
+      "value": "almost 25",
+      "unit": "percent",
+      "as_of": "2024-01",
+      "region": "California",
+      "speaker": "Nat Bullard",
+      "at": "00:40:27"
+    },
+    {
+      "metric": "Announced battery recycling capacity for 2030",
+      "value": "about 10",
+      "unit": "million tons per year",
+      "as_of": "2030",
+      "region": "World",
+      "speaker": "Shayle Kann",
+      "at": "00:46:30"
+    },
+    {
+      "metric": "Projected end-of-life batteries and production scrap in 2030",
+      "value": "about 2",
+      "unit": "million tons per year",
+      "as_of": "2030",
+      "region": "World",
+      "speaker": "Shayle Kann",
+      "at": "00:46:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Markets respond to incentives, and to their removal",
+      "explanation": "Taking an incentive away creates new behavior as surely as adding one. When California cut net metering, solar shrank and batteries became the normal attachment.",
+      "speaker": "Nat Bullard",
+      "at": "00:40:27"
+    },
+    {
+      "name": "Capital-heavy assets are interest rate assets",
+      "explanation": "When nearly all cost is upfront, the cost of capital can outweigh hardware. Test a project's cost at 4% and at 12% before crediting or blaming equipment prices.",
+      "speaker": "Shayle Kann",
+      "at": "00:26:19"
+    },
+    {
+      "name": "Long one thing does not mean short its rival",
+      "explanation": "A belief that a new industry will win over decades does not make its incumbent a good short today. Each has its own cash flows, debts and price drivers.",
+      "speaker": "Nat Bullard",
+      "at": "00:32:22"
+    },
+    {
+      "name": "Trust factory commitments over lab results",
+      "explanation": "Research shows what might come; a large company committing to volume production shows what it expects to work and gives the market a chance to test it.",
+      "speaker": "Nat Bullard",
+      "at": "00:38:26"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The capacity to recycle batteries will far exceed the material available for recycling through 2030.",
+      "speaker": "Nat Bullard",
+      "at": "00:44:28",
+      "quote": "likely to be recycled pretty much all the way through 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "Battery prices will probably come down as the collapse in lithium prices works through contracts.",
+      "speaker": "Nat Bullard",
+      "at": "00:42:28",
+      "quote": "it will have to mean that battery prices probably come down",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether solar growth is about to level off",
+      "position": "Installations could double again, since makers have ample capacity and every reasoned limit set so far has been passed.",
+      "against": "The recurring temptation among analysts to look for a ceiling on solar growth",
+      "speaker": "Nat Bullard",
+      "at": "00:08:09"
+    }
+  ],
+  "concepts": [
+    "Learning Rate",
+    "Levelized Cost of Energy",
+    "Power Purchase Agreement",
+    "Energy Efficiency",
+    "Battery Energy Storage System",
+    "Tax Credit Transfer",
+    "Tax Credit Transfer Price",
+    "Tax Equity",
+    "Weighted Average Cost of Capital",
+    "Lithium Iron Phosphate Battery",
+    "Sodium-Ion Battery",
+    "Net Energy Metering",
+    "Behind-the-Meter Storage",
+    "Battery Recycling",
+    "Second-Life Battery"
+  ],
+  "new_concepts": [
+    {
+      "name": "Energy Efficiency",
+      "definition": "Getting the same service, such as light or cooling, from less energy.",
+      "aliases": [
+        "efficiency measures"
+      ]
+    },
+    {
+      "name": "Battery Recycling",
+      "definition": "Recovery of materials such as lithium and nickel from end-of-life batteries and production scrap.",
+      "aliases": [
+        "lithium-ion battery recycling",
+        "battery material recovery"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "BloombergNEF",
+      "kind": "company"
+    },
+    {
+      "name": "Crux",
+      "kind": "company"
+    },
+    {
+      "name": "Basis Climate",
+      "kind": "company"
+    },
+    {
+      "name": "Circular Energy Storage",
+      "kind": "company"
+    },
+    {
+      "name": "CATL",
+      "kind": "company"
+    },
+    {
+      "name": "BYD",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Nat Bullard",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Decarbonization: Stocks and flows, abundance and scarcity, net zero",
+      "author": "Nathaniel Bullard",
+      "at": "00:02:03"
+    },
+    {
+      "kind": "dataset",
+      "title": "Basis Climate data on tax credit transfer pricing",
+      "author": "Basis Climate",
+      "at": "00:24:19"
+    },
+    {
+      "kind": "report",
+      "title": "Bernstein research on a long clean energy, short traditional energy strategy",
+      "author": "Bernstein",
+      "at": "00:30:22"
+    },
+    {
+      "kind": "dataset",
+      "title": "Circular Energy Storage data on battery recycling supply and capacity",
+      "author": "Circular Energy Storage",
+      "at": "00:44:28"
+    }
+  ],
+  "open_questions": [
+    "Will discounts on small tax credit transfers narrow as more buyers and data enter the market?",
+    "What are batteries' real end-of-life dates once reuse and export are counted?",
+    "Will battery makers outside Asia gain share as plants under construction open?",
+    "Did the loss of net metering value in California cut total solar growth by more than batteries added in grid value?"
+  ]
+}

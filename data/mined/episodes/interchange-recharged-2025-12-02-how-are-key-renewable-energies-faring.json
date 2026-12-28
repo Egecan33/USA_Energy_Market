@@ -1,0 +1,99 @@
+{
+  "episode_id": "interchange-recharged-2025-12-02-how-are-key-renewable-energies-faring",
+  "one_liner": "Wood Mackenzie's Bridget van Dorsten reviews 2025 through old clips: oil majors retreat from low carbon, hydrogen survives where offtake is firm, geothermal kept its US tax credits, and wind is squeezed by policy uncertainty and deadlines.",
+  "summary": "Guest host Bridget van Dorsten, a hydrogen analyst at Wood Mackenzie, replays parts of four 2025 interviews and updates each in December. The first covers oil majors cutting renewable investment. Wood Mackenzie's Tom Ellacott says fast, ambitious targets pushed companies into expensive acquisitions, while TotalEnergies did better by growing oil, gas and power together. Ben Dell of Kimmeridge, which is building an integrated gas business of its own, points to Shell's LNG position. On hydrogen, van Dorsten explains that even $2/kg, a price nowhere near reached, equals about $15/MMBtu, far above Henry Hub though closer to European gas prices, so buyers need a mandate. Europe's Renewable Energy Directive is the main one, but Wood Mackenzie doubts its 2030 volumes. Since then ExxonMobil delayed its Baytown plant, the US shortened the window for the hydrogen credit and ended over $2.7 billion in awards, and most of the capacity that won a European Hydrogen Bank round withdrew. More than 6 million tons a year of low-carbon hydrogen is nevertheless operating or under construction, nearly all of it for refineries' own use or with long-term offtake. In a July clip, engineer John Plack says geothermal has fared better, with strong federal customer interest in resilience and little from utilities so far. In a May clip about the House version of the tax bill, Stephen Maldonado says foreign entity rules would disqualify any wind project, and that uncertainty and a 2028 in-service date squeeze developers from both ends. Van Dorsten adds that wind installations fell about 60% in the first half of 2025, that some delayed projects have restarted, and that the next six months will show whether the sector recovers.",
+  "why_it_matters": "It is a useful year-end check on which hydrogen projects were moving: those with an offtaker or a mandate. The clips date from earlier in 2025, and the wind discussion describes a House draft; outside the episode, the enacted law set different wind deadlines, so do not take 2028 as the current rule, although van Dorsten still speaks of a 2028 tax credit window in her December update. Several speakers have a stake: Dell invests in gas and LNG, and Plack works on geothermal for federal and utility clients.",
+  "signal": 3,
+  "pillars": ["federal-policy-tax", "generation", "project-finance-development", "natural-gas"],
+  "guests": [
+    { "name": "Tom Ellacott", "role": "Senior vice president", "org": "Wood Mackenzie" },
+    { "name": "Ben Dell", "role": "Managing partner", "org": "Kimmeridge" },
+    { "name": "Carl Cho", "role": null, "org": "Citibank" },
+    { "name": "John Plack", "role": "Engineer leading clean energy projects for federal and utility clients", "org": null },
+    { "name": "Stephen Maldonado", "role": "Wind analyst at the time of the interview", "org": "Wood Mackenzie" }
+  ],
+  "sections": [
+    { "at": "00:02:14", "title": "Oil majors step back", "summary": "BP, Shell and Equinor cut renewable investment, and Ellacott and Dell discuss what worked better." },
+    { "at": "00:08:44", "title": "Hydrogen: cost and mandates", "summary": "The green premium is large, and only Europe has legislated demand." },
+    { "at": "00:15:26", "title": "Hydrogen update, December 2025", "summary": "Delays and withdrawals in the US and Europe, with progress where offtake is firm." },
+    { "at": "00:19:53", "title": "Geothermal", "summary": "Tax support survived, and federal customers value on-site, round-the-clock supply." },
+    { "at": "00:26:20", "title": "Wind and the House tax bill", "summary": "In May 2025 foreign entity rules and a 2028 in-service date alarmed developers." },
+    { "at": "00:35:05", "title": "Wind update, December 2025", "summary": "Some offshore projects restarted, but supply chains and deadlines keep developers cautious." }
+  ],
+  "claims": [
+    { "text": "Ellacott says oil majors that set very ambitious low-carbon targets put themselves under pressure to buy mature assets at a premium, one factor behind the later retreat of some of them.", "kind": "mechanism", "speaker": "Tom Ellacott", "at": "00:04:24", "quote": "possibly acquiring more mature assets where you have to pay a bit of a premium", "concepts": ["Capital Discipline"], "confidence": "medium" },
+    { "text": "BP's low-carbon strategy included a target to cut oil and gas production by 40% this decade, while TotalEnergies grew power and oil and gas together, which Ellacott calls an important factor in its success.", "kind": "opinion", "speaker": "Tom Ellacott", "at": "00:04:24", "quote": "it announced a target to uh reduce its oil and gas production by 40 percent this decade", "concepts": ["Capital Discipline", "Liquefied Natural Gas"], "confidence": "medium" },
+    { "text": "Dell says Kimmeridge is building an integrated US gas company from wellhead to water, joining Eagle Ford gas with Commonwealth LNG, and calls integrated gas a high-return business whether or not it counts as energy transition.", "kind": "opinion", "speaker": "Ben Dell", "at": "00:06:37", "quote": "we're building an integrated gas wellhead-to-water player with our Eagleford gas operations through Commonwealth LNG", "concepts": ["Liquefied Natural Gas"], "confidence": "medium" },
+    { "text": "Hydrogen at $2/kg equals about $15/MMBtu (multiply dollars per kilogram by roughly 7.5), far above Henry Hub but closer to comparable with European gas, and van Dorsten says the market is nowhere near $2/kg.", "kind": "mechanism", "speaker": "Bridget van Dorsten", "at": "00:09:48", "quote": "you multiply that by you know roughly seven and a half to get a MMBtu cost", "concepts": ["Low-Carbon Hydrogen", "Green Premium"], "confidence": "high" },
+    { "text": "Subsidizing hydrogen production is not enough, van Dorsten argues: buyers face cost and regulatory uncertainty, and policy that forces consumption of low-carbon hydrogen has been the missing piece.", "kind": "opinion", "speaker": "Bridget van Dorsten", "at": "00:10:55", "quote": "unless you're forced to consume hydrogen, that's exactly right", "concepts": ["Low-Carbon Hydrogen", "Green Premium"], "confidence": "medium" },
+    { "text": "Europe's Renewable Energy Directive (RED III) requires 2.3 million tons a year of industrial hydrogen use to be low-carbon by 2030, plus 0.62 million tons for transport, as van Dorsten describes it.", "kind": "number", "speaker": "Bridget van Dorsten", "at": "00:12:00", "quote": "now 2.3 million tons per annum of that is going to need to be low carbon hydrogen by 2030", "concepts": ["Low-Carbon Hydrogen"], "confidence": "medium" },
+    { "text": "ExxonMobil delayed its $6.1 billion Baytown hydrogen project in late 2025, although it was technically sound, had offtake agreements and was backed by two energy majors.", "kind": "fact", "speaker": "Bridget van Dorsten", "at": "00:15:26", "quote": "it was a technically sound facility backed by two energy majors with actual offtake agreements lined up", "concepts": ["Low-Carbon Hydrogen", "Final Investment Decision"], "confidence": "medium" },
+    { "text": "The 2025 US tax law shortened the window to qualify for the clean hydrogen production credit, worth about $3/kg, which van Dorsten says leaves only a handful of US projects able to meet it at best.", "kind": "fact", "speaker": "Bridget van Dorsten", "at": "00:15:26", "quote": "making only a handful of US projects able to meet the timelines at best", "concepts": ["Low-Carbon Hydrogen", "Beginning of Construction"], "confidence": "medium" },
+    { "text": "The Trump administration ended more than $2.7 billion in hydrogen funding across over 50 projects, including two regional hydrogen hubs and grants to electrolyzer makers.", "kind": "number", "speaker": "Bridget van Dorsten", "at": "00:15:26", "quote": "terminated over $2.7 billion in hydrogen funding across more than 50 projects", "concepts": ["Low-Carbon Hydrogen", "Hydrogen Hub"], "confidence": "medium" },
+    { "text": "About seven of 15 winners of the European Hydrogen Bank's second round, roughly 80% of the capacity awarded, withdrew because they had bid so low that they could not deliver once engineering studies were done.", "kind": "mechanism", "speaker": "Bridget van Dorsten", "at": "00:17:40", "quote": "the projects bidding so aggressively to win the funding that they couldn't actually deliver at those prices", "concepts": ["Low-Carbon Hydrogen", "Winner's Curse"], "confidence": "medium" },
+    { "text": "The International Maritime Organization delayed adoption of its net-zero framework by one year after US and Saudi lobbying, which van Dorsten says leaves maritime hydrogen in limbo and undermines a key source of demand for hydrogen derivatives.", "kind": "fact", "speaker": "Bridget van Dorsten", "at": "00:16:36", "quote": "delayed adoption of its net zero framework by one year following pretty intense lobbying by the US and Saudi Arabia", "concepts": ["Low-Carbon Hydrogen"], "confidence": "medium" },
+    { "text": "More than 6 million tons a year of low-carbon hydrogen is operating or under construction, about 6% of current carbon-intensive hydrogen use. Nearly all of it serves refineries' own demand or has firm long-term offtake.", "kind": "number", "speaker": "Bridget van Dorsten", "at": "00:18:47", "quote": "either refineries decarbonizing their own hydrogen demand or they have rock solid long-term off-take agreements in place before breaking ground", "concepts": ["Low-Carbon Hydrogen", "Final Investment Decision"], "confidence": "medium" },
+    { "text": "Geothermal kept its tax credits in the 2025 US tax law, one of the few renewable technologies the law favored, in van Dorsten's account.", "kind": "fact", "speaker": "Bridget van Dorsten", "at": "00:24:11", "quote": "geothermal was actually one of the few renewables favored in the one big beautiful bill, meaning that its tax credits remained", "concepts": ["Enhanced Geothermal System", "Technology-Neutral Clean Electricity Credit"], "confidence": "high" },
+    { "text": "In mid-2025 Plack saw strong interest in geothermal from federal customers, who value round-the-clock supply on their own grounds during outages, but not so much yet from utilities.", "kind": "fact", "speaker": "John Plack", "at": "00:23:00", "quote": "Our federal clients and customers are really interested in geothermal.", "concepts": ["Enhanced Geothermal System", "Grid Resilience"], "confidence": "medium" },
+    { "text": "US wind installations fell about 60% year on year in the first half of 2025, and offshore developers were still canceling projects amid permitting uncertainty later in the year.", "kind": "number", "speaker": "Bridget van Dorsten", "at": "00:25:19", "quote": "with about a 60% drop year on year", "concepts": ["Onshore Wind Power", "Offshore Wind Power"], "confidence": "medium" },
+    { "text": "Commenting in May 2025 on the House tax bill, Maldonado called its foreign entity of concern rules unworkable: wind turbines hold so many small parts, some of which come directly from China, that the draft would shut any project out of tax credits.", "kind": "opinion", "speaker": "Stephen Maldonado", "at": "00:27:21", "quote": "is unworkable and really disqualifies any project from gaining access to tax credits", "concepts": ["Prohibited Foreign Entity", "Onshore Wind Power"], "confidence": "medium" },
+    { "text": "Policy uncertainty hurts wind before any rule takes effect: Maldonado says tariff volatility and the prospect of the tax bill left almost no turbine orders in the first quarter of 2025.", "kind": "mechanism", "speaker": "Stephen Maldonado", "at": "00:30:49", "quote": "it tanked uh announced turbine order intake", "concepts": ["Onshore Wind Power", "Project Certainty"], "confidence": "medium" },
+    { "text": "Wind projects usually need 18 to 24 months from the turbine order announcement to delivery, so the House draft's end-2028 in-service date left little room. He also supposes that megaprojects such as the 3.5 GW SunZia tie up some of the few suitable cranes.", "kind": "mechanism", "speaker": "Stephen Maldonado", "at": "00:32:54", "quote": "from the time of announcement to turbine delivery is usually between 18 and 24 months", "concepts": ["Placed-in-Service Date", "Wind and Solar Credit Termination", "Onshore Wind Power"], "confidence": "medium" }
+  ],
+  "numbers": [
+    { "metric": "TotalEnergies investment in low-carbon initiatives, period not given", "value": "20", "unit": "$ billion", "as_of": "2025", "region": "Global", "speaker": "Bridget van Dorsten", "at": "00:07:38" },
+    { "metric": "Gas price equivalent of hydrogen at $2/kg", "value": "about 15", "unit": "$/MMBtu", "as_of": "2025", "region": "United States", "speaker": "Bridget van Dorsten", "at": "00:10:55" },
+    { "metric": "Industrial hydrogen that must be low-carbon under RED III by 2030", "value": "2.3", "unit": "million tons per year", "as_of": "2030", "region": "European Union", "speaker": "Bridget van Dorsten", "at": "00:12:00" },
+    { "metric": "Low-carbon hydrogen required for transport under RED III by 2030", "value": "0.62", "unit": "million tons per year", "as_of": "2030", "region": "European Union", "speaker": "Bridget van Dorsten", "at": "00:12:00" },
+    { "metric": "Cost of ExxonMobil's Baytown hydrogen facility", "value": "6.1", "unit": "$ billion", "as_of": "2025", "region": "Texas", "speaker": "Bridget van Dorsten", "at": "00:15:26" },
+    { "metric": "US hydrogen funding terminated", "value": "over 2.7", "unit": "$ billion", "as_of": "2025", "region": "United States", "speaker": "Bridget van Dorsten", "at": "00:15:26" },
+    { "metric": "Low-carbon hydrogen capacity operating or under construction", "value": "more than 6", "unit": "million tons per year", "as_of": "2025-12", "region": "Global", "speaker": "Bridget van Dorsten", "at": "00:17:40" },
+    { "metric": "Fall in US wind installations, first half of 2025 against a year earlier", "value": "about 60", "unit": "percent", "as_of": "2025-06", "region": "United States", "speaker": "Bridget van Dorsten", "at": "00:25:19" },
+    { "metric": "Time from turbine order announcement to delivery", "value": "18 to 24", "unit": "months", "as_of": "2025-05", "region": "United States", "speaker": "Stephen Maldonado", "at": "00:32:54" },
+    { "metric": "Fervo Energy geothermal plant in Utah", "value": "500", "unit": "MW", "as_of": "2025-12", "region": "Utah", "speaker": "Bridget van Dorsten", "at": "00:25:19" }
+  ],
+  "mental_models": [
+    { "name": "Convert to the fuel being displaced", "explanation": "Price a new fuel in the units of the one it would replace. Multiplying hydrogen's $/kg by about 7.5 gives $/MMBtu, which shows at once how large the premium is in each region and use.", "speaker": "Bridget van Dorsten", "at": "00:09:48" },
+    { "name": "Double-ended squeeze", "explanation": "Policy can hurt twice: uncertainty stops orders before the rule exists, and the rule's deadline then leaves too little time to order, build and connect.", "speaker": "Stephen Maldonado", "at": "00:31:53" }
+  ],
+  "predictions": [
+    { "text": "Europe will not reach the roughly 3 million tons a year of low-carbon hydrogen demand that RED III sets for 2030, in Wood Mackenzie's view.", "speaker": "Bridget van Dorsten", "at": "00:12:00", "quote": "Woodmack doesn't believe that that's even going to be achievable", "deadline": "2030-12-31" }
+  ],
+  "disagreements": [
+    { "topic": "Which oil major's model worked", "position": "Shell's early lead in LNG and gas trading, built with the BG deal, makes it one of the leaders in integrated gas.", "against": "Tom Ellacott's emphasis on TotalEnergies' dual growth strategy", "speaker": "Ben Dell", "at": "00:05:31" }
+  ],
+  "concepts": ["Capital Discipline", "Liquefied Natural Gas", "Low-Carbon Hydrogen", "Green Premium", "Hydrogen Hub", "Carbon Border Adjustment", "Final Investment Decision", "Beginning of Construction", "Winner's Curse", "Enhanced Geothermal System", "Technology-Neutral Clean Electricity Credit", "Grid Resilience", "Onshore Wind Power", "Offshore Wind Power", "Prohibited Foreign Entity", "Project Certainty", "Placed-in-Service Date", "Wind and Solar Credit Termination"],
+  "new_concepts": [
+    { "name": "Low-Carbon Hydrogen", "definition": "Hydrogen made with low emissions, either by electrolysis on clean power (green) or from natural gas with carbon capture (blue), as opposed to conventional gray hydrogen.", "aliases": ["green hydrogen", "blue hydrogen", "clean hydrogen"] },
+    { "name": "Green Premium", "definition": "The incremental cost of a low-carbon technology over the conventional option it would replace.", "aliases": ["green premiums"] },
+    { "name": "Hydrogen Hub", "definition": "A cluster in which hydrogen producers and users are located close together, so that little transport infrastructure is needed at first.", "aliases": ["clean hydrogen hub"] },
+    { "name": "Carbon Border Adjustment", "definition": "A charge on imports based on the carbon emitted in making them, meant to match the cost that domestic producers carry. The EU's mechanism rests on its carbon price.", "aliases": ["CBAM", "carbon border adjustment mechanism"] },
+    { "name": "Winner's Curse", "definition": "In a competitive auction, the tendency of the winning bidder to be the one that underestimated cost most, so that awarded projects are later canceled or renegotiated.", "aliases": ["underbidding risk"] }
+  ],
+  "entities": [
+    { "name": "Wood Mackenzie", "kind": "company" },
+    { "name": "Kimmeridge", "kind": "company" },
+    { "name": "Commonwealth LNG", "kind": "company" },
+    { "name": "BP", "kind": "company" },
+    { "name": "TotalEnergies", "kind": "company" },
+    { "name": "Shell plc", "kind": "company" },
+    { "name": "ExxonMobil", "kind": "company" },
+    { "name": "Fervo Energy", "kind": "company" },
+    { "name": "SunZia", "kind": "company" },
+    { "name": "Clean Hydrogen Production Credit", "kind": "law" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "EU Renewable Energy Directive III", "kind": "law" },
+    { "name": "Bridget van Dorsten", "kind": "person" },
+    { "name": "Sylvia Leyva Martinez", "kind": "person" },
+    { "name": "Tom Ellacott", "kind": "person" },
+    { "name": "Ben Dell", "kind": "person" },
+    { "name": "Stephen Maldonado", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "Will Fervo's 500 MW Utah plant start on schedule and show that enhanced geothermal is ready for commercial scale?",
+    "What penalties will EU member states set for missing the RED III hydrogen targets?",
+    "How many US wind projects can still meet the tax credit deadlines given turbine delivery times and foreign entity rules?",
+    "Is refinery demand enough to keep low-carbon hydrogen growing if transport and shipping mandates stay delayed?"
+  ]
+}

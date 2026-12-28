@@ -1,0 +1,94 @@
+{
+  "episode_id": "shift-key-2024-05-22-how-to-unlock-super-cheap-rooftop",
+  "one_liner": "Sunrun CEO Mary Powell blames bureaucracy for US rooftop solar costing about four times Australia's price, and bets that virtual power plants will turn utilities from blocking home solar and storage to wanting it.",
+  "summary": "Robinson Meyer and Jesse Jenkins ask Mary Powell, chief executive of Sunrun and former head of the utility Green Mountain Power, why rooftop solar costs about $4 a watt in the United States and about 90 cents in Australia. Powell's answer is bureaucracy. The US has 40,000 permitting jurisdictions against fewer than 600 in Australia, interconnection fees run from $100 to $10,000, and some utilities refuse connections outright. Jenkins adds that slow, uncertain permits lead many buyers to give up, so solar is sold more than bought. By national laboratory estimates, customer acquisition and profit margin alone exceed the whole price of an Australian system. Powell agrees the sale is labor intensive and points to automated permitting, faster installation and AI design. She does not say how much of the gap is Sunrun's own sales cost. On value, she argues that solar with storage and controllable home load can serve the grid as a virtual power plant, citing her time in Vermont and a claim that Sunrun systems helped avert a blackout in Puerto Rico. Asked how incentives should work when rates are flat and utilities earn on capital, she offers no specific design. Her case is that utilities fear rate increases, that solar customers later buy electric cars and heat pumps, and that companies like hers can automate the response so households need not follow complex rates. In closing, Jenkins says demand growth could end the zero-sum fight between utilities and solar companies, but only if rate design and utility incentives change.",
+  "why_it_matters": "The cost comparison isolates what the US can change without better hardware: permits, interconnection and sales. The unresolved part is the incentive: neither Powell nor the hosts name a payment or rule that would make a capital-earning utility prefer customer-owned resources. Powell runs the largest US installer, so her figures on Sunrun, on savings and on grid value are company claims, and all numbers date from early 2024.",
+  "signal": 3,
+  "pillars": ["retail-affordability", "storage-flexibility", "generation", "utilities-finance", "demand-load-growth"],
+  "guests": [
+    {"name": "Mary Powell", "role": "Chief Executive Officer; former CEO of Green Mountain Power", "org": "Sunrun"}
+  ],
+  "sections": [
+    {"at": "00:03:10", "title": "What Sunrun does", "summary": "A subscription model for home solar, now moving toward storage as the norm."},
+    {"at": "00:06:29", "title": "Why customers buy", "summary": "Falling technology costs meet rising rates, outages and a wish for predictable bills."},
+    {"at": "00:11:01", "title": "From afternoon peak to virtual power plant", "summary": "Powell recalls paying Vermont customers to go solar and pairing batteries for the grid."},
+    {"at": "00:13:31", "title": "The cost gap with Australia", "summary": "About $4 a watt in the US against under a dollar in Sydney."},
+    {"at": "00:15:40", "title": "Bureaucracy as the main driver", "summary": "Thousands of permitting offices, varied interconnection rules and fees; automated permitting as one fix."},
+    {"at": "00:20:08", "title": "Sold more than bought", "summary": "Delay raises customer acquisition cost, which with margin exceeds Australia's total price."},
+    {"at": "00:33:01", "title": "The value of time and place", "summary": "Jenkins says flat volumetric rates hide where and when solar helps; Powell cites geotargeting in Vermont."},
+    {"at": "00:38:29", "title": "Why would a utility want this", "summary": "Powell argues that avoiding rate increases matters more to utilities than owning every asset."},
+    {"at": "00:48:19", "title": "A weak quarter for wind", "summary": "The hosts note under 600 MW of US wind added in the first quarter of 2024."}
+  ],
+  "claims": [
+    {"text": "In 2024 a small residential rooftop solar system cost roughly $4 per watt installed in the United States, against just under one US dollar per watt in Sydney, Australia.", "kind": "number", "speaker": "Jesse Jenkins", "at": "00:14:38", "quote": "you can now install a rooftop solar system in Sydney for just under a dollar US per watt", "concepts": ["Behind-the-Meter Solar", "Soft Costs"], "confidence": "high"},
+    {"text": "Powell says the main reason US rooftop solar costs more than Australia's is bureaucracy: about 40,000 local permitting jurisdictions with their own rules, against fewer than 600 in Australia.", "kind": "mechanism", "speaker": "Mary Powell", "at": "00:15:40", "quote": "we have 40,000 AHJs in the United States that each have their own distinct solar process and rules", "concepts": ["Soft Costs", "Behind-the-Meter Solar"], "confidence": "medium"},
+    {"text": "Utility interconnection fees for US home solar systems range from $100 to $10,000, and some areas prohibit interconnection.", "kind": "number", "speaker": "Mary Powell", "at": "00:16:47", "quote": "Interconnection fees for home solar systems from utilities range from $100 to $10,000", "concepts": ["Soft Costs", "Behind-the-Meter Solar"], "confidence": "medium"},
+    {"text": "Customer acquisition alone costs more than the solar panels in the US, and acquisition plus profit margin exceeds the total system cost in Australia, Jenkins says from national laboratory cost estimates.", "kind": "number", "speaker": "Jesse Jenkins", "at": "00:21:19", "quote": "are larger than the total system costs in a place like Australia", "concepts": ["Soft Costs"], "confidence": "medium"},
+    {"text": "Slow permitting and inspection raise the cost of rooftop solar twice: they add paperwork, and they make many customers give up, which makes each sale more expensive.", "kind": "mechanism", "speaker": "Jesse Jenkins", "at": "00:20:08", "quote": "a market in the US where solar is more sold than bought", "concepts": ["Soft Costs", "Automated Solar Permitting"], "confidence": "medium"},
+    {"text": "The SolarApp automated permitting tool handled 40,000 permits in 170 jurisdictions and removed more than 134,000 days of delay in 2022, according to Powell, who says Sunrun was among those involved in the effort.", "kind": "number", "speaker": "Mary Powell", "at": "00:16:47", "quote": "eliminating more than 134,000 days of delays in 2022", "concepts": ["Automated Solar Permitting"], "confidence": "medium"},
+    {"text": "In May 2024 Sunrun used SolarApp for 33% of its California projects and 14% of its projects nationally.", "kind": "number", "speaker": "Mary Powell", "at": "00:17:59", "quote": "33% of all our projects in California and 14% nationally are now using SolarApp", "concepts": ["Automated Solar Permitting"], "confidence": "high"},
+    {"text": "About 89% to 90% of Sunrun's customers use its subscription, which needs no money down and leaves Sunrun to look after the system.", "kind": "number", "speaker": "Mary Powell", "at": "00:25:35", "quote": "89, 90% of our customers go with the subscription service approach", "concepts": ["Third-Party-Owned Solar"], "confidence": "high"},
+    {"text": "Sunrun reported 957,000 customers, 6.9 GW of solar and 102,000 batteries holding 1.5 GWh in May 2024.", "kind": "number", "speaker": "Mary Powell", "at": "00:36:25", "quote": "we have 957,000 customers, we have 6.9 gigawatts of solar", "concepts": ["Behind-the-Meter Solar", "Behind-the-Meter Storage"], "confidence": "high"},
+    {"text": "Powell says Sunrun's solar and storage systems in Puerto Rico helped prevent a blackout there in May 2024 by supplying the grid.", "kind": "fact", "speaker": "Mary Powell", "at": "00:12:19", "quote": "the systems we had in Puerto Rico literally helped prevent a blackout in Puerto Rico", "concepts": ["Virtual Power Plant", "Behind-the-Meter Storage"], "confidence": "low"},
+    {"text": "Green Mountain Power proposed paying customers to go solar from about 2007 to cut its afternoon peak; when solar moved the peak later, it added home batteries and ran them as a virtual power plant.", "kind": "fact", "speaker": "Mary Powell", "at": "00:11:01", "quote": "We actually proposed to our regulators to pay customers to go solar", "concepts": ["Virtual Power Plant", "Duck Curve", "Behind-the-Meter Storage"], "confidence": "high"},
+    {"text": "Rooftop solar concentrated in the right place can stand in for grid expansion: at Green Mountain Power, Powell says, geotargeting one city offered a way to avoid a transmission project of more than $100 million.", "kind": "mechanism", "speaker": "Mary Powell", "at": "00:35:23", "quote": "we can avoid a transmission project, an expensive hundred plus million dollar transmission project", "concepts": ["Non-Wires Alternative", "Behind-the-Meter Solar"], "confidence": "medium"},
+    {"text": "About 10% of US grid capacity is built to run in only 1% of the hours of the year, which Powell uses to argue for virtual power plants; she cites a DOE estimate of $10 billion in annual savings by 2030.", "kind": "number", "speaker": "Mary Powell", "at": "00:26:40", "quote": "about 10% of grid capacity is designed to be turned on for only one percent of the hours in a year", "concepts": ["Virtual Power Plant", "Peak Demand", "Peaking Power Plant"], "confidence": "medium"},
+    {"text": "The value of solar power depends on time and place, but flat volumetric rates tell customers neither, so extra midday output in a solar-heavy area may add little or even raise grid costs.", "kind": "mechanism", "speaker": "Jesse Jenkins", "at": "00:34:10", "quote": "we have a rate design that is flat and volumetric and doesn't tell us anything about that", "concepts": ["Rate Design", "Volumetric Rate", "Behind-the-Meter Solar"], "confidence": "high"},
+    {"text": "Powell expects complex rates to push households toward companies that control their devices for them, because most people think about bills and not about rate schedules.", "kind": "opinion", "speaker": "Mary Powell", "at": "00:37:27", "quote": "They care about their bill, right? They don't think about rates", "concepts": ["Time-of-Use Rate", "DER Aggregation", "Rate Design"], "confidence": "medium"},
+    {"text": "Powell argues utilities should want customer-owned resources although they earn on their own capital, because needing repeated rate increases puts regulatory support at risk, and solar customers go on to add flexible electric load.", "kind": "opinion", "speaker": "Mary Powell", "at": "00:38:29", "quote": "that was needing rate increases. They make money by deploying capital", "concepts": ["Averch-Johnson Effect", "Load Flexibility", "Virtual Power Plant"], "confidence": "medium"},
+    {"text": "With flat demand, rooftop solar and utilities fought over a fixed pie; Jenkins hopes that load growth lets them become partners, provided rate design and utility incentives change.", "kind": "opinion", "speaker": "Jesse Jenkins", "at": "00:42:39", "quote": "utilities feel threatened in their existing business model by the growth of alternatives like rooftop solar", "concepts": ["Load Growth", "Rate Design", "Behind-the-Meter Solar"], "confidence": "medium"},
+    {"text": "Less than 600 MW of wind was installed in the United States in the first quarter of 2024; at that pace the year would be the worst for wind additions since 2013, though EIA still projected about 7 GW.", "kind": "number", "speaker": "Robinson Meyer", "at": "00:48:19", "quote": "there were less than 600 megawatts of wind installed in the US during the first quarter of 2024", "concepts": ["Onshore Wind Power"], "confidence": "high"}
+  ],
+  "numbers": [
+    {"metric": "Installed cost of a 2 to 10 kW residential rooftop system", "value": "roughly 4", "unit": "$/W DC", "as_of": "2024", "region": "United States", "speaker": "Jesse Jenkins", "at": "00:13:31"},
+    {"metric": "Installed cost of a standard household rooftop system", "value": "about 0.90", "unit": "$/W", "as_of": "2024", "region": "Australia", "speaker": "Robinson Meyer", "at": "00:01:06"},
+    {"metric": "Local permitting jurisdictions, US against Australia", "value": "40,000 and fewer than 600", "unit": "jurisdictions", "as_of": "2024", "region": "United States and Australia", "speaker": "Mary Powell", "at": "00:15:40"},
+    {"metric": "Utility interconnection fee for home solar", "value": "100 to 10,000", "unit": "$", "as_of": "2024", "region": "United States", "speaker": "Mary Powell", "at": "00:16:47"},
+    {"metric": "Sunrun customers", "value": "957,000", "unit": "customers", "as_of": "2024-05", "region": "United States", "speaker": "Mary Powell", "at": "00:36:25"},
+    {"metric": "Sunrun installed solar", "value": "6.9", "unit": "GW", "as_of": "2024-05", "region": "United States", "speaker": "Mary Powell", "at": "00:36:25"},
+    {"metric": "Sunrun installed storage", "value": "1.5", "unit": "GWh", "as_of": "2024-05", "region": "United States", "speaker": "Mary Powell", "at": "00:36:25"},
+    {"metric": "Sunrun installation rate", "value": "3", "unit": "MW per day", "as_of": "2024-05", "region": "United States", "speaker": "Mary Powell", "at": "00:36:25"},
+    {"metric": "Peak demand that virtual power plants could address by 2030, DOE estimate", "value": "10 to 20", "unit": "percent", "as_of": "2030", "region": "United States", "speaker": "Mary Powell", "at": "00:26:40"},
+    {"metric": "Annual grid savings from virtual power plants by 2030, DOE estimate", "value": "10 billion", "unit": "$ per year", "as_of": "2030", "region": "United States", "speaker": "Mary Powell", "at": "00:26:40"},
+    {"metric": "Utility-scale renewable capacity installed in the quarter", "value": "5,585", "unit": "MW", "as_of": "2024-03", "region": "United States", "speaker": "Robinson Meyer", "at": "00:48:19"}
+  ],
+  "mental_models": [
+    {"name": "Sold more than bought", "explanation": "When a purchase takes weeks of permits and visits, many buyers give up, so sellers spend heavily to find and keep each one. The resulting customer cost can exceed the hardware, and fixing the process lowers both.", "speaker": "Jesse Jenkins", "at": "00:20:08"},
+    {"name": "Zero-sum in flat demand, partners in growth", "explanation": "When demand is flat, every rooftop kilowatt-hour takes sales from the utility. When demand grows, the same resource can help meet it, so the conflict depends on load growth as much as on technology.", "speaker": "Jesse Jenkins", "at": "00:42:39"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "How to make home solar cheaper and better used", "position": "Lead with grid services and automation, which will turn utilities from saying no to asking for more.", "against": "Utilities that deny interconnection, and regulators who answer with ever more complex rate structures", "speaker": "Mary Powell", "at": "00:22:20"},
+    {"topic": "The grid value of distributed devices", "position": "Many analysts miss the future value these devices will provide to the grid.", "against": "Unnamed analysts who judge rooftop solar without that value", "speaker": "Mary Powell", "at": "00:12:19"}
+  ],
+  "concepts": ["Behind-the-Meter Solar", "Soft Costs", "Automated Solar Permitting", "Third-Party-Owned Solar", "Behind-the-Meter Storage", "Virtual Power Plant", "Duck Curve", "Non-Wires Alternative", "Peak Demand", "Peaking Power Plant", "Rate Design", "Volumetric Rate", "Time-of-Use Rate", "DER Aggregation", "Averch-Johnson Effect", "Load Flexibility", "Load Growth", "Onshore Wind Power"],
+  "new_concepts": [
+    {"name": "Soft Costs", "definition": "The part of an installed system's price that is not hardware: permitting, inspection, interconnection, sales, customer acquisition, overhead and margin.", "aliases": ["soft cost", "solar soft costs", "customer acquisition cost"]},
+    {"name": "Automated Solar Permitting", "definition": "Software that checks a standard residential solar or storage design against code and issues a permit without manual review, used in place of each jurisdiction's own process.", "aliases": ["SolarApp", "SolarAPP+", "instant permitting"]},
+    {"name": "Non-Wires Alternative", "definition": "A program or resource, such as local solar, storage or demand response, that defers or avoids a grid upgrade.", "aliases": ["non-transmission alternative", "non-wires solution", "NWA"]}
+  ],
+  "entities": [
+    {"name": "Mary Powell", "kind": "person"},
+    {"name": "Robinson Meyer", "kind": "person"},
+    {"name": "Jesse Jenkins", "kind": "person"},
+    {"name": "Sunrun", "kind": "company"},
+    {"name": "Green Mountain Power", "kind": "company"},
+    {"name": "Heatmap", "kind": "organization"},
+    {"name": "US Department of Energy", "kind": "agency"},
+    {"name": "American Clean Power Association", "kind": "organization"},
+    {"name": "Jennifer Granholm", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Quarterly solar industry update", "author": "US Department of Energy", "at": "00:13:31"},
+    {"kind": "dataset", "title": "Solar Choice price tracker for Australia", "author": "Solar Choice", "at": "00:14:38"},
+    {"kind": "report", "title": "Bottom-up cost estimates for rooftop solar", "author": "National Renewable Energy Laboratory", "at": "00:21:19"},
+    {"kind": "report", "title": "First quarter 2024 report on renewable capacity additions", "author": "American Clean Power Association", "at": "00:48:19"},
+    {"kind": "other", "title": "Wired article on axial flux motors", "author": "Ben Oliver", "at": "00:43:40"}
+  ],
+  "open_questions": [
+    "How much of the US price gap comes from permitting, and how much from sales cost and margin at large installers such as Sunrun?",
+    "What payment or rule would make a utility that earns on capital prefer customer-owned solar and storage?",
+    "How should rates or aggregator contracts reflect the time and location value of home energy without burdening households?",
+    "Do Sunrun's subscription customers save money over the full contract compared with owning a system?"
+  ]
+}

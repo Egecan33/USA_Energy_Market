@@ -1,0 +1,391 @@
+{
+  "episode_id": "catalyst-2025-04-23-whats-next-for-the-battery-storage",
+  "one_liner": "In an episode paid for by Powin, its CEO Jeff Waters says US storage demand is strong but frozen by tariff and tax credit uncertainty, and that the US can only build a battery industry by partnering with Chinese firms.",
+  "summary": "This is partner content: Powin, a US storage integrator, paid for the episode, and its CEO Jeff Waters is the only guest. Stephen Lacey interviews him in spring 2025. Waters opens with semiconductors. Japan, then Taiwan and Korea, built industries by using tariffs, joint ventures and universities to bring in foreign know-how, and he says China did the same with solar and batteries. He concludes that the US should partner with Chinese companies through licensing or plants on US soil, and calls the opposite view ridiculous. On demand, he credits electrification and now data centers, and argues that storage fills the gap because small modular reactors may arrive in the mid-2030s and gas turbines ordered now around 2030. Projects have grown from 100 to 300 MWh to 1 or 2 GWh, because battery costs fell by nearly half and developers want to make full use of scarce interconnections. Growth has moved from standalone trading toward batteries co-located with renewables, since the ERCOT and CAISO trading markets are fairly saturated. The harder part is policy. He describes the US market as in suspended animation for about a year, with buyers, developers and integrators each trying to pass tariff risk to the next. He expects utilities that must build to do so anyway, with the cost passed on to ratepayers. Stability matters more to him than the level of support. He expects lithium iron phosphate to stay dominant, with more 8 to 12 hour projects, and sees sodium as promising but unproven on cost.",
+  "why_it_matters": "The useful parts are the seller's description of how tariff risk is pushed along the contract chain and why projects are sized to the interconnection. Read the optimism with care, because this is sponsored content from a company that sells storage systems. Context from outside this episode: Powin was among the storage and solar firms that went bankrupt in June 2025, about two months later.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "federal-policy-tax",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Jeff Waters",
+      "role": "CEO",
+      "org": "Powin"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "The semiconductor lesson",
+      "summary": "Japan, Taiwan, Korea and China drew in foreign know-how; Waters wants the US to do the same with batteries."
+    },
+    {
+      "at": "00:04:04",
+      "title": "Demand and the alternatives",
+      "summary": "Data centers raise demand while reactors and gas turbines are years away."
+    },
+    {
+      "at": "00:05:39",
+      "title": "Bigger projects",
+      "summary": "Lower battery costs and scarce interconnections push sizes to 1 or 2 GWh."
+    },
+    {
+      "at": "00:07:22",
+      "title": "Deployment models and regions",
+      "summary": "Co-located storage grows fastest; New York, PJM and MISO are the emerging markets."
+    },
+    {
+      "at": "00:08:59",
+      "title": "Battery prices",
+      "summary": "Waters thinks further large price declines are realistic."
+    },
+    {
+      "at": "00:12:05",
+      "title": "Tariffs and suspended animation",
+      "summary": "Risk is passed down the chain until nobody can hold it, so projects wait."
+    },
+    {
+      "at": "00:15:19",
+      "title": "Technology and security outlook",
+      "summary": "LFP stays dominant, longer durations emerge, and cyber security gains weight."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Powin's CEO argues that the US can build a battery storage industry only by partnering with Chinese companies, through licensed technology or their plants on US soil, together with university programs and foreign trainers.",
+      "kind": "opinion",
+      "speaker": "Jeff Waters",
+      "at": "00:01:10",
+      "quote": "The only way we're going to get anywhere in the US market with storage is by partnering with the Chinese",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Japan became a semiconductor producer within about a decade by offering foreign firms market access in return for joint ventures and local production, with tariffs as the alternative; Waters says Taiwan, Korea and now China used a similar approach.",
+      "kind": "mechanism",
+      "speaker": "Jeff Waters",
+      "at": "00:00:02",
+      "quote": "If you want to sell into our market, we're going to tariff you up",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage can meet near-term US demand growth faster than the alternatives, because small modular reactors are unlikely to matter before the mid-2030s and a gas turbine ordered in 2025 would arrive around 2030.",
+      "kind": "opinion",
+      "speaker": "Jeff Waters",
+      "at": "00:05:39",
+      "quote": "if you place an order today, it's you're not going to see that until, let's say, 2030",
+      "concepts": [
+        "Speed to Power",
+        "Battery Energy Storage System",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers size batteries to the full value of a permitted interconnection, which is one reason, next to lower battery costs and higher demand from offtakers, why typical Powin projects grew from 100 to 300 MWh to 1 or 2 GWh.",
+      "kind": "mechanism",
+      "speaker": "Jeff Waters",
+      "at": "00:07:22",
+      "quote": "When you have an interconnection, you want to capitalize on it as much as you can",
+      "concepts": [
+        "Interconnection Queue",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium iron phosphate battery costs fell by nearly 50% over the one or two years before April 2025, according to Powin's CEO.",
+      "kind": "number",
+      "speaker": "Jeff Waters",
+      "at": "00:05:39",
+      "quote": "LFP batteries have come down nearly 50% over the course of the last year or two",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage co-located with renewables replaced standalone trading as the main source of growth for Powin by 2025, because the ERCOT and CAISO trading markets had become reasonably saturated.",
+      "kind": "opinion",
+      "speaker": "Jeff Waters",
+      "at": "00:08:59",
+      "quote": "the market trading piece has softened a little bit just because those markets have been reasonably saturated",
+      "concepts": [
+        "Co-Located Storage",
+        "Standalone Storage",
+        "Battery Cannibalization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Waters expects storage growth relative to the past to be strongest in New York, PJM and MISO, regions he links to renewable penetration, fossil retirement mandates and clean energy targets.",
+      "kind": "forecast",
+      "speaker": "Jeff Waters",
+      "at": "00:08:59",
+      "quote": "those are all regions where we expect to see a lot more growth than we've seen historically",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tariff and tax credit uncertainty left the US storage market in a state of suspended animation in the year before April 2025, in Waters' words: offtakers push tariff risk to developers, developers push it to integrators and cell suppliers, and the risk is too high for anyone to hold, so projects are delayed.",
+      "kind": "mechanism",
+      "speaker": "Jeff Waters",
+      "at": "00:12:05",
+      "quote": "the challenge is that the risk is just far too high for anybody to take on",
+      "concepts": [
+        "Change-in-Law Clause",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities that need to build will eventually go ahead despite tariffs or cuts to tax credits, and the extra cost will likely be passed on to ratepayers.",
+      "kind": "forecast",
+      "speaker": "Jeff Waters",
+      "at": "00:12:05",
+      "quote": "anything around tariffs or IRA incentives getting cut will likely get passed on to the rateayers",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For the storage industry, stable rules matter more than generous ones: Waters says companies can adapt to higher tariffs or smaller incentives, but not to the prospect of constant change.",
+      "kind": "opinion",
+      "speaker": "Jeff Waters",
+      "at": "00:14:05",
+      "quote": "What's hard is when you don't know if things are going to change",
+      "concepts": [
+        "Change-in-Law Clause"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium iron phosphate will probably remain dominant over the next few years, but there is a crossover point at which it is less cost-effective than other technologies, so growth in 8 to 12 hour applications could open the door to them.",
+      "kind": "opinion",
+      "speaker": "Jeff Waters",
+      "at": "00:15:19",
+      "quote": "you will start to see more 8h hour 12-hour type applications emerging",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sodium batteries promise better safety, but it is not clear that they will reach the cost needed for adoption, and their safety advantage shrinks as lithium iron phosphate gets safer.",
+      "kind": "opinion",
+      "speaker": "Jeff Waters",
+      "at": "00:15:19",
+      "quote": "it remains to be seen if if it'll ever hit the cost points that will allow it to be adopted",
+      "concepts": [
+        "Sodium-Ion Battery",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid batteries add communication links that can serve as access points for attackers, and Waters expects cyber security to become a significant issue for storage within two to three years.",
+      "kind": "forecast",
+      "speaker": "Jeff Waters",
+      "at": "00:17:04",
+      "quote": "it does create access points for bad actors",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Growth in US storage deployments, Q2 2024",
+      "value": "74",
+      "unit": "percent",
+      "as_of": "2024-06",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:04:04"
+    },
+    {
+      "metric": "Illinois storage target, as stated",
+      "value": "15",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Illinois",
+      "speaker": "Jeff Waters",
+      "at": "00:05:39"
+    },
+    {
+      "metric": "Virginia storage target for 2045, as stated",
+      "value": "10",
+      "unit": "GW",
+      "as_of": "2045",
+      "region": "Virginia",
+      "speaker": "Jeff Waters",
+      "at": "00:05:39"
+    },
+    {
+      "metric": "Michigan storage target for 2030, as stated",
+      "value": "2.5",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "Michigan",
+      "speaker": "Jeff Waters",
+      "at": "00:05:39"
+    },
+    {
+      "metric": "Projected US storage by 2033",
+      "value": "about 170",
+      "unit": "GW",
+      "as_of": "2033",
+      "region": "United States",
+      "speaker": "Jeff Waters",
+      "at": "00:05:39"
+    },
+    {
+      "metric": "Powin average project size about 18 months earlier",
+      "value": "100 to 300",
+      "unit": "MWh",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:05:39"
+    },
+    {
+      "metric": "Typical project size now seen by Powin",
+      "value": "1 to 2",
+      "unit": "GWh",
+      "as_of": "2025-04",
+      "region": null,
+      "speaker": "Jeff Waters",
+      "at": "00:07:22"
+    },
+    {
+      "metric": "Decline in battery system prices over the last year",
+      "value": "about a third",
+      "unit": null,
+      "as_of": "2025-04",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:08:59"
+    },
+    {
+      "metric": "Possible US storage deployment through 2028",
+      "value": "75 or more",
+      "unit": "GW",
+      "as_of": "2028",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:17:04"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Follow the risk down the contract chain",
+      "explanation": "When a cost cannot be forecast, each party tries to hand it to the next: buyer to developer, developer to integrator, integrator to cell supplier. If nobody's margin can carry it, the market stops, even though demand has not changed.",
+      "speaker": "Jeff Waters",
+      "at": "00:12:05"
+    },
+    {
+      "name": "Size to the interconnection",
+      "explanation": "When a permitted grid connection is the scarce asset and equipment gets cheaper, it pays to fill the connection completely, so project size grows with queue scarcity and not only with demand for storage.",
+      "speaker": "Jeff Waters",
+      "at": "00:07:22"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The median utility-scale storage project will be about 2 GWh two years from now, against roughly 800 MWh in 2025.",
+      "speaker": "Jeff Waters",
+      "at": "00:15:19",
+      "quote": "I think 2 gawatt hours will probably be the size of projects that will be more the the median",
+      "deadline": "2027-04"
+    },
+    {
+      "text": "Lithium iron phosphate battery prices could fall from $50 to as low as $25 within a couple of years (he gives no unit; probably per kWh). Waters reports it as a claim he has heard and calls it realistic.",
+      "speaker": "Jeff Waters",
+      "at": "00:11:00",
+      "quote": "from $50 down to even $25 over the course of the next couple of years",
+      "deadline": "2027"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Chinese companies in US battery manufacturing",
+      "position": "Excluding them is a ridiculous notion, because partnering with Chinese firms is the only route to US capability in storage.",
+      "against": "People who do not want Chinese companies to invest or receive taxpayer money for US plants",
+      "speaker": "Jeff Waters",
+      "at": "00:01:10"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Lithium Iron Phosphate Battery",
+    "Speed to Power",
+    "Small Modular Reactor",
+    "Interconnection Queue",
+    "Co-Located Storage",
+    "Standalone Storage",
+    "Battery Cannibalization",
+    "Change-in-Law Clause",
+    "Energy Affordability",
+    "Storage Duration",
+    "Long-Duration Energy Storage",
+    "Sodium-Ion Battery"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Powin",
+      "kind": "company"
+    },
+    {
+      "name": "Jeff Waters",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "NYISO",
+      "kind": "market"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "If higher costs are passed on to ratepayers, at what point do regulators choose other resources?",
+    "Which contract terms would let buyers, developers and integrators share tariff risk without stopping projects?",
+    "At what duration does lithium iron phosphate stop being the cheapest option?",
+    "How much US storage capability can come from licensing if foreign entity rules limit Chinese involvement?"
+  ]
+}

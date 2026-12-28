@@ -1,0 +1,548 @@
+{
+  "episode_id": "energy-capital-2026-02-11-stop-heating-texas-like-its-1985",
+  "one_liner": "Daikin's Kurt Heim argues that Texas has a heating technology problem more than a winter grid problem: about 12 GW of resistance heating that heat pumps could cut, blocked mainly by what builders choose by default.",
+  "summary": "Matt Boms asks Kurt Heim of Daikin, a heat pump maker, why winter storms still worry Texans years after Uri. Heim says weatherization may largely be behind the state, which exposes another weak point: electric resistance heating, which works like a toaster and turns one unit of electricity into one unit of heat. Heat pumps are air conditioners that run backwards and move two to four units. Boms cites a Texas A&M study counting more than 2.7 million resistance-heated homes and 12 GW of winter demand; Heim adds that about 85% of new apartments still go in with resistance heat, on equipment that lasts about 15 years. In a Houston Fifth Ward apartment complex, Daikin's swap alone cut the energy needed for heating by about 50% and saved tenants around $100 in the first winter. On cost, Heim cites an ACEEE study: roughly $700 to $800 extra or less for a retrofit, up to nearly $400 a year in savings, and about half the extra cost in new construction. So why is it not happening? His answer is the basis of design. Builders pick the cheapest code-compliant option and tenants pay the bills. The 2024 energy code under state review restricts resistance heat only in climate zones 4 and above, while most Texans live in zones 2 and 3. A bill to make heat pumps the primary source got a hearing last session. A quieter win came at the PUC, which lowered the efficiency program baseline so mid-efficiency heat pumps can earn larger incentives in new construction. Existing homes remain the harder part.",
+  "why_it_matters": "It points to a demand-side source of winter capacity in ERCOT and names the levers that decide it: building code zones, efficiency program baselines and the split between who buys heating equipment and who pays the bill. The interest is plain, since Heim's employer makes heat pumps and runs a large plant in Waller, Texas. The 12 to 14 GW range comes from outside studies cited on air without their methods.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "retail-affordability",
+    "reliability-resilience",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Kurt Heim",
+      "role": "Vice President of Environmental Advancement and Texas Government Affairs",
+      "org": "Daikin Comfort Technologies"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:32",
+      "title": "Why winter still worries Texans",
+      "summary": "The shared experience of Uri keeps anxiety high even though weatherization has improved."
+    },
+    {
+      "at": "00:03:43",
+      "title": "A heating problem, not only a grid problem",
+      "summary": "Heim names electric resistance heating as the remaining vulnerability and explains how it works."
+    },
+    {
+      "at": "00:08:26",
+      "title": "How heat pumps work and what has improved",
+      "summary": "Heat pumps move heat instead of making it, and better compressors and variable speed extend them to lower temperatures."
+    },
+    {
+      "at": "00:15:17",
+      "title": "The Fifth Ward test and the scale of the load",
+      "summary": "A Houston apartment retrofit halved heating energy demand; statewide studies put resistance heating at 12 GW or more."
+    },
+    {
+      "at": "00:21:05",
+      "title": "Affordability and grid utilization",
+      "summary": "Cutting peaks lets the state use existing infrastructure more fully instead of adding fixed costs."
+    },
+    {
+      "at": "00:23:09",
+      "title": "Household economics",
+      "summary": "Added cost is a few hundred dollars and payback is one to two years by the ACEEE study's figures."
+    },
+    {
+      "at": "00:27:08",
+      "title": "Why builders keep installing resistance heat",
+      "summary": "Code minimums set the basis of design, tenants pay the bills, and the new code skips most of Texas."
+    },
+    {
+      "at": "00:33:38",
+      "title": "Policy options and early progress",
+      "summary": "A bill that got a hearing, utility incentives, contractor training and a lower efficiency program baseline for new construction."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Electric resistance heating turns one unit of electricity into one unit of heat. A 2,000 square foot Texas house heated this way might have 10 kW of resistance heaters, and a one-bedroom Houston apartment about 5 kW.",
+      "kind": "mechanism",
+      "speaker": "Kurt Heim",
+      "at": "00:06:14",
+      "quote": "one unit of electricity produces one unit of heat",
+      "concepts": [
+        "Electric Resistance Heating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A heat pump is an air conditioner that can run backwards: it moves heat from outside air rather than creating it, so it delivers two to four times as much heat per unit of electricity as resistance heating.",
+      "kind": "mechanism",
+      "speaker": "Kurt Heim",
+      "at": "00:08:26",
+      "quote": "It can do it up to four times more efficient than the electric resistance heat",
+      "concepts": [
+        "Heat Pump",
+        "Electric Resistance Heating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Older heat pumps earned a poor cold-weather reputation because their capacity ran out at fairly mild temperatures. Heim says better compressors and refrigerants now let them work well in Texas climate zones 2 and 3.",
+      "kind": "mechanism",
+      "speaker": "Kurt Heim",
+      "at": "00:10:26",
+      "quote": "their ability to deliver and gather more heat and move more heat at lower ambient temperatures",
+      "concepts": [
+        "Heat Pump"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some variable-speed heat pumps perform well down to about minus 5 degrees Fahrenheit and may need no backup resistance heater, while many basic heat pumps still carry an electric backup that runs when capacity falls.",
+      "kind": "fact",
+      "speaker": "Kurt Heim",
+      "at": "00:11:49",
+      "quote": "some of those variable speed will require no heating backup at all",
+      "concepts": [
+        "Heat Pump",
+        "Electric Resistance Heating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Variable-speed heating and cooling changes demand response: instead of switching off, a unit can slow from about 80% to 65% speed and keep most of the comfort.",
+      "kind": "mechanism",
+      "speaker": "Kurt Heim",
+      "at": "00:13:11",
+      "quote": "Variable speed could just go down to like, well, we’re operating at 80 % speed",
+      "concepts": [
+        "Demand Response",
+        "Heat Pump"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a Houston Fifth Ward apartment complex, about a quarter of the heating and cooling systems were switched from resistance heat to heat pumps in December 2024, with no other work, and energy demand for heating in those units fell by about 50%.",
+      "kind": "number",
+      "speaker": "Kurt Heim",
+      "at": "00:15:17",
+      "quote": "about a 50 % reduction in the demand for energy in order to heat those dwellings",
+      "concepts": [
+        "Heat Pump",
+        "Electric Resistance Heating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Boms cites a Texas A&M study: over 2.7 million Texas homes use electric resistance heat, each can pull about 9 kW in a cold snap, and together they make 12 GW of winter demand. Those inputs multiply to about 24 GW, so 12 GW implies not all run at once.",
+      "kind": "number",
+      "speaker": "Matt Boms",
+      "at": "00:16:50",
+      "quote": "resistance heating over 2.7 million homes in Texas",
+      "concepts": [
+        "Electric Resistance Heating",
+        "Winter Peaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Daikin's own market research finds that about 85% of apartments being built in Texas go in with electric resistance heaters, which can last 15 years before there is another chance to change technology.",
+      "kind": "number",
+      "speaker": "Kurt Heim",
+      "at": "00:17:58",
+      "quote": "85% of those are going in with electric resistance heaters",
+      "concepts": [
+        "Electric Resistance Heating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Resistance heating at scale helps explain why ERCOT has seen a winter peak above 80 GW, a level Heim compares with August.",
+      "kind": "mechanism",
+      "speaker": "Kurt Heim",
+      "at": "00:19:26",
+      "quote": "we had a winter peak that was over 80 gigawatts",
+      "concepts": [
+        "Winter Peaking",
+        "Peak Demand",
+        "Electric Resistance Heating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cutting peak heating load can hold down bills because the state would use capacity it already has more fully, instead of adding fixed costs that customers must carry.",
+      "kind": "mechanism",
+      "speaker": "Kurt Heim",
+      "at": "00:21:05",
+      "quote": "if we can find ways to more fully use the capacity that we have",
+      "concepts": [
+        "Load Factor",
+        "Energy Affordability",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heim cites an ACEEE study: choosing a heat pump in a Texas retrofit adds about $700 to $800 or less on average and can save close to $400 a year at best, a payback of one to two years.",
+      "kind": "number",
+      "speaker": "Kurt Heim",
+      "at": "00:23:09",
+      "quote": "So you’re looking at one to two year paybacks for the rate payer on that",
+      "concepts": [
+        "Heat Pump",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New construction is the cheapest place to install heat pumps, since builders buy at scale and can design for them. ACEEE put the added cost at about half the retrofit figure, for a payback of about one year.",
+      "kind": "number",
+      "speaker": "Kurt Heim",
+      "at": "00:24:32",
+      "quote": "ACEEE thought that that would come down by about half",
+      "concepts": [
+        "Heat Pump"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Apartment buildings keep getting resistance heat because the landlord or developer picks the cheapest equipment and the tenant pays the bill without any say in the choice.",
+      "kind": "mechanism",
+      "speaker": "Kurt Heim",
+      "at": "00:25:52",
+      "quote": "the landlord or the builder or the developer has one set of incentives that are different from the rate payer",
+      "concepts": [
+        "Split Incentive",
+        "Electric Resistance Heating",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Builders usually design to the code minimum, which leads them to the option with the lowest upfront cost, an electric resistance furnace. Heim calls this basis of design the main barrier to heat pumps in Texas.",
+      "kind": "opinion",
+      "speaker": "Kurt Heim",
+      "at": "00:27:08",
+      "quote": "you’re going to get the cheapest alternative, the least expensive capital outlay to get there",
+      "concepts": [
+        "Building Energy Code",
+        "Electric Resistance Heating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2024 energy code that Texas was considering restricts resistance heating only in climate zone 4 and above, while most Texans live in zones 2 and 3, so adopting it as written would not change what builders install there.",
+      "kind": "fact",
+      "speaker": "Kurt Heim",
+      "at": "00:28:08",
+      "quote": "it doesn’t address climate zone two and three",
+      "concepts": [
+        "Building Energy Code",
+        "Electric Resistance Heating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A bill in the last Texas legislature, from Anchia of Dallas in the House and Miles of Houston in the Senate, would have barred electric resistance as a primary heat source while allowing it as backup. It got a hearing.",
+      "kind": "fact",
+      "speaker": "Kurt Heim",
+      "at": "00:33:38",
+      "quote": "electric resistance heating under that bill could be a backup or supplemental heat",
+      "concepts": [
+        "Electric Resistance Heating",
+        "Heat Pump"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas efficiency incentives for new construction and multifamily used to assume a heat pump as the baseline, so only high-efficiency units qualified. The PUC lowered that baseline after a working group showed data, so mid-efficiency heat pumps can earn larger incentives.",
+      "kind": "mechanism",
+      "speaker": "Kurt Heim",
+      "at": "00:37:56",
+      "quote": "the baseline for new construction and multifamily actually assumed that the heat pump was being put in",
+      "concepts": [
+        "Heat Pump",
+        "Energy Efficiency Program"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The lower efficiency baseline only helps new construction in Texas, and only where utilities offer a program that builders take up. The nearly 3 million homes already built with resistance heat need other measures.",
+      "kind": "opinion",
+      "speaker": "Kurt Heim",
+      "at": "00:39:21",
+      "quote": "We need more to address that",
+      "concepts": [
+        "Energy Efficiency Program",
+        "Electric Resistance Heating"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Resistance heating in a 2,000 square foot single-family home (example)",
+      "value": "10",
+      "unit": "kW",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Kurt Heim",
+      "at": "00:06:14"
+    },
+    {
+      "metric": "Resistance heating in a one-bedroom apartment (example)",
+      "value": "5",
+      "unit": "kW",
+      "as_of": "2026",
+      "region": "Houston",
+      "speaker": "Kurt Heim",
+      "at": "00:06:14"
+    },
+    {
+      "metric": "Heat pump output per unit of electricity, against 1 for resistance heat",
+      "value": "2 to 4",
+      "unit": "coefficient of performance",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Kurt Heim",
+      "at": "00:15:17"
+    },
+    {
+      "metric": "Reduction in heating energy demand after switching to heat pumps, Fifth Ward apartments",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Houston",
+      "speaker": "Kurt Heim",
+      "at": "00:15:17"
+    },
+    {
+      "metric": "Homes with electric resistance heat (Texas A&M study, as cited)",
+      "value": "over 2.7 million",
+      "unit": "homes",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "00:16:50"
+    },
+    {
+      "metric": "Winter demand from resistance heating (cited by Boms from Texas A&M, by Heim from ACEEE)",
+      "value": "12",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "00:16:50"
+    },
+    {
+      "metric": "Winter demand from resistance heating, Texas A&M figure as cited by Heim",
+      "value": "almost 14",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Kurt Heim",
+      "at": "00:35:02"
+    },
+    {
+      "metric": "Share of new apartments built with electric resistance heat (Daikin research)",
+      "value": "about 85",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Kurt Heim",
+      "at": "00:17:58"
+    },
+    {
+      "metric": "Winter peak demand",
+      "value": "over 80",
+      "unit": "GW",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Kurt Heim",
+      "at": "00:19:26"
+    },
+    {
+      "metric": "Added cost of a heat pump in a retrofit, average (ACEEE study, as cited)",
+      "value": "700 to 800 or less",
+      "unit": "$",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Kurt Heim",
+      "at": "00:23:09"
+    },
+    {
+      "metric": "Upper end of annual bill savings from a heat pump (ACEEE study, as cited)",
+      "value": "close to 400",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Kurt Heim",
+      "at": "00:23:09"
+    },
+    {
+      "metric": "Average savings per unit in the first winter, Fifth Ward apartments",
+      "value": "about 100",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "Houston",
+      "speaker": "Kurt Heim",
+      "at": "00:31:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Stop digging the hole first",
+      "explanation": "When a bad default is still being installed at scale, fix new construction before the existing stock. Each new building with resistance heat locks in demand for about 15 years, and changing the design default costs least.",
+      "speaker": "Kurt Heim",
+      "at": "00:39:21"
+    },
+    {
+      "name": "The basis of design decides the outcome",
+      "explanation": "Rebates pay people to undo a choice, but the design default makes the choice. If the code minimum allows the cheapest equipment, most buildings get it, so changing the minimum matters more than rewarding exceptions.",
+      "speaker": "Kurt Heim",
+      "at": "00:27:08"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Heim expects Texas electricity costs per kWh to rise by about 30% before 2030, which would shorten heat pump paybacks.",
+      "speaker": "Kurt Heim",
+      "at": "00:24:32",
+      "quote": "right now we’re expecting those to probably go up 30 %",
+      "deadline": "2030"
+    },
+    {
+      "text": "Tenants in the Fifth Ward heat pump project will again save about $100 on average in the winter of 2025/26, perhaps a little more.",
+      "speaker": "Kurt Heim",
+      "at": "00:31:18",
+      "quote": "I’m expecting that we’ll see that again",
+      "deadline": "2026-03"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether heat pumps work in the cold",
+      "position": "Modern heat pumps work well in Texas climate zones, and some variable-speed units perform at minus 5 degrees Fahrenheit.",
+      "against": "The common belief, named by Boms as a myth, that heat pumps do not work in the cold",
+      "speaker": "Kurt Heim",
+      "at": "00:08:26"
+    }
+  ],
+  "concepts": [
+    "Demand Response",
+    "Winter Peaking",
+    "Peak Demand",
+    "Load Factor",
+    "Energy Affordability",
+    "Winter Storm Uri"
+  ],
+  "new_concepts": [
+    {
+      "name": "Electric Resistance Heating",
+      "definition": "Space heating that passes current through a wire and blows air across it, giving one unit of heat per unit of electricity.",
+      "aliases": [
+        "resistance heat",
+        "electric furnace",
+        "strip heat"
+      ]
+    },
+    {
+      "name": "Heat Pump",
+      "definition": "An air conditioner that can run in reverse, moving outdoor heat indoors with less electricity than making the heat directly.",
+      "aliases": [
+        "air source heat pump",
+        "variable-speed heat pump"
+      ]
+    },
+    {
+      "name": "Split Incentive",
+      "definition": "A situation where the party choosing equipment, such as a landlord or builder, does not pay the energy bill it causes.",
+      "aliases": [
+        "landlord-tenant split",
+        "split incentives"
+      ]
+    },
+    {
+      "name": "Building Energy Code",
+      "definition": "Minimum efficiency rules for new buildings, which often set what builders choose by default and can differ by climate zone.",
+      "aliases": [
+        "energy code",
+        "International Energy Conservation Code"
+      ]
+    },
+    {
+      "name": "Energy Efficiency Program",
+      "definition": "Utility incentives for efficient equipment, paid for savings above a baseline set in a technical reference manual.",
+      "aliases": [
+        "utility efficiency program",
+        "efficiency rebate program"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "State Energy Conservation Office",
+      "kind": "agency"
+    },
+    {
+      "name": "Daikin Comfort Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "American Council for an Energy-Efficient Economy",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas A&M University",
+      "kind": "organization"
+    },
+    {
+      "name": "Kurt Heim",
+      "kind": "person"
+    },
+    {
+      "name": "Matt Boms",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Transforming Texas: How Heat Pumps Can Replace Electric Resistance Heat, Reducing Costs and Winter Power Peaks",
+      "author": "ACEEE",
+      "at": "00:22:37"
+    },
+    {
+      "kind": "report",
+      "title": "Texas A&M study of electric resistance heating in Texas homes (title not given on air)",
+      "author": "Texas A&M University",
+      "at": "00:16:50"
+    },
+    {
+      "kind": "other",
+      "title": "Houston Chronicle article on heat pumps and Texas load growth",
+      "author": "Claire Howe (spelling as transcribed)",
+      "at": "00:36:26"
+    }
+  ],
+  "open_questions": [
+    "How much of the 12 to 14 GW would remain on the coldest hours, when basic heat pumps call on their own electric backup?",
+    "Will Texas add climate zones 2 and 3 to the resistance heating limits when it updates its energy code?",
+    "What would it take to retrofit the nearly 3 million existing homes, most of them possibly rented apartments?",
+    "Do the Fifth Ward savings hold up in the data from the January 2026 storm?",
+    "Which study says 12 GW and which says almost 14 GW, and how do they count simultaneous use?"
+  ]
+}

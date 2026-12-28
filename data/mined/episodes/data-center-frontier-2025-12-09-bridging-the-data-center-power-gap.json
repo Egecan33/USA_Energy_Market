@@ -1,0 +1,578 @@
+{
+  "episode_id": "data-center-frontier-2025-12-09-bridging-the-data-center-power-gap",
+  "one_liner": "QTS and AEP executives say transmission can take longer than generation, which pushes data centers toward on-site power, while other panelists warn that gas pipelines, equipment slots and tenant leases set limits too.",
+  "summary": "This is a live panel from the 2025 Data Center Frontier Trends Summit, moderated by Buddy Rizer of Loudoun County. Part of the opening seems to be missing from the audio. Every panelist sells power, equipment or data center space. David McCall of QTS says operators want on-site power often because of transmission rather than generation: a utility may offer generation in three to four years while the line takes twelve. He also says operators dislike depending on a single source. Jeff Barber of Bloom Energy can ship fuel cell units in 90 days but admits that gas connection, permits and electrical gear decide the real date. Bob Kinscherf of Constellation reports the same wait appearing in gas, with some pipelines in constrained areas such as Ohio offering supply only in 2030, and equipment makers holding reserved units for projects that slip. Joel Jansen of AEP calls transmission arguably the bigger challenge. On small modular reactors the panel is cautious. McCall seems to give odds of 35% to 40% for deployment within seven and a half years, and Stan Blackwell of Dominion expects one on the ground by the mid-2030s but not commercially viable. Another panelist expects some units to run by then, though not as the norm. Flexibility is the weak point. AEP says no standard formula exists for how much load must be flexible. One panelist warns that demand response from diesel generators brings noise and pollution complaints. Blackwell says every data center customer he asks answers that its load is not curtailable, which he links to Virginia becoming an inference market, and others point to leases that do not allow curtailment. Most end hopeful that collaboration will improve matters within a year.",
+  "why_it_matters": "It shows the power problem moving along the chain: from generation to transmission, then to gas pipelines, equipment reservations and lease terms. The lease point is easy to miss, because a landlord cannot offer flexible load that its tenant has not agreed to. The panel gives experience and opinion rather than data, and each speaker favors solutions that the speaker's company sells.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "natural-gas",
+    "generation",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Buddy Rizer",
+      "role": "Executive Director of Economic Development (moderator)",
+      "org": "Loudoun County"
+    },
+    {
+      "name": "Jeff Barber",
+      "role": "VP Global Data Centers",
+      "org": "Bloom Energy"
+    },
+    {
+      "name": "Bob Kinscherf",
+      "role": "VP National Accounts",
+      "org": "Constellation"
+    },
+    {
+      "name": "Stan Blackwell",
+      "role": "Director, Data Center Practice",
+      "org": "Dominion Energy"
+    },
+    {
+      "name": "Joel Jansen",
+      "role": "SVP Regulated Commercial Operations",
+      "org": "American Electric Power"
+    },
+    {
+      "name": "David McCall",
+      "role": "VP of Innovation",
+      "org": "QTS Data Centers"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:07",
+      "title": "Introductions",
+      "summary": "Bloom, Constellation and AEP describe what they sell. The audio then jumps into McCall's answer on site selection."
+    },
+    {
+      "at": "00:04:19",
+      "title": "What an operator needs from power",
+      "summary": "McCall says campuses of $10 billion or more need real delivery dates and more than one source."
+    },
+    {
+      "at": "00:07:33",
+      "title": "How fast on-site power can come",
+      "summary": "Bloom can ship in 90 days, but gas lines, permits and electrical equipment decide the start date."
+    },
+    {
+      "at": "00:08:43",
+      "title": "Gas becomes constrained too",
+      "summary": "Constellation sees pipeline limits in places like Ohio and strong demand for land near gas lines."
+    },
+    {
+      "at": "00:10:58",
+      "title": "Transmission is the longer wait",
+      "summary": "McCall describes a twelve-year wait for transmission against three to four years for generation."
+    },
+    {
+      "at": "00:14:07",
+      "title": "Fuel mix and small modular reactors",
+      "summary": "All sources are in play. Gas is the bridge, and the panel is split on when small reactors will matter."
+    },
+    {
+      "at": "00:23:53",
+      "title": "Demand response and curtailment",
+      "summary": "There is no standard rule for flexible load, diesel use brings complaints, and customers say their load cannot be curtailed."
+    },
+    {
+      "at": "00:32:23",
+      "title": "Outlook for the next year",
+      "summary": "Panelists expect clearer answers through collaboration, more flexibility rules and attention to fiber limits."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Data center operators often turn to on-site power because of transmission, not generation: QTS's David McCall says a utility may have generation in three to four years while the transmission to the site takes twelve.",
+      "kind": "mechanism",
+      "speaker": "David McCall",
+      "at": "00:10:58",
+      "quote": "it's going to take 12 years to get transmission to you",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A five-year wait for power is hard for a data center developer and seven years may be the outer limit, while a twelve-year wait rules out the state, according to David McCall of QTS.",
+      "kind": "opinion",
+      "speaker": "David McCall",
+      "at": "00:12:01",
+      "quote": "Five years is still a sweat, maybe even seven years",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission is arguably a bigger constraint than generation for serving data centers, because it takes longer to permit and build, partly due to local opposition, says AEP's Joel Jansen, whose company owns a very large transmission system.",
+      "kind": "opinion",
+      "speaker": "Joel Jansen",
+      "at": "00:15:20",
+      "quote": "it's the transmission that's arguably the bigger challenge than even the generation challenge",
+      "concepts": [
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center operators are uneasy with one or two power sources, because a grid offers a mix of feeds, sources and locations. McCall says on-site supply is acceptable to them as a step toward later interconnection.",
+      "kind": "mechanism",
+      "speaker": "David McCall",
+      "at": "00:05:24",
+      "quote": "doesn't like a single source of anything, not just single paths, a single source",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bloom Energy says it can ship fuel cell units in 90 days, with longer times above roughly 50 to 100 MW, but calls it disingenuous to promise operation in 90 days, since gas connection, permits, transformers and switchgear are also needed.",
+      "kind": "fact",
+      "speaker": "Jeff Barber",
+      "at": "00:07:33",
+      "quote": "it is a little disingenuous to say you'll be up and running in 90 days",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas pipeline capacity has become a constraint for data center power in places such as Ohio, where some requests are told to wait for upgrades until 2030, much like the waits quoted by electric utilities.",
+      "kind": "fact",
+      "speaker": "Bob Kinscherf",
+      "at": "00:09:48",
+      "quote": "we're doing some upgrades, we'll have you gas in 2030",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Firm Transportation",
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers once avoided land near gas transmission lines, but now ask for maps of them, and in Loudoun County buyers pay a premium to be near one, according to Kinscherf and moderator Buddy Rizer.",
+      "kind": "fact",
+      "speaker": "Bob Kinscherf",
+      "at": "00:09:48",
+      "quote": "I want to buy a data center land by a gas line",
+      "concepts": [
+        "Powered Land",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reservations for on-site generating equipment are being clogged by projects that keep delaying delivery, which holds units back from others that want 50 MW by the end of 2026 or 2027.",
+      "kind": "mechanism",
+      "speaker": "Bob Kinscherf",
+      "at": "00:13:01",
+      "quote": "they're holding all its equipment inside, and the people keep delaying picking it up",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AEP takes over generation equipment slots that others give up and holds its own queue positions for transformers and substations, which it presents as an advantage in serving large loads.",
+      "kind": "fact",
+      "speaker": "Joel Jansen",
+      "at": "00:15:20",
+      "quote": "we are also the largest owner of of transformers and substations, so we have a number of Q spots",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Aeroderivative Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fuel cells emit little besides CO2, which AEP's Jansen says makes carbon capture easier and gives the technology some environmental optionality. AEP is a partner of Bloom Energy on several projects.",
+      "kind": "opinion",
+      "speaker": "Joel Jansen",
+      "at": "00:14:07",
+      "quote": "one of the things that's most exciting to us about that technology is the ability for carbon capture and sequestration",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "First-of-a-kind small modular reactors will be so expensive that only hyperscalers can pay for them at first, and many are likely to go on existing nuclear or fossil sites where communities already accept generation, says Constellation's Kinscherf.",
+      "kind": "forecast",
+      "speaker": "Bob Kinscherf",
+      "at": "00:16:21",
+      "quote": "I think you'll see a lot of the SMRs that do go in on existing nuclear sites or fossil fuel sites",
+      "concepts": [
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Stan Blackwell of Dominion Energy expects small modular reactor technology to be on the ground in the mid-2030s, but not yet commercially viable.",
+      "kind": "forecast",
+      "speaker": "Stan Blackwell",
+      "at": "00:22:50",
+      "quote": "I don't believe it'll be commercially viable yet",
+      "concepts": [
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One panelist bets against small modular reactors being a real market player by the mid-2030s: some units will run, partly at national laboratory sites, but he expects a shakeout among 15 or 16 designs and does not see them as the norm.",
+      "kind": "forecast",
+      "speaker": "Unclear speaker",
+      "at": "00:22:50",
+      "quote": "I would take the under, you know, by the mid two 2030s",
+      "concepts": [
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "There is no exact formula for how much demand response a large data center must bring. AEP says each RTO has its own eligibility rules, and that it agreed the size with Google case by case to meet the customer's load ramp.",
+      "kind": "fact",
+      "speaker": "Joel Jansen",
+      "at": "00:23:53",
+      "quote": "So there are no exact rubrics",
+      "concepts": [
+        "Demand Response",
+        "Load Ramp",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response from data centers often means running diesel backup generators, and one panelist warns that more of it will worsen the industry's reputation through complaints about particulates and noise, which the panelist recalls from a recent case, probably in Loudoun County.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "00:24:54",
+      "quote": "Demand response hits all of a sudden the complaints about particulates and noise from all the residents",
+      "concepts": [
+        "Demand Response",
+        "Emergency Use of Back-up Generators"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dominion Energy asks its data center customers whether their load is curtailable and, by Blackwell's account, every one says no. He says Virginia appears set to be an inference market that runs at full output, though this could change.",
+      "kind": "fact",
+      "speaker": "Stan Blackwell",
+      "at": "00:28:00",
+      "quote": "it would appear that Virginia is going to be an inference load market, meaning they're going to crank it up and run a full blast",
+      "concepts": [
+        "AI Inference Workload",
+        "AI Training Workload",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center leases limit flexibility: an operator cannot curtail power when the tenant's contract does not allow it, so tenants have to be part of any flexible load arrangement. The same panelist sees tenants becoming a little more willing to bend.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:32:23",
+      "quote": "That's why you can't curtail power because the tenant doesn't allow you to",
+      "concepts": [
+        "Flexible Data Center",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AEP buys firm gas supply for its Bloom fuel cell projects and its own plants instead of interruptible gas, and would turn to compressed gas during pipeline maintenance or replacement.",
+      "kind": "fact",
+      "speaker": "Joel Jansen",
+      "at": "00:26:58",
+      "quote": "We don't deal with interruptible gas",
+      "concepts": [
+        "Firm Fuel",
+        "Firm Transportation",
+        "Interruptible Transportation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fiber may become the next constraint for data centers, since conduits are full and middle-mile routes are fragmented, David McCall of QTS says, citing contacts in telecom.",
+      "kind": "opinion",
+      "speaker": "David McCall",
+      "at": "00:34:36",
+      "quote": "My telecom friends tell me all the conduits are full, middle mile is cut up and broken",
+      "concepts": [
+        "Data Center",
+        "Right-of-Way"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Transmission wait that McCall uses as an example",
+      "value": "12",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "David McCall",
+      "at": "00:10:58"
+    },
+    {
+      "metric": "Generation wait that McCall uses as an example",
+      "value": "3 to 4",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "David McCall",
+      "at": "00:10:58"
+    },
+    {
+      "metric": "Typical campus investment at QTS",
+      "value": "10 billion or more",
+      "unit": "$",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "David McCall",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Time for Bloom Energy to ship units, excluding site work",
+      "value": "90",
+      "unit": "days",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jeff Barber",
+      "at": "00:07:33"
+    },
+    {
+      "metric": "Bloom Energy manufacturing capacity target for 2027, company figure",
+      "value": "4",
+      "unit": "GW/year",
+      "as_of": "2027",
+      "region": "United States",
+      "speaker": "Jeff Barber",
+      "at": "00:07:33"
+    },
+    {
+      "metric": "AEP transmission lines",
+      "value": "40,000",
+      "unit": "miles",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Joel Jansen",
+      "at": "00:03:17"
+    },
+    {
+      "metric": "AEP distribution lines",
+      "value": "225,000",
+      "unit": "miles",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Joel Jansen",
+      "at": "00:03:17"
+    },
+    {
+      "metric": "Dominion offshore wind due to start in 2026",
+      "value": "2.6",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Virginia",
+      "speaker": "Stan Blackwell",
+      "at": "00:17:32"
+    },
+    {
+      "metric": "McCall's odds that small modular reactors are deployed within seven and a half years",
+      "value": "35 to 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "David McCall",
+      "at": "00:18:33"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The constraint moves along the chain",
+      "explanation": "Fixing one shortage exposes the next. On-site gas avoids the wait for transmission, then meets limits in pipelines and equipment slots, so check every link for its date before trusting a headline delivery time.",
+      "speaker": "Bob Kinscherf",
+      "at": "00:09:48"
+    },
+    {
+      "name": "Eat today on the way to paradise",
+      "explanation": "Use what can be delivered now without losing the route to the better long-term answer. A bridge source should be planned together with the later interconnection and not treated as the final design.",
+      "speaker": "David McCall",
+      "at": "00:06:32"
+    },
+    {
+      "name": "Flexibility belongs to whoever holds the contract",
+      "explanation": "A site is only as flexible as its lease allows. Before counting on load reduction, find out who controls the servers and what that party has agreed to.",
+      "speaker": "Unclear speaker",
+      "at": "00:32:23"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Dominion Energy will turn on 2.6 GW of offshore wind in 2026.",
+      "speaker": "Stan Blackwell",
+      "at": "00:17:32",
+      "quote": "we're gonna turn on 2.6 gigawatts of offshore wind next year",
+      "deadline": "2026"
+    },
+    {
+      "text": "Bloom Energy will have 4 GW of manufacturing capacity by 2027.",
+      "speaker": "Jeff Barber",
+      "at": "00:07:33",
+      "quote": "we'll be at four gigawatts of manufacturing by 2027",
+      "deadline": "2027"
+    },
+    {
+      "text": "Small modular reactor technology will be on the ground in the US by the mid-2030s, though not yet commercially viable.",
+      "speaker": "Stan Blackwell",
+      "at": "00:21:48",
+      "quote": "I believe in the mid-2030s there will be an SMR technology on the ground",
+      "deadline": "2035"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How soon small modular reactors will matter",
+      "position": "Nearby reactors in the early 2030s are a false hope: cost and community opposition will slow them, and hyperscalers will be the first buyers.",
+      "against": "Conference talk that small reactors will be widespread by 2033",
+      "speaker": "Bob Kinscherf",
+      "at": "00:16:21"
+    },
+    {
+      "topic": "Using data center generators for demand response",
+      "position": "Running more diesel units will anger residents and harm the industry's reputation, so flexibility must come from other sources as well.",
+      "against": "The push by PJM and other RTOs for more demand response from large loads, as raised by an audience member",
+      "speaker": "Unclear speaker",
+      "at": "00:24:54"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Speed to Power",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Large Load Interconnection",
+    "Powered Land",
+    "Slot Reservation Agreement",
+    "Speculative Load",
+    "Aeroderivative Gas Turbine",
+    "Firm Transportation",
+    "Firm Fuel",
+    "Interruptible Transportation",
+    "Interstate Natural Gas Pipeline",
+    "Small Modular Reactor",
+    "First-of-a-Kind Plant",
+    "Carbon Capture and Storage",
+    "Demand Response",
+    "Flexible Data Center",
+    "Load Ramp",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Emergency Use of Back-up Generators",
+    "Offshore Wind Power",
+    "Right-of-Way"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary or interim generation, usually on-site gas engines, turbines or fuel cells, that lets a large load start before its permanent grid connection is ready.",
+      "aliases": [
+        "bridging power",
+        "transition power",
+        "bridge-to-grid power"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bloom Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "QTS",
+      "kind": "company"
+    },
+    {
+      "name": "Calpine",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Loudoun County",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Buddy Rizer",
+      "kind": "person"
+    },
+    {
+      "name": "Jeff Barber",
+      "kind": "person"
+    },
+    {
+      "name": "Bob Kinscherf",
+      "kind": "person"
+    },
+    {
+      "name": "Stan Blackwell",
+      "kind": "person"
+    },
+    {
+      "name": "Joel Jansen",
+      "kind": "person"
+    },
+    {
+      "name": "David McCall",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Will data center leases begin to allow curtailment, and what would tenants ask for in return?",
+    "How much pipeline capacity is free near the main data center markets, and at what price?",
+    "What does on-site power cost against waiting for the grid? No panelist gave a price.",
+    "Will states follow Texas Senate Bill 6 and write flexibility into the rules for large loads?"
+  ]
+}

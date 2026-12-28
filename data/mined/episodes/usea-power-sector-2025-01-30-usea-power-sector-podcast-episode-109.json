@@ -1,0 +1,75 @@
+{
+  "episode_id": "usea-power-sector-2025-01-30-usea-power-sector-podcast-episode-109",
+  "one_liner": "Berkeley Lab's JP Carvallo argues the integrated resource plan remains a valid process, but new kinds of load and wide-area weather strain its tools, and distribution planning still needs to be integrated.",
+  "summary": "Herman Trabish interviews JP Carvallo, a research scientist at Lawrence Berkeley National Laboratory and technical advisor to the Department of Energy, about utility planning. Carvallo separates the process from its tools. The integrated resource plan is meant to handle growth and variability, so the process stays valid; what is under pressure is the data and analytics that feed it. Load forecasts used to miss by around a percent, and historical data was a fair guide. Now load comes from new kinds of users with unknown adoption and operating patterns, and it arrives so fast that scenarios once meant for the long term matter within a few years. Reserve margins once covered bad weather, but events now hit wide areas at once and call for detailed reliability models that feed capacity expansion models. The added complexity makes it harder for stakeholders to intervene, which weakens a main feature of the plan. He then explains its history: a public proceeding that grew from least cost planning, looks 10 to 20 years ahead, puts efficiency and demand response beside supply, and is filed every few years with an action plan. Integrated distribution system planning joins separate exercises, such as asset upgrades, aging equipment, grid modernization and hosting capacity, that should share data and assumptions but often do not. He notes that utilities earn on capital, so they have little incentive for non-wires programs, though a battery can be capitalized like a wire. A single model from customer to power plant is the aspiration, but he says it would suit only vertically integrated utilities.",
+  "why_it_matters": "It is a compact guide to what an integrated resource plan, a distribution plan and integrated system planning each cover, from a national laboratory researcher who also advises the Department of Energy. The practical warning is that more complex models make it harder for outside parties to take part, which he calls a big part of the plan. The limits he names, on organized markets and on data for new loads, are where comprehensive planning may stall.",
+  "signal": 3,
+  "pillars": ["regulation-institutions", "data-analytics", "utilities-finance", "demand-load-growth", "storage-flexibility"],
+  "guests": [
+    {"name": "JP Carvallo", "role": "Research Scientist; technical advisor to the US Department of Energy", "org": "Lawrence Berkeley National Laboratory"}
+  ],
+  "sections": [
+    {"at": "00:01:24", "title": "Pressure on the tools, not the process", "summary": "New loads and wide-area weather exceed what planning data and models were built for."},
+    {"at": "00:06:49", "title": "What an integrated resource plan is", "summary": "A public least cost process with a 10 to 20 year horizon, near-term action plan and regular filings."},
+    {"at": "00:11:22", "title": "Distribution system planning", "summary": "Utilities have always planned the local grid; opening that work to the public is newer."},
+    {"at": "00:13:24", "title": "Batteries as utility assets", "summary": "A battery can defer wires and still be capitalized, unlike most non-wires solutions."},
+    {"at": "00:14:27", "title": "Why distribution planning needs integration", "summary": "Upgrades, replacement, modernization and hosting capacity studies are separate though they need the same data."},
+    {"at": "00:17:46", "title": "Toward integrated system planning", "summary": "Linking distribution, transmission and generation plans is a long-held goal, limited where markets split those roles."}
+  ],
+  "claims": [
+    {"text": "Rising load and extreme weather put pressure on the tools, data and analytics behind utility planning more than on the integrated resource planning process, which Carvallo considers still valid.", "kind": "opinion", "speaker": "JP Carvallo", "at": "00:01:24", "quote": "not exactly pressure on the process, but pressure on the tools and data and analytics", "concepts": ["Integrated Resource Plan"], "confidence": "medium"},
+    {"text": "More complex planning models make it much harder for stakeholders to intervene in integrated resource plans, whose public review is meant to test why utility investments are justified.", "kind": "mechanism", "speaker": "JP Carvallo", "at": "00:02:30", "quote": "makes much harder for them to intervene uh successfully", "concepts": ["Integrated Resource Plan"], "confidence": "high"},
+    {"text": "Utility load forecasts were once easy enough that an error meant about one percentage point of load growth, and historical data predicted the near and medium term reasonably well.", "kind": "fact", "speaker": "JP Carvallo", "at": "00:02:30", "quote": "if you got it wrong, you maybe were wrong by a 1% you know level of load growth", "concepts": ["Long-Term Load Forecast"], "confidence": "medium"},
+    {"text": "Current load growth breaks old planning methods because it comes from new kinds of users, with uncertain adoption, no operating data and speeds that bring long-term scenarios into the next few years.", "kind": "mechanism", "speaker": "JP Carvallo", "at": "00:03:43", "quote": "load is growing from types of end users that have not existed in the system before", "concepts": ["Load Growth", "Long-Term Load Forecast", "Integrated Resource Plan"], "confidence": "high"},
+    {"text": "A simple reserve margin no longer covers extreme weather that strikes wide areas at once, so utilities need detailed reliability models whose results feed into capacity expansion models.", "kind": "mechanism", "speaker": "JP Carvallo", "at": "00:04:46", "quote": "we need much more sophisticated reliability models that run on their own with a vast array of data", "concepts": ["Planning Reserve Margin", "Capacity Expansion Model", "Resource Adequacy"], "confidence": "high"},
+    {"text": "Integrated resource plans usually look 10 to 20 years ahead, a horizon that has slowly lengthened, and most include an action plan of near-term decisions the utility commits to.", "kind": "fact", "speaker": "JP Carvallo", "at": "00:06:49", "quote": "IRPs are usually developed over a 10 to 20 year horizon", "concepts": ["Integrated Resource Plan"], "confidence": "high"},
+    {"text": "The integrated resource plan grew out of least cost planning in the 1980s with two changes: a public proceeding that stakeholders can contest, and equal footing for energy efficiency and demand response beside generation.", "kind": "fact", "speaker": "JP Carvallo", "at": "00:07:52", "quote": "energy efficiency and demand response are also considered an equal footing to supply side resources", "concepts": ["Integrated Resource Plan", "Demand Response"], "confidence": "high"},
+    {"text": "In most cases a utility makes a large resource plan filing every three to four years with shorter updates in between, and the work takes a year or two, so planning departments almost never stop.", "kind": "fact", "speaker": "JP Carvallo", "at": "00:09:01", "quote": "you have a large filing that happens every three to four years", "concepts": ["Integrated Resource Plan"], "confidence": "high"},
+    {"text": "The integrated resource plan covers generation and sometimes transmission, but does not take in what happens on the distribution system.", "kind": "fact", "speaker": "JP Carvallo", "at": "00:11:22", "quote": "it's concerned with generation and in many in some cases transmission development", "concepts": ["Integrated Resource Plan", "Distribution System Planning"], "confidence": "high"},
+    {"text": "Utilities have little incentive to use non-wires solutions that defer capacity because they earn money by capitalizing assets, while a battery can usually be capitalized and so avoids that problem.", "kind": "mechanism", "speaker": "JP Carvallo", "at": "00:13:24", "quote": "utilities generally don't have a whole lot of incentive to deploy a non-wire solution that defers or avoids capacity", "concepts": ["Averch-Johnson Effect", "Non-Wires Alternative", "Battery Energy Storage System"], "confidence": "high"},
+    {"text": "Distribution planning is split among least cost upgrades, aging equipment replacement, grid modernization and hosting capacity studies, which need similar data and assumptions but do not necessarily share them.", "kind": "fact", "speaker": "JP Carvallo", "at": "00:15:39", "quote": "all of which are using or should use relatively similar data", "concepts": ["Distribution System Planning", "Hosting Capacity"], "confidence": "high"},
+    {"text": "Hosting capacity measures how much solar, storage and electric vehicle charging a distribution system can take before it needs costly expansion, and many utilities publish it to guide developers and customers.", "kind": "mechanism", "speaker": "JP Carvallo", "at": "00:15:39", "quote": "hosting capacity is this ability or this metric we use", "concepts": ["Hosting Capacity", "Distributed Energy Resource"], "confidence": "high"},
+    {"text": "Carvallo describes E3's integrated system planning as parallel plans for distribution, transmission and generation that exchange information, in contrast to one large model that contains everything.", "kind": "mechanism", "speaker": "JP Carvallo", "at": "00:18:54", "quote": "you have individual planning processes for distribution, transmission, and generation, and you make them talk", "concepts": ["Integrated System Planning"], "confidence": "medium"},
+    {"text": "A single planning model for generation, transmission and distribution would be useful only to vertically integrated utilities, and less so where an independent system operator separates those decisions.", "kind": "opinion", "speaker": "JP Carvallo", "at": "00:18:54", "quote": "that model would only be useful for utilities that are vertically integrated", "concepts": ["Integrated System Planning", "Capacity Expansion Model"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Planning horizon of a typical integrated resource plan", "value": "10 to 20", "unit": "years", "as_of": "2025-01", "region": "United States", "speaker": "JP Carvallo", "at": "00:06:49"},
+    {"metric": "Usual interval between major integrated resource plan filings", "value": "3 to 4", "unit": "years", "as_of": "2025-01", "region": "United States", "speaker": "JP Carvallo", "at": "00:09:01"},
+    {"metric": "Time to develop an integrated resource plan", "value": "1 to 2", "unit": "years", "as_of": "2025-01", "region": "United States", "speaker": "JP Carvallo", "at": "00:09:01"}
+  ],
+  "mental_models": [
+    {"name": "Separate the process from its tools", "explanation": "When planning fails, ask whether the institution is wrong or only its data and models. A public least cost proceeding can survive new conditions if the forecasts, reliability models and scenarios inside it are replaced.", "speaker": "JP Carvallo", "at": "00:05:46"},
+    {"name": "Sophistication against access", "explanation": "Each gain in model detail can cost public scrutiny, because fewer outsiders can follow or challenge the result. Better analytics need matching effort to keep stakeholders able to intervene.", "speaker": "JP Carvallo", "at": "00:02:30"},
+    {"name": "Talk or merge", "explanation": "Two routes lead to system-wide planning: let separate plans exchange assumptions until they fit, or build one model that covers all. The second works only where one company controls every layer.", "speaker": "JP Carvallo", "at": "00:18:54"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "Whether the traditional integrated resource plan can still do the job", "position": "The process remains very valid; parts of the machinery inside it need to change.", "against": "The host's suggestion that a basic plan can no longer meet the new challenges", "speaker": "JP Carvallo", "at": "00:05:46"}
+  ],
+  "concepts": ["Integrated Resource Plan", "Long-Term Load Forecast", "Load Growth", "Planning Reserve Margin", "Capacity Expansion Model", "Resource Adequacy", "Demand Response", "Distribution System Planning", "Averch-Johnson Effect", "Non-Wires Alternative", "Battery Energy Storage System", "Hosting Capacity", "Distributed Energy Resource", "Integrated System Planning", "FERC Order 2222"],
+  "new_concepts": [
+    {"name": "Distribution System Planning", "definition": "The utility process that decides upgrades to local wires, transformers and substations to keep voltage, thermal limits and reliability within bounds; the integrated form also covers replacement, modernization and customer-owned resources.", "aliases": ["integrated distribution system planning", "integrated distribution planning", "IDSP"]},
+    {"name": "Hosting Capacity", "definition": "The amount of solar, storage or electric vehicle charging a distribution circuit can accept before it needs an upgrade.", "aliases": ["hosting capacity analysis", "hosting capacity map"]},
+    {"name": "Non-Wires Alternative", "definition": "A program or resource, such as local storage, efficiency or demand response, that defers or avoids a grid upgrade.", "aliases": ["non-wires solution", "NWA"]},
+    {"name": "Integrated System Planning", "definition": "Coordinated planning of generation, transmission and distribution, either by linking separate plans or by one model, so that trade-offs between customer resources and bulk investments are visible.", "aliases": ["comprehensive system planning"]}
+  ],
+  "entities": [
+    {"name": "JP Carvallo", "kind": "person"},
+    {"name": "Herman K. Trabish", "kind": "person"},
+    {"name": "Lawrence Berkeley National Laboratory", "kind": "organization"},
+    {"name": "US Department of Energy", "kind": "agency"},
+    {"name": "Energy and Environmental Economics", "kind": "organization"},
+    {"name": "Electric Power Research Institute", "kind": "organization"},
+    {"name": "FERC Order 2222", "kind": "law"},
+    {"name": "United States Energy Association", "kind": "organization"}
+  ],
+  "references": [
+    {"kind": "other", "title": "Integrated system planning concept", "author": "E3 and EPRI", "at": "00:16:40"}
+  ],
+  "open_questions": [
+    "How can planners forecast loads whose adoption and operating patterns have no historical data?",
+    "How can stakeholders keep a real voice as planning models become more complex?",
+    "Who would run integrated system planning in regions where an independent system operator, generators and distribution utilities are separate?",
+    "When can batteries and solar at customer sites reliably replace a transmission line?"
+  ]
+}

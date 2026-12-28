@@ -1,0 +1,486 @@
+{
+  "episode_id": "open-circuit-2025-08-13-the-latitude-stage-solving-the-ai",
+  "one_liner": "Rob Gramlich and EPRI's Anuja Ratnayake agree AI load is real but utility queues overstate it; the planning problem is sudden, clustered, low-diversity growth, eased by firm commitments, flexible load and proactive transmission.",
+  "summary": "Stephen Lacey moderates a June 2025 conference panel with Rob Gramlich, president of the consultancy Grid Strategies, and Anuja Ratnayake, who runs EPRI's DC Flex project. Gramlich puts new US load at about 120 GW by 2030, roughly half from data centers and half of that from AI, after 25 years of growth near half a percent a year. Ratnayake splits the question in two. The energy need for AI is real, she says, but a single utility's queue is not, because developers file in several places. EPRI's answer is to weight each request by how far the project has moved from filing to land, equipment and engineering study. Gramlich adds that states are turning to firm financial commitments, which settle the forecast and protect other customers. On supply, both see gas growing alongside wind, solar and storage, and Ratnayake notes most gas pipelines are fully subscribed. She worries that data centers, who value speed over cost, will reset prices for equipment that utilities buy at least cost. They differ on co-location. Gramlich is bearish because reliability comes from pooling many resources; Ratnayake thinks it will happen but cannot be the whole answer. They also differ on flexibility. She says data centers could connect faster by responding in about 300 peak hours a year with computing, cooling or backup power, while he hears that hyperscalers want power all 8,760 hours and looks first to the wider system. Transmission is the shared limit. Her worry is stranded assets and lost load diversity, since one industry could make up 60% of some local peaks. His is rising retail rates, which cost governors their seats 25 years ago.",
+  "why_it_matters": "It gives planners two usable tools: a way to discount a load queue by project stage, and a definition of data center flexibility measured in peak hours. It also names a risk that totals hide, the loss of load diversity when one industry dominates a local peak. Both speakers have a stake: Gramlich's firm advises on transmission and has large-load clients, and Ratnayake leads the project that promotes flexible data centers.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Rob Gramlich",
+      "role": "President",
+      "org": "Grid Strategies"
+    },
+    {
+      "name": "Anuja Ratnayake",
+      "role": "Emerging technologies executive",
+      "org": "Electric Power Research Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:22",
+      "title": "The end of flat demand",
+      "summary": "Gramlich explains why his firm called the turn in 2023 and gives a 120 GW outlook for new load by 2030."
+    },
+    {
+      "at": "00:05:33",
+      "title": "Real need, unreal queues",
+      "summary": "Ratnayake separates national AI energy needs from a single utility's queue and explains discounting by project stage."
+    },
+    {
+      "at": "00:10:57",
+      "title": "Utilities compete for load",
+      "summary": "Utilities bend to connect data centers while regulators move to firm financial commitments to protect other customers."
+    },
+    {
+      "at": "00:12:47",
+      "title": "Supply and the price of speed",
+      "summary": "All resources are needed; equipment, labor and pipelines are tight, and speed-driven buyers may raise prices for utilities."
+    },
+    {
+      "at": "00:15:52",
+      "title": "Grid power or on-site power",
+      "summary": "Gramlich argues that reliability comes from the pooled grid; Ratnayake sees co-location as only part of the answer."
+    },
+    {
+      "at": "00:19:31",
+      "title": "DC Flex and the 300 hours",
+      "summary": "EPRI's project tests data center flexibility and, above all, the trust and programs needed to rely on it."
+    },
+    {
+      "at": "00:28:41",
+      "title": "Transmission as the limit",
+      "summary": "Both name transmission; Gramlich says high voltage lines give scale and that much capacity can be added in three years."
+    },
+    {
+      "at": "00:30:28",
+      "title": "What keeps them up at night",
+      "summary": "Stranded assets, rising retail rates and scarce equipment are the main risks."
+    },
+    {
+      "at": "00:33:09",
+      "title": "How to avoid bad outcomes",
+      "summary": "Proactive planning, locked-in demand and treating load as part of the resource mix; Ratnayake closes on lost load diversity."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Gramlich expects about 120 GW of new US load by the end of the decade, about half from data centers and about half of that driven by AI, or roughly 30 GW.",
+      "kind": "forecast",
+      "speaker": "Rob Gramlich",
+      "at": "00:04:33",
+      "quote": "So 120ish new gigawatts by the end of the decade. Probably about half of that being uh data centers",
+      "concepts": ["Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load forecasts have missed before: around the internet bubble many people expected US growth of 3% a year, and it ran at about half a percent for two and a half decades.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:04:33",
+      "quote": "A lot of people thought it was going up 3% a year, but it was like half a percent",
+      "concepts": ["Load Growth", "Forecast Bias"],
+      "confidence": "medium"
+    },
+    {
+      "text": "National AI energy need and a single utility's load queue are different questions. Ratnayake calls the first absolutely real and the second not quite real, because developers who need power fast file in several queues at once.",
+      "kind": "mechanism",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:05:33",
+      "quote": "a relatively short time frame has to ensure that they can meet their objective and therefore they're going to put their name in multiple cues",
+      "concepts": ["Load Interconnection Queue", "Duplicate Load Request", "Speculative Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI's framework discounts a load queue by giving each project a likelihood based on its stage: a name in the queue counts for less than one that has bought land, committed to equipment and gone through an engineering study.",
+      "kind": "mechanism",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:09:10",
+      "quote": "Based on where the project is in its project life cycle, you can give it a different value to say how likely is this to come to fruition",
+      "concepts": ["Load Interconnection Queue", "Load Realization", "Long-Term Load Forecast"],
+      "confidence": "high"
+    },
+    {
+      "text": "More than a dozen US data center sites of 1 GW or more had been announced by June 2025, and they cluster by region. Ratnayake compares 1 GW with the load of Charlotte, North Carolina, or about 500 Costco stores.",
+      "kind": "number",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:09:10",
+      "quote": "there's more than uh dozen announced 1 gawatt plus fac facilities and they are clustered regionally",
+      "concepts": ["Data Center", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many utilities want data center load and compete for it, sometimes with pressure from the governor's office to connect it, while solar developers could wait five years for a small project.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:10:57",
+      "quote": "generally I would say utilities love this load and they want it and they're competing with each other to get it",
+      "concepts": ["Large Load Interconnection", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many state commissions are moving toward firm financial commitments as the test of which data center loads count. The commitment settles the forecast and also supplies money that protects other customers from stranded costs.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:10:57",
+      "quote": "firm financial commitments as the way to ration",
+      "concepts": ["Large Load Tariff", "Stranded Cost", "Cost Shifting"],
+      "confidence": "high"
+    },
+    {
+      "text": "The resources in US interconnection queues that can be connected fast are mostly wind, solar and storage, with gas also expanding, and Gramlich says all of them must grow dramatically in nearly every region to meet demand.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:12:47",
+      "quote": "what we have in the queue that can be connected fast is mostly wind, solar and storage",
+      "concepts": ["Interconnection Queue", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most US gas pipelines are fully subscribed, so pipeline capacity can limit new gas generation for data centers even if turbines are available.",
+      "kind": "fact",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:13:51",
+      "quote": "the gas pipeline market right now most of the pipelines are fully subscribed",
+      "concepts": ["Firm Transportation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center buyers value speed to market while utilities buy at least cost. When both compete for the same transformers, turbines and labor, the pricing shifts in a way that could hurt utilities badly.",
+      "kind": "mechanism",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:13:51",
+      "quote": "the objective function is speed to market for them. So that changes the pricing paradigm",
+      "concepts": ["Speed to Power", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "No single plant has to run around the clock for the system to do so. Gramlich argues that reliability comes from pooling diverse generators over the grid, since every plant has outages, and that wind, solar and batteries count in that pool.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:15:52",
+      "quote": "the system has to be 24/7 power and wind solar and batteries can play a key role",
+      "concepts": ["Resource Adequacy", "Co-Location", "Effective Load Carrying Capability"],
+      "confidence": "high"
+    },
+    {
+      "text": "Some new AI load profiles cannot rely on one co-located combined-cycle or nuclear plant and still get the reliability and power quality they need, so co-location will happen but will not be the whole answer.",
+      "kind": "opinion",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:17:39",
+      "quote": "The load shape of a data center cannot depend on a single colloccated generation facility at least not the traditional types",
+      "concepts": ["Co-Location", "AI Training Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers want to run within two to three years, while utilities need seven to ten years or more to serve hundreds of megawatts. DC Flex began from the view that flexible grid use is the only short-term way to close that gap.",
+      "kind": "mechanism",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:19:31",
+      "quote": "the utility industry requires anything in the 7 to 10 plus year time horizon",
+      "concepts": ["Flexible Data Center", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center has three flexible parts: computing work, cooling and other auxiliary power, and backup supply. If they cover the grid's peak of about 300 hours, or at most about 15 days a year, the wait to interconnect can shrink.",
+      "kind": "mechanism",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:20:37",
+      "quote": "If the load was able to respond to those 300 hours in the year using its three flexible components, now we can reduce the time to interconnect",
+      "concepts": ["Flexible Data Center", "Curtailment-Enabled Headroom", "Peak Demand"],
+      "confidence": "medium"
+    },
+    {
+      "text": "DC Flex is less about proving that data centers can be flexible, which Ratnayake says has been shown in practice, than about building the trust, programs and operator tools that let a utility rely on it in a ten-year plan.",
+      "kind": "opinion",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:23:51",
+      "quote": "How can I depend on you to have it in my 10-year planning if you don't show up 3 years from today",
+      "concepts": ["Flexible Data Center", "Load Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gramlich's sense is that hyperscalers largely want power in all 8,760 hours, so flexibility should also come from the wider system: grid-enhancing technologies, dynamic line ratings, superconductors and virtual power plants.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:24:58",
+      "quote": "so we shouldn't look only at that source of flexibility it's on the system",
+      "concepts": ["Grid-Enhancing Technology", "Dynamic Line Rating", "Virtual Power Plant", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission capacity is the single limiting factor for connecting data centers to the grid, in Ratnayake's view, though operating tools that planners often leave out can raise what existing lines carry.",
+      "kind": "opinion",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:28:41",
+      "quote": "I think transmission capacity is the single limiting factor",
+      "concepts": ["Large Load Interconnection", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A dollar spent on 765 kV transmission delivers about four times the power of a dollar spent at 230 kV, according to Gramlich, and load growth has brought 765 kV plans in Texas, SPP, MISO and PJM.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:28:41",
+      "quote": "you get four times more power for the same dollar spent at the higher voltage relative to like 765 versus 230 KV",
+      "concepts": ["765-Kilovolt Transmission", "Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New load does not have to raise electric rates, because fixed costs spread over more sales. Gramlich expects increases mainly because equipment is scarce and wanted for four reasons at once: data centers, wind, solar and battery integration, weather resilience and replacing 60-year-old assets.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:31:51",
+      "quote": "If it weren't expensive and scarce, new low doesn't necessarily raise rates",
+      "concepts": ["Large Load Rate Impact", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ratnayake's biggest systemic worry is that utilities following traditional planning will build the wrong assets for data center load and leave them stranded.",
+      "kind": "opinion",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:30:28",
+      "quote": "the potential stranded asset risk is the single biggest systemic risk in my head",
+      "concepts": ["Stranded Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Past load growth came from a mass market whose uses offset each other. Growth led by one industry removes that load diversity, and some local planners may face a peak that is up to 60% a single industry.",
+      "kind": "mechanism",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:37:41",
+      "quote": "local planners who have to plan a system that can have 60% of their peak load coming from a single industry",
+      "concepts": ["Load Diversity", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "Lacey opens by saying AI capital spending passed US consumer spending in the prior two quarters. As worded this is almost certainly wrong; from outside knowledge, the usual comparison is their contribution to GDP growth, not their size.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:02",
+      "quote": "In the last two quarters, capital spending on AI has blown past consumer spending",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New US load expected by the end of the decade",
+      "value": "about 120",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:04:33"
+    },
+    {
+      "metric": "Data center share of new US load by the end of the decade",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:04:33"
+    },
+    {
+      "metric": "US load growth over the two and a half decades before the current rise",
+      "value": "about 0.5",
+      "unit": "percent/year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:04:33"
+    },
+    {
+      "metric": "Announced data center facilities of 1 GW or more",
+      "value": "more than 12",
+      "unit": "facilities",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:09:10"
+    },
+    {
+      "metric": "Time in which data center developers want to be running",
+      "value": "2 to 3",
+      "unit": "years",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:19:31"
+    },
+    {
+      "metric": "Time utilities need to serve data center loads of hundreds of megawatts",
+      "value": "7 to 10 or more",
+      "unit": "years",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:19:31"
+    },
+    {
+      "metric": "Peak period in which a flexible load would need to respond",
+      "value": "about 300 hours, at most about 15 days",
+      "unit": "hours/year",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:20:37"
+    },
+    {
+      "metric": "Power delivered per dollar at 765 kV relative to 230 kV",
+      "value": "4",
+      "unit": "times",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:28:41"
+    },
+    {
+      "metric": "Share of peak load a single industry could reach for some local planners",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:37:41"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two questions about load numbers",
+      "explanation": "Ask separately whether the total is real and whether one planner's share is real. Duplicate filings can make every local queue wrong while the national total is right, so the national answer cannot be used to size a local plan.",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:05:33"
+    },
+    {
+      "name": "Weight the queue by project stage",
+      "explanation": "Give each request a likelihood that rises with money and work committed: filing, land, supply chain, engineering study. The weighted sum is a planning number that neither ignores the queue nor takes it at face value.",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:09:10"
+    },
+    {
+      "name": "The system is around the clock, not the plant",
+      "explanation": "Judge a portfolio by its collective dependable capacity instead of asking each resource to run at all hours. Pooling diverse plants over a wide grid is what produces reliability.",
+      "speaker": "Rob Gramlich",
+      "at": "00:15:52"
+    },
+    {
+      "name": "Different objective functions in one supply chain",
+      "explanation": "When a buyer who minimizes cost shares a supply chain with one who minimizes time, the second sets the price. The first then pays more for the same goods without any change in its own needs.",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:13:51"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The US will add about 120 GW of new load by the end of the decade, about half of it data centers.",
+      "speaker": "Rob Gramlich",
+      "at": "00:04:33",
+      "quote": "So 120ish new gigawatts by the end of the decade",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Rising US retail electricity rates will become a political issue on the scale of 25 years ago, when several governors lost their seats over them.",
+      "speaker": "Rob Gramlich",
+      "at": "00:31:51",
+      "quote": "there were multiple governors who lost their seats because of it. And I think inevitably we're heading to that",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "On-site and co-located generation for data centers",
+      "position": "Grid power is the most valuable and desirable supply, because pooling many resources gives reliability, economies of scale and lower emissions.",
+      "against": "Advocates of on-site generation whom Gramlich debates online, and in part Ratnayake, who expects co-location to happen though not as the whole answer",
+      "speaker": "Rob Gramlich",
+      "at": "00:17:39"
+    },
+    {
+      "topic": "Where flexibility for data center growth should come from",
+      "position": "Data center load should be treated as part of the resource mix rather than as a fixed need served at the highest reliability.",
+      "against": "The utility tradition of serving load as fixed, and Gramlich's sense that hyperscalers largely want all 8,760 hours",
+      "speaker": "Anuja Ratnayake",
+      "at": "00:34:22"
+    },
+    {
+      "topic": "How long transmission takes to build",
+      "position": "A great deal of transmission capacity can be added in about three years, within the window data centers need.",
+      "against": "The common view, which Gramlich says he has helped spread, that lines take 18 years",
+      "speaker": "Rob Gramlich",
+      "at": "00:28:41"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Forecast Bias",
+    "Load Interconnection Queue",
+    "Duplicate Load Request",
+    "Speculative Load",
+    "Load Realization",
+    "Long-Term Load Forecast",
+    "Large Load Interconnection",
+    "Interconnection Queue",
+    "Large Load Tariff",
+    "Stranded Cost",
+    "Cost Shifting",
+    "Speed to Power",
+    "Firm Transportation",
+    "Energy Affordability",
+    "Resource Adequacy",
+    "Co-Location",
+    "Effective Load Carrying Capability",
+    "AI Training Workload",
+    "Flexible Data Center",
+    "Curtailment-Enabled Headroom",
+    "Peak Demand",
+    "Load Flexibility",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Virtual Power Plant",
+    "765-Kilovolt Transmission",
+    "Regional Transmission Planning",
+    "Large Load Rate Impact",
+    "Load Diversity"
+  ],
+  "new_concepts": [
+    {
+      "name": "Load Diversity",
+      "definition": "The tendency of many different customers to peak at different times, which lets a system serve them with less capacity than the sum of their individual peaks. It shrinks when one industry dominates load.",
+      "aliases": ["demand diversity", "diversity of load", "load diversity factor"]
+    }
+  ],
+  "entities": [
+    { "name": "Grid Strategies", "kind": "company" },
+    { "name": "Electric Power Research Institute", "kind": "organization" },
+    { "name": "DCFlex", "kind": "organization" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "FERC Order 1920", "kind": "law" },
+    { "name": "Rob Gramlich", "kind": "person" },
+    { "name": "Anuja Ratnayake", "kind": "person" },
+    { "name": "Stephen Lacey", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "The Era of Flat Power Demand Is Over",
+      "author": "Grid Strategies",
+      "at": "00:03:22"
+    }
+  ],
+  "open_questions": [
+    "What likelihoods should be given to each project stage in a load queue, and how well have past weights matched what was built?",
+    "Will hyperscalers accept about 300 flexible hours a year in return for faster connection, and at what price?",
+    "What load diversity assumptions should a local planner use when one industry makes up most of the peak?",
+    "Do firm financial commitments cover enough of the cost to protect other customers if a gigawatt load does not arrive?",
+    "How will prices for transformers, turbines and labor settle when utilities and data centers buy from the same suppliers?"
+  ]
+}

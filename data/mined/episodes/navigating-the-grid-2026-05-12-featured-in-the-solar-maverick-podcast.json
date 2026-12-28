@@ -1,0 +1,428 @@
+{
+  "episode_id": "navigating-the-grid-2026-05-12-featured-in-the-solar-maverick-podcast",
+  "one_liner": "Compliance consultant Kellie MacPherson warns that solar, wind and storage sites of 20 MW and up must do far more than fill in NERC's registration form to be compliant on May 15, 2026.",
+  "summary": "Kellie MacPherson usually hosts this show; here she is the guest of Benoy Thanjan's Solar Maverick Podcast in a conversation held on 29 April 2026. She leads compliance at Radian Generation, which sells NERC compliance and cybersecurity services, and sits on the board of the Solar Energy Industries Association. Her subject is a lower threshold. From May 15, 2026 inverter-based plants of 20 MW or more connected at 60 kV or above must register with NERC, where the old line was 75 MW and 100 kV. She says NERC acted because smaller plants were causing reliability events. Her main point is that registration is only a form. Eight standards apply at first and more follow, and owners need written procedures, checked protection and correct inverter settings from the first day. Many older sites have inverters tuned for output, some are easy to change and others hard, and one wind owner was quoted $500,000 for new turbine settings. NERC checks through yearly self-certification, spot checks and audits, which come every four to five years for a typical generator. The second theme is cybersecurity. She describes handovers with 35 administrator accounts and trivial passwords, and small sites with no firewall that together add up to many megawatts. She links the risk to hostile states and calls for updates, multi-factor authentication and supplier contracts that require good practice. She thinks compliance helps renewables, because a solar plant will then meet the same standards as a coal plant. The last part is about her career, her team and social media.",
+  "why_it_matters": "Solar, wind and storage plants between 20 and 75 MW come under mandatory NERC standards for the first time, with audits, possible fines and, for some older equipment, costly changes. MacPherson is a well-placed witness but also a seller: her firm manages over 300 registrations, and no owner or regulator is there to give the cost of compliance or the case that small plants matter less.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "generation",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Kellie MacPherson",
+      "role": "Executive vice president of compliance and risk",
+      "org": "Radian Generation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:05",
+      "title": "From the control room to renewables",
+      "summary": "MacPherson's path from the California ISO and her father's NERC consultancy to solar developers and Radian."
+    },
+    {
+      "at": "00:06:22",
+      "title": "Why NERC lowered its threshold",
+      "summary": "After the 2003 blackout standards became mandatory; smaller inverter-based plants were later found to cause events."
+    },
+    {
+      "at": "00:10:25",
+      "title": "Registration is not compliance",
+      "summary": "The form is short; policies, procedures and correct equipment settings are the real work."
+    },
+    {
+      "at": "00:14:37",
+      "title": "How NERC enforces",
+      "summary": "Self-certification, spot checks, audits and fines, with audit frequency set by risk."
+    },
+    {
+      "at": "00:17:11",
+      "title": "Old equipment and new projects",
+      "summary": "Some inverters are easy to adjust and others are not; designing for NERC from the start costs less."
+    },
+    {
+      "at": "00:26:05",
+      "title": "Cyber threats and basic hygiene",
+      "summary": "State-backed actors, weak passwords, missing firewalls and the aggregate risk of small sites."
+    },
+    {
+      "at": "00:37:34",
+      "title": "Large loads and supply chains",
+      "summary": "NERC is extending registration to large computational loads, and owners should write security terms into contracts."
+    },
+    {
+      "at": "00:40:16",
+      "title": "Career, team and social media",
+      "summary": "Board work, building a consulting unit and using LinkedIn; little energy content."
+    }
+  ],
+  "claims": [
+    {
+      "text": "From May 15, 2026, solar, wind and storage plants of 20 MW or more connected at 60 kV or above must register with NERC and comply with its standards; the previous threshold was 75 MW connected at 100 kV.",
+      "kind": "fact",
+      "speaker": "Kellie MacPherson",
+      "at": "00:09:25",
+      "quote": "connected 60 KV and above, they all now have to register and be compliant with the NERC standards",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Inverter-Based Resource",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC lowered its registration threshold because outages and reliability events involved inverter-based plants between 20 and 75 MW that were outside its rules.",
+      "kind": "mechanism",
+      "speaker": "Kellie MacPherson",
+      "at": "00:08:23",
+      "quote": "they realized there was a whole gap of projects between 20 megawatts and 75 megawatts",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some solar developers with a financial background do not understand protection settings or how their plants affect the grid, which MacPherson gives as one reason inverter-based plants have disturbed it.",
+      "kind": "opinion",
+      "speaker": "Kellie MacPherson",
+      "at": "00:08:23",
+      "quote": "they don't understand grid operations and why like following the protection system study",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Ride-Through"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Filling in NERC's online registration form does not make a plant compliant: owners also need policies and procedures and correctly set equipment, a point that one person MacPherson spoke to in April 2026 had missed.",
+      "kind": "fact",
+      "speaker": "Kellie MacPherson",
+      "at": "00:11:29",
+      "quote": "check the box and fill out the registration",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Eight NERC standards apply to the newly registered 20 MW plants at first, and more will be added in phases.",
+      "kind": "fact",
+      "speaker": "Kellie MacPherson",
+      "at": "00:11:29",
+      "quote": "there's eight standards that are applicable right now",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A 20 MW solar plant built around 2020 probably has inverter settings that miss NERC criteria, because manufacturers tuned them for performance and NERC was not a concern at that size.",
+      "kind": "mechanism",
+      "speaker": "Kellie MacPherson",
+      "at": "00:12:30",
+      "quote": "NERC wasn't even on their radar for 20 megawatt site",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Ride-Through"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Changing equipment settings can be costly: MacPherson says a wind turbine manufacturer answered an owner's request with a $500,000 invoice, which that owner compared to three years of operating budget.",
+      "kind": "number",
+      "speaker": "Kellie MacPherson",
+      "at": "00:13:32",
+      "quote": "here's an invoice, you know, for $500,000 to fix it",
+      "concepts": [
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "NERC has eight FERC-approved ways to monitor compliance; the common ones are yearly self-certification, spot checks after events, as after the Odessa disturbance in Texas, and scheduled audits.",
+      "kind": "mechanism",
+      "speaker": "Kellie MacPherson",
+      "at": "00:14:37",
+      "quote": "there's technically eight that are approved by FERC, but most commonly there is self-certification",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A registered plant must be audit ready at any time, because an audit after four years asks for four years of documents.",
+      "kind": "mechanism",
+      "speaker": "Kellie MacPherson",
+      "at": "00:15:42",
+      "quote": "as soon as you're registered you need to be fully fully compliant and audit ready at any point in time",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC sets audit frequency by risk: a company running about 20,000 MW from a large control center is audited every year, while a typical renewable generator is on a four to five year cycle.",
+      "kind": "fact",
+      "speaker": "Kellie MacPherson",
+      "at": "00:24:55",
+      "quote": "we're looking at like a four to five year audit cycle",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC fines can reach a million dollars per day per violation in an extreme case; MacPherson's more ordinary example is about $100,000 for an owner with five sites and three violations.",
+      "kind": "number",
+      "speaker": "Kellie MacPherson",
+      "at": "00:22:46",
+      "quote": "a million dollars per day per violation",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Designing a plant for NERC rules from the start gives a more compliant facility and costs less later than bringing in a site that has run for 10 or 15 years, says MacPherson, whose firm sells this work.",
+      "kind": "opinion",
+      "speaker": "Kellie MacPherson",
+      "at": "00:18:18",
+      "quote": "you actually spend less dollars on the back end because you designed for it",
+      "concepts": [
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Basic security is often missing when renewable plants are handed over: MacPherson says she often sees cases such as 35 users with full administrator control of the SCADA system and a trivial password.",
+      "kind": "fact",
+      "speaker": "Kellie MacPherson",
+      "at": "00:32:42",
+      "quote": "there's 35 users on the SCADA system we don't need that many people with like full admin control",
+      "concepts": [
+        "Low-Impact BES Cyber System",
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "MacPherson argues that sites of 1 to 10 MW may not even have a firewall, yet an owner of a hundred 5 MW sites in one region controls enough capacity to matter, so owners of assets from 5 MW up should carry more responsibility.",
+      "kind": "opinion",
+      "speaker": "Kellie MacPherson",
+      "at": "00:36:25",
+      "quote": "one to 10 megawatt sites, they might not even have a firewall",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Low-Impact BES Cyber System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In April 2026 NERC and FERC moved to create a registration category for large computational loads, because these also affect grid reliability.",
+      "kind": "fact",
+      "speaker": "Kellie MacPherson",
+      "at": "00:37:34",
+      "quote": "they're now gonna create a new registration criteria for large loads",
+      "concepts": [
+        "Computational Load Entity",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MacPherson expects stricter cybersecurity rules for the grid, as she sees a greater threat from hostile states and points to a US Commerce Department investigation of inverters.",
+      "kind": "forecast",
+      "speaker": "Kellie MacPherson",
+      "at": "00:27:03",
+      "quote": "we're just gonna continue to see more stringent uh regulations too on the cybersecurity front",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "MacPherson says a computer virus around 2009 changed the settings of a turbine generator and blew up the facility. Outside knowledge: Stuxnet, which she appears to name, damaged Iranian enrichment centrifuges, not a power plant.",
+      "kind": "fact",
+      "speaker": "Kellie MacPherson",
+      "at": "00:27:03",
+      "quote": "they actually blew up the facility because they changed the governor settings",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "MacPherson describes a confirmed cyberattack in April 2026 on a pipeline between Texas and Louisiana, which she links to an Iranian hacktivist group; the operator had to run the line under local control. She names no company or source.",
+      "kind": "fact",
+      "speaker": "Kellie MacPherson",
+      "at": "00:27:03",
+      "quote": "they had to go into local control mode",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "MacPherson argues that NERC compliance is an advantage for renewables, because a solar plant can then say it meets the same reliability standards as a coal plant.",
+      "kind": "opinion",
+      "speaker": "Kellie MacPherson",
+      "at": "00:25:57",
+      "quote": "this solar facility can be just as compliant as the coal facility down the street",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New NERC registration threshold for inverter-based plants",
+      "value": "20 MW at 60 kV or above",
+      "unit": null,
+      "as_of": "2026-05-15",
+      "region": "United States",
+      "speaker": "Kellie MacPherson",
+      "at": "00:09:25"
+    },
+    {
+      "metric": "Previous NERC registration threshold",
+      "value": "75 MW at 100 kV",
+      "unit": null,
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Kellie MacPherson",
+      "at": "00:08:23"
+    },
+    {
+      "metric": "NERC standards that apply at first to the new registrants",
+      "value": "8",
+      "unit": "standards",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Kellie MacPherson",
+      "at": "00:11:29"
+    },
+    {
+      "metric": "Quoted price to change wind turbine settings, single anecdote",
+      "value": "500,000",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie MacPherson",
+      "at": "00:13:32"
+    },
+    {
+      "metric": "Maximum NERC penalty, extreme case",
+      "value": "1 million",
+      "unit": "$/day per violation",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie MacPherson",
+      "at": "00:22:46"
+    },
+    {
+      "metric": "Audit cycle for a typical generator",
+      "value": "4 to 5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie MacPherson",
+      "at": "00:24:55"
+    },
+    {
+      "metric": "Project registrations managed by Radian Generation, company figure",
+      "value": "over 300",
+      "unit": "registrations",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Kellie MacPherson",
+      "at": "00:20:39"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Registration is the start, not the finish",
+      "explanation": "Entering a regulated category takes a form, but the duty is to prove compliance at any moment afterward. Owners should plan for evidence over the whole audit period, not for the filing date.",
+      "speaker": "Kellie MacPherson",
+      "at": "00:11:29"
+    },
+    {
+      "name": "Small sites add up",
+      "explanation": "Risk should be judged by what one owner, vendor or attacker can switch off together, not by the size of each site. Many small plants with the same weakness can equal one large plant.",
+      "speaker": "Kellie MacPherson",
+      "at": "00:36:25"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether to raise the alarm about the May 15 deadline",
+      "position": "Owners should be worried and informed early, because many are not paying attention to the new requirement.",
+      "against": "An unnamed regulator who told her that her LinkedIn post was causing mass chaos",
+      "speaker": "Kellie MacPherson",
+      "at": "00:05:18"
+    }
+  ],
+  "concepts": [
+    "Category 2 Generator Owner",
+    "Inverter-Based Resource",
+    "Mandatory Reliability Standard",
+    "Ride-Through",
+    "Low-Impact BES Cyber System",
+    "Critical Infrastructure Protection Standard",
+    "Distributed Energy Resource",
+    "Computational Load Entity",
+    "Large Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Radian Generation",
+      "kind": "company"
+    },
+    {
+      "name": "Solar Energy Industries Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Power Act Section 215",
+      "kind": "law"
+    },
+    {
+      "name": "US Department of Commerce",
+      "kind": "agency"
+    },
+    {
+      "name": "Northeast Blackout of 2003",
+      "kind": "event"
+    },
+    {
+      "name": "Kellie MacPherson",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How many 20 to 75 MW plants were still not compliant after May 15, 2026?",
+    "Which inverter models cannot meet NERC settings, and who pays to replace them?",
+    "What does NERC compliance cost per megawatt for a 20 MW plant? No figure is given beyond one invoice.",
+    "Will NERC or FERC extend duties to plants of 5 MW and up, as MacPherson suggests?"
+  ]
+}

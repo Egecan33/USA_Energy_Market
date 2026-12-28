@@ -1,0 +1,472 @@
+{
+  "episode_id": "volts-2025-11-12-how-to-make-a-market-for",
+  "one_liner": "Piclo CEO James Johnston argues that distributed flexibility scales when buyers publish a need, not a technology, on one shared marketplace, and that data centers in a hurry to connect could become its richest buyers.",
+  "summary": "James Johnston, co-founder and CEO of Piclo, sells the marketplace he describes, so the episode is a founder's case. His starting point is fragmentation: Piclo has mapped more than 400 US flexibility programs, each with its own terms, which makes entry hard and prices impossible to compare. The fix is to standardize. A buyer states the megawatts, place, duration and technical limits it needs and lets any technology bid. In the UK, where Piclo began scaling this in 2018, that open approach showed early on that EV charging companies could bid below some traditional thermal plants. The registered mix has moved from mostly gas peakers to mostly utility-scale batteries, with aggregated home devices now growing fastest. Johnston says platforms still fail if buyers write poor rules, and that contracts suit specific local grid problems better than tariffs do. He answers doubts about fraud with performance data and expulsion, and doubts about long-term reliability with a secondary market and deliberate over-procurement. The new idea is Accelerated Community Energy (ACE): a data center waiting to connect publishes what the grid needs and pays others to supply it. He argues the lost revenue from waiting is so large that 3% of the investment behind 100 GW of data centers would bring $40 billion and treble the virtual power plant market. This would also remove the usual obstacle, asking regulators to add flexibility costs to customer bills. By his own account, no ACE deal existed yet: Piclo was looking for a first proof of concept, and the utility must still accept the flexibility and grant the connection. Host David Roberts is openly enthusiastic and raises questions about fraud, long contracts and utility caution, but does not test the revenue figure.",
+  "why_it_matters": "It gives a clear design rule for flexibility procurement, define the need and not the device, with seven years of UK experience behind it. For the US, the proposal that data centers fund local flexibility to connect sooner would move the cost off ratepayers, but it was untested in November 2025. The capacity figures are registrations on Piclo's platform, not contracted or delivered megawatts, and they include gas plants and large batteries.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "wholesale-design",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "James Johnston",
+      "role": "Co-founder and CEO",
+      "org": "Piclo"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "Fragmented programs are not a market",
+      "summary": "Hundreds of US utility programs with different terms block entry and price comparison."
+    },
+    {
+      "at": "p0010",
+      "title": "Specify the need, not the technology",
+      "summary": "Open requests in the UK brought in new players at lower prices, but only when the rules are well designed."
+    },
+    {
+      "at": "p0014",
+      "title": "Who sells flexibility",
+      "summary": "Aggregators dominate in the UK, direct participants in Portugal; the asset mix has shifted from peakers to batteries to homes."
+    },
+    {
+      "at": "p0025",
+      "title": "Vetting and contracting",
+      "summary": "Piclo does a basic check, buyers add their own requirements, and documents work as a passport across markets."
+    },
+    {
+      "at": "p0044",
+      "title": "From street-level congestion to capacity trading",
+      "summary": "The company started with feeder-level needs and later built a secondary market for Great Britain's capacity market."
+    },
+    {
+      "at": "p0067",
+      "title": "Fraud, performance and long contracts",
+      "summary": "Data, expulsion, secondary trading and over-procurement are the answers to unreliable sellers."
+    },
+    {
+      "at": "p0075",
+      "title": "ACE: data centers as flexibility buyers",
+      "summary": "Data centers in connection queues could pay for flexibility nearby in return for faster energization."
+    },
+    {
+      "at": "p0091",
+      "title": "What utilities and hyperscalers say",
+      "summary": "Utilities still decide whether the flexibility counts, and Piclo is looking for a first example."
+    },
+    {
+      "at": "p0101",
+      "title": "Scale and long-term vision",
+      "summary": "Johnston sizes the data center money, expects AI agents as traders and foresees a handful of platforms."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Piclo has mapped more than 400 flexibility programs or markets across the US, each with slightly different contract terms and technology focus. Johnston says this fragmentation is a barrier to entry and makes values impossible to compare.",
+      "kind": "fact",
+      "speaker": "James Johnston",
+      "at": "p0006",
+      "quote": "We’ve already mapped over 400 programs or markets across the US",
+      "concepts": ["Virtual Power Plant", "Demand Response", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "A flexibility buyer that publishes its need in megawatts, location, duration and technical limits, without naming a technology, lets sellers compete on price, unlike US programs that first choose thermostats or batteries.",
+      "kind": "mechanism",
+      "speaker": "James Johnston",
+      "at": "p0010",
+      "quote": "If you design the parameters right, you don’t need to specify upfront which technologies you’re going to allow in",
+      "concepts": ["Local Flexibility Market", "Load Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "When the UK flexibility marketplace opened in 2018, EV charging companies bid at significantly lower prices than some traditional thermal plants, which Johnston gives as a reason for buyers not to decide the outcome in advance.",
+      "kind": "fact",
+      "speaker": "James Johnston",
+      "at": "p0010",
+      "quote": "the price point that they could bid in at was significantly lower, more competitive than some of these traditional assets",
+      "concepts": ["Local Flexibility Market", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bidding history on Piclo typically shows that the smaller the underlying assets, the more competitive the price, even when a large aggregator bids them together.",
+      "kind": "fact",
+      "speaker": "James Johnston",
+      "at": "p0074",
+      "quote": "the smaller the assets are, even if it’s a large aggregator, the more competitive the price",
+      "concepts": ["DER Aggregation", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A marketplace cannot fix badly written buyer rules: participation limits or technical requirements that are too narrow shut out sellers without need, so standard contract terms and market design matter as much as the platform.",
+      "kind": "mechanism",
+      "speaker": "James Johnston",
+      "at": "p0012",
+      "quote": "There’s only so much a market platform can deliver as value if the rules specified by the buyer aren’t well thought through",
+      "concepts": ["Local Flexibility Market"],
+      "confidence": "high"
+    },
+    {
+      "text": "Johnston finds that the UK treats revenue stacking by flexible assets as a benefit, while in the US it is often seen as double counting.",
+      "kind": "opinion",
+      "speaker": "James Johnston",
+      "at": "p0012",
+      "quote": "I’m quite surprised on my travels in the US where it’s seen as a double accounting problem",
+      "concepts": ["Revenue Stacking", "Double Compensation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On Piclo's UK platform, 60% to 70% of registered capacity was gas peakers in the early years and is now utility-scale batteries. Aggregated behind-the-meter home devices, led by smart EV charging, are the fastest growing.",
+      "kind": "number",
+      "speaker": "James Johnston",
+      "at": "p0020",
+      "quote": "Now 60–70% of the market by capacity is utility-scale batteries",
+      "concepts": ["Battery Energy Storage System", "Peaking Power Plant", "Behind-the-Meter Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Piclo had just over 1 GW of distributed resources registered across 50 US states after about six months, against about 35 GW in the UK. The UK figure includes gas peakers and utility-scale batteries as well as home devices.",
+      "kind": "number",
+      "speaker": "James Johnston",
+      "at": "p0068",
+      "quote": "We have 1 gigawatt or just over 1 gigawatt of DERs registered across 50 states",
+      "concepts": ["Distributed Energy Resource", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Feeder-level flexibility, such as cutting demand on one street, is the hardest kind to buy because it is so localized. Johnston says Piclo started there and moved later to easier markets that are not tied to one place.",
+      "kind": "mechanism",
+      "speaker": "James Johnston",
+      "at": "p0044",
+      "quote": "That is the hardest kind of flexibility because it is so localized",
+      "concepts": ["Local Flexibility Market", "Non-Wires Alternative"],
+      "confidence": "high"
+    },
+    {
+      "text": "Piclo calls itself the de facto secondary market for Great Britain's capacity market, where holders trade obligations with other verified parties, and is exploring an equivalent for resource adequacy in California.",
+      "kind": "fact",
+      "speaker": "James Johnston",
+      "at": "p0046",
+      "quote": "now we’re the de facto secondary market for the capacity market",
+      "concepts": ["Capacity Market", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "European regulators are pushing distribution utilities, by incentive or by rule, to buy flexibility where it makes sense instead of building more grid by default, which is a new capability for those companies.",
+      "kind": "fact",
+      "speaker": "James Johnston",
+      "at": "p0048",
+      "quote": "have to start procuring flexibility rather than just de facto build more grid",
+      "concepts": ["Non-Wires Alternative", "Local Flexibility Market"],
+      "confidence": "high"
+    },
+    {
+      "text": "For a specific feeder problem, Johnston prefers contracted flexibility bought in a market over tariffs: the buyer can pay extra for a sure response, while a tariff that granular would surprise some customers with cost spikes.",
+      "kind": "mechanism",
+      "speaker": "James Johnston",
+      "at": "p0056",
+      "quote": "highly localized specific technical issues that you want to pay over the odds so that you definitely get a response",
+      "concepts": ["Local Flexibility Market", "Dynamic Pricing", "Rate Design"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities can make aggregated devices dependable over years by using a secondary market to replace sellers who drop out and by over-procuring against measured performance, which needs statistical planning in place of the single-power-plant mindset.",
+      "kind": "mechanism",
+      "speaker": "James Johnston",
+      "at": "p0064",
+      "quote": "then you might want to over-procure and take a more stochastic approach",
+      "concepts": ["DER Aggregation", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home flexibility can solve problems at every level of the grid because it adds up from the low-voltage network to the national system, while one large battery or peaker helps locally only if it happens to be in the right place.",
+      "kind": "mechanism",
+      "speaker": "James Johnston",
+      "at": "p0066",
+      "quote": "it can solve problems at every level of the grid because you can add the capacity up",
+      "concepts": ["Distributed Energy Resource", "Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under Piclo's ACE model, a data center waiting to be energized publishes the grid need it must solve, and any seller can bid to meet it, from thermal plants to flexible devices on one feeder or home energy efficiency.",
+      "kind": "mechanism",
+      "speaker": "James Johnston",
+      "at": "p0076",
+      "quote": "publishing what they need in order to get energized faster",
+      "concepts": ["Speed to Power", "Data Center", "Virtual Power Plant", "Bring Your Own Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Johnston calculates that 3% of the cost of a conservative 100 GW of data centers would bring $40 billion of new revenue to virtual power plants and treble that market. The 3% is illustrative and no buyer has committed to it.",
+      "kind": "number",
+      "speaker": "James Johnston",
+      "at": "p0102",
+      "quote": "3% at current cost would bring in $40 billion in new revenues for VPPs",
+      "concepts": ["Virtual Power Plant", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Paying others for flexibility to speed up a grid connection had been tried on paper for renewables, but the economics did not quite work; Johnston says the lost revenue of a delayed AI data center changes that.",
+      "kind": "opinion",
+      "speaker": "James Johnston",
+      "at": "p0078",
+      "quote": "It’s always boiled down to it’s neat as a model, but the economics don’t quite work",
+      "concepts": ["Speed to Power", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Johnston says flexibility often stalls because utilities must ask regulators for a larger budget while customer bills are rising. If data centers pay, he says, utilities get the flexibility almost for free.",
+      "kind": "mechanism",
+      "speaker": "James Johnston",
+      "at": "p0090",
+      "quote": "If you can take out the cost equation, these utilities almost get flexibility for free",
+      "concepts": ["Missing Money", "Energy Affordability", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers tell Piclo that space on site is their most precious commodity, so they would rather pay for flexibility elsewhere on the grid than give up room for it at the data center.",
+      "kind": "fact",
+      "speaker": "James Johnston",
+      "at": "p0088",
+      "quote": "The most precious commodity for them on site is space",
+      "concepts": ["Flexible Data Center", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of November 2025 the ACE model had no completed deal: Piclo was working with a couple of parties toward a first proof of concept in the US or UK, because the utility sector follows precedent.",
+      "kind": "fact",
+      "speaker": "James Johnston",
+      "at": "p0100",
+      "quote": "We’re exploring where we can get the first proof of concept",
+      "concepts": ["Speed to Power", "Data Center"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US flexibility programs or markets mapped by Piclo",
+      "value": "over 400",
+      "unit": "programs",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "James Johnston",
+      "at": "p0006"
+    },
+    {
+      "metric": "Utility buyers in Piclo's US market",
+      "value": "more than 350",
+      "unit": "utilities",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0003"
+    },
+    {
+      "metric": "Distributed resources registered on Piclo in the US",
+      "value": "just over 1",
+      "unit": "GW",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "James Johnston",
+      "at": "p0068"
+    },
+    {
+      "metric": "Flexible capacity registered on Piclo in the UK, all asset types",
+      "value": "about 35",
+      "unit": "GW",
+      "as_of": "2025-11",
+      "region": "United Kingdom",
+      "speaker": "James Johnston",
+      "at": "p0068"
+    },
+    {
+      "metric": "UK maximum demand in summer, order of magnitude",
+      "value": "50",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United Kingdom",
+      "speaker": "James Johnston",
+      "at": "p0070"
+    },
+    {
+      "metric": "UK maximum demand, upper figure",
+      "value": "about 70",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United Kingdom",
+      "speaker": "James Johnston",
+      "at": "p0070"
+    },
+    {
+      "metric": "Gas peakers' share of registered UK capacity in the early years",
+      "value": "60 to 70",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United Kingdom",
+      "speaker": "James Johnston",
+      "at": "p0020"
+    },
+    {
+      "metric": "Utility-scale batteries' share of registered UK capacity",
+      "value": "60 to 70",
+      "unit": "percent",
+      "as_of": "2025-11",
+      "region": "United Kingdom",
+      "speaker": "James Johnston",
+      "at": "p0020"
+    },
+    {
+      "metric": "New VPP revenue if 3% of the cost of 100 GW of data centers went to flexibility, Johnston's calculation",
+      "value": "40",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "James Johnston",
+      "at": "p0102"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Buy the need, not the device",
+      "explanation": "State the outcome (megawatts, place, duration, response) and let technologies compete. This finds the cheapest supplier and lets new entrants in without a new program for each device.",
+      "speaker": "James Johnston",
+      "at": "p0010"
+    },
+    {
+      "name": "Primary and secondary flexibility assets",
+      "explanation": "A peaker or grid battery exists to serve the grid, while an EV, a home battery or a solar inverter has another main job and offers flexibility on the side. Johnston expects the second group to outgrow the first in the UK.",
+      "speaker": "James Johnston",
+      "at": "p0024"
+    },
+    {
+      "name": "Contracts for specific local needs, tariffs for the general signal",
+      "explanation": "Use a contract when a specific response in a specific place must happen, and accept paying more. Granular tariffs would hit customers who did not expect them.",
+      "speaker": "James Johnston",
+      "at": "p0056"
+    },
+    {
+      "name": "Follow the cost of delay",
+      "explanation": "To find who can fund a grid solution, look at who loses most by waiting. Johnston says even a small share of what stalled data centers lose would be the largest pot of money US flexibility has had.",
+      "speaker": "James Johnston",
+      "at": "p0078"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Piclo will have 10 GW of distributed resources registered in the US by the end of 2025, up from about 1 GW in November.",
+      "speaker": "James Johnston",
+      "at": "p0068",
+      "quote": "my prediction is 10 gigawatts in the US by the end of this year",
+      "deadline": "2025-12-31"
+    },
+    {
+      "text": "Secondary assets such as EVs, home batteries and demand response will make up the majority of flexibility in the UK within five years.",
+      "speaker": "James Johnston",
+      "at": "p0024",
+      "quote": "they will be the majority of flexibility within five years in the UK",
+      "deadline": "2030-11-12"
+    },
+    {
+      "text": "Flexibility marketplaces will settle at a handful of platforms, with one dominant, a second and a longer tail.",
+      "speaker": "James Johnston",
+      "at": "p0112",
+      "quote": "there’s always a dominant one and a second place and a longer tail",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How flexibility should be bought",
+      "position": "Open, technology-neutral requests give more participation and lower prices than programs built around one device.",
+      "against": "The traditional US utility practice of choosing the technology first, such as a thermostat or battery program",
+      "speaker": "James Johnston",
+      "at": "p0010"
+    },
+    {
+      "topic": "Tariffs versus contracts for local flexibility",
+      "position": "Contracted market response is better for highly local technical problems, because tariffs cannot be that granular without upsetting customers.",
+      "against": "The view that flexibility should come mainly from tariff-driven response",
+      "speaker": "James Johnston",
+      "at": "p0056"
+    },
+    {
+      "topic": "Where data center flexibility should sit",
+      "position": "Flexibility bought on the nearby grid gives the same benefit as on-site flexibility and can also solve other grid problems, though some on-site capacity is useful for resilience.",
+      "against": "The industry's main focus on on-site flexibility and flexible compute",
+      "speaker": "James Johnston",
+      "at": "p0090"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Load Flexibility",
+    "Revenue Stacking",
+    "Double Compensation",
+    "Battery Energy Storage System",
+    "Behind-the-Meter Storage",
+    "Peaking Power Plant",
+    "Capacity Market",
+    "Resource Adequacy",
+    "Dynamic Pricing",
+    "Rate Design",
+    "Missing Money",
+    "Energy Affordability",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Flexible Data Center",
+    "Speed to Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Local Flexibility Market",
+      "definition": "A marketplace where distribution utilities or other buyers publish a need for flexible capacity at a place and time, and owners or aggregators of any technology bid to supply it.",
+      "aliases": ["flexibility marketplace", "flexibility market", "DER market"]
+    },
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Buying flexibility, storage, generation or efficiency to defer or avoid a grid upgrade that would otherwise be built.",
+      "aliases": ["NWA", "non-wires solution"]
+    },
+    {
+      "name": "Bring Your Own Generation",
+      "definition": "A requirement or offer under which a large load supplies or pays for the capacity that serves it, instead of relying on existing grid supply.",
+      "aliases": ["bring your own power", "BYOG", "bring your own capacity"]
+    }
+  ],
+  "entities": [
+    { "name": "Piclo", "kind": "company" },
+    { "name": "Rewiring America", "kind": "organization" },
+    { "name": "GE Vernova", "kind": "company" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "James Johnston", "kind": "person" },
+    { "name": "David Roberts", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Rewiring America paper on hyperscalers paying for household flexibility to reach the grid sooner",
+      "author": "Rewiring America",
+      "at": "p0075"
+    },
+    {
+      "kind": "podcast",
+      "title": "Earlier Volts episode on distributed capacity procurement",
+      "author": "David Roberts",
+      "at": "p0067"
+    }
+  ],
+  "open_questions": [
+    "How much of the capacity registered on Piclo has been contracted, dispatched and paid for?",
+    "What will a utility require before it counts third-party flexibility toward an earlier data center connection?",
+    "Are the 350 US utility buyers active on the platform, or indexed programs whose accounts have not been claimed?",
+    "How does ACE handle a data center whose problem is transmission or generation and not the local feeder?",
+    "Did US registrations reach 10 GW by the end of 2025?"
+  ]
+}

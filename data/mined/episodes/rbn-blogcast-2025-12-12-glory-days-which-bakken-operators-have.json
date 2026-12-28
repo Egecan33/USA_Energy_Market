@@ -1,0 +1,84 @@
+{
+  "episode_id": "rbn-blogcast-2025-12-12-glory-days-which-bakken-operators-have",
+  "one_liner": "About 75% of the Bakken's best drilling sites are already used, and Novi Labs' machine learning ranking shows ConocoPhillips and Chord well stocked while Kraken and Petro-Hunt hold mostly weak rock.",
+  "summary": "RBN's Housley Carr continues a miniseries on a Novi Labs analysis of the Bakken. The recap sets the scene: output is steady at 1.2 million barrels a day, but about 75% of the top-quartile locations are drilled, and only about 6,100 sites, roughly six years at the current pace, would earn a good return at recent oil prices. Novi trains models on thousands of drilled wells to rank the remaining rock in four tiers and to estimate what would be produced at different prices. This part goes company by company. Chord Energy is the largest producer with about 19% of crude output, ahead of Continental, ConocoPhillips, Chevron, Devon and Kraken. Chord is estimated to have more than 1,000 Tier 1 and about 1,500 Tier 2 sites left. ConocoPhillips looks even better placed: nearly 80% of its remaining sites are in the top two tiers and its two-year payback price is the lowest. Lime Rock is well above half and Devon above 40%. Only about 30% of the remaining sites of Continental and Chevron reach the top two tiers, and for Petro-Hunt and Kraken 80% or more fall in the bottom two. Carr then lists reasons for caution. Rock quality is not the same as economics, since a low-cost operator can make Tier 3 rock pay, and Continental still ranks fifth on payback price. Spacing, completions, three and four mile laterals and enhanced recovery keep improving results. He concludes that the analysis raises some concern about the longer term, but that operators in other difficult plays have kept finding ways through, so the Bakken should not be counted out.",
+  "why_it_matters": "It shows how uneven a mature shale basin can be beneath a flat production line, and why a basin average says little about any one operator. The rankings are model estimates from one vendor, Novi Labs, relayed by a consultancy, and several figures sit in charts that the audio does not read out, so use the original analysis before comparing companies.",
+  "signal": 3,
+  "pillars": ["oil-refined-products", "data-analytics"],
+  "guests": [],
+  "sections": [
+    {"at": "00:00:02", "title": "A basin past its best sites", "summary": "Three quarters of top-tier Bakken sites may be drilled, but the quality of what remains varies widely by producer."},
+    {"at": "00:01:03", "title": "Recap and Novi's method", "summary": "About 6,100 sites would earn a good return at recent prices; machine learning ranks the rock and estimates output by price."},
+    {"at": "00:02:09", "title": "Who produces and where", "summary": "Chord leads with about 19% of output, and the most productive rock sits in four western North Dakota counties."},
+    {"at": "00:04:12", "title": "Who has the best remaining rock", "summary": "ConocoPhillips, Chord, Lime Rock and Devon look better placed than Continental, Chevron, Petro-Hunt and Kraken."},
+    {"at": "00:05:14", "title": "Caveats: cost, technology and laterals", "summary": "Efficient operators, longer laterals and enhanced recovery can make weaker rock economic."},
+    {"at": "00:06:14", "title": "Conclusion", "summary": "There is some concern about the longer term, but operators elsewhere have repeatedly found ways to keep going."}
+  ],
+  "claims": [
+    {"text": "For a few of the Bakken's top 10 producers there are still plenty of sites worth drilling in late 2025, but activity may slow to a crawl for others unless crude prices rebound strongly.", "kind": "forecast", "speaker": "Housley Carr", "at": "00:00:02", "quote": "activity may slow to a crawl for others unless crude oil prices rebound, and in a big way", "concepts": ["Shale Treadmill"], "confidence": "medium"},
+    {"text": "Bakken crude output held steady at 1.2 million b/d in late 2025, although about 75% of the play's top-quartile drilling locations had already been drilled, according to Novi Labs as cited by RBN.", "kind": "number", "speaker": "Housley Carr", "at": "00:01:03", "quote": "about 75% of the shale plays' top quartile locations have already been drilled", "concepts": ["Shale Treadmill"], "confidence": "medium"},
+    {"text": "Only about 6,100 remaining Bakken well sites, about six years of inventory at the late 2025 drilling pace, could earn a good return at the commodity prices of the previous couple of years.", "kind": "number", "speaker": "Housley Carr", "at": "00:01:03", "quote": "only 6,100 well sites, about six years of inventory at the current drilling pace, could generate a good return", "concepts": ["New-Well Breakeven"], "confidence": "medium"},
+    {"text": "Novi Labs' machine learning compares geologic, operational and spatial data from thousands of drilled wells to find what drives performance, then estimates how spacing, pressure and proppant changes would affect wells not yet drilled and how much oil would come at each price.", "kind": "mechanism", "speaker": "Housley Carr", "at": "00:01:03", "quote": "machine learning crunches a wide range of geologic, operational, and spatial data collected from thousands of drilled wells", "concepts": ["New-Well Breakeven"], "confidence": "high"},
+    {"text": "The analysis sorts Bakken wells into four quartiles or tiers. Tier 1 is generally the most economic, and Tier 4 is economic only if oil prices are very high.", "kind": "mechanism", "speaker": "Housley Carr", "at": "00:02:09", "quote": "tier 4 wells having the lowest quality and being economic only if oil prices are very high", "concepts": ["New-Well Breakeven"], "confidence": "high"},
+    {"text": "Two common tests of whether a shale well is worth drilling are a straight two-year breakeven and a more conservative NPV 25 breakeven, where NPV is net present value.", "kind": "mechanism", "speaker": "Housley Carr", "at": "00:02:09", "quote": "using a straight two-year break-even or using a more conservative NPV 25 breakeven", "concepts": ["New-Well Breakeven"], "confidence": "high"},
+    {"text": "In late 2025 Bakken crude output was led by Chord Energy with about 19%, followed by Continental Resources at roughly 16%, ConocoPhillips 14%, Chevron 11% after buying Hess, Devon 10% and Kraken 8%.", "kind": "number", "speaker": "Housley Carr", "at": "00:02:09", "quote": "The largest crude oil producer in the Bakken is Cord Energy, with about 19% of Bakken crude oil production", "concepts": [], "confidence": "high"},
+    {"text": "The Bakken's most productive rock, and the vast majority of its crude and gas output, is in four western North Dakota counties: McKenzie, Williams, Dunn and Mountrail. Only a relatively small portion of Continental's producing assets is there.", "kind": "fact", "speaker": "Housley Carr", "at": "00:03:10", "quote": "only a relatively small portion of Continental Resources production assets are in the big four counties", "concepts": [], "confidence": "high"},
+    {"text": "Chord Energy is estimated to have more than 1,000 remaining Tier 1 locations and about 1,500 remaining Tier 2 locations in the Bakken.", "kind": "number", "speaker": "Housley Carr", "at": "00:04:12", "quote": "estimated to have more than 1,000 remaining Tier 1 or top Cordile sites and about 1,500 remaining Tier II locations", "concepts": [], "confidence": "medium"},
+    {"text": "Nearly 80% of ConocoPhillips' remaining Bakken locations rank in Tier 1 or Tier 2, and Novi Labs gives it the lowest two-year payback price of all Bakken producers.", "kind": "number", "speaker": "Housley Carr", "at": "00:04:12", "quote": "nearly 80% of its remaining locations either tier 1 or tier 2", "concepts": ["New-Well Breakeven"], "confidence": "medium"},
+    {"text": "Only about 30% of the remaining Bakken locations of Continental Resources and Chevron are in the top two quartiles, which RBN says suggests that the bulk of their other sites may not be economic with current technology.", "kind": "number", "speaker": "Housley Carr", "at": "00:05:14", "quote": "only about 30% of the two producers' estimated remaining drilling locations in the Bakken are either top or second quartile", "concepts": ["New-Well Breakeven"], "confidence": "medium"},
+    {"text": "Petro-Hunt and Kraken Oil and Gas appear to hold the weakest remaining Bakken rock among the producers named, with 80% or more of their locations in Tier 3 or Tier 4.", "kind": "number", "speaker": "Housley Carr", "at": "00:05:14", "quote": "with 80% or more of their remaining locations ranking as either Tier 3 or Tier 4", "concepts": [], "confidence": "medium"},
+    {"text": "Rock quality and drilling economics are correlated but not the same: a top-notch operator with low costs can make Tier 3 rock economic.", "kind": "mechanism", "speaker": "Housley Carr", "at": "00:04:12", "quote": "it's also true that a top-notch operator with low costs can make tier 3 rock economic", "concepts": ["New-Well Breakeven"], "confidence": "high"},
+    {"text": "Bakken operators are moving strongly to three and even four mile laterals, which may well raise returns for producers whose acreage is contiguous enough to drill them.", "kind": "fact", "speaker": "Housley Carr", "at": "00:06:14", "quote": "there's already a strong trend toward three and even four mile laterals", "concepts": ["Lateral Length"], "confidence": "high"},
+    {"text": "Ranked by the flat WTI price needed for a two-year payback on the average remaining Bakken location, ConocoPhillips comes first, then ExxonMobil, Devon, EOG and Continental.", "kind": "fact", "speaker": "Housley Carr", "at": "00:06:14", "quote": "ranks the Bakken producers by the flat WTI price needed to generate a two-year payback period", "concepts": ["New-Well Breakeven"], "confidence": "medium"},
+    {"text": "The Novi Labs analysis raises at least some concern about the Bakken's longer-term prospects, especially for companies that have drilled most of their best sites, but RBN warns against counting the basin out because operators keep improving.", "kind": "opinion", "speaker": "Housley Carr", "at": "00:06:14", "quote": "raises at least some concern about the Bacon's longer-term prospects", "concepts": ["Shale Treadmill"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Bakken crude oil production", "value": "1.2", "unit": "million b/d", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:01:03"},
+    {"metric": "Share of top-quartile Bakken locations already drilled", "value": "about 75", "unit": "percent", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:01:03"},
+    {"metric": "Remaining Bakken sites that could earn a good return at recent prices", "value": "6,100", "unit": "locations", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:01:03"},
+    {"metric": "Years of such inventory at the current drilling pace", "value": "about 6", "unit": "years", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:01:03"},
+    {"metric": "Chord Energy share of Bakken crude production", "value": "about 19", "unit": "percent", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:02:09"},
+    {"metric": "Continental Resources share of Bakken crude production", "value": "roughly 16", "unit": "percent", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:03:10"},
+    {"metric": "ConocoPhillips share of Bakken crude production", "value": "14", "unit": "percent", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:03:10"},
+    {"metric": "Chord Energy proved undeveloped drilling locations", "value": "6,328", "unit": "locations", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:03:10"},
+    {"metric": "Chord Energy estimated remaining Tier 1 locations", "value": "more than 1,000", "unit": "locations", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:04:12"},
+    {"metric": "Chord Energy estimated remaining Tier 2 locations", "value": "about 1,500", "unit": "locations", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:04:12"},
+    {"metric": "ConocoPhillips remaining locations in Tier 1 or Tier 2", "value": "nearly 80", "unit": "percent", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:04:12"},
+    {"metric": "Devon Energy remaining locations in Tier 1 or Tier 2", "value": "more than 40", "unit": "percent", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:05:14"},
+    {"metric": "Continental and Chevron remaining locations in the top two quartiles", "value": "about 30", "unit": "percent", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:05:14"},
+    {"metric": "Petro-Hunt and Kraken remaining locations in Tier 3 or Tier 4", "value": "80 or more", "unit": "percent", "as_of": "2025-12", "region": "Bakken", "speaker": "Housley Carr", "at": "00:05:14"}
+  ],
+  "mental_models": [
+    {"name": "Rock quality is not breakeven", "explanation": "Judge a producer's remaining inventory on two separate measures: the quality of the rock and the price at which that operator can make it pay. Low costs, better spacing or longer laterals can move a site from uneconomic to economic without any change in the rock.", "speaker": "Housley Carr", "at": "00:04:12"}
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": ["New-Well Breakeven", "Shale Treadmill", "Lateral Length"],
+  "new_concepts": [
+    {"name": "Drilling Inventory", "definition": "The stock of economically drillable well locations (or recoverable resource) a producer holds, which sets how many years it can sustain or grow output at current activity. It is often quoted as net drilling locations or years of inventory.", "aliases": ["drilling locations", "net drilling locations", "inventory depth", "well inventory"]},
+    {"name": "Rock Quality Tier", "definition": "A ranking of existing and undrilled shale well locations into four quartiles by expected productivity, from Tier 1 for the best rock to Tier 4 for rock that pays only at very high oil prices.", "aliases": ["Tier 1 rock", "Tier 1 inventory", "top-quartile location", "rock tier"]}
+  ],
+  "entities": [
+    {"name": "RBN Energy", "kind": "company"},
+    {"name": "Housley Carr", "kind": "person"},
+    {"name": "Novi Labs", "kind": "company"},
+    {"name": "Chord Energy", "kind": "company"},
+    {"name": "Continental Resources", "kind": "company"},
+    {"name": "ConocoPhillips", "kind": "company"},
+    {"name": "Chevron Corporation", "kind": "company"},
+    {"name": "Devon Energy", "kind": "company"},
+    {"name": "Kraken Oil and Gas", "kind": "company"},
+    {"name": "Petro-Hunt", "kind": "company"},
+    {"name": "Lime Rock Resources", "kind": "company"},
+    {"name": "Bakken Formation", "kind": "market"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Novi Labs analysis of remaining Bakken drilling inventory", "author": "Novi Labs", "at": "00:00:02"}
+  ],
+  "open_questions": [
+    "What flat WTI price does each Bakken producer need for a two-year payback? The audio gives only the ranking, not the prices.",
+    "How long can the Bakken hold 1.2 million b/d if only about six years of good-return sites remain?",
+    "How much can three and four mile laterals and enhanced oil recovery move Tier 3 locations into economic range?",
+    "Will producers with weak remaining Bakken rock sell, consolidate or shift capital elsewhere?"
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "episode_id": "catalyst-2026-01-15-2026-trends-gas-turbines-texas-load",
+  "one_liner": "Nat Bullard's 2026 charts show orders outrunning supply: gas turbine orders exceed production capacity, planned combined-cycle costs about double by 2030, and neither speaker expects the 226 GW Texas load queue to be built in full.",
+  "summary": "Shayle Kann picks slides from Nat Bullard's 200-page annual deck. Bullard co-founded Halcyon, which sells the plant cost data he quotes. They start with electrification. China now gets about 30 percent of its final energy from electricity, while North America has stayed near 20 percent since 1990. Electricity spending has held between 3 and 4 percent of global GDP since 1980, while oil's share has swung between about 9 and under 4 percent; whether AI breaks that range depends on whether GDP grows with it. Next come gas turbines. Orders now exceed a production limit of about 60 GW a year, a shortage larger than any since the data begins in 2001, and makers who remember the collapse after 2001 are slow to expand. In US regulatory filings covering about 80 GW, combined-cycle plants due in 2026 cost around $1,200/kW and those due in 2030 or 2031 a little under $2,500. Kann suspects even these are too low. Tech capital spending in 2025 was just under 2 percent of US GDP, above the peaks of the interstate highway, Apollo and broadband programs it is compared with. Then Texas: large load requests went from about 42 GW in January 2024 to 226 GW in November 2025, against a state peak near 85 GW. Kann says most of it will not be built, and Bullard does not expect all of it within seven to eight years. ERCOT sees about 1,000 TWh of demand by 2030 and the transmission companies about 1,600, which Bullard explains by different information and different incentives. The last chart is a corrective: the IEA ranks data centers only fifth among sources of global demand growth to 2030, though both expect them to move up.",
+  "why_it_matters": "It puts figures on two things that bear on US power prices: what a new gas plant is expected to cost by its delivery year, and how far apart the official Texas load forecasts are. The queue and the higher forecast measure requests, not demand, and Bullard notes that no one can yet cross-check the same project across states.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "regional-markets",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Nat Bullard",
+      "role": "Co-founder; energy and climate analyst",
+      "org": "Halcyon"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:45",
+      "title": "How electrified is China",
+      "summary": "China moved from single digits to about 30 percent electricity in final energy while North America stayed just above 20 percent."
+    },
+    {
+      "at": "00:09:28",
+      "title": "Electricity and oil as shares of GDP",
+      "summary": "Oil's share is volatile and lower than in 1980; electricity's has stayed between 3 and 4 percent."
+    },
+    {
+      "at": "00:16:41",
+      "title": "The gas turbine order book",
+      "summary": "Orders exceed a production limit of about 60 GW a year, and memories of the early 2000s slow expansion."
+    },
+    {
+      "at": "00:22:42",
+      "title": "What planned gas plants cost",
+      "summary": "Regulatory filings show combined-cycle costs about doubling between 2026 and 2030 or 2031 deliveries."
+    },
+    {
+      "at": "00:27:04",
+      "title": "Tech capital spending in history",
+      "summary": "At just under 2 percent of US GDP, it exceeds the peaks of earlier build-outs in the comparison."
+    },
+    {
+      "at": "00:30:38",
+      "title": "The Texas large load queue",
+      "summary": "Requests rose from about 42 to 226 GW in under two years, and most will not be built."
+    },
+    {
+      "at": "00:36:46",
+      "title": "No one knows anything: two Texas forecasts",
+      "summary": "ERCOT and the transmission companies differ by hundreds of terawatt-hours for 2030."
+    },
+    {
+      "at": "00:42:29",
+      "title": "Data centers in the global picture",
+      "summary": "The IEA ranks industry, transport, appliances and cooling ahead of data centers in demand growth to 2030."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Electricity supplies about 30% of China's final energy, up from about 3% in 1970, while North America and Europe have crept from about 10% to a little over 20% in five decades, on Ember data.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:05:46",
+      "quote": "China meanwhile has gone since 1970 from like 3% to 30%",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electricity has been roughly 20% of North American final energy since 1990 and is about 22% to 23% today.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:07:10",
+      "quote": "In 1990, North America's already at like roughly 20% electricity",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A country that imports oil and gas gains control by electrifying, because electricity is generated within its borders and is less exposed to markets and geopolitics, even when it comes from coal.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:09:28",
+      "quote": "within a nation state uh it is effectively sovereign",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Global spending on electricity has stayed between 3% and 4% of GDP since 1980, while oil spending fell from just under 9% in 1980 to about 5% now and dipped below 4% in 2020.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:10:53",
+      "quote": "We basically spend between 3 and 4% of GDP on electricity",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Whether electricity breaks out of its 3% to 4% share of GDP depends on whether GDP keeps pace with AI-driven power spending, which people disagree about.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:15:21",
+      "quote": "that question sort of underlies whether whether we break this 50-year trend",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Global gas turbine production is limited to about 60 GW a year, and orders were likely about 20 GW above that in 2025 and about 30 GW above it in 2026.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:16:41",
+      "quote": "we're likely last year to be past that by about 20 gawatt and to be past that by about 30 gawatt this year",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann reads the order book for 2028 as already over 100 GW against about 60 GW of production capacity, the largest shortfall since the data starts in 2001.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:19:31",
+      "quote": "the order book for 2028 today is over 100 gawatt relative to about 60 gawatts of production capacity",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas turbine makers are slow to add capacity because they remember 2001, when orders near 90 GW fell to well under 40 GW the next year, and because a shortage helps their pricing and contract quality.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:18:28",
+      "quote": "you probably have the institutional memory of the early 2000s",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The turbine shortage is drawing in jet engine and aeroderivative makers, although those machines are not typically designed to run continuously for a decade.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:19:31",
+      "quote": "they're not being used necessarily to power things all the time constantly for a decade straight",
+      "concepts": [
+        "Aeroderivative Gas Turbine",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In US regulatory filings for more than 160 gas plants and about 80 GW, combined-cycle units due online in 2026 cost around $1,200/kW and those due in 2030 or 2031 a little under $2,500/kW. Bullard's company compiles and sells this data.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:22:42",
+      "quote": "the projects that are looking to come online at 2030 2031 are a little bit shy of 2500",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Certificate of Public Convenience and Necessity",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Halcyon's gas plant costs are full delivered costs, with engineering, construction and an allowance for work during construction, but without separate items such as a long feeder line.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:24:44",
+      "quote": "if you needed to build 80 miles of feeder for it we strip that out",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Planned simple-cycle plants have risen by about half, from about $1,000 to about $1,500/kW, while reciprocating engines already cost about $2,500 to $3,000/kW.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:25:45",
+      "quote": "up by about 50% from like a,000 to about $1,500 a kilowatt",
+      "concepts": [
+        "Combustion Turbine",
+        "Reciprocating Internal Combustion Engine",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Filed costs for future gas plants may still be too low, because construction contractors are booked out and their prices are rising too. Bullard adds that developers tell him his numbers are low but do not show theirs.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:24:44",
+      "quote": "I do wonder whether they're actually underestimating the total costs",
+      "concepts": [
+        "Engineering Procurement and Construction Contract",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tech capital spending in 2025 was just under 2% of US GDP, compared with a peak of about 1.2% for broadband in 2000 and about 0.6% for the Apollo or interstate highway programs, on a J.P. Morgan chart.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:28:14",
+      "quote": "Building out broadband capex in the year 2000 at its peak was like 1.2% of US GDP and tech capex right now is just under 2%",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The tech capital spending figure covers computing hardware, buildings and power equipment inside the fence, so the utility generation and transmission built for data centers comes on top of it.",
+      "kind": "fact",
+      "speaker": "Nat Bullard",
+      "at": "00:29:22",
+      "quote": "It is not power and transmission and water capex to go with it",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Capital spending can outlast a market crash: the NASDAQ bubble burst in March 2000 and broadband spending kept going, because committed and started projects continue.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:29:22",
+      "quote": "the NASDAQ bubble burst in March of 2000 and capex kept going",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load interconnection requests in ERCOT rose from about 40 to 42 GW in January 2024 to 226 GW in November 2025.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:31:44",
+      "quote": "2 years ago it went from 40ish 42 gawatt to 226 gawatt as of November of 25",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas's 226 GW large load queue is more than two and a half times the state's peak load of about 85 GW, and Bullard does not expect it to be built over the next seven to eight years.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:32:45",
+      "quote": "I don't think that Texas is actually going to be building 226 gawatt of just large load",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load queues now behave like wind and solar queues, where a developer may plan ten projects and build one or two; utilities used to demand that was tied to one place, such as a hospital, are not used to this.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:35:14",
+      "quote": "What I think we're not used to is a demandside interconnection queue that has some of those same speculative elements",
+      "concepts": [
+        "Speculative Load",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Much of the Texas queue comes from developers who secure a site and grid connection in order to sell or lease it, not from data center users choosing among several sites.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:35:14",
+      "quote": "if I can develop this site, I can monetize it. I could sell this thing or maybe I can lease it",
+      "concepts": [
+        "Speculative Load",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT expects Texas demand to go from a little under 500 TWh in 2024 to about 1,000 TWh by 2030, while the transmission service providers expect about 1,600 TWh.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:37:59",
+      "quote": "we expect to go all the way up to about 1,600 terowatt hours",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bullard puts the gap between the two Texas forecasts at about 500 TWh, more than a tenth of US demand. His own rounded figures of 1,000 and 1,600 TWh give a gap of about 600.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:40:20",
+      "quote": "there's a difference between these two forecasts of about 500 terowatt hours",
+      "concepts": [
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas transmission companies forecast more demand than ERCOT partly because they count everything they are asked to build and are paid for building assets, while ERCOT counts what it thinks will happen.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:39:04",
+      "quote": "The TSPs are looking at everything that people are asking them to build and Urkott is looking at everything that it thinks can get",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because grids are regulated state by state, there is not yet a way to cross-check load requests and remove the same potential project when it is counted in several places.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:41:28",
+      "quote": "there's kind of no way to cross reference all of this stuff yet",
+      "concepts": [
+        "Speculative Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The IEA ranks data centers fifth among sources of global electricity demand growth from 2024 to 2030, at about 8%, behind industrial electrification at about 30% and also behind transport, appliances and space cooling.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:42:29",
+      "quote": "data centers are right around 8%",
+      "concepts": [
+        "Electrification",
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Electricity share of final energy, China",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Nat Bullard",
+      "at": "00:05:46"
+    },
+    {
+      "metric": "Electricity share of final energy, North America",
+      "value": "22 to 23",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "Shayle Kann",
+      "at": "00:07:10"
+    },
+    {
+      "metric": "Oil spending as a share of GDP",
+      "value": "just under 9",
+      "unit": "percent",
+      "as_of": "1980",
+      "region": "World",
+      "speaker": "Nat Bullard",
+      "at": "00:10:53"
+    },
+    {
+      "metric": "Electricity spending as a share of GDP, range since 1980",
+      "value": "3 to 4",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Nat Bullard",
+      "at": "00:10:53"
+    },
+    {
+      "metric": "Gas plant orders at the 2001 peak",
+      "value": "closer to 90",
+      "unit": "GW",
+      "as_of": "2001",
+      "region": "World",
+      "speaker": "Nat Bullard",
+      "at": "00:16:41"
+    },
+    {
+      "metric": "Gas turbine production limit",
+      "value": "about 60",
+      "unit": "GW/year",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Nat Bullard",
+      "at": "00:16:41"
+    },
+    {
+      "metric": "Gas turbine order book for 2028",
+      "value": "over 100",
+      "unit": "GW",
+      "as_of": "2028",
+      "region": "World",
+      "speaker": "Shayle Kann",
+      "at": "00:19:31"
+    },
+    {
+      "metric": "Combined-cycle capital cost, 2026 deliveries",
+      "value": "about 1,200",
+      "unit": "$/kW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:22:42"
+    },
+    {
+      "metric": "Combined-cycle capital cost, 2030 to 2031 deliveries",
+      "value": "a little under 2,500",
+      "unit": "$/kW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:22:42"
+    },
+    {
+      "metric": "Simple-cycle capital cost, later planned deliveries",
+      "value": "about 1,500",
+      "unit": "$/kW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:25:45"
+    },
+    {
+      "metric": "Reciprocating engine capital cost",
+      "value": "2,500 to 3,000",
+      "unit": "$/kW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:25:45"
+    },
+    {
+      "metric": "Tech capital spending as a share of US GDP",
+      "value": "just under 2",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:28:14"
+    },
+    {
+      "metric": "Broadband capital spending as a share of US GDP at its peak",
+      "value": "about 1.2",
+      "unit": "percent",
+      "as_of": "2000",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:28:14"
+    },
+    {
+      "metric": "ERCOT large load interconnection requests",
+      "value": "about 42",
+      "unit": "GW",
+      "as_of": "2024-01",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:31:44"
+    },
+    {
+      "metric": "ERCOT large load interconnection requests",
+      "value": "226",
+      "unit": "GW",
+      "as_of": "2025-11",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:31:44"
+    },
+    {
+      "metric": "Texas peak load",
+      "value": "about 85",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Nat Bullard",
+      "at": "00:32:45"
+    },
+    {
+      "metric": "ERCOT forecast of Texas demand in 2030",
+      "value": "about 1,000",
+      "unit": "TWh",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Nat Bullard",
+      "at": "00:37:59"
+    },
+    {
+      "metric": "Transmission service provider forecast of Texas demand in 2030",
+      "value": "about 1,600",
+      "unit": "TWh",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Nat Bullard",
+      "at": "00:37:59"
+    },
+    {
+      "metric": "Data center share of global electricity demand growth, 2024 to 2030",
+      "value": "about 8",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "World",
+      "speaker": "Nat Bullard",
+      "at": "00:42:29"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Read cost by delivery year, not by announcement",
+      "explanation": "A plant cost series ordered by the year each project comes online, and updated as filings change, shows what the market expects to pay in the future. A single average of announced costs hides the slope.",
+      "speaker": "Nat Bullard",
+      "at": "00:22:42"
+    },
+    {
+      "name": "Ask what each forecaster is paid for",
+      "explanation": "When two informed parties forecast the same quantity and differ widely, compare what information each counts and how each earns money. A party paid to build assets has a reason to forecast high.",
+      "speaker": "Nat Bullard",
+      "at": "00:39:04"
+    },
+    {
+      "name": "What would need to be true",
+      "explanation": "Test a large forecast by restating it as a comparison and listing the conditions it needs, for example whether Texas in 2030 would use as much power as a third of the United States does today.",
+      "speaker": "Nat Bullard",
+      "at": "00:41:28"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Texas electricity demand in 2030 will land between the ERCOT forecast of about 1,000 TWh and the transmission companies' 1,600 TWh, or much closer to ERCOT's figure.",
+      "speaker": "Nat Bullard",
+      "at": "00:39:04",
+      "quote": "the true number is either somewhere in between or much closer to Urkott's figure",
+      "deadline": "2030"
+    },
+    {
+      "text": "Gas turbine orders will likely exceed the production limit of about 60 GW by about 30 GW in 2026.",
+      "speaker": "Nat Bullard",
+      "at": "00:16:41",
+      "quote": "to be past that by about 30 gawatt this year",
+      "deadline": "2026"
+    },
+    {
+      "text": "Most of the 226 GW in the Texas large load queue will not be built.",
+      "speaker": "Shayle Kann",
+      "at": "00:33:59",
+      "quote": "clearly most of this won't get built out",
+      "deadline": null
+    },
+    {
+      "text": "Data centers will move up from fifth place among sources of global electricity demand growth.",
+      "speaker": "Shayle Kann",
+      "at": "00:44:30",
+      "quote": "I think they're going to move up this this ranking before too long",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Texas demand in 2030",
+      "position": "The transmission companies' 1,600 TWh reflects what they are asked and paid to build, and the outcome is likely nearer to ERCOT's figure.",
+      "against": "Texas transmission service providers' load forecast",
+      "speaker": "Nat Bullard",
+      "at": "00:39:04"
+    },
+    {
+      "topic": "Why the large load queue is speculative",
+      "position": "Developers mostly try to secure any good site they can sell or lease, and are not one user choosing among seven to ten sites.",
+      "against": "Nat Bullard's comparison with a hospital owner scouting many interchangeable sites",
+      "speaker": "Shayle Kann",
+      "at": "00:35:14"
+    }
+  ],
+  "concepts": [
+    "Electrification",
+    "Load Growth",
+    "Combustion Turbine",
+    "Aeroderivative Gas Turbine",
+    "Data Center",
+    "Combined-Cycle Gas Turbine",
+    "Certificate of Public Convenience and Necessity",
+    "Overnight Capital Cost",
+    "Engineering Procurement and Construction Contract",
+    "Reciprocating Internal Combustion Engine",
+    "Load Interconnection Queue",
+    "Large Load Interconnection",
+    "Speculative Load",
+    "Interconnection Queue",
+    "Long-Term Load Forecast",
+    "Large Load",
+    "Hyperscale Data Center"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Halcyon",
+      "kind": "organization"
+    },
+    {
+      "name": "Ember",
+      "kind": "organization"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "JPMorgan Chase",
+      "kind": "company"
+    },
+    {
+      "name": "Boom Supersonic",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Nat Bullard",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Nat Bullard's 2026 presentation on the state of energy and decarbonization",
+      "author": "Nat Bullard",
+      "at": "00:02:21"
+    },
+    {
+      "kind": "dataset",
+      "title": "Electricity share of final energy by country",
+      "author": "Ember",
+      "at": "00:05:46"
+    },
+    {
+      "kind": "dataset",
+      "title": "Gas plant capital costs from US regulatory filings",
+      "author": "Halcyon",
+      "at": "00:22:42"
+    },
+    {
+      "kind": "podcast",
+      "title": "Michael Lewis's podcast, comments by Michael Burry on capital spending lagging the market",
+      "author": "Michael Lewis",
+      "at": "00:29:22"
+    }
+  ],
+  "open_questions": [
+    "How much discounting does each Texas transmission company apply to the load requests in its forecast?",
+    "How much of the rise in filed combined-cycle costs comes from turbines, and how much from construction contractors, labor and tariffs?",
+    "Will electricity spending stay between 3 and 4 percent of GDP if AI spending on power grows faster than the output it creates?",
+    "If supply stays limited, will data centers displace industrial electrification and space cooling, or add to them?"
+  ]
+}

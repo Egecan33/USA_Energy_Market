@@ -1,0 +1,702 @@
+{
+  "episode_id": "shift-key-2025-12-31-shift-key-classic-californias-rooftop-solar",
+  "one_liner": "Severin Borenstein argues that California's rooftop solar cost shift, about $4 billion in 2024 by his estimate, is a rate design problem: per-kWh prices far above marginal cost overpay solar and punish electrification.",
+  "summary": "This is a rerun of a June 5, 2024 episode, so its figures and policy news date from then. Severin Borenstein, a Berkeley economist, explains why rooftop solar raises other customers' bills in California. A typical customer outside the low-income program pays over 40 cents per kWh, while he puts the cost of delivering one more kWh at 10 cents or less. The gap pays for fixed wires, wildfire costs, low-income discounts, efficiency programs and early solar contracts. A household with solar avoids the full retail price, but the utility avoids only the small part, so the rest moves to everyone else. He estimates about $4 billion in 2024, or over $300 a year for a home without solar, and says growth of the shift explains about a third of the last five years' rate increase. Jesse Jenkins stresses that the fault lies in rates and not in solar as such. The same overpricing discourages electric cars and heat pumps, and Borenstein adds that gasoline is underpriced. A uniform fixed charge would hurt low-income customers, and there is no natural version for business customers. His first choice is to move policy costs to the state budget; an income-graduated fixed charge is the backup. California adopted a weaker form, $24.15 a month for most customers and $6 for those on the low-income program, with per-kWh rates down five to seven cents. He closes on ownership: he once preferred regulated private utilities to government ones and is now more neutral, but thinks a bill that covered only traditional wires and marginal cost would probably be stable.",
+  "why_it_matters": "It gives a clear short statement of the marginal cost case in the rooftop solar fight, with the arithmetic behind it, and shows that the same rate design works against electric cars and heat pumps. The size of the shift depends on how low avoided cost is set, and no solar company is in this episode to answer. Borenstein co-wrote the fixed charge proposal and sits on CAISO's board.",
+  "signal": 5,
+  "pillars": [
+    "retail-affordability",
+    "utilities-finance",
+    "regulation-institutions",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Severin Borenstein",
+      "role": "Professor of business administration and public policy; member of the CAISO board of governors",
+      "org": "University of California, Berkeley"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:12",
+      "title": "Why am I paying for your solar panels",
+      "summary": "Meyer and Jenkins set up rate design as the link between costly rooftop solar and everyone else's bill."
+    },
+    {
+      "at": "00:05:37",
+      "title": "The California cost shift",
+      "summary": "Net metering credits solar at a retail price about four times the cost the utility avoids."
+    },
+    {
+      "at": "00:13:11",
+      "title": "What is inside an electric bill",
+      "summary": "Marginal cost, connection cost, system fixed cost and extraordinary policy cost are separated."
+    },
+    {
+      "at": "00:19:07",
+      "title": "The same problem in New Jersey",
+      "summary": "Jenkins estimates that under a third of his 18-cent rate is marginal cost, which adds about $900 a year to charging his car."
+    },
+    {
+      "at": "00:22:14",
+      "title": "Equity and electrification",
+      "summary": "High per-kWh prices take more from low-income households and push people away from electric cars and heat pumps."
+    },
+    {
+      "at": "00:27:07",
+      "title": "Fixed charges and their limits",
+      "summary": "Uniform fixed charges hurt low-income customers and have no natural form for business customers."
+    },
+    {
+      "at": "00:30:21",
+      "title": "How the income-graduated charge became law",
+      "summary": "A budget clause forced a quick rule with two real tiers and no tax data."
+    },
+    {
+      "at": "00:38:01",
+      "title": "Energy hogs and progressivity",
+      "summary": "Consumption is a poor proxy for income in California, and most of the gap between heavy and light users is household size, climate and solar."
+    },
+    {
+      "at": "00:43:19",
+      "title": "How rates got this way",
+      "summary": "Conservation advocacy after the 1970s and then the solar industry pushed costs into per-kWh prices."
+    },
+    {
+      "at": "00:54:17",
+      "title": "Fixes, budgets and who should own utilities",
+      "summary": "Borenstein wants policy costs on state budgets and a new look at the investor-owned model."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Net metering shifts costs because a solar household stops paying the full retail price while the utility saves only its avoided cost; the fixed costs left behind are recovered through higher rates for everyone who buys electricity.",
+      "kind": "mechanism",
+      "speaker": "Severin Borenstein",
+      "at": "00:07:52",
+      "quote": "Utility still has all of those fixed costs, so the cost gets shifted to everyone else, essentially through a price increase",
+      "concepts": [
+        "Net Energy Metering",
+        "Cost Shifting",
+        "Avoided Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 2024 a typical California investor-owned utility customer outside the low-income program paid over 40 cents per kWh, while Borenstein puts the cost of delivering one more kWh at 10 cents or less.",
+      "kind": "number",
+      "speaker": "Severin Borenstein",
+      "at": "00:06:43",
+      "quote": "the actual cost of delivering additional electricity to that customer is 10 cents a kilowatt-hour or less",
+      "concepts": [
+        "Volumetric Rate",
+        "Avoided Cost",
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Borenstein estimates the residential rooftop solar cost shift at about $4 billion in 2024 across California's three big investor-owned utilities, against a residential revenue requirement of roughly $15 billion to $20 billion.",
+      "kind": "number",
+      "speaker": "Severin Borenstein",
+      "at": "00:07:52",
+      "quote": "the residential cost shift in 2024 will be about four billion dollars",
+      "concepts": [
+        "Cost Shifting",
+        "Behind-the-Meter Solar",
+        "Revenue Requirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Growth in the rooftop solar cost shift accounts for about a third of the increase in California rates over the five years to 2024, by Borenstein's estimate.",
+      "kind": "number",
+      "speaker": "Severin Borenstein",
+      "at": "00:08:54",
+      "quote": "about a third of that increase is being driven by the an increase in the rooftop solar cost shift",
+      "concepts": [
+        "Cost Shifting",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The solar cost shift added over $300 a year to the bill of a California home without solar in 2024, by Borenstein's estimate; a similar calculation by Lucas Davis five or six years earlier had put it at $65.",
+      "kind": "number",
+      "speaker": "Severin Borenstein",
+      "at": "00:11:04",
+      "quote": "the average increase in the bill of a non solar home due to the presence of rooftop solar, that cost shift is now over $300 per year",
+      "concepts": [
+        "Cost Shifting",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The cost shift is not a problem with solar itself, Jenkins says, but with rising fixed costs, rates that collect them per kWh, and credits that value solar output at that full price.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:56",
+      "quote": "It's kind of a problem with how we design and structure electricity rates at their core",
+      "concepts": [
+        "Rate Design",
+        "Net Energy Metering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the five years to 2024 PG&E's rates rose 80% and Southern California Edison's rose 90%, partly from delivery costs and partly from the effects of climate change that lawmakers chose to recover through rates.",
+      "kind": "number",
+      "speaker": "Severin Borenstein",
+      "at": "00:09:56",
+      "quote": "PGE rates have gone up 80% in the last five years, and Edison's rates have gone up 90%",
+      "concepts": [
+        "Energy Affordability",
+        "Undergrounding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Estimates of the marginal cost of delivered electricity in California mostly fall between five and eight cents per kWh, including the state utility commission's; Borenstein's own is just under ten, and he says most analysts not aligned with the solar industry come out much lower than that.",
+      "kind": "number",
+      "speaker": "Severin Borenstein",
+      "at": "00:14:13",
+      "quote": "There are many estimates out there between five and eight cents a kilowatt-hour, including the number from the California Public Utilities Commission",
+      "concepts": [
+        "Avoided Cost",
+        "Avoided Cost Calculator"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California funds its low-income electric discount by raising the price for all other electricity users, unlike Medicaid or food stamps, which are not paid for by taxing medical care or food.",
+      "kind": "mechanism",
+      "speaker": "Severin Borenstein",
+      "at": "00:15:41",
+      "quote": "We don't pay for Medicaid by raising the price of medical treatment for everyone else",
+      "concepts": [
+        "Low-Income Discount Rate",
+        "California Alternate Rates for Energy",
+        "Cross-Subsidization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Overpriced electricity slows electrification: in California in 2024, fueling a Tesla Model 3 cost about as much as fueling a Prius, when Borenstein says cost-based rates would save drivers about three-quarters of the fuel cost.",
+      "kind": "mechanism",
+      "speaker": "Severin Borenstein",
+      "at": "00:23:29",
+      "quote": "You should be saving three-quarters of the cost of fueling by switching to electricity",
+      "concepts": [
+        "Electrification",
+        "Electric Vehicle Charging Load",
+        "Volumetric Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If the social cost of carbon is over $100 a ton, gasoline is underpriced everywhere in the United States and natural gas nearly everywhere, so price signals push against electrification from both sides.",
+      "kind": "opinion",
+      "speaker": "Severin Borenstein",
+      "at": "00:24:32",
+      "quote": "if you believe the social cost of carbon is over $100 a ton everywhere in the country, gasoline is underpriced",
+      "concepts": [
+        "Social Cost of Carbon",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jenkins estimates that only about 5 of the 18 cents he pays per kWh in New Jersey is marginal cost, which makes charging his electric car cost about $1,200 a year instead of about $300.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:20:10",
+      "quote": "I can really only come up with about five cents a kilowatt-hour of cost that's variable",
+      "concepts": [
+        "Volumetric Rate",
+        "Electric Vehicle Charging Load",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A uniform fixed charge does not solve the problem: it falls hardest on low-income customers, and about 60% of US load is commercial and industrial, where one charge cannot fit both a corner shop and a corporate campus.",
+      "kind": "mechanism",
+      "speaker": "Severin Borenstein",
+      "at": "00:27:07",
+      "quote": "there is no natural fixed charge on commercial and industrial customers",
+      "concepts": [
+        "Fixed Customer Charge",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Borenstein calls his own proposal, the income-graduated fixed charge, an income tax, and prefers moving policy costs to the state budget; the charge is a fallback if the legislature refuses.",
+      "kind": "opinion",
+      "speaker": "Severin Borenstein",
+      "at": "00:28:17",
+      "quote": "I'm going to just say right up front is an income tax",
+      "concepts": [
+        "Income-Graduated Fixed Charge",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's 2024 rule set a fixed charge of $24.15 a month for most customers and $6 for those on the low-income program, and cut per-kWh rates by five to seven cents; a third tier applies to almost no one.",
+      "kind": "fact",
+      "speaker": "Severin Borenstein",
+      "at": "00:32:31",
+      "quote": "People on not on the low income program will pay $24.15 a month",
+      "concepts": [
+        "Income-Graduated Fixed Charge",
+        "Fixed Customer Charge",
+        "Volumetric Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's fixed charge raises bills for people just above the low-income cutoff because the legislature gave the utility commission no access to tax data, leaving program enrollment as the only income proxy.",
+      "kind": "mechanism",
+      "speaker": "Severin Borenstein",
+      "at": "00:34:32",
+      "quote": "the legislature has tied the hands of the CPUC in how they can implement this by giving them no tools to do more income graduation",
+      "concepts": [
+        "Income-Graduated Fixed Charge",
+        "Low-Income Discount Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Net electricity consumption is almost flat across income groups in California, because poorer people live in hotter areas and use more air conditioning while richer people disproportionately install rooftop solar.",
+      "kind": "fact",
+      "speaker": "Severin Borenstein",
+      "at": "00:38:01",
+      "quote": "poorer people live in the hotter parts of California and use more air conditioning, and richer people disproportionately put in rooftop solar",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Energy Burden"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Household size, climate and rooftop solar explain 75% of the difference in consumption between California homes above and below the median, which weakens the case for charging so-called energy hogs more.",
+      "kind": "number",
+      "speaker": "Severin Borenstein",
+      "at": "00:40:09",
+      "quote": "75% of the difference in consumption is explained by three factors",
+      "concepts": [
+        "Inclining Block Rate",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Once electricity is priced above its full social cost, including pollution, extra conservation is inefficient, and Borenstein says most of the United States has passed that point.",
+      "kind": "mechanism",
+      "speaker": "Severin Borenstein",
+      "at": "00:45:24",
+      "quote": "we have in most of the country pushed past the point of charging prices that reflect social marginal cost",
+      "concepts": [
+        "Volumetric Rate",
+        "Short-Run Marginal Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Borenstein says the rooftop solar industry's business model depends on high per-kWh rates, so it fights moves to raise fixed charges and lower volumetric ones.",
+      "kind": "opinion",
+      "speaker": "Severin Borenstein",
+      "at": "00:46:27",
+      "quote": "fight like hell when there's a move to increase fixed charges and lower volumetric charges",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Fixed Customer Charge",
+        "Volumetric Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US regulators load a disproportionate share of fixed costs on households because businesses could leave or generate their own power; Jenkins adds that solar, batteries and electrification now give households similar choices.",
+      "kind": "mechanism",
+      "speaker": "Severin Borenstein",
+      "at": "00:48:43",
+      "quote": "in order to avoid those typically inefficient responses, we have disproportionately loaded these costs on to residential customers",
+      "concepts": [
+        "Cost Shifting",
+        "Cross-Subsidization",
+        "Cost-of-Service Study"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distorted rates make households use batteries to avoid the retail price instead of helping the grid, and leave utilities building wires that customer solar, storage and flexibility could have replaced, Jenkins argues.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "01:03:00",
+      "quote": "they're using that battery not to optimize operations with the grid, but to simply save their, you know, the most money for the household",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Net Billing",
+        "Distributed Energy Resource",
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Borenstein used to favor regulated private utilities over government ones and is now more neutral, though he thinks a system whose bills covered only traditional wires and marginal cost would probably be stable without a takeover.",
+      "kind": "opinion",
+      "speaker": "Severin Borenstein",
+      "at": "01:00:48",
+      "quote": "I'm now in a more neutral position on that",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Municipalization",
+        "Public Power Utility"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Typical residential rate outside the low-income program, big investor-owned utilities",
+      "value": "over 40",
+      "unit": "cents/kWh",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:05:37"
+    },
+    {
+      "metric": "Marginal cost of delivered electricity, Borenstein's estimate",
+      "value": "10 or less",
+      "unit": "cents/kWh",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:06:43"
+    },
+    {
+      "metric": "Marginal cost of delivered electricity, range of other estimates",
+      "value": "5 to 8",
+      "unit": "cents/kWh",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:14:13"
+    },
+    {
+      "metric": "Combined revenue requirement of the three big investor-owned utilities",
+      "value": "about 55",
+      "unit": "billion $/year",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:07:52"
+    },
+    {
+      "metric": "Residential rooftop solar cost shift, estimate",
+      "value": "about 4",
+      "unit": "billion $/year",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:07:52"
+    },
+    {
+      "metric": "Cost shift per home without solar, estimate",
+      "value": "over 300",
+      "unit": "$/year",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:11:04"
+    },
+    {
+      "metric": "PG&E rate increase over five years",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:09:56"
+    },
+    {
+      "metric": "Southern California Edison rate increase over five years",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:09:56"
+    },
+    {
+      "metric": "Price of early utility-scale solar contracts still in rates",
+      "value": "150 to 200",
+      "unit": "$/MWh",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:18:04"
+    },
+    {
+      "metric": "Current value of the power from those early contracts",
+      "value": "40 to 50",
+      "unit": "$/MWh",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:18:04"
+    },
+    {
+      "metric": "Monthly fixed charge for customers outside the low-income program",
+      "value": "24.15",
+      "unit": "$/month",
+      "as_of": "2024-05",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:32:31"
+    },
+    {
+      "metric": "Monthly fixed charge for low-income program customers",
+      "value": "6",
+      "unit": "$/month",
+      "as_of": "2024-05",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:32:31"
+    },
+    {
+      "metric": "Reduction in volumetric rates under the new charge",
+      "value": "5 to 7",
+      "unit": "cents/kWh",
+      "as_of": "2024-05",
+      "region": "California",
+      "speaker": "Severin Borenstein",
+      "at": "00:32:31"
+    },
+    {
+      "metric": "Share of a typical electric bill that is a fixed charge",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Severin Borenstein",
+      "at": "00:27:07"
+    },
+    {
+      "metric": "Share of electric load that is commercial and industrial",
+      "value": "about 60",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Severin Borenstein",
+      "at": "00:27:07"
+    },
+    {
+      "metric": "Share of all energy use that is home electricity",
+      "value": "15",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Severin Borenstein",
+      "at": "00:41:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The retail price gap as a tax",
+      "explanation": "Subtract the cost of one more kWh from the price of one more kWh. The remainder works like a tax on electricity: it overpays anyone who avoids buying and penalizes anyone who switches from another fuel.",
+      "speaker": "Severin Borenstein",
+      "at": "00:35:36"
+    },
+    {
+      "name": "Sort the bill into four buckets",
+      "explanation": "Separate the marginal cost of energy, the small cost of connecting a customer, the fixed cost of the normal system, and extraordinary or policy costs. Each belongs in a different charge, or off the bill altogether.",
+      "speaker": "Severin Borenstein",
+      "at": "00:17:02"
+    },
+    {
+      "name": "The end of sloppy rate making",
+      "explanation": "Wrong prices mattered less when households had no way to respond. Solar, batteries, electric cars and heat pumps give them ways to respond, so the cost of a distorted rate grows with the number of choices customers have.",
+      "speaker": "Severin Borenstein",
+      "at": "00:51:52"
+    },
+    {
+      "name": "Use income, not a proxy for it",
+      "explanation": "If the goal is a progressive way to pay for public programs, charge by income directly. Consumption is a weak proxy, because climate, household size and building quality drive it as well.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:39:04"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "California's income-graduated fixed charge will probably take effect despite a bill to rescind it.",
+      "speaker": "Severin Borenstein",
+      "at": "00:34:32",
+      "quote": "it looks like this income graduated fixed charge will probably go into effect",
+      "deadline": null
+    },
+    {
+      "text": "Wildfire costs will be loaded onto electric bills in more states beyond California unless the way they are paid for changes.",
+      "speaker": "Severin Borenstein",
+      "at": "00:55:17",
+      "quote": "we are going to have a lot more of these costs loaded onto bills if we don't change the way we deal with this",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether high electricity prices are good because they encourage conservation",
+      "position": "Beyond the full social cost, higher prices waste value and block electrification, and most of the country is past that point.",
+      "against": "Conservation and efficiency advocates who want higher per-kWh prices",
+      "speaker": "Severin Borenstein",
+      "at": "00:22:14"
+    },
+    {
+      "topic": "How much rooftop solar saves the system",
+      "position": "The avoided cost is 10 cents per kWh or less, far below the retail credit.",
+      "against": "Estimates from people aligned with the solar industry",
+      "speaker": "Severin Borenstein",
+      "at": "00:14:13"
+    },
+    {
+      "topic": "Charging heavy users more",
+      "position": "Heavy use mostly reflects household size, climate and lack of solar, and nobody penalizes frequent flyers in the same way.",
+      "against": "Advocates in California and other states who say energy hogs should pay more of the system's cost",
+      "speaker": "Severin Borenstein",
+      "at": "00:40:09"
+    }
+  ],
+  "concepts": [
+    "Net Energy Metering",
+    "Cost Shifting",
+    "Avoided Cost",
+    "Volumetric Rate",
+    "Fixed Customer Charge",
+    "Income-Graduated Fixed Charge",
+    "Rate Design",
+    "Behind-the-Meter Solar",
+    "Revenue Requirement",
+    "Electrification",
+    "Electric Vehicle Charging Load",
+    "Social Cost of Carbon",
+    "Low-Income Discount Rate",
+    "California Alternate Rates for Energy",
+    "Cross-Subsidization",
+    "Natural Monopoly",
+    "Investor-Owned Utility",
+    "Public Power Utility",
+    "Competitive Transmission Process",
+    "Energy Affordability",
+    "Time-of-Use Rate",
+    "Average Retail Price",
+    "Residential Electric Bill",
+    "Undergrounding",
+    "Avoided Cost Calculator",
+    "Energy Burden",
+    "Inclining Block Rate",
+    "Short-Run Marginal Cost",
+    "Cost-of-Service Study",
+    "Behind-the-Meter Storage",
+    "Net Billing",
+    "Distributed Energy Resource",
+    "Dynamic Pricing",
+    "Municipalization"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Severin Borenstein",
+      "kind": "person"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Sacramento Municipal Utility District",
+      "kind": "company"
+    },
+    {
+      "name": "Octopus Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Berkshire Hathaway",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Energy Institute at Haas blog post estimating the California rooftop solar cost shift",
+      "author": "Severin Borenstein",
+      "at": "00:04:24"
+    },
+    {
+      "kind": "other",
+      "title": "Why Am I Paying $65 a Year for Your Solar Panels?",
+      "author": "Lucas Davis",
+      "at": "00:11:04"
+    },
+    {
+      "kind": "paper",
+      "title": "2021 working paper on California rate reform and an income-graduated fixed charge",
+      "author": "Severin Borenstein and coauthors",
+      "at": "00:30:21"
+    },
+    {
+      "kind": "paper",
+      "title": "Paper on what makes an energy hog",
+      "author": "Severin Borenstein",
+      "at": "00:40:09"
+    },
+    {
+      "kind": "other",
+      "title": "The Decline of Sloppy Rate Making",
+      "author": "Severin Borenstein",
+      "at": "00:51:52"
+    },
+    {
+      "kind": "report",
+      "title": "Utility of the Future",
+      "author": "MIT",
+      "at": "00:53:03"
+    },
+    {
+      "kind": "other",
+      "title": "2024 annual letter to Berkshire Hathaway shareholders",
+      "author": "Warren Buffett",
+      "at": "00:57:28"
+    }
+  ],
+  "open_questions": [
+    "How would the $4 billion estimate change under the solar industry's own view of avoided cost?",
+    "Can a state give its utility commission income data so that a fixed charge has real tiers?",
+    "How should policy costs be taken out of commercial and industrial per-kWh rates, where no natural fixed charge exists?",
+    "Would programs moved to a state budget survive a bad budget year?"
+  ]
+}

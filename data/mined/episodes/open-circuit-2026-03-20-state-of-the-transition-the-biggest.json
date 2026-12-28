@@ -1,0 +1,785 @@
+{
+  "episode_id": "open-circuit-2026-03-20-state-of-the-transition-the-biggest",
+  "one_liner": "JP Morgan's Michael Cembalest argues the energy transition is linear, near 0.5% to 1.5% a year by country, and tests the fights over data center flexibility, LNG, SMRs and hydrogen against system cost rather than slogans.",
+  "summary": "Stephen Lacey and Jigar Shah discuss Michael Cembalest's 2026 energy report with him. Cembalest's anchor is a measure: renewables gain roughly 0.7 to 1.5 points a year of useful final energy in most countries, and about 0.5 in the US, which is a line and not an S-curve. He is surprised that AI equipment is largely exempt from tariffs while grid equipment is not. The first fight is over flexible data centers. A paper by Tyler Norris says gas plants have room for more load if data centers curtail at peaks; PJM's market monitor rejected this. Shah calls the monitor ideological, while Cembalest takes its report closer to face value. Both agree that inference is hard to curtail, and Shah expects batteries, not idle chips, to do the job. On the Iran war, Cembalest says lower oil intensity of GDP softens the shock and that Henry Hub has barely moved. Shah argues that importers will stop short of 50-year gas networks; Cembalest answers that gas still beats solar, wind and batteries on full system cost at about $10 LNG, so the question is what security is worth. On data centers, Cembalest expects hyperscalers to end up paying what they are told, since power is 10% to 15% of lifetime cost, but he is nervous that they now need debt. Shah fears stranded grid assets. Cembalest doubts SMRs reach $130/MWh and dismisses direct air capture and most hydrogen uses. He names lower-temperature industrial heat as a possible upside surprise. Both end on a policy pendulum, and Shah expects security, not climate, to drive decisions.",
+  "why_it_matters": "It offers a yardstick for transition claims, the yearly change in renewables' share of useful final energy, and a cost bar for new nuclear against gas. It also shows two informed people reading the PJM market monitor's position on flexible data centers in different ways, with Cembalest noting that if data centers cannot join the grid, most of their onsite supply would be gas. Cembalest works for JP Morgan and Shah is a clean energy investor who served in the Biden administration, so the cost premises and the attacks on the monitor are argued positions.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "oil-refined-products",
+    "natural-gas",
+    "generation",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Michael Cembalest",
+      "role": "Chairman of market and investment strategy",
+      "org": "JP Morgan Asset and Wealth Management"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:14",
+      "title": "Three corners and a linear transition",
+      "summary": "Cembalest criticizes one-sided camps and measures renewables' gains as a steady share of final energy."
+    },
+    {
+      "at": "00:06:22",
+      "title": "Tariffs and supply chains",
+      "summary": "Grid equipment carries tariffs that AI hardware avoids; Shah sees gas turbines as the only truly tight chain."
+    },
+    {
+      "at": "00:09:39",
+      "title": "The fight over flexible data centers",
+      "summary": "The Norris paper, the PJM market monitor's response and what kind of flexibility is realistic."
+    },
+    {
+      "at": "00:18:28",
+      "title": "Iran war and oil intensity",
+      "summary": "A lower oil intensity of GDP and separate gas markets change who is hurt by the Hormuz closure."
+    },
+    {
+      "at": "00:24:42",
+      "title": "Does the war break the LNG thesis",
+      "summary": "Shah sees importers halting inland gas build-out; Cembalest points to low cost and growing resources."
+    },
+    {
+      "at": "00:33:17",
+      "title": "China's exports and the pace of electrification",
+      "summary": "Cheap Chinese equipment speeds solar, but the price of a joule of electricity slows electrification."
+    },
+    {
+      "at": "00:41:10",
+      "title": "Transition or addition",
+      "summary": "The answer depends on whether one counts shares or joules, and on whether China replaces coal with nuclear."
+    },
+    {
+      "at": "00:44:31",
+      "title": "Who pays for data centers",
+      "summary": "Hyperscalers can afford to pay more, but debt finance and stranded assets raise new risks."
+    },
+    {
+      "at": "00:55:39",
+      "title": "SMRs, carbon capture, hydrogen and fuels",
+      "summary": "Cembalest sets a cost bar for small reactors and is dismissive of capture and most hydrogen uses."
+    },
+    {
+      "at": "01:05:24",
+      "title": "What ten years could change",
+      "summary": "Industrial electrification, Chinese nuclear exports, flat oil demand and a policy pendulum."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Renewables are displacing other energy at a linear pace of about 0.7 to 1.5 percentage points a year in most countries, measured as a share of useful final energy and not only of the grid. The US is near the bottom, at about 0.5.",
+      "kind": "number",
+      "speaker": "Michael Cembalest",
+      "at": "00:05:18",
+      "quote": "something in the neighborhood of 0.7 to 1.5% a year",
+      "concepts": [
+        "Energy Addition",
+        "Final Energy Consumption"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US tariffs spare about 80% of the goods that OpenAI and the hyperscalers buy but hit grid equipment such as transformers, switches and copper wire, which works against electrification.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:06:22",
+      "quote": "80% of all goods related to what OpenAI and the hyperscalers are doing are exempt from tariffs",
+      "concepts": [
+        "Section 232 Tariff",
+        "Transformer Shortage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-related goods have among the highest inflation rates of the 40 or 50 categories in the US producer price index report.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:07:31",
+      "quote": "things related to the grid have the highest rate of inflation of almost all the 40 or 50 categories in the PPI report",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transformer supply is a trust problem more than a capacity problem, because plants in India, Malaysia and Thailand run underused; Shah says using them could cut waits to 52 weeks. The gas turbine chain, by contrast, has tightened sharply.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:08:34",
+      "quote": "the amount of transformer manufacturing capacity that it goes underutilized in those markets is so large",
+      "concepts": [
+        "Transformer Lead Time",
+        "Gas Turbine Lead Time"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Norris paper argues that US combined-cycle plants, as Cembalest summarizes it running at 70% to 75% capacity factors, leave ample room for new data centers if these agree to be curtailed or use backup power at peak demand.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "00:10:43",
+      "quote": "there was ample room to add more data centers to the grid, um, increase efficiency as long as those data centers agreed to be curtailed",
+      "concepts": [
+        "Flexible Data Center",
+        "Curtailment-Enabled Headroom",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's independent market monitor rejected the flexible data center thesis and held that dedicated capacity is needed for data centers. Cembalest sees no economic self-interest behind it, only a real disagreement about how the grid works.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:10:43",
+      "quote": "you had to have dedicated capacity for all these data centers",
+      "concepts": [
+        "Independent Market Monitor",
+        "Flexible Data Center",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If data centers are kept from joining the grid and build behind-the-meter supply, about 80% of that supply would end up being gas.",
+      "kind": "forecast",
+      "speaker": "Michael Cembalest",
+      "at": "00:11:44",
+      "quote": "80% of that's gonna end up being gas",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google is already signing utility contracts on the flexibility thesis, in Nevada, Minnesota and Michigan by Shah's account: find the available capacity, count the hours to shift, and fund the storage or grid technology that frees it.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:11:44",
+      "quote": "We're going to fund the form energy battery or the grid enhancing technologies or whatever it is that we need to do to free up this capacity",
+      "concepts": [
+        "Flexible Data Center",
+        "Bring Your Own Capacity",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Since 2010, inflation-adjusted US generation and transmission costs have stayed at or below their old level, so distribution explains the rise in retail electricity costs. Shah gives no source for this.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:13:54",
+      "quote": "So the entire game has been distribution costs, right?",
+      "concepts": [
+        "Average Retail Price",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Frontier model training can be adjusted to grid needs in several ways, but most inference, such as payment systems and round-the-clock batch work, is very hard to curtail and would need immediate onsite backup.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "00:17:28",
+      "quote": "most inference workloads, particularly those that support the payment system and other kind of, you know, 24-7 batch processing are very difficult to curtail",
+      "concepts": [
+        "AI Inference Workload",
+        "AI Training Workload",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center flexibility will come from batteries more than from idle chips, because it is cheaper to build equipment that takes the load off the grid than to stop fast-depreciating processors.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:18:28",
+      "quote": "you're always going to find it cheaper to build batteries to build physical infrastructure that takes the load off the grid",
+      "concepts": [
+        "Flexible Data Center",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The world economy absorbs an oil shock better than in the 1970s because the oil intensity of GDP peaked then, fell by about a third by the 1990 Gulf War and by about another two-thirds since, mainly through efficiency.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "00:19:28",
+      "quote": "Then it fell by a third by 1990s Gulf War",
+      "concepts": [
+        "Oil Intensity of GDP",
+        "Oil Supply Shock"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Oil is a global market and gas is not. By mid-March 2026, after the Hormuz closure, the US felt higher crude and jet fuel prices as importers did, while LNG and pipeline gas prices rose in Europe and Asia and Henry Hub barely changed.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:22:32",
+      "quote": "LNG and pipeline import prices in Europe and Asia have gone up a meaningful amount, and Henry Hub has barely changed",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Oil Supply Shock"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Hormuz closure traps about 20% of world LNG but only about 3% of world gas consumption, because LNG is just 10% to 15% of all gas used.",
+      "kind": "number",
+      "speaker": "Michael Cembalest",
+      "at": "00:26:46",
+      "quote": "only 3% of global gas consumption is trapped because LNG only represents 10 to 15% of global gas consumption",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says that after the Hormuz closure gas-importing emerging markets will keep using their LNG terminals but are cancelling the inland pipelines and distribution networks that need 50 years to pay back. He names no country that has cancelled.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:25:45",
+      "quote": "they are now canceling the billions of dollars that they would have to spend to build an inland natural gas distribution infrastructure",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Energy Security"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Even with imported LNG near $10 per MMBtu, solar, wind, hydro and batteries cost more than gas once full system cost is counted, so the real question is how large a premium buyers should pay to avoid price swings. Cembalest bases this on his own numbers.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "00:28:56",
+      "quote": "the solutions that we're talking about are more expensive than gas",
+      "concepts": [
+        "System Levelized Cost of Energy",
+        "Energy Security",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Levelized cost comparisons mislead because they say nothing about the systemic cost of meeting demand in a more electrified grid.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "00:29:58",
+      "quote": "it doesn't do anything to tell you about the systemic cost of meeting grid demand in a more electrified system",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "System Levelized Cost of Energy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electrification stays slow in many countries because a joule of electricity costs much more than a joule of gas or petroleum, even though heat pumps and electric vehicles use energy about three times as efficiently.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "00:37:50",
+      "quote": "the cost per joule of electricity in a lot of countries in the world is a lot higher than the cost of of a joule of natural gas or petroleum",
+      "concepts": [
+        "Electrification",
+        "Electricity-to-Gas Price Ratio",
+        "Heat Pump"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Whether the world is in a transition or an addition depends on the unit: by share of energy consumption renewables are displacing fossil fuels, but in joules they are not.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "00:42:16",
+      "quote": "if you look at shares of energy consumption, renewables are displacing fossil fuels",
+      "concepts": [
+        "Energy Addition"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power is only about 10% to 15% of a data center's lifetime cost, so hyperscalers will probably accept paying more, and Cembalest expects them to end up footing whatever bill others set for them.",
+      "kind": "forecast",
+      "speaker": "Michael Cembalest",
+      "at": "00:46:39",
+      "quote": "power on an on a levelized basis is only 10 to 15 percent of the cost of one of these data centers over its lifetime",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Large Load Tariff",
+        "Cost Causation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ratepayers carry a tail risk even under pay-your-own-way contracts: if computing moves to small edge sites and an AI company fails, the grid built for a 1,000 MW campus is left with a bankrupt counterparty.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:53:24",
+      "quote": "you're gonna get stuck with all this infrastructure for this 1,000 megawatt data center with a bankrupt counterparty",
+      "concepts": [
+        "Stranded Cost",
+        "Counterparty Credit Risk",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers and Oracle funded the data center build-out almost wholly from free cash flow until the fourth quarter of 2025, when debt financing surged, some of it off balance sheet. Cembalest is nervous because cash funding is what had set this boom apart from the fiber build-out.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:54:33",
+      "quote": "the hyperscalers and Oracle were financing almost everything through free cash flow",
+      "concepts": [
+        "Off-Balance-Sheet Data Center Financing",
+        "Private Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Small modular reactors can be built, but power near $130/MWh would be a home run, and Cembalest strongly doubts that even nth-of-a-kind units get there. A high-utilization combined-cycle plant costs about $80/MWh with gas at $4 to $5.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "00:56:41",
+      "quote": "anything in the neighborhood of 130 a megawatt-hour would be a home run",
+      "concepts": [
+        "Small Modular Reactor",
+        "Combined-Cycle Gas Turbine",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Carbon capture at power plants is inherently expensive because CO2 is only about 5% to 12% of the flue gas at coal and gas plants, the largest emitters.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "01:03:09",
+      "quote": "it's very expensive to strip out something that is five to twelve percent of the air handling",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Direct Air Capture"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Something like 30% to 50% of global industrial energy use happens at temperatures that would allow electrification, by analyses Cembalest has seen. He says he may look back in five to seven years and find he underestimated how fast this happens.",
+      "kind": "number",
+      "speaker": "Michael Cembalest",
+      "at": "01:06:25",
+      "quote": "something like 30 to 50 percent of all industrial energy consumption is taking place at temperatures that would allow them to be electrified",
+      "concepts": [
+        "Electrification",
+        "Industrial Steam"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Yearly gain in renewables' share of useful final energy, most countries",
+      "value": "0.7 to 1.5",
+      "unit": "percentage points per year",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Michael Cembalest",
+      "at": "00:05:18"
+    },
+    {
+      "metric": "Yearly gain in renewables' share of useful final energy, US",
+      "value": "about 0.5",
+      "unit": "percentage points per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Cembalest",
+      "at": "00:05:18"
+    },
+    {
+      "metric": "US grid capacity that curtailing data centers a couple of hours a year could open, host citing Tyler Norris",
+      "value": "100",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:09"
+    },
+    {
+      "metric": "Coal share of China's useful final energy",
+      "value": "55",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "China",
+      "speaker": "Michael Cembalest",
+      "at": "00:20:30"
+    },
+    {
+      "metric": "Share of global gas consumption trapped by the Hormuz closure",
+      "value": "about 3",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "Global",
+      "speaker": "Michael Cembalest",
+      "at": "00:26:46"
+    },
+    {
+      "metric": "LNG share of US gas production",
+      "value": "about 10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Cembalest",
+      "at": "00:26:46"
+    },
+    {
+      "metric": "Rise in Brent after the Hormuz closure",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "Global",
+      "speaker": "Michael Cembalest",
+      "at": "00:21:32"
+    },
+    {
+      "metric": "Real increase in US power prices since 2022, citing Cembalest's report",
+      "value": "2",
+      "unit": "cents/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:44:31"
+    },
+    {
+      "metric": "Electricity share of US household expenditure, citing Cembalest's report",
+      "value": "1.4",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:44:31"
+    },
+    {
+      "metric": "Power share of a data center's levelized lifetime cost",
+      "value": "10 to 15",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Cembalest",
+      "at": "00:46:39"
+    },
+    {
+      "metric": "SMR cost that would count as a home run",
+      "value": "130",
+      "unit": "$/MWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Cembalest",
+      "at": "00:56:41"
+    },
+    {
+      "metric": "Cost of a high-utilization combined-cycle plant at $4 to $5 gas",
+      "value": "about 80",
+      "unit": "$/MWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Cembalest",
+      "at": "00:56:41"
+    },
+    {
+      "metric": "World brown hydrogen use",
+      "value": "about 100 million",
+      "unit": "tons per year",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Michael Cembalest",
+      "at": "01:04:10"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Shares or joules",
+      "explanation": "The same data can show renewables displacing fossil fuels (share of consumption) or not (absolute energy). Ask which unit a claim uses before arguing about whether a transition is under way.",
+      "speaker": "Michael Cembalest",
+      "at": "00:42:16"
+    },
+    {
+      "name": "Price the security premium",
+      "explanation": "Accept that the domestic option costs more on a full system basis, then ask how much extra is worth paying to avoid imported price swings. This replaces an argument about which option is cheapest with one about the value of insurance.",
+      "speaker": "Michael Cembalest",
+      "at": "00:29:58"
+    },
+    {
+      "name": "Look under the hood for self-interest",
+      "explanation": "When a party takes an extreme position, first check for an economic motive. If none is found, as Cembalest says of PJM's market monitor, treat it as a real technical disagreement that needs evidence.",
+      "speaker": "Michael Cembalest",
+      "at": "00:13:54"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "World oil demand will show no growth in ten years, staying near 100 million barrels a day.",
+      "speaker": "Jigar Shah",
+      "at": "01:07:27",
+      "quote": "I think you will see zero oil demand growth 10 years from now",
+      "deadline": "2036"
+    },
+    {
+      "text": "Extreme energy poverty, which Shah says affects about 700 million people, will be solved within ten years.",
+      "speaker": "Jigar Shah",
+      "at": "01:07:27",
+      "quote": "we will have solved that problem within 10 years",
+      "deadline": "2036"
+    },
+    {
+      "text": "China will be exporting nuclear plants to emerging markets around the world within ten years.",
+      "speaker": "Jigar Shah",
+      "at": "01:06:25",
+      "quote": "China will have perfected the ability to build nuclear plants not only within China, but also for 50 emerging markets around the world",
+      "deadline": "2036"
+    },
+    {
+      "text": "China's wind and solar generation will still far exceed its nuclear generation in 2030, even if all nuclear plants now under construction are finished.",
+      "speaker": "Michael Cembalest",
+      "at": "00:43:28",
+      "quote": "even if we pencil them out by 2030, their wind and solar generation will massively eclipse the nuclear generation",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "PJM market monitor on flexible data centers",
+      "position": "The monitor is opposed to demand-side measures on principle, and the Department of Energy should act as arbiter of the science.",
+      "against": "PJM's independent market monitor, whose report Cembalest takes closer to face value",
+      "speaker": "Jigar Shah",
+      "at": "00:12:52"
+    },
+    {
+      "topic": "Whether the war ends the case for gas in emerging markets",
+      "position": "Gas keeps momentum because recoverable resources keep growing and it is still cheaper on a system basis; rural electrification in Africa will not move global consumption much.",
+      "against": "Jigar Shah, who says importers will refuse 50-year gas networks and that growth lies in those countries",
+      "speaker": "Michael Cembalest",
+      "at": "00:27:47"
+    },
+    {
+      "topic": "Speed of electrification",
+      "position": "If the incentives to electrify were as strong as advertised, country data would already show a faster transition.",
+      "against": "Jigar Shah, who says every country could raise its electrification level by 10 percentage points profitably",
+      "speaker": "Michael Cembalest",
+      "at": "00:37:50"
+    },
+    {
+      "topic": "Small reactors and learning curves",
+      "position": "The early nuclear industry learned to build larger units, up to a gigawatt, so it is not proven that small modular designs can cut cost.",
+      "against": "The SMR industry's premise, and Shah's argument for factory-made units",
+      "speaker": "Michael Cembalest",
+      "at": "00:59:57"
+    }
+  ],
+  "concepts": [
+    "Energy Addition",
+    "Final Energy Consumption",
+    "Flexible Data Center",
+    "Curtailment-Enabled Headroom",
+    "Independent Market Monitor",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Behind-the-Meter Gas Generation",
+    "Behind-the-Meter Storage",
+    "Oil Intensity of GDP",
+    "Oil Supply Shock",
+    "Liquefied Natural Gas",
+    "Energy Security",
+    "System Levelized Cost of Energy",
+    "Levelized Cost of Energy",
+    "Electrification",
+    "Heat Pump",
+    "Electricity-to-Gas Price Ratio",
+    "Electrostate",
+    "Large Load Tariff",
+    "Stranded Cost",
+    "Off-Balance-Sheet Data Center Financing",
+    "Small Modular Reactor",
+    "Carbon Capture and Storage",
+    "Direct Air Capture",
+    "Demand Response",
+    "Energy Affordability",
+    "Transformer Lead Time",
+    "Gas Turbine Lead Time",
+    "Enhanced Geothermal System",
+    "Virtual Power Plant"
+  ],
+  "new_concepts": [
+    {
+      "name": "Energy Addition",
+      "definition": "The view that new sources such as wind and solar add to total energy use instead of replacing fossil fuels in absolute terms.",
+      "aliases": []
+    },
+    {
+      "name": "Final Energy Consumption",
+      "definition": "Energy delivered to end users for heat, transport, industry and electricity use, after conversion losses in power plants and refineries.",
+      "aliases": [
+        "useful final energy"
+      ]
+    },
+    {
+      "name": "Oil Intensity of GDP",
+      "definition": "The amount of oil used per unit of economic output, which indicates how much an oil price shock hurts an economy.",
+      "aliases": []
+    },
+    {
+      "name": "Electricity-to-Gas Price Ratio",
+      "definition": "The price of a unit of energy as electricity divided by its price as natural gas, which decides whether efficient electric heat saves money.",
+      "aliases": []
+    },
+    {
+      "name": "Electrostate",
+      "definition": "A country whose economic strength rests on making and using electric technologies such as solar, batteries and electric vehicles, as opposed to a petrostate.",
+      "aliases": []
+    },
+    {
+      "name": "Energy Security",
+      "definition": "The ability of a country to obtain the energy it needs at tolerable prices despite supply disruptions or hostile suppliers.",
+      "aliases": []
+    },
+    {
+      "name": "Off-Balance-Sheet Data Center Financing",
+      "definition": "Debt raised for data centers through separate vehicles or leases, so that the technology company's obligation does not appear as its own borrowing.",
+      "aliases": []
+    },
+    {
+      "name": "Transformer Shortage",
+      "definition": "A period in which demand for grid transformers exceeds trusted manufacturing supply, which lengthens waits and raises prices.",
+      "aliases": []
+    },
+    {
+      "name": "Transformer Lead Time",
+      "definition": "The time between ordering a grid transformer and its delivery.",
+      "aliases": []
+    },
+    {
+      "name": "Gas Turbine Lead Time",
+      "definition": "The time between ordering or reserving a gas turbine and its delivery.",
+      "aliases": []
+    },
+    {
+      "name": "Heat Pump",
+      "definition": "Electric equipment that moves heat instead of creating it, giving several units of heat for each unit of electricity.",
+      "aliases": []
+    },
+    {
+      "name": "Industrial Steam",
+      "definition": "Steam and process heat used in factories, much of it at temperatures that electric equipment can reach.",
+      "aliases": []
+    },
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a large load funds or supplies the generation capacity its demand makes necessary, either delivered through the utility or built behind the meter.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {
+      "name": "JPMorgan Chase",
+      "kind": "company"
+    },
+    {
+      "name": "Michael Cembalest",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "organization"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Ratepayer Protection Pledge",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Tennessee Valley Authority",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Fighting Words (Eye on the Market annual energy paper, 2026)",
+      "author": "Michael Cembalest",
+      "at": "00:02:11"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke paper on adding data centers to the grid through curtailment",
+      "author": "Tyler Norris",
+      "at": "00:09:39"
+    },
+    {
+      "kind": "report",
+      "title": "PJM independent market monitor response on flexible data centers",
+      "author": "PJM independent market monitor",
+      "at": "00:10:43"
+    },
+    {
+      "kind": "report",
+      "title": "The New Joule Order",
+      "author": "Carlyle",
+      "at": "00:34:22"
+    }
+  ],
+  "open_questions": [
+    "How large a premium should an import-dependent country pay for wind, solar and batteries to avoid fuel price swings?",
+    "Is PJM's market monitor right that data centers need dedicated capacity, or can curtailment and batteries at peak hours substitute for it?",
+    "Can any SMR vendor show a cost near $130/MWh before the cancellable contracts now signed are walked away from?",
+    "Who pays for grid assets built for a gigawatt campus if the AI tenant fails before the contract ends?",
+    "Is the federal government, after cuts to science and safety agencies, able to oversee a fast reactor build-out?"
+  ]
+}

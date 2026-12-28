@@ -1,0 +1,710 @@
+{
+  "episode_id": "energy-gang-2026-09-14-are-power-markets-fit-for-purpose",
+  "one_liner": "Vistra's Stacey Doré argues that the near-term bottleneck is connecting large loads, not a lack of generation, and that competitive markets are responding; Amy Myers Jaffe wants cost allocation fixed first.",
+  "summary": "Ed Crooks and Amy Myers Jaffe question Stacey Doré, chief strategy and sustainability officer of Vistra, a competitive generator and retailer that gains if markets stay competitive and prices are not capped. Doré says Vistra bought gas and nuclear plants when others doubted dispatchable generation, and that its shareholders carry the risk: when Sandow 5 closed nine years after opening, they lost a billion dollars, not customers. Her case has three steps. First, size demand correctly. Utility queues add up to more than 700 GW by 2030, which she says will not happen; Vistra expects 17 to 18 GW in PJM and 20 to 30 GW in ERCOT. Deposits, site control and proof of a real customer would clear out speculative requests. Second, she says the existing grid has more than enough generation for this growth in 99% of hours, so the problem is a few peak hours that backup generation, flexible load and batteries can cover. Third, she says the market is responding, citing rising PJM prices, contracts such as Meta's nuclear uprates, and 220 GW in PJM's latest generation queue cycle. She concedes that PJM's capped capacity price is below the cost of new entry. Letting Exelon and other utilities build rate-based plants would, in her view, move risk to customers without speeding anything up. Jaffe pushes back: the studies favoring competition are national and old, PJM's capacity price covers one year while investments run for many, and underinvestment in wires may be the real failure. Doré says wires charges are the fastest-rising part of bills and that large loads should help pay them. Jaffe would settle cost allocation before anything else. Doré expects competition to win over time and says no policymaker has told her they want re-regulation.",
+  "why_it_matters": "It is the direct reply from a large independent power producer to Exelon's argument, made on the same show a few weeks earlier, for utility-owned generation in PJM. The two companies disagree on checkable facts, such as how much of a customer's bill is supply and how much is wires. Doré's demand figures are Vistra's own, cover only PJM and ERCOT and sit far below national queue totals, so they give a low case to test later. The unresolved point is her own concession that PJM's capped capacity price does not cover the cost of new entry.",
+  "signal": 4,
+  "pillars": [
+    "wholesale-design",
+    "demand-load-growth",
+    "capacity-adequacy",
+    "retail-affordability",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Stacey Doré",
+      "role": "Chief Strategy and Sustainability Officer and Executive Vice President for Public Affairs",
+      "org": "Vistra"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Lab director and regular contributor to the show",
+      "org": "New York University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:12",
+      "title": "Vistra's contrarian bet",
+      "summary": "Doré describes how the former TXU bought Dynegy, Energy Harbor and other plants while others questioned dispatchable generation, then signed long contracts with Amazon and Meta."
+    },
+    {
+      "at": "00:09:46",
+      "title": "Why investors hesitate",
+      "summary": "She blames policy noise: fear that load will go off-grid, and price suppression in the markets where Vistra operates."
+    },
+    {
+      "at": "00:17:18",
+      "title": "Competitive and regulated models",
+      "summary": "Generators bid into a centrally cleared market at their own risk, while a monopoly utility earns a return on the capital it spends. ERCOT is the only market with full retail competition."
+    },
+    {
+      "at": "00:24:14",
+      "title": "Does competition lower bills?",
+      "summary": "Doré cites an FTI study and PJM's own savings estimate; Jaffe says the studies are national, dated and do not cover a period of growth."
+    },
+    {
+      "at": "00:32:26",
+      "title": "Sizing the demand problem",
+      "summary": "Doré says queue totals are overstated tenfold or more and gives Vistra's much lower load growth figures for PJM and ERCOT."
+    },
+    {
+      "at": "00:38:42",
+      "title": "Peak hours, not energy",
+      "summary": "The existing grid can serve near-term growth in nearly all hours; backup generation and flexible load can cover the rest."
+    },
+    {
+      "at": "00:39:56",
+      "title": "Are price signals working?",
+      "summary": "Capacity prices, energy forwards, load growth and bilateral contracts all signal investment, and PJM's generation queue has filled with gas projects."
+    },
+    {
+      "at": "00:52:16",
+      "title": "Utilities owning generation again",
+      "summary": "Doré answers Exelon's Carim Khouzami: utilities can already build through competitive affiliates and would be no faster."
+    },
+    {
+      "at": "00:54:29",
+      "title": "What the real constraint is",
+      "summary": "She says tech companies mean interconnection when they say power, and favors co-locating load with generation."
+    },
+    {
+      "at": "01:00:54",
+      "title": "The wires side",
+      "summary": "Jaffe argues that wires companies failed to invest; Doré says competition in transmission is a fair question."
+    },
+    {
+      "at": "01:07:46",
+      "title": "Affordability and cost allocation",
+      "summary": "They dispute the drivers of bills and the order of reform: connect large loads or fix cost allocation first."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Vistra, which would profit from a tight market, expects load to grow 2% to 3% a year in PJM and 4% to 6% a year in ERCOT to 2030: about 17 to 18 GW in PJM and 20 GW, maybe as high as 30 GW, in ERCOT.",
+      "kind": "forecast",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32",
+      "quote": "we see 17, around 17 to 18 gigawatts of load growth by 2030 in PJM and around 20 gigawatts, maybe as high as 30 gigawatts in ERCOT by 2030",
+      "concepts": ["Load Growth", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Doré says demand forecasts in the headlines are overstated tenfold or more. Utility load queues add up to over 700 GW across the US by 2030, more than chip supply could serve; her own detailed figures cover only PJM and ERCOT.",
+      "kind": "opinion",
+      "speaker": "Stacey Doré",
+      "at": "00:35:35",
+      "quote": "the forecast people are seeing in the headlines every day are overstated by 10x or more",
+      "concepts": ["Load Interconnection Queue", "Speculative Load", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vistra expects data centers to be only about 10 to 15 GW of the 20 to 30 GW of ERCOT load growth it sees by 2030; the rest comes from oil and gas and other industrial demand.",
+      "kind": "forecast",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32",
+      "quote": "only about 10 to 15 of that is what we expect to be data centers",
+      "concepts": ["Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After AEP adopted a data center tariff that asked for security deposits and site control, its large load queue fell from 38 GW to 13 GW moving into paid studies, by Doré's account.",
+      "kind": "number",
+      "speaker": "Stacey Doré",
+      "at": "00:36:39",
+      "quote": "their interconnection cue dropped from 38 gigawatts to 13 gigawatts that are moving forward in in paid studies",
+      "concepts": ["Large Load Tariff", "Speculative Load", "Load Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fees alone cannot clean up a load queue, because a price-insensitive company can still file in several markets for one project. Doré would also require proof of an actual data center customer and certification that requests are not duplicated.",
+      "kind": "mechanism",
+      "speaker": "Stacey Doré",
+      "at": "00:37:41",
+      "quote": "requiring some certification that you don't have duplicative requests across markets or within markets",
+      "concepts": ["Duplicate Load Request", "Speculative Load", "Load Interconnection Queue"],
+      "confidence": "high"
+    },
+    {
+      "text": "Doré claims the existing US grid has more than enough generation to serve near-term load growth to 2030 in 99% of the hours of a year, so the problem to solve is a few super-peak hours.",
+      "kind": "opinion",
+      "speaker": "Stacey Doré",
+      "at": "00:38:42",
+      "quote": "our existing grid today, during 99% of the hours in a year, has more than enough generation to meet this near-term load growth",
+      "concepts": ["Peak Demand", "Curtailment-Enabled Headroom", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vistra's gas plants run at a 50% to 60% capacity factor on average, and the company thinks the grid as a whole runs below 50% utilization in both transmission and generation.",
+      "kind": "number",
+      "speaker": "Stacey Doré",
+      "at": "00:38:42",
+      "quote": "Our gas plants on average run at 50 to 60% capacity factor",
+      "concepts": ["Capacity Factor", "Curtailment-Enabled Headroom"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Doré proposes connecting large loads quickly if they bring backup generation that can run 5 or 10 hours a year on request, rather than requiring a new gas plant for every megawatt of load.",
+      "kind": "opinion",
+      "speaker": "Stacey Doré",
+      "at": "00:45:23",
+      "quote": "if you bring backup gin and you can turn it on, you know, five or 10 hours a year when we need you, then we're gonna get you connected",
+      "concepts": ["Load Flexibility", "Demand Response", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's capped capacity price is not enough to meet the cost of new entry, Doré concedes, but she says capacity prices are still rising and rising energy forwards and load growth itself also signal investment.",
+      "kind": "mechanism",
+      "speaker": "Stacey Doré",
+      "at": "00:39:56",
+      "quote": "that is sending an investment signal, even if the current capped capacity price is not enough to meet the cost of new entry",
+      "concepts": ["Capacity Market", "Cost of New Entry", "PJM Capacity Price Collar", "Forward Curve"],
+      "confidence": "high"
+    },
+    {
+      "text": "Jaffe relays a common criticism of PJM: its capacity auction gives a price for only one year while investors are asked to make multi-year commitments, so it cannot call forth new generation.",
+      "kind": "mechanism",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:29:53",
+      "quote": "the price signal for a capacity auction is only for one year",
+      "concepts": ["Capacity Market", "Prompt Capacity Auction", "Base Residual Auction"],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's latest generation interconnection cycle drew 811 projects with about 220 GW of potential capacity. Gas went from 569 MW in an earlier transition cycle to 102 GW. These are applications, not built plants.",
+      "kind": "number",
+      "speaker": "Stacey Doré",
+      "at": "00:42:11",
+      "quote": "There are 811 projects representing approximately 220 gigawatts of potential new generation",
+      "concepts": ["Interconnection Queue", "Combined-Cycle Gas Turbine"],
+      "confidence": "high"
+    },
+    {
+      "text": "Competitive generators have announced or added more than 43,000 MW of capacity in PJM since mid-2024, according to Doré, who does not split announced from completed.",
+      "kind": "number",
+      "speaker": "Stacey Doré",
+      "at": "00:41:03",
+      "quote": "competitive generators have announced or added more than 43,000 megawatts of capacity in PJM since mid 2024",
+      "concepts": ["Independent Power Producer", "Merchant Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers have worked down a ladder of preferences: they first signed for carbon-free nuclear, and because new nuclear is too slow they are now turning to gas contracts, such as Microsoft's announcement with Chevron for a new gas plant in Texas.",
+      "kind": "mechanism",
+      "speaker": "Stacey Doré",
+      "at": "00:44:19",
+      "quote": "now they're getting down to the next, you know, rung on the needs ladder, which is to sign up for gas contracts as well",
+      "concepts": ["Hyperscale Data Center", "Speed to Power", "Power Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers tell Vistra that utilities in some parts of PJM quote five to eight years to connect a large load. Doré, whose company does not own wires, says she cannot explain why it should take so long.",
+      "kind": "fact",
+      "speaker": "Stacey Doré",
+      "at": "00:47:30",
+      "quote": "it will take five, six, seven, eight years in some cases to get their loads connected on the grid",
+      "concepts": ["Large Load Interconnection", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "When technology companies say power is their main constraint, Doré believes they mean interconnection, not a shortage of generation.",
+      "kind": "opinion",
+      "speaker": "Stacey Doré",
+      "at": "00:56:44",
+      "quote": "what they really mean is interconnection is our number one constraint",
+      "concepts": ["Large Load Interconnection", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Co-locating load with an existing or new power plant is the cheapest and fastest way to connect it, Doré argues, because it avoids miles of transmission. Vistra owns plants that could host such load.",
+      "kind": "mechanism",
+      "speaker": "Stacey Doré",
+      "at": "00:57:45",
+      "quote": "the most efficient and cost effective way to connect load is actually to co-locate it with generation",
+      "concepts": ["Co-Location", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Turbines are not the main thing holding up new gas plants, in Doré's view. Switchgear and high-voltage equipment can take several years to obtain, and all of it has to arrive for a plant to be built.",
+      "kind": "mechanism",
+      "speaker": "Stacey Doré",
+      "at": "00:58:47",
+      "quote": "it's a lot of balance of plant materials that have to come together to build a gas plant, not just the turbine",
+      "concepts": ["Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Planned chip supply, narrowed to the likely US share, could support only about 60 GW of US data center growth by 2030, according to analysis Doré has seen but does not name.",
+      "kind": "number",
+      "speaker": "Stacey Doré",
+      "at": "00:58:47",
+      "quote": "only about 60 gigawatts of data center growth in the US by 2030 could be accommodated with the current planned chip supply",
+      "concepts": ["Supply-Constrained Load Forecast", "Top-Down Load Forecast", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulated utilities can already build generation in many PJM states through competitive affiliates that carry the risk, as PPL says it will do with Blackstone in Pennsylvania. What they are asking for is rate base with a guaranteed return.",
+      "kind": "fact",
+      "speaker": "Stacey Doré",
+      "at": "00:52:16",
+      "quote": "Exelon and other regulated utilities can build generation today in many PJM states. They just have to do it through their competitive affiliates",
+      "concepts": ["Rate Base", "Electricity Restructuring", "Merchant Generation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Utility-owned, rate-based generation would not arrive faster than competitive plants, Doré argues, because supply chain and interconnection queue delays hold up both.",
+      "kind": "opinion",
+      "speaker": "Stacey Doré",
+      "at": "00:53:22",
+      "quote": "there's no evidence that if even if utilities were allowed to build rate-based generation today that they can do so any faster or more efficiently than IPPs can",
+      "concepts": ["Rate Base", "Independent Power Producer", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vistra's coal plant Sandow 5 in Texas opened in 2009 and closed in 2018 after renewables growth pushed prices down. Shareholders absorbed the billion dollars of investment, because the plant was built at the company's own risk.",
+      "kind": "fact",
+      "speaker": "Stacey Doré",
+      "at": "01:05:36",
+      "quote": "Our shareholders ate that billion dollars, not customers",
+      "concepts": ["Stranded Cost", "Merchant Generation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Prices in restructured US states rose 30% less than in regulated states, according to a 2024 FTI study that Doré cites from a campaign by EPSA, the competitive generators' trade association.",
+      "kind": "number",
+      "speaker": "Stacey Doré",
+      "at": "00:26:37",
+      "quote": "restructured markets have seen a 30% lower rise in electricity prices than regulated states",
+      "concepts": ["Electricity Restructuring", "Energy Affordability"],
+      "confidence": "low"
+    },
+    {
+      "text": "Jaffe says the evidence that restructuring lowers prices is weak for today's question: the studies cover the whole country rather than one market, are 10 to 20 years old, and none was made during a period of load growth.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:22:52",
+      "quote": "we certainly haven't had a study during a growth load period",
+      "concepts": ["Electricity Restructuring", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Generation supply, meaning capacity plus energy, is about 50% of a customer's bill, wires close to 40% and state policy charges the remaining 10%, Doré says, disputing Exelon's statement that supply is 75%.",
+      "kind": "number",
+      "speaker": "Stacey Doré",
+      "at": "01:10:53",
+      "quote": "If you do capacity and energy, it's right around 50%",
+      "concepts": ["Residential Electric Bill", "Delivery Charge"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission and distribution charges are the fastest-rising part of customer bills in the markets where Vistra operates, and years of low energy and capacity prices hid that rise, according to Doré.",
+      "kind": "fact",
+      "speaker": "Stacey Doré",
+      "at": "01:09:47",
+      "quote": "the fastest rising portion of customer bills across our markets is the TND portion",
+      "concepts": ["Delivery Charge", "Residential Electric Bill", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large loads that connect to the grid can share fixed transmission and distribution costs with households, while load that goes off-grid leaves an underinvested system for everyone else, Doré argues.",
+      "kind": "mechanism",
+      "speaker": "Stacey Doré",
+      "at": "00:13:01",
+      "quote": "the sooner they can start sharing the fixed system costs, the transmission and distribution cost in particular, and take some of that burden away from residential ratepayers",
+      "concepts": ["Large Load Rate Impact", "Off-Grid Data Center", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's peak load record was broken by more than 6,000 MW in summer 2026 and prices barely moved, because solar, batteries and dispatchable plants left ample supply.",
+      "kind": "fact",
+      "speaker": "Stacey Doré",
+      "at": "00:21:47",
+      "quote": "we hit an all-time peak load in ERCOT by more than 6,000 megawatts",
+      "concepts": ["Peak Demand", "Scarcity Pricing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Policymakers should settle how costs are divided among customer classes before debating new generation, Jaffe argues, because the allocation formulas can be changed and some of the affordability problem may then go away.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "01:10:53",
+      "quote": "we should do cost allocation first and then see what other parts of the problem just go away",
+      "concepts": ["Transmission Cost Allocation", "Energy Affordability"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Load growth by 2030, Vistra's estimate for PJM",
+      "value": "17 to 18",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32"
+    },
+    {
+      "metric": "Load growth by 2030, Vistra's estimate for ERCOT",
+      "value": "around 20, maybe as high as 30",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32"
+    },
+    {
+      "metric": "Annual load growth expected by Vistra to 2030, PJM",
+      "value": "2 to 3",
+      "unit": "percent per year",
+      "as_of": "2030",
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32"
+    },
+    {
+      "metric": "Annual load growth expected by Vistra to 2030, ERCOT",
+      "value": "4 to 6",
+      "unit": "percent per year",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32"
+    },
+    {
+      "metric": "Sum of utility load interconnection queues and announcements to 2030",
+      "value": "more than 700",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Stacey Doré",
+      "at": "00:33:28"
+    },
+    {
+      "metric": "US data center growth possible with planned chip supply by 2030",
+      "value": "about 60",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Stacey Doré",
+      "at": "00:58:47"
+    },
+    {
+      "metric": "AEP large load queue before and after data center tariff requirements",
+      "value": "38 to 13",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "AEP",
+      "speaker": "Stacey Doré",
+      "at": "00:36:39"
+    },
+    {
+      "metric": "Average capacity factor of Vistra's gas plants",
+      "value": "50 to 60",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stacey Doré",
+      "at": "00:38:42"
+    },
+    {
+      "metric": "Projects in PJM's latest generation interconnection cycle",
+      "value": "811 projects, approximately 220 GW",
+      "unit": null,
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "00:42:11"
+    },
+    {
+      "metric": "Gas capacity in PJM's latest generation cycle, up from 569 MW in transition cycle 1",
+      "value": "102",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "00:42:11"
+    },
+    {
+      "metric": "Capacity announced or added by competitive generators since mid-2024",
+      "value": "more than 43,000",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "00:41:03"
+    },
+    {
+      "metric": "Nuclear uprates contracted with Meta",
+      "value": "433",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "00:08:37"
+    },
+    {
+      "metric": "Annual customer savings from competition, PJM's own analysis",
+      "value": "5 billion",
+      "unit": "USD per year",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "00:27:40"
+    },
+    {
+      "metric": "Vistra generation after the Cogentrix acquisition closes",
+      "value": "around 50",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stacey Doré",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Vistra retail customers",
+      "value": "more than 5 million",
+      "unit": "customers",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stacey Doré",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Vistra share price gain over five years",
+      "value": "more than 600",
+      "unit": "percent",
+      "as_of": "2026-09",
+      "region": null,
+      "speaker": "Ed Crooks",
+      "at": "00:14:04"
+    },
+    {
+      "metric": "Quoted time to connect a large load in some parts of PJM",
+      "value": "5 to 8",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "00:47:30"
+    },
+    {
+      "metric": "Share of bill: generation supply, wires, state policy charges",
+      "value": "about 50, close to 40, 10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "01:10:53"
+    },
+    {
+      "metric": "PJM capacity prices in the low years",
+      "value": "30 and less",
+      "unit": "$/MW-day",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Stacey Doré",
+      "at": "01:08:46"
+    },
+    {
+      "metric": "Margin by which the ERCOT peak load record was broken",
+      "value": "more than 6,000",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Stacey Doré",
+      "at": "00:21:47"
+    },
+    {
+      "metric": "Americans whose electricity is shut off each year for unpaid bills",
+      "value": "3 to 6 million",
+      "unit": "people",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:24:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Size the problem before solving it",
+      "explanation": "Before asking whether a market can build enough, check both sides of the gap: how much queued demand is real, and how much existing capacity is idle in most hours. Matching every queued megawatt with a new plant overstates demand and understates what the grid already has.",
+      "speaker": "Stacey Doré",
+      "at": "00:33:28"
+    },
+    {
+      "name": "Who eats the loss",
+      "explanation": "Compare market models by asking who pays when an investment turns out wrong. In the competitive model shareholders lose the capital, as at Sandow 5. In the regulated model the utility earns a return on what it spends, so customers carry the risk of a wrong forecast.",
+      "speaker": "Stacey Doré",
+      "at": "01:05:36"
+    },
+    {
+      "name": "Two buckets of market reform",
+      "explanation": "Keep apart two questions that are usually argued as one: whether the market brings new generation, and how prices are set for households compared with large users. Each needs its own remedy.",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:24:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PJM load will grow by around 17 to 18 GW by 2030, or 2% to 3% a year.",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32",
+      "quote": "we expect two to three percent load growth per year in PJM by 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "ERCOT load will grow by around 20 GW, maybe as high as 30 GW, by 2030, of which only about 10 to 15 GW will be data centers.",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32",
+      "quote": "maybe as high as 30 gigawatts in ERCOT by 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "The more than 700 GW of US load growth by 2030 implied by adding up queues and announcements will not happen.",
+      "speaker": "Stacey Doré",
+      "at": "00:34:32",
+      "quote": "That is not going to happen. There are not enough chips in the world to supply data centers",
+      "deadline": "2030"
+    },
+    {
+      "text": "Vistra will add 433 MW through uprates at its PJM nuclear plants over the six to eight years from 2026.",
+      "speaker": "Stacey Doré",
+      "at": "00:08:37",
+      "quote": "we will be performing at our plants over the next six to eight years",
+      "deadline": "2034"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Utility-owned generation in PJM",
+      "position": "Utilities can build now through competitive affiliates at their own risk; rate-basing plants would cost customers more and would not get generation built faster.",
+      "against": "Carim Khouzami of Exelon, who argued on an earlier episode for rate-based generation in restructured states",
+      "speaker": "Stacey Doré",
+      "at": "00:52:16"
+    },
+    {
+      "topic": "What a customer's bill is made of",
+      "position": "Generation supply is about half of the bill and wires close to 40%.",
+      "against": "Carim Khouzami's statement that Exelon's share is 25% and supply 75%",
+      "speaker": "Stacey Doré",
+      "at": "01:09:47"
+    },
+    {
+      "topic": "Evidence that competition lowers prices",
+      "position": "The studies are national and dated, and none covers a period of load growth, so they do not settle what helps consumers in a given place.",
+      "against": "Stacey Doré's statement that the data is clear that customers pay more in regulated markets",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:22:52"
+    },
+    {
+      "topic": "Which reform comes first",
+      "position": "Fix cost allocation among customer classes first, then see which other problems remain.",
+      "against": "Stacey Doré's order, which is to connect large loads first and then get cost allocation right",
+      "speaker": "Amy Myers Jaffe",
+      "at": "01:10:53"
+    },
+    {
+      "topic": "Whether power supply limits data center growth",
+      "position": "Interconnection and chip supply are the limits; nobody has shown her that today's generation cannot serve near-term growth.",
+      "against": "Technology companies that call power their number one constraint",
+      "speaker": "Stacey Doré",
+      "at": "00:56:44"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Data Center",
+    "Large Load Tariff",
+    "Large Load Interconnection",
+    "Peak Demand",
+    "Curtailment-Enabled Headroom",
+    "Capacity Factor",
+    "Load Flexibility",
+    "Demand Response",
+    "Flexible Data Center",
+    "Capacity Market",
+    "Cost of New Entry",
+    "PJM Capacity Price Collar",
+    "Forward Curve",
+    "Interconnection Queue",
+    "Independent Power Producer",
+    "Merchant Generation",
+    "Hyperscale Data Center",
+    "Speed to Power",
+    "Power Purchase Agreement",
+    "Co-Location",
+    "Rate Base",
+    "Electricity Restructuring",
+    "Stranded Cost",
+    "Retail Choice",
+    "Default Service",
+    "Nuclear Power Uprate",
+    "Residential Electric Bill",
+    "Delivery Charge",
+    "Energy Affordability",
+    "Large Load Rate Impact",
+    "Off-Grid Data Center",
+    "Transmission Cost Allocation"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Vistra", "kind": "company" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Exelon", "kind": "company" },
+    { "name": "American Electric Power", "kind": "company" },
+    { "name": "Meta Platforms", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "Chevron Corporation", "kind": "company" },
+    { "name": "PPL Corporation", "kind": "company" },
+    { "name": "Blackstone", "kind": "company" },
+    { "name": "GE Vernova", "kind": "company" },
+    { "name": "Emerald AI", "kind": "company" },
+    { "name": "Electric Power Supply Association", "kind": "organization" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "Stacey Doré", "kind": "person" },
+    { "name": "Amy Myers Jaffe", "kind": "person" },
+    { "name": "Ed Crooks", "kind": "person" },
+    { "name": "Josh Shapiro", "kind": "person" },
+    { "name": "Abbott Data Center Audit", "kind": "event" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "FTI study on electricity prices in restructured and regulated states (2024)",
+      "author": "FTI",
+      "at": "00:26:37"
+    },
+    {
+      "kind": "other",
+      "title": "Energizing Tomorrow campaign website",
+      "author": "Electric Power Supply Association",
+      "at": "00:26:37"
+    },
+    {
+      "kind": "report",
+      "title": "PJM annual analysis of customer savings from its competitive market",
+      "author": "PJM",
+      "at": "00:27:40"
+    },
+    {
+      "kind": "podcast",
+      "title": "Energy Gang episode with Carim Khouzami of Exelon",
+      "author": "Wood Mackenzie",
+      "at": "00:52:16"
+    }
+  ],
+  "open_questions": [
+    "If PJM's capped capacity price is below the cost of new entry, how many of the 811 queued projects will be financed without a bilateral contract?",
+    "Is generation supply 50% of a Maryland customer's bill, as Doré says, or 75%, as she reports Exelon saying, and do the two use the same definition?",
+    "Why do some PJM utilities quote five to eight years to connect a large load?",
+    "How can the right amount of dispatchable generation be kept available for peaks when ERCOT prices stay low?",
+    "Would competition work in transmission and distribution?"
+  ]
+}

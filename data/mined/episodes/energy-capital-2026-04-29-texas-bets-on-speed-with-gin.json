@@ -1,0 +1,589 @@
+{
+  "episode_id": "energy-capital-2026-04-29-texas-bets-on-speed-with-gin",
+  "one_liner": "NRG's Gin Kinney says plant planning has shrunk to 12 to 18 months and that hyperscalers must pay for their own power; host Josh Rhodes then argues that ERCOT's 410 GW of large load requests cannot all be built in the next few years.",
+  "summary": "Matt Boms and Josh Rhodes interview Gin Kinney, chief administrative officer of NRG Energy, at CERAWeek 2026, then discuss the interview a couple of weeks later. Kinney presents NRG as a company that has to win customers and carry investments on its own balance sheet. She says customers trust it enough to let it adjust their thermostats, which is the base of a planned one-gigawatt virtual power plant, and that customers do not care which part of the bill NRG controls. On supply, she says planning horizons have fallen from 10 to 20 years to 12 to 18 months. NRG holds 5.4 GW of turbines, has a labor arrangement with Kiewit and is building three Texas plants, discussed as Texas Energy Fund projects. Its strategy for data centers is to bring its own power, make hyperscalers pay their part and attach a community investment to every deal. She does not know the timeline and says NRG should be held accountable until it has delivered. In the second half Rhodes tests the load numbers. ERCOT's large load requests are around 410 GW against a peak near 85.5 GW. A trend from past growth gives about 100 GW by 2030, ERCOT's adjusted forecast about 140 GW, and the figure with all unsigned load about 210 GW. He expects something in between. Both hosts treat on-site generation as a second choice for data centers that would prefer the grid, and Rhodes gives the example of a 350 MW site near El Paso to be run on about 800 small units. They close by asking lawmakers to set goals and leave the details to the utility commission and ERCOT.",
+  "why_it_matters": "It sets one supplier's position beside an independent check on the load forecast it depends on. Kinney's figures on turbines, labor and construction describe NRG's own readiness, and she sells power to the customers she describes. The 100, 140 and 210 GW comparison for 2030 is Rhodes's quick calculation from ERCOT data, but it shows how far the answer depends on whether unsigned load is counted.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "regional-markets",
+    "storage-flexibility",
+    "generation",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Gin Kinney",
+      "role": "Executive Vice President and Chief Administrative Officer",
+      "org": "NRG Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0001",
+      "title": "NRG in a competitive market",
+      "summary": "Kinney links her startup background to a Texas market where the company must earn customers and cannot rely on a rate base."
+    },
+    {
+      "at": "p0011",
+      "title": "The one-gigawatt virtual power plant",
+      "summary": "Customer trust, smart thermostats and bill savings are the base of NRG's flexibility program."
+    },
+    {
+      "at": "p0013",
+      "title": "Affordability and the wires bill",
+      "summary": "Transmission and distribution costs are rising most, but NRG controls only the supply line of the bill."
+    },
+    {
+      "at": "p0023",
+      "title": "Shorter planning horizons",
+      "summary": "Plant planning moved from 10 to 20 years to 12 to 18 months; Kinney says thermal plants are still needed beside renewables."
+    },
+    {
+      "at": "p0035",
+      "title": "Texas Energy Fund projects",
+      "summary": "Three plants are under construction, with T.H. Wharton the furthest along."
+    },
+    {
+      "at": "p0037",
+      "title": "Hyperscalers and bring your own power",
+      "summary": "NRG wants data centers to pay for new generation and promises a community investment in every deal."
+    },
+    {
+      "at": "p0062",
+      "title": "Hosts on how virtual power plants work",
+      "summary": "The hosts separate traditional demand response from dispatchable aggregations and note that a gentailer runs this one."
+    },
+    {
+      "at": "p0069",
+      "title": "How much load is real",
+      "summary": "Rhodes compares 410 GW of requests with a trend forecast, ERCOT's adjusted forecast and the forecast with unsigned load."
+    },
+    {
+      "at": "p0077",
+      "title": "On-site power as plan B",
+      "summary": "Data centers would rather use the grid; an El Paso project with about 800 small units shows how scarce the alternatives are."
+    },
+    {
+      "at": "p0081",
+      "title": "SB 6 and who should write the rules",
+      "summary": "Large load studies have overwhelmed old processes, and the hosts want lawmakers to leave details to the PUC and ERCOT."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NRG used to plan power plant development over 10, 15 or 20 years and in 2026 was planning over 12 to 18 months, according to its chief administrative officer.",
+      "kind": "fact",
+      "speaker": "Gin Kinney",
+      "at": "p0024",
+      "quote": "now we’re having to think about it in terms of 12 to 18 months",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NRG says it holds 5.4 GW of turbines and has a labor arrangement with the builder Kiewit, so it does not expect to wait for either when it develops new gas plants.",
+      "kind": "fact",
+      "speaker": "Gin Kinney",
+      "at": "p0048",
+      "quote": "we have 5.4 gigawatts of turbines. Like, so we’re not going to wait on a turbine",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NRG had three Texas power plants under construction in spring 2026, discussed as Texas Energy Fund projects. The one at T.H. Wharton was pretty far along, and the company described the work as on track and on budget.",
+      "kind": "fact",
+      "speaker": "Gin Kinney",
+      "at": "p0036",
+      "quote": "we’re actively in construction on three projects and one at T.H. Wharton is pretty far along",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "NRG's strategy for data centers is to bring its own power to each deal, so that hyperscalers pay for the new generation and the cost does not pass to households and small businesses.",
+      "kind": "opinion",
+      "speaker": "Gin Kinney",
+      "at": "p0038",
+      "quote": "if we’re gonna build generation, we’re not gonna pass that cost on to small businesses, existing businesses, consumers",
+      "concepts": [
+        "Bring Your Own Generation",
+        "Cost Shifting",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NRG committed in public to a community investment in every data center deal it signs, with the form depending on the site.",
+      "kind": "fact",
+      "speaker": "Gin Kinney",
+      "at": "p0038",
+      "quote": "what I’ll commit to today is every deal we do, there’s going to be a community investment associated with it",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kinney concedes that promises to shield consumers from data center costs are unproven until a project is built, and says NRG should be held accountable and challenged until then.",
+      "kind": "opinion",
+      "speaker": "Gin Kinney",
+      "at": "p0044",
+      "quote": "until we put one in the ground, until we prove ourselves, then I think we need to be held accountable",
+      "concepts": [
+        "Bring Your Own Generation",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A Texas company that sells both generation and retail service still controls only the supply line of a customer's bill. Rhodes says the regulated transmission and distribution part is where costs are rising most.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "p0013",
+      "quote": "you’re not handling like the part that’s actually increasing the cost the most",
+      "concepts": [
+        "Delivery Charge",
+        "Energy Affordability",
+        "Gentailer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NRG's planned one-gigawatt Texas virtual power plant aggregates smart thermostats of Reliant retail customers who opt in for bill discounts. Boms recalls the target year as about 2035.",
+      "kind": "fact",
+      "speaker": "Matt Boms",
+      "at": "p0063",
+      "quote": "NRG has projected about a gigawatt as far as the growth potential of the virtual power plan. Think the target year was about 2035",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NRG says households accept thermostat control when they do not notice it: software pre-cools or preheats the home and turns the system down while people are away and prices are high.",
+      "kind": "mechanism",
+      "speaker": "Gin Kinney",
+      "at": "p0016",
+      "quote": "You didn’t feel a thing, but we’ve managed to save you money and we’ve managed to ease the grid",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand reduction from appliances has a limit that batteries do not: an appliance has to be running before it can be turned off. Rhodes thinks this may be why battery projects moved ahead earlier in ERCOT's ADER pilot.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "p0066",
+      "quote": "something has to be on before you can turn it off",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "Demand Response",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load requests in ERCOT reached about 410 GW by April 2026, against a system peak of about 85.5 GW. Rhodes says a fivefold grid in the next few years is not going to happen.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "p0070",
+      "quote": "some of the latest numbers I saw was like 410 gigawatts",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even if only about 20% of ERCOT's 410 GW of large load requests were built, demand would roughly double, by Rhodes's mental arithmetic.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "p0070",
+      "quote": "Even like 20 % if I’m doing the math right in my head of the expected large load is like doubling the grid",
+      "concepts": [
+        "Load Growth",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three views of ERCOT peak demand around 2030, as compared by Rhodes: about 100 GW from recent historical growth, about 140 GW in ERCOT's adjusted forecast, and about 210 GW with all unsigned load reported by utilities.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "p0075",
+      "quote": "it’s like 210 or something like that, which is a pretty big difference. It’s like historically what we would have seen to be about 100",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Adjusted Load Forecast",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas House Bill 5066 made ERCOT consider unsigned load in its planning, and Senate Bill 6 later required large customers to say whether they were shopping a project around. The totals kept rising anyway.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "p0073",
+      "quote": "ERCOT had to consider all unsigned load, like in planning processes",
+      "concepts": [
+        "Speculative Load",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers do not want to be in the power business, whose margins are lower than their own. Rhodes says they build generation because each megawatt of idle data center costs them so much.",
+      "kind": "opinion",
+      "speaker": "Josh Rhodes",
+      "at": "p0078",
+      "quote": "I don’t believe that these data center companies, these hyperscalers want to be in the power business",
+      "concepts": [
+        "Bridge Power",
+        "Bring Your Own Generation",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center of roughly 350 MW outside El Paso is to be powered by something like 800 units of about 450 kW each, which Rhodes reads as a sign that neither the grid nor a large power plant was available in time.",
+      "kind": "fact",
+      "speaker": "Josh Rhodes",
+      "at": "p0079",
+      "quote": "That’s going to be powered by something like 800 small units that are like 450 ish kilowatts each",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One Texas transmission provider told Rhodes that it went from about one large load study a year to about a hundred at the same time, in a system that had no settled process for large loads.",
+      "kind": "fact",
+      "speaker": "Josh Rhodes",
+      "at": "p0082",
+      "quote": "they might’ve had like one large load study going on per year, but at that point they had like a hundred going on at the same time",
+      "concepts": [
+        "Large Load Interconnection",
+        "Batch Study"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes argues that Texas lawmakers became too prescriptive after Winter Storm Uri, and that they should set broad goals and leave the PUC and ERCOT room to write and adjust the rules.",
+      "kind": "opinion",
+      "speaker": "Josh Rhodes",
+      "at": "p0091",
+      "quote": "I would hope we don’t legislate as strict or as granular as we did after Uri",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Gas turbines secured by NRG",
+      "value": "5.4",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "Gin Kinney",
+      "at": "p0048"
+    },
+    {
+      "metric": "Planning horizon for new power plants, as stated by NRG",
+      "value": "12 to 18",
+      "unit": "months",
+      "as_of": "2026-03",
+      "region": "Texas",
+      "speaker": "Gin Kinney",
+      "at": "p0024"
+    },
+    {
+      "metric": "Target size of NRG's Texas virtual power plant",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "p0063"
+    },
+    {
+      "metric": "Price of NRG's LS Power acquisition",
+      "value": "12 billion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Josh Rhodes",
+      "at": "p0009"
+    },
+    {
+      "metric": "Share of new Texas generation since Winter Storm Uri that is wind, solar and batteries",
+      "value": "about 90",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "p0027"
+    },
+    {
+      "metric": "Large load requests in ERCOT",
+      "value": "about 410",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "p0070"
+    },
+    {
+      "metric": "ERCOT system peak load",
+      "value": "85.5",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "p0070"
+    },
+    {
+      "metric": "ERCOT peak in 2030 if recent growth continues, Rhodes's estimate",
+      "value": "about 100",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "p0075"
+    },
+    {
+      "metric": "ERCOT adjusted load forecast around 2030, as recalled by Rhodes",
+      "value": "about 140",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "p0075"
+    },
+    {
+      "metric": "ERCOT load forecast around 2030 with all unsigned load, as recalled by Rhodes",
+      "value": "about 210",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "p0075"
+    },
+    {
+      "metric": "Size of a data center near El Paso to be run on about 800 small generators",
+      "value": "roughly 350",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "El Paso, Texas (outside ERCOT)",
+      "speaker": "Josh Rhodes",
+      "at": "p0079"
+    },
+    {
+      "metric": "Google and DTE special contract under negotiation in Michigan",
+      "value": "2.7",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Michigan",
+      "speaker": "Matt Boms",
+      "at": "p0072"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Bracket the forecast",
+      "explanation": "Put a simple trend, the operator's adjusted forecast and the total with all unsigned requests side by side for the same year. The gaps show how much of the forecast is judgment about which projects are real. Rhodes gets about 100, 140 and 210 GW for ERCOT.",
+      "speaker": "Josh Rhodes",
+      "at": "p0075"
+    },
+    {
+      "name": "Odd solutions reveal what is scarce",
+      "explanation": "When a data center strings together about 800 small generators, the choice shows that the options it wanted first, a grid connection and then one large plant, were not available in time.",
+      "speaker": "Josh Rhodes",
+      "at": "p0080"
+    },
+    {
+      "name": "Leave room down the chain",
+      "explanation": "Law, commission rule and market protocol form a chain. The more detail is fixed at the top, the less room the levels below have to correct mistakes, so fast-changing problems call for broad goals at the top.",
+      "speaker": "Josh Rhodes",
+      "at": "p0091"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT's 410 GW of large load requests will not be connected in the next few years, because the system cannot grow that fast.",
+      "speaker": "Josh Rhodes",
+      "at": "p0070",
+      "quote": "There’s no way that the system can grow that fast",
+      "deadline": null
+    },
+    {
+      "text": "ERCOT demand around 2030 will probably land between the historical trend of about 100 GW and the roughly 210 GW that includes all unsigned load.",
+      "speaker": "Josh Rhodes",
+      "at": "p0076",
+      "quote": "the answer is probably somewhere in the middle",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Texas lawmakers will probably take up more legislation on data centers and transmission cost allocation in 2027, following SB 6.",
+      "speaker": "Matt Boms",
+      "at": "p0081",
+      "quote": "It sounds like there’s going to be more coming from the capital next year",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Bring your own power",
+      "position": "The cheapest electron typically comes from the grid, and for most data centers on-site generation is a plan B chosen for speed.",
+      "against": "The common CERAWeek message, shared by NRG, that data centers bringing their own power is where the market is headed",
+      "speaker": "Matt Boms",
+      "at": "p0077"
+    },
+    {
+      "topic": "What failed in Winter Storm Uri",
+      "position": "Texas had many problems during the storm, but they were not market design issues as such.",
+      "against": "The view that the storm showed the ERCOT market design to be at fault (no one on air is named as holding it)",
+      "speaker": "Gin Kinney",
+      "at": "p0024"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Demand Response",
+    "Aggregate Distributed Energy Resource",
+    "DER Aggregation",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Generation",
+    "Speed to Power",
+    "Data Center",
+    "Large Load",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Batch Study",
+    "Speculative Load",
+    "Long-Term Load Forecast",
+    "Adjusted Load Forecast",
+    "Load Growth",
+    "Cost Shifting",
+    "Large Load Rate Impact",
+    "Delivery Charge",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary onsite generation that runs a large load until its grid connection arrives.",
+      "aliases": [
+        "bridge generation",
+        "bridging power"
+      ]
+    },
+    {
+      "name": "Bring Your Own Generation",
+      "definition": "An arrangement in which a large new customer, usually a data center, pays for or contracts dedicated generation for its own load instead of relying on the utility's existing supply.",
+      "aliases": [
+        "BYOG",
+        "bring your own power",
+        "bring-your-own-generation"
+      ]
+    },
+    {
+      "name": "Gentailer",
+      "definition": "A company that owns generation or storage and also sells retail electricity, so its long supply position offsets its short retail load position.",
+      "aliases": [
+        "generator-retailer",
+        "integrated generator retailer",
+        "gen-tailer"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Reliant Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Kiewit",
+      "kind": "company"
+    },
+    {
+      "name": "Vivint",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "DTE Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Texas House Bill 5066",
+      "kind": "law"
+    },
+    {
+      "name": "NRG-LS Power Acquisition",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Gin Kinney",
+      "kind": "person"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "ERCOT long-term load forecast",
+      "author": "ERCOT",
+      "at": "p0075"
+    }
+  ],
+  "open_questions": [
+    "How much of the roughly 410 GW of ERCOT large load requests is duplicated or speculative?",
+    "Who pays when fast load growth raises the price of equipment and new wires for everyone?",
+    "How will the PUC implement SB 6, and what will be left for the 2027 legislative session?",
+    "Will on-site plants built for data centers later move into a utility's rate base, as Rhodes has heard discussed for El Paso Electric?",
+    "Can flexibility from homes be sold to a data center that wants a flat load? Kinney leaves it to individual contracts."
+  ]
+}

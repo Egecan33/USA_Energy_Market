@@ -1,0 +1,79 @@
+{
+  "episode_id": "energy-capital-2025-03-06-using-ai-to-strengthen-the-grid",
+  "one_liner": "Neara's policy and marketing head says a digital model of every pole, wire and tree lets utilities test storms in advance, rank repairs and justify spending, but that fix-on-sight rules discourage such planning.",
+  "summary": "Doug Lewin talks with Mary Cleary, vice president at Neara, which sells grid modeling software to utilities including CenterPoint in Houston. Neara builds a digital copy of a network from laser scans (lidar). Cleary says the main job of the AI is to classify that raw scan data, so that a pole, a wire and a tree are told apart without a person looking at each image. Utilities then run a hurricane, flood, ice storm or hot day through the model and see what fails. This lets them rank risks and choose the smallest fix, such as a supporting stay in place of a new pole. Manual inspection cannot do this: a team covers perhaps 80 to 100 poles a visit and may treat the worst risk it saw that day while a worse one stands a mile away. The same clearance model can show where a line could carry more power without physical sensors. Cleary says rules often discourage planning. California's 45-day rule makes utilities fix each risk as they find it, even if a hundred similar risks might be solved together for less. Lewin and Cleary agree that common outage metrics are weak, since they often leave out severe weather, and Cleary wants a forward-looking measure. Lewin is worried that Texas House Bill 2555, which supports resiliency spending, is a bit of a blank check, with regulators knowing much less than utilities. He sees shared predictive models as a way to test plans such as CenterPoint's proposed $5.75 billion. Cleary warns that AI is not a silver bullet and that utilities need processes to act on what it finds.",
+  "why_it_matters": "Texas utilities are asking for billions in resiliency spending, and the open issue is how regulators can check it. The episode gives a practical test: ask for the modeled outage result with and without each investment. The evidence of results is thin, since the speaker represents the vendor, declines to give details on CenterPoint and offers no measured fall in outages.",
+  "signal": 2,
+  "pillars": ["reliability-resilience", "data-analytics", "utilities-finance", "regulation-institutions"],
+  "guests": [
+    {"name": "Mary Cleary", "role": "Vice President, Marketing, Communications and Public Policy", "org": "Neara"}
+  ],
+  "sections": [
+    {"at": "00:02:23", "title": "A digital model of the network", "summary": "Neara models poles, wires, trees and ground so that utilities can simulate storms and compare fixes."},
+    {"at": "00:06:32", "title": "What the AI does", "summary": "It classifies raw lidar data, which used to be slow and error-prone manual work."},
+    {"at": "00:10:16", "title": "Reliability and resiliency", "summary": "Standard metrics often leave out severe weather while customers expect faster restoration."},
+    {"at": "00:13:09", "title": "Floods, wildfire, ice and line capacity", "summary": "Use cases include live flood levels, sagging conductors and hidden line capacity without sensors."},
+    {"at": "00:25:00", "title": "Limits of AI and of current rules", "summary": "AI needs processes around it, and fix-within-45-days rules discourage planning."},
+    {"at": "00:29:28", "title": "Better metrics and calmer budget debates", "summary": "Predictive models could give a forward-looking measure and show what a budget cut would cost in outages."},
+    {"at": "00:43:20", "title": "Texas House Bill 2555", "summary": "Lewin supports resiliency spending but fears a blank check without shared data."}
+  ],
+  "claims": [
+    {"text": "Neara's software uses AI mainly to classify lidar scans of a utility network, telling poles, wires and trees apart, a step that is slow and error-prone when people do it image by image.", "kind": "mechanism", "speaker": "Mary Cleary", "at": "00:06:47", "quote": "classify that LIDAR automatically", "concepts": ["Network Digital Twin"], "confidence": "high"},
+    {"text": "Neara says CenterPoint Energy has cut some grid management processes from a year and a half to a few hours with its software. The company did not say which processes, and CenterPoint is its customer.", "kind": "number", "speaker": "Mary Cleary", "at": "00:05:36", "quote": "compress processes that once took them a year and a half down to just a few hours", "concepts": ["Network Digital Twin"], "confidence": "low"},
+    {"text": "Manual pole inspection misplaces effort: a team sees perhaps 80 to 100 poles in a visit, so the worst risk found that day is unlikely to be the worst on the network.", "kind": "mechanism", "speaker": "Mary Cleary", "at": "00:08:19", "quote": "an inspector and a team can cover maybe like 80 to 100 polls in a visit", "concepts": ["Distribution Reliability"], "confidence": "medium"},
+    {"text": "Simulating a storm on a detailed network model lets a utility match each weak pole with the cheapest fix, such as adding a stay, and replace only the few that need it.", "kind": "mechanism", "speaker": "Mary Cleary", "at": "00:02:23", "quote": "perhaps only a small percentage of those polls actually need to be replaced", "concepts": ["Network Digital Twin", "Grid Resilience"], "confidence": "medium"},
+    {"text": "Common utility reliability metrics often exclude severe weather, so they measure outage duration and frequency in normal operations and leave out the events that hit the system hardest.", "kind": "mechanism", "speaker": "Mary Cleary", "at": "00:10:16", "quote": "you're essentially excluding all the stuff that makes the biggest impact on the system", "concepts": ["System Average Interruption Duration Index", "System Average Interruption Frequency Index", "Major Event Day"], "confidence": "high"},
+    {"text": "In a Neara consumer poll, a third of Americans expected power back within one to two hours after severe weather, and another third within three to five hours.", "kind": "number", "speaker": "Mary Cleary", "at": "00:10:16", "quote": "a third of Americans said that they expect power to be restored after severe weather within one to two hours", "concepts": ["Distribution Reliability"], "confidence": "medium"},
+    {"text": "Hot conductors sag closer to trees and structures on the days when wildfire is most likely, so wildfire risk models need conductor temperature as well as wind and vegetation.", "kind": "mechanism", "speaker": "Mary Cleary", "at": "00:15:18", "quote": "they are more likely to sag and come into contact with things like vegetation or a structure", "concepts": ["Grid Resilience"], "confidence": "high"},
+    {"text": "Some lines are held back by ground clearance at a few points, so small changes such as a taller pole may let them carry more power. Neara says it models this without physical sensors on the line.", "kind": "mechanism", "speaker": "Mary Cleary", "at": "00:18:49", "quote": "they can't run the line any harder without reaching clearance", "concepts": ["Dynamic Line Rating", "Thermal Limit"], "confidence": "medium"},
+    {"text": "California's 45-day rule makes utilities fix each risk soon after they find it, which can pull resources away from larger risks and prevents one cheaper solution for many similar cases.", "kind": "mechanism", "speaker": "Mary Cleary", "at": "00:26:34", "quote": "if you discover a risk, you have 45 days to actually remediate it", "concepts": ["Grid Resilience"], "confidence": "medium"},
+    {"text": "AI does not improve a grid alone, says Neara's vice president: a utility that suddenly finds 100 risks in place of a few needs the processes and resources to act on them.", "kind": "opinion", "speaker": "Mary Cleary", "at": "00:25:00", "quote": "it's not the silver bullet", "concepts": ["Network Digital Twin"], "confidence": "high"},
+    {"text": "A better reliability metric would be forward-looking, based on predictive modeling, so that utilities and policymakers share a view of risk before a storm.", "kind": "opinion", "speaker": "Mary Cleary", "at": "00:29:28", "quote": "that's more of a leading indicator instead of a lagging indicator", "concepts": ["System Average Interruption Duration Index", "Performance-Based Regulation"], "confidence": "medium"},
+    {"text": "Predictive models could change resiliency budget talks: when a regulator objects to a price, the utility can show the modeled outages at 15% or 30% less spending and both can judge how much risk to accept.", "kind": "mechanism", "speaker": "Mary Cleary", "at": "00:32:39", "quote": "evaluate how much risk you can buy down and at what cost", "concepts": ["System Resiliency Plan", "Prudence Review"], "confidence": "medium"},
+    {"text": "Proposed Texas resiliency plans reached $5.75 billion over three years for CenterPoint and a little over $3 billion for Oncor by February 2025, as stated by Lewin. He noted that CenterPoint's was not yet approved.", "kind": "number", "speaker": "Doug Lewin", "at": "00:33:30", "quote": "Center points is 5.75 over three years proposed, not approved", "concepts": ["System Resiliency Plan"], "confidence": "medium"},
+    {"text": "Texas House Bill 2555 is good policy overall but a bit of a blank check, in Lewin's view, because regulators and other parties lack the data that utilities hold on their own systems.", "kind": "opinion", "speaker": "Doug Lewin", "at": "00:43:40", "quote": "What I worry about 2555 is it's a little bit of a blank check", "concepts": ["System Resiliency Plan"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "CenterPoint process time before and after Neara software, vendor figure", "value": "1.5 years to a few hours", "unit": null, "as_of": "2025-02", "region": "Houston, Texas", "speaker": "Mary Cleary", "at": "00:05:36"},
+    {"metric": "Poles an inspection team covers per visit, rough estimate", "value": "80 to 100", "unit": "poles", "as_of": "2025", "region": null, "speaker": "Mary Cleary", "at": "00:08:19"},
+    {"metric": "Americans who expect power back within one to two hours after severe weather, Neara poll", "value": "one third", "unit": null, "as_of": "2025", "region": "United States", "speaker": "Mary Cleary", "at": "00:10:16"},
+    {"metric": "Time allowed to fix a discovered grid risk under the California rule described", "value": "45", "unit": "days", "as_of": "2025", "region": "California", "speaker": "Mary Cleary", "at": "00:26:34"},
+    {"metric": "CenterPoint proposed resiliency plan, three years", "value": "5.75", "unit": "billion $", "as_of": "2025-02", "region": "Houston, Texas", "speaker": "Doug Lewin", "at": "00:33:30"},
+    {"metric": "Oncor resiliency plan, three years", "value": "a little over 3", "unit": "billion $", "as_of": "2025-02", "region": "Texas", "speaker": "Doug Lewin", "at": "00:33:30"},
+    {"metric": "CenterPoint lines in its service area, as recalled by the host", "value": "27,000", "unit": "miles", "as_of": "2025-02", "region": "Houston, Texas", "speaker": "Doug Lewin", "at": "00:04:42"}
+  ],
+  "mental_models": [
+    {"name": "Whack-a-mole maintenance", "explanation": "A rule that forces a repair as soon as a fault is found rewards reaction. Money goes to what was seen last, not to what matters most, and similar faults are never solved together.", "speaker": "Mary Cleary", "at": "00:26:34"},
+    {"name": "Buying down risk", "explanation": "Treat resilience spending as a dial: for each amount, show how much modeled outage risk is removed. The debate then moves from the size of the bill to how much risk the parties are willing to keep.", "speaker": "Mary Cleary", "at": "00:32:39"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "Fix-on-sight inspection rules", "position": "Fixed repair deadlines discourage a proactive approach, because they ignore larger risks and cheaper group solutions.", "against": "Regulation such as California's 45-day rule", "speaker": "Mary Cleary", "at": "00:26:34"},
+    {"topic": "AI and the grid", "position": "Too little attention goes to how AI can make the grid more reliable and resilient.", "against": "Public debate that treats AI only as a source of new power demand", "speaker": "Doug Lewin", "at": "00:09:13"}
+  ],
+  "concepts": ["Grid Resilience", "Distribution Reliability", "System Average Interruption Duration Index", "System Average Interruption Frequency Index", "Major Event Day", "Dynamic Line Rating", "Thermal Limit", "System Resiliency Plan", "Performance-Based Regulation", "Prudence Review"],
+  "new_concepts": [
+    {"name": "Network Digital Twin", "definition": "A detailed digital model of a utility's poles, wires, vegetation and terrain, usually built from lidar scans, used to simulate storms, clearances and repairs before acting in the field.", "aliases": ["grid digital twin", "utility digital twin"]}
+  ],
+  "entities": [
+    {"name": "Neara", "kind": "company"},
+    {"name": "Mary Cleary", "kind": "person"},
+    {"name": "Doug Lewin", "kind": "person"},
+    {"name": "CenterPoint Energy", "kind": "company"},
+    {"name": "Oncor Electric Delivery", "kind": "company"},
+    {"name": "SA Power Networks", "kind": "company"},
+    {"name": "Texas House Bill 2555", "kind": "law"},
+    {"name": "Texas Senate Bill 6", "kind": "law"},
+    {"name": "Hurricane Beryl", "kind": "event"}
+  ],
+  "references": [
+    {"kind": "other", "title": "Newsletter article on paying utilities for performance", "author": "Doug Lewin", "at": "00:27:32"},
+    {"kind": "dataset", "title": "Neara consumer poll on power restoration expectations", "author": "Neara", "at": "00:10:16"}
+  ],
+  "open_questions": [
+    "Have utilities that use network models had fewer or shorter outages in real storms? The episode gives no measured result.",
+    "Who should run and audit the predictive model when a regulator relies on it to approve a resiliency plan?",
+    "What forward-looking metric could replace or supplement SAIDI and SAIFI in regulation?",
+    "How much extra line capacity can clearance modeling release without physical sensors?"
+  ]
+}

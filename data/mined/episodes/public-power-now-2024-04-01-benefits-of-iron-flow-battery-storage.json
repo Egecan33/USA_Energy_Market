@@ -1,0 +1,208 @@
+{
+  "episode_id": "public-power-now-2024-04-01-benefits-of-iron-flow-battery-storage",
+  "one_liner": "Burbank Water and Power is testing a 75 kW iron flow battery that it expects to last 25 years and run six to eight hours, accepting that it needs far more space than lithium-ion for the same power.",
+  "summary": "Paul Ciampoli of the American Public Power Association talks with Mandip Samra, who runs power supply at Burbank Water and Power, a city utility near Los Angeles with more than 55,000 customers. The subject is a small demonstration: a 75 kW iron flow battery from ESS, tied to a 265 kW solar array on the utility's campus and helped by a $125,000 association grant. Samra says the utility had wanted to test battery types for about a decade and chose iron flow because its materials, iron and water, are simple and abundant, and because it could last 25 years against 10 for lithium-ion. She also cites less concern about overheating and a duration of six to eight hours against four. The cost of these gains is space. A shipping container holds about 1 MW of lithium-ion but only 75 to 100 kW of iron flow. She believes the benefits outweigh this and notes that the same size of unit went from 75 to 100 kW while the contract was being negotiated. The utility will test peak shaving and load dispatch, and it looks to retire an old steam plant, which would free about four acres for more trials, including zinc batteries. For large contracts it now considers only renewable projects with storage on site. The reason is price: power is cheap when the sun shines and much dearer in the morning and evening peaks, so shifting energy between those hours saves customers money. All performance figures are expectations before the unit went live on April 5, 2024, not results.",
+  "why_it_matters": "It is a clear, small example of how a municipal utility weighs long life and duration against footprint. The procurement rule may matter more than the pilot: by 2024 Burbank considered only utility-scale renewable contracts tied to on-site storage. The figures come from a buyer promoting its new project, with no cost per kWh or efficiency given, so they cannot support a comparison of economics.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Mandip Samra",
+      "role": "Assistant general manager for power supply",
+      "org": "Burbank Water and Power"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:04",
+      "title": "The project and the utility",
+      "summary": "A 75 kW iron flow battery with a solar array, supported by an APPA grant."
+    },
+    {
+      "at": "00:02:21",
+      "title": "Why iron flow",
+      "summary": "Simple materials, long life and longer duration, set against a much larger footprint."
+    },
+    {
+      "at": "00:05:22",
+      "title": "Other storage plans",
+      "summary": "More long-duration pilots, small lithium-ion at substations, and storage required in renewable contracts."
+    },
+    {
+      "at": "00:07:28",
+      "title": "Why storage saves money",
+      "summary": "Charging when solar is abundant and discharging at peak hours lowers cost for customers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Burbank Water and Power chose an iron flow battery for its pilot because it is made of simple, abundant materials, water and iron, and has the potential to last 25 years.",
+      "kind": "fact",
+      "speaker": "Mandip Samra",
+      "at": "00:02:21",
+      "quote": "its composition was so simple and abundant, water and iron, with a potential to last 25 years",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An iron flow battery is expected to discharge for six to eight hours and last 25 years, against four hours and 10 years for conventional lithium-ion, according to a utility buyer speaking before the unit was in service.",
+      "kind": "number",
+      "speaker": "Mandip Samra",
+      "at": "00:03:29",
+      "quote": "six to eight hours compared to the conventional lithium ion which is four hours",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Iron flow batteries need far more space than lithium-ion: a shipping container that holds about 1 MW of lithium-ion holds only 75 to 100 kW of iron flow.",
+      "kind": "number",
+      "speaker": "Mandip Samra",
+      "at": "00:03:29",
+      "quote": "we are doing a shipping container and it's only 75 to 100 kW here",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The output of the same-size iron flow unit rose from 75 kW to 100 kW in the year Burbank was negotiating its contract, which supports the utility's hope that the footprint will shrink.",
+      "kind": "fact",
+      "speaker": "Mandip Samra",
+      "at": "00:05:22",
+      "quote": "the same size is available now for 100 KW",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In long-term contracts for utility-scale renewable energy, Burbank Water and Power by 2024 considered only projects tied directly to on-site storage, so that power is available at peak hours.",
+      "kind": "fact",
+      "speaker": "Mandip Samra",
+      "at": "00:06:27",
+      "quote": "we're now only looking at these resources that can be directly tied to on-site storage",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Co-Located Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage lowers cost for Burbank's customers by charging when solar is abundant and power is cheap and discharging in the early morning and evening, when prices go up dramatically.",
+      "kind": "mechanism",
+      "speaker": "Mandip Samra",
+      "at": "00:07:28",
+      "quote": "If we could store the energy when it is abundant and use it during the peak hours",
+      "concepts": [
+        "Energy Arbitrage",
+        "Duck Curve"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Power of the iron flow battery",
+      "value": "75",
+      "unit": "kW",
+      "as_of": "2024-04",
+      "region": "Burbank, California",
+      "speaker": "Paul Ciampoli",
+      "at": "00:00:04"
+    },
+    {
+      "metric": "Solar array connected to the battery",
+      "value": "265",
+      "unit": "kW",
+      "as_of": "2024-04",
+      "region": "Burbank, California",
+      "speaker": "Paul Ciampoli",
+      "at": "00:00:04"
+    },
+    {
+      "metric": "APPA grant toward battery and installation",
+      "value": "125,000",
+      "unit": "USD",
+      "as_of": null,
+      "region": "Burbank, California",
+      "speaker": "Paul Ciampoli",
+      "at": "00:00:04"
+    },
+    {
+      "metric": "Expected useful life, iron flow compared with lithium-ion",
+      "value": "25 versus 10",
+      "unit": "years",
+      "as_of": "2024-04",
+      "region": null,
+      "speaker": "Mandip Samra",
+      "at": "00:03:29"
+    },
+    {
+      "metric": "Lithium-ion power in one shipping container",
+      "value": "1",
+      "unit": "MW",
+      "as_of": "2024-04",
+      "region": null,
+      "speaker": "Mandip Samra",
+      "at": "00:03:29"
+    }
+  ],
+  "mental_models": [],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Hybrid Power Plant",
+    "Co-Located Storage",
+    "Energy Arbitrage",
+    "Duck Curve",
+    "Public Power Utility"
+  ],
+  "new_concepts": [
+    {
+      "name": "Iron Flow Battery",
+      "definition": "A long-duration battery that stores energy in an iron and water electrolyte, with a long expected life and less concern about overheating but much lower power per unit of space than lithium-ion.",
+      "aliases": [
+        "all-iron flow battery",
+        "iron redox flow battery"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Burbank Water and Power",
+      "kind": "company"
+    },
+    {
+      "name": "American Public Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "ESS Tech",
+      "kind": "company"
+    },
+    {
+      "name": "Mandip Samra",
+      "kind": "person"
+    },
+    {
+      "name": "Paul Ciampoli",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What did the battery cost per kWh of storage, and what is its round-trip efficiency? Neither is given.",
+    "Did the unit reach the expected duration and life once it was in service after April 5, 2024?",
+    "Samra mentions green hydrogen stored in salt formations due online in 2025, but the audio does not say which project this is or what Burbank's share is."
+  ]
+}

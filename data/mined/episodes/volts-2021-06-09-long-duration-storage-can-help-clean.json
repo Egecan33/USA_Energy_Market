@@ -1,0 +1,456 @@
+{
+  "episode_id": "volts-2021-06-09-long-duration-storage-can-help-clean",
+  "one_liner": "David Roberts reads an MIT-led modeling study to say long-duration storage must fall to about $20/kWh or less to matter much in a clean grid, so a lot of clean firm power will probably still be needed.",
+  "summary": "This is a solo essay in which David Roberts explains a study in Nature Energy by a team at MIT with Jesse Jenkins of Princeton. A net-zero grid built on wind and solar needs something to fill long gaps, and Roberts sees the main contest as clean firm generation against long-duration storage. The researchers did not test named technologies. They modeled 1,280 combinations of five traits, for a New England type of grid and one like Texas, to see which traits displace the most firm generation. Two matter most: the cost of adding stored energy and the efficiency of discharge. In the model, storage starts to matter at about $50/kWh, cuts system cost by 10% only at $20/kWh, and saves more only at $1 to $10/kWh with discharge efficiency above 60%. Lithium-ion packs averaged $137/kWh in 2020. Even the best imaginable storage would cut system cost by 50% at most, and by about 20 to 30% where several clean firm options exist. Durations in the strongest cases run from 100 to 650 hours. Roberts then reviews the candidates. The only ones near $1/kWh, compressed air and hydrogen underground, depend on local geology. Flow batteries and most pumped hydro cost too much, while some heat storage and metal-air batteries look interesting. His own bet is hydrogen, because larger markets could pull its cost down. He finds the results fairly deflationary, while noting that the study is not framed that way. All results come from a model, and no guest challenges the reading.",
+  "why_it_matters": "It gives cost and duration targets that any storage claim can be held against: dollars per kilowatt-hour of stored energy, discharge efficiency and hours. It also shows that storage value depends on the rivals available, since cheaper clean firm power leaves less room for storage. The figures date from 2021 and should be checked against newer cost data.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "generation"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:02:15",
+      "title": "Why a clean grid needs firming",
+      "summary": "Wind and solar leave gaps; the four options are transmission, clean firm power, negative emissions and long storage."
+    },
+    {
+      "at": "00:05:32",
+      "title": "How the study was built",
+      "summary": "Researchers modeled combinations of five cost and efficiency traits instead of named technologies."
+    },
+    {
+      "at": "00:08:57",
+      "title": "What storage must achieve",
+      "summary": "Energy capacity cost and discharge efficiency matter most, with thresholds at $50, $20 and $1 to $10/kWh."
+    },
+    {
+      "at": "00:12:25",
+      "title": "Rivals and climate",
+      "summary": "The cost of clean firm power shapes storage use more than most storage traits, and cold electrified grids are harder."
+    },
+    {
+      "at": "00:14:37",
+      "title": "The candidates",
+      "summary": "Electrochemical, chemical, mechanical and thermal options are measured against the targets."
+    },
+    {
+      "at": "00:21:28",
+      "title": "What it adds up to",
+      "summary": "Storage can take a good part of firm generation's role but not all of it; Roberts would bet on hydrogen."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Wind and solar gaps in a decarbonized grid can be filled in four ways: more transmission, clean firm generation, negative emissions that offset gas plants, or long-duration storage. Roberts expects the real contest to be between clean firm power and storage.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:04:31",
+      "quote": "the real fight is likely to be between clean firm generation and long duration energy storage",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas plants are much cheaper than clean firm power, long storage or negative emissions, so Roberts sees no market for those options without policies that require lower emissions.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:04:31",
+      "quote": "There will be no market or pressure for any of them unless there are policies that require reduced greenhouse gases",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Of five modeled storage traits, two drive value in a net-zero grid: the cost of each added kilowatt-hour of storage and the efficiency of discharge. Charge cost, discharge power cost and charge efficiency matter much less.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:08:57",
+      "quote": "The other three parameters don't matter nearly as much",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Round-Trip Efficiency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the MIT-led model, long-duration storage starts to be deployed meaningfully only at about $50/kWh of energy capacity and cuts system costs by 10% only at $20/kWh.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:10:12",
+      "quote": "Not until $20 per kilowatt-hour will they reduce system costs by 10%",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Savings above 10% of system cost need storage at $1 to $10/kWh with discharge efficiency above 60%, according to the study, which Roberts says pretty much rules out lithium-ion batteries for this role.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:10:12",
+      "quote": "storage technologies must exhibit costs in the $1 to $10 per kilowatt-hour range and discharge efficiencies greater than 60%",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Round-Trip Efficiency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lithium-ion packs averaged $137/kWh in BloombergNEF's 2020 survey, 89% below 2010. Columbia's Dan Steingart thought they might one day reach $45 to $60, which Roberts calls extremely optimistic and which would still miss the study's targets.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:08:57",
+      "quote": "the average capacity costs of lithium-ion battery packs at 137 per kilowatt-hour, which is down 89% from 2010",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Across every case modeled, the best long-duration storage could do is cut system costs by 50%, the best existing technologies 40%, and about 20 to 30% at most where more clean firm options are available.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:11:19",
+      "quote": "in a system with more clean firm options available, the max is around 20 to 30%",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "To replace all clean firm generation, storage would have to fall to $10/kWh if nuclear were the only rival, and to $1/kWh if gas with carbon capture or hydrogen turbines, which are cheaper to build, were also available.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:11:19",
+      "quote": "would have to get down to $1 a kilowatt-hour to displace all of it",
+      "concepts": [
+        "Clean Firm Power",
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The modeled cases where storage displaces the most firm generation use durations of 100 to 650 hours, far beyond the 10 to roughly 100 hours targeted by the federal ARPA-E DAYS program.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:11:19",
+      "quote": "involve storage durations of 100 hours or more, up to as high as 650 hours",
+      "concepts": [
+        "Storage Duration",
+        "Multi-Day Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After energy capacity cost, the factor that most shapes how much long storage gets built is not a storage trait at all but the cost and availability of clean firm power.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:12:25",
+      "quote": "It's the cost and availability of other clean firm options",
+      "concepts": [
+        "Clean Firm Power",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Long storage does worse on a New England type of grid than in Texas, and worse still if heating is electrified, because cold winters create a large demand peak that renewables struggle to meet.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:12:25",
+      "quote": "Electrification in the cold northern winters means a huge winter demand peak, which renewables struggle to meet",
+      "concepts": [
+        "Electrification",
+        "Winter Peaking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Flow batteries can grow storage and power separately, but the common vanadium and zinc-bromine types cost hundreds of dollars per kilowatt-hour, which Roberts says leaves them squeezed between short and long storage.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:14:37",
+      "quote": "aiming for that awkward mid duration storage space and getting squeezed on both sides",
+      "concepts": [
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydrogen can be stored underground for about $1 to $5/kWh in hard rock caverns and about $0.50/kWh in some depleted fields, but making it and turning it back into power is costly and loses much of the energy.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:16:50",
+      "quote": "Energy capacity costs range from $1 to $5 per kilowatt-hour for hard rock caverns",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Round-Trip Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most pumped hydro is built for daily cycles at hundreds of dollars per kilowatt-hour. A few sites with very large reservoirs reach over 100 hours at $20 to $30/kWh, but such sites are rare.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:17:52",
+      "quote": "can get to over 100 hours of duration at energy capacity costs in the 20 to $30 per kilowatt-hour range",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Compressed air storage can reach about $1/kWh with hundreds of hours of capacity where large saline aquifers are available, and costs more in places such as salt caverns.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:19:12",
+      "quote": "compressed air energy storage can get down in the $1 per kilowatt-hour range with hundreds of hours of capacity",
+      "concepts": [
+        "Compressed Air Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of 2021, no long-duration storage technology that can be built anywhere had even the potential to replace clean firm generation; every option near $1/kWh depended on local geology.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:22:35",
+      "quote": "There are currently no geographically unconstrained long duration energy storage technologies that have even the potential to knock out clean firm generation",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts would put his money on hydrogen over the mid to long term, though he stresses he is not a betting man, because large industrial and fuel markets could drive its cost down as electric cars did for lithium-ion batteries.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:22:35",
+      "quote": "my money would be on hydrogen over the mid to long term",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Because storage probably cannot remove the need for clean firm power, Roberts argues that planners should start working out where a lot of it will come from, while storage research aims at very low energy cost and 100 hours or more.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:25:05",
+      "quote": "we need to start thinking hard about where to find lots of clean firm generation",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Combinations of cost and efficiency modeled in the study",
+      "value": "1,280",
+      "unit": "combinations",
+      "as_of": "2021",
+      "region": "New England and Texas type grids",
+      "speaker": "David Roberts",
+      "at": "00:06:38"
+    },
+    {
+      "metric": "Average lithium-ion battery pack price, BloombergNEF",
+      "value": "137",
+      "unit": "$/kWh",
+      "as_of": "2020",
+      "region": "World",
+      "speaker": "David Roberts",
+      "at": "00:08:57"
+    },
+    {
+      "metric": "Storage energy capacity cost at which deployment begins, modeled",
+      "value": "50",
+      "unit": "$/kWh",
+      "as_of": "2021",
+      "region": "New England and Texas type grids",
+      "speaker": "David Roberts",
+      "at": "00:10:12"
+    },
+    {
+      "metric": "Storage energy capacity cost that cuts system cost by 10%, modeled",
+      "value": "20",
+      "unit": "$/kWh",
+      "as_of": "2021",
+      "region": "New England and Texas type grids",
+      "speaker": "David Roberts",
+      "at": "00:10:12"
+    },
+    {
+      "metric": "Storage energy capacity cost needed for larger savings, modeled",
+      "value": "1 to 10",
+      "unit": "$/kWh",
+      "as_of": "2021",
+      "region": "New England and Texas type grids",
+      "speaker": "David Roberts",
+      "at": "00:10:12"
+    },
+    {
+      "metric": "Discharge efficiency needed for larger savings, modeled",
+      "value": "greater than 60",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "New England and Texas type grids",
+      "speaker": "David Roberts",
+      "at": "00:10:12"
+    },
+    {
+      "metric": "Largest possible system cost reduction from long storage, modeled",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "New England and Texas type grids",
+      "speaker": "David Roberts",
+      "at": "00:10:12"
+    },
+    {
+      "metric": "Longest storage duration in the strongest modeled cases",
+      "value": "650",
+      "unit": "hours",
+      "as_of": "2021",
+      "region": "New England and Texas type grids",
+      "speaker": "David Roberts",
+      "at": "00:11:19"
+    },
+    {
+      "metric": "Energy capacity cost of an experimental air-breathing sulfur flow battery at over 100 hours",
+      "value": "10 to 20",
+      "unit": "$/kWh",
+      "as_of": "2021",
+      "region": null,
+      "speaker": "David Roberts",
+      "at": "00:15:44"
+    },
+    {
+      "metric": "Pumped hydro share of US grid energy storage",
+      "value": "about 99",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:17:52"
+    },
+    {
+      "metric": "Potential energy capacity cost of heat storage in ceramic bricks",
+      "value": "5 to 10",
+      "unit": "$/kWh",
+      "as_of": "2021",
+      "region": null,
+      "speaker": "David Roberts",
+      "at": "00:20:27"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage as a bathtub",
+      "explanation": "Judge storage by separate parts: the size of the tub is energy capacity, the faucet is charging power, the drain is discharging power, and spilled water is lost energy. For long gaps the cost of a bigger tub matters most, and a cheap drain does not make up for it.",
+      "speaker": "David Roberts",
+      "at": "00:05:32"
+    },
+    {
+      "name": "Set the target before picking the technology",
+      "explanation": "Model the cost and performance a new technology would need to be useful, then compare candidates with that target. This avoids debating dissimilar products one by one and shows which improvements would be wasted effort.",
+      "speaker": "David Roberts",
+      "at": "00:05:32"
+    },
+    {
+      "name": "Draft behind a bigger market",
+      "explanation": "A technology for a small use gets cheaper faster when a much larger market needs it too, as electric cars did for grid batteries. Roberts uses this to favor hydrogen, which industry might want in large amounts.",
+      "speaker": "David Roberts",
+      "at": "00:23:41"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Lithium-ion battery packs were projected to reach $100/kWh by 2023, in BloombergNEF's price report as cited by Roberts.",
+      "speaker": "David Roberts",
+      "at": "00:08:57",
+      "quote": "Projected to hit 100 per kilowatt-hour by 2023",
+      "deadline": "2023"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether long storage can replace clean firm power",
+      "position": "Even at ambitious cost targets it takes over only part of the job, so a clean grid still needs clean firm generation.",
+      "against": "The hope that enough storage can make nuclear, carbon capture and other clean firm power unnecessary",
+      "speaker": "David Roberts",
+      "at": "00:21:28"
+    },
+    {
+      "topic": "Duration targets for storage research",
+      "position": "Programs should aim for 100 hours or more, because shorter storage does not displace much firm generation.",
+      "against": "The ARPA-E DAYS program's target of 10 to about 100 hours",
+      "speaker": "David Roberts",
+      "at": "00:23:41"
+    }
+  ],
+  "concepts": [
+    "Long-Duration Energy Storage",
+    "Clean Firm Power",
+    "Round-Trip Efficiency",
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Multi-Day Storage",
+    "Carbon Capture and Storage",
+    "Electrification",
+    "Winter Peaking",
+    "Pumped Storage Hydropower",
+    "Compressed Air Energy Storage"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Massachusetts Institute of Technology",
+      "kind": "organization"
+    },
+    {
+      "name": "BloombergNEF",
+      "kind": "company"
+    },
+    {
+      "name": "Ambri",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Nature Energy study of the design space for long-duration energy storage",
+      "author": "MIT team with Jesse Jenkins",
+      "at": "00:01:10"
+    },
+    {
+      "kind": "report",
+      "title": "BloombergNEF annual battery price report",
+      "author": "BloombergNEF",
+      "at": "00:08:57"
+    }
+  ],
+  "open_questions": [
+    "Have any storage technologies that can be built anywhere come near $20/kWh of energy capacity since 2021?",
+    "How would the results change with cheaper lithium-ion batteries, more transmission or flexible demand than the study assumed?",
+    "Which clean firm sources can be built in large amounts at a cost that makes long storage unnecessary?",
+    "Who would pay for storage that runs only a few times a year, and through what market?"
+  ]
+}

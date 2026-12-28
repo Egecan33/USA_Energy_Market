@@ -1,0 +1,432 @@
+{
+  "episode_id": "people-in-power-2024-06-28-virtual-power-plants-already-are-making",
+  "one_liner": "Puget Sound Energy says its virtual power plant delivered over 30 MW in its first winter and that Washington's 2030 clean energy law makes growing it to 10 to 20% of demand a necessity, not an option.",
+  "summary": "NewsData reporters Dan Catchpole and Jason Fordney introduce Catchpole's interview with two Puget Sound Energy executives, Aaron August and John Manetti, about the utility's virtual power plant. Catchpole warns first that the term is vague, since most of what carries the name is demand response, and that forecasts of rapid growth are hard to picture coming true. The utility's program began in late 2023 with software from AutoGrid, since bought by Uplight. It delivered over 30 MW in a few winter peak events and targets 86 MW by 2025, which August rounds up to 100. It covers thermostats, water heating and managed vehicle charging, all of it demand response so far, with home batteries due that summer and 25 MW of batteries still to be acquired and enrolled. August's case for scale rests on state law. To meet Washington's clean energy act and its adequacy needs, he says, the company needs more than 6,700 MW of new nameplate capacity by 2030 and another 8,300 MW by 2045, more than it has ever built, so he calls a 10 to 20% share for virtual power plants a must. The executives add that wind and solar carry low capacity value, so flexible demand can avoid building renewables only to meet peaks. Growth depends on customers: programs have to be easy, obvious, relevant and rewarding, and move from occasional events to constant background control. The barriers August names are communication standards between devices, cybersecurity and complicated tariffs. Manetti adds that the utility still has to work out how to value and fairly pay for what customers provide.",
+  "why_it_matters": "It gives first-hand early results from a utility program and shows how a clean energy mandate can push a monopoly toward demand-side capacity. The gap is large: about 30 MW delivered against a hoped-for share of 10 to 20% of demand by 2030. The numbers come from the utility running the program, and the interview gives no cost per megawatt or independent performance check.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "capacity-adequacy",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Aaron August",
+      "role": "Chief customer and transformation officer",
+      "org": "Puget Sound Energy"
+    },
+    {
+      "name": "John Manetti",
+      "role": "Director of customer energy innovation",
+      "org": "Puget Sound Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "What counts as a virtual power plant",
+      "summary": "The hosts note a loose definition, mostly demand response, with software and cheaper batteries widening it."
+    },
+    {
+      "at": "00:05:58",
+      "title": "Why the utility needs it",
+      "summary": "Growing demand and strict state mandates require more new resources than the utility has built in its history."
+    },
+    {
+      "at": "00:13:51",
+      "title": "The program so far",
+      "summary": "Launched in late 2023 with a software partner, it aims for 86 MW, rounded to 100, by 2025."
+    },
+    {
+      "at": "00:18:31",
+      "title": "Getting customers in",
+      "summary": "Thermostats, water heaters and managed charging are layered in gradually, with incentives and simple enrollment."
+    },
+    {
+      "at": "00:24:13",
+      "title": "Beyond demand response",
+      "summary": "Batteries come next, and vehicle batteries are seen as the biggest opportunity."
+    },
+    {
+      "at": "00:29:49",
+      "title": "Can it reach 10% by 2030",
+      "summary": "August says clean energy targets leave no other way, given how much capacity is needed."
+    },
+    {
+      "at": "00:36:18",
+      "title": "Barriers",
+      "summary": "Communication standards, cybersecurity, complex tariffs and fair compensation."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Puget Sound Energy's virtual power plant delivered over 30 MW in a few winter peak events in 2023-24, its first season.",
+      "kind": "number",
+      "speaker": "John Manetti",
+      "at": "00:21:44",
+      "quote": "we got over 30 megawatts uh in a few different winter peaking events",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response",
+        "Winter Peaking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Puget Sound Energy's partnership with AutoGrid, now part of Uplight, targets 86 MW of peak shaving by 2025, which the company rounds up to 100 MW.",
+      "kind": "number",
+      "speaker": "Aaron August",
+      "at": "00:16:25",
+      "quote": "that's a 86 megawatts, but we I we round up to 100 megawatts of of peak shaving by 2025",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of mid-2024 the Puget Sound Energy program was only demand response, with a residential battery product due that summer and the 25 MW of batteries the utility must acquire also to be enrolled.",
+      "kind": "fact",
+      "speaker": "John Manetti",
+      "at": "00:24:13",
+      "quote": "It's only limited to demand response right now",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "To meet Washington's clean energy law and resource adequacy needs, Puget Sound Energy says it must add more than 6,700 MW of nameplate capacity by 2030 and another 8,300 MW by 2045.",
+      "kind": "number",
+      "speaker": "Aaron August",
+      "at": "00:30:50",
+      "quote": "we're gonna have to have more than 6,700 megawatts of new nameplate capacity to meet that that CETA target",
+      "concepts": [
+        "Clean Energy Standard",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "August calls meeting 10 to 20% of demand through virtual power plants a must for Puget Sound Energy, because he does not see the utility reaching its capacity targets without it.",
+      "kind": "opinion",
+      "speaker": "Aaron August",
+      "at": "00:30:50",
+      "quote": "I I think that 10 to 20%, that's a must do",
+      "concepts": [
+        "Virtual Power Plant",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Puget Sound Energy executive says the utility's resource plans build wind and solar partly just for capacity, although their capacity value is low; virtual power plants have a much higher value, so they can avoid some of that building.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:34:06",
+      "quote": "capacity value of wind and solar is pretty low. VPP capacity value is much higher",
+      "concepts": [
+        "Virtual Power Plant",
+        "Capacity Accreditation",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants need to move from calling occasional events to shaping demand continuously in the background, which August calls comprehensive load management.",
+      "kind": "opinion",
+      "speaker": "Aaron August",
+      "at": "00:26:30",
+      "quote": "we have got to move from event based to more of this kind of orchestrated in the background approach",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility",
+        "Direct Load Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Manetti sees electric vehicles as the big opportunity for virtual power plants, because batteries parked in driveways could shave peaks every day once vehicles can send power back.",
+      "kind": "opinion",
+      "speaker": "John Manetti",
+      "at": "00:25:20",
+      "quote": "I think the big opportunity is really in electric vehicles",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Financial incentives get customers into a utility's flexibility programs, but adoption at scale depends on trust and on programs being easy, intuitive and rewarding.",
+      "kind": "opinion",
+      "speaker": "John Manetti",
+      "at": "00:19:36",
+      "quote": "making it easy, obvious, intuitive, and rewarding for our customers to participate in these programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The main obstacles August names to scaling virtual power plants are communication standards between devices, cybersecurity as more devices connect, and tariffs too complex for customers to understand.",
+      "kind": "opinion",
+      "speaker": "Aaron August",
+      "at": "00:37:26",
+      "quote": "the communication standards behind all of these devices, that probably would be if I had one magic wand to wave right now",
+      "concepts": [
+        "DER Aggregation",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities still have to work out how to compensate customers fairly for flexible devices, which means valuing energy and capacity across system and resource planning and passing that through tariffs.",
+      "kind": "mechanism",
+      "speaker": "John Manetti",
+      "at": "00:38:41",
+      "quote": "how do you fairly how do you compensate customers",
+      "concepts": [
+        "Rate Design",
+        "Export Compensation Rate",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The term virtual power plant is so loosely defined that national capacity is hard to count, and the vast majority of what it covers is demand response, Catchpole says.",
+      "kind": "opinion",
+      "speaker": "Dan Catchpole",
+      "at": "00:04:54",
+      "quote": "different definitions um for how resources are just counted and tracked",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Washington requires Puget Sound Energy to leave coal by the end of 2025, make retail supply greenhouse gas neutral by 2030 and reach 100% clean retail power by 2045.",
+      "kind": "fact",
+      "speaker": "Dan Catchpole",
+      "at": "00:32:58",
+      "quote": "you guys have to get out of coal by the end of 2025",
+      "concepts": [
+        "Clean Energy Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Third-party companies can sell customers batteries, group them into a virtual power plant and sell the capacity to a utility, a role Catchpole compares to an independent power producer.",
+      "kind": "mechanism",
+      "speaker": "Dan Catchpole",
+      "at": "00:10:32",
+      "quote": "I sell the batteries and I array get all the customers to come together as a VPP, and then I sell my capacity to the utility",
+      "concepts": [
+        "DER Aggregation",
+        "Independent Power Producer",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Capacity delivered by the virtual power plant in winter peak events",
+      "value": "over 30",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Puget Sound Energy territory",
+      "speaker": "John Manetti",
+      "at": "00:21:44"
+    },
+    {
+      "metric": "Virtual power plant peak shaving target for 2025",
+      "value": "86",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Puget Sound Energy territory",
+      "speaker": "Aaron August",
+      "at": "00:16:25"
+    },
+    {
+      "metric": "Times the virtual power plant was called in its first winter",
+      "value": "7",
+      "unit": "events",
+      "as_of": "2024",
+      "region": "Puget Sound Energy territory",
+      "speaker": "Dan Catchpole",
+      "at": "00:22:55"
+    },
+    {
+      "metric": "Batteries the utility needs to acquire and enroll",
+      "value": "25",
+      "unit": "MW",
+      "as_of": "2024-06",
+      "region": "Puget Sound Energy territory",
+      "speaker": "John Manetti",
+      "at": "00:24:13"
+    },
+    {
+      "metric": "New nameplate capacity needed by 2030",
+      "value": "more than 6,700",
+      "unit": "MW",
+      "as_of": "2030",
+      "region": "Puget Sound Energy territory",
+      "speaker": "Aaron August",
+      "at": "00:30:50"
+    },
+    {
+      "metric": "Further new capacity needed by 2045",
+      "value": "8,300",
+      "unit": "MW",
+      "as_of": "2045",
+      "region": "Puget Sound Energy territory",
+      "speaker": "Aaron August",
+      "at": "00:30:50"
+    },
+    {
+      "metric": "Share of US demand virtual power plants could feasibly meet in 2030, Department of Energy report as cited",
+      "value": "10 to 20",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Dan Catchpole",
+      "at": "00:29:49"
+    },
+    {
+      "metric": "Puget Sound Energy electric customers, approximate",
+      "value": "1.2 million",
+      "unit": "customers",
+      "as_of": "2024",
+      "region": "Washington",
+      "speaker": "Dan Catchpole",
+      "at": "00:05:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Energy orchestration",
+      "explanation": "Treat each customer device as an instrument and the utility as the conductor: value comes less from any single device than from programs, prices and signals that make many of them move together.",
+      "speaker": "Aaron August",
+      "at": "00:15:15"
+    },
+    {
+      "name": "Four tests for a customer program",
+      "explanation": "A flexibility program has to be easy, obvious, relevant and rewarding. August argues that missing any one of them loses the customer, so check each before blaming low enrollment on price.",
+      "speaker": "Aaron August",
+      "at": "00:26:30"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Puget Sound Energy could meet 10% of its overall load with virtual power plants by 2030.",
+      "speaker": "Aaron August",
+      "at": "00:30:50",
+      "quote": "I think so. I mean, I think you know, we've we've got as far as um clean energy goals",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Puget Sound Energy will reach about 100 MW of peak shaving from its virtual power plant by 2025.",
+      "speaker": "Aaron August",
+      "at": "00:13:51",
+      "quote": "by 2025 getting to about a hundred megawatts of uh overall peak shaping",
+      "deadline": "2025-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether virtual power plants can grow as fast as promised",
+      "position": "It is hard to see how a resource expands so dramatically in about six years, given how slowly the power industry moves.",
+      "against": "The Department of Energy's 2030 outlook and the utility's own ambitions",
+      "speaker": "Dan Catchpole",
+      "at": "00:09:30"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Demand Response",
+    "Winter Peaking",
+    "DER Aggregation",
+    "Behind-the-Meter Storage",
+    "Clean Energy Standard",
+    "Resource Adequacy",
+    "Capacity Accreditation",
+    "Integrated Resource Plan",
+    "Load Flexibility",
+    "Direct Load Control",
+    "Electric Vehicle Charging Load",
+    "Rate Design",
+    "Export Compensation Rate",
+    "Independent Power Producer",
+    "Distributed Energy Resource"
+  ],
+  "new_concepts": [
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Using the battery of a parked electric vehicle to send power back to the grid or a building at peak times, so the vehicle acts as storage and not only as a load.",
+      "aliases": [
+        "V2G",
+        "V2X",
+        "vehicle-to-everything",
+        "bidirectional charging"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Puget Sound Energy",
+      "kind": "company"
+    },
+    {
+      "name": "AutoGrid",
+      "kind": "company"
+    },
+    {
+      "name": "Uplight",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Clean Energy Transformation Act",
+      "kind": "law"
+    },
+    {
+      "name": "Aaron August",
+      "kind": "person"
+    },
+    {
+      "name": "John Manetti",
+      "kind": "person"
+    },
+    {
+      "name": "Dan Catchpole",
+      "kind": "person"
+    },
+    {
+      "name": "Jason Fordney",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Pathways to Commercial Liftoff: Virtual Power Plants",
+      "author": "US Department of Energy",
+      "at": "00:08:07"
+    }
+  ],
+  "open_questions": [
+    "What does each megawatt from the program cost compared with batteries or gas peakers?",
+    "How many times a winter can devices be called before customers drop out?",
+    "How will tariffs pay customers for capacity and not only for energy?",
+    "Will one platform manage batteries, vehicles and demand response together, or will utilities run several?"
+  ]
+}

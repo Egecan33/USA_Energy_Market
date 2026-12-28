@@ -1,0 +1,355 @@
+{
+  "episode_id": "rbn-blogcast-2026-06-29-i-want-more-surge-in-data",
+  "one_liner": "RBN counts existing and planned data centers in five Northeast states and links them to new gas pipeline proposals, while calling what gets built in Pennsylvania up in the air and New York's outlook uncertain.",
+  "summary": "This is an audio reading of an RBN Energy blog by Lisa Scheidler that also promotes a paid RBN report on the Northeast gas market. It argues that the region's gas market is waking up after years of standstill, as pipeline expansions out of Appalachia move forward and coal retirements and data centers add demand. It then goes state by state. Virginia leads with more than 550 data centers and hundreds of further projects that would add tens of gigawatts; as Loudoun County runs short of land and power, campuses spread to nearby counties, and PJM expects the Dominion area to have its largest jump in peak demand through 2030. Ohio has more than 209 facilities and over 40 projects that could add over 15 GW, mostly near Columbus. Pennsylvania has more than 100 sites but only about 333 MW, against roughly 40 planned projects of nearly 20 GW, including the 4.5 GW Homer City redevelopment. New York has more than 130 sites and about 25 projects of nearly 10 GW, mostly upstate, though lawmakers have advanced a bill that could slow approvals. New Jersey is small and growing. On the gas side the blog names TC Energy's Appalachia Supply Project, at 0.8 to 2 Bcf/d, and Boardwalk's Borealis project. It says what gets built in Pennsylvania is up in the air and calls New York's outlook uncertain, but it does not estimate how many projects will be finished or how much gas they would burn.",
+  "why_it_matters": "The gap between operating and proposed capacity is the useful part: Pennsylvania has about 333 MW running against nearly 20 GW proposed. RBN itself says what gets built there is up in the air, so its planned totals are proposals and not a forecast of demand. RBN sells the report the blog previews and does not list sources for its counts.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "natural-gas",
+    "regional-markets"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:01:07",
+      "title": "The Northeast gas market reawakens",
+      "summary": "Pipeline projects move again, including into New York, New Jersey and New England, while coal retirements and data centers add demand."
+    },
+    {
+      "at": "00:02:09",
+      "title": "Virginia",
+      "summary": "The largest cluster in the world, spreading beyond Loudoun County as land and power run short."
+    },
+    {
+      "at": "00:03:11",
+      "title": "Ohio",
+      "summary": "Hyperscale campuses around Columbus and more than 15 GW of plans, with new pipeline proposals to serve them."
+    },
+    {
+      "at": "00:04:19",
+      "title": "Pennsylvania",
+      "summary": "Small sites today, nearly 20 GW proposed, and projects paired with dedicated gas generation."
+    },
+    {
+      "at": "00:06:30",
+      "title": "New York and New Jersey",
+      "summary": "Growth moves upstate in New York amid legislative and grid doubts; New Jersey expands from a small base with local pushback."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Gas pipeline projects linking Appalachia to demand centers are moving forward for the first time in years, including into New York, New Jersey and New England, which had been treated as off-limits.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:07",
+      "quote": "moving forward for the first time in years, including into the previously off-limits New York/slash New Jersey and New England market areas",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia has more than 550 data centers, with some estimates well over 600, and hundreds more planned projects that would add tens of gigawatts.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:07",
+      "quote": "Virginia has more than 550 data centers, with some estimates at well over 600",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Loudoun County is running short of land and available power, so new Virginia campuses are moving to nearby counties such as Prince William, Culpeper, Stafford and Frederick.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:11",
+      "quote": "New campuses are also spilling into nearby Prince William",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM expects Dominion Energy's Virginia territory to have the biggest rise in peak electricity demand on its system through 2030, largely because of data centers, and has approved several billion dollars of new lines and substations there.",
+      "kind": "forecast",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:11",
+      "quote": "to see the biggest jump in peak electricity demand on its system through 2030, largely because of data centers",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "TC Energy's proposed Appalachia Supply Project would add at least 0.8 Bcf/d, and potentially up to 2 Bcf/d, on the Columbia Gas Transmission system serving Virginia, Ohio and the wider Appalachian region.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:11",
+      "quote": "at least 800 million cubic feet per day, and potentially up to 2 BCF per day, of capacity",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Ohio has more than 209 data centers, about 114 of them in Columbus, and more than 40 projects that could add over 15 GW, mostly in and around Licking County.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:19",
+      "quote": "more than 40 projects could add over 15 gigawatts of capacity",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pennsylvania's operating data centers are small: more than 100 sites total about 333 MW, and the roughly 11 facilities classed as hyperscale report only about 95 MW.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:19",
+      "quote": "at about 333 megawatts of combined capacity, most are smaller sites rather than giant campuses",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pennsylvania has roughly 40 planned data center projects totaling nearly 20 GW, but RBN says what actually gets built is up in the air.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:28",
+      "quote": "roughly 40 planned projects representing nearly 20 Gigawatts of proposed capacity",
+      "concepts": [
+        "Data Center",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Governor Josh Shapiro is pushing policies to make large data centers and other big loads in Pennsylvania pay for the generation and grid they need instead of passing the cost to ratepayers.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:28",
+      "quote": "pay for the generation and grid infrastructure they require, rather than dumping those costs onto ratepayers",
+      "concepts": [
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pennsylvania's Marcellus and Utica gas output makes it a natural place for data centers paired with their own gas plants; Homer City is planned as a roughly 4.5 GW gas generation and data center campus.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:30",
+      "quote": "developers plan a roughly 4.5 GW gas fire generation and data center campus",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York has more than 130 data centers and around 25 planned projects of nearly 10 GW, driven largely by proposals in the western part of upstate, where power and land are easier to find.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:30",
+      "quote": "Around 25 planned projects could add nearly 10 Gigawatts of compute capacity",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York's data center outlook is uncertain because lawmakers have advanced a bill that could slow or pause approvals, and NYISO is sorting through a surge of projects on an already tight grid.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:35",
+      "quote": "State lawmakers have advanced legislation that could slow or pause approvals for large data centers",
+      "concepts": [
+        "Data Center Moratorium",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New Jersey has more than a dozen data centers with about 330 MW and about five projects that could add 340 MW; another in New Brunswick, which faced local pushback, was rejected.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:08:42",
+      "quote": "About five planned projects could add another 340 MW",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data centers in Virginia",
+      "value": "more than 550",
+      "unit": "sites",
+      "as_of": "2026-06",
+      "region": "Virginia",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "Data centers in Ohio",
+      "value": "more than 209",
+      "unit": "sites",
+      "as_of": "2026-06",
+      "region": "Ohio",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Planned data center capacity in Ohio",
+      "value": "over 15",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "Ohio",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Operating data center capacity in Pennsylvania",
+      "value": "about 333",
+      "unit": "MW",
+      "as_of": "2026-06",
+      "region": "Pennsylvania",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Planned data center capacity in Pennsylvania",
+      "value": "nearly 20",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "Pennsylvania",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:28"
+    },
+    {
+      "metric": "Planned gas generation and data center campus at Homer City",
+      "value": "roughly 4.5",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "Pennsylvania",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:30"
+    },
+    {
+      "metric": "Planned data center capacity in New York",
+      "value": "nearly 10",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "New York",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:30"
+    },
+    {
+      "metric": "Operating data center capacity in New Jersey",
+      "value": "around 330",
+      "unit": "MW",
+      "as_of": "2026-06",
+      "region": "New Jersey",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:35"
+    },
+    {
+      "metric": "Planned data center capacity in New Jersey",
+      "value": "340",
+      "unit": "MW",
+      "as_of": "2026-06",
+      "region": "New Jersey",
+      "speaker": "Lisa Scheidler",
+      "at": "00:08:42"
+    },
+    {
+      "metric": "Capacity of TC Energy's Appalachia Supply Project",
+      "value": "at least 0.8, potentially up to 2",
+      "unit": "Bcf/d",
+      "as_of": "2026-06",
+      "region": "Appalachia",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:11"
+    }
+  ],
+  "mental_models": [],
+  "predictions": [
+    {
+      "text": "Dominion Energy's Virginia territory will have the largest rise in peak electricity demand in PJM through 2030, according to PJM's forecast as RBN reports it.",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:11",
+      "quote": "to see the biggest jump in peak electricity demand on its system through 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Data Center",
+    "Load Growth",
+    "Speculative Load",
+    "Large Load Rate Impact",
+    "Behind-the-Meter Gas Generation",
+    "Co-Location",
+    "Data Center Moratorium",
+    "Load Interconnection Queue"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Lisa Scheidler",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "TC Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Boardwalk Pipelines",
+      "kind": "company"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Wake Me Up (RBN Drill Down Report on the Northeast gas market)",
+      "author": "RBN Energy",
+      "at": "00:09:48"
+    },
+    {
+      "kind": "other",
+      "title": "Sweet Virginia (RBN blog on Virginia data centers)",
+      "author": "RBN Energy",
+      "at": "00:01:07"
+    }
+  ],
+  "open_questions": [
+    "How much of the planned capacity in Ohio, Pennsylvania and New York has a tenant, a power agreement and permits?",
+    "How much gas would the planned Northeast data centers burn, and how does that compare with the new pipeline capacity?",
+    "Will New York's bill to slow or pause large data center approvals become law?",
+    "Who will pay for grid upgrades if Pennsylvania adopts the governor's large load policies?"
+  ]
+}

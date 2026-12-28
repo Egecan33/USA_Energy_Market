@@ -1,0 +1,449 @@
+{
+  "episode_id": "transmission-modo-2025-11-06-building-britains-biggest-battery-energy-storage-2",
+  "one_liner": "Fidra Energy's Lisa MacKay explains how a 1.4 GW, 2.8 GWh British battery got financed: split it into five units, contract four of them for seven to ten years, and leave one merchant.",
+  "summary": "Ed Porter of Modo Energy interviews Lisa MacKay, chief operating officer of Fidra Energy, the developer building the Thorpe Marsh battery in Yorkshire, so the case for scale comes from someone selling it. Fidra was set up in 2024 by its shareholder EIG and wants to own about 10 GW of large, transmission-connected storage in the UK and EU. MacKay gives three reasons to go big: the team's background is large gas plants, she believes the grid needs large-scale storage, and Fidra estimates the cost per megawatt is about a third below a 100 MW two-hour system. Lenders, suppliers and offtakers also spend about the same effort on a small deal as on a large one. Because nobody wants to buy 1.4 GW from one battery, the site is split into five balancing mechanism units with their own meters and transformers. To raise debt, Fidra set a target of 50% contracted; it signed up four units, one under a toll and three under floors, with Octopus Energy, Statkraft and EDF, for seven to ten years from commercial operation. Those four agreements took about 12 months to negotiate, whereas she thinks a merchant agreement could pass a risk committee in a week. The fifth unit is in Ofgem's long-duration storage process and could become a ten-hour unit. The site sits beside an existing substation, which avoids grid reinforcement, and has room to add cells as they degrade. It will be staffed around the clock like a power station. The first unit is due in July 2027 and the rest over about a year. MacKay sees no reason to bring trading in-house soon, and says the industry should stop focusing on skip rates and trust the system operator's judgment.",
+  "why_it_matters": "The project is British and its rules do not carry over to US markets, but the financing pattern is described in unusual detail: what contracted share the developer targeted to raise debt, how tolls and floors were mixed across units, how long the contracts run and how long they took to sign. That is a useful comparison for anyone structuring a large battery. All cost and schedule figures are the developer's own, given while the site was still under construction.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Lisa MacKay",
+      "role": "Chief Operating Officer",
+      "org": "Fidra Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:12",
+      "title": "Fidra and its strategy",
+      "summary": "EIG set up Fidra from the storage pipeline it kept after selling the West Burton B gas plant business. The aim is about 10 GW of large transmission-connected storage."
+    },
+    {
+      "at": "00:05:16",
+      "title": "Thorpe Marsh: size, status and stages",
+      "summary": "A 1.4 GW, 2.8 GWh site under construction, split into five independent units that come online one after another from July 2027."
+    },
+    {
+      "at": "00:08:23",
+      "title": "Why build large",
+      "summary": "Team skills, system need and cost: about a third cheaper per megawatt than a 100 MW two-hour system, by Fidra's estimate."
+    },
+    {
+      "at": "00:10:33",
+      "title": "Contracting for debt",
+      "summary": "Fidra targeted 50% contracted to raise debt, signed one toll and three floors and left one unit merchant."
+    },
+    {
+      "at": "00:12:37",
+      "title": "Running it like a power station",
+      "summary": "The site will be staffed 24 hours a day with its own maintenance team, supported by suppliers for the first two years."
+    },
+    {
+      "at": "00:14:44",
+      "title": "Site advantages",
+      "summary": "An adjacent substation, space for augmentation and room to extend duration."
+    },
+    {
+      "at": "00:18:01",
+      "title": "Tolls, floors and counterparties",
+      "summary": "Why the agreements took a year, how much control the owner keeps under each, and why Fidra wants a daily say under floors."
+    },
+    {
+      "at": "00:24:40",
+      "title": "Supply chain and next projects",
+      "summary": "Large orders attracted competition. West Burton C, 500 MW, follows with the same model."
+    },
+    {
+      "at": "00:30:08",
+      "title": "Stop talking about skip rates",
+      "summary": "MacKay's contrarian view is that the system operator should be trusted to make unpopular dispatch choices."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Thorpe Marsh in Yorkshire is a 1.4 GW battery of just over two hours, about 2.8 GWh, and was under construction in October 2025. The largest battery operating in Great Britain then was Statera's 300 MW Thurrock site.",
+      "kind": "fact",
+      "speaker": "Ed Porter",
+      "at": "00:13:42",
+      "quote": "The largest site in GB for a battery is Statera's Thurrock site, which is a 300 megawatt site",
+      "concepts": ["Battery Energy Storage System", "Storage Duration"],
+      "confidence": "high"
+    },
+    {
+      "text": "Fidra split Thorpe Marsh into five balancing mechanism units, each with its own meters and transformers and dispatched independently, because no single buyer wants a 1.4 GW block.",
+      "kind": "mechanism",
+      "speaker": "Lisa MacKay",
+      "at": "00:07:19",
+      "quote": "each of those BMUs have their own meters, they're dispatchable entirely independently, they've got their own transformers",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "Fidra estimates that its large battery costs about a third less per megawatt to build than a 100 MW two-hour system. This is the developer's own estimate, with no cost figures given.",
+      "kind": "number",
+      "speaker": "Lisa MacKay",
+      "at": "00:08:23",
+      "quote": "we think there's about a third on a pound per megawatt basis",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lenders and offtakers spend the same effort on a small battery as on a large one, so bigger projects attract more counterparties by offering a larger ticket for the same work.",
+      "kind": "mechanism",
+      "speaker": "Lisa MacKay",
+      "at": "00:09:28",
+      "quote": "it's the same amount of effort for a small battery as it is for a big battery",
+      "concepts": ["Financial Close", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "To raise debt for Thorpe Marsh, Fidra targeted contracted revenue on 50% of the project and reached it by contracting four of the five units: one under a toll and three under floor agreements. The fifth unit is merchant.",
+      "kind": "fact",
+      "speaker": "Lisa MacKay",
+      "at": "00:10:33",
+      "quote": "we targeted 50%, and we achieved that by contracting four of the units",
+      "concepts": ["Battery Toll", "Floor and Revenue Share", "Merchant Storage", "Financial Close"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under a battery toll the offtaker pays a fixed fee and controls dispatch, which caps what the owner can earn. Under a floor the offtaker guarantees a minimum and strategy is shared. Fully merchant leaves all the risk with the owner.",
+      "kind": "mechanism",
+      "speaker": "Lisa MacKay",
+      "at": "00:19:23",
+      "quote": "your tools where you're basically just handing your battery over and you're capping what you can really earn from that",
+      "concepts": ["Battery Toll", "Floor and Revenue Share", "Merchant Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Contracts that support battery debt need a bankable counterparty, so credit strength comes first. Fidra spread its four contracts over Octopus Energy, Statkraft and EDF.",
+      "kind": "mechanism",
+      "speaker": "Lisa MacKay",
+      "at": "00:18:01",
+      "quote": "you're using that to facilitate debt, you know, you've got to have a bankable counterparty",
+      "concepts": ["Counterparty Credit Risk", "Battery Toll", "Floor and Revenue Share"],
+      "confidence": "high"
+    },
+    {
+      "text": "Negotiating and signing the four toll and floor agreements for Thorpe Marsh took about 12 months, because each counterparty has different priorities on force majeure, termination and how performance is measured.",
+      "kind": "fact",
+      "speaker": "Lisa MacKay",
+      "at": "00:20:25",
+      "quote": "to do those four agreements from starting negotiations to executing, probably took 12 months",
+      "concepts": ["Battery Toll", "Floor and Revenue Share"],
+      "confidence": "high"
+    },
+    {
+      "text": "MacKay, a former trader, thinks a merchant optimization agreement could probably pass a risk committee in a week, against about a year for tolls and floors. She would keep a merchant deal to one to three years, against seven to ten for contracted units.",
+      "kind": "opinion",
+      "speaker": "Lisa MacKay",
+      "at": "00:21:31",
+      "quote": "A merchant agreement, you can probably get through a risk committee in a in a week",
+      "concepts": ["Optimization Agreement", "Merchant Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Thorpe Marsh toll and floor contracts run seven to ten years, counted from commercial operation rather than from signing.",
+      "kind": "fact",
+      "speaker": "Lisa MacKay",
+      "at": "00:21:31",
+      "quote": "it's the length of our contracts, so we're seven to ten years",
+      "concepts": ["Battery Toll", "Floor and Revenue Share", "Commercial Operation Date"],
+      "confidence": "high"
+    },
+    {
+      "text": "Fidra asked its floor providers for a regular discussion of what they trade and why, which was new to them: they were used to owners who accepted benchmarks and set metrics.",
+      "kind": "fact",
+      "speaker": "Lisa MacKay",
+      "at": "00:22:34",
+      "quote": "on floor agreements, that was quite a change for floor providers because they were used to people saying",
+      "concepts": ["Floor and Revenue Share", "Optimization Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thorpe Marsh sits beside an existing substation and needs no reinforcement work from National Grid, which MacKay says substantially reduces the risk of late delivery.",
+      "kind": "mechanism",
+      "speaker": "Lisa MacKay",
+      "at": "00:14:44",
+      "quote": "There's no need for national grid to do reinforcement work or put in, and that really reduces the risk for our project",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "Fidra plans to add cells as the battery degrades and bring it back as close as possible to its first-day capacity. The site, about 44 football pitches, probably has room to go to four hours or more per unit.",
+      "kind": "mechanism",
+      "speaker": "Lisa MacKay",
+      "at": "00:14:44",
+      "quote": "we call augmentation and we bring it back as close as we can to its day one capacity",
+      "concepts": ["Battery Augmentation", "Cycle Aging", "Storage Duration"],
+      "confidence": "high"
+    },
+    {
+      "text": "Fidra entered its fifth Thorpe Marsh unit in Ofgem's long-duration energy storage process. If it succeeds, the unit would change from two hours to ten hours.",
+      "kind": "fact",
+      "speaker": "Lisa MacKay",
+      "at": "00:15:47",
+      "quote": "we would move that from a two-hour unit to a 10-hour unit",
+      "concepts": ["Long-Duration Energy Storage", "Storage Duration"],
+      "confidence": "high"
+    },
+    {
+      "text": "Thorpe Marsh will be staffed 24 hours a day with its own maintenance team, which MacKay believes will be a first for a battery and will improve performance. She agrees it makes no sense at 10 to 100 MW.",
+      "kind": "forecast",
+      "speaker": "Lisa MacKay",
+      "at": "00:12:37",
+      "quote": "we will have our own on-site team, which I think will lead to better battery performance",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Britain's National Wealth Fund, a public investor, took a 45% stake in Fidra beside EIG when the company raised roughly 450 million of new equity in 2025.",
+      "kind": "fact",
+      "speaker": "Lisa MacKay",
+      "at": "00:26:55",
+      "quote": "the National Wealth Fund. So they have a 45% stake",
+      "concepts": ["Sponsor Equity", "Financial Close"],
+      "confidence": "high"
+    },
+    {
+      "text": "Bringing battery trading in-house is hard to justify for now, MacKay says: the cost in people and systems is easily underestimated, and contracts of seven to ten years with floor providers add complexity. She does not rule it out.",
+      "kind": "opinion",
+      "speaker": "Lisa MacKay",
+      "at": "00:27:59",
+      "quote": "it would be wrong to underestimate how much cost, effort and people and systems you need to in-house that",
+      "concepts": ["Optimization Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Competition among third-party optimizers has pushed down their share of battery profits compared with ten years earlier, which weakens the owner's incentive to trade in-house. Porter gives no percentages.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:28:59",
+      "quote": "because that profit share that goes to the optimizer becomes much smaller, the incentive for someone to kind of bring stuff in-house is less",
+      "concepts": ["Optimization Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The battery industry should stop talking about skip rates, MacKay argues: skips happen with every technology, and the system operator NESO must sometimes make unpopular choices to keep the lights on.",
+      "kind": "opinion",
+      "speaker": "Lisa MacKay",
+      "at": "00:30:08",
+      "quote": "I think we should stop talking about skip rates",
+      "concepts": ["Skip Rate"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Thorpe Marsh battery power and energy",
+      "value": "1.4 GW, 2.8 GWh",
+      "unit": null,
+      "as_of": "2025-10",
+      "region": "Great Britain",
+      "speaker": "Ed Porter",
+      "at": "00:05:16"
+    },
+    {
+      "metric": "Equity raised for Thorpe Marsh and other Fidra projects",
+      "value": "roughly 450",
+      "unit": "million (currency not stated)",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Lisa MacKay",
+      "at": "00:05:16"
+    },
+    {
+      "metric": "National Wealth Fund stake in Fidra Energy",
+      "value": "45",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Lisa MacKay",
+      "at": "00:26:55"
+    },
+    {
+      "metric": "Fidra's long-term storage ambition",
+      "value": "about 10",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "UK and EU",
+      "speaker": "Lisa MacKay",
+      "at": "00:04:14"
+    },
+    {
+      "metric": "Build cost saving per MW against a 100 MW two-hour system, Fidra's estimate",
+      "value": "about a third",
+      "unit": null,
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Lisa MacKay",
+      "at": "00:08:23"
+    },
+    {
+      "metric": "Contracted share targeted to raise debt",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Lisa MacKay",
+      "at": "00:10:33"
+    },
+    {
+      "metric": "Length of toll and floor contracts from commercial operation",
+      "value": "7 to 10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Lisa MacKay",
+      "at": "00:21:31"
+    },
+    {
+      "metric": "Time to negotiate four route-to-market agreements",
+      "value": "about 12",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Lisa MacKay",
+      "at": "00:20:25"
+    },
+    {
+      "metric": "Largest operating battery in Great Britain, Thurrock",
+      "value": "300",
+      "unit": "MW",
+      "as_of": "2025-10-29",
+      "region": "Great Britain",
+      "speaker": "Ed Porter",
+      "at": "00:13:42"
+    },
+    {
+      "metric": "West Burton C battery",
+      "value": "500 MW, two hours",
+      "unit": null,
+      "as_of": "2025-10",
+      "region": "Great Britain",
+      "speaker": "Lisa MacKay",
+      "at": "00:25:52"
+    },
+    {
+      "metric": "Approximate site area of Thorpe Marsh",
+      "value": "about 44",
+      "unit": "football pitches",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Lisa MacKay",
+      "at": "00:14:44"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "One site, several revenue contracts",
+      "explanation": "Split a large battery into separately metered units and give each its own route to market. Tolls and floors on enough units satisfy lenders, while a merchant unit keeps upside and flexibility. A small battery has to commit to one approach.",
+      "speaker": "Lisa MacKay",
+      "at": "00:10:33"
+    },
+    {
+      "name": "Effort is fixed, ticket size is not",
+      "explanation": "Lenders, suppliers and offtakers spend roughly the same work on any deal, so a larger project draws more competition for the same effort. Scale can widen the pool of counterparties instead of straining it.",
+      "speaker": "Lisa MacKay",
+      "at": "00:24:40"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The first of five Thorpe Marsh units will be operational in July 2027.",
+      "speaker": "Lisa MacKay",
+      "at": "00:07:19",
+      "quote": "the first one will be operational in uh July 27",
+      "deadline": "2027-07"
+    },
+    {
+      "text": "All five Thorpe Marsh units will come online over about 12 months after the first one in July 2027.",
+      "speaker": "Lisa MacKay",
+      "at": "00:07:19",
+      "quote": "over a sort of 12-month period, we'll get all the way up to the kind of cascade through",
+      "deadline": "2028-07"
+    },
+    {
+      "text": "Fidra hopes to reach financial close on the 500 MW West Burton C battery in the first quarter of 2026.",
+      "speaker": "Lisa MacKay",
+      "at": "00:25:52",
+      "quote": "We hope to reach financial close in Q1 next year",
+      "deadline": "2026-03-31"
+    },
+    {
+      "text": "West Burton C will connect in 2027, later than the first Thorpe Marsh unit.",
+      "speaker": "Lisa MacKay",
+      "at": "00:25:52",
+      "quote": "that is, oh, you always catch that's 2027 as well. But later",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Skip rates in the British balancing mechanism",
+      "position": "Skips are normal across technologies and the system operator should be trusted to make dispatch decisions that do not always follow set criteria.",
+      "against": "The many people in the battery industry who, as Porter says, watch skip rates all the time",
+      "speaker": "Lisa MacKay",
+      "at": "00:30:08"
+    },
+    {
+      "topic": "Whether very large batteries are needed",
+      "position": "The grid needs large-scale storage to reach its targets, and little has been built so far.",
+      "against": "The case Porter puts in his introduction that small, privately funded batteries are nimble and connect faster without government support",
+      "speaker": "Lisa MacKay",
+      "at": "00:08:23"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Battery Toll",
+    "Floor and Revenue Share",
+    "Merchant Storage",
+    "Optimization Agreement",
+    "Counterparty Credit Risk",
+    "Commercial Operation Date",
+    "Financial Close",
+    "Battery Augmentation",
+    "Cycle Aging",
+    "Long-Duration Energy Storage",
+    "Sponsor Equity"
+  ],
+  "new_concepts": [
+    {
+      "name": "Skip Rate",
+      "definition": "In the British balancing mechanism, the share of cases in which the system operator passes over a unit that was in price order, often a battery, and instructs a more expensive one.",
+      "aliases": ["skip rates", "battery skip rate"]
+    }
+  ],
+  "entities": [
+    { "name": "Fidra Energy", "kind": "company" },
+    { "name": "Modo Energy", "kind": "company" },
+    { "name": "National Wealth Fund", "kind": "organization" },
+    { "name": "EIG", "kind": "company" },
+    { "name": "Sungrow", "kind": "company" },
+    { "name": "Octopus Energy", "kind": "company" },
+    { "name": "Statkraft", "kind": "company" },
+    { "name": "Ofgem", "kind": "agency" },
+    { "name": "National Energy System Operator", "kind": "organization" },
+    { "name": "Lisa MacKay", "kind": "person" },
+    { "name": "Ed Porter", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Transmission episode with Louise Dalton of CMS on tolls and floors",
+      "author": "Modo Energy",
+      "at": "00:11:34"
+    }
+  ],
+  "open_questions": [
+    "Will the saving of about a third per megawatt hold once Thorpe Marsh is finished and its costs are known?",
+    "Did the fifth unit win support in Ofgem's long-duration storage process, and does ten hours pay better than two?",
+    "How does contracting four of five equal units match a 50% target? MacKay does not explain how floors are counted.",
+    "Will floor providers accept daily involvement by the owner, or price it into the floor?",
+    "Does a round-the-clock site team raise availability enough to pay for itself?"
+  ]
+}

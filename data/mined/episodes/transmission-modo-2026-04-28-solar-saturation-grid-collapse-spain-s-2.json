@@ -1,0 +1,598 @@
+{
+  "episode_id": "transmission-modo-2026-04-28-solar-saturation-grid-collapse-spain-s-2",
+  "one_liner": "Modo's Pablo Martinez argues that Spain's solar has outrun its value, hydro hid the need for batteries, and gas still runs for grid stability even though it rarely clears the day-ahead market.",
+  "summary": "Ed Porter and his Modo Energy colleague Pablo Martinez Serrano explain why a sunny country with about 42 GW of utility-scale solar has under 100 MW of grid batteries. Martinez says Spain never lacked storage: pumped hydro let it go without batteries for years. Spring is now the weak point. Demand is low, two wet years have pushed hydro output up, and the solar capture price fell to 1.30 euros per MWh in February 2026, against the 30 to 35 euros he says a new project needs. Annual capture prices slid from about 42 euros two years ago to about 34 in 2025, and he expects under 30 in 2026. Building continues anyway, with a record 8 GW in 2025 and perhaps 6 GW in 2026, because stopping a project late can be worse than finishing it. Owners who can are adding batteries to reshape output and reach ancillary services, helped by 2025 rule changes, though grid charging rights for batteries were still unsettled. The talk then turns to the 2025 Iberian blackout, which Martinez puts down mainly to voltage control: oscillations, plants tripping to protect themselves, then a frequency collapse. Since then the operator has run more gas plants for stability, displacing renewables. A new voltage control market, one week old at the time, pays little, about 1 euro against about 3 in Great Britain, but gives participants priority when output is curtailed. His contrarian point follows: Spain looks free of gas in day-ahead prices, yet gas units are still called through technical restrictions, a cost that does not show in headlines.",
+  "why_it_matters": "Spain is a compact test of what happens when solar grows faster than demand and flexibility: capture prices fall well before building stops, and gas moves from the energy market into stability services. Anyone reading day-ahead prices as proof of low gas dependence should also look at redispatch volumes. Both speakers work for Modo Energy, which sells battery market data and analysis, so the storage optimism carries that interest.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "reliability-resilience",
+    "wholesale-design",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Pablo Martinez Serrano",
+      "role": "Iberia Industry Lead",
+      "org": "Modo Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "What outsiders get wrong about Spain",
+      "summary": "Abundant solar has not automatically meant good battery business, because pumped hydro already supplied flexibility."
+    },
+    {
+      "at": "00:02:11",
+      "title": "Generation mix and seasonal demand",
+      "summary": "Solar, wind, gas, hydro and nuclear capacity set against about 40 GW of peak demand, with spring as the weak season."
+    },
+    {
+      "at": "00:05:29",
+      "title": "Solar capture prices collapse",
+      "summary": "February 2026 brought 1.30 euros per MWh, far below the cost of new solar, after two very wet years."
+    },
+    {
+      "at": "00:07:36",
+      "title": "Contracts, negative prices and momentum",
+      "summary": "Fixed-price contracts move the loss to buyers, some stop paying at negative prices, and building continues regardless."
+    },
+    {
+      "at": "00:11:48",
+      "title": "The turn to co-located batteries",
+      "summary": "Solar owners look to storage to reshape output and enter ancillary markets; regulation has improved but is unfinished."
+    },
+    {
+      "at": "00:17:09",
+      "title": "What went wrong in the Iberian blackout",
+      "summary": "Voltage oscillations and protective disconnections cascaded into a loss of generation and frequency."
+    },
+    {
+      "at": "00:20:25",
+      "title": "The new voltage control market",
+      "summary": "Renewables can now earn a small payment and priority during curtailment for controlling voltage."
+    },
+    {
+      "at": "00:25:47",
+      "title": "Spain has not left gas behind",
+      "summary": "Gas units rarely clear day-ahead but are still called for grid stability through technical restrictions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Spain has close to 42 GW of utility-scale solar and about 50 GW including rooftop, against peak demand of about 40 GW.",
+      "kind": "number",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:01:00",
+      "quote": "in terms of utility scale, it's close to 42 gigawatt",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spain went a long time without battery storage because its pumped hydro fleet already supplied the flexibility that other European countries lacked.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:01:00",
+      "quote": "Spain as a country got away without having this battery energy storage for so long",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spanish solar prices collapse in spring rather than summer: summer air conditioning demand absorbs solar output, while spring demand is low.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:05:29",
+      "quote": "prices don't necessarily cross during solar hours because demand rises so much more",
+      "concepts": [
+        "Market Value of Renewable Generation",
+        "Negative Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spanish solar captured about 1.30 euros per MWh in February 2026, while Martinez puts the return a new solar site needs at 30 to 35 euros per MWh.",
+      "kind": "number",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:06:31",
+      "quote": "it would need to be in the range of 30 to 35 euros per megawatt-hour",
+      "concepts": [
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two very wet years made Iberian hydro behave like any other renewable, pushing spring prices very low, especially in solar hours.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:06:31",
+      "quote": "hydro assets um behave like any other renewable",
+      "concepts": [
+        "Conventional Hydropower",
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Older Spanish solar power purchase agreements did not necessarily account for negative prices. Under some contracts there is no settlement in those hours, so the seller drops from a strike of, say, 35 euros per MWh to zero.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:08:40",
+      "quote": "to zero the moment the price turns slightly negative",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Negative Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A fixed-price solar contract does not remove price risk, it passes it on: if a buyer pays 35 euros per MWh for power worth 1.30 on the market, the buyer takes the loss.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:09:44",
+      "quote": "yes, you are protected, but you've you've passed the risk to someone else",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spain's annual solar capture price fell from about 42 euros per MWh two years earlier to about 34 in 2025, and Martinez thought a new contract above 30 euros was very unlikely in spring 2026.",
+      "kind": "number",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:09:44",
+      "quote": "2025, the capture price was close to 34 euros per megawatt-hour",
+      "concepts": [
+        "Market Value of Renewable Generation",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar building does not stop when its economics fail. Spain added a record 8 GW in 2025 because developers have already spent so much on projects that stopping can be worse than finishing.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:10:44",
+      "quote": "it might be worse to stop completely than to bring this asset online",
+      "concepts": [
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Owners of existing Spanish solar sites are looking at adding batteries as a way out of a flooded solar profile, since storage shifts output to other hours and opens ancillary service revenue.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:11:48",
+      "quote": "existing solar assets, they're looking at um battery storage as a way out",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Co-Located Storage",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spain had less than 100 MW of grid-connected batteries in April 2026, against about 6 GW in Great Britain.",
+      "kind": "number",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:14:05",
+      "quote": "I'd say it's less than 100 megawatt of um battery storage",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spanish rule changes in 2025 favored storage and co-location, but flexible connections and the way batteries charge from the grid were still under review by the regulator in April 2026.",
+      "kind": "fact",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:14:05",
+      "quote": "this has to do with flexible connection and how those batteries charge from the grid",
+      "concepts": [
+        "Co-Located Storage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Experienced international battery investors want to move into Spain quickly, before ancillary service returns are competed away.",
+      "kind": "fact",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:16:09",
+      "quote": "let's do it as quick as possible before these markets uh cannibalize over time",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Battery Cannibalization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 Iberian blackout was mainly a voltage control failure: voltage oscillated, generators disconnected to protect themselves, which caused more voltage spikes, and the lost generation then pulled frequency down.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:17:09",
+      "quote": "the main reason behind the everyone blackout was uh voltage control and voltage issues",
+      "concepts": [
+        "Overvoltage Collapse",
+        "Voltage Stability",
+        "Grid Frequency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Spanish grid operator saw the instability before the April 2025 blackout and was acting on it. At least one gas unit was scheduled to be running about an hour after the collapse happened.",
+      "kind": "fact",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:18:12",
+      "quote": "meant to be scheduled and running one hour after the blackout happened",
+      "concepts": [
+        "Voltage Stability",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the blackout, Spain's operator kept many more gas units online because synchronous generators supply voltage control and inertia by default, at the price of displacing renewable output.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:20:25",
+      "quote": "you are displacing renewable generation from the grid in order to allocate uh those thermal generators",
+      "concepts": [
+        "Inertia",
+        "Voltage Stability",
+        "Renewable Curtailment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spain's new voltage control market pays about 1 euro for reactive service that earns close to 3 euros or pounds in Great Britain, by Martinez's figures.",
+      "kind": "number",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:23:42",
+      "quote": "So it's three to one, very, very low remuneration for the reactive service",
+      "concepts": [
+        "Reactive Power",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The main value of Spain's voltage control market is priority in redispatch: a solar plant that helps control voltage is less likely to be curtailed, so it can sell energy it would otherwise have lost.",
+      "kind": "mechanism",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:23:42",
+      "quote": "it's on the active energy that now you're able to produce that you would have otherwise lost",
+      "concepts": [
+        "Reactive Power",
+        "Renewable Curtailment",
+        "Redispatch"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spain has cut gas from day-ahead price setting, where gas plants clear only about 5 to 10% of the time, but not from the grid: gas units are still activated in large amounts through technical restrictions, especially since the blackout.",
+      "kind": "fact",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:26:57",
+      "quote": "it's just not showing on the headlines because it's not on the day-ahead market",
+      "concepts": [
+        "Redispatch",
+        "Day-Ahead Market",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When gas units are called for grid stability after the day-ahead market, they do not set the power price; their cost lands in balancing costs. Porter thinks other systems may copy this split.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:27:58",
+      "quote": "they get called on, but that doesn't set the power price",
+      "concepts": [
+        "Day-Ahead Market",
+        "Redispatch"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Utility-scale solar capacity",
+      "value": "close to 42",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:01:00"
+    },
+    {
+      "metric": "Solar capacity including rooftop",
+      "value": "about 50",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:01:00"
+    },
+    {
+      "metric": "Gas-fired capacity",
+      "value": "close to 26",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:02:11"
+    },
+    {
+      "metric": "Hydro capacity",
+      "value": "close to 18",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:02:11"
+    },
+    {
+      "metric": "Wind capacity",
+      "value": "32",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:02:11"
+    },
+    {
+      "metric": "Peak demand",
+      "value": "about 40",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:02:11"
+    },
+    {
+      "metric": "Nuclear capacity (seven reactors)",
+      "value": "7",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:03:12"
+    },
+    {
+      "metric": "Solar capture price, February",
+      "value": "1.30",
+      "unit": "euro/MWh",
+      "as_of": "2026-02",
+      "region": "Spain",
+      "speaker": "Ed Porter",
+      "at": "00:05:29"
+    },
+    {
+      "metric": "Price a new solar site needs to be profitable",
+      "value": "30 to 35",
+      "unit": "euro/MWh",
+      "as_of": "2026",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:06:31"
+    },
+    {
+      "metric": "Hours with negative prices, year to date",
+      "value": "close to 200 to 250",
+      "unit": "hours",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:08:40"
+    },
+    {
+      "metric": "Annual solar capture price, two years earlier",
+      "value": "close to 42",
+      "unit": "euro/MWh",
+      "as_of": "2024",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:09:44"
+    },
+    {
+      "metric": "Annual solar capture price",
+      "value": "close to 34",
+      "unit": "euro/MWh",
+      "as_of": "2025",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:09:44"
+    },
+    {
+      "metric": "New solar deployed in the year",
+      "value": "8",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:10:44"
+    },
+    {
+      "metric": "Grid-connected battery storage",
+      "value": "less than 100",
+      "unit": "MW",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:14:05"
+    },
+    {
+      "metric": "Grid-connected battery storage",
+      "value": "about 6",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Great Britain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:14:05"
+    },
+    {
+      "metric": "Payment for reactive power in the new voltage control market (unit garbled on air, probably per MVArh)",
+      "value": "1",
+      "unit": "euro/MVArh",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:23:42"
+    },
+    {
+      "metric": "Assets qualified in the first round of the voltage control market",
+      "value": "80",
+      "unit": "assets",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:25:47"
+    },
+    {
+      "metric": "Further assets seeking to join the voltage control market",
+      "value": "close to 300",
+      "unit": "assets",
+      "as_of": "2026-04",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:25:47"
+    },
+    {
+      "metric": "Share of time gas plants clear the day-ahead market",
+      "value": "5 to 10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Spain",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:26:57"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three phases of displacing gas",
+      "explanation": "First, gas stops being needed for energy and drops out of the day-ahead market. Second, it stays online for grid stability. Third, as renewables and batteries supply voltage and frequency services, gas may run only in rare moments with no renewable supply.",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:29:11"
+    },
+    {
+      "name": "Make a market when you lack information",
+      "explanation": "A system operator cannot know every site, technology and inverter setup that could provide a service. Opening a market for the service reveals who can supply it and at what cost.",
+      "speaker": "Ed Porter",
+      "at": "00:24:42"
+    },
+    {
+      "name": "Price risk is moved, not removed",
+      "explanation": "A fixed-price contract protects the seller only by leaving the buyer with the gap between contract and market price. To judge a saturated market, look at who holds that gap.",
+      "speaker": "Ed Porter",
+      "at": "00:09:44"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Spain's average solar capture price for 2026 will likely close below 30 euros per MWh.",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:09:44",
+      "quote": "it's likely going to close below 30",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Spain could add about another 6 GW of solar in 2026, after a record 8 GW in 2025.",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:10:44",
+      "quote": "we could see another six gigs added to the system",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Spain has decoupled from gas",
+      "position": "Gas is still very much embedded in how the Spanish grid is run; it has only left the day-ahead market and the headlines.",
+      "against": "People in Europe who point at Spain as a country that has decoupled its power from gas prices",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:26:57"
+    },
+    {
+      "topic": "Whether abundant solar makes Spain an easy battery market",
+      "position": "Lots of solar does not necessarily mean good battery business, because pumped hydro already provides storage and price dynamics differ from the rest of Europe.",
+      "against": "The common outside view that much sun and solar must mean good business for batteries",
+      "speaker": "Pablo Martinez Serrano",
+      "at": "00:01:00"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Solar",
+    "Pumped Storage Hydropower",
+    "Battery Energy Storage System",
+    "Market Value of Renewable Generation",
+    "Negative Pricing",
+    "Conventional Hydropower",
+    "Power Purchase Agreement",
+    "Hybrid Power Plant",
+    "Co-Located Storage",
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "Battery Cannibalization",
+    "Overvoltage Collapse",
+    "Voltage Stability",
+    "Grid Frequency",
+    "Combined-Cycle Gas Turbine",
+    "Inertia",
+    "Renewable Curtailment",
+    "Reactive Power",
+    "Grid-Forming Inverter",
+    "Grid-Following Inverter",
+    "Day-Ahead Market"
+  ],
+  "new_concepts": [
+    {
+      "name": "Redispatch",
+      "definition": "Changing the output of plants after the market has cleared so the grid stays within its limits; Spain calls this process technical restrictions.",
+      "aliases": [
+        "technical restrictions",
+        "re-dispatch"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    },
+    {
+      "name": "Pablo Martinez Serrano",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Porter",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Final report on the 2025 Iberian blackout (title not given on air)",
+      "author": null,
+      "at": "00:17:09"
+    }
+  ],
+  "open_questions": [
+    "Will grid charging rights for co-located batteries in Spain be settled, and on what terms?",
+    "How much do gas activations through technical restrictions cost Spanish consumers now that they no longer show in the day-ahead price?",
+    "Is about 1 euro for reactive service plus curtailment priority enough to draw grid-forming inverters into Spain's voltage control market?",
+    "How will gas plants be paid if they are needed only a few times a year: capacity market, strategic reserve or something else?",
+    "How long will solar developers keep building once capture prices sit below the cost of new projects?"
+  ]
+}

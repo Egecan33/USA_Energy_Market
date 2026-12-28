@@ -1,0 +1,624 @@
+{
+  "episode_id": "volts-2024-12-13-time-to-stop-taking-hydropower-for",
+  "one_liner": "The US hydropower lobby argues that the existing fleet is at risk: license terms are ending in a wave, renewal typically takes about eight years, markets underpay reliability services, and tax credits reward only new capacity.",
+  "summary": "David Roberts talks with Malcolm Woolf, who heads the National Hydropower Association, and Connor Nelson, author of its recent paper. They present hydropower as clean firm power that already exists: 80 GW of generation and 22 GW of pumped storage, 6.2% of US electricity, but 40% of black start resources and 96% of storage. Roberts points out that a federal report shows almost all dams due for relicensing are applying. Woolf answers that starting the process does not mean finishing it. Relicensing takes about eight years and often more than ten, with unknown cost, and owners can turn off the powerhouse and keep the dam. About 65 mostly small facilities gave up licenses in a dozen years, and 16 to 17 GW in some 450 projects come up by 2035. He blames agencies that study in series and add conditions unrelated to power. Nelson adds that markets pay for services such as voltage support through uplift or not at all, so prices do not reward them. Woolf says the Inflation Reduction Act pays only for new hydropower, and wants credits for repowering, dam safety and environmental upgrades. Growth would come from adding turbines to existing dams, about 13 GW by a federal estimate, and from pumped storage that does not use a river, where over 90 projects and 50 GW have been proposed. He expects most of those not to be built. The last US pumped storage plant opened twenty years ago, and both he and Roberts accept that none will be ready for the near-term data center boom.",
+  "why_it_matters": "It frames hydropower as a retention problem like nuclear, with a wave of license decisions to watch through 2035. All the evidence comes from the industry's trade group: the claim of coming large retirements is a fear, not a trend, since surrenders so far are mostly small plants. The host mentions complaints about ecology and methane, but they are not examined.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "storage-flexibility",
+    "regulation-institutions",
+    "reliability-resilience",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Malcolm Woolf",
+      "role": "CEO",
+      "org": "National Hydropower Association"
+    },
+    {
+      "name": "Connor Nelson",
+      "role": "Author of the National Hydropower Association paper discussed",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0007",
+      "title": "What hydropower does today",
+      "summary": "Woolf gives the size of the fleet and argues it is needed for reliability despite a small share of energy."
+    },
+    {
+      "at": "p0014",
+      "title": "Inertia, voltage and black start",
+      "summary": "Nelson explains the grid services that come from spinning turbines and a stored fuel."
+    },
+    {
+      "at": "p0029",
+      "title": "Is the fleet really at risk",
+      "summary": "Roberts raises high application rates; Woolf separates starting a relicensing process from completing it."
+    },
+    {
+      "at": "p0048",
+      "title": "Why licensing takes so long",
+      "summary": "Dozens of entities, studies in series and unrelated conditions raise cost and uncertainty."
+    },
+    {
+      "at": "p0074",
+      "title": "Market pay for reliability services",
+      "summary": "Uplift payments and unpaid services mean that prices do not signal the value of flexible hydropower."
+    },
+    {
+      "at": "p0086",
+      "title": "What the tax credits leave out",
+      "summary": "Inflation Reduction Act incentives cover new capacity and not repowering, dam safety or environmental work."
+    },
+    {
+      "at": "p0100",
+      "title": "Climate and water",
+      "summary": "Woolf cites national lab studies on drought output and long-term US hydropower."
+    },
+    {
+      "at": "p0108",
+      "title": "Power for dams that have none",
+      "summary": "About 13 GW could be added to existing dams, many owned by the Army Corps of Engineers."
+    },
+    {
+      "at": "p0133",
+      "title": "The pumped storage pipeline",
+      "summary": "Closed-loop projects and old mines widen the options, but licensing, financing and scale limit them."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The United States has about 80 GW of conventional hydropower and 22 GW of pumped storage, and pumped storage makes up 96% of the nation's energy storage by the trade group's count in late 2024.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "p0007",
+      "quote": "There's another 22 gigawatts of pump storage which provides long-duration energy storage. So, I think we're 96% of the nation's energy storage today",
+      "concepts": [
+        "Conventional Hydropower",
+        "Pumped Storage Hydropower",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydropower supplies only 6.2% of US electricity but 40% of the nation's black start resources, the plants that can restart a grid without outside power.",
+      "kind": "number",
+      "speaker": "Connor Nelson",
+      "at": "p0016",
+      "quote": "it's 40% of our nation's black start resources, and the rest of it is pretty much just fossil fuels and natural gas",
+      "concepts": [
+        "Black Start Service",
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hydropower's large spinning turbines give the grid inertia, frequency support and voltage control much as fossil plants do, services that become scarcer as coal and nuclear plants retire.",
+      "kind": "mechanism",
+      "speaker": "Connor Nelson",
+      "at": "p0014",
+      "quote": "that inertia really helps with sort of keeping the grid at a healthy frequency",
+      "concepts": [
+        "Inertia",
+        "Ancillary Service",
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A national lab study, as Woolf recalls it, found that the existing dispatchable hydropower fleet can support about 144 GW of variable wind and solar.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "p0026",
+      "quote": "it was 144 gigawatts of variable renewables",
+      "concepts": [
+        "Clean Firm Power",
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only about 2,500 of 90,000 US dams, or 3%, generate power. If a powerhouse closes, the dam usually stays for water storage or flood control and its safety costs move to farmers or local communities.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "p0032",
+      "quote": "97% of the nation's dams are not used for power generation",
+      "concepts": [
+        "Conventional Hydropower",
+        "Hydropower Relicensing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Relicensing a US hydropower plant typically takes about eight years and can take ten or more, and owners start without knowing the time, the cost or whether they will be ordered to spend hundreds of millions of dollars.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "p0040",
+      "quote": "It typically takes about eight years, but in many cases, it can take a decade or longer",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Applying for a new license does not mean a hydropower plant will continue: after a long process the owner can decide the conditions are not worth it and turn off the powerhouse, so high application rates hide risk, Woolf argues.",
+      "kind": "mechanism",
+      "speaker": "Malcolm Woolf",
+      "at": "p0040",
+      "quote": "just because you start the process doesn't mean that at the end of it you say",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 65 US hydropower facilities, mostly smaller ones, voluntarily surrendered their licenses in the dozen years to 2024, and the pace was rising, according to the trade group.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "p0044",
+      "quote": "about 65 facilities have chosen to voluntarily surrender their license in the last dozen years",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some 16 to 17 GW of US hydropower in about 450 projects comes up for relicensing between 2024 and 2035, by Woolf's figures.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "p0044",
+      "quote": "I think it's 16 or 17 gigawatts of facilities over 450 projects",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because hydropower licenses come up only about once in 50 years, states and localities use them to win unrelated benefits, Woolf says, a cost that owners cannot carry against cheap wind and solar.",
+      "kind": "opinion",
+      "speaker": "Malcolm Woolf",
+      "at": "p0048",
+      "quote": "the states and localities often use it as an opportunity to achieve all sorts of other valuable public policy means that have nothing to do with the facility",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US agencies often study a hydropower license in series, each waiting for another's analysis to finish; Woolf wants a joint study plan agreed at the start and binding on every level of government.",
+      "kind": "mechanism",
+      "speaker": "Malcolm Woolf",
+      "at": "p0070",
+      "quote": "One agency does its study, its NEPA analysis of one species, and the other agency won't begin until that one's done",
+      "concepts": [
+        "Hydropower Relicensing",
+        "Environmental Impact Statement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydropower's reliability services are often paid through uplift, outside market prices, or not paid at all, so the market sends no signal to keep plants that provide them; Nelson puts uplift near 50% of such pay in ISO New England.",
+      "kind": "mechanism",
+      "speaker": "Connor Nelson",
+      "at": "p0074",
+      "quote": "almost 50% of their ancillary service compensation is uplift for hydropower",
+      "concepts": [
+        "Uplift",
+        "Ancillary Service",
+        "Reactive Power",
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One hydropower owner told Woolf that the quarterly black start tests at its plant cost more than PJM pays for the service.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "p0080",
+      "quote": "the quarterly tests cost them even more than they get from PJM for providing the service",
+      "concepts": [
+        "Black Start Service"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Fast ramping wears out hydropower equipment and has opportunity costs, and Nelson says most US regional markets do not reflect those costs in what they pay.",
+      "kind": "mechanism",
+      "speaker": "Connor Nelson",
+      "at": "p0082",
+      "quote": "being able to ramp up your generation in as little as 10 minutes, does come at a cost",
+      "concepts": [
+        "Cycling Cost",
+        "Ramp Rate",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Inflation Reduction Act credits reward only new hydropower capacity: raising a plant from 100 MW to 150 MW earns credit on 50 MW, while replacing an old turbine at the same capacity earns none.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "p0090",
+      "quote": "there'd be no net increase and you wouldn't get any incentive",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit",
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Adding turbines to existing US dams that have none could supply about 13 GW, by a federal estimate, and 88 of the 100 best sites belong to the Army Corps of Engineers, for which power is a low priority, Woolf says.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "p0108",
+      "quote": "using existing infrastructure, you could add about 13 gigawatts of generation",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Licensing risk keeps private money out of early hydropower development: a national lab survey found 91% of investors uninterested in early-stage projects, mostly for that reason, according to Nelson.",
+      "kind": "number",
+      "speaker": "Connor Nelson",
+      "at": "p0117",
+      "quote": "91% of them were uninterested in early-stage investments in projects, mostly due to the uncertainty associated with licensing",
+      "concepts": [
+        "Development Capital",
+        "Hydropower Relicensing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over 90 new pumped storage projects totaling more than 50 GW were before FERC in late 2024, but Woolf does not expect most to be built, and none opened in the United States in the previous 20 years.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "p0137",
+      "quote": "there are over 90 projects proposed at the FERC queue for new pump storage projects",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Development Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Closed-loop pumped storage reuses one fill of water between two reservoirs away from any river, which widens the choice of sites and avoids much of the ecological study that a river dam needs.",
+      "kind": "mechanism",
+      "speaker": "Malcolm Woolf",
+      "at": "p0139",
+      "quote": "once we fill the pump storage facility the first time, we're really just moving the water from either one reservoir to another",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nelson says pumped storage at a scale of about 1,000 MW beats most chemical batteries on cost per kWh, but it needs that scale and a long lead time to make sense.",
+      "kind": "opinion",
+      "speaker": "Connor Nelson",
+      "at": "p0154",
+      "quote": "the actual cost in terms of dollars per kilowatt-hours really is outperforming most chemical battery storage",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Levelized Cost of Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "During the Western megadrought the region's hydropower still produced 80% of its average, according to a national lab study cited by Woolf, who adds that a drought in one area is not a drought in another.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "p0100",
+      "quote": "the region's hydropower sustained 80% of its average generating capacity",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US conventional hydropower capacity",
+      "value": "80",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0007"
+    },
+    {
+      "metric": "US pumped storage capacity",
+      "value": "22",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0007"
+    },
+    {
+      "metric": "Hydropower share of US electricity generation",
+      "value": "6.2",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0008"
+    },
+    {
+      "metric": "Hydropower share of US black start resources",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Connor Nelson",
+      "at": "p0016"
+    },
+    {
+      "metric": "US dams, total",
+      "value": "90,000",
+      "unit": "dams",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0032"
+    },
+    {
+      "metric": "US dams with hydropower",
+      "value": "2,500",
+      "unit": "facilities",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0032"
+    },
+    {
+      "metric": "Typical relicensing time",
+      "value": "about 8",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0040"
+    },
+    {
+      "metric": "Hydropower licenses voluntarily surrendered in the last dozen years",
+      "value": "about 65",
+      "unit": "facilities",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0044"
+    },
+    {
+      "metric": "Hydropower capacity due for relicensing by 2035",
+      "value": "16 to 17",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0044"
+    },
+    {
+      "metric": "Inflation Reduction Act money for existing nuclear plants, as recalled",
+      "value": "30",
+      "unit": "billion $",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0052"
+    },
+    {
+      "metric": "Generation that could be added to existing dams, federal estimate",
+      "value": "about 13",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0108"
+    },
+    {
+      "metric": "Potential for new pumped storage, federal estimate",
+      "value": "36",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0133"
+    },
+    {
+      "metric": "Proposed pumped storage before FERC",
+      "value": "over 50",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "p0137"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Starting is not finishing",
+      "explanation": "When a process is long, costly and uncertain, the share of owners who enter it says little about how many assets survive it. Look at completions and surrenders, not applications.",
+      "speaker": "Malcolm Woolf",
+      "at": "p0040"
+    },
+    {
+      "name": "The once-in-50-years ask",
+      "explanation": "A permit that comes up very rarely attracts every unmet demand of the bodies that can block it. Rarity itself makes the process heavier, whatever the project's real impact.",
+      "speaker": "Malcolm Woolf",
+      "at": "p0048"
+    },
+    {
+      "name": "Process by footprint",
+      "explanation": "Match the length of review to the physical impact: a new river dam, a turbine on an existing dam and a closed-loop pumped storage site off any river should not face the same timeline.",
+      "speaker": "Malcolm Woolf",
+      "at": "p0125"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Most of the more than 90 pumped storage projects proposed at FERC in late 2024 will not be built.",
+      "speaker": "Malcolm Woolf",
+      "at": "p0139",
+      "quote": "I don't expect most of those to get built",
+      "deadline": null
+    },
+    {
+      "text": "US hydropower output will rise over the next 50 years under climate change, according to a national lab study cited by Woolf.",
+      "speaker": "Malcolm Woolf",
+      "at": "p0100",
+      "quote": "they found that in the next 50 years, you should expect more",
+      "deadline": "2074"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the existing hydropower fleet is in danger",
+      "position": "Owners who apply may still give up at the end of the process, so gigawatt-scale retirements are possible.",
+      "against": "The reading, raised by David Roberts from a federal report, that almost all dams due for relicensing are applying",
+      "speaker": "Malcolm Woolf",
+      "at": "p0030"
+    },
+    {
+      "topic": "Why so few US dams generate power",
+      "position": "The main barrier is Corps of Engineers priorities and licensing uncertainty, not necessarily economics.",
+      "against": "David Roberts's suggestion that the sites are simply not economic",
+      "speaker": "Malcolm Woolf",
+      "at": "p0114"
+    }
+  ],
+  "concepts": [
+    "Conventional Hydropower",
+    "Pumped Storage Hydropower",
+    "Hydropower Relicensing",
+    "Clean Firm Power",
+    "Black Start Service",
+    "Inertia",
+    "Ancillary Service",
+    "Reactive Power",
+    "Uplift",
+    "Cycling Cost",
+    "Price Formation",
+    "Technology-Neutral Clean Electricity Credit",
+    "Long-Duration Energy Storage",
+    "Effective Load Carrying Capability",
+    "Environmental Impact Statement",
+    "Ramp Rate",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Development Capital",
+    "Development Pipeline",
+    "Levelized Cost of Storage"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Powered Dam",
+      "definition": "Existing dam built for water storage, flood control, irrigation or navigation that has no generating equipment and could be fitted with turbines without a new barrier on the river.",
+      "aliases": [
+        "non-power dam",
+        "NPD",
+        "dam retrofit"
+      ]
+    },
+    {
+      "name": "Closed-Loop Pumped Storage",
+      "definition": "Pumped storage that moves the same water between two reservoirs not connected to a natural river, which widens site choice and reduces ecological effects compared with river-based plants.",
+      "aliases": [
+        "off-river pumped storage",
+        "closed-loop PSH"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "National Hydropower Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Malcolm Woolf",
+      "kind": "person"
+    },
+    {
+      "name": "Connor Nelson",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Army Corps of Engineers",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "American Rivers",
+      "kind": "organization"
+    },
+    {
+      "name": "Lewis Ridge Pumped Storage",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "National Hydropower Association paper on hydropower, reliability and relicensing risk",
+      "author": "Connor Nelson",
+      "at": "p0002"
+    },
+    {
+      "kind": "report",
+      "title": "Department of Energy report on the state of US hydropower",
+      "author": "US Department of Energy",
+      "at": "p0029"
+    },
+    {
+      "kind": "report",
+      "title": "National lab study of Western hydropower output during the megadrought",
+      "author": "Pacific Northwest National Laboratory",
+      "at": "p0100"
+    },
+    {
+      "kind": "report",
+      "title": "National lab research on private investment in hydropower",
+      "author": "National Renewable Energy Laboratory",
+      "at": "p0117"
+    }
+  ],
+  "open_questions": [
+    "How many of the larger plants due for relicensing by 2035 will finish the process, and on what terms?",
+    "What would hydropower earn if inertia, reactive power and black start were priced in the market instead of through uplift?",
+    "Can batteries and grid-forming inverters supply the same services before the relicensing wave passes?",
+    "Will any of the licensed pumped storage projects find financing and a buyer?"
+  ]
+}

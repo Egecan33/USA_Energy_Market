@@ -1,0 +1,328 @@
+{
+  "episode_id": "usea-power-sector-2025-02-18-usea-power-sector-podcast-episode-114",
+  "one_liner": "Early in the second Trump administration, former FERC chair Jon Wellinghoff argues that red-state factories and slim majorities will protect clean energy tax credits, and that load growth will keep pressure on FERC.",
+  "summary": "Herman Trabish asks former FERC chair Jon Wellinghoff, now head of the consultancy GridPolicy, what the new administration and Congress will mean for the power sector. Wellinghoff does not expect the federal clean energy tax credits to change. He gives three reasons: the industries have momentum, that momentum has become factories and jobs in Republican states, and any change needs an act of Congress, where the majorities are slim. Even without subsidies, he argues, wind and solar cost less than the alternatives, so buyers will seek them out. His examples are a data center that would not pay 10 cents per kilowatt-hour for coal power when wind costs six, manufacturers that put wind turbines beside their plants, and Nevada casinos that use retail access to sign contracts with solar farms. On the new technology-neutral credit he hopes for progress in advanced geothermal, which he notes the incoming energy secretary also favors. On permitting and markets he says FERC's work is unfinished. Large projects need faster interconnection, and distributed resources need the market access that Order 2222 promised, though MISO has been given until 2029 to comply. He warns that the new FERC chairman, Mark Christie, defers to the states, which could slow these efforts, but he expects data centers and reliability fears to keep pressure on both FERC and Congress. Load flexibility, he adds, could take care of much of the problem at extreme weather peaks. The interview is short and friendly, the host shares the guest's outlook, and nobody presses the opposing case on cost or on politics.",
+  "why_it_matters": "It records how an experienced regulator read the politics of clean energy credits in early 2025: jobs in Republican districts were expected to protect them. Outside the episode, Congress cut many of these credits back in the One Big Beautiful Bill Act of July 2025, so the central forecast did not hold. That makes the interview more useful as a test of the red-state jobs argument than as guidance. His cost comparisons are illustrations without sources.",
+  "signal": 2,
+  "pillars": [
+    "federal-policy-tax",
+    "regulation-institutions",
+    "transmission-interconnection",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Jon Wellinghoff",
+      "role": "CEO; former chair of the Federal Energy Regulatory Commission",
+      "org": "GridPolicy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:12",
+      "title": "Will the tax credits survive",
+      "summary": "Wellinghoff expects no change, citing momentum, factories in Republican states and slim majorities in Congress."
+    },
+    {
+      "at": "00:05:01",
+      "title": "Cost as the stronger driver",
+      "summary": "He argues that wind and solar beat the alternatives without subsidies, so data centers, manufacturers and casinos will seek them."
+    },
+    {
+      "at": "00:08:13",
+      "title": "Technology-neutral credit and geothermal",
+      "summary": "He hopes the new credit helps advanced geothermal, which the incoming energy secretary also supports."
+    },
+    {
+      "at": "00:10:21",
+      "title": "Permitting, interconnection and Order 2222",
+      "summary": "FERC has started reform but not finished it, and distributed resources still lack full market access."
+    },
+    {
+      "at": "00:12:23",
+      "title": "A FERC that defers to states",
+      "summary": "Chairman Christie's approach may slow reform, while data centers and reliability events push the other way."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In early 2025 Wellinghoff expected no change to federal tax credits for renewable resources and electric vehicles, because the industries had built momentum and many factories stood in Republican states.",
+      "kind": "forecast",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:01:12",
+      "quote": "I don't think that there will be a change in the current tax credits and incentives",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Because the credits are written into statute, removing them requires an act of Congress, which Wellinghoff judged difficult given the slim Republican majorities.",
+      "kind": "mechanism",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:03:15",
+      "quote": "a difficult thing to do given the the slim majorities",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wellinghoff argues that wind and solar are cheaper than the alternatives even without federal subsidies, so load growth would drive investment to them. He illustrates with coal power at 10 cents/kWh against wind at six, without citing a source.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:05:01",
+      "quote": "even without without any subsidies from the federal government are less expensive than the alternatives",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some manufacturers, such as Whirlpool, work with a developer to put wind turbines on or next to their plants and net meter the output, which Wellinghoff says costs less than utility power.",
+      "kind": "fact",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:06:05",
+      "quote": "net meter them into the facility, bypassing the utility entirely",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nevada lets customers of 1 MW or more buy power from suppliers other than the utility, and many casinos in the south of the state have used this to sign power purchase agreements with large solar farms.",
+      "kind": "fact",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:07:11",
+      "quote": "in Nevada we have retail access for customers of one megawatt or more",
+      "concepts": [
+        "Retail Choice",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wellinghoff sees advanced geothermal as a promising source of power around the clock, with room to increase the resource and lower its price significantly, and notes that Chris Wright, then the nominee for energy secretary, also favors it.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:09:17",
+      "quote": "drive down prices significantly for a resource that can provide power 24-7",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC has started on permitting and transmission reform with orders such as Order 1920, but Wellinghoff says the job is not finished and that faster interconnection is needed to serve data centers and rising summer cooling load.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:10:21",
+      "quote": "started down that road, but I don't think the job's finished",
+      "concepts": [
+        "Long-Term Regional Transmission Planning",
+        "Interconnection Queue",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large projects in interconnection queues and distributed resources both need a way in. Rooftop solar, small batteries, demand response and load control can add significantly to reliability if Order 2222 gives them real access to markets.",
+      "kind": "mechanism",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:11:22",
+      "quote": "access to uh market opportunities for uh rooftop solar, for uh small-scale batteries, for demand response and load control",
+      "concepts": [
+        "DER Aggregation",
+        "Distributed Energy Resource",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC let MISO extend its implementation of Order 2222, which opens wholesale markets to distributed energy aggregations, to 2029.",
+      "kind": "fact",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:12:23",
+      "quote": "extend its implementation time to 2029",
+      "concepts": [
+        "DER Aggregation",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Chairman Mark Christie, a former Virginia state regulator, is deferential to the states, which Wellinghoff says could slow federal work on interconnection and distributed resources.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:13:40",
+      "quote": "So that could uh slow down these efforts overall",
+      "concepts": [
+        "DER Aggregation",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load flexibility and other demand-side resources could deal with a large part of the problem during short, very high demand peaks caused by extreme weather.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:14:57",
+      "quote": "integration of more demand-side resources like load flexibility",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Minimum load for retail access in Nevada",
+      "value": "1",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Nevada",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:07:11"
+    },
+    {
+      "metric": "Illustrative price of power from a coal plant",
+      "value": "10",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:05:01"
+    },
+    {
+      "metric": "Illustrative price of power from a wind farm",
+      "value": "6",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:05:01"
+    },
+    {
+      "metric": "MISO deadline to implement Order 2222 after the extension",
+      "value": "2029",
+      "unit": "year",
+      "as_of": "2025",
+      "region": "MISO",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:12:23"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Factories as political insurance",
+      "explanation": "A federal incentive becomes harder to remove once it has produced plants and jobs in the districts of lawmakers who might otherwise oppose it, because each repeal vote then has a local cost. The argument predicts resistance, not certain survival.",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:03:15"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Federal tax credits and incentives for renewable resources and electric vehicles will not be changed under the new administration and Congress.",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:01:12",
+      "quote": "I don't think that there will be a change in the current tax credits and incentives",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether clean energy is expensive",
+      "position": "Wind and solar are the lowest-cost resources even without subsidies, as large buyers in Nevada show.",
+      "against": "Claims during and after the 2024 election that clean energy raises prices, as Trabish describes them",
+      "speaker": "Jon Wellinghoff",
+      "at": "00:07:11"
+    }
+  ],
+  "concepts": [
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Technology-Neutral Clean Electricity Credit",
+    "Levelized Cost of Energy",
+    "Load Growth",
+    "Data Center",
+    "Retail Choice",
+    "Power Purchase Agreement",
+    "Behind-the-Meter Generation",
+    "Net Energy Metering",
+    "Enhanced Geothermal System",
+    "Long-Term Regional Transmission Planning",
+    "Interconnection Queue",
+    "DER Aggregation",
+    "Distributed Energy Resource",
+    "Demand Response",
+    "Load Flexibility"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Jon Wellinghoff",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    },
+    {
+      "name": "Mark Christie",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "GridPolicy",
+      "kind": "company"
+    },
+    {
+      "name": "United States Energy Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Why did factories and jobs in Republican districts not protect the clean energy credits in the way Wellinghoff expected?",
+    "Will MISO meet its 2029 date for opening markets to distributed energy aggregations under Order 2222?",
+    "How much of an extreme weather peak could flexible load cover in practice, and in which regions?"
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "episode_id": "open-circuit-2025-09-19-electricity-is-the-new-price-of",
+  "one_liner": "Charles Hua of PowerLines says grid spending, not generation, drove most of the last five years' bill increases; Jigar Shah doubts that better-informed regulators will be allowed to choose the cheaper fixes.",
+  "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton talk with Charles Hua, whose group PowerLines campaigns for utility regulation reform. Hua says 80 million Americans struggle with utility bills and that utilities asked for a record $29 billion of rate increases in the first half of 2025. Politicians blame renewables, data centers or President Trump, but he says most of the past five years' increase came from transmission and distribution, with extreme weather and volatile gas prices adding to it. He warns that the next five years may differ, because utilities now propose many new power plants. The cause underneath, for him, is oversight: small, underfunded commissions face companies with vast budgets, distribution spending is hard to see, and load forecasts such as PJM's go largely untested. Hamilton adds that regulators cannot check the utilities' models. Shah disputes the remedy. Educating commissioners will not be enough, he argues, because running the existing grid harder with batteries and flexible demand is not politically acceptable, whatever the evidence, and nobody now supplies the permission. Hua answers that affordability is creating that permission, as governors, legislators and candidates in New Jersey, Virginia and Georgia respond to voters. Lacey expects the issue to turn partisan; Hua hopes distribution can stay out of that. Asked how to cut bills by 20% by 2030, Shah would limit physical upgrades and require new loads to be flexible for some hours. Hua would raise grid utilization above its present 50 to 55% and have every state write an affordability plan. Hamilton stresses energy efficiency and points to New York's penalties for poor utility performance. Nobody shows the arithmetic behind the 20% target.",
+  "why_it_matters": "It directs attention from the generation debate to distribution spending, which state commissions control and which is hard to see into. The exchange between Hua and Shah is the useful part, since it separates two explanations for inaction that call for different remedies: regulators lacking information and staff, or lacking political cover. Hua leads an advocacy group, Shah invests in clean energy, and Hamilton had just launched the Common Charge coalition, so all three favor distributed and demand-side answers; no utility or regulator was on air.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "regulation-institutions",
+    "utilities-finance",
+    "demand-load-growth",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Charles Hua",
+      "role": "Founder and executive director",
+      "org": "PowerLines"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:06:08",
+      "title": "Why utility regulation",
+      "summary": "Hua describes about 200 commissioners who oversee more than $200 billion a year in utility spending and are little known."
+    },
+    {
+      "at": "00:10:08",
+      "title": "How bad it is",
+      "summary": "Shah and Hua give figures on late bills, struggling households and record rate requests."
+    },
+    {
+      "at": "00:15:08",
+      "title": "What drove bills up",
+      "summary": "Hua points to transmission and distribution, extreme weather and gas prices, and says the next five years may differ."
+    },
+    {
+      "at": "00:20:48",
+      "title": "Planning and load forecasts",
+      "summary": "Weak distribution planning, stacked utility load forecasts in PJM and stale gas plant costs feed poor decisions."
+    },
+    {
+      "at": "00:23:50",
+      "title": "Underfunded regulators or missing permission",
+      "summary": "Hamilton and Hua want better-resourced commissions; Shah says the cheaper answers are politically off limits."
+    },
+    {
+      "at": "00:35:23",
+      "title": "Who voters blame",
+      "summary": "A Heatmap poll shows people of both parties faulting demand growth, local utilities and state government."
+    },
+    {
+      "at": "00:40:41",
+      "title": "Electricity prices as an election issue",
+      "summary": "New Jersey, Virginia and Georgia races in 2025 preview the 2026 midterms, and the panel differs on whether the issue stays bipartisan."
+    },
+    {
+      "at": "00:55:51",
+      "title": "Cutting bills 20% by 2030",
+      "summary": "Flexible connections, better utilization, energy efficiency, performance penalties and state affordability plans."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 200 US public utility commissioners oversee more than $200 billion a year in utility spending, yet few people even in the energy industry can name the ones in their own state.",
+      "kind": "number",
+      "speaker": "Charles Hua",
+      "at": "00:06:08",
+      "quote": "these 200 people, they oversee at this point more than $200 billion a year in utility spending",
+      "concepts": [
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jigar Shah compares Western wholesale power at 4 cents per kWh with Southern California Edison's 35-cent retail rate and concludes that generation is less than 10% of the bill. By simple division 4 of 35 cents is about 11%, so his share is approximate.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:10:08",
+      "quote": "Southern California Edison charges 35 cents a kilowatt hour and has a 10% rate increase going in to effect next week",
+      "concepts": [
+        "Average Retail Price",
+        "Delivery Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One in six US households is late on at least one energy bill, Jigar Shah says, a situation he dates from 2022.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:10:08",
+      "quote": "one of every six households in the United States now is late on at least one energy bill",
+      "concepts": [
+        "Utility Arrearage",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By PowerLines' own definition, about 80 million Americans struggle to pay utility bills, meaning they trade off food, healthcare or other essentials to keep the lights on.",
+      "kind": "number",
+      "speaker": "Charles Hua",
+      "at": "00:11:46",
+      "quote": "we define it as 80 million Americans that are struggling to pay their utility bills",
+      "concepts": [
+        "Energy Insecurity",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US utility rate increase requests totaled $29 billion in the first half of 2025, a record and almost two and a half times the same period of 2024, according to PowerLines.",
+      "kind": "number",
+      "speaker": "Charles Hua",
+      "at": "00:11:46",
+      "quote": "in the first half of 2025, we found that utility rate increase requests total $29 billion, which set a record for any year",
+      "concepts": [
+        "Rate Request",
+        "General Rate Case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most of the rise in US utility bills over roughly the last five years came from transmission and distribution infrastructure and not from generation, Charles Hua says.",
+      "kind": "fact",
+      "speaker": "Charles Hua",
+      "at": "00:15:08",
+      "quote": "the bulk of what's driven up utility bills and electricity prices of the last call it 5 years is not really tied to generation so much",
+      "concepts": [
+        "Residential Electric Bill",
+        "Delivery Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distribution made up 44% of all US utility capital spending, according to a 2023 Lawrence Berkeley National Laboratory study that Charles Hua cites, and it falls entirely under state commissions.",
+      "kind": "number",
+      "speaker": "Charles Hua",
+      "at": "00:15:08",
+      "quote": "distribution capital spend accounted for 44% of all utility capital spending",
+      "concepts": [
+        "Delivery Charge",
+        "Rate Base",
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The causes of US bill increases in the next five years may differ from the last five, because utilities are proposing an unprecedented amount of new power plant construction, Charles Hua cautions.",
+      "kind": "opinion",
+      "speaker": "Charles Hua",
+      "at": "00:15:08",
+      "quote": "there might be a different set of reasons why bills go up in the next 5 years",
+      "concepts": [
+        "Residential Electric Bill",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Investor-owned utilities respond to rate base, return on equity and, more recently, AI hype in the form of announcements about meeting new demand, which adds some irrationality to spending decisions, in Charles Hua's account.",
+      "kind": "mechanism",
+      "speaker": "Charles Hua",
+      "at": "00:17:09",
+      "quote": "a function of capital spend, um what your return on equity is, and and I would say there's now a third variable, which is AI hype",
+      "concepts": [
+        "Rate Base",
+        "Authorized Return on Equity",
+        "Investor-Owned Utility",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Charles Hua finds it highly suspect that data centers would make up 30 of 32 GW of new PJM load by 2030, since utility load forecasts are stacked on top of each other without enough commission scrutiny.",
+      "kind": "opinion",
+      "speaker": "Charles Hua",
+      "at": "00:22:35",
+      "quote": "30 out of 32 gawatt, roughly 94% of new load by the end of the decade is only data centers. I think that's potentially highly suspect",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A combined-cycle gas plant's assumed cost can be out of date before an integrated resource plan is finished: estimates of $1,500 per kW had already risen significantly by September 2025, Charles Hua says.",
+      "kind": "fact",
+      "speaker": "Charles Hua",
+      "at": "00:22:35",
+      "quote": "estimates of $1,500 a kilowatt when that by now has significantly increased",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Duke's annual revenue is about $29 billion and the North Carolina commission's budget is around $10 million, a ratio of roughly 3,000 to 1 that Charles Hua offers as a sense of scale and not a like-for-like comparison.",
+      "kind": "number",
+      "speaker": "Charles Hua",
+      "at": "00:24:52",
+      "quote": "the annual revenues of Duke is approximately 29 billion and the annual budget for the North Carolina PUC is around 10 million",
+      "concepts": [
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities present integrated resource plan data in what amount to black boxes, and commissions lack the staff and consultants to check it, Katherine Hamilton argues.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:23:50",
+      "quote": "the regulatory body does not even have the resources to be able to check the work",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah argues that regulators know how to raise use of the existing grid but lack political permission to do it at scale, so pilots are allowed and mainstream use is not; more education will not change that.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:27:21",
+      "quote": "We can pilot it 100%. Let's do a pilot, but you are not allowed for that to be the mainstream way that you actually manage the grid",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Public Utility Commission",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Governors appoint utility commissioners in roughly 40 states and voters elect them in about 10, and many governors have historically given these appointments little thought.",
+      "kind": "fact",
+      "speaker": "Charles Hua",
+      "at": "00:28:44",
+      "quote": "in 40 states approximately, governors are the ones that are appointing PUC commissioners and in 10 states that are elected",
+      "concepts": [
+        "Public Utility Commission",
+        "Elected Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Georgia's 2025 utility commission primary drew 3% turnout even though the state's utility bills had risen 33% in two years, Charles Hua says.",
+      "kind": "number",
+      "speaker": "Charles Hua",
+      "at": "00:44:00",
+      "quote": "voter turnout was 3%. I mean, people don't know that these public service commissions exist. And that's a state where utility bills have increased 33% of the last two years",
+      "concepts": [
+        "Elected Utility Commission",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "No US state is a model for regulating utilities well on affordability in 2025, according to Charles Hua, who wants every state to write a utility affordability action plan.",
+      "kind": "opinion",
+      "speaker": "Charles Hua",
+      "at": "00:47:30",
+      "quote": "There is no single state that's doing this well",
+      "concepts": [
+        "Energy Affordability",
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah says studies show the US could absorb 3.5% annual load growth for a long time without major transmission and distribution upgrades, if new loads such as data centers agree to be flexible for about 150 hours a year. He names no study.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:55:51",
+      "quote": "we can absorb 3.5% load growth every single year for a long time without upgrading significantly our transmission distribution",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US grid utilization is about 50 to 55% depending on the market, per a Duke paper by Tyler Norris, and Charles Hua argues that raising it to 60 or 70% would put significant downward pressure on rates.",
+      "kind": "number",
+      "speaker": "Charles Hua",
+      "at": "01:03:14",
+      "quote": "It's around 50 to 55% depending on the market",
+      "concepts": [
+        "Load Factor",
+        "Grid Utilization Metric",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Performance-based regulation spreads slowly because it is complex and labor-intensive, commissioners serve only about four years on average, and thin staffs struggle to set metrics that cannot be gamed, Charles Hua says.",
+      "kind": "mechanism",
+      "speaker": "Charles Hua",
+      "at": "01:00:59",
+      "quote": "the average public utility commissioner only serves in their role for about four years",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York has approved a negative revenue adjustment that in effect fines utilities that perform poorly or do not compensate customers fairly, as Katherine Hamilton describes it.",
+      "kind": "fact",
+      "speaker": "Katherine Hamilton",
+      "at": "01:00:59",
+      "quote": "They have something called a negative revenue adjustment that they just approved",
+      "concepts": [
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Utility spending overseen by state commissioners",
+      "value": "more than 200 billion",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Charles Hua",
+      "at": "00:06:08"
+    },
+    {
+      "metric": "Wholesale power price in the West, week of recording",
+      "value": "4",
+      "unit": "cents/kWh",
+      "as_of": "2025-09",
+      "region": "Western United States",
+      "speaker": "Jigar Shah",
+      "at": "00:10:08"
+    },
+    {
+      "metric": "Southern California Edison retail rate",
+      "value": "35",
+      "unit": "cents/kWh",
+      "as_of": "2025-09",
+      "region": "California",
+      "speaker": "Jigar Shah",
+      "at": "00:10:08"
+    },
+    {
+      "metric": "Households late on at least one energy bill",
+      "value": "1 in 6",
+      "unit": "share of households",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:10:08"
+    },
+    {
+      "metric": "Americans struggling to pay utility bills (PowerLines definition)",
+      "value": "80 million",
+      "unit": "people",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Charles Hua",
+      "at": "00:11:46"
+    },
+    {
+      "metric": "Utility rate increase requests, first half of 2025",
+      "value": "29 billion",
+      "unit": "$",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Charles Hua",
+      "at": "00:11:46"
+    },
+    {
+      "metric": "Distribution share of utility capital spending (LBNL)",
+      "value": "44",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Charles Hua",
+      "at": "00:15:08"
+    },
+    {
+      "metric": "Data center share of forecast new PJM load by 2030",
+      "value": "30 of 32 (about 94%)",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Charles Hua",
+      "at": "00:22:35"
+    },
+    {
+      "metric": "Combined-cycle gas plant cost estimate already out of date",
+      "value": "1,500",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Charles Hua",
+      "at": "00:22:35"
+    },
+    {
+      "metric": "North Carolina utility commission annual budget",
+      "value": "around 10 million",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": "North Carolina",
+      "speaker": "Charles Hua",
+      "at": "00:24:52"
+    },
+    {
+      "metric": "Utah rate increase as proposed and as later reduced",
+      "value": "30 proposed, reduced to 4.5",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Utah",
+      "speaker": "Charles Hua",
+      "at": "00:28:44"
+    },
+    {
+      "metric": "Georgia utility bill increase over two years",
+      "value": "33",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Georgia",
+      "speaker": "Charles Hua",
+      "at": "00:44:00"
+    },
+    {
+      "metric": "Turnout in Georgia's 2025 utility commission primary",
+      "value": "3",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Georgia",
+      "speaker": "Charles Hua",
+      "at": "00:44:00"
+    },
+    {
+      "metric": "Hours of flexibility a year Shah would ask of a new data center",
+      "value": "150",
+      "unit": "hours/year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:55:51"
+    },
+    {
+      "metric": "Benefits per dollar spent on energy efficiency",
+      "value": "2 to 4",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:58:59"
+    },
+    {
+      "metric": "Grid utilization rate (Duke paper)",
+      "value": "50 to 55",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Charles Hua",
+      "at": "01:03:14"
+    },
+    {
+      "metric": "System costs that serve the top 1% of hours",
+      "value": "roughly 10",
+      "unit": "percent of system costs",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Charles Hua",
+      "at": "01:03:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Capital-I and lowercase-i incentives",
+      "explanation": "Formal incentives such as rate base and return on equity push a utility to spend. Informal ones, such as the social license to be a monopoly and the questions a regulator bothers to ask, set limits. Hua thinks regulators could push harder on the second kind with the authority they already have.",
+      "speaker": "Charles Hua",
+      "at": "00:17:09"
+    },
+    {
+      "name": "Permission before information",
+      "explanation": "When a known and cheaper option is not adopted, ask who has to make it politically acceptable. If officials lack cover from a governor or an organized constituency, more studies and training produce pilots and not adoption.",
+      "speaker": "Jigar Shah",
+      "at": "00:32:31"
+    },
+    {
+      "name": "Ask for the range, not the line",
+      "explanation": "A single load forecast line invites a regulator to treat it as fact. Asking for the 5% and 95% cases and what each does to bills shows how much customers are staking on the forecast.",
+      "speaker": "Charles Hua",
+      "at": "01:03:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Electricity prices will become a top political issue in the 2026 US midterm elections.",
+      "speaker": "Charles Hua",
+      "at": "00:46:02",
+      "quote": "this will become a top political issue in the 2026 midterm elections",
+      "deadline": "2026-11-03"
+    },
+    {
+      "text": "Politicians will come to put the blame for high electricity bills squarely on utilities.",
+      "speaker": "Jigar Shah",
+      "at": "00:37:46",
+      "quote": "it is only a matter of time before the blame is going to squarely sit on the utility shoulders",
+      "deadline": null
+    },
+    {
+      "text": "Distribution-level solutions will become a partisan issue, framed as utilities controlling people's thermostats and water heaters.",
+      "speaker": "Jigar Shah",
+      "at": "00:53:18",
+      "quote": "it's most certainly going to get partisan",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What keeps regulators from choosing cheaper grid options",
+      "position": "They lack political permission from governors, so education and engagement will not be enough.",
+      "against": "Charles Hua's emphasis on transparency, commission resources and public engagement, though he agrees that legislation may be needed to create permission",
+      "speaker": "Jigar Shah",
+      "at": "00:32:31"
+    },
+    {
+      "topic": "Whether the grid can stay a bipartisan subject",
+      "position": "Distribution spending can remain common ground if it is handled well, because neither party has claimed it yet.",
+      "against": "Stephen Lacey, who expects the debate to be extraordinarily partisan, and Jigar Shah, who expects a culture war over utility control of devices",
+      "speaker": "Charles Hua",
+      "at": "00:51:00"
+    },
+    {
+      "topic": "Whether renewables caused higher bills",
+      "position": "The bulk of the increase is not tied to generation of any kind but to transmission and distribution.",
+      "against": "The Trump administration's claim that renewables drive electricity prices",
+      "speaker": "Charles Hua",
+      "at": "00:15:08"
+    }
+  ],
+  "concepts": [
+    "Public Utility Commission",
+    "Elected Utility Commission",
+    "Average Retail Price",
+    "Delivery Charge",
+    "Utility Arrearage",
+    "Energy Affordability",
+    "Energy Insecurity",
+    "Rate Request",
+    "General Rate Case",
+    "Residential Electric Bill",
+    "Rate Base",
+    "Authorized Return on Equity",
+    "Investor-Owned Utility",
+    "Averch-Johnson Effect",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Speculative Load",
+    "Data Center",
+    "Integrated Resource Plan",
+    "Combined-Cycle Gas Turbine",
+    "Non-Wires Alternative",
+    "Distribution System Planning",
+    "Virtual Power Plant",
+    "Grid-Enhancing Technology",
+    "Behind-the-Meter Storage",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Load Factor",
+    "Grid Utilization Metric",
+    "Performance-Based Regulation",
+    "Dynamic Pricing"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Use of demand reduction, storage or other local resources to defer or avoid a transmission or distribution upgrade, by shifting load away from the few hours that would require it.",
+      "aliases": [
+        "non-wires solution",
+        "NWA"
+      ]
+    },
+    {
+      "name": "Distribution System Planning",
+      "definition": "A regulated process in which a utility forecasts needs on its local network and compares investments and customer-side options before spending; Hua says most states have none.",
+      "aliases": [
+        "distribution planning",
+        "integrated distribution planning"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PowerLines",
+      "kind": "organization"
+    },
+    {
+      "name": "Charles Hua",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Common Charge",
+      "kind": "organization"
+    },
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "PSEG",
+      "kind": "company"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Utility Bills Are Rising",
+      "author": "PowerLines",
+      "at": "01:09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Lawrence Berkeley National Laboratory study of retail electricity prices",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:15:08"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke paper on grid utilization (title not given on air)",
+      "author": "Tyler Norris",
+      "at": "01:03:14"
+    },
+    {
+      "kind": "report",
+      "title": "Virtual Power Plants and grid enhancing technologies Liftoff reports",
+      "author": "US Department of Energy",
+      "at": "00:52:05"
+    },
+    {
+      "kind": "other",
+      "title": "Heatmap poll on who Americans blame for rising energy prices",
+      "author": "Heatmap",
+      "at": "00:35:23"
+    }
+  ],
+  "open_questions": [
+    "How much recent distribution spending was catch-up maintenance, how much served new needs and how much was avoidable?",
+    "What combination of measures would actually lower a state's bills by 20% by 2030?",
+    "Who can give regulators political cover to rely on batteries and flexible demand in place of new wires?",
+    "How much of PJM's forecast data center load will turn out to be counted more than once?"
+  ]
+}

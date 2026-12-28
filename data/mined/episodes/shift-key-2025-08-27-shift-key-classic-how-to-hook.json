@@ -1,0 +1,636 @@
+{
+  "episode_id": "shift-key-2025-08-27-shift-key-classic-how-to-hook",
+  "one_liner": "Tyler Norris and Claire Wayner explain why US interconnection queues clog: each request is generally charged for upgrades found under stress tests. Their remedies are energy-only connection now and proactive grid planning later.",
+  "summary": "This is a rerun of a September 2024 episode, so its data and policy news date from then. Jesse Jenkins opens with the backlog: by the end of 2023, over 1,570 GW of generation and over 1,000 GW of storage were asking to connect, about two and a half times today's fleet. Tyler Norris, a Duke researcher and former solar developer, describes the process. The transmission provider studies each project under severely stressed grid conditions, finds needed upgrades and usually assigns the generator their full cost. Reaching an agreement takes about three years on average, then three to five or more to build. Because results cannot be predicted, developers file several requests, which adds work, and each dropout forces restudies. Claire Wayner of RMI ties the delay to the jump in PJM's capacity price; Jenkins cites an NRDC estimate that bringing 30% of long-stuck projects online could have cut the price by up to 63%. Norris's proposal borrows from Texas: let generators connect as energy-only resources that the operator can curtail, and plan upgrades around plants that really appear. He says they still help in emergencies even if not counted as capacity. Wayner explains FERC Order 2023, which moves to clusters, readiness tests and penalties, and says it could in theory cut the timeline to just over a year. Norris is not convinced: as long as interconnection studies are used to find and allocate major upgrades, the inefficiency stays. Both want proactive transmission planning. Jenkins adds that charging generators 100% of shared upgrades breaks the beneficiary-pays principle and can kill projects with net benefits.",
+  "why_it_matters": "It explains the queue as a cost allocation problem more than a staffing or paperwork problem, which predicts why faster studies alone may not fix it. The Texas comparison has a price the speakers name only briefly: more curtailment, borne by generators. Norris wrote the energy-only study he promotes and came from a solar developer, and RMI advocates clean energy, so expect a pro-developer framing.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "capacity-adequacy",
+    "regulation-institutions",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Tyler Norris",
+      "role": "Doctoral student; former vice president of development at Cypress Creek Renewables",
+      "org": "Duke University"
+    },
+    {
+      "name": "Claire Wayner",
+      "role": "Senior associate, carbon-free electricity program",
+      "org": "RMI"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:22",
+      "title": "The size of the queue",
+      "summary": "Berkeley Lab data show about two and a half times the existing US fleet waiting to connect."
+    },
+    {
+      "at": "00:05:24",
+      "title": "How a project gets connected",
+      "summary": "Norris walks through requests, stress studies, upgrade costs, agreements and construction."
+    },
+    {
+      "at": "00:10:41",
+      "title": "Why the old process fails",
+      "summary": "Sequential studies built for a few large plants break when thousands of smaller projects apply and drop out."
+    },
+    {
+      "at": "00:18:40",
+      "title": "Why developers file several requests",
+      "summary": "Unpredictable study results make multiple positions rational and add to the workload."
+    },
+    {
+      "at": "00:23:59",
+      "title": "What delay costs customers",
+      "summary": "PJM's capacity price and Texas's summer reliability are used as opposite examples."
+    },
+    {
+      "at": "00:29:30",
+      "title": "Energy-only interconnection",
+      "summary": "Norris proposes letting generators connect early in return for accepting curtailment, as in ERCOT."
+    },
+    {
+      "at": "00:35:49",
+      "title": "What FERC Order 2023 changes",
+      "summary": "Cluster studies, readiness rules and penalties may shorten timelines, but restudies remain a weak point."
+    },
+    {
+      "at": "00:42:12",
+      "title": "What Congress and planners should do",
+      "summary": "Ideas include a new FERC rulemaking, FERC funding, grid-enhancing technologies and reuse of retired plant connections."
+    },
+    {
+      "at": "00:45:19",
+      "title": "Who should pay for upgrades",
+      "summary": "Jenkins argues that shared upgrades should be split by benefit and not charged wholly to generators."
+    },
+    {
+      "at": "00:56:25",
+      "title": "Upshift and downshift",
+      "summary": "A direct air capture project leaves Wyoming, and Fervo reports a flow rate above a 2050 forecast."
+    }
+  ],
+  "claims": [
+    {
+      "text": "At the end of 2023, over 1,570 GW of generation, nearly all carbon-free, and over 1,000 GW of storage were waiting to connect to the US grid, about two and a half times existing capacity, according to Berkeley Lab.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:04:22",
+      "quote": "as of the end of 2023, the total stood at over 1,570 gigawatts of electricity generation",
+      "concepts": [
+        "Interconnection Queue",
+        "Generator Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US interconnection studies test each generator under severely stressed grid conditions and generally assign that generator the full cost of any upgrade they identify, after which it must pay or leave the queue.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:06:27",
+      "quote": "you, as the generator, generally assigned the full cost of any identified upgrades",
+      "concepts": [
+        "Network Upgrade",
+        "Participant Funding",
+        "Generator Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By 2024 it took about three years on average from interconnection request to agreement across most US transmission providers, several years more in PJM, and about 20 months in ERCOT.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:08:35",
+      "quote": "on average, across most US transmission providers, it's about three years, give or take",
+      "concepts": [
+        "Interconnection Queue",
+        "Large Generator Interconnection Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After signing an interconnection agreement, a US project needs a further three to five or more years to enter service, depending on the upgrades, so developers in PJM expected at least eight years in total in 2024.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:09:40",
+      "quote": "right now, generators, I mean, you're expecting at least, you know, eight plus years at this point",
+      "concepts": [
+        "Interconnection Queue",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "First-come, first-served interconnection worked for a few large plants, but with many smaller renewable projects each withdrawal forces restudies of the others in the queue and creates long delays.",
+      "kind": "mechanism",
+      "speaker": "Claire Wayner",
+      "at": "00:11:44",
+      "quote": "if any one project chooses to drop out of the queue, that can force what are known as restudies",
+      "concepts": [
+        "Serial Interconnection Study",
+        "Cluster Restudy",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because study results at any grid location are hard to predict, developers file as many requests as they can manage and expect perhaps five to ten percent to pay off, much like a venture capital portfolio.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:19:49",
+      "quote": "five to ten percent of your portfolio ends up with a return",
+      "concepts": [
+        "Interconnection Queue",
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Norris argues that a crowded interconnection queue should be read as a market signal about where land is under control for new plants, not as spam, because requests generally need a lease in place.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:20:52",
+      "quote": "it's a market signal that's being sent to grid operators as to where land positions are available",
+      "concepts": [
+        "Site Control",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wayner attributes much of PJM's 2024 capacity price jump, to about $14.5 billion for one year, to queue delays that kept hundreds of gigawatts of mostly clean projects from bidding.",
+      "kind": "opinion",
+      "speaker": "Claire Wayner",
+      "at": "00:25:08",
+      "quote": "I think the PJM capacity market is a direct example of what slower interconnection queues can do in terms of price",
+      "concepts": [
+        "Capacity Market",
+        "Base Residual Auction",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An NRDC study cited by Jenkins estimated that bringing online 30% of projects stuck in PJM's queue for over five years would have cut the 2024 capacity price by up to 63%, saving about $9 billion or $165 per person.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:23",
+      "quote": "reduce the market clearing price that we saw in the last auction by as much as 63%",
+      "concepts": [
+        "Capacity Market",
+        "Interconnection Queue",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Norris credits ERCOT's ability to connect more solar than any other US market as one of the clearest reasons it had no major outages at record summer peaks in the two years to 2024.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:25:08",
+      "quote": "they've had no major outages during record summer peak events over the past two years",
+      "concepts": [
+        "Connect and Manage",
+        "Resource Adequacy",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT connects generators without testing them under severe conditions or charging them for grid upgrades in advance; it curtails them when reliability requires and then prioritizes the most valuable upgrades.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:31:42",
+      "quote": "the Texas grid operator is willing to curtail generators as necessary to avoid any reliability impacts on the system",
+      "concepts": [
+        "Connect and Manage",
+        "Renewable Curtailment",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The price of ERCOT's fast interconnection is a higher average rate of curtailment, especially for some renewable generators, though capacity resources outside Texas can also be curtailed in congestion.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:31:42",
+      "quote": "this does lead to a higher rate of curtailment on average for especially some of these renewable generators",
+      "concepts": [
+        "Renewable Curtailment",
+        "Connect and Manage",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An easier energy-only option outside Texas would connect projects faster and at much lower cost, cut production costs, and create a reserve of generators that could be upgraded to capacity status later, Norris argues.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:30:32",
+      "quote": "It also provides sort of a reserve of generators that can be upgraded to capacity resources if and when network capacity becomes available",
+      "concepts": [
+        "Energy Resource Interconnection Service",
+        "Energy-Only Resource",
+        "Network Resource Interconnection Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In most grid locations an energy-only generator still lowers the risk of cutting off customers in severe conditions, even though the market does not count it as capacity.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:48:58",
+      "quote": "if you bring on an energy only generator, it will still contribute to reducing the risk of having to cut off customers during severe grid conditions",
+      "concepts": [
+        "Energy-Only Resource",
+        "Resource Adequacy",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Order 2023 replaced first-come, first-served with first-ready, first-served cluster studies, requires study deposits and site control from developers, and penalizes grid operators that miss study deadlines.",
+      "kind": "fact",
+      "speaker": "Claire Wayner",
+      "at": "00:36:53",
+      "quote": "shifting from that first come first serve methodology that I described to what they call first ready first serve",
+      "concepts": [
+        "First-Ready First-Served Process",
+        "Cluster Study",
+        "Site Control",
+        "Commercial Readiness Deposit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Order 2023's deadlines should in theory cut the interconnection study timeline to just over a year, but a project that leaves its cluster can still force a restudy, Wayner says.",
+      "kind": "forecast",
+      "speaker": "Claire Wayner",
+      "at": "00:37:54",
+      "quote": "should cut the interconnection timeline down to just over a year now, with the caveat",
+      "concepts": [
+        "Cluster Study",
+        "Cluster Restudy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Norris doubts that cluster studies will bring large efficiency gains, because as long as interconnection studies identify and allocate major network upgrades, cost disputes, dropouts and restudies will continue.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:40:09",
+      "quote": "as long as the we're relying on the interconnection process itself to identify and allocate cost for major network upgrades, there are going to be fundamental inefficiencies",
+      "concepts": [
+        "Cluster Study",
+        "Network Upgrade",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas's competitive renewable energy zones worked around the chicken-and-egg problem by mapping where wind would be built and building transmission to those areas first.",
+      "kind": "fact",
+      "speaker": "Claire Wayner",
+      "at": "00:35:49",
+      "quote": "they identified those renewable energy zones, built transmission to those zones",
+      "concepts": [
+        "Regional Transmission Planning",
+        "Onshore Wind Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Charging generators 100% of deeper grid upgrades breaks the beneficiary-pays principle, Jenkins argues, since other generators and customers also gain; projects with net benefits can then drop out because the generator alone cannot carry the cost.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:46:41",
+      "quote": "because you're allocating 100% of the cost to the generator, it may not be profitable for the generator to connect at that price point",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Cost Causation",
+        "Participant Funding",
+        "Transmission Free-Rider Problem"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An RMI study found that grid-enhancing technologies could help 6.6 GW of new wind and solar connect in PJM much faster and more cheaply, according to Wayner, who works at RMI.",
+      "kind": "number",
+      "speaker": "Claire Wayner",
+      "at": "00:44:17",
+      "quote": "it could help enable 6.6 gigawatts of new wind and solar in PJM to interconnect much more rapidly",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Generator Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Replacing a retiring fossil plant with clean energy at the same connection point needs far less study, so fast-track rules for reused connections are a near-term way to meet load growth.",
+      "kind": "mechanism",
+      "speaker": "Claire Wayner",
+      "at": "00:44:17",
+      "quote": "quickly interconnect at the point of interconnection of retiring generators, that can speed things up and doesn't require significant studies",
+      "concepts": [
+        "Surplus Interconnection Service",
+        "Expedited Interconnection Track",
+        "Point of Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo reported a month-long maximum flow rate of 120 kg per second at its Cape Station geothermal project in 2024, above the 110 kg per second that NREL had assumed for 2050, enough for over 10 MW.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "01:03:22",
+      "quote": "they were able to achieve a month-long maximum flow rate of 120 kilograms per second, which enables over 10 megawatts of electricity production",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Generation in US interconnection queues",
+      "value": "over 1,570",
+      "unit": "GW",
+      "as_of": "2023-12",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:04:22"
+    },
+    {
+      "metric": "Storage in US interconnection queues",
+      "value": "over 1,000",
+      "unit": "GW",
+      "as_of": "2023-12",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:04:22"
+    },
+    {
+      "metric": "Average time from interconnection request to agreement",
+      "value": "about 3",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:08:35"
+    },
+    {
+      "metric": "Time from interconnection request to agreement in ERCOT",
+      "value": "about 20",
+      "unit": "months",
+      "as_of": "2024",
+      "region": "ERCOT",
+      "speaker": "Tyler Norris",
+      "at": "00:08:35"
+    },
+    {
+      "metric": "Time from interconnection agreement to service",
+      "value": "3 to 5 plus",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:08:35"
+    },
+    {
+      "metric": "PJM capacity cost for one year, 2024 auction, as recalled",
+      "value": "14.5",
+      "unit": "billion $",
+      "as_of": "2024-07",
+      "region": "PJM",
+      "speaker": "Claire Wayner",
+      "at": "00:23:59"
+    },
+    {
+      "metric": "Possible cut in PJM's clearing price if 30% of long-stuck projects were online, NRDC estimate",
+      "value": "up to 63",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:23"
+    },
+    {
+      "metric": "Savings per PJM resident in the NRDC estimate",
+      "value": "about 165",
+      "unit": "$/person",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:23"
+    },
+    {
+      "metric": "New wind and solar enabled by grid-enhancing technologies, RMI estimate",
+      "value": "6.6",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Claire Wayner",
+      "at": "00:44:17"
+    },
+    {
+      "metric": "Planned size of Fervo's Cape Station",
+      "value": "400",
+      "unit": "MW",
+      "as_of": "2024-09",
+      "region": "Utah",
+      "speaker": "Jesse Jenkins",
+      "at": "01:01:01"
+    },
+    {
+      "metric": "Cape Station production flow rate",
+      "value": "120",
+      "unit": "kg/s",
+      "as_of": "2024-09",
+      "region": "Utah",
+      "speaker": "Jesse Jenkins",
+      "at": "01:03:22"
+    },
+    {
+      "metric": "Cut in Fervo drilling time from Project Red to Cape Station",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2024-09",
+      "region": "Utah",
+      "speaker": "Jesse Jenkins",
+      "at": "01:03:22"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The queue as a market signal",
+      "explanation": "Read clusters of requests as information about where land and permits make generation possible, then ask whether upgrading that part of the grid beats upgrading another part. That turns apparent clutter into planning input.",
+      "speaker": "Tyler Norris",
+      "at": "00:20:52"
+    },
+    {
+      "name": "Connect first, upgrade for what appears",
+      "explanation": "Accept generators early on condition that they can be curtailed, and plan bulk upgrades around plants that exist instead of hypothetical ones. Risk moves from an up-front study bill to later curtailment.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:32:43"
+    },
+    {
+      "name": "Beneficiaries pay",
+      "explanation": "If an upgrade's total benefits exceed its cost and each party pays in proportion to its benefit, everyone gains. Charging one party for shared benefits kills upgrades that are worth building.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:45:19"
+    },
+    {
+      "name": "Fuel-neutral processes are an illusion",
+      "explanation": "A process designed around a few dozen large gas plants carries assumptions about size, number and location. When the resource type changes, the process has to change too, even if its text treats every fuel alike.",
+      "speaker": "Robinson Meyer",
+      "at": "00:51:12"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether cluster studies will fix the queue",
+      "position": "The jury is still out, and studying hundreds of projects together may make the task more complicated; only moving upgrades into proactive planning removes the root problem.",
+      "against": "FERC Order 2023's premise, described by Claire Wayner, that cluster studies and deadlines should speed the process",
+      "speaker": "Tyler Norris",
+      "at": "00:40:09"
+    },
+    {
+      "topic": "Charging generators for all network upgrades",
+      "position": "Upgrades that many generators and customers benefit from should be shared in proportion to benefits.",
+      "against": "FERC's interconnection rules, which let grid operators assign the full cost to the requesting generator",
+      "speaker": "Jesse Jenkins",
+      "at": "00:46:41"
+    }
+  ],
+  "concepts": [
+    "Interconnection Queue",
+    "Generator Interconnection",
+    "Network Upgrade",
+    "Participant Funding",
+    "Cluster Study",
+    "Cluster Restudy",
+    "Serial Interconnection Study",
+    "First-Ready First-Served Process",
+    "Site Control",
+    "Energy Resource Interconnection Service",
+    "Energy-Only Resource",
+    "Connect and Manage",
+    "Renewable Curtailment",
+    "Capacity Market",
+    "Regional Transmission Planning",
+    "Transmission Cost Allocation",
+    "Grid-Enhancing Technology",
+    "Enhanced Geothermal System",
+    "Direct Air Capture",
+    "Load Growth",
+    "Large Generator Interconnection Agreement",
+    "Development Pipeline",
+    "Base Residual Auction",
+    "Energy Affordability",
+    "Resource Adequacy",
+    "Peak Demand",
+    "Energy-Only Market",
+    "Transmission Congestion",
+    "Network Resource Interconnection Service",
+    "Capacity Accreditation",
+    "Commercial Readiness Deposit",
+    "Onshore Wind Power",
+    "Cost Causation",
+    "Transmission Free-Rider Problem",
+    "Surplus Interconnection Service",
+    "Expedited Interconnection Track",
+    "Point of Interconnection",
+    "Learning Rate"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Claire Wayner",
+      "kind": "person"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "RMI",
+      "kind": "organization"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Natural Resources Defense Council",
+      "kind": "organization"
+    },
+    {
+      "name": "Pearl Street Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "CarbonCapture Inc.",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Annual update on US interconnection queues",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:04:22"
+    },
+    {
+      "kind": "report",
+      "title": "NRDC study of PJM queue delays and the 2024 capacity price",
+      "author": "Natural Resources Defense Council",
+      "at": "00:26:17"
+    },
+    {
+      "kind": "report",
+      "title": "RMI study of grid-enhancing technologies and interconnection in PJM",
+      "author": "Sarah Toth and Katie Siegner, RMI",
+      "at": "00:44:17"
+    }
+  ],
+  "open_questions": [
+    "Did Order 2023's cluster studies shorten timelines in practice, or did restudies cancel the gain?",
+    "How much curtailment would energy-only generators face outside ERCOT, and would lenders accept it?",
+    "How should an energy-only generator's real contribution in emergencies be credited without a full deliverability upgrade?",
+    "Can FERC make energy-only connection easier under its existing authority, or does it need Congress?"
+  ]
+}

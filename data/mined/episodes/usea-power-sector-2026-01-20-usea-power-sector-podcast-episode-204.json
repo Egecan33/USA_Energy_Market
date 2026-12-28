@@ -1,0 +1,403 @@
+{
+  "episode_id": "usea-power-sector-2026-01-20-usea-power-sector-podcast-episode-204",
+  "one_liner": "Former FERC chair Rich Glick backs a high-voltage DC macrogrid linking US regions, and says the SPEED Act's NEPA reform helps on the margins but lacks federal backstop siting and interregional planning.",
+  "summary": "Rich Glick, a former FERC chair now at GQ New Energy Strategies, talks to Herman Trabish in an episode sponsored by Americans for a Clean Energy Grid, a group that campaigns for more transmission. The free feed carries only the main part; the last exchange is for subscribers. Glick compares a macrogrid to the interstate highway system: high-voltage DC lines that join regions and the three US interconnections, though not run by the federal government. He gives three benefits. The first is reliability in extreme weather. In Winter Storm Uri, PJM had spare generation and sent power to SPP and MISO, which had only short rolling outages, while ERCOT had little connection to the rest of the country and suffered long blackouts and deaths. The second is infrastructure for load growth, and the third is moving cheaper power between areas with different weather and sunset times. Trabish cites benefits of three dollars for each dollar spent; Glick has seen such estimates and expects the cost to be probably hundreds of billions of dollars. Then come the barriers. States hold siting authority, and each state on a long route must approve it even when neighbors gain more. Federal permits are slow, cost allocation gets harder with distance, and there is no requirement for interregional planning, a gap for which Glick accepts some responsibility. He adds that some utilities may not want their region to reach cheaper power elsewhere. On Congress, he calls the House SPEED Act well-intentioned and helpful on the margins, and wants the Senate to add the backstop siting and interregional planning provisions of the earlier Manchin-Barrasso bill.",
+  "why_it_matters": "It separates what a NEPA bill can fix from what blocks long lines: state siting vetoes, cost allocation and the missing duty to plan between regions. The case is one-sided. The sponsor and the guest both favor more transmission, the three-to-one benefit figure is repeated without a study being named, and nobody on air argues for the states or for local alternatives.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "regulation-institutions",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Richard Glick",
+      "role": "Principal; former FERC chair",
+      "org": "GQ New Energy Strategies"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:04",
+      "title": "What a macrogrid is",
+      "summary": "A national high-voltage DC network, by analogy with the interstate highway system."
+    },
+    {
+      "at": "00:02:48",
+      "title": "Reliability and the Uri example",
+      "summary": "Connected regions had short outages in the 2021 storm; weakly connected ERCOT had long ones."
+    },
+    {
+      "at": "00:05:17",
+      "title": "Load growth and economic benefits",
+      "summary": "More transfer capability would serve data center growth and move cheaper power between regions."
+    },
+    {
+      "at": "00:08:35",
+      "title": "Barriers: planning, permitting and paying",
+      "summary": "State siting power, federal permits, cost allocation and the absence of interregional planning."
+    },
+    {
+      "at": "00:11:41",
+      "title": "The SPEED Act and what it leaves out",
+      "summary": "NEPA streamlining helps a little; backstop siting and interregional planning were in the earlier Senate bill."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Glick describes the macrogrid as long-distance high-voltage DC lines that would connect US regions and also the three interconnections, Western, Eastern and ERCOT, without the federal government operating the system.",
+      "kind": "mechanism",
+      "speaker": "Richard Glick",
+      "at": "00:01:20",
+      "quote": "connecting the three interconnects we have in the United States which is western interconnect, eastern interconnect",
+      "concepts": [
+        "High-Voltage Direct Current Transmission",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Existing ties between the Western and Eastern interconnections are very limited, so surplus power in an area with mild weather often cannot reach an area under extreme weather.",
+      "kind": "mechanism",
+      "speaker": "Richard Glick",
+      "at": "00:02:48",
+      "quote": "There are some connections between, for instance, the western interconnect and the eastern connecte, but they're very limited",
+      "concepts": [
+        "Direct Current Tie",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During Winter Storm Uri in 2021, PJM had mild weather and excess generation and sent large amounts of power to SPP and MISO, which had only very small rolling blackouts of a couple of hours at a time.",
+      "kind": "fact",
+      "speaker": "Richard Glick",
+      "at": "00:04:13",
+      "quote": "there were some very small rolling blackouts but only for a couple hours at a time",
+      "concepts": [
+        "Grid Resilience",
+        "Firm Load Shed"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Glick says prices in SPP and MISO did not go up that much during Winter Storm Uri because of transmission links to PJM; he gives no figures.",
+      "kind": "opinion",
+      "speaker": "Richard Glick",
+      "at": "00:04:13",
+      "quote": "Prices didn't go up that much",
+      "concepts": [
+        "Transmission Congestion"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT had very little connection with the rest of the country in Winter Storm Uri, and Glick links that to its long blackouts, in which people froze to death.",
+      "kind": "fact",
+      "speaker": "Richard Glick",
+      "at": "00:04:13",
+      "quote": "there was very little interconnectivity between Texas or at least the Urkheart portion of Texas and the rest of the country",
+      "concepts": [
+        "Direct Current Tie",
+        "Grid Resilience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Transfer capability between regions has an everyday economic value too: where the sun is setting, power can be brought from an area where solar output is still strong, which lowers cost as load grows.",
+      "kind": "mechanism",
+      "speaker": "Richard Glick",
+      "at": "00:05:17",
+      "quote": "if you have a lot of solar power the sun may be setting in one area still may be pretty intense in another area",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Estimates of the benefits of a connected national transmission system run to about $3 for every dollar spent, and larger in some cases, according to Trabish and Glick; neither names a study.",
+      "kind": "number",
+      "speaker": "Richard Glick",
+      "at": "00:06:58",
+      "quote": "I've seen those estimates and yes, I've seen three to one even even larger in some cases",
+      "concepts": [
+        "Transmission Benefit-Cost Ratio"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Glick expects a US macrogrid to cost probably hundreds of billions of dollars, and judges that savings, reliability and wider economic benefits would far exceed that.",
+      "kind": "opinion",
+      "speaker": "Richard Glick",
+      "at": "00:06:58",
+      "quote": "It's going to be hundreds of billions of dollars probably",
+      "concepts": [
+        "Transmission Benefit-Cost Ratio",
+        "High-Voltage Direct Current Transmission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Glick says FERC Orders 1000 and 1920 require benefits of at least 1.25 for every dollar of cost before a project is built. Outside knowledge: the orders set 1.25 as the highest ratio a region may demand, not as a required minimum.",
+      "kind": "fact",
+      "speaker": "Richard Glick",
+      "at": "00:06:58",
+      "quote": "The commission saying you have to have benefits of at least 1.25",
+      "concepts": [
+        "Transmission Benefit-Cost Ratio",
+        "Long-Term Regional Transmission Planning"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Siting is a barrier that grows with line length: each state on the route must approve, and a state that sees its neighbors gaining more has little reason to upset its own residents.",
+      "kind": "mechanism",
+      "speaker": "Richard Glick",
+      "at": "00:09:46",
+      "quote": "Each state has to approve construction of the facility that goes through their states",
+      "concepts": [
+        "Backstop Siting Authority",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Cost allocation becomes harder and more controversial as a transmission line gets longer and more expensive, because it is harder to work out who benefits and how much each beneficiary should pay.",
+      "kind": "mechanism",
+      "speaker": "Richard Glick",
+      "at": "00:09:46",
+      "quote": "it's more difficult to figure out who benefits and how how those costs should be allocated to those beneficiaries",
+      "concepts": [
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US has no significant amount of interregional transmission planning, in part because nothing requires it. Glick, who chaired FERC, takes some responsibility because the commission focused on regional planning.",
+      "kind": "fact",
+      "speaker": "Richard Glick",
+      "at": "00:09:46",
+      "quote": "there isn't a significant amount of interreional transmission planning in part because there's not a requirement",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some utilities have a commercial reason to resist interregional planning: they might not want their region to gain access to cheaper power from another region.",
+      "kind": "mechanism",
+      "speaker": "Richard Glick",
+      "at": "00:09:46",
+      "quote": "utilities in those regions that might not necessarily want that region to have access to to another region's power that might be cheaper",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Glick says NEPA reviews were designed to take several months but now take more than several years, and often lead to litigation that takes additional several years.",
+      "kind": "fact",
+      "speaker": "Richard Glick",
+      "at": "00:14:05",
+      "quote": "designed to take several months now takes more than several years and often ends up in litigation",
+      "concepts": [
+        "Environmental Impact Statement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Glick judges that the House SPEED Act, which streamlines NEPA, is well-intentioned and has provisions that will help on the margins.",
+      "kind": "opinion",
+      "speaker": "Richard Glick",
+      "at": "00:12:57",
+      "quote": "I think it's well-intentioned and it certainly has some provisions that will help on the margins",
+      "concepts": [
+        "Environmental Impact Statement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under FERC's backstop siting authority, as Glick describes it, certain major transmission projects can go to FERC if a state rejects them or fails to act within a year, and FERC could override the state decision.",
+      "kind": "mechanism",
+      "speaker": "Richard Glick",
+      "at": "00:14:05",
+      "quote": "if a state rejects a project or if a state fails to act within a year",
+      "concepts": [
+        "Backstop Siting Authority",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Glick argues Congress should not pass a permitting bill without the Manchin-Barrasso provisions that eased use of FERC backstop siting and required better interregional planning in some cases; the House SPEED Act lacks them.",
+      "kind": "opinion",
+      "speaker": "Richard Glick",
+      "at": "00:16:06",
+      "quote": "include those provisions that were aimed specifically at promoting more transmission development",
+      "concepts": [
+        "Backstop Siting Authority",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Benefits per dollar of cost for an interconnected national transmission system, study not named",
+      "value": "3, larger in some estimates",
+      "unit": "$ of benefit per $ of cost",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:06:58"
+    },
+    {
+      "metric": "Expected cost of a US macrogrid",
+      "value": "probably hundreds of billions",
+      "unit": "$",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Richard Glick",
+      "at": "00:06:58"
+    },
+    {
+      "metric": "Benefit-cost ratio tied to FERC Orders 1000 and 1920, as stated",
+      "value": "1.25",
+      "unit": "ratio",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Richard Glick",
+      "at": "00:06:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The three Ps of transmission",
+      "explanation": "Transmission is held back by planning, permitting and paying, the last meaning cost allocation. Each gets harder as a line crosses more states and regions, so a reform that touches only one of them helps only in part.",
+      "speaker": "Richard Glick",
+      "at": "00:09:46"
+    },
+    {
+      "name": "The grid as a highway system without the interstates",
+      "explanation": "Regional grids are like state and local roads with no superhighway between them: goods from Pennsylvania get as far as Chicago but not to Denver, so the west has to make its own instead.",
+      "speaker": "Richard Glick",
+      "at": "00:01:20"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "What a federal permitting bill must contain",
+      "position": "NEPA streamlining alone is not enough; the bill needs backstop siting and interregional planning provisions when it reaches the Senate.",
+      "against": "The House SPEED Act, which is aimed primarily at the NEPA process",
+      "speaker": "Richard Glick",
+      "at": "00:14:05"
+    }
+  ],
+  "concepts": [
+    "High-Voltage Direct Current Transmission",
+    "Interregional Transmission Planning",
+    "Direct Current Tie",
+    "Grid Resilience",
+    "Firm Load Shed",
+    "Transmission Congestion",
+    "Load Growth",
+    "Transmission Benefit-Cost Ratio",
+    "Long-Term Regional Transmission Planning",
+    "Regional Transmission Planning",
+    "Backstop Siting Authority",
+    "Federal-State Jurisdictional Divide",
+    "Transmission Cost Allocation",
+    "Environmental Impact Statement"
+  ],
+  "new_concepts": [
+    {
+      "name": "Macrogrid",
+      "definition": "A proposed national network of long-distance high-voltage transmission lines, mostly direct current, that would join US planning regions and the Eastern, Western and ERCOT interconnections.",
+      "aliases": [
+        "macro grid",
+        "national supergrid"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Americans for a Clean Energy Grid",
+      "kind": "organization"
+    },
+    {
+      "name": "GQ New Energy Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "Richard Glick",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "SPEED Act",
+      "kind": "law"
+    },
+    {
+      "name": "National Environmental Policy Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1000",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "SPP",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "SPEED Act (House permitting bill)",
+      "author": null,
+      "at": "00:11:41"
+    },
+    {
+      "kind": "other",
+      "title": "Manchin-Barrasso permitting bill (previous Congress)",
+      "author": "Joe Manchin and John Barrasso",
+      "at": "00:14:05"
+    }
+  ],
+  "open_questions": [
+    "Which studies produce the three-to-one benefit ratio, and what do they assume about load, fuel prices and line cost?",
+    "Will the Senate add backstop siting and interregional planning provisions to the SPEED Act?",
+    "How would the cost of a line crossing several regions be split when each state judges its own benefit?",
+    "Who would own and operate a macrogrid if the federal government does not?"
+  ]
+}

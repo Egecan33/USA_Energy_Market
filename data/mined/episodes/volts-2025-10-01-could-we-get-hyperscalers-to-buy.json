@@ -1,0 +1,575 @@
+{
+  "episode_id": "volts-2025-10-01-could-we-get-hyperscalers-to-buy",
+  "one_liner": "Ari Matusiak proposes that hyperscalers pay for heat pumps, batteries and solar in homes to free up grid capacity; PG&E's Carla Peterman likes the money but warns that not every upgrade yields capacity a data center can rely on.",
+  "summary": "Recorded at Climate Week 2025, the talk tests a Rewiring America report on data center load. David Roberts sets the need: people blame renewables for rising prices, and households need a role in the story. Ari Matusiak, who runs Rewiring America, says homes should be treated as energy infrastructure. His team works from a projection of 128 GW of load growth in five years, 93 GW of it from data centers, and calculates that household upgrades could supply all 93 GW. The first target is about 6.5 million homes with electric resistance heating, where a heat pump cuts load and bills at once; batteries and solar supply the rest. Hyperscalers would pay for that capacity as they would for new generation, through a utility or third-party program that enrolls homes in batches. He thinks hyperscalers are interested, partly for the social license. Carla Peterman of PG&E is sympathetic but tests the claim. Her utility's grid is used about 45% of the time, and she estimates that each gigawatt of data center load can lower rates 1 to 2%. Its virtual power plants are about 25 MW, while a real crisis needs hundreds. Efficiency shows up reliably in forecasts, but home solar and batteries may not be firm if the household uses them for its own savings. Most PG&E customers heat with gas, so electrifying them adds load instead of freeing capacity. Many homes lack panel capacity, and customers do not buy equipment in order to serve the grid. She supports local trials. Both want the business case to stand without unstable federal money.",
+  "why_it_matters": "The idea links two problems usually handled apart: data centers want speed to power, and households want lower bills. Peterman's objections show where it fits and where it does not. By her account it fits homes with electric resistance heat, but frees no capacity where gas heat dominates, and is not firm where home batteries serve the owner first. The 93 GW result is the report authors' own potential calculation, not a program result, and Rewiring America advocates for household electrification.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "retail-affordability",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Ari Matusiak",
+      "role": "Head of the organization, publisher of the Homegrown Energy report",
+      "org": "Rewiring America"
+    },
+    {
+      "name": "Carla Peterman",
+      "role": "Leads the utility's sustainability efforts",
+      "org": "Pacific Gas and Electric"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "Why clean energy needs a household story",
+      "summary": "Roberts says distribution costs, not renewables, drive most rate increases, but facts alone do not win the argument."
+    },
+    {
+      "at": "p0010",
+      "title": "The household as energy infrastructure",
+      "summary": "Matusiak lays out the report: homes could cover all projected data center load growth if someone invested in them."
+    },
+    {
+      "at": "p0015",
+      "title": "PG&E's different starting point",
+      "summary": "Peterman describes falling rates after a wildfire-driven rise, limited panel capacity and early virtual power plants."
+    },
+    {
+      "at": "p0021",
+      "title": "Do virtual power plants deliver",
+      "summary": "They work at about 25 MW, but scale, persistence and cost against grid alternatives are unproven."
+    },
+    {
+      "at": "p0032",
+      "title": "How a hyperscaler-funded program would run",
+      "summary": "Batch enrollment through a utility or third party standardizes installation and measurement, and hyperscaler money cuts the upfront cost."
+    },
+    {
+      "at": "p0043",
+      "title": "Hyperscaler interest and social license",
+      "summary": "Paying neighbors lowers local resistance; speed of deployment is the question that always comes up."
+    },
+    {
+      "at": "p0049",
+      "title": "When data center load is beneficial",
+      "summary": "On an underused grid new load can spread fixed costs, if the load really arrives and pays for upgrades."
+    },
+    {
+      "at": "p0056",
+      "title": "Which upgrades create firm capacity",
+      "summary": "Efficiency is dependable, batteries depend on household behavior, and electrifying gas heat adds load."
+    },
+    {
+      "at": "p0060",
+      "title": "Funding without the federal whipsaw",
+      "summary": "Load growth offers a more durable payer than tax policy; Peterman wants a stand-alone business case."
+    },
+    {
+      "at": "p0068",
+      "title": "Policy costs on the utility bill",
+      "summary": "About a third of a PG&E bill is policy driven, and an attempt to move some of it to taxpayers failed."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Rewiring America's Homegrown Energy report cites 128 GW of US load growth over the next five years, equal to 16% of current US electricity supply, with 93 GW of it from data centers.",
+      "kind": "number",
+      "speaker": "Ari Matusiak",
+      "at": "p0011",
+      "quote": "128 gigawatts over the next five years, 93 gigawatts of that coming from data centers",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rewiring America calculates that household upgrades could provide 100% of the 93 GW of projected US data center load growth, if someone invested in the homes. This is a potential estimate by an advocacy group for electrification.",
+      "kind": "forecast",
+      "speaker": "Ari Matusiak",
+      "at": "p0011",
+      "quote": "households could provide 100% of that if we invested in them",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Data Center",
+        "Electrification"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Replacing electric resistance heating with efficient heat pumps in about 6.5 million US homes would take load off the grid immediately and lower those households' bills.",
+      "kind": "mechanism",
+      "speaker": "Ari Matusiak",
+      "at": "p0032",
+      "quote": "if they swapped out to an efficient heat pump, they immediately are taking load off the grid",
+      "concepts": [
+        "Electrification",
+        "Winter Peaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the proposal a utility or a third party acting for it groups eligible homes, puts a value on the capacity they free up, and passes most of that value to the households as a subsidy on the upfront equipment cost, paid by the hyperscaler.",
+      "kind": "mechanism",
+      "speaker": "Ari Matusiak",
+      "at": "p0033",
+      "quote": "Most of that X then translates into the subsidy to the household",
+      "concepts": [
+        "DER Aggregation",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Enrolling homes in batches improves the economics: installers can schedule a group of jobs, a manufacturer gets a bulk order, and measurement and verification become easier because the process is standardized.",
+      "kind": "mechanism",
+      "speaker": "Ari Matusiak",
+      "at": "p0033",
+      "quote": "for the installer/contractor, having a batch of jobs to think about and schedule around is a lot more efficient than doing it one-off",
+      "concepts": [
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Matusiak says hyperscalers his group has talked with are interested in funding household upgrades, for the capacity and for the social license, because communities resent data centers that they link to higher bills.",
+      "kind": "fact",
+      "speaker": "Ari Matusiak",
+      "at": "p0043",
+      "quote": "another reason is because of the social license to operate the dynamics",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Peterman says PG&E's electric rate fell three times in the 15 months to September 2025, with another cut due in January 2026, after rates had earlier risen faster than elsewhere because of wildfire mitigation.",
+      "kind": "fact",
+      "speaker": "Carla Peterman",
+      "at": "p0015",
+      "quote": "Over the last 15 months, our electric rate has gone down three times, most recently in September",
+      "concepts": [
+        "Energy Affordability",
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "30 to 50% of PG&E customers who want to add an EV do not have enough electrical panel capacity, so the utility backs smart add-ons to a 100-amp panel that avoid service upgrades costing thousands of dollars.",
+      "kind": "number",
+      "speaker": "Carla Peterman",
+      "at": "p0016",
+      "quote": "30 to 50% of our customers, when they want to add an EV, for example, they don’t have sufficient panel capacity",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E's virtual power plants, described as the largest operating ones in the country, deliver about 25 MW, while a real system crisis needs hundreds of megawatts; scale, multi-year persistence and cost against grid alternatives remain unproven.",
+      "kind": "fact",
+      "speaker": "Carla Peterman",
+      "at": "p0022",
+      "quote": "we’re talking about 25 megawatts. When you’re talking about a real crisis on the system, you’re thinking about hundreds of megawatts",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The PG&E grid is used only about 45% of the time, so the utility focuses on shifting load into spare hours as well as on supplying capacity at peak, unlike utilities that are capacity constrained now.",
+      "kind": "number",
+      "speaker": "Carla Peterman",
+      "at": "p0022",
+      "quote": "our grid is utilized about 45% of the time",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E estimates that each gigawatt of data center load it adds can lower rates for all customers by 1 to 2%, because more kilowatt-hours spread the fixed cost of an underused grid; the estimate changes if new generation must be added.",
+      "kind": "number",
+      "speaker": "Carla Peterman",
+      "at": "p0053",
+      "quote": "that that can drive down rates for all customers 1 to 2%",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Grid Utilization Metric",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities and commissions across the US are writing data center tariffs that require upfront payment for system upgrades and commitments of at least 10 years, because the rate benefit disappears if the promised load does not arrive.",
+      "kind": "fact",
+      "speaker": "Carla Peterman",
+      "at": "p0055",
+      "quote": "contracts that are requiring data center providers to pay upfront for system upgrades, to make commitments to be on the system at least 10 years",
+      "concepts": [
+        "Large Load Tariff",
+        "Contribution in Aid of Construction",
+        "Stranded Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Household upgrades differ in how firm their capacity is: efficiency shows up reliably in the demand forecast, while home solar and batteries depend on how the household uses them and are not firm if it still needs the grid at some point.",
+      "kind": "mechanism",
+      "speaker": "Carla Peterman",
+      "at": "p0056",
+      "quote": "if they’re going to have to access the grid at some point, then that capacity is not firm",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Solar",
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Where most homes heat with gas, as in PG&E's territory, replacing the heating with efficient electric equipment does not create grid capacity, so the hyperscaler-for-heat-pumps idea depends on the local heating mix.",
+      "kind": "mechanism",
+      "speaker": "Carla Peterman",
+      "at": "p0057",
+      "quote": "when you replace that with efficient electric equipment, you’re actually not creating capacity on the grid",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Efficiency Maine set a goal of 100,000 heat pump installations, met it faster than expected and added another 100,000, using upfront subsidies in a state where many homes burn costly delivered fuel.",
+      "kind": "fact",
+      "speaker": "Ari Matusiak",
+      "at": "p0047",
+      "quote": "They set a goal for 100,000 heat pump installs, and they cleared it faster than they thought",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Peterman says about a third of a PG&E customer's bill is driven by policy instead of the cost of delivering electricity or gas, and that some of those costs belong with taxpayers.",
+      "kind": "number",
+      "speaker": "Carla Peterman",
+      "at": "p0069",
+      "quote": "about a third of our customer bill is driven by policy",
+      "concepts": [
+        "Energy Affordability",
+        "Societal Benefits Charge",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 2025 California proposal to pay for some public purpose programs and vegetation management with tax money instead of electricity bills failed, partly because program beneficiaries see bill funding as steadier than a state budget that swings into deficit.",
+      "kind": "fact",
+      "speaker": "Carla Peterman",
+      "at": "p0071",
+      "quote": "part of the legislation ultimately was not successful",
+      "concepts": [
+        "Societal Benefits Charge",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Peterman says earning money as a grid resource is not what sells household equipment: PG&E surveys show many customers do not know what building electrification is, and 80% of car buyers consider an EV while 27% buy one.",
+      "kind": "fact",
+      "speaker": "Carla Peterman",
+      "at": "p0075",
+      "quote": "they’re not buying the equipment in order to be an energy provider",
+      "concepts": [
+        "Demand Response",
+        "Electrification",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts argues that electricity rates are rising mainly because of transmission and distribution costs, mostly distribution, and not because of renewable generation.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0004",
+      "quote": "Not generation, not who the generators are, mostly distribution",
+      "concepts": [
+        "Energy Affordability",
+        "Delivery Charge"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Projected load growth over the next five years, cited from the Homegrown Energy report",
+      "value": "128",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "p0011"
+    },
+    {
+      "metric": "Part of that load growth coming from data centers",
+      "value": "93",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "p0011"
+    },
+    {
+      "metric": "Projected load growth as a share of current electricity supply",
+      "value": "16",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "p0011"
+    },
+    {
+      "metric": "Share of energy-related emissions tied to household decisions on heating, cooking, drying and driving",
+      "value": "42",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "p0010"
+    },
+    {
+      "metric": "Increase in household electricity bills over the last four years",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "p0011"
+    },
+    {
+      "metric": "Households with electric resistance heating identified in the report",
+      "value": "6.5",
+      "unit": "million homes",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "p0032"
+    },
+    {
+      "metric": "Size of PG&E virtual power plants",
+      "value": "25",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "PG&E service area",
+      "speaker": "Carla Peterman",
+      "at": "p0022"
+    },
+    {
+      "metric": "PG&E grid utilization",
+      "value": "about 45",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "PG&E service area",
+      "speaker": "Carla Peterman",
+      "at": "p0022"
+    },
+    {
+      "metric": "Rate reduction per gigawatt of data center load, PG&E estimate",
+      "value": "1 to 2",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "PG&E service area",
+      "speaker": "Carla Peterman",
+      "at": "p0053"
+    },
+    {
+      "metric": "Customers adding an EV who lack enough panel capacity",
+      "value": "30 to 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "PG&E service area",
+      "speaker": "Carla Peterman",
+      "at": "p0016"
+    },
+    {
+      "metric": "Share of the customer bill driven by policy",
+      "value": "about a third",
+      "unit": null,
+      "as_of": "2025",
+      "region": "PG&E service area",
+      "speaker": "Carla Peterman",
+      "at": "p0069"
+    },
+    {
+      "metric": "Vehicle buyers who consider an EV, against those who buy one",
+      "value": "80 and 27",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Carla Peterman",
+      "at": "p0026"
+    },
+    {
+      "metric": "Balcony solar units in Germany three years after the start of the Ukraine war, up from 40,000",
+      "value": "4 million",
+      "unit": "units",
+      "as_of": "2025",
+      "region": "Germany",
+      "speaker": "Ari Matusiak",
+      "at": "p0047"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The household as energy infrastructure",
+      "explanation": "Treat a home as an asset that can be invested in, not as a customer to be persuaded. The question becomes who should pay for the capacity it can provide: policy, a data center that wants speed, or the utility.",
+      "speaker": "Ari Matusiak",
+      "at": "p0061"
+    },
+    {
+      "name": "Firmness test for household capacity",
+      "explanation": "Before counting a home upgrade as grid capacity, ask whether it lowers demand by itself, as efficiency does, or only when the owner operates it for the grid. The second kind needs a contract or control before anyone else can rely on it.",
+      "speaker": "Carla Peterman",
+      "at": "p0056"
+    },
+    {
+      "name": "Beneficial load",
+      "explanation": "New load lowers everyone's rate when it uses spare grid capacity and pays its connection costs, because fixed costs are spread over more kilowatt-hours. It stops being beneficial when it forces new generation or never arrives.",
+      "speaker": "Carla Peterman",
+      "at": "p0053"
+    },
+    {
+      "name": "Anyways money",
+      "explanation": "The cheapest moment to change equipment is when a customer must replace it anyway. The aim is to steer money that will be spent in any case toward the efficient electric option, which needs installers and distributors on board.",
+      "speaker": "Carla Peterman",
+      "at": "p0067"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether households have spare capacity to offer",
+      "position": "Many PG&E households do not even have the panel capacity to electrify, so the first task is to bring more energy to them.",
+      "against": "The framing by Roberts and the report that homes hold spare capacity sitting unused",
+      "speaker": "Carla Peterman",
+      "at": "p0016"
+    },
+    {
+      "topic": "Whether data centers must be flexible to benefit other customers",
+      "position": "On an underused grid the load does not have to be flexible to lower rates, as long as it does not require new generation.",
+      "against": "Roberts's assumption that beneficial load means flexible or off-peak load",
+      "speaker": "Carla Peterman",
+      "at": "p0051"
+    },
+    {
+      "topic": "Whether customers must understand the program",
+      "position": "If homes are infrastructure, programs must work at scale without educating and persuading each household one at a time.",
+      "against": "Peterman's view that programs must start from customer awareness, wants and trust",
+      "speaker": "David Roberts",
+      "at": "p0083"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Load Forecast",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Virtual Power Plant",
+    "Electrification",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Electric Vehicle Charging Load",
+    "Grid Utilization Metric",
+    "Load Flexibility",
+    "Large Load Rate Impact",
+    "Large Load Tariff",
+    "Societal Benefits Charge",
+    "Energy Affordability",
+    "Fixed Customer Charge",
+    "Speed to Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Heat Pump",
+      "definition": "An electric device that moves heat instead of making it, used for heating and cooling, and which needs much less electricity than resistance heating for the same warmth.",
+      "aliases": [
+        "electric heat pump",
+        "air source heat pump"
+      ]
+    },
+    {
+      "name": "Electric Resistance Heating",
+      "definition": "Space or water heating that turns electricity directly into heat in a coil. It is cheap to install but uses far more electricity than a heat pump, so replacing it lowers both load and bills.",
+      "aliases": [
+        "resistance heating",
+        "resistance heat"
+      ]
+    },
+    {
+      "name": "Social License to Operate",
+      "definition": "Ongoing acceptance of a project or industry by affected communities and the public, earned through engagement and delivered value, beyond the formal permits.",
+      "aliases": [
+        "social license"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Rewiring America",
+      "kind": "organization"
+    },
+    {
+      "name": "Efficiency Maine",
+      "kind": "organization"
+    },
+    {
+      "name": "General Motors",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Ari Matusiak",
+      "kind": "person"
+    },
+    {
+      "name": "Carla Peterman",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Homegrown Energy: How household upgrades can meet 100% of data center demand growth",
+      "author": "Rewiring America",
+      "at": "p0002"
+    }
+  ],
+  "open_questions": [
+    "Who carries the risk if household capacity paid for by a data center does not show up at peak: the utility, the aggregator, the hyperscaler or the home?",
+    "How much of the 93 GW comes from resistance-heat replacement that is firm by itself, and how much from batteries and solar that need control?",
+    "Has any hyperscaler agreed to pay for household upgrades in exchange for faster interconnection?",
+    "Can enrollment move fast enough to matter to a data center, given that the soft costs of reaching each home are the main barrier?",
+    "Do such programs scale faster under vertically integrated utilities than in wholesale market regions, as Roberts has heard about VPPs?"
+  ]
+}

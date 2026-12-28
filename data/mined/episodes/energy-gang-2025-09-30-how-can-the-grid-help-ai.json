@@ -1,0 +1,630 @@
+{
+  "episode_id": "energy-gang-2025-09-30-how-can-the-grid-help-ai",
+  "one_liner": "Wood Mackenzie counts 116 GW of committed US data centers, about 15% of peak load, years before new reactors can help; the panel looks to rate design, flexibility and better use of existing lines for relief.",
+  "summary": "At a live recording during New York Climate Week in September 2025, Ed Crooks and Amy Myers Jaffe question Josh Parker of NVIDIA, Craig Sundstrom of Amazon Web Services and Xizhou Zhou of Wood Mackenzie. Crooks opens with public resistance to data centers and rising bills. Parker answers with scale: data centers used about 1.5% of world electricity in 2024, and he expects AI to save more energy elsewhere than it uses. Zhou gives the US picture. About 116 GW is under construction or committed to connect, probably within two to three years, in an industry that has not had to build for growth in 20 years. He also warns against blaming data centers for all of the price increase, since regulators approved $29 billion of rate cases in the first half of 2025, twice the year before, much of it before data center load arrived. Sundstrom says AWS wants to pay the full cost of service and describes tariffs with minimum demand charges and longer contracts. On flexibility, Zhou shows sensor data for a Meta site in Virginia that cut load from 200 to 20 MW in a price spike in June 2025. Parker cites research on 100 GW of possible headroom, and Sundstrom cautions that cloud customers such as hospitals need high uptime. Other options raised are grid-enhancing technology, AI in interconnection studies and batteries. Reactors come later: Wood Mackenzie expects the first small US unit in 2031, and AWS wants its 5 GW by the end of the 2030s. Jaffe adds a skeptical note, since her class got different answers from the same AI tools. Zhou ends on the gap of the next five to ten years, which he says could become a supply crisis.",
+  "why_it_matters": "The most useful item is measured rather than promised: a large data center dropped 90% of its load for an hour when wholesale prices reached $1,700/MWh, which suggests that some sites respond to price today. It is one site and one hour, and Zhou infers the motive from the price. NVIDIA and AWS profit from data center growth, so their efficiency, flexibility and cost claims are company claims, and no utility, regulator or consumer advocate was on the panel.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "retail-affordability",
+    "storage-flexibility",
+    "generation",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Director, Energy, Climate Justice and Sustainability Lab (co-moderator)",
+      "org": "New York University"
+    },
+    {
+      "name": "Josh Parker",
+      "role": "Head of Sustainability",
+      "org": "NVIDIA"
+    },
+    {
+      "name": "Craig Sundstrom",
+      "role": "Head of Energy and Sustainability Policy, Americas",
+      "org": "Amazon Web Services"
+    },
+    {
+      "name": "Xizhou Zhou",
+      "role": "Global Head of Power and Renewables",
+      "org": "Wood Mackenzie"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:01",
+      "title": "Public resistance to data centers",
+      "summary": "Crooks cites a canceled Indianapolis project and Florida's governor as signs of concern about AI and power bills."
+    },
+    {
+      "at": "00:05:25",
+      "title": "How AWS and NVIDIA answer",
+      "summary": "AWS describes its clean energy targets and reactor investment; NVIDIA puts AI's share of world electricity in context."
+    },
+    {
+      "at": "00:12:10",
+      "title": "The 116 GW load shock",
+      "summary": "Zhou compares committed data centers with US peak load and describes an industry out of practice at building."
+    },
+    {
+      "at": "00:13:20",
+      "title": "Rising bills and who gets the blame",
+      "summary": "Prices are up about 6% nationally; approved rate cases doubled, for reasons that go beyond data centers."
+    },
+    {
+      "at": "00:18:27",
+      "title": "Rate design for large loads",
+      "summary": "Minimum demand charges and long contracts are used to make large customers carry the infrastructure built for them."
+    },
+    {
+      "at": "00:24:09",
+      "title": "Chip efficiency and savings elsewhere",
+      "summary": "Energy per inference task has fallen sharply, but total AI demand still grows; savings in factories and buildings may offset it."
+    },
+    {
+      "at": "00:30:25",
+      "title": "Is AI reliable enough?",
+      "summary": "Jaffe's class received inconsistent answers; Parker separates chatbots from industrial uses."
+    },
+    {
+      "at": "00:33:52",
+      "title": "Evidence of flexible load",
+      "summary": "A Meta site dropped 90% of its load in a price spike; NVIDIA backs Emerald AI; AWS urges caution."
+    },
+    {
+      "at": "00:42:17",
+      "title": "More from the existing grid",
+      "summary": "An AWS and RMI study finds 6.5 GW of projects unlocked in PJM with grid-enhancing technology."
+    },
+    {
+      "at": "00:48:05",
+      "title": "Small reactors and the gap before them",
+      "summary": "AWS backs X-energy, but the first US unit is expected in 2031 and the demand comes sooner."
+    },
+    {
+      "at": "00:53:29",
+      "title": "Audience questions",
+      "summary": "Local power systems, co-location, geothermal, data centers abroad and reuse of heat."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 116 GW of US data centers were under construction or fully committed to connect as of September 2025, equal to about 15% of US peak load, by Wood Mackenzie's tracking.",
+      "kind": "number",
+      "speaker": "Xizhou Zhou",
+      "at": "00:12:10",
+      "quote": "we have about 116 gawatts of data centers that are either either under construction or fully committed through a utility",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US power demand barely grew for 20 years, so developers, regulators and engineering firms lost the practice of building quickly, while power industries in China and emerging Asia had learned to cope with rapid growth.",
+      "kind": "mechanism",
+      "speaker": "Xizhou Zhou",
+      "at": "00:13:20",
+      "quote": "we kind of lost a little bit of the muscle memory of building new infrastructure for rapid demand growth",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The United States is the most expensive place to build a utility-scale solar plant, about 40% above Europe and double emerging Asia, according to Wood Mackenzie.",
+      "kind": "number",
+      "speaker": "Xizhou Zhou",
+      "at": "00:13:20",
+      "quote": "The United States is by far the most expensive place to build a facility, 40% more than Europe, double that of emerging Asia",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "US regulators approved about $29 billion of utility rate cases in the first half of 2025, twice the amount of a year earlier. Zhou says much of it came before data center load and also reflects electrification and old infrastructure.",
+      "kind": "number",
+      "speaker": "Xizhou Zhou",
+      "at": "00:16:47",
+      "quote": "This year we've tracked 29 billion dollars worth of rate cases that have been approved in the US the first six months",
+      "concepts": [
+        "General Rate Case",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New large load tariffs, such as the one at AEP's Indiana Michigan affiliate, make a data center pay for at least 80 to 90% of the demand it asked for whether it uses it or not, and sign for much longer terms.",
+      "kind": "mechanism",
+      "speaker": "Craig Sundstrom",
+      "at": "00:20:28",
+      "quote": "at least 80 to 90% of that minimum demand or otherwise pay for it",
+      "concepts": [
+        "Minimum Billing Demand",
+        "Large Load Tariff",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators have begun to ask data center companies for demand forecasts 10 to 12 years ahead. AWS doubts that any customer has been able to project that far with certainty.",
+      "kind": "fact",
+      "speaker": "Craig Sundstrom",
+      "at": "00:20:28",
+      "quote": "Tell us how much power you're going to need in 10 to 12 years",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AWS says it is committed to paying the full cost of serving its data centers, not only a fair share, and works on tariff design with state regulators for that purpose.",
+      "kind": "opinion",
+      "speaker": "Craig Sundstrom",
+      "at": "00:18:27",
+      "quote": "not only paying our fair share but ensuring that we're paying uh the full cost of service",
+      "concepts": [
+        "Cost Shifting",
+        "Large Load Tariff"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "NVIDIA says it cut the energy used for a given AI inference task 100,000 times in ten years and 30 times in the past two years, but total AI electricity demand still grows because use grows faster.",
+      "kind": "number",
+      "speaker": "Josh Parker",
+      "at": "00:24:09",
+      "quote": "we've reduced the energy consumption for the same inference workload by 30 times",
+      "concepts": [
+        "AI Inference Workload",
+        "Jevons Paradox"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "All data centers used about 1.5% of world electricity in 2024, and AI was a small part of that, according to IEA estimates cited by NVIDIA. The US share is higher because more data centers are built there.",
+      "kind": "number",
+      "speaker": "Josh Parker",
+      "at": "00:09:22",
+      "quote": "all data centers worldwide used about 1 and a.5% of global electricity",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On June 23, 2025, a Meta data center in Virginia dropped from 200 MW to 20 MW for an hour as PJM prices rose from $30 to $1,700/MWh, according to Wood Mackenzie's grid sensors.",
+      "kind": "number",
+      "speaker": "Xizhou Zhou",
+      "at": "00:36:29",
+      "quote": "it went from 200 megawatt load to 20 megawatt load. So it dropped 90% during that one hour",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the Meta site paid wholesale prices, the hour of reduced load in June 2025 probably saved it $300,000 to $500,000. Zhou concludes that data centers may be more flexible, in some cases, than usually believed.",
+      "kind": "number",
+      "speaker": "Xizhou Zhou",
+      "at": "00:36:29",
+      "quote": "they probably saved between 300 to $500,000 during that one hour",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flexible AI load could free about 100 GW of existing US capacity if data centers cut demand by 25% for about 1% of the hours in a year. Parker cites Duke University research; NVIDIA has invested in Emerald AI, which sells such flexibility.",
+      "kind": "number",
+      "speaker": "Josh Parker",
+      "at": "00:37:34",
+      "quote": "if you can ramp down by 25% potentially unlock 100 gawatts of energy that's just there and not being used",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AWS cautions that data center flexibility is not one-size-fits-all, because its cloud runs workloads for hospitals and government agencies that need high uptime.",
+      "kind": "opinion",
+      "speaker": "Craig Sundstrom",
+      "at": "00:43:46",
+      "quote": "there is no one-sizefits-all solution here, particularly across the data center industry",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI training can be placed almost anywhere, because delay between user and server matters less than for ordinary data center work. That gives AI load flexibility in location as well as in time.",
+      "kind": "mechanism",
+      "speaker": "Josh Parker",
+      "at": "00:45:33",
+      "quote": "you can train your AI model wherever you want to",
+      "concepts": [
+        "Spatial Flexibility",
+        "AI Training Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-enhancing technology alone could unlock 6.5 GW of new energy projects in PJM without a new transmission line, according to a study by AWS and RMI. AWS adds that more lines are needed anyway.",
+      "kind": "number",
+      "speaker": "Craig Sundstrom",
+      "at": "00:42:17",
+      "quote": "we could unlock 6 and a half gawatts of new energy projects with the deployment of gets alone",
+      "concepts": [
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors cannot fill the near-term gap: Wood Mackenzie expects the first US unit in 2031 at about 100 MW or less, against 116 GW of data centers due to connect within a few years.",
+      "kind": "forecast",
+      "speaker": "Xizhou Zhou",
+      "at": "00:51:11",
+      "quote": "our first SMR unit in the US comes online in 2031",
+      "concepts": [
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AWS took an equity stake in X-energy to support 5 GW of small reactors and share first-of-a-kind risk. It wants the full 5 GW by the end of the 2030s, starting with Energy Northwest in Washington State.",
+      "kind": "fact",
+      "speaker": "Craig Sundstrom",
+      "at": "00:52:26",
+      "quote": "for the entire 5 gigawatt pipeline, we're we would like to see that deployed by the end of the 2030s",
+      "concepts": [
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only about 6% of the data centers Wood Mackenzie tracks in 2025 planned to locate with their own generation; most still chose a grid connection.",
+      "kind": "number",
+      "speaker": "Xizhou Zhou",
+      "at": "00:56:08",
+      "quote": "We look at all the data centers we're tracking only 6% of them are going for collocation",
+      "concepts": [
+        "Co-Location",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US data centers under construction or committed to connect",
+      "value": "about 116",
+      "unit": "GW",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Xizhou Zhou",
+      "at": "00:12:10"
+    },
+    {
+      "metric": "Committed data centers as a share of US peak load",
+      "value": "about 15",
+      "unit": "percent",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Xizhou Zhou",
+      "at": "00:12:10"
+    },
+    {
+      "metric": "Rise in US electricity prices over the past year",
+      "value": "6",
+      "unit": "percent",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:13:20"
+    },
+    {
+      "metric": "Utility rate cases approved in the first six months of 2025",
+      "value": "29 billion",
+      "unit": "$",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Xizhou Zhou",
+      "at": "00:16:47"
+    },
+    {
+      "metric": "Data center share of world electricity use, IEA estimate as cited",
+      "value": "about 1.5",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Global",
+      "speaker": "Josh Parker",
+      "at": "00:09:22"
+    },
+    {
+      "metric": "Share of US renewable energy contracts of the past three years signed for data centers, IEA estimate as cited",
+      "value": "half",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Josh Parker",
+      "at": "00:10:42"
+    },
+    {
+      "metric": "Fall in energy per inference task over two years, NVIDIA figure",
+      "value": "97",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Josh Parker",
+      "at": "00:24:09"
+    },
+    {
+      "metric": "PJM power price in the peak hour of June 23, 2025",
+      "value": "1,700",
+      "unit": "$/MWh",
+      "as_of": "2025-06-23",
+      "region": "PJM",
+      "speaker": "Xizhou Zhou",
+      "at": "00:35:21"
+    },
+    {
+      "metric": "Load of a Meta data center in Virginia before and during the price spike",
+      "value": "200 to 20",
+      "unit": "MW",
+      "as_of": "2025-06-23",
+      "region": "Virginia",
+      "speaker": "Xizhou Zhou",
+      "at": "00:36:29"
+    },
+    {
+      "metric": "New projects unlocked by grid-enhancing technology in PJM, AWS and RMI study",
+      "value": "6.5",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Craig Sundstrom",
+      "at": "00:42:17"
+    },
+    {
+      "metric": "Tracked data centers choosing co-located generation",
+      "value": "6",
+      "unit": "percent",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Xizhou Zhou",
+      "at": "00:56:08"
+    },
+    {
+      "metric": "Projected lifetime energy saving at a Mexican factory designed with NVIDIA's digital twin",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Mexico",
+      "speaker": "Josh Parker",
+      "at": "00:27:52"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Read a load drop against the price",
+      "explanation": "To find out whether a data center is flexible, compare measured load with the hourly wholesale price instead of asking the owner. If load falls when price spikes, some flexibility exists whether or not anyone has announced it.",
+      "speaker": "Xizhou Zhou",
+      "at": "00:35:21"
+    },
+    {
+      "name": "Off-peak capacity is the resource",
+      "explanation": "A grid built for peak load stands partly idle the rest of the year. A load that can step back in the few peak hours can use that idle capacity, so flexibility works like new supply.",
+      "speaker": "Josh Parker",
+      "at": "00:37:34"
+    },
+    {
+      "name": "Match the solution to the year of need",
+      "explanation": "Sort each supply option by the year it can deliver. Reactors and enhanced geothermal may matter in the 2030s, but they do not answer a shortage in the next five years, which needs tools available now.",
+      "speaker": "Xizhou Zhou",
+      "at": "00:51:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The 116 GW of committed US data centers will probably connect within two to three years of September 2025.",
+      "speaker": "Xizhou Zhou",
+      "at": "00:12:10",
+      "quote": "It's coming probably in the next two to three years at most",
+      "deadline": "2028-09-30"
+    },
+    {
+      "text": "The first small modular reactor in the United States will come online in 2031, in Wood Mackenzie's forecast.",
+      "speaker": "Xizhou Zhou",
+      "at": "00:51:11",
+      "quote": "our first SMR unit in the US comes online in 2031",
+      "deadline": "2031-12-31"
+    },
+    {
+      "text": "AI will become a net contributor to emission reductions within three years, in the personal view of NVIDIA's sustainability head.",
+      "speaker": "Josh Parker",
+      "at": "00:59:50",
+      "quote": "I personally think that's within the next three years",
+      "deadline": "2028-09-30"
+    },
+    {
+      "text": "Enhanced geothermal will not be deployed at large scale before the 2030s.",
+      "speaker": "Ed Crooks",
+      "at": "00:59:50",
+      "quote": "I think before we see large scale deployment, that's going to be into the 2030s",
+      "deadline": "2029-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers caused the rise in US power bills",
+      "position": "Rate cases doubled before most data center load arrived, and electrification and aging infrastructure also play a part, so the increase cannot all be put on data centers.",
+      "against": "The public view, cited by the hosts, that hyperscalers are to blame for higher bills",
+      "speaker": "Xizhou Zhou",
+      "at": "00:16:47"
+    },
+    {
+      "topic": "Reliability of AI tools for energy work",
+      "position": "Her class got different answers from the same tools, so she asks whether the technology is far enough along and has enough guardrails.",
+      "against": "The optimistic view of Josh Parker, who says industrial uses are already reliable and chatbots improve within months",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:31:49"
+    },
+    {
+      "topic": "How flexible data centers can be",
+      "position": "Workloads for hospitals and agencies need high uptime, so flexibility cannot be assumed across the industry.",
+      "against": "The Emerald AI thesis, presented by Josh Parker, that very few AI workloads cannot be interrupted",
+      "speaker": "Craig Sundstrom",
+      "at": "00:43:46"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Load Growth",
+    "Large Load",
+    "Large Load Tariff",
+    "Minimum Billing Demand",
+    "Rate Design",
+    "General Rate Case",
+    "Cost Shifting",
+    "Energy Affordability",
+    "Long-Term Load Forecast",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Curtailment-Enabled Headroom",
+    "Spatial Flexibility",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Grid-Enhancing Technology",
+    "Small Modular Reactor",
+    "First-of-a-Kind Plant",
+    "Co-Location",
+    "Behind-the-Meter Generation",
+    "Enhanced Geothermal System",
+    "Virtual Power Plant"
+  ],
+  "new_concepts": [
+    {
+      "name": "Jevons Paradox",
+      "definition": "The pattern in which making a resource cheaper or more efficient to use raises total consumption of it, applied here to AI chips and electricity demand.",
+      "aliases": [
+        "Jevons principle",
+        "rebound effect"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Emerald AI",
+      "kind": "company"
+    },
+    {
+      "name": "X-energy",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Northwest",
+      "kind": "organization"
+    },
+    {
+      "name": "Indiana Michigan Power",
+      "kind": "company"
+    },
+    {
+      "name": "Entergy",
+      "kind": "company"
+    },
+    {
+      "name": "RMI",
+      "kind": "organization"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "2025 PJM June Heat Wave",
+      "kind": "event"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Xizhou Zhou",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Parker",
+      "kind": "person"
+    },
+    {
+      "name": "Craig Sundstrom",
+      "kind": "person"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Study of grid-enhancing technologies in PJM",
+      "author": "RMI and Amazon Web Services",
+      "at": "00:42:17"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University study of flexible large loads and available grid capacity",
+      "author": "Tyler Norris",
+      "at": "00:37:34"
+    },
+    {
+      "kind": "report",
+      "title": "CSIS report on the energy AI uses compared with the energy it can save",
+      "author": "CSIS",
+      "at": "00:26:09"
+    }
+  ],
+  "open_questions": [
+    "Where will supply for 116 GW of data centers come from in the five years before new reactors arrive?",
+    "Did the Meta site respond to price, to a program or to something else, and how many other sites behave the same way?",
+    "How much of data center flexibility is shifted computing and how much is backup generation or batteries on site?",
+    "How much of the $29 billion in approved rate cases is due to data centers, electrification or old equipment?",
+    "Why did only about 6% of tracked data centers choose co-location, and will that change?"
+  ]
+}

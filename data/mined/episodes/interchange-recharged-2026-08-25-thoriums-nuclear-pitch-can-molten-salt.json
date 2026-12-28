@@ -1,0 +1,398 @@
+{
+  "episode_id": "interchange-recharged-2026-08-25-thoriums-nuclear-pitch-can-molten-salt",
+  "one_liner": "Copenhagen Atomics CEO Thomas Jam Pedersen pitches small unpressurized thorium reactors, mass produced and fueled for a yearly fee, but agrees new nuclear adds under 2% to world nuclear output by 2035 and licensing is the costly step.",
+  "summary": "Sylvia Leyva Martinez of Wood Mackenzie interviews Thomas Jam Pedersen, co-founder and CEO of Copenhagen Atomics, a Danish company that came out of cafe meetups. He compares today's water-cooled reactors to radio tubes and his thorium molten salt design to the transistor. The engineering case starts with pressure: a reactor at atmospheric pressure can be smaller, lighter, cheaper and easier to mass produce. The fuel case is recycling. He says the design can draw about ten times more energy from spent fuel rods than their first use did, once thorium is added, so the company could pay $10,000 per kilogram for recovered material and still match the power cost of fresh enriched uranium. So far the company has run only non-fission prototypes heated by electricity. A first chain reaction is planned at a national laboratory in Switzerland, with no date given on air. He puts hardware at $6 to $10 million a unit and expects to build at least 20 before selling commercially, but calls licensing super expensive and a hard sell to investors, who lose everything if it fails. The business model has customers buy the turbines, buildings and grid connection, about 75% of plant cost, from anyone they like. Copenhagen Atomics supplies the reactor and fuel for $50 million up front and $2 million a year. He would rather sell to price-focused users such as steel and aluminum, and mostly to grid power plants, than to data centers, where competition is heavy. Asked about timing, he agrees with the host that little will come online by 2035 and guesses that world nuclear output could double by 2045.",
+  "why_it_matters": "It is a clear statement of an uncommon reactor business model, with prices that can be compared later against what customers sign. Every technical and cost figure is the CEO's own, no reactor has yet run on fission, and the host does not test the numbers, so they are claims to track and not evidence about cost.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "coal-nuclear-fuel",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Thomas Jam Pedersen",
+      "role": "Co-founder and CEO",
+      "org": "Copenhagen Atomics"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:09",
+      "title": "Why thorium and molten salt",
+      "summary": "Pedersen presents his design as a break from 70 years of light-water reactors and recounts the company's grassroots start."
+    },
+    {
+      "at": "00:07:02",
+      "title": "Pressure and cost",
+      "summary": "Running at atmospheric pressure is meant to make the unit smaller, cheaper and suited to mass production."
+    },
+    {
+      "at": "00:09:05",
+      "title": "Spent fuel as an input",
+      "summary": "He claims about ten times more energy from old fuel rods, when mixed with thorium, and a willingness to pay for the material."
+    },
+    {
+      "at": "00:12:22",
+      "title": "What has been tested",
+      "summary": "Full-scale prototypes run without fission in Copenhagen; the first chain reaction is planned in Switzerland."
+    },
+    {
+      "at": "00:13:25",
+      "title": "Can existing technologies scale tenfold",
+      "summary": "Pedersen argues that no current energy source can supply ten times today's energy and that thorium could."
+    },
+    {
+      "at": "00:16:58",
+      "title": "First-of-a-kind risk",
+      "summary": "Cheap hardware lowers the entry cost, but licensing stays expensive and investors bear a total loss if it fails."
+    },
+    {
+      "at": "00:20:12",
+      "title": "The reactor as a standard component",
+      "summary": "Owners source most of the plant locally and pay an upfront price plus a yearly fee for the reactor and its fuel."
+    },
+    {
+      "at": "00:24:23",
+      "title": "Which customers",
+      "summary": "Metals producers and grid power plants care most about price; data centers attract many rival suppliers."
+    },
+    {
+      "at": "00:29:52",
+      "title": "Timing, finance and fuel security",
+      "summary": "Little new nuclear by 2035, investor fear of political shutdowns, and dependence on a few enrichment countries."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Running a reactor at atmospheric pressure instead of high pressure makes it smaller, lighter and cheaper, because pressure and radioactivity together, plus regulation, drive up engineering cost. This is Pedersen's basic case for molten salt.",
+      "kind": "mechanism",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:07:02",
+      "quote": "you want to build something that runs at high pressure, then it becomes more expensive and more complicated",
+      "concepts": ["Molten Salt Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pedersen claims his reactor can get roughly ten times more energy from spent fuel rods than their first use produced, but only when thorium is added to the fuel. No test with fission has yet been run.",
+      "kind": "number",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:10:07",
+      "quote": "we can get roughly 10 times more energy out of those fuel rods than the amount of energy that were made in the first reactor",
+      "concepts": ["Spent Nuclear Fuel", "Thorium Fuel Cycle", "Fuel Burnup"],
+      "confidence": "low"
+    },
+    {
+      "text": "Copenhagen Atomics says it could pay $10,000 per kilogram for material recovered from spent fuel and end up with about the same electricity cost as using fresh uranium, which must be mined and enriched.",
+      "kind": "number",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:11:08",
+      "quote": "we will end up with uh roughly the same electricity price as if we were buying fresh uranium out of the ground",
+      "concepts": ["Nuclear Fuel Reprocessing", "Spent Nuclear Fuel"],
+      "confidence": "low"
+    },
+    {
+      "text": "France is the only country now recycling spent nuclear fuel on a commercial scale, according to Pedersen, because the traditional process is too expensive.",
+      "kind": "fact",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:09:05",
+      "quote": "The only country who does it right now sort of on on a commercial scale is France",
+      "concepts": ["Nuclear Fuel Reprocessing", "Deep Geological Repository"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of August 2026 Copenhagen Atomics had tested only non-fission prototypes heated by electricity, some at full commercial size. The first unit with a chain reaction is planned at a national laboratory in Switzerland.",
+      "kind": "fact",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:12:22",
+      "quote": "they were not allowed to start the chain reaction here, but we can heat them up with electricity",
+      "concepts": ["Molten Salt Reactor", "Reactor Criticality"],
+      "confidence": "high"
+    },
+    {
+      "text": "Pedersen puts the hardware for one of his reactors at $6 to $10 million, against about $1 billion for the first reactor at most other nuclear companies, and expects to build at least 20 units before a commercial one.",
+      "kind": "number",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:16:58",
+      "quote": "in our case, the reactors are much less expensive, sort of in the order of six to ten billion, uh six to ten million dollars, not billion dollars",
+      "concepts": ["First-of-a-Kind Plant", "Microreactor"],
+      "confidence": "low"
+    },
+    {
+      "text": "Even with cheap hardware the nuclear license is still very expensive, and it is hard to find investors for it because they lose their money if the license is refused.",
+      "kind": "mechanism",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:17:59",
+      "quote": "we still need the nuclear license, and that's still super expensive",
+      "concepts": ["First-of-a-Kind Plant", "Development Capital"],
+      "confidence": "high"
+    },
+    {
+      "text": "Copenhagen Atomics already sells components, salts and other technology it has developed, to help fund the long period before it earns money from reactors.",
+      "kind": "fact",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:19:00",
+      "quote": "already today selling components and salts and other technologies we've developed to sort of co-fund",
+      "concepts": ["Development Capital"],
+      "confidence": "high"
+    },
+    {
+      "text": "In Copenhagen Atomics' model the plant owner buys turbines, buildings and grid connection from any supplier, about 75% of plant cost, and the company supplies only the reactor units and fuel, starting with one or two.",
+      "kind": "mechanism",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:22:14",
+      "quote": "the power plant owner supply all the rest, which is essentially 75% of the power plant cost",
+      "concepts": ["Reactor as a Service", "Molten Salt Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The company's stated price is $50 million up front and then $2 million a year per unit for as long as the owner runs it, covering upkeep and fuel.",
+      "kind": "number",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:22:14",
+      "quote": "we take $50 million dollars up front",
+      "concepts": ["Reactor as a Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers pay more for highly available and responsive power, while steel and aluminum makers push for the lowest energy cost. Pedersen will likely target the price-focused group, and expects most sales to be for plants that supply the grid.",
+      "kind": "opinion",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:25:25",
+      "quote": "we will likely go after the type of customers who where price is the the most important thing",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An aluminum plant with its own power can stop smelting and sell to the grid in the dearest 10% of hours, which Pedersen says can bring in 40 or 50% of a year's revenue in some cases. A data center would not, because its main cost is the chips.",
+      "kind": "mechanism",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:28:31",
+      "quote": "almost like 40 or 50% of the revenue from the year in just those 10% of the hours",
+      "concepts": ["Load Flexibility", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Pedersen says data centers use 0.7% of the world's energy in 2026. He offers it to argue that they are a small part of the market, though growing fast in the US.",
+      "kind": "number",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:26:26",
+      "quote": "it's still less than one percent of global energy that is being used by data centers",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pedersen argues that no energy source in use can grow enough to supply ten times today's total, giving about five times for conventional nuclear and 10 to 20 times for wind and solar as rough limits, and that thorium could reach 100 times total use. These are his estimates, with no study cited.",
+      "kind": "opinion",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:14:55",
+      "quote": "the energy technologies we're using today is just not able to scale to 10x we need to invent something else",
+      "concepts": ["Thorium Fuel Cycle"],
+      "confidence": "low"
+    },
+    {
+      "text": "Investors fear nuclear because plants have been closed for political reasons soon after opening, a risk Pedersen says airports and other projects of similar cost rarely face. The host offers Mexico City's cancelled airport as a counterexample.",
+      "kind": "mechanism",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:34:13",
+      "quote": "if they close it down after five years, you're in big trouble",
+      "concepts": ["Project Finance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only about ten countries enrich uranium, so buyers of conventional reactors depend on a few suppliers. Pedersen calls this worse than oil dependence, and says thorium is available everywhere, needs no enrichment and can be bought and piled up to last 100 years.",
+      "kind": "opinion",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:35:16",
+      "quote": "it's like two handfuls of countries in the world that makes enriched uranium",
+      "concepts": ["Uranium Enrichment", "Thorium Fuel Cycle"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Hardware cost of one Copenhagen Atomics reactor, company estimate",
+      "value": "6 to 10",
+      "unit": "million $",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:16:58"
+    },
+    {
+      "metric": "Upfront price per reactor unit in Copenhagen Atomics' business model",
+      "value": "50",
+      "unit": "million $",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:22:14"
+    },
+    {
+      "metric": "Yearly fee per reactor unit, including fuel",
+      "value": "2",
+      "unit": "million $/year",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:22:14"
+    },
+    {
+      "metric": "Share of plant cost outside the reactor unit and fuel, company estimate",
+      "value": "about 75",
+      "unit": "percent",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:22:14"
+    },
+    {
+      "metric": "Price the company says it could pay for material recovered from spent fuel",
+      "value": "10,000",
+      "unit": "$/kg",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:11:08"
+    },
+    {
+      "metric": "Units the company expects to build before a commercial reactor",
+      "value": "at least 20",
+      "unit": "units",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:17:59"
+    },
+    {
+      "metric": "Data center share of world energy use, as stated",
+      "value": "0.7",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:26:26"
+    },
+    {
+      "metric": "Nuclear share of world energy, as stated",
+      "value": "5",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:14:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Sell the unique part, let the buyer source the rest",
+      "explanation": "Split a power plant into a standard core that only the maker can supply and everything else that local firms can build. The maker gets volume on one identical product, and the buyer keeps local content and can start small.",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:21:14"
+    },
+    {
+      "name": "What share of cost is energy",
+      "explanation": "A customer's flexibility and price sensitivity follow from how much energy matters in its product. Where energy dominates, as in aluminum, it will chase low prices and stop in dear hours; where equipment dominates, as in data centers, it will run all the time.",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:28:31"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "New plants will raise total world nuclear output by less than 2% by 2035, partly because other plants will retire.",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:29:52",
+      "quote": "we will not increase the total global uh nuclear uh um production by 2%",
+      "deadline": "2035-12-31"
+    },
+    {
+      "text": "World nuclear energy production will be 10 to 15% higher by 2040, which Pedersen qualifies with probably and maybe.",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:30:56",
+      "quote": "probably by 2040 maybe we'll have increased the total energy production nuclear energy production by 10 or 15%",
+      "deadline": "2040-12-31"
+    },
+    {
+      "text": "World nuclear energy production could double by 2045, which Pedersen calls a guess.",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:30:56",
+      "quote": "I'm just guessing now but 2045 maybe we can double the total amount of nuclear energy in the world",
+      "deadline": "2045-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether improving light-water reactors is enough",
+      "position": "Conventional nuclear cannot scale far enough or cheaply enough for a world that uses ten times more energy, so a new reactor type has to take over.",
+      "against": "The nuclear industry's continued focus on light-water designs",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:14:55"
+    },
+    {
+      "topic": "Data centers as the main market for new nuclear",
+      "position": "Data centers are a small share of world energy and draw many competing suppliers; price-sensitive industry and grid power plants are the larger market.",
+      "against": "The industry-wide focus on selling to data centers",
+      "speaker": "Thomas Jam Pedersen",
+      "at": "00:26:26"
+    }
+  ],
+  "concepts": [
+    "Molten Salt Reactor",
+    "Thorium Fuel Cycle",
+    "Spent Nuclear Fuel",
+    "Fuel Burnup",
+    "Nuclear Fuel Reprocessing",
+    "Deep Geological Repository",
+    "Reactor Criticality",
+    "First-of-a-Kind Plant",
+    "Microreactor",
+    "Development Capital",
+    "Reactor as a Service",
+    "Data Center",
+    "Load Flexibility",
+    "Project Finance",
+    "Uranium Enrichment"
+  ],
+  "new_concepts": [
+    {
+      "name": "Molten Salt Reactor",
+      "definition": "A nuclear reactor cooled by liquid salt at high temperature and low pressure, in some designs with the fuel dissolved in the salt.",
+      "aliases": ["MSR", "liquid-fueled molten salt reactor"]
+    },
+    {
+      "name": "Thorium Fuel Cycle",
+      "definition": "A nuclear fuel approach that adds thorium, which turns into fissile uranium in the reactor, to a starting fissile material such as enriched uranium or material recovered from spent fuel.",
+      "aliases": ["thorium reactor", "thorium fuel"]
+    },
+    {
+      "name": "Reactor as a Service",
+      "definition": "A commercial model in which the reactor maker supplies the reactor unit and fuel for an upfront price and a yearly fee, while the plant owner builds and owns the rest of the power plant.",
+      "aliases": ["reactor subscription model", "reactor and fuel supply model"]
+    },
+    {
+      "name": "Reactor Criticality",
+      "definition": "The state in which a nuclear chain reaction sustains itself, a milestone that separates tests with fission from non-fission mechanical prototypes.",
+      "aliases": ["criticality", "zero power criticality"]
+    }
+  ],
+  "entities": [
+    { "name": "Copenhagen Atomics", "kind": "company" },
+    { "name": "Wood Mackenzie", "kind": "company" },
+    { "name": "Thomas Jam Pedersen", "kind": "person" },
+    { "name": "Sylvia Leyva Martinez", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Interchange Recharged episode with Maria Korsnick of the Nuclear Energy Institute (title not given)",
+      "author": "Wood Mackenzie",
+      "at": "00:15:57"
+    }
+  ],
+  "open_questions": [
+    "The design still needs spent fuel material or uranium alongside thorium. How independent of enrichment and recycling is a buyer in practice?",
+    "What thermal and electric output does a unit priced at $50 million plus $2 million a year deliver? The episode never says.",
+    "When will the first fission test in Switzerland take place, and what would it need to show for licensing?",
+    "How long will regulators take to license a reactor type with no operating record?"
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "episode_id": "open-circuit-2026-07-02-the-new-reality-for-data-centers",
+  "one_liner": "Two data center energy heads say load development now repeats the renewables queue rush of 2013-14: tariffs thin the pipeline, yet capacity, community consent and self-supplied power remain unsolved.",
+  "summary": "In a panel recorded in April 2026, Stephen Lacey interviews Holly Adams of Beale Infrastructure and Ian Black of Digital Realty, both former renewables developers. They open with live problems: a public power utility near Tulsa that will give Beale some of its excess capacity but needs Beale to bring accredited capacity for the rest, and Digital Realty's two-year wait for a study from Oncor. Black compares data centers now to renewables in 2014. Data center land is expensive and options run 60 to 90 days, so entering a queue breaks the old model, and utilities are answering with the deposits and first-ready rules MISO and PJM used a decade ago. Adams does not blame them, since planning is hard without knowing which loads are real. Black's worry is that large load tariffs were meant to settle speculation and affordability, and legislatures are now reopening both. On communities, Adams describes cutting back NDAs and leaving an Oklahoma project that already had power. Black says operating sites are getting more questions than ever, and that a utility speaking for the developer is a double-edged sword. Both say powered land is a higher bar than it was. On siting, Beale avoids PJM and looks for utilities with spare capacity, while Digital Realty stays in its core markets and builds outward from them. On bringing your own generation, Black lists the open questions of cost premium, proof of resilience and cross-default, but warns utilities not to bank on developers being too afraid. He sees no data center future without gas. Adams says renewables now bridge to gas because turbines and pipelines are slow, prefers staying on the grid, and calls self-owned generation inefficient.",
+  "why_it_matters": "It gives a developer-side view of how large load rules work in practice: which utility demands are accepted as fair, which are seen as unsettled, and why a large load tariff no longer settles the political question. Both speakers sell or host data center capacity, so their views on utilities as gatekeepers and on misinformation are those of an interested party. No utility, regulator or resident is on the panel to answer them.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "project-finance-development",
+    "transmission-interconnection",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Holly Adams",
+      "role": "SVP of Energy",
+      "org": "Beale Infrastructure"
+    },
+    {
+      "name": "Ian Black",
+      "role": "SVP and Global Head of Energy",
+      "org": "Digital Realty"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:28",
+      "title": "What each developer is stuck on",
+      "summary": "Adams must find accredited capacity for a public power utility near Tulsa; Black lists a slow battery-linked agreement, a two-year study wait in Texas, a fast self-powered deal and PJM's secondary capacity auction."
+    },
+    {
+      "at": "00:04:37",
+      "title": "Data centers as renewables in 2014",
+      "summary": "Queues, deposits and first-ready rules return, but data center land options are far shorter and dearer than renewable ones."
+    },
+    {
+      "at": "00:07:46",
+      "title": "What large load tariffs did and did not settle",
+      "summary": "Developers want certainty and accept collateral, yet each state differs and legislatures are now stepping in."
+    },
+    {
+      "at": "00:11:01",
+      "title": "Community opposition",
+      "summary": "Fewer NDAs, early presence and walking away from an Oklahoma site; operating sites are questioned too, and utilities can help or hurt."
+    },
+    {
+      "at": "00:17:31",
+      "title": "Equipment and sequencing",
+      "summary": "Beale orders interchangeable transformers and breakers before sites are settled; Black warns that surplus renewable transformers may not fit loads."
+    },
+    {
+      "at": "00:19:39",
+      "title": "Powered land",
+      "summary": "Utilities want to deal with the end customer and may ask for money, land and permits before a study."
+    },
+    {
+      "at": "00:21:47",
+      "title": "Where to build",
+      "summary": "Beale skips PJM for secondary markets with spare capacity; Digital Realty keeps its tier one sites and expands in rings around them."
+    },
+    {
+      "at": "00:25:06",
+      "title": "Bring your own generation",
+      "summary": "Cost, resilience and cross-default are unresolved, but Black tells utilities that large customers will not wait."
+    },
+    {
+      "at": "00:27:15",
+      "title": "Resource mix",
+      "summary": "Black sees gas as unavoidable; Adams sees renewables as the bridge until gas arrives and prefers pooled grid resources."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A public power utility near Tulsa offered Beale Infrastructure some of its excess capacity and then ran out, so the developer has to find accredited capacity itself and sleeve it to the utility.",
+      "kind": "fact",
+      "speaker": "Holly Adams",
+      "at": "00:02:28",
+      "quote": "we are actually having to come up with accredited capacity to sleeve to them",
+      "concepts": [
+        "Capacity Accreditation",
+        "Public Power Utility",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Beale Infrastructure ran an RFP for capacity and is shortlisting developers; it talks to some operating gas plants, but much of the new capacity it is looking at is solar plus storage.",
+      "kind": "fact",
+      "speaker": "Holly Adams",
+      "at": "00:03:32",
+      "quote": "mainly a lot of the new capacity that's coming online, we're looking at a lot of solar plus storage",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Digital Realty had waited two years for a load study from Oncor as of April 2026, which makes getting studied at all part of the critical path in Texas.",
+      "kind": "fact",
+      "speaker": "Ian Black",
+      "at": "00:04:37",
+      "quote": "Texas is now becoming critical path even just to get studied",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Digital Realty negotiated and signed one electric service agreement in 20 days because it rested entirely on bringing its own power, while another in the Western US has taken a year and a half over what batteries it will bring.",
+      "kind": "fact",
+      "speaker": "Ian Black",
+      "at": "00:04:37",
+      "quote": "signed an ESA in 20 days it is entirely predicated on BYO power",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Generation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load queues strain the data center model because of how land is bought: renewable developers held cheap five to seven year options and exercised them after an interconnection agreement, while data center options run 60 to 90 days at much higher prices and the buyer commits regardless of power.",
+      "kind": "mechanism",
+      "speaker": "Ian Black",
+      "at": "00:05:45",
+      "quote": "options are 60 to 90 days, and you commit regardless of where you're at",
+      "concepts": [
+        "Powered Land",
+        "Load Interconnection Queue",
+        "Site Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities are applying to large loads the same tools MISO and PJM used on generators in 2013 and 2014, namely financial security and first-ready, first-served rules, and Black says the earlier results were poor.",
+      "kind": "opinion",
+      "speaker": "Ian Black",
+      "at": "00:05:45",
+      "quote": "these are all things that were done in MISO and PJM in 2013, 2014",
+      "concepts": [
+        "First-Ready First-Served Process",
+        "Collateral Requirement",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities show Digital Realty graphs of their applicant lists falling by about 80% once financial security amounts were put in place for large loads.",
+      "kind": "number",
+      "speaker": "Ian Black",
+      "at": "00:06:46",
+      "quote": "we just cut 80% of our applicants by putting in place financial security amounts",
+      "concepts": [
+        "Collateral Requirement",
+        "Speculative Load",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center developers aiming for gigawatt scale are siting at 345 kV and potentially 500 kV, where many earlier projects focused on lower voltage lines.",
+      "kind": "fact",
+      "speaker": "Holly Adams",
+      "at": "00:07:46",
+      "quote": "a lot of the data centers were focusing on siding on lower voltage lines",
+      "concepts": [
+        "Large Load Interconnection",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large load tariffs were expected to thin speculative pipelines and answer affordability concerns, but legislatures and local opponents are now going beyond them as if that two-year effort had not happened.",
+      "kind": "opinion",
+      "speaker": "Ian Black",
+      "at": "00:08:48",
+      "quote": "seem to entirely discount that we just went through this two-year battle with large load tariffs",
+      "concepts": [
+        "Large Load Tariff",
+        "Energy Affordability",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A developer can value a large load tariff because it states what is required to interconnect; Adams puts certainty above the exact terms.",
+      "kind": "opinion",
+      "speaker": "Holly Adams",
+      "at": "00:10:00",
+      "quote": "we appreciate the large load tariffs because then we know what it takes to interconnect",
+      "concepts": [
+        "Large Load Tariff",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Beale Infrastructure left a data center project in Oklahoma over community acceptance even though power was already lined up, and then had to ask the utility whether that power could serve another site.",
+      "kind": "fact",
+      "speaker": "Holly Adams",
+      "at": "00:13:09",
+      "quote": "it was a tough decision because we actually had the power lined up for that site",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Local officials told Beale they saw benefits in a data center and wanted to approve it but were afraid to vote for it, so support in private does not mean votes in public.",
+      "kind": "fact",
+      "speaker": "Holly Adams",
+      "at": "00:14:19",
+      "quote": "We see a lot of great benefits, but I'm afraid to vote for it",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Opposition now reaches operating data centers: over about a year and a half Digital Realty's site teams received more questions than in the company's entire history.",
+      "kind": "fact",
+      "speaker": "Ian Black",
+      "at": "00:15:20",
+      "quote": "we are getting more questions for our operating teams than we ever got our entire history",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A utility that engages a community on a data center developer's behalf is a double-edged sword, since some utilities have not built anything new in a while and their local relationships vary widely.",
+      "kind": "mechanism",
+      "speaker": "Ian Black",
+      "at": "00:15:20",
+      "quote": "Greenfield engages the community on your behalf. That is a double-edged sword",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Black puts solar plus storage at about $2 a watt and a data center at $10 to $13 a watt, plus about 2,500 (he gives no unit) for a self-supplied gas plant. He equates $1 billion of renewable spending to $15 billion for a data center, more than his own per-watt figures imply.",
+      "kind": "number",
+      "speaker": "Ian Black",
+      "at": "00:16:21",
+      "quote": "you're talking about $2 a watt, right? If you build a data center, you're talking 10 to $13 a watt",
+      "concepts": [
+        "Data Center",
+        "Hybrid Power Plant",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Beale orders transformers and breakers as soon as a site looks likely, specifying them to fit several sites so that a failed project does not strand the equipment.",
+      "kind": "mechanism",
+      "speaker": "Holly Adams",
+      "at": "00:17:31",
+      "quote": "So we have fungibility, we can use it for other areas",
+      "concepts": [
+        "Speed to Power",
+        "Stranded Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Main power transformers that renewable developers are reselling may not suit data centers, because units not designed for bi-directional use or for a load center may not work, so apparent supply overstates usable supply.",
+      "kind": "mechanism",
+      "speaker": "Ian Black",
+      "at": "00:19:39",
+      "quote": "if they're not designed for use at a load center, they actually may not work",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some utilities will now work only with the end customer and assume there are only five of them, which forces colocation operators such as Digital Realty to argue that they count as the customer.",
+      "kind": "fact",
+      "speaker": "Ian Black",
+      "at": "00:20:43",
+      "quote": "A lot of utilities are kind of of the mindset that there's only five end customers",
+      "concepts": [
+        "Large Load Interconnection",
+        "Hyperscale Data Center",
+        "Powered Land"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Good land beside fiber and transmission in a friendly utility territory no longer earns a powered land premium by itself; a developer needs a lot of money and land, and may need permits in hand before a study.",
+      "kind": "opinion",
+      "speaker": "Ian Black",
+      "at": "00:20:43",
+      "quote": "you may have to have permits in hand before you can get studied",
+      "concepts": [
+        "Powered Land",
+        "Site Control",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Beale avoids PJM entirely and targets secondary and tertiary markets where it saw excess capacity in 2027 and 2028 and expected community and utility support.",
+      "kind": "fact",
+      "speaker": "Holly Adams",
+      "at": "00:21:47",
+      "quote": "we pivoted to areas where we saw excess capacity in 27, 28 timeframe",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Digital Realty expects AI inference to run at its existing metropolitan sites, which sit in congested parts of the grid where Black says a large battery would be well placed.",
+      "kind": "opinion",
+      "speaker": "Ian Black",
+      "at": "00:24:06",
+      "quote": "that's where I want to be with an enormous battery",
+      "concepts": [
+        "AI Inference Workload",
+        "Transmission Congestion",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An islanded data center has a cross-default problem: if its own gas plant fails, the capital in the data center is, by Black's rough figure, ten times as large, and it is unclear who bears that loss.",
+      "kind": "mechanism",
+      "speaker": "Ian Black",
+      "at": "00:25:06",
+      "quote": "how are you gonna avoid cross defaults",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Gas Generation",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities at a NARUC meeting laughed at the risks of self-supplied power and said that is why developers will never do it; Black says they are banking on that fear.",
+      "kind": "opinion",
+      "speaker": "Ian Black",
+      "at": "00:26:12",
+      "quote": "They're banking on the industry being too afraid to do it",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bridge argument has reversed: renewables developers once called gas the bridge to renewables, and Adams now needs renewables to bridge to gas because turbine lead times are long and pipelines are hard to site.",
+      "kind": "mechanism",
+      "speaker": "Holly Adams",
+      "at": "00:29:20",
+      "quote": "right now we are actually needing renewables to bridge to gas",
+      "concepts": [
+        "Speed to Power",
+        "Combustion Turbine",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Generation owned by individual data centers is an inefficient market design compared with pooled resources on a well-run, open-access transmission system.",
+      "kind": "opinion",
+      "speaker": "Holly Adams",
+      "at": "00:29:20",
+      "quote": "having us have generation that we own is a really inefficient marketplace",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Open Access Transmission Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities want to own the generation and transmission that large loads need, but they are capital constrained and must protect credit metrics while facing projects worth billions of dollars.",
+      "kind": "mechanism",
+      "speaker": "Holly Adams",
+      "at": "00:30:20",
+      "quote": "How do they do it without impacting their credit metrics",
+      "concepts": [
+        "Load Growth",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Wait for a load study from Oncor",
+      "value": "2",
+      "unit": "years",
+      "as_of": "2026-04",
+      "region": "Texas",
+      "speaker": "Ian Black",
+      "at": "00:04:37"
+    },
+    {
+      "metric": "Time to sign an electric service agreement based on self-supplied power",
+      "value": "20",
+      "unit": "days",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Ian Black",
+      "at": "00:04:37"
+    },
+    {
+      "metric": "Typical data center land option",
+      "value": "60 to 90",
+      "unit": "days",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ian Black",
+      "at": "00:05:45"
+    },
+    {
+      "metric": "Typical renewable project land option",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ian Black",
+      "at": "00:05:45"
+    },
+    {
+      "metric": "Cut in large load applicants after financial security rules, as shown to Black by utilities",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ian Black",
+      "at": "00:06:46"
+    },
+    {
+      "metric": "States with large load tariffs, from Black's memory of a white paper",
+      "value": "38 or 39",
+      "unit": "states",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ian Black",
+      "at": "00:07:46"
+    },
+    {
+      "metric": "Solar plus storage capital cost, as stated by Black",
+      "value": "about 2",
+      "unit": "$/W",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ian Black",
+      "at": "00:16:21"
+    },
+    {
+      "metric": "Data center capital cost, as stated by Black",
+      "value": "10 to 13",
+      "unit": "$/W",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ian Black",
+      "at": "00:16:21"
+    },
+    {
+      "metric": "Digital Realty sites in PJM",
+      "value": "52",
+      "unit": "sites",
+      "as_of": "2026-04",
+      "region": "PJM",
+      "speaker": "Ian Black",
+      "at": "00:23:00"
+    },
+    {
+      "metric": "Size range of Digital Realty sites",
+      "value": "2 to 500",
+      "unit": "MW",
+      "as_of": "2026-04",
+      "region": "Global",
+      "speaker": "Ian Black",
+      "at": "00:23:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Load queues replay generator queues",
+      "explanation": "When a queue fills with speculative requests, planners reach for deposits, site control and readiness tests. Black's test for any large load rule is to ask how the same rule worked on generators in MISO and PJM around 2013 and 2014.",
+      "speaker": "Ian Black",
+      "at": "00:05:45"
+    },
+    {
+      "name": "Renewables bridge to gas",
+      "explanation": "The usual bridge runs from gas to renewables. When speed is the constraint it can flip: use what can come online quickly, solar and storage, until slower turbines and pipelines arrive.",
+      "speaker": "Holly Adams",
+      "at": "00:29:20"
+    },
+    {
+      "name": "Concentric circles from an anchor market",
+      "explanation": "Digital Realty grows outward from cities where it already has sites and customers, such as Seattle to Wenatchee or Los Angeles to Phoenix, and does not go where it has no anchor.",
+      "speaker": "Ian Black",
+      "at": "00:24:06"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Large load tariffs will shrink utility load pipelines the way FERC Order 2023 was expected to shrink renewable pipelines, by 70 to 80%.",
+      "speaker": "Ian Black",
+      "at": "00:06:46",
+      "quote": "And that's what large load tariffs are going to do",
+      "deadline": null
+    },
+    {
+      "text": "Hyperscalers will work out self-supplied power for data centers in less than ten years, with or without utilities.",
+      "speaker": "Ian Black",
+      "at": "00:26:12",
+      "quote": "If you think it's gonna take the hyperscalers 10 years to figure this out, you are dreaming",
+      "deadline": "2036"
+    },
+    {
+      "text": "There will not be much excess grid capacity for new data centers between April 2026 and 2030.",
+      "speaker": "Holly Adams",
+      "at": "00:23:00",
+      "quote": "between now and 2030, there's not much excess capacity",
+      "deadline": "2030"
+    },
+    {
+      "text": "Digital Realty will not compete for sites in Wyoming or Montana for the foreseeable future.",
+      "speaker": "Ian Black",
+      "at": "00:24:06",
+      "quote": "you won't see us competing in Wyoming or Montana",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether developers will really supply their own power",
+      "position": "Large customers will not wait seven years for a regional transmission plan, so utilities must become facilitators or be steamrolled.",
+      "against": "Utilities at a NARUC meeting who said the risks mean data centers will never do it",
+      "speaker": "Ian Black",
+      "at": "00:26:12"
+    },
+    {
+      "topic": "Owning generation versus staying on the grid",
+      "position": "Data centers should stay connected and share pooled resources, because generation each site owns is inefficient.",
+      "against": "The islanded, bring-your-own-generation model for data centers",
+      "speaker": "Holly Adams",
+      "at": "00:29:20"
+    },
+    {
+      "topic": "Who counts as the end customer",
+      "position": "Operators that host thousands of third parties should be treated as customers in large load rules.",
+      "against": "Utilities that assume only five end customers exist",
+      "speaker": "Ian Black",
+      "at": "00:20:43"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Large Load Tariff",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Collateral Requirement",
+    "First-Ready First-Served Process",
+    "Site Control",
+    "Powered Land",
+    "Speed to Power",
+    "Capacity Accreditation",
+    "Public Power Utility",
+    "Hybrid Power Plant",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Hyperscale Data Center",
+    "AI Inference Workload",
+    "Transmission Congestion",
+    "Energy Affordability",
+    "Stranded Cost",
+    "Load Growth"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Digital Realty",
+      "kind": "company"
+    },
+    {
+      "name": "Beale Infrastructure",
+      "kind": "company"
+    },
+    {
+      "name": "Blue Owl Capital",
+      "kind": "company"
+    },
+    {
+      "name": "Oncor Electric Delivery",
+      "kind": "company"
+    },
+    {
+      "name": "Tucson Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "National Association of Regulatory Utility Commissioners",
+      "kind": "organization"
+    },
+    {
+      "name": "Holly Adams",
+      "kind": "person"
+    },
+    {
+      "name": "Ian Black",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "White paper on how large load tariffs are coming together",
+      "author": "Latitude Media",
+      "at": "00:07:46"
+    }
+  ],
+  "open_questions": [
+    "How much of the 80% drop in applicants that utilities report was speculative load, and how much was real load priced out by deposits?",
+    "What did large load tariffs solve if legislatures are now reopening affordability and siting?",
+    "How large a premium over grid power would a fully islanded data center pay?",
+    "Who bears the loss when a dedicated gas plant fails and the data center it serves is worth about ten times as much?",
+    "What happens to utility capacity that was lined up for a project a community then rejects?"
+  ]
+}

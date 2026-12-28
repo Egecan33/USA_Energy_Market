@@ -1,0 +1,650 @@
+{
+  "episode_id": "volts-2026-02-20-what-is-pjm-and-why-is",
+  "one_liner": "Consumer advocate Clara Summers blames PJM's record capacity prices on data center demand meeting a closed interconnection queue, and wants a faster queue and data centers that carry their own costs.",
+  "summary": "David Roberts asks Clara Summers, who runs the Consumers for a Better Grid campaign at the Citizens Utility Board, what PJM is and why it is under attack. She describes a private company regulated by FERC that works like a Congress for the grid, except that most of its more than 1,000 voting members are the regulated industry and only 14 are state consumer advocates. An independent board makes the final call on capacity market changes. The capacity price rose from $28.92/MW-day for 2024-25 to $269.92 for 2025-26, and the next two auctions hit a negotiated cap of around $330. Summers gives two main causes: a queue closed to new projects since 2022, and data center demand, which she says the market monitor tied to 40% of the cost of the December 2025 auction. Load forecasts make it worse, because utilities may count projects that have no contract or that have asked several utilities for service. Roberts objects that a price cap leaves the structural causes in place and lets pressure build. Summers calls it a necessary band-aid while new supply cannot respond. She then goes through the board's January 2026 decisions: better forecasts, a backstop procurement, and a voluntary path for data centers that bring new generation, with curtailment in emergencies for those that do not. In February PJM also extended the collar. She says speeding up the queue is fundamental, wants states to adopt large load tariffs, and wants PJM to publish its votes and give states stronger filing rights at FERC. States threatening to leave should study costs and benefits first. She ends confident the problem can be solved. She speaks as an advocate for residential customers, and no generator, utility or data center company is heard.",
+  "why_it_matters": "It is a clear account of who decides what in PJM: states set retail tariffs, the board designs the capacity market, and FERC approves. That split explains why a statement by governors and the White House does not settle anything by itself. It also names the design risk to watch in the backstop procurement: if generators can move from the regular auction to a better-paid data center market, other customers could be worse off.",
+  "signal": 4,
+  "pillars": [
+    "regional-markets",
+    "capacity-adequacy",
+    "demand-load-growth",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Clara Summers",
+      "role": "Leads the Consumers for a Better Grid campaign",
+      "org": "Citizens Utility Board"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0006",
+      "title": "What PJM is and who votes",
+      "summary": "A private, FERC-regulated company with over 1,000 mostly industry members, 14 consumer advocates and an independent board."
+    },
+    {
+      "at": "p0022",
+      "title": "How the capacity market is meant to work",
+      "summary": "Capacity payments supply missing money, signal entry and exit, and rest on load forecasts."
+    },
+    {
+      "at": "p0033",
+      "title": "Load forecasts and double counting",
+      "summary": "Utilities supply forecasts by differing methods, and one data center may appear in several of them."
+    },
+    {
+      "at": "p0054",
+      "title": "The price spike and the collar",
+      "summary": "Prices rose about ninefold in one auction; Governor Shapiro negotiated a lower cap, which the next two auctions hit."
+    },
+    {
+      "at": "p0069",
+      "title": "Fast-path process, governors and the White House",
+      "summary": "Twelve proposals failed to reach consensus, then governors, the White House and the PJM board acted on the same day."
+    },
+    {
+      "at": "p0091",
+      "title": "Bring your own generation or accept curtailment",
+      "summary": "The board offers faster interconnection for data centers with new supply and emergency curtailment for the rest."
+    },
+    {
+      "at": "p0100",
+      "title": "State tariffs and the race for data centers",
+      "summary": "Illinois is debating what Ohio and Indiana already have; Summers doubts that guardrails drive hyperscalers away."
+    },
+    {
+      "at": "p0114",
+      "title": "Batteries, gas and the backstop procurement",
+      "summary": "Batteries can be built sooner than gas plants; a separate data center market needs guardrails."
+    },
+    {
+      "at": "p0134",
+      "title": "Could states leave PJM",
+      "summary": "Options include self-supply, another RTO or a new one, each needing a real cost-benefit study."
+    },
+    {
+      "at": "p0148",
+      "title": "Governance reform and what comes next",
+      "summary": "Ideas include public votes, stronger filing rights for states and consumer experience on the board."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM's voting members are mostly the companies it governs. Of more than 1,000 voting members, 14 are state-appointed consumer advocates, so Summers describes the regulated industry as setting rules for itself.",
+      "kind": "fact",
+      "speaker": "Clara Summers",
+      "at": "p0009",
+      "quote": "It is the regulated industry setting the rules for itself",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Consumer Advocate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's independent board, not its members, has the final say on capacity market changes before they go to FERC, which limits how far the industry vote controls the outcome.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0021",
+      "quote": "the board has a lot of decision-making power over. One of those things is the capacity market",
+      "concepts": [
+        "Capacity Market",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "States in PJM can challenge its rules at FERC only under section 206 of the Federal Power Act, which carries a heavier burden of proof than the section 205 rights others hold. Summers says PJM has the least formal state role of any RTO.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0019",
+      "quote": "the states only have 206 filing rights, which is the higher burden of proof",
+      "concepts": [
+        "Section 205 Filing Right"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's capacity price rose from $28.92/MW-day for 2024-25 to $269.92 for 2025-26, with constrained zones in Maryland and in Virginia and North Carolina above $400. The higher price reached bills from June 2025. Roberts gives the first figure and Summers the others.",
+      "kind": "number",
+      "speaker": "Clara Summers",
+      "at": "p0055",
+      "quote": "the $269.92 per megawatt-day, went into effect this past June",
+      "concepts": [
+        "Base Residual Auction",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's load forecast was built from its utilities' own estimates, made with very different methods, so one data center could be counted by several utilities, and a first inquiry could be treated like a signed contract.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0037",
+      "quote": "a data center could be reflected in a duplicative manner across different utilities",
+      "concepts": [
+        "Speculative Load",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "One estimate, which Summers does not name, puts requests to connect data centers at five to ten times the number that will be built.",
+      "kind": "number",
+      "speaker": "Clara Summers",
+      "at": "p0041",
+      "quote": "five to ten times more than the number of actual data centers that will be built",
+      "concepts": [
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Utilities have a reason to forecast high: they earn more when they build more, and higher projected demand justifies more transmission and distribution.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0051",
+      "quote": "A utility’s business model is if you build more, you make more",
+      "concepts": [
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's independent market monitor attributed 40% of the costs in the December 2025 auction, for delivery in 2027-28, to data center demand, according to Summers.",
+      "kind": "number",
+      "speaker": "Clara Summers",
+      "at": "p0061",
+      "quote": "40% of the costs were driven just by data center demand",
+      "concepts": [
+        "Independent Market Monitor",
+        "Data Center",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's interconnection queue had been closed to new projects since 2022 and was due to reopen in spring 2026 once a backlog of about 200 GW was cleared, so high capacity prices met a system that could not take new entrants. Summers calls this a big part of why prices spiked.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0061",
+      "quote": "in PJM has been closed to new entry between 2022 and this coming spring",
+      "concepts": [
+        "Interconnection Queue",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Roberts argues that a price cap repeatedly hit gives short-term relief but lets pressure build, because it leaves the structural causes of high prices in place.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0066",
+      "quote": "You’re making it worse behind the scenes as long as the price cap is on",
+      "concepts": [
+        "PJM Capacity Price Collar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Summers defends PJM's capacity price cap on the ground that a rising price that cannot bring new generation in time only burdens ratepayers. By the February 2026 recording PJM had said it would extend the collar.",
+      "kind": "opinion",
+      "speaker": "Clara Summers",
+      "at": "p0089",
+      "quote": "it can’t meaningfully incent new generation, there is no reason for it to be burdening ratepayers",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's fast-path process on large loads ended in November 2025 with 12 proposals and no consensus on any, which left the decision with the board.",
+      "kind": "fact",
+      "speaker": "Clara Summers",
+      "at": "p0069",
+      "quote": "None of them reached the threshold to say there was consensus around this",
+      "concepts": [
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's board decided in January 2026 that large loads may bring their own new generation in return for faster interconnection, and that those that do not can still connect but they, or their utility zone, face curtailment in emergencies.",
+      "kind": "fact",
+      "speaker": "Clara Summers",
+      "at": "p0091",
+      "quote": "voluntary bring-your-own-new-generation pathway paired with an expedited interconnection track",
+      "concepts": [
+        "Connect and Manage",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas already requires data centers to be curtailable, which Summers takes as proof that it can be done. She adds that many of them would fall back on diesel generators, which raises air pollution concerns.",
+      "kind": "opinion",
+      "speaker": "Clara Summers",
+      "at": "p0093",
+      "quote": "The fact that states are already requiring it, like Texas, shows that it can be done",
+      "concepts": [
+        "Flexible Data Center",
+        "Connect and Manage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State large load tariffs that bind data centers to contracts keep the cost of grid upgrades from falling on other customers if a project is never built. Summers calls the risk data centers dining and dashing.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0049",
+      "quote": "A state large load rate class can ensure that data centers aren’t dining and dashing",
+      "concepts": [
+        "Large Load Tariff",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Summers does not expect protective tariffs to drive data centers away: hyperscalers care more about speed to power than price, and Ohio, Indiana and Texas still draw strong interest with their rules in place. She agrees that states do compete for them.",
+      "kind": "opinion",
+      "speaker": "Clara Summers",
+      "at": "p0113",
+      "quote": "hyperscalers are not particularly price sensitive",
+      "concepts": [
+        "Large Load Tariff",
+        "Speed to Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Citing Brattle, Summers says a gas plant in PJM takes three and a half to four years to build, against potentially a year and a half for battery storage, so storage suits data centers that want power quickly.",
+      "kind": "number",
+      "speaker": "Clara Summers",
+      "at": "p0117",
+      "quote": "building a gas-fired power plant in PJM takes between three and a half to four years",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A separate backstop procurement for data centers could shield other customers from their capacity cost, but only with guardrails; otherwise generators may leave the regular auction for the better-funded one.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0123",
+      "quote": "The risk is that with two markets there will be an incentive for power generators to jump over",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A state can leave PJM's capacity market without leaving PJM by using the fixed resource requirement, as Dominion once did, but its utility must then supply its own capacity for a set period, which restructured states have less experience doing.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0141",
+      "quote": "That means you have to self-supply, which the restructured states don’t have as much experience doing",
+      "concepts": [
+        "Fixed Resource Requirement",
+        "Electricity Restructuring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most votes in PJM's stakeholder process are not public by company: individual votes can be seen at one committee level only, and making the rest public would need a vote of the members themselves.",
+      "kind": "fact",
+      "speaker": "Clara Summers",
+      "at": "p0163",
+      "quote": "it would require a vote of the members to make their votes public",
+      "concepts": [
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's capacity auctions are meant to run three years before delivery but have been running about a year or a few months ahead, too late for new supply to react to the price. Summers believes the schedule should be restored in time for the 2030 auction.",
+      "kind": "mechanism",
+      "speaker": "Clara Summers",
+      "at": "p0175",
+      "quote": "if you’re running back-to-back auctions, there is not enough time for the price to respond",
+      "concepts": [
+        "Base Residual Auction",
+        "Prompt Capacity Auction"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM voting members",
+      "value": "over 1,000",
+      "unit": "members",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Clara Summers",
+      "at": "p0013"
+    },
+    {
+      "metric": "State-appointed consumer advocates with a PJM vote",
+      "value": "14",
+      "unit": "advocates",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Clara Summers",
+      "at": "p0011"
+    },
+    {
+      "metric": "PJM capacity price, 2024-25 delivery year",
+      "value": "28.92",
+      "unit": "$/MW-day",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "David Roberts",
+      "at": "p0054"
+    },
+    {
+      "metric": "PJM capacity price, 2025-26 delivery year",
+      "value": "269.92",
+      "unit": "$/MW-day",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Clara Summers",
+      "at": "p0055"
+    },
+    {
+      "metric": "Capacity price in constrained zones, 2025-26 delivery year",
+      "value": "over 400",
+      "unit": "$/MW-day",
+      "as_of": "2025",
+      "region": "Maryland, Virginia and North Carolina zones of PJM",
+      "speaker": "Clara Summers",
+      "at": "p0057"
+    },
+    {
+      "metric": "PJM capacity price cap",
+      "value": "around 330",
+      "unit": "$/MW-day",
+      "as_of": "2026-02",
+      "region": "PJM",
+      "speaker": "David Roberts",
+      "at": "p0062"
+    },
+    {
+      "metric": "Share of December 2025 auction costs driven by data centers, per the market monitor",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2025-12",
+      "region": "PJM",
+      "speaker": "Clara Summers",
+      "at": "p0061"
+    },
+    {
+      "metric": "Data center connection requests against data centers expected to be built",
+      "value": "5 to 10",
+      "unit": "times",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Clara Summers",
+      "at": "p0041"
+    },
+    {
+      "metric": "PJM interconnection backlog being cleared",
+      "value": "about 200",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "PJM",
+      "speaker": "Clara Summers",
+      "at": "p0097"
+    },
+    {
+      "metric": "Proposals voted on in PJM's large load fast-path process",
+      "value": "12",
+      "unit": "proposals",
+      "as_of": "2025-11",
+      "region": "PJM",
+      "speaker": "Clara Summers",
+      "at": "p0069"
+    },
+    {
+      "metric": "Load size covered by the proposed Illinois large load standards",
+      "value": "over 50",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "Illinois",
+      "speaker": "Clara Summers",
+      "at": "p0103"
+    },
+    {
+      "metric": "Time to build a gas-fired plant in PJM, per Brattle",
+      "value": "3.5 to 4",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Clara Summers",
+      "at": "p0117"
+    },
+    {
+      "metric": "Potential time to build battery storage, per Brattle",
+      "value": "1.5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Clara Summers",
+      "at": "p0117"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "An RTO as a Congress of the regulated",
+      "explanation": "Proposals climb from committee to parent committee to a board and then to FERC, much like bills. The analogy ends at who votes: members are mostly the companies being governed, not people elected by those who pay.",
+      "speaker": "Clara Summers",
+      "at": "p0007"
+    },
+    {
+      "name": "Match each fix to the body that can make it",
+      "explanation": "States control retail rate classes and tariffs, the PJM board controls capacity market design, and FERC approves. A reform aimed at the wrong body stays a statement of principle.",
+      "speaker": "Clara Summers",
+      "at": "p0083"
+    },
+    {
+      "name": "Timing mismatch behind scarcity prices",
+      "explanation": "When buyers want power sooner than anyone can build, a higher price cannot add supply in that window. It moves money to existing plants, which is the case for capping price while the build queue is fixed.",
+      "speaker": "Clara Summers",
+      "at": "p0065"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PJM's next capacity auction, planned for June 2026, will clear at about the same record-high level as the last two because the lower price cap is being extended.",
+      "speaker": "Clara Summers",
+      "at": "p0169",
+      "quote": "It’s still going to be the same record-high prices that we’ve seen for a while",
+      "deadline": "2026-06"
+    },
+    {
+      "text": "PJM's load forecasts will be trimmed as reforms remove double counting; Summers agrees with Roberts that this is a safe bet and says she believes PJM itself expects less load than forecast.",
+      "speaker": "Clara Summers",
+      "at": "p0171",
+      "quote": "We expect that the load forecast is higher than what’s actually going to materialize",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers can be curtailed",
+      "position": "Texas already requires curtailment, so claims that data centers are very hard to curtail do not hold.",
+      "against": "People who say data centers are not necessarily curtailable, whom Summers does not name",
+      "speaker": "Clara Summers",
+      "at": "p0093"
+    },
+    {
+      "topic": "Whether special tariffs drive data centers to other states",
+      "position": "Hyperscalers want speed to power and can afford their share, so reasonable guardrails need not cost a state the investment.",
+      "against": "The worry, raised by Roberts, that a state with a data center tariff will lose projects to its neighbors",
+      "speaker": "Clara Summers",
+      "at": "p0113"
+    },
+    {
+      "topic": "Leaving PJM",
+      "position": "Large pools are more efficient, and states should finish a full cost-benefit study before deciding to exit.",
+      "against": "Commenters and some legislators who want states to join another RTO or form their own",
+      "speaker": "Clara Summers",
+      "at": "p0141"
+    }
+  ],
+  "concepts": [
+    "Regional Transmission Organization",
+    "Consumer Advocate",
+    "Capacity Market",
+    "Section 205 Filing Right",
+    "Base Residual Auction",
+    "Energy Affordability",
+    "Speculative Load",
+    "Long-Term Load Forecast",
+    "Data Center",
+    "Independent Market Monitor",
+    "Interconnection Queue",
+    "PJM Capacity Price Collar",
+    "Large Load",
+    "Connect and Manage",
+    "Large Load Interconnection",
+    "Flexible Data Center",
+    "Large Load Tariff",
+    "Stranded Cost",
+    "Speed to Power",
+    "Hyperscale Data Center",
+    "Battery Energy Storage System",
+    "Reliability Backstop Auction",
+    "Fixed Resource Requirement",
+    "Electricity Restructuring",
+    "Prompt Capacity Auction",
+    "Missing Money",
+    "Minimum Offer Price Rule",
+    "Reliability Resource Initiative",
+    "Cost Causation"
+  ],
+  "new_concepts": [
+    {
+      "name": "RTO Governance",
+      "definition": "The rules on who votes, who sits on the board and who may file at FERC in a regional transmission organization, and so on whose interests shape market design.",
+      "aliases": [
+        "ISO governance",
+        "PJM governance",
+        "RTO stakeholder governance"
+      ]
+    },
+    {
+      "name": "Bring Your Own Generation",
+      "definition": "A condition or option under which a large new load supplies or contracts for new generating capacity to match its demand, often in return for faster interconnection or firm service.",
+      "aliases": [
+        "BYOG",
+        "bring your own new clean energy"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Citizens Utility Board",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "PJM Board of Managers",
+      "kind": "organization"
+    },
+    {
+      "name": "Organization of PJM States",
+      "kind": "organization"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Clara Summers",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Capacity Price Collar",
+      "kind": "law"
+    },
+    {
+      "name": "Statement of Principles Regarding PJM",
+      "kind": "law"
+    },
+    {
+      "name": "Reliability Backstop Procurement",
+      "kind": "law"
+    },
+    {
+      "name": "Clean and Reliable Grid Affordability Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Brattle analysis of build times for gas plants and battery storage in PJM",
+      "author": "The Brattle Group",
+      "at": "p0117"
+    },
+    {
+      "kind": "report",
+      "title": "R Street analysis of costs in vertically integrated and restructured parts of PJM",
+      "author": "R Street",
+      "at": "p0141"
+    },
+    {
+      "kind": "podcast",
+      "title": "Shayle Kann's interview with the chief executive of LS Power",
+      "author": "Shayle Kann",
+      "at": "p0118"
+    }
+  ],
+  "open_questions": [
+    "How much new generation must a data center bring to earn the faster interconnection track, and how much of its peak must it cover?",
+    "What rules will stop existing generators from leaving the regular auction for the backstop procurement?",
+    "Does extending the price collar delay new entry, or is entry limited only by the queue and build times?",
+    "Will the queue reopen on time, given high dropout rates among projects already offered interconnection?",
+    "Would public votes change how utilities vote in the states that now require them to report?",
+    "Is PJM slow on demand response, as Roberts has heard? Summers says she has little insight into it."
+  ]
+}

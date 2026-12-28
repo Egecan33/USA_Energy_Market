@@ -1,0 +1,73 @@
+{
+  "episode_id": "energy-capital-2024-03-07-electric-co-ops-and-local-power",
+  "one_liner": "Bandera Electric Co-op's John Padalino says his rural Texas system peaks at about 170 MW in summer but has hit 290 MW in winter, so better insulation and control of home devices matter as much as new supply.",
+  "summary": "This is a free preview of a paid episode, so it covers only the first part of the interview. Doug Lewin talks with John Padalino of Bandera Electric Cooperative, northwest of San Antonio, which was formed in 1938 and serves about 42,000 meters and close to 30,000 members. Padalino describes how member votes set the co-op's direction: when a new leader surveyed them after 2013, they asked for broadband, renewable energy and ways to finance it. The main argument is about winter. Bandera's summer peak is about 170 MW, but it reached 280 MW in Winter Storm Uri and 290 MW in a cold week shortly before the interview. Padalino says demand climbs like a hockey stick at about 22 degrees, because many older homes have little insulation and use electric heat strips. During Uri the co-op was told to shed about 30 MW, rotated nearly all its feeders every 15 to 30 minutes and warned members beforehand. He also points to a flaw in plans for distributed resources, known as snapback: a battery that has discharged must recharge, and some did so in Uri at $9,000/MWh, a cost that others shared. He thinks Texas reform has looked too much at supply and at selling devices into ancillary service markets. Bandera instead treats insulation, water heaters and thermostats as part of the grid. He believes that if distribution utilities could control such devices, small changes across many homes could replace some rolling blackouts. The battery lease program named in the introduction is discussed only in the paid part.",
+  "why_it_matters": "It puts real system numbers behind the claim that parts of Texas are now winter peaking, and it names the cause in the housing stock. The snapback point is useful for anyone who counts on home batteries in a long emergency: the timing of the recharge matters as much as the discharge. The peak figures are one co-op's own, and the energy data platform he praises belongs to Bandera.",
+  "signal": 3,
+  "pillars": ["reliability-resilience", "demand-load-growth", "storage-flexibility", "regional-markets"],
+  "guests": [
+    {"name": "John Padalino", "role": "Member of the Texas PUC's aggregated distributed energy resource task force", "org": "Bandera Electric Cooperative"}
+  ],
+  "sections": [
+    {"at": "00:03:13", "title": "Bandera and the co-op model", "summary": "Size, service area and governance by members, who elect the nine-person board."},
+    {"at": "00:05:26", "title": "Rural electrification by loan", "summary": "New Deal loans, not grants, built the first lines and were almost fully repaid."},
+    {"at": "00:08:53", "title": "Asking members what they want", "summary": "Members asked for broadband, renewable energy and financing, which shaped the co-op's services."},
+    {"at": "00:10:59", "title": "Winter peaks and Uri", "summary": "Winter demand now far exceeds summer, and rotating outages were kept short and announced in advance."},
+    {"at": "00:15:23", "title": "Snapback and market design", "summary": "Batteries recharged at $9,000/MWh in Uri, which shows that recharge timing needs rules."},
+    {"at": "00:17:28", "title": "The demand side of reliability", "summary": "Poor insulation and heat strips drive the cold-weather spike; device control could replace some blackouts."}
+  ],
+  "claims": [
+    {"text": "Bandera Electric Cooperative peaks at about 170 MW in summer but reached 280 MW in Winter Storm Uri in 2021 and 290 MW in a cold week shortly before this interview, published in March 2024.", "kind": "number", "speaker": "John Padalino", "at": "00:12:03", "quote": "170 megawatts is a summer peak. At URI, we were at 280 megawatts. Just last week we hit 290 megawatts", "concepts": ["Winter Peaking", "Winter Storm Uri"], "confidence": "high"},
+    {"text": "Texas is becoming a winter-peaking state, in Padalino's view, based on Bandera's highest loads of the last four years, which all came in winter.", "kind": "opinion", "speaker": "John Padalino", "at": "00:10:59", "quote": "I think it's safe to say we're we're becoming a winter peaking state", "concepts": ["Winter Peaking"], "confidence": "medium"},
+    {"text": "In Bandera's area, demand jumps sharply at about 22 degrees Fahrenheit, because many older and manufactured homes have little insulation and use electric heat strips.", "kind": "mechanism", "speaker": "John Padalino", "at": "00:17:28", "quote": "You have old homes with little insulation and they're running on heat strips", "concepts": ["Winter Peaking", "Electric Resistance Heating"], "confidence": "high"},
+    {"text": "During Winter Storm Uri, Bandera was told to shed about 30 MW and rotated almost all of its 55 feeders every 15 to 30 minutes, apart from a few serving a gas compressor station and critical care sites.", "kind": "fact", "speaker": "John Padalino", "at": "00:13:10", "quote": "we rotated every, you know, every 15 to 30 minutes", "concepts": ["Firm Load Shed", "Winter Storm Uri"], "confidence": "high"},
+    {"text": "Telling members an hour ahead that their power would be cut, and keeping each outage short, earned Bandera goodwill during Uri, while customers of another large co-op were cut for a whole day.", "kind": "fact", "speaker": "John Padalino", "at": "00:14:23", "quote": "we were telling people in an hour we're gonna cut your power", "concepts": ["Firm Load Shed"], "confidence": "medium"},
+    {"text": "Home batteries and thermostats have a snapback: after a grid event a battery must recharge and a heater must catch up, so in a long emergency they add demand soon after they relieve it.", "kind": "mechanism", "speaker": "John Padalino", "at": "00:15:23", "quote": "if you lower or raise the thermostat, it's gonna go the other way as soon as you're done with that event", "concepts": ["Demand Response Snapback", "Demand Response"], "confidence": "high"},
+    {"text": "Some batteries charged at $9,000/MWh during Winter Storm Uri, and Padalino says everyone paid for that, so programs may need to tell batteries not to charge until prices fall.", "kind": "fact", "speaker": "John Padalino", "at": "00:15:23", "quote": "batteries charging at $9,000 a megawatt-hour", "concepts": ["Demand Response Snapback", "Winter Storm Uri"], "confidence": "medium"},
+    {"text": "Texas work on distributed resources has focused on selling them into ERCOT, above all as ancillary services, and pays too little attention to when they charge and to efficiency behind the meter.", "kind": "opinion", "speaker": "John Padalino", "at": "00:16:26", "quote": "we're kind of singularly focused on making these uh products, these resources available within that the money market", "concepts": ["Aggregate Distributed Energy Resource", "Ancillary Service"], "confidence": "medium"},
+    {"text": "Some of ERCOT's reform efforts have looked only at supply, while better home insulation and heating would help the system through a severe winter.", "kind": "opinion", "speaker": "John Padalino", "at": "00:17:28", "quote": "have been solely focused on supply side", "concepts": ["Resource Adequacy", "Winter Peaking"], "confidence": "medium"},
+    {"text": "If distribution utilities could control thermostats and other home devices, small changes across many homes could replace some rolling blackouts with more precise reductions, Padalino believes.", "kind": "opinion", "speaker": "John Padalino", "at": "00:18:40", "quote": "If you change every thermostat in ERCOT one degree, there's a big, big amount of energy", "concepts": ["Demand Response", "Firm Load Shed"], "confidence": "medium"},
+    {"text": "Electric co-ops answer to members and not to a state rate regulator in Bandera's case: each member has one vote and elects the nine-person board that governs the utility.", "kind": "mechanism", "speaker": "John Padalino", "at": "00:04:17", "quote": "We have nine board of directors that govern the utility, and they are our regulator", "concepts": ["Electric Cooperative"], "confidence": "high"},
+    {"text": "The New Deal program that electrified rural America used low-interest loans and not grants, and Padalino puts its default rate below one percent.", "kind": "fact", "speaker": "John Padalino", "at": "00:06:26", "quote": "was financed with all low interest loans that were almost fully paid back", "concepts": ["Electric Cooperative"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Bandera Electric summer peak load", "value": "about 170", "unit": "MW", "as_of": "2024", "region": "Bandera Electric Cooperative, Texas", "speaker": "John Padalino", "at": "00:12:03"},
+    {"metric": "Bandera Electric peak load in Winter Storm Uri", "value": "280", "unit": "MW", "as_of": "2021-02", "region": "Bandera Electric Cooperative, Texas", "speaker": "John Padalino", "at": "00:12:03"},
+    {"metric": "Bandera Electric peak load in a cold week shortly before the interview", "value": "290", "unit": "MW", "as_of": "2024", "region": "Bandera Electric Cooperative, Texas", "speaker": "John Padalino", "at": "00:12:03"},
+    {"metric": "Load shed ordered from Bandera Electric in Uri", "value": "about 30", "unit": "MW", "as_of": "2021-02", "region": "Bandera Electric Cooperative, Texas", "speaker": "John Padalino", "at": "00:13:10"},
+    {"metric": "Price at which some batteries recharged in Uri", "value": "9,000", "unit": "$/MWh", "as_of": "2021-02", "region": "ERCOT", "speaker": "John Padalino", "at": "00:15:23"},
+    {"metric": "Outdoor temperature at which demand rises steeply", "value": "about 22", "unit": "degrees Fahrenheit", "as_of": "2024", "region": "Bandera Electric Cooperative, Texas", "speaker": "John Padalino", "at": "00:17:28"},
+    {"metric": "Bandera Electric meters served", "value": "about 42,000", "unit": "meters", "as_of": "2024", "region": "Texas", "speaker": "John Padalino", "at": "00:04:17"},
+    {"metric": "Bandera Electric members", "value": "29,000 to almost 30,000", "unit": "members", "as_of": "2024", "region": "Texas", "speaker": "John Padalino", "at": "00:04:17"}
+  ],
+  "mental_models": [
+    {"name": "The grid extends beyond the meter", "explanation": "Insulation, water heaters and heating systems decide how much power is needed in an extreme hour, so a utility can treat home upgrades as grid investment and not only as customer service.", "speaker": "John Padalino", "at": "00:16:26"},
+    {"name": "Every flexible load comes back", "explanation": "Demand that is delayed or stored returns when the event ends. Before counting a battery or thermostat as emergency capacity, ask when it recovers and what the grid looks like at that hour.", "speaker": "John Padalino", "at": "00:15:23"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "Where Texas looks for reliability", "position": "Demand-side work on homes and controlled devices deserves as much thought as supply.", "against": "Legislative reform efforts that Padalino says focused solely on the supply side", "speaker": "John Padalino", "at": "00:17:28"}
+  ],
+  "concepts": ["Winter Peaking", "Winter Storm Uri", "Firm Load Shed", "Electric Cooperative", "Demand Response", "Aggregate Distributed Energy Resource", "Ancillary Service", "Distributed Energy Resource", "Resource Adequacy"],
+  "new_concepts": [
+    {"name": "Demand Response Snapback", "definition": "The rise in demand after a demand response or battery event, when batteries recharge and heating or cooling catches up, which can add load while the grid is still tight.", "aliases": ["snapback", "demand rebound", "payback load"]},
+    {"name": "Electric Resistance Heating", "definition": "Heating that turns electricity directly into heat, as in heat strips, which draws far more power than a heat pump and causes steep demand growth in very cold weather.", "aliases": ["heat strips", "resistance heat"]}
+  ],
+  "entities": [
+    {"name": "Bandera Electric Cooperative", "kind": "company"},
+    {"name": "John Padalino", "kind": "person"},
+    {"name": "Doug Lewin", "kind": "person"},
+    {"name": "Electric Reliability Council of Texas", "kind": "market"},
+    {"name": "Public Utility Commission of Texas", "kind": "agency"},
+    {"name": "Lower Colorado River Authority", "kind": "agency"},
+    {"name": "Winter Storm Uri", "kind": "event"}
+  ],
+  "references": [
+    {"kind": "other", "title": "Bandera Electric Cooperative filing on its battery lease program, December 2023", "author": "Bandera Electric Cooperative", "at": "00:00:00"}
+  ],
+  "open_questions": [
+    "How much of Bandera's gap between summer and winter peaks would insulation and heat pumps remove, and at what cost?",
+    "Who should set the rules for when aggregated home batteries may recharge in an emergency?",
+    "How far could utility control of thermostats replace rotating outages in ERCOT?"
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "episode_id": "catalyst-2025-03-27-the-potential-for-flexible-data-centers",
+  "one_liner": "Duke University's Tyler Norris estimates existing US grids could take up to 98 GW of new data centers if that load gave up 0.5% of its yearly energy at system peaks, before counting transmission limits.",
+  "summary": "Shayle Kann interviews Tyler Norris, a Duke University PhD candidate and former renewable energy developer, about his paper on large flexible loads. It began with regulators in the Southeast who had been told data centers were completely inflexible while a federal advisory board and EPRI were promoting flexibility. Norris and his co-authors modeled 22 balancing authorities covering about 95% of US load and asked how much constant new load each could carry without exceeding its own historical peaks. The average load factor was only 53%, so the room was large: 76 GW if new load is curtailed by 0.25% of its potential annual energy, and 98 GW at 0.5%. The curtailment is mostly partial. At 0.25% it touches about 85 hours a year, and in 73 of them at least half of the new load keeps running. Data centers could respond with on-site power, by moving or delaying computing, or by cutting cooling on cold mornings. Norris separates this from ordinary demand response, where loads are first planned as firm and enroll later; here flexibility enters the planning stage, and the reward is a faster connection. Kann presses on the weak point: the study covers generation, while delivery is often the real limit. Norris says there is no way to know without studying each network, offers a rough guess that 10% might be lost, and adds that new generation and wires are still needed. Data center companies stay quiet about what they can do, partly to protect themselves from competitors and partly because everyone is used to firm service. He thinks faster interconnection will be the first deal, and notes that Duke Energy has said it will require demand response from new hyperscale loads above 100 MW.",
+  "why_it_matters": "The 98 GW figure is widely quotable, so its limits matter: it is a generation-side estimate for constant new load, with no transmission test. The practical idea is moving flexibility from an optional program to a planning input, in exchange for speed. No data center operator speaks in the episode, so whether they would accept those terms is not tested.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "capacity-adequacy",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Tyler Norris",
+      "role": "PhD candidate, Nicholas School of the Environment; former vice president of development at Cypress Creek Renewables",
+      "org": "Duke University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:40",
+      "title": "Why the paper was written",
+      "summary": "Regulators heard that data centers were fully inflexible while others were launching flexibility programs."
+    },
+    {
+      "at": "00:05:49",
+      "title": "Method and headline results",
+      "summary": "Twenty-two balancing authorities could take 76 to 98 GW of new load for 0.25 to 0.5% curtailment."
+    },
+    {
+      "at": "00:09:30",
+      "title": "An underused system",
+      "summary": "The power system is built for rare peaks and runs at an average load factor of 53%."
+    },
+    {
+      "at": "00:12:20",
+      "title": "Not ordinary demand response",
+      "summary": "Flexibility would be planned from the start in return for faster interconnection."
+    },
+    {
+      "at": "00:16:30",
+      "title": "What curtailment looks like",
+      "summary": "Few hours, mostly partial cuts, met with on-site power, shifted computing or less cooling."
+    },
+    {
+      "at": "00:20:19",
+      "title": "Bridge power becomes backup",
+      "summary": "Generation or batteries brought in to start early can later cover peaks or move to another customer."
+    },
+    {
+      "at": "00:23:09",
+      "title": "The deliverability problem",
+      "summary": "The study does not test transmission; Norris offers only a rough guess at the effect."
+    },
+    {
+      "at": "00:26:51",
+      "title": "Reactions and tariffs",
+      "summary": "Companies guard what they can do, talks are bilateral and confidential, and public tariffs are only starting."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Norris's modeling finds that 22 US balancing authorities, about 95% of the country's load, could add up to 98 GW of new constant load if 0.5% of its potential annual energy is curtailed, and 76 GW at 0.25%.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:05:49",
+      "quote": "you could add up to 98 gawatt of new data centers across the US and at 0.25% curtailment of the new load you could add 76 gawatt",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The study measures headroom by never letting new plus existing load exceed each balancing authority's realized peak of the past nine years, so it leaves the reserve margin above those peaks untouched.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:11:07",
+      "quote": "we didn't want the new load added on top of existing load to ever result in a realized peak above those existing peaks",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Curtailment in the study is a share of a data center's maximum potential yearly energy use, not a count of hours at zero, so it can be spread across partial cuts.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:05:49",
+      "quote": "1 to 5% of their max potential energy use over the course of a year",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The average load factor across 22 large US balancing authorities is 53%, meaning about half of generation and transmission sits unused in an average hour.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:09:30",
+      "quote": "the average load factor meaning the average consumption over the peak consumption is 53%",
+      "concepts": [
+        "Load Factor",
+        "System Headroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 90% of hours more than 30% of the US power system sits unused, because the system is built for rare peaks caused by extreme heat or cold.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:09:30",
+      "quote": "in 90% of hours, more than 30% of the power system sits unused",
+      "concepts": [
+        "System Headroom",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "At a 0.25% curtailment rate, new load would face some cut in about 85 hours a year on average; at least half of it keeps running in 73 of those hours and at least three quarters in 50.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:18:17",
+      "quote": "in 73 of those 85 hours, at least 50% of the new load is retained",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The extreme peaks a flexible data center would need to avoid last roughly 2.5 to 5 hours on average, short enough to delay or front-load a training run.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:18:17",
+      "quote": "we're talking sort of in the range of like 2 and a half to to 5 hours",
+      "concepts": [
+        "Temporal Flexibility",
+        "AI Training Workload"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Planned flexibility differs from existing demand response, where grid planners first treat a load as firm and it enrolls later for money; planning for curtailment from the start is what could shorten interconnection.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:12:20",
+      "quote": "the vast majority of the loads that participate in demand response they were planned as firm loads",
+      "concepts": [
+        "Demand Response",
+        "Large Load Interconnection",
+        "Non-Firm Load Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Faster interconnection is the benefit that would first make flexibility worthwhile for hyperscalers and large colocation data centers, based on what Norris is hearing.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:12:20",
+      "quote": "if you can actually interconnect them to the grid more quickly if they're able to offer this flexibility",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early US programs that trade flexibility for quicker connection include ERCOT's controllable load service, PG&E's Flex Connect, mainly for EV chargers, and a similar Southern California Edison program, but formal offers to large loads are scarce.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:14:21",
+      "quote": "we are lacking in sort of established official service offerings to large loads",
+      "concepts": [
+        "Controllable Load Resource",
+        "Non-Firm Load Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers can meet curtailment with on-site power and storage, by deferring batch work such as training, by moving work to sites in other markets, or by running less cooling, which matters on the winter mornings when Southeast shortage risk is highest.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:18:17",
+      "quote": "the ability to distribute those workloads to one or multiple data centers located in different different markets",
+      "concepts": [
+        "Spatial Flexibility",
+        "Temporal Flexibility",
+        "Winter Peaking",
+        "Loss of Load Expectation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On-site generation bought as bridge power until a full grid connection arrives could then run only at peaks, since its cost has largely been recovered; Kann suggests this and Norris agrees it could scale.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:20:19",
+      "quote": "that same asset turns from a high utilization bridge power thing to a very low utilization curtailment thing",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Leasing on-site batteries that move to another customer once grid upgrades finish would use resources better than permanent on-site power; Norris had recently spoken with someone in California developing this model.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:22:04",
+      "quote": "they will truck in these batteries while the you know the large load is is waiting on the firm upgrades to get done",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 98 GW estimate does not test transmission or distribution limits. Norris's rough guess is that about 10% would be lost to them, but he says there is no way to know without studying each network.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:23:09",
+      "quote": "There's really no way to know without running it and every every jurisdiction is different",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Capacity Deliverability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Failing a deliverability study does not mean power cannot be delivered; it means a bottleneck would appear under rare combined extremes, so load and generation can often connect first while upgrades follow, as ERCOT does for generators.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:25:11",
+      "quote": "they don't require upfront deliverability and it allows them to get generation online much more quickly",
+      "concepts": [
+        "Connect and Manage",
+        "Capacity Deliverability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers do not draw their maximum power all the time: Lawrence Berkeley National Laboratory used a 50% utilization rate in its December 2024 report, while EIA and E3 have used figures nearer 85%.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:26:51",
+      "quote": "they put out the number 50% utilization rate. EIA and E3 have used a number closer to 85% utilization",
+      "concepts": [
+        "Data Center Utilization",
+        "Load Factor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center companies avoid revealing how flexible they are because they want to be paid for it and do not want competitors to know, and because owners and lenders are used to firm service.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:26:51",
+      "quote": "they certainly don't want their competitors to know you know what what they're fully capable of",
+      "concepts": [
+        "Flexible Data Center",
+        "Non-Firm Load Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Duke Energy said at a public event in March 2025 that it will require all new hyperscale loads above 100 MW to take part in demand response, as Norris reports it.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:28:51",
+      "quote": "they are now going to require all new hypers scale loads above 100 megawatts to participate in demand response",
+      "concepts": [
+        "Demand Response",
+        "Hyperscale Data Center",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Finding headroom through flexible load does not remove the need for new generation and transmission, Norris stresses, because of other growing loads, decarbonization and reliability.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:23:09",
+      "quote": "we don't want to discourage investment in new generation and transmission infrastructure",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New load the grid could add at 0.5% annual energy curtailment (modeled)",
+      "value": "up to 98",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "22 US balancing authorities",
+      "speaker": "Tyler Norris",
+      "at": "00:05:49"
+    },
+    {
+      "metric": "New load the grid could add at 0.25% annual energy curtailment (modeled)",
+      "value": "76",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "22 US balancing authorities",
+      "speaker": "Tyler Norris",
+      "at": "00:05:49"
+    },
+    {
+      "metric": "Share of US load covered by the study",
+      "value": "about 95",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:05:49"
+    },
+    {
+      "metric": "Average load factor across the balancing authorities studied",
+      "value": "53",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "22 US balancing authorities",
+      "speaker": "Tyler Norris",
+      "at": "00:09:30"
+    },
+    {
+      "metric": "Average hours a year with some curtailment at the 0.25% rate",
+      "value": "85",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "22 US balancing authorities",
+      "speaker": "Tyler Norris",
+      "at": "00:16:30"
+    },
+    {
+      "metric": "Hours of the 85 in which at least 50% of new load is retained",
+      "value": "73",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "22 US balancing authorities",
+      "speaker": "Tyler Norris",
+      "at": "00:18:17"
+    },
+    {
+      "metric": "Hours of the 85 in which at least 75% of new load is retained",
+      "value": "50",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "22 US balancing authorities",
+      "speaker": "Tyler Norris",
+      "at": "00:18:17"
+    },
+    {
+      "metric": "US data center load operating, as recalled by Kann",
+      "value": "under 30",
+      "unit": "GW",
+      "as_of": "2025-03",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:07:52"
+    },
+    {
+      "metric": "Share of US load growth from data centers over the next 5 to 7 years, in forecasts Norris cites",
+      "value": "about 44",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:03:11"
+    },
+    {
+      "metric": "Data center utilization rate in the Lawrence Berkeley National Laboratory report",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:26:51"
+    },
+    {
+      "metric": "Data center utilization rate used by EIA and E3",
+      "value": "closer to 85",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:26:51"
+    },
+    {
+      "metric": "Size above which Duke Energy said new hyperscale loads must join demand response",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2025-03",
+      "region": "Duke Energy territory",
+      "speaker": "Tyler Norris",
+      "at": "00:28:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Headroom under the historical peak",
+      "explanation": "Take a system's realized peak as a ceiling, add constant new load, and count how much energy must be cut to stay under it. A low load factor means a tiny energy sacrifice buys a large addition. The test covers generation only and must be followed by a network study.",
+      "speaker": "Tyler Norris",
+      "at": "00:11:07"
+    },
+    {
+      "name": "Move flexibility from operations to planning",
+      "explanation": "A load that is planned as firm and later volunteers to curtail has already used up the capacity built for it. Declaring flexibility before the interconnection study is what saves equipment and time.",
+      "speaker": "Tyler Norris",
+      "at": "00:12:20"
+    },
+    {
+      "name": "Bridge asset, then peak asset",
+      "explanation": "Equipment paid for by a temporary high-use job, such as power before the grid connection arrives, can afford a later low-use job, such as covering peaks, that would never justify buying it alone.",
+      "speaker": "Shayle Kann",
+      "at": "00:20:19"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Public utility tariffs that trade flexibility for faster interconnection will begin to be set up within about a year of March 2025. Norris states this as a hope.",
+      "speaker": "Tyler Norris",
+      "at": "00:28:51",
+      "quote": "hopefully we'll get some of these tariffs set up over the next year or so",
+      "deadline": "2026-03"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers are inflexible 24/7 loads",
+      "position": "Servers may run around the clock, but whole facilities do not draw maximum power all the time, and cooling and some computing can be cut or moved.",
+      "against": "What regulators in the Southeast had been told, and what Kann hears from many data center developers and hyperscalers",
+      "speaker": "Tyler Norris",
+      "at": "00:26:51"
+    },
+    {
+      "topic": "Whether generation is the main limit on data center growth",
+      "position": "In many cases the limit is transmission and distribution, so a generation-only estimate may overstate what can connect.",
+      "against": "The premise of Norris's study, which measures headroom at the balancing authority level",
+      "speaker": "Shayle Kann",
+      "at": "00:23:09"
+    }
+  ],
+  "concepts": [
+    "Curtailment-Enabled Headroom",
+    "Flexible Data Center",
+    "Planning Reserve Margin",
+    "Demand Response",
+    "Load Factor",
+    "System Headroom",
+    "Peak Demand",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Spatial Flexibility",
+    "AI Training Workload",
+    "Large Load Interconnection",
+    "Non-Firm Load Service",
+    "Speed to Power",
+    "Hyperscale Data Center",
+    "Controllable Load Resource",
+    "Winter Peaking",
+    "Loss of Load Expectation",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Storage",
+    "Capacity Deliverability",
+    "Connect and Manage",
+    "Data Center Utilization",
+    "Large Load Tariff",
+    "Load Growth",
+    "Balancing Authority"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Duke University",
+      "kind": "organization"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "EPRI",
+      "kind": "organization"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Rethinking Load Growth: Assessing the Potential for Integration of Large Flexible Loads in US Power Systems",
+      "author": "Tyler Norris and co-authors, Duke University",
+      "at": "00:03:11"
+    },
+    {
+      "kind": "report",
+      "title": "United States Data Center Energy Usage Report",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:26:51"
+    }
+  ],
+  "open_questions": [
+    "How much of the 98 GW survives a transmission and distribution study in each balancing authority?",
+    "Will lenders finance data centers on quasi-firm service?",
+    "How will operators divide curtailment when many flexible loads share the same peak hours?",
+    "Which hyperscalers besides Google can move computing between regions at short notice?"
+  ]
+}

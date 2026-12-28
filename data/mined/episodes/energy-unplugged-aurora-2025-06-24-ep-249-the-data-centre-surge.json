@@ -1,0 +1,452 @@
+{
+  "episode_id": "energy-unplugged-aurora-2025-06-24-ep-249-the-data-centre-surge",
+  "one_liner": "Aurora sees global data center power use rising to about 900 TWh by 2030, and argues that fast grid access and reliability matter more than cheap power in where data centers go and how they are supplied.",
+  "summary": "Two Aurora colleagues discuss the firm's work on data centers: Richard Howard, global research director, and Malavika Gode, who managed a multi-client UK study. They start with scale. Aurora puts 2024 global use at roughly 400 to 700 TWh, admits the figure is hard to pin down, and has a central expectation of around 900 TWh by 2030, close to 100 TWh of growth a year. Forecasts by others run from 50 to 60% growth to a trebling. The load is hard to serve because it is concentrated: one 100 MW site matches a quarter of a million households. On location, operators want fast grid access, firm supply, closeness to users, cheap power and green power, weighted differently by type. All want a quick connection, on a two to three year build schedule, while UK waits reportedly reach 10 years. Energy is typically about 5% of total cost, in Howard's understanding, so price is not the main driver. On supply, most data centers buy grid power, some with certificates. Hourly matched green contracts cost a premium because they require overprocurement; onsite generation can be cheaper than grid power in the cases they studied because it avoids non-wholesale charges. Hybrids start on onsite supply and turn it into backup once the grid arrives. The remedy they propose is coordination: Dublin, where data centers reached nearly a quarter of city demand and new connections were halted until 2028, is the warning, and Spain the more proactive case, though its 2025 blackout raised doubts. Both see a financial wildcard: AI spending could be cut back if investors stop believing it can be monetized.",
+  "why_it_matters": "Most of the detail is British and European, so for a US reader the value is in the framework: a ranked list of what data centers want from power, the cost logic of each supply option, and Dublin as an example of a hub that ran out of grid. Both speakers work for Aurora, which sells this research and advice, and the cost comparisons are described without figures. Howard names Northern Virginia as a leading hub that has almost become a victim of its own success.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Malavika Gode",
+      "role": "Senior associate, UK advisory",
+      "org": "Aurora Energy Research"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:01",
+      "title": "How much power data centers use",
+      "summary": "Aurora gives a wide range for 2024 and a central view of around 900 TWh by 2030."
+    },
+    {
+      "at": "00:08:29",
+      "title": "Where data centers cluster",
+      "summary": "Northern Virginia leads globally, with established hubs in Europe and Asia and new ones emerging."
+    },
+    {
+      "at": "00:09:33",
+      "title": "What operators look for",
+      "summary": "Fast grid access is the shared priority; latency, cost and green power matter differently by type."
+    },
+    {
+      "at": "00:11:43",
+      "title": "The UK case",
+      "summary": "Strong fiber links and demand offset expensive land and connection waits reportedly up to 10 years."
+    },
+    {
+      "at": "00:17:30",
+      "title": "How data centers source power",
+      "summary": "Grid supply dominates; hourly matched contracts, onsite generation and hybrids trade cost, speed and emissions."
+    },
+    {
+      "at": "00:26:24",
+      "title": "Coordination and data",
+      "summary": "Policy makers, networks, generators and data centers need shared plans and clearer data on grid access."
+    },
+    {
+      "at": "00:29:41",
+      "title": "Dublin and Spain",
+      "summary": "Dublin attracted more data centers than its grid could handle; Spain is described as acting earlier."
+    },
+    {
+      "at": "00:32:58",
+      "title": "Wildcards",
+      "summary": "New generation technology could speed growth; blackouts or a loss of faith in AI returns could slow it."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Aurora estimates that data centers worldwide used somewhere between 400 and 700 TWh of electricity in 2024, and says a precise figure is hard to give because numbers and definitions differ.",
+      "kind": "number",
+      "speaker": "Richard Howard",
+      "at": "00:04:05",
+      "quote": "somewhere in the region of four to seven hundred terawatt-hours of power consumption in in 2024",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora's central expectation in mid-2025 was that global data center power use would reach around 900 TWh by 2030, adding nearly 100 TWh a year from a present level Howard here gives as 400 to 500 TWh.",
+      "kind": "forecast",
+      "speaker": "Richard Howard",
+      "at": "00:06:23",
+      "quote": "around 900 terawatt-hours of of power consumption in data centers by 2030",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Studies of global data center power use to 2030 disagree widely, from growth of 50 to 60% to roughly a trebling.",
+      "kind": "fact",
+      "speaker": "Richard Howard",
+      "at": "00:05:12",
+      "quote": "Others talking about more like a trebling of power consumption until 2030",
+      "concepts": [
+        "Data Center",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A single 100 MW data center, a fairly standard size and sometimes at the smaller end, uses about as much power as a quarter of a million households.",
+      "kind": "number",
+      "speaker": "Malavika Gode",
+      "at": "00:02:02",
+      "quote": "uses the same power as a quarter million households",
+      "concepts": [
+        "Data Center",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aurora says the training compute used for each new AI model is doubling roughly every five months, and that training xAI's Grok 3 is estimated to have used around 300 GWh over four months.",
+      "kind": "number",
+      "speaker": "Richard Howard",
+      "at": "00:04:05",
+      "quote": "around 300 gigawatt-hours of power were used over four months",
+      "concepts": [
+        "Computational Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "What makes data centers particularly challenging for grid operators and utilities is that they are very large loads at single points and tend to cluster in a few places.",
+      "kind": "mechanism",
+      "speaker": "Richard Howard",
+      "at": "00:07:25",
+      "quote": "they seem to cluster in very specific locations with many data centers together",
+      "concepts": [
+        "Data Center",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center operators weigh fast grid access, firm supply, closeness to users, cost and green power differently by type, but a quick grid connection is a priority shared by all of them.",
+      "kind": "fact",
+      "speaker": "Malavika Gode",
+      "at": "00:10:39",
+      "quote": "a common priority for all data center types is a quick connection to the grid",
+      "concepts": [
+        "Speed to Power",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers work to a development timeline of about two to three years, while the wait for a grid connection in the UK is reportedly up to 10 years.",
+      "kind": "number",
+      "speaker": "Malavika Gode",
+      "at": "00:12:50",
+      "quote": "So reportedly up to 10 years",
+      "concepts": [
+        "Speed to Power",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy is typically only about 5% of a data center's total cost once buildings and servers are counted, by Howard's understanding, which helps explain why operators build in places with expensive power.",
+      "kind": "number",
+      "speaker": "Richard Howard",
+      "at": "00:14:57",
+      "quote": "it's typically down at the single digits percentage, five 5% or so",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gode judges that data center operators are not very price sensitive on energy, because UK pipelines still favor London despite incentives to move elsewhere.",
+      "kind": "opinion",
+      "speaker": "Malavika Gode",
+      "at": "00:16:11",
+      "quote": "the cost doesn't seem to be the biggest factor at play",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Matching a data center's annual use with renewable certificates does not make it emissions free, because solar certificates can cover the volume while the site still buys gas-fired power at night.",
+      "kind": "mechanism",
+      "speaker": "Malavika Gode",
+      "at": "00:18:34",
+      "quote": "at night you're still buying gas generated power",
+      "concepts": [
+        "Renewable Energy Certificate",
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hourly matched green power contracts cost more than ordinary grid power because covering every half hour requires buying more renewable output than needed and reselling the surplus, with the risk that brings.",
+      "kind": "mechanism",
+      "speaker": "Malavika Gode",
+      "at": "00:20:39",
+      "quote": "to make sure that every half hour of the day is covered with a unit of renewable generation, you have to buy quite a lot of PPAs",
+      "concepts": [
+        "Hourly Matching",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Onsite generation can be cheaper than grid power for a data center because it avoids a large share of non-wholesale costs. In Aurora's comparison natural gas tends to be the cheapest onsite fuel, depending on the country, and biogas typically the most expensive.",
+      "kind": "mechanism",
+      "speaker": "Malavika Gode",
+      "at": "00:20:39",
+      "quote": "you don't pay a large component of non-wholesale costs",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center facing an 8 to 10 year wait for the grid can start in three or four years on onsite generation, then keep part of that plant as backup once the grid connection arrives.",
+      "kind": "mechanism",
+      "speaker": "Malavika Gode",
+      "at": "00:23:52",
+      "quote": "once your grid connection is in place, you use some of that behind the meter supply as your backup generation",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Adding batteries lets a data center shift demand and buy fewer renewable contracts, but there is no consensus on whether the data center or the power supplier should run the battery.",
+      "kind": "mechanism",
+      "speaker": "Malavika Gode",
+      "at": "00:25:04",
+      "quote": "that's a question that there isn't yet a consensus on",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers make up nearly a quarter of Dublin's power consumption and compete with housing for connections, which led to a halt on new data center grid connections until 2028, with requirements such as flexibility to follow.",
+      "kind": "fact",
+      "speaker": "Malavika Gode",
+      "at": "00:30:55",
+      "quote": "data center demand now makes up nearly a quarter of Dublin's power consumption",
+      "concepts": [
+        "Data Center Moratorium",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Howard says early hubs such as Northern Virginia have almost been victims of their own success: clustering suits data and technology needs but strains the grid, which pushes operators to second and third tier locations.",
+      "kind": "opinion",
+      "speaker": "Richard Howard",
+      "at": "00:31:56",
+      "quote": "almost been a victim of their own success because they've attracted so many data centers",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center growth carries a financial risk apart from the grid: spending on AI models and sites is vast, how it will be monetized is unclear, and it could be cut back if people stop believing in the commercial model.",
+      "kind": "opinion",
+      "speaker": "Richard Howard",
+      "at": "00:35:13",
+      "quote": "it seems less clear to me how all this will be monetized",
+      "concepts": [
+        "Data Center",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Global data center electricity use, Aurora estimate",
+      "value": "400 to 700",
+      "unit": "TWh",
+      "as_of": "2024",
+      "region": "Global",
+      "speaker": "Richard Howard",
+      "at": "00:04:05"
+    },
+    {
+      "metric": "Global data center electricity use, Aurora central expectation",
+      "value": "around 900",
+      "unit": "TWh",
+      "as_of": "2030",
+      "region": "Global",
+      "speaker": "Richard Howard",
+      "at": "00:06:23"
+    },
+    {
+      "metric": "AI share of data center usage",
+      "value": "around 20",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Richard Howard",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "Largest data center project in the UK pipeline (Northumberland)",
+      "value": "720",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United Kingdom",
+      "speaker": "Malavika Gode",
+      "at": "00:03:02"
+    },
+    {
+      "metric": "Data center development timeline",
+      "value": "about 2 to 3",
+      "unit": "years",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Malavika Gode",
+      "at": "00:10:39"
+    },
+    {
+      "metric": "UK grid connection wait, as reported",
+      "value": "up to 10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United Kingdom",
+      "speaker": "Malavika Gode",
+      "at": "00:12:50"
+    },
+    {
+      "metric": "Energy share of total data center cost, Howard's understanding",
+      "value": "about 5",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Richard Howard",
+      "at": "00:14:57"
+    },
+    {
+      "metric": "Data center share of Dublin's power consumption",
+      "value": "nearly 25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Dublin",
+      "speaker": "Malavika Gode",
+      "at": "00:30:55"
+    },
+    {
+      "metric": "End of the halt on new data center grid connections in Dublin",
+      "value": "2028",
+      "unit": "year",
+      "as_of": "2025",
+      "region": "Dublin",
+      "speaker": "Malavika Gode",
+      "at": "00:30:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Quick, firm, cheap, green",
+      "explanation": "Rank a data center's power needs in that order. An option that is cheap or green but slow or uncertain tends to lose to one that connects soon and stays on, although hyperscalers put more weight on green power.",
+      "speaker": "Richard Howard",
+      "at": "00:17:30"
+    },
+    {
+      "name": "Start onsite, finish on the grid",
+      "explanation": "When the grid connection is years away, build onsite supply first to begin operating, then convert it to backup when the connection arrives, so the early plant keeps some use.",
+      "speaker": "Malavika Gode",
+      "at": "00:23:52"
+    },
+    {
+      "name": "Early hubs as a policy sandbox",
+      "explanation": "The places that took the first data center boom show what goes wrong when growth outruns the grid. Later hubs can copy the rules those places had to add afterward.",
+      "speaker": "Malavika Gode",
+      "at": "00:32:58"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Global data center electricity use will be around 900 TWh by 2030 in Aurora's central expectation.",
+      "speaker": "Richard Howard",
+      "at": "00:06:23",
+      "quote": "around 900 terawatt-hours of of power consumption in data centers by 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Data Center",
+    "Large Load",
+    "Computational Load",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Speed to Power",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Renewable Energy Certificate",
+    "Hourly Matching",
+    "Power Purchase Agreement",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Battery Energy Storage System",
+    "Data Center Moratorium",
+    "Flexible Data Center",
+    "Speculative Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Aurora Energy Research",
+      "kind": "company"
+    },
+    {
+      "name": "Richard Howard",
+      "kind": "person"
+    },
+    {
+      "name": "Malavika Gode",
+      "kind": "person"
+    },
+    {
+      "name": "National Energy System Operator",
+      "kind": "organization"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Aurora public report on powering UK data centres (title not given on air)",
+      "author": "Aurora Energy Research",
+      "at": "00:36:16"
+    },
+    {
+      "kind": "other",
+      "title": "Keynote on data centres at the Aurora Spring Forum, London",
+      "author": "Richard Howard",
+      "at": "00:01:01"
+    }
+  ],
+  "open_questions": [
+    "How large is the premium for hourly matched power over grid baseload in each country? The speakers gave no figures.",
+    "How far does the 2025 Iberian blackout change data center operators' view of Spain?",
+    "What latency do data centers serving users really need, and how far from London or other hubs does it let them build?",
+    "Who should operate and optimize a battery paired with a data center's renewable contracts?",
+    "How much of the planned growth would survive a cut in AI capital spending?"
+  ]
+}

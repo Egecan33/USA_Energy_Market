@@ -1,0 +1,495 @@
+{
+  "episode_id": "catalyst-2025-06-26-gm-s-big-new-battery-tech",
+  "one_liner": "GM's battery chief says manganese-rich LMR cells give trucks more range than LFP at LFP cost from early 2028, but LFP stays the better choice for stationary storage that cycles every day.",
+  "summary": "Shayle Kann interviews Kurt Kelty, GM's vice president of battery, propulsion and sustainability, about lithium manganese-rich (LMR) cells. Kelty is promoting his own product, so the performance claims are the company's. He first describes US battery manufacturing as being at an early stage. Packs and modules are made near the vehicle because shipping them is so expensive; cells travel better. Further upstream almost everything comes from Asia, including nearly all graphite anode material from China. GM plans to localize its supply base about eightfold by 2028. Without tariffs or incentives, he says, early processing would sit near the mine. Tariffs could bring production home but would raise vehicle prices and stifle demand, and the supply chain also has to work after incentives expire in 2031 or 2032. He then explains LMR. The industry cut cobalt first; LMR cuts nickel, the next highest material cost, and fills in cheap manganese. In a Chevy Silverado pack he gives about 490 miles for high nickel, 350 for LFP and 400 for LMR at LFP pricing per watt-hour. He says there is no trade-off for vehicles, but Kann has to press him before he names past problems with cycle life and long formation time, and he does not say how they were solved. LMR can use the same factories, suppliers and equipment. In stationary storage he concedes the limit: daily cycling for 10 to 20 years needs 3,600 cycles or more, against about 1,500 for a vehicle, so LFP is still preferred there. He expects high nickel, LMR and LFP to serve different vehicle segments for at least five years.",
+  "why_it_matters": "For storage developers the useful point comes from the promoter himself: the new chemistry is aimed at vehicles, and LFP keeps the daily-cycling grid market, with LMR suited to projects that cycle about 30 to 50 times a year. The interview also gives a clear account of which battery supply chain steps are costly to import. The claims of LFP-level cost and solved cycle life come without test data, and the first vehicles are not due until 2028.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Kurt Kelty",
+      "role": "Vice President of Battery, Propulsion and Sustainability",
+      "org": "General Motors"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:01",
+      "title": "US cell manufacturing is at an early stage",
+      "summary": "Kelty traces US lithium-ion cell production from Tesla and Panasonic to GM's two plants of about 40 GWh each and a third planned for the end of 2027."
+    },
+    {
+      "at": "00:06:08",
+      "title": "The supply chain from mine to pack",
+      "summary": "Packs and modules are local, cells can travel, and most materials come from Asia, with anode graphite almost entirely from China."
+    },
+    {
+      "at": "00:09:29",
+      "title": "When onshoring makes sense",
+      "summary": "Without policy, processing would sit near the mine. Tariffs and incentives change this, but can also raise vehicle prices."
+    },
+    {
+      "at": "00:16:17",
+      "title": "What LMR changes",
+      "summary": "LMR replaces much of the nickel with cheap manganese and is placed between LFP and high nickel on energy density, at LFP pricing."
+    },
+    {
+      "at": "00:19:58",
+      "title": "Vehicles versus stationary storage",
+      "summary": "Kelty claims no trade-offs for vehicles but says daily cycling for 10 to 20 years still favors LFP."
+    },
+    {
+      "at": "00:23:15",
+      "title": "Why LMR was hard",
+      "summary": "Cycle life and formation time held it back. GM worked with full-scale test cells and LG's pilot line."
+    },
+    {
+      "at": "00:28:19",
+      "title": "A drop-in manufacturing change",
+      "summary": "The same plants, equipment and cathode suppliers can be used, with more manganese and less nickel."
+    },
+    {
+      "at": "00:29:36",
+      "title": "Three chemistries and the timeline",
+      "summary": "Kelty expects high nickel, LMR and LFP to coexist for at least five years and LMR vehicles to start in early 2028."
+    }
+  ],
+  "claims": [
+    {
+      "text": "GM's Ultium joint venture runs two North American cell plants of roughly 40 GWh a year each, and a third plant of similar size with Samsung in Indiana is due online at the end of 2027.",
+      "kind": "fact",
+      "speaker": "Kurt Kelty",
+      "at": "00:04:39",
+      "quote": "we'll have three factories at that point. Roughly all of them having about 40 gawatt hours per year capacity",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery packs and modules are assembled close to vehicle production because packaging and logistics make them prohibitively expensive to ship, while cells ship better and can be made elsewhere.",
+      "kind": "mechanism",
+      "speaker": "Kurt Kelty",
+      "at": "00:06:08",
+      "quote": "it's prohibitive to ship. It's it just gets very expensive u the packaging the logistics cost of that",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In mid-2025 battery anode material came almost entirely from China, and GM's cathode material came from Korea, while the precursors and metal sulfates behind it came from Asia.",
+      "kind": "fact",
+      "speaker": "Kurt Kelty",
+      "at": "00:06:08",
+      "quote": "The anode right now is almost 100% from China",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "GM plans to localize its battery supply base about eightfold between mid-2025 and 2028, with investments in lithium, manganese and graphite in North America, including several hundred million dollars in Lithium Americas.",
+      "kind": "forecast",
+      "speaker": "Kurt Kelty",
+      "at": "00:07:27",
+      "quote": "between now and 2028, we're going to localize the supply base by about eightfold",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Without tariffs or incentives, nickel would be processed near the mine and made into precursor there, because nickel sulfate is mostly liquid and holds too little nickel to ship. Precursor powder can travel to a cathode plant elsewhere.",
+      "kind": "mechanism",
+      "speaker": "Kurt Kelty",
+      "at": "00:10:48",
+      "quote": "Nickel sulfate is predominantly a liquid. You don't really want to transport that",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tariffs meant to encourage US battery production could defeat their purpose, because higher costs raise electric vehicle prices and stifle demand, in the view of GM's battery chief.",
+      "kind": "mechanism",
+      "speaker": "Kurt Kelty",
+      "at": "00:13:56",
+      "quote": "You'd stifle the EV demand and that's not accomplishing what you want to accomplish",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GM wants a battery supply chain that remains economic after US production incentives end, which Kelty puts at 2031 or 2032.",
+      "kind": "fact",
+      "speaker": "Kurt Kelty",
+      "at": "00:13:56",
+      "quote": "you want to build up a supply chain that is also economic after that, after those incentives go away",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery makers first cut expensive cobalt by moving to high-nickel cathodes of up to 90% nickel. LMR chemistry goes after the next largest material cost by replacing much of the nickel with manganese, which costs about $2 per kg.",
+      "kind": "mechanism",
+      "speaker": "Kurt Kelty",
+      "at": "00:17:57",
+      "quote": "we wanted to do was take the next highest material cost which is the nickel and we wanted to reduce that",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "GM says the same Chevy Silverado pack would give about 490 miles of range with high-nickel cells, 350 with LFP and 400 with LMR, with LMR priced like LFP per watt-hour. Kelty says NMC for the 400-mile case, apparently a slip for LMR.",
+      "kind": "number",
+      "speaker": "Kurt Kelty",
+      "at": "00:17:57",
+      "quote": "you're going to get 400 miles of range, but you're going to get it at the LFP pricing in terms of dollars per watt hour",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kelty warns that battery announcements usually leave out one or two important metrics, such as cost, cycle life or fast-charge rate. He then says LMR has no drawbacks for vehicles, without giving test data for these metrics.",
+      "kind": "opinion",
+      "speaker": "Kurt Kelty",
+      "at": "00:19:58",
+      "quote": "They leave out one or two metrics that are kind of important",
+      "concepts": [
+        "Cycle Aging"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Stationary batteries that cycle daily need about 3,600 cycles over 10 years and double that over 20, while about 1,500 cycles is considered enough for a vehicle's lifetime. LFP therefore remains the preferred chemistry for daily grid cycling.",
+      "kind": "mechanism",
+      "speaker": "Kurt Kelty",
+      "at": "00:21:13",
+      "quote": "if you're looking for something for 20 years cycling every day, LFP is still the preferred chemistry for that",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Cycle Aging",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "LMR batteries could suit stationary storage that cycles only about 30 to 50 times a year, where a smaller footprint than LFP matters more than cycle life, according to GM.",
+      "kind": "opinion",
+      "speaker": "Kurt Kelty",
+      "at": "00:21:13",
+      "quote": "cycling 30 times a year, 50 times a year, something like that, LMR would be great for that",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LMR cells were held back by poor initial cycle life and by long formation, the last finishing step before shipment, where extra time adds production cost. GM says it solved both with LG but does not explain how.",
+      "kind": "mechanism",
+      "speaker": "Kurt Kelty",
+      "at": "00:27:16",
+      "quote": "if you have a really extended formation time, then it kills your cost",
+      "concepts": [
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GM partners with established cell makers because cells are very hard to manufacture without prior expertise; Kelty contrasts its LG joint ventures with Northvolt, which tried to do it independently.",
+      "kind": "opinion",
+      "speaker": "Kurt Kelty",
+      "at": "00:25:16",
+      "quote": "It's really difficult to make cells unless you have that that expertise",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GM calls LMR a drop-in change: the same Ultium plants, electrode process and cathode suppliers can make it, with slightly different formation steps, and there was surplus cathode capacity in mid-2025.",
+      "kind": "fact",
+      "speaker": "Kurt Kelty",
+      "at": "00:28:19",
+      "quote": "it really piggybacks off all the work that we've done with high nickel. So it's the same manufacturing process",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LFP has little improvement left after about 20 years of commercial use, while LMR is at the start of its cost curve, according to GM's battery chief, who is bringing LMR to market.",
+      "kind": "opinion",
+      "speaker": "Kurt Kelty",
+      "at": "00:29:36",
+      "quote": "there's not a whole lot of improvements that you can make with LFP",
+      "concepts": [
+        "Learning Rate",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "GM expects three chemistries to split the vehicle market for at least five years: high nickel for premium models, LMR for price-sensitive buyers who want good range, and LFP for the lower range segment.",
+      "kind": "forecast",
+      "speaker": "Kurt Kelty",
+      "at": "00:33:08",
+      "quote": "There are markets for each one of these chemistries within the EV market alone",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Annual cell capacity of each GM joint venture plant",
+      "value": "roughly 40",
+      "unit": "GWh/year",
+      "as_of": "2025-06",
+      "region": "North America",
+      "speaker": "Kurt Kelty",
+      "at": "00:04:39"
+    },
+    {
+      "metric": "Share of battery anode material from China",
+      "value": "almost 100",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "China",
+      "speaker": "Kurt Kelty",
+      "at": "00:06:08"
+    },
+    {
+      "metric": "Planned increase in GM's localized battery supply base by 2028",
+      "value": "about 8",
+      "unit": "times",
+      "as_of": "2028",
+      "region": "North America",
+      "speaker": "Kurt Kelty",
+      "at": "00:09:29"
+    },
+    {
+      "metric": "Price of manganese",
+      "value": "about 2",
+      "unit": "$/kg",
+      "as_of": "2025-06",
+      "region": null,
+      "speaker": "Kurt Kelty",
+      "at": "00:17:57"
+    },
+    {
+      "metric": "Silverado range with high-nickel cells, company figure",
+      "value": "over 490",
+      "unit": "miles",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Kurt Kelty",
+      "at": "00:17:57"
+    },
+    {
+      "metric": "Silverado range with LFP cells, company estimate",
+      "value": "about 350",
+      "unit": "miles",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Kurt Kelty",
+      "at": "00:17:57"
+    },
+    {
+      "metric": "Silverado range with LMR cells, company estimate",
+      "value": "400",
+      "unit": "miles",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Kurt Kelty",
+      "at": "00:17:57"
+    },
+    {
+      "metric": "Cycles needed for daily stationary cycling over 10 years",
+      "value": "3,600",
+      "unit": "cycles",
+      "as_of": null,
+      "region": null,
+      "speaker": "Kurt Kelty",
+      "at": "00:21:13"
+    },
+    {
+      "metric": "Cycles generally considered sufficient for a vehicle's lifetime",
+      "value": "1,500",
+      "unit": "cycles",
+      "as_of": null,
+      "region": null,
+      "speaker": "Kurt Kelty",
+      "at": "00:21:13"
+    },
+    {
+      "metric": "Cobalt share still used in LMR",
+      "value": "about 1 or less",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": null,
+      "speaker": "Kurt Kelty",
+      "at": "00:28:19"
+    },
+    {
+      "metric": "Reduction in pack part count with prismatic cells",
+      "value": "over 50",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": null,
+      "speaker": "Kurt Kelty",
+      "at": "00:33:08"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask which metric is missing",
+      "explanation": "A new battery is a set of trade-offs across energy density, cost, cycle life, charge rate and more. When an announcement praises some of these, look for the one or two that it does not mention.",
+      "speaker": "Kurt Kelty",
+      "at": "00:19:58"
+    },
+    {
+      "name": "Match the chemistry to the duty cycle",
+      "explanation": "How often a battery will be cycled over its life decides which chemistry fits. Work out required cycles first, then compare energy density and cost among those that can last.",
+      "speaker": "Kurt Kelty",
+      "at": "00:21:13"
+    },
+    {
+      "name": "Shippability decides what gets localized",
+      "explanation": "Steps whose product is bulky, dilute or costly to pack belong near the next step, while compact and stable products can travel. This gives a first answer on onshoring before policy is considered.",
+      "speaker": "Kurt Kelty",
+      "at": "00:10:48"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "GM will start introducing vehicles with LMR batteries at the beginning of 2028.",
+      "speaker": "Kurt Kelty",
+      "at": "00:35:03",
+      "quote": "beginning of 2028 is when we're going to start introducing vehicles with LMR",
+      "deadline": "2028"
+    },
+    {
+      "text": "High-nickel, LMR and LFP chemistries will all remain in the electric vehicle market at least for the five years after June 2025.",
+      "speaker": "Kurt Kelty",
+      "at": "00:35:03",
+      "quote": "I see all three chemistries uh remaining at least for the next 5 years",
+      "deadline": "2030-06"
+    },
+    {
+      "text": "GM's third North American cell plant, a joint venture with Samsung in Indiana, will come online at the end of 2027.",
+      "speaker": "Kurt Kelty",
+      "at": "00:04:39",
+      "quote": "that one goes online at the end of 27 in Indiana",
+      "deadline": "2027-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether LMR could displace LFP in grid storage",
+      "position": "LFP remains preferred for storage that cycles every day for up to 20 years; LMR suits only applications that cycle occasionally.",
+      "against": "Kann's suggestion that near-NMC energy density at LFP cost should also win the stationary market",
+      "speaker": "Kurt Kelty",
+      "at": "00:21:13"
+    },
+    {
+      "topic": "Whether LMR replaces LFP in all vehicles",
+      "position": "High nickel, LMR and LFP each have a separate segment.",
+      "against": "The idea, raised by Kann as a question, that LMR could win the whole vehicle market",
+      "speaker": "Kurt Kelty",
+      "at": "00:33:08"
+    }
+  ],
+  "concepts": [
+    "Lithium Iron Phosphate Battery",
+    "Cycle Aging",
+    "Battery Energy Storage System",
+    "Learning Rate",
+    "Reshoring"
+  ],
+  "new_concepts": [
+    {
+      "name": "Lithium Manganese-Rich Battery",
+      "definition": "A lithium-ion cathode chemistry that replaces much of the nickel with low-cost manganese, giving energy density between LFP and high-nickel cells.",
+      "aliases": [
+        "LMR battery",
+        "LMR",
+        "manganese-rich cathode"
+      ]
+    },
+    {
+      "name": "Cell Formation",
+      "definition": "The final finishing step of battery cell production before shipment. Its length adds directly to production cost.",
+      "aliases": [
+        "battery formation",
+        "formation time"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "General Motors",
+      "kind": "company"
+    },
+    {
+      "name": "Ultium Cells",
+      "kind": "company"
+    },
+    {
+      "name": "LG Energy Solution",
+      "kind": "company"
+    },
+    {
+      "name": "Samsung SDI",
+      "kind": "company"
+    },
+    {
+      "name": "Panasonic",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Lithium Americas",
+      "kind": "company"
+    },
+    {
+      "name": "Northvolt",
+      "kind": "company"
+    },
+    {
+      "name": "Kurt Kelty",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Why LMR batteries will change the outlook for the EV market",
+      "author": "General Motors",
+      "at": "00:01:50"
+    }
+  ],
+  "open_questions": [
+    "What cycle life do production LMR cells reach, and how was the early cycle life problem solved?",
+    "Will LMR cells match LFP prices per kWh, given how far LFP prices have fallen in China? Kann asks about a shared price floor and gets no direct answer.",
+    "Is there a real market for storage that cycles only 30 to 50 times a year?",
+    "Can North American cathode and precursor production compete after the production incentives expire?"
+  ]
+}

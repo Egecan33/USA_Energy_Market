@@ -1,0 +1,549 @@
+{
+  "episode_id": "catalyst-2022-02-25-will-advanced-reactors-solve-nuclear-s",
+  "one_liner": "Oklo's CEO argues that small, passively cooled, factory-built reactors can escape nuclear's cost overruns, while guest host Lara Pierpoint points out that US and French reactors got more expensive with experience.",
+  "summary": "Lara Pierpoint, filling in for Shayle Kann, asks whether advanced reactors can fix nuclear's four problems: cost, safety, proliferation and waste. Her guest is Jake DeWitte, co-founder and CEO of the microreactor company Oklo, so the case for the technology comes from someone selling it. He starts from physics. Fission, he says, needs the least material per unit of energy of any source and so should be cheap, yet large water-cooled plants in the West run years late, which he ties largely to their being huge pressurized construction projects. His answer is to let natural air flow set the size of the reactor, which removes backup pumps and motors and makes the plant small enough to build in a factory. The two then compare coolants: liquid metal moves heat well without pressure but is opaque and can react with air or water, molten salt stores heat, and gas runs hottest. Fast reactors use fuel more efficiently and may be able to run on used fuel. On cost, Pierpoint raises the hardest fact, that reactor costs rose with experience in the United States and France and fell in South Korea, though she is herself bullish on microreactors. DeWitte replies that factory work almost always gets cheaper with repetition, and that smaller plants can sell power under ordinary contracts. On regulation, he presents the NRC's recent denial of Oklo's application as a request for more information and a bump in the road. A conservative filing would have been easier, he says, but would not scale. Pierpoint calls the tension healthy. Both agree on timing: only a few advanced plants within five years, with growth after that. DeWitte gives no cost estimate for Oklo's own reactor.",
+  "why_it_matters": "It is a clear guide to what separates advanced reactor types and to the theory that small size can replace economies of scale. It also records what Oklo's CEO said in early 2022, which can now be checked: a few first plants within about five years, and a licensing setback that he called a bump in the road. Proliferation is named as one of the four problems, but the conversation never returns to it.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "coal-nuclear-fuel",
+    "regulation-institutions",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Jake DeWitte",
+      "role": "Co-founder and CEO of a microreactor developer with an application before the NRC",
+      "org": "Oklo"
+    },
+    {
+      "name": "Lara Pierpoint",
+      "role": "Guest host; director of climate at the nonprofit Actuate, formerly at Exelon",
+      "org": "Actuate"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:10",
+      "title": "Fission's promise and Vogtle's cost",
+      "summary": "High energy density and clean output, set against a Georgia project whose cost more than doubled."
+    },
+    {
+      "at": "00:05:18",
+      "title": "How today's reactors work and where they are being built",
+      "summary": "Large water-cooled plants at high capacity factors, with some countries expanding and others closing them."
+    },
+    {
+      "at": "00:11:43",
+      "title": "Why small and simple",
+      "summary": "Low material needs, passive cooling and factory fabrication as the answer to construction overruns."
+    },
+    {
+      "at": "00:18:19",
+      "title": "SMRs and microreactors",
+      "summary": "Size classes, siting near users, heat sales and financing at smaller amounts."
+    },
+    {
+      "at": "00:21:31",
+      "title": "Coolants and fast reactors",
+      "summary": "Liquid metal, molten salt and gas compared, then the advantages of fast neutrons for fuel use."
+    },
+    {
+      "at": "00:34:28",
+      "title": "Cost, learning curves and financing",
+      "summary": "Factory repetition against the historical record, and selling power instead of plants."
+    },
+    {
+      "at": "00:42:37",
+      "title": "Licensing and the NRC denial",
+      "summary": "Why Oklo filed a new kind of application, how it was rejected and what both sides need to change."
+    },
+    {
+      "at": "00:54:23",
+      "title": "Flexibility, heat and waste",
+      "summary": "Heat storage lets reactors follow renewables; higher fuel efficiency and recycling could shrink waste."
+    },
+    {
+      "at": "01:02:41",
+      "title": "How soon",
+      "summary": "A few plants within five years, wider growth in the five years after."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The two reactors under construction in Georgia were estimated at $14.1 billion together in 2009, and by fall 2021 they were unfinished at a cost of $32 billion.",
+      "kind": "number",
+      "speaker": "Lara Pierpoint",
+      "at": "00:02:13",
+      "quote": "They were estimated to collectively cost $14.1 billion in 2009",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "DeWitte argues that nuclear needs the least material per unit of lifetime energy of any source, because splitting an atom releases almost 50 million times the energy of a combustion reaction, and so should be the cheapest; he admits that new builds in the West have not borne this out.",
+      "kind": "opinion",
+      "speaker": "Jake DeWitte",
+      "at": "00:11:43",
+      "quote": "nuclear by far requires the least of all energy sources available to us today",
+      "concepts": [
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large water-cooled reactors in Western countries run late and over budget partly because high pressure requires big, heavy components and redundant safety systems, which turns each plant into an infrastructure project built on site.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:13:52",
+      "quote": "a big high-pressure system that that needs you know big heavy components and it turns into big infrastructure projects",
+      "concepts": [
+        "Pressurized Water Reactor",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Passive safety means a reactor is stabilized and cooled by natural forces such as air flow, with no pumps or motors that must start in an emergency, so the same design choice can improve safety and cut cost.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:15:01",
+      "quote": "these plants be take advantage of characteristics that make them self-stabilizing, self-cooling",
+      "concepts": [
+        "Passive Safety",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Earlier reactors were designed to get maximum power from the fuel and then add safety systems; newer designs first fix what natural air flow can cool and maximize power within that limit, which leads to smaller, simpler plants.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:17:15",
+      "quote": "let's take sort of the boundaries at which you can have all of the safety aspects you need of a plant",
+      "concepts": [
+        "Passive Safety",
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors are usually defined as producing up to 300 MW of electricity, about a third of a conventional reactor, and microreactors as 50 MW or less.",
+      "kind": "fact",
+      "speaker": "Jake DeWitte",
+      "at": "00:18:19",
+      "quote": "small modular reactors as being reactors that produce up to 300 megawatts of electric power",
+      "concepts": [
+        "Small Modular Reactor",
+        "Microreactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Liquid metal coolants such as sodium or lead move heat much better than water and run hot without pressure, which allows smaller, simpler parts, but they are opaque, some are heavy to pump and some react with air or water.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:22:38",
+      "quote": "they can also operate at high temperatures without needing to be pressurized",
+      "concepts": [
+        "Liquid Metal-Cooled Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Reactor types deliver heat at different temperatures: about 300 degrees C for conventional reactors, 500 to 600 for liquid metal, 500 to 800 for molten salt and 600 to more than 800 for gas, which decides which industrial uses they can serve.",
+      "kind": "number",
+      "speaker": "Jake DeWitte",
+      "at": "00:25:55",
+      "quote": "Gas-cooled reactors are often 600 to maybe over 800 and beyond degrees Celsius in output",
+      "concepts": [
+        "High-Temperature Gas-Cooled Reactor",
+        "Molten Salt Reactor",
+        "Liquid Metal-Cooled Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fast reactors do not slow their neutrons, so fission byproducts absorb fewer of them; they need more fuel to start but use it far more efficiently, and recycling used fuel, including waste from other reactors, becomes more practical.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:29:11",
+      "quote": "it also means you need a little more fuel, um, but it also means you're much more efficient with the fuel",
+      "concepts": [
+        "Fast Reactor",
+        "Nuclear Fuel Reprocessing",
+        "Fuel Burnup"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fuel production capacity is the biggest supply chain constraint on advanced reactors, in DeWitte's view, because he expects new demand to be much larger than today's; he calls it solvable and sees no significant limit on the resource itself.",
+      "kind": "opinion",
+      "speaker": "Jake DeWitte",
+      "at": "00:34:28",
+      "quote": "the biggest supply chain constraint is on the fuel side",
+      "concepts": [
+        "Front End of the Fuel Cycle",
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nuclear costs rose with experience in the United States and France, a reverse learning curve, while South Korea reduced the cost of its plants as it built more of them.",
+      "kind": "fact",
+      "speaker": "Lara Pierpoint",
+      "at": "00:37:26",
+      "quote": "you see reverse learning curves actually when it comes to the cost of nuclear power",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Costs almost always fall when the same product is built repeatedly on a factory assembly line, DeWitte argues, and he expects small reactors made in factories to benefit from that kind of learning.",
+      "kind": "opinion",
+      "speaker": "Jake DeWitte",
+      "at": "00:37:26",
+      "quote": "there's an institutional sort of learning curve on cost that is almost always favorable in in factory settings",
+      "concepts": [
+        "Learning Rate",
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small reactors let a developer sell power under a purchase agreement instead of selling a plant to a utility, so a project of about $100 million or less can use financing already familiar from wind and solar.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:40:28",
+      "quote": "the size of these kinds of projects look more similar to different grid scale renewable projects",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Project Finance",
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Financing one conventional reactor can require a utility to bet its whole balance sheet, which Pierpoint gives as a reason why smaller units may have an advantage.",
+      "kind": "opinion",
+      "speaker": "Lara Pierpoint",
+      "at": "00:38:27",
+      "quote": "betting the entire balance sheet of a utility",
+      "concepts": [
+        "Project Finance",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oklo submitted a license application of about 600 pages in March 2020, instead of the usual 10,000 or more; the NRC accepted it for review in June 2020 and denied it in early 2022, asking for more information.",
+      "kind": "fact",
+      "speaker": "Jake DeWitte",
+      "at": "00:49:02",
+      "quote": "They denied it initially and said, hey, we need some more information on this to actually review it fully",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The NRC was organized mainly to oversee operating water-cooled plants, so a new design meets processes that do not fit it, although DeWitte says the regulations themselves are fairly generic and can be met in new ways.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:46:51",
+      "quote": "if we take these advanced reactors and try to license them like today's reactors, we fail",
+      "concepts": [
+        "Microreactor",
+        "Passive Safety"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oklo chose a harder licensing path on purpose, DeWitte says: a very conservative filing would have been easier for one microreactor, but that approach cannot scale to many plants.",
+      "kind": "opinion",
+      "speaker": "Jake DeWitte",
+      "at": "00:52:14",
+      "quote": "It's not a hard thing to do that and ensure safety and have a pathway there. But that doesn't scale",
+      "concepts": [
+        "Microreactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Advanced reactors can complement wind and solar by storing heat and releasing it for hours at a time, for example in the 5 to 8 pm window, instead of running flat all day.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:55:23",
+      "quote": "thermal energy storage, heat storage that can allow you to peak uh for hours at a time",
+      "concepts": [
+        "Clean Firm Power",
+        "Net Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Recycling fuel in fast reactors could cut the time waste must be isolated from perhaps hundreds of thousands or millions of years to maybe hundreds or thousands, according to DeWitte, who develops advanced reactors.",
+      "kind": "opinion",
+      "speaker": "Jake DeWitte",
+      "at": "00:57:55",
+      "quote": "from perhaps hundreds of thousands or millions of years to maybe hundreds or thousands of years",
+      "concepts": [
+        "Nuclear Fuel Reprocessing",
+        "Spent Nuclear Fuel",
+        "Fast Reactor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Original combined estimate for the two Georgia reactors",
+      "value": "14.1",
+      "unit": "$ billion",
+      "as_of": "2009",
+      "region": "Georgia",
+      "speaker": "Lara Pierpoint",
+      "at": "00:02:13"
+    },
+    {
+      "metric": "Cost of the two Georgia reactors, still under construction",
+      "value": "32",
+      "unit": "$ billion",
+      "as_of": "2021",
+      "region": "Georgia",
+      "speaker": "Lara Pierpoint",
+      "at": "00:02:13"
+    },
+    {
+      "metric": "Advanced nuclear startups in the United States",
+      "value": "40 or so",
+      "unit": "companies",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Lara Pierpoint",
+      "at": "00:02:13"
+    },
+    {
+      "metric": "Nuclear share of US electricity",
+      "value": "just under 20",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Jake DeWitte",
+      "at": "00:03:13"
+    },
+    {
+      "metric": "Nuclear reactors operating worldwide",
+      "value": "about 440",
+      "unit": "reactors",
+      "as_of": "2022",
+      "region": "Global",
+      "speaker": "Jake DeWitte",
+      "at": "00:07:20"
+    },
+    {
+      "metric": "Nuclear plants under construction worldwide",
+      "value": "about 55",
+      "unit": "plants",
+      "as_of": "2022",
+      "region": "Global",
+      "speaker": "Jake DeWitte",
+      "at": "00:07:20"
+    },
+    {
+      "metric": "New reactors China announced it would build, as DeWitte states it",
+      "value": "at least 150",
+      "unit": "plants",
+      "as_of": "2022",
+      "region": "China",
+      "speaker": "Jake DeWitte",
+      "at": "00:08:20"
+    },
+    {
+      "metric": "Typical output of a conventional reactor, electric and thermal",
+      "value": "about 1,000 electric from 3,000 thermal",
+      "unit": "MW",
+      "as_of": "2022",
+      "region": "Global",
+      "speaker": "Jake DeWitte",
+      "at": "00:05:18"
+    },
+    {
+      "metric": "Highest useful heat from a conventional reactor",
+      "value": "about 300",
+      "unit": "degrees C",
+      "as_of": "2022",
+      "region": null,
+      "speaker": "Lara Pierpoint",
+      "at": "00:20:30"
+    },
+    {
+      "metric": "Length of Oklo's 2020 license application, against 10,000-plus pages for a usual one",
+      "value": "600",
+      "unit": "pages",
+      "as_of": "2020-03",
+      "region": "United States",
+      "speaker": "Jake DeWitte",
+      "at": "00:47:59"
+    },
+    {
+      "metric": "Height of all US nuclear waste if stacked on one football field, as DeWitte states it",
+      "value": "30 or 40",
+      "unit": "feet",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Jake DeWitte",
+      "at": "01:00:16"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Let the safety limit set the size",
+      "explanation": "Instead of maximizing output and adding systems to make it safe, start from what natural air flow can keep cool and stable, then take the most power that fits. The plant gets smaller, and also much simpler.",
+      "speaker": "Jake DeWitte",
+      "at": "00:17:15"
+    },
+    {
+      "name": "Judge a reactor by where its cost is heading",
+      "explanation": "The estimate for the first plant is not the whole question. Ask what the plants will cost as more are built, since costs rose over time in the US and France and fell in South Korea.",
+      "speaker": "Lara Pierpoint",
+      "at": "00:37:26"
+    },
+    {
+      "name": "Smaller tickets open ordinary finance",
+      "explanation": "A $30 billion, a $1 billion and a $100 million project draw on different kinds of finance. The smaller the project, the more standard the financing becomes and the more customers and business models it suits.",
+      "speaker": "Jake DeWitte",
+      "at": "00:20:30"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Over the five years from February 2022, advanced reactors will be deployed only at small scale, with just a couple of plants here and there.",
+      "speaker": "Jake DeWitte",
+      "at": "01:02:41",
+      "quote": "you're still talking about just a couple plans here and there",
+      "deadline": "2027-02"
+    },
+    {
+      "text": "Advanced reactors will play a bigger role in the five years after that, roughly 2027 to 2032, than in the first five.",
+      "speaker": "Jake DeWitte",
+      "at": "01:03:45",
+      "quote": "I actually think the five years after that becomes really exciting for advanced reactors",
+      "deadline": "2032-02"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether nuclear should scale well",
+      "position": "The industry has to be honest about its history: reactor costs rose over time in the US and France, so what counts is how costs develop as more plants are built.",
+      "against": "Jake DeWitte's argument that nuclear should scale phenomenally well because it needs so little material",
+      "speaker": "Lara Pierpoint",
+      "at": "00:37:26"
+    },
+    {
+      "topic": "What the NRC denial means",
+      "position": "The denial was a request for more information within a workable process, and part of the burden to change lies with a cautious industry.",
+      "against": "Readers of the headlines, in Pierpoint's words, who take the denial as a big, scary, awful thing",
+      "speaker": "Jake DeWitte",
+      "at": "00:49:02"
+    }
+  ],
+  "concepts": [
+    "Small Modular Reactor",
+    "Microreactor",
+    "Fast Reactor",
+    "Passive Safety",
+    "Liquid Metal-Cooled Reactor",
+    "Molten Salt Reactor",
+    "High-Temperature Gas-Cooled Reactor",
+    "Pressurized Water Reactor",
+    "Learning Rate",
+    "First-of-a-Kind Plant",
+    "Overnight Capital Cost",
+    "Power Purchase Agreement",
+    "Project Finance",
+    "Nuclear Fuel Reprocessing",
+    "Spent Nuclear Fuel",
+    "Front End of the Fuel Cycle",
+    "Clean Firm Power",
+    "Capacity Factor"
+  ],
+  "new_concepts": [
+    {
+      "name": "Fast Reactor",
+      "definition": "A reactor that sustains fission with neutrons that are not slowed by a moderator, which uses fuel more efficiently and can run on recycled fuel but needs more fissile material to start.",
+      "aliases": [
+        "fast neutron reactor",
+        "fast-spectrum reactor"
+      ]
+    },
+    {
+      "name": "Passive Safety",
+      "definition": "Reactor design in which natural forces such as air circulation and gravity remove heat and stabilize the core without powered equipment or operator action.",
+      "aliases": [
+        "inherent safety",
+        "passively safe reactor"
+      ]
+    },
+    {
+      "name": "Liquid Metal-Cooled Reactor",
+      "definition": "A reactor cooled by a molten metal such as sodium or lead, which carries heat well at high temperature without high pressure.",
+      "aliases": [
+        "liquid metal reactor",
+        "sodium-cooled reactor"
+      ]
+    },
+    {
+      "name": "Molten Salt Reactor",
+      "definition": "A reactor cooled by liquid salt at roughly 500 to 800 degrees C without high pressure, in some designs with the fuel dissolved in the salt.",
+      "aliases": [
+        "liquid salt reactor",
+        "salt-cooled reactor"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Vogtle Units 3 and 4 Completion",
+      "kind": "event"
+    },
+    {
+      "name": "Exelon",
+      "kind": "company"
+    },
+    {
+      "name": "Jake DeWitte",
+      "kind": "person"
+    },
+    {
+      "name": "Lara Pierpoint",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Catalyst episode on nuclear fusion with Scott Hsu of ARPA-E",
+      "author": "Shayle Kann",
+      "at": "00:01:10"
+    }
+  ],
+  "open_questions": [
+    "What will Oklo's first reactor cost per kilowatt, a figure DeWitte does not give?",
+    "How many units must a factory build before a microreactor's cost per MWh falls to the level of a large plant?",
+    "How do fuel recycling and many small sites change proliferation and security risk, which the episode names but does not discuss?",
+    "Did the NRC adopt a licensing path suited to advanced reactors, and how long do reviews take under it?",
+    "Who will expand fuel production before there is firm demand from built reactors?"
+  ]
+}

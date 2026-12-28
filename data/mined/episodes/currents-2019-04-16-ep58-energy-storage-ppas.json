@@ -1,0 +1,345 @@
+{
+  "episode_id": "currents-2019-04-16-ep58-energy-storage-ppas",
+  "one_liner": "Norton Rose Fulbright's Kat Gamache explains in 2019 why a battery contract cannot be a copied wind or solar PPA: it must settle charging, losses, exact product hours, operator experience and who pays for replacement cells.",
+  "summary": "Todd Alexander of the law firm Norton Rose Fulbright interviews his colleague Kat Gamache about power purchase agreements for battery storage, as the market stood in April 2019. She says storage work grew from a trickle to a flood over about a year, and early contracts were drafted almost from scratch. Most US deals then paired batteries with renewables, for two reasons: the investment tax credit applied to storage combined with solar, and the federal PURPA law limits fossil fuel use, which leaves grid-charged batteries in doubt. She then lists what drafters miss. Boilerplate on who may operate or take over the project often asks for years of wind experience, which says little about running a battery. Contracts often fail to say who supplies charging power when the paired plant is down, at what price, and who carries the round-trip losses. Pricing follows the product: a payment per unit in certain hours for shifting energy, or a fixed fee for being available. Her best example is a New England utility that published the cost of a transmission upgrade and asked storage developers to beat it, with precise hours and limits, so bidders could sell other services the rest of the time. Batteries also wear out before a normal contract ends. Some deals give the battery a shorter term, but more developers now plan to replace cells, and lenders worry whether the cash will be there. She advises contracts that allow for newer technology. She considers storage ready for prime time while still changing. The transcript is missing about a minute near 00:16:28.",
+  "why_it_matters": "It is a practical checklist for reading or drafting a storage offtake contract, and most of the items (charging duty, losses, product hours, augmentation cash) do not depend on the year. The market and tax points are dated to 2019. As outside context, the 2022 Inflation Reduction Act later gave standalone storage its own tax credit, which removed one of the two reasons she gives for pairing.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Kat Gamache",
+      "role": "Senior counsel, who drafts and negotiates storage PPAs for developers and also represents lenders",
+      "org": "Norton Rose Fulbright"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:05",
+      "title": "A trickle becomes a flood",
+      "summary": "Gamache describes drafting the first storage contracts from scratch with developers and engineers."
+    },
+    {
+      "at": "00:02:26",
+      "title": "Why batteries are paired with renewables",
+      "summary": "The investment tax credit and an unsettled PURPA question favored solar plus storage in 2019."
+    },
+    {
+      "at": "00:05:38",
+      "title": "Overlooked contract terms",
+      "summary": "Operator experience clauses, charging duties and round-trip losses need fresh drafting."
+    },
+    {
+      "at": "00:07:58",
+      "title": "Technology in the market",
+      "summary": "Four-hour lithium-ion was typical, with worries over cobalt supply."
+    },
+    {
+      "at": "00:08:59",
+      "title": "Pricing and revenue stacking",
+      "summary": "Payments follow the product, from hourly shifting to fixed fees, and tightly defined hours let owners sell other services."
+    },
+    {
+      "at": "00:13:24",
+      "title": "Batteries that wear out before the contract",
+      "summary": "Shorter battery terms or planned replacement, with lenders watching the cash reserve."
+    },
+    {
+      "at": "00:18:49",
+      "title": "Ready for prime time",
+      "summary": "She expects many hidden deals to surface within a few years."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In 2019 most US battery contracts Gamache saw paired storage with a renewable plant, partly because the investment tax credit applied to solar combined with storage and helped make projects economical.",
+      "kind": "fact",
+      "speaker": "Kat Gamache",
+      "at": "00:03:27",
+      "quote": "The investment tax credit has actually been found to apply to uh solar combined with a storage system",
+      "concepts": [
+        "Investment Tax Credit",
+        "Hybrid Power Plant",
+        "Co-Located Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PURPA exempts renewable plants from much federal regulation but limits fossil fuel use, so a battery charged from the grid may not fit. As of 2019 the question was unsettled, and pairing storage with a renewable source was the safer choice.",
+      "kind": "mechanism",
+      "speaker": "Kat Gamache",
+      "at": "00:03:27",
+      "quote": "if you are charging a battery from the grid, it most likely has fossil fuel electrons in it",
+      "concepts": [
+        "Qualifying Facility",
+        "Co-Located Storage",
+        "Standalone Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clauses on who may operate or take over a storage project are often copied from wind contracts and ask for experience such as 500 MW of wind over five years, which is largely irrelevant to running a battery.",
+      "kind": "fact",
+      "speaker": "Kat Gamache",
+      "at": "00:05:38",
+      "quote": "the qualified transferee has to have experience with for example 500 megawatts of wind power for the past five years",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A clause asking for 10 years of experience with the same technology cannot work for batteries in 2019, because such operators do not exist yet, so the transfer right it is meant to give is narrowed.",
+      "kind": "mechanism",
+      "speaker": "Kat Gamache",
+      "at": "00:17:38",
+      "quote": "And those people just don't exist right now",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage contracts often leave out charging: who supplies the power when the paired plant is out of service, whether the utility buyer must provide it, and at what price.",
+      "kind": "fact",
+      "speaker": "Kat Gamache",
+      "at": "00:06:45",
+      "quote": "Another issue that I see is a lack of addressing charging of the battery",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Co-Located Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If a buyer may charge the battery for free and take the energy back later, the contract should at least account for round-trip losses.",
+      "kind": "opinion",
+      "speaker": "Kat Gamache",
+      "at": "00:07:58",
+      "quote": "it would be prudent in that circumstance to account for the losses, the round trip losses",
+      "concepts": [
+        "Round-Trip Efficiency",
+        "Battery Toll"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Four hours was a typical duration for lithium-ion storage in US contracts in 2019, though some uses need more and others mainly need fast ramping. Cobalt supply was a concern.",
+      "kind": "fact",
+      "speaker": "Kat Gamache",
+      "at": "00:07:58",
+      "quote": "four hours has been uh pretty typical, but again, it goes back to the the product that you need it for",
+      "concepts": [
+        "Storage Duration",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage contract pricing follows the product. A shifting product can pay per unit delivered in set hours, which rewards charging when power is cheap and selling when the buyer values it, while an availability product can pay a flat fee.",
+      "kind": "mechanism",
+      "speaker": "Kat Gamache",
+      "at": "00:08:59",
+      "quote": "with a shifting product, you might have a variable payment based on the quantity of electricity put to the grid for a certain time of day",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Energy Arbitrage",
+        "Availability Payment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A New England utility that faced a costly transmission upgrade published its price and asked storage developers to beat it, spelling out the hours, capacity and number of calls it wanted.",
+      "kind": "fact",
+      "speaker": "Kat Gamache",
+      "at": "00:10:00",
+      "quote": "it issued an RFP and said what that price was, and it said, hey, storage developers, come and give me a better price",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When a buyer reserves only certain hours, a battery owner can take a fixed monthly fee for those hours and sell energy and ancillary services at market prices the rest of the time, which improves the project's economics.",
+      "kind": "mechanism",
+      "speaker": "Kat Gamache",
+      "at": "00:11:15",
+      "quote": "they would be getting a essentially fixed monthly fee just for being there",
+      "concepts": [
+        "Revenue Stacking",
+        "Merchant Storage",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Stacked storage contracts must not conflict in timing and must define the product exactly: if a buyer purchases weekday evenings from 6 to 10, the contract should say it has no rights at any other time.",
+      "kind": "mechanism",
+      "speaker": "Kat Gamache",
+      "at": "00:12:22",
+      "quote": "the off taker under that particular PPA has no other rights at any other time",
+      "concepts": [
+        "Revenue Stacking",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "One 2019 behind-the-meter battery deal earned three payments at once: an incentive, a payment for reducing customers' demand from the grid, and an energy management contract with the host customer.",
+      "kind": "fact",
+      "speaker": "Kat Gamache",
+      "at": "00:13:24",
+      "quote": "So that was three revenue streams right there",
+      "concepts": [
+        "Revenue Stacking",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lithium-ion cells wear out before a normal PPA ends. Some contracts give the battery a shorter term than the paired plant, but by 2019 more developers planned to replace the batteries during the term.",
+      "kind": "fact",
+      "speaker": "Kat Gamache",
+      "at": "00:14:24",
+      "quote": "developers are just planning on replacing the batteries",
+      "concepts": [
+        "Battery Augmentation",
+        "Cycle Aging",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some lenders worry whether a storage project will have enough cash when batteries need replacing, for example in five years, and how the developer justifies the amount set aside.",
+      "kind": "fact",
+      "speaker": "Kat Gamache",
+      "at": "00:15:25",
+      "quote": "ensuring that s sufficient cash is going to be there in five years when you need to replace the batteries",
+      "concepts": [
+        "Battery Augmentation",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A long storage contract should let the owner change the battery technology and the maintenance and replacement schedule, because better batteries may exist when the first set wears out.",
+      "kind": "opinion",
+      "speaker": "Kat Gamache",
+      "at": "00:15:25",
+      "quote": "the PPA needs to allow for a change in the in the maintenance schedule and the replacement schedule",
+      "concepts": [
+        "Battery Augmentation",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Typical duration of contracted lithium-ion storage",
+      "value": "4",
+      "unit": "hours",
+      "as_of": "2019",
+      "region": "United States",
+      "speaker": "Kat Gamache",
+      "at": "00:07:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Define the product before the price",
+      "explanation": "A battery can do many things, so first fix what the buyer gets: which hours, how much, how often. Pricing, charging duties and the freedom to sell other services all follow from that definition.",
+      "speaker": "Kat Gamache",
+      "at": "00:12:22"
+    },
+    {
+      "name": "Reread the boilerplate when the technology is new",
+      "explanation": "Standard clauses carry hidden assumptions from the technology they were written for. With a new one, the terms people skip are the ones most likely to be wrong.",
+      "speaker": "Kat Gamache",
+      "at": "00:05:38"
+    },
+    {
+      "name": "Publish the cost to beat",
+      "explanation": "A utility that states the price of its wires upgrade and the exact service it needs lets storage developers bid against a known number and plan other revenue around the reserved hours.",
+      "speaker": "Kat Gamache",
+      "at": "00:10:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Many storage transactions still in private development in 2019 will come onto the market within the next few years.",
+      "speaker": "Kat Gamache",
+      "at": "00:18:49",
+      "quote": "still behind the curtain that I think we will see come onto the market in the next few years",
+      "deadline": null
+    },
+    {
+      "text": "Many new battery technologies will enter the market within the next few years, partly because of concern over cobalt supply.",
+      "speaker": "Kat Gamache",
+      "at": "00:08:59",
+      "quote": "a lot of new battery technologies enter the scene here in the next few years",
+      "deadline": null
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Power Purchase Agreement",
+    "Battery Energy Storage System",
+    "Co-Located Storage",
+    "Hybrid Power Plant",
+    "Standalone Storage",
+    "Investment Tax Credit",
+    "Qualifying Facility",
+    "Round-Trip Efficiency",
+    "Battery Toll",
+    "Storage Duration",
+    "Energy Arbitrage",
+    "Availability Payment",
+    "Non-Wires Alternative",
+    "Revenue Stacking",
+    "Merchant Storage",
+    "Ancillary Service",
+    "Behind-the-Meter Storage",
+    "Battery Augmentation",
+    "Project Finance"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "A resource such as storage or demand reduction that a utility buys to avoid or delay a transmission or distribution upgrade, usually judged against the cost of that upgrade.",
+      "aliases": [
+        "NWA",
+        "non-wires solution"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "Kat Gamache",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Alexander",
+      "kind": "person"
+    },
+    {
+      "name": "Public Utility Regulatory Policies Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How large a cash reserve do lenders now require for battery replacement, and how is it sized?",
+    "Did federal regulators later settle whether a grid-charged battery can keep PURPA status?",
+    "Which operator experience tests do current storage contracts use in place of the old wind ones?",
+    "Did the New England utility choose storage over its transmission upgrade?"
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "episode_id": "currents-2026-05-21-ep349-meeting-surging-power-demand-with",
+  "one_liner": "Two PEI Global Partners bankers say data center load and a five-to-seven-year build cycle have made existing US gas plants scarce, lifting multiples, bringing back long-term PPAs and drawing private credit into turbine deposits.",
+  "summary": "Todd Alexander of Norton Rose Fulbright asks John Bills and Adil Sener of PEI Global Partners, an investment bank that sells and finances power assets, why gas plants are in demand again. Sener's account is that almost 15 years of flat load made it reasonable to retire thermal plants and add wind and solar, and that almost no one foresaw data center growth. New baseload takes five to seven years, so for roughly five years existing plants are scarce. Alexander plays devil's advocate: the load is a projection, supply may catch up, and gas could fall out of favor again before investors earn their return. Sener concedes the sector is cyclical and at the right end of its cycle, but says buyers no longer fear being the last owner, because gas is now seen as lasting for decades. He explains deal prices through arbitrage: newer combined cycles trade privately at about 8 to 9 times EBITDA while listed power producers trade at 11 or more. Regulated utilities and sponsor-backed platforms also bid. For new plants, combined-cycle costs of $2,500 to $3,000/kW rule out fully merchant builds in many markets, but 20-year contracts have appeared where hyperscaler load aligns. Turbines are the bottleneck, with most deliveries they see falling between 2031 and 2033, so developers borrow from private credit against equipment deposits and turn to refurbished units and less efficient engines. On carbon, Bills quotes a hyperscaler whose long-term goals stand but whose computing needs come first. Sener expects elevated prices in the near term and some form of policy intervention, and cites the PJM price cap as an early sign.",
+  "why_it_matters": "It gives a deal-maker's snapshot of May 2026 pricing for gas plants, both existing (EBITDA multiples) and new ($/kW and delivery years), and shows where financing risk has moved: into equipment deposits made well before a power contract is signed. The speakers earn fees on these sales and financings, and they offer no data source for their multiples or delivery dates, so treat the figures as an adviser's view of its own deal flow.",
+  "signal": 3,
+  "pillars": [
+    "project-finance-development",
+    "generation",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "John Bills",
+      "role": null,
+      "org": "PEI Global Partners"
+    },
+    {
+      "name": "Adil Sener",
+      "role": null,
+      "org": "PEI Global Partners"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:04",
+      "title": "Why gas plants are wanted again",
+      "summary": "Flat demand justified retirements and renewables; data center load then arrived faster than plants can be built."
+    },
+    {
+      "at": "00:04:26",
+      "title": "Will the value last",
+      "summary": "Alexander tests the case for long-lived returns; the bankers answer that buyers now underwrite gas for decades and that even low demand cases need much new supply."
+    },
+    {
+      "at": "00:08:52",
+      "title": "Multiples and buyers",
+      "summary": "A gap between private and public valuations drives listed power producers, joined by regulated utilities, sponsor-backed platforms and trading-capable owners."
+    },
+    {
+      "at": "00:12:04",
+      "title": "Offtake and the cost of new combined cycles",
+      "summary": "High capital cost makes merchant builds hard, while hyperscaler contracts of up to 20 years make some projects work."
+    },
+    {
+      "at": "00:14:31",
+      "title": "Equipment first, and who lends against it",
+      "summary": "Private credit funds turbine purchases early; delivery dates of 2031 to 2033 push developers to refurbished and less efficient units."
+    },
+    {
+      "at": "00:19:06",
+      "title": "Financing weaker offtakers",
+      "summary": "Letters of credit, mark-to-market support and the resale value of powered land stand in for an investment-grade tenant."
+    },
+    {
+      "at": "00:22:32",
+      "title": "Carbon goals and affordability",
+      "summary": "Hyperscalers keep long-term climate goals but accept gas for now; bill pressure pushes them to bring their own generation."
+    },
+    {
+      "at": "00:25:35",
+      "title": "How long prices stay high",
+      "summary": "Sener expects elevated prices and policy intervention; Bills reads equipment orders as a five to seven year build cycle."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Almost 15 years of flat US power demand after the Great Recession made it reasonable for planners to retire thermal plants and add wind and solar, but almost no one foresaw the data center growth that followed.",
+      "kind": "mechanism",
+      "speaker": "Adil Sener",
+      "at": "00:01:11",
+      "quote": "almost no one saw is that this tremendous amount of data center demand growth coming into the picture",
+      "concepts": ["Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sener says the US will add electricity demand the size of a large European country over the next five years, reaching up to 12% of US electricity consumption. He gives no source for the forecast.",
+      "kind": "forecast",
+      "speaker": "Adil Sener",
+      "at": "00:01:11",
+      "quote": "that is going to take roughly 12%, up to 12% of the US electricity consumption",
+      "concepts": ["Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building baseload generation takes five to seven years once turbines, labor, siting and permits are counted, so in Sener's view generation already on the ground is scarce for about the next five years and that raises its value.",
+      "kind": "mechanism",
+      "speaker": "Adil Sener",
+      "at": "00:02:18",
+      "quote": "The cycle itself is five to seven years to build and develop these base load generators",
+      "concepts": ["Load Growth", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers and other long-term, less price-sensitive buyers are signing gas plant contracts of 10, 15 or more years at attractive prices, demand for that kind of contract that Bills calls unprecedented in about 30 years in the business.",
+      "kind": "fact",
+      "speaker": "John Bills",
+      "at": "00:03:25",
+      "quote": "we're seeing contracts being entered into 10, 15 plus years at really attractive prices",
+      "concepts": ["Power Purchase Agreement", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Buyers of thermal plants no longer price in the risk of being the last owner, because gas is seen as needed for decades rather than as a transition fuel. That longer outlook, and not only strong near-term markets, is part of why valuations are rising.",
+      "kind": "mechanism",
+      "speaker": "Adil Sener",
+      "at": "00:05:29",
+      "quote": "buyers of thermal assets are not really thinking that I might be the last one who is holding on to this",
+      "concepts": ["Enterprise Value"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sener concedes that power is a cyclical sector and that gas plant owners are at the favorable end of the cycle in 2026.",
+      "kind": "opinion",
+      "speaker": "Adil Sener",
+      "at": "00:04:26",
+      "quote": "it's fair to say we are at the right end of the cycle nowadays",
+      "concepts": ["Merchant Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If data center demand falls short of forecasts, Sener thinks the likely cause is that the power sector could not keep up with the build-out, rather than a lack of demand.",
+      "kind": "opinion",
+      "speaker": "Adil Sener",
+      "at": "00:06:33",
+      "quote": "if there is going to be any curtailment, it's probably going to be power-driven",
+      "concepts": ["Load Realization", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "A little over four years before the episode, most parties PEI approached for a continuation fund holding California gas plants were not sure gas would still be in the state in four years; Bills says buyers now think of returns over asset lives of 40 years or more.",
+      "kind": "fact",
+      "speaker": "John Bills",
+      "at": "00:07:44",
+      "quote": "they weren't sure gas would be at all in California for four years",
+      "concepts": ["Continuation Vehicle"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Newer combined-cycle plants sell in private deals at around 8 to 9 times EV/EBITDA, while listed independent power producers trade at 11 times or more and in some cases 15 to 16 times. Sener says this private-to-public arbitrage drives the rush of deals and favors listed buyers.",
+      "kind": "number",
+      "speaker": "Adil Sener",
+      "at": "00:08:52",
+      "quote": "they are trading at around 8, 9x EV to EBDA type multiples",
+      "concepts": ["Enterprise Value", "Combined-Cycle Gas Turbine", "Independent Power Producer"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three buyer groups stand out in large 2026 auctions of baseload plants: listed independent power producers, regulated utilities filling supply gaps they see from data center talks, and sponsor-backed private companies approaching the scale for an IPO.",
+      "kind": "fact",
+      "speaker": "Adil Sener",
+      "at": "00:09:55",
+      "quote": "There are three types of buyers emerging in in recent auctions and processes",
+      "concepts": ["Independent Power Producer", "Vertically Integrated Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where forward curves are missing or do not reflect data center interest, gas plants suit owners with commodity trading skills who can carry market risk until a data center or utility contract is signed. Bills cites two western plants PEI sold on that basis.",
+      "kind": "mechanism",
+      "speaker": "John Bills",
+      "at": "00:10:57",
+      "quote": "in the intermediate term frame, they could take that some of that commodity trading risk",
+      "concepts": ["Forward Curve", "Merchant Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "At combined-cycle capital costs of $2,500 to $3,000/kW, it is tough to build new units on a fully merchant basis in many US markets.",
+      "kind": "number",
+      "speaker": "Adil Sener",
+      "at": "00:12:04",
+      "quote": "combine cycle capital costs at $2,500 per kilowatt to $3,000 per kilowatt, it's tough to get these units built on fully merchant basis in many markets",
+      "concepts": ["Combined-Cycle Gas Turbine", "Merchant Generation", "Overnight Capital Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where a site matches a hyperscaler's load, developers of combined cycles are getting 20-year contracts, which Sener calls the biggest difference from the 2010s.",
+      "kind": "fact",
+      "speaker": "Adil Sener",
+      "at": "00:12:04",
+      "quote": "we are seeing 20-year long-term contracts at quite attractive return rates for developers emerging",
+      "concepts": ["Power Purchase Agreement", "Hyperscale Data Center", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bargaining power over turbines has reversed: manufacturers once competed on terms and sometimes offered equity, and developers now must put down substantial deposits for slots well ahead of construction financing.",
+      "kind": "mechanism",
+      "speaker": "Adil Sener",
+      "at": "00:13:12",
+      "quote": "You need to actually invest in substantial deposits to secure turbine slots way ahead of the construction financing",
+      "concepts": ["Slot Reservation Agreement", "Pre-NTP Loan"],
+      "confidence": "high"
+    },
+    {
+      "text": "Private credit lenders will advance large sums against equipment purchases with little or no added developer equity, covering combined cycles, combustion turbines, reciprocating engines and batteries, often for plants that sit behind the meter at least for a time.",
+      "kind": "mechanism",
+      "speaker": "John Bills",
+      "at": "00:14:31",
+      "quote": "found private credit lenders that will advance significant amounts of dollars against those equipment purchases with relatively small amounts of equity",
+      "concepts": ["Private Credit", "Pre-NTP Loan", "Behind-the-Meter Gas Generation", "Reciprocating Internal Combustion Engine"],
+      "confidence": "high"
+    },
+    {
+      "text": "Developers starting in 2026 face waits of five to seven years for gas generation equipment, with most deliveries PEI sees falling between 2031 and 2033, apart from slots freed when a reservation drops.",
+      "kind": "number",
+      "speaker": "Adil Sener",
+      "at": "00:15:45",
+      "quote": "in most of our cases, we are seeing deliveries between 2031 and 2033",
+      "concepts": ["Slot Reservation Agreement", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers are filling the turbine gap with refurbished engines, overseas units converted to US standards and less efficient high heat rate machines, because many of these customers value reliability far above an incremental cost.",
+      "kind": "mechanism",
+      "speaker": "John Bills",
+      "at": "00:16:56",
+      "quote": "reliability is much more important to many of these clients than than the an incremental cost for them",
+      "concepts": ["Heat Rate", "Reciprocating Internal Combustion Engine", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center tenant without an investment-grade rating can still support plant financing if the structure adds credit support, such as letters of credit and mark-to-market provisions, that lets lenders treat it as investment grade or still lend on attractive terms.",
+      "kind": "mechanism",
+      "speaker": "John Bills",
+      "at": "00:19:06",
+      "quote": "ways in which we can have structural credit support or mitigants in the transaction structure",
+      "concepts": ["Investment Grade", "Letter of Credit", "Counterparty Credit Risk"],
+      "confidence": "high"
+    },
+    {
+      "text": "Lenders to weaker data center tenants take comfort from collateral: while powered land is scarce it can be re-let or converted. PEI was selling a portfolio of crypto mining sites that it says can be converted easily to hyperscale data centers.",
+      "kind": "mechanism",
+      "speaker": "Adil Sener",
+      "at": "00:21:23",
+      "quote": "there is some co underlying collateral value there that lenders are taking comfort",
+      "concepts": ["Powered Land", "Cryptocurrency Mining Load", "Counterparty Credit Risk"],
+      "confidence": "medium"
+    },
+    {
+      "text": "One hyperscaler told Bills that its long-term CO2 goals have not changed, but that it is prepared to use other fuels than planned to secure its computing needs. He expects the approach to differ between hyperscalers.",
+      "kind": "fact",
+      "speaker": "John Bills",
+      "at": "00:23:33",
+      "quote": "But we have a business to run and we have compute to ensure that is getting is getting taken care of",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rising customer bills are driving a policy push for data centers to bring their own generation, and Sener sees peakers and reciprocating engines as the easiest way to meet it.",
+      "kind": "mechanism",
+      "speaker": "Adil Sener",
+      "at": "00:23:33",
+      "quote": "there's this strong push for bring your generation style solutions",
+      "concepts": ["Energy Affordability", "Behind-the-Meter Gas Generation", "Peaking Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sener reads the PJM capacity auction price cap as an early sign of political pressure to rebalance supply and demand, and expects the build-out to need policy intervention of some kind, such as bring-your-own-generation rules or a wave of nuclear building.",
+      "kind": "opinion",
+      "speaker": "Adil Sener",
+      "at": "00:25:35",
+      "quote": "even the PGM capacity auction price cap is earlier signs of what you are just describing",
+      "concepts": ["Capacity Market", "Energy Affordability"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of US electricity consumption taken by new data center demand, five-year outlook",
+      "value": "roughly 12, up to 12",
+      "unit": "percent",
+      "as_of": "2031",
+      "region": "United States",
+      "speaker": "Adil Sener",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Time to develop and build baseload generation",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Adil Sener",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Private deal multiple for newer combined-cycle plants",
+      "value": "around 8 to 9",
+      "unit": "x EV/EBITDA",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Adil Sener",
+      "at": "00:08:52"
+    },
+    {
+      "metric": "Trading multiple of listed independent power producers",
+      "value": "11 plus, in some cases 15 to 16",
+      "unit": "x EV/EBITDA",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Adil Sener",
+      "at": "00:08:52"
+    },
+    {
+      "metric": "Capital cost of a new combined-cycle plant",
+      "value": "2,500 to 3,000",
+      "unit": "$/kW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Adil Sener",
+      "at": "00:12:04"
+    },
+    {
+      "metric": "Contract length offered to combined-cycle developers near hyperscaler load",
+      "value": "20",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Adil Sener",
+      "at": "00:12:04"
+    },
+    {
+      "metric": "Wait to secure gas generation equipment",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Adil Sener",
+      "at": "00:15:45"
+    },
+    {
+      "metric": "Delivery window for most equipment orders PEI sees",
+      "value": "2031 to 2033",
+      "unit": "year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Adil Sener",
+      "at": "00:15:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Private-to-public arbitrage",
+      "explanation": "When listed companies trade at a higher multiple of earnings than the same kind of plant fetches in a private sale, the listed company can outbid others and still gain. The gap predicts who wins auctions.",
+      "speaker": "Adil Sener",
+      "at": "00:08:52"
+    },
+    {
+      "name": "Risk on with equipment to go risk off with the project",
+      "explanation": "In a seller's market for turbines, a developer must first take unhedged risk on long-lead equipment, because only a delivery date that fits the buyer's timeline makes the contract and the project financing possible.",
+      "speaker": "John Bills",
+      "at": "00:13:12"
+    },
+    {
+      "name": "The last-holder question",
+      "explanation": "An asset's value depends on whether today's buyer believes there will be another buyer at the end of the holding period. When that belief returns, prices rise even without a change in near-term cash flow.",
+      "speaker": "Adil Sener",
+      "at": "00:05:29"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "New US electricity demand from data centers will take roughly 12%, and at most 12%, of US electricity consumption within about five years of May 2026.",
+      "speaker": "Adil Sener",
+      "at": "00:01:11",
+      "quote": "going to take roughly 12%, up to 12% of the US electricity consumption",
+      "deadline": "2031-05"
+    },
+    {
+      "text": "Power prices will stay elevated in the near term, which Sener frames as the next five to ten years, because the US will not want to slow AI-related demand.",
+      "speaker": "Adil Sener",
+      "at": "00:26:37",
+      "quote": "So I think for the near term we are going to see these elevated prices",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether gas plants can earn a long-term return",
+      "position": "Even downside demand cases need a great deal of new generation, and buyers can now expect to sell on at the end of their holding period because gas will be needed for decades.",
+      "against": "Todd Alexander's devil's advocate case that the load is only projected, supply will eventually catch up and gas plants could fall out of favor again as they were two years earlier",
+      "speaker": "Adil Sener",
+      "at": "00:05:29"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Speed to Power",
+    "Power Purchase Agreement",
+    "Enterprise Value",
+    "Merchant Generation",
+    "Load Realization",
+    "Continuation Vehicle",
+    "Combined-Cycle Gas Turbine",
+    "Independent Power Producer",
+    "Vertically Integrated Utility",
+    "Forward Curve",
+    "Overnight Capital Cost",
+    "Slot Reservation Agreement",
+    "Pre-NTP Loan",
+    "Private Credit",
+    "Behind-the-Meter Gas Generation",
+    "Reciprocating Internal Combustion Engine",
+    "Heat Rate",
+    "Investment Grade",
+    "Letter of Credit",
+    "Counterparty Credit Risk",
+    "Powered Land",
+    "Cryptocurrency Mining Load",
+    "Energy Affordability",
+    "Peaking Power Plant",
+    "Capacity Market"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "PEI Global Partners", "kind": "company" },
+    { "name": "Norton Rose Fulbright", "kind": "company" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "John Bills", "kind": "person" },
+    { "name": "Adil Sener", "kind": "person" },
+    { "name": "Todd Alexander", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "What happens to plants bought at 2026 multiples if equipment ordered now arrives in 2031 to 2033 while data center load comes in low?",
+    "How do less efficient engines bought for speed compete once new combined cycles are running, and who carries that risk in the financing?",
+    "How would lenders to non-investment-grade data center tenants recover if the shortage of powered land ends?",
+    "What form will political pressure on power prices take: more price caps, bring-your-own-generation rules or limits on data center load?"
+  ]
+}

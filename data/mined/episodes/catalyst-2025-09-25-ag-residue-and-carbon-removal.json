@@ -1,0 +1,431 @@
+{
+  "episode_id": "catalyst-2025-09-25-ag-residue-and-carbon-removal",
+  "one_liner": "Charm Industrial's Peter Reinhardt argues that logistics, not supply, has defeated agricultural residue: densify it in the field, then sell it for its carbon content rather than its energy.",
+  "summary": "Shayle Kann talks with Peter Reinhardt, co-founder and CEO of Charm Industrial, which turns crop residue and forest thinnings into bio-oil and injects it underground as carbon removal. Reinhardt starts with scale: he puts US corn stover alone at about 400 million tons a year, most of it left to rot, though some fields need it to hold soil moisture. The obstacle is handling. Windrowing, baling, stacking, loading and trucking dominate delivered cost, and stover is so fluffy that trucks run out of volume before weight. His example is a cellulosic ethanol plant in western Kansas that expected to pay about $60 a ton and in fact paid more than $120, with only low tens of dollars reaching farmers. Central plants work, he says, where biomass is already concentrated, such as rice hulls or sawdust. Charm's thesis is mobile pyrolysis that raises density to about 1,200 kg per cubic meter in a pumpable liquid. Today's units handle two tons a day; the company is working toward about 20 with roughly the same labor. He claims capital cost per ton is already less than half that of state-of-the-art pyrolysis plants. On use, he argues that biomass is energy-poor and carbon-rich, so carbon removal, iron making and jet fuel suit it better than power, heat or car fuel. Kann answers that the real question is the size of the market. Demand for removal credits is concentrated in Microsoft and, far behind, the Frontier coalition. Reinhardt says trust, delivery records and local benefits such as wildfire prevention can widen it, with companies that earn the most per ton of emissions going first.",
+  "why_it_matters": "It gives a cost breakdown for why centralized biomass projects keep failing, which is useful when judging cellulosic fuel, biomass power or jet fuel plans that assume cheap feedstock. The evidence is one-sided: Reinhardt sells carbon removal credits and field pyrolysis, Kann calls him a friend, and the capital cost comparison is the company's own. The field units still run at a tenth of the target scale, and demand for the credits rests on a handful of buyers.",
+  "signal": 3,
+  "pillars": [
+    "environmental-markets",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Peter Reinhardt",
+      "role": "Co-founder and CEO",
+      "org": "Charm Industrial"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:09",
+      "title": "How much residue there is",
+      "summary": "US corn stover is estimated at about 400 million tons a year, with practices that vary by soil and climate."
+    },
+    {
+      "at": "00:06:55",
+      "title": "The cost of getting it off the field",
+      "summary": "Many equipment and labor steps plus low density make consolidation and transport dominate delivered cost."
+    },
+    {
+      "at": "00:11:23",
+      "title": "Moisture and edge cases",
+      "summary": "Stover dries in the field while young wood can be half water; rare foreign objects cause more trouble than steady variation."
+    },
+    {
+      "at": "00:13:52",
+      "title": "Central plant or field unit",
+      "summary": "Charm's thesis is to densify biomass in the field with mobile pyrolysis and mass-produced machines."
+    },
+    {
+      "at": "00:22:19",
+      "title": "Highest and best use",
+      "summary": "Biomass is energy-poor and carbon-rich, which favors carbon removal, iron making and jet fuel over heat, power and car fuel."
+    },
+    {
+      "at": "00:27:32",
+      "title": "Who buys carbon removal",
+      "summary": "Purchases are concentrated in Microsoft and Frontier; Reinhardt says transparency and local benefits draw a wider group."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Reinhardt estimates about 400 million tons a year of US corn stover goes largely unused, from 90 to 95 million acres at roughly four dry tons per acre. His own inputs multiply to 360 to 380 million, and Kann cites a DOE study of about 200 million dry tons for all US agricultural residue.",
+      "kind": "number",
+      "speaker": "Peter Reinhardt",
+      "at": "00:04:09",
+      "quote": "there's about 90 95 million acres of corn grown in the US every year",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Not all corn stover is available for removal: wet northern fields may need it cleared before spring planting, while in the Great Plains farmers want to keep more of it on the ground to retain soil moisture.",
+      "kind": "mechanism",
+      "speaker": "Peter Reinhardt",
+      "at": "00:05:22",
+      "quote": "it's going to help retain the the soil moisture",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Getting corn stover off a field takes windrowing, baling, stacking, loading, trucking and unloading, each with its own equipment and labor, and those steps dominate the cost of delivered biomass.",
+      "kind": "mechanism",
+      "speaker": "Peter Reinhardt",
+      "at": "00:08:17",
+      "quote": "every one of those pieces equipment is a big capex uh piece and opex to run",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "A large cellulosic ethanol plant in western Kansas that failed had expected to pay maybe $60 a ton for corn stover but paid more than $120, hauling it 50 to 100 miles, while farmers received maybe the low tens of dollars.",
+      "kind": "number",
+      "speaker": "Peter Reinhardt",
+      "at": "00:08:17",
+      "quote": "They expected to pay maybe $60 a ton. They found in fact that they were paying like north of $120 a ton",
+      "concepts": [
+        "Cellulosic Biofuel",
+        "Fuel Ethanol"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Stover transport is limited by volume more than by weight: trucks fill up long before they reach their weight limit because the material is so light and fluffy.",
+      "kind": "mechanism",
+      "speaker": "Peter Reinhardt",
+      "at": "00:09:53",
+      "quote": "you run out of space uh a lot faster than you than you weigh out",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Water content differs sharply by feedstock: corn stover dries in the field to about 15 to 20% water, while freshly cut young wood, such as wildfire thinnings, can be about 50%.",
+      "kind": "number",
+      "speaker": "Peter Reinhardt",
+      "at": "00:11:23",
+      "quote": "wood can easily be 50% water uh if it's if it's young growth",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Biomass works commercially today where it is already concentrated, such as rice hulls or sawdust leaving a processing plant, but those sources are a tiny fraction of the total.",
+      "kind": "fact",
+      "speaker": "Peter Reinhardt",
+      "at": "00:14:56",
+      "quote": "the things that do work today are when people have large centralized sources of biomass",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Charm's thesis is that field pyrolysis can make biomass transportable: raw material starts at about 100 to 200 kg per cubic meter, pelleting reaches about 400 to 600, and bio-oil reaches 1,200 in a pumpable liquid.",
+      "kind": "mechanism",
+      "speaker": "Peter Reinhardt",
+      "at": "00:14:56",
+      "quote": "the density of bio oil is 1,200 kilograms per meter cubed",
+      "concepts": [
+        "Carbon Removal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Charm operates pyrolysis systems of two tons a day and is working toward about 20 tons a day, where basically the same labor would handle about ten times the throughput.",
+      "kind": "number",
+      "speaker": "Peter Reinhardt",
+      "at": "00:17:39",
+      "quote": "It is significantly cheaper to operate like a 20 ton per day system",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reinhardt argues that economies of scale in pyrolysis break beyond a mobile, farm-equipment size, because fixed plants add permitting, balance of plant and more risk per site, and each one is uniquely sized.",
+      "kind": "opinion",
+      "speaker": "Peter Reinhardt",
+      "at": "00:17:39",
+      "quote": "you actually take on a lot more risk in every facility that you build",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Charm claims its field pyrolysis units already cost less than half as much capital per ton as state-of-the-art pyrolysis facilities. This is the company's own comparison.",
+      "kind": "number",
+      "speaker": "Peter Reinhardt",
+      "at": "00:17:39",
+      "quote": "we are already less than half of that cost",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Biomass holds only about one third of the energy of crude oil per kilogram but is rich in carbon, so Reinhardt argues its best uses are those that need the carbon and not the energy.",
+      "kind": "mechanism",
+      "speaker": "Peter Reinhardt",
+      "at": "00:22:19",
+      "quote": "the energy content of biomass is about 1/3 that of crude oil",
+      "concepts": [
+        "Carbon Removal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reinhardt names carbon removal, iron making and sustainable aviation fuel as better uses of biomass than industrial heat, electricity or car fuel, because each depends on the carbon itself.",
+      "kind": "opinion",
+      "speaker": "Peter Reinhardt",
+      "at": "00:24:20",
+      "quote": "iron making is a pretty compelling use case",
+      "concepts": [
+        "Carbon Removal",
+        "Sustainable Aviation Fuel",
+        "Fuel Ethanol"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann argues that corn ethanol does not show that using biomass for energy makes sense, because that market was brought into existence predominantly by tax credits. Reinhardt adds that growing large amounts of corn also has geopolitical reasons.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:25:37",
+      "quote": "into existence for ethanol that is tax credit driven predominantly",
+      "concepts": [
+        "Fuel Ethanol"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By tons purchased, the carbon removal market is basically Microsoft, then the Stripe-led Frontier coalition about an order of magnitude lower, then many much smaller buyers.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:27:32",
+      "quote": "it's basically Microsoft followed by like an order of magnitude lower Frontier",
+      "concepts": [
+        "Carbon Removal",
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reinhardt, a former buyer of rainforest offsets, says those purchases came with no trail of evidence that protection happened, and that Charm answers this with a public ledger of every delivery.",
+      "kind": "fact",
+      "speaker": "Peter Reinhardt",
+      "at": "00:29:53",
+      "quote": "you can see a complete history of every delivery",
+      "concepts": [
+        "Carbon Credit",
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Companies with a lot of profit per ton of emissions are expected to lead carbon removal buying: software and AI firms first, then banking, consulting and some advanced manufacturing.",
+      "kind": "forecast",
+      "speaker": "Peter Reinhardt",
+      "at": "00:33:36",
+      "quote": "it's the companies that have a lot of EBIT dot per ton that are going to lead the way",
+      "concepts": [
+        "Carbon Removal",
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US agricultural residue per year, DOE study cited by Kann",
+      "value": "around 200",
+      "unit": "million dry tons/year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "US corn stover not really used, Reinhardt's estimate",
+      "value": "400",
+      "unit": "million tons/year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Peter Reinhardt",
+      "at": "00:04:09"
+    },
+    {
+      "metric": "Corn stover price the failed Kansas ethanol plant expected",
+      "value": "maybe 60",
+      "unit": "$/ton",
+      "as_of": null,
+      "region": "Kansas",
+      "speaker": "Peter Reinhardt",
+      "at": "00:08:17"
+    },
+    {
+      "metric": "Corn stover price the failed Kansas ethanol plant paid",
+      "value": "more than 120",
+      "unit": "$/ton",
+      "as_of": null,
+      "region": "Kansas",
+      "speaker": "Peter Reinhardt",
+      "at": "00:08:17"
+    },
+    {
+      "metric": "Water content of corn stover dried on the field",
+      "value": "15 to 20",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Peter Reinhardt",
+      "at": "00:09:53"
+    },
+    {
+      "metric": "Density of raw biomass",
+      "value": "maybe 100 to 200",
+      "unit": "kg/m3",
+      "as_of": null,
+      "region": null,
+      "speaker": "Peter Reinhardt",
+      "at": "00:14:56"
+    },
+    {
+      "metric": "Density of bio-oil",
+      "value": "1,200",
+      "unit": "kg/m3",
+      "as_of": null,
+      "region": null,
+      "speaker": "Peter Reinhardt",
+      "at": "00:14:56"
+    },
+    {
+      "metric": "Throughput of Charm's current pyrolysis systems",
+      "value": "2",
+      "unit": "tons/day",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Peter Reinhardt",
+      "at": "00:16:30"
+    },
+    {
+      "metric": "Energy content of biomass relative to crude oil, per kilogram",
+      "value": "about 1/3",
+      "unit": "ratio",
+      "as_of": null,
+      "region": null,
+      "speaker": "Peter Reinhardt",
+      "at": "00:22:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Densify before you centralize",
+      "explanation": "When a resource is light and scattered, hauling it to a big plant costs more than the plant saves. Convert it near the source into something dense and uniform first, and accept smaller machines.",
+      "speaker": "Peter Reinhardt",
+      "at": "00:14:56"
+    },
+    {
+      "name": "Use a material for what is scarce in it",
+      "explanation": "Judge a feedstock by its distinctive property and not by the market that happens to exist. Biomass is poor in energy but rich in carbon, so uses that need carbon should value it more than uses that need heat.",
+      "speaker": "Peter Reinhardt",
+      "at": "00:22:19"
+    },
+    {
+      "name": "Profit per ton of emissions",
+      "explanation": "To guess who will pay for carbon removal first, divide a company's earnings by its emissions. The higher the ratio, the easier it is to afford credits for a significant share of the emissions.",
+      "speaker": "Peter Reinhardt",
+      "at": "00:33:36"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Large central biomass plants",
+      "position": "Bringing loose, scattered biomass to a central plant does not work; it has to be converted in the field first.",
+      "against": "Developers of centralized plants, such as the failed cellulosic ethanol project in western Kansas",
+      "speaker": "Peter Reinhardt",
+      "at": "00:14:56"
+    },
+    {
+      "topic": "What decides the use of waste biomass",
+      "position": "The more useful question is how large the market is for each use, not which use is highest and best in theory.",
+      "against": "Analyses that focus on the highest and best use of the material",
+      "speaker": "Shayle Kann",
+      "at": "00:25:37"
+    }
+  ],
+  "concepts": [
+    "Carbon Removal",
+    "Carbon Credit",
+    "Voluntary Carbon Market",
+    "Cellulosic Biofuel",
+    "Fuel Ethanol",
+    "Sustainable Aviation Fuel"
+  ],
+  "new_concepts": [
+    {
+      "name": "Agricultural Residue",
+      "definition": "Plant material left after harvest or processing, such as corn stover, husks and shells, which can be collected for fuel, heat, materials or carbon removal but is light, scattered and costly to move.",
+      "aliases": [
+        "ag residue",
+        "crop residue",
+        "corn stover"
+      ]
+    },
+    {
+      "name": "Bio-Oil",
+      "definition": "A dense liquid made by heating biomass without oxygen (pyrolysis), used as a fuel or chemical feedstock or injected underground to store its carbon.",
+      "aliases": [
+        "bio oil",
+        "pyrolysis oil"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Charm Industrial",
+      "kind": "company"
+    },
+    {
+      "name": "Peter Reinhardt",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Abengoa",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Frontier",
+      "kind": "organization"
+    },
+    {
+      "name": "World Resources Institute",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "DOE study estimating US agricultural residue at around 200 million dry tons per year (title not given)",
+      "author": "US Department of Energy",
+      "at": "00:02:18"
+    },
+    {
+      "kind": "report",
+      "title": "World Resources Institute analysis of best uses of biomass (title not given)",
+      "author": "World Resources Institute",
+      "at": "00:24:20"
+    },
+    {
+      "kind": "dataset",
+      "title": "Charm Industrial public delivery ledger",
+      "author": "Charm Industrial",
+      "at": "00:29:53"
+    }
+  ],
+  "open_questions": [
+    "What does a ton of carbon removal from field pyrolysis cost today, and what would it cost at 20 tons a day? No price was given.",
+    "How much stover can be taken from a field each year without harming soil, by region?",
+    "Can mobile units reach 20 tons a day with the same labor and acceptable reliability?",
+    "Will buyers beyond Microsoft and Frontier purchase enough removal to support the industry?",
+    "How would carbon removal compete for biomass if jet fuel or iron makers begin to pay for its carbon?"
+  ]
+}

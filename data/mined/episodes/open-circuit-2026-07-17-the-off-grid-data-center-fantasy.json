@@ -1,0 +1,664 @@
+{
+  "episode_id": "open-circuit-2026-07-17-the-off-grid-data-center-fantasy",
+  "one_liner": "Voltus SVP Tim Hade argues that 40 GW of behind-the-meter data center power by 2028 cannot be built in time, and that using the existing grid better through load flexibility and batteries is the only option at scale for three to five years.",
+  "summary": "Stephen Lacey, Jigar Shah and guest co-host Tim Hade test a SemiAnalysis projection of over 40 GW of behind-the-meter power at US data centers by 2028. Hade, whose commercial battery software start-up Brightfield AI was bought by Voltus in June 2026, accepts the report's estimate of about 80 GW of new data center demand but not its answer. He says an off-grid site means building your own grid, that the power electronics are most of the difficulty, that such projects take 36 to 48 months at best, and that some parts have 200-week lead times. He knows of only one large islanded data center ever built, Colossus, and it now has a grid connection. He expects perhaps 10 GW in a best case, most of it not online in 2028. Shah adds that investors doubt off-grid sites work, that each design fix adds cost, and that going off-grid tightens supply chains without spreading grid costs over more sales. Their alternative is the grid already built, which Hade says runs at 30% to 40% average utilization. Batteries and flexible load can cover the peak hours, and Hade wants batteries on the distribution system because transmission queues run four to nine years. Lacey raises the counterargument that battery capacity value declines as more are added; Shah answers that costs are falling and that batteries earn four other revenue streams. Hade concedes that load flexibility is exceptionally hard and needs market reform and software. All three discuss a Rhodium Group framework that ranks grid-connected clean firm power best and permanent off-grid gas worst. Hade finds it directionally correct, while Shah calls it a 2023 conversation of little use to governors. Both accept a role for on-site gas that starts as a bridge and later runs as a peaker. SemiAnalysis is not on the show to respond.",
+  "why_it_matters": "The episode gives a concrete way to test behind-the-meter forecasts: subtract what is not already permitted, financed and under construction, then check part lead times and labor. It also shows where the argument is weaker. Hade sells load flexibility and Shah is an investor, their headroom figure is second-hand, and Hade answers a behind-the-meter forecast as if it were a forecast of fully islanded sites.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "generation",
+    "project-finance-development",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Tim Hade",
+      "role": "Senior vice president; co-founder of Brightfield AI, acquired by Voltus in June 2026",
+      "org": "Voltus"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:17",
+      "title": "Why commercial and industrial batteries never scaled",
+      "summary": "Hade blames transaction costs and Shah blames deal-by-deal financing for near-zero battery deployment at commercial sites."
+    },
+    {
+      "at": "00:12:39",
+      "title": "How hard it is to island a data center",
+      "summary": "Hade says the power electronics between plant and data center are most of the work, and few teams can do it."
+    },
+    {
+      "at": "00:14:45",
+      "title": "Do off-grid sites protect ratepayers?",
+      "summary": "Shah calls off-grid projects selfish because they tighten supply chains and add no sales to the shared grid; Hade defends the hyperscalers' intent."
+    },
+    {
+      "at": "00:25:51",
+      "title": "Testing the SemiAnalysis 40 GW forecast",
+      "summary": "Hade accepts the demand figure and rejects the conclusion on build times, lead times and grid headroom."
+    },
+    {
+      "at": "00:32:13",
+      "title": "Batteries as the supply chain with slack",
+      "summary": "Shah contrasts surplus battery factories, trained workers and tax credits with short gas equipment, labor and pipeline capacity."
+    },
+    {
+      "at": "00:39:37",
+      "title": "Declining battery capacity value",
+      "summary": "Shah answers the falling-ELCC argument with falling costs, longer duration and other revenue streams."
+    },
+    {
+      "at": "00:44:53",
+      "title": "What load flexibility needs",
+      "summary": "Hade calls it exceptionally hard but limited by software and market rules, and wants batteries on the distribution system."
+    },
+    {
+      "at": "00:51:28",
+      "title": "Rhodium's transition framework",
+      "summary": "The hosts and Hade discuss a score that puts clean firm grid supply on top and permanent off-grid gas at the bottom, and what it leaves out."
+    },
+    {
+      "at": "01:01:06",
+      "title": "Governors, moratoria and voter anger",
+      "summary": "Shah points to actions in Georgia and New York; Lacey compares data center bans to state fracking bans."
+    }
+  ],
+  "claims": [
+    {
+      "text": "SemiAnalysis projects over 40 GW of behind-the-meter power at US data centers by 2028, because it calculates that spare grid capacity after peak demand turns negative across the country by 2027.",
+      "kind": "forecast",
+      "speaker": "Stephen Lacey",
+      "at": "00:25:51",
+      "quote": "they project over 40 gigawatts of behind the meter power at data centers by 2028",
+      "concepts": ["Behind-the-Meter Generation", "System Headroom", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade argues that 40 GW of off-grid data centers cannot appear in about 18 months, because he puts the build time of one project at probably 36 to 48 months in the best case and nothing close to 40 GW is under construction.",
+      "kind": "opinion",
+      "speaker": "Tim Hade",
+      "at": "00:28:57",
+      "quote": "the build time for one of these projects is probably 36 to 48 months, best case scenario",
+      "concepts": ["Off-Grid Data Center", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An off-grid data center needs the same transformers, switchgear and relays as a grid-connected one, and Hade says some of these items have 200-week lead times in mid-2026, so going off-grid does not avoid the equipment shortage.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:28:57",
+      "quote": "So some of these items have 200-week lead times, right?",
+      "concepts": ["Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building an off-grid data center amounts to building a private electric grid: Hade puts about 80% of the difficulty in the power electronics between the power plant and the data center, and says too few people have the skill to do that work.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:12:39",
+      "quote": "80% of the difficulty of building one of those projects is the power electronics that sit in the middle",
+      "concepts": ["Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of July 2026, Hade says no data center of 500 MW or more runs off-grid anywhere, and that to the best of his knowledge the only one ever built that way was xAI's Colossus, which is now connected to TVA.",
+      "kind": "fact",
+      "speaker": "Tim Hade",
+      "at": "00:22:30",
+      "quote": "There are exactly zero off-grid large data centers on the planet Earth today",
+      "concepts": ["Off-Grid Data Center", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says all major data center investors have said publicly that they will not finance off-grid data centers, because no independent engineer has validated that they can work and the value of the collateral is uncertain.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:31:10",
+      "quote": "all major investors of data centers have said that they will not finance off-grid data centers",
+      "concepts": ["Off-Grid Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah argues that off-grid data centers raise costs for other customers: they buy scarce transformers, turbines and batteries, and they add no kilowatt-hours of sales to the shared system that could bring bills down over time.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:14:45",
+      "quote": "You are not adding more kilowatt-hours of sales to the overall shared system",
+      "concepts": ["Off-Grid Data Center", "Large Load Rate Impact", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Off-grid designs grow more expensive as engineers find edge cases: Shah describes a path from gas generators to 50% redundancy, then lithium batteries to buffer them, then other chemistries and supercapacitors, with each fix adding another $10/MWh.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:16:50",
+      "quote": "they have to add another $10 a megawatt-hour to the cost of the system just to make sure this edge case is taken care of",
+      "concepts": ["Off-Grid Data Center", "Behind-the-Meter Gas Generation"],
+      "confidence": "low"
+    },
+    {
+      "text": "Hade says the US grid runs at 30% to 40% average utilization, depending on who is asked, so flexing load at the data center or around it during peak hours would open a lot of headroom without new plants.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:29:58",
+      "quote": "we're currently operating that at 30 to 40 percent, you know, average capacity factor or utilization",
+      "concepts": ["System Headroom", "Load Flexibility", "Curtailment-Enabled Headroom"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade cites GridCare founder Amit Narayan's estimate of 300 GW of headroom on the US grid against SemiAnalysis's finding of none. GridCare sells headroom analysis to utilities, and the gap between the two methods is not examined on air.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:27:53",
+      "quote": "He says there's 300 gigawatts of headroom on the US electric grid",
+      "concepts": ["System Headroom"],
+      "confidence": "low"
+    },
+    {
+      "text": "Hade says the SemiAnalysis report leaves flexibility for a later paper, and that this omission is one of its critical flaws because counting flexible load would change its finding that the grid has no headroom.",
+      "kind": "opinion",
+      "speaker": "Tim Hade",
+      "at": "00:37:28",
+      "quote": "missing the flexibility analysis of that is one of the critical flaws of the report",
+      "concepts": ["Load Flexibility", "System Headroom"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says behind-the-meter gas plants at data centers do not have firm gas supply, and a new or expanded pipeline takes five to seven years, so they can only burn gas when it is available on the line.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:34:19",
+      "quote": "it's five to seven years to build a new natural gas pipeline or expand the gas pipeline",
+      "concepts": ["Behind-the-Meter Gas Generation", "Firm Transportation", "Interruptible Transportation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Behind-the-meter gas that has already been bought will be installed, and Shah thinks its best use is to take data centers off the grid for 200 to 300 hours a year as demand flexibility, not to run them islanded for years.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:34:19",
+      "quote": "provide some of that demand flexibility that Tim was talking about for 200 hours or 300 hours a year",
+      "concepts": ["Behind-the-Meter Gas Generation", "Load Flexibility", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says battery factories have spare capacity in the United States as well as Asia, with Ford, Stellantis and SK converting plants to utility-scale batteries, while gas equipment and the crews to install it are short.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:32:13",
+      "quote": "Ford is now converting their plants to utility scale batteries",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As short-duration batteries remove the two-hour and four-hour scarcity events, the remaining events last longer and battery ELCC falls. Shah's answer is to derate, so a 1 MW four-hour battery counts as 500 kW for eight hours, or to build longer duration as costs drop.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:40:39",
+      "quote": "a one megawatt battery for four hours is the same thing as a 500 kilowatt battery for eight hours",
+      "concepts": ["Effective Load Carrying Capability", "Storage Duration", "Capacity Accreditation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah argues that falling ELCC touches only one of five battery revenue streams: the others are cutting a building's peak on coincident peak tariffs, energy arbitrage, ancillary services and payments to defer distribution upgrades.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:41:47",
+      "quote": "Whereas batteries have five revenue streams they can access",
+      "concepts": ["Revenue Stacking", "Five Coincident Peak", "Energy Arbitrage", "Ancillary Service", "Effective Load Carrying Capability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade describes load flexibility as exceptionally hard rather than impossible: its limits are software and market operations, while large-scale behind-the-meter generation is limited by physical infrastructure and workforce.",
+      "kind": "opinion",
+      "speaker": "Tim Hade",
+      "at": "00:44:53",
+      "quote": "load flexibility is exceptionally hard, and the other is impossible",
+      "concepts": ["Load Flexibility", "Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New utility-scale batteries wait in the same transmission queues as large loads, which Hade puts at about six years in PJM, close to nine in CAISO and over four in ERCOT, so he wants most new batteries on the distribution system.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:47:06",
+      "quote": "On average in PJM, it's a six year wait time to interconnect",
+      "concepts": ["Interconnection Queue", "Battery Energy Storage System", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade estimates that roughly 90% of US batteries are utility scale, 10% are residential and close to none are at commercial and industrial sites, although those sites make up about 60% of electricity demand.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:06:19",
+      "quote": "roughly zero percent of those batteries have been deployed in commercial facilities",
+      "concepts": ["Behind-the-Meter Storage", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 25% of the cost of a typical commercial and industrial battery project is transaction cost such as development, modeling, permitting and interconnection. Hade, who built software for this, says AI tools can cut that friction.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:07:21",
+      "quote": "roughly 25% of the cost of a typical CNI battery project is what I'll loosely call transaction costs",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Commercial and industrial energy projects are financed deal by deal, so every deal must work. Shah says the key is portfolio financing like residential solar, which accepts a modeled failure rate and charges every customer slightly more to cover it.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:09:27",
+      "quote": "moving to a portfolio-wide financing mechanism is the key to unlocking CNI",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On-site turbines and engines built as a bridge can become peakers for the grid once a data center gets its interconnection. Lacey raises the point from Duncan Campbell, Hade's former colleague at Scale. Hade agrees but says too few firms know how to do 40 GW of it.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:57:54",
+      "quote": "Those assets can be essentially peaker plants for the grid once a grid connection is available",
+      "concepts": ["Behind-the-Meter Gas Generation", "Peaking Power Plant", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodium Group's transition acceleration framework scores data center power options on one scale: grid connection paired with clean firm power ranks highest and permanent off-grid gas ranks lowest, as working against the transition.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:28",
+      "quote": "grid connection paired with clean firm power scores the highest. Permanent off-grid gas scores the lowest",
+      "concepts": ["Clean Firm Power", "Off-Grid Data Center", "Behind-the-Meter Gas Generation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah criticizes Rhodium for assuming a seven-year bridge from off-grid to grid power. He says most projects he sees plan a bridge of six months, eight months or perhaps a year.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:53:32",
+      "quote": "most people I'm looking at are looking at a bridge of six months, eight months, maybe a year",
+      "concepts": ["Off-Grid Data Center", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says New York mandated that National Grid hire GridCare, which found 650 MW of underused capacity that the utility did not know it had, and that Georgia is requiring a DERMS platform to enable demand flexibility.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "01:02:11",
+      "quote": "magically found 650 megawatts of underused capacity that national grid in New York didn't know was there",
+      "concepts": ["System Headroom", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Research reports that say data centers do not raise rates are undercut by utilities themselves, which Shah says cite data center load growth in earnings calls, resource plans and requests for 15% rate increases.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "01:04:28",
+      "quote": "are deliberately blaming the data centers for those rate increases",
+      "concepts": ["Large Load Rate Impact", "Rate Request", "Load Growth"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "SemiAnalysis projection of behind-the-meter power at US data centers by 2028",
+      "value": "over 40",
+      "unit": "GW",
+      "as_of": "2028",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:25:51"
+    },
+    {
+      "metric": "SemiAnalysis projection of annual behind-the-meter equipment demand by 2029",
+      "value": "over 50",
+      "unit": "GW per year",
+      "as_of": "2029",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:25:51"
+    },
+    {
+      "metric": "New data center demand over the next five years, per SemiAnalysis, which Hade finds directionally correct",
+      "value": "80",
+      "unit": "GW",
+      "as_of": "2031",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:26:52"
+    },
+    {
+      "metric": "Best-case off-grid data center capacity out of the 80 GW, Hade's estimate",
+      "value": "maybe 10",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:29:58"
+    },
+    {
+      "metric": "US grid headroom, Amit Narayan of GridCare as cited by Hade",
+      "value": "300",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:27:53"
+    },
+    {
+      "metric": "Build time of an off-grid data center, best case",
+      "value": "36 to 48",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:28:57"
+    },
+    {
+      "metric": "Lead time quoted for some electrical equipment",
+      "value": "200",
+      "unit": "weeks",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Tim Hade",
+      "at": "00:28:57"
+    },
+    {
+      "metric": "Average utilization of the existing US grid",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:29:58"
+    },
+    {
+      "metric": "Microsoft's Project Kilby gas generation from GE Vernova and Caterpillar",
+      "value": "2.7",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:12"
+    },
+    {
+      "metric": "Fall in battery costs last year",
+      "value": "27",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:40:39"
+    },
+    {
+      "metric": "Rise in the cost of natural gas power equipment last year, as stated",
+      "value": "27",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:40:39"
+    },
+    {
+      "metric": "Time to build or expand a natural gas pipeline",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:34:19"
+    },
+    {
+      "metric": "Average interconnection wait for new utility-scale batteries in PJM",
+      "value": "6",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Tim Hade",
+      "at": "00:47:06"
+    },
+    {
+      "metric": "Interconnection wait for new utility-scale batteries in CAISO",
+      "value": "approaching 9",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "CAISO",
+      "speaker": "Tim Hade",
+      "at": "00:47:06"
+    },
+    {
+      "metric": "Interconnection wait for new utility-scale batteries in ERCOT",
+      "value": "over 4",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Tim Hade",
+      "at": "00:48:09"
+    },
+    {
+      "metric": "Transaction costs as a share of a commercial and industrial battery project",
+      "value": "roughly 25",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:07:21"
+    },
+    {
+      "metric": "Commercial and industrial share of electricity demand",
+      "value": "roughly 60",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:06:19"
+    },
+    {
+      "metric": "Unused capacity GridCare found on National Grid's New York system",
+      "value": "650",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "New York",
+      "speaker": "Jigar Shah",
+      "at": "01:02:11"
+    },
+    {
+      "metric": "Rhodium framework score for Google's project with Intersect",
+      "value": "3.4",
+      "unit": "score, where a plain grid connection is 0",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:53:32"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Exceptionally hard versus impossible",
+      "explanation": "Sort competing paths by what limits them. Hade says load flexibility is limited by software and market rules, which can change in 12 to 24 months, while off-grid gas is limited by physical equipment and trained electricians, which cannot be created in that time.",
+      "speaker": "Tim Hade",
+      "at": "00:44:53"
+    },
+    {
+      "name": "System member or island",
+      "explanation": "The useful question about a data center is not on-site power versus grid power but whether it is part of the shared system. Hade says a connected site, with or without on-site generation, can lower costs and improve reliability for others.",
+      "speaker": "Tim Hade",
+      "at": "00:54:39"
+    },
+    {
+      "name": "Capacity is not energy",
+      "explanation": "Hade and Shah treat gas decarbonization as a matter of lowering how often plants run, not how many exist. Shah compares it with China, which builds coal plants but designs them to run flexibly at falling capacity factors.",
+      "speaker": "Tim Hade",
+      "at": "00:58:59"
+    },
+    {
+      "name": "Vitamin to painkiller",
+      "explanation": "A product sells differently once it treats a cost the buyer feels. Hade says energy savings moved from nice-to-have to necessity for many commercial customers over about 36 months, which shortens sales cycles.",
+      "speaker": "Tim Hade",
+      "at": "00:10:29"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The US will not have 40 GW of off-grid data centers by 2028; at best about 10 GW of the 80 GW of expected demand will be off-grid, and most of that will not come online in 2028.",
+      "speaker": "Tim Hade",
+      "at": "00:29:58",
+      "quote": "the vast majority of those are not gonna come online in 2028",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "Fully off-grid data centers will add only a handful of gigawatts of new capacity over the next three to five years.",
+      "speaker": "Tim Hade",
+      "at": "00:13:43",
+      "quote": "we're talking about a handful of gigawatts of net new capacity uh added over the next like three to five years",
+      "deadline": "2031-07-17"
+    },
+    {
+      "text": "Off-grid data centers that do come online will be abandoned by their operators within seven years of starting, because they are too hard to keep running.",
+      "speaker": "Jigar Shah",
+      "at": "00:19:04",
+      "quote": "within the next seven years of operation, they're gonna be like, oh crap, this whole thing sucks",
+      "deadline": null
+    },
+    {
+      "text": "Governors will pass data center moratoria in every state unless data centers earn the trust of the communities they enter.",
+      "speaker": "Jigar Shah",
+      "at": "00:49:12",
+      "quote": "the governors are gonna pass moratorium in my opinion in every single state",
+      "deadline": null
+    },
+    {
+      "text": "More states will probably adopt data center moratoria after New York, but they will not spread to every state, much as only some states banned fracking.",
+      "speaker": "Stephen Lacey",
+      "at": "01:03:19",
+      "quote": "we'll probably see more moratoriums. I don't think it'll spread to like every state",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether 40 GW of behind-the-meter data center power can exist by 2028",
+      "position": "Demand without grid headroom does not make off-grid plants appear; build times, lead times and labor rule out that volume in 18 months.",
+      "against": "SemiAnalysis's report on US grid constraints and behind-the-meter data centers",
+      "speaker": "Tim Hade",
+      "at": "00:28:57"
+    },
+    {
+      "topic": "Whether hyperscalers care about ratepayers",
+      "position": "In Hade's experience hyperscalers are thinking hard about it and know that AI infrastructure depends on giving communities tangible benefits.",
+      "against": "Jigar Shah's view that the companies care only about their own tokens and compute",
+      "speaker": "Tim Hade",
+      "at": "00:20:12"
+    },
+    {
+      "topic": "Whether the Rhodium framework is useful",
+      "position": "It is a 2023 conversation that omits flexibility and grid-enhancing technology and does not tell governors about affordability or speed to power.",
+      "against": "Rhodium Group's transition acceleration framework; Hade finds its conclusion directionally correct",
+      "speaker": "Jigar Shah",
+      "at": "00:52:30"
+    },
+    {
+      "topic": "Whether going off-grid protects ratepayers",
+      "position": "It makes things worse by tightening supply chains and withholding sales that would spread grid costs.",
+      "against": "Data center developers who, as Lacey describes them, believe that islanding insulates ratepayers",
+      "speaker": "Jigar Shah",
+      "at": "00:19:04"
+    },
+    {
+      "topic": "How far data center moratoria will spread",
+      "position": "Governors are also under pressure to bring in economic activity, so bans will stay partial, as with fracking.",
+      "against": "Jigar Shah's opinion that every state will pass one",
+      "speaker": "Stephen Lacey",
+      "at": "01:03:19"
+    }
+  ],
+  "concepts": [
+    "Off-Grid Data Center",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Behind-the-Meter Storage",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "System Headroom",
+    "Curtailment-Enabled Headroom",
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Effective Load Carrying Capability",
+    "Capacity Accreditation",
+    "Revenue Stacking",
+    "Five Coincident Peak",
+    "Energy Arbitrage",
+    "Ancillary Service",
+    "Interconnection Queue",
+    "Distributed Energy Resource",
+    "Firm Transportation",
+    "Interruptible Transportation",
+    "Peaking Power Plant",
+    "Clean Firm Power",
+    "Speed to Power",
+    "Data Center Moratorium",
+    "Large Load Rate Impact",
+    "Rate Request",
+    "Energy Affordability",
+    "Load Growth",
+    "Data Center",
+    "Hyperscale Data Center"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Voltus", "kind": "company" },
+    { "name": "Brightfield AI", "kind": "company" },
+    { "name": "SemiAnalysis", "kind": "organization" },
+    { "name": "Rhodium Group", "kind": "company" },
+    { "name": "GridCare", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "xAI", "kind": "company" },
+    { "name": "Crusoe", "kind": "company" },
+    { "name": "Intersect Power", "kind": "company" },
+    { "name": "National Grid", "kind": "company" },
+    { "name": "Tennessee Valley Authority", "kind": "agency" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "CAISO", "kind": "market" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "Tim Hade", "kind": "person" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Stephen Lacey", "kind": "person" },
+    { "name": "Lorenzo Kristov", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "US grid constraints towards 40 gigawatts of behind the meter data center by 2028 (title as read on air)",
+      "author": "SemiAnalysis",
+      "at": "00:26:52"
+    },
+    {
+      "kind": "report",
+      "title": "Rhodium Group transition acceleration framework for data center power",
+      "author": "Rhodium Group",
+      "at": "00:51:28"
+    },
+    {
+      "kind": "podcast",
+      "title": "Energy Empire, episode with Amit Narayan of GridCare",
+      "author": "Jigar Shah",
+      "at": "00:27:53"
+    },
+    {
+      "kind": "other",
+      "title": "Tribute to Lorenzo Kristov on Substack",
+      "author": "Jigar Shah",
+      "at": "00:50:15"
+    }
+  ],
+  "open_questions": [
+    "How much of the SemiAnalysis 40 GW is on-site power at grid-connected or soon-to-be connected sites? Hade rebuts it as 40 GW of off-grid data centers, but Lacey reads it as behind-the-meter power.",
+    "Why does GridCare find 300 GW of US headroom where SemiAnalysis finds none, and which hours and network limits does each count?",
+    "How many hours a year, and for how long at a stretch, would data centers have to flex to fit 80 GW on the existing grid?",
+    "How fast does battery ELCC fall as storage grows, and do the other revenue streams saturate too?",
+    "How will utilities and regulators get the software and market reforms done in the 12 to 24 months Hade allows?"
+  ]
+}

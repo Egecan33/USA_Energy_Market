@@ -1,0 +1,513 @@
+{
+  "episode_id": "volts-2025-05-23-the-past-and-future-of-community",
+  "one_liner": "MCE chief Dawn Weisz says California's community choice agencies can buy cleaner power at lower cost than PG&E most of the time, but wires costs, missing utility data and narrow mandates limit what they can do for bills.",
+  "summary": "David Roberts interviews Dawn Weisz, who helped launch California's first community choice aggregator in Marin in 2010 and still runs it as MCE. She explains the split: MCE, a local government agency, buys the generation, while PG&E keeps the wires, interconnection and billing. Roberts presses her on price. He assumes MCE began cheap because PG&E was stuck with old, costly renewable contracts. Weisz rejects that, saying MCE signed expensive long-term contracts too and its customers also pay an exit fee, the PCIA, that keeps the utility whole. Her explanation is no shareholder profit, modest pay, no guaranteed cost recovery and a public board that makes rate increases harder than at the state commission. She claims savings on about 75% of bills and $97.5 million since 2010. Roberts says he still finds it puzzling. She recounts PG&E's $45 million ballot campaign to stop the model and says the towns that received its mailers still show lower participation 15 years later. Relations are now better, but PG&E does not tell MCE about large coming loads such as data centers. Since wires costs drive rising bills and MCE cannot control them, it works on demand: managed EV charging, batteries and a virtual power plant pilot of 100 homes. Meters with a 72-hour delay force it to install its own devices. Weisz asks regulators to set outcomes and long deadlines, because a mandate to buy one technology within two years lets its owners raise prices. She also supports a regional western market. PG&E's side is not heard.",
+  "why_it_matters": "It shows from the inside where a community choice agency's control ends: it can change the generation part of a bill but not the transmission and distribution part, which both speakers call the larger concern now. The remarks on short technology mandates and on meter data are useful for anyone selling supply or flexibility in California. The savings and performance figures are MCE's own.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "regulation-institutions",
+    "storage-flexibility",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Dawn Weisz",
+      "role": "Head of the agency since she helped launch it in 2010",
+      "org": "MCE Clean Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "What a community choice agency is",
+      "summary": "A local agency buys generation for everyone in its area; the utility keeps the wires, billing and interconnection."
+    },
+    {
+      "at": "p0019",
+      "title": "Why the power is cheaper, and the exit fee",
+      "summary": "Weisz denies that MCE merely escaped PG&E's old contracts and explains the PCIA and her view of the cost advantage."
+    },
+    {
+      "at": "p0053",
+      "title": "The fight with PG&E",
+      "summary": "Weisz recalls counter-presentations, a $45 million ballot initiative and mailers, and their lasting effect on participation."
+    },
+    {
+      "at": "p0075",
+      "title": "Working with PG&E today",
+      "summary": "Customer service cooperation is good, but MCE is not told about large new loads or program enrollments."
+    },
+    {
+      "at": "p0087",
+      "title": "Demand-side programs and the VPP",
+      "summary": "Managed charging, batteries and a 100-home virtual power plant pilot aim to cut evening peak purchases."
+    },
+    {
+      "at": "p0109",
+      "title": "What MCE wants from regulators",
+      "summary": "Weisz asks for outcome targets with time to adapt instead of technology mandates and detailed rate rules."
+    },
+    {
+      "at": "p0133",
+      "title": "Data, meters and CAISO",
+      "summary": "Device enrollment follows rules made for large generators, and smart meter data arrives too late to be useful."
+    },
+    {
+      "at": "p0145",
+      "title": "A wider western market",
+      "summary": "Weisz supports regional coordination as an affordability measure and cites curtailment and gas figures."
+    },
+    {
+      "at": "p0151",
+      "title": "Spreading the model",
+      "summary": "No big push in other states that she knows of; California agencies share plans through CalCCA."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A California community choice aggregator is a local government agency that buys generation for all load in its communities, while the investor-owned utility keeps the wires, the interconnections and, by law, the billing.",
+      "kind": "mechanism",
+      "speaker": "Dawn Weisz",
+      "at": "p0006",
+      "quote": "we aren't in charge of the poles and wires, but we buy the generation",
+      "concepts": [
+        "Community Choice Aggregation",
+        "Investor-Owned Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's community choice aggregators serve almost 40% of the state's total load, by Roberts's figures for May 2025.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0002",
+      "quote": "which now serve almost 40% of the state's total load",
+      "concepts": [
+        "Community Choice Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers who leave an investor-owned utility for a California community choice agency keep paying an exit fee, the PCIA, for the above-market cost of power bought for them earlier. Weisz expects it on bills for probably the next 40 years.",
+      "kind": "mechanism",
+      "speaker": "Dawn Weisz",
+      "at": "p0020",
+      "quote": "it accounts for any above-market costs of power that the utility bought on behalf of the customer before they departed",
+      "concepts": [
+        "Power Charge Indifference Adjustment",
+        "Stranded Cost",
+        "Community Choice Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The PCIA exit fee moves opposite to market prices: when power is worth more, the fee falls and can even turn negative, and when power is cheap, the fee rises.",
+      "kind": "mechanism",
+      "speaker": "Dawn Weisz",
+      "at": "p0026",
+      "quote": "when you see power costs low, the PCIA tends to be high because the value of that power has gone down",
+      "concepts": [
+        "Power Charge Indifference Adjustment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MCE did not avoid the era of expensive renewables: it signed 20- and 25-year contracts for solar, wind and waste-to-energy when prices were very high, and still holds them.",
+      "kind": "fact",
+      "speaker": "Dawn Weisz",
+      "at": "p0020",
+      "quote": "We entered into those contracts too. And those contracts are still in our portfolio",
+      "concepts": [
+        "Community Choice Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Weisz explains MCE's lower generation cost by the absence of shareholder profit, more modest salaries and careful contracting, since it has no guaranteed cost recovery as investor-owned utilities do.",
+      "kind": "opinion",
+      "speaker": "Dawn Weisz",
+      "at": "p0028",
+      "quote": "we do not have a guaranteed cost of recovery the way the investor-owned utilities do",
+      "concepts": [
+        "Community Choice Aggregation",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "MCE customers pay less than PG&E's price about 75% of the time, and MCE counts $97.5 million in generation savings from 2010 to May 2025. These are the agency's own figures, with no guarantee of future savings.",
+      "kind": "number",
+      "speaker": "Dawn Weisz",
+      "at": "p0030",
+      "quote": "About 75% of the time, customers get a bill savings with us",
+      "concepts": [
+        "Community Choice Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Weisz believes a rate increase is easier to get from the California Public Utilities Commission than from a community choice agency's public board, whose meetings are open to local residents.",
+      "kind": "opinion",
+      "speaker": "Dawn Weisz",
+      "at": "p0032",
+      "quote": "when it comes to raising rates, it's not as easy as going into the CPUC",
+      "concepts": [
+        "Community Choice Aggregation",
+        "General Rate Case"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "PG&E spent $45 million on Proposition 16, a ballot initiative against community choice that narrowly failed, and $4 million more on phone banking in Marin County, according to Weisz.",
+      "kind": "fact",
+      "speaker": "Dawn Weisz",
+      "at": "p0054",
+      "quote": "PG&E put $45 million into a ballot initiative called Prop 16",
+      "concepts": [
+        "Community Choice Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Participation was about 80% to 83% in MCE's first enrollment, where PG&E campaigned against it, and is around 93% in communities that joined later without such a campaign; the gap has lasted.",
+      "kind": "number",
+      "speaker": "Dawn Weisz",
+      "at": "p0066",
+      "quote": "the communities that received that negative marketing back in 2010 still have lower participation rates",
+      "concepts": [
+        "Community Choice Aggregation",
+        "Customer Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E does not tell MCE when it expects large new loads such as data centers, although MCE must buy the generation for them, so MCE runs its own load forecasts.",
+      "kind": "fact",
+      "speaker": "Dawn Weisz",
+      "at": "p0078",
+      "quote": "we aren't getting informed by PG&E when they have big loads anticipated, like data centers",
+      "concepts": [
+        "Data Center",
+        "Community Choice Aggregation",
+        "Load-Serving Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MCE's managed EV charging program has thousands of customers and has moved 96% of participants' charging off peak; it tries to steer as much as possible into midday, when it has a lot of solar.",
+      "kind": "number",
+      "speaker": "Dawn Weisz",
+      "at": "p0094",
+      "quote": "We've been able to shift 96% of participants' EV charging off of peak periods",
+      "concepts": [
+        "Managed EV Charging",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "MCE's virtual power plant started as a pilot aimed at 100 homes in Richmond, with an expected benefit of $15 to $20 a month per customer that could go much higher at some times of the year.",
+      "kind": "number",
+      "speaker": "Dawn Weisz",
+      "at": "p0104",
+      "quote": "we think it could be between $15 and $20 a month",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A mandate that makes every supplier buy one technology within a short window hands pricing power to whoever owns it. Weisz prefers a rule that names the amount of reliable clean energy and the hours it is needed.",
+      "kind": "mechanism",
+      "speaker": "Dawn Weisz",
+      "at": "p0128",
+      "quote": "if you own geothermal, all of a sudden your negotiations might be put on hold and your prices might go off double or triple",
+      "concepts": [
+        "Load-Serving Entity",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Smart meter data reaches MCE about 72 hours late and not even in hourly steps, so it has to place its own device in each home or business to read and control load.",
+      "kind": "fact",
+      "speaker": "Dawn Weisz",
+      "at": "p0138",
+      "quote": "We don't get information in real time. We get information with about a 72-hour lag",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Adding a small device such as a water heater to MCE's virtual power plant goes through a complex process that was designed for large generators.",
+      "kind": "fact",
+      "speaker": "Dawn Weisz",
+      "at": "p0134",
+      "quote": "we're going through a very complex process that was really set up for a large generator",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Weisz, who supports western regional coordination, says it would cut curtailment of California solar and wind by 10% and in-state gas power by 31%, on top of the $800 million a year that interstate trading already saves. She names no study.",
+      "kind": "forecast",
+      "speaker": "Dawn Weisz",
+      "at": "p0146",
+      "quote": "With regional coordination, we would see 10% less curtailment of California's solar and wind",
+      "concepts": [
+        "Renewable Curtailment",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of California load served by community choice aggregators",
+      "value": "almost 40",
+      "unit": "percent",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "metric": "People served by MCE, in 38 member communities",
+      "value": "over 1.5",
+      "unit": "million people",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "David Roberts",
+      "at": "p0003"
+    },
+    {
+      "metric": "Renewable share of MCE's default product",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0014"
+    },
+    {
+      "metric": "PG&E renewable content when MCE launched",
+      "value": "13",
+      "unit": "percent",
+      "as_of": "2010",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0012"
+    },
+    {
+      "metric": "Generation bill savings since launch, MCE's count",
+      "value": "97.5",
+      "unit": "million $",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0030"
+    },
+    {
+      "metric": "PG&E spending on Proposition 16",
+      "value": "45",
+      "unit": "million $",
+      "as_of": "2010",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0054"
+    },
+    {
+      "metric": "Participation in communities that joined MCE after the first enrollment",
+      "value": "around 93",
+      "unit": "percent",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0066"
+    },
+    {
+      "metric": "Share of participants' EV charging moved off peak in MCE Sync",
+      "value": "96",
+      "unit": "percent",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0094"
+    },
+    {
+      "metric": "Expected monthly customer benefit from MCE's virtual power plant",
+      "value": "15 to 20",
+      "unit": "$/month",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0104"
+    },
+    {
+      "metric": "Delay of smart meter data received by MCE",
+      "value": "about 72",
+      "unit": "hours",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0138"
+    },
+    {
+      "metric": "Yearly savings on California bills from interstate trading, source not named",
+      "value": "800",
+      "unit": "million $/year",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0146"
+    },
+    {
+      "metric": "MCE annual budget",
+      "value": "800",
+      "unit": "million $/year",
+      "as_of": "2025-05",
+      "region": "California",
+      "speaker": "Dawn Weisz",
+      "at": "p0158"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Regulate the outcome, not the route",
+      "explanation": "State the goal, the things to avoid and a date far enough away, then let suppliers find the cheapest path. A short deadline for one named technology turns a policy goal into a seller's market.",
+      "speaker": "Dawn Weisz",
+      "at": "p0120"
+    },
+    {
+      "name": "The exit fee as a mirror of the market",
+      "explanation": "A departing customer's fee covers what the old contracts cost above today's market value of the power. So the fee shrinks when market prices rise, can turn negative, and grows when prices fall.",
+      "speaker": "Dawn Weisz",
+      "at": "p0026"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "MCE's virtual power plant will make its first bid into the CAISO market within a month or two of May 2025.",
+      "speaker": "Dawn Weisz",
+      "at": "p0098",
+      "quote": "we are a month or two away from doing our first bid into CAISO",
+      "deadline": "2025-07-31"
+    },
+    {
+      "text": "The PCIA exit fee will probably stay on every community choice customer's bill for the next 40 years.",
+      "speaker": "Dawn Weisz",
+      "at": "p0020",
+      "quote": "that PCIA is on every customer's bill for probably the next 40 years",
+      "deadline": "2065-05"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Why community choice power can be cheaper than PG&E's",
+      "position": "MCE holds old, expensive contracts as well and pays the exit fee, so the advantage comes from its nonprofit structure and discipline.",
+      "against": "David Roberts's view, also attributed to utilities, that these agencies simply escaped the costly contracts PG&E was left with",
+      "speaker": "Dawn Weisz",
+      "at": "p0020"
+    },
+    {
+      "topic": "Whether local agencies can run power supply",
+      "position": "Fifteen years of operation with professional staff, reserves and strong credit show that they can.",
+      "against": "PG&E's warnings around 2010 about blackouts, volatile prices and lack of expertise",
+      "speaker": "Dawn Weisz",
+      "at": "p0052"
+    }
+  ],
+  "concepts": [
+    "Community Choice Aggregation",
+    "Investor-Owned Utility",
+    "Load-Serving Entity",
+    "Power Charge Indifference Adjustment",
+    "Stranded Cost",
+    "Cost-of-Service Regulation",
+    "General Rate Case",
+    "Customer Inertia",
+    "Renewable Portfolio Standard",
+    "Data Center",
+    "Managed EV Charging",
+    "Load Flexibility",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Advanced Metering Infrastructure",
+    "Renewable Curtailment",
+    "Regional Transmission Organization",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Managed EV Charging",
+      "definition": "Control of when electric vehicles charge, by a utility or supplier with the customer's consent, to move load away from peak hours.",
+      "aliases": [
+        "smart charging",
+        "managed charging"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "MCE Clean Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "Dawn Weisz",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California Community Choice Association",
+      "kind": "organization"
+    },
+    {
+      "name": "California Assembly Bill 117",
+      "kind": "law"
+    },
+    {
+      "name": "California Proposition 16 (2010)",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Volts episode on community choice aggregation with David Hsu of MIT, 2022",
+      "author": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode on utility meter data and its limited sharing, August 2024",
+      "author": "David Roberts",
+      "at": "p0137"
+    }
+  ],
+  "open_questions": [
+    "How much of MCE's price advantage remains in years when the PCIA is high?",
+    "Would PG&E's own analysis of community choice savings and cost shifts agree with MCE's figures?",
+    "Why does California not require utilities to share large load requests with the agencies that must buy the power?",
+    "Can a 100-home pilot grow large enough to change MCE's evening peak purchases?"
+  ]
+}

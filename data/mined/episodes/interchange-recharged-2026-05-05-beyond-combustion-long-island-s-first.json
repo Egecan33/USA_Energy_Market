@@ -1,0 +1,460 @@
+{
+  "episode_id": "interchange-recharged-2026-05-05-beyond-combustion-long-island-s-first",
+  "one_liner": "National Grid Ventures will test one 250 kW Mainspring linear generator on hydrogen and compressed gas at Northport, arguing that a machine able to switch fuels carries less risk than a big hydrogen turbine while hydrogen is scarce.",
+  "summary": "Bridget van Dorsten interviews Shannon Miller, CEO of Mainspring Energy, and Will Hazelip of National Grid Ventures. Miller describes the linear generator as a machine rebuilt around the power electronics used in inverters and EVs. Software adjusts the reaction to each fuel, there is no flame, and temperatures stay low enough to avoid typical NOx emissions. Hazelip gives the reason for the project. National Grid owns about 65% of Long Island's generating capacity, the island is in a non-attainment zone, and New York will need dispatchable emissions-free resources as older plants run less. One 250 kW unit is due to start around September 2026 at the 1,500 MW Northport plant and run for a year on trucked green hydrogen and compressed natural gas, with Stony Brook University measuring the results. The economic argument is about risk more than measured cost. Van Dorsten cites Wood Mackenzie estimates of $3,500 to $4,000 per kW for hydrogen-capable turbines and power at $300 to $900/MWh, mostly because of fuel. Miller answers that a machine able to burn whatever is cheapest will not be stranded. Hazelip adds that a large turbine could be overbuilt if hydrogen takes ten years to arrive. Both stress small units: one can be serviced while the rest run, and installation is mainly a concrete pad and hookups. Hazelip would generally use the units about half the time, and still sees a place for turbines where space is short. Miller says the factory can make 325 MW a year and double in 12 to 15 months. No cost, efficiency or emissions figure for the generator itself is given, and both guests are promoting the project.",
+  "why_it_matters": "It shows how a large plant owner is approaching New York's need for dispatchable zero-emission power: a very small trial with a fuel-flexible machine, not a commitment to hydrogen. The useful idea is the timing risk between a plant and its fuel, which applies to any hydrogen-ready asset. The performance claims come from the manufacturer and its customer, and independent measurements are planned from Stony Brook University during the test year.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "environmental-markets",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Shannon Miller",
+      "role": "CEO",
+      "org": "Mainspring Energy"
+    },
+    {
+      "name": "Will Hazelip",
+      "role": null,
+      "org": "National Grid Ventures"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:02",
+      "title": "What a linear generator is",
+      "summary": "Power electronics and software replace mechanical systems, and fuel reacts without a flame."
+    },
+    {
+      "at": "00:03:02",
+      "title": "The Long Island project",
+      "summary": "One unit, one year, two fuels, with state, utility and university partners."
+    },
+    {
+      "at": "00:06:29",
+      "title": "Why National Grid chose it",
+      "summary": "Older plants will run less but some dispatchable zero-emission source is still needed."
+    },
+    {
+      "at": "00:08:51",
+      "title": "Fuel switching and hydrogen supply",
+      "summary": "Software adapts to fuels; hydrogen arrives by truck about once a month."
+    },
+    {
+      "at": "00:15:56",
+      "title": "Small units at large scale",
+      "summary": "Modular units keep efficiency at part load, allow staggered maintenance and are quick to install."
+    },
+    {
+      "at": "00:20:30",
+      "title": "Manufacturing",
+      "summary": "Factory output of 325 MW a year could double within 12 to 15 months."
+    },
+    {
+      "at": "00:21:36",
+      "title": "Economics against hydrogen turbines",
+      "summary": "The case rests on fuel choice, efficiency and avoiding an asset tied to a scarce fuel."
+    },
+    {
+      "at": "00:25:28",
+      "title": "How the units would run",
+      "summary": "Baseload for some customers, mid-merit on the wider system, peak shaving later on."
+    },
+    {
+      "at": "00:30:46",
+      "title": "Policy, hydrogen limits and demand",
+      "summary": "Hydrogen supply is far too small, while customers of all types want power quickly."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A linear generator makes power from a chemical reaction without a flame and at lower temperature than an engine or turbine, which avoids the NOx emissions those machines typically produce, according to its maker Mainspring Energy.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:03:02",
+      "quote": "there's still a chemical reaction, but it's at much lower temperatures and there's no flame",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mainspring's generator changes fuel through software that adjusts its pressure cycle in real time, so the same hardware can run on hydrogen, natural gas, biogas, propane or blends, the company says.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:08:51",
+      "quote": "we use something called an adaptive pressure cycle, which allows us to adjust how we're operating in real time to different fuels",
+      "concepts": [
+        "Dual-Fuel Capability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "National Grid Ventures plans to run one 250 kW linear generator for a year on hydrogen and compressed natural gas at Northport, the largest power plant on Long Island, with state agency NYSERDA, the Long Island Power Authority and Stony Brook University.",
+      "kind": "fact",
+      "speaker": "Will Hazelip",
+      "at": "00:04:15",
+      "quote": "we're gonna run this uh for a year uh uh using uh both hydrogen as well as compressed natural gas",
+      "concepts": [
+        "Dual-Fuel Capability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "National Grid owns about 65% of the electric generating capacity on Long Island, an area in non-attainment for air quality where NOx emissions are a main concern.",
+      "kind": "number",
+      "speaker": "Will Hazelip",
+      "at": "00:03:02",
+      "quote": "we own about 65% of the electric generating capacity on Long Island",
+      "concepts": [
+        "Installed Capacity Rating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As New York adds renewables its existing plants will run less but some dispatchable source will still be needed, which the state calls a dispatchable emissions-free resource; hydrogen fits because it can be made from renewable power and emits no CO2 in use.",
+      "kind": "mechanism",
+      "speaker": "Will Hazelip",
+      "at": "00:06:29",
+      "quote": "Some sort of dispatchable energy source will still be needed uh to run when renewables aren't available",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydrogen supply is the main limit on using hydrogen for power, so National Grid Ventures prefers machines that can run on today's fuels and move to hydrogen as supply grows.",
+      "kind": "opinion",
+      "speaker": "Will Hazelip",
+      "at": "00:07:38",
+      "quote": "the big challenge at the end of the day is uh the hydrogen supply",
+      "concepts": [
+        "Dual-Fuel Capability",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some Mainspring customers keep propane on site as a backup, so that they can switch when natural gas is diverted to heating in winter.",
+      "kind": "fact",
+      "speaker": "Shannon Miller",
+      "at": "00:09:57",
+      "quote": "we have customers that are running with propane backup",
+      "concepts": [
+        "Dual-Fuel Capability",
+        "Firm Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A plant made of many small generators loses little when one is serviced, while a single 50 MW turbine under maintenance leaves nothing, so small units bring fleet-style reliability to one site, argues Mainspring's CEO.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:18:14",
+      "quote": "if you have a 50 megawatt turbine and you have to take it down for maintenance, you have no power",
+      "concepts": [
+        "Forced Outage Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Site work for a linear generator is mainly a concrete pad plus electrical and fuel hookups, which exposes a project to fewer supply chain problems than a two- to four-year plant construction, says Will Hazelip of National Grid Ventures.",
+      "kind": "opinion",
+      "speaker": "Will Hazelip",
+      "at": "00:19:26",
+      "quote": "the amount of work we're doing at the site um is primarily a concrete pad",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mainspring says its 250 kW unit is more efficient and cleaner than a 100 MW gas turbine, and so can be scaled from a warehouse to a grid plant; the interview gives no measured figures.",
+      "kind": "opinion",
+      "speaker": "Shannon Miller",
+      "at": "00:15:56",
+      "quote": "we achieved uh high efficiency and low emissions that are better than a hundred megawatt gas turbine",
+      "concepts": [
+        "Heat Rate",
+        "Combustion Turbine"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Wood Mackenzie estimates that new hydrogen-capable turbines in North America would cost $3,500 to $4,000 per kW and deliver power at $300 to $900/MWh, driven mostly by the cost of hydrogen, not of the turbine.",
+      "kind": "number",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:21:36",
+      "quote": "$300 to $900 per megawatt-hour, depending on the utilization",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Being able to use the cheapest available fuel protects a generator from being stranded if its planned fuel stays scarce or expensive, which Mainspring calls its main value to customers.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:22:36",
+      "quote": "you're not left with a stranded asset that can only run on one type of fuel",
+      "concepts": [
+        "Stranded Cost",
+        "Dual-Fuel Capability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Burning hydrogen in a turbine tends to raise NOx, because it burns hotter, says the CEO of Mainspring Energy, which sells a competing machine.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:24:27",
+      "quote": "If you run hydrogen on a turbine, the NOx emissions tend to actually get higher because the temperatures go higher",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A large hydrogen-capable turbine can end up overbuilt if hydrogen takes ten years to arrive, while small units can be added in step with the fuel supply.",
+      "kind": "mechanism",
+      "speaker": "Will Hazelip",
+      "at": "00:25:28",
+      "quote": "the hydrogen supply takes 10 years to get that hydrogen supply, then you know, maybe you've overbuilt",
+      "concepts": [
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "National Grid Ventures would generally run linear generators about half the time on a wide system and more steadily in a load pocket, and might still pick a turbine for baseload where space is short.",
+      "kind": "opinion",
+      "speaker": "Will Hazelip",
+      "at": "00:27:34",
+      "quote": "we would look at this as more of a mid merit uh type of uh type of asset",
+      "concepts": [
+        "Capacity Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Will Hazelip says, in round numbers, that US hydrogen output would not power one 500 MW plant. Outside the episode, total US output is about 10 million tonnes a year, mostly from natural gas, which is far more than such a plant needs, so he may mean clean hydrogen only.",
+      "kind": "number",
+      "speaker": "Will Hazelip",
+      "at": "00:33:00",
+      "quote": "produced in the United States today isn't even enough to power a 500 megawatt um facility",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Demand for linear generators is strong from industrial customers, data centers and utilities for the same reason, says Mainspring's CEO: they cannot get power fast enough, a need made stronger by AI and electrification.",
+      "kind": "opinion",
+      "speaker": "Shannon Miller",
+      "at": "00:35:09",
+      "quote": "they're all trying to solve the same problem. They can't get power fast enough",
+      "concepts": [
+        "Speed to Power",
+        "Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Size of one Mainspring linear generator",
+      "value": "250",
+      "unit": "kW",
+      "as_of": "2026-05",
+      "region": "New York",
+      "speaker": "Will Hazelip",
+      "at": "00:04:15"
+    },
+    {
+      "metric": "Capacity of the Northport power plant",
+      "value": "over 1,500",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "Long Island",
+      "speaker": "Will Hazelip",
+      "at": "00:11:02"
+    },
+    {
+      "metric": "National Grid share of Long Island generating capacity",
+      "value": "about 65",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "Long Island",
+      "speaker": "Will Hazelip",
+      "at": "00:03:02"
+    },
+    {
+      "metric": "Mainspring factory capacity",
+      "value": "about 325",
+      "unit": "MW/year",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Shannon Miller",
+      "at": "00:20:30"
+    },
+    {
+      "metric": "Time to double Mainspring's factory capacity, company estimate",
+      "value": "12 to 15",
+      "unit": "months",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Shannon Miller",
+      "at": "00:20:30"
+    },
+    {
+      "metric": "Capital cost of a new hydrogen-capable turbine, Wood Mackenzie estimate",
+      "value": "3,500 to 4,000",
+      "unit": "$/kW",
+      "as_of": "2026",
+      "region": "North America",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:21:36"
+    },
+    {
+      "metric": "Delivered power cost from hydrogen turbines, Wood Mackenzie estimate",
+      "value": "300 to 900",
+      "unit": "$/MWh",
+      "as_of": "2026",
+      "region": "North America",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:21:36"
+    },
+    {
+      "metric": "Hydrogen deliveries planned for the Northport test",
+      "value": "1",
+      "unit": "truck/month",
+      "as_of": "2026",
+      "region": "Long Island",
+      "speaker": "Will Hazelip",
+      "at": "00:11:02"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Match the plant to the fuel you have",
+      "explanation": "A plant designed for a future fuel carries the risk that the fuel comes late or costs more. Building in small steps with equipment that accepts today's fuels moves that risk from the asset to the timing of a switch.",
+      "speaker": "Will Hazelip",
+      "at": "00:25:28"
+    },
+    {
+      "name": "A fleet inside one plant",
+      "explanation": "System planners rely on the average of many units, not on any one plant. Many small units at one site apply the same logic, since maintenance or failure removes only a small share of output.",
+      "speaker": "Will Hazelip",
+      "at": "00:18:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The hydrogen-fueled linear generator at Northport on Long Island will start operating in about September 2026 and then run for a year.",
+      "speaker": "Will Hazelip",
+      "at": "00:05:22",
+      "quote": "plan to have the this unit running uh in the fall in about September",
+      "deadline": "2026-12"
+    },
+    {
+      "text": "Mainspring's yearly manufacturing capacity will grow from about 325 MW to a gigawatt over the next few years, its CEO says.",
+      "speaker": "Shannon Miller",
+      "at": "00:21:36",
+      "quote": "So scaling to a gigawatt fairly quickly over the next few years",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether small units can serve the grid",
+      "position": "A 250 kW unit can be a grid asset, because it does not lose efficiency at small scale and can be combined into large plants.",
+      "against": "The common first impression that 250 kW is too small for grid scale",
+      "speaker": "Shannon Miller",
+      "at": "00:15:56"
+    }
+  ],
+  "concepts": [
+    "Clean Firm Power",
+    "Dual-Fuel Capability",
+    "Reciprocating Internal Combustion Engine",
+    "Combustion Turbine",
+    "Heat Rate",
+    "Capacity Factor",
+    "Forced Outage Rate",
+    "Stranded Cost",
+    "Firm Fuel",
+    "Behind-the-Meter Generation",
+    "Speed to Power",
+    "Data Center",
+    "Carbon Price"
+  ],
+  "new_concepts": [
+    {
+      "name": "Linear Generator",
+      "definition": "A generator that uses power electronics and software in place of mechanical systems and reacts its fuel at low temperature without a flame, so it can switch between fuels.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mainspring Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid Ventures",
+      "kind": "company"
+    },
+    {
+      "name": "Long Island Power Authority",
+      "kind": "organization"
+    },
+    {
+      "name": "New York State Energy Research and Development Authority",
+      "kind": "agency"
+    },
+    {
+      "name": "Stony Brook University",
+      "kind": "organization"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Clean Hydrogen Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Shannon Miller",
+      "kind": "person"
+    },
+    {
+      "name": "Will Hazelip",
+      "kind": "person"
+    },
+    {
+      "name": "Bridget van Dorsten",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Wood Mackenzie cost estimates for new hydrogen-capable turbines in North America",
+      "author": "Wood Mackenzie",
+      "at": "00:21:36"
+    }
+  ],
+  "open_questions": [
+    "What does a linear generator cost per kW and per MWh? The interview gives turbine figures but none for Mainspring.",
+    "What efficiency and NOx levels will Stony Brook measure on hydrogen and on natural gas?",
+    "How will New York regulate a unit that can switch between zero-emission and fossil fuel?",
+    "Where would enough green hydrogen come from to fuel more than a trial on Long Island?",
+    "How do many small units compare with one turbine on maintenance cost and land use at 100 MW or more?"
+  ]
+}

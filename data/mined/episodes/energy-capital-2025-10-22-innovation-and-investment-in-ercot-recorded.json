@@ -1,0 +1,114 @@
+{
+  "episode_id": "energy-capital-2025-10-22-innovation-and-investment-in-ercot-recorded",
+  "one_liner": "On a live ERCOT panel, executives call load growth real, but Maura Yates doubts most of the 190 GW large load queue and blames an unclear study process; metering gaps and SB 6 complexity add to the delay.",
+  "summary": "Doug Lewin moderates a live panel at the Gulf Coast Power Association conference in Austin with Zach Dell of Base Power, Tom McGinn of EnergyWell, Hayden Stanley of GoodPeak and Maura Yates of Mothership. Asked about 2030, Yates says the next two to three years will settle it. The roughly 190 GW large load queue is not real as a forecast, she argues, and she guesses maybe 10 to 15 GW more by 2030, because projects are stuck in restudies and nobody is sure of the steps. McGinn sees higher system load factor as good for spreading costs, but worries that household customers could be hurt in the short term by rising loads, higher heat rates and weak representation in policy. Dell answers for 2040 rather than 2030: Base wants the largest possible battery in each home, runs a competitive retail business in Texas, and expects its longer future to be selling the same technology to regulated utilities. Stanley says the repeal of the Inflation Reduction Act's credits forces efficiency. He prefers many 9.9 MW sites to one large one, and will only build assets that pay without scarcity prices, after two years that lacked them. His own data center project has shown him how hard it is to bring power behind the meter under SB 6. Yates adds a problem few expect: some very large loads lack interval metering, so ERCOT's first settlement can show a load that never curtailed when it did, tying up cash until the meter is read. On water, the panel mostly defers. When an audience member calls the panel bearish, McGinn and Stanley push back: growth is already here, and only its pace is in doubt. Each panelist sells into the trends described.",
+  "why_it_matters": "It shows how companies active in the ERCOT market viewed the large load queue in October 2025, and what they thought would hold projects back: study process, contracts, metering and SB 6. The settlement gap for large loads is a specific, checkable issue for anyone relying on price-responsive load. The forecasts are guesses offered on stage by people with products to sell.",
+  "signal": 3,
+  "pillars": ["demand-load-growth", "regional-markets", "storage-flexibility", "retail-affordability", "project-finance-development"],
+  "guests": [
+    {"name": "Zach Dell", "role": "Co-founder and CEO", "org": "Base Power"},
+    {"name": "Tom McGinn", "role": "Senior Vice President of Energy Trading", "org": "EnergyWell"},
+    {"name": "Hayden Stanley", "role": "Co-founder and COO", "org": "GoodPeak"},
+    {"name": "Maura Yates", "role": "Co-founder and CEO", "org": "Mothership Energy and Mothership Innovations"}
+  ],
+  "sections": [
+    {"at": "00:03:32", "title": "Looking to 2030", "summary": "Yates says the next two to three years decide the rest and that most of the 190 GW queue is not real; energy use is rising faster than peak demand."},
+    {"at": "00:08:53", "title": "Load factor and household customers", "summary": "McGinn expects higher heat rates and worries that mass-market customers lack a voice."},
+    {"at": "00:10:52", "title": "Base Power's long view", "summary": "Dell plans for 2040 and aims for large cuts in price and gains in reliability."},
+    {"at": "00:12:04", "title": "Process as the roadblock", "summary": "Large load projects are held up by restudies and unclear steps, which blocks lending."},
+    {"at": "00:16:05", "title": "Smart meters and invisible flexibility", "summary": "Interval settlement lets retailers sell devices that respond to price without customer effort."},
+    {"at": "00:20:06", "title": "Home batteries at scale", "summary": "Base describes its battery sizes, growth rate, planned factory and utility partnerships."},
+    {"at": "00:25:17", "title": "Building after the IRA repeal", "summary": "Stanley favors small distributed sites, low build cost and assets that pay in years without scarcity."},
+    {"at": "00:29:57", "title": "Large load data and contracts", "summary": "Some large loads lack interval data, so early settlements can miss their curtailment; contracts must survive a changing market."},
+    {"at": "00:34:10", "title": "Audience questions", "summary": "Water, resistance heating, expansion to California and whether the panel is bearish."}
+  ],
+  "claims": [
+    {"text": "ERCOT's roughly 190 GW large load queue does not describe the next five years, says Yates, who serves large loads; she wonders whether 5, 10, 15 or 20% of it is real and what generation can keep up with.", "kind": "opinion", "speaker": "Maura Yates", "at": "00:03:32", "quote": "190 gigs in the queue, we know that’s not real", "concepts": ["Load Interconnection Queue", "Speculative Load"], "confidence": "medium"},
+    {"text": "Large load meters in ERCOT now reach 800 MW on a single meter, while a few years ago a 10 MW customer was considered big.", "kind": "number", "speaker": "Maura Yates", "at": "00:03:32", "quote": "we are looking at meters that are 800 megawatts on a single meter", "concepts": ["Large Load", "Data Center"], "confidence": "high"},
+    {"text": "ERCOT's energy consumption has been rising while its peak demand has not increased in the last couple of years; Lewin puts this down partly to weather and partly to changing use patterns.", "kind": "fact", "speaker": "Doug Lewin", "at": "00:06:42", "quote": "we are seeing increased use and consumption while demand has actually not increased the last couple of years", "concepts": ["Load Factor", "Load Growth"], "confidence": "medium"},
+    {"text": "A higher system load factor in ERCOT should help spread system-wide costs, but with new thermal plants backlogged it is also likely to raise base load heat rates.", "kind": "mechanism", "speaker": "Tom McGinn", "at": "00:08:53", "quote": "We’re likely to see kind of increased just base load heat rates at least just through the higher system load factor", "concepts": ["Load Factor", "Implied Heat Rate"], "confidence": "medium"},
+    {"text": "Texas household customers could be hurt in the short term by the wave of new load, because they lack the sophistication to manage usage and may lack representation in policy; McGinn expects abundance to return later.", "kind": "opinion", "speaker": "Tom McGinn", "at": "00:08:53", "quote": "Are they not going to have adequate representation at some of these policy settings", "concepts": ["Energy Affordability", "Load Growth"], "confidence": "medium"},
+    {"text": "The main obstacle to large load projects in ERCOT is process, says Yates: projects that were further along are being restudied, nobody is sure of the steps, and developers cannot get lending without knowing their capacity.", "kind": "mechanism", "speaker": "Maura Yates", "at": "00:12:47", "quote": "Everybody’s confused on how to move forward. Nobody’s quite sure on where projects stand", "concepts": ["Large Load Interconnection", "Load Interconnection Queue"], "confidence": "medium"},
+    {"text": "Widespread smart meters, together with ERCOT's transparent settlement of load to those meters, let Texas retailers design products around interval usage that many other markets cannot support.", "kind": "mechanism", "speaker": "Tom McGinn", "at": "00:16:53", "quote": "the way that ERCOT transparently settles load to those meters enables a lot of product design innovation", "concepts": ["Advanced Metering Infrastructure", "Interval Settlement"], "confidence": "high"},
+    {"text": "Household flexibility will come from devices such as batteries, thermostats and EV chargers that act without effort, not from rate plans, because most people do not want to check an app for price signals.", "kind": "opinion", "speaker": "Tom McGinn", "at": "00:18:46", "quote": "They don’t want to check the app for price signals", "concepts": ["Load Flexibility", "Time-of-Use Rate"], "confidence": "medium"},
+    {"text": "Base Power expects its long-term business to be more about supplying battery technology to regulated utilities than about its competitive retail business in Texas, because most of the grid in the US and the world is regulated.", "kind": "opinion", "speaker": "Zach Dell", "at": "00:20:06", "quote": "more so focused on being a technology vendor to the utilities than just a deregulated gen-tailer in Texas", "concepts": ["Behind-the-Meter Storage", "Gentailer"], "confidence": "high"},
+    {"text": "Base Power says it had over 100 MWh of home batteries on the Texas grid in October 2025, was adding over 20 MWh a month, and was building an Austin factory able to make 4 GWh a year.", "kind": "number", "speaker": "Zach Dell", "at": "00:23:23", "quote": "We’ve got over 100 megawatt hours on the grid here in Texas", "concepts": ["Behind-the-Meter Storage", "Virtual Power Plant"], "confidence": "medium"},
+    {"text": "ERCOT has measured about 6 GW of distributed assets already in place, a scale Lewin says should be part of the discussion alongside bulk system growth.", "kind": "number", "speaker": "Doug Lewin", "at": "00:24:11", "quote": "There’s already six gigawatts of distributed assets already out there that ERCOT has measured", "concepts": ["Distributed Energy Resource", "Virtual Power Plant"], "confidence": "medium"},
+    {"text": "Repeal of the Inflation Reduction Act levels the playing field and pushes developers to compete on cost and business model, in the view of Stanley, whose company tries to keep the lowest net build cost by doing its own construction.", "kind": "opinion", "speaker": "Hayden Stanley", "at": "00:25:17", "quote": "ultimately what happens is it levels the playing field and in doing so it creates more competition", "concepts": ["Wind and Solar Credit Termination"], "confidence": "low"},
+    {"text": "GoodPeak would take seven 10 MW sites over one 100 MW site in ERCOT, trading size for diversification of risk; it develops at 9.9 MW per site.", "kind": "opinion", "speaker": "Hayden Stanley", "at": "00:26:44", "quote": "I would take seven 10 megawatt sites over one 100 just because you get diversification of risk and the portfolio effect", "concepts": ["Distributed Generation"], "confidence": "high"},
+    {"text": "After two years without scarcity pricing in ERCOT, 2024 and 2025, GoodPeak only invests in assets that can be justified on intrinsic value, without counting on price spikes.", "kind": "mechanism", "speaker": "Hayden Stanley", "at": "00:26:44", "quote": "if they’re not underwritable from an intrinsic view, it’s not something that we’re interested in", "concepts": ["Intrinsic Value", "Scarcity Pricing"], "confidence": "high"},
+    {"text": "Even a data center site with high-voltage lines and three gas pipelines is hard to bring online, because of behind-the-meter power, SB 6 rules and how transmission companies view load against co-located generation, so ERCOT demand may arrive later.", "kind": "mechanism", "speaker": "Hayden Stanley", "at": "00:26:44", "quote": "maybe the demand story isn’t so bullish and maybe it’s a bit more bearish because there’s potential for delays for regulatory compliance", "concepts": ["Behind-the-Meter Generation", "Co-Location", "Load Growth"], "confidence": "medium"},
+    {"text": "Some of ERCOT's very large loads in remote areas lack the metering or telemetry that households have, so their interval data is not visible even five days later.", "kind": "fact", "speaker": "Maura Yates", "at": "00:29:57", "quote": "Not all these loads have an EPS meter or the right metering infrastructure for us to see that data", "concepts": ["Large Load", "Interval Settlement"], "confidence": "high"},
+    {"text": "When a large ERCOT load without interval data curtails during a price spike, the initial settlement can use a load profile and show no curtailment; the true reading comes about 30 days later, and the retailer has to fund the gap.", "kind": "mechanism", "speaker": "Maura Yates", "at": "00:33:27", "quote": "Sometimes it shows in our large loads that that load never curtailed in our initial settles", "concepts": ["Interval Settlement", "Price Responsive Demand"], "confidence": "high"},
+    {"text": "Inefficient electric heating in Texas homes is a serious problem for retailers' risk management and load forecasting; Lewin's top policy would be to replace resistance heat with efficient heat pumps through competitive incentives.", "kind": "opinion", "speaker": "Tom McGinn", "at": "00:37:13", "quote": "inefficient heating in general in the mass market space is a serious issue that we see in risk management and load forecasting", "concepts": ["Electric Resistance Heating"], "confidence": "medium"},
+    {"text": "Many data centers are moving to closed-loop cooling to save water, but reusing the water takes more electricity to keep it cool, and some behind-the-meter thermal plants also need water.", "kind": "mechanism", "speaker": "Hayden Stanley", "at": "00:35:53", "quote": "A lot of the data centers are moving to closed-loop designs to alleviate that", "concepts": ["Closed-Loop Data Center Cooling"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "ERCOT large load queue, as cited on the panel", "value": "190", "unit": "GW", "as_of": "2025-10", "region": "ERCOT", "speaker": "Maura Yates", "at": "00:03:32"},
+    {"metric": "Largest single-meter load mentioned", "value": "800", "unit": "MW", "as_of": "2025-10", "region": "ERCOT", "speaker": "Maura Yates", "at": "00:03:32"},
+    {"metric": "Base Power home battery size, current product", "value": "25", "unit": "kWh per battery, often installed in pairs", "as_of": "2025-10", "region": "ERCOT", "speaker": "Zach Dell", "at": "00:22:15"},
+    {"metric": "Base Power home battery size, next product", "value": "40", "unit": "kWh per battery, often installed in pairs", "as_of": "2025-10", "region": "ERCOT", "speaker": "Zach Dell", "at": "00:22:27"},
+    {"metric": "Base Power batteries on the Texas grid, company figure", "value": "over 100", "unit": "MWh", "as_of": "2025-10", "region": "ERCOT", "speaker": "Zach Dell", "at": "00:23:23"},
+    {"metric": "Base Power monthly additions, company figure", "value": "over 20", "unit": "MWh/month", "as_of": "2025-10", "region": "ERCOT", "speaker": "Zach Dell", "at": "00:23:23"},
+    {"metric": "Base Power's first Austin factory, planned capacity", "value": "4", "unit": "GWh/year", "as_of": "2025-10", "region": "Texas", "speaker": "Zach Dell", "at": "00:23:23"},
+    {"metric": "Distributed assets measured by ERCOT, as cited by Lewin", "value": "6", "unit": "GW", "as_of": "2025-10", "region": "ERCOT", "speaker": "Doug Lewin", "at": "00:24:11"},
+    {"metric": "Battery energy in Texas electric vehicles, back-of-envelope estimate", "value": "20 to 25", "unit": "GWh", "as_of": "2025-10", "region": "Texas", "speaker": "Doug Lewin", "at": "00:18:28"},
+    {"metric": "ERCOT annual energy use four years earlier, approximate", "value": "about 400", "unit": "TWh", "as_of": "2021", "region": "ERCOT", "speaker": "Doug Lewin", "at": "00:39:55"},
+    {"metric": "Wait for an actual meter reading at some large loads", "value": "30", "unit": "days", "as_of": "2025-10", "region": "ERCOT", "speaker": "Maura Yates", "at": "00:33:27"}
+  ],
+  "mental_models": [
+    {"name": "Underwrite the ordinary year", "explanation": "Build only what pays on intrinsic value, without price spikes. Scarcity then becomes upside rather than the reason the asset survives.", "speaker": "Hayden Stanley", "at": "00:26:44"},
+    {"name": "The next three years set the next five", "explanation": "When lead times and process are the constraint, the long-term outcome is fixed by what clears studies, contracts and financing now, so near-term bottlenecks are a better guide than a five-year forecast.", "speaker": "Maura Yates", "at": "00:03:32"},
+    {"name": "Grow energy faster than peak", "explanation": "Rising consumption is healthy if it fills unused hours. Lewin's test is that if peak doubles, consumption should triple; otherwise the growth has been badly managed.", "speaker": "Doug Lewin", "at": "00:39:55"}
+  ],
+  "predictions": [
+    {"text": "ERCOT may add another 10 to 15 GW of large load by 2030, far below the 190 GW queue; Yates offers this as a guess, with perhaps 3 to 5 GW in the next two to three years.", "speaker": "Maura Yates", "at": "00:03:32", "quote": "I think maybe another 10, 15 gigs by 2030", "deadline": "2030-12-31"},
+    {"text": "Base Power thinks it will be adding on the order of 100 MWh of home batteries a month around October 2026.", "speaker": "Zach Dell", "at": "00:23:23", "quote": "around this time next year, we’ll be on the order of 100 a month", "deadline": "2026-10"},
+    {"text": "Base Power is quite confident it will expand beyond Texas in 2026, and hopes California will be one of the states.", "speaker": "Zach Dell", "at": "00:37:51", "quote": "I’m quite confident that we’ll be moving outside of Texas in 2026", "deadline": "2026-12-31"},
+    {"text": "ERCOT's annual energy use will probably be just short of 500 TWh in 2025.", "speaker": "Doug Lewin", "at": "00:39:55", "quote": "We’re probably going to be just short of 500 terawatt hours in 2025", "deadline": "2025-12-31"}
+  ],
+  "disagreements": [
+    {"topic": "Whether the panel is bearish on ERCOT load growth", "position": "Load growth has already happened; the valid question is how much more will come, given the state of the queue.", "against": "An audience member's reading that the panel is bearish on demand growth", "speaker": "Tom McGinn", "at": "00:38:54"},
+    {"topic": "The right planning horizon", "position": "Base plans for 2040 rather than 2030, on the model of long bets by Uber, Amazon and SpaceX.", "against": "Yates's focus on the next two to three years as the period that decides the outcome", "speaker": "Zach Dell", "at": "00:10:52"},
+    {"topic": "Where the data problem sits", "position": "Household data is good in ERCOT; the gap is at very large remote loads without interval metering.", "against": "The common assumption, voiced by Lewin, that data problems are mostly residential", "speaker": "Maura Yates", "at": "00:29:57"}
+  ],
+  "concepts": ["Load Interconnection Queue", "Speculative Load", "Large Load", "Large Load Interconnection", "Data Center", "Load Factor", "Load Growth", "Implied Heat Rate", "Energy Affordability", "Advanced Metering Infrastructure", "Interval Settlement", "Load Flexibility", "Time-of-Use Rate", "Behind-the-Meter Storage", "Gentailer", "Virtual Power Plant", "Distributed Energy Resource", "Distributed Generation", "Wind and Solar Credit Termination", "Intrinsic Value", "Scarcity Pricing", "Behind-the-Meter Generation", "Co-Location", "Price Responsive Demand", "Electric Resistance Heating", "Closed-Loop Data Center Cooling", "Retail Electric Provider"],
+  "new_concepts": [
+    {"name": "Gentailer", "definition": "A company that combines power generation or storage with a retail electricity business, so its own assets help serve its customers.", "aliases": ["gen-tailer", "generator-retailer", "integrated generator retailer"]},
+    {"name": "Distributed Generation", "definition": "Small generation or storage connected to the distribution system rather than the high-voltage grid, such as the 9.9 MW sites built in ERCOT.", "aliases": ["DG", "distributed gen", "distributed power generation"]},
+    {"name": "Electric Resistance Heating", "definition": "Space heating that turns electricity directly into heat; it uses far more power than a heat pump and drives winter peaks.", "aliases": ["resistance heat", "resistance heating", "strip heat"]},
+    {"name": "Closed-Loop Data Center Cooling", "definition": "A cooling design that reuses the same water inside a data center, cutting water use at the cost of more electricity.", "aliases": ["closed loop cooling", "closed-loop cooling"]}
+  ],
+  "entities": [
+    {"name": "Electric Reliability Council of Texas", "kind": "market"},
+    {"name": "Base Power", "kind": "company"},
+    {"name": "EnergyWell", "kind": "company"},
+    {"name": "GoodPeak", "kind": "company"},
+    {"name": "Mothership Energy", "kind": "company"},
+    {"name": "NRG Energy", "kind": "company"},
+    {"name": "Gulf Coast Power Association", "kind": "organization"},
+    {"name": "Doug Lewin", "kind": "person"},
+    {"name": "Zach Dell", "kind": "person"},
+    {"name": "Tom McGinn", "kind": "person"},
+    {"name": "Hayden Stanley", "kind": "person"},
+    {"name": "Maura Yates", "kind": "person"},
+    {"name": "Pablo Vegas", "kind": "person"},
+    {"name": "Thomas Gleeson", "kind": "person"},
+    {"name": "Travis Kavulla", "kind": "person"},
+    {"name": "Texas Senate Bill 6", "kind": "law"},
+    {"name": "Inflation Reduction Act", "kind": "law"}
+  ],
+  "references": [
+    {"kind": "other", "title": "Texas Monthly article on Texas electricity restructuring that quotes Yates (2023)", "author": "Russell Gold", "at": "00:12:04"},
+    {"kind": "podcast", "title": "Energy Capital Podcast with Blake Richetta of Sonnen", "author": "Doug Lewin", "at": "00:16:05"},
+    {"kind": "podcast", "title": "Energy Capital Podcast with Travis Kavulla on NRG's one-gigawatt virtual power plant", "author": "Doug Lewin", "at": "00:24:11"},
+    {"kind": "other", "title": "ERCOT board presentation on rising consumption and flat peak demand", "author": "Pablo Vegas", "at": "00:06:42"}
+  ],
+  "open_questions": [
+    "How many megawatts of ERCOT large load lack interval metering, and how much money moves between initial and final settlement because of it?",
+    "What would a clear process for studying large loads look like, and who has the authority to set it?",
+    "Will SB 6 slow data centers mainly through interconnection rules or through behind-the-meter power requirements?",
+    "Do household customers gain or lose on their bills as system load factor rises?",
+    "Will technology developed for demand growth still be deployed if the growth is slower?"
+  ]
+}

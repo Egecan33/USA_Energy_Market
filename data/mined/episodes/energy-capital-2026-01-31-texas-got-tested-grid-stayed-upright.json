@@ -1,0 +1,552 @@
+{
+  "episode_id": "energy-capital-2026-01-31-texas-got-tested-grid-stayed-upright",
+  "one_liner": "Winter Storm Fern was a milder test than Uri. Josh Rhodes and Matt Boms credit winterized plants, new solar and batteries for a calm ERCOT weekend, and name gas supply and resistance heating as the weak points.",
+  "summary": "Hosts Josh Rhodes and Matt Boms review how the Texas grid came through Winter Storm Fern in late January 2026. Before the storm, a forecast in the low 80s of gigawatts looked very tight. Demand then came in lower, which Boms puts down to a shorter and less extreme storm, closed schools and people working from home. The grid never went past the first emergency step. Both hosts credit power plant winterization and the capacity added since Uri. Batteries discharged about 7 GW around 8 a.m. on Monday, bridged the hour before sunrise and then switched to charging as solar arrived and prices turned negative. Rhodes defends price spikes as a feature of an energy-only market and warns that batteries reduce their own margins as more are built. Gas remains his worry. He says Uri cut Permian production by about 85% for a day or two against about 11% in Fern, and that a storm as bad as Uri would concern him much more. Information on pipelines that stay inside Texas is, in his words, still opaque. On the demand side, Boms says about 12 GW of electric resistance heating drives winter peaks and calls heat pumps an easy fix, while both want a residential demand response program. The outages Rhodes describes came from ice and falling trees on local lines in East Texas, not from the bulk grid. They close on a DOE order about backup generation at large loads. Rhodes says the people it would have affected had no idea how it would work, and that a crisis is not the best time to make policy. Both hosts favour a mixed fleet, so this is a friendly reading of the evidence.",
+  "why_it_matters": "Fern gives real operating evidence of what batteries do on a Texas winter morning, but not proof that the grid would pass a storm like Uri, since both hosts say it was milder and demand came in below forecast. The gaps they name are ones to track before the next winter: visibility into intrastate gas, a residential demand response program that missed this season, and unclear rules for using backup generation at large loads. Boms represents the Texas Advanced Energy Business Alliance, a trade group for advanced energy companies. That is not said in this episode and comes from outside it.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "regional-markets",
+    "storage-flexibility",
+    "natural-gas",
+    "demand-load-growth"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:01:14",
+      "title": "Forecast fear and a calm weekend",
+      "summary": "Media questions centred on Uri, and an early forecast in the low 80s of gigawatts did not materialize."
+    },
+    {
+      "at": "00:03:28",
+      "title": "What changed since Uri",
+      "summary": "Plant winterization, about 40 GW of new generation and far more batteries able to respond to frequency drops."
+    },
+    {
+      "at": "00:06:04",
+      "title": "Batteries and the morning ramp",
+      "summary": "About 7 GW of discharge before sunrise, then a switch to charging as solar came up and prices went negative."
+    },
+    {
+      "at": "00:09:14",
+      "title": "Batteries as a reliability asset and price signals",
+      "summary": "Wires companies cannot own generation, with one exception in Presidio; high prices are part of an energy-only market."
+    },
+    {
+      "at": "00:11:31",
+      "title": "Low demand and resistance heating",
+      "summary": "Milder weather and people staying home cut demand; 12 GW of resistance heating shapes winter peaks."
+    },
+    {
+      "at": "00:15:02",
+      "title": "Gas supply risk",
+      "summary": "Freeze-offs were small this time, but the just-in-time gas system and its intrastate pipelines remain hard to see into."
+    },
+    {
+      "at": "00:17:03",
+      "title": "A diversified system",
+      "summary": "The hosts argue for a mix of technologies and against single-technology storylines."
+    },
+    {
+      "at": "00:20:44",
+      "title": "Local outages and backup power",
+      "summary": "Ice on trees took out distribution lines in East Texas, and households with backup coped better."
+    },
+    {
+      "at": "00:24:23",
+      "title": "DOE order and residential demand response",
+      "summary": "An order on large load backup generation raised practical questions, and households still lack a paid program."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Before Winter Storm Fern, a projection for ERCOT demand reached 82 GW, which Boms thinks would have been a winter record.",
+      "kind": "fact",
+      "speaker": "Matt Boms",
+      "at": "00:02:19",
+      "quote": "at one point there was a projection of 82 gigawatts",
+      "concepts": [
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many Texas power plants that fail in the cold do so for mundane reasons, such as torn insulation on a water circulation pipe that lets the water freeze and forces the unit offline, and Rhodes thinks winterization and better inspections have reduced this since Uri.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:03:28",
+      "quote": "it can be something as mundane as like a piece of insulation on a water circulation pipe ripped",
+      "concepts": [
+        "Generator Cold Weather Critical Component",
+        "Forced Outage Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas has added about 40 GW of generation since Winter Storm Uri, a figure Boms attributes to Governor Abbott, and most of it is solar and batteries.",
+      "kind": "number",
+      "speaker": "Matt Boms",
+      "at": "00:04:40",
+      "quote": "we've added 40 gigawatts of new generation since Wintertorm Yuri and most of that has been solar and batteries",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During Uri, one plant trip after another pulled frequency down and that tripped more plants. ERCOT now has far more batteries that can respond quickly enough to arrest such a decline, although Fern never required it.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:04:40",
+      "quote": "we had way more batteries on the system that can respond to that stuff so quickly now",
+      "concepts": [
+        "Fast Frequency Response",
+        "Cascading Outage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT batteries discharged about 7 GW around 8 a.m. on the Monday of Winter Storm Fern, covering the winter peak hour just before sunrise.",
+      "kind": "number",
+      "speaker": "Matt Boms",
+      "at": "00:06:04",
+      "quote": "I think it was around 7 GW of discharge",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Net Load Ramp"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On a Texas winter morning batteries cover the ramp before sunrise and then hand over to more than 30 GW of solar. During Fern they moved from discharging to charging thousands of megawatts within a couple of hours as prices went from very high to negative.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:07:13",
+      "quote": "Went from discharging, you know, thousands of megawatts to charging thousands of megawatts just in a couple hours",
+      "concepts": [
+        "Energy Arbitrage",
+        "Net Load Ramp",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas transmission and distribution utilities may not own generation, so they cannot hold batteries in reserve for reliability. Boms thinks the state should take a close look at batteries as a reliability tool.",
+      "kind": "opinion",
+      "speaker": "Matt Boms",
+      "at": "00:07:13",
+      "quote": "utilities in Texas aren't allowed to just have batteries sitting around because then that would turn them into generators",
+      "concepts": [
+        "Transmission and Distribution Utility",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery was built in Presidio, at the end of a very long and unreliable transmission line, because it was much cheaper than building a second line, which is the one exception Rhodes names to the rule that Texas wires owners cannot own power plants.",
+      "kind": "fact",
+      "speaker": "Josh Rhodes",
+      "at": "00:09:14",
+      "quote": "way way way way cheaper to build a battery than it was to like double up the line",
+      "concepts": [
+        "Transmission and Distribution Utility",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries that live on arbitrage buy low and sell high until they shrink their own spread, so there is an optimal level of saturation, and any battery used as a reliability asset needs clear limits on its role in the energy market.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:09:14",
+      "quote": "batteries, they do kind of eat their own lunch, right? I mean, they buy low, they sell high when they're doing arbitrage",
+      "concepts": [
+        "Battery Cannibalization",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Occasional very high prices are a feature of ERCOT's energy-only market because they send the investment signal, and suppressing them repeatedly would weaken the incentive to build.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:10:23",
+      "quote": "if we're going to have an energy only market we have to let the prices go high from time to time",
+      "concepts": [
+        "Energy-Only Market",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand during Fern came in below ERCOT's forecast partly because the storm was shorter and less cold than Uri and partly because schools closed and people worked from home.",
+      "kind": "mechanism",
+      "speaker": "Matt Boms",
+      "at": "00:11:31",
+      "quote": "the school closures and folks working from home, like that's also a huge factor",
+      "concepts": [
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas has about 12 GW of electric resistance heating on the grid. Boms argues that replacing it with heat pumps would cut the winter peak and that a retrofit breaks even in about one to two years.",
+      "kind": "number",
+      "speaker": "Matt Boms",
+      "at": "00:11:31",
+      "quote": "There's about 12 gigawatts of resistance heating on the grid right now in Texas",
+      "concepts": [
+        "Electric Resistance Heating",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 60% of home heating in Texas is electric. Some of it comes from heat pumps, but a lot is electric resistance, with a higher share further south.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "00:12:32",
+      "quote": "it's something like 60% of heating in Texas is electric",
+      "concepts": [
+        "Electric Resistance Heating",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An electric resistance heating coil is cheap to install but can make one Texas home draw as much power in a cold spell as about five homes use for summer air conditioning.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "00:12:32",
+      "quote": "you got one home consuming what five homes do in the summer for air conditioning just for like heating during those times",
+      "concepts": [
+        "Electric Resistance Heating",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Resistance heating persists in Texas because builders meet the minimum code and landlords choose the cheapest unit, while tenants and later owners pay the winter bills.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:13:54",
+      "quote": "they're not the ones paying the total cost of ownership as it were of these systems",
+      "concepts": [
+        "Electric Resistance Heating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes recalls that Uri cut Permian natural gas production by about 85% for a day or two, while Fern cut it by about 11%, a difference that partly reflects milder weather.",
+      "kind": "number",
+      "speaker": "Josh Rhodes",
+      "at": "00:15:02",
+      "quote": "it seems like there was we lost about 11% of production or so",
+      "concepts": [
+        "Freeze-Off",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Permian gas is exposed to cold because it comes up with liquids that freeze at the wellhead, and Texas relies on just-in-time gas delivery for about 45% of its electricity, so a break at any step can take out generation.",
+      "kind": "mechanism",
+      "speaker": "Josh Rhodes",
+      "at": "00:15:02",
+      "quote": "if those liquids hit a, you know, frozen steel wellhead, they can form an ice dam and stop the flow of gas",
+      "concepts": [
+        "Freeze-Off",
+        "Associated Natural Gas",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Texas intrastate gas pipeline system is much less transparent than the electric grid, so its performance in a severe storm stays an open question.",
+      "kind": "opinion",
+      "speaker": "Josh Rhodes",
+      "at": "00:15:02",
+      "quote": "It is still so opaque and particularly the intrastate, the pipelines that never that don't leave Texas",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes says his analysis for GridLab after Uri found that 10,000 MW of solar would not have prevented the outages, but he is pretty sure it would have supplied enough energy to rotate them, so homes lost power for about four hours at a time instead of four days.",
+      "kind": "opinion",
+      "speaker": "Josh Rhodes",
+      "at": "00:23:13",
+      "quote": "I am pretty sure would have allowed the outages to roll during that time",
+      "concepts": [
+        "Firm Load Shed",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A DOE order during Fern addressed backup generation at large loads for use at energy emergency alert level 3. ERCOT never went past the first of the steps before that level, does not control such generators, and Rhodes says it was unclear how the order would have been carried out.",
+      "kind": "fact",
+      "speaker": "Josh Rhodes",
+      "at": "00:25:57",
+      "quote": "the order was about using backup generation at large loads to offset usage",
+      "concepts": [
+        "Backup Generation Order",
+        "Energy Emergency Alert",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT brought a residential demand response program to stakeholders and wanted it in place before the 2025/26 winter, but Boms thinks there was not enough stakeholder agreement to get it done.",
+      "kind": "fact",
+      "speaker": "Matt Boms",
+      "at": "00:27:44",
+      "quote": "there wasn't enough agreement from stakeholders to make it happen",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Peak demand projection before Winter Storm Fern",
+      "value": "82",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:02:19"
+    },
+    {
+      "metric": "Generation added since Winter Storm Uri, as cited from Governor Abbott",
+      "value": "40",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:04:40"
+    },
+    {
+      "metric": "Battery discharge around 8 a.m. on Monday of Winter Storm Fern",
+      "value": "around 7",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:06:04"
+    },
+    {
+      "metric": "Peak solar output during Winter Storm Fern",
+      "value": "25",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:17:03"
+    },
+    {
+      "metric": "Peak wind output during Winter Storm Fern",
+      "value": "18",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:17:03"
+    },
+    {
+      "metric": "Electric resistance heating load on the grid",
+      "value": "about 12",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "00:11:31"
+    },
+    {
+      "metric": "Share of home heating that is electric",
+      "value": "something like 60",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "Texas",
+      "speaker": "Josh Rhodes",
+      "at": "00:12:32"
+    },
+    {
+      "metric": "Permian gas production lost during Winter Storm Uri, for a day or two",
+      "value": "about 85",
+      "unit": "percent",
+      "as_of": "2021-02",
+      "region": "Permian Basin",
+      "speaker": "Josh Rhodes",
+      "at": "00:15:02"
+    },
+    {
+      "metric": "Gas production lost during Winter Storm Fern",
+      "value": "about 11",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "Permian Basin",
+      "speaker": "Josh Rhodes",
+      "at": "00:15:02"
+    },
+    {
+      "metric": "Average share of electricity from natural gas",
+      "value": "45",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "Texas",
+      "speaker": "Josh Rhodes",
+      "at": "00:15:02"
+    },
+    {
+      "metric": "Break-even time for a heat pump retrofit",
+      "value": "1 to 2",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": "Texas",
+      "speaker": "Matt Boms",
+      "at": "00:13:54"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A car and a boat beat a duck mobile",
+      "explanation": "Two specialized assets can cost less and work better than one asset that must do everything. Rhodes uses it against the idea that a single always-on technology must be the cheapest way to run a grid.",
+      "speaker": "Josh Rhodes",
+      "at": "00:22:11"
+    },
+    {
+      "name": "Do not write policy in a crisis",
+      "explanation": "Emergency tools need agreed procedures before the emergency. An order that nobody knows how to carry out adds confusion at the moment when operators need clarity.",
+      "speaker": "Josh Rhodes",
+      "at": "00:25:57"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "What high ERCOT prices mean",
+      "position": "Price spikes during tight hours are the intended investment signal of an energy-only market.",
+      "against": "People who post screenshots of high prices as evidence that something is wrong in ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "00:10:23"
+    },
+    {
+      "topic": "Solar at night as a reliability criticism",
+      "position": "Solar being absent after sunset is expected every day, and the debate should be about how the whole mix performs.",
+      "against": "A social media post during the storm that solar had vanished at about 9 p.m.",
+      "speaker": "Matt Boms",
+      "at": "00:19:17"
+    },
+    {
+      "topic": "One technology or several",
+      "position": "Renewables plus storage can be cheaper together than one thermal technology that covers every need.",
+      "against": "The view that an all-coal or all-nuclear system would be cheapest because one thing can do it all",
+      "speaker": "Josh Rhodes",
+      "at": "00:20:44"
+    }
+  ],
+  "concepts": [
+    "Peak Demand",
+    "Generator Cold Weather Critical Component",
+    "Forced Outage Rate",
+    "Battery Energy Storage System",
+    "Fast Frequency Response",
+    "Cascading Outage",
+    "Net Load Ramp",
+    "Energy Arbitrage",
+    "Battery Cannibalization",
+    "Transmission and Distribution Utility",
+    "Energy-Only Market",
+    "Scarcity Pricing",
+    "Electrification",
+    "Freeze-Off",
+    "Gas-Electric Coordination",
+    "Associated Natural Gas",
+    "Firm Load Shed",
+    "Grid Resilience",
+    "Backup Generation Order",
+    "Energy Emergency Alert",
+    "Large Load",
+    "Demand Response",
+    "Distribution Reliability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Electric Resistance Heating",
+      "definition": "Space heating that turns electricity directly into heat in a coil. It is cheap to install but draws far more power than a heat pump, which makes it a main driver of winter peak demand in Texas and other mild-climate states.",
+      "aliases": [
+        "resistance heating",
+        "electric resistance heat",
+        "resistive heating"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "GridLab",
+      "kind": "organization"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "Matt Boms",
+      "kind": "person"
+    },
+    {
+      "name": "Greg Abbott",
+      "kind": "person"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Analysis for GridLab of how 10,000 MW of solar would have changed Winter Storm Uri",
+      "author": "Josh Rhodes",
+      "at": "00:22:11"
+    },
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast episode with Will McAdams on batteries as a reliability tool",
+      "author": "Energy Capital Podcast",
+      "at": "00:07:13"
+    }
+  ],
+  "open_questions": [
+    "How would the 2026 system have performed at Uri's temperatures and duration, when freeze-offs would be larger and demand higher?",
+    "How would ERCOT actually call on backup generators at large loads that it does not control?",
+    "Will Texas let wires companies hold batteries as reliability assets, and how would their energy market role be limited?",
+    "What payment would persuade enough households to give up some thermostat control? Boms suggests $100 to $200 a month would persuade him and that $20 might.",
+    "Will ERCOT's residential demand response program be in place for the 2026/27 winter?"
+  ]
+}

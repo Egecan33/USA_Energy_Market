@@ -1,0 +1,655 @@
+{
+  "episode_id": "der-task-force-2024-08-16-wtf-is-elcc-with-the-man",
+  "one_liner": "Consultant Nic Freschi, whose model pointed to PJM's 2024 capacity price jump about a year early, traces it mainly to lower accreditation of existing plants and warns that most coal retirements and load growth are still to come.",
+  "summary": "Two weeks after PJM's 2024 auction, the DER Task Force hosts ask Nic Freschi of Gabel Associates why capacity prices rose from about $30 to almost $300 per megawatt-day in one year. The first half hour is personal history and banter. Freschi then explains the design: PJM cannot order plants to be built, so it pays for a promise of future capacity and penalizes those who fail to deliver. It does not pay for nameplate but for the share it expects to be reliable. Winter Storm Elliott in 2022 changed that estimate. Solar gave nothing on dark winter days, and gas plants turned out to depend on the same pipelines. After re-running its simulations PJM credited its fleet with tens of thousands of megawatts less, and a market criticized for overbuying suddenly looked tight. Smaller causes added up: some retirements, less and more expensive demand response, a higher load forecast, and solar owners who stayed out for fear of penalties, which he missed in his model. Total payments go from about $5 billion to $15 billion. He expects prices to climb to the cost of a new gas plant within a few years, because about 35 GW of old coal is leaving and 40 GW of load is coming, while the queue is mostly solar and wind that earns little credit. Host James McGinniss, who long preferred energy-only markets, ends up conceding that PJM planners and Texas traders do much the same math; the real question is who should do it and who pays when it is wrong. Many figures are given from memory and hedged on air.",
+  "why_it_matters": "It explains a price spike from the supply side: the plants were the same, but each counted for less. If Freschi is right, high prices last because the resources that can be built fastest or are most common in the queue add little accredited capacity. The hosts have a stake, since McGinniss's company, David Energy, supplies retail customers and the show promotes distributed energy, which gains when capacity is expensive.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "regional-markets",
+    "storage-flexibility",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Nic Freschi",
+      "role": "Senior Associate",
+      "org": "Gabel Associates"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:40",
+      "title": "Who Nic Freschi is",
+      "summary": "A physics and philosophy graduate who models every US market for an energy consulting firm."
+    },
+    {
+      "at": "00:24:42",
+      "title": "Distributed or centralized",
+      "summary": "A debate on whether climate urgency favors large central plants over many small systems."
+    },
+    {
+      "at": "00:35:22",
+      "title": "How PJM's capacity auction works",
+      "summary": "A paid promise with penalties, a stack of offers, and later a floor and a ceiling on what may be offered."
+    },
+    {
+      "at": "00:39:38",
+      "title": "Accreditation and the storms",
+      "summary": "Simulations target one day of lost load in ten years; Winter Storm Elliott lowered confidence in gas and solar."
+    },
+    {
+      "at": "00:45:19",
+      "title": "Solar's penalty risk",
+      "summary": "Intermittent plants price expected penalties into their offers, and some stay out of the auction."
+    },
+    {
+      "at": "00:48:27",
+      "title": "Energy-only versus capacity markets",
+      "summary": "McGinniss argues for scarcity pricing; Freschi asks whether that finances a new plant."
+    },
+    {
+      "at": "00:55:49",
+      "title": "Why the price rose tenfold",
+      "summary": "Accreditation cuts, retirements, less demand response and absent solar tightened the auction."
+    },
+    {
+      "at": "01:07:55",
+      "title": "Coal leaving, load arriving",
+      "summary": "Old coal retirements and data center growth are still ahead and will tighten the market further."
+    },
+    {
+      "at": "01:24:01",
+      "title": "Why payments tripled",
+      "summary": "Plants that never cleared before now set the price that everyone receives, on the way to the cost of new entry."
+    },
+    {
+      "at": "01:32:35",
+      "title": "Who should do the math",
+      "summary": "The hosts compare one planner with many private actors, and ask who bears the loss when models fail."
+    },
+    {
+      "at": "01:49:51",
+      "title": "Return of central planning",
+      "summary": "High bills and reliability fears may bring political demand for planners to step in."
+    },
+    {
+      "at": "01:57:35",
+      "title": "What customers will pay",
+      "summary": "Capacity costs reach bills in 2025/26, often through pass-through clauses in retail contracts."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM's capacity auction exists because PJM cannot force anyone to build: it pays suppliers to promise capacity ahead of time and penalizes them if they do not deliver when called in an emergency.",
+      "kind": "mechanism",
+      "speaker": "Nic Freschi",
+      "at": "00:36:24",
+      "quote": "PJM is a free market, they can't force anyone to build capacity",
+      "concepts": [
+        "Capacity Market",
+        "Base Residual Auction",
+        "Capacity Performance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's capacity price went from something like $30 to almost $300 per megawatt-day in a single year, after an offer cap had helped produce historically low prices in the previous auction.",
+      "kind": "number",
+      "speaker": "Nic Freschi",
+      "at": "00:38:28",
+      "quote": "it went from you know something like $30 a megawatt day to something like almost $300 a megawatt day in a single year",
+      "concepts": [
+        "Base Residual Auction",
+        "Market Seller Offer Cap"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM accredits resources by simulating the grid until the resource mix would cause only one day of lost load in ten years, and then pays each resource type for a fraction of its nameplate.",
+      "kind": "mechanism",
+      "speaker": "Nic Freschi",
+      "at": "00:39:38",
+      "quote": "they essentially need to make sure that there's only one day of loss of load in ten years",
+      "concepts": [
+        "One-Day-in-Ten-Years Criterion",
+        "Effective Load Carrying Capability",
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM historically planned for the summer peak and assumed the other hours would work out; winter storms, above all Elliott in December 2022, showed that solar gives little on dark winter days and that gas plants fail together because they depend on the same pipelines.",
+      "kind": "mechanism",
+      "speaker": "Nic Freschi",
+      "at": "00:42:01",
+      "quote": "even the gas plants, which they historically thought were very reliable, it turns out they're all connected to the same pipelines",
+      "concepts": [
+        "Correlated Failure",
+        "Winter Storm Elliott",
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar and wind owners in PJM put their expected penalties into the capacity price they offer, because they cannot guarantee output during a grid emergency; an offer that covers the risk may then not clear.",
+      "kind": "mechanism",
+      "speaker": "Nic Freschi",
+      "at": "00:45:19",
+      "quote": "solar is bidding its risk into the capacity market",
+      "concepts": [
+        "Capacity Performance",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When Dominion returned to PJM's 2024 auction, its solar was not obliged to take part and stayed out for fear of penalties like those of Winter Storm Elliott. Freschi's model had assumed a couple of thousand megawatts more solar, so it came out below the actual price.",
+      "kind": "fact",
+      "speaker": "Nic Freschi",
+      "at": "00:53:35",
+      "quote": "I had a couple thousand extra gigawatts or yeah, a couple thousand extra megawatts of solar participating, which did not participate",
+      "concepts": [
+        "Capacity Performance",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The accreditation review after Winter Storm Elliott removed tens of thousands of megawatts of credited capacity from PJM without any plant closing, so a market long criticized for buying too much suddenly looked very tight.",
+      "kind": "mechanism",
+      "speaker": "Nic Freschi",
+      "at": "00:55:49",
+      "quote": "they lost like tens of thousands of megawatts that they were there, you know, a couple days ago that were now gone",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Capacity Accreditation",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Less demand response took part in PJM's 2024 auction, and there is reason to believe that what did was offered very high, because it is not subject to an offer cap and may have set the price. Freschi says he does not know the full story.",
+      "kind": "fact",
+      "speaker": "Nic Freschi",
+      "at": "00:59:06",
+      "quote": "we saw less DR participating in this auction than previously",
+      "concepts": [
+        "Demand Response",
+        "Market Seller Offer Cap"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One possible reason for less demand response in PJM's auction is that customers now use the same flexibility to cut their load in the five peak hours that set their capacity charge, which is often worth slightly more.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "01:01:20",
+      "quote": "reducing customer load during capacity events so that the customers don't have to pay for the capacity",
+      "concepts": [
+        "Demand Response",
+        "Five Coincident Peak",
+        "Peak Load Contribution"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Each added megawatt of solar contributes less to reliability than the one before, because solar output is synchronized; so solar's capacity value in PJM will keep falling as more is built, though it still supplies energy.",
+      "kind": "mechanism",
+      "speaker": "Nic Freschi",
+      "at": "01:04:43",
+      "quote": "the more solar you build, the less each incremental next megawatt of solar is contributing to the reliability of the whole system",
+      "concepts": [
+        "Marginal Capacity Accreditation",
+        "Effective Load Carrying Capability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's total capacity payments roughly tripled, from about $5 billion for 2024/25 to about $15 billion for 2025/26, while the plants on the grid stayed largely the same.",
+      "kind": "number",
+      "speaker": "Nic Freschi",
+      "at": "01:06:52",
+      "quote": "The twenty-five-26, which just happened, is gonna be fifteen",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Payments rose by more than accreditation fell because PJM had to clear 10,000 to 20,000 MW of existing plants that used to offer too high; their offers now set the single price that every cleared plant receives.",
+      "kind": "mechanism",
+      "speaker": "Nic Freschi",
+      "at": "01:27:18",
+      "quote": "ten, twenty thousand megawatts that don't clear in the auction that just don't get capacity payments",
+      "concepts": [
+        "Unforced Capacity",
+        "Installed Capacity Rating",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM has about 30 to 35 GW of coal plants at least 50 years old that are on their way out, about a quarter of the roughly 135 GW procured in the 2024 auction, and this had not yet affected the price.",
+      "kind": "number",
+      "speaker": "Nic Freschi",
+      "at": "01:07:55",
+      "quote": "thirty-five thousand megawatts of coal, which is fifty years old or older that is retiring",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM expects about 105 GW of new nameplate capacity over ten years, mostly wind and solar that earns perhaps a third of its nameplate or less in capacity credit, so it would not cover the swing of about 75 GW from retirements and load growth.",
+      "kind": "number",
+      "speaker": "Nic Freschi",
+      "at": "01:16:37",
+      "quote": "105,000 megawatts over the next 10 years. They they say is gonna get built",
+      "concepts": [
+        "Resource Adequacy",
+        "Effective Load Carrying Capability",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's job is to state how much reliable capacity it needs, not to control the price or choose technologies; many parties want it to deliver a particular outcome.",
+      "kind": "opinion",
+      "speaker": "Nic Freschi",
+      "at": "01:03:37",
+      "quote": "it's not PJM's job to control the price",
+      "concepts": [
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Higher capacity prices should not lower PJM energy prices soon, because existing plants keep offering at marginal cost; over a longer period new plants built on that revenue could push expensive coal out and lower energy prices.",
+      "kind": "mechanism",
+      "speaker": "Nic Freschi",
+      "at": "01:11:09",
+      "quote": "It more has to do with the new capacity that's gonna get built",
+      "concepts": [
+        "Capacity Market",
+        "Merit Order"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Under PJM's 2024 ratings a four-hour battery gets perhaps 60% capacity credit and an eight-hour battery about as much as a gas plant, with less for two hours. Freschi was quoting from memory.",
+      "kind": "number",
+      "speaker": "Nic Freschi",
+      "at": "01:13:28",
+      "quote": "two is two hours isn't as much, four hours gets you to like I forget like sixty percent, maybe",
+      "concepts": [
+        "ELCC Class Rating",
+        "Storage Duration"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A decade of high capacity prices would favor distributed resources and virtual power plants in PJM, because business energy managers would expect rising capacity costs and such projects avoid the slow interconnection queue.",
+      "kind": "opinion",
+      "speaker": "Duncan Campbell",
+      "at": "01:23:01",
+      "quote": "A 10-year durable, like high rate environment, I think does encourage so much DER development",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Virtual Power Plant",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy-only and capacity markets rely on much the same reliability math: in PJM a planner does it, in ERCOT generators and retailers do. McGinniss prefers the second because the firm that gets it wrong goes bankrupt, while in PJM customers pay.",
+      "kind": "opinion",
+      "speaker": "James McGinniss",
+      "at": "01:33:40",
+      "quote": "the generators and the retailers in ERCOT are like basically doing the same math that PJM's doing with ELCC",
+      "concepts": [
+        "Energy-Only Market",
+        "Capacity Market",
+        "Effective Load Carrying Capability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity might be 35 to 40% of the bill of a typical commercial or industrial customer in PJM, and McGinniss has heard that most retail contracts there allow capacity cost increases to be passed through.",
+      "kind": "number",
+      "speaker": "James McGinniss",
+      "at": "01:58:37",
+      "quote": "capacity might be like 40% of their bill, thirty-five percent of their bill",
+      "concepts": [
+        "Competitive Retail Supplier",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2024 price is not far outside history: PJM's 2021/22 auction cleared at about $140 per megawatt-day and cost around $10 billion, so the $5 billion year before the spike was a low point.",
+      "kind": "number",
+      "speaker": "Nic Freschi",
+      "at": "02:00:51",
+      "quote": "the 20 21 22 auction cleared at 140. I think it cost like 10 billion",
+      "concepts": [
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM capacity price before the spike",
+      "value": "about 30",
+      "unit": "$/MW-day",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "00:38:28"
+    },
+    {
+      "metric": "PJM capacity price in the 2024 auction, rounded",
+      "value": "almost 300",
+      "unit": "$/MW-day",
+      "as_of": "2024-07",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "00:38:28"
+    },
+    {
+      "metric": "PJM total capacity payments, 2024/25 delivery year",
+      "value": "about 5 billion",
+      "unit": "$",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "01:06:52"
+    },
+    {
+      "metric": "PJM total capacity payments, 2025/26 delivery year",
+      "value": "about 15 billion",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "01:06:52"
+    },
+    {
+      "metric": "Capacity credited to a 1 MW solar plant, as an example",
+      "value": "360",
+      "unit": "kW",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "00:46:20"
+    },
+    {
+      "metric": "Capacity procured in the 2024 auction",
+      "value": "about 135,000",
+      "unit": "MW",
+      "as_of": "2024-07",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "01:09:02"
+    },
+    {
+      "metric": "Coal capacity 50 or more years old and on its way out",
+      "value": "30,000 to 35,000",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "01:07:55"
+    },
+    {
+      "metric": "Load growth expected over ten years",
+      "value": "40,000",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "01:14:35"
+    },
+    {
+      "metric": "New nameplate capacity PJM projects over ten years",
+      "value": "105,000",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "01:16:37"
+    },
+    {
+      "metric": "Cost of new entry for the PJM region, from memory; he says some zones are going to about 600",
+      "value": "about 445",
+      "unit": "$/MW-day",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "01:29:24"
+    },
+    {
+      "metric": "PJM average capacity price over the last five years",
+      "value": "about 100",
+      "unit": "$/MW-day",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "01:46:33"
+    },
+    {
+      "metric": "PJM capacity price, 2021/22 auction",
+      "value": "140",
+      "unit": "$/MW-day",
+      "as_of": "2021",
+      "region": "PJM",
+      "speaker": "Nic Freschi",
+      "at": "02:00:51"
+    },
+    {
+      "metric": "Capacity share of a typical commercial or industrial bill",
+      "value": "35 to 40",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "James McGinniss",
+      "at": "01:58:37"
+    },
+    {
+      "metric": "Gas generation lost in Texas during Winter Storm Uri, as recalled",
+      "value": "33",
+      "unit": "GW",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "James McGinniss",
+      "at": "00:50:31"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Same plants, fewer megawatts",
+      "explanation": "Track installed and accredited capacity separately. A price can jump with no plant built or closed, because the rule that turns nameplate into credit has changed and offers that were never needed now set the price.",
+      "speaker": "Nic Freschi",
+      "at": "01:26:17"
+    },
+    {
+      "name": "Correlation is what gets discounted",
+      "explanation": "A resource is worth less to reliability the more of the same kind there is, since all of it fails or fades together. That applies to solar, whose output is synchronized, and to gas plants that share pipelines.",
+      "speaker": "Nic Freschi",
+      "at": "01:35:51"
+    },
+    {
+      "name": "From offer price to entry price",
+      "explanation": "While existing plants compete, the price reflects what owners will accept. Once the market is short, it moves to whatever a new plant needs, so the cost of new entry becomes the reference.",
+      "speaker": "Nic Freschi",
+      "at": "01:28:20"
+    },
+    {
+      "name": "Who holds the bag",
+      "explanation": "Judge a market design by who bears the loss when the reliability model is wrong: customers under a central planner, or the shareholders of retailers and generators under decentralized choice.",
+      "speaker": "James McGinniss",
+      "at": "01:38:01"
+    },
+    {
+      "name": "The three-goal problem",
+      "explanation": "Balancing reliability and cost is hard enough; adding decarbonization as a third goal makes design unmanageable unless it is turned into a price, such as a carbon tax. Without that, states layer their own programs on top.",
+      "speaker": "Nic Freschi",
+      "at": "00:51:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PJM capacity prices will start to hit the cap across the region within two to four years of August 2024.",
+      "speaker": "Nic Freschi",
+      "at": "02:00:51",
+      "quote": "it's more in in two or three or four years when it starts to hit the cap",
+      "deadline": "2028"
+    },
+    {
+      "text": "PJM load will grow by 40,000 MW in the ten years from 2024.",
+      "speaker": "Nic Freschi",
+      "at": "01:14:35",
+      "quote": "I think our load is going up 40,000 megawatts in the next 10 years",
+      "deadline": "2034"
+    },
+    {
+      "text": "High capacity prices in PJM will persist rather than fall back after the 2024 auction.",
+      "speaker": "Nic Freschi",
+      "at": "01:18:38",
+      "quote": "These prices are here to stay",
+      "deadline": null
+    },
+    {
+      "text": "In some places, electricity markets will be partly reversed toward more central planning.",
+      "speaker": "Duncan Campbell",
+      "at": "01:51:57",
+      "quote": "pockets, we will see some deliberalization occur",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether PJM's design keeps renewables out",
+      "position": "The capacity market gives renewables too little value, so they will not be built in PJM and the Northeast as they are in Texas. He withdraws the view on air after hearing that most of the queue is solar and wind.",
+      "against": "Freschi, who says solar still earns energy revenue and makes up much of the queue",
+      "speaker": "James McGinniss",
+      "at": "00:50:31"
+    },
+    {
+      "topic": "Scarcity pricing or capacity payments",
+      "position": "A higher energy price in tight hours is a risky basis for financing a new power plant compared with a payment set ahead of time.",
+      "against": "McGinniss, who finds ERCOT's operating reserve demand curve a more elegant design",
+      "speaker": "Nic Freschi",
+      "at": "00:49:30"
+    },
+    {
+      "topic": "Accreditation after winter storms",
+      "position": "PJM was right to cut credit for gas after its failures, while Texas pushed the rating of gas up and renewables down after Uri, for political reasons in his view.",
+      "against": "The Texas response to Winter Storm Uri",
+      "speaker": "James McGinniss",
+      "at": "01:34:51"
+    },
+    {
+      "topic": "Whether distributed and central supply conflict",
+      "position": "If climate change is an emergency, limited money buys more clean energy in large plants than on many roofs.",
+      "against": "The hosts, who see no real trade-off between the two",
+      "speaker": "Nic Freschi",
+      "at": "00:28:59"
+    }
+  ],
+  "concepts": [
+    "Effective Load Carrying Capability",
+    "Capacity Accreditation",
+    "Base Residual Auction",
+    "Capacity Market",
+    "Net Cost of New Entry",
+    "Operating Reserve Demand Curve",
+    "Capacity Performance",
+    "Market Seller Offer Cap",
+    "One-Day-in-Ten-Years Criterion",
+    "Correlated Failure",
+    "Winter Storm Elliott",
+    "Planning Reserve Margin",
+    "Demand Response",
+    "Five Coincident Peak",
+    "Peak Load Contribution",
+    "Marginal Capacity Accreditation",
+    "Unforced Capacity",
+    "Installed Capacity Rating",
+    "Planned Coal Retirement",
+    "Resource Adequacy",
+    "Load Growth",
+    "Merit Order",
+    "ELCC Class Rating",
+    "Storage Duration",
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Interconnection Queue",
+    "Energy-Only Market",
+    "Competitive Retail Supplier"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Gabel Associates",
+      "kind": "company"
+    },
+    {
+      "name": "David Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Nic Freschi",
+      "kind": "person"
+    },
+    {
+      "name": "James McGinniss",
+      "kind": "person"
+    },
+    {
+      "name": "Duncan Campbell",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Dr. Volts episode with Nic Freschi on PJM capacity, April 2024 (name as heard)",
+      "author": null,
+      "at": "00:34:20"
+    }
+  ],
+  "open_questions": [
+    "Why did demand response fall in the 2024 auction: resale trades that stopped working, a shift to peak-hour management, or something else?",
+    "What will actually be built in PJM once prices reach the cost of new entry, given turbine and interconnection delays?",
+    "How much would total customer cost differ between PJM's capacity market and an energy-only market such as ERCOT over the same years?",
+    "Will politicians accept several years of high capacity prices, or replace them with public spending or planning?"
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "episode_id": "energy-markets-podcast-2022-12-14-s2e23-with-a-study-finding-an",
+  "one_liner": "CAISO's Mark Rothleder presents a West-wide day-ahead market as a step that shares supply and reserves without giving up local control, and as the road any future RTO would take, or a stopping point short of one.",
+  "summary": "Bryan Lee interviews Mark Rothleder, chief operating officer of the California ISO, which is designing the Extended Day-Ahead Market (EDAM) discussed here. He describes a study by the consultant Energy Strategies that puts the value of a day-ahead market across the whole Western Interconnection at about $1.2 billion a year. About $540 million is operational, from supply and load reaching each other with less friction, and about $650 million is capacity, since areas that peak at different hours need less capacity together than apart. The study went beyond an earlier state-led one by sharing an imbalance reserve and removing hurdle rates between areas. Rothleder stresses that EDAM is not an RTO: balancing areas keep reliability duties, control of transmission, planning and resource adequacy. He knows of no other region that built a day-ahead market before an RTO, but notes that the Western real-time imbalance market was new too, now covers about 78% of the West and has produced about $3 billion in benefits since 2014. Some utilities may never go further than EDAM, and he says that is fine. Old resistance to organized markets has weakened because the resource mix is changing, and he says the talks come from utilities and regions, not from regulators. The second half turns to operations in California. Batteries grew from a few hundred megawatts to over 4,400 MW and now move midday surplus into the evening. Trouble comes from extreme weather that stretches all resources and breaks the assumptions behind loss-of-load studies, so he sees a need for extra capacity, a state strategic reserve and perhaps some delayed retirements. For demand, he prefers prices sent straight to devices over asking people to act.",
+  "why_it_matters": "It is an early statement of the logic behind EDAM from the operator that would run it: capture the trading and diversity gains first and leave governance for later. The savings are modeled, assume that all 38 balancing areas join and that friction between them is removed, and were promoted by the party offering the market, so actual results should be compared with a smaller footprint. The point about outdated inputs to reliability studies still applies to any one-in-ten standard.",
+  "signal": 3,
+  "pillars": [
+    "wholesale-design",
+    "regional-markets",
+    "capacity-adequacy",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Mark Rothleder",
+      "role": "Chief Operating Officer",
+      "org": "California Independent System Operator"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "The $1.2 billion study",
+      "summary": "Rothleder splits modeled savings into operational and capacity benefits and explains what the study added to earlier work."
+    },
+    {
+      "at": "p0010",
+      "title": "Renewables and Western interest",
+      "summary": "A wider dispatch uses renewable output better, and utilities already in the real-time market are looking for the next step."
+    },
+    {
+      "at": "p0014",
+      "title": "EDAM is not an RTO",
+      "summary": "Balancing areas keep reliability, transmission control and planning, which an RTO would take over."
+    },
+    {
+      "at": "p0021",
+      "title": "Old resistance, new interest",
+      "summary": "Memories of the Western energy crisis remain, but the changing resource mix has made utilities more open to cooperation."
+    },
+    {
+      "at": "p0025",
+      "title": "The Inflation Reduction Act",
+      "summary": "The law speeds up renewables and transmission, which makes efficient market use of those assets more valuable."
+    },
+    {
+      "at": "p0030",
+      "title": "California's operating experience",
+      "summary": "Batteries now shift midday surplus to the evening, while extreme weather strains every resource and dates the planning models."
+    },
+    {
+      "at": "p0040",
+      "title": "Demand, devices and security",
+      "summary": "Automatic price response is preferred over manual demand response, with cybersecurity and physical hardening as conditions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A 2022 Energy Strategies study estimated that a day-ahead market covering the whole Western Interconnection would save about $1.2 billion a year: roughly $540 million in operations and $650 million in capacity.",
+      "kind": "number",
+      "speaker": "Mark Rothleder",
+      "at": "p0006",
+      "quote": "$540 and $650 million, put together is a $1.2 billion of total annual savings",
+      "concepts": [
+        "Extended Day-Ahead Market",
+        "Production Cost Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The operational savings of a regional day-ahead market come from load reaching cheaper supply and supply reaching higher-priced markets, once friction between balancing areas no longer blocks efficient dispatch.",
+      "kind": "mechanism",
+      "speaker": "Mark Rothleder",
+      "at": "p0005",
+      "quote": "being able to access lower-cost supply and/or supply being able to access higher-priced markets",
+      "concepts": [
+        "Extended Day-Ahead Market",
+        "Day-Ahead Market",
+        "Balancing Authority"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Balancing areas that peak at different hours need less total capacity when they are pooled, because the simultaneous peak is lower than the sum of their separate peaks; this diversity is the source of the study's capacity savings.",
+      "kind": "mechanism",
+      "speaker": "Mark Rothleder",
+      "at": "p0006",
+      "quote": "the simultaneous load is effectively lower than the individual if you aggregate",
+      "concepts": [
+        "Balancing Authority",
+        "Resource Adequacy",
+        "Extended Day-Ahead Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The EDAM benefit study added two features to an earlier state-led study: sharing an imbalance reserve that covers forecast errors between day-ahead and real time, and removing the hurdle rates that stand for trading friction between areas.",
+      "kind": "fact",
+      "speaker": "Mark Rothleder",
+      "at": "p0008",
+      "quote": "they removed what's called hurdle rates that kind of represent some of the economic friction",
+      "concepts": [
+        "Imbalance Reserve",
+        "Extended Day-Ahead Market",
+        "Production Cost Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By late 2022 about 78% of the West was in the Western Energy Imbalance Market, which CAISO says had produced about $3 billion in benefits since 2014.",
+      "kind": "number",
+      "speaker": "Mark Rothleder",
+      "at": "p0013",
+      "quote": "about 78% of the West is already in the Western Energy Imbalance Market",
+      "concepts": [
+        "Real-Time Market",
+        "Balancing Authority"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under EDAM each balancing area keeps responsibility for reliability, control of its transmission, planning and resource adequacy, while an RTO would take over transmission control and lead to joint planning.",
+      "kind": "mechanism",
+      "speaker": "Mark Rothleder",
+      "at": "p0015",
+      "quote": "the balancing areas maintain control over their systems from a reliability perspective",
+      "concepts": [
+        "Extended Day-Ahead Market",
+        "Regional Transmission Organization",
+        "Balancing Authority"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A day-ahead market improves decisions because each area can see its neighbors' available resources and bids before committing its own plants, and can spread uncertainty across a larger system.",
+      "kind": "mechanism",
+      "speaker": "Mark Rothleder",
+      "at": "p0015",
+      "quote": "you can make better decisions if you knew what your neighbor had available",
+      "concepts": [
+        "Day-Ahead Market",
+        "Extended Day-Ahead Market",
+        "Imbalance Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "CAISO designed EDAM so that utilities can stay in it permanently: for some, the day-ahead market may be as far as they are able to go, and others may continue toward an RTO.",
+      "kind": "opinion",
+      "speaker": "Mark Rothleder",
+      "at": "p0020",
+      "quote": "the extended day-ahead market may be as far as some utilities will be able to go",
+      "concepts": [
+        "Extended Day-Ahead Market",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rothleder says he is not aware of any region that set up a day-ahead market before it had an RTO, so the Western sequence may be unique.",
+      "kind": "fact",
+      "speaker": "Mark Rothleder",
+      "at": "p0018",
+      "quote": "I'm not aware of that step being taken. This may be unique",
+      "concepts": [
+        "Day-Ahead Market",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Western interest in organized markets grew from utilities and regions rather than from regulators or FERC, as retirements, renewables and changing load made cooperation more valuable than in the years after the Western energy crisis.",
+      "kind": "opinion",
+      "speaker": "Mark Rothleder",
+      "at": "p0022",
+      "quote": "not being pushed by the regulators or the FERC",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Extended Day-Ahead Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery storage on the CAISO grid grew from about 200 to 400 MW to well over 4,400 MW within a couple of years, and in the evening it adds 3,000 to 4,000 MW of supply for three or four hours.",
+      "kind": "number",
+      "speaker": "Mark Rothleder",
+      "at": "p0031",
+      "quote": "to now well over 4,400 megawatts of storage",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's reliability problems came from extreme weather that stretches every resource, not from a shortage of gas plants, according to CAISO's chief operating officer.",
+      "kind": "opinion",
+      "speaker": "Mark Rothleder",
+      "at": "p0036",
+      "quote": "extreme weather conditions that basically stretch the entire resource mix, not just gas resources",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One-in-ten loss-of-load studies depend on known patterns of load, outages and generation; as climate and the resource mix shift those patterns, planners must update the inputs and carry extra capacity until they do.",
+      "kind": "mechanism",
+      "speaker": "Mark Rothleder",
+      "at": "p0036",
+      "quote": "until we catch up on the input assumptions, we're going to probably have to carry additional capacity",
+      "concepts": [
+        "Loss of Load Probability",
+        "One-Day-in-Ten-Years Criterion",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California set up a strategic reserve for events outside normal planning studies, such as extreme heat and wildfire, and may keep some plants past their planned retirement while cleaner options grow.",
+      "kind": "fact",
+      "speaker": "Mark Rothleder",
+      "at": "p0037",
+      "quote": "The state of California has set up a strategic reserve to cover those events",
+      "concepts": [
+        "Strategic Reliability Reserve",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sending prices directly to devices that respond on their own should scale better than asking people to change a thermostat, and gives a more accurate and faster demand response.",
+      "kind": "opinion",
+      "speaker": "Mark Rothleder",
+      "at": "p0041",
+      "quote": "it's more effective to have prices-to-devices and let the devices automatically respond to those signals",
+      "concepts": [
+        "Demand Response",
+        "Dynamic Pricing",
+        "Price Responsive Demand"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Modeled annual savings from a day-ahead market across the whole West",
+      "value": "1.2",
+      "unit": "billion $/year",
+      "as_of": "2022",
+      "region": "Western Interconnection",
+      "speaker": "Mark Rothleder",
+      "at": "p0006"
+    },
+    {
+      "metric": "Operational part of the modeled savings",
+      "value": "about 540",
+      "unit": "million $/year",
+      "as_of": "2022",
+      "region": "Western Interconnection",
+      "speaker": "Mark Rothleder",
+      "at": "p0005"
+    },
+    {
+      "metric": "Capacity part of the modeled savings",
+      "value": "about 650",
+      "unit": "million $/year",
+      "as_of": "2022",
+      "region": "Western Interconnection",
+      "speaker": "Mark Rothleder",
+      "at": "p0005"
+    },
+    {
+      "metric": "Balancing areas assumed to join the day-ahead market",
+      "value": "38",
+      "unit": "balancing areas",
+      "as_of": "2022",
+      "region": "Western Interconnection",
+      "speaker": "Mark Rothleder",
+      "at": "p0005"
+    },
+    {
+      "metric": "Added renewable energy supported by the market in the study",
+      "value": "more than 1,800",
+      "unit": "GWh",
+      "as_of": "2022",
+      "region": "Western Interconnection",
+      "speaker": "Bryan Lee",
+      "at": "p0010"
+    },
+    {
+      "metric": "Share of the West in the Western Energy Imbalance Market",
+      "value": "about 78",
+      "unit": "percent",
+      "as_of": "2022-12",
+      "region": "Western Interconnection",
+      "speaker": "Mark Rothleder",
+      "at": "p0013"
+    },
+    {
+      "metric": "Benefits of the Western Energy Imbalance Market since 2014",
+      "value": "about 3",
+      "unit": "billion $",
+      "as_of": "2022-12",
+      "region": "Western Interconnection",
+      "speaker": "Mark Rothleder",
+      "at": "p0013"
+    },
+    {
+      "metric": "Battery storage on the CAISO system",
+      "value": "well over 4,400",
+      "unit": "MW",
+      "as_of": "2022-12",
+      "region": "CAISO",
+      "speaker": "Mark Rothleder",
+      "at": "p0031"
+    },
+    {
+      "metric": "Renewable capacity in California, as recalled by the speaker",
+      "value": "about 20",
+      "unit": "GW",
+      "as_of": "2022-12",
+      "region": "California",
+      "speaker": "Mark Rothleder",
+      "at": "p0011"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Take the trading gains first",
+      "explanation": "Regional integration can be split into steps, with real-time balancing, then day-ahead scheduling, then shared control. Each step gives a benefit by itself, and members can stop where the loss of local control outweighs the gain.",
+      "speaker": "Mark Rothleder",
+      "at": "p0020"
+    },
+    {
+      "name": "Diversity as capacity",
+      "explanation": "Pooling areas with different peak hours lowers the capacity they need together. The benefit comes from the difference in timing, so it shrinks if every area peaks in the same hour.",
+      "speaker": "Mark Rothleder",
+      "at": "p0006"
+    },
+    {
+      "name": "Carry a margin for old assumptions",
+      "explanation": "When a reliability study rests on patterns that are changing, treat the gap as a risk of its own: hold extra capacity or an outside-the-market reserve until the inputs are updated.",
+      "speaker": "Mark Rothleder",
+      "at": "p0036"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "If the West gets an RTO, the path to it will lead through an extended day-ahead market.",
+      "speaker": "Mark Rothleder",
+      "at": "p0020",
+      "quote": "the roadway to an RTO at least goes through an extended day-ahead market",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the energy transition is moving too fast",
+      "position": "This is the time to speed up and be more deliberate, adding batteries, geothermal and other clean firm resources beside renewables.",
+      "against": "Critics, as described by the host, who say the grid is losing fossil plants too quickly to stay balanced",
+      "speaker": "Mark Rothleder",
+      "at": "p0039"
+    }
+  ],
+  "concepts": [
+    "Day-Ahead Market",
+    "Real-Time Market",
+    "Production Cost Model",
+    "Balancing Authority",
+    "Imbalance Reserve",
+    "Regional Transmission Organization",
+    "Resource Adequacy",
+    "Battery Energy Storage System",
+    "Energy Arbitrage",
+    "Loss of Load Probability",
+    "One-Day-in-Ten-Years Criterion",
+    "Planning Reserve Margin",
+    "Demand Response",
+    "Dynamic Pricing",
+    "Price Responsive Demand"
+  ],
+  "new_concepts": [
+    {
+      "name": "Strategic Reliability Reserve",
+      "definition": "California's state-run reserve of generation and demand resources held outside the normal market and planning process for extreme events.",
+      "aliases": [
+        "strategic reserve",
+        "SRR"
+      ]
+    },
+    {
+      "name": "Extended Day-Ahead Market",
+      "definition": "CAISO's voluntary day-ahead market for Western balancing areas, which optimizes supply across the footprint while each area keeps control of its transmission, planning and reliability.",
+      "aliases": [
+        "EDAM",
+        "enhanced day-ahead market"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Imbalance Market",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC",
+      "kind": "agency"
+    },
+    {
+      "name": "Western Resource Adequacy Program",
+      "kind": "organization"
+    },
+    {
+      "name": "California Electricity Crisis",
+      "kind": "event"
+    },
+    {
+      "name": "Moore County Substation Attack",
+      "kind": "event"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Mark Rothleder",
+      "kind": "person"
+    },
+    {
+      "name": "Bryan Lee",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Study of the benefits of an extended day-ahead market in the West (2022)",
+      "author": "Energy Strategies",
+      "at": "p0005"
+    },
+    {
+      "kind": "report",
+      "title": "State-led market study",
+      "author": "Energy Strategies",
+      "at": "p0008"
+    }
+  ],
+  "open_questions": [
+    "How much of the $1.2 billion remains if only part of the West joins EDAM?",
+    "How large are the modeled savings if hurdle rates between areas are kept?",
+    "Will areas that keep their own resource adequacy rules really hold less capacity because of a shared day-ahead market?",
+    "How soon will reliability studies reflect the new load and weather patterns, and how much extra capacity is needed until then?"
+  ]
+}

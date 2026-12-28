@@ -1,0 +1,561 @@
+{
+  "episode_id": "energy-gang-2026-01-06-electric-vehicles-create-problems-for-the",
+  "one_liner": "WeaveGrid's CEO argues that managed EV charging earns its keep by deferring transformers and substations, not by trading power, and only if utilities can count on it every day.",
+  "summary": "Ed Crooks and Amy Myers Jaffe of New York University talk with Apoorv Bhargava, chief executive of WeaveGrid, which sells utilities software to see and manage EV charging. Bhargava starts from the view that an EV is a grid liability until someone manages it. The trouble sits on the distribution system, where utilities see least: a few cars charging together can overload a neighborhood transformer, and the average US transformer is already about 25 years old. He separates his approach from demand response, which sends an emergency signal a few times a year and hopes that enough load drops. He wants daily, predictable output, and says 0.3 MW every day is worth more to an operator than 1 MW one day and 0.1 the next. He dislikes the label virtual power plant, because customer devices can help local wires in ways a power plant cannot, yet lack a plant's dispatchability. Jaffe adds that some battery aggregators are already firm, since they oversize batteries and commit the surplus to the utility. Crooks presses on control and trust, and Bhargava agrees that the technology is not the obstacle: years of poor performance have damaged utility confidence. On money, he argues that energy arbitrage fades as generation and batteries arrive, citing Texas since 2023, while poles, wires and transformers take far longer, so the value lies in deferring them. He says better use could lift distribution utilization from about 25% to 50 or 60%, but accepts that new infrastructure is still needed. Jaffe notes that utilities earn on rising rates and face political anger. On autonomous fleets, he sees little arbitrage value today but a real case for trading brief curtailment for a faster or cheaper connection.",
+  "why_it_matters": "It gives a usable test for claims about distributed resources: ask when and where the megawatts arrive and how often, not how many are enrolled. It also places the value in deferred distribution spending, where Bhargava says build times are long, and not in wholesale price spreads that new batteries compete away. Bhargava is selling this service to utilities, and he offers no independent results for its reliability or for the utilization gain he describes.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Apoorv Bhargava",
+      "role": "Co-founder and chief executive officer",
+      "org": "WeaveGrid"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Director, Energy, Climate Justice and Sustainability Lab",
+      "org": "New York University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:27",
+      "title": "Why WeaveGrid started with EVs",
+      "summary": "Utilities had almost no view of EV charging, so the company set out to see it first and then manage it."
+    },
+    {
+      "at": "00:07:51",
+      "title": "Daily management against demand response",
+      "summary": "Emergency programs used a few times a year differ from resources managed every day as part of the grid."
+    },
+    {
+      "at": "00:10:06",
+      "title": "What is wrong with the term VPP",
+      "summary": "Customer resources can help local wires but are not power plants; some battery programs are firmer than others."
+    },
+    {
+      "at": "00:14:35",
+      "title": "The blind spot on the distribution grid",
+      "summary": "Aging transformers, poor visibility at low voltage and the cost of overloads."
+    },
+    {
+      "at": "00:17:55",
+      "title": "Business model and data",
+      "summary": "Utility software that joins imperfect grid data with vehicle data from customers who opt in."
+    },
+    {
+      "at": "00:28:04",
+      "title": "Control, comfort and trust",
+      "summary": "Winning customers and operators is harder than the technology."
+    },
+    {
+      "at": "00:33:51",
+      "title": "Arbitrage or infrastructure deferral",
+      "summary": "Price spreads shrink as batteries arrive, while wires and transformers stay scarce."
+    },
+    {
+      "at": "00:39:14",
+      "title": "Can it scale",
+      "summary": "From hundreds of megawatts toward gigawatts, and a claim about raising distribution utilization."
+    },
+    {
+      "at": "00:43:43",
+      "title": "Autonomous fleets as grid batteries",
+      "summary": "Mobility is worth more than the power, but brief curtailment to avoid a substation upgrade could pay."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Unmanaged EVs are a liability for the distribution grid because utilities had very little to no visibility of when and where they charge. WeaveGrid's premise is that they become an asset only after they are seen and managed.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:05:35",
+      "quote": "transform them from being a liability, a grid liability",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Traditional demand response is an emergency tool, used about five times a year when peaking plants are stretched. It is reactive and was not designed to work as everyday grid infrastructure.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:07:51",
+      "quote": "it's really not meant to be proactive",
+      "concepts": [
+        "Demand Response",
+        "Emergency Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The term virtual power plant misleads in both directions: aggregated customer devices can relieve local distribution and transmission, which a power plant cannot, but they lack the telemetry and dispatchability of a real plant.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:11:11",
+      "quote": "aggregations of resources can deliver a lot more value on the local system on the distribution and transmission system",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Several EVs charging at once on one neighborhood transformer can sharply shorten its life. Bhargava says four cars could cost it half its life, and calls that a rare and extreme scenario.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:12:21",
+      "quote": "those four cars overloading a transformer causes a transformer to lose lose half of its life",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Distribution Reliability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Some battery aggregators provide a firm resource because they size batteries above what the host customer needs and commit the surplus only to the utility or capacity market, much like spare capacity in oil.",
+      "kind": "mechanism",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:13:25",
+      "quote": "They're sizing the batteries larger than the host of the battery needs",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities see generation and transmission well but the distribution system poorly, and the lower the voltage, the worse the monitoring.",
+      "kind": "fact",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:14:35",
+      "quote": "the lower the voltage on the distribution system, the worse the visibility and the monitoring that a utility has",
+      "concepts": [
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities could run neighborhood transformers to failure when one cost $25,000 to $30,000 and lasted about 40 years. The average US transformer is now about 25 years old, and EV overloads or unmonitored solar and battery backfeed can age it faster.",
+      "kind": "number",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:15:42",
+      "quote": "the average transformer in the United States today is aged at 25 years",
+      "concepts": [
+        "Distribution Reliability",
+        "Electric Vehicle Charging Load",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resources should be credited for what they reliably deliver, not nameplate. Bhargava would prefer 0.3 MW every day to a resource that sheds 1 MW one day and 0.1 MW on another.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:16:52",
+      "quote": "I'd be much happier if I got 0.3 megawatts every day",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Virtual Power Plant",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Colorado, WeaveGrid turns on thousands of cars overnight to absorb excess wind. Too many charging in one pocket such as Boulder can strain a feeder, so the software has to balance system and local needs together.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:21:14",
+      "quote": "we turn thousands of cars on in the middle of the night to ensure that their charging is matching that excess production of wind",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Renewable Curtailment",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US has 7.5 million plug-in vehicles with about 40 GW of combined nameplate charging capacity. Bhargava says this exceeds data center needs over the next few years, a comparison he does not support and that sets nameplate against expected load.",
+      "kind": "number",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:22:15",
+      "quote": "There's seven and a half million plug-in vehicles today that has nameplate capacity of about 40 gigawatts in the United States",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "EV charging suits daily management better than heating and cooling, because drivers mostly care that the car is full in the morning while thermostat changes affect comfort. Bhargava doubts that some customer resources can be used every day.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:27:01",
+      "quote": "I'm not sure that some of these customer resources can be used every day",
+      "concepts": [
+        "Load Flexibility",
+        "Electric Vehicle Charging Load",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility trust in distributed resources has been badly damaged by years of poor performance, according to the head of a company that sells their management.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:27:01",
+      "quote": "build that trust, which I think today has been shattered by years of frankly poor performance from these resources",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid planners can work with inflexible load as long as its behavior is known. Bhargava says most data centers today want to run flat out and do not want to discuss flexibility, which is itself useful to a planner.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:30:13",
+      "quote": "most data centers want to run flat out",
+      "concepts": [
+        "Data Center",
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy arbitrage is a short-lived business. Bhargava says ERCOT spreads in 2023 drew in every battery maker and trader, and that by late 2025 it was hard to make a living from them.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:34:57",
+      "quote": "you can you can barely eke out a living right now by trying to play the ARB game",
+      "concepts": [
+        "Energy Arbitrage",
+        "Battery Cannibalization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jaffe attributes the fall in Texas outage minutes, from very high levels in 2020 to 2022 to small ones in 2024 and 2025, to new batteries and virtual power plants. She cites annual outage data but no test of other causes, such as milder storms.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:36:04",
+      "quote": "the outage data for 2024 and 2025 is so small, um, because a lot of batteries went in",
+      "concepts": [
+        "System Average Interruption Duration Index",
+        "Battery Energy Storage System",
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "WeaveGrid aims to use customer devices as an alternative to building wires, not to trade power. Its reasoning is that generation is built faster than people think, which erodes arbitrage, while poles, wires, transformers and substations take much longer.",
+      "kind": "mechanism",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:37:07",
+      "quote": "actually arbitrage against infrastructure build-out",
+      "concepts": [
+        "Energy Arbitrage",
+        "Load Growth",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bhargava says utilities must choose between spending on infrastructure for a data center and upgrading residential streets with EVs and batteries. Jaffe replies that customers on those streets are angry while many utilities want rates to rise and profit from it.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:39:14",
+      "quote": "Like they're making big money, their stock is way up",
+      "concepts": [
+        "Energy Affordability",
+        "Data Center",
+        "Rate Base Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bhargava claims WeaveGrid can help lift use of the distribution grid from about 25% to between 50 and 60%, spreading fixed costs over more kilowatt-hours. He gives no supporting study.",
+      "kind": "number",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:40:23",
+      "quote": "better utilizing the distribution grid from the about 25% utilization that it has today to close to 50 to 60 percent",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Energy Affordability",
+        "Load Factor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "For autonomous vehicle fleets, WeaveGrid's modeling finds that selling battery power into markets adds only a few dollars, because mobility is worth far more than the electricity. Bhargava thinks prices would have to rise about tenfold to change that.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:45:55",
+      "quote": "it's very hard to see a pure arbitrage in power markets case for an A V fleet",
+      "concepts": [
+        "Energy Arbitrage",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An autonomous fleet might accept a charging cut of about 10% in five to ten tough moments a year if that avoided a substation upgrade and saved two to three years of waiting, in Bhargava's illustration.",
+      "kind": "opinion",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:47:12",
+      "quote": "instead of upgrading this substation, if we can actually curtail your charging by, let's say 10%",
+      "concepts": [
+        "Speed to Power",
+        "Non-Firm Load Service",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Typical EV charging pattern, as described",
+      "value": "2 hours every 48 hours",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:07:51"
+    },
+    {
+      "metric": "Past cost of an average neighborhood transformer",
+      "value": "25,000 to 30,000",
+      "unit": "$",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:14:35"
+    },
+    {
+      "metric": "Average age of US transformers",
+      "value": "25",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:15:42"
+    },
+    {
+      "metric": "Approximate transformer service life",
+      "value": "about 40",
+      "unit": "years",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:15:42"
+    },
+    {
+      "metric": "Plug-in vehicles on US roads",
+      "value": "7.5",
+      "unit": "million vehicles",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:22:15"
+    },
+    {
+      "metric": "Nameplate capacity of US plug-in vehicles",
+      "value": "about 40",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:22:15"
+    },
+    {
+      "metric": "Capacity on WeaveGrid's platform",
+      "value": "hundreds",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:31:46"
+    },
+    {
+      "metric": "Projected US demand growth over five years, host's rough figure",
+      "value": "50 to 100",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:39:14"
+    },
+    {
+      "metric": "Utilization of the distribution grid, company estimate",
+      "value": "about 25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:40:23"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Arbitrage against infrastructure",
+      "explanation": "Price spreads attract capital that erases them, and quick-to-build assets do it fastest. Flexibility keeps its value longer when it stands in for something slow and costly to build, such as a substation or feeder.",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:37:07"
+    },
+    {
+      "name": "Control as a spectrum",
+      "explanation": "A resource need not be fully controllable to be useful. What an operator needs is to know how it will behave, from never flexible to infinitely flexible, with the odds attached, so the rest of the system can be planned around it.",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:30:13"
+    },
+    {
+      "name": "The mobility-watt spread",
+      "explanation": "Compare what a vehicle's availability is worth with what its stored power is worth. While mobility is worth much more, a fleet will not drain batteries for market revenue, though it may accept small cuts that save time or infrastructure cost.",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:44:43"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "WeaveGrid says it can easily scale from hundreds of megawatts on its platform to more than one gigawatt over the next year.",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:31:46",
+      "quote": "we can easily scale to like a gigawatt plus over the next year",
+      "deadline": "2027-01"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "One-off demonstrations of flexibility",
+      "position": "A single 50 MW drop proves little. Operators need the distribution of outcomes at the 95th to 99.9th percentile before they can plan around it.",
+      "against": "Technology providers that point to one-off load reductions as proof",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:31:46"
+    },
+    {
+      "topic": "Where the value of distributed resources lies",
+      "position": "Consumers should not carry trading risk; the durable value is in deferring grid spending for utilities.",
+      "against": "Companies, many of them European in his telling, that see the value in energy trading and arbitrage",
+      "speaker": "Apoorv Bhargava",
+      "at": "00:34:57"
+    }
+  ],
+  "concepts": [
+    "Electric Vehicle Charging Load",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Emergency Demand Response",
+    "Load Flexibility",
+    "Distribution Reliability",
+    "Energy Arbitrage",
+    "Battery Cannibalization",
+    "Battery Energy Storage System",
+    "Behind-the-Meter Storage",
+    "Renewable Curtailment",
+    "Grid Utilization Metric",
+    "Energy Affordability",
+    "Load Growth",
+    "Data Center",
+    "Speed to Power",
+    "Duck Curve",
+    "System Average Interruption Duration Index"
+  ],
+  "new_concepts": [
+    {
+      "name": "Managed Charging",
+      "definition": "Shifting or limiting EV charging by signal or software so that it avoids local overloads or follows low-cost supply while the car is still ready when the driver needs it.",
+      "aliases": [
+        "smart charging",
+        "V1G"
+      ]
+    },
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Use of flexible load, storage or other local resources to defer or avoid a transmission or distribution upgrade.",
+      "aliases": [
+        "non-wires solution",
+        "distribution upgrade deferral"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "WeaveGrid",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "New York University",
+      "kind": "organization"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Apoorv Bhargava",
+      "kind": "person"
+    },
+    {
+      "name": "Amy Myers Jaffe",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Substack post on what people mean by virtual power plant (title not given on air)",
+      "author": "Amy Myers Jaffe",
+      "at": "00:13:25"
+    },
+    {
+      "kind": "book",
+      "title": "Salt: A World History",
+      "author": "Mark Kurlansky",
+      "at": "00:52:27"
+    },
+    {
+      "kind": "other",
+      "title": "Eddington (film)",
+      "author": null,
+      "at": "00:48:15"
+    }
+  ],
+  "open_questions": [
+    "What independent evidence shows that managed charging delivers at the 95th to 99.9th percentile that distribution planners need?",
+    "How much distribution spending has managed charging actually deferred, and how was it measured?",
+    "Will utilities that earn on capital spending buy software meant to reduce it?",
+    "Did batteries and virtual power plants cut Texas outages after 2022, or did weather and other changes?",
+    "Will autonomous fleets accept curtailment in return for faster or cheaper depot connections?"
+  ]
+}

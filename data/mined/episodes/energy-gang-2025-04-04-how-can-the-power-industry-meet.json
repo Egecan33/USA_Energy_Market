@@ -1,0 +1,657 @@
+{
+  "episode_id": "energy-gang-2025-04-04-how-can-the-power-industry-meet",
+  "one_liner": "An April 2025 panel finds US load growth real, though forecasts double-count it, and AES's Chris Shelton argues that batteries and solar already in motion can meet it sooner than new gas plants.",
+  "summary": "Ed Crooks hosts Chris Shelton of AES, Travis Kavulla of NRG Energy and MJ Shiao of the American Clean Power Association at that association's Washington offices, just after the April 2025 tariff announcement. Shiao cites an association-sponsored study with 35 to 40% growth in US demand by 2035 to 2040. Shelton cites estimates of another 50 to 75 GW from data centers. Both he and Kavulla warn of double counting, since one developer may approach many utilities. Kavulla wants capital commitments from large loads, which would filter forecasts and assign interconnection cost. Shelton then compares supply. The US is building about 4 GW of gas plants this year and about 19 GW of batteries, and even after a 90% cut the queue implies about 100 GW of batteries within four years. He sets a gas project above $2,200 per kW against batteries near $800, without adjusting for how long a battery can run. Existing combined-cycle plants, at a capacity factor of about 57%, could burn more gas and charge batteries. Kavulla adds that some grid operators already refuse to let plants retire and that federal emergency powers could extend this, but such tools build nothing new. He says serious data centers want the grid, and that interest in going behind the meter reflects slow utility interconnection. On policy, Shiao argues for keeping the tax credits, saying about 80% of the benefits fall in Republican districts. Nobody can yet say what Congress will do. The speakers sell batteries, solar, gas power or advocacy, and no consumer advocate or coal owner is on stage.",
+  "why_it_matters": "It records what a developer, a competitive generator and a trade group expected in April 2025, while the tax credits were still being debated, so their numbers can be checked later. Two points from Kavulla last longer: emergency orders and must-run contracts keep old plants open but do not finance new ones, and capital commitments from large loads would filter out speculative demand.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "storage-flexibility",
+    "federal-policy-tax",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Chris Shelton",
+      "role": "Chief product officer; president of AES Next",
+      "org": "AES"
+    },
+    {
+      "name": "Travis Kavulla",
+      "role": "Vice president for regulatory affairs",
+      "org": "NRG Energy"
+    },
+    {
+      "name": "MJ Shiao",
+      "role": "Vice president of supply chain and manufacturing",
+      "org": "American Clean Power Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:07",
+      "title": "How big is the demand growth",
+      "summary": "The guests expect strong growth from data centers and manufacturing but warn that forecasts count the same projects more than once."
+    },
+    {
+      "at": "00:08:33",
+      "title": "Baseload or whatever scales",
+      "summary": "Data center load is flat, and Shelton argues that cost and scale favor batteries and solar now, with gas growing later."
+    },
+    {
+      "at": "00:13:53",
+      "title": "Keeping old plants open",
+      "summary": "Operators increasingly refuse retirements, and federal emergency powers could go further without adding capacity."
+    },
+    {
+      "at": "00:17:17",
+      "title": "Using existing gas plants and new contracts",
+      "summary": "Data centers may sign long unit-linked contracts, and batteries could raise the use of today's combined-cycle fleet."
+    },
+    {
+      "at": "00:19:26",
+      "title": "What co-location really means",
+      "summary": "Few want to leave the grid; the value is in congestion, existing sites and shared connection equipment."
+    },
+    {
+      "at": "00:25:42",
+      "title": "Tax credits in Congress",
+      "summary": "Shiao makes the case for keeping credits on grounds of manufacturing and Republican districts."
+    },
+    {
+      "at": "00:30:10",
+      "title": "Permitting",
+      "summary": "Kavulla expects a more careful approach that can survive in court; Congress is quiet."
+    },
+    {
+      "at": "00:37:40",
+      "title": "Who pays to stop retirements",
+      "summary": "Consumers or taxpayers would pay, and a federal no-retirement policy would look very different from current must-run contracts."
+    }
+  ],
+  "claims": [
+    {
+      "text": "An American Clean Power Association study projects US electricity demand growing about 35 to 40% by 2035 to 2040, from data centers, returning manufacturing and other large loads.",
+      "kind": "forecast",
+      "speaker": "MJ Shiao",
+      "at": "00:02:07",
+      "quote": "about 35 to 40 percent growth in uh electricity demand by 2035-2040",
+      "concepts": [
+        "Load Growth",
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers could add another 50 to 75 GW of US demand on top of earlier cloud growth, a range Shelton takes from others; AES says it holds over 8 GW of contract backlog with hyperscalers.",
+      "kind": "forecast",
+      "speaker": "Chris Shelton",
+      "at": "00:03:17",
+      "quote": "people are saying another, say, fifty to seventy-five gigs of demand of data centers",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High-end US load forecasts contain a lot of double counting: a data center developer may approach ten utilities within PJM, and each utility reports the inquiry in its own planning numbers.",
+      "kind": "mechanism",
+      "speaker": "Chris Shelton",
+      "at": "00:04:19",
+      "quote": "the higher ends of these have a lot of double counting in them",
+      "concepts": [
+        "Speculative Load",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Even if US demand projections come in at a quarter or a third of what is forecast, Kavulla says growth would still be robust.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:05:21",
+      "quote": "that'll still be a really robust pattern of growth",
+      "concepts": [
+        "Load Growth",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In April 2025 only one US grid operator, the New York ISO, published the name, location and start date of large load customers; elsewhere the pipeline was a black box that market participants paid consultants to estimate.",
+      "kind": "fact",
+      "speaker": "Travis Kavulla",
+      "at": "00:06:31",
+      "quote": "only one RTO, the New York ISO, actually reports",
+      "concepts": [
+        "Large Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Requiring capital commitments from large loads would weed out speculative projects and also assign grid connection costs to those who cause them; Kavulla sees the idea developing in Ohio, Indiana, West Virginia and Texas Senate Bill 6.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:06:31",
+      "quote": "a lot of this demand will be weeded out if you start sort of calling the question and asking for capital commitments",
+      "concepts": [
+        "Speculative Load",
+        "Large Load Tariff",
+        "Cost Causation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers run nearly flat because the capital in advanced chips is far larger than the energy cost, so owners want high utilization and flexibility is unlikely to make much economic sense for them.",
+      "kind": "mechanism",
+      "speaker": "Chris Shelton",
+      "at": "00:09:37",
+      "quote": "you want a good utilization on that investment. That's the fundamentals that's driving that flat shape",
+      "concepts": [
+        "Data Center",
+        "Load Flexibility",
+        "Data Center Utilization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US was building about 4 GW of gas plants and about 19 GW of batteries in 2025, according to Shelton, whose company develops batteries. The comparison is of power capacity and does not mention battery duration.",
+      "kind": "number",
+      "speaker": "Chris Shelton",
+      "at": "00:10:42",
+      "quote": "batteries were building about 19 gigs of batteries this year in the U.S.",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US interconnection queues held about 1,300 GW of solar, 1,000 GW of batteries and only about 60 GW of gas in April 2025, with some overlap between solar and batteries in hybrid projects.",
+      "kind": "number",
+      "speaker": "Chris Shelton",
+      "at": "00:11:48",
+      "quote": "it's 1,300 of solar, a thousand of battery, and about 60 of gas",
+      "concepts": [
+        "Interconnection Queue",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new gas project of about 4 GW in Pennsylvania was announced at over $2,200 per kW, against about $800 per kW for batteries after tariffs. Shelton sells batteries, and the comparison ignores fuel and how long each can run.",
+      "kind": "number",
+      "speaker": "Chris Shelton",
+      "at": "00:12:49",
+      "quote": "It's over $2,200 a kilowatt for that project",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Battery Energy Storage System",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CAISO and ERCOT have in recent years rejected essentially every attempt by a generator to retire, using reliability must-run rules, and MISO, SPP and increasingly PJM are moving the same way.",
+      "kind": "fact",
+      "speaker": "Travis Kavulla",
+      "at": "00:15:03",
+      "quote": "both of those markets have basically rejected every single attempt by any generator to retire",
+      "concepts": [
+        "Reliability Must-Run",
+        "Retirement Deferral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal Power Act Section 202(c) emergency orders, which last 90 days and can be renewed, could together with must-run tariffs keep practically any generator open, but they do not bring new investment.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:16:14",
+      "quote": "Those instruments, however, are ineffective at producing additional incremental investment in steel in the ground",
+      "concepts": [
+        "Reliability Must-Run",
+        "Stay-Open Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT reports in early 2025 forecast about 17.5 GW of storage and 30 GW of solar for 2029, alongside an uptick in gas, some of it developed by NRG, which serves about a fifth of ERCOT load.",
+      "kind": "number",
+      "speaker": "Travis Kavulla",
+      "at": "00:16:14",
+      "quote": "17 and a half gigawatts of storage and 30 gigawatts of solar",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long-term price certainty is hard to buy as a pure financial hedge, so Kavulla expects data centers to sign long contracts tied to a specific generator, at a premium that can justify new gas plants.",
+      "kind": "forecast",
+      "speaker": "Travis Kavulla",
+      "at": "00:17:17",
+      "quote": "I would expect to see data centers try to enter into these kind of relationships that have a generator either named in those agreements",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US combined-cycle fleet, about 300 GW at a capacity factor near 57%, could burn more gas quickly without new plants if batteries charge from it off peak, which would also move gas use away from peak hours.",
+      "kind": "mechanism",
+      "speaker": "Chris Shelton",
+      "at": "00:17:17",
+      "quote": "the capacity factor of that's about 57%",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Capacity Factor",
+        "Energy Arbitrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kavulla thinks no sensible data center would leave the grid and depend on a single generator; the main value of co-location is managing congestion risk and reusing industrial sites and connection equipment.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:20:29",
+      "quote": "the biggest value of co-location just is in terms of managing congestion risk on the energy system",
+      "concepts": [
+        "Co-Location",
+        "Off-Grid Data Center",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center interest in behind-the-meter power reflects a regulatory failure to connect customers on time; Kavulla's example is an Ohio utility that stopped signing data center agreements despite a tariff he says clearly applied to them.",
+      "kind": "opinion",
+      "speaker": "Travis Kavulla",
+      "at": "00:21:30",
+      "quote": "it bespeaks a regulatory failure to get front of the meter interconnections solved in a timely way by incumbent utilities",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center Moratorium",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New load can lower unit rates when it spreads the cost of shared utility infrastructure over more volume, although Shelton, whose company owns two utilities, adds that this is not true in every case.",
+      "kind": "mechanism",
+      "speaker": "Chris Shelton",
+      "at": "00:25:42",
+      "quote": "there's potential for downward rate pressure from increased volume",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Around 80% of the benefits of federal energy tax credits go to Republican congressional districts, by the clean power association's account, and US production of clean energy components has doubled in about two years.",
+      "kind": "number",
+      "speaker": "MJ Shiao",
+      "at": "00:26:49",
+      "quote": "around 80% of the benefits of the energy tax credits are happening in Republican districts across the U.S.",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US clean energy manufacturing needs both credits: those paid to factories to compete with imports, and those for project deployment, which create the demand factories sell into. Shiao says it is not yet necessarily competitive globally.",
+      "kind": "opinion",
+      "speaker": "MJ Shiao",
+      "at": "00:32:22",
+      "quote": "the tax credits that are going directly to manufacturers to ensure that they are competitive with foreign imports",
+      "concepts": [
+        "Investment Tax Credit",
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the federal government keeps a plant open that its owner wants to close, the cost usually falls on consumers or taxpayers, though Kavulla notes that even weak coal and oil plants were profitable to run in many markets in 2025.",
+      "kind": "mechanism",
+      "speaker": "Travis Kavulla",
+      "at": "00:37:40",
+      "quote": "The the answer to that is usually the same consumers or taxpayers",
+      "concepts": [
+        "Reliability Must-Run",
+        "Stay-Open Order",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Projected growth in US electricity demand by 2035 to 2040, trade group study",
+      "value": "35 to 40",
+      "unit": "percent",
+      "as_of": "2040",
+      "region": "United States",
+      "speaker": "MJ Shiao",
+      "at": "00:02:07"
+    },
+    {
+      "metric": "Additional data center demand, as cited by others",
+      "value": "50 to 75",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:03:17"
+    },
+    {
+      "metric": "AES contract backlog with hyperscalers",
+      "value": "over 8",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Chris Shelton",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Gas plant capacity being built this year",
+      "value": "about 4",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:10:42"
+    },
+    {
+      "metric": "Battery capacity being built this year",
+      "value": "about 19",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:10:42"
+    },
+    {
+      "metric": "Solar in interconnection queues",
+      "value": "about 1,300",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:11:48"
+    },
+    {
+      "metric": "Batteries in interconnection queues",
+      "value": "about 1,000",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:11:48"
+    },
+    {
+      "metric": "Gas in interconnection queues",
+      "value": "about 60",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:11:48"
+    },
+    {
+      "metric": "Cost of a planned gas project of about 4 GW in Pennsylvania",
+      "value": "over 2,200",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "Pennsylvania",
+      "speaker": "Chris Shelton",
+      "at": "00:12:49"
+    },
+    {
+      "metric": "Battery cost after tariffs, vendor estimate",
+      "value": "about 800",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:12:49"
+    },
+    {
+      "metric": "Storage forecast to be online in ERCOT",
+      "value": "17.5",
+      "unit": "GW",
+      "as_of": "2029",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:16:14"
+    },
+    {
+      "metric": "Solar forecast to be online in ERCOT",
+      "value": "30",
+      "unit": "GW",
+      "as_of": "2029",
+      "region": "ERCOT",
+      "speaker": "Travis Kavulla",
+      "at": "00:16:14"
+    },
+    {
+      "metric": "US combined-cycle gas capacity",
+      "value": "about 300",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:17:17"
+    },
+    {
+      "metric": "Capacity factor of the US combined-cycle fleet",
+      "value": "about 57",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Shelton",
+      "at": "00:17:17"
+    },
+    {
+      "metric": "Share of energy tax credit benefits in Republican districts, trade group figure",
+      "value": "around 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "MJ Shiao",
+      "at": "00:26:49"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask for money to size the queue",
+      "explanation": "When interest is free, inquiries multiply. A capital commitment works as a funnel that separates real projects from prospecting and, in the same step, assigns connection cost to the party that causes it.",
+      "speaker": "Travis Kavulla",
+      "at": "00:06:31"
+    },
+    {
+      "name": "Retention is not addition",
+      "explanation": "Emergency orders and must-run contracts can hold existing plants in service but cannot put new steel in the ground. Judge a reliability policy by which of the two problems it addresses.",
+      "speaker": "Travis Kavulla",
+      "at": "00:16:14"
+    },
+    {
+      "name": "Haircut the queue and compare",
+      "explanation": "Cut the interconnection queue by 90% and see whether what remains still exceeds expected demand. Shelton's remainder, 250 to 300 GW of solar and batteries, is several times his 75 GW of new data center load, though this compares nameplate capacity with flat load.",
+      "speaker": "Chris Shelton",
+      "at": "00:23:35"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "About 100 GW of batteries will be built in the United States in the four years from April 2025.",
+      "speaker": "Chris Shelton",
+      "at": "00:11:48",
+      "quote": "We should expect about a hundred gigs of batteries to be built in the next four years",
+      "deadline": "2029-04"
+    },
+    {
+      "text": "About 250 to 300 GW of batteries and solar together will be built in the United States in the four or five years from April 2025.",
+      "speaker": "Chris Shelton",
+      "at": "00:23:35",
+      "quote": "we're talking about 250, 300 gigs of battery and solar being built in the next four or five years",
+      "deadline": "2030-04"
+    },
+    {
+      "text": "The Trump administration will use its emergency authorities to try to restrain power plant retirements in the United States; Kavulla offers this as his assumption.",
+      "speaker": "Travis Kavulla",
+      "at": "00:15:03",
+      "quote": "under its emergency authorities, seek to restrain the retirement of any power generator in the United States",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What should supply round-the-clock data center load",
+      "position": "Scale and cost point to batteries and solar now, with gas growing later, even though the load itself is flat.",
+      "against": "The Trump administration's view, as Ed Crooks puts it, that baseload and dispatchable plants are needed",
+      "speaker": "Chris Shelton",
+      "at": "00:10:42"
+    },
+    {
+      "topic": "Whether a federal no-retirement policy would be new",
+      "position": "It would look very different from today, because must-run contracts have typically been temporary and used for transmission reliability violations.",
+      "against": "A fellow panelist, probably Chris Shelton, who says a mechanism already exists and works in every market",
+      "speaker": "Travis Kavulla",
+      "at": "00:39:50"
+    },
+    {
+      "topic": "Whether new load raises rates for others",
+      "position": "Fears are overblown, since more volume over shared infrastructure can lower unit rates, though not in every case.",
+      "against": "Public and political concern, raised by Ed Crooks, that data center costs will fall on ratepayers",
+      "speaker": "Chris Shelton",
+      "at": "00:25:42"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Reshoring",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Speculative Load",
+    "Long-Term Load Forecast",
+    "Large Load",
+    "Load Interconnection Queue",
+    "Large Load Tariff",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Cost Causation",
+    "Load Flexibility",
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Interconnection Queue",
+    "Affected System Study",
+    "Overnight Capital Cost",
+    "Combined-Cycle Gas Turbine",
+    "Capacity Factor",
+    "Reliability Must-Run",
+    "Stay-Open Order",
+    "Retirement Deferral",
+    "Planned Coal Retirement",
+    "Power Purchase Agreement",
+    "Co-Location",
+    "Off-Grid Data Center",
+    "Behind-the-Meter Generation",
+    "Data Center Moratorium",
+    "Investment Tax Credit",
+    "Production Tax Credit"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "AES Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Chris Shelton",
+      "kind": "person"
+    },
+    {
+      "name": "Travis Kavulla",
+      "kind": "person"
+    },
+    {
+      "name": "MJ Shiao",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act Section 202(c)",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Public Utilities Commission of Ohio",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "American Clean Power Association sponsored study of US electricity demand growth",
+      "author": "American Clean Power Association",
+      "at": "00:02:07"
+    }
+  ],
+  "open_questions": [
+    "How much of the 50 to 75 GW of expected data center demand is the same project counted at several utilities?",
+    "How would the comparison of batteries and gas change if it counted duration and accredited capacity instead of nameplate?",
+    "Could large loads and renewable projects be placed so that each reduces the other's grid upgrade costs, as Shelton suggests?",
+    "Who would sign and pay for must-run contracts under a federal no-retirement policy?",
+    "Will Congress keep the deployment credits that new US factories rely on for demand?"
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "episode_id": "energy-policy-now-2020-10-27-grid-forward-debate-has-electricity-deregulation",
+  "one_liner": "In a 2020 debate, a former Alberta regulator and a former Southern Company executive agree on wholesale competition and regulated wires, but split on residential retail choice and on whether markets bring enough capacity.",
+  "summary": "Andy Stone moderates a short formal debate on whether electricity deregulation leads to better community outcomes. Mark Kolesar, former chairman of the Alberta Utilities Commission, argues yes. Competition gives incentives that regulation can only imitate, he says, and open wholesale markets have cut costs by billions of dollars a year. In US retail choice states about half of commercial and industrial customers had left the utility by a 2016 study, against 2.4% of residential customers. He puts the residential gap down to market design failures that can be fixed, and to households whose bills are too small to be worth the trouble of switching. Bruce Edelston, who spent 25 years at Southern Company, argues no. Electricity is a business affected with a public interest, he says, citing Munn v. Illinois, so states will always shape it, and full deregulation may be impossible. He supports wholesale energy competition but sees two weak points. Residential customers have gained little, with price declines due largely to fuel mix, and energy markets did not bring enough capacity, so capacity markets were added and now collide with state generation policy. The certainty of regulation costs more, he concedes, but works like insurance. On innovation he grants that regulated utilities may be slower. On volatility Kolesar says fixed-price retail contracts move the risk to the retailer. On carbon pricing Edelston says it would still change dispatch and planning under regulation, while Kolesar says a price customers cannot see is only a tax. Both accept capacity markets in some form, and Edelston thinks regulated and restructured systems will probably converge. The planned audience poll failed, so there is no result.",
+  "why_it_matters": "It separates the parts of deregulation that even a former vertically integrated utility executive accepts from the parts still in dispute, which makes later arguments about capacity and retail choice easier to place. Each debater speaks from his own career, few sources are named, and the evidence dates from 2020 or earlier.",
+  "signal": 3,
+  "pillars": [
+    "wholesale-design",
+    "retail-affordability",
+    "capacity-adequacy",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Mark Kolesar",
+      "role": "Managing principal, former chairman of the Alberta Utilities Commission",
+      "org": "Kolesar Buchanan and Associates"
+    },
+    {
+      "name": "Bruce Edelston",
+      "role": "President, former vice president for energy policy at Southern Company",
+      "org": "Energy Policy Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0013",
+      "title": "The case for deregulation",
+      "summary": "Kolesar argues that competition lowers cost, that retail failures are fixable, and that self-supply makes competition unavoidable."
+    },
+    {
+      "at": "p0017",
+      "title": "The case against",
+      "summary": "Edelston argues that public interest keeps electricity political and that retail and capacity markets are the weak points."
+    },
+    {
+      "at": "p0022",
+      "title": "Why households do not switch",
+      "summary": "Savings are small relative to effort; Texas reached full switching only by removing the incumbent option."
+    },
+    {
+      "at": "p0026",
+      "title": "Which model innovates",
+      "summary": "Edelston points to resource planning, Kolesar to the lack of incentive without competition."
+    },
+    {
+      "at": "p0030",
+      "title": "Price volatility and low-income customers",
+      "summary": "Kolesar says retailers can absorb wholesale volatility through fixed-price contracts."
+    },
+    {
+      "at": "p0034",
+      "title": "Carbon pricing under regulation",
+      "summary": "The price would reach dispatch and planning, but the debaters differ on whether it works if customers do not see it."
+    },
+    {
+      "at": "p0037",
+      "title": "Closing statements",
+      "summary": "Edelston warns about long-term capacity; Kolesar says innovation is a discovery process that needs competition."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Kolesar says giving wholesale suppliers non-discriminatory access to transmission has cut the wholesale cost of electricity by billions of dollars a year in the US and elsewhere.",
+      "kind": "opinion",
+      "speaker": "Mark Kolesar",
+      "at": "p0013",
+      "quote": "reduced the wholesale cost of electricity by literally billions of dollars annually",
+      "concepts": [
+        "Electricity Restructuring",
+        "Organized Wholesale Market",
+        "Open Access Transmission Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In US markets with retail choice, about half of commercial and industrial consumers had chosen a non-utility supplier by 2016, against only about 2.4% of residential customers, according to a Christensen study cited by Kolesar.",
+      "kind": "number",
+      "speaker": "Mark Kolesar",
+      "at": "p0014",
+      "quote": "only about 2.4% of these customers were taking service from a new entrant",
+      "concepts": [
+        "Retail Choice",
+        "Competitive Retail Supplier",
+        "Customer Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low residential switching reflects small household savings relative to the effort of finding and understanding an alternative supplier, a point on which both debaters agree.",
+      "kind": "mechanism",
+      "speaker": "Bruce Edelston",
+      "at": "p0025",
+      "quote": "There probably are not enough savings to make it worthwhile for residential customers to shop for power unless they’re forced to",
+      "concepts": [
+        "Retail Choice",
+        "Customer Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas reached full residential use of competitive suppliers because incumbent suppliers were not allowed to keep serving customers, not because customers chose to shop.",
+      "kind": "mechanism",
+      "speaker": "Bruce Edelston",
+      "at": "p0025",
+      "quote": "the incumbent suppliers weren’t allowed to continue to provide service to any customers",
+      "concepts": [
+        "Retail Choice",
+        "Retail Electric Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Edelston says price reductions in restructured markets have come largely from fuel mix and not from retail competition, and that studies have not shown lower rates from retail choice.",
+      "kind": "opinion",
+      "speaker": "Bruce Edelston",
+      "at": "p0018",
+      "quote": "a lot of that has been due to fuel mix and not because of retail competition",
+      "concepts": [
+        "Retail Choice",
+        "Average Retail Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If wholesale competition already delivers the lowest generation price, retail suppliers add little for households, Edelston argues, and more efficient wholesale markets weaken the case for retail choice further.",
+      "kind": "opinion",
+      "speaker": "Bruce Edelston",
+      "at": "p0019",
+      "quote": "you have to ask the question, what additional value does retail competition or retail supply bring",
+      "concepts": [
+        "Retail Choice",
+        "Default Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators generally found that energy markets alone did not bring investment in new capacity, and after other rule changes built capacity markets that look about three years ahead in PJM.",
+      "kind": "mechanism",
+      "speaker": "Bruce Edelston",
+      "at": "p0019",
+      "quote": "energy markets alone don’t do the trick, and decided to build new capacity markets",
+      "concepts": [
+        "Capacity Market",
+        "Missing Money",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Capacity markets run into state policy because generation has environmental effects that states want to steer, and Edelston reads the Federal Power Act as leaving generating capacity decisions to the states while FERC oversees wholesale markets.",
+      "kind": "mechanism",
+      "speaker": "Bruce Edelston",
+      "at": "p0019",
+      "quote": "FERC has been dealing with trying to harmonize state capacity market decisions with federal wholesale markets",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Full deregulation of electricity is hard or impossible in Edelston's view because it is a business affected with a public interest, so state policy will keep shaping even restructured markets.",
+      "kind": "opinion",
+      "speaker": "Bruce Edelston",
+      "at": "p0017",
+      "quote": "the electricity markets are political, governed by policy of the states",
+      "concepts": [
+        "Electricity Restructuring",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Edelston concedes that the reliability certainty of regulated utilities costs more, and defends it as insurance that protects customers from the worst outcomes and bad decisions.",
+      "kind": "opinion",
+      "speaker": "Bruce Edelston",
+      "at": "p0020",
+      "quote": "to some extent regulation can be thought of as an insurance policy for customers",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Planning Reserve Margin",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retail competition can shield households from price volatility, Kolesar argues, because a fixed-price contract moves wholesale price risk from the customer to the retailer.",
+      "kind": "mechanism",
+      "speaker": "Mark Kolesar",
+      "at": "p0031",
+      "quote": "the retailer now absorbs all of the risk of market volatility",
+      "concepts": [
+        "Retail Choice",
+        "Retail Electric Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A carbon price would still reach regulated utilities through dispatch order and generation planning, though the signal may be less immediate than in restructured markets.",
+      "kind": "mechanism",
+      "speaker": "Bruce Edelston",
+      "at": "p0035",
+      "quote": "the price signals may not be as immediate in regulated markets, but I think they would still be there",
+      "concepts": [
+        "Carbon Price",
+        "Merit Order",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A carbon price that customers cannot see on their bill acts as a tax and does little to change demand, so a regulated utility would have to show it to them, Kolesar argues.",
+      "kind": "opinion",
+      "speaker": "Mark Kolesar",
+      "at": "p0036",
+      "quote": "it really just turns a carbon price into a form of taxation",
+      "concepts": [
+        "Carbon Price",
+        "Demand Response",
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retail entrants have generally been the ones to promote green energy products to set themselves apart, and incumbent utilities then followed, a benefit of retail competition that Kolesar says is often overlooked.",
+      "kind": "opinion",
+      "speaker": "Mark Kolesar",
+      "at": "p0015",
+      "quote": "New entrants have generally been the ones to promote green energy alternatives",
+      "concepts": [
+        "Retail Choice",
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Edelston supports wholesale competition and wider geographic dispatch, because the larger the area dispatched jointly, the lower the cost for customers.",
+      "kind": "mechanism",
+      "speaker": "Bruce Edelston",
+      "at": "p0038",
+      "quote": "the larger the area where joint dispatch or economic dispatch occurs, the lower the cost for customers",
+      "concepts": [
+        "Security-Constrained Economic Dispatch",
+        "Organized Wholesale Market"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of commercial and industrial consumers with a non-utility supplier in US retail choice markets",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2016",
+      "region": "US retail choice states",
+      "speaker": "Mark Kolesar",
+      "at": "p0014"
+    },
+    {
+      "metric": "Share of residential customers with a competitive supplier in US retail choice markets",
+      "value": "about 2.4",
+      "unit": "percent",
+      "as_of": "2016",
+      "region": "US retail choice states",
+      "speaker": "Mark Kolesar",
+      "at": "p0014"
+    },
+    {
+      "metric": "Forward period covered by PJM's capacity market",
+      "value": "about 3",
+      "unit": "years",
+      "as_of": "2020",
+      "region": "PJM",
+      "speaker": "Bruce Edelston",
+      "at": "p0019"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Four markets, not one",
+      "explanation": "Ask which part is being deregulated: wholesale energy, capacity, retail supply or wires. Agreement is wide on competitive energy and regulated wires, and most of the dispute sits in retail supply and capacity.",
+      "speaker": "Bruce Edelston",
+      "at": "p0018"
+    },
+    {
+      "name": "Innovation as discovery",
+      "explanation": "New products appear when a supplier has a reason to look for them. Without a rival, a utility may match an innovation once it exists but has little incentive to find it first.",
+      "speaker": "Mark Kolesar",
+      "at": "p0040"
+    },
+    {
+      "name": "Regulation as an insurance policy",
+      "explanation": "Cost-of-service regulation charges customers a premium for assured reserve margins. The question is not whether it costs more but whether the avoided worst case is worth the premium.",
+      "speaker": "Bruce Edelston",
+      "at": "p0020"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Restructured US markets will probably build very little long-term firm capacity, whether gas, hydrogen or nuclear.",
+      "speaker": "Bruce Edelston",
+      "at": "p0038",
+      "quote": "we’re probably not going to build very much fixed long term capacity in deregulated markets in the future",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Residential retail choice",
+      "position": "Its failures come from fixable market design, and all customers gain when incumbents must match new entrants.",
+      "against": "Bruce Edelston's view that households have seen little benefit and that retail suppliers add little value",
+      "speaker": "Mark Kolesar",
+      "at": "p0014"
+    },
+    {
+      "topic": "Whether markets secure enough capacity",
+      "position": "Relying on markets alone for firm capacity is a big gamble as renewables grow; some regulated solution is needed.",
+      "against": "The view that competitive markets will keep or build enough batteries and gas plants",
+      "speaker": "Bruce Edelston",
+      "at": "p0038"
+    },
+    {
+      "topic": "Innovation under regulation",
+      "position": "Without a genuine incentive, regulated utilities will not bring enough innovation.",
+      "against": "Bruce Edelston's view that resource planning makes regulated utilities adopt new technology, if somewhat more slowly",
+      "speaker": "Mark Kolesar",
+      "at": "p0029"
+    }
+  ],
+  "concepts": [
+    "Natural Monopoly",
+    "Electricity Restructuring",
+    "Organized Wholesale Market",
+    "Open Access Transmission Tariff",
+    "Retail Choice",
+    "Competitive Retail Supplier",
+    "Customer Inertia",
+    "Retail Electric Provider",
+    "Average Retail Price",
+    "Default Service",
+    "Capacity Market",
+    "Missing Money",
+    "Energy-Only Market",
+    "Federal-State Jurisdictional Divide",
+    "Cost-of-Service Regulation",
+    "Planning Reserve Margin",
+    "Vertically Integrated Utility",
+    "Carbon Price",
+    "Merit Order",
+    "Integrated Resource Plan",
+    "Demand Response",
+    "Dynamic Pricing",
+    "Voluntary Green Power Procurement",
+    "Security-Constrained Economic Dispatch"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Alberta Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "GridForward",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "Munn v. Illinois",
+      "kind": "law"
+    },
+    {
+      "name": "California Electricity Crisis",
+      "kind": "event"
+    },
+    {
+      "name": "Mark Kolesar",
+      "kind": "person"
+    },
+    {
+      "name": "Bruce Edelston",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Christensen study of retail choice in US electricity markets, 2016",
+      "author": "Christensen (spelled Christiansen in the transcript)",
+      "at": "p0014"
+    },
+    {
+      "kind": "paper",
+      "title": "Paper on innovation as a process of discovery",
+      "author": "Weissman and Pfaffenberger, as heard in the transcript",
+      "at": "p0040"
+    }
+  ],
+  "open_questions": [
+    "How much of the price decline in restructured markets came from cheap gas and how much from competition?",
+    "Would residential switching rise if time-of-use rates made the savings visible?",
+    "Can a capacity market respect state generation choices and still set a price that brings investment?",
+    "Did the convergence of regulated and restructured systems that Edelston expects take place after 2020?"
+  ]
+}

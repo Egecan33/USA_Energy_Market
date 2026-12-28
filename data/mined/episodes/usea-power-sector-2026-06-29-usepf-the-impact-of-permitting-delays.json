@@ -1,0 +1,443 @@
+{
+  "episode_id": "usea-power-sector-2026-06-29-usepf-the-impact-of-permitting-delays",
+  "one_liner": "A USEA and Energy Exemplar model of PJM finds that queue and permitting limits swap combined-cycle gas for simple-cycle units, front-load renewables, and lead to possible unserved energy, higher cost and higher CO2.",
+  "summary": "Will Polen of USEA and Rob Homer of Energy Exemplar present a joint modeling study of PJM at a USEA policy forum on May 12, 2026. The study uses Energy Exemplar's Plexos software over 20 years and compares three futures. The unconstrained case builds whatever is optimal, which Polen says is not realistic. The queue-constrained case may only build the roughly 1,440 projects already in the interconnection queue until about 2031 or 2032. The third case adds permitting delays drawn from historical completion data. All three use PJM's own demand forecast, which climbs steeply into the early 2030s. The visible difference in what gets built is small but important: the constrained cases shift from combined-cycle to simple-cycle gas, with solar and wind shares roughly unchanged. The bigger difference is timing. Firm capacity comes later and never fully catches up, while renewables are built first because they are quickest. Polen reports possible unserved energy from around 2036, about $100 million in the peak hour, and what he thinks is about $100 billion of extra system cost in the fully constrained case. Emissions rise too, because older units, reciprocating engines and oil-fired plants run more to cover the gap; Homer calls this the most surprising result. Both presenters stress limits: the model is zonal, largely leaves out transmission, covers one region, and relaxes the constraints late in the period. An EPRI modeler in the audience notices that batteries are missing from the build charts, which Homer puts down to a probable reporting oversight. Polen says USEA will take the results to policymakers and regulators as a case for permitting reform.",
+  "why_it_matters": "It gives a mechanism for how slow approvals can raise both cost and emissions: the market builds what is fastest rather than what is most efficient, and older plants fill the gap. Treat the figures as advocacy-grade and indicative. The study comes from a membership association and the vendor of the model, the main cost figure is stated with hesitation, transmission is mostly left out, and battery results were missing from the charts shown.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "generation",
+    "capacity-adequacy",
+    "regional-markets",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Will Polen",
+      "role": "Senior Director",
+      "org": "United States Energy Association"
+    },
+    {
+      "name": "Rob Homer",
+      "role": "Head of Solutions, Government Affairs and Public Policy",
+      "org": "Energy Exemplar"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:06",
+      "title": "Why USEA commissioned the study",
+      "summary": "Polen frames permitting as a driver of reliability, affordability, competitiveness and emissions, and calls the study indicative rather than exhaustive."
+    },
+    {
+      "at": "00:04:26",
+      "title": "Three energy futures",
+      "summary": "An unconstrained ideal is compared with a queue-constrained case and a case with both queue and permitting constraints."
+    },
+    {
+      "at": "00:07:53",
+      "title": "Method and assumptions",
+      "summary": "Homer explains the 20-year zonal Plexos model of PJM, its public data, candidate technologies and the way delays are applied."
+    },
+    {
+      "at": "00:15:22",
+      "title": "The demand forecast",
+      "summary": "The study adopts PJM's own 20-year forecast, steep into the early 2030s and then closer to historical growth."
+    },
+    {
+      "at": "00:17:30",
+      "title": "What gets built",
+      "summary": "Constraints shift new gas from combined cycle to simple cycle and delay firm capacity while renewables are front-loaded."
+    },
+    {
+      "at": "00:22:26",
+      "title": "Unserved energy, cost and emissions",
+      "summary": "The constrained case shows possible unserved energy from around 2036, higher system cost and higher CO2 emissions."
+    },
+    {
+      "at": "00:26:14",
+      "title": "Policy use and next steps",
+      "summary": "USEA plans to show the results to policymakers and may add transmission and other regions."
+    },
+    {
+      "at": "00:29:49",
+      "title": "Audience question on batteries",
+      "summary": "An EPRI modeler asks why batteries are missing from the build charts; Homer suspects a reporting oversight."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The USEA and Energy Exemplar study compares three PJM futures: an unconstrained least-cost build, a build limited by the interconnection queue, and a build limited by both the queue and permitting delays. Polen says the unconstrained case is an ideal and not realistic.",
+      "kind": "fact",
+      "speaker": "Will Polen",
+      "at": "00:04:26",
+      "quote": "It's a future where we can build whatever we want to",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the study's queue-constrained case, the model may build only the roughly 1,440 projects that were in PJM's interconnection queue when the work began, until about 2031 or 2032; after that it may expand freely again.",
+      "kind": "mechanism",
+      "speaker": "Rob Homer",
+      "at": "00:14:15",
+      "quote": "that's the 1440 some odd projects that existed in the interconnection queue",
+      "concepts": [
+        "Interconnection Queue",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The study's permitting delays are estimated from historical data: if a combined-cycle unit with a given projected date usually finished two or three months late, the model applies that slip, which also cuts how much can be built in a given year.",
+      "kind": "mechanism",
+      "speaker": "Rob Homer",
+      "at": "00:14:15",
+      "quote": "usually completes two months later or three months later",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Combined-Cycle Gas Turbine",
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The PJM permitting study is a zonal model focused on generation, so it does not really represent transmission constraints. The authors chose this to get indicative results faster.",
+      "kind": "fact",
+      "speaker": "Rob Homer",
+      "at": "00:08:54",
+      "quote": "it doesn't really represent the transmission constraints",
+      "concepts": [
+        "Zonal Model",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The study uses PJM's own 20-year demand forecast, which rises steeply into 2031 or 2032, perhaps to 2035, mostly because of AI data centers, and then returns to a shape closer to historical growth.",
+      "kind": "fact",
+      "speaker": "Rob Homer",
+      "at": "00:16:25",
+      "quote": "it starts to return back to a shape that's more consistent with historical demand growth",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the unconstrained PJM case, new capacity is 28% combined-cycle gas, 10% single-cycle gas, 54% solar and 8% wind.",
+      "kind": "number",
+      "speaker": "Rob Homer",
+      "at": "00:17:30",
+      "quote": "I'm gonna build 28% combined cycle",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Combined-Cycle Gas Turbine",
+        "Combustion Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Queue and permitting constraints shift PJM's modeled new gas build from combined-cycle to single-cycle units and add a little offshore wind, while solar and wind shares stay roughly the same. The cost is lost efficiency.",
+      "kind": "mechanism",
+      "speaker": "Rob Homer",
+      "at": "00:17:30",
+      "quote": "the big difference is gonna be the shift from my combined cycle generation to my single cycle",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When permitting is slow, the model picks what can be built fastest, so renewables are front-loaded and firm capacity arrives too late for the steep demand growth around 2030. Polen says the effect lasts because the market is making rushed decisions.",
+      "kind": "mechanism",
+      "speaker": "Will Polen",
+      "at": "00:19:47",
+      "quote": "in this case, it's front loading the renewables",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Load Growth",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the constrained PJM cases, firm capacity built never fully catches up with the unconstrained case over the 20-year study, with the largest concern from the end of the 2020s into the mid-2030s.",
+      "kind": "fact",
+      "speaker": "Will Polen",
+      "at": "00:21:05",
+      "quote": "The other two are more constrained and never catch up fully",
+      "concepts": [
+        "Resource Adequacy",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The study shows potential unserved energy in PJM from around 2036, which then falls because the modelers relaxed the constraints late in the period. Without that relaxation, Polen says, unserved energy would have been almost absurdly large.",
+      "kind": "forecast",
+      "speaker": "Will Polen",
+      "at": "00:22:26",
+      "quote": "there could potentially be unserved energy in the PJM market",
+      "concepts": [
+        "Expected Unserved Energy",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Polen puts the cost of unserved energy in the study's worst hour at about $100 million, correcting himself after first saying billion.",
+      "kind": "number",
+      "speaker": "Will Polen",
+      "at": "00:22:26",
+      "quote": "a hundred million I'm sorry I said billion a hundred million",
+      "concepts": [
+        "Expected Unserved Energy",
+        "Value of Lost Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Polen says he thinks the fully constrained build adds about $100 billion to PJM system cost, counting energy, ancillary services, demand response and unserved energy. He states it with hesitation and gives no time period.",
+      "kind": "number",
+      "speaker": "Will Polen",
+      "at": "00:22:26",
+      "quote": "I think it's a hundred billion dollars of additional cost",
+      "concepts": [
+        "Energy Affordability",
+        "Expected Unserved Energy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Slower permitting raises modeled CO2 emissions in PJM even though carbon-free plants are built first, because they cannot meet demand and older units, reciprocating engines and oil-fired plants run longer than expected.",
+      "kind": "mechanism",
+      "speaker": "Will Polen",
+      "at": "00:25:09",
+      "quote": "older generation units that are running longer than we expected",
+      "concepts": [
+        "Load Growth",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Homer says the emissions result surprised people who saw the study most: they expected that building less would lower emissions, but the need for reliability means burning whatever is available to keep the lights on.",
+      "kind": "opinion",
+      "speaker": "Rob Homer",
+      "at": "00:27:25",
+      "quote": "we figured if we built less then emissions would be better",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries were missing from the study's new-build charts. Homer, asked by an EPRI modeler, called it probably a reporting oversight and guessed that battery build in the constrained cases was perhaps 10 to 15% lower.",
+      "kind": "fact",
+      "speaker": "Rob Homer",
+      "at": "00:29:49",
+      "quote": "So that's probably just an oversight on the reporting side of things",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Study horizon",
+      "value": "20",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Rob Homer",
+      "at": "00:08:54"
+    },
+    {
+      "metric": "Projects in the PJM interconnection queue when the study began",
+      "value": "about 1,440",
+      "unit": "projects",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Rob Homer",
+      "at": "00:14:15"
+    },
+    {
+      "metric": "Combined-cycle share of new build, unconstrained case (modeled)",
+      "value": "28",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Rob Homer",
+      "at": "00:17:30"
+    },
+    {
+      "metric": "Single-cycle share of new build, unconstrained case (modeled)",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Rob Homer",
+      "at": "00:17:30"
+    },
+    {
+      "metric": "Solar share of new build, unconstrained case (modeled)",
+      "value": "54",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Rob Homer",
+      "at": "00:17:30"
+    },
+    {
+      "metric": "Wind share of new build, unconstrained case (modeled)",
+      "value": "8",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Rob Homer",
+      "at": "00:17:30"
+    },
+    {
+      "metric": "Cost of unserved energy in the peak hour (modeled)",
+      "value": "about 100 million",
+      "unit": "$",
+      "as_of": "2036",
+      "region": "PJM",
+      "speaker": "Will Polen",
+      "at": "00:22:26"
+    },
+    {
+      "metric": "Additional system cost of the fully constrained build (modeled, stated with hesitation, period not given)",
+      "value": "about 100 billion",
+      "unit": "$",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Will Polen",
+      "at": "00:22:26"
+    },
+    {
+      "metric": "Affordability impact, fully constrained versus ideal case (metric not defined on air)",
+      "value": "almost 3",
+      "unit": "times",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Will Polen",
+      "at": "00:24:08"
+    },
+    {
+      "metric": "Reduction in battery build in constrained cases (off-the-cuff guess)",
+      "value": "10 to 15",
+      "unit": "percent",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Rob Homer",
+      "at": "00:30:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Rushed decisions lock in long-lived mistakes",
+      "explanation": "Generation investments are lumpy, long lasting and expensive. If approvals are slow while demand climbs, the choices made under pressure favor what can be built fastest, and the system carries their inefficiency for decades.",
+      "speaker": "Will Polen",
+      "at": "00:26:14"
+    },
+    {
+      "name": "Measure the distance from the unconstrained ideal",
+      "explanation": "Build a case with no constraints, accept that it will never happen, then add one real-world limit at a time. The gap between cases shows what each limit costs in capacity, money and emissions.",
+      "speaker": "Will Polen",
+      "at": "00:04:26"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Homer does not expect any new coal or nuclear plants to be built in PJM over the next 20 years, though he says it is possible.",
+      "speaker": "Rob Homer",
+      "at": "00:13:11",
+      "quote": "we don't expect that we're gonna build any new coal assets or nuclear assets within PJM over the next 20 years",
+      "deadline": "2046"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether building less lowers emissions",
+      "position": "In the PJM model, delayed building raises CO2 because old and oil-fired units run more to keep the lights on.",
+      "against": "The assumption, which Homer attributes to people shown the study, that building less would be better for emissions",
+      "speaker": "Rob Homer",
+      "at": "00:27:25"
+    }
+  ],
+  "concepts": [
+    "Capacity Expansion Model",
+    "Interconnection Queue",
+    "Zonal Model",
+    "Long-Term Load Forecast",
+    "Load Growth",
+    "Data Center",
+    "Combined-Cycle Gas Turbine",
+    "Combustion Turbine",
+    "Speed to Power",
+    "Resource Adequacy",
+    "Expected Unserved Energy",
+    "Value of Lost Load",
+    "Energy Affordability",
+    "Battery Energy Storage System"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to the laws and agency processes that approve energy infrastructure, meant to shorten reviews and make their outcome more certain.",
+      "aliases": [
+        "permitting regime reform"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "United States Energy Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Energy Exemplar",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Will Polen",
+      "kind": "person"
+    },
+    {
+      "name": "Rob Homer",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "USEA and Energy Exemplar study on permitting delays in the PJM market",
+      "author": "United States Energy Association and Energy Exemplar",
+      "at": "00:26:14"
+    }
+  ],
+  "open_questions": [
+    "How would the results change if transmission constraints were modeled?",
+    "What did the constrained cases build in batteries, and would storage have reduced the modeled unserved energy around 2036?",
+    "Over what period, and against which baseline, is the roughly $100 billion of extra system cost measured?",
+    "How much of the harm comes from the queue rule that only listed projects may be built until about 2031 or 2032, and how much from the added permitting delay?",
+    "What exactly does the near-tripling of the affordability impact measure?"
+  ]
+}

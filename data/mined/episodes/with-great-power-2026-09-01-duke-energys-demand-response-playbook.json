@@ -1,0 +1,480 @@
+{
+  "episode_id": "with-great-power-2026-09-01-duke-energys-demand-response-playbook",
+  "one_liner": "Duke Energy's demand response director treats customer batteries and appliances as a resource that needs daily upkeep like a power plant and is planned before new generation; data center flexibility is still at pilot stage.",
+  "summary": "Brian Lusher runs demand response at Duke Energy, so this is a utility manager describing his own programs, on a podcast produced by GridX, which sells rate software to utilities. He starts with batteries. Duke's residential battery control program has more than 6,000 customers and lets the utility discharge each battery up to 36 times a year. In August 2026 Duke opened a commercial version, filed as a full program with no end date and no participation cap but limited to 5 MW per site, because larger sites would need transmission and distribution studies. He says control of batteries under about 20 kW is a solved problem with several vendors, while larger ones must be tied into distribution and energy management systems without loading the customer with costly equipment. PowerPair, a North Carolina pilot, pays up to $9,000 upfront for solar plus storage and makes the customer choose between utility control and a time-of-use style rate. The utility control option filled up. Duke then pays a flat amount, $624 a year in his Powerwall 3 example, which is easy for customers to understand but leaves Duke with the risk that a battery does not perform. Across the company, demand response offers around 2,500 MW in summer and 2,000 MW in winter on a system of over 50 GW, and he says planners count efficiency and demand response before they look at generation. He credits steady work, including more than 80 field technicians. On data centers, he puts contract terms and upfront payments first and flexibility second, and describes pilot work on sending a curtailment signal down to the chip instead of opening a breaker.",
+  "why_it_matters": "It gives concrete design terms for a large utility's battery and demand response programs: event limits, payment levels, size limits and the share of the system they cover. Lusher reports customer interest and low opt-outs, but no cost-effectiveness result: he says that analysis and the third-party verification are still under way. The data center part is also at pilot stage, and he describes up to four separate parties per site who would have to agree to flexibility.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Brian Lusher",
+      "role": "Director of demand response",
+      "org": "Duke Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "How Lusher came to demand response",
+      "summary": "Energy policy lectures on YouTube led a mechanical engineer to Duke Energy."
+    },
+    {
+      "at": "00:03:30",
+      "title": "A battery program for commercial customers",
+      "summary": "Duke extends its residential battery control offer to business sites, up to 5 MW per site and with no overall cap."
+    },
+    {
+      "at": "00:05:47",
+      "title": "Program design and technical limits",
+      "summary": "Customer research comes first, then controls; small batteries are easy to integrate and larger ones are not."
+    },
+    {
+      "at": "00:08:56",
+      "title": "PowerPair: solar plus storage in North Carolina",
+      "summary": "An upfront incentive tied to either utility control or a time-of-use style rate, plus a flat yearly payment."
+    },
+    {
+      "at": "00:13:15",
+      "title": "Demand response in Duke's resource planning",
+      "summary": "Around 2,500 MW in summer, counted before new generation, and run as a permanent operation."
+    },
+    {
+      "at": "00:15:19",
+      "title": "Data center load and flexibility",
+      "summary": "Financial protection and engineering studies first, then pilots that curtail computing instead of cutting power."
+    },
+    {
+      "at": "00:18:42",
+      "title": "Community consent for large loads",
+      "summary": "Siting a data center is starting to need the same public process as siting a power plant."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Duke Energy's residential battery program has more than 6,000 customers and lets the utility signal each battery to discharge to the system up to 36 times a year.",
+      "kind": "number",
+      "speaker": "Brian Lusher",
+      "at": "00:03:30",
+      "quote": "asking that battery to discharge back to the system up to 36 times per year",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke Energy filed its commercial battery program, launched in August 2026, as a full program with no intended end date or participation cap; the 5 MW limit applies per site or customer, to avoid extending engineering studies into the network models.",
+      "kind": "fact",
+      "speaker": "Brian Lusher",
+      "at": "00:04:40",
+      "quote": "The five megawatts is really a limit on a per site or per customer basis",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many small devices spread over a grid are easy for utility control systems to handle, but a single controlled site of 100 or 200 MW would force the utility to account for the design of the transmission and distribution system around it.",
+      "kind": "mechanism",
+      "speaker": "Brian Lusher",
+      "at": "00:05:47",
+      "quote": "you need to factor in the transmission and distribution system design in those those regions as well",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lusher says utility control of batteries under about 20 kW, the residential size, has been figured out and is offered by several vendors, naming EnergyHub, Uplight and WeaveGrid, and he advises utilities to start there.",
+      "kind": "opinion",
+      "speaker": "Brian Lusher",
+      "at": "00:06:53",
+      "quote": "the space around less than 20 kilowatts, for example, um, that aligns with the residential space, that has been figured out",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Larger customer batteries have to be tied into the utility's distribution management system and the energy management system used by transmission operators, and Duke was still working through how to do that at different battery sizes in 2026.",
+      "kind": "mechanism",
+      "speaker": "Brian Lusher",
+      "at": "00:07:55",
+      "quote": "How does this tie into your energy management system that the transmission operators are using",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Control requirements for customer batteries involve a trade-off: the utility needs enough control for the device to have grid value, but demanding something like a $10,000 piece of equipment at each site would load the customer or the program with cost.",
+      "kind": "mechanism",
+      "speaker": "Brian Lusher",
+      "at": "00:07:55",
+      "quote": "requiring a $10,000 piece of equipment right at the grid edge on that customer site",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Duke's PowerPair pilot in North Carolina gave customers an upfront solar and storage incentive only if they either joined a utility battery control program or took a time-of-use style rate and ran the battery themselves.",
+      "kind": "fact",
+      "speaker": "Brian Lusher",
+      "at": "00:08:56",
+      "quote": "we required the customers who uh received that incentive to participate in either battery control programs",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When PowerPair customers in North Carolina could choose between utility control of the battery and a time-of-use style rate, the utility control option filled up quickly; Duke had capped it at 90% of program volume.",
+      "kind": "fact",
+      "speaker": "Brian Lusher",
+      "at": "00:10:03",
+      "quote": "we quickly saw that the utility control model filled up",
+      "concepts": [
+        "Direct Load Control",
+        "Time-of-Use Rate",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke's PowerPair pilot pays up to $9,000 per system upfront, $5,000 for the battery and $4,000 for solar, plus an ongoing payment that Lusher puts at $624 a year for a Tesla Powerwall 3 costing about $16,000 installed.",
+      "kind": "number",
+      "speaker": "Brian Lusher",
+      "at": "00:10:03",
+      "quote": "We're offering $624 a year for that customer to keep that battery connected to the system",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A flat yearly payment, not tied to individual battery performance, makes a virtual power plant offer easy for customers to judge and helps enrollment, but it leaves the utility with the risk that a battery does not show up when called.",
+      "kind": "mechanism",
+      "speaker": "Brian Lusher",
+      "at": "00:11:08",
+      "quote": "how much risk is there that that battery or that resource is not going to show up when you're doing flat incentive structures",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke's roughly 6,000 enrolled home batteries deliver over 50 MW measured as a one-hour value, but the utility usually runs them in two- and three-hour cycles.",
+      "kind": "number",
+      "speaker": "Brian Lusher",
+      "at": "00:11:08",
+      "quote": "over 50 megawatts of performance when you're looking at a one-hour value of that battery",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke Energy's demand response programs offered up to around 2,500 MW in summer and around 2,000 MW in winter in 2026, on a system with over 50 GW of total capacity.",
+      "kind": "number",
+      "speaker": "Brian Lusher",
+      "at": "00:13:15",
+      "quote": "2,500 megawatts in the summer, around 2,000 megawatts in the winter",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lusher says Duke's planners first count the energy efficiency and demand response they can bring on, and only then decide what generation to build for the remaining load growth.",
+      "kind": "fact",
+      "speaker": "Brian Lusher",
+      "at": "00:13:15",
+      "quote": "it's what energy efficiency, what demand response can we first bring on the system",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Demand Response",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Duke's test for scaling a demand response program is that customers want to join it and that it costs less than the system costs it avoids.",
+      "kind": "mechanism",
+      "speaker": "Brian Lusher",
+      "at": "00:14:19",
+      "quote": "cost effective programs that customers are interested in joining that are still below the avoided uh system costs",
+      "concepts": [
+        "Avoided Cost",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lusher argues demand response must be run as a permanent operation: Duke has over 80 technicians in the field every day connecting and reconnecting devices, and has run its programs in Florida since the 1980s and in the Carolinas and Midwest since the early 2000s.",
+      "kind": "fact",
+      "speaker": "Brian Lusher",
+      "at": "00:14:19",
+      "quote": "We have over 80 technicians that are out in the field every single day",
+      "concepts": [
+        "Direct Load Control",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Before flexibility is discussed, Duke deals with two data center risks, that the load arrives and that it does not, by requiring contract terms or upfront payments that capture upgrade costs before construction starts.",
+      "kind": "mechanism",
+      "speaker": "Brian Lusher",
+      "at": "00:16:34",
+      "quote": "requiring a mix of contract terms or upfront payments from those customers",
+      "concepts": [
+        "Large Load Tariff",
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke is piloting, with startups including one named as Mercury Computing, a grid signal sent down to the chip level so that software decides which computing work to stop, instead of the utility opening a breaker as under interruptible rates.",
+      "kind": "fact",
+      "speaker": "Brian Lusher",
+      "at": "00:17:39",
+      "quote": "can you send a signal all the way down to the chip level to identify that there is a grid constraint",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center flexibility can require agreement from four parties at one site: the site owner, the owner of the racks and equipment, the cloud provider and the end software product.",
+      "kind": "mechanism",
+      "speaker": "Brian Lusher",
+      "at": "00:18:42",
+      "quote": "it's not one customer, it's four customers that you're interacting with in the flexibility space",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke had not historically needed to treat the siting of a large load like the siting of a power plant, but Lusher says that approach is starting to be required and that the decision is the community's right.",
+      "kind": "opinion",
+      "speaker": "Brian Lusher",
+      "at": "00:19:43",
+      "quote": "we're starting to see that that approach is required",
+      "concepts": [
+        "Large Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Customers in Duke's residential battery program",
+      "value": "over 6,000",
+      "unit": "customers",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brian Lusher",
+      "at": "00:03:30"
+    },
+    {
+      "metric": "Maximum battery discharge events per year",
+      "value": "36",
+      "unit": "events/year",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brian Lusher",
+      "at": "00:03:30"
+    },
+    {
+      "metric": "Size limit per site in the commercial battery program",
+      "value": "5",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brian Lusher",
+      "at": "00:04:40"
+    },
+    {
+      "metric": "PowerPair upfront incentive per system",
+      "value": "up to 9,000 (5,000 battery, 4,000 solar)",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "North Carolina",
+      "speaker": "Brian Lusher",
+      "at": "00:10:03"
+    },
+    {
+      "metric": "Yearly battery control payment, Tesla Powerwall 3 example",
+      "value": "624",
+      "unit": "$/year",
+      "as_of": "2026",
+      "region": "North Carolina",
+      "speaker": "Brian Lusher",
+      "at": "00:10:03"
+    },
+    {
+      "metric": "Installed cost of a Tesla Powerwall 3, as stated",
+      "value": "about 16,000",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "North Carolina",
+      "speaker": "Brian Lusher",
+      "at": "00:10:03"
+    },
+    {
+      "metric": "Output of enrolled home batteries, one-hour value",
+      "value": "over 50",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brian Lusher",
+      "at": "00:11:08"
+    },
+    {
+      "metric": "Duke demand response, summer",
+      "value": "up to around 2,500",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brian Lusher",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Duke demand response, winter",
+      "value": "around 2,000",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brian Lusher",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Duke Energy total system capacity",
+      "value": "over 50",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brian Lusher",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Field technicians for demand response programs",
+      "value": "over 80",
+      "unit": "technicians",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brian Lusher",
+      "at": "00:14:19"
+    },
+    {
+      "metric": "Duke electric service agreements with data centers, the host's recollection",
+      "value": "nearly 8",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Duke Energy territory",
+      "speaker": "Brad Langley",
+      "at": "00:15:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Demand response needs care and feeding like a power plant",
+      "explanation": "Lusher does not see customer resources as very different from generators on the system. They need daily staff, maintenance, new technology and constant performance measurement, and are not something a utility builds once and leaves.",
+      "speaker": "Brian Lusher",
+      "at": "00:15:19"
+    },
+    {
+      "name": "Two questions before flexibility",
+      "explanation": "For any large load, first settle what happens if it shows up after the utility has invested, and what happens if it does not. Only when both are covered by contract or payment does load flexibility become the next subject.",
+      "speaker": "Brian Lusher",
+      "at": "00:16:34"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Time-of-Use Rate",
+    "Behind-the-Meter Solar",
+    "Direct Load Control",
+    "Storage Duration",
+    "Integrated Resource Plan",
+    "Load Growth",
+    "Avoided Cost",
+    "Large Load Tariff",
+    "Speculative Load",
+    "Data Center",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Large Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "GridX",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "EnergyHub",
+      "kind": "company"
+    },
+    {
+      "name": "Uplight",
+      "kind": "company"
+    },
+    {
+      "name": "WeaveGrid",
+      "kind": "company"
+    },
+    {
+      "name": "Brian Lusher",
+      "kind": "person"
+    },
+    {
+      "name": "Brad Langley",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Is a flat $624 yearly payment the most cost-effective incentive? Lusher says Duke is still analyzing it.",
+    "What will the third-party verification of the battery events show about real performance per battery?",
+    "How will Duke connect multi-megawatt customer batteries to its distribution and energy management systems at acceptable cost?",
+    "Which of the four parties at a data center site would sign, and be paid for, a flexibility agreement?"
+  ]
+}

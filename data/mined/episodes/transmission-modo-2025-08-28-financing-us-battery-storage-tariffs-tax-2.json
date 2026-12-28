@@ -1,0 +1,641 @@
+{
+  "episode_id": "transmission-modo-2025-08-28-financing-us-battery-storage-tariffs-tax-2",
+  "one_liner": "GridStor chief Chris Taylor argues that batteries have competed away much of their own arbitrage in Texas and California, so contracts, safe-harbored tax credits and US-managed capital will decide which owners last.",
+  "summary": "Chris Taylor runs GridStor, a battery owner backed by a dedicated Goldman Sachs Asset Management fund, and speaks on August 14, 2025, just before expected Treasury guidance. He starts with the market. Arbitrage revenue in Texas and California has fallen sharply because so many batteries were built, which he calls a success for consumers and a loss for owners. GridStor therefore wants long-term contracts with utilities, large loads or traders, and only some merchant exposure. Data centers are the customers he favors: from seven years at Google he says they prize speed and certainty above all. New gas turbines are five years out on a good day, while he says batteries take nine months to build, and Meta and Google are already seeking storage directly. He then turns to the budget law of 2025. Batteries kept their tax credit where wind and solar face a near-term phase-out, but limits on Chinese supply matter, because he puts over 80% of LFP battery production in China. Firms with cash locked in credits early by ordering equipment tied to named projects, and he expects those without credits to lose on price. He calls this the great sorting and adds that foreign investors are pulling back faster than American ones. On operations he doubts that a large in-house trading desk is what makes a storage owner succeed. His less common views are to build near load, not beside wind and solar, to stay open on suppliers, to borrow less than wind and solar owners do, and to expect the Trump administration's energy goals to need batteries.",
+  "why_it_matters": "It is a storage owner's own account of why merchant revenue in the two largest US battery markets stopped being a safe basis for a platform of its size, and of how safe harboring is done in practice. The claims favor GridStor's position throughout: it holds US capital, has safe-harbored projects and sells batteries as the only near-term capacity. The statements on tax rules were made before the guidance came out and should be checked against it.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "federal-policy-tax",
+    "demand-load-growth",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Chris Taylor",
+      "role": "CEO",
+      "org": "GridStor"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "What GridStor is",
+      "summary": "A battery-only owner started in 2022 with Goldman Sachs Asset Management money, one site in California and one about to open in Texas."
+    },
+    {
+      "at": "00:04:36",
+      "title": "Markets and the case for contracts",
+      "summary": "Interconnection queues push it to buy projects, and falling arbitrage pushes it toward long-term contracts."
+    },
+    {
+      "at": "00:07:14",
+      "title": "Data centers as storage customers",
+      "summary": "Taylor draws on seven years at Google to explain why speed wins and how batteries could serve data centers on or off the grid."
+    },
+    {
+      "at": "00:15:28",
+      "title": "The budget law and safe harboring",
+      "summary": "Batteries fared better than wind and solar; he explains physical work, project-specific equipment and foreign supply limits."
+    },
+    {
+      "at": "00:22:00",
+      "title": "The great sorting",
+      "summary": "Policy shocks favor owners with cash, skill and US capital over those funded from abroad."
+    },
+    {
+      "at": "00:24:54",
+      "title": "Buying batteries and domestic content",
+      "summary": "Self-integration saves money, and cells remain the hard part to source in the US."
+    },
+    {
+      "at": "00:28:38",
+      "title": "Who should run the battery",
+      "summary": "GridStor tests outside optimizers and a trading house in place of a large in-house desk."
+    },
+    {
+      "at": "00:37:39",
+      "title": "Goleta, wildfire and battery safety",
+      "summary": "CAISO used the Goleta battery during the Mountain Fire; Taylor explains why most past battery fires involved other designs."
+    },
+    {
+      "at": "00:43:09",
+      "title": "Contrarian views",
+      "summary": "Build near load, avoid supplier lock-in, use less debt, and expect administration goals to pull storage along."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The arbitrage revenue available to batteries in Texas and California, however well they are run, fell sharply over the couple of years to August 2025 because so many batteries were built.",
+      "kind": "mechanism",
+      "speaker": "Chris Taylor",
+      "at": "00:05:36",
+      "quote": "How much revenue is there even theoretically to capture has declined quite substantially",
+      "concepts": [
+        "Energy Arbitrage",
+        "Merchant Storage",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Taylor credits batteries almost entirely for the lack of price spikes in Texas during the sustained heat of summer 2025. He gives no analysis for this on air.",
+      "kind": "opinion",
+      "speaker": "Chris Taylor",
+      "at": "00:05:36",
+      "quote": "batteries are the reason that you haven't seen price spikes",
+      "concepts": [
+        "Energy Arbitrage",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GridStor wants long-term contracts with utilities, industrial loads or trading firms for most of its revenue. It accepts some merchant exposure, but not as the bulk of income for a platform of its size.",
+      "kind": "opinion",
+      "speaker": "Chris Taylor",
+      "at": "00:07:14",
+      "quote": "having that be the bulk of your revenues for a a platform of our size doesn't seem like the right approach to us",
+      "concepts": [
+        "Tolling Agreement",
+        "Battery Toll",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Interconnection queues in PJM and MISO are so long that GridStor expects to enter those markets by buying advanced projects, not by starting new ones.",
+      "kind": "mechanism",
+      "speaker": "Chris Taylor",
+      "at": "00:04:36",
+      "quote": "we're likely to enter those markets through an M&A approach as opposed to Greenfield",
+      "concepts": [
+        "Interconnection Queue",
+        "Standalone Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center companies care more about speed and certainty than any other power buyer, says Taylor, who spent seven years at Google, and they have the credit to back large commitments made quickly.",
+      "kind": "opinion",
+      "speaker": "Chris Taylor",
+      "at": "00:09:12",
+      "quote": "they care much more about speed and certainty than anything else",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In August 2025 Taylor put a new gas turbine at five years out on a good day and a battery build at nine months, and so saw batteries plus something else as the only near-term source of new US capacity. He sells batteries.",
+      "kind": "opinion",
+      "speaker": "Chris Taylor",
+      "at": "00:11:01",
+      "quote": "batteries plus something else are really the only near-term source of of of uh of capacity",
+      "concepts": [
+        "Combustion Turbine",
+        "Speed to Power",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta and Google had both issued procurements aimed directly at battery storage by August 2025, which Taylor calls the first wave of broad hyperscaler requests for storage. He knew of no final deals.",
+      "kind": "fact",
+      "speaker": "Chris Taylor",
+      "at": "00:11:01",
+      "quote": "we've seen a procurement from Meta directly for batteries",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Battery Toll"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A hyperscaler can fund a grid battery through a three-way deal: the battery sits in the same utility area as the data center, the data center bears the added cost, and the contract passes through the local utility.",
+      "kind": "mechanism",
+      "speaker": "Chris Taylor",
+      "at": "00:13:01",
+      "quote": "it's probably a three-way deal where ultimately the data center is paying for that incremental cost",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Battery Toll",
+        "Load-Serving Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI data centers can swing by tens of megawatts up to 100 MW within seconds, and a battery on site can absorb those swings so that they do not reach the grid.",
+      "kind": "mechanism",
+      "speaker": "Chris Taylor",
+      "at": "00:14:12",
+      "quote": "You can see tens to 100 megawatt uh variations in in load in in seconds",
+      "concepts": [
+        "AI Training Workload",
+        "Behind-the-Meter Storage",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 budget law cut off wind and solar tax credits on a short timetable but kept them for batteries, for which the main issue is limits on Chinese supply. Taylor says over 80% of world LFP battery production is in China.",
+      "kind": "fact",
+      "speaker": "Chris Taylor",
+      "at": "00:15:28",
+      "quote": "80s something% of the production of LFP batteries is in China globally",
+      "concepts": [
+        "Investment Tax Credit",
+        "Prohibited Foreign Entity",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Developers can lock in a tax credit by having equipment built to a named project's specification, such as a main power transformer, documenting the factory work, and then continuing to advance that project toward completion.",
+      "kind": "mechanism",
+      "speaker": "Chris Taylor",
+      "at": "00:18:46",
+      "quote": "you can't just buy some equipment and do nothing else and and be safe",
+      "concepts": [
+        "Physical Work Test",
+        "Beginning of Construction",
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Starting site work early is often not a practical way to safe harbor a project, because permits can expire before a project that starts two years ahead is finished.",
+      "kind": "mechanism",
+      "speaker": "Chris Taylor",
+      "at": "00:18:46",
+      "quote": "you typically don't go get your permits 2 years before you plan to truly start",
+      "concepts": [
+        "Beginning of Construction",
+        "Physical Work Test"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Taylor expects storage owners holding safe-harbored credits of 30 or 40% to win against rivals without them, because projects without a credit cost more in the same market.",
+      "kind": "forecast",
+      "speaker": "Chris Taylor",
+      "at": "00:17:18",
+      "quote": "in a competitive marketplace those who have access to tax credits will will win",
+      "concepts": [
+        "Investment Tax Credit",
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US policy swings are splitting the storage industry by source of capital: Taylor sees foreign investors as more alarmed and under more pressure to leave the US than domestic ones. His own fund is managed in the US.",
+      "kind": "opinion",
+      "speaker": "Chris Taylor",
+      "at": "00:22:00",
+      "quote": "foreign investors are much more spooked and under much more political pressure to pull back from the US",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "GridStor bought a turnkey Tesla system for its first site, then bought DC blocks straight from BYD for its Texas site and did the integration itself, which Taylor says saves significant money at scale but needs a deep technical team.",
+      "kind": "fact",
+      "speaker": "Chris Taylor",
+      "at": "00:24:54",
+      "quote": "We procured those batteries directly um from BYD at a DC block configuration",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Cells are the hard part of a US-made battery system. Enclosures and inverters are easy to source at home, but cells were still mostly made overseas in August 2025, with LG's Michigan plant and AESC's in Tennessee as the main exceptions he names.",
+      "kind": "fact",
+      "speaker": "Chris Taylor",
+      "at": "00:26:40",
+      "quote": "The cell is really the piece that's mostly still made overseas",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US battery factories were planned on two tax credits at once, one that lets buyers pay more for domestic content and one paid to the manufacturer, so doubt about either undermines investments of over $1 billion.",
+      "kind": "mechanism",
+      "speaker": "Chris Taylor",
+      "at": "00:26:40",
+      "quote": "the economics of these factories assumed both",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Taylor doubts that the best storage owner is the one with the largest trading team. A service that runs 50 or 100 batteries sees more data than an owner of two, and under a toll the buyer decides the dispatch.",
+      "kind": "opinion",
+      "speaker": "Chris Taylor",
+      "at": "00:31:50",
+      "quote": "I'm not convinced that the key to being a successful best IP is to have the biggest and best trading and optimization team",
+      "concepts": [
+        "Optimization Agreement",
+        "Tolling Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fee-only battery optimizers are paid whether their advice is right or wrong, so for its Texas site GridStor chose a trading house that puts its own capital at risk in ERCOT.",
+      "kind": "mechanism",
+      "speaker": "Chris Taylor",
+      "at": "00:30:38",
+      "quote": "they're just getting paid a fee whether they're right or wrong",
+      "concepts": [
+        "Optimization Agreement",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During the Mountain Fire in California in 2024, CAISO took over dispatch of GridStor's 60 MW Goleta battery to keep power on in an area fed by a single high-voltage line from the south.",
+      "kind": "fact",
+      "speaker": "Chris Taylor",
+      "at": "00:38:42",
+      "quote": "they basically took over the operation of our Galita asset",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Local Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most past battery fires involved NMC cells, and most were in enclosed buildings, Taylor says. New sites like his use LFP cells in outdoor units spaced so that one failure should not spread.",
+      "kind": "fact",
+      "speaker": "Chris Taylor",
+      "at": "00:40:28",
+      "quote": "they are almost exclusively NMC chemistry versus LFP chemistry",
+      "concepts": [
+        "Thermal Runaway",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery is worth more near load than beside a wind or solar farm, in Taylor's view: it can charge when power is abundant and still deliver when the lines into the area are full.",
+      "kind": "opinion",
+      "speaker": "Chris Taylor",
+      "at": "00:43:09",
+      "quote": "you should go to where the demand is and you want to be on the right side of a transmission constraint",
+      "concepts": [
+        "Transmission Congestion",
+        "Standalone Storage",
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Borrowing as much as banks will lend suits wind and solar but may not suit merchant batteries, because uncertain revenue would leave lenders with a say in how the battery is run.",
+      "kind": "opinion",
+      "speaker": "Chris Taylor",
+      "at": "00:44:53",
+      "quote": "you basically got to operate your battery with a team of creditors",
+      "concepts": [
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "GridStor's Goleta battery, online since late 2023",
+      "value": "60",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Chris Taylor",
+      "at": "00:03:11"
+    },
+    {
+      "metric": "GridStor's Texas battery (Hidden Lakes), due online within weeks",
+      "value": "220",
+      "unit": "MW",
+      "as_of": "2025-08",
+      "region": "ERCOT",
+      "speaker": "Chris Taylor",
+      "at": "00:03:11"
+    },
+    {
+      "metric": "GridStor staff",
+      "value": "almost 50",
+      "unit": "people",
+      "as_of": "2025-08",
+      "region": "United States",
+      "speaker": "Chris Taylor",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Lead time for a new gas turbine, on a good day",
+      "value": "5",
+      "unit": "years",
+      "as_of": "2025-08",
+      "region": "United States",
+      "speaker": "Chris Taylor",
+      "at": "00:09:12"
+    },
+    {
+      "metric": "Time to build a battery project",
+      "value": "9",
+      "unit": "months",
+      "as_of": "2025-08",
+      "region": "United States",
+      "speaker": "Chris Taylor",
+      "at": "00:11:01"
+    },
+    {
+      "metric": "Tax credit behind a safe-harbored storage project",
+      "value": "30 or 40",
+      "unit": "percent",
+      "as_of": "2025-08",
+      "region": "United States",
+      "speaker": "Chris Taylor",
+      "at": "00:17:18"
+    },
+    {
+      "metric": "Share of LFP battery production in China",
+      "value": "over 80",
+      "unit": "percent",
+      "as_of": "2025-08",
+      "region": "World",
+      "speaker": "Chris Taylor",
+      "at": "00:15:28"
+    },
+    {
+      "metric": "Texas ancillary service revenue for batteries, offhand figure",
+      "value": "2",
+      "unit": "$/kW-month",
+      "as_of": "2025-08",
+      "region": "ERCOT",
+      "speaker": "Chris Taylor",
+      "at": "00:35:04"
+    },
+    {
+      "metric": "Load swings of AI data centers within seconds",
+      "value": "tens to 100",
+      "unit": "MW",
+      "as_of": "2025-08",
+      "region": null,
+      "speaker": "Chris Taylor",
+      "at": "00:14:12"
+    },
+    {
+      "metric": "Round-trip efficiency of batteries, as implied in a comparison with pumped hydro",
+      "value": "87",
+      "unit": "percent",
+      "as_of": "2025-08",
+      "region": null,
+      "speaker": "Chris Taylor",
+      "at": "00:43:09"
+    },
+    {
+      "metric": "Batteries built in California and Texas in a few years",
+      "value": "more than 10",
+      "unit": "GW",
+      "as_of": "2025-08",
+      "region": "California and Texas",
+      "speaker": "Chris Taylor",
+      "at": "00:36:12"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The fleet eats its own spread",
+      "explanation": "Each battery that charges in cheap hours and discharges in dear ones narrows the gap that pays it. A market can therefore be a success for consumers and a shrinking one for owners at the same time.",
+      "speaker": "Chris Taylor",
+      "at": "00:05:36"
+    },
+    {
+      "name": "Rent the skill until the market settles",
+      "explanation": "When winning strategies change every year, keep fixed cost low: use yearly service contracts that can be dropped, watch which provider adapts best, and build a team in house only if the exposure justifies it.",
+      "speaker": "Chris Taylor",
+      "at": "00:31:50"
+    },
+    {
+      "name": "Pick the outcome, not the rhetoric",
+      "explanation": "To judge policy risk, look at what an administration wants to achieve and which technologies that needs. Taylor reasons that AI, LNG and manufacturing goals all need electricity soon, which pulls storage along whatever is said about clean energy.",
+      "speaker": "Chris Taylor",
+      "at": "00:46:23"
+    },
+    {
+      "name": "The great sorting",
+      "explanation": "A policy shock does not hit an industry evenly. Firms with capital, procurement skill and tolerance for risk use it to secure an advantage, while thinly funded ones drop out, so fewer owners remain afterwards.",
+      "speaker": "Chris Taylor",
+      "at": "00:22:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Treasury guidance expected in August 2025 on start of construction will be much stricter for wind and solar and will say little about storage.",
+      "speaker": "Chris Taylor",
+      "at": "00:17:18",
+      "quote": "the rules will be much more ownorous for wind and solar and probably won't have much to say about about storage",
+      "deadline": "2025-08-31"
+    },
+    {
+      "text": "A deal will be signed or a project built in which a data center runs on its own islanded grid with a battery until it can connect to the main grid.",
+      "speaker": "Chris Taylor",
+      "at": "00:14:12",
+      "quote": "I will be shocked if that doesn't happen in the next couple of years",
+      "deadline": "2027-08"
+    },
+    {
+      "text": "No new nuclear capacity will arrive in the US before 2030.",
+      "speaker": "Chris Taylor",
+      "at": "00:11:01",
+      "quote": "But that's not happening between now and 2030",
+      "deadline": "2030-01-01"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Where to put batteries",
+      "position": "Put them near load, on the right side of transmission constraints.",
+      "against": "Developers who think storage should sit beside wind and solar farms",
+      "speaker": "Chris Taylor",
+      "at": "00:43:09"
+    },
+    {
+      "topic": "In-house trading",
+      "position": "Contract structuring adds more long-run value than a large trading and optimization team, and outside services keep improving.",
+      "against": "Early US storage owners that built in-house trading desks of about ten people",
+      "speaker": "Chris Taylor",
+      "at": "00:31:50"
+    },
+    {
+      "topic": "How much to borrow",
+      "position": "Taking every dollar of debt on offer is not smart for storage with uncertain merchant revenue.",
+      "against": "The wind and solar habit of using as much leverage as banks allow",
+      "speaker": "Chris Taylor",
+      "at": "00:44:53"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Standalone Storage",
+    "Energy Arbitrage",
+    "Merchant Storage",
+    "Ancillary Service Saturation",
+    "Scarcity Pricing",
+    "Tolling Agreement",
+    "Battery Toll",
+    "Interconnection Queue",
+    "Hyperscale Data Center",
+    "Data Center",
+    "AI Training Workload",
+    "Speed to Power",
+    "Combustion Turbine",
+    "Load-Serving Entity",
+    "Behind-the-Meter Storage",
+    "Investment Tax Credit",
+    "Prohibited Foreign Entity",
+    "Lithium Iron Phosphate Battery",
+    "Physical Work Test",
+    "Beginning of Construction",
+    "Safe-Harbored Pipeline",
+    "Domestic Content Bonus",
+    "Engineering Procurement and Construction Contract",
+    "Optimization Agreement",
+    "Thermal Runaway",
+    "Transmission Congestion",
+    "Co-Located Storage",
+    "Local Resource Adequacy"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "GridStor",
+      "kind": "company"
+    },
+    {
+      "name": "Chris Taylor",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    },
+    {
+      "name": "Goldman Sachs",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "BYD",
+      "kind": "company"
+    },
+    {
+      "name": "Fluence Energy",
+      "kind": "company"
+    },
+    {
+      "name": "LG Energy Solution",
+      "kind": "company"
+    },
+    {
+      "name": "AESC",
+      "kind": "company"
+    },
+    {
+      "name": "Jupiter Power",
+      "kind": "company"
+    },
+    {
+      "name": "Plus Power",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Mountain Fire",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Will hyperscalers sign storage contracts at the scale they reached for wind and solar, and who will carry the performance risk?",
+    "How many US storage owners hold enough safe-harbored equipment to build for several years without domestic cells?",
+    "Do outside optimizers in fact earn more per battery than in-house teams in ERCOT and CAISO?",
+    "What share of Texas's calm summer 2025 prices came from batteries, and what share from solar and demand?",
+    "Will US cell plants go ahead if the manufacturing credit changes again?"
+  ]
+}

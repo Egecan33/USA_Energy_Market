@@ -1,0 +1,531 @@
+{
+  "episode_id": "energy-capital-2026-03-26-texas-growth-is-running-into-power",
+  "one_liner": "Industrial customers' lawyer Katie Coleman argues that ERCOT's competitive generation market handles uncertain load forecasts better than regulated transmission does, and that data center entry fees may squeeze out factories.",
+  "summary": "Matt Boms interviews Katie Coleman, who represents large Texas industrial users. She says her clients want reliability first and cost second, since electricity is usually one of a manufacturer's top three production costs, and that fast interconnection has joined the list in the last decade. She corrects a common belief about demand response. By her estimate well over half of industrial sites can give little, often because they run almost flat out; perhaps 25 to 30% actively respond; and selling ancillary services only offsets a large power bill. Crypto miners made that behavior look extreme because power is nearly their only input. She then defends the energy-only market. Private owners carry the risk of building plants, customers pay a clearing price instead of plant costs, and administrative scarcity pricing answers the missing money theory. Winter Storm Uri, she says, was a failure of plants to perform and not of the amount of capacity. The harder problem is transmission, which customers still pay for. Load numbers are swollen because third-party developers race to secure powered land without being the final user. Senate Bill 6 asked for financial proof earlier, but serious data center developers are so insensitive to cost that large fees have not thinned the queue as expected. A pending rule to charge $100,000 per megawatt, non-refundable, could push traditional manufacturers out. Her clients do not want rules that discriminate by use, so size may become the dividing line. She also wants planning studies to give credit to loads that bring generation, and a period of stable rules after years of rapid change.",
+  "why_it_matters": "It shows a split inside the large-load category that aggregate queue figures hide: the fees that data center developers can absorb may drive away the industrial customers Texas already has. The unresolved rule on interconnection security and the missing planning credit for loads that bring generation are the two items to follow. Coleman speaks for industrial buyers, so her account of who profits from scarcity and who should post security reflects their interest.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "wholesale-design",
+    "transmission-interconnection",
+    "regional-markets",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Katie Coleman",
+      "role": "Managing partner of the Austin office; counsel to Texas Industrial Energy Consumers and the Texas Association of Manufacturers",
+      "org": "O'Melveny & Myers"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:15",
+      "title": "Two decades representing industrial users",
+      "summary": "Coleman describes a line of lawyers who have represented Texas industrial customers since the utility act of the 1970s."
+    },
+    {
+      "at": "00:06:32",
+      "title": "What large power users want",
+      "summary": "Reliability first, then cost and contract choice; quick and predictable interconnection is the newer demand."
+    },
+    {
+      "at": "00:10:57",
+      "title": "How industrial demand response works",
+      "summary": "Most sites run near full load and offer little; a minority sells reserves, joins ERS or reacts to price."
+    },
+    {
+      "at": "00:17:04",
+      "title": "Crypto, data centers and misread behavior",
+      "summary": "Crypto mining took ordinary price response to extremes and drew regulators' attention."
+    },
+    {
+      "at": "00:20:43",
+      "title": "Why the energy-only market works",
+      "summary": "Coleman compares cost-based regulation with clearing prices, and answers the Uri and missing money objections."
+    },
+    {
+      "at": "00:28:27",
+      "title": "Load forecasts and transmission risk",
+      "summary": "Third-party site developers inflate requests, and transmission must be planned on them at customers' risk."
+    },
+    {
+      "at": "00:30:53",
+      "title": "Senate Bill 6 and pay-to-play fees",
+      "summary": "Earlier financial proof removed naive speculators but not well-funded developers; proposed fees threaten manufacturers."
+    },
+    {
+      "at": "00:36:46",
+      "title": "Credit for bringing generation",
+      "summary": "ERCOT planning has no formal way to recognize generation that arrives with a load, though the commission has asked for one."
+    },
+    {
+      "at": "00:38:49",
+      "title": "A call for stability",
+      "summary": "After constant rule changes since Uri, investors need time to absorb what has been decided."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Electricity is typically one of the top three production costs for a Texas manufacturer and reaches up to 70% of production costs for some, according to Katie Coleman, who represents them.",
+      "kind": "number",
+      "speaker": "Katie Coleman",
+      "at": "00:06:32",
+      "quote": "typically one of the top three production costs. Often it’s number one or number two. And for some of our members, it’s up to 70 % of their production costs",
+      "concepts": [
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Getting a quick and predictable interconnection has become a priority for Texas industrial users in roughly the last ten years, because all transmission-voltage loads now compete for the same utility crews, capital and infrastructure.",
+      "kind": "mechanism",
+      "speaker": "Katie Coleman",
+      "at": "00:08:56",
+      "quote": "only so many utility resources, only so many crews, only so much capital",
+      "concepts": [
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Coleman estimates that well over 50% of Texas industrial sites can provide little demand response, since many run at 95% or more of their maximum demand and depend on uninterrupted supply.",
+      "kind": "number",
+      "speaker": "Katie Coleman",
+      "at": "00:10:57",
+      "quote": "I would say that is well over 50 % of industrial sites are in that category",
+      "concepts": [
+        "Demand Response",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coleman estimates that probably 25 to 30% of Texas industrial sites respond actively in ERCOT, by cutting usage when prices are high and expected to stay high or, with some overlap, by selling reserves or emergency response. She does not say if the figure covers price response alone.",
+      "kind": "number",
+      "speaker": "Katie Coleman",
+      "at": "00:13:23",
+      "quote": "I would say that’s probably like 25 to 30 % of industrial sites",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT load resources in responsive reserve must offer day-ahead and drop load within a few cycles of an instruction, while Emergency Response Service providers are contracted by season, are called less often and have longer to respond.",
+      "kind": "mechanism",
+      "speaker": "Katie Coleman",
+      "at": "00:13:23",
+      "quote": "ERS providers, they’re not called on as often. They’re contracted seasonally",
+      "concepts": [
+        "Responsive Reserve Service",
+        "Emergency Response Service",
+        "Load Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Industrial customers that sell ancillary services in ERCOT are offsetting power bills that can run to hundreds of millions of dollars a year; Coleman knows of no client that has made money on a net basis from it.",
+      "kind": "fact",
+      "speaker": "Katie Coleman",
+      "at": "00:13:23",
+      "quote": "I’m not aware of any client that has ever actually made money on a net basis providing ancillary services",
+      "concepts": [
+        "Ancillary Service",
+        "Demand Response",
+        "Load Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crypto miners respond to power prices more sharply than manufacturers because electricity is essentially their only input, while a manufacturer must weigh production quotas, feedstocks and penalty clauses in its sales contracts.",
+      "kind": "mechanism",
+      "speaker": "Katie Coleman",
+      "at": "00:17:04",
+      "quote": "The whole crypto business is basically converting electricity to cryptocurrency",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under cost-based regulation customers pay for a power plant and receive its energy at actual cost; in ERCOT's competitive model customers do not pay plant capital costs, but they pay a clearing price set by the most expensive unit running, and cheaper units keep the difference.",
+      "kind": "mechanism",
+      "speaker": "Katie Coleman",
+      "at": "00:20:43",
+      "quote": "whoever is the most expensive power plant that’s running, they set the price",
+      "concepts": [
+        "Energy-Only Market",
+        "Inframarginal Rent",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Coleman says forecasts of an ERCOT generation shortage have been made for 25 years and have not materialized, because private investors read market incentives better than regulators who cannot see more than a couple of years ahead.",
+      "kind": "opinion",
+      "speaker": "Katie Coleman",
+      "at": "00:23:03",
+      "quote": "We’re not going to have enough generation. It never materializes",
+      "concepts": [
+        "Energy-Only Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Administrative scarcity pricing answers the missing money problem in ERCOT: as the grid nears an emergency, prices are set far above any unit's cost, so units that can reliably perform in those hours earn what they need to invest.",
+      "kind": "mechanism",
+      "speaker": "Katie Coleman",
+      "at": "00:25:22",
+      "quote": "there’s actually administrative pricing that kicks in, that sets prices far above any unit’s actual cost",
+      "concepts": [
+        "Scarcity Pricing",
+        "Missing Money",
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coleman says Winter Storm Uri was a failure of generation to perform and not a lack of capacity, with about 50% of the Texas gas fleet on outage, a level no system is designed to ride through.",
+      "kind": "opinion",
+      "speaker": "Katie Coleman",
+      "at": "00:23:03",
+      "quote": "We had 50 % of our gas fleet was on outage",
+      "concepts": [
+        "Winter Storm Uri",
+        "Planning Reserve Margin",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas leaves the judgment of which load forecasts are real to private generation investors at their own risk, while regulated states must make that judgment for both power plants and transmission. Coleman expects this to be a growing advantage for Texas.",
+      "kind": "opinion",
+      "speaker": "Katie Coleman",
+      "at": "00:28:27",
+      "quote": "we’re allowing private capital providers to make those assessments about what they believe is real and build plants at their own risk",
+      "concepts": [
+        "Energy-Only Market",
+        "Long-Term Load Forecast",
+        "Merchant Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coleman thinks ERCOT's very large load request figures come from third-party developers racing to secure powered land for AI data centers. They are not the final customer, much remains to be done after an interconnection, and there is no proven indicator yet of which sites will be built.",
+      "kind": "mechanism",
+      "speaker": "Katie Coleman",
+      "at": "00:30:53",
+      "quote": "it’s this race to get powered land that I think is causing these huge numbers",
+      "concepts": [
+        "Powered Land",
+        "Speculative Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Senate Bill 6 required proof of financial means earlier in load interconnection, which deters unsophisticated speculators, but experienced data center developers will pay large fees and security, so the queue has not shrunk as people expected.",
+      "kind": "fact",
+      "speaker": "Katie Coleman",
+      "at": "00:30:53",
+      "quote": "we’ve seen an appetite to put up big application fees, big security",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load",
+        "Collateral Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A rule pending at the Texas commission in March 2026 would make a large load post a non-refundable $100,000 per megawatt to be studied and allocated interconnection capacity.",
+      "kind": "fact",
+      "speaker": "Katie Coleman",
+      "at": "00:33:14",
+      "quote": "you would have to post $100,000 per megawatt non-refundable security fee",
+      "concepts": [
+        "Large Load Interconnection",
+        "Collateral Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "High interconnection fees could push oil, gas and midstream companies out of Texas, since they may develop several sites above 75 MW each year and would tie up tens of millions of dollars annually while waiting three or four years for service.",
+      "kind": "opinion",
+      "speaker": "Katie Coleman",
+      "at": "00:33:14",
+      "quote": "the pay to play proposals are threatening to kind of push them out of the market",
+      "concepts": [
+        "Large Load Interconnection",
+        "Collateral Requirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Industrial customers have not asked for separate rules based on what the power is used for, but Coleman sees size as a possible dividing line, since many traditional manufacturing sites are 200 to 250 MW or less and not one or two gigawatts.",
+      "kind": "opinion",
+      "speaker": "Katie Coleman",
+      "at": "00:33:14",
+      "quote": "a lot of them are 200, 250 megawatts or less",
+      "concepts": [
+        "Large Load",
+        "Large Load Interconnection",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT planning has no formal way to give a large load credit for generation it brings: studies assume the load without the generation and the generation without the load. The commission has directed ERCOT to develop one.",
+      "kind": "fact",
+      "speaker": "Katie Coleman",
+      "at": "00:36:46",
+      "quote": "there’s not right now a formal way in the planning process to give a customer credit for that generation",
+      "concepts": [
+        "Large Load Interconnection",
+        "Co-Location",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas needs a period of stable market and transmission rate rules, because investment of any kind is hard to attract while interconnection batching, rate structure and wholesale pricing all change at once, Coleman argues.",
+      "kind": "opinion",
+      "speaker": "Katie Coleman",
+      "at": "00:38:49",
+      "quote": "It’s really hard to get investment of any kind in an environment that’s changing that rapidly",
+      "concepts": [
+        "Energy-Only Market",
+        "Batch Study"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Electricity share of production costs for some Texas manufacturers",
+      "value": "up to 70",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Katie Coleman",
+      "at": "00:06:32"
+    },
+    {
+      "metric": "Share of maximum demand used at any time by high load factor customers",
+      "value": "95 or more",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Katie Coleman",
+      "at": "00:10:57"
+    },
+    {
+      "metric": "Industrial sites able to provide little demand response, Coleman's estimate",
+      "value": "well over 50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Katie Coleman",
+      "at": "00:10:57"
+    },
+    {
+      "metric": "Industrial sites that actively respond, Coleman's estimate (may include sellers of reserves and emergency response)",
+      "value": "probably 25 to 30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Katie Coleman",
+      "at": "00:13:23"
+    },
+    {
+      "metric": "Texas gas fleet on outage during Winter Storm Uri",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Katie Coleman",
+      "at": "00:23:03"
+    },
+    {
+      "metric": "ERCOT reserve margin at the time of Uri, from memory and flagged as unchecked",
+      "value": "like 25",
+      "unit": "percent",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Katie Coleman",
+      "at": "00:23:03"
+    },
+    {
+      "metric": "Proposed non-refundable security to be studied and allocated capacity",
+      "value": "100,000",
+      "unit": "$/MW",
+      "as_of": "2026-03",
+      "region": "ERCOT",
+      "speaker": "Katie Coleman",
+      "at": "00:33:14"
+    },
+    {
+      "metric": "Large load size threshold that manufacturers may try to stay under",
+      "value": "75",
+      "unit": "MW",
+      "as_of": "2026-03",
+      "region": "ERCOT",
+      "speaker": "Katie Coleman",
+      "at": "00:33:14"
+    },
+    {
+      "metric": "Possible lead time on load interconnection",
+      "value": "three or four",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Katie Coleman",
+      "at": "00:33:14"
+    },
+    {
+      "metric": "Size of many traditional manufacturing sites",
+      "value": "200 to 250 or less",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Katie Coleman",
+      "at": "00:33:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Put forecast risk where someone can lose money on it",
+      "explanation": "When nobody knows how much load is real, assets built at private risk get sorted by investors, while assets built at customers' risk need a regulator to guess right. Ask of each new asset who loses if the forecast is wrong.",
+      "speaker": "Katie Coleman",
+      "at": "00:28:27"
+    },
+    {
+      "name": "A fee screens only those who feel it",
+      "explanation": "Raising the price of a queue position removes casual applicants, but it does not remove buyers for whom speed is worth far more than the fee. Past that point a higher fee mostly drives out smaller, cost-sensitive users.",
+      "speaker": "Katie Coleman",
+      "at": "00:30:53"
+    },
+    {
+      "name": "Curtailment is the price signal working",
+      "explanation": "A scarcity price exists to make someone stop using power. Treating a large user's response as profiteering misreads it, because the reduction lowers the chance of an outage for customers who cannot respond.",
+      "speaker": "Katie Coleman",
+      "at": "00:15:49"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "If the pending $100,000 per megawatt security rule is adopted, traditional manufacturers will possibly respond in two ways: sizing projects below 75 MW or looking outside Texas.",
+      "speaker": "Katie Coleman",
+      "at": "00:33:14",
+      "quote": "They’re going to try to get under that 75 megawatt threshold if they can. And they’re going to look elsewhere",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether large users profit from grid stress",
+      "position": "Ancillary service sales reduce a major cost and never leave an industrial customer ahead; the response is what the market is meant to produce.",
+      "against": "The narrative after Winter Storm Uri that large users profit from an unreliable grid",
+      "speaker": "Katie Coleman",
+      "at": "00:13:23"
+    },
+    {
+      "topic": "What Winter Storm Uri proved",
+      "position": "Uri exposed weatherization and performance failures and was not an indictment of the energy-only market.",
+      "against": "Critics who cite Uri as proof that the ERCOT market design is unreliable",
+      "speaker": "Katie Coleman",
+      "at": "00:25:22"
+    },
+    {
+      "topic": "The missing money problem",
+      "position": "Administrative scarcity pricing pays marginal units when they are needed, without fixed payments to generators for existing.",
+      "against": "The theory that the unit setting the price never recovers its capital cost in an energy-only market",
+      "speaker": "Katie Coleman",
+      "at": "00:25:22"
+    }
+  ],
+  "concepts": [
+    "Large Load",
+    "Large Load Interconnection",
+    "Speed to Power",
+    "Demand Response",
+    "Load Factor",
+    "Load Flexibility",
+    "Responsive Reserve Service",
+    "Emergency Response Service",
+    "Load Resource",
+    "Ancillary Service",
+    "Cryptocurrency Mining Load",
+    "Energy-Only Market",
+    "Inframarginal Rent",
+    "Cost-of-Service Regulation",
+    "Resource Adequacy",
+    "Scarcity Pricing",
+    "Missing Money",
+    "Winter Storm Uri",
+    "Planning Reserve Margin",
+    "Long-Term Load Forecast",
+    "Merchant Generation",
+    "Powered Land",
+    "Speculative Load",
+    "Load Interconnection Queue",
+    "Collateral Requirement",
+    "Data Center",
+    "Co-Location",
+    "Batch Study"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Industrial Energy Consumers",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas Association of Manufacturers",
+      "kind": "organization"
+    },
+    {
+      "name": "O'Melveny & Myers",
+      "kind": "company"
+    },
+    {
+      "name": "Katie Coleman",
+      "kind": "person"
+    },
+    {
+      "name": "Matt Boms",
+      "kind": "person"
+    },
+    {
+      "name": "Charles Griffey",
+      "kind": "person"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What signals reliably show that a data center site under development will be built and energized?",
+    "Can Texas set different interconnection terms by project size without discriminating by use of the power?",
+    "How will ERCOT credit generation that arrives with a load when either one could fail to appear?",
+    "How should transmission costs be shared if the load they were built for does not materialize?"
+  ]
+}

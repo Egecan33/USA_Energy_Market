@@ -1,0 +1,600 @@
+{
+  "episode_id": "volts-2024-12-20-the-promise-of-residential-vpps",
+  "one_liner": "Renew Home CEO Ben Brown argues that smart thermostats already in homes, not batteries or EVs, are the fastest way to gigawatt-scale virtual power plants, and points to a 1 GW deal with NRG in Texas.",
+  "summary": "David Roberts interviews Ben Brown, CEO of Renew Home, a company formed from Google's Nest Renew and OhmConnect, about its deal with NRG Energy to build a 1 GW residential virtual power plant (VPP) in Texas. The target is more than 600,000 homes, mostly with Nest and Vivint thermostats, and Brown says it costs a tenth of a gas plant. Roberts asks whether moving air conditioning in time is just demand response. Brown answers that a house is a thermal battery and that hundreds of thousands of homes together can follow the same load shapes as a power plant. His main argument is about scale and timing. Heating and cooling is half of home energy use, the devices are already installed and online, and EVs and storage will not grow fast enough in the next five years. Renew Home counts five million households and 3 GW of flexible capacity, though he concedes that part of it is not yet in programs where the grid can value it. Enrollment works, he says, when linking the utility account is a normal step of device setup, and he claims 70 to 80% engagement against the 3 to 5% utilities report. Roberts presses on data and lock-in, and doubts that click-through consent protects anyone. Brown points to opt-outs, transparency and the Matter standard, but defends some lock-in where a company subsidizes a battery. He wants regulators to let utilities count VPPs as accredited capacity, which FERC Order 2222 has not yet delivered everywhere. Small, constant adjustments can shape demand to variable supply, not only cut peaks. All performance figures come from the company, and Brown gives no average dollar saving for participants.",
+  "why_it_matters": "It sets out the thermostat-first case for VPPs, with numbers that can be checked later: 1 GW and 600,000 homes in Texas, and 3 GW of national capacity that is not fully in paid programs. It also shows what Brown wants from regulators, which is a clear way to accredit this capacity and to pay the customers who provide it. Brown sells this service, so the cost and enrollment claims need outside evidence.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "demand-load-growth",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Ben Brown",
+      "role": "CEO",
+      "org": "Renew Home"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "The NRG deal in Texas",
+      "summary": "A 1 GW VPP target built on more than 600,000 homes with smart thermostats, with EV chargers and batteries to follow."
+    },
+    {
+      "at": "p0011",
+      "title": "VPP or demand response",
+      "summary": "Roberts sees sophisticated demand response; Brown says the home is a thermal battery and scale makes it act like a plant."
+    },
+    {
+      "at": "p0028",
+      "title": "Why thermostats first",
+      "summary": "Heating and cooling is half of home energy use and the devices are already installed."
+    },
+    {
+      "at": "p0031",
+      "title": "Customer experience and enrollment",
+      "summary": "Enrollment is built into device setup, which Brown says lifts participation far above utility programs."
+    },
+    {
+      "at": "p0045",
+      "title": "Data, consent and lock-in",
+      "summary": "Roberts raises exploitation and lock-in; Brown points to customer control and open standards."
+    },
+    {
+      "at": "p0051",
+      "title": "Standards and state policy",
+      "summary": "Device standards are early and rules for paying households vary by state."
+    },
+    {
+      "at": "p0056",
+      "title": "Capacity shortage changes the politics",
+      "summary": "Fast load growth makes utilities, regulators and VPP companies look for the same thing."
+    },
+    {
+      "at": "p0081",
+      "title": "What comes after HVAC",
+      "summary": "Water heating next, then EVs and storage, which matter but will not reach scale as quickly."
+    },
+    {
+      "at": "p0100",
+      "title": "Where it can work",
+      "summary": "Direct market participation in Texas, California and New York, and utility contracts in vertically integrated states."
+    },
+    {
+      "at": "p0118",
+      "title": "From shifting to shaping demand",
+      "summary": "Billions of small automatic adjustments follow variable supply, and savings are meaningful but not quantified on average."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Renew Home and NRG Energy target more than 600,000 Texas homes for a 1 GW virtual power plant that starts with Nest and Vivint smart thermostats and will add EV chargers and batteries over time.",
+      "kind": "fact",
+      "speaker": "Ben Brown",
+      "at": "p0006",
+      "quote": "the target is over six hundred thousand homes across the state with predominantly smart thermostats",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Renew Home's CEO claims that it can build a virtual power plant at a tenth of the cost of a natural gas power plant. He gives no calculation, and his company sells the product.",
+      "kind": "number",
+      "speaker": "Ben Brown",
+      "at": "p0006",
+      "quote": "we can build a VPP at a tenth of the cost that it would build to a natural gas power plant",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A home works as a thermal battery: cooling or heating it earlier moves electricity use away from stressed hours, which Brown treats as equivalent to discharging a chemical battery.",
+      "kind": "mechanism",
+      "speaker": "Ben Brown",
+      "at": "p0012",
+      "quote": "the home is a large thermal battery, so it's really no different than an electric battery",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts argues that a thermostat-only virtual power plant is very sophisticated, scaled-up demand response, since it moves consumption but cannot store and export or generate electricity.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0015",
+      "quote": "it just looks to me like very sophisticated, very scaled-up demand response",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brown puts the potential of US home heating and cooling systems at 70 GW of flexible capacity across 80 million homes and calls it the biggest unused resource for a goal of 160 GW of virtual power plants in five to ten years.",
+      "kind": "number",
+      "speaker": "Ben Brown",
+      "at": "p0014",
+      "quote": "the 70 gigawatts of potential that exists across all the heating and cooling systems in the country across those eighty million homes",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most home batteries in virtual power plants do not export to the grid; they shift the home's own use behind the meter, so Brown sees less difference between batteries and thermostats than is often assumed.",
+      "kind": "mechanism",
+      "speaker": "Ben Brown",
+      "at": "p0018",
+      "quote": "Most batteries are about the behind-the-meter, giving back to the home and shifting",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heating, ventilation and air conditioning accounts for about half of home energy use, which is why a residential virtual power plant starts there.",
+      "kind": "number",
+      "speaker": "Ben Brown",
+      "at": "p0020",
+      "quote": "50% of energy usage in the home is related to HVAC",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renew Home says it works with five million US households that represent more than 3 GW of flexible capacity, through over 100 utility programs. These are the company's own figures.",
+      "kind": "number",
+      "speaker": "Ben Brown",
+      "at": "p0024",
+      "quote": "we already have five million households across the country that represent over three gigawatts of VPP capacity",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Part of Renew Home's 3 GW of flexible thermostat capacity is not yet enrolled in programs where the grid and local utilities can value it fully, although the households already take part in energy shifting.",
+      "kind": "number",
+      "speaker": "Ben Brown",
+      "at": "p0089",
+      "quote": "not all of those are enrolled directly into programs wherein they can provide the resources that the grid needs",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Making the link to a utility account a normal step of device setup raises participation: Brown claims 70 to 80% of households engage in energy shifting, and enrollment in utility programs far above the 3 to 5% utilities usually report.",
+      "kind": "number",
+      "speaker": "Ben Brown",
+      "at": "p0038",
+      "quote": "we've been able to get seventy or eighty percent of households engaged in energy shifting",
+      "concepts": [
+        "Customer Inertia",
+        "Demand Response"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Customer consent gives weak protection in home energy platforms, because nobody reads the terms and the company knows far more about the grid and the home than the customer does.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0047",
+      "quote": "I don't know that having the customer opt-in is all that much protection",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some customer lock-in is needed when a company or utility pays upfront for a battery that will serve in a virtual power plant for 10 to 15 years, because otherwise the subsidy cannot be recovered.",
+      "kind": "mechanism",
+      "speaker": "Ben Brown",
+      "at": "p0050",
+      "quote": "subsidize potentially to be able to enroll a battery in a VPP for ten or fifteen years",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State and regional regulators are not doing nearly enough to give households a clear way to be paid for taking part in virtual power plants.",
+      "kind": "opinion",
+      "speaker": "Ben Brown",
+      "at": "p0052",
+      "quote": "there's for sure not nearly enough being done on the state and regional level from a policy and regulator perspective",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts argues, and Brown agrees, that the power data centers want on the timescale they want it rules out new power plants, so existing flexible demand is the only resource fast enough.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0057",
+      "quote": "the timescale upon which they need it rules out everything except VPPs",
+      "concepts": [
+        "Speed to Power",
+        "Virtual Power Plant",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "EVs and home storage are not growing fast enough to give virtual power plants large scale within five years, so most of the capacity in that period has to come from heating, cooling and hot water.",
+      "kind": "forecast",
+      "speaker": "Ben Brown",
+      "at": "p0084",
+      "quote": "we're not growing fast enough on EVs and storage and the cost benefits of storage",
+      "concepts": [
+        "Virtual Power Plant",
+        "Electric Vehicle Charging Load",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A resource spread over hundreds of thousands of homes is redundant and can target local grid needs, and each home needs only a small change, which keeps customers in control and opt-outs low, according to Brown.",
+      "kind": "mechanism",
+      "speaker": "Ben Brown",
+      "at": "p0097",
+      "quote": "they can provide more localized grid value but also because they provide a massive amount of redundancy",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential virtual power plants use two business models: direct participation in wholesale or retail markets in Texas, California and New York, and contracts with utilities in vertically integrated regions that buy the capacity as they would from an independent power producer.",
+      "kind": "mechanism",
+      "speaker": "Ben Brown",
+      "at": "p0107",
+      "quote": "they'd be buying it similar to an independent power producer from another entity",
+      "concepts": [
+        "Virtual Power Plant",
+        "Retail Electric Provider",
+        "Independent Power Producer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC Order 2222 had not been fully set up across all US grid operators by the end of 2024, and Brown wants regulators to let a utility treat a residential virtual power plant as accredited capacity in its resource planning.",
+      "kind": "opinion",
+      "speaker": "Ben Brown",
+      "at": "p0109",
+      "quote": "especially with FERC 2222, it has not been completely set up and supported across all the different ISOs and RTOs",
+      "concepts": [
+        "Capacity Accreditation",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Renew Home's platform made three billion energy shifts in the past year, which may last only 15 or 30 minutes each, moving use away from expensive or dirtier hours instead of answering about ten critical events a year.",
+      "kind": "number",
+      "speaker": "Ben Brown",
+      "at": "p0121",
+      "quote": "last year our platform did three billion energy shifts",
+      "concepts": [
+        "Load Shaping",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renew Home tests whether customers notice its adjustments by checking that the usual rate of manual thermostat changes stays the same, which Brown compares to a randomized trial.",
+      "kind": "mechanism",
+      "speaker": "Ben Brown",
+      "at": "p0125",
+      "quote": "ensuring that the prevailing rate doesn't actually change",
+      "concepts": [
+        "Load Shaping",
+        "Direct Load Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With variable supply the ideal demand curve is not flat; it should respond to the real-time and expected needs of the grid.",
+      "kind": "opinion",
+      "speaker": "Ben Brown",
+      "at": "p0127",
+      "quote": "supply is variable and demand is the thing that you don't want it to be flat",
+      "concepts": [
+        "Load Shaping",
+        "Net Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brown says a smart thermostat saves 10 to 15% on home heating and cooling compared with an ordinary one. He gives no average figure for the extra savings from joining a virtual power plant.",
+      "kind": "number",
+      "speaker": "Ben Brown",
+      "at": "p0129",
+      "quote": "You're likely to save ten to fifteen percent on heating and cooling in your home versus not having it",
+      "concepts": [
+        "Residential Electric Bill",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Planned size of the Renew Home and NRG virtual power plant",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "Texas",
+      "speaker": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "metric": "Homes targeted for the Texas virtual power plant",
+      "value": "over 600,000",
+      "unit": "homes",
+      "as_of": "2024-12",
+      "region": "Texas",
+      "speaker": "Ben Brown",
+      "at": "p0006"
+    },
+    {
+      "metric": "Flexible capacity potential of home heating and cooling",
+      "value": "70",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0014"
+    },
+    {
+      "metric": "National goal for virtual power plants over five to ten years",
+      "value": "160",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0014"
+    },
+    {
+      "metric": "Households Renew Home works with, company figure",
+      "value": "5",
+      "unit": "million homes",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0024"
+    },
+    {
+      "metric": "Renew Home flexible capacity, company figure",
+      "value": "over 3",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0024"
+    },
+    {
+      "metric": "Share of home energy use from HVAC",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0020"
+    },
+    {
+      "metric": "Households engaged in energy shifting, company figure",
+      "value": "70 to 80",
+      "unit": "percent",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0038"
+    },
+    {
+      "metric": "Enrollment rate utilities usually report for such programs, as Brown describes it",
+      "value": "3 to 5",
+      "unit": "percent",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0038"
+    },
+    {
+      "metric": "Energy shifts made by the Renew Home platform in a year, company figure",
+      "value": "3",
+      "unit": "billion",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0121"
+    },
+    {
+      "metric": "Heating and cooling savings from a smart thermostat, company figure",
+      "value": "10 to 15",
+      "unit": "percent",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Ben Brown",
+      "at": "p0129"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Start with what is already installed",
+      "explanation": "A new grid resource scales fastest when the customer does not need to buy anything. Installed, connected devices with high energy use come first, and newer devices join as people adopt them.",
+      "speaker": "Ben Brown",
+      "at": "p0082"
+    },
+    {
+      "name": "Many small changes beat a few large ones",
+      "explanation": "With 50 homes each must change a lot, and with millions the same total needs a change nobody notices. Scale turns an annoying request into an invisible one, and failures degrade the resource gradually.",
+      "speaker": "David Roberts",
+      "at": "p0098"
+    },
+    {
+      "name": "Shape, do not only shift",
+      "explanation": "Old demand response moves a block of load away from a rare event. Automatic control lets demand follow supply all day in small steps, which is worth more as supply becomes variable.",
+      "speaker": "David Roberts",
+      "at": "p0118"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Over the next five years most of the meaningful growth in virtual power plants will come from HVAC and hot water, not EVs and storage.",
+      "speaker": "Ben Brown",
+      "at": "p0084",
+      "quote": "a lot of that has got to be coming from HVAC and hot water",
+      "deadline": "2029"
+    },
+    {
+      "text": "After about fifteen years of growth the US grid will have hundreds of gigawatts of flexible resource.",
+      "speaker": "Ben Brown",
+      "at": "p0135",
+      "quote": "we have hundreds of gigawatts of flexible resource across the grid",
+      "deadline": "2039"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Is a thermostat fleet a virtual power plant",
+      "position": "At a scale of hundreds of thousands of homes, managed thermostats create the same load shapes as a generation or storage asset.",
+      "against": "Roberts's view that without batteries it is only sophisticated demand response",
+      "speaker": "Ben Brown",
+      "at": "p0016"
+    },
+    {
+      "topic": "Whether opt-in protects customers",
+      "position": "Consent screens protect little, and intimate home data create a lasting temptation to misuse or sell.",
+      "against": "Brown's reliance on transparency, opt-in and customer control",
+      "speaker": "David Roberts",
+      "at": "p0047"
+    },
+    {
+      "topic": "Whether flexible load will erase its own arbitrage value",
+      "position": "Rising shares of variable supply keep creating new value for flexibility for a long time.",
+      "against": "Roberts's point that enough controllable load would leave nothing to arbitrage",
+      "speaker": "Ben Brown",
+      "at": "p0135"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Demand Response",
+    "Direct Load Control",
+    "Load Flexibility",
+    "Load Growth",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Electric Vehicle Charging Load",
+    "Electrification",
+    "Time-of-Use Rate",
+    "Capacity Accreditation",
+    "Retail Electric Provider",
+    "Independent Power Producer",
+    "Energy Arbitrage",
+    "Speed to Power",
+    "Net Load",
+    "Residential Electric Bill"
+  ],
+  "new_concepts": [
+    {
+      "name": "Load Shaping",
+      "definition": "Continuous small automatic adjustments of flexible demand so that the whole load curve follows grid conditions or prices, as opposed to calling a few large reductions on critical days.",
+      "aliases": [
+        "demand shaping",
+        "load-shaping"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Renew Home",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "OhmConnect",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Ben Brown",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Pathways to Commercial Liftoff: Virtual Power Plants",
+      "author": "US Department of Energy",
+      "at": "p0002"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode with Cory Doctorow on platforms and lock-in",
+      "author": "David Roberts",
+      "at": "p0045"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode with Base Power",
+      "author": "David Roberts",
+      "at": "p0132"
+    },
+    {
+      "kind": "report",
+      "title": "Renew Home position paper on scaling virtual power plants",
+      "author": "Renew Home",
+      "at": "p0084"
+    }
+  ],
+  "open_questions": [
+    "How much of the 1 GW Texas target was enrolled and tested during an ERCOT scarcity hour, and by when?",
+    "What does a participating household earn or save in dollars each year? Brown says it is meaningful but gives no average.",
+    "Brown says the company targets 50 GW by 2023, a year already past in this December 2024 episode. What is the real target year?",
+    "What accreditation would a thermostat fleet earn on a long winter morning, when homes lose heat quickly?",
+    "Can customers move their devices and data to another virtual power plant without losing benefits?"
+  ]
+}

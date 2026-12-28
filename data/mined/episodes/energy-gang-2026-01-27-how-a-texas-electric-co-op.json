@@ -1,0 +1,489 @@
+{
+  "episode_id": "energy-gang-2026-01-27-how-a-texas-electric-co-op",
+  "one_liner": "In an episode it sponsored, Rayburn Electric says Winter Storm Uri cost it almost $1 billion because its hedges were thin overnight, so it securitized the debt over 28 years and moved from market purchases to owning gas plants.",
+  "summary": "In an episode sponsored by Rayburn Electric Cooperative, Ed Crooks interviews its chief executive, David Naylor, and general counsel, Chris Anderson. Rayburn supplies wholesale power to four distribution co-ops near Dallas that serve about 625,000 Texans. In February 2021 it was hedged for only about half of its load. It was 80% covered in on-peak hours but 40% covered overnight, and regulators held the price at the $9,000/MWh cap through the night for about five days. The bill was almost $1 billion, three years of power cost. Rayburn chose not to pass it on at once and considered chapter 11. Instead it worked with the Texas legislature to allow the first securitization by a co-op, issuing triple-A bonds paid back over 28 years. Naylor says every creditor was paid and no member co-op had to raise rates for it. The second change was strategic. Before the storm, Rayburn saw owning generation as the riskier choice; afterward it saw relying on the market as riskier, because a load is a price taker while a plant earns revenue from the market when prices are high. It bought a 758 MW gas plant in July 2023 and is building 570 MW of gas peakers beside it. Naylor concedes that this swaps one set of risks for another: fuel supply, maintenance and a balance sheet that more than doubled. Some Texas utilities that owned plants were still hurt in the storm because the plants did not run. Rayburn expects 25% organic growth over five to ten years, and the data centers it is talking to could quadruple the load it serves.",
+  "why_it_matters": "It gives a rare breakdown of how a hedge book that looked sensible failed: cover was concentrated in the hours that are normally expensive, and the loss came in the hours that are normally cheap. It also shows a route a member-owned utility used to spread a price shock without equity investors. This is sponsored content in which Rayburn's own executives judge their own decisions, so the claims of success have no outside check, and the plant's purchase price is not given.",
+  "signal": 3,
+  "pillars": [
+    "utilities-finance",
+    "trading-risk",
+    "reliability-resilience",
+    "generation",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "David Naylor",
+      "role": "President and CEO",
+      "org": "Rayburn Electric Cooperative"
+    },
+    {
+      "name": "Chris Anderson",
+      "role": "General counsel",
+      "org": "Rayburn Electric Cooperative"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:20",
+      "title": "What a generation and transmission co-op is",
+      "summary": "Rayburn is a not-for-profit wholesale supplier owned by four distribution co-ops, whose own customers are their owners."
+    },
+    {
+      "at": "00:06:31",
+      "title": "Three years of cost in five days",
+      "summary": "Winter Storm Uri left Rayburn exposed at a capped price that held day and night, for a bill of almost $1 billion."
+    },
+    {
+      "at": "00:10:44",
+      "title": "Securitization instead of bankruptcy",
+      "summary": "Rayburn won a change in Texas law and issued triple-A bonds that spread the cost over 28 years."
+    },
+    {
+      "at": "00:15:00",
+      "title": "Why owning generation became the safer choice",
+      "summary": "The storm reversed Rayburn's view of whether plant ownership or market reliance carries more risk."
+    },
+    {
+      "at": "00:18:09",
+      "title": "Risk management and staffing",
+      "summary": "The co-op built an enterprise-wide risk program and grew from about 75 to over 100 employees."
+    },
+    {
+      "at": "00:22:29",
+      "title": "Buying the Rayburn Energy Station",
+      "summary": "As a buyer with its own load, Rayburn won a 758 MW gas plant and took on fuel, maintenance and balance sheet risk."
+    },
+    {
+      "at": "00:30:02",
+      "title": "Growth, data centers and a second plant",
+      "summary": "Organic growth of 25% brought forward a 570 MW peaking plant; data centers could quadruple the load."
+    },
+    {
+      "at": "00:34:33",
+      "title": "Affordability and member buy-in",
+      "summary": "Board members pay the bills themselves and review cost ranges with and without the new plant."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Rayburn Electric Cooperative incurred about three years of power costs, almost $1 billion, in the five days of Winter Storm Uri in February 2021.",
+      "kind": "number",
+      "speaker": "David Naylor",
+      "at": "00:06:31",
+      "quote": "We incurred three years of power cost in a five-day period",
+      "concepts": [
+        "Generation and Transmission Cooperative",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn's hedges failed in Winter Storm Uri by hour, not only by volume: it was about 80% covered on peak but 40% covered overnight, and the price stayed at the cap through the hours that are normally cheapest.",
+      "kind": "mechanism",
+      "speaker": "David Naylor",
+      "at": "00:08:36",
+      "quote": "we got hammered during those you know overnight hours that normally are when your prices are the lowest",
+      "concepts": [
+        "Hedge Ratio",
+        "System-Wide Offer Cap",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During Winter Storm Uri the ERCOT price cap was $9,000/MWh, or $9 per kWh, and the Texas utility commission kept prices at that cap for essentially five days.",
+      "kind": "fact",
+      "speaker": "David Naylor",
+      "at": "00:07:33",
+      "quote": "The market cap was $9,000 a megawatt-hour, so that's nine dollars a kilowatt-hour",
+      "concepts": [
+        "System-Wide Offer Cap",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rayburn considered chapter 11 bankruptcy after Winter Storm Uri but held the cost at its own level instead of passing it straight to member co-ops, then worked with the Texas legislature to allow a cooperative to securitize it.",
+      "kind": "fact",
+      "speaker": "David Naylor",
+      "at": "00:10:44",
+      "quote": "a chapter 11 bankruptcy was was on the table",
+      "concepts": [
+        "Ratepayer-Backed Securitization",
+        "Electric Cooperative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Securitization worked for Rayburn like a mortgage: it issued bonds to pay the power cost it owed at ERCOT, and spread repayment over 28 years.",
+      "kind": "mechanism",
+      "speaker": "David Naylor",
+      "at": "00:12:46",
+      "quote": "we were able to take those costs, spread them out over 28 years",
+      "concepts": [
+        "Ratepayer-Backed Securitization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn says it was the first US cooperative to securitize such costs, that its bonds were rated triple-A by Moody's, and that it paid everyone it owed in full.",
+      "kind": "fact",
+      "speaker": "David Naylor",
+      "at": "00:13:56",
+      "quote": "we were the first co-op in the nation to securitize",
+      "concepts": [
+        "Ratepayer-Backed Securitization",
+        "Electric Cooperative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "None of Rayburn's four member co-ops had to raise rates to absorb the Winter Storm Uri costs, which Naylor credits to the bonds, to other decisions that lowered power cost and to steps the members took themselves.",
+      "kind": "fact",
+      "speaker": "David Naylor",
+      "at": "00:13:56",
+      "quote": "none of our members had to raise their rates to accommodate these increased costs",
+      "concepts": [
+        "Energy Affordability",
+        "Electric Cooperative"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rayburn's view of risk reversed after Winter Storm Uri: owning generation in ERCOT had looked riskier than buying from the market, and afterward relying only on the market looked riskier.",
+      "kind": "opinion",
+      "speaker": "Chris Anderson",
+      "at": "00:15:00",
+      "quote": "it was more risky to rely on the market solely",
+      "concepts": [
+        "Natural Hedge",
+        "Generation and Transmission Cooperative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Owning a plant hedges a load-serving utility because it still buys its load at the market price but also earns that price on its generation, so high prices raise its cost and its revenue together.",
+      "kind": "mechanism",
+      "speaker": "David Naylor",
+      "at": "00:17:04",
+      "quote": "we're also now being able to sell and get the revenues from the market on that",
+      "concepts": [
+        "Natural Hedge",
+        "Load-Serving Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Before Winter Storm Uri, stable and low ERCOT prices gave little incentive to own generation, because an owner could not recover its cost, according to Rayburn.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "00:16:03",
+      "quote": "it just did not incentivize generation. You just couldn't recover your cost",
+      "concepts": [
+        "Missing Money"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Owning a plant replaces market risk with operating risk: some Texas utilities and co-ops that owned power plants were badly hurt in Winter Storm Uri because their plants did not run.",
+      "kind": "fact",
+      "speaker": "David Naylor",
+      "at": "00:25:46",
+      "quote": "They had power plants, but they didn't run",
+      "concepts": [
+        "Natural Hedge",
+        "Firm Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn believes it won the auction for its 758 MW gas plant because it priced the plant fairly and, as a load-serving entity, did not need market revenue to justify the asset, which made it a more certain counterparty.",
+      "kind": "opinion",
+      "speaker": "David Naylor",
+      "at": "00:23:35",
+      "quote": "we're load-serving entities, and so we don't have to worry about what's the market gonna do to justify the asset",
+      "concepts": [
+        "Load-Serving Entity",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rayburn is building a second gas plant of about 570 MW made up of ten peaking units, next to its combined-cycle plant, to serve load growth and reuse existing site infrastructure.",
+      "kind": "fact",
+      "speaker": "David Naylor",
+      "at": "00:32:30",
+      "quote": "we're talking about 570 megawatts of of these peaking units be 10 individual units",
+      "concepts": [
+        "Peaking Power Plant",
+        "Combustion Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn locked in turbines and transformers for its second gas plant in late 2024, giving it firm commitments for the key equipment.",
+      "kind": "fact",
+      "speaker": "David Naylor",
+      "at": "00:33:31",
+      "quote": "locked down the the turbines and the the transformers uh back in late uh 2024",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn's load is 90% residential today, and the data centers it is talking to would quadruple the load it serves if they come on board.",
+      "kind": "forecast",
+      "speaker": "David Naylor",
+      "at": "00:30:02",
+      "quote": "if the data centers that we're talking to come on board, I mean Rayburn is gonna as far as the loads served, we're gonna quadruple in size",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rayburn now shows its board a range of cost outcomes, with 5th and 95th percentiles for cases with and without its second gas plant, instead of a single expected value.",
+      "kind": "fact",
+      "speaker": "David Naylor",
+      "at": "00:34:33",
+      "quote": "we're looking at a stochastic analysis of where the fifth and ninety fifth percentiles",
+      "concepts": [
+        "Value at Risk"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Rayburn's Winter Storm Uri power cost",
+      "value": "almost 1 billion",
+      "unit": "$",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "David Naylor",
+      "at": "00:08:36"
+    },
+    {
+      "metric": "Share of Rayburn's load hedged during Winter Storm Uri, overall",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "David Naylor",
+      "at": "00:08:36"
+    },
+    {
+      "metric": "Share of Rayburn's load hedged in on-peak hours during Winter Storm Uri",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "David Naylor",
+      "at": "00:08:36"
+    },
+    {
+      "metric": "Share of Rayburn's load hedged in off-peak hours during Winter Storm Uri",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "David Naylor",
+      "at": "00:08:36"
+    },
+    {
+      "metric": "ERCOT market price cap during Winter Storm Uri",
+      "value": "9,000",
+      "unit": "$/MWh",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "David Naylor",
+      "at": "00:07:33"
+    },
+    {
+      "metric": "Repayment period of Rayburn's securitization bonds",
+      "value": "28",
+      "unit": "years",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "David Naylor",
+      "at": "00:12:46"
+    },
+    {
+      "metric": "Texans served through Rayburn's member co-ops",
+      "value": "roughly 625,000",
+      "unit": "people",
+      "as_of": "2026",
+      "region": "16 counties north and east of Dallas",
+      "speaker": "David Naylor",
+      "at": "00:05:28"
+    },
+    {
+      "metric": "Capacity of the Rayburn Energy Station, bought in July 2023",
+      "value": "758",
+      "unit": "MW",
+      "as_of": "2023-07",
+      "region": "ERCOT",
+      "speaker": "Ed Crooks",
+      "at": "00:22:29"
+    },
+    {
+      "metric": "Capacity of Rayburn's second gas plant, ten peaking units",
+      "value": "570",
+      "unit": "MW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "David Naylor",
+      "at": "00:32:30"
+    },
+    {
+      "metric": "Expected organic load growth over five to ten years, without data centers",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "Rayburn territory",
+      "speaker": "David Naylor",
+      "at": "00:30:02"
+    },
+    {
+      "metric": "Average annual growth in the Dallas area Rayburn serves, as stated",
+      "value": "10",
+      "unit": "percent/year",
+      "as_of": "2026-01",
+      "region": "Rayburn territory",
+      "speaker": "David Naylor",
+      "at": "00:30:02"
+    },
+    {
+      "metric": "Residential share of Rayburn's load",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "Rayburn territory",
+      "speaker": "David Naylor",
+      "at": "00:30:02"
+    },
+    {
+      "metric": "Rayburn's size before Winter Storm Uri, against over $1 billion in assets after buying generation",
+      "value": "about 400 million",
+      "unit": "$",
+      "as_of": "2021",
+      "region": "Texas",
+      "speaker": "David Naylor",
+      "at": "00:18:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Hedge the cheap hours too",
+      "explanation": "Cover concentrated in normally expensive hours looks efficient, but in a long scarcity event every hour can price at the cap. The loss then falls in the hours that were left open because they are usually cheap.",
+      "speaker": "David Naylor",
+      "at": "00:08:36"
+    },
+    {
+      "name": "Load is a price taker, a plant is not only that",
+      "explanation": "A buyer has no say in the market price. Owning generation gives it a position on the other side of the same price, at the cost of taking on fuel, maintenance and financing risk.",
+      "speaker": "David Naylor",
+      "at": "00:16:03"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Rayburn's organic load, without data centers, will grow by another 25% over the next five to ten years.",
+      "speaker": "David Naylor",
+      "at": "00:30:02",
+      "quote": "five to ten years, we're expecting another 25% growth on that",
+      "deadline": "2036"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether a co-op can do what investors do",
+      "position": "Cooperatives can securitize costs and win a power plant auction against private equity if they do not accept that it has never been done.",
+      "against": "People who said that a cooperative could not do these things",
+      "speaker": "David Naylor",
+      "at": "00:41:17"
+    }
+  ],
+  "concepts": [
+    "Generation and Transmission Cooperative",
+    "Electric Cooperative",
+    "Ratepayer-Backed Securitization",
+    "Hedge Ratio",
+    "Natural Hedge",
+    "System-Wide Offer Cap",
+    "Scarcity Pricing",
+    "Load-Serving Entity",
+    "Combined-Cycle Gas Turbine",
+    "Peaking Power Plant",
+    "Combustion Turbine",
+    "Slot Reservation Agreement",
+    "Firm Fuel",
+    "Missing Money",
+    "Value at Risk",
+    "Data Center",
+    "Load Growth",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Natural Hedge",
+      "definition": "An offset between two exposures a company already owns, such as a load-serving utility that also owns generation, so a high market price raises its cost and its revenue together.",
+      "aliases": [
+        "physical hedge",
+        "generation as a hedge"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Rayburn Electric Cooperative",
+      "kind": "company"
+    },
+    {
+      "name": "David Naylor",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Anderson",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Moody's Ratings",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Status Quo Is Not Company Policy",
+      "author": "David Naylor",
+      "at": "00:09:38"
+    }
+  ],
+  "open_questions": [
+    "What did Rayburn pay for the 758 MW plant, and how do its members' costs compare with a fully hedged contract alternative?",
+    "How would Rayburn finance and hedge a load four times larger if the data centers it is talking to arrive?",
+    "Could the member co-ops avoid rate increases if another storm hit while the 28-year bonds are still being repaid?",
+    "How does stated growth of 10% a year in the area fit with an expected 25% over five to ten years?"
+  ]
+}

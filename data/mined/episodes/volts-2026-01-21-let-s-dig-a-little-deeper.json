@@ -1,0 +1,571 @@
+{
+  "episode_id": "volts-2026-01-21-let-s-dig-a-little-deeper",
+  "one_liner": "EnergyHub's CEO ranks virtual power plants from Level 0 to Level 4. Most hover around Level 2; going further needs plant-grade telemetry, integration with utility systems and an agreed value for local relief.",
+  "summary": "David Roberts interviews Seth Frader-Thompson, founder and CEO of EnergyHub, whose software runs virtual power plants (VPPs) for utilities, about the company's maturity framework. The yardstick is the Huels test: could a grid operator tell a VPP from a power plant? Operators want visibility, schedulability and availability. Level 0 is one-way demand response. Level 1 adds data coming back, but the load drop fades over the event. Level 2 models each device and staggers signals to hold a flat or drawn shape. Level 3 would be automated and built into the utility's own workflow, and Level 4 would also relieve specific parts of the distribution grid. By Roberts's summary most programs hover around Level 2; some companies claim Level 3 control, and nowhere has a complete Level 4 system. Frader-Thompson says the gaps are mostly practical: slow data, vendor software limits, telemetry that is not yet as good as a plant's, and utility data feeds that are locked down for good security reasons. The harder gap is value. Lower levels are paid against the cost of a gas peaker, while nobody agrees what highly available or local capacity is worth, so utilities struggle to justify it to regulators. He expects pilots to supply data within a year or two. He argues against coordinating devices through price signals, saying successful large VPPs are concentrated in regulated US utility territory, and he praises bring-your-own-device programs and multi-year incentives such as Connected Solutions. Roberts pushes back that batteries may be doing the real work; Frader-Thompson answers that heating and cooling is still most of the load. EnergyHub reports about 3.5 GW today and a goal of 100 GW by 2035. His preference for a few utility-facing platforms matches what his company sells.",
+  "why_it_matters": "The levels give a way to question any VPP claim: does it hold a load shape, does it feed the utility's own dispatch tools, and can it target a substation or feeder? The interview also places the next obstacle in regulation as much as technology, because Level 3 and 4 services have no agreed price. The framework and nearly all the evidence come from the largest vendor in the field, as Roberts describes it, so it is not a neutral benchmark.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "regulation-institutions",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Seth Frader-Thompson",
+      "role": "Founder and CEO",
+      "org": "EnergyHub"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0007",
+      "title": "What EnergyHub runs today",
+      "summary": "About 2.5 million devices and 3.5 GW, mostly thermostats by count, usually in single-device programs."
+    },
+    {
+      "at": "p0021",
+      "title": "What operators need",
+      "summary": "Visibility, schedulability and availability are what separate an operational resource from a backup."
+    },
+    {
+      "at": "p0033",
+      "title": "The Huels test",
+      "summary": "A Turing-style test for VPPs, broken into levels modeled on autonomous driving."
+    },
+    {
+      "at": "p0045",
+      "title": "Levels 0 to 2",
+      "summary": "From one-way switches to shaped, multi-device load reductions."
+    },
+    {
+      "at": "p0067",
+      "title": "Levels 3 and 4",
+      "summary": "Integration into utility workflow and then support for the distribution grid, which no place has fully built."
+    },
+    {
+      "at": "p0090",
+      "title": "Eroding margins and distribution value",
+      "summary": "Electrification uses up design cushions, and shifting local peaks can delay equipment upgrades."
+    },
+    {
+      "at": "p0102",
+      "title": "Why higher levels are hard to pay for",
+      "summary": "There is no agreed value for local or highly available capacity, so regulators cannot easily approve it."
+    },
+    {
+      "at": "p0109",
+      "title": "Bring your own device or utility-built",
+      "summary": "Frader-Thompson prefers customer-owned devices to utility-installed hardware."
+    },
+    {
+      "at": "p0111",
+      "title": "The practical to-do list",
+      "summary": "Telemetry, dispatch speed, vendor software limits and secure utility data feeds."
+    },
+    {
+      "at": "p0124",
+      "title": "Price signals versus control",
+      "summary": "He argues that a few integrated platforms are simpler than price discovery and points to regulated US utilities."
+    },
+    {
+      "at": "p0135",
+      "title": "Advice to regulators",
+      "summary": "Set simple goals, allow value experiments at scale and guarantee multi-year revenue."
+    },
+    {
+      "at": "p0151",
+      "title": "Scale and data centers",
+      "summary": "A 100 GW goal by 2035 and talks with data center companies about funding VPPs."
+    }
+  ],
+  "claims": [
+    {
+      "text": "EnergyHub reached about 2.5 million connected devices after buying Resideo Grid Services in December 2025, which added 650,000 devices; by count the vast majority are thermostats.",
+      "kind": "number",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0008",
+      "quote": "they brought another 650,000 devices onto the platform",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most US virtual power plant programs use a single device type because regulators tend to fund utilities program by program, such as one smart thermostat program at a time.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0018",
+      "quote": "The vast majority are single DER programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities treat a virtual power plant as an operational resource only if they can see what is available now, schedule its ramp and hourly shape, and count on enough available hours; low availability still has value, but less.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0026",
+      "quote": "you need the ability to schedule it, you need to be able to give it a shape",
+      "concepts": [
+        "Virtual Power Plant",
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Huels test asks whether a virtual power plant could replace a conventional plant without the grid operator noticing. EnergyHub says no VPP needs to pass it fully to displace a peaker's dispatch.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0038",
+      "quote": "Could you replace a conventional power plant with a VPP and a grid operator can not tell the difference?",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sending one identical signal to thousands of thermostats gives a large load drop in the first hour that fades over hours two to four, because homes coast to the new set point and then start cooling again.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0058",
+      "quote": "a big load shed in the first hour that gradually decays in hours two, three, and four",
+      "concepts": [
+        "Demand Response",
+        "Direct Load Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A Level 2 VPP holds a flat or custom load shape by training a model of each device's response and then softening or staggering the signals; combining device types can stretch a four-hour event to six or eight hours.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0058",
+      "quote": "You train a model on what the behavior of each individual device is going to be in response to a signal",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Seth Frader-Thompson of EnergyHub does not think any VPP today is fully integrated into a utility's workflow, such as unit commitment, so even advanced ones are treated as an extra or as a demand-side tool.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0070",
+      "quote": "I don’t think there are VPPs that fully integrate into the utility’s workflow today",
+      "concepts": [
+        "Virtual Power Plant",
+        "Unit Commitment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EnergyHub's CEO knows of no VPP whose telemetry matches a power plant's; his own company cannot yet provide the 2- to 6-second data its framework calls for at Level 4.",
+      "kind": "fact",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0112",
+      "quote": "We can’t provide 2- to 6-second telemetry to provide a true real-time view",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A Level 4 VPP, which would support the distribution grid and the bulk system at once, exists nowhere in full, because it also needs a distribution grid able to signal where it is stressed.",
+      "kind": "fact",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0086",
+      "quote": "Nobody has the whole system in the world",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distribution grids were built with design margin in place of real-time control, and home electrification, rooftop solar, batteries and load growth have been using up that cushion for about 30 years.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0090",
+      "quote": "What we’ve been doing is eroding those cushions for the last 30 years",
+      "concepts": [
+        "Load Growth",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A VPP can put off a transformer or feeder upgrade by forecasting how the cars and air conditioners behind it will coincide and shifting some of that demand, so the local peak is lower or shorter; the CEO of EnergyHub sees a few years of delay as the minimum.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0094",
+      "quote": "You can bring that peak moment down and you can avoid an upgrade",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most physical grid limits are thermal, so hotter nights matter: equipment that relied on cooling overnight loses its safety margin when the temperature does not drop, as in recent Arizona summers.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0096",
+      "quote": "most of the limits we talk about in the physical grid are thermal limits",
+      "concepts": [
+        "Thermal Limit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lower-level VPPs are paid from a gas peaker's capital and operating cost, derated into dollars per kW-year for 60 to 80 hours a year. No agreed value exists for highly available or local capacity, so utilities cannot easily justify it to regulators.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0102",
+      "quote": "there isn’t a number that everybody agrees on what it’s worth",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant",
+        "Avoided Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Programs that enroll devices customers already bought scale far better than utility-installed hardware, which leaves the utility paying for equipment, truck visits and every fault, according to EnergyHub, whose business is built on that model.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0110",
+      "quote": "All the data shows that is vastly more scalable than a centrally planned version",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Much of what holds VPPs back is old vendor software: some partners may take 15 minutes instead of one to dispatch 200,000 devices, or allow only 100 device groups when one utility might need 5,000 to map its distribution grid.",
+      "kind": "mechanism",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0116",
+      "quote": "One utility might have 5,000 individual groups where we need to map the distribution grid to devices",
+      "concepts": [
+        "DER Aggregation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EnergyHub's CEO rejects price signals as the way to coordinate devices: the only large, successful VPPs he knows of are in the US and mostly in regulated utility territory, not in places with complex time-varying rates.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0128",
+      "quote": "If price signals were the solution, we would see it working",
+      "concepts": [
+        "Dynamic Pricing",
+        "Virtual Power Plant",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Regulators help VPPs most by giving utilities a simple megawatt goal, letting them test new value streams within large programs, and guaranteeing revenue for years, as the Northeast's Connected Solutions does for batteries at $250/kW-year for five years, says EnergyHub's CEO.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0138",
+      "quote": "There’s a five-year guaranteed revenue stream for any battery provider or any aggregator that gets involved",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries are the best-performing VPP resource, but heating and cooling is still most of the load in most parts of the US, so a VPP should control home batteries, vehicles and HVAC together, argues EnergyHub's CEO.",
+      "kind": "opinion",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0142",
+      "quote": "An HVAC system is still most of the load in most parts of the US",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EnergyHub's goal is 100 GW of virtual power plants by 2035, against roughly 3.5 to 4 GW in January 2026.",
+      "kind": "fact",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0154",
+      "quote": "the goal we’ve set for ourselves is 100 gigawatts by 2035 and we are today approaching 4 gigawatts",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EnergyHub says it is talking with data center companies about funding VPPs in the communities they join, which would add grid capacity and answer local anxiety about the projects.",
+      "kind": "fact",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0162",
+      "quote": "It’s an obvious win if you think about the level of community anxiety about these data centers",
+      "concepts": [
+        "Data Center",
+        "Virtual Power Plant",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Devices on EnergyHub's platform after the Resideo Grid Services purchase",
+      "value": "2.5 million",
+      "unit": "devices",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0008"
+    },
+    {
+      "metric": "Capacity managed by EnergyHub",
+      "value": "about 3,500",
+      "unit": "MW",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0012"
+    },
+    {
+      "metric": "Commercial and industrial share of EnergyHub's capacity",
+      "value": "maybe 20",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0012"
+    },
+    {
+      "metric": "Hours a year assumed for system-wide VPP capacity",
+      "value": "60 to 80",
+      "unit": "hours/year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0102"
+    },
+    {
+      "metric": "Telemetry interval needed for a true real-time view",
+      "value": "2 to 6",
+      "unit": "seconds",
+      "as_of": "2026-01",
+      "region": null,
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0112"
+    },
+    {
+      "metric": "Connected Solutions battery payment, guaranteed for five years",
+      "value": "250",
+      "unit": "$/kW-year",
+      "as_of": "2026-01",
+      "region": "Northeast",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0138"
+    },
+    {
+      "metric": "EnergyHub's VPP capacity goal",
+      "value": "100",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0154"
+    },
+    {
+      "metric": "Share of data center spending that could fund 100 GW of VPPs, as Roberts recalls a Piclo estimate",
+      "value": "3",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "David Roberts",
+      "at": "p0161"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The Huels test",
+      "explanation": "Judge a new resource by whether the operator could tell it from the plant it replaces. The test is pass or fail, so it is paired with levels that show how much value arrives before a full pass.",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0038"
+    },
+    {
+      "name": "VPP maturity levels",
+      "explanation": "Level 0 sends a signal and hopes, Level 1 gets data back, Level 2 holds a chosen load shape, Level 3 is automated inside the utility's workflow, and Level 4 also serves the distribution grid. Higher levels add kinds of avoided cost, from generation to distribution and grid services.",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0045"
+    },
+    {
+      "name": "Margin or control",
+      "explanation": "A grid can be run safely either by building spare capacity or by controlling load in real time. As electrification uses up the spare capacity, control becomes the alternative to rebuilding.",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0090"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Within a year or two, enough data will come out of utilities' locational VPP pilots to start feeding into regulatory and planning processes.",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0104",
+      "quote": "in the next year or two we will start to see enough data emerge",
+      "deadline": "2028-01"
+    },
+    {
+      "text": "Data center developers will fund VPPs in local communities, and it will take a couple of years for this to start happening at scale.",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0164",
+      "quote": "it is going to take a couple of years for that to start happening at scale",
+      "deadline": "2028"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Price signals or direct control for coordinating devices",
+      "position": "A few platforms tightly integrated with utility systems are simpler than price discovery, which would be too complex for consumers and would not give a plannable resource.",
+      "against": "Advocates of dynamic prices as the way to coordinate distributed devices",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0126"
+    },
+    {
+      "topic": "Whether device diversity matters or batteries do the work",
+      "position": "Heating and cooling is most of the load in most of the US, so it has to be controlled even where batteries are present.",
+      "against": "David Roberts's suggestion that batteries are the real workhorses and more of them could replace the rest",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0140"
+    },
+    {
+      "topic": "Whether utilities' refusal to share data blocks VPPs",
+      "position": "It is not a substantial barrier, and most utilities should not open operational data to many outside systems; a single trusted platform is the better design.",
+      "against": "The complaint, raised by Roberts, that VPPs cannot take off where utilities will not share smart meter data",
+      "speaker": "Seth Frader-Thompson",
+      "at": "p0124"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Direct Load Control",
+    "Load Flexibility",
+    "Behind-the-Meter Storage",
+    "Electric Vehicle Charging Load",
+    "Peaking Power Plant",
+    "Unit Commitment",
+    "Thermal Limit",
+    "Avoided Cost",
+    "Dynamic Pricing",
+    "Vertically Integrated Utility",
+    "Load Growth",
+    "Data Center",
+    "Large Load",
+    "Capacity Accreditation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Huels Test",
+      "definition": "EnergyHub's test of virtual power plant quality: whether a grid operator could tell the difference between a device fleet and a conventional power plant.",
+      "aliases": []
+    },
+    {
+      "name": "VPP Maturity Model",
+      "definition": "EnergyHub's scale from Level 0, one-way demand response, to Level 4, automated device fleets that support both the bulk system and the distribution grid.",
+      "aliases": [
+        "VPP levels",
+        "virtual power plant maturity model"
+      ]
+    },
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Software that monitors, forecasts and controls fleets of customer-sited devices and links them to a utility's operating systems.",
+      "aliases": [
+        "DERMS"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "EnergyHub",
+      "kind": "company"
+    },
+    {
+      "name": "Resideo Grid Services",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Arizona Public Service",
+      "kind": "company"
+    },
+    {
+      "name": "Eversource Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Piclo",
+      "kind": "company"
+    },
+    {
+      "name": "Demand Side Grid Support",
+      "kind": "law"
+    },
+    {
+      "name": "Seth Frader-Thompson",
+      "kind": "person"
+    },
+    {
+      "name": "Matthias Huels",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "VPP maturity model white paper",
+      "author": "EnergyHub",
+      "at": "p0002"
+    },
+    {
+      "kind": "podcast",
+      "title": "DER Task Force podcast episode with Seth Frader-Thompson",
+      "author": "DER Task Force",
+      "at": "p0129"
+    }
+  ],
+  "open_questions": [
+    "What is a kilowatt of highly available or locational VPP capacity worth, and who should set that number?",
+    "How long can managed demand really delay a transformer or feeder upgrade?",
+    "Could dynamic prices do the daily coordination while contracts or platforms provide the plannable capacity?",
+    "Do VPPs do better under regulated utilities because of the utility model, or because those utilities already had demand response programs and budgets?",
+    "Will utilities open secure feeds from the distribution grid to outside platforms, and on what terms?"
+  ]
+}

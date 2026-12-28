@@ -1,0 +1,592 @@
+{
+  "episode_id": "political-climate-2026-03-12-energy-shocks-iran-ai-and-the",
+  "one_liner": "Ten days into the 2026 Iran war, a bipartisan panel sees affordability driving energy politics in the midterms, but splits over who gains from the oil shock and why AI became partisan.",
+  "summary": "Julia Pyper returns with two parts. The first is an interview with Jeremy Harrell of ClearPath, the group that now sponsors the show; he calls permitting reform the largest opportunity for Congress in 2026. The second was recorded on March 9, 2026, before an investor audience, with Democratic Representative Mike Levin and former Republican Representative Ryan Costello, who sits on ClearPath's advisory board. With traffic through the Strait of Hormuz nearly stopped, the speakers disagree about the effect. Co-host Neil Chatterjee, who works for the clean technology company Palmetto, thinks the shock hurts China first and could tip the United States toward clean energy. Brandon Hurlbut fears it will push allies toward China. Costello says duration decides: weeks would leave energy policy largely unchanged, six months would not. On data centers there is more agreement. Levin wants those who benefit to pay for the grid they need, and Chatterjee endorses that. Hurlbut reports anger at AI in voter focus groups. Chatterjee says opposition to AI became partisan after Trump embraced it; Levin answers that pollution and noise are the cause. Costello argues that governors blame grid operators for costs and ask for price caps, which then discourage the plants they need, and that FERC and the administration will act before Congress does. Levin blames the president's blocking of wind projects and Speaker Johnson. The panel ends on the industry's weak political organization. Most points are opinion or news recap, from people with a stake: besides the politicians, Pyper works at GoodLeap, Chatterjee at Palmetto, and Hurlbut is a venture investor who also founded Boundary Stone Partners.",
+  "why_it_matters": "It is a dated record of how both parties' insiders framed energy at the start of the Iran war and the midterm campaign: affordability first, with data center cost allocation as the shared ground. It is useful for tracking positions, less so for facts about oil or power markets, which moved quickly after the recording.",
+  "signal": 2,
+  "pillars": [
+    "federal-policy-tax",
+    "retail-affordability",
+    "demand-load-growth",
+    "oil-refined-products"
+  ],
+  "guests": [
+    {
+      "name": "Mike Levin",
+      "role": "US Representative (D-CA), House Appropriations Committee",
+      "org": "US House of Representatives"
+    },
+    {
+      "name": "Ryan Costello",
+      "role": "Former US Representative (R-PA); ClearPath advisory board member",
+      "org": null
+    },
+    {
+      "name": "Jeremy Harrell",
+      "role": "Chief Executive Officer",
+      "org": "ClearPath"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "ClearPath's agenda, from the show's sponsor",
+      "summary": "Harrell presents a conservative innovation policy and puts permitting reform first for 2026."
+    },
+    {
+      "at": "00:12:44",
+      "title": "Solar, drilling and the midterms",
+      "summary": "Both guests expect more Republicans to speak for solar; Costello adds that Democrats will speak of affordability instead of climate."
+    },
+    {
+      "at": "00:13:50",
+      "title": "The Iran war and energy markets",
+      "summary": "Hormuz traffic has nearly stopped, prices have jumped, and the panel disputes who gains and for how long."
+    },
+    {
+      "at": "00:25:24",
+      "title": "Venezuela and war spending",
+      "summary": "Levin says US oil companies do not want to invest there and opposes using public money for it."
+    },
+    {
+      "at": "00:28:35",
+      "title": "Data centers and who pays",
+      "summary": "Levin's bill would keep data center growth out of the general rate base, and Chatterjee supports it."
+    },
+    {
+      "at": "00:34:49",
+      "title": "AI becomes a campaign issue",
+      "summary": "Polling and focus groups show anger across parties; the panel disputes why Democrats turned against AI."
+    },
+    {
+      "at": "00:41:11",
+      "title": "Who will act: Congress, states, FERC or the White House",
+      "summary": "Costello expects action from FERC, grid operators and the administration; Levin explains why Congress is stuck."
+    },
+    {
+      "at": "00:45:23",
+      "title": "PJM and the backstop auction",
+      "summary": "Governors and the White House agreed on new generation, and Chatterjee warns against leaving out demand response."
+    },
+    {
+      "at": "00:48:36",
+      "title": "Clean energy's political weakness",
+      "summary": "Hurlbut lists communication, information and electoral gaps, and Levin asks industry people to run for office."
+    }
+  ],
+  "claims": [
+    {
+      "text": "As of March 9, 2026, ship traffic through the Strait of Hormuz, which carries around 20% of the world's daily oil and LNG supply, had nearly stopped after the February 28 strikes on Iran.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:13:50",
+      "quote": "which carries around 20% of the world's daily oil and LNG supplies, has basically ground to a halt",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US crude went above $100 a barrel in early March 2026 for the first time since 2022 and then fell back, while the average gasoline price rose to around $3.50 a gallon from just under $3 a week before.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:13:50",
+      "quote": "US oil prices surged above $100 a barrel over the weekend for the first time since the start of the Russia-Ukraine conflict in 2022",
+      "concepts": [
+        "Crude Oil Benchmark"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The halt of Qatar's LNG exports raised gas prices mostly in Europe and Asia, and knock-on effects on US gas could reach electricity rates later.",
+      "kind": "mechanism",
+      "speaker": "Julia Pyper",
+      "at": "00:14:56",
+      "quote": "knock-on effects for natural gas prices here in the US, which could actually affect electricity rates down the line",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Hormuz closure hurts China more than the United States in the short run, because China depends on imported oil and gas, but a longer war could have broader effects.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:19:04",
+      "quote": "I think China has much greater exposure here. They're dependent on imports of both oil and natural gas",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee, who works for a clean technology company, thinks the Iran war could tip the United States toward more clean energy, as he says the oil shocks of the 1970s drove the growth of solar and wind.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:20:10",
+      "quote": "I think this foreign conflict could be what tips us towards greater deployment of clean energy resources",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "The Iran war could move US allies toward China as a more reliable supplier of clean energy, while China is cushioned in the short term by 1.4 billion barrels of stockpiled oil.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:21:12",
+      "quote": "although they have stockpiled 1.4 billion barrels of oil, they're good for a while",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The effect of the Iran war on US energy policy depends on its length: a resolution in days or weeks would leave little trace, while a conflict still running after six months would bring serious problems.",
+      "kind": "opinion",
+      "speaker": "Ryan Costello",
+      "at": "00:22:18",
+      "quote": "the long term impact on energy policy is largely mitigated",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "US oil companies do not want to put billions of dollars into Venezuela's old oil infrastructure, in Levin's reading, although Chevron may be more willing because it already has money invested there.",
+      "kind": "opinion",
+      "speaker": "Mike Levin",
+      "at": "00:25:24",
+      "quote": "we don't want to invest billions and billions of dollars in this antiquated infrastructure",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "US electricity use hit a record in 2025 and average prices rose by more than 6%, more than double the inflation rate.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:28:35",
+      "quote": "Electricity prices rose by more than six percent nationally last year. That's more than double the inflation rate",
+      "concepts": [
+        "Average Retail Price",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "More than 300 bills on data centers were filed in over 30 states in the first weeks of 2026, most of them trying to stop or slow development.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:29:37",
+      "quote": "more than 300 bills have been filed in over 30 states, most of them trying to stop or slow data center development",
+      "concepts": [
+        "Data Center",
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Levin's SHIELD Act would give data center builders incentives to use renewable energy and efficiency, and he argues that their growth cannot all go into the general rate base because the beneficiary needs to pay.",
+      "kind": "opinion",
+      "speaker": "Mike Levin",
+      "at": "00:30:38",
+      "quote": "The beneficiary needs to pay, and and that's what our bill would do",
+      "concepts": [
+        "Cost Causation",
+        "Data Center",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee, a former FERC chairman now at a clean technology company, says monopoly utilities are politically weaker than at any time in his 25 years in energy policy, because bills are rising while executives and shareholders are paid well.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:31:38",
+      "quote": "This is the weakest I've ever seen monopoly utilities",
+      "concepts": [
+        "Energy Affordability",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Senator Ted Cruz saved residential solar leasing during the 2025 tax bill, according to Chatterjee, who worked on the issue, because he saw the populist appeal of self-generation.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:32:43",
+      "quote": "He stepped up and he saved the industry because he understood the populist appeal",
+      "concepts": [
+        "Third-Party-Owned Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Voter anger at AI grew sharply in early 2026 across parties, according to Hurlbut, who cites public polling and one political operative's focus groups.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:35:52",
+      "quote": "the rage in the last two months has just ratcheted up",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "When FERC rejected the Talen and Amazon co-location deal on November 1, 2024, both presidential campaigns called Chatterjee to object, which he reads as proof that support for AI was not yet partisan.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:38:59",
+      "quote": "I got calls from both the Harris and Trump campaign that weekend",
+      "concepts": [
+        "Co-Location",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Governors can blame the grid operator for rising costs and call for price caps, but a cap makes developers ask why they should build, so the remedy worsens the shortage behind the prices.",
+      "kind": "mechanism",
+      "speaker": "Ryan Costello",
+      "at": "00:41:11",
+      "quote": "how can I build it if you're gonna put a ceiling on on what the pricing is",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center and transmission cost questions will be settled mainly by FERC, the grid operators and the administration, because Congress and state governments are not ready to take the political risk.",
+      "kind": "opinion",
+      "speaker": "Ryan Costello",
+      "at": "00:41:11",
+      "quote": "This is ultimately going to come down to the relationship between the RTOs and the ISOs and FERC",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Congress will not pass transmission or cost allocation law while the administration blocks wind projects that are largely built, because key Democratic senators will not negotiate on those terms, Levin says. Another speaker notes that they had just returned to the talks.",
+      "kind": "opinion",
+      "speaker": "Mike Levin",
+      "at": "00:43:13",
+      "quote": "As long as Donald Trump is kneecapping wind projects that are 80% built, we're not going to get anywhere",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The White House and 13 governors in PJM territory committed in early 2026 to more than $15 billion of new baseload generation. Pyper believes that large data center companies are supposed to pay for it.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:45:23",
+      "quote": "they committed to building more than $15 billion of reliable baseload power generation in theory",
+      "concepts": [
+        "Reliability Backstop Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hurlbut backs Jane Flegal's proposal for an American grid infrastructure fund, which would use the purchasing power of the large data center companies to modernize the grid without waiting for the demand to show up.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:44:22",
+      "quote": "you don't wait for the demand to show up and uh use purchasing power of the hyperscalers together",
+      "concepts": [
+        "Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Recent PJM capacity prices have been very high without bringing new generation online, so Chatterjee accepts that some action is needed but says a backstop auction should not shut out demand response and efficiency.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:47:29",
+      "quote": "the prices have been through the roof, but we haven't seen new generation come online",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Capacity Market",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The clean energy industry lost in Congress in 2025 because it lacks strong communication, gives lawmakers little direct market information and imposes no electoral cost on those who vote against it, in Hurlbut's view.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:50:40",
+      "quote": "They're not getting real-time market information. If they get that, we can get better policy making together",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "ClearPath's CEO calls permitting reform the single largest opportunity for Congress in 2026, because a predictable regulatory market attracts capital.",
+      "kind": "opinion",
+      "speaker": "Jeremy Harrell",
+      "at": "00:06:18",
+      "quote": "we think is the single largest opportunity here in 2026 for Congress to come together",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of world daily oil and LNG supply that passes the Strait of Hormuz",
+      "value": "around 20",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "World",
+      "speaker": "Julia Pyper",
+      "at": "00:13:50"
+    },
+    {
+      "metric": "National average gasoline price",
+      "value": "around 3.50",
+      "unit": "$/gallon",
+      "as_of": "2026-03-09",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:14:56"
+    },
+    {
+      "metric": "Oil stockpiled by China",
+      "value": "1.4",
+      "unit": "billion barrels",
+      "as_of": "2026-03",
+      "region": "China",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:21:12"
+    },
+    {
+      "metric": "Rise in US electricity prices",
+      "value": "more than 6",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:28:35"
+    },
+    {
+      "metric": "Rise in wholesale electricity cost over five years in areas near data centers, Bloomberg analysis",
+      "value": "267",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:29:37"
+    },
+    {
+      "metric": "State bills on data centers filed in the first weeks of the year",
+      "value": "more than 300",
+      "unit": "bills",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:29:37"
+    },
+    {
+      "metric": "Baseload generation commitment by the White House and PJM governors",
+      "value": "more than 15",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Julia Pyper",
+      "at": "00:45:23"
+    },
+    {
+      "metric": "Trump voters who support solar for domestic supply, poll by Kellyanne Conway's firm",
+      "value": "75",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:48:36"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask which political actor can afford to act",
+      "explanation": "To predict energy policy, look at what each actor risks. Governors can blame a grid operator voters do not know, Congress avoids cost allocation, and so decisions move to regulators and the executive.",
+      "speaker": "Ryan Costello",
+      "at": "00:41:11"
+    },
+    {
+      "name": "Duration decides the policy effect of a price shock",
+      "explanation": "A short supply shock fades before policy changes. Only one that lasts for months alters investment, elections and law, so judging its effect in the first days is premature.",
+      "speaker": "Ryan Costello",
+      "at": "00:22:18"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "By the November 2026 election, Democrats will campaign on affordability and not on climate, while Republicans will talk more about solar.",
+      "speaker": "Ryan Costello",
+      "at": "00:13:50",
+      "quote": "I think Democrats are not gonna talk about climate. They're gonna talk about affordability",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "The administration will probably try to preempt state authority in order to get data center power projects built.",
+      "speaker": "Ryan Costello",
+      "at": "00:42:11",
+      "quote": "They're actually gonna try and probably do preemption",
+      "deadline": null
+    },
+    {
+      "text": "The administration will ask Congress for a supplemental $50 billion for the Iran war.",
+      "speaker": "Mike Levin",
+      "at": "00:26:30",
+      "quote": "they're gonna come with another supplemental request for $50 billion for Iran",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Who gains from the Iran war in energy terms",
+      "position": "It may push US allies toward China, because the United States offers fossil fuels and tariffs and looks unreliable.",
+      "against": "Neil Chatterjee's view that the shock hurts China and helps the United States and clean energy",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:21:12"
+    },
+    {
+      "topic": "Why Democrats turned against AI data centers",
+      "position": "The objection comes from pollution, noise and similar effects, and calls for reasonable rules.",
+      "against": "Neil Chatterjee's suggestion that Democrats turned because Trump embraced AI",
+      "speaker": "Mike Levin",
+      "at": "00:40:10"
+    },
+    {
+      "topic": "FERC's rejection of the Talen and Amazon co-location deal",
+      "position": "It was a very bad decision that blocked power needed for AI.",
+      "against": "The FERC majority's November 2024 order",
+      "speaker": "Neil Chatterjee",
+      "at": "00:37:58"
+    }
+  ],
+  "concepts": [
+    "Liquefied Natural Gas",
+    "Crude Oil Benchmark",
+    "Average Retail Price",
+    "Load Growth",
+    "Data Center",
+    "Data Center Moratorium",
+    "Cost Causation",
+    "Large Load Rate Impact",
+    "Energy Affordability",
+    "Distributed Energy Resource",
+    "Third-Party-Owned Solar",
+    "Co-Location",
+    "PJM Capacity Price Collar",
+    "Capacity Market",
+    "Transmission Cost Allocation",
+    "Large Load Interconnection",
+    "Project Certainty",
+    "Reliability Backstop Auction",
+    "Demand Response"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    },
+    {
+      "name": "2026 Midterm Elections",
+      "kind": "event"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "SHIELD Act (data centers)",
+      "kind": "law"
+    },
+    {
+      "name": "Statement of Principles Regarding PJM",
+      "kind": "law"
+    },
+    {
+      "name": "ClearPath",
+      "kind": "organization"
+    },
+    {
+      "name": "Palmetto",
+      "kind": "company"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Mike Levin",
+      "kind": "person"
+    },
+    {
+      "name": "Ryan Costello",
+      "kind": "person"
+    },
+    {
+      "name": "Jeremy Harrell",
+      "kind": "person"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Brandon Hurlbut",
+      "kind": "person"
+    },
+    {
+      "name": "Julia Pyper",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Bloomberg News analysis of wholesale electricity costs near data centers",
+      "author": "Bloomberg News",
+      "at": "00:29:37"
+    },
+    {
+      "kind": "report",
+      "title": "Report proposing an American grid infrastructure fund (title not given on air)",
+      "author": "Jane Flegal",
+      "at": "00:44:22"
+    },
+    {
+      "kind": "report",
+      "title": "Poll of Trump voters on solar energy by Kellyanne Conway's polling firm",
+      "author": null,
+      "at": "00:48:36"
+    }
+  ],
+  "open_questions": [
+    "Will the Iran war last long enough to change US energy investment or law?",
+    "Who will pay for the more than $15 billion of generation promised for PJM, and will demand response be allowed to compete?",
+    "Can a data center cost bill such as the SHIELD Act draw Republican support in the House?",
+    "Will Republican interest in solar lead to votes, or only to messaging before the midterms?"
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "episode_id": "energy-capital-2026-03-04-the-data-behind-texas-reliability-with",
+  "one_liner": "Grid Status CEO Max Kanter says US grid data is public but scattered and hard to use, and that putting 500-plus datasets in one place lets many more people work from the same facts.",
+  "summary": "Josh Rhodes, who discloses that he is a client with a subscription, interviews Max Kanter, chief executive of Grid Status. Kanter came from general data science. He wanted to build vehicle-to-grid software, needed a price forecast for the next day, and found that collecting grid operator data was hard. He released his collection code as open source, users asked for an API, then a catalog, then charts and maps, and a contract with a large grid entity turned the project into a company. His central argument is that public data has little value if people do not know where to find it. Grid Status now carries over 500 datasets from North American grids, updating anywhere from every ten seconds to once a week. Prices alone cover more than 70,000 nodes in the United States, of which it has mapped over 20,000 by hand. He says the audience has widened from traders, utilities and plant operators to researchers, large loads, regulators, nonprofits and hobbyists, helped by AI coding tools. Outage data on plants and transmission lines is one source he thinks users overlook. He gives Rayburn Electric Cooperative in Texas as a customer whose tools reach physical operations; it is also an investor in Grid Status. Kanter says the company takes no policy side and does not claim to be the source of truth: it links back to the grid operator's page where it can. He likes that supporters of solar, gas and batteries share the same California fuel mix chart to make different points. The talk is mostly a company story. Despite the title, it contains little on Texas reliability itself, and no analysis of ERCOT prices, outages or congestion.",
+  "why_it_matters": "It gives a sense of the scale of public US grid data and names outage information as an underused part of it. It is also a founder describing his own product to a customer, so the claims about reach and uniqueness are the company's own.",
+  "signal": 2,
+  "pillars": [
+    "data-analytics",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Max Kanter",
+      "role": "CEO and co-founder",
+      "org": "Grid Status"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:05",
+      "title": "Introduction and AI background",
+      "summary": "Kanter's path from MIT and Feature Labs, and how AI research moved outside universities as compute costs grew."
+    },
+    {
+      "at": "00:03:41",
+      "title": "A homepage for the grid",
+      "summary": "What Grid Status shows and how its users have widened beyond traders, utilities and plant operators."
+    },
+    {
+      "at": "00:09:46",
+      "title": "From side project to company",
+      "summary": "Open-source scrapers for a vehicle-to-grid idea became an API, a site and then a business."
+    },
+    {
+      "at": "00:16:43",
+      "title": "Scale of the data",
+      "summary": "Over 500 datasets, more than 70,000 priced nodes and a map of over 20,000 of them."
+    },
+    {
+      "at": "00:20:51",
+      "title": "Public is not the same as discoverable",
+      "summary": "The value lies in finding the data, with links back to the grid operator as the source."
+    },
+    {
+      "at": "00:23:16",
+      "title": "Overlooked data and physical users",
+      "summary": "Outage data is underused; Rayburn Electric Cooperative builds operating tools on the data."
+    },
+    {
+      "at": "00:26:56",
+      "title": "Same chart, different arguments",
+      "summary": "Advocates of different fuels use the same fuel mix data to make their case."
+    },
+    {
+      "at": "00:32:30",
+      "title": "Rhodes on speaking for the grid",
+      "summary": "Rhodes explains how he became a public voice and why he checks data before interviews."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US grid data is public, but that is of little use to people who do not know where to find it; much of the value of a data service is making public data discoverable.",
+      "kind": "opinion",
+      "speaker": "Max Kanter",
+      "at": "00:20:51",
+      "quote": "it’s public, but if you don’t know where to find it, does it matter",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "More than 70,000 nodes in the United States are priced in real time.",
+      "kind": "number",
+      "speaker": "Max Kanter",
+      "at": "00:17:11",
+      "quote": "there are 70,000 plus nodes in the United States that are getting priced on a real time basis",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Pricing Node"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid Status collects over 500 datasets from North American grids, with updates ranging from every 10 seconds to once a day or once a week.",
+      "kind": "number",
+      "speaker": "Max Kanter",
+      "at": "00:17:11",
+      "quote": "over 500 data sets at this point from all the different regions",
+      "concepts": [
+        "Pricing Node"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid Status mapped the locations of over 20,000 pricing nodes by hand and shows their prices every five minutes without an account; Kanter says that as far as he knows no one else offers this.",
+      "kind": "fact",
+      "speaker": "Max Kanter",
+      "at": "00:17:11",
+      "quote": "manually kind of mapped the geographic locations for over 20,000 of these nodes",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Node-to-Plant Mapping",
+        "Pricing Node"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Users of grid data have widened from energy traders, utilities and power plant operators to researchers, large loads that must respond to the grid, and regulators.",
+      "kind": "fact",
+      "speaker": "Max Kanter",
+      "at": "00:05:30",
+      "quote": "we have these like large loads who need to be responsive to the grid",
+      "concepts": [
+        "Large Load",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI coding tools and packaged grid data let people without programming training, such as policy nonprofits with small budgets, do analysis that used to be too slow or too expensive.",
+      "kind": "opinion",
+      "speaker": "Max Kanter",
+      "at": "00:08:15",
+      "quote": "they certainly don’t have a computer science or programming background",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Users often do not realize how much public information exists on power plant and transmission outages, and scheduled and unexpected outages have very different implications for operations and prices.",
+      "kind": "fact",
+      "speaker": "Max Kanter",
+      "at": "00:23:25",
+      "quote": "They don’t always realize how much publicly available information there is in that regard",
+      "concepts": [
+        "Planned Outage",
+        "Forced Outage Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many energy traders are virtual participants who take a position in one market and close it in another without ever producing or consuming power.",
+      "kind": "mechanism",
+      "speaker": "Max Kanter",
+      "at": "00:25:06",
+      "quote": "they’re not ever physically producing or consuming power",
+      "concepts": [
+        "Virtual Bidding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn Electric Cooperative, a Texas generation and transmission co-op, is a customer of Grid Status and also became an investor in it.",
+      "kind": "fact",
+      "speaker": "Max Kanter",
+      "at": "00:25:06",
+      "quote": "They actually became an investor in grid status as well",
+      "concepts": [
+        "Generation and Transmission Cooperative",
+        "Electric Cooperative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "There is no inherently best way to run an electricity market, which is why the US grid operators each do things slightly differently.",
+      "kind": "opinion",
+      "speaker": "Max Kanter",
+      "at": "00:14:34",
+      "quote": "there’s not an inherently best way to run an electricity market",
+      "concepts": [
+        "Independent System Operator",
+        "Organized Wholesale Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Collecting US grid data keeps growing in scope: Grid Status began 2025 with 200 datasets and ended the year with more than double that.",
+      "kind": "number",
+      "speaker": "Max Kanter",
+      "at": "00:30:25",
+      "quote": "we started 2025 with 200 datasets in our catalog",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Shared data does not settle energy policy disputes, but it lets supporters of solar, gas and batteries argue from the same facts, for example from one chart of California's midday fuel mix.",
+      "kind": "opinion",
+      "speaker": "Max Kanter",
+      "at": "00:28:37",
+      "quote": "people can use grid status to be looking at the same data",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Priced nodes in the United States",
+      "value": "70,000 plus",
+      "unit": "nodes",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Max Kanter",
+      "at": "00:17:11"
+    },
+    {
+      "metric": "Nodes mapped by Grid Status",
+      "value": "over 20,000",
+      "unit": "nodes",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Max Kanter",
+      "at": "00:17:11"
+    },
+    {
+      "metric": "Datasets in the Grid Status catalog",
+      "value": "over 500",
+      "unit": "datasets",
+      "as_of": "2026-03",
+      "region": "North America",
+      "speaker": "Max Kanter",
+      "at": "00:17:11"
+    },
+    {
+      "metric": "Datasets in the Grid Status catalog at the start of 2025",
+      "value": "200",
+      "unit": "datasets",
+      "as_of": "2025-01",
+      "region": "North America",
+      "speaker": "Max Kanter",
+      "at": "00:30:25"
+    },
+    {
+      "metric": "Data points held by Grid Status, as estimated by its CEO",
+      "value": "hundreds of billions",
+      "unit": "data points",
+      "as_of": "2026-03",
+      "region": "North America",
+      "speaker": "Max Kanter",
+      "at": "00:31:58"
+    },
+    {
+      "metric": "Rows of data collected per day by Grid Status",
+      "value": "tens of millions",
+      "unit": "rows per day",
+      "as_of": "2026-03",
+      "region": "North America",
+      "speaker": "Max Kanter",
+      "at": "00:31:58"
+    },
+    {
+      "metric": "People served by Rayburn Electric Cooperative and its member utilities, as recalled by Kanter",
+      "value": "600,000 to 700,000",
+      "unit": "people",
+      "as_of": "2026-03",
+      "region": "Texas",
+      "speaker": "Max Kanter",
+      "at": "00:25:06"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Public is not the same as discoverable",
+      "explanation": "Data can be free and still out of reach if each source has its own site, format and vocabulary. Judge transparency by whether an outsider can find and use the data, not by whether it is posted.",
+      "speaker": "Max Kanter",
+      "at": "00:20:51"
+    },
+    {
+      "name": "Pull the original source along",
+      "explanation": "An aggregator earns trust by linking every dataset back to the operator's own page, so users can check that the numbers match and the aggregator never poses as the source of truth.",
+      "speaker": "Max Kanter",
+      "at": "00:20:51"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Locational Marginal Pricing",
+    "Pricing Node",
+    "Node-to-Plant Mapping",
+    "Independent System Operator",
+    "Virtual Bidding",
+    "Planned Outage",
+    "Generation and Transmission Cooperative",
+    "Large Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Grid Status",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Rayburn Electric Cooperative",
+      "kind": "company"
+    },
+    {
+      "name": "Max Kanter",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Grid Status nodal price map",
+      "author": "Grid Status",
+      "at": "00:17:11"
+    },
+    {
+      "kind": "other",
+      "title": "Online map of the levelized cost of electricity in every US county (title not given on air)",
+      "author": "Josh Rhodes",
+      "at": "00:18:58"
+    },
+    {
+      "kind": "paper",
+      "title": "The Data Science Machine: Emulating Human Intelligence in Data Science Endeavors (master's thesis)",
+      "author": "Max Kanter",
+      "at": "00:00:05"
+    }
+  ],
+  "open_questions": [
+    "Which outage datasets give the earliest useful warning of tight conditions in ERCOT?",
+    "Of the more than 70,000 priced nodes, which are the roughly 50,000 that Grid Status has not mapped, and does it matter for users?",
+    "What happens to neutrality when a data provider's customers also become its investors?"
+  ]
+}

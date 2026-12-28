@@ -1,0 +1,468 @@
+{
+  "episode_id": "energy-gang-2021-08-18-form-energy-s-iron-air-battery",
+  "one_liner": "Form Energy CEO Mateo Jaramillo explains why his team set a target of at least 100 hours at about $20 per kWh before choosing a chemistry, and how that led to an iron-air battery that accepts lower efficiency for very low cost.",
+  "summary": "Shayle Kann, whose firm Energy Impact Partners led an investment in Form Energy, interviews its CEO Mateo Jaramillo a week after the company named its technology. Jaramillo began in 2017 with a problem and no product: what storage would let renewables replace coal and gas for days at a time? Utility leaders were interested, though none had thought about a battery that runs for a couple of hundred hours. The team then worked backwards. Financial and dispatch modeling set the target of at least 100 hours at about $20 per kWh for the whole installed system, roughly a tenth of lithium-ion at the time in Kann's comparison. At that price a battery can give up some round-trip efficiency, and the model told the laboratory how much cost each point of efficiency was worth. A year of screening left iron and sulfur. Sulfur needed new science, while iron-air had been studied decades earlier for cars and dropped. The system rusts and unrusts iron in modules of about a cubic meter. On the market, Jaramillo rejects the view that such storage waits for 80% renewables. He sees demand now where coal is retiring and regulators have refused new gas plants. In Form's own modeling for utilities, adding multi-day storage lowers total system cost, cuts the overbuilding of renewables and always leaves a role for lithium-ion. He also wants the term long-duration storage, which covers everything from eight hours up, split so that markets can define and buy multi-day reliability. No measured cost, efficiency or field result is given: at this point the targets were plans.",
+  "why_it_matters": "The useful part is the method: set the cost and duration a market would pay for, then use a dispatch model to decide which flaws are acceptable. It also marks a 2021 baseline against which Form's later projects can be judged. The claims on system savings come from the company's own model and an interview by one of its investors.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "reliability-resilience",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Mateo Jaramillo",
+      "role": "CEO and co-founder; former head of stationary energy storage at Tesla",
+      "org": "Form Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:17",
+      "title": "Form Energy comes out of stealth",
+      "summary": "A $200 million round led by ArcelorMittal and the first public description of iron-air; Kann discloses his investment."
+    },
+    {
+      "at": "00:06:32",
+      "title": "Starting from the problem",
+      "summary": "Jaramillo asked what storage would replace coal and gas, and tested the idea with utility CEOs."
+    },
+    {
+      "at": "00:12:50",
+      "title": "How the technology was chosen",
+      "summary": "A year-long screening of battery parts ran beside a financial model that defined success."
+    },
+    {
+      "at": "00:17:07",
+      "title": "The target: 100 hours at $20 per kWh",
+      "summary": "Very low capital cost lets a battery give up efficiency, and the model prices that trade."
+    },
+    {
+      "at": "00:20:16",
+      "title": "Why iron-air won",
+      "summary": "Iron is cheap, abundant and known; sulfur needed a membrane and new science."
+    },
+    {
+      "at": "00:26:34",
+      "title": "What a system looks like",
+      "summary": "Simple stacked modules without clean-room conditions, designed for manufacturing at scale."
+    },
+    {
+      "at": "00:31:15",
+      "title": "Uses before 80% renewables",
+      "summary": "Coal retirements, blocked gas plants and multi-day weather events create demand earlier than many expect."
+    },
+    {
+      "at": "00:38:05",
+      "title": "Portfolios from capacity expansion modeling",
+      "summary": "Adding multi-day storage reduces overbuilding and works with cheap lithium-ion."
+    },
+    {
+      "at": "00:41:18",
+      "title": "Long-duration or multi-day",
+      "summary": "One label for everything above eight hours hides different functions that markets need to define."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Form Energy concluded from its modeling that storage meant to replace thermal plants needs at least 100 hours of duration and a full installed cost of about $20 per kWh, counting everything from cells to controls, warranty and development.",
+      "kind": "number",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:17:07",
+      "quote": "You need to be about $20 a kilowatt-hour capex. That that's all in at the system level",
+      "concepts": [
+        "Multi-Day Storage",
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2021 a grid lithium-ion system cost roughly ten times Form Energy's $20 per kWh target, or a little less, in Kann's rough comparison, which Jaramillo accepted.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:17:07",
+      "quote": "the capital cost today is probably 10 times that, maybe a little bit less",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If a battery has extremely low capital cost it can give up some round-trip efficiency. What matters is the exchange rate: how much one dollar of cost is worth against one point of efficiency at each place on the curve.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:19:12",
+      "quote": "how does one dollar of CapEx trade for one point of efficiency wherever you are on the curve",
+      "concepts": [
+        "Round-Trip Efficiency",
+        "Multi-Day Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage technologies cannot be ranked from a specification sheet. The only sound comparison is a financial model that dispatches each one into a real power system and measures the return.",
+      "kind": "opinion",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:14:58",
+      "quote": "the only way to compare between storage mediums in terms of you know, one is better than another",
+      "concepts": [
+        "Production Cost Model",
+        "Capacity Expansion Model",
+        "Levelized Cost of Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy's battery stores energy by rusting and unrusting iron. Iron is abundant on every continent, cheap and safe for people, which is why the company believes it can reach very low cost.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:20:16",
+      "quote": "we are rusting and unrusting iron electrochemically",
+      "concepts": [
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "To reach $20 per kWh installed, the active materials must cost low single digits per kWh. The unprocessed active materials for lithium-ion cost about $30 per kWh in 2021, already above the whole system target.",
+      "kind": "number",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:21:21",
+      "quote": "the active materials for lithium ion sitting on a table are sort of $30-ish dollars per kilowatt-hour",
+      "concepts": [
+        "Iron-Air Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy also studied a sulfur flow battery with ARPA-E funding, but it needed a membrane and new science. Iron-air needed clever engineering on a known chemistry, so it won the internal race.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:22:27",
+      "quote": "it's more complicated and it required uh scientific invention in a way that the iron air uh iteration of things does not",
+      "concepts": [
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Iron-air was studied decades ago, including work paid for by the US Department of Energy and done by Westinghouse. It performed quite well but not for cars, so it was dropped until cheap, variable renewables gave it a use.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:23:30",
+      "quote": "in the end, not for the applications that they had in mind, primarily for the automotive world",
+      "concepts": [
+        "Iron-Air Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility leaders whom Jaramillo consulted around 2017 had never considered a battery that runs for a couple of hundred hours, but told him it was not something they would oppose, since they wanted a way to move off legacy plants.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:10:43",
+      "quote": "none of those utility leaders had ever sat around thinking about a battery that might run for a couple hundred hours",
+      "concepts": [
+        "Multi-Day Storage",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Form Energy's planned system is made of modules about a cubic meter in size, each a few kilowatts and a few hundred kilowatt-hours, in a light structure that needs no clean room, humidity or temperature control.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:26:34",
+      "quote": "each of those modules is a few kilowatts a few hundred kilowatt-hours",
+      "concepts": [
+        "Iron-Air Battery",
+        "Multi-Day Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand for multi-day storage does not have to wait for 80% renewable grids. It is already relevant where a utility retires coal faster than planned and cannot build new gas plants, because it must still ride through multi-day weather events.",
+      "kind": "opinion",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:34:43",
+      "quote": "it doesn't take an 80% renewable grid in order to sort of have a lot of these questions become extremely relevant",
+      "concepts": [
+        "Multi-Day Storage",
+        "Planned Coal Retirement",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some state utility commissions had by 2021 rejected combined-cycle gas plants proposed to replace retiring coal, so the next 200 GW of US coal may not be replaced with gas as earlier coal was.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:33:41",
+      "quote": "public utility commissions of states that have rejected combined cycle gas plants as essentially the proposed replacement for coal",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Planned Coal Retirement",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where no replacement technology is available, coal and gas plants that a utility wants to retire simply have their lives extended.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:34:43",
+      "quote": "their life gets extended until some other uh technology comes along",
+      "concepts": [
+        "Retirement Deferral",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Form Energy's own capacity expansion runs for utilities, adding multi-day storage always lowers total system cost and cuts the overbuilding of renewables that is needed when lithium-ion is the only storage available.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:39:11",
+      "quote": "always what we see is that by having multi-day storage, it lowers the total system cost",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Multi-Day Storage",
+        "System Levelized Cost of Energy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The lowest-cost clean system uses both lithium-ion and multi-day storage, much as the US gas fleet combines efficient, costly combined-cycle plants with cheaper, less efficient open-cycle plants, about 300 GW of each by Jaramillo's count.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:40:16",
+      "quote": "You want lithium ion in the system and you want multi-day storage",
+      "concepts": [
+        "Multi-Day Storage",
+        "Battery Energy Storage System",
+        "Combined-Cycle Gas Turbine",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long-duration storage is too broad a label, since some procurements count anything above eight hours. Eight hours of lithium-ion and 150 hours of iron-air do different jobs, so the multi-day need should be named separately.",
+      "kind": "opinion",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:42:26",
+      "quote": "if I use one term to refer to everything from eight hours of lithium ion to you know 150 hours of multi-day storage",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Multi-Day Storage",
+        "Duration Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Integrated utilities can value multi-day storage without a precise definition because they keep all the benefits. Wholesale markets cannot: they must first define how firm, over how many years and against which weather record.",
+      "kind": "mechanism",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:43:32",
+      "quote": "Is it once every 30 years events that we're going for? Is it once in a hundred years?",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Clean Firm Power",
+        "Organized Wholesale Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Target installed cost for multi-day storage",
+      "value": "about 20",
+      "unit": "$/kWh",
+      "as_of": "2021-08",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:17:07"
+    },
+    {
+      "metric": "Minimum duration needed for multi-day storage",
+      "value": "at least 100",
+      "unit": "hours",
+      "as_of": "2021-08",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:17:07"
+    },
+    {
+      "metric": "Cost of unprocessed lithium-ion active materials",
+      "value": "about 30",
+      "unit": "$/kWh",
+      "as_of": "2021-08",
+      "region": null,
+      "speaker": "Mateo Jaramillo",
+      "at": "00:21:21"
+    },
+    {
+      "metric": "Form Energy Series D financing",
+      "value": "200",
+      "unit": "million $",
+      "as_of": "2021-08",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "US coal capacity still operating",
+      "value": "200",
+      "unit": "GW",
+      "as_of": "2021-08",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:33:41"
+    },
+    {
+      "metric": "US combined-cycle and open-cycle gas capacity, each",
+      "value": "about 300",
+      "unit": "GW",
+      "as_of": "2021-08",
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:40:16"
+    },
+    {
+      "metric": "Utilities, operators and plant owners consulted in the first year",
+      "value": "probably 50",
+      "unit": "organizations",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:16:01"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Set the winning specification before choosing the technology",
+      "explanation": "Work out from market data what cost, duration and efficiency would earn a return, then screen technologies against it. This avoids falling in love with an invention that has no buyer and gives the laboratory a clear budget for trade-offs.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:16:01"
+    },
+    {
+      "name": "Flaws matched to the right partner",
+      "explanation": "Every battery has weaknesses, so the aim is not a perfect device but an application that does not care about them. Low efficiency is a serious flaw in daily cycling and a small one in rare multi-day events.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:28:56"
+    },
+    {
+      "name": "Two unlike assets for one function",
+      "explanation": "A system reaches lowest cost with a pair of assets at opposite ends of the trade between capital cost and efficiency, one for frequent use and one for rare long events, as with combined-cycle and open-cycle gas plants.",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:40:16"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "When multi-day storage becomes useful",
+      "position": "There are workable uses now, seen in curtailment, congestion, polar vortex events and coal retirements that cannot be met with new gas.",
+      "against": "The common view that storage of 100 hours is needed only near 80% renewables, and early investors who expected to wait 20 or 30 years",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:32:25"
+    },
+    {
+      "topic": "Calling storage a holy grail",
+      "position": "No battery is perfect and none needs to be; the market needs products that fit a given use.",
+      "against": "Coverage that presents a new storage technology as the holy grail",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:28:56"
+    }
+  ],
+  "concepts": [
+    "Iron-Air Battery",
+    "Multi-Day Storage",
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Round-Trip Efficiency",
+    "Battery Energy Storage System",
+    "Capacity Expansion Model",
+    "Integrated Resource Plan",
+    "Planned Coal Retirement",
+    "Retirement Deferral",
+    "Combined-Cycle Gas Turbine",
+    "Combustion Turbine",
+    "Clean Firm Power",
+    "Clean Energy Standard",
+    "Resource Adequacy",
+    "Renewable Curtailment"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "ArcelorMittal",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "ARPA-E",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Mateo Jaramillo",
+      "kind": "person"
+    },
+    {
+      "name": "Marco Ferrara",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Nature paper on design requirements for long-duration storage",
+      "author": "Jesse Jenkins and Nestor (surname not given on air)",
+      "at": "00:17:07"
+    },
+    {
+      "kind": "podcast",
+      "title": "The Interchange, May 2017 episode with Mateo Jaramillo",
+      "author": "The Interchange",
+      "at": "00:03:19"
+    }
+  ],
+  "open_questions": [
+    "What round-trip efficiency does the iron-air system reach? Jaramillo discusses the trade but gives no figure.",
+    "What installed cost per kWh have Form Energy's first commercial projects achieved against the $20 target?",
+    "How would a wholesale market define and pay for multi-day reliability?",
+    "Do independent models also find lower system cost when multi-day storage is added at realistic prices?",
+    "How much do lower lithium-ion prices since 2021 change the case for 100-hour storage?"
+  ]
+}

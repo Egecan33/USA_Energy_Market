@@ -1,0 +1,514 @@
+{
+  "episode_id": "interchange-recharged-2026-06-02-the-grid-s-missing-operating-system",
+  "one_liner": "Controls vendor Kay Aikin argues that the distribution grid lacks a coordination layer, that a controller under $100,000 per substation could supply it, and that utilities pass because they earn more on transformers than on software.",
+  "summary": "Bridget van Dorsten interviews Kay Aikin, founder of Dynamic Grid, which sells microgrid controllers and software for managing distributed resources. Aikin begins with AI training sites. Their processors run at full load, then stop to save progress, so demand can drop from 90% or 100% to 10% at once, which looks to the grid like a nuclear unit tripping. She says the 10 GW Stargate project could in theory remove about 10% of ERCOT in four seconds. Such behavior is random, and she says it calls for new ways to connect loads, not better models alone. The same problem exists in small form on distribution circuits, where averages look smooth but single circuits swing. Virtual power plants that follow wholesale prices can compete on one circuit and overload transformers. Her answer is an AI controller at the substation that sends price signals and a 24-hour operating envelope to large sites and aggregators. She says it costs under $100,000 installed, and also that her company has not deployed the circuit-visibility product yet. A colleague puts the cost of rebuilding US distribution without coordination at $10 trillion; her own older estimate was about $2 trillion. Software spreads slowly because utilities earn returns on capital, and she calls a regulators' resolution to capitalize software helpful but not enough. She prefers payment for grid utilization and utilities reduced to line companies. She concedes that software cannot do it all, since full electrification would need far more energy and triple the peaks. Without change she expects wealthy and industrial customers to leave and others to carry the cost.",
+  "why_it_matters": "It connects two problems usually treated apart, sudden load swings at AI sites and uncoordinated devices on local circuits, and explains why a cheap fix may still not be bought. The cost comparison is the vendor's own and comes without a field result, so what to watch is whether states such as Maine, Virginia and Maryland adopt grid utilization metrics that would pay for software.",
+  "signal": 3,
+  "pillars": [
+    "grid-fundamentals",
+    "utilities-finance",
+    "regulation-institutions",
+    "demand-load-growth",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Kay Aikin",
+      "role": "Founder and CEO of a grid controls and storage company; advises the GridWise Architecture Council and consults on regulation, including for Maine's public advocate",
+      "org": "Dynamic Grid"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "The missing layer",
+      "summary": "Van Dorsten says sudden swings, from AI sites and from millions of small devices, strain the grid more than total demand does."
+    },
+    {
+      "at": "00:04:36",
+      "title": "What an AI training run does to the grid",
+      "summary": "Load falls from full power to about 10% when a model saves its progress, which resembles a large generator trip."
+    },
+    {
+      "at": "00:07:47",
+      "title": "Why modeling is not enough",
+      "summary": "Aikin says unpredictable loads need new ways of connecting and coordinating, not only better forecasts."
+    },
+    {
+      "at": "00:09:49",
+      "title": "Many small duck curves",
+      "summary": "Averaging hides circuit-level swings, and virtual power plants on wholesale signals can work against each other locally."
+    },
+    {
+      "at": "00:17:39",
+      "title": "A controller at the substation",
+      "summary": "Price signals and flexible operating envelopes would give large sites and aggregators a view of each circuit."
+    },
+    {
+      "at": "00:22:53",
+      "title": "Why utilities do not buy it",
+      "summary": "Returns depend on deployed capital, and letting software into the rate base only narrows the gap."
+    },
+    {
+      "at": "00:27:26",
+      "title": "Limits of software and utilization metrics",
+      "summary": "Electrification still needs new wires, but utilities could be paid for using existing ones better."
+    },
+    {
+      "at": "00:32:50",
+      "title": "Regulators, rates and models abroad",
+      "summary": "Commissions decide case by case; Hawaii and the UK offer partial examples of performance regulation."
+    },
+    {
+      "at": "00:37:12",
+      "title": "Distribution operators and the cost of delay",
+      "summary": "Aikin wants utilities to become line companies and warns of an affordability crisis if nothing changes."
+    }
+  ],
+  "claims": [
+    {
+      "text": "AI training sites swing hard: processors run at full load until a training run ends, then save their state, and demand drops from 90% or 100% to about 10%, leaving only cooling and disk drives running.",
+      "kind": "mechanism",
+      "speaker": "Kay Aikin",
+      "at": "00:06:42",
+      "quote": "the load actually goes from 90% load or 100% load down to 10% load",
+      "concepts": [
+        "AI Training Workload",
+        "Computational Load",
+        "Large Load Loss Event"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aikin says the 10 GW Stargate project planned in Texas equals about 10% of ERCOT and could in theory drop off in four seconds. That assumes the whole site stops at the same moment.",
+      "kind": "number",
+      "speaker": "Kay Aikin",
+      "at": "00:06:42",
+      "quote": "you could have technically 10% of ERCOT just disappear in four seconds",
+      "concepts": [
+        "Large Load Loss Event",
+        "Computational Load",
+        "Grid Frequency"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Better models alone cannot make AI training loads safe for the grid, because their behavior is random. Aikin says grid operators need new architectures for connecting and coordinating large loads.",
+      "kind": "opinion",
+      "speaker": "Kay Aikin",
+      "at": "00:08:49",
+      "quote": "from an operational coordination standpoint, you can't model your way out of this",
+      "concepts": [
+        "Large Load Interconnection",
+        "Computational Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aikin attributes the Spanish blackout to a mass of inverter-based resources whose oscillations compounded until the grid failed. She cites no investigation for this.",
+      "kind": "opinion",
+      "speaker": "Kay Aikin",
+      "at": "00:10:55",
+      "quote": "They had a whole pile of integrated base resources that created oscillations in the grid",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Cascading Outage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "System averages hide local trouble. Adding hundreds of circuits together gives a smooth load curve, but the closer one looks at a single circuit, the more variable it is, and uneven EV and solar adoption widens the differences.",
+      "kind": "mechanism",
+      "speaker": "Kay Aikin",
+      "at": "00:11:58",
+      "quote": "as you get farther and farther down, you have more and more variability",
+      "concepts": [
+        "Duck Curve",
+        "Distributed Energy Resource",
+        "Distribution Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Several virtual power plants on one circuit, each optimizing for wholesale prices, can compete and create oscillations, or export power when local transformers have no room, because they do not coordinate with the distribution grid.",
+      "kind": "mechanism",
+      "speaker": "Kay Aikin",
+      "at": "00:14:22",
+      "quote": "you end up with three or four VPPs all working in the same circuit, but all with different optimization routines",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aikin proposes an AI controller at the substation that raises a price signal as a circuit nears its limit and sends large sites and aggregators a 24-hour operating envelope with a real-time price. The signal need not appear on customers' bills.",
+      "kind": "mechanism",
+      "speaker": "Kay Aikin",
+      "at": "00:19:45",
+      "quote": "if you're getting very close to the constraints of the grid, the price will go up",
+      "concepts": [
+        "Distributed Energy Resource Management System",
+        "Operating Envelope",
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aikin, whose company would sell it, says the substation controller costs under $100,000 fully installed. She also says the part that gives aggregators visibility into each circuit has not been deployed yet.",
+      "kind": "number",
+      "speaker": "Kay Aikin",
+      "at": "00:20:47",
+      "quote": "inexpensive under $100,000 fully installed apparatus sitting at the substation",
+      "concepts": [
+        "Distributed Energy Resource Management System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Aikin cites a colleague's estimate that rebuilding the US distribution grid without better coordination would cost $10 trillion. Her own earlier published figure was about $2 trillion, which she now thinks is too low.",
+      "kind": "number",
+      "speaker": "Kay Aikin",
+      "at": "00:17:39",
+      "quote": "if we just try to build out the distribution grid with no new ways of doing operational coordination, we're talking $10 trillion in the US to rebuild",
+      "concepts": [
+        "Distribution Reliability",
+        "Electrification"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Investor-owned utilities have a reason to prefer a million-dollar transformer to a $100,000 controller: under cost-of-service regulation profit grows with invested capital, and software usually sits in the operating budget.",
+      "kind": "mechanism",
+      "speaker": "Kay Aikin",
+      "at": "00:24:01",
+      "quote": "you make less money on the hundred thousand dollars than you make on the million dollars",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Averch-Johnson Effect",
+        "Rate Base"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A resolution by US utility regulators encourages states to let software services count as capital. Aikin calls it a good step but not enough, because the sums are still far smaller than hardware spending.",
+      "kind": "opinion",
+      "speaker": "Kay Aikin",
+      "at": "00:25:21",
+      "quote": "even though they can capitalize this, which is a very good step, it's still they capitalize a lot less money",
+      "concepts": [
+        "Rate Base",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coordination cannot replace all grid construction: Aikin cites a national laboratory study in which full electrification needs 80% more energy and peaks three times as high as today.",
+      "kind": "number",
+      "speaker": "Kay Aikin",
+      "at": "00:27:26",
+      "quote": "we need to actually produce 80% more energy if we fully electrify. And the peaks are going to be three times higher than they are today",
+      "concepts": [
+        "Electrification",
+        "Peak Demand",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aikin would pay utilities extra for each percentage point of grid utilization they gain, so that cheaper grid-enhancing technology could earn as much as new hardware. She is working on such metrics for Maine's public advocate.",
+      "kind": "opinion",
+      "speaker": "Kay Aikin",
+      "at": "00:31:46",
+      "quote": "one way to do it is to incentivize with extra dollars for every percentage of grid utilization you get",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Performance-Based Regulation",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US utility commissions act like courts: they rule only on what a docket brings to them, and most commissioners are lawyers, so no case ever asks what the overall grid architecture should be.",
+      "kind": "opinion",
+      "speaker": "Kay Aikin",
+      "at": "00:34:00",
+      "quote": "there's no overarching docket on what should the architecture look like",
+      "concepts": [
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The UK's RIIO model sets the infrastructure spending a utility is expected to need and lets it keep part of the savings if it spends less, so it gains by building less. Aikin says US states could adapt the idea.",
+      "kind": "mechanism",
+      "speaker": "Kay Aikin",
+      "at": "00:35:01",
+      "quote": "you will get a portion of the delta between what you actually spend and what you would have spent",
+      "concepts": [
+        "Performance-Based Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Aikin wants US utilities to become line companies that only maintain and coordinate the wires, taking the distribution system operator role themselves instead of adding another authority on top.",
+      "kind": "opinion",
+      "speaker": "Kay Aikin",
+      "at": "00:39:22",
+      "quote": "turn utilities into line companies where their job is to maintain the lines, to coordinate what's going on on the lines, and that's it",
+      "concepts": [
+        "Distribution System Operator",
+        "Functional Unbundling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If incentives do not change, Aikin expects a nationwide affordability crisis: as rates rise, industrial and wealthier customers supply themselves, and those who cannot are left paying for the grid.",
+      "kind": "forecast",
+      "speaker": "Kay Aikin",
+      "at": "00:40:34",
+      "quote": "We're gonna have an affordability crisis nationwide",
+      "concepts": [
+        "Utility Death Spiral",
+        "Energy Affordability",
+        "Cost Shifting"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "AI training load during a checkpoint, down from 90% to 100% of full load",
+      "value": "10",
+      "unit": "percent of full load",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Kay Aikin",
+      "at": "00:06:42"
+    },
+    {
+      "metric": "Planned size of the Stargate project in Texas, as stated",
+      "value": "10",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Kay Aikin",
+      "at": "00:06:42"
+    },
+    {
+      "metric": "Cost to rebuild the US distribution grid without better coordination, a colleague's estimate",
+      "value": "10",
+      "unit": "trillion $",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kay Aikin",
+      "at": "00:17:39"
+    },
+    {
+      "metric": "Aikin's own earlier estimate of that cost, which she now thinks is too low",
+      "value": "about 2",
+      "unit": "trillion $",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Kay Aikin",
+      "at": "00:18:40"
+    },
+    {
+      "metric": "Installed cost of a substation controller, vendor claim",
+      "value": "under 100,000",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kay Aikin",
+      "at": "00:20:47"
+    },
+    {
+      "metric": "Extra energy needed under full electrification, national laboratory study",
+      "value": "80",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Kay Aikin",
+      "at": "00:27:26"
+    },
+    {
+      "metric": "Peak demand under full electrification relative to today, national laboratory study",
+      "value": "3",
+      "unit": "times",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Kay Aikin",
+      "at": "00:27:26"
+    },
+    {
+      "metric": "Further electricity rate increase under consideration in Maine",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Maine",
+      "speaker": "Kay Aikin",
+      "at": "00:32:50"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Averages hide the circuit",
+      "explanation": "Variability shrinks as more circuits are added together, so a healthy system curve says little about any single feeder. Problems and solutions should be checked at the level where equipment can overload.",
+      "speaker": "Kay Aikin",
+      "at": "00:11:58"
+    },
+    {
+      "name": "Rules built for expansion do not optimize",
+      "explanation": "Paying utilities a return on what they build made sense when the task was to electrify the country. Once the task is to use an existing grid well, the same rule rewards the wrong choice.",
+      "speaker": "Kay Aikin",
+      "at": "00:25:21"
+    },
+    {
+      "name": "Simple rules first, costly methods last",
+      "explanation": "In a complex system, simple local rules break less often and need little computing power. Use them for most of the benefit and keep expensive methods for the last few percent.",
+      "speaker": "Kay Aikin",
+      "at": "00:22:53"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Who should run the distribution system",
+      "position": "Utilities themselves should become the coordinator, as pure line companies, because the sector needs fewer authorities.",
+      "against": "Lorenzo Kristov, who Aikin says suggests a separate authority on top of existing utilities",
+      "speaker": "Kay Aikin",
+      "at": "00:39:22"
+    },
+    {
+      "topic": "Whether capitalizing software solves the incentive problem",
+      "position": "It helps but does not change the outcome, because hardware budgets remain much larger.",
+      "against": "The regulators' resolution, raised by the host, that states should let software sit in the rate base",
+      "speaker": "Kay Aikin",
+      "at": "00:25:21"
+    }
+  ],
+  "concepts": [
+    "AI Training Workload",
+    "Computational Load",
+    "Large Load Loss Event",
+    "Large Load Interconnection",
+    "Inverter-Based Resource",
+    "Duck Curve",
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Distributed Energy Resource Management System",
+    "Operating Envelope",
+    "Cost-of-Service Regulation",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Grid Utilization Metric",
+    "Performance-Based Regulation",
+    "Grid-Enhancing Technology",
+    "Electrification",
+    "Distribution System Operator",
+    "Utility Death Spiral",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Operating Envelope",
+      "definition": "A limit on how much a site may draw or export, updated ahead of time and in real time from local grid conditions, so that flexible sites can use spare capacity without overloading a circuit.",
+      "aliases": [
+        "dynamic operating envelope",
+        "flexible operating envelope"
+      ]
+    },
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Software that monitors distributed resources and sends them control or price signals so that their combined behavior stays within the limits of the local grid.",
+      "aliases": [
+        "DERMS"
+      ]
+    },
+    {
+      "name": "Distribution System Operator",
+      "definition": "An entity that coordinates generation, storage and flexible demand on the distribution grid, much as an independent system operator does on the transmission grid.",
+      "aliases": [
+        "DSO"
+      ]
+    },
+    {
+      "name": "Utility Death Spiral",
+      "definition": "A feedback loop in which rising rates push customers to supply themselves, leaving fixed grid costs on fewer customers and raising rates again.",
+      "aliases": [
+        "death spiral",
+        "grid defection spiral"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Kay Aikin",
+      "kind": "person"
+    },
+    {
+      "name": "Dynamic Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Bridget van Dorsten",
+      "kind": "person"
+    },
+    {
+      "name": "GridWise Architecture Council",
+      "kind": "organization"
+    },
+    {
+      "name": "National Association of Regulatory Utility Commissioners",
+      "kind": "organization"
+    },
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    },
+    {
+      "name": "Lorenzo Kristov",
+      "kind": "person"
+    },
+    {
+      "name": "Maine Office of the Public Advocate",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Elsevier book chapter on distribution grid investment",
+      "author": "Kay Aikin",
+      "at": "00:18:40"
+    },
+    {
+      "kind": "report",
+      "title": "National laboratory study of full electrification, with 80% more energy and peaks three times higher",
+      "author": "National Laboratory of the Rockies (formerly NREL)",
+      "at": "00:27:26"
+    },
+    {
+      "kind": "report",
+      "title": "Maine study of a distribution system operator",
+      "author": null,
+      "at": "00:37:12"
+    }
+  ],
+  "open_questions": [
+    "Has a substation controller of this kind deferred a transformer or line upgrade anywhere, and at what measured cost?",
+    "Do training sites really stop all processors at once, or do batteries and staggered jobs smooth the drop before it reaches the grid?",
+    "How would a grid utilization metric be defined so that a utility cannot improve it without helping customers?",
+    "How much of the $10 trillion or $2 trillion estimate could coordination avoid, and how much is needed for electrification anyway?",
+    "What did investigators conclude about the role of inverters in the Iberian blackout?"
+  ]
+}

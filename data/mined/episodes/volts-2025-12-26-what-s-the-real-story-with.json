@@ -1,0 +1,638 @@
+{
+  "episode_id": "volts-2025-12-26-what-s-the-real-story-with",
+  "one_liner": "Saul Griffith, quoting one job in each country, blames the roughly sixfold US price gap for rooftop solar over Australia on slow permits, interconnection and inspection, not on labor or sunshine.",
+  "summary": "David Roberts asks Saul Griffith, an electrification advocate who helped start Rewiring America, why Australian rooftop solar costs so little. Griffith is buying both at once: quotes near 50 to 60 US cents a watt for his garage near Sydney, on the roof within a week or so, against $3.34 a watt and about six months for his San Francisco office. He says the gap is process. An Australian installer can get a permit by phone and guaranteed interconnection within 24 hours, while in the US each step takes 60 to 90 days and more than 10,000 local authorities set their own rules. Delay then feeds customer acquisition cost, which Roberts calls the largest part of the gap, because buyers change their minds. Labor is not the reason, since he says Australian installers are paid more. The history is partly luck: early federal rules when solar was a hobby, high feed-in tariffs that later turned slightly negative, and from 2011 an upfront incentive that shrinks each year to 2030 and now covers batteries. Roberts presses the criticisms. On fairness, Griffith answers that the real barrier is access to credit. On cost shifting, he says load growth outpaces grid defection and that local solar and batteries raise the use of wires. On the midday surplus, he expects batteries, electric cars and flexible industry to absorb it, with three free hours of power as a blunt signal, while admitting the policy is imperfect and that Australia builds too little transmission and wind. He is also critical of virtual power plants and of retail competition. For the US he would press utility commissions for guaranteed interconnection and win permit reform in one or two states first, betting on Texas or Florida.",
+  "why_it_matters": "It locates the US cost problem in rules that state commissions and local authorities control, and explains how delay shows up in the books as marketing cost. The evidence is one buyer's quotes plus figures recalled on air by a committed advocate, so the size of the gap needs a proper cost study. Griffith also says he is working on storage at pole transformers, and praises friends' companies. The grid questions Roberts raises, midday surplus and who can switch systems off, are answered with argument rather than data.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "retail-affordability",
+    "storage-flexibility",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Saul Griffith",
+      "role": "Energy expert, author, inventor and entrepreneur; helped start Rewiring America",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0010",
+      "title": "Buying solar in Australia",
+      "summary": "Online quotes in minutes, a permit and interconnection approval in 24 hours and installation within about a week."
+    },
+    {
+      "at": "p0020",
+      "title": "Where the US loses time",
+      "summary": "Permit and interconnection each take 60 to 90 days, under rules that differ across more than 10,000 local authorities."
+    },
+    {
+      "at": "p0040",
+      "title": "Two real quotes side by side",
+      "summary": "About 50 to 60 cents a watt near Sydney against $3.34 a watt in San Francisco."
+    },
+    {
+      "at": "p0063",
+      "title": "How Australia got here",
+      "summary": "Early federal permitting rules, a home-grown training program, generous feed-in tariffs and the 2011 incentive scheme."
+    },
+    {
+      "at": "p0087",
+      "title": "Batteries and virtual power plants",
+      "summary": "A new battery rebate is running out fast, and Griffith argues aggregators are an unnecessary gatekeeper."
+    },
+    {
+      "at": "p0107",
+      "title": "Equity and cost shifting",
+      "summary": "Griffith answers the fairness critique with credit access and better use of distribution wires."
+    },
+    {
+      "at": "p0124",
+      "title": "Too much midday power",
+      "summary": "Roberts raises surplus and remote shutoff; Griffith points to batteries, electric cars and industrial load."
+    },
+    {
+      "at": "p0148",
+      "title": "Customer acquisition costs",
+      "summary": "Delay breeds second thoughts, and one US company's selling cost exceeds a full Australian install."
+    },
+    {
+      "at": "p0162",
+      "title": "What to push for in the US",
+      "summary": "Guaranteed interconnection through utility commissions and permit reform in one or two lead states."
+    },
+    {
+      "at": "p0206",
+      "title": "Is it inevitable",
+      "summary": "Griffith thinks rooftop solar and batteries win almost everywhere, though policy can block them."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Griffith's own quotes in late 2025 were about 50 to 60 US cents a watt installed for a 14 to 16 kW system near Sydney and $3.34 a watt for 15 kW on his San Francisco office, about a sixfold gap.",
+      "kind": "number",
+      "speaker": "Saul Griffith",
+      "at": "p0040",
+      "quote": "The average price of the solar is under 60 cents US per watt installed in four days",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An Australian solar installer can get a home's permit within 24 hours, even by phone from the job site, while Griffith says the same permit takes 60 to 90 days or more in the US.",
+      "kind": "fact",
+      "speaker": "Saul Griffith",
+      "at": "p0020",
+      "quote": "It’s 60 to 90 days or more in the US to get the same permit",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australian rooftop systems are guaranteed interconnection within 24 hours; in the US it is a separate step of 60 to 90 days, though it can run in parallel with permitting.",
+      "kind": "fact",
+      "speaker": "Saul Griffith",
+      "at": "p0022",
+      "quote": "the interconnection is guaranteed also in 24 hours",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia's automatic interconnection for rooftop solar came with size limits, first 5 kW, then 10 and now about 15 kW, or 30 kW for homes with a three-phase connection.",
+      "kind": "fact",
+      "speaker": "Saul Griffith",
+      "at": "p0180",
+      "quote": "a 5 kilowatt limit in the early days, that upped to 10",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US rooftop solar permits are set by more than 10,000 local authorities with their own rules, while in Australia a federal standard let nearly everyone install solar, with exceptions such as heritage buildings.",
+      "kind": "fact",
+      "speaker": "Saul Griffith",
+      "at": "p0032",
+      "quote": "Every single one of them has a different set of rules",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long US permitting and interconnection waits raise customer acquisition cost, because buyers have months for second thoughts. Griffith has heard that 50% of customers pull out during the wait.",
+      "kind": "mechanism",
+      "speaker": "Saul Griffith",
+      "at": "p0151",
+      "quote": "Those delays create your customer acquisition problem because people get to have all their second thoughts",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Griffith recalls from a Sunrun annual report that customer acquisition cost 76 US cents a watt, more than the full installed price of an Australian rooftop system.",
+      "kind": "number",
+      "speaker": "Saul Griffith",
+      "at": "p0151",
+      "quote": "76 US cents per watt was the cost of customer acquisition",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Griffith says cheap labor does not explain Australia's low solar prices, since its installers are paid more than US contractors; he blames red tape.",
+      "kind": "opinion",
+      "speaker": "Saul Griffith",
+      "at": "p0060",
+      "quote": "This is emphatically not about cheap labor. This is about red tape",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An Australian rooftop job takes as few as one or two truck rolls, against what Griffith believes is five or six in the US, and one crew can finish one or two systems a day by grouping jobs on the same street.",
+      "kind": "number",
+      "speaker": "Saul Griffith",
+      "at": "p0034",
+      "quote": "something like five or six truck rolls per solar installation. In Australia, it’s as few as one or two",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia inspects rooftop solar on a statistical basis, with no pre-inspection, and relies on a training and certification process for all installers.",
+      "kind": "fact",
+      "speaker": "Saul Griffith",
+      "at": "p0056",
+      "quote": "We do the inspection statistically and we have a training and certification process for all of our installers",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Australia's small-scale scheme, started in 2011, pays an incentive based on location, system size and the years left until 2030, so support shrinks every year and ends on a date chosen as the point where solar should beat the grid without help.",
+      "kind": "mechanism",
+      "speaker": "Saul Griffith",
+      "at": "p0082",
+      "quote": "It gets smaller and smaller every year",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Australia's feed-in tariffs went from as much as 40 cents a kWh in the early 2000s to as low as minus 2 cents, as companies sought to slow exports; the negative rate was branded a solar tax.",
+      "kind": "number",
+      "speaker": "Saul Griffith",
+      "at": "p0076",
+      "quote": "Our feed-in tariffs went from 40 cents positive to minus 2 cents",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Net Billing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Griffith thinks Australia may have set its 2025 battery rebate too high: buyers average a 25 kWh battery instead of the roughly 10 kWh he believes the government expected, and a pool he thinks was meant to last five years may clear in under one.",
+      "kind": "opinion",
+      "speaker": "Saul Griffith",
+      "at": "p0088",
+      "quote": "The average person is installing a 25 kilowatt-hour battery",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers of Amber, an Australian company that lets households trade batteries on the wholesale market, report earning $1,000 to $2,000 a year for each 10 kWh of battery, according to Griffith.",
+      "kind": "number",
+      "speaker": "Saul Griffith",
+      "at": "p0090",
+      "quote": "report making $1,000 or $2,000 per year per 10 kilowatt-hour battery",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Energy Arbitrage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Griffith argues virtual power plants add a gatekeeper that takes a fee for a simple calculation, and that a fair market would send the price signal straight to the meter or through the retailer; at best they are a bridge.",
+      "kind": "opinion",
+      "speaker": "Saul Griffith",
+      "at": "p0092",
+      "quote": "it’s a band-aid that adds a rent seeker",
+      "concepts": [
+        "Virtual Power Plant",
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Local solar and batteries can lower everyone's rates by using distribution wires more: Griffith puts their use at 25 to 40% of capacity and thinks it could probably be doubled, which would cut the delivered cost per kWh.",
+      "kind": "mechanism",
+      "speaker": "Saul Griffith",
+      "at": "p0114",
+      "quote": "Those things don’t have very high utilization, typically between 25 and 40%",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Griffith rejects the claim that rooftop solar raises bills for homes without it in Australia, saying load growth is outpacing grid defection. He gives no bill data for non-solar households.",
+      "kind": "opinion",
+      "speaker": "Saul Griffith",
+      "at": "p0114",
+      "quote": "We’ve got load growth outpacing grid defection",
+      "concepts": [
+        "Cost Shifting",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "About 40% of Australia's distribution pole transformers run in reverse at one in the afternoon, according to Griffith, who sees that as possibly better use of the assets rather than a fault.",
+      "kind": "number",
+      "speaker": "Saul Griffith",
+      "at": "p0131",
+      "quote": "40% of our distribution pole transformers are now running backwards at one o’clock in the day",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Duck Curve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electrifying cars would raise an average Australian household's use from 14 to about 39 kWh a day, so whether midday solar is absorbed depends mostly on cars and industry drawing power in the middle of the day.",
+      "kind": "mechanism",
+      "speaker": "Saul Griffith",
+      "at": "p0140",
+      "quote": "we will increase the load of the Australian households to about 39 kilowatt hours a day",
+      "concepts": [
+        "Electrification",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Griffith says Australia is not connecting enough wind because rural opposition to transmission routes blocks lines, and that a Sydney to Perth line would let the later west coast peak help the east coast evening.",
+      "kind": "opinion",
+      "speaker": "Saul Griffith",
+      "at": "p0140",
+      "quote": "We’re not connecting enough wind",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia's split of utilities into generation, transmission, distribution and retail raised electricity prices through added overhead, in Griffith's view, and retail competition has mainly added switching costs; he would fold retail into the wires business.",
+      "kind": "opinion",
+      "speaker": "Saul Griffith",
+      "at": "p0119",
+      "quote": "That raised the price of electricity because it increased the overhead",
+      "concepts": [
+        "Retail Choice",
+        "Functional Unbundling",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Griffith says the barrier to wider household electrification in Australia is access to credit rather than poor economics, so the next policy step is financing that does not depend on a household's credit score.",
+      "kind": "opinion",
+      "speaker": "Saul Griffith",
+      "at": "p0112",
+      "quote": "Australians are limited by credit access more than they are limited by the economics working",
+      "concepts": [
+        "Electrification",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Middle quote for Griffith's own rooftop system, installed",
+      "value": "about 0.50",
+      "unit": "US$/W",
+      "as_of": "2025-12",
+      "region": "Wollongong, Australia",
+      "speaker": "Saul Griffith",
+      "at": "p0046"
+    },
+    {
+      "metric": "Price of Griffith's San Francisco office system, installed",
+      "value": "3.34",
+      "unit": "US$/W",
+      "as_of": "2025-12",
+      "region": "San Francisco",
+      "speaker": "Saul Griffith",
+      "at": "p0044"
+    },
+    {
+      "metric": "Expected time to installation, San Francisco office",
+      "value": "about 6",
+      "unit": "months",
+      "as_of": "2025-12",
+      "region": "San Francisco",
+      "speaker": "Saul Griffith",
+      "at": "p0048"
+    },
+    {
+      "metric": "Homes and businesses with rooftop solar",
+      "value": "more than 4.2 million",
+      "unit": "sites",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "metric": "Installed rooftop solar capacity",
+      "value": "26.8",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "metric": "Rooftop solar share of electricity (6% in 2020)",
+      "value": "over 12",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "metric": "Households with rooftop solar",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Saul Griffith",
+      "at": "p0034"
+    },
+    {
+      "metric": "Permit time for rooftop solar",
+      "value": "60 to 90 or more",
+      "unit": "days",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Saul Griffith",
+      "at": "p0020"
+    },
+    {
+      "metric": "Sunrun customer acquisition cost, as recalled",
+      "value": "0.76",
+      "unit": "US$/W",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Saul Griffith",
+      "at": "p0151"
+    },
+    {
+      "metric": "Share of new installations that include a battery, as told by industry friends",
+      "value": "more than 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Saul Griffith",
+      "at": "p0088"
+    },
+    {
+      "metric": "Battery rebate budget",
+      "value": "2 billion",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Saul Griffith",
+      "at": "p0088"
+    },
+    {
+      "metric": "Cost of batteries ordered at scale",
+      "value": "190",
+      "unit": "US$/kWh",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Saul Griffith",
+      "at": "p0211"
+    },
+    {
+      "metric": "Griffith's cost of rooftop solar power at home",
+      "value": "0.03",
+      "unit": "US$/kWh",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Saul Griffith",
+      "at": "p0116"
+    },
+    {
+      "metric": "Household saving from full electrification with financing, Griffith's estimate",
+      "value": "4,000 to 5,000",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Saul Griffith",
+      "at": "p0108"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Delay becomes marketing cost",
+      "explanation": "Every week between a customer's yes and a working system gives time for doubt. Cancelled sales are paid for by the ones that close, so slow approvals appear in the accounts as customer acquisition cost.",
+      "speaker": "Saul Griffith",
+      "at": "p0151"
+    },
+    {
+      "name": "Walk the bottlenecks from toaster to turbine",
+      "explanation": "Trace power back from the appliance circuit to the home panel, the pole transformer, the substation and transmission. Some storage and control at each narrow point lifts the use of the whole system and spreads fixed cost over more energy.",
+      "speaker": "Saul Griffith",
+      "at": "p0165"
+    },
+    {
+      "name": "Subsidy that counts down to a date",
+      "explanation": "Fix an end date where the technology should stand alone, then scale support to the years remaining. The incentive falls by itself, without a yearly political decision.",
+      "speaker": "Saul Griffith",
+      "at": "p0082"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Australia's battery rebate pool, which Griffith thinks was planned for about five years, will be used up by the middle of 2026, a projection he passes on from others.",
+      "speaker": "Saul Griffith",
+      "at": "p0088",
+      "quote": "in under one year they’ll clear all of those batteries",
+      "deadline": "2026-06-30"
+    },
+    {
+      "text": "New Zealand will probably be the first country with an electricity market properly shaped for rooftop solar and batteries.",
+      "speaker": "Saul Griffith",
+      "at": "p0203",
+      "quote": "Probably the first country in the world that will have the right-shaped electricity market for this new world will be New Zealand",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Australia has too much midday solar",
+      "position": "Batteries, midday car charging and flexible industry can absorb the surplus; free midday power is a deliberate signal, not an emergency fix.",
+      "against": "Critics quoted by Roberts who call the free hours a desperate kludge and a sign of grid stress",
+      "speaker": "Saul Griffith",
+      "at": "p0131"
+    },
+    {
+      "topic": "Whether Australia's success is just climate",
+      "position": "Half of the US lives with sunshine similar to Australia's, and solar also works in Tasmania and New Zealand, though winter output there is about a third of summer output.",
+      "against": "The view that Australia plays rooftop solar on the easy setting",
+      "speaker": "Saul Griffith",
+      "at": "p0096"
+    },
+    {
+      "topic": "Virtual power plants",
+      "position": "Aggregators are gatekeepers that a well-designed market would not need.",
+      "against": "Advocates of virtual power plants as the way to coordinate home batteries",
+      "speaker": "Saul Griffith",
+      "at": "p0090"
+    },
+    {
+      "topic": "Balcony solar",
+      "position": "It is cute and useful as a signal, but too small to matter next to full rooftop systems and permit reform.",
+      "against": "Enthusiasm for plug-in panels in Germany and Utah",
+      "speaker": "Saul Griffith",
+      "at": "p0157"
+    },
+    {
+      "topic": "Rooftop subsidies as a transfer to the well-off",
+      "position": "The answer is finance for every household, since the wider system is already full of guaranteed returns for utilities.",
+      "against": "The equity critique, put by Roberts as the best argument against the subsidies",
+      "speaker": "Saul Griffith",
+      "at": "p0108"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "Dynamic Pricing",
+    "Energy Arbitrage",
+    "Net Billing",
+    "Cost Shifting",
+    "Load Growth",
+    "Load Flexibility",
+    "Electrification",
+    "Duck Curve",
+    "Grid Utilization Metric",
+    "Retail Choice",
+    "Functional Unbundling",
+    "Vertically Integrated Utility",
+    "Plug-In Solar",
+    "Energy Affordability",
+    "Natural Monopoly"
+  ],
+  "new_concepts": [
+    {
+      "name": "Solar Soft Cost",
+      "definition": "The part of an installed solar price that is not equipment or physical labor: customer acquisition, permitting, interconnection, inspection and overhead.",
+      "aliases": [
+        "soft costs",
+        "solar soft costs"
+      ]
+    },
+    {
+      "name": "Authority Having Jurisdiction",
+      "definition": "The local body, such as a city, county or council, whose rules and permits govern an installation in a given place.",
+      "aliases": [
+        "AHJ"
+      ]
+    },
+    {
+      "name": "Feed-In Tariff",
+      "definition": "A set price paid to a generator, often a household solar owner, for each kilowatt-hour sent to the grid.",
+      "aliases": [
+        "FIT",
+        "feed-in tariffs"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Saul Griffith",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Rewiring America",
+      "kind": "organization"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "OpenSolar",
+      "kind": "company"
+    },
+    {
+      "name": "Amber",
+      "kind": "company"
+    },
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "Small-scale Renewable Energy Scheme",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "The Shameless Plug, interview with Dan Andrews of Amber",
+      "author": "Saul Griffith",
+      "at": "p0090"
+    },
+    {
+      "kind": "report",
+      "title": "Sunrun annual report",
+      "author": "Sunrun",
+      "at": "p0151"
+    },
+    {
+      "kind": "other",
+      "title": "SolarAPP+ permitting software",
+      "author": null,
+      "at": "p0185"
+    }
+  ],
+  "open_questions": [
+    "How much of the US and Australian price gap comes from permitting and interconnection once equipment, tariffs, roof type and labor are measured separately?",
+    "Do Australian households without solar pay more because others have it? Griffith says no but offers no bill data.",
+    "Will retailers raise prices in other hours to make up for the three free hours, as critics expect?",
+    "How much power do Australian grid operators have to switch off home systems remotely? Roberts asks and the answer stays partly unclear.",
+    "How far can SolarAPP+ go if local permitting law and commission interconnection rules do not change?"
+  ]
+}

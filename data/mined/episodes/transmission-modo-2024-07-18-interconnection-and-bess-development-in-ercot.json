@@ -1,0 +1,480 @@
+{
+  "episode_id": "transmission-modo-2024-07-18-interconnection-and-bess-development-in-ercot",
+  "one_liner": "Battery developer Ramsey Ayass says ERCOT can connect projects years faster than other markets because it connects first, guarantees no capacity and leaves the developer to judge the curtailment risk.",
+  "summary": "Ramsey Ayass of SMT Energy, a battery developer that builds and owns standalone storage mostly in ERCOT, explains grid connection to Quentin Scrimshire of Modo Energy. He worked in utility transmission planning at San Diego Gas & Electric and Oncor before moving to development. A project starts with power flow studies of injection capacity under many contingencies and stress cases, then land, substation access and the choice between distribution, capped at 9.9 MW in ERCOT, and transmission. The main contrast is what happens when a study shows overloads. Elsewhere the developer may have to pay for network upgrades that can reach $10 to $50 million even if the problem lasts 10 or 20 hours a year. In ERCOT there is no queue position and no guarantee: the project may connect and be curtailed, and the developer decides whether that is a good investment. He argues this fits batteries, which tend to charge when power is abundant and discharge when it is scarce, so worst-case studies misjudge them. The ERCOT process can take less than a year against three or more in other markets. Utilities there cannot own generation, and interconnection facilities go into rate base, so customers pay for them. He says queues are bloated, that perhaps 40 of 300 GW gets built at best, and that headline totals scare off lenders. His contrarian views are that ERCOT is not saturated, though ancillary services may be close, that West Texas is underrated and that SPP is worth entering. SMT was selling one ERCOT portfolio and seeking finance for another when he said this.",
+  "why_it_matters": "It explains connect and manage from someone who has done the studies as a utility planner and now relies on them as a developer. The speed comes from moving risk: congestion and curtailment go to the project and its lenders, and substation costs go to ratepayers. His optimism about ERCOT and West Texas is also a seller's view, and he gives no revenue or curtailment data.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "storage-flexibility",
+    "project-finance-development",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Ramsey Ayass",
+      "role": "Senior Vice President of Grid Strategy and partner",
+      "org": "SMT Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "SMT Energy and the move to storage only",
+      "summary": "An 11-person developer with 100 MW operating and 100 MW in construction dropped solar for standalone batteries."
+    },
+    {
+      "at": "00:06:32",
+      "title": "How a site is chosen",
+      "summary": "Injection studies under many contingencies, then land, substation access and distribution or transmission connection."
+    },
+    {
+      "at": "00:11:55",
+      "title": "No queue position in ERCOT",
+      "summary": "Every project is on the same footing and none is guaranteed capacity, so developers must do their own homework."
+    },
+    {
+      "at": "00:14:04",
+      "title": "Network upgrades elsewhere",
+      "summary": "CAISO and other markets assign upgrades to projects and restudy them as others drop out."
+    },
+    {
+      "at": "00:16:09",
+      "title": "Queue cleanup and speculation",
+      "summary": "Milestones and inactive status remove weak projects; large queue totals mislead investors."
+    },
+    {
+      "at": "00:18:22",
+      "title": "Connect and manage",
+      "summary": "ERCOT connects first and manages congestion later, which can save years and tens of millions of dollars in upgrades."
+    },
+    {
+      "at": "00:25:26",
+      "title": "Utilities, rate base and who builds",
+      "summary": "Wires companies cannot own generation; interconnection facilities are socialized and built by the utility up to the change of ownership."
+    },
+    {
+      "at": "00:30:50",
+      "title": "Next markets",
+      "summary": "SMT is entering SPP and then plans MISO and the South."
+    },
+    {
+      "at": "00:35:15",
+      "title": "Contrarian views",
+      "summary": "ERCOT is not saturated, West Texas congestion attracts load, and SPP is undervalued."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT has no concept of queue position: a gas turbine that has run for 30 years, a new solar project and a battery still in study have equal standing, and none is guaranteed transmission capacity.",
+      "kind": "mechanism",
+      "speaker": "Ramsey Ayass",
+      "at": "00:11:55",
+      "quote": "regardless of when you connect, there's no concept of Q position",
+      "concepts": [
+        "Interconnection Queue",
+        "Connect and Manage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because ERCOT guarantees no capacity, the work of screening locations moves from the grid operator to the developer, who must understand a node's history and predict what else will connect there.",
+      "kind": "mechanism",
+      "speaker": "Ramsey Ayass",
+      "at": "00:11:55",
+      "quote": "you're not really guaranteed capacity, you're not guaranteed anything in ERCOT",
+      "concepts": [
+        "Connect and Manage",
+        "Point of Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The ERCOT interconnection process, from application through the utility studies, sometimes takes less than a year, while Ayass says under three years would be very fortunate in other US markets.",
+      "kind": "number",
+      "speaker": "Ramsey Ayass",
+      "at": "00:18:22",
+      "quote": "sometimes takes less than a year in any other ISO or RTO you you would be very fortunate if it takes any less than three years",
+      "concepts": [
+        "Generator Interconnection",
+        "Connect and Manage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By Ayass's reckoning in mid-2024, a project starting then could probably be online in ERCOT by 2027, against 2029 or 2030 elsewhere once two to three years of engineering, procurement and construction are added.",
+      "kind": "forecast",
+      "speaker": "Ramsey Ayass",
+      "at": "00:19:51",
+      "quote": "even if you submit an application now you can be online by 2027 probably depending on the location",
+      "concepts": [
+        "Generator Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In many markets a battery that causes overloads for only 10 or 20 hours a year must still pay for network upgrades; Ayass has seen bills of $10 million, $20 million and even $50 million or more.",
+      "kind": "number",
+      "speaker": "Ramsey Ayass",
+      "at": "00:20:56",
+      "quote": "I've seen like 50 million dollars or or higher worth of network upgrades",
+      "concepts": [
+        "Network Upgrade"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's studies tell a storage developer when output or charging may be limited and leave the investment decision to the developer, while other markets require upgrades to be paid for up front.",
+      "kind": "mechanism",
+      "speaker": "Ramsey Ayass",
+      "at": "00:21:59",
+      "quote": "You make the decision if you think that's a good investment or not",
+      "concepts": [
+        "Connect and Manage",
+        "Network Upgrade",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries tend to run against system stress: they charge when renewables are abundant and prices are low, and discharge when supply is scarce and prices are high.",
+      "kind": "mechanism",
+      "speaker": "Quentin Scrimshire",
+      "at": "00:21:59",
+      "quote": "your daily operations are counter-cyclical to system stress",
+      "concepts": [
+        "Energy Arbitrage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility planners study a new project at the most stressed hour to be safe. Ayass says that may suit solar, wind and conventional plants but not storage, and that FERC Order 2023 encourages studying projects as they will really operate.",
+      "kind": "opinion",
+      "speaker": "Ramsey Ayass",
+      "at": "00:23:14",
+      "quote": "you're encouraged to study the system at the most stressed time",
+      "concepts": [
+        "Generator Interconnection",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Of roughly 300 GW in the ERCOT queue, Ayass guesses that perhaps 40 GW gets built, probably less, and warns that comparing the full queue with an 85 GW peak wrongly frightens investors.",
+      "kind": "forecast",
+      "speaker": "Ramsey Ayass",
+      "at": "00:17:21",
+      "quote": "out of let's say the 300 gigawatts that are in the queue, maybe 40 gigawatts gets built if we're lucky, probably less",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cluster studies create conditional costs: a project can go through one phase a year and then restudies, because other projects drop out and change which upgrades are needed.",
+      "kind": "mechanism",
+      "speaker": "Ramsey Ayass",
+      "at": "00:15:07",
+      "quote": "because other cute projects dropped out, which eliminated the need for this upgrade",
+      "concepts": [
+        "Cluster Study",
+        "Cluster Restudy",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In ERCOT the developer secures a new switching station with a letter of credit, gets it back at commercial operation, and the utility then recovers the cost, about $15 million in his example, from all customers through rate base.",
+      "kind": "mechanism",
+      "speaker": "Ramsey Ayass",
+      "at": "00:26:30",
+      "quote": "that money gets returned or refunded to the developer through the letter of credit, and then it gets socialized",
+      "concepts": [
+        "Rate Base",
+        "Interconnection Facility",
+        "Letter of Credit",
+        "General Rate Case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas wires utilities such as Oncor, AEP and CenterPoint cannot own generation since deregulation. Ayass thinks they welcome new plants on their systems, and the interconnection facilities they build go into rate base.",
+      "kind": "mechanism",
+      "speaker": "Ramsey Ayass",
+      "at": "00:25:26",
+      "quote": "we've decoupled utilities from owning generation",
+      "concepts": [
+        "Rate Base",
+        "Interconnection Facility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnection work divides at a point of change of ownership: the utility alone builds the substation and about one pole outside it, and the developer builds everything on its side to the utility's standards.",
+      "kind": "fact",
+      "speaker": "Ramsey Ayass",
+      "at": "00:28:43",
+      "quote": "there's usually like a point of change of ownership",
+      "concepts": [
+        "Interconnection Facility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A distribution-connected project in ERCOT cannot be larger than 9.9 MW. It connects to a feeder or gets its own breaker and dedicated feeder at the substation.",
+      "kind": "fact",
+      "speaker": "Ramsey Ayass",
+      "at": "00:08:37",
+      "quote": "if you want to size a distribution project, you can't go higher than 9.9 megawatts",
+      "concepts": [
+        "Point of Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ayass accepts that ERCOT's ancillary service market may be close to saturation but argues that batteries can move to energy arbitrage as data centers, crypto and hydrogen load grow. His firm is selling ERCOT storage projects.",
+      "kind": "opinion",
+      "speaker": "Ramsey Ayass",
+      "at": "00:36:23",
+      "quote": "the ancillary market is getting close, perhaps to saturation, but uh, but there's still plenty of opportunities",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Energy Arbitrage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "West Texas has a poor name with lenders because of congestion toward the big cities, but Ayass expects oil and gas growth and large loads locating there because of that congestion to improve its prospects.",
+      "kind": "opinion",
+      "speaker": "Ramsey Ayass",
+      "at": "00:36:23",
+      "quote": "a lot of large loads that are siding in West Texas because of this issue",
+      "concepts": [
+        "Transmission Congestion",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "ERCOT interconnection queue, round figure",
+      "value": "300",
+      "unit": "GW",
+      "as_of": "2024-07",
+      "region": "ERCOT",
+      "speaker": "Ramsey Ayass",
+      "at": "00:17:21"
+    },
+    {
+      "metric": "Share of the ERCOT queue Ayass thinks may be built",
+      "value": "maybe 40, probably less",
+      "unit": "GW",
+      "as_of": "2024-07",
+      "region": "ERCOT",
+      "speaker": "Ramsey Ayass",
+      "at": "00:17:21"
+    },
+    {
+      "metric": "ERCOT peak load",
+      "value": "85",
+      "unit": "GW",
+      "as_of": "2024-07",
+      "region": "ERCOT",
+      "speaker": "Ramsey Ayass",
+      "at": "00:37:41"
+    },
+    {
+      "metric": "SPP peak load",
+      "value": "55",
+      "unit": "GW",
+      "as_of": "2024-07",
+      "region": "SPP",
+      "speaker": "Ramsey Ayass",
+      "at": "00:37:41"
+    },
+    {
+      "metric": "Size limit for a distribution-connected project",
+      "value": "9.9",
+      "unit": "MW",
+      "as_of": "2024-07",
+      "region": "ERCOT",
+      "speaker": "Ramsey Ayass",
+      "at": "00:08:37"
+    },
+    {
+      "metric": "Network upgrade bills Ayass has seen outside ERCOT",
+      "value": "10 to 50 or higher",
+      "unit": "$ million",
+      "as_of": "2024-07",
+      "region": "United States outside ERCOT",
+      "speaker": "Ramsey Ayass",
+      "at": "00:20:56"
+    },
+    {
+      "metric": "SMT Energy capacity in operation",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2024-07",
+      "region": "ERCOT",
+      "speaker": "Ramsey Ayass",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "SMT Energy capacity in construction",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2024-07",
+      "region": "ERCOT",
+      "speaker": "Ramsey Ayass",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "ERCOT demand in the next few years, as Ayass recalls the ERCOT CEO's figure",
+      "value": "over 100, perhaps 120 or 130",
+      "unit": "GW",
+      "as_of": "2024-07",
+      "region": "ERCOT",
+      "speaker": "Ramsey Ayass",
+      "at": "00:36:23"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Connect first, price the risk yourself",
+      "explanation": "A grid can ration access by queue and upgrades, or let projects connect and accept curtailment. The second is faster because the risk sits with the party that can judge the site, provided its lenders understand that risk.",
+      "speaker": "Ramsey Ayass",
+      "at": "00:21:59"
+    },
+    {
+      "name": "Study a battery as it will run",
+      "explanation": "A worst-case snapshot assumes a battery charges at peak or discharges into a surplus. Price gives it reasons to do the opposite, so an overload at such an hour may never matter.",
+      "speaker": "Ramsey Ayass",
+      "at": "00:21:59"
+    },
+    {
+      "name": "Discount the queue",
+      "explanation": "Interconnection queue totals measure applications, not plants. Compare them with peak load and expected completion before calling a market oversubscribed.",
+      "speaker": "Ramsey Ayass",
+      "at": "00:17:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "At most about 40 GW of the roughly 300 GW in the ERCOT queue in July 2024 will be built, and probably less.",
+      "speaker": "Ramsey Ayass",
+      "at": "00:17:21",
+      "quote": "maybe 40 gigawatts gets built if we're lucky, probably less",
+      "deadline": null
+    },
+    {
+      "text": "ERCOT demand will exceed 100 GW in the next few years, a forecast Ayass attributes to ERCOT's CEO with a figure of 120 or 130 GW.",
+      "speaker": "Ramsey Ayass",
+      "at": "00:36:23",
+      "quote": "there's gonna be over 100 gigawatts of demand here in the next few years",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether ERCOT is saturated for storage",
+      "position": "There is still room to build in ERCOT, because arbitrage and new large loads can take over as ancillary service revenue thins.",
+      "against": "Naysayers at industry conferences who say ERCOT is reaching saturation",
+      "speaker": "Ramsey Ayass",
+      "at": "00:35:15"
+    },
+    {
+      "topic": "Whether SPP is worth developing in",
+      "position": "Low costs, interested large loads and openings in arbitrage and ancillary services make SPP attractive for storage.",
+      "against": "The common view that SPP has too little load and too slow an interconnection process",
+      "speaker": "Ramsey Ayass",
+      "at": "00:37:41"
+    }
+  ],
+  "concepts": [
+    "Interconnection Queue",
+    "Connect and Manage",
+    "Generator Interconnection",
+    "Point of Interconnection",
+    "Network Upgrade",
+    "Interconnection Facility",
+    "Cluster Study",
+    "Cluster Restudy",
+    "Battery Energy Storage System",
+    "Standalone Storage",
+    "Energy Arbitrage",
+    "Ancillary Service Saturation",
+    "Rate Base",
+    "General Rate Case",
+    "Letter of Credit",
+    "Transmission Congestion",
+    "Load Growth",
+    "N-1 Criterion"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "SMT Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Oncor Electric Delivery",
+      "kind": "company"
+    },
+    {
+      "name": "San Diego Gas & Electric",
+      "kind": "company"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Ramsey Ayass",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Beyond FERC Order 2023",
+      "author": "Tyler Norris",
+      "at": "00:18:22"
+    }
+  ],
+  "open_questions": [
+    "How much curtailment have ERCOT storage projects seen at congested nodes, compared with what their studies showed?",
+    "How do lenders price a project that has no guaranteed capacity and may face new neighbors at the same node?",
+    "How large is the cost that ERCOT ratepayers carry for interconnection facilities under rate base treatment?",
+    "Would connect and manage work in markets where capacity payments require deliverability?"
+  ]
+}

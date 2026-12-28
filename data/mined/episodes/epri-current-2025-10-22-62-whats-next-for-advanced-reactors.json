@@ -1,0 +1,363 @@
+{
+  "episode_id": "epri-current-2025-10-22-62-whats-next-for-advanced-reactors",
+  "one_liner": "Two people behind the EPRI and NEI Advanced Reactor Roadmap say policy, fuel funding and tech-company interest have moved fast since 2023, yet the firm reactor orders they expected by late 2025 have not come.",
+  "summary": "Samantha Gillman hosts two people behind the North American Advanced Reactor Roadmap, first issued in 2023 and updated in 2025: Chad Boyer of EPRI and Alison Krager Hahn of the Nuclear Energy Institute, the industry's trade group. Both say the plan itself has hardly changed. What changed is the setting. The roadmap began with reactors not cooled by water, then took in small light-water designs, and now also covers gigawatt-scale plants. It counts any design whose safety relies on inherent or passive features, including the new units in Georgia. The reference goal is 300 GW of new US nuclear capacity, which Boyer says would quadruple today's fleet and may still fall short of data center demand, though he adds that current demand estimates may be too aggressive. Krager Hahn lists progress: more than $2 billion of federal money for domestic fuel, tax credits and the loan office preserved, action in 25 states, and $350 million from Texas. She picks emergency planning as the area of most industry progress, because crediting passive safety could shrink the planning zone from about 10 miles to the site boundary and let plants sit nearer to load. Boyer names project execution as the area needing huge improvement and hopes owners such as Dow and Shell bring large-project skill. His most telling remark is about orders. Two years ago the authors thought they would be discussing a second wave by now, and they are surprised none has come. Workforce training and supply chain investment both wait on that order book, so he calls the present a wait-and-see period.",
+  "why_it_matters": "It is a candid status check from the people who track the industry's own plan: support and announcements are plentiful, while orders, which everything else in the plan depends on, are not. That makes the order book the measure to watch. Both guests work for organizations that serve or represent the nuclear industry, so the list of wins should be read with that in mind.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "federal-policy-tax",
+    "coal-nuclear-fuel",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Chad Boyer",
+      "role": "Senior principal technical leader, advanced nuclear technology",
+      "org": "Electric Power Research Institute"
+    },
+    {
+      "name": "Alison Krager Hahn",
+      "role": "Technical advisor for new nuclear",
+      "org": "Nuclear Energy Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:13",
+      "title": "What changed since 2023",
+      "summary": "The roadmap's vision is the same; the facts on the ground, the demand and the reactor sizes in play have changed."
+    },
+    {
+      "at": "00:05:33",
+      "title": "What counts as an advanced reactor",
+      "summary": "The term covers any design with inherent or passive safety, water-cooled or not, including large units such as those in Georgia."
+    },
+    {
+      "at": "00:07:37",
+      "title": "Fuel, workforce and emergency planning",
+      "summary": "Krager Hahn cites federal fuel money and argues for an emergency zone limited to the site boundary."
+    },
+    {
+      "at": "00:09:41",
+      "title": "Policy wins",
+      "summary": "Tax credits and the loan office were preserved, and many states acted in support of nuclear power."
+    },
+    {
+      "at": "00:12:53",
+      "title": "Data centers and new owners",
+      "summary": "New demand may exceed the 300 GW reference goal and brings industrial owners with project skills."
+    },
+    {
+      "at": "00:15:05",
+      "title": "What success looks like",
+      "summary": "Demonstrations, licenses and a full order book are the markers; the expected orders have not arrived."
+    }
+  ],
+  "claims": [
+    {
+      "text": "When the Advanced Reactor Roadmap came out in 2023 its authors expected orders to be in hand by 2025 and a second wave under discussion. By October 2025 that had not happened, which Boyer says surprised them.",
+      "kind": "fact",
+      "speaker": "Chad Boyer",
+      "at": "00:17:19",
+      "quote": "we thought we would have orders in hand right now we'd be talking about the second wave of orders",
+      "concepts": ["Reactor Order Book", "Advanced Reactor"],
+      "confidence": "high"
+    },
+    {
+      "text": "Workforce and supply chain growth for new reactors both wait on orders: people train only when jobs exist, and suppliers invest only when they can see an order book.",
+      "kind": "mechanism",
+      "speaker": "Chad Boyer",
+      "at": "00:18:28",
+      "quote": "the problem with workforce is you need jobs out there to actually encourage people to go do the training to get the jobs",
+      "concepts": ["Reactor Order Book"],
+      "confidence": "high"
+    },
+    {
+      "text": "Interest in new reactors is building like water behind a dam, in Boyer's image, and may be greater than the roadmap authors expected in 2023, even though orders have not followed.",
+      "kind": "opinion",
+      "speaker": "Chad Boyer",
+      "at": "00:18:28",
+      "quote": "building up on the dam of orders I think is greater than we maybe anticipate as well",
+      "concepts": ["Reactor Order Book"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The roadmap uses 300 GW of new US nuclear capacity as its reference, a figure from a DOE liftoff report. Boyer says adding that much would quadruple the current fleet.",
+      "kind": "number",
+      "speaker": "Chad Boyer",
+      "at": "00:04:24",
+      "quote": "we're quadrupling what we have now to get that 300 gigawatts additional",
+      "concepts": ["Advanced Reactor"],
+      "confidence": "high"
+    },
+    {
+      "text": "Boyer thinks nuclear demand from data centers and industry will probably exceed the roadmap's 300 GW, demand that was not considered when it was written, but he says current estimates may themselves be too aggressive.",
+      "kind": "forecast",
+      "speaker": "Chad Boyer",
+      "at": "00:12:53",
+      "quote": "Now the current estimates might actually be really aggressive as well, but we probably know it's more than what we're currently looking at",
+      "concepts": ["Data Center", "Load Growth"],
+      "confidence": "low"
+    },
+    {
+      "text": "The roadmap began with reactors that do not use water as coolant, later added small light-water reactors, and by 2025 the focus included gigawatt-scale plants, which its authors had not emphasized in 2023.",
+      "kind": "fact",
+      "speaker": "Chad Boyer",
+      "at": "00:04:24",
+      "quote": "now the focus is everything, including gigawatt large-scale",
+      "concepts": ["Advanced Reactor", "Small Modular Reactor", "Non-Light-Water Reactor"],
+      "confidence": "high"
+    },
+    {
+      "text": "In the North American roadmap, an advanced reactor is any design beyond the existing fleet that relies on inherent or natural safety features to lower risk. That includes large passive units such as the ones built in Georgia, and the term is not used internationally.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:06:36",
+      "quote": "That includes even like the reactors that are built in Georgia and came online in the past few years",
+      "concepts": ["Advanced Reactor", "Passive Safety"],
+      "confidence": "high"
+    },
+    {
+      "text": "Krager Hahn sees emergency preparedness as an area of strong progress since 2023: industry wants a technology-inclusive approach that sizes the planning zone by crediting a design's inherent safety systems.",
+      "kind": "mechanism",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:07:37",
+      "quote": "industry is looking at a technology-inclusive approach that will really right-size uh the emergency planning zone",
+      "concepts": ["Emergency Planning Zone", "Passive Safety"],
+      "confidence": "high"
+    },
+    {
+      "text": "NEI believes the emergency planning zone for advanced reactors could end at the site boundary, compared with about 10 miles for large light-water plants, which would let units be built closer to where power is needed.",
+      "kind": "opinion",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:08:39",
+      "quote": "we believe that the EPZ could be the site boundary versus the large LWR reactors, which are the kind of 10 miles",
+      "concepts": ["Emergency Planning Zone", "Advanced Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal funding to rebuild US nuclear fuel supply, for both standard low-enriched uranium and HALEU, has passed $2 billion as of October 2025.",
+      "kind": "number",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:07:37",
+      "quote": "we're at over $2 billion now to bring that capability home",
+      "concepts": ["High-Assay Low-Enriched Uranium", "Low-Enriched Uranium", "Front End of the Fuel Cycle"],
+      "confidence": "high"
+    },
+    {
+      "text": "Nuclear tax credits and the DOE loan office survived the 2025 budget reconciliation law while some other generation sources lost out. Krager Hahn calls the loan office significant for large first-of-a-kind projects.",
+      "kind": "fact",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:09:41",
+      "quote": "preserved in the most recent uh budget reconciliation package, but some of the other generation sources were not as fortunate",
+      "concepts": ["Technology-Neutral Clean Electricity Credit", "Federal Loan Guarantee", "First-of-a-Kind Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "About 25 states took action in support of nuclear power in the year before the episode, and about seven state utility commissions approved orders or acted in support. Krager Hahn gives both counts from memory.",
+      "kind": "number",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:10:42",
+      "quote": "Just last year, I think it's 25 states took pro-nuclear action",
+      "concepts": ["Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas legislators approved $350 million for new nuclear projects, one of the largest state commitments of its kind.",
+      "kind": "number",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:10:42",
+      "quote": "$350 million in appropriations for new nuclear projects",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Project execution is one of the biggest issues in the roadmap and an area where Boyer says the nuclear industry needs huge improvement. He sees value in owners such as Shell and Dow, which are used to building large projects.",
+      "kind": "opinion",
+      "speaker": "Chad Boyer",
+      "at": "00:14:04",
+      "quote": "one of the big issues to talk about is project execution. And that's an area that we need huge improvement within our industry",
+      "concepts": ["First-of-a-Kind Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Krager Hahn warns that if the reactor order book is not filled soon, other parts of the roadmap will stall. She wants continued federal support for first-of-a-kind and fast follower projects, including ratepayer protections.",
+      "kind": "opinion",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:20:32",
+      "quote": "if that order book's not filled out soon, um, some of the other aspects that are mentioned in this roadmap don't move along with it",
+      "concepts": ["Reactor Order Book", "First-of-a-Kind Plant"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New US nuclear capacity used as the roadmap's reference goal",
+      "value": "300",
+      "unit": "GW",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Chad Boyer",
+      "at": "00:04:24"
+    },
+    {
+      "metric": "Emergency planning zone around large light-water reactors",
+      "value": "about 10",
+      "unit": "miles",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:08:39"
+    },
+    {
+      "metric": "Federal funding for the domestic nuclear fuel cycle",
+      "value": "over 2",
+      "unit": "billion $",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:07:37"
+    },
+    {
+      "metric": "States that took action in support of nuclear power, from memory",
+      "value": "about 25",
+      "unit": "states",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:10:42"
+    },
+    {
+      "metric": "State utility commissions that approved orders or acted in support of nuclear power, from memory",
+      "value": "about 7",
+      "unit": "commissions",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:10:42"
+    },
+    {
+      "metric": "Texas appropriation for new nuclear projects",
+      "value": "350",
+      "unit": "million $",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:10:42"
+    },
+    {
+      "metric": "Google and Kairos Power deployment agreement (transcript gives 2045 as the end year)",
+      "value": "up to 500",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:11:45"
+    },
+    {
+      "metric": "Nuclear capacity Amazon has announced it is pursuing",
+      "value": "5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:11:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The order book comes first",
+      "explanation": "Suppliers, training programs and lenders all respond to firm orders rather than to interest. Judge progress in a new reactor industry by signed orders, because the other parts of the plan cannot move far without them.",
+      "speaker": "Chad Boyer",
+      "at": "00:18:28"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Krager Hahn says a number of US advanced reactor demonstrations are planned to begin in 2026, the year after the episode.",
+      "speaker": "Alison Krager Hahn",
+      "at": "00:16:14",
+      "quote": "We've got a number of demonstrations that are planned to begin next year",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Advanced Reactor",
+    "Reactor Order Book",
+    "Data Center",
+    "Load Growth",
+    "Small Modular Reactor",
+    "Non-Light-Water Reactor",
+    "Passive Safety",
+    "Emergency Planning Zone",
+    "High-Assay Low-Enriched Uranium",
+    "Low-Enriched Uranium",
+    "Front End of the Fuel Cycle",
+    "Technology-Neutral Clean Electricity Credit",
+    "Federal Loan Guarantee",
+    "First-of-a-Kind Plant",
+    "Public Utility Commission"
+  ],
+  "new_concepts": [
+    {
+      "name": "Advanced Reactor",
+      "definition": "A nuclear design beyond the existing fleet whose safety rests on inherent or passive features. The North American industry roadmap includes water-cooled and other coolants, and small and gigawatt-scale units.",
+      "aliases": ["advanced nuclear reactor", "Gen III+ and Gen IV reactors"]
+    },
+    {
+      "name": "Emergency Planning Zone",
+      "definition": "The area around a nuclear plant for which emergency response must be planned, about 10 miles for large US light-water reactors and possibly only the site itself for some advanced designs.",
+      "aliases": ["EPZ", "site-boundary EPZ"]
+    },
+    {
+      "name": "Reactor Order Book",
+      "definition": "The set of firm orders for new reactors that suppliers, training programs and lenders rely on before they invest in capacity.",
+      "aliases": ["nuclear order book", "reactor orders"]
+    },
+    {
+      "name": "Passive Safety",
+      "definition": "Reactor design in which natural forces such as air circulation and gravity remove heat and stabilize the core without powered equipment or operator action.",
+      "aliases": ["inherent safety", "passively safe reactor"]
+    },
+    {
+      "name": "Non-Light-Water Reactor",
+      "definition": "A reactor cooled by something other than ordinary water, such as sodium, high-temperature gas or molten salt, often grouped as Gen IV.",
+      "aliases": ["Gen IV reactor", "Gen-4 reactor", "advanced non-LWR"]
+    }
+  ],
+  "entities": [
+    { "name": "Electric Power Research Institute", "kind": "organization" },
+    { "name": "Nuclear Energy Institute", "kind": "organization" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Kairos Power", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "X-energy", "kind": "company" },
+    { "name": "TerraPower", "kind": "company" },
+    { "name": "Chad Boyer", "kind": "person" },
+    { "name": "Alison Krager Hahn", "kind": "person" },
+    { "name": "Samantha Gillman", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Advanced Reactor Roadmap, North American phase (2023, updated 2025)",
+      "author": "Electric Power Research Institute and Nuclear Energy Institute",
+      "at": "00:02:13"
+    },
+    {
+      "kind": "report",
+      "title": "DOE liftoff report on advanced nuclear, source of the 300 GW figure",
+      "author": "US Department of Energy",
+      "at": "00:02:13"
+    }
+  ],
+  "open_questions": [
+    "What is holding buyers back from firm reactor orders when interest and policy support are both high?",
+    "Will regulators accept a site-boundary emergency zone for advanced reactors, and on what evidence?",
+    "How much of the data center demand that now shapes nuclear plans will turn into long-term commitments?",
+    "Can owners from oil, gas and chemicals fix the execution problems that the nuclear industry has struggled with?"
+  ]
+}

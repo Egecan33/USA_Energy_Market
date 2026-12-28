@@ -1,0 +1,488 @@
+{
+  "episode_id": "transmission-modo-2025-02-27-securing-debt-for-battery-energy-storage-2",
+  "one_liner": "NORD/LB director Brandon Faber explains how senior lenders size battery debt: contracted revenue brings cheap, deep bank money, while merchant risk means tighter structures, fewer banks and roughly double the margin.",
+  "summary": "Brandon Faber of the German bank NORD/LB, which says it has financed about 6 GW of batteries in around 25 transactions, describes how a senior lender looks at storage. Senior debt is repaid first and has no upside, so the bank sizes loans on cash flow it can count on and expects repayment or refinancing in roughly five years. NORD/LB entered the market in 2021 with a highly contracted project from a trusted client, which let it concentrate on technology risk. Operating data has since raised its comfort. Faber thinks banks that ignore merchant batteries leave business behind, as wind and solar once followed the same path, but the case must show that debt is still repaid in downside and overbuild scenarios. Such loans are structured with cash sweeps, reserves and coverage tests. Tolls are the most bankable contract, yet they carry their own risks: a bankrupt utility offtaker could leave the battery with no route to market, and missed availability targets can bring penalties or termination, so lenders look for a matching long-term service agreement. A resource adequacy contract in California fixes only part of revenue and leaves roughly 30% to 50% merchant. The bank usually enters near notice to proceed and stays about five years after commercial operation. His advice to developers is to build contracted projects first and merchant ones later. On price, clean contracted deals can be under 2% over SOFR, while a fully merchant project may pay 3% or even 4%. His contrarian view is that the Inflation Reduction Act's credit adders made some projects frothy, with investment tax credits near 50% and little or no equity, although he does not want the credits ended at once.",
+  "why_it_matters": "It gives a lender's own checklist for battery projects and an openly stated price for merchant risk, as of early 2025. Developers can read it as an order of work: contract, prove performance, then add merchant exposure. Faber speaks for a bank that earns its living from this debt, the volumes are the bank's own count, and the point about zero-equity projects is an impression from deals he has seen, not a study.",
+  "signal": 4,
+  "pillars": [
+    "project-finance-development",
+    "storage-flexibility",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Brandon Faber",
+      "role": "Director",
+      "org": "NORD/LB"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:00",
+      "title": "Where senior debt sits",
+      "summary": "Banks offer construction loans, tax equity bridge loans and term loans at the safest part of the capital stack, and leave more merchant deals to private credit."
+    },
+    {
+      "at": "00:06:29",
+      "title": "How the bank entered storage",
+      "summary": "A highly contracted 2021 project with a trusted sponsor let NORD/LB concentrate on technology risk before it took on more."
+    },
+    {
+      "at": "00:09:42",
+      "title": "Getting comfortable with merchant risk",
+      "summary": "Lenders test downside and overbuild cases and add sweeps, reserves and coverage tests."
+    },
+    {
+      "at": "00:14:00",
+      "title": "Track record and volatility",
+      "summary": "NORD/LB counts about 6 GW in 25 transactions, and Faber warns that revenue conditions change fast."
+    },
+    {
+      "at": "00:17:08",
+      "title": "What makes a toll bankable",
+      "summary": "Offtaker credit, access to a liquid market and performance obligations backed by service agreements decide the risk."
+    },
+    {
+      "at": "00:20:17",
+      "title": "Other contracts",
+      "summary": "California resource adequacy contracts and Massachusetts clean peak certificates fix part of revenue."
+    },
+    {
+      "at": "00:22:33",
+      "title": "When the bank comes in and what it wants",
+      "summary": "The bank lends from around notice to proceed until about five years after operation and prefers sponsors with a record."
+    },
+    {
+      "at": "00:27:58",
+      "title": "The price of debt",
+      "summary": "Faber gives margins over SOFR for contracted and merchant projects."
+    },
+    {
+      "at": "00:30:18",
+      "title": "Contrarian view on tax credit adders",
+      "summary": "Stacked credits left some projects needing little or no equity, which he sees as inefficient and politically fragile."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NORD/LB says it had financed about 6 GW of battery storage in around 25 transactions by early 2025. Faber says he is talking about utility-scale projects, above 100 MW.",
+      "kind": "number",
+      "speaker": "Brandon Faber",
+      "at": "00:15:03",
+      "quote": "we finance six gigawatts of battery storage to date",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Senior battery debt is paid first but has no upside, so lenders size it on conservative assumptions that they will be repaid or refinanced, generally within about five years.",
+      "kind": "mechanism",
+      "speaker": "Brandon Faber",
+      "at": "00:02:03",
+      "quote": "you size your debt where you assume conservatively that you can be repaid or refinanced",
+      "concepts": [
+        "Term Loan",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Banks entered battery lending through projects with highly contracted revenue, because that removed one risk and let lenders concentrate on the technology with independent engineers; tolerance grew later with operating data.",
+      "kind": "mechanism",
+      "speaker": "Brandon Faber",
+      "at": "00:07:31",
+      "quote": "by having a contracted revenue profile and kind of mitigating and de-risking that aspect of the financing",
+      "concepts": [
+        "Battery Toll",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An early NORD/LB storage loan, in 2021, went to Recurrent Energy's Crimson project in California, which Faber sizes at 250 MW and calls the largest standalone battery at the time. Outside the episode, Crimson is usually listed at 350 MW.",
+      "kind": "fact",
+      "speaker": "Brandon Faber",
+      "at": "00:07:31",
+      "quote": "It was the the Crimson project in California",
+      "concepts": [
+        "Standalone Storage",
+        "Project Finance"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Lenders can accept merchant battery revenue if the case shows that debt service is still met in low-price and overbuild scenarios, as they learned to do for merchant wind and solar.",
+      "kind": "mechanism",
+      "speaker": "Brandon Faber",
+      "at": "00:09:42",
+      "quote": "How much can you absorb on these negative uh merchant cases",
+      "concepts": [
+        "Merchant Storage",
+        "Debt Service Coverage Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Loans to merchant batteries carry extra structure: target cash sweeps, reserves for seasonal revenue, coverage ratios and budgets for augmentation, rather than a simple approval based on a toll.",
+      "kind": "mechanism",
+      "speaker": "Brandon Faber",
+      "at": "00:10:50",
+      "quote": "we layer in target cash sweeps, we layer in certain reserves to handle this the seasonality",
+      "concepts": [
+        "Cash Sweep",
+        "Debt Service Coverage Ratio",
+        "Battery Augmentation",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A structured battery loan can be repaid in six or seven years in the base case, while a solar loan needs 25 or even 30 years of cash flow, which Faber counts as an advantage of lending to batteries.",
+      "kind": "number",
+      "speaker": "Brandon Faber",
+      "at": "00:12:56",
+      "quote": "in a base case in six, seven years, but on a solar project",
+      "concepts": [
+        "Merchant Storage",
+        "Cash Sweep"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some banks refuse tolled battery projects because the loans earn too little for them; appetite depends on each bank's own return target and mandate, and NORD/LB does both contracted and more merchant deals.",
+      "kind": "fact",
+      "speaker": "Brandon Faber",
+      "at": "00:11:52",
+      "quote": "we can't do any tolling agreements because they just don't meet",
+      "concepts": [
+        "Battery Toll",
+        "Tolling Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery toll in a regulated market can become a stranded asset if the utility offtaker goes bankrupt, so NORD/LB asks whether the power could be moved to a liquid market. Faber calls this an extreme downside case, since utilities are generally investment grade.",
+      "kind": "mechanism",
+      "speaker": "Brandon Faber",
+      "at": "00:17:08",
+      "quote": "if your utility goes bankrupt, then you know, you have no access to to monetize battery cash flows",
+      "concepts": [
+        "Battery Toll",
+        "Counterparty Credit Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery tolls carry strict capacity and availability obligations, and missing them can bring heavy penalties or contract termination, so lenders want a long-term service agreement that passes similar guarantees back to the operator.",
+      "kind": "mechanism",
+      "speaker": "Brandon Faber",
+      "at": "00:19:15",
+      "quote": "you could be on the hook for serious penalties or even termination of the contract",
+      "concepts": [
+        "Battery Toll",
+        "Tolling Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In California, a battery with only a resource adequacy contract has a fixed payment for capacity and leaves about 30% to 50% of its revenue merchant, while a toll bundles capacity, arbitrage and ancillary revenue into one fixed payment.",
+      "kind": "number",
+      "speaker": "Brandon Faber",
+      "at": "00:21:18",
+      "quote": "30 to 50% will be operating merchant",
+      "concepts": [
+        "Bilateral Capacity Contract",
+        "Battery Toll",
+        "Resource Adequacy",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Massachusetts made batteries bankable through its Clean Peak Standard, whose certificates can be sold under contract and can provide significant cash flow; without a way to contract revenue, wide deployment would be hard to finance.",
+      "kind": "mechanism",
+      "speaker": "Brandon Faber",
+      "at": "00:21:18",
+      "quote": "Massachusetts, for example, has found a way to bring bankability to their market",
+      "concepts": [
+        "Massachusetts Clean Peak Program",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NORD/LB generally lends to batteries from around notice to proceed, when permits and interconnection are settled, through construction and for about five years after commercial operation.",
+      "kind": "fact",
+      "speaker": "Brandon Faber",
+      "at": "00:22:33",
+      "quote": "we generally come in at what's called around notice to proceed",
+      "concepts": [
+        "Construction Loan",
+        "Term Loan",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery projects are simpler to build than wind or solar, since they place containers on a few acres, and lenders treat that lower construction risk as a positive.",
+      "kind": "opinion",
+      "speaker": "Brandon Faber",
+      "at": "00:22:33",
+      "quote": "the construction of battery storage be rather simple relative to other infrastructure classes",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Construction Loan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A developer with no record who asks a senior bank for a fully merchant battery loan will be turned away quickly; the practical route is to build tolled projects first and add merchant exposure later.",
+      "kind": "opinion",
+      "speaker": "Brandon Faber",
+      "at": "00:26:57",
+      "quote": "we want to build a fully merchant project, you know, we've never done this before",
+      "concepts": [
+        "Merchant Storage",
+        "Battery Toll",
+        "Sponsor Equity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In early 2025, senior debt for highly contracted battery projects could price below 2% over SOFR, while a fully merchant project could pay 3% or even 4% over SOFR.",
+      "kind": "number",
+      "speaker": "Brandon Faber",
+      "at": "00:29:13",
+      "quote": "a fully merchant project can have a three handle on it or even a even you know four percent um margin over sofa",
+      "concepts": [
+        "Merchant Storage",
+        "Term Loan",
+        "Weighted Average Cost of Capital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Too much of the storage industry assumes that batteries are already proven and easy to finance, while the lender's view is that they remain a challenging asset class with many details to resolve.",
+      "kind": "opinion",
+      "speaker": "Brandon Faber",
+      "at": "00:30:18",
+      "quote": "too much of the industry thinks that this is already proven and already easily bankable",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "With energy community and domestic content adders of 10% each on a 30% base, NORD/LB has seen projects that assume a 50% investment tax credit, and in some of those cases the equity needed would be negative.",
+      "kind": "number",
+      "speaker": "Brandon Faber",
+      "at": "00:33:32",
+      "quote": "we have seen projects come across our desk with 50% ITC assumptions",
+      "concepts": [
+        "Investment Tax Credit",
+        "Energy Community Bonus",
+        "Domestic Content Bonus",
+        "Sponsor Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Faber says he is sure that tax credit adders led to some projects that should not be built on normal economics, and argues that durable growth depends more on bipartisan support than on heavy subsidy. He opposes ending the credits at once.",
+      "kind": "opinion",
+      "speaker": "Brandon Faber",
+      "at": "00:31:26",
+      "quote": "there are projects out there that I'm sure that are being built that shouldn't be built on a normal cases",
+      "concepts": [
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Battery storage financed by NORD/LB to date (bank's own count)",
+      "value": "6",
+      "unit": "GW",
+      "as_of": "2025-02",
+      "region": null,
+      "speaker": "Brandon Faber",
+      "at": "00:15:03"
+    },
+    {
+      "metric": "NORD/LB battery storage transactions to date",
+      "value": "around 25",
+      "unit": "transactions",
+      "as_of": "2025-02",
+      "region": null,
+      "speaker": "Brandon Faber",
+      "at": "00:15:03"
+    },
+    {
+      "metric": "Senior debt margin over SOFR, highly contracted battery project",
+      "value": "as low as under 2",
+      "unit": "percent",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Brandon Faber",
+      "at": "00:27:58"
+    },
+    {
+      "metric": "Senior debt margin over SOFR, fully merchant battery project",
+      "value": "3 or even 4",
+      "unit": "percent",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Brandon Faber",
+      "at": "00:29:13"
+    },
+    {
+      "metric": "Share of battery revenue left merchant under a resource adequacy contract",
+      "value": "30 to 50",
+      "unit": "percent",
+      "as_of": "2025-02",
+      "region": "CAISO",
+      "speaker": "Brandon Faber",
+      "at": "00:21:18"
+    },
+    {
+      "metric": "Base-case repayment period of a structured battery loan",
+      "value": "6 to 7",
+      "unit": "years",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Brandon Faber",
+      "at": "00:12:56"
+    },
+    {
+      "metric": "Loan period after commercial operation",
+      "value": "about 5",
+      "unit": "years",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Brandon Faber",
+      "at": "00:23:38"
+    },
+    {
+      "metric": "Highest investment tax credit assumed in projects NORD/LB has seen",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Brandon Faber",
+      "at": "00:33:32"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Remove one risk at a time",
+      "explanation": "A lender enters a new asset class by fixing every risk but one. Contracted revenue let banks study battery technology first; once operating data settled that question, they could take some revenue risk.",
+      "speaker": "Brandon Faber",
+      "at": "00:07:31"
+    },
+    {
+      "name": "Back-to-back performance",
+      "explanation": "A project should pass each obligation it owes its offtaker to someone who can meet it. If the toll demands a given availability, the service agreement should guarantee the same level, so that the project company is left with little gap.",
+      "speaker": "Brandon Faber",
+      "at": "00:19:15"
+    },
+    {
+      "name": "Cheap and many, or dear and few",
+      "explanation": "Contracted projects draw many banks at a low margin; merchant ones draw a small group at a higher margin. A sponsor picks its point on that line to suit its business strategy, not the other way round.",
+      "speaker": "Brandon Faber",
+      "at": "00:14:00"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether the Inflation Reduction Act is as good for storage as assumed",
+      "position": "Stacked tax credit adders make some projects frothy and need little or no equity, which wastes support and weakens the political case.",
+      "against": "The common industry view that the act and its adders are simply good for the sector",
+      "speaker": "Brandon Faber",
+      "at": "00:30:18"
+    },
+    {
+      "topic": "Whether batteries are already easy to finance",
+      "position": "Batteries are still a challenging asset class with many commercial and technical details that lenders must work through.",
+      "against": "Sponsors who assume that storage is proven and readily bankable",
+      "speaker": "Brandon Faber",
+      "at": "00:30:18"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Project Finance",
+    "Term Loan",
+    "Construction Loan",
+    "Tax Equity Bridge Loan",
+    "Tax Equity",
+    "Battery Toll",
+    "Tolling Agreement",
+    "Standalone Storage",
+    "Merchant Storage",
+    "Debt Service Coverage Ratio",
+    "Cash Sweep",
+    "Battery Augmentation",
+    "Counterparty Credit Risk",
+    "Bilateral Capacity Contract",
+    "Resource Adequacy",
+    "Energy Arbitrage",
+    "Sponsor Equity",
+    "Weighted Average Cost of Capital",
+    "Investment Tax Credit",
+    "Energy Community Bonus",
+    "Domestic Content Bonus"
+  ],
+  "new_concepts": [
+    {
+      "name": "Massachusetts Clean Peak Program",
+      "definition": "A Massachusetts program that awards certificates for clean energy delivered in seasonal peak hours, which batteries can sell to entities that must meet the Clean Peak Standard.",
+      "aliases": [
+        "Clean Peak Standard",
+        "clean peak energy certificate",
+        "CPEC"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "NORD/LB",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Recurrent Energy",
+      "kind": "company"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Brandon Faber",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Has any utility-scale battery loan defaulted? The host guessed that none had, but neither speaker had data.",
+    "How wide is the gap between a 2% and a 4% margin once leverage and loan length are taken into account?",
+    "How do lenders define battery availability when a toll and a service agreement word it differently?",
+    "How many projects with 50% tax credit assumptions were built with no sponsor equity?",
+    "How low can merchant revenue fall before the cash sweep structures described here fail to repay the loan?"
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "episode_id": "energy-gang-2014-07-17-as-more-nuclear-plants-shut-down",
+  "one_liner": "In July 2014 Jigar Shah and Katherine Hamilton argue that utilities fill a nuclear gap with gas because big assets are easier to recover in rates; Australia's overbuilt grid serves as the warning.",
+  "summary": "Stephen Lacey, Katherine Hamilton and Jigar Shah discuss three stories from July 2014. The first is how California will replace the 2,200 MW San Onofre nuclear plant, closed in 2013. San Diego Gas & Electric proposes 600 MW of gas at about $2 billion. Shah says a plant that size should cost $750 to $800 million, so the rest must be wires, and that the utility wants to add to its rate base. Hamilton says one large gas plant is simply easier to recover in rates than many small demand-side resources, though the need is not until 2022. Shah predicts customers will pay twice, once for gas and again for storage and efficiency. Lacey pushes back: other California gas plants will retire under cooling rules, preferred resources would still fill about half the gap, and there is no good example yet of renewables and demand-side options fully replacing many closed reactors. The second story is Australia, where a magazine investigation blamed network spending of $45 billion, about half of it unneeded, for sharp price rises. Network charges were 51% of bills, against 9% for the carbon tax and 5% for renewable targets. States that owned the networks wrote the rules a federal regulator then enforced, and demand fell instead of growing. Third, Hamilton reports from a meeting of state regulators, where the mood had moved toward accepting change after a court ruling on demand response, New York's reforms and new EPA carbon targets. The show closes with a Wisconsin fight over fixed charges. No utility, nuclear operator or regulator takes part.",
+  "why_it_matters": "The episode is a dated but useful record of the 2014 case against overbuilding, made when US demand had been falling. Shah expected electricity use to keep falling for a decade and gas plants to become stranded, so it can be scored against what happened. All the arguments lean one way: Shah founded a solar company, Hamilton is a partner at a consulting firm, and several of Shah's cost figures are given without a source that can be checked.",
+  "signal": 3,
+  "pillars": [
+    "utilities-finance",
+    "regulation-institutions",
+    "generation",
+    "retail-affordability"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:02:07",
+      "title": "Replacing San Onofre",
+      "summary": "Five US nuclear plants slated for closure and a California plan that leans on gas."
+    },
+    {
+      "at": "00:05:36",
+      "title": "Why utilities prefer a gas plant",
+      "summary": "Rate base, ease of recovery and rules that do not count demand-side resources as supply."
+    },
+    {
+      "at": "00:11:59",
+      "title": "The cost of the San Diego plan",
+      "summary": "Shah compares $2 billion with the usual cost of a plant and expects customers to pay twice."
+    },
+    {
+      "at": "00:14:10",
+      "title": "Pushback and the national picture",
+      "summary": "Lacey raises gas retirements, a federal scenario of higher emissions and the lack of examples of full replacement."
+    },
+    {
+      "at": "00:20:52",
+      "title": "Australia's network spending",
+      "summary": "Overbuilt grids, weak oversight and falling demand raised bills by up to 60% in some regions."
+    },
+    {
+      "at": "00:31:50",
+      "title": "State regulators change their tone",
+      "summary": "Hamilton's report from the summer meeting of utility commissioners in Dallas."
+    },
+    {
+      "at": "00:36:06",
+      "title": "EPA targets as a forcing event",
+      "summary": "State carbon plans due by mid-2016 push regulators and utilities to act."
+    },
+    {
+      "at": "00:39:26",
+      "title": "Wisconsin fixed charges and short items",
+      "summary": "Rate proposals against rooftop solar, an electric fleet financier and Opower's plans."
+    }
+  ],
+  "claims": [
+    {
+      "text": "California had to replace 2,200 MW of carbon-free supply after the San Onofre nuclear plant shut for good in 2013, and the state's carbon emissions rose after the closure.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:07",
+      "quote": "develop a plan to replace 2200 megawatts of nuclear power that was shut down permanently last year",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah argues that San Diego Gas & Electric, though among the most progressive US utilities on storage and demand response, chose a gas project because it could add about $2 billion to its rate base.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:05:36",
+      "quote": "when they see an ability to rate base two billion dollars worth of stuff, they absolutely go back into regulated utility mode",
+      "concepts": [
+        "Rate Base",
+        "Averch-Johnson Effect",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A single large gas plant is easier for a utility to recover from customers or finance than many small demand-side resources, which biases replacement plans toward the plant.",
+      "kind": "mechanism",
+      "speaker": "Katherine Hamilton",
+      "at": "00:06:38",
+      "quote": "It's so much easier to get rate recovery for that or shareholder recovery than it is to get for a bunch of disaggregated demand demand side resources",
+      "concepts": [
+        "Rate Base",
+        "Demand Response",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California planners assumed that energy storage could not meet local capacity needs, according to Hamilton, who calls the assumption wrong.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:06:38",
+      "quote": "One of the assumptions I know is that energy storage can't be uh local capacity",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Local Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2014 the California grid operator was still writing rules to value demand response like a power plant. Until then it counted as a reduction in demand, not as supply that could replace a closed reactor.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:07:40",
+      "quote": "they're seen as demand reductions that aren't valued as generation resources",
+      "concepts": [
+        "Demand Response",
+        "Demand Resource",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 600 MW San Diego gas plan was put at about $2 billion. Shah says a gas plant normally cost $1.20 to $1.50 a watt, or about $750 to $800 million, and concludes that the rest must be transmission and distribution.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:11:59",
+      "quote": "A normal gas plant costs something on the order of a dollar twenty to a dollar fifty a watt",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Lacey counters that some California gas plants will retire under cooling rules, so new gas could replace part of that output while preferred resources still fill about half of the San Onofre gap.",
+      "kind": "opinion",
+      "speaker": "Stephen Lacey",
+      "at": "00:14:10",
+      "quote": "So this gas could make up for some of that generation while still we'll see hundreds of megawatts of these preferred renewable energy resources",
+      "concepts": [
+        "Resource Adequacy",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of mid-2014 Lacey saw no good example of a large number of nuclear plants closing with renewables and demand-side options fully filling the gap, and he cites a C2ES report that gas would do most of it.",
+      "kind": "opinion",
+      "speaker": "Stephen Lacey",
+      "at": "00:17:32",
+      "quote": "we really haven't seen any good examples of a large number of nuclear power plants going offline and renewables and demand side technologies completely making up for the gap",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A federal energy scenario with nuclear maintenance costs rising about 3% a year and no licenses beyond 60 years would close more reactors and raise US emissions by up to 5%, as reported by Lacey from an analysis by journalist Brad Plumer.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:16:16",
+      "quote": "he looked at a scenario in which maintenance caught maintenance costs for nuclear plants grow at around three percent a year",
+      "concepts": [
+        "Subsequent License Renewal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australian electricity rates rose by up to 60% in some regions, and nearly four times as fast as inflation over five years. Network charges made up 51% of bills, against about 9% for the carbon tax and 5% for renewable targets.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:56",
+      "quote": "It's network charges that are the real reason, accounting for 51% of consumers' bills in Australia",
+      "concepts": [
+        "Delivery Charge",
+        "Energy Affordability",
+        "Carbon Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australian utilities spent $45 billion on networks to meet projected demand, and roughly half was not needed, according to a magazine investigation and other reports that Lacey cites.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:56",
+      "quote": "a $45 billion spending bonanza on new transmission and distribution infrastructure to meet projected demand",
+      "concepts": [
+        "Rate Base Growth",
+        "Forecast Bias",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia created a single federal energy regulator but left states to write the rules for network companies that many of them owned, so in practice there was very little oversight of spending.",
+      "kind": "mechanism",
+      "speaker": "Stephen Lacey",
+      "at": "00:26:21",
+      "quote": "the federal regulator would simply enforce the rules that the states came up with",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Prudence Review",
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A grid built for growth raises rates when demand falls, because fixed costs are spread over fewer sales. Shah says Australian peak demand had fallen by 10% in summer and 14% in winter since 2008.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:25:18",
+      "quote": "all of the growth in the electricity sales that they were going to use to actually subsidize and to pay for all this infrastructure didn't materialize",
+      "concepts": [
+        "Stranded Cost",
+        "Forecast Bias",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says New York City wholesale prices had been about flat since 2000 while network charges rose about 65 to 70%, which he says explains basically all of the city's rate increases.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:29:43",
+      "quote": "Their network transmission and distribution charges have gone up by about like sixty-five to 70 percent",
+      "concepts": [
+        "Delivery Charge",
+        "Average Retail Price"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "At the July 2014 meeting of state utility commissioners, Hamilton heard change in the utility model treated as much more of an inevitability, where earlier meetings had spoken of a vague threat.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:32:59",
+      "quote": "This time it was much more of an inevitability",
+      "concepts": [
+        "Public Utility Commission",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Attorney Scott Hempling argued, as Hamilton reports, that if demand response is barred from wholesale markets then market-based rates are no longer just and reasonable, which would undercut generators' right to them as well.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:34:01",
+      "quote": "if demand response is not allowed to participate in market based rates, then they are no longer just and reasonable",
+      "concepts": [
+        "Just and Reasonable Standard",
+        "Market-Based Rate Authority",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Two Wisconsin utilities, We Energies and Madison Gas and Electric, proposed in 2014 to bar third-party solar ownership and raise fixed charges from about $8 to $10 a month to as much as $70 within four years, Hamilton reports from a colleague.",
+      "kind": "fact",
+      "speaker": "Katherine Hamilton",
+      "at": "00:39:26",
+      "quote": "increasing within four years to up to $70 a month",
+      "concepts": [
+        "Fixed Customer Charge",
+        "Third-Party-Owned Solar",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Nuclear capacity lost at San Onofre",
+      "value": "2,200",
+      "unit": "MW",
+      "as_of": "2013",
+      "region": "California",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:07"
+    },
+    {
+      "metric": "US nuclear plants put on the list for closure in two years",
+      "value": "5",
+      "unit": "plants",
+      "as_of": "2014-07",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:02:07"
+    },
+    {
+      "metric": "Gas generation SDG&E planned to procure",
+      "value": "600",
+      "unit": "MW",
+      "as_of": "2014-07",
+      "region": "California",
+      "speaker": "Stephen Lacey",
+      "at": "00:11:59"
+    },
+    {
+      "metric": "Cost of a normal gas plant, as stated by Shah",
+      "value": "1.20 to 1.50",
+      "unit": "$/W",
+      "as_of": "2014",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:11:59"
+    },
+    {
+      "metric": "Network charges as a share of Australian household bills",
+      "value": "51",
+      "unit": "percent",
+      "as_of": "2014",
+      "region": "Australia",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:56"
+    },
+    {
+      "metric": "Carbon tax as a share of Australian household bills",
+      "value": "about 9",
+      "unit": "percent",
+      "as_of": "2014",
+      "region": "Australia",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:56"
+    },
+    {
+      "metric": "Australian network spending",
+      "value": "45",
+      "unit": "$ billion",
+      "as_of": "2014",
+      "region": "Australia",
+      "speaker": "Stephen Lacey",
+      "at": "00:21:56"
+    },
+    {
+      "metric": "Fall in Australian wholesale power prices, as stated by Shah",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2014",
+      "region": "Australia",
+      "speaker": "Jigar Shah",
+      "at": "00:25:18"
+    },
+    {
+      "metric": "Proposed upper fixed charge in Wisconsin rate cases",
+      "value": "70",
+      "unit": "$/month",
+      "as_of": "2014-07",
+      "region": "Wisconsin",
+      "speaker": "Katherine Hamilton",
+      "at": "00:39:26"
+    },
+    {
+      "metric": "Deadline for state compliance plans under EPA carbon rules, as stated",
+      "value": "mid-2016",
+      "unit": null,
+      "as_of": "2014-07",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:36:06"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Paying twice for insurance",
+      "explanation": "Leaders unsure of new technology buy a conventional plant as a hedge. If the new resources then arrive anyway, customers carry both, and the hedge becomes the stranded asset. The cost of a hedge includes the case in which it was not needed.",
+      "speaker": "Jigar Shah",
+      "at": "00:13:04"
+    },
+    {
+      "name": "Who writes the rules and who owns the asset",
+      "explanation": "Oversight fails when the body that sets the rules also profits from the company under them, even if a separate regulator enforces those rules faithfully. Look at who writes the standard, not only at who applies it.",
+      "speaker": "Stephen Lacey",
+      "at": "00:26:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US electricity use will keep falling through the next decade, contrary to federal and industry forecasts of 1 to 1.5% annual growth.",
+      "speaker": "Jigar Shah",
+      "at": "00:15:12",
+      "quote": "we've actually used less electricity in this country than we did the previous year. That's gonna continue for the next decade",
+      "deadline": "2024"
+    },
+    {
+      "text": "Within five to eight years, California gas assets built to replace San Onofre will be declared stranded because storage, efficiency and renewables were built as well.",
+      "speaker": "Jigar Shah",
+      "at": "00:13:04",
+      "quote": "all of these assets have suddenly become stranded costs because you guys were so successful in your other technologies",
+      "deadline": "2022"
+    },
+    {
+      "text": "New York, Massachusetts or another state, and not California, will be first to reform the utility business model.",
+      "speaker": "Jigar Shah",
+      "at": "00:10:52",
+      "quote": "New York is going to be the first on you know utility two point zero or Massachusetts, some of the other states, and not California",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether new gas is needed after San Onofre",
+      "position": "Storage, efficiency, demand response and load control would serve customers at lower cost than a $2 billion gas and wires project.",
+      "against": "The utility's plan, and Lacey's point that some balance of gas and preferred resources may be needed as other plants retire",
+      "speaker": "Jigar Shah",
+      "at": "00:13:04"
+    },
+    {
+      "topic": "What raised Australian power bills",
+      "position": "Network overbuilding was the main cause; the carbon tax and renewable targets were small parts of the bill.",
+      "against": "Claims that carbon pricing and solar drove the increases",
+      "speaker": "Stephen Lacey",
+      "at": "00:28:40"
+    },
+    {
+      "topic": "Growth in US electricity demand",
+      "position": "Use has fallen in four of the last five years and will go on falling as efficiency improves.",
+      "against": "The Energy Information Administration's forecast of about 1% growth and the Edison Electric Institute's 1.5%",
+      "speaker": "Jigar Shah",
+      "at": "00:15:12"
+    }
+  ],
+  "concepts": [
+    "Rate Base",
+    "Rate Base Growth",
+    "Averch-Johnson Effect",
+    "Cost-of-Service Regulation",
+    "Stranded Cost",
+    "Forecast Bias",
+    "Demand Response",
+    "Demand Resource",
+    "Resource Adequacy",
+    "Local Resource Adequacy",
+    "Battery Energy Storage System",
+    "Combined-Cycle Gas Turbine",
+    "Distributed Energy Resource",
+    "Delivery Charge",
+    "Energy Affordability",
+    "Average Retail Price",
+    "Fixed Customer Charge",
+    "Third-Party-Owned Solar",
+    "Rate Design",
+    "Just and Reasonable Standard",
+    "Market-Based Rate Authority",
+    "Public Utility Commission",
+    "Duck Curve",
+    "Prudence Review"
+  ],
+  "new_concepts": [
+    {
+      "name": "Utility Death Spiral",
+      "definition": "The idea that rising rates push customers to cut use or leave the grid, which spreads fixed costs over fewer sales and raises rates again.",
+      "aliases": [
+        "death spiral",
+        "grid defection spiral"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "San Onofre Nuclear Generating Station",
+      "kind": "organization"
+    },
+    {
+      "name": "San Diego Gas & Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Australian Energy Regulator",
+      "kind": "agency"
+    },
+    {
+      "name": "National Association of Regulatory Utility Commissioners",
+      "kind": "organization"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 745",
+      "kind": "law"
+    },
+    {
+      "name": "Center for Climate and Energy Solutions",
+      "kind": "organization"
+    },
+    {
+      "name": "Arizona Public Service",
+      "kind": "company"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "The Monthly, magazine article on Australian network spending (title not given on air)",
+      "author": null,
+      "at": "00:21:56"
+    },
+    {
+      "kind": "other",
+      "title": "Analysis of federal scenarios for nuclear retirements and emissions (title not given on air)",
+      "author": "Brad Plumer",
+      "at": "00:16:16"
+    },
+    {
+      "kind": "report",
+      "title": "C2ES report on nuclear closures and replacement power (title not given on air)",
+      "author": "Center for Climate and Energy Solutions",
+      "at": "00:17:32"
+    }
+  ],
+  "open_questions": [
+    "What finally replaced San Onofre's output, and at what cost to customers?",
+    "Did any of the new Southern California gas capacity become stranded within Shah's five to eight years?",
+    "How much of the Australian network spending was truly unneeded, once peak demand after 2014 is counted?",
+    "Could San Onofre have been repaired, as some supporters told Lacey, had legal costs not intervened?"
+  ]
+}

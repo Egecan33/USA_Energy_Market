@@ -1,0 +1,480 @@
+{
+  "episode_id": "catalyst-2026-08-13-is-now-the-time-for-ders",
+  "one_liner": "Two Energy Impact Partners investors argue distributed energy was ten years too early: the grid now needs capacity badly, but installed costs and slow utility programs still decide whether it scales.",
+  "summary": "This is a re-release of a September 2025 conversation between Shayle Kann and Andy Lubershane, both partners at Energy Impact Partners, which invests in this sector. Lubershane first splits distributed energy resources (DERs) in two. Efficiency and rooftop solar help planners but give operators no on-off button. Distributed generators, flexible loads and batteries do, each with limits: customers tolerate few interruptions, and batteries run out of energy. He then explains why the enthusiasm of the early to mid-2010s failed. The power system had little load growth and spare capacity, so utility engineers he met in 2017 could barely find any non-wires alternatives. Hardware costs fell as optimists expected, but customer acquisition and installation costs did not. Kann calls the early products vitamins, not painkillers. Lubershane says the first obstacle has flipped, because every part of the system now has bottlenecks, while the second remains open. Kann disagrees on emphasis. He worries less about cost, since every alternative is getting dearer, and more about slow state regulation and small utility programs, noting that virtual power plants of hundreds of megawatts are tiny next to the problem. Lubershane answers that need may finally overcome friction, and points to a Voltus chart showing its demand response being dispatched far more often in 2025. He thinks several-hundred-megawatt programs at every major utility within five years are reasonable, and doubling US demand response from 20 to 25 GW is doable. In the good case, utilities put DERs inside their integrated resource plans. In the bad case, battery systems stay expensive, supply chain and foreign entity rules bite, and planners keep preferring solutions that work every hour.",
+  "why_it_matters": "It gives a clear test for distributed energy claims: does the resource give an operator a button, for how long, and is a utility counting on it in its resource plan. The speakers place the remaining obstacles in customer acquisition, installation and program design more than in hardware. Both work for a firm that invests in the sector, and Lubershane names two of its portfolio companies, so the optimism is an investor's view. Kann concedes that the present scale is small.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "regulation-institutions",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Andy Lubershane",
+      "role": "Partner and head of research",
+      "org": "Energy Impact Partners"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:01",
+      "title": "The hype that did not arrive",
+      "summary": "Kann recalls 2014 headlines about microgrids and the utility death spiral, and says decentralization happened only a little."
+    },
+    {
+      "at": "00:04:13",
+      "title": "Which distributed resources give an on-off button",
+      "summary": "Lubershane separates efficiency and solar from dispatchable generators, flexible loads and batteries, and gives the limits of each."
+    },
+    {
+      "at": "00:10:03",
+      "title": "Why the 2010s were too early",
+      "summary": "Little load growth meant few non-wires alternatives, and soft costs stayed high while hardware prices fell."
+    },
+    {
+      "at": "00:20:45",
+      "title": "What has changed",
+      "summary": "Bottlenecks across the grid create real need, while the cost of deploying distributed resources is only starting to fall."
+    },
+    {
+      "at": "00:23:19",
+      "title": "Kann's counterargument",
+      "summary": "Need alone does not deliver scale, because regulated markets move slowly and present virtual power plants are small."
+    },
+    {
+      "at": "00:26:48",
+      "title": "Evidence from dispatch and a five-year view",
+      "summary": "Rising dispatch of Voltus demand response suggests need and operator comfort; Lubershane sketches what utilities could reach in five years."
+    },
+    {
+      "at": "00:29:53",
+      "title": "Demand response and virtual power plants",
+      "summary": "The terms overlap. Lubershane sees demand response growing through automation that lowers the impact on customers."
+    },
+    {
+      "at": "00:33:03",
+      "title": "Bull and bear cases",
+      "summary": "Success needs utilities to plan around distributed capacity now; failure comes from battery system costs, supply rules and planner caution."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Energy efficiency and distributed solar are useful to grid planners, who can count on a typical profile, but they do not give grid operators an on-off button they can use in real time.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:05:35",
+      "quote": "they don't give you an on-off button that operators can use in a real-time basis",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lubershane calls a flexible natural gas generator set tied to a gas line the closest thing to a perfect distributed resource for a grid operator, because it can run as long as needed. His firm is invested in Enchanted Rock, which deploys them.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:05:35",
+      "quote": "the closest thing to a perfect resource from the perspective of a grid operator is",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flexible loads are limited as a grid resource because customers do not want their equipment switched on and off all the time or for very long periods.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:07:58",
+      "quote": "typically customers don't want you to be turning on and off their stuff all the time or for very long periods of time",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Customer batteries can be used by grid operators very frequently through the year, because owners often do not notice, but each dispatch is limited by the energy stored in the battery.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:09:01",
+      "quote": "you can't dispatch a battery forever because it has a limited amount of energy in it",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 2017, utility engineers working on distribution problems told Energy Impact Partners that they were looking for non-wires alternatives and finding only one or two outliers.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:12:50",
+      "quote": "which was basically we're not finding them. Like maybe one or two here and there, but they're outliers",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resources failed to scale in the 2010s partly because there was little load growth, so few places on the grid were under pressure to upgrade quickly and capacity markets had plenty of supply.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:13:50",
+      "quote": "generation capacity markets, supply side capacity markets, had plenty of supply",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Growth",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hardware costs for distributed energy fell steeply over the past decade, but soft costs did not, above all the cost of signing up homes and businesses.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:18:29",
+      "quote": "What we didn't get right was that the soft costs of deploying DERs would not fall",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Soft Costs"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery prices plummeted without the cost of a fully installed residential battery system doing the same, because each small system needs interconnection, safety switches and skilled labor on site. Lubershane sees some evidence of that budging in the past two to three years.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:19:39",
+      "quote": "we didn't really see the same thing happen with like the cost of a fully installed residential battery system",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Soft Costs"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The power grid did not need distributed energy much in 2015 and now desperately does, because every part of the system has major bottlenecks.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:20:45",
+      "quote": "the power grid didn't need DERs that much in 2015. Now it desperately does",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resources do not need to get much cheaper to compete, because the alternatives they are compared with, such as gas turbines and retail electricity, are getting more expensive.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:23:19",
+      "quote": "it's all about comparative cost and the cost of the comparison is going up",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many electricity technologies have stalled because people assume that being better or needed is enough, while growth in fact depends on slow state-level rules and utility programs that come late, are too small or are hard to join.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:24:19",
+      "quote": "people assume that just because a thing is better or even needed, it will happen",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of September 2025, virtual power plants of hundreds of megawatts were being dispatched in some places, which Kann calls very little next to the scale of the capacity problem.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:24:19",
+      "quote": "It is so little compared to the scale of the problem that we're talking about here",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators dispatched Voltus's demand response resources far more often over the two years to 2025, with the count looking exponential in 2025. The evidence is a chart posted by the CEO of Voltus, a demand response aggregator, and no counts were given on air.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:26:48",
+      "quote": "that in the last two years has been kind of uh escalating off the charts",
+      "concepts": [
+        "Demand Response",
+        "Curtailment Service Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US demand response capacity was around 20 to 25 GW in 2025, flat to slightly declining over the past decade, and Lubershane thinks doubling it is completely doable.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:29:53",
+      "quote": "it's around 20, 25 gigawatts now. Could we double that? Like that seems completely doable",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "There is no strict line between demand response and a virtual power plant. In common use, a virtual power plant suggests many smaller resources, often including batteries, while demand response suggests larger commercial and industrial loads.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:30:59",
+      "quote": "the connotation of VPP I find tends to be smaller uh resource, like aggregations of more smaller resources",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response grows when automation lets resources be dispatched more often with less effect on customers, because operators hesitate to press a button that frustrates people who agreed to only a few calls a year.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:32:01",
+      "quote": "what what really makes the demand response market grow is enrolling uh customers with with more automation",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resources such as generator sets and home batteries can be installed quickly at scale; what takes time is setting up the utility procurement or program that calls for them.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:34:06",
+      "quote": "they don't take time because of DER deployment, by the way. That can happen very quickly",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For distributed capacity to matter within five years, utilities would need to set a goal and count on it in their integrated resource plans, not run it as a side program a regulator told them to have.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:35:09",
+      "quote": "This is something we're actually counting on to provide capacity when and where we need it",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery cells have become really cheap, but full battery systems still need to get cheaper to be cost-effective distributed resources, and that probably means some components, such as cells, coming from China for a while longer.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:36:13",
+      "quote": "the full systems need to get cheaper if they're gonna be really cost-effective resources",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Prohibited Foreign Entity",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility planners prefer grid upgrades that work every hour of every day, and nobody is fired for choosing them, so resources with limited hours need more careful planning and a change of mindset that utilities have not been rewarded for.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:37:14",
+      "quote": "nobody gets fired for putting in place a 100% solution",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Non-Wires Alternative"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US demand response capacity",
+      "value": "around 20 to 25",
+      "unit": "GW",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:29:53"
+    },
+    {
+      "metric": "Size of virtual power plants being dispatched in some places",
+      "value": "hundreds",
+      "unit": "MW",
+      "as_of": "2025-09",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:22:02"
+    },
+    {
+      "metric": "Illustrative limit in a traditional demand response contract: calls per year",
+      "value": "only 10",
+      "unit": "calls per year, up to 8 hours each",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:32:01"
+    },
+    {
+      "metric": "Distributed energy program size Lubershane finds reasonable for every major utility within five years",
+      "value": "several hundred",
+      "unit": "MW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:27:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The on-off button test",
+      "explanation": "Judge a distributed resource by whether it gives an operator a button that adds capacity when needed, and for how long. Solar and efficiency fail the first part; loads and batteries pass it but fail the second in different ways.",
+      "speaker": "Andy Lubershane",
+      "at": "00:04:13"
+    },
+    {
+      "name": "Vitamins and painkillers",
+      "explanation": "A product sells when it relieves a pain, not when it is a nice improvement. Distributed energy was a vitamin while utilities could build a substation in time. Lubershane adds that it was also a vitamin without full approval, since planners did not know its limits.",
+      "speaker": "Shayle Kann",
+      "at": "00:13:50"
+    },
+    {
+      "name": "The 100% solution bias",
+      "explanation": "Planners pick equipment that covers every hour, because a tailored resource solves the actual problem but not every problem that might arise. Adoption of limited-hour resources therefore needs incentives and planning methods that reward a sufficient answer.",
+      "speaker": "Andy Lubershane",
+      "at": "00:37:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Lubershane finds it reasonable that within five years every major US utility could have a distributed energy program of several hundred megawatts, with some more mature markets above a gigawatt.",
+      "speaker": "Andy Lubershane",
+      "at": "00:27:48",
+      "quote": "every major utility in the country within five years have a several hundred megawatt DER program",
+      "deadline": "2030-09"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What holds distributed energy back now",
+      "position": "Cost is not the bigger question, because every alternative is getting more expensive; slow regulation and utility programs are.",
+      "against": "Andy Lubershane's view that the cost of deploying distributed resources is the more open question",
+      "speaker": "Shayle Kann",
+      "at": "00:23:19"
+    },
+    {
+      "topic": "Whether need is enough to bring scale",
+      "position": "The need is so great that economic fundamentals should finally overcome the frictions, though he calls this a bet.",
+      "against": "Shayle Kann's caution that regulated electricity markets rarely change quickly even when a technology is needed",
+      "speaker": "Andy Lubershane",
+      "at": "00:25:36"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Load Flexibility",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Gas Generation",
+    "Storage Duration",
+    "Non-Wires Alternative",
+    "Integrated Resource Plan",
+    "Load Growth",
+    "Curtailment Service Provider",
+    "Prohibited Foreign Entity",
+    "Investment Tax Credit",
+    "Capacity Market",
+    "Speed to Power",
+    "Soft Costs"
+  ],
+  "new_concepts": [
+    {
+      "name": "Soft Costs",
+      "definition": "The non-hardware costs of deploying distributed energy, such as customer acquisition, permitting, interconnection and installation labor, which have fallen more slowly than equipment prices.",
+      "aliases": [
+        "soft cost",
+        "customer acquisition cost"
+      ]
+    },
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Use of distributed resources such as flexible load or batteries to avoid or delay a substation, feeder or other grid upgrade.",
+      "aliases": [
+        "non-wires alternatives",
+        "NWA",
+        "non-wires solution"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Enchanted Rock",
+      "kind": "company"
+    },
+    {
+      "name": "Voltus",
+      "kind": "company"
+    },
+    {
+      "name": "GridBeyond",
+      "kind": "company"
+    },
+    {
+      "name": "Andy Lubershane",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Dana Guernsey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Finally the Time is Right for DERs",
+      "author": "Andy Lubershane",
+      "at": "00:03:10"
+    },
+    {
+      "kind": "other",
+      "title": "Will the microgrid put major power companies out of business? (The Guardian, July 2014)",
+      "author": null,
+      "at": "00:02:01"
+    },
+    {
+      "kind": "other",
+      "title": "LinkedIn chart of yearly dispatches of Voltus demand response resources",
+      "author": "Dana Guernsey",
+      "at": "00:26:48"
+    }
+  ],
+  "open_questions": [
+    "How far can the installed cost of home battery systems fall when customer acquisition and labor, not cells, make up the stubborn part?",
+    "Will virtual power plants of hundreds of megawatts turn into gigawatts within two or three years under present market and utility rules?",
+    "Did utilities put distributed capacity targets inside their integrated resource plans after this conversation was recorded in September 2025?",
+    "How will foreign entity rules on the investment tax credit change battery system prices if cells still come from China?"
+  ]
+}

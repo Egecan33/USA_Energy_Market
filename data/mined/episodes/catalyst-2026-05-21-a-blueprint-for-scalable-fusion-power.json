@@ -1,0 +1,586 @@
+{
+  "episode_id": "catalyst-2026-05-21-a-blueprint-for-scalable-fusion-power",
+  "one_liner": "Pacific Fusion COO Carrie von Muench says fusion's test has moved from ignition to net facility gain, about 5x of it for a power plant, and argues that modular, pulser-driven machines are a scalable path there.",
+  "summary": "Shayle Kann asks Carrie von Muench, COO of Pacific Fusion and a former venture investor, how an outsider should track fusion. She starts with Livermore's 2022 ignition result: more energy came out of the target than the laser put in, but only about 1.5% of the energy stored in the whole machine came back out. The next milestone is therefore net facility gain, more energy out than everything needed to run the machine, and a practical plant needs roughly five times. Pacific Fusion aims to show net facility gain by 2030. She sorts the field into steady-state machines, such as tokamaks and stellarators, and inertial ones, driven by lasers or by pulsed current. Her company uses the last kind and says skipping the laser makes its driver much more efficient. Its planned plants are 200 to 300 MW, with a driver of 156 identical modules made of oil, plastic, metal and water. Kann presses on cost, noting that in solar and batteries the modular parts got cheap and the rest of the system came to dominate. She answers that the driver is far more than 10% of capital cost but declines to give a share, a capital cost or a power price. She does concede hard gaps: the demonstration machine fires once a day, while a plant must fire about once a second for 30 years, and every approach has to breed its own tritium. The last part covers financing. Investors committed about $1 billion up front, by Kann's description, and release it as technical milestones are met, a structure borrowed from biotech, which Kann says he has struggled to apply to other technologies.",
+  "why_it_matters": "It gives a simple test for reading fusion announcements: ask whether a claimed gain is measured at the target or across the facility, and how far it is from about 5x. The cost case is a company's own and comes without numbers, no private developer in the episode is said to have reached net facility gain, and the once-a-day to once-a-second gap is still ahead. The milestone-called financing is the part other capital-heavy energy startups could test against their own situation.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Carrie von Muench",
+      "role": "Founding COO, former venture capital investor",
+      "org": "Pacific Fusion"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Where fusion stands",
+      "summary": "Kann recaps the field since 2021: a national lab breakeven, over $15 billion of private capital and first commercial moves."
+    },
+    {
+      "at": "00:02:08",
+      "title": "Ignition, target gain and net facility gain",
+      "summary": "Von Muench separates gain at the target from gain across the whole machine and names the next milestone."
+    },
+    {
+      "at": "00:06:23",
+      "title": "What makes a design practical",
+      "summary": "A design needs a proven path to ignition, an efficient driver, and a system that can be built, maintained and afforded."
+    },
+    {
+      "at": "00:08:28",
+      "title": "Steady-state and inertial fusion",
+      "summary": "She compares low-pressure, long-confinement machines with high-pressure pulsed ones and places Pacific Fusion in the second group."
+    },
+    {
+      "at": "00:11:35",
+      "title": "Modularity and the cost curve",
+      "summary": "The driver is 156 identical modules; Kann asks whether the balance of system will dominate cost as it did in solar and batteries."
+    },
+    {
+      "at": "00:18:17",
+      "title": "Gain, rep rate and the ignition cliff",
+      "summary": "Plant output is gain per shot times shots per unit of time, so better targets can upgrade existing plants."
+    },
+    {
+      "at": "00:21:45",
+      "title": "From demonstration to first power plant",
+      "summary": "The demo fires once a day; a plant must fire about once a second, which is a reliability engineering challenge."
+    },
+    {
+      "at": "00:24:56",
+      "title": "How cheap fusion could get",
+      "summary": "The founding question was whether fusion could beat combined-cycle gas; she declines to give a price."
+    },
+    {
+      "at": "00:26:07",
+      "title": "Supply chain and fuel",
+      "summary": "She expects a manufacturing bottleneck rather than a materials one, and says tritium breeding is a challenge for every approach."
+    },
+    {
+      "at": "00:29:13",
+      "title": "Milestone-called financing",
+      "summary": "Capital was committed at the start and is released on milestones, a structure taken from biotech."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Von Muench says Livermore's ignition shot stored about 300 MJ in capacitors, put about 2 MJ of laser energy into the target and got 5 MJ out, later close to 8 MJ. DOE reported about 3.15 MJ for the December 2022 shot (outside knowledge), so 5 MJ does not match the first result.",
+      "kind": "number",
+      "speaker": "Carrie von Muench",
+      "at": "00:04:17",
+      "quote": "They used a laser to drive about two of those megajoules into a target, and then they got five megajoules of energy out of the target",
+      "concepts": [
+        "Inertial Fusion"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Measured across the whole machine, Livermore's fusion shots returned only about 1.5% of the energy stored in the system, so target gain is not a basis for a power plant.",
+      "kind": "number",
+      "speaker": "Carrie von Muench",
+      "at": "00:04:17",
+      "quote": "percent and a half or so of the energy stored in the system",
+      "concepts": [
+        "Net Facility Gain",
+        "Inertial Fusion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A practical fusion power plant needs roughly five times more energy out of the whole machine than was stored in it. Von Muench calls 5x a ballpark that depends on the efficiency of the supporting systems.",
+      "kind": "number",
+      "speaker": "Carrie von Muench",
+      "at": "00:05:22",
+      "quote": "You need to get about five X more out of the machine than was stored in the system to have a practical basis for a power plant",
+      "concepts": [
+        "Net Facility Gain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The next big milestone for fusion is net facility gain: getting more energy out of the entire machine than everything required to run it, which Pacific Fusion defines as all the energy stored in the system.",
+      "kind": "mechanism",
+      "speaker": "Carrie von Muench",
+      "at": "00:05:22",
+      "quote": "getting more energy out of the entire machine than everything required to run the machine",
+      "concepts": [
+        "Net Facility Gain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pacific Fusion's machine sends capacitor energy straight into a large electrical current that squeezes the fuel target. The company says this is much more efficient than charging a laser first, as Livermore does.",
+      "kind": "mechanism",
+      "speaker": "Carrie von Muench",
+      "at": "00:07:26",
+      "quote": "that's a whole lot more efficient because you don't have this lossy step of a laser in the middle",
+      "concepts": [
+        "Inertial Fusion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fusion has two leading routes: steady-state machines (tokamaks, stellarators) hold fuel at relatively low pressure for long times, while inertial machines hit very high pressure in short pulses driven by lasers or electrical current.",
+      "kind": "mechanism",
+      "speaker": "Carrie von Muench",
+      "at": "00:08:28",
+      "quote": "instead of having relatively low pressures for long amounts of time, you have really high pressure for short amounts of time",
+      "concepts": [
+        "Fusion Energy",
+        "Inertial Fusion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By von Muench's account, the best steady-state fusion result dates from a 1990s tokamak and is a factor of a few short of scientific breakeven, while approaches outside the two main routes are a factor of a thousand or more away. She runs a competing inertial company.",
+      "kind": "opinion",
+      "speaker": "Carrie von Muench",
+      "at": "00:09:34",
+      "quote": "there are a number of other ways to do fusion that are factors of a thousand or more from the scientific finish line",
+      "concepts": [
+        "Fusion Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pacific Fusion plans power plants of 200 to 300 MW whose driver is 156 identical modules, each delivering more than a terawatt of peak power in about the footprint of a shipping container.",
+      "kind": "fact",
+      "speaker": "Carrie von Muench",
+      "at": "00:11:35",
+      "quote": "that driver consists of 156 identical modules. Each of those modules produces more than a terawatt of peak power",
+      "concepts": [
+        "Fusion Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In solar and batteries, modular components fell in cost much faster than the balance of system and soft costs, which then came to dominate installed cost. Kann raises this as the test for modular fusion.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:16:06",
+      "quote": "the cost curve there is way steeper than it is on the rest of the balance of the system and on all the soft costs",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Von Muench says the modular driver is much more than 10% of a Pacific Fusion system's capital cost but declines to give a share, saying balance-of-plant prices are moving in a seller's market.",
+      "kind": "fact",
+      "speaker": "Carrie von Muench",
+      "at": "00:16:06",
+      "quote": "it's much, much more than 10%",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a pulsed fusion plant with fixed capital cost, output is set by the energy gained per shot and the number of shots per unit of time, so better targets and chamber upgrades can raise output and lower levelized cost without a new plant.",
+      "kind": "mechanism",
+      "speaker": "Carrie von Muench",
+      "at": "00:18:17",
+      "quote": "the amount of energy you get per shot, and the rep rate, the number of fusion shots that you take per unit time",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Inertial Fusion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The ignition cliff is the point where fusion fuel starts to sustain its own burn: below it, adding driver energy yields little more output, and past it a small addition yields far more.",
+      "kind": "mechanism",
+      "speaker": "Carrie von Muench",
+      "at": "00:20:34",
+      "quote": "Then you hit this ignition cliff, and suddenly a little bit more energy onto the target starts getting you way more energy out of the target",
+      "concepts": [
+        "Inertial Fusion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pacific Fusion's demonstration system is designed for one shot a day, while a power plant would need about one shot a second for 30 years, which von Muench calls a meaningful reliability engineering challenge.",
+      "kind": "fact",
+      "speaker": "Carrie von Muench",
+      "at": "00:22:48",
+      "quote": "about a hertz so once a second, whereas the demo system will be reparated at a shot a day",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Inertial Fusion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pacific Fusion's founding test was whether fusion could end up cheaper than combined-cycle gas. Its COO will not give a price and says quoting $150/MWh in 2038 would be misleading at best.",
+      "kind": "opinion",
+      "speaker": "Carrie von Muench",
+      "at": "00:24:56",
+      "quote": "is there a path ultimately to be cheaper than combined cycle natural gas",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Von Muench argues that, given driver cost, balance-of-plant cost and the gain one has to believe in, nothing prevents fusion from being as cheap as any other power source. She offers no figures.",
+      "kind": "opinion",
+      "speaker": "Carrie von Muench",
+      "at": "00:24:56",
+      "quote": "there's nothing preventing fusion from being as cheap as anything else out there",
+      "concepts": [
+        "Fusion Energy",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "High-temperature superconductors matter for steady-state fusion designs but not for inertial ones. Pacific Fusion expects its own limit to be manufacturing capacity for parts that vendors make only in small volumes today.",
+      "kind": "opinion",
+      "speaker": "Carrie von Muench",
+      "at": "00:27:10",
+      "quote": "the bottleneck to scale up ends up being effectively a manufacturing bottleneck",
+      "concepts": [
+        "Fusion Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Every commercial fusion approach, in von Muench's account, must breed its own tritium from lithium, start on a small inventory and make more than it uses. She calls this a challenge common to the whole field.",
+      "kind": "mechanism",
+      "speaker": "Carrie von Muench",
+      "at": "00:28:12",
+      "quote": "you need your operating fusion power system to produce more tritium than it consumes",
+      "concepts": [
+        "Tritium Breeding",
+        "Deuterium-Tritium Fusion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Von Muench argues that Livermore's ignition, Sandia's results and Pacific Fusion's own driver technology leave a massive engineering and execution effort without much binary scientific risk. That is the company's own reading of its risk.",
+      "kind": "opinion",
+      "speaker": "Carrie von Muench",
+      "at": "00:30:27",
+      "quote": "not something that has a lot of binary scientific risk",
+      "concepts": [
+        "Fusion Energy",
+        "Milestone-Called Financing"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Pacific Fusion borrowed a biotech financing structure: investors commit the capital for the whole project at the start, and the company calls it as technical milestones are achieved.",
+      "kind": "mechanism",
+      "speaker": "Carrie von Muench",
+      "at": "00:30:27",
+      "quote": "let's assemble the capital we need to do a big project, and then let's call that capital as milestones are achieved",
+      "concepts": [
+        "Milestone-Called Financing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Milestone-called financing makes sense when investors are confident what the end milestone is worth and the market does not know how to value the steps before it. Software fails the second test, since each round's expectations are known.",
+      "kind": "mechanism",
+      "speaker": "Carrie von Muench",
+      "at": "00:33:52",
+      "quote": "the market on the whole is not going to know how to value the intermediate milestones along the way",
+      "concepts": [
+        "Milestone-Called Financing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most hard-tech startups would get their milestones wrong if they set them on day one because they pivot so much, which is why Kann has struggled to apply tranche financing outside fusion, biotech and pharma.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:32:49",
+      "quote": "if you tried to do that at day zero, you just get the milestones wrong, right",
+      "concepts": [
+        "Milestone-Called Financing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Private capital raised by fusion companies had passed $15 billion by May 2026.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:01:04",
+      "quote": "We've now seen over $15 billion in private capital flow into the space",
+      "concepts": [
+        "Fusion Energy"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Private capital invested in fusion companies",
+      "value": "over 15",
+      "unit": "billion $",
+      "as_of": "2026-05",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "Energy stored in Livermore's capacitor bank for an ignition shot",
+      "value": "about 300",
+      "unit": "MJ",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Carrie von Muench",
+      "at": "00:04:17"
+    },
+    {
+      "metric": "Laser energy driven into the Livermore target",
+      "value": "about 2",
+      "unit": "MJ",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Carrie von Muench",
+      "at": "00:04:17"
+    },
+    {
+      "metric": "Later best energy output from a Livermore target, as stated",
+      "value": "closer to 8",
+      "unit": "MJ",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Carrie von Muench",
+      "at": "00:04:17"
+    },
+    {
+      "metric": "Share of stored energy recovered across the whole Livermore machine",
+      "value": "about 1.5",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Carrie von Muench",
+      "at": "00:04:17"
+    },
+    {
+      "metric": "Net facility gain needed for a practical fusion power plant",
+      "value": "about 5",
+      "unit": "times energy stored",
+      "as_of": null,
+      "region": null,
+      "speaker": "Carrie von Muench",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Planned size of a Pacific Fusion power plant",
+      "value": "200 to 300",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Carrie von Muench",
+      "at": "00:11:35"
+    },
+    {
+      "metric": "Identical driver modules in a Pacific Fusion system",
+      "value": "156",
+      "unit": "modules",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Carrie von Muench",
+      "at": "00:11:35"
+    },
+    {
+      "metric": "Peak power per Pacific Fusion driver module",
+      "value": "more than 1",
+      "unit": "TW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Carrie von Muench",
+      "at": "00:11:35"
+    },
+    {
+      "metric": "Firing rate planned for the Pacific Fusion demonstration system",
+      "value": "1",
+      "unit": "shot per day",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Carrie von Muench",
+      "at": "00:22:48"
+    },
+    {
+      "metric": "Firing rate needed for a Pacific Fusion power plant",
+      "value": "about 1",
+      "unit": "shot per second",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Carrie von Muench",
+      "at": "00:22:48"
+    },
+    {
+      "metric": "Pacific Fusion's launch financing, called in tranches on milestones, as described by the host",
+      "value": "about 1",
+      "unit": "billion $",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:29:13"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Draw the box, then read the gain",
+      "explanation": "An energy gain means nothing until you know where the boundary sits. Around the target, Livermore gained energy; around the whole machine, it returned about 1.5% of what was stored. Ask for the boundary before comparing fusion announcements.",
+      "speaker": "Carrie von Muench",
+      "at": "00:04:17"
+    },
+    {
+      "name": "Two tests for milestone-called capital",
+      "explanation": "Commit capital up front and release it on milestones only when the end milestone has a value everyone agrees on and the market cannot price the steps before it. If interim steps are easy to price, ordinary funding rounds do the job.",
+      "speaker": "Carrie von Muench",
+      "at": "00:33:52"
+    },
+    {
+      "name": "Multiple on the bill of materials",
+      "explanation": "To judge whether a new energy machine can get cheap, look at what it is made of and ask what multiple of raw material cost the finished system must reach for the capital cost to work, then ask if today's manufacturing can reach it.",
+      "speaker": "Carrie von Muench",
+      "at": "00:14:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Pacific Fusion will demonstrate net facility gain by 2030, more energy out of its machine than all the energy stored in it.",
+      "speaker": "Carrie von Muench",
+      "at": "00:05:22",
+      "quote": "We're on track to do that by 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How hard it is to go from net gain to a commercial 5x",
+      "position": "The step is easier once fuel burns by itself, but nothing in fusion is easy and calling the remaining work trivial is a mistake.",
+      "against": "The view, which Kann says he has heard, that going from a gain of 1 to 5 is only engineering tweaks",
+      "speaker": "Carrie von Muench",
+      "at": "00:20:34"
+    },
+    {
+      "topic": "Whether fusion companies have value before net facility gain",
+      "position": "Plenty of fusion companies have raised at high valuations before reaching the milestone; what investors do not expect is an exit before it.",
+      "against": "Shayle Kann's argument that a fusion company has very little intrinsic value until the milestone is reached",
+      "speaker": "Carrie von Muench",
+      "at": "00:35:56"
+    }
+  ],
+  "concepts": [
+    "Combined-Cycle Gas Turbine",
+    "Learning Rate",
+    "Levelized Cost of Energy",
+    "Overnight Capital Cost",
+    "First-of-a-Kind Plant",
+    "Fusion Energy",
+    "Inertial Fusion",
+    "Net Facility Gain",
+    "Tritium Breeding",
+    "Deuterium-Tritium Fusion",
+    "Milestone-Called Financing"
+  ],
+  "new_concepts": [
+    {
+      "name": "Fusion Energy",
+      "definition": "Power generation from fusing light nuclei. The two leading routes are steady-state magnetic confinement and pulsed inertial fusion.",
+      "aliases": [
+        "Fusion Power",
+        "Nuclear Fusion",
+        "Commercial Fusion"
+      ]
+    },
+    {
+      "name": "Inertial Fusion",
+      "definition": "Fusion that compresses a small fuel target to very high pressure for a very short time, using lasers or a large pulsed electrical current, and repeats the shot like a combustion engine.",
+      "aliases": [
+        "Inertial Confinement Fusion",
+        "Pulser-Driven Inertial Fusion",
+        "Laser-Driven Inertial Fusion"
+      ]
+    },
+    {
+      "name": "Net Facility Gain",
+      "definition": "The point at which a fusion machine releases more energy than everything needed to run it, measured across the whole facility rather than at the fuel target.",
+      "aliases": [
+        "Facility Gain",
+        "Facility Breakeven"
+      ]
+    },
+    {
+      "name": "Deuterium-Tritium Fusion",
+      "definition": "The fusion fuel cycle that uses two hydrogen isotopes: deuterium, common in seawater, and tritium, which has to be bred from lithium.",
+      "aliases": [
+        "D-T Fusion",
+        "DT Fusion"
+      ]
+    },
+    {
+      "name": "Tritium Breeding",
+      "definition": "Making tritium fuel inside a fusion plant by exposing lithium to fusion neutrons. A commercial plant has to produce more tritium than it consumes.",
+      "aliases": [
+        "Tritium Self-Sufficiency"
+      ]
+    },
+    {
+      "name": "Milestone-Called Financing",
+      "definition": "A funding round in which investors commit the full capital for a large project at the start, at agreed terms, and release it in tranches as technical milestones are met.",
+      "aliases": [
+        "Tranched Milestone Financing",
+        "Milestone-Gated Financing"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pacific Fusion",
+      "kind": "company"
+    },
+    {
+      "name": "Commonwealth Fusion Systems",
+      "kind": "company"
+    },
+    {
+      "name": "TAE Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "General Catalyst",
+      "kind": "company"
+    },
+    {
+      "name": "Lawrence Livermore National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Sandia National Laboratories",
+      "kind": "organization"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Carrie von Muench",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What share of a commercial plant's capital cost will the modular driver be, and will the balance of plant dominate as it did in solar and batteries?",
+    "Can pulsed-power modules survive about one shot a second for 30 years when the demonstration machine fires once a day?",
+    "Can any fusion design breed more tritium than it uses at plant scale?",
+    "What would happen to a milestone-called round if a technical milestone were missed or had to be redefined?"
+  ]
+}

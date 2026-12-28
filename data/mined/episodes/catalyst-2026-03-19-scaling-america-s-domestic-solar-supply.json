@@ -1,0 +1,562 @@
+{
+  "episode_id": "catalyst-2026-03-19-scaling-america-s-domestic-solar-supply",
+  "one_liner": "Qcells' Scott Moskowitz says US solar has reshored module assembly but is only starting on cells and wafers, and that closing a price gap of about 30 cents against 10 cents a watt needs scale and steady policy.",
+  "summary": "Shayle Kann interviews Scott Moskowitz, vice president of market strategy and public affairs at Qcells and board chair of the Solar Energy Industries Association, so the case for domestic solar comes from a company that sells it. Moskowitz walks through the chain of polysilicon, wafers, cells and modules. The US can assemble enough modules for its 40 to 50 GW a year of demand and has perhaps 10 to 20 GW of polysilicon, but it had no cell or wafer factories before the Inflation Reduction Act, and only two companies make wafers or are about to. Modules came first because they are bulky to ship and need less capital; polysilicon stayed where power was cheap.\n\nHe attributes the US cost gap to a mix of factors: construction, permitting, small scale and few local suppliers. The 45X credit was meant to cover it until scale arrives. Slow federal guidance, the changes in the One Big Beautiful Bill Act and a flood of Chinese exports after China's property crash slowed the build-out. He admits that customers will not voluntarily pay 30 cents a watt over 10, which is why he argues for a steady industrial strategy.\n\nKann pushes back. The US pays about three times the global module price, solar PPA prices have risen for two years, and he thinks the higher cost is tolerated partly because it coincided with AI-driven demand. He still wants a far more ambitious cost target. Moskowitz calls general economics the biggest choke point: a factory needs buyers for its whole life, yet he concedes, putting the point in the mouth of Bloomberg's Jenny Chase, that most module plants stop being economic after about five years. Kann adds that US investors, unlike China's system, struggle to fund that kind of churn.",
+  "why_it_matters": "It separates \"assembled in the US\" from \"made in the US\": the domestic gap is in wafers and cells, not modules. It also puts the policy bargain in plain numbers, about 30 cents a watt against about 10 cents globally, from a host and a guest who both favor solar. The figures are rounded estimates given from memory, and the guest's employer gains from the credits and trade rules he defends.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "federal-policy-tax",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Scott Moskowitz",
+      "role": "Vice president of market strategy and public affairs; board chair of the Solar Energy Industries Association",
+      "org": "Qcells"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:05",
+      "title": "How solar manufacturing moved",
+      "summary": "Production went from Germany to China to Southeast Asia, and trade policy and the IRA then drew part of it to the US."
+    },
+    {
+      "at": "00:06:12",
+      "title": "Four steps, uneven progress",
+      "summary": "Modules cover US demand, polysilicon covers part of it, and cells and wafers are only starting."
+    },
+    {
+      "at": "00:09:16",
+      "title": "Why polysilicon and modules came first",
+      "summary": "Cheap power favors polysilicon; bulk, shipping cost and low capital favor local module assembly."
+    },
+    {
+      "at": "00:11:20",
+      "title": "The cost gap and 45X",
+      "summary": "US plants cost more to build and run at smaller scale; the 45X credit is meant to cover the difference for a time."
+    },
+    {
+      "at": "00:15:27",
+      "title": "First-of-a-kind factories and clusters",
+      "summary": "Contractors and permitting offices lack experience, and suppliers follow factories, as they did for Southern car plants."
+    },
+    {
+      "at": "00:17:33",
+      "title": "Why Qcells integrated upstream",
+      "summary": "Trade cases, the pandemic and forced-labor rules made customers want a traceable domestic panel."
+    },
+    {
+      "at": "00:20:41",
+      "title": "What slowed self-sufficiency",
+      "summary": "Late guidance, policy changes and Chinese export oversupply held back new investment."
+    },
+    {
+      "at": "00:21:47",
+      "title": "Paying three times the global price",
+      "summary": "Kann asks how to justify the price gap; Moskowitz says it is a stage on the way to scale."
+    },
+    {
+      "at": "00:29:07",
+      "title": "Holding solar to a tougher cost target",
+      "summary": "Kann says rising PPA prices are bad news and that solar still needs much lower costs."
+    },
+    {
+      "at": "00:32:12",
+      "title": "The hardest part",
+      "summary": "Factories need long-term buyers in a market where equipment ages fast and US investors want certainty."
+    }
+  ],
+  "claims": [
+    {
+      "text": "As of early 2026, nearly every solar panel sold in the United States is at least assembled there, while cells, wafers and polysilicon remain an open question.",
+      "kind": "fact",
+      "speaker": "Scott Moskowitz",
+      "at": "00:05:08",
+      "quote": "pretty much every panel you're gonna get is at least domestically assembled",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US solar module assembly capacity covers US demand of about 40 to 50 GW a year and is probably larger; polysilicon capacity is perhaps 10 to 20 GW.",
+      "kind": "number",
+      "speaker": "Scott Moskowitz",
+      "at": "00:06:12",
+      "quote": "we have enough module capacity to supply US demand. That's you know 40 to 50 gigawatts a year",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before the Inflation Reduction Act the United States had no solar cell or wafer factories, and about 99% of wafers came from China before production shifted toward Southeast Asia.",
+      "kind": "fact",
+      "speaker": "Scott Moskowitz",
+      "at": "00:07:12",
+      "quote": "you had up until the IRA, you had zero of those factories, none",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In early 2026 only two companies, Qcells and Hemlock-Corning, were making solar wafers in the United States or about to start.",
+      "kind": "fact",
+      "speaker": "Scott Moskowitz",
+      "at": "00:07:12",
+      "quote": "that are making wafers or about to start making wafers in the United States",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy is the main cost of making polysilicon, which is why US plants sit where electricity is relatively cheap, such as Washington State hydropower and Michigan.",
+      "kind": "mechanism",
+      "speaker": "Scott Moskowitz",
+      "at": "00:09:16",
+      "quote": "the parameter cost for polysilicon manufacturing is is the cost of energy, electricity to input",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Module assembly was the first step to reshore because panels are bulky, shipping cost matters and the plants need less capital and chemical infrastructure than cell or wafer plants, not mainly because of labor.",
+      "kind": "mechanism",
+      "speaker": "Scott Moskowitz",
+      "at": "00:09:16",
+      "quote": "it's the fact that it's bulky manufacturing, shipping costs matter, and it's relatively quick and simple",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar panels can often be bought on the global market for seven to nine cents a watt, and US production does not match that even with the 45X manufacturing credit.",
+      "kind": "number",
+      "speaker": "Scott Moskowitz",
+      "at": "00:12:21",
+      "quote": "you can often buy them on a global basis for seven, eight, nine cents a watt, right? And the reality is we're not quite there in the United States, even with 45x",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US solar manufacturing cost gap comes from many factors rather than one: construction cost is dramatically higher than in Vietnam because of steel, labor and permitting, while production equipment is bought on a fairly commoditized global market.",
+      "kind": "mechanism",
+      "speaker": "Scott Moskowitz",
+      "at": "00:13:21",
+      "quote": "the cost difference just becomes an aggregation of factors. It's not any one particular thing",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 45X credit was designed to close the cost gap for a period, not forever: draw investment, create some certainty of demand and build plants at the scale of 5 to 20 GW global rivals.",
+      "kind": "mechanism",
+      "speaker": "Scott Moskowitz",
+      "at": "00:14:22",
+      "quote": "It was supposed to incentivize investment, create some certainty of demand, and then build enough scale",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The first US wafer or cell factory faces a learning problem: contractors have never built one and local permitting offices have never approved one, so education work comes before construction.",
+      "kind": "mechanism",
+      "speaker": "Scott Moskowitz",
+      "at": "00:15:27",
+      "quote": "you have to find a contractor to build, say, a wafer factory that's never built a wafer factory before",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Qcells decided to build a US plant from ingot to module because trade cases, the pandemic and the Uyghur Forced Labor Prevention Act led customers to ask where every part of a panel came from; 45X and domestic content incentives then made it affordable.",
+      "kind": "fact",
+      "speaker": "Scott Moskowitz",
+      "at": "00:17:33",
+      "quote": "customers were saying that they wanted to know where every single piece of that solar panel came from",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Qcells' effort to secure US polysilicon by investing in REC Silicon's restarted Washington plant did not hold: the plant shifted to silane gas.",
+      "kind": "fact",
+      "speaker": "Scott Moskowitz",
+      "at": "00:18:38",
+      "quote": "that was a really challenging endeavor that we ended up uh that plan as I mentioned is shifted over to Silane Gas",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Slow federal guidance on rules such as domestic content, under Biden and Trump, and then the changes in the One Big Beautiful Bill Act held back US solar manufacturing.",
+      "kind": "opinion",
+      "speaker": "Scott Moskowitz",
+      "at": "00:20:41",
+      "quote": "it took a long time to get guidance issued on things like domestic content and lots of these other pieces of it",
+      "concepts": [
+        "Domestic Content Bonus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After China's property sector crashed, China doubled down on exports of solar, batteries and electric vehicles, which oversupplied the global market and cut how much US manufacturing investment was realized.",
+      "kind": "mechanism",
+      "speaker": "Scott Moskowitz",
+      "at": "00:20:41",
+      "quote": "compensate by essentially doubling down in export-oriented manufacturing of solar batteries and electric vehicles",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The United States pays roughly 30 cents a watt for solar modules while the global average is probably about 10 cents, by Kann's estimate, so domestic supply comes at about three times the price.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:21:47",
+      "quote": "we pay 30 cents a watt for solar modules in the US or something like that. And the global average price is probably 10 cents a watt",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers will not voluntarily pay 30 cents a watt for modules when the world price is 10, so domestic solar supply depends on a continued industrial policy until it reaches scale.",
+      "kind": "opinion",
+      "speaker": "Scott Moskowitz",
+      "at": "00:22:48",
+      "quote": "customers aren't going to voluntarily pay that 30 cents over 10",
+      "concepts": [
+        "Domestic Content Bonus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar PPA prices in the United States have risen over the past couple of years. Kann lists module prices as one factor among several, and says demand for power that can be delivered quickly lets sellers charge more.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:24:56",
+      "quote": "there is such a demand for power that you can get quickly, which solar happens to be",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Speed to Power",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Moskowitz claims that solar with US-made panels at 30 cents a watt is still the cheapest and fastest source to deploy in nearly every scenario. He gives no cost study beyond a mention of Lazard's comparison charts.",
+      "kind": "opinion",
+      "speaker": "Scott Moskowitz",
+      "at": "00:25:59",
+      "quote": "we are still the cheapest and fastest thing to deploy in pretty much every scenario",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Kann argues that solar needs a far more ambitious cost target than a dollar a watt installed (he recalls proposing something like 25 cents around 2015), because solar loses value as its share of the grid grows and adjacent industries had counted on ever cheaper solar power.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:29:07",
+      "quote": "in the places that it's at high penetration, it's gonna have decreasing value on its own",
+      "concepts": [
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The hardest part of building US cell and wafer plants is basic economics: they need customers to commit for the life of the factory while rivals can sell US-assembled modules with imported cells.",
+      "kind": "opinion",
+      "speaker": "Scott Moskowitz",
+      "at": "00:32:12",
+      "quote": "you're competing against someone selling modules with imported cells",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar module factories tend to become uneconomic after about five years, an objection Moskowitz expects from Bloomberg analyst Jenny Chase, which clashes with financing a plant on 20 years of sales.",
+      "kind": "mechanism",
+      "speaker": "Scott Moskowitz",
+      "at": "00:33:16",
+      "quote": "Most of these factories get built, and then they are uneconomic, like they're the economics change after five years",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China's solar industry advances through cycles of fast build-out, oversupply and company failures. US investors want years of certainty for a factory, which makes that constant churn of capital hard to finance.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:35:22",
+      "quote": "It's really hard to have that market where you just have this like constant churn of capital investment",
+      "concepts": [
+        "Solar Module Supply Chain"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US solar module demand, covered by domestic assembly capacity",
+      "value": "40 to 50",
+      "unit": "GW per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Scott Moskowitz",
+      "at": "00:06:12"
+    },
+    {
+      "metric": "US polysilicon capacity, approximate",
+      "value": "10 to 20",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Scott Moskowitz",
+      "at": "00:06:12"
+    },
+    {
+      "metric": "Share of wafers that came from China before the shift to Southeast Asia",
+      "value": "pretty much 99",
+      "unit": "percent",
+      "as_of": null,
+      "region": "China",
+      "speaker": "Scott Moskowitz",
+      "at": "00:07:12"
+    },
+    {
+      "metric": "Jobs at a 2 GW module assembly plant",
+      "value": "800",
+      "unit": "jobs",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Scott Moskowitz",
+      "at": "00:10:17"
+    },
+    {
+      "metric": "Global solar module price, guest's range",
+      "value": "7 to 9",
+      "unit": "cents/W",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Scott Moskowitz",
+      "at": "00:12:21"
+    },
+    {
+      "metric": "Global average solar module price, host's estimate",
+      "value": "probably 10",
+      "unit": "cents/W",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Shayle Kann",
+      "at": "00:21:47"
+    },
+    {
+      "metric": "US solar module price, host's estimate",
+      "value": "about 30",
+      "unit": "cents/W",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:21:47"
+    },
+    {
+      "metric": "Module capacity of the Qcells plant in Cartersville, Georgia, with ingots, wafers and cells",
+      "value": "3.3",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Georgia",
+      "speaker": "Scott Moskowitz",
+      "at": "00:18:38"
+    },
+    {
+      "metric": "Clean energy manufacturing investment in the two years after the IRA relative to before, citing Rhodium",
+      "value": "5 times easily",
+      "unit": null,
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Scott Moskowitz",
+      "at": "00:19:39"
+    },
+    {
+      "metric": "Solar jobs, historical comparison he used to cite from IRENA",
+      "value": "250,000 in the US and 3 million in China",
+      "unit": "jobs",
+      "as_of": null,
+      "region": "United States and China",
+      "speaker": "Scott Moskowitz",
+      "at": "00:26:59"
+    },
+    {
+      "metric": "Installed cost of US utility-scale solar, guest's guess",
+      "value": "about 1, maybe a little more",
+      "unit": "$/W",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Scott Moskowitz",
+      "at": "00:31:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Four stages of reshoring",
+      "explanation": "Place an industry on a ladder: surviving, investing on a path to reshore, able to serve the whole home market, then competitive enough to export. Moskowitz puts US solar at stage two.",
+      "speaker": "Scott Moskowitz",
+      "at": "00:07:12"
+    },
+    {
+      "name": "Factories first, clusters follow",
+      "explanation": "Suppliers gather around factories that already buy from them, as they did around the car plants of the US South over about three decades. Local supply comes from demand; Qcells' own Georgia module plant first bought parts from around the world and now buys more of them in the US.",
+      "speaker": "Scott Moskowitz",
+      "at": "00:16:31"
+    },
+    {
+      "name": "Two rules of thumb for solar",
+      "explanation": "Demand grows faster than people think it will, and prices fall faster than people think they will. Moskowitz notes that the second rule has weakened over the past three or four years.",
+      "speaker": "Scott Moskowitz",
+      "at": "00:33:16"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "The state of US solar in 2026",
+      "position": "These are boom times on the demand side, because the tax credits still exist and load growth and speed to power lift demand.",
+      "against": "The common impression that policy changes and slower federal permitting mean dark times for US solar",
+      "speaker": "Shayle Kann",
+      "at": "00:01:04"
+    },
+    {
+      "topic": "Whether today's solar costs are good enough",
+      "position": "Rising PPA prices are bad news and the industry must be held to a much tougher cost target.",
+      "against": "Complacency in the solar industry, and the earlier Department of Energy goal of a dollar a watt",
+      "speaker": "Shayle Kann",
+      "at": "00:30:08"
+    }
+  ],
+  "concepts": [
+    "Solar Module Supply Chain",
+    "Permitting Reform",
+    "Domestic Content Bonus",
+    "Power Purchase Agreement",
+    "Speed to Power",
+    "Load Growth",
+    "Levelized Cost of Energy",
+    "Market Value of Renewable Generation",
+    "Solar Soft Cost"
+  ],
+  "new_concepts": [
+    {
+      "name": "Solar Module Supply Chain",
+      "definition": "The four manufacturing steps of crystalline silicon solar, polysilicon, ingot and wafer, cell, and module assembly, each with its own cost drivers and its own degree of domestic production.",
+      "aliases": [
+        "solar supply chain",
+        "polysilicon to module chain"
+      ]
+    },
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to the laws and procedures that govern approval of energy infrastructure and factories, meant to shorten the time to build and give projects more certainty.",
+      "aliases": [
+        "permit reform"
+      ]
+    },
+    {
+      "name": "Solar Soft Cost",
+      "definition": "The part of a solar system's price that is not hardware, such as permitting, applications, customer acquisition and installation labor.",
+      "aliases": [
+        "solar soft costs"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Hanwha Qcells",
+      "kind": "company"
+    },
+    {
+      "name": "Solar Energy Industries Association",
+      "kind": "organization"
+    },
+    {
+      "name": "First Solar",
+      "kind": "company"
+    },
+    {
+      "name": "REC Silicon",
+      "kind": "company"
+    },
+    {
+      "name": "Hemlock Semiconductor",
+      "kind": "company"
+    },
+    {
+      "name": "Advanced Manufacturing Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Uyghur Forced Labor Prevention Act",
+      "kind": "law"
+    },
+    {
+      "name": "BloombergNEF",
+      "kind": "company"
+    },
+    {
+      "name": "Scott Moskowitz",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Solar Needs a More Ambitious Cost Target",
+      "author": "Varun Sivaram and Shayle Kann",
+      "at": "00:29:07"
+    },
+    {
+      "kind": "report",
+      "title": "Lazard levelized cost of energy comparison",
+      "author": "Lazard",
+      "at": "00:11:20"
+    }
+  ],
+  "open_questions": [
+    "What would bring enough wafer and cell investment to serve the whole US market, given that module capacity already exceeds demand?",
+    "How much of the rise in solar PPA prices comes from module prices, and how much from financing cost, inflation and scarcity of fast power?",
+    "Would US buyers still accept modules at about three times the global price if AI-driven demand slowed?",
+    "How can a US factory be financed over 20 years if module plants become uneconomic in about five?"
+  ]
+}

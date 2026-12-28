@@ -1,0 +1,508 @@
+{
+  "episode_id": "energy-solutions-epsa-2024-04-19-nercs-jim-robb-on-power-grid",
+  "one_liner": "NERC chief Jim Robb says reliability rules on inverters, winter and gas must be written faster and good enough rather than perfect, because the list of problems keeps growing.",
+  "summary": "This is a stage conversation from 26 March 2024 between NERC president Jim Robb and Todd Snitchler, who heads EPSA, the trade group of competitive power generators. Robb calls the outlook very sober but starts with good news: new solar and batteries helped the grid through the 2023 heat dome, some gas infrastructure was kept, and transmission is discussed more seriously. The concern is load. NERC's December 2023 assessment showed growth roughly double the past decade's rate, and he expects the next update to be higher. The January 2024 storms did not repeat the damage of Uri and Elliott, but operators were close to shedding load, and NERC and FERC are studying why it held. He then goes through three problems. Inverter-based resources do what they are programmed to do, and if nobody tells them how to behave they trip offline; ride-through and modeling needs are clear, while grid-forming inverters still raise questions because they caused oscillations in some places. Gas and power now depend on each other, yet their rules date from a time when gas was a small fuel for power, so he likes the idea of special arrangements for the 5 to 15 days a year when the system fails. Cyber threats from states are as bad as they have ever been. The last theme is speed. NERC was built after the 2003 blackout for clear tasks such as tree trimming, and its culture asks for perfection. Leaders agree on the goals, he says, but it breaks down with the people who do the drafting. He also warns about the planned retirement of the Brandon Shores coal plant near Baltimore, years before its transmission replacement is ready.",
+  "why_it_matters": "It records how the head of the US reliability organization saw the order of risks in early 2024, and why standards for inverters and cold weather came slowly. The Brandon Shores passage also raises a question he leaves open: whether grid operators, states or FERC are responsible when a retirement threatens reliability. The setting is friendly, since the host's members own power plants, and the gas-electric proposal Robb praises is one that EPSA helped write.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "regulation-institutions",
+    "capacity-adequacy",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Jim Robb",
+      "role": "President and CEO",
+      "org": "North American Electric Reliability Corporation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:30",
+      "title": "A sober outlook with some good news",
+      "summary": "Solar, batteries, retained gas assets and a more serious transmission debate, against faster load growth."
+    },
+    {
+      "at": "00:06:57",
+      "title": "How the grid got through January 2024",
+      "summary": "The winter storms caused emergency alerts but no repeat of Uri or Elliott, and NERC wants to know why."
+    },
+    {
+      "at": "00:09:19",
+      "title": "Inverter-based resources",
+      "summary": "Inverters need clear instructions; ride-through is understood, grid-forming behavior less so."
+    },
+    {
+      "at": "00:12:35",
+      "title": "Gas and electric coordination",
+      "summary": "Two industries with rules from another era now depend on each other during a few critical days."
+    },
+    {
+      "at": "00:15:50",
+      "title": "Cyber threats and the 2024 eclipse",
+      "summary": "State-backed attacks are at their worst level; the April eclipse worries him less."
+    },
+    {
+      "at": "00:18:57",
+      "title": "Standards culture and the cold weather rule",
+      "summary": "A culture of perfection slows rules that Robb thinks should be good enough and then improved."
+    },
+    {
+      "at": "00:24:24",
+      "title": "What keeps him up at night",
+      "summary": "Security in an election year, inverter standards, and retirements such as Brandon Shores."
+    },
+    {
+      "at": "00:26:35",
+      "title": "Can the industry get ahead",
+      "summary": "He thinks it can, but the sector has always been reactive and the list keeps growing."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Solar and battery capacity added in the year before March 2024 really helped the southern part of the North American grid get through the long heat dome of summer 2023, according to NERC's Jim Robb.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:02:34",
+      "quote": "we managed to get a lot of solar and a lot of batteries deployed",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Operating Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's long-term assessment of December 2023 showed the load growth rate basically doubling relative to the past ten years.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:04:49",
+      "quote": "our numbers showed basically a doubling of the growth rate",
+      "concepts": [
+        "Load Growth",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb repeats the estimate that one AI query uses potentially ten times the energy of a simple Google search; he gives no source.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:04:49",
+      "quote": "potentially 10 times the amount of energy that a simple Google search does",
+      "concepts": [
+        "AI Inference Workload",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Electricity supplies about 20% of end-use energy, so Robb reasons that electrifying the whole economy could mean a power sector five times its present size, at a time when permitting and siting problems already limit what gets built.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:05:53",
+      "quote": "that could be a quintupling the size of the sector",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During Winter Storms Gerri and Heather in January 2024 the grid did not suffer the bulk system impacts of Uri and Elliott, but there were many Level 3 energy emergency alerts and operators were at the edge of significant load shedding.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:06:57",
+      "quote": "we were at the edge of fairly significant load shed events, but they didn't occur",
+      "concepts": [
+        "Energy Emergency Alert",
+        "Firm Load Shed",
+        "Operating Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Seasonal average forecasts are a poor guide to winter grid risk: Robb says NOAA forecast mild winters ahead of each of the last three seasons, and even a winter that is mild on average can bring a sudden Arctic outbreak.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:08:11",
+      "quote": "even in a mild winter, we can have one of these moments where the jet stream breaks down",
+      "concepts": [
+        "Winter Peaking",
+        "Winter Storm Elliott"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the event type first seen near Odessa, Texas, a small grid disturbance made inverter-based plants drop about 1,800 MW of generation without real need; a less dramatic event followed in Utah in 2023.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:09:19",
+      "quote": "a small disturbance out of the grid trips off you know, 1800 megawatts",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Common-Mode Tripping",
+        "Ride-Through"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Inverters can do almost anything a grid needs, but only if operators and rules tell them what to do; without instructions they trip offline to protect their own equipment.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:10:28",
+      "quote": "they can do pretty much anything we want them to do, but we gotta tell them",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Ride-Through"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In March 2024 NERC considered inverter ride-through and modeling needs very clear, but the role of grid-forming inverters unsettled, because in some jurisdictions they had caused oscillations on the grid.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:11:34",
+      "quote": "in some jurisdictions that those have caused oscillations onto the grid",
+      "concepts": [
+        "Grid-Forming Inverter",
+        "Ride-Through",
+        "Sub-Synchronous Oscillation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US gas and power policy was mostly written from the late 1970s to the early 1990s, when gas was a minor power fuel, and did not foresee gas supplying about 40% of generation while coal and nuclear plants that gave diversity closed.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:13:42",
+      "quote": "didn't contemplate gas being 40% of our fuel mix",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The gas and electric system works very well about 350 days a year and fails on roughly 5 to 15, so Robb favors a temporary arrangement for those days, as in a proposal by EPSA and INGAA, instead of changing the normal market.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:14:46",
+      "quote": "delivers spectacular results 350 days a year",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb judged in March 2024 that the threat to the grid from nation-state cyber actors was as bad as it had ever been, citing the Chinese group Volt Typhoon, and called it an unfair fight between private companies and states.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:15:50",
+      "quote": "the nation-state environment right now is as bad as it's ever been",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2017 solar eclipse showed that load falls when totality arrives, because temperature drops quickly, which partly offsets the lost solar output.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:16:53",
+      "quote": "totality occurs load drops um because the temperature drops really quickly",
+      "concepts": [
+        "Net Load",
+        "Short-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC was designed for the lessons of the 2003 blackout, such as tree trimming and facility ratings, and Robb says it built a culture in which every rule must be perfect instead of good enough and then adjusted.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:18:57",
+      "quote": "culture around everything's gotta be perfect as opposed to it's gotta be good enough",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 2023 the NERC board changed its standards process to gain speed, giving the standards committee more flexibility and the board itself power to issue directives to drafting teams.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:18:57",
+      "quote": "creating more flexibility for our standards committee to move things along more quickly",
+      "concepts": [
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC filed its cold weather requirements with FERC on schedule, but protests at FERC said they may not go far enough, an argument for which Robb has some sympathy although he considers the requirements good.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:18:57",
+      "quote": "FERC that maybe they don't go far enough and I've got some sympathy for that",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Generator Cold Weather Critical Component"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Brandon Shores coal plant in Baltimore was scheduled, as Robb recalled, to retire in 2025, while the transmission solution PJM identified was not likely to be built for four or five years, leaving a reliability gap.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:26:35",
+      "quote": "that's not likely to get built for four or five years",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Reliability Must-Run",
+        "Retirement Deferral"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb sees an unsettled question between grid operators, state regulators and FERC about who is really responsible for resource adequacy, visible first in New England and then in the Brandon Shores case.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:26:35",
+      "quote": "who's really responsible for uh resource adequacy",
+      "concepts": [
+        "Resource Adequacy",
+        "Resource Adequacy Jurisdiction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Senior leaders in power and gas say they want to act early on reliability, but Robb finds this breaks down with the staff who do the drafting, because they are held responsible for being right, not for being quick.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:29:46",
+      "quote": "they're more on the hook for making sure that it's right as opposed to done quickly",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Load growth rate in NERC's December 2023 assessment, against the past ten years",
+      "value": "basically double",
+      "unit": "ratio",
+      "as_of": "2023-12",
+      "region": "North America",
+      "speaker": "Jim Robb",
+      "at": "00:04:49"
+    },
+    {
+      "metric": "Electricity's share of end-use energy consumption",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": null,
+      "speaker": "Jim Robb",
+      "at": "00:05:53"
+    },
+    {
+      "metric": "Generation tripped by a small disturbance in the Odessa, Texas type of event",
+      "value": "1,800",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Jim Robb",
+      "at": "00:09:19"
+    },
+    {
+      "metric": "Gas share of the power fuel mix, rounded",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jim Robb",
+      "at": "00:13:42"
+    },
+    {
+      "metric": "Days a year on which the gas-electric system does not deliver, informal estimate",
+      "value": "5 to 15",
+      "unit": "days/year",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jim Robb",
+      "at": "00:14:46"
+    },
+    {
+      "metric": "Time to build the transmission solution for the Brandon Shores retirement",
+      "value": "4 to 5",
+      "unit": "years",
+      "as_of": "2024-03",
+      "region": "PJM",
+      "speaker": "Jim Robb",
+      "at": "00:26:35"
+    },
+    {
+      "metric": "Years taken by the SunZia transmission project, as stated",
+      "value": "17",
+      "unit": "years",
+      "as_of": "2023",
+      "region": "US Southwest",
+      "speaker": "Jim Robb",
+      "at": "00:03:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Every process is perfectly designed to deliver its results",
+      "explanation": "If a system fails in the same way each time, the failure is part of its design. Robb uses it for gas and electric markets: they are built for the 350 normal days, so the bad days need an arrangement of their own.",
+      "speaker": "Jim Robb",
+      "at": "00:14:46"
+    },
+    {
+      "name": "Good enough, then fine-tune",
+      "explanation": "When technology changes faster than rules can be perfected, issue a workable standard, take the uncertainty into account in enforcement, and correct it with experience. Waiting for certainty leaves the risk without any rule.",
+      "speaker": "Jim Robb",
+      "at": "00:22:13"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "NERC's updated load growth numbers in fall 2024 will be higher than those in its December 2023 assessment.",
+      "speaker": "Jim Robb",
+      "at": "00:04:49",
+      "quote": "I think when we update those numbers uh this fall, uh it'll be higher still",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "FERC may well respond to NERC's cold weather requirements by ordering compliance filings to assess whether they work.",
+      "speaker": "Jim Robb",
+      "at": "00:22:13",
+      "quote": "I would not be surprised if they would come back and order us to do you know some compliance filings",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How complete a reliability standard must be before it is issued",
+      "position": "Rules on inverters, winter and energy adequacy should be close enough and then refined, with the uncertainty reflected in enforcement.",
+      "against": "The perfection-first culture that Robb says NERC and its stakeholders built after the 2003 blackout",
+      "speaker": "Jim Robb",
+      "at": "00:22:13"
+    },
+    {
+      "topic": "Energy transition or energy expansion",
+      "position": "EPSA does not like the term energy transition and prefers energy expansion, because more of every resource will be needed, not less.",
+      "against": "The common framing of an energy transition",
+      "speaker": "Todd Snitchler",
+      "at": "00:27:39"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Operating Reliability",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "AI Inference Workload",
+    "Data Center",
+    "Electrification",
+    "Energy Emergency Alert",
+    "Firm Load Shed",
+    "Winter Peaking",
+    "Winter Storm Elliott",
+    "Inverter-Based Resource",
+    "Common-Mode Tripping",
+    "Ride-Through",
+    "Grid-Forming Inverter",
+    "Sub-Synchronous Oscillation",
+    "Gas-Electric Coordination",
+    "Critical Infrastructure Protection Standard",
+    "Net Load",
+    "Short-Term Load Forecast",
+    "Mandatory Reliability Standard",
+    "Generator Cold Weather Critical Component",
+    "Planned Coal Retirement",
+    "Reliability Must-Run",
+    "Retirement Deferral",
+    "Resource Adequacy",
+    "Resource Adequacy Jurisdiction"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Power Supply Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Interstate Natural Gas Association of America",
+      "kind": "organization"
+    },
+    {
+      "name": "Jim Robb",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Snitchler",
+      "kind": "person"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ISO-NE",
+      "kind": "market"
+    },
+    {
+      "name": "SunZia",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Northeast Blackout of 2003",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "NERC Long-Term Reliability Assessment (December 2023)",
+      "author": "NERC",
+      "at": "00:04:49"
+    },
+    {
+      "kind": "report",
+      "title": "NERC Summer Reliability Assessment 2024 (upcoming at the time)",
+      "author": "NERC",
+      "at": "00:02:34"
+    },
+    {
+      "kind": "report",
+      "title": "NERC study of interregional transfer capacity ordered by Congress",
+      "author": "NERC",
+      "at": "00:03:45"
+    }
+  ],
+  "open_questions": [
+    "Why did the January 2024 storms not cause the outages of Uri and Elliott: better winterization, or a different storm?",
+    "Who decides, and who pays, when a plant such as Brandon Shores wants to retire before its transmission replacement exists?",
+    "Under what conditions do grid-forming inverters cause oscillations?",
+    "What would a temporary gas-electric arrangement for the 5 to 15 worst days look like in practice?"
+  ]
+}

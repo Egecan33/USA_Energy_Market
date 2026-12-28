@@ -1,0 +1,319 @@
+{
+  "episode_id": "battery-storage-podcast-2024-06-21-duke-develops-flexible-energy-storage-options",
+  "one_liner": "Duke Energy's storage development head describes how a regulated utility uses batteries: stack several jobs on one asset, from daily dispatch to local backup, and cut cost by building on sites it already owns.",
+  "summary": "Laurel Meeks, who leads storage development for Duke Energy's regulated utilities, talks with Troutman Pepper lawyer Josh Combs, who has worked with her team. Her group develops standalone batteries, and she calls storage a Swiss Army knife because one asset can supply capacity, shift energy from cheap to expensive hours and postpone wires investment. The clearest example is the Hot Springs microgrid in rural North Carolina. It runs on inverters alone, dispatches daily for all Duke customers and islands the town when normal service fails, which deferred a new transmission line. It came out of a Western Carolinas plan that also deferred a planned line through South Carolina by using a reconfigured gas plant, batteries and solar. Duke had 13 MW of batteries in service there in mid-2024 and planned another 60 MW along with 9 MW of solar. In Indiana, three batteries of about 5 MW and one hour each dispatch into MISO, and one can back up an Army National Guard base. Florida's ten-year site plan has selected several batteries. On siting, she names two aims: stack as many grid values as possible at one place, and lower cost by using sites Duke already owns. Retired coal sites offer land, may offer interconnection, and qualify for an added federal tax credit worth about 10% of project cost. Near-term spending is on short-duration lithium-ion; she says net zero by 2050 will need long-duration storage after the 2020s. The conversation is friendly throughout. No project costs, performance data or customer rate effects are given, and no one asks about safety or about Duke's new gas plants beyond the Asheville one.",
+  "why_it_matters": "It shows how a regulated utility argues for storage: reliability, lower fleet running costs, deferred wires and cheap sites. The Hot Springs case is a concrete example of a battery serving local and system needs at once. All of it is the company's own account, with no independent results.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "utilities-finance",
+    "reliability-resilience",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Laurel Meeks",
+      "role": "Director of energy storage development",
+      "org": "Duke Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:06",
+      "title": "The team and its role",
+      "summary": "Meeks's developers originate standalone storage projects across Duke's regulated states."
+    },
+    {
+      "at": "00:04:23",
+      "title": "Carolinas: storage in place of a line",
+      "summary": "A regional plan used a gas plant redesign, batteries and solar to avoid a transmission line."
+    },
+    {
+      "at": "00:05:41",
+      "title": "Hot Springs microgrid",
+      "summary": "An inverter-only microgrid serves the whole system daily and backs up a remote town."
+    },
+    {
+      "at": "00:07:55",
+      "title": "The Swiss Army knife",
+      "summary": "Storage supplies capacity, arbitrage, wires deferral and support for nuclear and gas plants."
+    },
+    {
+      "at": "00:11:09",
+      "title": "Florida and the Midwest",
+      "summary": "Florida's site plan selected batteries; Indiana has three small units that dispatch into MISO."
+    },
+    {
+      "at": "00:14:27",
+      "title": "Chemistry and duration",
+      "summary": "Lithium-ion now, longer-duration storage after the 2020s."
+    },
+    {
+      "at": "00:16:34",
+      "title": "Reusing coal sites",
+      "summary": "Retired plant sites bring land, interconnection and a federal tax credit adder."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Duke Energy's Hot Springs microgrid in North Carolina runs only on inverters, dispatches daily for all customers in the balancing authority and can island the town when normal service is lost.",
+      "kind": "fact",
+      "speaker": "Laurel Meeks",
+      "at": "00:06:46",
+      "quote": "the microgrid kicks in and islands that community and provides backup power",
+      "concepts": [
+        "Microgrid",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Hot Springs microgrid deferred a new transmission line to a remote town that suffered frequent outages, so a battery took the place of wires.",
+      "kind": "fact",
+      "speaker": "Laurel Meeks",
+      "at": "00:06:46",
+      "quote": "actually defer needed investment in a new transmission line",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Microgrid"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In its Western Carolinas modernization plan, Duke deferred a planned transmission line through upstate South Carolina by reconfiguring a planned combined-cycle gas plant and adding batteries and solar, with community support.",
+      "kind": "fact",
+      "speaker": "Laurel Meeks",
+      "at": "00:04:23",
+      "quote": "defer a planned transmission line run through upstate South Carolina by using new energy solutions",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke had 13 MW of battery storage in service in the Western Carolinas in mid-2024, with another 60 MW of storage and 9 MW of solar planned.",
+      "kind": "number",
+      "speaker": "Laurel Meeks",
+      "at": "00:05:41",
+      "quote": "Today we have 13 megawatts of battery energy storage and service in the Western Carolinas",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A regulated utility can use one battery as a capacity resource, for energy arbitrage that lowers the cost of running its fleet, and to defer distribution or transmission spending.",
+      "kind": "mechanism",
+      "speaker": "Laurel Meeks",
+      "at": "00:07:55",
+      "quote": "It can do energy arbitrage, which buys down the cost of operating the fleet",
+      "concepts": [
+        "Revenue Stacking",
+        "Energy Arbitrage",
+        "Non-Wires Alternative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage can support plants that use fuel as well as renewables: Duke's Bad Creek pumped hydro facility was built to complement its nuclear fleet, charging when nuclear output was in surplus and discharging when the grid needed power most.",
+      "kind": "fact",
+      "speaker": "Laurel Meeks",
+      "at": "00:10:05",
+      "quote": "dispatched at some point in the past to charge when nuclear was overly abundant",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke's 2024 ten-year site plan for Florida selected several battery systems, including a standalone unit and storage paired with solar.",
+      "kind": "fact",
+      "speaker": "Laurel Meeks",
+      "at": "00:11:09",
+      "quote": "10-year site plan did select several battery energy storage systems",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Standalone Storage",
+        "Co-Located Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke has three batteries of about 5 MW and one hour each in Indiana that dispatch into the MISO market and can also island critical loads, such as the Camp Atterbury Army National Guard base.",
+      "kind": "fact",
+      "speaker": "Laurel Meeks",
+      "at": "00:13:15",
+      "quote": "three approximately five megawatt one-hour duration assets that are currently dispatching into the MISO market",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Microgrid",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clean energy projects sited at a retiring coal plant earn a federal investment tax credit adder that, as Meeks puts it, covers essentially 10% more of the project's cost for customers.",
+      "kind": "mechanism",
+      "speaker": "Laurel Meeks",
+      "at": "00:17:35",
+      "quote": "you're buying down essentially 10% more cost of the project for customers",
+      "concepts": [
+        "Energy Community Bonus",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Existing power plant sites cut storage costs in a second way: the utility already owns the land and may already own substations, transmission lines and interconnection facilities there.",
+      "kind": "mechanism",
+      "speaker": "Laurel Meeks",
+      "at": "00:19:41",
+      "quote": "we already own the land. We don't need to buy more land",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Duke's near-term storage spending is on short-duration lithium-ion batteries, and Meeks says its goal of net zero by 2050 will require long-duration storage beyond the 2020s.",
+      "kind": "fact",
+      "speaker": "Laurel Meeks",
+      "at": "00:15:30",
+      "quote": "In the short term, Duke Energy plans to invest in short duration lithium-ion battery energy storage",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Duke battery storage in service in the Western Carolinas",
+      "value": "13",
+      "unit": "MW",
+      "as_of": "2024-06",
+      "region": "North and South Carolina",
+      "speaker": "Laurel Meeks",
+      "at": "00:05:41"
+    },
+    {
+      "metric": "Additional Duke battery storage planned in the Western Carolinas",
+      "value": "60",
+      "unit": "MW",
+      "as_of": "2024-06",
+      "region": "North and South Carolina",
+      "speaker": "Laurel Meeks",
+      "at": "00:05:41"
+    },
+    {
+      "metric": "Duke solar planned alongside that storage",
+      "value": "9",
+      "unit": "MW",
+      "as_of": "2024-06",
+      "region": "North and South Carolina",
+      "speaker": "Laurel Meeks",
+      "at": "00:05:41"
+    },
+    {
+      "metric": "Size of each of Duke's three Indiana batteries, one-hour duration",
+      "value": "about 5",
+      "unit": "MW",
+      "as_of": "2024-06",
+      "region": "Indiana",
+      "speaker": "Laurel Meeks",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Added federal tax credit for projects at retiring coal sites, as share of project cost",
+      "value": "essentially 10",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Laurel Meeks",
+      "at": "00:17:35"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two aims of strategic siting",
+      "explanation": "Ask two separate questions of a storage site: where can one asset serve the most needs at once, and where is it cheapest to build. A remote town with poor service answers the first; a retired plant with land and grid connection answers the second.",
+      "speaker": "Laurel Meeks",
+      "at": "00:19:41"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Duke intends to have the solar and storage at the former Asheville coal plant site in service in 2026.",
+      "speaker": "Laurel Meeks",
+      "at": "00:16:34",
+      "quote": "put that in service to the benefit of customers in 2026",
+      "deadline": "2026"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Microgrid",
+    "Non-Wires Alternative",
+    "Revenue Stacking",
+    "Energy Arbitrage",
+    "Combined-Cycle Gas Turbine",
+    "Pumped Storage Hydropower",
+    "Integrated Resource Plan",
+    "Standalone Storage",
+    "Co-Located Storage",
+    "Storage Duration",
+    "Long-Duration Energy Storage",
+    "Energy Community Bonus",
+    "Investment Tax Credit"
+  ],
+  "new_concepts": [
+    {
+      "name": "Microgrid",
+      "definition": "A local group of generators, storage and loads that can run connected to the main grid or as an island.",
+      "aliases": [
+        "microgrids",
+        "micro grid"
+      ]
+    },
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Use of storage, demand response or other local resources to defer or avoid a transmission or distribution upgrade.",
+      "aliases": [
+        "NWA",
+        "non-wires solution"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "North Carolina House Bill 951",
+      "kind": "law"
+    },
+    {
+      "name": "Laurel Meeks",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Combs",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What did the Hot Springs microgrid cost compared with the transmission line it deferred?",
+    "How often has Hot Springs islanded the town, and for how long can it carry the load?",
+    "How does Duke decide between storage paired with solar and standalone storage in its resource plans?",
+    "Which long-duration technologies does Duke expect to use after the 2020s?"
+  ]
+}

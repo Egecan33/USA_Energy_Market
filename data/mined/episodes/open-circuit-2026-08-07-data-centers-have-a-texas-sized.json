@@ -1,0 +1,716 @@
+{
+  "episode_id": "open-circuit-2026-08-07-data-centers-have-a-texas-sized",
+  "one_liner": "Data center pauses in Texas and New York are mostly politics, and Jane Flegal fears they may be wasted: nobody has agreed what good grid citizenship means, and net-zero accounting measures the wrong thing.",
+  "summary": "Stephen Lacey, Jigar Shah and guest Jane Flegal take up two stories. The first is the data center pause. Governor Abbott has told the Texas utility commission and ERCOT to freeze new connections pending an audit, weeks after Governor Hochul paused approvals above 50 MW in New York for a year. Shah says trust in the White House, utilities and tech firms is gone, so facts about water or rates no longer matter and governors must look tough before November. Flegal agrees it is almost entirely political, but worries that officials are pausing without knowing what doing it right means. She lists the unsettled questions: which loads count, how costs are assigned, take-or-pay, flexibility and clean firm power. Shah points to a new Virginia ruling that put most of a transmission cost on data centers, and likes Virginia's 1.1 cent per kWh data center tax, which he would tie to a cap on residential rate increases. Flegal dislikes taxing electricity use at all, and doubts that shared transmission can be allocated to single loads with confidence. They also split on utilities: Shah blames them, while Flegal has some sympathy for their caution and is unsure the business model must be reformed. The second story is the retreat from corporate net zero. Flegal, who helped launch the Frontier carbon removal commitment at Stripe, argues that voluntary footprint accounting rewards a company's own ledger rather than the barriers that set the pace of decarbonization. She would judge companies on whether their money makes new clean energy exist and on what they lobby for, and concedes this is harder to measure. Shah wants offtake agreements that move technologies to scale, and expert teams inside companies to sign them.",
+  "why_it_matters": "The hosts treat the pauses as a short window in which someone will write the terms for large loads, and Flegal says the clean energy side does not yet have an agreed package to offer. The Virginia ruling and the 1.1 cent tax are the concrete precedents discussed. On the corporate side, the episode offers a different test for buyers such as Google and Microsoft: ask what their contracts and lobbying cause to be built, not whether the footprint adds up. Both speakers argue from their own work: Shah from the DOE loan office, Flegal from Frontier and her own policy papers.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "regulation-institutions",
+    "retail-affordability",
+    "environmental-markets"
+  ],
+  "guests": [
+    {
+      "name": "Jane Flegal",
+      "role": "Senior fellow at both organizations; formerly at the White House and at Stripe, where she helped launch Frontier",
+      "org": "Searchlight Institute and States Forum"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:08",
+      "title": "What Texas and New York actually paused",
+      "summary": "Abbott's directive and Hochul's order are both narrower than a full moratorium, and both answer a bipartisan backlash."
+    },
+    {
+      "at": "00:07:14",
+      "title": "A political story",
+      "summary": "Shah and Flegal put the pauses down to lost trust and the November election more than to energy or water facts."
+    },
+    {
+      "at": "00:10:32",
+      "title": "Pausing without a plan",
+      "summary": "Flegal fears that officials do not know what doing it right means and will be in the same position in six months."
+    },
+    {
+      "at": "00:13:48",
+      "title": "What good grid citizenship would cover",
+      "summary": "Load size, cost causation, take-or-pay, flexibility and clean firm power remain unsettled from state to state."
+    },
+    {
+      "at": "00:16:59",
+      "title": "Virginia as the working example",
+      "summary": "Shah praises a State Corporation Commission ruling that assigned most of a transmission cost to data centers."
+    },
+    {
+      "at": "00:21:32",
+      "title": "Taxing data centers",
+      "summary": "Shah would tie a per-kWh tax to a cap on residential rate increases; Flegal objects to taxing electricity use."
+    },
+    {
+      "at": "00:28:45",
+      "title": "Must the utility model be reformed",
+      "summary": "Flegal is unsure, Lacey calls rate redesign a pillar, and Shah blames utilities for rising rates."
+    },
+    {
+      "at": "00:38:31",
+      "title": "Why companies are leaving net zero targets",
+      "summary": "Politics, targets coming due and data center growth all contribute; Flegal sees some firms acting as before but saying less."
+    },
+    {
+      "at": "00:44:02",
+      "title": "A different test for corporate climate action",
+      "summary": "Flegal would score companies on investment additionality and on transparency about their goals and lobbying."
+    },
+    {
+      "at": "00:49:40",
+      "title": "Teams, offtake and scale-up",
+      "summary": "Shah wants companies to hire technical evaluators and sign the offtake agreements that stalled projects need."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Governor Hochul's 2026 executive order pauses approval of New York's largest data centers, those above 50 MW, for a year. It leaves already permitted projects alone and exempts back-office financial services, hospitals and universities.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:05:08",
+      "quote": "pausing approval of the largest data centers in New York for a year, anything over 50 megawatts",
+      "concepts": [
+        "Data Center Moratorium",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Governor Abbott's August 2026 action in Texas is a directive to the Public Utility Commission and ERCOT, not legislation. It freezes new data center grid connections while each project in the queue is audited for water use, power draw and tax breaks.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:05:08",
+      "quote": "Governor Greg Abbott ordered Texas regulators to freeze new data center connections to the grid",
+      "concepts": [
+        "Data Center Moratorium",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 1,800 data center projects sit in the Texas grid queue, which Lacey says is more than five times the state's peak electricity demand.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:02:02",
+      "quote": "There are 1800 data center projects sitting in the Texas grid queue right now",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues the data center backlash is now about lost trust, not facts: even true statements about water use, rates or jobs would not persuade voters, so any governor seeking election in fall 2026 has to look tough on data centers.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:07:14",
+      "quote": "every single governor that wants to run for election this fall, which includes Governor Abbott, has to look tough on data centers",
+      "concepts": [
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal suspects that opposition to data center construction has less to do with how clean the power is than with whether communities see benefits from the projects.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:08:27",
+      "quote": "has less to do with the relative cleanliness of the power than it has to do with a bunch of other issues",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal's main worry about the pauses is that elected officials want to take time to do data centers right without a clear idea of what right means, which would leave them in the same position six months later.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:10:32",
+      "quote": "without having a really clear sense of what doing it right means",
+      "concepts": [
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State and federal large load proposals still differ on the same few design choices: which loads are covered and at what size, how cost causation is defined, whether there are take-or-pay obligations, what flexibility is required, and what is asked on clean firm power.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "00:13:48",
+      "quote": "Do you have some kind of take or pay obligations?",
+      "concepts": [
+        "Large Load Tariff",
+        "Cost Causation",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says ERCOT's Batch Zero, for which submissions were due by August 7, 2026, has in effect been delayed by the Texas pause, probably until after the November election.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:14:48",
+      "quote": "look at batch zero, right? This extraordinary effort in Texas, basically delayed now until after the election",
+      "concepts": [
+        "Batch Study",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia's State Corporation Commission assigned most of a transmission cost that FERC requires the state to recover to the data center tariff in August 2026. Shah says the residential share fell from about $3 a month to 94 cents.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:16:59",
+      "quote": "Now it's only gonna be 94 cents to residential customers and the rest to data centers",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Cost Causation",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says the claim that more data center load lowers costs for other customers might have been true in 2019 but is certainly not true in 2026, and that data center companies must show it rather than assert it.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:21:32",
+      "quote": "Like that might be true in 2019. It's certainly not true today, right?",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia taxes data centers 1.1 cents per kWh and sends the money to the general fund. Shah says this eased the tension over ending the tax breaks the state had given the industry.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:21:32",
+      "quote": "taxing data centers at 1.1 cents per kilowatt-hour and then using it for the general fund",
+      "concepts": [
+        "Data Center Consumption Fee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah proposes tying a data center tax to residential rates: cap residential increases at half of inflation, charge data centers for the rest, and let the tax fall to zero if rates stay under the cap. Data centers would then have a reason to push utilities toward cheaper options such as batteries.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:28:45",
+      "quote": "if they magically figured out how to actually make rates go down, well, now the tax could be zero",
+      "concepts": [
+        "Data Center Consumption Fee",
+        "Energy Affordability",
+        "Cost Causation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Flegal opposes taxing electricity use, even for data centers, because the country wants to electrify and reindustrialize. She argues a fee on pollution charges for a harm, while a flat fee on consumption sets a bad precedent for other growing loads.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:23:38",
+      "quote": "I do not like the idea of taxing electricity use, like full stop",
+      "concepts": [
+        "Data Center Consumption Fee",
+        "Carbon Price",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Making data centers pay for what they cause is easier to apply to generation than to transmission, because transmission is shared infrastructure and it is very hard to say with confidence that each network upgrade belongs to one load.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "00:25:38",
+      "quote": "it's just very hard to say with confidence that like every network up network upgrade can be allocated to individual loads",
+      "concepts": [
+        "Cost Causation",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says decarbonizing without changing the utility business model is possible but would be extremely expensive, and that high electricity prices could themselves threaten decarbonization because the public's willingness to pay for climate is very low.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:30:50",
+      "quote": "you could decarbonize the US without changing these things. It would just be extremely expensive",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal has looked at jurisdictions that moved toward performance-based ratemaking and did not find an obvious solution to the utility incentive problem there.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:36:26",
+      "quote": "have like looked at other jurisdictions that have moved to more performance-based rate making or whatever. And it's not all roses and butterflies",
+      "concepts": [
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal observes that many companies retreating from public net zero language are keeping, and in some cases deepening, what they actually do on climate while talking about it less.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "00:40:39",
+      "quote": "many of these companies are staying the course and in some in some cases deepening their ambition on their actual actions or implementation, but not talking about it as much",
+      "concepts": [
+        "Corporate Net-Zero Target"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Voluntary net zero accounting rewards companies for improving their own ledger instead of fixing the coordination and infrastructure failures that set the pace of decarbonization, because the atmosphere does not care whose books a ton of carbon sits on.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "00:45:17",
+      "quote": "you're just rewarding companies for optimizing their own accounting position",
+      "concepts": [
+        "Corporate Net-Zero Target",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "While selling the Frontier commitment, Flegal met buyers with ambitious net zero goals who asked why they should pay $900 a ton for a carbon removal project when a forestry offset cost $4 a ton.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "00:46:18",
+      "quote": "why would I spend nine hundred dollars a ton on this carbon removal project today if I could go buy a $4 a ton forestry offset",
+      "concepts": [
+        "Carbon Removal",
+        "Advance Market Commitment",
+        "Corporate Net-Zero Target"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Flegal would judge companies on two things: whether their spending causes clean energy or infrastructure to exist that otherwise would not, which rules out unbundled renewable energy certificates, and whether they are open about the climate outcomes they want and what they do to get them. She concedes this is harder to measure.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:47:27",
+      "quote": "that is definitively not purchasing an unbundled renewable energy certificate from somewhere",
+      "concepts": [
+        "Additionality",
+        "Unbundled Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reported emissions at Microsoft, Meta, Google and Amazon are rising and moving sharply away from the paths the companies set out a few years earlier.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:55:16",
+      "quote": "their emissions are all up and to the right, they're diverging sharply from where they said they were gonna be a few years ago",
+      "concepts": [
+        "Corporate Net-Zero Target",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Four technology companies bought more than 90% of all corporate clean energy in the first quarter of 2026, by Flegal's account, and she thinks their emissions intensity is still rising.",
+      "kind": "number",
+      "speaker": "Jane Flegal",
+      "at": "00:59:34",
+      "quote": "more than 90% of all corporate clean energy bought in Q1 was what was by four technology companies",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says about 300 loan applications left in the DOE loan office pipeline when his team departed needed offtake agreements, so the useful corporate role is signing those agreements for technologies such as geothermal, nuclear, clean steel and cement.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:58:26",
+      "quote": "Those loan applications needed off-take agreements, right?",
+      "concepts": [
+        "Federal Loan Guarantee",
+        "First-of-a-Kind Plant",
+        "Advance Market Commitment"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data center projects in the Texas grid queue",
+      "value": "1,800",
+      "unit": "projects",
+      "as_of": "2026-08",
+      "region": "Texas",
+      "speaker": "Stephen Lacey",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "Texas data center queue relative to state peak demand",
+      "value": "more than 5",
+      "unit": "times",
+      "as_of": "2026-08",
+      "region": "Texas",
+      "speaker": "Stephen Lacey",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "Data center size above which New York paused approvals",
+      "value": "50",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "New York",
+      "speaker": "Stephen Lacey",
+      "at": "00:05:08"
+    },
+    {
+      "metric": "Monthly residential cost of a transmission upgrade before the Virginia ruling",
+      "value": "3",
+      "unit": "$/month",
+      "as_of": "2026-08",
+      "region": "Virginia",
+      "speaker": "Jigar Shah",
+      "at": "00:16:59"
+    },
+    {
+      "metric": "Monthly residential cost of the same upgrade after the Virginia ruling",
+      "value": "0.94",
+      "unit": "$/month",
+      "as_of": "2026-08",
+      "region": "Virginia",
+      "speaker": "Jigar Shah",
+      "at": "00:16:59"
+    },
+    {
+      "metric": "Virginia data center electricity tax",
+      "value": "1.1",
+      "unit": "cents/kWh",
+      "as_of": "2026",
+      "region": "Virginia",
+      "speaker": "Jigar Shah",
+      "at": "00:21:32"
+    },
+    {
+      "metric": "Annual utility rate increases, as described by Shah",
+      "value": "7.5",
+      "unit": "percent per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:35:18"
+    },
+    {
+      "metric": "Share of US energy that comes from electricity",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:41:43"
+    },
+    {
+      "metric": "Price quoted for a permanent carbon removal project",
+      "value": "900",
+      "unit": "$/ton",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jane Flegal",
+      "at": "00:46:18"
+    },
+    {
+      "metric": "Price quoted for a forestry offset",
+      "value": "4",
+      "unit": "$/ton",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jane Flegal",
+      "at": "00:46:18"
+    },
+    {
+      "metric": "Share of corporate clean energy bought by four technology companies in the first quarter",
+      "value": "more than 90",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "Jane Flegal",
+      "at": "00:59:34"
+    },
+    {
+      "metric": "Loan applications left in the DOE loan office pipeline",
+      "value": "300",
+      "unit": "applications",
+      "as_of": "2025-01",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:57:22"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Judge the cause, not the ledger",
+      "explanation": "Score a company on what its money and influence cause to exist and on which barriers it helps remove, not on whether its own footprint balances. The marginal dollar spent lobbying for grid and permitting fixes can matter more than a dollar spent on an unbundled certificate.",
+      "speaker": "Jane Flegal",
+      "at": "00:48:30"
+    },
+    {
+      "name": "A pause needs a plan behind it",
+      "explanation": "A moratorium buys time only if someone already knows what better looks like. Without agreed terms on cost, flexibility and clean power, the same dispute returns when the clock runs out.",
+      "speaker": "Jane Flegal",
+      "at": "00:10:32"
+    },
+    {
+      "name": "A tax that can fall to zero",
+      "explanation": "Tie a charge to the outcome you want, here residential rates held to half of inflation, so that the payer gains by helping solve the problem and the charge disappears once it is solved.",
+      "speaker": "Jigar Shah",
+      "at": "00:28:45"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US gasoline prices will probably be back at $5 a gallon by November 2026.",
+      "speaker": "Jigar Shah",
+      "at": "00:31:51",
+      "quote": "gas prices are probably gonna be five dollars a gallon again by November",
+      "deadline": "2026-11-30"
+    },
+    {
+      "text": "Electricity affordability will be the number one or number two issue in many of the 36 governors' races in 2026.",
+      "speaker": "Jigar Shah",
+      "at": "00:31:51",
+      "quote": "I think it will be a number one or number two issue in many states for the 36th governor's races this year",
+      "deadline": "2026-11-03"
+    },
+    {
+      "text": "The new Texas large load process, including Batch Zero, will probably be on hold until after the November 2026 election.",
+      "speaker": "Jigar Shah",
+      "at": "00:15:49",
+      "quote": "they're gonna be put on hold until after the election, probably",
+      "deadline": "2026-11-03"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Taxing data center electricity use",
+      "position": "A flat fee on electricity use is a bad precedent when the country wants to electrify; a fee on pollution would at least charge for a harm.",
+      "against": "Jigar Shah, who sees a data center tax as the likely way for governors to hold the industry to account",
+      "speaker": "Jane Flegal",
+      "at": "00:23:38"
+    },
+    {
+      "topic": "Whether electricity affordability decides elections",
+      "position": "The 2026 results may be mostly a swing against the party in power, so claims that electricity prices are decisive go too far.",
+      "against": "Jigar Shah, who says governors such as Sherrill and Shapiro clearly believe they must act on rates",
+      "speaker": "Jane Flegal",
+      "at": "00:32:58"
+    },
+    {
+      "topic": "Utility caution",
+      "position": "Some conservatism is understandable, because the politics of significant blackouts would be worse than the politics of affordability.",
+      "against": "Jigar Shah, who calls the reliability argument a scare tactic",
+      "speaker": "Jane Flegal",
+      "at": "00:37:29"
+    },
+    {
+      "topic": "Whether now is the time to push solutions",
+      "position": "The groundwork on policy and relationships has to be done before the moment is right.",
+      "against": "Jigar Shah, who says solutions will not break through while the public mood is at peak hatred",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:49"
+    }
+  ],
+  "concepts": [
+    "Data Center Moratorium",
+    "Data Center",
+    "Large Load",
+    "Large Load Tariff",
+    "Load Interconnection Queue",
+    "Large Load Interconnection",
+    "Speculative Load",
+    "Batch Study",
+    "Cost Causation",
+    "Transmission Cost Allocation",
+    "Large Load Rate Impact",
+    "Load Flexibility",
+    "Data Center Consumption Fee",
+    "Energy Affordability",
+    "Carbon Price",
+    "Electrification",
+    "Cost-of-Service Regulation",
+    "Performance-Based Regulation",
+    "Corporate Net-Zero Target",
+    "Additionality",
+    "Unbundled Renewable Energy Certificate",
+    "Carbon Removal",
+    "Advance Market Commitment",
+    "Power Purchase Agreement",
+    "Hyperscale Data Center",
+    "Federal Loan Guarantee",
+    "First-of-a-Kind Plant"
+  ],
+  "new_concepts": [
+    {
+      "name": "Corporate Net-Zero Target",
+      "definition": "A company's voluntary pledge to cut or offset its own accounted emissions to zero by a set year, usually under footprint accounting rules such as the Greenhouse Gas Protocol.",
+      "aliases": [
+        "corporate net zero",
+        "net-zero commitment",
+        "voluntary net-zero target"
+      ]
+    },
+    {
+      "name": "Advance Market Commitment",
+      "definition": "A binding promise by buyers to purchase a product that does not yet exist at scale, made to pull a new technology down its cost curve.",
+      "aliases": [
+        "advanced market commitment",
+        "AMC"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Greg Abbott",
+      "kind": "person"
+    },
+    {
+      "name": "Kathy Hochul",
+      "kind": "person"
+    },
+    {
+      "name": "Abigail Spanberger",
+      "kind": "person"
+    },
+    {
+      "name": "Mikie Sherrill",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "Martin Heinrich",
+      "kind": "person"
+    },
+    {
+      "name": "Jane Flegal",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Virginia State Corporation Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Data Center Study Pause",
+      "kind": "event"
+    },
+    {
+      "name": "PECO Rate Case Withdrawal",
+      "kind": "event"
+    },
+    {
+      "name": "PECO Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Nucor",
+      "kind": "company"
+    },
+    {
+      "name": "Stripe",
+      "kind": "company"
+    },
+    {
+      "name": "Frontier",
+      "kind": "organization"
+    },
+    {
+      "name": "Searchlight Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "States Forum",
+      "kind": "organization"
+    },
+    {
+      "name": "Science Based Targets initiative",
+      "kind": "organization"
+    },
+    {
+      "name": "Greenhouse Gas Protocol",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Searchlight Institute report on the limits of corporate net-zero accounting (June 2026)",
+      "author": "Jane Flegal",
+      "at": "00:44:02"
+    },
+    {
+      "kind": "paper",
+      "title": "Paper on an American grid infrastructure fund and good grid citizenship",
+      "author": "Jane Flegal",
+      "at": "00:13:48"
+    },
+    {
+      "kind": "other",
+      "title": "New York Times article on opposition to data centers in the Midwest",
+      "author": "Jasmine Sun",
+      "at": "00:08:27"
+    },
+    {
+      "kind": "other",
+      "title": "Blog tracking hyperscaler emissions reports",
+      "author": "Ketan Joshi",
+      "at": "00:55:16"
+    }
+  ],
+  "open_questions": [
+    "What terms will Texas and New York attach when their data center pauses end?",
+    "Can transmission upgrades be assigned to individual large loads in a way that is fair and holds up, or should the cost stay shared?",
+    "Would a data center tax tied to residential rates change what utilities propose, or only who pays?",
+    "What data would companies have to publish for investment additionality and lobbying to be compared across firms?",
+    "Does the utility business model have to change to decarbonize at an affordable cost? Flegal says she does not know."
+  ]
+}

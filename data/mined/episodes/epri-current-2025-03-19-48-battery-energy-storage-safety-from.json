@@ -1,0 +1,384 @@
+{
+  "episode_id": "epri-current-2025-03-19-48-battery-energy-storage-safety-from",
+  "one_liner": "EPRI and Southern Company experts say grid battery failure rates have fallen 97% in a few years, that many failures occur during commissioning or the first years, and that test standards must be widened for new chemistries.",
+  "summary": "EPRI's podcast brings together two of its own researchers and a storage specialist from Southern Company to answer public worry about battery fires, soon after the incident at Moss Landing in California. Stephanie Shaw sets the scene: around 40 GW of storage was added in three years, about 90% of it lithium ion, and public comment now weighs more in permitting. Asked if storage is safe, Lakshmi Srinivasan says it has been operated safely, carries some risk like any technology, and has seen its grid-scale failure rate drop 97% in the last few years through better design, codes and operating experience. Kieran Claffey compares it to a car, safe at the speed limit and unsafe at 120 miles an hour. The most practical part concerns EPRI's public database of failure incidents, started in 2021 and built from media reports. Its main lesson is that many failures happen during commissioning or the first couple of years, so quality control and testing at that stage matter most. Claffey says Southern Company read the database and changed its process, adding a review before startup in which every safety feature credited in the hazard analysis is physically tested with witnesses. Shaw adds spacing, ventilation, sensing, limits on operation and training for first responders. The group then looks beyond lithium ion. Developers of long-duration storage tend to leave safety for later, Claffey says, and the usual UL 9540A test was made for lithium ion, so it may miss the worst case of another chemistry, such as hydrogen release. The speakers want codes to arrive earlier this time. They close by asking the industry to explain the benefits for host communities as clearly as the risks.",
+  "why_it_matters": "The finding on commissioning is directly useful to owners, insurers and permitting officials, because it says where checks are most likely to prevent a failure. The UL 9540A warning matters for anyone buying a chemistry other than lithium ion. All the speakers work for EPRI or for a utility that deploys batteries, and nobody on the program presses them on Moss Landing, so this is the industry's own account of its safety record.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Stephanie Shaw",
+      "role": "Technical Executive, Energy Storage",
+      "org": "Electric Power Research Institute"
+    },
+    {
+      "name": "Lakshmi Srinivasan",
+      "role": "Principal Team Lead, Energy Storage",
+      "org": "Electric Power Research Institute"
+    },
+    {
+      "name": "Kieran Claffey",
+      "role": "Senior Research Engineer and energy storage subject matter expert",
+      "org": "Southern Company"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:13",
+      "title": "Growth and attention",
+      "summary": "Storage is growing quickly, mostly in lithium ion, and public interest in permitting is rising."
+    },
+    {
+      "at": "00:04:15",
+      "title": "Is it safe?",
+      "summary": "Srinivasan cites a 97% fall in failure rate; Claffey offers the comparison with driving speed."
+    },
+    {
+      "at": "00:06:21",
+      "title": "After Moss Landing",
+      "summary": "Shaw expects a root cause analysis whose lessons feed design and emergency response."
+    },
+    {
+      "at": "00:07:31",
+      "title": "The failure incident database",
+      "summary": "EPRI collects public reports on incidents and studies root causes."
+    },
+    {
+      "at": "00:09:36",
+      "title": "Commissioning is the weak point",
+      "summary": "Many failures come early, and Southern Company added a witnessed safety review before startup."
+    },
+    {
+      "at": "00:11:47",
+      "title": "Leading practices",
+      "summary": "Contract terms, operating limits, sensing, spacing, ventilation and training for responders."
+    },
+    {
+      "at": "00:14:18",
+      "title": "New chemistries, new hazards",
+      "summary": "Long-duration technologies need tests that match their own worst case."
+    },
+    {
+      "at": "00:17:41",
+      "title": "Closing thoughts",
+      "summary": "Share safety lessons, explain community benefits and keep preparing for rare failures."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Around 40 GW of battery storage was added in the three years to early 2025, about 90% of it lithium ion. The speaker mentions both US and global growth and does not say which the figure covers.",
+      "kind": "number",
+      "speaker": "Stephanie Shaw",
+      "at": "00:03:13",
+      "quote": "In the past three years, something around 40 gigawatts has been added",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Public comment and media attention are playing a larger role in how battery storage projects are judged during permitting.",
+      "kind": "fact",
+      "speaker": "Stephanie Shaw",
+      "at": "00:03:13",
+      "quote": "public interest and comments are playing an increasing role as to how projects are evaluated",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI research shows the failure rate of grid-scale batteries fell 97% in the last few years, which it attributes to better design, codes and standards, and operating experience.",
+      "kind": "number",
+      "speaker": "Lakshmi Srinivasan",
+      "at": "00:04:15",
+      "quote": "dropped uh significantly, 97% in the last few years",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Battery Failure Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid batteries still carry some risk and there is more risk reduction to be done, although EPRI's position is that storage has been operated safely and will continue to be.",
+      "kind": "opinion",
+      "speaker": "Lakshmi Srinivasan",
+      "at": "00:04:15",
+      "quote": "carries some risk, and there's still risk reduction to be done",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI has kept a public database of stationary storage failures since 2021, built from news and other public sources, which records design, chemistry, a description of the event, and civic and environmental impact.",
+      "kind": "fact",
+      "speaker": "Lakshmi Srinivasan",
+      "at": "00:07:31",
+      "quote": "we gather information from news and public media sources on battery failure incidents",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Battery Failure Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many of the battery failures in EPRI's database happened during commissioning or in the first couple of years of a project, so testing and quality control during site integration are the most useful place to act.",
+      "kind": "mechanism",
+      "speaker": "Lakshmi Srinivasan",
+      "at": "00:09:36",
+      "quote": "happened within the commissioning or first couple years of a project",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Battery Failure Rate",
+        "Storage Commissioning Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After reading EPRI's incident database, Southern Company added a pre-startup safety review: every protection credited in the hazard or failure analysis is physically tested on site with witnesses.",
+      "kind": "mechanism",
+      "speaker": "Kieran Claffey",
+      "at": "00:10:46",
+      "quote": "it gets physically tested and has witness testing on site",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Storage Commissioning Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery fire risk can be reduced from the start of a project: safety features written into the request for proposals, limits on operating metrics, detection and alerts, spacing between units, and proper ventilation.",
+      "kind": "mechanism",
+      "speaker": "Stephanie Shaw",
+      "at": "00:11:47",
+      "quote": "the amount of spacing between various sections of capacity that the storage system creates",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Thermal Runaway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "First responders need different strategies for energy stored in a battery than for energy stored in fossil fuel; these are fairly well developed and tested, but must still be taught to local crews.",
+      "kind": "fact",
+      "speaker": "Stephanie Shaw",
+      "at": "00:13:12",
+      "quote": "there are some different strategies that you use when you have stored energy in a battery",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Claffey expects lithium ion to serve shorter durations, up to about six hours, while the long-duration consortium he works with looks at technologies of 10 hours or more.",
+      "kind": "opinion",
+      "speaker": "Kieran Claffey",
+      "at": "00:14:18",
+      "quote": "lithium ion we think is is gonna have more of the shorter duration",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers of new long-duration storage tend to focus on making their product work and leave safety for later, which Claffey says must instead be designed in at the same time.",
+      "kind": "opinion",
+      "speaker": "Kieran Claffey",
+      "at": "00:14:18",
+      "quote": "are focusing on their box and making it operational",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Each battery chemistry has its own main hazard: thermal runaway for lithium ion, but possibly hydrogen release and explosion for another chemistry.",
+      "kind": "mechanism",
+      "speaker": "Kieran Claffey",
+      "at": "00:14:18",
+      "quote": "it may actually be hydrogen evolution and explosion risk",
+      "concepts": [
+        "Thermal Runaway",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The UL 9540A fire test was set up for lithium ion and may not test the worst case of another chemistry, yet the industry still asks new technologies to pass it, so new tests are needed.",
+      "kind": "mechanism",
+      "speaker": "Kieran Claffey",
+      "at": "00:15:28",
+      "quote": "that test was set up for for lithium ion batteries",
+      "concepts": [
+        "UL 9540A Test",
+        "Thermal Runaway",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Safety codes lagged behind the deployment of lithium-ion batteries, and Claffey wants emerging long-duration technologies written into the codes as early as possible.",
+      "kind": "opinion",
+      "speaker": "Kieran Claffey",
+      "at": "00:15:28",
+      "quote": "We don't want to make that mistake with with these longer duration energy storage",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Southern Company says it is deploying batteries because solar is the cheapest generation but not reliable on its own, and because storage supports its 2050 net-zero goal.",
+      "kind": "opinion",
+      "speaker": "Kieran Claffey",
+      "at": "00:19:53",
+      "quote": "But solar is not reliable on its own. So we need batteries to make it reliable",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Battery storage added in the past three years",
+      "value": "around 40",
+      "unit": "GW",
+      "as_of": "2025-03",
+      "region": null,
+      "speaker": "Stephanie Shaw",
+      "at": "00:03:13"
+    },
+    {
+      "metric": "Lithium-ion share of installed battery storage",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2025-03",
+      "region": null,
+      "speaker": "Stephanie Shaw",
+      "at": "00:03:13"
+    },
+    {
+      "metric": "Fall in the grid-scale battery failure rate over the last few years",
+      "value": "97",
+      "unit": "percent",
+      "as_of": "2025-03",
+      "region": null,
+      "speaker": "Lakshmi Srinivasan",
+      "at": "00:04:15"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Safe at the speed limit",
+      "explanation": "A technology is not safe or unsafe in itself; it depends on the limits under which it runs. The useful question is what the operating limits are and who checks that they are kept.",
+      "speaker": "Kieran Claffey",
+      "at": "00:05:19"
+    },
+    {
+      "name": "Test what you took credit for",
+      "explanation": "If a hazard analysis relies on a protection, prove on site that the protection works before energizing the system. This closes the gap between a design on paper and an installation built by several parties.",
+      "speaker": "Kieran Claffey",
+      "at": "00:10:46"
+    },
+    {
+      "name": "Match the test to the worst case",
+      "explanation": "A safety test is only useful if it triggers the failure that matters for that technology. A test inherited from an older technology can be passed while the real hazard stays unexamined.",
+      "speaker": "Kieran Claffey",
+      "at": "00:15:28"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether grid batteries are safe to deploy widely",
+      "position": "The industry should not be afraid of mass deployment, since lithium-ion storage is safe when operated within its limits.",
+      "against": "Public fear raised by news coverage of battery fires such as Moss Landing",
+      "speaker": "Kieran Claffey",
+      "at": "00:19:53"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Thermal Runaway",
+    "Long-Duration Energy Storage",
+    "Storage Duration"
+  ],
+  "new_concepts": [
+    {
+      "name": "Battery Failure Rate",
+      "definition": "The number of failure incidents at grid-scale battery sites relative to the amount of storage deployed, used to track whether safety improves as the fleet grows.",
+      "aliases": [
+        "BESS failure rate",
+        "storage incident rate"
+      ]
+    },
+    {
+      "name": "UL 9540A Test",
+      "definition": "A test method for thermal runaway fire spread in battery storage, applied at cell, module, unit and installation level. It was designed around lithium-ion batteries.",
+      "aliases": [
+        "UL 9540A",
+        "UL9540A"
+      ]
+    },
+    {
+      "name": "Storage Commissioning Risk",
+      "definition": "The raised chance of a battery failure while a new site is being installed, connected and tested, when parts from several suppliers first work together.",
+      "aliases": [
+        "BESS commissioning",
+        "early-life battery failure"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "Moss Landing Battery Fire",
+      "kind": "event"
+    },
+    {
+      "name": "Stephanie Shaw",
+      "kind": "person"
+    },
+    {
+      "name": "Lakshmi Srinivasan",
+      "kind": "person"
+    },
+    {
+      "name": "Kieran Claffey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "BESS Failure Incident Database",
+      "author": "Electric Power Research Institute",
+      "at": "00:07:31"
+    },
+    {
+      "kind": "paper",
+      "title": "Analysis of Failure Root Cause: Insights from EPRI's BESS Failure Incident Database",
+      "author": "Electric Power Research Institute",
+      "at": "00:08:35"
+    }
+  ],
+  "open_questions": [
+    "What did the root cause analysis of the Moss Landing incident find, and does it change the advice given here?",
+    "The failure rate has fallen, but has the harm caused by each failure fallen as well?",
+    "How complete is a database built from media reports, especially for small incidents that never reach the news?",
+    "Which test should replace UL 9540A for chemistries whose main hazard is not thermal runaway?"
+  ]
+}

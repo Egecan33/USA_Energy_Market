@@ -1,0 +1,655 @@
+{
+  "episode_id": "shift-key-2025-05-21-how-the-gop-megabill-would-reshape",
+  "one_liner": "Jesse Jenkins's REPEAT modeling estimates that full repeal of Biden-era climate policy would add half a gigaton of US emissions in 2030 and about one in 2035, raise energy costs and leave much new battery capacity redundant.",
+  "summary": "Recorded on May 19, 2025, while the House budget bill was still moving, this episode has Robinson Meyer interview his co-host Jesse Jenkins about new results from Princeton's REPEAT Project. Jenkins compares three scenarios: Biden-era policy as of January 2025, repeal of executive rules only, and full repeal that also ends the Inflation Reduction Act credits after 2025. He did not model the House text itself, which kept some credits a few years longer, but thinks it was moving close to full repeal. In that case emissions in 2030 are about 500 million tons higher than under continued policy, and more than a billion higher by 2035. The largest single driver in 2035 is repeal of EPA's power plant standards, and losing the tech-neutral credits adds about 300 million tons more. The mechanism is a race between demand and clean supply. If new wind and solar slow, demand outgrows supply and underused coal plants run more. Energy spending rises by $25 billion in 2030 and over $50 billion in 2035, or $275 to $400 per household by 2035. EV sales in 2030 would be about 40% lower, which makes most planned US vehicle and battery factories redundant. Jenkins admits limits: his model does not capture how higher demand lifts fuel prices, so he cites Rhodium Group for that. He accepts that subsidies could taper, but argues that a sudden end strands projects already under way. Meyer adds the foreign entity clause in the House draft. As he reads it, a single Chinese bolt could cost a project its credit, and Jenkins explains that lenders would then value the credits at little or nothing.",
+  "why_it_matters": "Two ideas last beyond the bill. Cutting support for new supply raises power prices more each year, because the missing plants accumulate. And a tax credit is worth only what a lender will count at financing, so compliance rules can end a subsidy without repealing it. Treat the figures as scenario estimates from a researcher who favors the policy: they compare full repeal with continued policy, not the law as finally passed.",
+  "signal": 4,
+  "pillars": [
+    "federal-policy-tax",
+    "generation",
+    "demand-load-growth",
+    "retail-affordability",
+    "environmental-markets"
+  ],
+  "guests": [
+    {
+      "name": "Jesse Jenkins",
+      "role": "Professor of energy systems engineering, leader of the REPEAT Project and co-host, interviewed here about his own report",
+      "org": "Princeton University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:23",
+      "title": "Headline results of repeal",
+      "summary": "Higher emissions, a slower but not halted transition and higher energy costs than under continued policy."
+    },
+    {
+      "at": "00:08:36",
+      "title": "Three scenarios and the House bill",
+      "summary": "Continued policy, executive repeal only and full repeal, with the House bill trending toward the last."
+    },
+    {
+      "at": "00:14:24",
+      "title": "Power sector: demand against clean supply",
+      "summary": "EPA rules and tax credits drive the emissions gap, and coal fills in when wind and solar slow."
+    },
+    {
+      "at": "00:19:44",
+      "title": "Why subsidize what already wins",
+      "summary": "Wind and solar are competitive only in parts of the country, and an abrupt end strands projects."
+    },
+    {
+      "at": "00:22:56",
+      "title": "Vehicles, batteries and gasoline",
+      "summary": "Lower EV sales raise fuel demand and make most of the planned vehicle and battery factories redundant."
+    },
+    {
+      "at": "00:28:22",
+      "title": "Fuel prices and model limits",
+      "summary": "Jenkins cites Rhodium Group for the price effects that his own model leaves out."
+    },
+    {
+      "at": "00:37:56",
+      "title": "Methane rules",
+      "summary": "Repealing the methane fee and standards adds emissions that were cheap to avoid."
+    },
+    {
+      "at": "00:41:03",
+      "title": "Load growth, data centers and cost per household",
+      "summary": "Demand grows in every scenario; supply decides the price, through three separate effects."
+    },
+    {
+      "at": "00:55:51",
+      "title": "China's emissions dip",
+      "summary": "Clean power additions outpaced demand growth and emissions fell over twelve months."
+    },
+    {
+      "at": "00:59:00",
+      "title": "The foreign entity clause",
+      "summary": "Meyer and Jenkins explain why untraceable parts and nervous lenders could make the credits unusable."
+    }
+  ],
+  "claims": [
+    {
+      "text": "REPEAT estimates that full repeal of Biden-era climate rules and tax credits would leave US greenhouse gas emissions about 500 million tons higher in 2030 and more than a billion tons higher in 2035 than under continued policy.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:04:27",
+      "quote": "half a gigaton, 500 million tons by 2030, rising to over a billion metric tons or gigaton by 2035",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "REPEAT's full repeal scenario ends every IRA tax credit after 2025 and is not a model of the House bill, whose May 2025 committee text still allowed clean electricity projects placed in service by 2028 to claim credits.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:10:52",
+      "quote": "we didn't model exactly every piece of detail in the House bill",
+      "concepts": [
+        "Placed-in-Service Date",
+        "Technology-Neutral Credit Phase-Out"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Repeal of EPA's power plant carbon standards is probably the biggest single policy driver in REPEAT's 2035 results, adding just under half a gigaton of emissions, although it has very little effect before 2030.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:15:40",
+      "quote": "Those increase emissions in 2035 by just shy of half a gigaton",
+      "concepts": [
+        "Best System of Emission Reduction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "REPEAT estimates that ending the tech-neutral clean electricity credits adds about 100 million tons of US emissions in 2030 and about 300 million in 2035, on top of the effect of repealing EPA's power plant rules.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:15:40",
+      "quote": "add another 300 or so million metric tons of emissions by 2035",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power emissions depend on a race between demand growth and clean supply: when additions of wind and solar fall behind demand, underused coal plants run more, and even a small rise in coal output has a large effect on emissions.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:18:43",
+      "quote": "the growth of demand swamps the additions of new supply",
+      "concepts": [
+        "Load Growth",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US wind additions fell to about 7 to 8 GW a year by 2025 from about 15 GW a year in 2020 and 2021, held back by interconnection, permitting and transmission; solar is easier to site and depends less on new grid infrastructure.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:42",
+      "quote": "right now we're running at seven or eight gigawatts a year of deployment",
+      "concepts": [
+        "Onshore Wind Power",
+        "Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wind and solar can beat gas and existing coal without subsidy only in a restricted part of the United States, so repeal slows their deployment sharply but does not stop it.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:20:45",
+      "quote": "There are parts of the country where wind and solar are subsidy independent",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Production Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tapering a tax credit over several years can make sense, but ending it abruptly strands projects already under development, whose financing and long-lead orders assumed the credit, and leads to bankruptcies and layoffs.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:21:47",
+      "quote": "there's lots of projects that are already pretty well under development that will no longer be able to claim those credits",
+      "concepts": [
+        "Beginning of Construction",
+        "Project Certainty",
+        "Technology-Neutral Credit Phase-Out"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "REPEAT estimates that full repeal would cut annual US electric vehicle sales by about 40% by 2030, or roughly 8 million fewer electric vehicles on the road by then than under continued policy.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:02",
+      "quote": "we basically see about a 40% reduction in annual sales of electric vehicles by 2030",
+      "concepts": [
+        "Electrification",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US battery and vehicle factories in the 2025 pipeline were sized for continued policy; if EV demand falls 40%, battery plants finished by the end of 2025 would already exceed expected demand even at today's US market share.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:26:11",
+      "quote": "we would have more than enough capacity from projects that are complete by the end of this year to meet the expected demand",
+      "concepts": [
+        "Domestic Content Bonus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US battery manufacturing was driven by two credits working together: the consumer vehicle credit, which required North American assembly and sourcing, pulled demand, while the 45X credit paid producers directly. Losing either would likely shrink US market share.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:13",
+      "quote": "those two together have driven the battery boom that we're seeing right now",
+      "concepts": [
+        "Domestic Content Bonus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jenkins cites Rhodium Group estimates that full repeal would raise gasoline prices 1% to 5% by 2035, about 5 to 15 cents a gallon, natural gas prices 2% to 7% and industrial electricity rates 7% to 12%.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:29:26",
+      "quote": "a 1 to 5% increase in retail motor gasoline prices across the country",
+      "concepts": [
+        "National Energy Modeling System",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "REPEAT's own model does not capture how fuel prices respond to demand, so its cost estimates leave out any extra rise in gasoline and gas prices; Jenkins prefers it to NEMS because NEMS handles the electricity transition less well.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:29:26",
+      "quote": "we don't include a general equilibrium market effect for fuel prices as a function of demand",
+      "concepts": [
+        "National Energy Modeling System",
+        "Capacity Expansion Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "REPEAT estimates that full repeal would raise total US energy spending by $25 billion in 2030 and more than $50 billion in 2035, before counting any increase in fuel prices.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:31:32",
+      "quote": "We estimate that total annual expenditures on energy across the US go up by $25 billion dollars in 2030",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "REPEAT estimates that full repeal would cost the average US household about $110 to $180 more a year for energy in 2030, rising to about $275 to $400 by 2035 as lost supply accumulates.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:49:21",
+      "quote": "about 110 to 180 dollars per household for the average household",
+      "concepts": [
+        "Energy Affordability",
+        "Energy Burden"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Repeal raises energy costs in three ways: less new power supply, the return of subsidized equipment costs to buyers, and higher fossil fuel demand that lifts prices. The first and third hit everyone; the second hits only those who would have used the credits.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:50:24",
+      "quote": "more supply in the electricity sector means lower electricity costs, all else equal",
+      "concepts": [
+        "Energy Affordability",
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In REPEAT's 2035 results the grid serves more demand yet power costs less if the IRA stays than if it is repealed, because the law raises electricity use through electrification while adding even more supply.",
+      "kind": "mechanism",
+      "speaker": "Robinson Meyer",
+      "at": "00:41:03",
+      "quote": "electricity demand is higher than it would be if repeal happens, but electricity costs are lower",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New gas plants cannot fill the gap if renewables slow, Jenkins argues, because turbine makers will build only a limited number, so the remaining slack is mostly coal plants that are running below their capability.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:43:06",
+      "quote": "there's just a limit to the amount of new gas turbines that the OEMs are willing to build",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Repealing the methane fee and EPA's oil and gas methane rules would add about 100 million tons of CO2-equivalent in 2030 and 70 million in 2035, even though large producers supported the rules and captured gas can be sold.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:39:59",
+      "quote": "that leads to an increase of about 100 million metric tons of emissions of carbon dioxide equivalent emissions in 2030",
+      "concepts": [
+        "Waste Emissions Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As Meyer read the May 2025 House draft, any part linked to China, down to a bolt or a gram of graphite, could disqualify a whole project from its tax credit, and developers have no way to trace commodity parts that far.",
+      "kind": "opinion",
+      "speaker": "Robinson Meyer",
+      "at": "01:02:15",
+      "quote": "One little bowl of Chinese source material in your project disqualifies it entirely from receiving a tax credit",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A tax credit that a developer cannot prove it will qualify for at financing is close to worthless: lenders discount it heavily or entirely, and if the project does not work without the credit they will not lend.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "01:06:31",
+      "quote": "If the tax credits are not bankable, which means they're not certain at the time that you go in to finance a project, they're just useless",
+      "concepts": [
+        "Bankability",
+        "Project Finance",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "China's CO2 emissions fell 1.6% year on year in the first quarter of 2025 and 1% over the twelve months to March, mainly because new clean power outpaced demand growth, with help from falling cement output.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:55:51",
+      "quote": "China's total CO2 emissions are down 1.6% year on year for that first quarter",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Added US greenhouse gas emissions under full repeal against continued policy, REPEAT estimate",
+      "value": "about 500",
+      "unit": "million metric tons per year",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:04:27"
+    },
+    {
+      "metric": "Added US greenhouse gas emissions under full repeal against continued policy, REPEAT estimate",
+      "value": "over 1,000",
+      "unit": "million metric tons per year",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:04:27"
+    },
+    {
+      "metric": "Record pace of US wind additions",
+      "value": "about 15",
+      "unit": "GW per year",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:40"
+    },
+    {
+      "metric": "Current pace of US wind additions",
+      "value": "7 to 8",
+      "unit": "GW per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:42"
+    },
+    {
+      "metric": "Reduction in annual EV sales under full repeal, REPEAT estimate",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:02"
+    },
+    {
+      "metric": "Gasoline price increase under full repeal, Rhodium Group estimate",
+      "value": "5 to 15",
+      "unit": "cents per gallon",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:29:26"
+    },
+    {
+      "metric": "Industrial electricity rate increase under full repeal, Rhodium Group estimate",
+      "value": "7 to 12",
+      "unit": "percent",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:30:31"
+    },
+    {
+      "metric": "Added US energy spending under full repeal, REPEAT estimate",
+      "value": "over 50",
+      "unit": "$ billion per year",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:31:32"
+    },
+    {
+      "metric": "Added average household energy cost under full repeal, REPEAT estimate",
+      "value": "275 to 400",
+      "unit": "$ per year",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:49:21"
+    },
+    {
+      "metric": "Annual US electricity demand growth to 2035, repeal case to current policy case",
+      "value": "2.5 to 3.7",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:42:06"
+    },
+    {
+      "metric": "Added data center electricity use, REPEAT assumption",
+      "value": "250",
+      "unit": "TWh per year",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:45:17"
+    },
+    {
+      "metric": "Added data center electricity use, REPEAT assumption",
+      "value": "400",
+      "unit": "TWh per year",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:45:17"
+    },
+    {
+      "metric": "Electric vehicle electricity use, REPEAT estimate",
+      "value": "400 to 500",
+      "unit": "TWh per year",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:45:17"
+    },
+    {
+      "metric": "Federal savings from IRA repeal over ten years, against the cost of permanent tax cuts",
+      "value": "about 500, against about 4,500",
+      "unit": "$ billion",
+      "as_of": "2025-05",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:54:48"
+    },
+    {
+      "metric": "Change in China's CO2 emissions over the twelve months to March 2025",
+      "value": "-1",
+      "unit": "percent",
+      "as_of": "2025-03",
+      "region": "China",
+      "speaker": "Jesse Jenkins",
+      "at": "00:55:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The race between demand and clean supply",
+      "explanation": "Power emissions fall only when clean additions outpace demand growth. When they do not, the slack comes from existing underused plants, mostly coal, so slowing new supply raises emissions and prices together. Jenkins applies it to both the US and China.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:40"
+    },
+    {
+      "name": "Bankability decides what a credit is worth",
+      "explanation": "A subsidy counts only if a lender can be sure of it on the day of financing, months or years before parts are bought. Rules that can be checked only afterward turn a generous credit into zero.",
+      "speaker": "Jesse Jenkins",
+      "at": "01:06:31"
+    },
+    {
+      "name": "Backdoor gas tax",
+      "explanation": "Removing support for efficient vehicles raises total fuel demand, and higher demand raises the pump price for every driver, including those who would never have used the subsidy.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:02"
+    },
+    {
+      "name": "Demand pull plus supply push",
+      "explanation": "New domestic industries grew when a buyer credit with sourcing rules created demand and a producer credit cut factory cost at the same time. Removing either side can leave finished factories without buyers.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:13"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US electricity demand will grow by more than 2.5% a year through 2035 even if the IRA credits are repealed.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:42:06",
+      "quote": "we're seeing demand growing at a sustained rate of over 2.5% per year",
+      "deadline": "2035"
+    },
+    {
+      "text": "US data centers will add on the order of 250 TWh of annual electricity use in 2030 and 400 TWh in 2035.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:45:17",
+      "quote": "So 250 billion kilowatt-hours in 2030, 400, say in round numbers in 2035",
+      "deadline": "2035"
+    },
+    {
+      "text": "If the House draft's foreign entity clause becomes law unchanged, the credits will reach their sunset dates before Treasury finishes the guidance needed to use them.",
+      "speaker": "Robinson Meyer",
+      "at": "01:03:18",
+      "quote": "we'll have hit the sunset deadlines for these tax credits, and these tax credits will have been effectively killed",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether wind, solar and batteries still need subsidies",
+      "position": "They compete without support only in parts of the country, and the credits pay for clean air, supply and lower costs elsewhere; a taper could be reasonable, but not a sudden stop.",
+      "against": "IRA skeptics, as relayed by Robinson Meyer, who say technologies that already win should not be subsidized",
+      "speaker": "Jesse Jenkins",
+      "at": "00:20:45"
+    },
+    {
+      "topic": "Repealing credits to cut the deficit",
+      "position": "Repeal saves about $500 billion over ten years, about a ninth of the cost of making the tax cuts permanent, while it raises energy costs.",
+      "against": "House budget hawks such as Representative Chip Roy, who wanted deeper cuts to clean electricity subsidies",
+      "speaker": "Jesse Jenkins",
+      "at": "00:54:48"
+    },
+    {
+      "topic": "Critical minerals policy",
+      "position": "Promoting domestic critical minerals while weakening EVs and wind, two of their main uses, leaves no economic reason to produce them.",
+      "against": "The Trump administration and House Republicans",
+      "speaker": "Robinson Meyer",
+      "at": "00:36:50"
+    }
+  ],
+  "concepts": [
+    "Technology-Neutral Clean Electricity Credit",
+    "Technology-Neutral Credit Phase-Out",
+    "Placed-in-Service Date",
+    "Beginning of Construction",
+    "Production Tax Credit",
+    "Prohibited Foreign Entity",
+    "Project Certainty",
+    "Project Finance",
+    "Bankability",
+    "Tax Credit Transfer",
+    "Load Growth",
+    "Electrification",
+    "Energy Affordability",
+    "Electric Vehicle Charging Load",
+    "Best System of Emission Reduction",
+    "Waste Emissions Charge",
+    "National Energy Modeling System",
+    "Capacity Expansion Model",
+    "Domestic Content Bonus",
+    "Onshore Wind Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bankability",
+      "definition": "Whether lenders will count a revenue stream, contract or tax credit in full when they size a loan, which requires that it be certain at the time of financing and not only likely.",
+      "aliases": [
+        "bankable"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Carbon Pollution Standards",
+      "kind": "law"
+    },
+    {
+      "name": "Advanced Manufacturing Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Oil and Gas Methane Standards",
+      "kind": "law"
+    },
+    {
+      "name": "REPEAT Project",
+      "kind": "organization"
+    },
+    {
+      "name": "Rhodium Group",
+      "kind": "company"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "Chip Roy",
+      "kind": "person"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "REPEAT Project report on the House reconciliation bill, May 2025",
+      "author": "Jesse Jenkins and the REPEAT Project",
+      "at": "00:02:14"
+    },
+    {
+      "kind": "report",
+      "title": "Rhodium Group analysis of IRA repeal using NEMS",
+      "author": "Rhodium Group",
+      "at": "00:29:26"
+    },
+    {
+      "kind": "podcast",
+      "title": "Shift Key episode with Ellen Hughes-Cromwick on tariffs and the automotive sector",
+      "author": "Heatmap",
+      "at": "00:32:40"
+    },
+    {
+      "kind": "podcast",
+      "title": "Shift Key episode with Lauri Myllyvirta on China's emissions peak",
+      "author": "Heatmap",
+      "at": "00:55:51"
+    }
+  ],
+  "open_questions": [
+    "How do the results change for the law as finally enacted, which kept some credits that the full repeal scenario ends?",
+    "How much of the modeled cost increase comes from lost supply, and how much from lost subsidy transfers that only adopters received?",
+    "How much would higher fuel prices slow the emissions increase if one model covered both the power sector and fuel markets?",
+    "What level of supply chain tracing would satisfy lenders that a project meets a foreign entity rule?",
+    "Did battery plants finished by the end of 2025 end up idled or converted, as the overcapacity estimate implies?"
+  ]
+}

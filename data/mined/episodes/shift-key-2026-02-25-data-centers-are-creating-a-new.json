@@ -1,0 +1,584 @@
+{
+  "episode_id": "shift-key-2026-02-25-data-centers-are-creating-a-new",
+  "one_liner": "Former Meta energy strategist Peter Freed says data centers now bridge to the grid with on-site gas plus batteries, a build-out that may stay invisible to grid statistics and that treats renewables as an added complication.",
+  "summary": "Robinson Meyer interviews Peter Freed, a founding partner at the Near Horizon Group who ran energy strategy at Meta from 2014 to 2024. The talk was recorded for a webinar of Heatmap Pro, which sells data on local opposition to such projects. Freed says some of the speculative projects of 2024 and 2025 are falling apart over permitting, community opposition and financing, and he believes maybe 10% of proposed campuses will be fully built. He never saw power as the key bottleneck. Developers are using many kinds of gas generation, while skilled electricians, breakers and transformers are short. The trend he now considers confirmed is behind-the-meter gas, almost all of it a bridge to a later grid connection and, in the projects he knows, sized for the full load. Fully private plants are not reported to anyone, so the demand can stay out of grid statistics. Batteries are added to gas to reach the reliability data centers want, and adding renewables to that mix is mostly seen as a complication, with exceptions such as Google and Intersect. Batteries at the fence line can also supply most of the flexibility the industry discusses, without touching the computers. If that approach spreads, he argues, the system will need more energy, which would favor renewables. A second opening is bringing your own capacity where a utility has wires but not enough market capacity. On finance, demand comes from about six companies, and capital is concentrating among a few very large and relatively cautious providers. He expects wider technology choices after 2030 only if people invest now, and he has not seen that happen at the needed scale.",
+  "why_it_matters": "Anyone who tracks data center load through grid data alone may miss part of it, because private gas plants that run before the grid connection do not report. It also splits the storage story from the renewables story: batteries win with gas in the near term, while wind and solar need a separate case, such as supplying capacity through the market. Freed speaks from projects he has seen and gives no totals, so the size of the gas build-out is not established here.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "natural-gas",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Peter Freed",
+      "role": "Founding partner; former director of energy strategy at Meta, 2014 to 2024",
+      "org": "Near Horizon Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:34",
+      "title": "Is the speculative froth clearing?",
+      "summary": "Some inexperienced developers' projects are failing over permits, opposition and money, while new ideas keep arriving."
+    },
+    {
+      "at": "00:07:47",
+      "title": "The bottleneck debate",
+      "summary": "Freed has never seen power as the key limit; skilled labor and electrical equipment are tightening."
+    },
+    {
+      "at": "00:09:51",
+      "title": "Gas plus batteries, and where renewables fit",
+      "summary": "On-site gas needs storage to match grid reliability, and renewables are mostly treated as a further complication."
+    },
+    {
+      "at": "00:14:16",
+      "title": "Jevons and chip efficiency",
+      "summary": "Chips and algorithms got more efficient and AI demand still climbed, so Freed says Jevons is holding."
+    },
+    {
+      "at": "00:17:25",
+      "title": "Behind-the-meter gas has arrived",
+      "summary": "Deals are being done, almost all as a bridge to the grid, and much of the load may not appear in public statistics."
+    },
+    {
+      "at": "00:22:59",
+      "title": "What happens to the generators later",
+      "summary": "They may move to the next site, become backup or turn into grid resources; nobody is planning locations for that."
+    },
+    {
+      "at": "00:28:41",
+      "title": "How renewables and storage developers can sell in",
+      "summary": "The closer to data center operations, the harder the case; bring-your-own-capacity deals are an opening."
+    },
+    {
+      "at": "00:31:54",
+      "title": "Public opposition and new hotspots",
+      "summary": "Heatmap polling shows net opposition; Freed expects gas-fired sites to go where permitting is easy, such as West Texas and maybe Wyoming."
+    },
+    {
+      "at": "00:37:23",
+      "title": "Six buyers and very large capital",
+      "summary": "Compute demand sits with four hyperscalers and two AI labs, and funding depends on a small group of cautious capital providers."
+    },
+    {
+      "at": "00:48:41",
+      "title": "Flexibility, VPPs and the post-2030 mix",
+      "summary": "Fence-line storage is the easiest flexibility; other technologies need investment now to matter after 2030."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Peter Freed believes maybe 10% of the data center projects proposed around the United States will end up as fully built campuses, because projects stall on permits, community opposition, interconnection timelines and financing.",
+      "kind": "forecast",
+      "speaker": "Peter Freed",
+      "at": "00:05:36",
+      "quote": "maybe 10% of the projects that have been proposed around the country will actually end up being fully built-out data center campuses",
+      "concepts": [
+        "Speculative Load",
+        "Data Center",
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "With large gas turbines still relatively constrained, developers are powering data centers with many smaller gas technologies: reciprocating engines, simple-cycle turbines and aeroderivatives.",
+      "kind": "fact",
+      "speaker": "Peter Freed",
+      "at": "00:07:47",
+      "quote": "people are building data centers with a whole bunch of different thermal generation technologies, very small reciprocating engines, simple cycles, aeroderivatives",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Aeroderivative Gas Turbine",
+        "Combustion Turbine",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Skilled electricians are becoming very scarce for data center construction in many markets, and circuit breakers and transformers remain long-lead items.",
+      "kind": "fact",
+      "speaker": "Peter Freed",
+      "at": "00:08:50",
+      "quote": "Construction labor is becoming very constrained in many markets, in particular skilled trades",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A stand-alone gas plant for a data center usually needs storage to match the power quality and reliability of a grid connection, and adding renewables on top is mostly seen as a complicating factor.",
+      "kind": "mechanism",
+      "speaker": "Peter Freed",
+      "at": "00:12:04",
+      "quote": "Adding the additional layer of renewables to that is mostly seen as a complicating factor right now",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Behind-the-Meter Storage",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "UPS batteries inside data centers usually hold 1.5 to 5 minutes of backup for brief power disturbances. The batteries now added to on-site gas designs are a different class: off-the-shelf lithium-ion of two or four hours.",
+      "kind": "number",
+      "speaker": "Peter Freed",
+      "at": "00:13:07",
+      "quote": "They usually have a minute and a half to five minutes of backup capacity",
+      "concepts": [
+        "AI UPS",
+        "Storage Duration",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jevons paradox holds for AI so far: chips and algorithms have become far more efficient, and AI consumption has kept climbing and, if anything, accelerated.",
+      "kind": "opinion",
+      "speaker": "Peter Freed",
+      "at": "00:16:20",
+      "quote": "we are seeing efficiency gains in all of the places that people thought we would see efficiency gains, and AI consumption only continues to climb",
+      "concepts": [
+        "Jevons Paradox",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Behind-the-meter gas for data centers moved from talk in early 2024 to many deals done or in progress by early 2026, and almost all of it is meant as a bridge until the site is connected to the grid.",
+      "kind": "fact",
+      "speaker": "Peter Freed",
+      "at": "00:18:30",
+      "quote": "almost all of them are what we would call bridge to grid",
+      "concepts": [
+        "Bridge Power",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fully private behind-the-meter gas plants for data centers report to no one, and many sit on top of gas-producing areas such as West Texas and Ohio, so their demand may not show up in grid statistics.",
+      "kind": "mechanism",
+      "speaker": "Peter Freed",
+      "at": "00:21:53",
+      "quote": "if you're a fully private behind-the-meter gas project, you're not reporting, no one's reporting that to anybody",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Off-Grid Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When a bridged data center finally gets its grid connection, its gas units can go to the next project, become backup that runs 20 or 30 hours a year for testing, or turn into resources the grid dispatches.",
+      "kind": "mechanism",
+      "speaker": "Peter Freed",
+      "at": "00:22:59",
+      "quote": "the middle ground, I think we'll see some of this too, is those resources become grid resources",
+      "concepts": [
+        "Bridge Power",
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the data center projects Freed knows, on-site bridge generation is sized for 100% of the projected load, not for a part of it.",
+      "kind": "fact",
+      "speaker": "Peter Freed",
+      "at": "00:25:18",
+      "quote": "within the projects that I am familiar with, it's it's a hundred percent of the projected project load",
+      "concepts": [
+        "Bridge Power",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A gigawatt data center can take years to ramp up. The old industry rule of thumb was about 50 MW every 90 days at one site, and the pace has quickened somewhat since.",
+      "kind": "number",
+      "speaker": "Peter Freed",
+      "at": "00:26:22",
+      "quote": "The old industry rule of thumb used to be 50 megawatts every 90 days or so at a given site",
+      "concepts": [
+        "Load Ramp",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Freed says Texas SB 6 means a data center cannot get a new grid connection unless new generation is added somewhere. That is his spoken paraphrase, and it should be checked against the law before use.",
+      "kind": "fact",
+      "speaker": "Peter Freed",
+      "at": "00:27:25",
+      "quote": "you can't get a new grid connection without somewhere adding new generation associated with it",
+      "concepts": [
+        "Co-Location"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Some Texas proposals build a large combined-cycle plant beside the data center partly to win a faster grid connection, by showing the grid operator that the site could carry its whole load alone.",
+      "kind": "mechanism",
+      "speaker": "Peter Freed",
+      "at": "00:27:25",
+      "quote": "usually a combined cycle unit, is helping accelerate the interconnection timeline to the grid",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Speed to Power",
+        "Bridge Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some utilities have room on their wires for a data center but not enough market capacity to serve it, which lets the customer bring its own capacity from storage, renewables, existing nuclear plants or demand response.",
+      "kind": "mechanism",
+      "speaker": "Peter Freed",
+      "at": "00:29:45",
+      "quote": "they don't have enough of the financial products required by the RTO that they operate in to serve that facility",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Capacity Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Heatmap Pro's February 2026 poll, reported by its own editor before publication, found net support of minus 24 for a data center in the respondent's community, with more than half opposed.",
+      "kind": "number",
+      "speaker": "Robinson Meyer",
+      "at": "00:33:10",
+      "quote": "is negative 24, and more than half of respondents would oppose a data center in their community",
+      "concepts": [
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand for large-scale compute comes from about six companies, Meta, Microsoft, Google, Amazon, OpenAI and Anthropic, and Freed sees Oracle largely as a channel for OpenAI's demand.",
+      "kind": "opinion",
+      "speaker": "Peter Freed",
+      "at": "00:38:23",
+      "quote": "almost everything we're seeing is just consolidating around six companies, which is a very weird market",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center finance has a gap at the early stage: development work is now very expensive, but the sovereign wealth funds with enough money want stable returns and do not pay for speculative work before a long-term lease is signed.",
+      "kind": "mechanism",
+      "speaker": "Peter Freed",
+      "at": "00:46:06",
+      "quote": "how do you advance projects to a stage where they can move relatively quickly, but prior to them having some credit-worthy long-term thing locked in",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage at the fence line is probably the fastest and easiest way for most data centers to be flexible, because changing compute itself generally does not pay. Google is the exception he names.",
+      "kind": "opinion",
+      "speaker": "Peter Freed",
+      "at": "00:50:01",
+      "quote": "there's nothing technologically infeasible about modulating compute. I just think that generally the economics don't make sense",
+      "concepts": [
+        "Flexible Data Center",
+        "Behind-the-Meter Storage",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center flexibility works by using surplus energy in most hours and avoiding the few scarce ones, so if it spreads, the surplus runs out and the system must add energy, which Freed says favors renewables as the fastest and cheapest source.",
+      "kind": "mechanism",
+      "speaker": "Peter Freed",
+      "at": "00:51:03",
+      "quote": "if you do enough flexibility, flexibility stops working unless you add more energy to the system",
+      "concepts": [
+        "Flexible Data Center",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data center investment expected in 2026, as cited by the host",
+      "value": "600 to 700",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Robinson Meyer",
+      "at": "00:01:12"
+    },
+    {
+      "metric": "Share of proposed data center projects that will be fully built, guest's belief",
+      "value": "maybe 10",
+      "unit": "percent",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Peter Freed",
+      "at": "00:05:36"
+    },
+    {
+      "metric": "Backup time of UPS batteries inside data centers",
+      "value": "1.5 to 5",
+      "unit": "minutes",
+      "as_of": "2026-02",
+      "region": null,
+      "speaker": "Peter Freed",
+      "at": "00:13:07"
+    },
+    {
+      "metric": "Duration of lithium-ion batteries now paired with on-site gas",
+      "value": "2 or 4",
+      "unit": "hours",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Peter Freed",
+      "at": "00:14:16"
+    },
+    {
+      "metric": "Renewable share of new US generating capacity, as cited by the host",
+      "value": "90 to 95",
+      "unit": "percent",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:20:52"
+    },
+    {
+      "metric": "Old rule of thumb for data center load ramp at one site",
+      "value": "about 50 per 90 days",
+      "unit": "MW",
+      "as_of": null,
+      "region": null,
+      "speaker": "Peter Freed",
+      "at": "00:26:22"
+    },
+    {
+      "metric": "Net support for a data center in the respondent's community, Heatmap Pro poll",
+      "value": "-24",
+      "unit": "points",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:33:10"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Bridge to grid, then three exits",
+      "explanation": "Treat on-site generation as temporary and ask which exit it will take once the grid connection arrives: moved to another site, kept as backup, or offered to the grid. The answer shapes the choice of equipment, and Freed sees small, less efficient engines as the ones that may move on.",
+      "speaker": "Peter Freed",
+      "at": "00:22:59"
+    },
+    {
+      "name": "The flexibility flywheel",
+      "explanation": "Flexible load is possible only while there is spare energy in most hours. Each new flexible user takes some of that spare energy, so flexibility must be followed by new energy supply or it stops working.",
+      "speaker": "Peter Freed",
+      "at": "00:51:03"
+    },
+    {
+      "name": "Wires capacity is not market capacity",
+      "explanation": "A utility can have room on its lines and still lack the capacity product its RTO requires. When the second is the limit, a customer who brings capacity can connect without waiting for the utility to build.",
+      "speaker": "Peter Freed",
+      "at": "00:29:45"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Maybe 10% of the data center projects proposed in the United States as of early 2026 will become fully built campuses.",
+      "speaker": "Peter Freed",
+      "at": "00:05:36",
+      "quote": "maybe 10% of the projects that have been proposed around the country will actually end up being fully built-out data center campuses",
+      "deadline": null
+    },
+    {
+      "text": "West Texas could become a major new computing region within a year or two; Freed would not be surprised by it.",
+      "speaker": "Peter Freed",
+      "at": "00:36:16",
+      "quote": "I would not be at all surprised if within a year or two",
+      "deadline": "2028-02"
+    },
+    {
+      "text": "Data centers that bring a large on-site generator will probably be connected to the grid faster than those that do not.",
+      "speaker": "Peter Freed",
+      "at": "00:28:41",
+      "quote": "I think probably the answer is going to be yes",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What limits data center growth",
+      "position": "The power sector can meet AI demand, though the solution looks different from what people expected; labor and electrical equipment are the growing constraints he hears about.",
+      "against": "People in the industry who call power the big bottleneck",
+      "speaker": "Peter Freed",
+      "at": "00:08:50"
+    },
+    {
+      "topic": "Whether data centers should be flexible by shifting compute",
+      "position": "It is technically possible but generally not worth it economically, so batteries at the fence line are the practical route.",
+      "against": "The view, linked on air to Tyler Norris, that data center flexibility can come from compute activity itself",
+      "speaker": "Peter Freed",
+      "at": "00:50:01"
+    },
+    {
+      "topic": "Whether renewables on site would ease local opposition",
+      "position": "He guesses not: people oppose the whole package, and a solar field beside a large gas plant would not change that.",
+      "against": "The hope that adding renewables to the power solution removes public concern",
+      "speaker": "Peter Freed",
+      "at": "00:35:16"
+    }
+  ],
+  "concepts": [
+    "Speculative Load",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Data Center Community Opposition",
+    "Behind-the-Meter Gas Generation",
+    "Bridge Power",
+    "Behind-the-Meter Storage",
+    "Off-Grid Data Center",
+    "Reciprocating Internal Combustion Engine",
+    "Aeroderivative Gas Turbine",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "AI UPS",
+    "Storage Duration",
+    "Jevons Paradox",
+    "Load Growth",
+    "Load Ramp",
+    "Speed to Power",
+    "Co-Location",
+    "Bring Your Own Capacity",
+    "Resource Adequacy",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Virtual Power Plant"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "On-site generation, usually gas, that carries a large load until its grid connection is ready.",
+      "aliases": [
+        "bridge generation",
+        "bridge-to-grid power"
+      ]
+    },
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a large customer supplies or contracts the capacity its utility lacks, so that it can connect sooner.",
+      "aliases": [
+        "BYOC"
+      ]
+    },
+    {
+      "name": "Data Center Community Opposition",
+      "definition": "Local resistance to data center projects that shows up in permitting, zoning and public meetings.",
+      "aliases": [
+        "data center backlash"
+      ]
+    },
+    {
+      "name": "Jevons Paradox",
+      "definition": "The pattern in which making a resource cheaper or more efficient to use raises total consumption of it.",
+      "aliases": [
+        "Jevons principle"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Peter Freed",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "Near Horizon Group",
+      "kind": "company"
+    },
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "OpenAI",
+      "kind": "company"
+    },
+    {
+      "name": "Anthropic",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "Intersect Power",
+      "kind": "company"
+    },
+    {
+      "name": "VoltaGrid",
+      "kind": "company"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Heatmap Pro reporting on data center projects that failed in 2025",
+      "author": "Heatmap News",
+      "at": "00:05:36"
+    },
+    {
+      "kind": "other",
+      "title": "New York Times article on polling about AI compared with past technology booms",
+      "author": "The New York Times",
+      "at": "00:33:10"
+    },
+    {
+      "kind": "other",
+      "title": "The Information report on how OpenAI and Anthropic obtain data center capacity",
+      "author": "The Information",
+      "at": "00:38:23"
+    }
+  ],
+  "open_questions": [
+    "How many megawatts of behind-the-meter gas serve US data centers, and who, if anyone, is counting them?",
+    "Could developers place bridge plants where they would later help the grid, instead of only where land and gas are available?",
+    "Does a large on-site generator in fact shorten the wait for a grid connection?",
+    "Who will pay for early data center development when lenders want signed long-term leases first?",
+    "Which technologies are getting enough investment now to be ready after 2030?"
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "episode_id": "open-circuit-2026-08-28-the-breakout-moment-for-vpps-partner",
+  "one_liner": "On a CPower-sponsored panel, CPower and NRG executives argue that VPPs now run as a daily grid resource, and that program rules, not technology, decide whether they scale.",
+  "summary": "This is partner content that Latitude Studios produced with CPower, taped live at CPower's GridFuture conference. All three guests sell demand response or VPP services: David Visneau and Ken Schisler at NRG, Mathew Sachs at CPower. Their case is that demand response has moved from an emergency program to a routine resource. Sachs says the company is past 3,000 dispatches this year, more than 16 a day and over double last year, with 85% of the calls automated. He sets the next bar as switching off a peaker and running a VPP in its place. The panel blames institutions for the slow spread. Schisler, a former chair of Maryland's utility commission, says utilities are built to avoid risk, regulators can only do what their statutes allow, and aggregators are not free to rotate customers within an event, which feeds customer fatigue. All three want both new generation and more flexibility, but Sachs sees little mass central station power as an option in the next three to five years. In PJM, they expect bring-your-own-new-capacity rules to open demand from data centers and revive bilateral contracting, provided the capacity is truly new. On state programs in New Jersey, Virginia and Maryland, they praise the opening to third parties and then list the risks: benefits that are not stacked, pilots too small to pay for custom software, a separate program at each utility, and distribution programs that lower a customer's peak load contribution and so shut it out of PJM's program. They close with predictions, including Visneau's that the largest power plant added to any US grid in three years will be a VPP.",
+  "why_it_matters": "The useful part is the list of design faults that can sink a state VPP program: incompatible wholesale and distribution credits, utility-by-utility rules and pilots with no route to scale. The peak load contribution conflict in PJM is a concrete test to apply to New Jersey's straw proposal. Read the growth figures as vendor statements at a sponsored event, since no one on stage argued the case against VPPs and the panel did not discuss measured performance or cost per megawatt. Outside the episode: NRG bought CPower in its LS Power deal, so all three guests work for one group.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability",
+    "regional-markets",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "David Visneau",
+      "role": "Head of demand response and VPPs, NRG Business; formerly Chief Commercial Officer of Shell Energy Solutions",
+      "org": "NRG Energy"
+    },
+    {
+      "name": "Ken Schisler",
+      "role": "Senior director of growth and policy; former chair of Maryland's Public Service Commission",
+      "org": "NRG Energy"
+    },
+    {
+      "name": "Mathew Sachs",
+      "role": "Chief Strategy Officer",
+      "org": "CPower Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:21",
+      "title": "From program to infrastructure",
+      "summary": "The guests introduce themselves and describe demand response turning from a program into part of grid infrastructure, while regulators work with limited tools."
+    },
+    {
+      "at": "00:06:37",
+      "title": "Tailwinds and rising dispatch",
+      "summary": "Rate shock and resource adequacy worries pull in customers and policymakers; CPower's dispatches have more than doubled in a year."
+    },
+    {
+      "at": "00:08:43",
+      "title": "Demand response versus VPP",
+      "summary": "Sachs and Visneau describe an evolution from emergency calls to a planned resource that could replace a peaker."
+    },
+    {
+      "at": "00:10:56",
+      "title": "Institutional headwinds",
+      "summary": "Schisler says risk-averse utilities dominated mass market programs and rules must let innovators in."
+    },
+    {
+      "at": "00:16:40",
+      "title": "Customer fatigue",
+      "summary": "More frequent calls tire some customers; the guests want better segmentation, more automation and freedom for aggregators to rotate customers."
+    },
+    {
+      "at": "00:19:57",
+      "title": "Build more or use what exists",
+      "summary": "All three say both are needed, but that large new plants cannot arrive in the next three to five years."
+    },
+    {
+      "at": "00:24:09",
+      "title": "Bring your own new capacity",
+      "summary": "PJM's coming rules could open data center demand for VPPs, price speed and push the market back toward bilateral deals."
+    },
+    {
+      "at": "00:28:23",
+      "title": "New Jersey, Virginia and Maryland",
+      "summary": "States now shape adequacy themselves and invite third parties, but stacking, scale and common rules are unresolved."
+    },
+    {
+      "at": "00:34:52",
+      "title": "Hard choices for regulators",
+      "summary": "Schisler warns against illegal or investment-chilling price interventions and explains why many commissioners start without technical expertise."
+    },
+    {
+      "at": "00:40:10",
+      "title": "Predictions from the audience and panel",
+      "summary": "The panel reacts to cards on data center acceptance, VPPs as a stopgap, universal building curtailment and home GPUs, then gives its own three-year views."
+    }
+  ],
+  "claims": [
+    {
+      "text": "CPower had made over 3,000 dispatches so far in 2026, over 16 a day, which Sachs says is more than double the prior year and more than ten times the level of a decade ago. These are the company's own figures.",
+      "kind": "number",
+      "speaker": "Mathew Sachs",
+      "at": "00:08:43",
+      "quote": "we're we're up over 3,000 dispatches",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CPower says 85% of its demand response calls to customers are now automated, unlike the largely manual business of about 15 years ago.",
+      "kind": "number",
+      "speaker": "Mathew Sachs",
+      "at": "00:08:43",
+      "quote": "85% of those are automated calls",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A demanding test of a virtual power plant is whether a grid can turn off a peaker and run the VPP in its place; emergency demand response was only the first proof point on the way there.",
+      "kind": "opinion",
+      "speaker": "Mathew Sachs",
+      "at": "00:09:47",
+      "quote": "If you could turn off a peaker and put on a virtual power plant",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant",
+        "Emergency Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers now pay attention to demand response because of rate shock, while policymakers and grid operators want it because of resource adequacy, so the industry is pulled from both sides, one of the panelists says.",
+      "kind": "mechanism",
+      "speaker": "Unclear speaker",
+      "at": "00:07:38",
+      "quote": "customers are experiencing rate shock right now, and that makes them pay attention",
+      "concepts": [
+        "Demand Response",
+        "Energy Affordability",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mass market demand response was run almost exclusively by utilities, which are structured to be risk averse because they want a low cost of capital, so they struggle to back a range of solutions of which some will fail.",
+      "kind": "mechanism",
+      "speaker": "Ken Schisler",
+      "at": "00:12:08",
+      "quote": "they're structured to be risk averse because you want to have low cost of capital",
+      "concepts": [
+        "Demand Response",
+        "Direct Load Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State utility commissions are not a board of directors over utilities: they can only use the powers their statutes give them, and their processes are slow, even when governors demand quick action on power costs.",
+      "kind": "mechanism",
+      "speaker": "Ken Schisler",
+      "at": "00:04:30",
+      "quote": "they can only do the things that their laws allow them to do",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rising dispatch frequency is causing real fatigue among demand response customers who signed up for emergency capacity, while other customers and highly automated assets can be called very often.",
+      "kind": "fact",
+      "speaker": "Mathew Sachs",
+      "at": "00:17:47",
+      "quote": "certainly folks on one end in some segments are very fatigued",
+      "concepts": [
+        "Demand Response",
+        "Emergency Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response programs do not let aggregators optimize within an event, for example by assigning some customers to the start and others to the end; allowing that would reduce customer fatigue.",
+      "kind": "mechanism",
+      "speaker": "Ken Schisler",
+      "at": "00:18:50",
+      "quote": "you don't really have the ability to optimize performance like a Tetris model",
+      "concepts": [
+        "Curtailment Service Provider",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Part of customer fatigue in demand response comes from uncertainty about when and how often events are called and whether the baseline will hold, so customers need enough certainty to plan operations around curtailment.",
+      "kind": "mechanism",
+      "speaker": "David Visneau",
+      "at": "00:19:57",
+      "quote": "when they're uncertain and there's inconsistency across either when they're dispatched, the frequency",
+      "concepts": [
+        "Demand Response",
+        "Customer Baseline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large amounts of new central station power are not a realistic option within three to five years, because transmission, distribution and gas distribution are short even if equipment supply constraints disappeared, in the view of CPower's strategy chief.",
+      "kind": "opinion",
+      "speaker": "Mathew Sachs",
+      "at": "00:22:02",
+      "quote": "There's not enough transmission, there's not enough distribution, and there's not enough gas distribution",
+      "concepts": [
+        "Speed to Power",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers can be built in about 18 months while a new power plant probably takes five to seven years without a turbine slot agreement, which is why NRG's Visneau sees VPPs as a bridge for large loads.",
+      "kind": "number",
+      "speaker": "David Visneau",
+      "at": "00:26:17",
+      "quote": "Right now it's gonna take probably five to seven years to build a power plant unless you have a slot agreement",
+      "concepts": [
+        "Data Center",
+        "Speed to Power",
+        "Bring Your Own Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bring-your-own-new-capacity deals let buyers put a price on how quickly capacity can be delivered, a premium that PJM's capacity auctions do not reflect.",
+      "kind": "mechanism",
+      "speaker": "Ken Schisler",
+      "at": "00:25:11",
+      "quote": "there's an enhanced premium that isn't reflected in the capacity auctions",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Speed to Power",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's base residual auction was meant to buy only what load-serving entities had not contracted bilaterally, but it became the main way PJM procures capacity; bring-your-own rules are pushing buyers back toward bilateral deals.",
+      "kind": "mechanism",
+      "speaker": "Ken Schisler",
+      "at": "00:25:11",
+      "quote": "it's not residual at all, it's the main event",
+      "concepts": [
+        "Base Residual Auction",
+        "Bilateral Capacity Contract",
+        "Load-Serving Entity",
+        "Bring Your Own Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bring-your-own capacity must be new capacity: if large loads simply contract existing supply at a fixed price, costs are moved to other customers without any added supply, and the same test applies to VPPs.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:27:18",
+      "quote": "it's just a shell game, and we're switching costs and stuff from one to the other",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Cost Shifting",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "For more than 20 years states assumed that resource adequacy would be handled at PJM; New Jersey, Virginia and Maryland are now stepping in directly, and all three give third parties a role in their VPP plans.",
+      "kind": "fact",
+      "speaker": "Ken Schisler",
+      "at": "00:30:30",
+      "quote": "the states that are engaged in a way that they haven't been until very recently",
+      "concepts": [
+        "Resource Adequacy",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New Jersey Governor Mikie Sherrill issued an executive order directing the Board of Public Utilities to design a VPP program in 180 days.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:28:23",
+      "quote": "issued an executive order directing the BPU to design a VPP program in 180 days",
+      "concepts": [
+        "Virtual Power Plant",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Maryland's DRIVE Act of 2024 required utilities to build VPP and vehicle-to-grid programs, and its later Utility Relief Act gives data centers an incentive to bring their own clean capacity, including demand response and VPPs.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:29:25",
+      "quote": "Maryland passed the Drive Act in 2024, requiring utilities to build out VPP and vehicle to grid programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Vehicle-to-Grid",
+        "Bring Your Own Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A state VPP program should combine benefits at the bulk market, distribution utility and customer levels; leaving any of the three out raises the cost for whoever pays for the rest.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:32:36",
+      "quote": "not putting those three things together is just increasing the cost",
+      "concepts": [
+        "Revenue Stacking",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small VPP pilots with no published route to scale deter aggregators, because a program of 15, 20 or even 200 MW often does not pay for the customized software it needs.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:32:36",
+      "quote": "it often doesn't pay to build customized software",
+      "concepts": [
+        "Virtual Power Plant",
+        "Curtailment Service Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "States need a common VPP framework across utilities, as New York and New England have, because letting each utility run its own rules keeps aggregators from selling one offer across territories. Schisler had not yet seen one in the new state policies.",
+      "kind": "opinion",
+      "speaker": "Ken Schisler",
+      "at": "00:33:36",
+      "quote": "the traditional approach is to allow each utility to be its own island and have its own programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Stacking can fail even when it is allowed: if a utility distribution program lowers a customer's peak load contribution, that customer can no longer take part in PJM's program, because the contribution it would sell has been eroded.",
+      "kind": "mechanism",
+      "speaker": "Ken Schisler",
+      "at": "00:40:10",
+      "quote": "that customer cannot participate in the PJM program because they've eroded their peak load contribution",
+      "concepts": [
+        "Peak Load Contribution",
+        "Revenue Stacking",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulators who intervene to hold power prices down risk being overturned in court and scaring investment away; the rate cap (he does not say which) was probably needed to keep the market politically sustainable, but it is not a long-term solution.",
+      "kind": "opinion",
+      "speaker": "Ken Schisler",
+      "at": "00:35:55",
+      "quote": "one it may be illegal, and then it gets thrown out by the courts",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bring-your-own-new-capacity rules can assign capacity costs to the loads that cause them across a state or PJM, but they do not help the neighborhood that hosts a data center unless local rates are structured that way.",
+      "kind": "mechanism",
+      "speaker": "Mathew Sachs",
+      "at": "00:43:32",
+      "quote": "it's not going to affect the very hyper-local community unless that's the way their rates are structured",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Cost Shifting",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Minnesota, a distributed battery program had wide support, yet several environmental groups still opposed the Google data center there, which suggests to Lacey that energy is only one factor in local acceptance.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:44:36",
+      "quote": "we saw a bunch of environmental groups still oppose the Google data center there",
+      "concepts": [
+        "Data Center",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "More efficient computing could at some point turn today's capacity shortage into an overbuild, and the industry should start thinking about that risk now, says NRG's Schisler.",
+      "kind": "opinion",
+      "speaker": "Ken Schisler",
+      "at": "00:52:05",
+      "quote": "at some point we could even have a problem of an overbuild",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "CPower demand response dispatches, year to date (company figure)",
+      "value": "over 3,000",
+      "unit": "dispatches",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:08:43"
+    },
+    {
+      "metric": "CPower demand response dispatches per day (company figure)",
+      "value": "over 16",
+      "unit": "dispatches/day",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:08:43"
+    },
+    {
+      "metric": "Share of CPower's customer calls that are automated (company figure)",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:08:43"
+    },
+    {
+      "metric": "Programs CPower takes part in across ancillary services, energy, capacity and utilities",
+      "value": "over 60",
+      "unit": "programs",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Mathew Sachs",
+      "at": "00:09:47"
+    },
+    {
+      "metric": "Utility spending planned on new infrastructure",
+      "value": "more than 1 trillion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:01:14"
+    },
+    {
+      "metric": "Time to build a data center",
+      "value": "18",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Visneau",
+      "at": "00:26:17"
+    },
+    {
+      "metric": "Time to build a power plant without a turbine slot agreement",
+      "value": "probably 5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Visneau",
+      "at": "00:26:17"
+    },
+    {
+      "metric": "Size of the large load projects now discussed regularly",
+      "value": "3, 4, 5 or more",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Visneau",
+      "at": "00:27:18"
+    },
+    {
+      "metric": "Time given to the New Jersey BPU to design a VPP program",
+      "value": "180",
+      "unit": "days",
+      "as_of": "2026",
+      "region": "New Jersey",
+      "speaker": "Stephen Lacey",
+      "at": "00:28:23"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The peaker replacement test",
+      "explanation": "Judge a VPP by whether an operator would switch off a peaker and rely on it instead. The closer the resource looks to a classical power plant in dispatch and performance, the further it has moved from emergency demand response.",
+      "speaker": "Mathew Sachs",
+      "at": "00:09:47"
+    },
+    {
+      "name": "Law of accumulation",
+      "explanation": "Many small devices that are each far smaller than a power plant can displace or equal one if they act together in a uniform way.",
+      "speaker": "David Visneau",
+      "at": "00:10:56"
+    },
+    {
+      "name": "Three layers of VPP value",
+      "explanation": "Count benefits at the bulk grid, the distribution utility and the home or business. A program that pays from only one layer makes that payer carry the cost of benefits the others receive.",
+      "speaker": "Mathew Sachs",
+      "at": "00:32:36"
+    },
+    {
+      "name": "Allowed is not the same as compatible",
+      "explanation": "Two revenue streams may both be open to a customer, yet earning the first can use up what the second pays for. Check whether programs draw on the same measured quantity, such as peak load contribution, before calling them stackable.",
+      "speaker": "Ken Schisler",
+      "at": "00:40:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The largest power plant added to any US grid over the next three years will be a VPP made of millions of devices, larger than anything built in that time.",
+      "speaker": "David Visneau",
+      "at": "00:53:05",
+      "quote": "the biggest power plant added to any grid in the US over the next three years will not be a power plant at all",
+      "deadline": "2029"
+    },
+    {
+      "text": "PJM will soon file its bring-your-own-new-capacity rules with FERC.",
+      "speaker": "Mathew Sachs",
+      "at": "00:24:09",
+      "quote": "We're expecting a a filing to FERC any day now with those rules",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether VPPs are a stopgap until nuclear and other plants arrive",
+      "position": "VPPs will stay, because growth is only starting and the grid will need balancing as large loads ramp even after the capacity shortage is solved.",
+      "against": "An audience member's card predicting that VPPs are a short-term solution that will take a back seat once nuclear and other plants come online",
+      "speaker": "Mathew Sachs",
+      "at": "00:45:41"
+    },
+    {
+      "topic": "Whether every building will curtail continuously by 2029",
+      "position": "Expecting every building to take part is unrealistic, above all with older buildings, although technology and participation will grow.",
+      "against": "An audience member's card predicting that every building will continuously curtail demand in real time by 2029",
+      "speaker": "David Visneau",
+      "at": "00:48:48"
+    },
+    {
+      "topic": "Micro data centers at homes and small businesses",
+      "position": "Some distributed data centers will probably appear, but computing will not fully escape data gravity, the need to be close to the data because latency adds up.",
+      "against": "An audience member's card predicting containerized 1 to 5 MW edge data centers and a GPU with a microgrid at each home and small business",
+      "speaker": "Mathew Sachs",
+      "at": "00:51:00"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Demand Response",
+    "Emergency Demand Response",
+    "Peaking Power Plant",
+    "Energy Affordability",
+    "Resource Adequacy",
+    "Direct Load Control",
+    "Curtailment Service Provider",
+    "Customer Baseline",
+    "Speed to Power",
+    "Load Growth",
+    "Load Flexibility",
+    "Data Center",
+    "Large Load",
+    "Base Residual Auction",
+    "Bilateral Capacity Contract",
+    "Load-Serving Entity",
+    "Cost Shifting",
+    "Revenue Stacking",
+    "DER Aggregation",
+    "Peak Load Contribution"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a large load such as a data center supplies or pays for the capacity that covers its own demand, from new generation, storage, demand response or a VPP, usually in exchange for faster connection.",
+      "aliases": [
+        "BYOC",
+        "BYONC",
+        "bring your own new capacity"
+      ]
+    },
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Discharging an electric vehicle's battery back to the grid under a utility or market program.",
+      "aliases": [
+        "V2G"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "CPower Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "FERC",
+      "kind": "agency"
+    },
+    {
+      "name": "New Jersey Board of Public Utilities",
+      "kind": "agency"
+    },
+    {
+      "name": "Mikie Sherrill",
+      "kind": "person"
+    },
+    {
+      "name": "Abigail Spanberger",
+      "kind": "person"
+    },
+    {
+      "name": "NextEra-Dominion Merger",
+      "kind": "event"
+    },
+    {
+      "name": "Maryland DRIVE Act",
+      "kind": "law"
+    },
+    {
+      "name": "Maryland Utility Relief Act",
+      "kind": "law"
+    },
+    {
+      "name": "David Visneau",
+      "kind": "person"
+    },
+    {
+      "name": "Ken Schisler",
+      "kind": "person"
+    },
+    {
+      "name": "Mathew Sachs",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Catalyst (episode with Mathew Sachs)",
+      "author": "Shayle Kann",
+      "at": "00:05:34"
+    },
+    {
+      "kind": "report",
+      "title": "Octopus Energy survey on accepting data centers in exchange for home energy assets",
+      "author": "Octopus Energy",
+      "at": "00:45:41"
+    }
+  ],
+  "open_questions": [
+    "Will New Jersey's VPP program avoid lowering participants' peak load contribution, so that they can still take part in PJM's program?",
+    "What price does speed to power command in bring-your-own-new-capacity deals compared with PJM's auction price?",
+    "How will PJM decide that capacity from a VPP is new rather than existing demand response under a different contract?",
+    "How far can dispatch frequency rise before commercial customers leave demand response programs?",
+    "Does giving households energy assets raise acceptance of nearby data centers in practice, as the Octopus Energy survey suggests?"
+  ]
+}

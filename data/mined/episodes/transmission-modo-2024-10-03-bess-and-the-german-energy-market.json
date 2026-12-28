@@ -1,0 +1,611 @@
+{
+  "episode_id": "transmission-modo-2024-10-03-bess-and-the-german-energy-market",
+  "one_liner": "Germany's grid batteries rest on merchant income from renewable swings, not central contracts, says Fluence's Lars Stephan; the open risk in 2024 is a capacity market that rates storage poorly.",
+  "summary": "Quentin Scrimshire of Modo Energy asks Lars Stephan, who works on policy for the battery supplier Fluence, to explain the German power market. Germany sits in the middle of a linked European grid, has one price zone, and wants 80% renewable power by 2030, up from 52%. That means about 215 GW of solar and heavy new wind, with the best wind in the north and many load centers in the south. Stephan says this makes the case for batteries, because their income comes from balancing renewables and not from a narrow product or a central tender. He counts 1.4 GW of utility-scale storage and 8.1 GW in homes. Utility-scale storage has three parts: batteries owned by grid operators, which let lines run closer to their limits; batteries paired with solar under a state auction with 20-year payments; and merchant projects, the largest group, which earn from frequency services and from day-ahead and intraday trading. In the intraday market a battery can trade ten to fifteen times the energy it physically delivers. Revenue data is thin. He repeats optimizer figures of over 200,000 euros per MW for 2023 and says some of these numbers may be marketing. The policy question is capacity. Germany has closed its nuclear plants, wants to end coal by 2038 at the latest, and has cut a 25 GW plan for gas peakers to 15 GW. The government prefers a hybrid of central and decentralized capacity markets, and it admits that poor de-rating of storage could push batteries out. Stephan expects home batteries to help absorb wind power, but sees no major effect on the case for large ones. He warns newcomers that local rules, with about 800 distribution operators, can sink a project at the start.",
+  "why_it_matters": "It is a clear map of how a large battery market can grow without central procurement, and of where that model could be disturbed: a new capacity mechanism, subsidized hydrogen-ready gas plants and de-rating rules. Stephan himself compares the old German idea of scarcity pricing with ERCOT and the decentralized capacity option with California, which makes it useful for comparing US designs. The view comes from the sell side. Fluence supplies batteries and built some of the grid-operator projects described, it paid for the 2030 forecast he quotes, and Modo was about to launch in Germany.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "wholesale-design",
+    "capacity-adequacy",
+    "trading-risk"
+  ],
+  "guests": [
+    {
+      "name": "Lars Stephan",
+      "role": "Senior manager of policy and market development",
+      "org": "Fluence Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:06:30",
+      "title": "How European power markets fit together",
+      "summary": "Wholesale energy, ancillary services and a capacity question sit on top of a continent-wide interconnected grid."
+    },
+    {
+      "at": "00:12:51",
+      "title": "German demand, generation and targets",
+      "summary": "Peak winter demand is 75 to 80 GW, and solar is meant to grow from 88 to 215 GW by 2030."
+    },
+    {
+      "at": "00:17:13",
+      "title": "Who pays, and the limits of one price zone",
+      "summary": "North-south lines are costly, and renewables paid by volume have no reason to follow demand."
+    },
+    {
+      "at": "00:20:55",
+      "title": "How much storage exists and is planned",
+      "summary": "Installed capacity is small next to the forecasts for 2030 and 2037."
+    },
+    {
+      "at": "00:24:08",
+      "title": "Three kinds of utility-scale storage",
+      "summary": "Grid boosters, solar-paired projects with fixed payments, and merchant assets."
+    },
+    {
+      "at": "00:28:17",
+      "title": "Intraday trading and revenue",
+      "summary": "Batteries back large trading volumes, but reliable revenue data is scarce."
+    },
+    {
+      "at": "00:32:37",
+      "title": "The capacity market debate",
+      "summary": "A shelved gas peaker plan leads to four options, with the government favoring a hybrid."
+    },
+    {
+      "at": "00:42:16",
+      "title": "Home batteries and vehicles",
+      "summary": "Metering rules, retail prices and technical limits keep them from replacing large batteries."
+    },
+    {
+      "at": "00:45:26",
+      "title": "New entrants and local complexity",
+      "summary": "Optimizers, utilities and foreign investors are arriving in a market with about 800 distribution operators."
+    },
+    {
+      "at": "00:52:01",
+      "title": "A European storage industry",
+      "summary": "Stephan's contrarian view is that EU policy will build a home market for European storage makers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In late 2024 Germany had 1.4 GW (1.7 GWh) of utility-scale battery storage and 8.1 GW (12.7 GWh) of residential batteries, which Stephan calls definitely the largest home battery fleet in Europe and probably in the world.",
+      "kind": "number",
+      "speaker": "Lars Stephan",
+      "at": "00:20:55",
+      "quote": "We have 1.4 gigawatt of utility scale storage, that is 1.7 gigawatt-hours right now in Germany",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "German storage demand rests on the fundamentals of adding renewables, not on central procurement or narrow products such as frequency regulation, which Stephan says gives the market deep trading opportunities.",
+      "kind": "opinion",
+      "speaker": "Lars Stephan",
+      "at": "00:19:38",
+      "quote": "the German market is not based on central procurements, not based on narrowly defined markets",
+      "concepts": [
+        "Merchant Storage",
+        "Energy Arbitrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Germany aims for 80% renewable power by 2030, up from 52% in 2024, and plans to raise solar from 88 to 215 GW, onshore wind from 62 to 115 GW and offshore wind from 9 to 30 GW.",
+      "kind": "number",
+      "speaker": "Lars Stephan",
+      "at": "00:15:04",
+      "quote": "we're going to ramp up the German solar fleet from 88 gigawatt today to 215 gigawatt",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Germany has a single power price zone with the best wind in the north and much of the load in the south, so moving that power requires expensive north-south transmission and raises the question of who pays for it and over how long.",
+      "kind": "mechanism",
+      "speaker": "Lars Stephan",
+      "at": "00:17:13",
+      "quote": "We have one price zone. That means we need to build transmission north-south at a really high cost",
+      "concepts": [
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "German feed-in tariffs pay renewables for each unit produced, a produce-and-forget scheme that gives no reason to follow demand while negative wholesale prices reach record numbers.",
+      "kind": "mechanism",
+      "speaker": "Lars Stephan",
+      "at": "00:18:24",
+      "quote": "it's kind of produce and forget scheme, which is of course not fit for the future",
+      "concepts": [
+        "Feed-In Tariff",
+        "Negative Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A study by Frontier Economics that Fluence commissioned finds Germany could have up to 15 GW and 57 GWh of market-driven, front-of-the-meter storage by 2030, lowering consumer costs and the need for gas peakers.",
+      "kind": "forecast",
+      "speaker": "Lars Stephan",
+      "at": "00:22:01",
+      "quote": "by 2030, German energy system could have up to 15 gigawatt and 57 gigawatt-hours of energy storage",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In their central scenario for 2037, German transmission operators plan on 32 GW and 64 GWh of utility-scale storage, plus about 55 GW and 140 GWh in homes.",
+      "kind": "forecast",
+      "speaker": "Lars Stephan",
+      "at": "00:23:04",
+      "quote": "Germany would have, in the central scenario, 32 gigawatt of energy storage with 64 gigawatt-hours",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "German grid operators use their own batteries, called grid boosters, to run transmission lines above their usual limit: if a line fails, the battery steps in. So far these batteries take no part in the market, although Amprion plans to add market income. Three projects totaling 450 MW are under construction, and Amprion has approval for another 500 MW.",
+      "kind": "mechanism",
+      "speaker": "Lars Stephan",
+      "at": "00:24:08",
+      "quote": "They use the lines to higher capacity than they usually would. And if they have a fault, the batteries jump in as an airbag",
+      "concepts": [
+        "Grid Booster",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A German state auction pays solar projects with batteries a higher feed-in tariff that is guaranteed for 20 years. About 820 MW of storage, typically two to three hours, has been awarded, and another 1.5 GW is planned through 2028.",
+      "kind": "fact",
+      "speaker": "Lars Stephan",
+      "at": "00:25:10",
+      "quote": "under this scheme, until today, around 820 megawatt of storage has been awarded",
+      "concepts": [
+        "Co-Located Storage",
+        "Feed-In Tariff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most German storage growth will be merchant: these batteries have no contracted revenue and earn from primary and secondary frequency services auctioned a day ahead, plus day-ahead and continuous intraday energy trading.",
+      "kind": "mechanism",
+      "speaker": "Lars Stephan",
+      "at": "00:27:16",
+      "quote": "which are both auctioned on a day-ahead basis. So there's no contracted revenue there in there whatsoever",
+      "concepts": [
+        "Merchant Storage",
+        "Frequency Regulation",
+        "Day-Ahead Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Germany's continuous intraday market a battery can trade up to 10 to 15 times the energy it finally dispatches, because the physical asset backs repeated trades around forecast errors.",
+      "kind": "mechanism",
+      "speaker": "Lars Stephan",
+      "at": "00:28:17",
+      "quote": "they can trade up to 10 to 15 times amount of energy and collect the spreads from it than what they actually physically dispatch in the end",
+      "concepts": [
+        "Asset-Backed Trading",
+        "Spread Capture"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Optimizers claimed that a two-hour German battery earned more than 200,000 euros per MW in 2023, and 38,000 euros per MW in May 2024 alone. Stephan says he does not necessarily trust the figures and suspects a lot of marketing.",
+      "kind": "number",
+      "speaker": "Lars Stephan",
+      "at": "00:30:30",
+      "quote": "they will give you numbers of revenue for two hour asset per megawatt of north of 200,000 euros per megawatt",
+      "concepts": [
+        "Revenue Stacking",
+        "Merchant Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Stephan says marketers quote mid-teens internal rates of return for German batteries, sometimes a bit lower. He does not believe the 25% he has heard, and says foreign investors often miss risks in the details.",
+      "kind": "number",
+      "speaker": "Lars Stephan",
+      "at": "00:31:34",
+      "quote": "I heard somebody's talking about 25% IRA, which I don't necessarily think so",
+      "concepts": [
+        "Merchant Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Germany first planned to auction about 25 GW of gas peakers that would later burn hydrogen. A constitutional court ruling left a 60 billion euro gap in the budget, the plan was shelved, and the 2024 plan is for 15 GW plus a capacity mechanism.",
+      "kind": "fact",
+      "speaker": "Lars Stephan",
+      "at": "00:33:38",
+      "quote": "the German government had the plan to have an auction for around 25 gigawatt of gas peakers",
+      "concepts": [
+        "Capacity Market",
+        "Combustion Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Germany long relied on the idea of an energy-only market, where scarcity prices would bring investment. Stephan says political interference with prices during the energy crisis weakened the certainty that model needs.",
+      "kind": "mechanism",
+      "speaker": "Lars Stephan",
+      "at": "00:33:38",
+      "quote": "Policymakers interfere in market price setting, not really helping creating certainty, right?",
+      "concepts": [
+        "Energy-Only Market",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The German government's preferred capacity design in 2024 is a hybrid: a central auction for part of the requirement, aimed at new plants, and a decentralized obligation on suppliers for the rest.",
+      "kind": "fact",
+      "speaker": "Lars Stephan",
+      "at": "00:36:50",
+      "quote": "the idea that the German government favors is a hybrid model of a central and a decentral capacity market",
+      "concepts": [
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A central capacity market can undermine storage through de-rating factors and push it out of the market, a risk that Stephan says the German government states openly in its consultation.",
+      "kind": "mechanism",
+      "speaker": "Lars Stephan",
+      "at": "00:36:50",
+      "quote": "especially D-rating factors, have the risk of undermining the role of storage but also other innovative technologies",
+      "concepts": [
+        "Capacity Accreditation",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Stephan does not expect home batteries to have a major impact on the business case for large ones. Owners use them to avoid high retail tariffs, German rules do not allow solar and grid power to be mixed in one battery, and grid operators are unlikely to rely on them for services such as black start.",
+      "kind": "opinion",
+      "speaker": "Lars Stephan",
+      "at": "00:42:16",
+      "quote": "I don't think it will have a major impact on the business case of front-of-the-meter storage",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Black Start Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large trading houses can use a battery in more ways than a stand-alone optimizer: to avoid imbalance penalties on their own renewable portfolio, and to replace gas generation when the spot gas price jumps.",
+      "kind": "mechanism",
+      "speaker": "Lars Stephan",
+      "at": "00:47:34",
+      "quote": "I use the battery instead of ramping up my gas power plant",
+      "concepts": [
+        "Asset-Backed Trading"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Utility-scale battery storage installed",
+      "value": "1.4 GW / 1.7 GWh",
+      "unit": null,
+      "as_of": "2024",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:20:55"
+    },
+    {
+      "metric": "Residential battery storage installed",
+      "value": "8.1 GW / 12.7 GWh",
+      "unit": null,
+      "as_of": "2024",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:20:55"
+    },
+    {
+      "metric": "Registered utility-scale storage due online by January 2026",
+      "value": "2.5",
+      "unit": "GWh",
+      "as_of": "2024",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:22:01"
+    },
+    {
+      "metric": "Winter peak demand",
+      "value": "75 to 80",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:12:51"
+    },
+    {
+      "metric": "Growth in energy consumption from 2024 to 2045, in the government consultation",
+      "value": "double",
+      "unit": null,
+      "as_of": "2045",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:12:51"
+    },
+    {
+      "metric": "Renewable share of power by volume",
+      "value": "52",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:15:04"
+    },
+    {
+      "metric": "Target renewable share of power by volume",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:15:04"
+    },
+    {
+      "metric": "Coal capacity still on the grid",
+      "value": "around 36",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:14:02"
+    },
+    {
+      "metric": "Solar added in the previous year",
+      "value": "around 15",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:15:04"
+    },
+    {
+      "metric": "Grid booster batteries owned by transmission operators, under construction or approved",
+      "value": "950",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:25:10"
+    },
+    {
+      "metric": "Annual revenue of a two-hour battery, as claimed by optimizers",
+      "value": "more than 200,000",
+      "unit": "euros/MW",
+      "as_of": "2023",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:30:30"
+    },
+    {
+      "metric": "One month's battery revenue, as claimed by an optimizer",
+      "value": "38,000",
+      "unit": "euros/MW",
+      "as_of": "2024-05",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:30:30"
+    },
+    {
+      "metric": "Distribution grid operators",
+      "value": "800",
+      "unit": "operators",
+      "as_of": "2024",
+      "region": "Germany",
+      "speaker": "Lars Stephan",
+      "at": "00:48:37"
+    },
+    {
+      "metric": "Time to change the European grid code",
+      "value": "probably 5",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "European Union",
+      "speaker": "Lars Stephan",
+      "at": "00:11:43"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The battery as an airbag for the grid",
+      "explanation": "Grid operators normally hold back line capacity in case another line fails. A battery that reacts at once after a fault lets them use that reserve every day, so storage can stand in for new wires.",
+      "speaker": "Lars Stephan",
+      "at": "00:24:08"
+    },
+    {
+      "name": "Fundamentals-driven or procurement-driven storage",
+      "explanation": "Ask whether batteries in a market live on a narrow product or tender, or on price swings that grow as renewables are added. The second kind can still dip as batteries saturate it, but more renewables create more need for flexibility.",
+      "speaker": "Lars Stephan",
+      "at": "00:32:37"
+    },
+    {
+      "name": "The asset as trading leverage",
+      "explanation": "Owning a battery gives a trader access to more revenue whether or not the battery runs, because the physical asset stands behind the trades. It works almost like leverage.",
+      "speaker": "Quentin Scrimshire",
+      "at": "00:28:17"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "At least 2.5 GWh of additional utility-scale storage will come online in Germany by January 2026.",
+      "speaker": "Lars Stephan",
+      "at": "00:22:01",
+      "quote": "the next 18 months, minimum 2.5 gigawatt-hours will come on top",
+      "deadline": "2026-01-31"
+    },
+    {
+      "text": "The German government will decide on a capacity market design in October 2024 and then start the legislative process.",
+      "speaker": "Lars Stephan",
+      "at": "00:37:55",
+      "quote": "The expectation is then in October a decision will be made",
+      "deadline": "2024-10-31"
+    },
+    {
+      "text": "Germany will probably introduce a capacity market.",
+      "speaker": "Lars Stephan",
+      "at": "00:07:30",
+      "quote": "It will probably be introduced",
+      "deadline": null
+    },
+    {
+      "text": "EU policy will create a storage market centered on European manufacturing by European companies, driven by cybersecurity, sustainability and supply chain rules.",
+      "speaker": "Lars Stephan",
+      "at": "00:52:01",
+      "quote": "I think Europe will see the emergence of an energy storage market that is focused around manufacturing and value creation within Europe by European companies",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Gas peakers",
+      "position": "Efficient gas peakers are probably a good thing for grids for the next 20 years, and the push for hydrogen is what could make the plan very expensive.",
+      "against": "Lars Stephan's argument that storage replaces gas peakers and that repeating the old approach with a new fuel may not be the best solution",
+      "speaker": "Quentin Scrimshire",
+      "at": "00:40:03"
+    },
+    {
+      "topic": "Inventing a new capacity design",
+      "position": "Copying a proven central design from other countries is probably easier and less likely to fail, although a hedging model suits flexibility well.",
+      "against": "The German government's preference for its own hybrid model",
+      "speaker": "Lars Stephan",
+      "at": "00:39:01"
+    },
+    {
+      "topic": "European manufacturing",
+      "position": "Safety, jobs, resilience and cybersecurity are values that can justify paying more for European products.",
+      "against": "Quentin Scrimshire's concern that Europe cannot compete with China's lower energy costs",
+      "speaker": "Lars Stephan",
+      "at": "00:57:18"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Merchant Storage",
+    "Behind-the-Meter Storage",
+    "Co-Located Storage",
+    "Asset-Backed Trading",
+    "Spread Capture",
+    "Energy Arbitrage",
+    "Revenue Stacking",
+    "Frequency Regulation",
+    "Day-Ahead Market",
+    "Negative Pricing",
+    "Feed-In Tariff",
+    "Grid Booster",
+    "Capacity Market",
+    "Capacity Accreditation",
+    "Energy-Only Market",
+    "Scarcity Pricing",
+    "Combustion Turbine",
+    "Transmission Cost Allocation",
+    "Black Start Service",
+    "Ancillary Service Saturation",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Grid Booster",
+      "definition": "A battery owned by a transmission operator that lets lines run above their usual secure limit by injecting or absorbing power at once if another line fails.",
+      "aliases": [
+        "grid booster battery",
+        "storage as a transmission asset",
+        "Netzbooster"
+      ]
+    },
+    {
+      "name": "Feed-In Tariff",
+      "definition": "A set price paid to a generator, often a household solar owner, for each kilowatt-hour sent to the grid.",
+      "aliases": [
+        "FIT",
+        "feed-in tariffs"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Lars Stephan",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    },
+    {
+      "name": "Fluence Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "TransnetBW",
+      "kind": "company"
+    },
+    {
+      "name": "Amprion",
+      "kind": "company"
+    },
+    {
+      "name": "Frontier Economics",
+      "kind": "company"
+    },
+    {
+      "name": "European Network of Transmission System Operators for Electricity",
+      "kind": "organization"
+    },
+    {
+      "name": "European Union Net-Zero Industry Act",
+      "kind": "law"
+    },
+    {
+      "name": "Germany",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Study of German energy storage potential to 2030, commissioned by Fluence",
+      "author": "Frontier Economics",
+      "at": "00:22:01"
+    },
+    {
+      "kind": "report",
+      "title": "German network development plan, scenarios for 2037",
+      "author": "German transmission system operators",
+      "at": "00:23:04"
+    }
+  ],
+  "open_questions": [
+    "How will Germany de-rate storage in its capacity mechanism, and will it leave room for batteries beside subsidized gas plants?",
+    "What did German batteries really earn in 2023 and 2024, measured independently of optimizers?",
+    "How fast will added batteries reduce the spreads that merchant projects depend on?",
+    "Can a grid operator combine regulated income with market income in one battery, as Amprion plans?",
+    "Will metering rules change so that home batteries can take power from the grid as well as from solar?"
+  ]
+}

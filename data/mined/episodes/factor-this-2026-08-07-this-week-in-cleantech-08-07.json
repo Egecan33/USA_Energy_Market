@@ -1,0 +1,416 @@
+{
+  "episode_id": "factor-this-2026-08-07-this-week-in-cleantech-08-07",
+  "one_liner": "A news roundup of August 2026: solar is about to pass coal in China's capacity mix, solar donors claim credit for a Republican's primary defeat, and data centers buy gas-fed fuel cells mainly for speed, with cleaner air as a bonus.",
+  "summary": "Paul Gerke and Mike Casey review five news stories in about fifteen minutes. First, solar is set to pass coal as China's largest source of generating capacity in the third quarter of 2026, although building has slowed after China changed how wind and solar revenue is guaranteed, and solar utilization has slipped to 91.4%. Second, Republican congressman Andy Ogles lost his primary by seven points after a pro-solar group spent $2 million against him. Casey calls it the strongest proof yet that such spending works, and discloses that he is involved with the coalition behind it. Third, the world has reached three terawatts of installed solar, and BloombergNEF expects more than nine by 2036, with developing countries taking a larger share if they can get financing. Fourth, US mining projects such as the Thacker Pass lithium mine are moving faster through federal permitting, driven by Chinese threats to mineral supply more than by clean energy, while what a mine owes its neighbors remains unsettled. Finally, Heather Clancy of Trellis explains why Equinix and Oracle buy Bloom Energy fuel cells. The reason is speed to power. One Equinix site in San Jose will run on fuel cells with the grid as backup. The cells mostly run on natural gas, but the process is chemical and not combustion, so it pollutes less than on-site generators. She thinks lower noise and pollution were a lucky side effect and not the motive, and notes that back orders are long.",
+  "why_it_matters": "The useful part is Clancy's account of why data centers choose fuel cells: speed first, with cleaner air and less noise used afterwards as an argument to neighbors. The rest repeats other outlets' reporting, so go to the original Bloomberg, Politico, Time and Trellis stories for the figures.",
+  "signal": 2,
+  "pillars": [
+    "generation",
+    "demand-load-growth",
+    "federal-policy-tax",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Heather Clancy",
+      "role": "Journalist",
+      "org": "Trellis"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:14",
+      "title": "Solar about to pass coal in China",
+      "summary": "Capacity figures and signs that China's grid and policy are slowing solar growth."
+    },
+    {
+      "at": "00:03:27",
+      "title": "Solar donors in a Republican primary",
+      "summary": "Casey credits a $2 million campaign with the defeat of Andy Ogles."
+    },
+    {
+      "at": "00:05:40",
+      "title": "Three terawatts of solar worldwide",
+      "summary": "BloombergNEF expects faster growth and a larger share for developing countries by 2036."
+    },
+    {
+      "at": "00:07:45",
+      "title": "The new US mining rush",
+      "summary": "Federal permitting is faster, while community and tribal concerns are unresolved."
+    },
+    {
+      "at": "00:09:56",
+      "title": "Why data centers buy fuel cells",
+      "summary": "Clancy explains the speed motive, the gas supply and the limited manufacturing capacity."
+    },
+    {
+      "at": "00:16:15",
+      "title": "Ore Energy's iron-air batteries",
+      "summary": "The Dutch startup raised $43 million and signed a 1 GWh storage deal."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Solar was expected to pass coal as China's largest source of generating capacity in the third quarter of 2026, according to the China Electricity Council; at the end of June it stood at 1,274 GW, 1 GW behind coal.",
+      "kind": "number",
+      "speaker": "Paul Gerke",
+      "at": "00:01:14",
+      "quote": "solar is going to pass coal as China's largest source of generation capacity sometime this quarter",
+      "concepts": [
+        "Net Summer Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China's solar building slowed in 2026 after a policy overhaul of guaranteed revenue for wind and solar: 72 GW was added in the first half of the year, against 93 GW in May 2025 alone.",
+      "kind": "number",
+      "speaker": "Mike Casey",
+      "at": "00:02:18",
+      "quote": "adding 72 gigawatts of solar in the first half of 2026",
+      "concepts": [
+        "Contract for Differences"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China's grid is straining to absorb its solar fleet: utilization fell to 91.4% in 2026 from 94.3% a year earlier.",
+      "kind": "number",
+      "speaker": "Mike Casey",
+      "at": "00:03:27",
+      "quote": "Solar utilization fell to 91.4% this year from 94.3% the year before",
+      "concepts": [
+        "Renewable Curtailment",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Republican congressman Andy Ogles lost his 2026 primary by seven points after a pro-solar group spent $2 million against him; Casey, who is involved with the coalition, calls it proof that attacking clean energy has a political cost.",
+      "kind": "opinion",
+      "speaker": "Mike Casey",
+      "at": "00:04:34",
+      "quote": "Investment Tomorrow Coalition uh came in and dumped two million dollars against him",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The world passed three terawatts of installed solar by August 2026; the first terawatt took ten years and the next two came in under five, by Bloomberg's account as retold by Gerke.",
+      "kind": "number",
+      "speaker": "Paul Gerke",
+      "at": "00:06:41",
+      "quote": "It took 10 years to build the first terawatt. The next two came in under five years",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developing countries' share of global solar installation has been flat since 2020 although costs keep falling, with access to financing a bigger bottleneck than technology or workforce.",
+      "kind": "fact",
+      "speaker": "Mike Casey",
+      "at": "00:07:45",
+      "quote": "Access to financing is still a bottleneck for a lot in these markets",
+      "concepts": [
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China's threat to cut mineral supplies in response to US tariffs did more to speed federal mine permitting than clean energy goals did, Gerke says.",
+      "kind": "opinion",
+      "speaker": "Paul Gerke",
+      "at": "00:08:50",
+      "quote": "That's what actually put the federal pedal down on permitting, uh, more than clean energy ever did, really",
+      "concepts": [
+        "Applicable Critical Mineral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US Department of Energy took a five percent equity stake in the Thacker Pass lithium mine in Nevada, one sign of federal support as 40 mining projects sit on a fast-track permitting list.",
+      "kind": "fact",
+      "speaker": "Mike Casey",
+      "at": "00:08:50",
+      "quote": "five percent equity stake in the project and the company building it",
+      "concepts": [
+        "Applicable Critical Mineral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Equinix and Oracle buy Bloom Energy fuel cells mainly to get power quickly and independently, Clancy says; one Equinix data center in San Jose is to run entirely on them, with the grid as backup.",
+      "kind": "fact",
+      "speaker": "Heather Clancy",
+      "at": "00:10:57",
+      "quote": "they're gonna use the grid as backup",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bloom's fuel cells mostly run on natural gas, but convert it through a chemical process and not combustion, which makes them cleaner than the on-site gas generators used by some AI data centers.",
+      "kind": "mechanism",
+      "speaker": "Heather Clancy",
+      "at": "00:12:03",
+      "quote": "it's a chemical process instead of uh a combustion process",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Limited manufacturing capacity is one of the biggest problems with fuel cells for data centers, with substantial back orders similar to those for some gas turbines.",
+      "kind": "fact",
+      "speaker": "Heather Clancy",
+      "at": "00:13:04",
+      "quote": "there's just not that much capacity right I think the the back orders just as it with some of the gas turbines uh are pretty substantial",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clancy does not think data center companies bought fuel cells to win over communities; lower noise and pollution are a lucky extra that Equinix will probably now use as an argument.",
+      "kind": "opinion",
+      "speaker": "Heather Clancy",
+      "at": "00:14:08",
+      "quote": "I don't actually think that these particular deals were made with that in mind, but it sure is helping, right?",
+      "concepts": [
+        "Data Center",
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dutch startup Ore Energy raised a $43 million Series A for iron-air batteries that store power for up to 100 hours, and signed a 1 GWh storage agreement with a Dutch utility.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:16:15",
+      "quote": "They just closed a $43 million Series A on iron air batteries",
+      "concepts": [
+        "Iron-Air Battery",
+        "Multi-Day Storage"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Installed solar capacity in China",
+      "value": "1,274",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "China",
+      "speaker": "Paul Gerke",
+      "at": "00:01:14"
+    },
+    {
+      "metric": "Total installed capacity China expects by year-end",
+      "value": "more than 4300",
+      "unit": "GW",
+      "as_of": "2026-12",
+      "region": "China",
+      "speaker": "Paul Gerke",
+      "at": "00:01:14"
+    },
+    {
+      "metric": "Solar added in China in the first half of the year",
+      "value": "72",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "China",
+      "speaker": "Mike Casey",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Solar utilization rate in China",
+      "value": "91.4",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "China",
+      "speaker": "Mike Casey",
+      "at": "00:03:27"
+    },
+    {
+      "metric": "New capacity China plans to add in the second half of the year",
+      "value": "240",
+      "unit": "GW",
+      "as_of": "2026-12",
+      "region": "China",
+      "speaker": "Mike Casey",
+      "at": "00:03:27"
+    },
+    {
+      "metric": "Installed solar capacity worldwide",
+      "value": "3",
+      "unit": "TW",
+      "as_of": "2026-08",
+      "region": "World",
+      "speaker": "Paul Gerke",
+      "at": "00:06:41"
+    },
+    {
+      "metric": "US mining projects on the federal fast-track list",
+      "value": "40",
+      "unit": "projects",
+      "as_of": "2026-08",
+      "region": "United States",
+      "speaker": "Mike Casey",
+      "at": "00:07:45"
+    },
+    {
+      "metric": "Public opposition to data centers, as cited without a source",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2026-08",
+      "region": "United States",
+      "speaker": "Mike Casey",
+      "at": "00:13:04"
+    },
+    {
+      "metric": "Ore Energy storage agreement with a Dutch utility",
+      "value": "1",
+      "unit": "GWh",
+      "as_of": "2026-08",
+      "region": "Netherlands",
+      "speaker": "Paul Gerke",
+      "at": "00:16:15"
+    }
+  ],
+  "mental_models": [],
+  "predictions": [
+    {
+      "text": "Solar will pass coal as China's largest source of generating capacity in the third quarter of 2026, according to the China Electricity Council as reported by Gerke.",
+      "speaker": "Paul Gerke",
+      "at": "00:01:14",
+      "quote": "solar is going to pass coal as China's largest source of generation capacity sometime this quarter",
+      "deadline": "2026-09-30"
+    },
+    {
+      "text": "China's total installed generating capacity will exceed 4,300 GW by the end of 2026, with solar and wind about half.",
+      "speaker": "Paul Gerke",
+      "at": "00:01:14",
+      "quote": "China expects total installed capacity to reach more than 4300 gigawatts",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Global installed solar capacity should top nine terawatts by 2036, according to BloombergNEF as reported by Gerke.",
+      "speaker": "Paul Gerke",
+      "at": "00:06:41",
+      "quote": "Global solar deployment should top nine terawatts by 2036",
+      "deadline": "2036"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether pro-solar political spending works",
+      "position": "The defeat of Andy Ogles is the strongest proof so far that it does.",
+      "against": "Critics who say Tom Matzzie's super PAC spends on races that would have gone its way anyway",
+      "speaker": "Mike Casey",
+      "at": "00:04:34"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Behind-the-Meter Gas Generation",
+    "Data Center",
+    "Data Center Moratorium",
+    "Iron-Air Battery",
+    "Multi-Day Storage",
+    "Renewable Curtailment",
+    "Applicable Critical Mineral",
+    "Net Summer Capacity",
+    "Contract for Differences",
+    "Transmission Congestion",
+    "Learning Rate",
+    "Project Finance"
+  ],
+  "new_concepts": [
+    {
+      "name": "Stationary Fuel Cell",
+      "definition": "On-site generator that turns natural gas, biogas or hydrogen into electricity through an electrochemical reaction instead of combustion, used by data centers and retailers for fast or independent power.",
+      "aliases": [
+        "fuel cell",
+        "solid oxide fuel cell"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bloom Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Equinix",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Heather Clancy",
+      "kind": "person"
+    },
+    {
+      "name": "Mike Casey",
+      "kind": "person"
+    },
+    {
+      "name": "BloombergNEF",
+      "kind": "company"
+    },
+    {
+      "name": "Ore Energy",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Investment Tomorrow Coalition",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Why data center companies Equinix and Oracle are buying fuel cells",
+      "author": "Heather Clancy, Trellis",
+      "at": "00:09:56"
+    },
+    {
+      "kind": "other",
+      "title": "Solar to Soon Pass Coal as China's Top Power Capacity Source",
+      "author": "Bloomberg",
+      "at": "00:01:14"
+    },
+    {
+      "kind": "other",
+      "title": "How Solar Donors Helped Take Down a Trump-Backed Republican",
+      "author": "Politico",
+      "at": "00:03:27"
+    },
+    {
+      "kind": "other",
+      "title": "The World Crossed a Major Solar Milestone. No One Noticed",
+      "author": "Akshat Rathi, Bloomberg",
+      "at": "00:05:40"
+    },
+    {
+      "kind": "other",
+      "title": "This Is What the New Rush to Mine America Looks Like",
+      "author": "Justin Worland, Time",
+      "at": "00:07:45"
+    }
+  ],
+  "open_questions": [
+    "How long are fuel cell back orders compared with gas turbines, and does the speed advantage last as orders grow?",
+    "Will quieter, cleaner on-site power change local opposition to data centers?",
+    "What does a fast-tracked mine owe the communities next to it?"
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "episode_id": "catalyst-2026-03-30-battery-booms-and-the-rise-of",
+  "one_liner": "In a sponsored episode, GridBeyond's Sean McEvoy says battery markets boom, saturate and recover in cycles, and that batteries can help data centers connect but cannot replace firm power.",
+  "summary": "This is partner content: Latitude Studios made it with GridBeyond, which sells software that forecasts, controls and trades batteries and flexible loads. Stephen Lacey interviews Sean McEvoy, its product chief. McEvoy says battery markets follow a cycle. High prices draw in batteries, the added supply narrows price spreads, projects struggle to repay their financing, building slows, and growing demand later lifts prices again. He saw this in the UK at least five to six years before Texas, where he calls 2023 probably the last really good year, with prices falling in 2024 and 2025. He expects ERCOT prices to recover in another couple of years, and sees Japan at the start of its boom and Australia in a wave of batteries below 5 MW. In a saturated market batteries need more precise forecasts, while his sales team looks for markets that pay more. GridBeyond's PJM sales pipeline is now almost equal to its ERCOT one, helped by record capacity prices and Illinois incentives. On data centers he is cautious. Batteries are no silver bullet, because data centers want firm baseload power and do not want to curtail at all unless forced. Curtailing for 30 minutes to an hour is workable, using batteries, generators and rescheduled computing jobs. Crypto miners are the most flexible, training and batch sites can curtail easily, and real-time inference and multi-tenant sites are hard. He also describes data centers and retailers offering to fund batteries at congested points on a utility's grid in exchange for faster interconnection. The larger problem, in his view, is deploying known solutions fast enough, and he expects about three years in which developers combine whatever they can get.",
+  "why_it_matters": "It gives a simple account of why battery revenue falls after a building boom, and it ranks data centers by how easily they can curtail. The idea of a data center paying for batteries at a congested point elsewhere on the grid is a useful variant of bringing your own capacity. Treat the market calls with care: the speaker sells optimization software for exactly these conditions, the episode is paid content, and he offers almost no price data.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Sean McEvoy",
+      "role": "Chief product officer and head of commercial, North America",
+      "org": "GridBeyond"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "How the software business began",
+      "summary": "McEvoy turned battery patents at Veritone into a trading and control platform that GridBeyond acquired in 2023."
+    },
+    {
+      "at": "00:03:24",
+      "title": "Decisions at the site",
+      "summary": "Grid response is moving from the cloud to local computing because some events need action within milliseconds."
+    },
+    {
+      "at": "00:05:31",
+      "title": "The battery market cycle",
+      "summary": "The UK saturated first and Texas followed; Japan and Australia are earlier in the same pattern."
+    },
+    {
+      "at": "00:10:57",
+      "title": "Operating in a saturated market",
+      "summary": "Narrow spreads reward accurate forecasts, and new projects move to PJM and MISO, where capacity prices are high."
+    },
+    {
+      "at": "00:13:01",
+      "title": "Batteries for data centers",
+      "summary": "Batteries, generators and solar around the meter can cover short curtailments but do not meet the need for firm power."
+    },
+    {
+      "at": "00:16:22",
+      "title": "Who can curtail",
+      "summary": "Owners resist curtailment; crypto mining, training and batch work are flexible, while inference and multi-tenant sites are not."
+    },
+    {
+      "at": "00:20:37",
+      "title": "Bring your own capacity",
+      "summary": "Data centers and retailers offer to place batteries where the grid is congested in return for faster interconnection."
+    },
+    {
+      "at": "00:23:46",
+      "title": "Everything on the table",
+      "summary": "Sustainability has dropped from the top of buyers' lists, and gas, geothermal, restarts and storage are being combined during a rushed period."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Battery markets move in cycles: high prices attract batteries, the added supply removes scarcity and lowers prices, and projects financed on the earlier prices then struggle to pay back their cost.",
+      "kind": "mechanism",
+      "speaker": "Sean McEvoy",
+      "at": "00:06:38",
+      "quote": "when the prices drop, it also makes it hard for those batteries to actually finance themselves",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Battery Cannibalization",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The UK battery market saturated at least five to six years before the same thing happened in ERCOT, according to McEvoy.",
+      "kind": "fact",
+      "speaker": "Sean McEvoy",
+      "at": "00:06:38",
+      "quote": "probably at least five to six years before we actually then saw it in Ericot in Texas",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "McEvoy puts the last really good year for battery revenue in ERCOT at around 2023, with prices dropping in 2024 and further in 2025.",
+      "kind": "fact",
+      "speaker": "Sean McEvoy",
+      "at": "00:06:38",
+      "quote": "the last really good year of battery pricing, for example, in Texas was probably around like 2023",
+      "concepts": [
+        "Merchant Storage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's new contingency reserve product, ECRS, gave batteries a short price spike that lasted only a few months.",
+      "kind": "fact",
+      "speaker": "Sean McEvoy",
+      "at": "00:07:40",
+      "quote": "ECRS, but that only lasted like a few few months",
+      "concepts": [
+        "ERCOT Contingency Reserve Service",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cheap supply from batteries and renewables weakens the case for new generation and transmission while demand keeps growing. When low prices then stop battery projects, demand overtakes supply and prices recover.",
+      "kind": "mechanism",
+      "speaker": "Sean McEvoy",
+      "at": "00:08:45",
+      "quote": "people have stopped putting battery projects into Texas because the prices are not good enough",
+      "concepts": [
+        "Battery Cannibalization",
+        "Load Growth",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rooftop solar incentives in Australia led to frequency problems when clouds passed, and the country is now seeing rapid growth in batteries below 5 MW sited in communities and industrial parks.",
+      "kind": "fact",
+      "speaker": "Sean McEvoy",
+      "at": "00:09:52",
+      "quote": "Australia is going through an explosion of sub-five megawatt bad batteries going on the grid",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Saturation narrows the spread between high and low prices, so a battery that cannot be moved depends on forecasting the timing of price peaks down to the minute. McEvoy's company sells this forecasting.",
+      "kind": "mechanism",
+      "speaker": "Sean McEvoy",
+      "at": "00:10:57",
+      "quote": "what happens is with saturation is that the spreads get really narrow between the high price and the low price",
+      "concepts": [
+        "Battery Cannibalization",
+        "Energy Arbitrage",
+        "Spread Capture"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GridBeyond's sales pipeline of battery projects in PJM has grown to almost equal its existing ERCOT business, which McEvoy links to record capacity prices and to state incentives such as those in Illinois.",
+      "kind": "fact",
+      "speaker": "Sean McEvoy",
+      "at": "00:13:01",
+      "quote": "we're seeing now a big shift in our sales pipeline in terms of battery projects",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries will affect how data centers connect but are not a silver bullet. A large gas turbine would help more, but McEvoy says it takes three years to build and has a three-year waiting list.",
+      "kind": "opinion",
+      "speaker": "Sean McEvoy",
+      "at": "00:13:01",
+      "quote": "There's actually no silver bullet right now, as far as I can see, that's going to help data centers get online",
+      "concepts": [
+        "Speed to Power",
+        "Battery Energy Storage System",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Generators, batteries and, where land allows, solar placed around the meter can cover the peak hours when a utility agreement forces a data center to curtail, which can let the site connect sooner.",
+      "kind": "mechanism",
+      "speaker": "Sean McEvoy",
+      "at": "00:14:13",
+      "quote": "they have to sign an agreement with a utility which enforces them to curtail at the peak times during the year",
+      "concepts": [
+        "Flexible Data Center",
+        "Behind-the-Meter Generation",
+        "Behind-the-Meter Storage",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center developers and owners told McEvoy they do not want to curtail at all, because they want full use of very expensive chips. Some would consider relocating to avoid a curtailment rule.",
+      "kind": "fact",
+      "speaker": "Sean McEvoy",
+      "at": "00:16:22",
+      "quote": "basically they don't want to curtail full stop",
+      "concepts": [
+        "Flexible Data Center",
+        "Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "McEvoy says Texas Senate Bill 6 requires loads of about 70 MW and above to be able to curtail, and that other states are adopting similar measures. Outside the episode, the law's threshold is 75 MW.",
+      "kind": "fact",
+      "speaker": "Sean McEvoy",
+      "at": "00:16:22",
+      "quote": "if you're kind of 70 megawatts and and over, you need to have the ability to uh cur curtail",
+      "concepts": [
+        "Large Load",
+        "Flexible Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "If a grid event can be predicted, a data center can reorder its computing jobs so that less critical work runs at that time, throttle its chips and chiller pumps rather than switch them off, or move jobs to a sister site.",
+      "kind": "mechanism",
+      "speaker": "Sean McEvoy",
+      "at": "00:17:31",
+      "quote": "You can then optimize and reorder your jobs going to your CPU and GPU",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crypto mining sites are by far the most flexible data centers. They keep mining when that pays more than the power market, and return to energy markets when crypto prices fall.",
+      "kind": "mechanism",
+      "speaker": "Sean McEvoy",
+      "at": "00:18:33",
+      "quote": "the ones that are the most flexible uh by far are the crypto data centers",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A multi-tenant data center can curtail only with the agreement of each tenant and a submeter for each one, while sites that run model training or batch jobs can curtail easily and real-time inference sites should not.",
+      "kind": "mechanism",
+      "speaker": "Sean McEvoy",
+      "at": "00:19:36",
+      "quote": "have an agreement with each of your tenants to see if they can actually curtail",
+      "concepts": [
+        "Flexible Data Center",
+        "Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some data centers and retail energy providers offer to pay for batteries at congested points on a utility's grid, away from the data center itself, to win a faster interconnection.",
+      "kind": "mechanism",
+      "speaker": "Sean McEvoy",
+      "at": "00:21:40",
+      "quote": "where would you like me to put this to help you give me an interconnection faster",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Large Load Interconnection",
+        "Battery Energy Storage System",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sustainability was at the top of US data center buyers' lists two or three years before this 2026 interview and no longer is, so buyers now consider every type of generation.",
+      "kind": "opinion",
+      "speaker": "Sean McEvoy",
+      "at": "00:23:46",
+      "quote": "sustainability was number one on everyone's list. It isn't in the US, it is not anymore",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Target response time for site-level control during grid events",
+      "value": "under 50",
+      "unit": "milliseconds",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Sean McEvoy",
+      "at": "00:04:31"
+    },
+    {
+      "metric": "Frequency containment reserve price for batteries in Tokyo, currency and period not stated",
+      "value": "about 200,000",
+      "unit": "per MW",
+      "as_of": "2026",
+      "region": "Tokyo, Japan",
+      "speaker": "Sean McEvoy",
+      "at": "00:08:45"
+    },
+    {
+      "metric": "Wait for a large gas turbine, before its build time of three years",
+      "value": "3",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sean McEvoy",
+      "at": "00:13:01"
+    },
+    {
+      "metric": "Curtailment that a data center can work with",
+      "value": "30 to 60",
+      "unit": "minutes",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sean McEvoy",
+      "at": "00:16:22"
+    },
+    {
+      "metric": "Battery durations now available, depending on chemistry",
+      "value": "4 to 8",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Sean McEvoy",
+      "at": "00:14:13"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The battery saturation cycle",
+      "explanation": "Scarcity prices attract batteries, batteries remove the scarcity, low prices stop new building, and demand growth brings scarcity back. To judge a market, ask which stage it is in rather than what it paid last year.",
+      "speaker": "Sean McEvoy",
+      "at": "00:09:52"
+    },
+    {
+      "name": "Rank data centers by what they compute",
+      "explanation": "Flexibility depends on the workload and the contract, not on the building. Crypto mining, training and batch jobs can move or pause; real-time inference cannot, and shared sites need every tenant to agree.",
+      "speaker": "Sean McEvoy",
+      "at": "00:19:36"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Battery prices in ERCOT will start to recover in another couple of years, and owners will make money again.",
+      "speaker": "Sean McEvoy",
+      "at": "00:08:45",
+      "quote": "in another couple of years, the prices will start to come back in ERCOT",
+      "deadline": "2028"
+    },
+    {
+      "text": "The period in which data centers combine whatever short-term power sources they can get will last probably about three years.",
+      "speaker": "Sean McEvoy",
+      "at": "00:25:54",
+      "quote": "it'll last for like probably like three years",
+      "deadline": "2029"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers will accept curtailment",
+      "position": "Owners do not want to curtail at all and do so only when forced, though 30 minutes to an hour can be managed.",
+      "against": "Stephen Lacey's suggestion that many data centers would accept some curtailment for faster interconnection",
+      "speaker": "Sean McEvoy",
+      "at": "00:16:22"
+    },
+    {
+      "topic": "Solar and storage as the main supply for data centers",
+      "position": "They are supplemental and fill a gap until more generation comes online.",
+      "against": "Clean energy advocates who hope solar and batteries can serve data centers, as Lacey describes them",
+      "speaker": "Sean McEvoy",
+      "at": "00:20:37"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Ancillary Service Saturation",
+    "Battery Cannibalization",
+    "Merchant Storage",
+    "Energy Arbitrage",
+    "Spread Capture",
+    "ERCOT Contingency Reserve Service",
+    "Base Residual Auction",
+    "Capacity Market",
+    "Flexible Data Center",
+    "Data Center",
+    "Load Flexibility",
+    "Load Growth",
+    "Large Load",
+    "Large Load Interconnection",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Combustion Turbine",
+    "Speed to Power",
+    "Cryptocurrency Mining Load",
+    "Demand Response",
+    "Bring Your Own Capacity",
+    "Transmission Congestion"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a large load supplies or pays for generation, storage or demand reduction that offsets its own effect on the grid, often to connect sooner.",
+      "aliases": [
+        "BYOC",
+        "bring your own generation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "GridBeyond",
+      "kind": "company"
+    },
+    {
+      "name": "Sean McEvoy",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Veritone",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How far have ERCOT battery revenues fallen since 2023, and how much of the fall comes from added batteries rather than mild weather or lower gas prices?",
+    "Will battery building in ERCOT slow enough for prices to recover by about 2028?",
+    "Would a utility grant faster interconnection for a battery placed at a congested point away from the data center, and under what tariff?",
+    "Does the PJM battery pipeline survive if capacity prices or storage accreditation fall?"
+  ]
+}

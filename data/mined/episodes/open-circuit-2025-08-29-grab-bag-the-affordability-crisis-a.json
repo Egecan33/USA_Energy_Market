@@ -1,0 +1,713 @@
+{
+  "episode_id": "open-circuit-2025-08-29-grab-bag-the-affordability-crisis-a",
+  "one_liner": "Jigar Shah argues that the Trump administration now owns rising power bills, and that demand flexibility, warehouse solar with batteries and year-round local politics are the industry's best answers.",
+  "summary": "With co-host Katherine Hamilton away sick, Stephen Lacey walks Jigar Shah through his own social media posts. The first subject is affordability. President Trump blames wind and solar for higher bills, while Lacey cites a rise of about 10% in household bills and almost $30 billion of rate requests in the first half of 2025. Shah says voters blame whoever is in office, and that the administration is making things worse by fighting the technologies he says were 85% of last year's additions and by keeping costly coal plants open. He puts the main cause of higher rates elsewhere, in decades of underinvestment in distribution grids that utilities are now making up. Load growth of 2.5% a year could spread those costs, but only if the money goes to newer tools such as advanced conductors and dynamic line ratings. On virtual power plants he says the industry used to sell vitamins and now sells pain medication, because governors facing PJM capacity costs have no other quick option. He thinks 20% flexibility by 2030 is technically easy, yet says it may not happen because federal technical help has gone. On solar, new Treasury guidance hurts large projects but keeps a 5% safe harbor below 1.5 MW, which he sees as an opening for 450,000 warehouse roofs if lenders learn to price vacancy risk. He then calls for a community trust funded by projects, since about 15% of counties have banned wind or solar. He closes with Pakistan's do-it-yourself boom and a route to $2 per watt home solar through group buying, ready-made kits and automated permits.",
+  "why_it_matters": "The episode collects one investor's practical list of what could hold bills down before new plants arrive, with the obstacle named for each: regulators for flexibility, vacancy risk for warehouse solar, local bans for large projects, and capital cost and permits for home solar. It is close to a monologue. Shah founded SunEdison, ran the DOE loan office and helped launch the nonprofit Constructive, and nobody argues the other side, so his round numbers should be checked before use.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "storage-flexibility",
+    "federal-policy-tax",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:07:02",
+      "title": "Who owns higher power bills",
+      "summary": "Shah calls rising bills a self-inflicted crisis that will be blamed on the sitting administration."
+    },
+    {
+      "at": "00:15:05",
+      "title": "Distribution catch-up as the main driver",
+      "summary": "Decades of thin spending on distribution are being made up at once, and Shah says distributed resources could replace part of it."
+    },
+    {
+      "at": "00:18:05",
+      "title": "Load growth can lower rates",
+      "summary": "A growing kilowatt-hour base can absorb investment if utilities buy advanced conductors and dynamic line ratings instead of like-for-like replacements."
+    },
+    {
+      "at": "00:20:38",
+      "title": "VPPs as pain medication",
+      "summary": "Voltus now dispatches daily, and Shah sees flexibility as the only 12-month answer to PJM capacity costs."
+    },
+    {
+      "at": "00:23:44",
+      "title": "Is 20% flexibility by 2030 realistic",
+      "summary": "Devices are arriving anyway; payment rules and missing technical help are the limits."
+    },
+    {
+      "at": "00:26:37",
+      "title": "Treasury guidance and small solar",
+      "summary": "The physical work test shortens the window for large projects, while systems under 1.5 MW keep a 5% safe harbor."
+    },
+    {
+      "at": "00:32:33",
+      "title": "Warehouse roofs and vacancy risk",
+      "summary": "Costs are close to utility scale, but lenders must take the risk that a tenant leaves."
+    },
+    {
+      "at": "00:37:17",
+      "title": "Building political power locally",
+      "summary": "Shah proposes a community trust paid from project revenue and a ten-year local presence."
+    },
+    {
+      "at": "00:42:20",
+      "title": "Community lighthouses in New Orleans",
+      "summary": "Churches and restaurants could be resilience hubs if someone helps them with finance."
+    },
+    {
+      "at": "00:47:54",
+      "title": "Pakistan and two-dollar solar",
+      "summary": "A do-it-yourself boom abroad and group buying, kits and automated permits at home."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US household electric bills rose about 10% nationally in 2025, by EIA data Lacey cites, and utilities filed almost $30 billion of rate increase requests in the first half of the year.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:05",
+      "quote": "almost $30 billion in utility rate hike requests in the first half of this year alone",
+      "concepts": [
+        "Residential Electric Bill",
+        "Rate Request",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says voters treat electricity bills like a tax and blame the sitting administration, so the Trump administration cannot pass 2025 increases to its predecessor.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:11:26",
+      "quote": "it is the sitting administration who's at fault",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah calls the 2025 affordability problem partly self-inflicted, because federal policy is fighting the technologies that he says made up 85% of last year's grid additions.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:08:10",
+      "quote": "they are basically creating a self-inflicted crisis",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coal plants kept open by federal 202(c) orders run uneconomically, at about 9 cents per kWh by Shah's figure, which adds to customer costs.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:13:27",
+      "quote": "They're running at 9 cents a kilowatt hour",
+      "concepts": [
+        "Stay-Open Order",
+        "Section 202(c) Emergency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah's main explanation for rising rates is distribution catch-up: utilities spent about 1% of their installed base a year against a recommended 2.5%, and are now investing heavily as EVs, heat pumps and new manufacturing arrive. He attributes the 2.5% to FERC without a source.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:15:05",
+      "quote": "they just underinvested in distribution grids forever, right?",
+      "concepts": [
+        "Energy Affordability",
+        "Distribution Reliability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Utility investment raised rates when sales were flat from 2003 to 2023, but with load growing about 2.5% a year in 2025 the same investment is spread over more kilowatt-hours and could lower rates if spent well.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:18:05",
+      "quote": "the denominator of kilowatt hours that we're selling is going up",
+      "concepts": [
+        "Load Growth",
+        "Rate Base",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah claims dynamic line ratings across all of Texas would cost $50 million and unlock 30% more capacity; he gives no source.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:19:13",
+      "quote": "would cost $50 million total to do dynamic line ratings for the whole state",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah says some distributed options are 90% cheaper than upgrading distribution circuits, and cites a Brattle report finding that California could save $13 billion by using them.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:16:35",
+      "quote": "in California they can save $13 billion if they embraced it",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Capacity Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Shah's view utilities have accepted demand flexibility but regulators have not: Baltimore Gas and Electric used its pilots in an emergency after an unexpected coal plant closure, yet was unsure that Maryland's commission would let it expand them.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:16:35",
+      "quote": "the regulators who are not all in on flexibility",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response",
+        "Public Utility Commission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Voltus told Latitude Media that it now dispatches its distributed resources every single day and treats them more like conventional generators.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:20:38",
+      "quote": "treating uh distributed resources and demand response more like traditional generators",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants sell better in 2025 because they now relieve pain: a saving of 5% moved nobody, while a three-year wait for interconnection or a capacity price spike makes buyers act.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:20:38",
+      "quote": "People like to pay for pain medication. They don't like to pay for vitamin pills",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah tells PJM governors that flexible capacity, given a discounted accreditation at first and a better score as it proves itself, could remove a coming 20% increase and is the only option available within 12 months.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:22:39",
+      "quote": "If you did that right now, you could eliminate that 20% rate increase",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Virtual Power Plant",
+        "Capacity Market"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah thinks 20% flexibility of US peak demand by 2030 would not be hard because batteries and connected water heaters are being bought anyway, but says it may fail because utilities will not pay for it and federal experts no longer help regulators.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:23:44",
+      "quote": "the only reason we're not hitting that number is because the utilities and the system refuses to pay for it",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Treasury's August 2025 guidance replaced the 5% cost test with a physical work test for most projects but kept the 5% safe harbor for solar under 1.5 MW.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:26:37",
+      "quote": "small solar under 1.5 megawws will get a 5% safe harbor",
+      "concepts": [
+        "Physical Work Test",
+        "Five Percent Safe Harbor",
+        "Beginning of Construction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says the Treasury guidance means projects must start real physical work within about 12 months, which cuts off projects that a 5% payment would have carried into 2028 and 2029.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:29:27",
+      "quote": "it cuts off the stuff that was going to be built in 28 and 29",
+      "concepts": [
+        "Physical Work Test",
+        "Wind and Solar Credit Termination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah counts 450,000 suitable warehouse and distribution center roofs and estimates about 200 TWh a year of solar from them, against US use of about 4,500 TWh, and compares that with expected data center growth to 2030.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:31:28",
+      "quote": "all this solar and battery storage on 450,000 rooftops right which is roughly 200 terowatt hours",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Warehouse solar is hard to finance because most warehouses sit in separate LLCs without the parent's credit rating, so the lender takes the risk that the tenant leaves; Shah says commercial mortgage-backed securities already show how to price that across a portfolio.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:32:33",
+      "quote": "they want the c the financer to take vacancy risk",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Commercial solar deals now always include batteries, Shah says, because California demand charges have reached up to $37 per kW and the peak has moved to about 6 to 9 p.m., when solar alone cannot reduce it.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:34:34",
+      "quote": "Every single deal has batteries now",
+      "concepts": [
+        "Retail Demand Charge",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 15% of US counties have banned solar or wind development, by a Heatmap count Shah recalls, and he links this to an industry that turned projects into financial assets and has no long-term plan to stay active in the community.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:38:25",
+      "quote": "15% of US counties have banned solar wind development",
+      "concepts": [
+        "Community Benefit Trust"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pakistan's do-it-yourself solar and storage systems, sold through about 1,200 small shops and supported by video and WhatsApp groups, were often installed for about 60 cents per watt, by Shah's account.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:47:54",
+      "quote": "a lot of these projects were going in for 60 cents a watt, right?",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pakistan first cut and then ended net metering when a cost shift appeared, and households kept adding solar because it still paid without it.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:49:48",
+      "quote": "they're doing it anyway even without net metering",
+      "concepts": [
+        "Net Energy Metering",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US home solar costs about $4 per watt partly because small installers carry sales and inventory on credit that Shah puts at 30% interest or more; he wants group buying, distributor-held kits and automated permits instead.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:53:46",
+      "quote": "their cost of capital is at least 30% interest",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Group buying brings home solar close to $2 per watt: Shah says the Switch Together program reaches about $2.45 in Maryland and, he thinks, $1.90 in Texas.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:55:12",
+      "quote": "In Texas I think she's down to $1.90 a watt installed",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Rise in household electric bills, EIA data cited by Lacey",
+      "value": "about 10",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:05"
+    },
+    {
+      "metric": "Utility rate increase requests in the first half of the year",
+      "value": "almost 30 billion",
+      "unit": "$",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:15:05"
+    },
+    {
+      "metric": "Share of last year's grid additions from the technologies Shah says are under attack",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:08:10"
+    },
+    {
+      "metric": "US electricity load growth",
+      "value": "2.5",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:18:05"
+    },
+    {
+      "metric": "Warehouse and distribution center roofs suitable for solar",
+      "value": "450,000",
+      "unit": "roofs",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:28:04"
+    },
+    {
+      "metric": "Roof area of those buildings",
+      "value": "almost 16.4 billion",
+      "unit": "square feet",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:28:04"
+    },
+    {
+      "metric": "Cost gap between 1.5 MW rooftop and utility-scale solar, rough estimate",
+      "value": "maybe 20",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:32:33"
+    },
+    {
+      "metric": "Residential solar installed cost",
+      "value": "4 to 5",
+      "unit": "$/W",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:32:33"
+    },
+    {
+      "metric": "Commercial demand charge, upper level",
+      "value": "up to 37",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Jigar Shah",
+      "at": "00:34:34"
+    },
+    {
+      "metric": "Price paid to utility-scale solar",
+      "value": "40 to 60",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:34:34"
+    },
+    {
+      "metric": "Possible value of on-site commercial solar power",
+      "value": "130",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:34:34"
+    },
+    {
+      "metric": "US counties that have banned solar or wind",
+      "value": "15",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:38:25"
+    },
+    {
+      "metric": "Installed cost of many off-grid solar and storage systems",
+      "value": "0.60",
+      "unit": "$/W",
+      "as_of": "2025",
+      "region": "Pakistan",
+      "speaker": "Jigar Shah",
+      "at": "00:47:54"
+    },
+    {
+      "metric": "Home solar cost through the Switch Together program",
+      "value": "2.45",
+      "unit": "$/W",
+      "as_of": "2025",
+      "region": "Maryland",
+      "speaker": "Jigar Shah",
+      "at": "00:55:12"
+    },
+    {
+      "metric": "Equipment cost of a plug-in solar kit",
+      "value": "less than 1",
+      "unit": "$/W",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:53:46"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Vitamins versus pain medication",
+      "explanation": "Buyers delay products that promise a small gain and move fast on products that end an urgent problem. Flexibility and microgrids sold slowly as savings and quickly once they answered interconnection delays and capacity cost spikes.",
+      "speaker": "Jigar Shah",
+      "at": "00:20:38"
+    },
+    {
+      "name": "Watch the denominator",
+      "explanation": "A rate is cost divided by kilowatt-hours sold. With flat sales every new investment raises it; with growing sales the same investment can lower it, provided each dollar adds more usable capacity than a like-for-like replacement.",
+      "speaker": "Jigar Shah",
+      "at": "00:18:05"
+    },
+    {
+      "name": "Borrow the risk model from another market",
+      "explanation": "When a lender says a risk is unknown, look for an industry that already prices it. Vacancy risk under warehouse solar is the risk commercial mortgage-backed securities analysts measure across building portfolios.",
+      "speaker": "Jigar Shah",
+      "at": "00:32:33"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US electricity bills will keep rising after August 2025.",
+      "speaker": "Jigar Shah",
+      "at": "00:11:26",
+      "quote": "electricity bills are going to go up, right?",
+      "deadline": null
+    },
+    {
+      "text": "The latest PJM capacity auction result will bring a rate increase of about 20% in June 2026; Shah later limits it to the generation part of the bill.",
+      "speaker": "Jigar Shah",
+      "at": "00:20:38",
+      "quote": "That means a 20% rate increase is next June",
+      "deadline": "2026-06-30"
+    },
+    {
+      "text": "Most US water heaters will be capable of flexible operation by 2030, because new units have connectivity built in and a large share is replaced each year.",
+      "speaker": "Jigar Shah",
+      "at": "00:23:44",
+      "quote": "So like by 2030 most of them will be flexible",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether wind and solar cause higher bills",
+      "position": "Projects must pass engineering approval by grid operators, who can change their rules, so solar and wind have to show they do not raise rates.",
+      "against": "President Trump's post that states relying on wind and solar see record increases in power costs",
+      "speaker": "Jigar Shah",
+      "at": "00:13:27"
+    },
+    {
+      "topic": "How damaging the Treasury guidance is",
+      "position": "It materially makes large projects harder and dearer to finance.",
+      "against": "People in the industry who say that solar dodged a bullet",
+      "speaker": "Jigar Shah",
+      "at": "00:29:27"
+    },
+    {
+      "topic": "How the clean energy industry does politics",
+      "position": "Quiet lobbying for small changes no longer fits an industry of this size; it needs year-round local work for ten years.",
+      "against": "The industry habit of staying off the radar and flying to Washington a few times a year",
+      "speaker": "Jigar Shah",
+      "at": "00:37:17"
+    }
+  ],
+  "concepts": [
+    "Energy Affordability",
+    "Residential Electric Bill",
+    "Rate Request",
+    "Stay-Open Order",
+    "Section 202(c) Emergency",
+    "Distribution Reliability",
+    "Load Growth",
+    "Rate Base",
+    "Dynamic Line Rating",
+    "Grid-Enhancing Technology",
+    "Virtual Power Plant",
+    "Distributed Capacity Procurement",
+    "Load Flexibility",
+    "Demand Response",
+    "Public Utility Commission",
+    "Effective Load Carrying Capability",
+    "Capacity Market",
+    "Peak Demand",
+    "Physical Work Test",
+    "Five Percent Safe Harbor",
+    "Beginning of Construction",
+    "Wind and Solar Credit Termination",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Retail Demand Charge",
+    "Community Benefit Trust",
+    "Net Energy Metering",
+    "Cost Shifting",
+    "Plug-In Solar"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Capacity Procurement",
+      "definition": "A utility program that places and rate-bases batteries or other distributed resources at chosen points on its own distribution grid to supply capacity.",
+      "aliases": [
+        "DCP"
+      ]
+    },
+    {
+      "name": "Community Benefit Trust",
+      "definition": "A fund paid from a share of energy project revenue that supports local groups over the life of the project in order to keep public support for development.",
+      "aliases": [
+        "community trust"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Solar for All Termination",
+      "kind": "event"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Voltus",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Baltimore Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Entergy",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "Solar Energy Industries Association",
+      "kind": "organization"
+    },
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Deploy Action",
+      "kind": "organization"
+    },
+    {
+      "name": "Constructive",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Brattle report on virtual power plant savings in California",
+      "author": "The Brattle Group",
+      "at": "00:16:35"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University paper on demand flexibility",
+      "author": "Tyler Norris",
+      "at": "00:11:26"
+    },
+    {
+      "kind": "other",
+      "title": "Latitude Media article on virtual power plants as a core reliability resource",
+      "author": null,
+      "at": "00:20:38"
+    },
+    {
+      "kind": "other",
+      "title": "Trellis article on local priorities for clean energy",
+      "author": "Jigar Shah and Arnab Pal",
+      "at": "00:35:50"
+    }
+  ],
+  "open_questions": [
+    "How much of the 2025 rise in bills came from distribution spending, and how much from fuel, capacity and transmission?",
+    "Will Maryland's commission let Baltimore Gas and Electric expand its demand flexibility pilots?",
+    "Can lenders finance warehouse solar with vacancy risk at a cost close to utility-scale projects?",
+    "Who would collect and govern a community trust funded from project revenue?",
+    "Does group buying keep home solar near $2 per watt when it grows beyond a hundred homes at a time?"
+  ]
+}

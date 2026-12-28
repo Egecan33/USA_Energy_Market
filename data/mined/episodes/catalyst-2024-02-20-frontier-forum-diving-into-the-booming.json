@@ -1,0 +1,92 @@
+{
+  "episode_id": "catalyst-2024-02-20-frontier-forum-diving-into-the-booming",
+  "one_liner": "Crux chief executive Alfred Johnson says the first year of transferable clean energy tax credits brought $7 billion to $9 billion of sales, prices of 92 to 94 cents on average and buyers and deal sizes that tax equity rarely reached.",
+  "summary": "In a live event run with his company, Alfred Johnson of Crux tells Stephen Lacey what a survey of 150 buyers, sellers and intermediaries showed about 2023, the first year in which clean energy tax credits could be sold for cash. Crux identified $3.5 billion of transactions and extrapolated a total of $7 billion to $9 billion, with quite a lot of deals closed between August and December. Average prices were 92 to 94 cents per dollar of credit, higher than Johnson expected and higher than the older low-income housing credit market. Large deals reached 94 to 96 cents, while the smallest fell to 87 to 89. Most deals were under $50 million, sizes at which tax equity rarely made sense because of its legal cost, and buyers came from many industries rather than about ten banks. Weaknesses remain: sellers say they are flying blind on price, and many buyers were only testing the market. Johnson rejects the idea that transfers replace tax equity. In hybrid deals a partnership is the first owner of the credits, can step up their basis and use depreciation, which cannot be sold, and then sells the credits on. He expects such deals to grow and prices to adjust in 2024, as the year-end pressure of 2023 fades and supply becomes harder to know. Adder credits, unfinished Treasury guidance and other tax legislation are further uncertainties. By the end of the decade he foresees a standardized market of about $100 billion a year.",
+  "why_it_matters": "It fixes the starting point of the transfer market: volume, prices by deal size and who took part in 2023, which later price reports can be measured against. It also explains why transfers did not replace tax equity, since depreciation and a stepped-up basis still need a partnership. Nearly every figure comes from Crux, which runs a trading platform for these credits, co-hosted the event and gains if the market grows and centralizes, and the total is an extrapolation, not a count.",
+  "signal": 4,
+  "pillars": ["federal-policy-tax", "project-finance-development"],
+  "guests": [
+    {"name": "Alfred Johnson", "role": "Co-founder and chief executive", "org": "Crux"}
+  ],
+  "sections": [
+    {"at": "00:00:00", "title": "What transferability changed", "summary": "The Inflation Reduction Act enlarged credits and let developers sell them directly for cash."},
+    {"at": "00:02:16", "title": "Sizing the first year", "summary": "Crux extrapolates $3.5 billion of identified deals to a market of $7 billion to $9 billion."},
+    {"at": "00:06:33", "title": "Who buys", "summary": "New buyers beyond the ten large banks need education and often began with pilot purchases."},
+    {"at": "00:08:36", "title": "Sellers flying blind", "summary": "Sellers of every technology worry most about price transparency."},
+    {"at": "00:09:38", "title": "Prices by deal size", "summary": "Large deals reach 94 to 96 cents and the smallest fall into the high 80s."},
+    {"at": "00:12:45", "title": "Leveling the field", "summary": "Deals under $50 million, too small for tax equity, make up most of the sample."},
+    {"at": "00:14:53", "title": "Adders and unfinished guidance", "summary": "Bonus credits trade cautiously, with some deals closing the base credit first."},
+    {"at": "00:18:08", "title": "Hybrid deals", "summary": "Tax equity partnerships sell credits onward while keeping depreciation and a stepped-up basis."},
+    {"at": "00:21:36", "title": "A reset in 2024", "summary": "Less time pressure and unknown supply may move prices."},
+    {"at": "00:25:00", "title": "The market in 2030", "summary": "Johnson pictures a standardized market of about $100 billion a year."}
+  ],
+  "claims": [
+    {"text": "Crux identified $3.5 billion of clean energy tax credit transfers in 2023 and extrapolated a total market of $7 billion to $9 billion for that year, using platform data, public announcements and a survey.", "kind": "number", "speaker": "Alfred Johnson", "at": "00:02:16", "quote": "we were able to extrapolate an estimate that the total market was seven to nine billion of transfers for 23", "concepts": ["Tax Credit Transfer", "Tax Credit Monetization"], "confidence": "medium"},
+    {"text": "Transferable credits in Crux's 2023 sample sold for 92 to 94 cents per dollar on average, better than average pricing in the much older low-income housing tax credit market.", "kind": "number", "speaker": "Alfred Johnson", "at": "00:05:32", "quote": "the average credit price that we found in the sample was 92 to 94 cents", "concepts": ["Tax Credit Transfer Price", "Tax Credit Transfer"], "confidence": "medium"},
+    {"text": "Price rises with deal size across credit types: 2023 transfers of $100 million or more sold at 94 to 96 cents.", "kind": "number", "speaker": "Alfred Johnson", "at": "00:17:04", "quote": "the $100 million dollar plus kinds of deals are are transacting at 94, 95, 96 cents", "concepts": ["Tax Credit Transfer Price"], "confidence": "medium"},
+    {"text": "The smallest credit sales, below about $10 million to $20 million, priced much worse in 2023, at 87 to 89 cents gross, but still gave access to sellers for whom tax equity had been out of reach.", "kind": "number", "speaker": "Alfred Johnson", "at": "00:10:39", "quote": "it goes down to 89, 88, 87 cents on a gross basis", "concepts": ["Tax Credit Transfer Price", "Tax Equity"], "confidence": "medium"},
+    {"text": "First Solar's sale of advanced manufacturing credits to Fiserv at about 96 cents was the highest price Johnson knew of in the early transfer market.", "kind": "fact", "speaker": "Alfred Johnson", "at": "00:09:38", "quote": "priced at 96 cents on 45X credits", "concepts": ["Tax Credit Transfer Price", "Tax Credit Transfer"], "confidence": "high"},
+    {"text": "Most traditional tax equity comes from about ten large banks, whereas buyers of transferable credits range from Fortune 50 companies to Russell 3000 and private firms.", "kind": "fact", "speaker": "Alfred Johnson", "at": "00:06:33", "quote": "most of that capital is coming from 10 institutions, 10 of the largest banks", "concepts": ["Tax Equity", "Tax Credit Transfer", "Tax Capacity"], "confidence": "high"},
+    {"text": "Tax equity deals usually start at $50 million to $100 million because legal and structuring work is not worthwhile below that, while most transfers in Crux's 2023 data were under $50 million.", "kind": "mechanism", "speaker": "Alfred Johnson", "at": "00:12:45", "quote": "smaller deals, so 50 million and below represented the majority of deals in the data set", "concepts": ["Tax Equity", "Tax Credit Transfer"], "confidence": "high"},
+    {"text": "A broader market for credits makes clean energy finance less fragile: tax equity froze around the financial crisis, and the Treasury had to run a cash grant program, known as 1603, in its place.", "kind": "mechanism", "speaker": "Alfred Johnson", "at": "00:13:47", "quote": "a grants program uh called the 1603 grants program when the market froze around tax equity around the financial crisis", "concepts": ["Tax Equity", "Tax Credit Monetization"], "confidence": "high"},
+    {"text": "Lack of price transparency was the main complaint of tax credit sellers in 2023: in bilateral deals they relied on an adviser's word and did not know whether they had a good price.", "kind": "fact", "speaker": "Alfred Johnson", "at": "00:09:38", "quote": "you don't really know what the market price is or should be", "concepts": ["Tax Credit Transfer Price", "Price Formation"], "confidence": "medium"},
+    {"text": "On Crux's platform 37% of credits that received a bid received more than one, and Johnson says competing bids had a large effect on price. The figure supports the company's own case for a central marketplace.", "kind": "number", "speaker": "Alfred Johnson", "at": "00:11:43", "quote": "in 37% of cases where a credit received a bid, they received multiple bids", "concepts": ["Tax Credit Transfer", "Price Formation"], "confidence": "medium"},
+    {"text": "As of January 2024 Johnson knew of no investment credit transfer that had gone ahead without meeting the wage and apprenticeship rules, which lift the credit to 30% and work as the baseline.", "kind": "fact", "speaker": "Alfred Johnson", "at": "00:14:53", "quote": "we have not seen a deal yet that has moved forward without the prevailing wage and apprenticeship adder", "concepts": ["Prevailing Wage and Apprenticeship Requirement", "Investment Tax Credit"], "confidence": "medium"},
+    {"text": "Doubt over bonus credits led some parties to split a transfer: the base credit is sold first and the adder follows once lawyers and tax advisers agree the project qualifies.", "kind": "mechanism", "speaker": "Alfred Johnson", "at": "00:15:53", "quote": "if the parties get comfortable that the uh that the adders are met, then the adder piece of it will transact as well", "concepts": ["Energy Community Bonus", "Tax Credit Transfer", "Prevailing Wage and Apprenticeship Requirement"], "confidence": "medium"},
+    {"text": "Transferability does not replace tax equity: in a hybrid deal the partnership counts as first owner of the credits, can step up the basis and use depreciation, which cannot be sold, and then sells the credits to another buyer.", "kind": "mechanism", "speaker": "Alfred Johnson", "at": "00:19:20", "quote": "the tax equity partnership can be a mechanism by which the credit basis is stepped up", "concepts": ["Hybrid Tax Equity Transfer", "Basis Step-Up", "Tax Equity", "Partnership Flip"], "confidence": "high"},
+    {"text": "Credits sold out of a tax equity partnership attract buyers because a bank has already underwritten the project and has money at risk.", "kind": "mechanism", "speaker": "Alfred Johnson", "at": "00:20:26", "quote": "you're buying a credit that has been underwritten by somebody", "concepts": ["Hybrid Tax Equity Transfer", "Tax Credit Transfer Price"], "confidence": "medium"},
+    {"text": "The price of transferable credits depends on corporate taxable income, so a recession, or other new credits that use up tax liability, would cut demand for them.", "kind": "mechanism", "speaker": "Alfred Johnson", "at": "00:20:26", "quote": "a recession that impacts the taxable income of US corporates would impair the tax base and therefore the demand side of the market", "concepts": ["Tax Capacity", "Tax Credit Transfer Price"], "confidence": "high"},
+    {"text": "The market for transferable credits is really about twelve markets, one per credit, and buyers in early 2024 were more comfortable with wind and solar than with newer technologies, which sold at lower prices.", "kind": "opinion", "speaker": "Alfred Johnson", "at": "00:22:42", "quote": "you've got one market where there are 12 credits that can be sold for cash, but there are lots of there are 12 different markets that underlie that", "concepts": ["Tax Credit Transfer", "Tax Credit Transfer Price"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Tax credit transfers in 2023, Crux extrapolation", "value": "7 to 9 billion", "unit": "$", "as_of": "2023", "region": "United States", "speaker": "Alfred Johnson", "at": "00:02:16"},
+    {"metric": "Specific 2023 transfers identified by Crux", "value": "3.5 billion", "unit": "$", "as_of": "2023", "region": "United States", "speaker": "Alfred Johnson", "at": "00:02:16"},
+    {"metric": "Average price of transferred credits, Crux sample", "value": "92 to 94", "unit": "cents per $ of credit", "as_of": "2023", "region": "United States", "speaker": "Alfred Johnson", "at": "00:05:32"},
+    {"metric": "Price for transfers of $100 million or more", "value": "94 to 96", "unit": "cents per $ of credit", "as_of": "2023", "region": "United States", "speaker": "Alfred Johnson", "at": "00:17:04"},
+    {"metric": "Gross price for the smallest transfers, below $10 million to $20 million", "value": "87 to 89", "unit": "cents per $ of credit", "as_of": "2023", "region": "United States", "speaker": "Alfred Johnson", "at": "00:10:39"},
+    {"metric": "Share of credits with a bid that received several bids on Crux", "value": "37", "unit": "percent", "as_of": "2023", "region": "United States", "speaker": "Alfred Johnson", "at": "00:11:43"},
+    {"metric": "Private estimates of market size in the second half of the decade", "value": "80 to 100 billion", "unit": "$", "as_of": "2030", "region": "United States", "speaker": "Alfred Johnson", "at": "00:01:02"},
+    {"metric": "Goldman Sachs estimate of energy and decarbonization infrastructure built over the decade", "value": "3 trillion", "unit": "$", "as_of": "2030", "region": "United States", "speaker": "Alfred Johnson", "at": "00:25:00"},
+    {"metric": "Tax credits as a share of project development capital, approximate", "value": "a third", "unit": null, "as_of": "2024-01", "region": "United States", "speaker": "Alfred Johnson", "at": "00:25:00"},
+    {"metric": "Buyers, sellers and intermediaries in the Crux survey", "value": "150", "unit": "respondents", "as_of": "2024-01", "region": "United States", "speaker": "Stephen Lacey", "at": "00:02:16"}
+  ],
+  "mental_models": [
+    {"name": "Sell the credit, keep the partnership", "explanation": "A project has three tax benefits: the credit, a higher basis that enlarges it, and depreciation. Only the credit can be sold for cash. When the other two are worth enough, a partnership plus a sale beats a plain sale.", "speaker": "Alfred Johnson", "at": "00:19:20"},
+    {"name": "One label, twelve markets", "explanation": "A new asset class may look like one market while each product in it has its own supply, risk and buyers. Follow supply by product, because a wave of one credit type moves its own price first.", "speaker": "Alfred Johnson", "at": "00:22:42"},
+    {"name": "Capped supply and a deadline lift price", "explanation": "At the end of 2023 the pool of credits for that year was fixed and buyers had to act. Once the next year's supply is open-ended and no deadline is near, bidding slows and the price can reset even if interest has not fallen.", "speaker": "Alfred Johnson", "at": "00:21:36"}
+  ],
+  "predictions": [
+    {"text": "The US market for transferable energy tax credits will reach about $100 billion a year five or six years after early 2024 and will be far more standardized.", "speaker": "Alfred Johnson", "at": "00:25:00", "quote": "in the world where we're at a hundred billion dollar a year annual tax credit market that is, you know, five years, six years advanced from where we sit today", "deadline": "2030"},
+    {"text": "Hybrid deals, in which tax equity partnerships sell credits onward, will be much more common in 2024 than in 2023.", "speaker": "Alfred Johnson", "at": "00:19:20", "quote": "I think we're going to see a lot more of it in 2024 because it's just a good product", "deadline": "2024-12-31"},
+    {"text": "The tax bill with retroactive research credits before Congress in January 2024 is likely to pass, which would reduce demand for clean energy credits.", "speaker": "Alfred Johnson", "at": "00:15:53", "quote": "this new tax bill that is winding its way through Congress and appears likely to pass", "deadline": null}
+  ],
+  "disagreements": [
+    {"topic": "Whether transfers and tax equity are separate markets", "position": "They are merging, since partnerships increasingly sell their credits and buyers like credits a bank has underwritten.", "against": "Market participants who want to treat traditional tax equity and transferability as separate segments", "speaker": "Alfred Johnson", "at": "00:18:08"},
+    {"topic": "One price for all credits", "position": "Prices will differ by size, technology, supply and the state of the economy.", "against": "The assumption in the market that pricing is monolithic", "speaker": "Alfred Johnson", "at": "00:20:26"}
+  ],
+  "concepts": ["Tax Credit Transfer", "Tax Credit Transfer Price", "Tax Credit Monetization", "Tax Equity", "Hybrid Tax Equity Transfer", "Basis Step-Up", "Partnership Flip", "Tax Capacity", "Prevailing Wage and Apprenticeship Requirement", "Energy Community Bonus", "Low-Income Communities Bonus Credit", "Investment Tax Credit", "Production Tax Credit", "Price Formation"],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Alfred Johnson", "kind": "person"},
+    {"name": "Stephen Lacey", "kind": "person"},
+    {"name": "Crux", "kind": "company"},
+    {"name": "Transferable Tax Credit Market", "kind": "market"},
+    {"name": "Inflation Reduction Act", "kind": "law"},
+    {"name": "Advanced Manufacturing Production Credit", "kind": "law"},
+    {"name": "US Department of the Treasury", "kind": "agency"},
+    {"name": "Internal Revenue Service", "kind": "agency"},
+    {"name": "First Solar", "kind": "company"},
+    {"name": "Fiserv", "kind": "company"},
+    {"name": "Goldman Sachs", "kind": "company"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Crux report on the 2023 transferable tax credit market", "author": "Crux", "at": "00:02:16"},
+    {"kind": "report", "title": "Goldman Sachs estimate of $3 trillion in energy infrastructure and decarbonization investment", "author": "Goldman Sachs", "at": "00:25:00"}
+  ],
+  "open_questions": [
+    "How far did 2024 credit prices move once the year-end pressure of 2023 was gone?",
+    "How representative are Crux's 150 respondents and its own platform of deals done privately?",
+    "How much of a hybrid deal's advantage comes from the stepped-up basis, and how will the tax authority view it?",
+    "Do small sellers keep access to the market if buyers' diligence and insurance costs stay fixed per deal?"
+  ]
+}

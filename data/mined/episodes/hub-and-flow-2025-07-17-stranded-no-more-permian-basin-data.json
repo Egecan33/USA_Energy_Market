@@ -1,0 +1,455 @@
+{
+  "episode_id": "hub-and-flow-2025-07-17-stranded-no-more-permian-basin-data",
+  "one_liner": "Two Bracewell energy lawyers explain how Permian producers could sell associated gas above Waha prices to co-located generation, and why economics, developer credit and coordination, more than regulation, slow these projects.",
+  "summary": "NGI's Chris Newman interviews Bracewell partners Bryan Clark and Jared Berg about using Permian associated gas for on-site power. Berg says demand comes from two trends: oil field electrification, as operators replace diesel and field gas with grid power, and data centers. Clark adds the supply side. Oil wells yield more gas over time, pipelines fill, and prices at local hubs fall, at times below zero. Producers would rather use grid power, which is cheaper and more reliable, but he hears anecdotes of 18 to 36 months or more to connect, so in the meantime they use mobile gas-fired units, for example for electric frac fleets. The structure Berg describes is a large gas plant near the wells, built beside a data center that buys its power behind the meter. Producers would sell it firm gas under long-term contracts at a premium to Waha and could also take some of the electricity. Clark gives the counterweight: oil brings 90 to 95% of a Permian producer's revenue, so many just want gas moved and sell at index, and lease royalty terms limit what they can agree to. Data centers care more about speed than power cost. Behind-the-meter supply also avoids congestion charges, a significant cost in West Texas, and once connected to the grid a user can switch between sources. The obstacles are commercial. Data center developers may lack strong credit, no economic model is proven at this scale, many parties must be coordinated, and gas turbines are said to take five to seven years. Few announced projects had broken ground by July 2025, and Clark expects the floodgates to open once one is actually under construction.",
+  "why_it_matters": "It explains why cheap gas alone does not produce on-site power deals: the producer must value the uplift enough to negotiate it, satisfy its royalty owners and trust the buyer's credit. The congestion point also gives a separate reason for behind-the-meter supply in West Texas. Both guests advise clients on these deals, so their optimism about the size of the opportunity is not neutral, and they give no figure for the premium over Waha.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "demand-load-growth",
+    "project-finance-development",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Bryan Clark",
+      "role": "Partner; previously handled midstream deals at Pioneer Natural Resources for 12 years",
+      "org": "Bracewell"
+    },
+    {
+      "name": "Jared Berg",
+      "role": "Partner, energy infrastructure law",
+      "org": "Bracewell"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:17",
+      "title": "Where Permian power demand comes from",
+      "summary": "Oil field electrification and data centers strain generation supply while new high-voltage lines are years away."
+    },
+    {
+      "at": "00:04:24",
+      "title": "Associated gas and prices below zero",
+      "summary": "Growing gas output meets limited pipeline capacity, which pushes local hub prices down."
+    },
+    {
+      "at": "00:07:02",
+      "title": "Electric frac fleets and mobile generation",
+      "summary": "Producers prefer the grid but use truck-mounted generators while they wait to connect."
+    },
+    {
+      "at": "00:09:19",
+      "title": "Structuring gas sales above Waha",
+      "summary": "Long-term firm sales to co-located generation could earn a premium and supply power back to producers."
+    },
+    {
+      "at": "00:12:41",
+      "title": "The producer's view and royalty terms",
+      "summary": "Gas is a small part of revenue, and lease royalty provisions shape which deals are possible."
+    },
+    {
+      "at": "00:17:17",
+      "title": "What changes with a grid connection",
+      "summary": "Behind-the-meter supply avoids congestion charges; a grid link adds the option to switch or sell."
+    },
+    {
+      "at": "00:23:51",
+      "title": "What holds projects back",
+      "summary": "Credit, unproven economics, coordination and turbine supply slow projects more than regulation does."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Permian power demand is rising from oil field electrification as well as data centers, because upstream and midstream operators are replacing diesel and field gas generation with grid electricity.",
+      "kind": "fact",
+      "speaker": "Jared Berg",
+      "at": "00:02:17",
+      "quote": "are increasingly turning to electricity rather than diesel generators or in-field gas",
+      "concepts": [
+        "Oil and Gas Electrification",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Permian oil wells produce more associated gas as they age, more so in the Delaware than in the Midland sub-basin, so gas supply keeps growing while pipeline takeaway capacity is short.",
+      "kind": "mechanism",
+      "speaker": "Bryan Clark",
+      "at": "00:04:24",
+      "quote": "as you produce oil over time, you also end up producing more gas",
+      "concepts": [
+        "Associated Natural Gas",
+        "Gas-to-Oil Ratio",
+        "Takeaway Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When Permian pipelines fill, prices at local hubs such as Waha fall and at times go below zero, which means producers pay others to take their gas.",
+      "kind": "mechanism",
+      "speaker": "Bryan Clark",
+      "at": "00:04:24",
+      "quote": "producers are paying others to take gas off of their hands",
+      "concepts": [
+        "Negative Gas Price",
+        "Takeaway Capacity",
+        "Natural Gas Basis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid connection for Permian producers used to take six to nine months; Clark now hears anecdotes of 18 to 36 months or longer, which pushes them toward mobile gas generators even though grid power is cheaper and more reliable.",
+      "kind": "fact",
+      "speaker": "Bryan Clark",
+      "at": "00:08:14",
+      "quote": "Now you're hearing anecdotal stories of 18 to 36 or even longer than 36 months",
+      "concepts": [
+        "Large Load Interconnection",
+        "Oil and Gas Electrification",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oil leases with time limits push Permian producers to pay for mobile generators instead of waiting for the grid, because late production can cost them the lease.",
+      "kind": "mechanism",
+      "speaker": "Bryan Clark",
+      "at": "00:08:14",
+      "quote": "they also have leases that are time limited to get production going",
+      "concepts": [
+        "Oil and Gas Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The structure being negotiated in West Texas is a large gas plant near associated gas supply, co-located with a data center that buys behind the meter, with long-term gas contracts priced at a premium to Waha and an option for producers to take some of the power.",
+      "kind": "mechanism",
+      "speaker": "Jared Berg",
+      "at": "00:10:33",
+      "quote": "secure long-term contracts for that supply of natural gas at a price that's at a premium to Waha",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Co-Location",
+        "Associated Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A Permian producer can earn more than the Waha price from in-basin generation because it sells a firm, long-term commitment; Berg describes this as more an uplift than a hedge.",
+      "kind": "mechanism",
+      "speaker": "Jared Berg",
+      "at": "00:12:41",
+      "quote": "because you are selling a firm commitment to a generation resource in basin",
+      "concepts": [
+        "Associated Natural Gas",
+        "Natural Gas Basis"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oil brings 90 to 95% of a Permian producer's revenue, so many producers sell gas at an index price, even a negative one, rather than spend effort negotiating a premium.",
+      "kind": "number",
+      "speaker": "Bryan Clark",
+      "at": "00:12:41",
+      "quote": "90 to 95% of your revenue is going to come from the oil you produce",
+      "concepts": [
+        "Associated Natural Gas",
+        "Negative Gas Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lease royalty terms constrain gas-for-power deals: older leases pay a share of proceeds, while some newer ones require proceeds or market value, whichever is higher, so an arrangement that mispays royalty owners could put the lease at risk.",
+      "kind": "mechanism",
+      "speaker": "Bryan Clark",
+      "at": "00:14:49",
+      "quote": "you have to pay us proceeds or market, whichever is higher",
+      "concepts": [
+        "Royalty Interest",
+        "Tolling Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI data centers care more about speed to power than power cost; Berg has heard that energy is about 20% or less of a data center's overall capital outlay.",
+      "kind": "opinion",
+      "speaker": "Jared Berg",
+      "at": "00:18:24",
+      "quote": "they're more focused on speed to power, not necessarily power cost",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Congestion charges are a significant part of West Texas power bills because imported electricity moves against the predominant flow on the ERCOT grid; a load served behind the meter does not pay them.",
+      "kind": "mechanism",
+      "speaker": "Bryan Clark",
+      "at": "00:21:37",
+      "quote": "you're moving against that predominant flow, and therefore your transmission capacity is less",
+      "concepts": [
+        "Transmission Congestion",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Once a behind-the-meter site also has a grid connection, the user can choose the cheaper source by hour, for example grid power at night when congestion may be lower and its own generation by day.",
+      "kind": "mechanism",
+      "speaker": "Bryan Clark",
+      "at": "00:22:45",
+      "quote": "it could become an economic decision when to use a behind-the-meter resource versus using grid power",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Transmission Congestion",
+        "Retail Electric Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Weak developer credit slows Permian data center projects, because a gas producer committing long-term supply needs to know the buyer can pay, and many data center developers do not necessarily have strong credit.",
+      "kind": "mechanism",
+      "speaker": "Jared Berg",
+      "at": "00:26:07",
+      "quote": "a lot of these data center developers don't necessarily have strong credit",
+      "concepts": [
+        "Counterparty Credit Risk",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "There is no proven economic model for data centers with co-located gas generation at the scale now proposed, although one-off projects exist, and Berg had not seen many announced projects break ground by July 2025.",
+      "kind": "opinion",
+      "speaker": "Jared Berg",
+      "at": "00:26:07",
+      "quote": "There's not necessarily a proven model, economic model to make these things work on the scale",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Texas the regulatory issues for behind-the-meter gas projects are fairly clear, according to Clark, while the commercial terms among many parties are what still has to be sorted out.",
+      "kind": "opinion",
+      "speaker": "Bryan Clark",
+      "at": "00:27:16",
+      "quote": "the regulatory issues are fairly clear-cut and can be addressed easily",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy Transfer announced in February 2025 a sale of up to about 500,000 MMBtu/d to a data center developer for a behind-the-meter project, but no generation supplier had been announced, and Clark cites stories of five- to seven-year waits for gas turbines.",
+      "kind": "fact",
+      "speaker": "Bryan Clark",
+      "at": "00:28:33",
+      "quote": "you hear stories about five to seven years out to get a gas turbine",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Slot Reservation Agreement"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Time to connect oil field load to the grid, anecdotal",
+      "value": "18 to 36 or longer",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "Permian Basin",
+      "speaker": "Bryan Clark",
+      "at": "00:08:14"
+    },
+    {
+      "metric": "Time to connect oil field load to the grid, earlier norm",
+      "value": "6 to 9",
+      "unit": "months",
+      "as_of": null,
+      "region": "Permian Basin",
+      "speaker": "Bryan Clark",
+      "at": "00:08:14"
+    },
+    {
+      "metric": "Waha spot gas price, recent",
+      "value": "about 2",
+      "unit": "$/MMBtu",
+      "as_of": "2025-07",
+      "region": "Waha",
+      "speaker": "Chris Newman",
+      "at": "00:09:19"
+    },
+    {
+      "metric": "Waha forward price for next winter",
+      "value": "about 4",
+      "unit": "$/MMBtu",
+      "as_of": "2025-07",
+      "region": "Waha",
+      "speaker": "Chris Newman",
+      "at": "00:09:19"
+    },
+    {
+      "metric": "Share of a Permian producer's revenue that comes from oil",
+      "value": "90 to 95",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Permian Basin",
+      "speaker": "Bryan Clark",
+      "at": "00:12:41"
+    },
+    {
+      "metric": "Energy as a share of a data center's overall capital outlay, as Berg has heard",
+      "value": "20 or less",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Jared Berg",
+      "at": "00:17:17"
+    },
+    {
+      "metric": "Gas supply in Energy Transfer's announced data center deal",
+      "value": "about 0.5",
+      "unit": "Bcf/d",
+      "as_of": "2025-02",
+      "region": "Texas",
+      "speaker": "Bryan Clark",
+      "at": "00:28:33"
+    },
+    {
+      "metric": "Wait for a new gas turbine, anecdotal",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Bryan Clark",
+      "at": "00:28:33"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "By-product seller",
+      "explanation": "A producer whose gas is a by-product of oil values an easy outlet more than the best price. To win its supply, a buyer has to beat the convenience of selling at index, not just the index price.",
+      "speaker": "Bryan Clark",
+      "at": "00:13:49"
+    },
+    {
+      "name": "Two-way value from in-basin generation",
+      "explanation": "A power plant built beside the gas supply can pay the producer twice: a premium for firm gas and access to electricity for the producer's own operations. The data center's large demand is what supports building the plant at scale.",
+      "speaker": "Jared Berg",
+      "at": "00:11:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Once one Permian project with data center, gas supply and generation in place actually breaks ground, many parties across several industries will follow with their own.",
+      "speaker": "Bryan Clark",
+      "at": "00:30:35",
+      "quote": "I think at that point the floodgates are going to open",
+      "deadline": null
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Oil and Gas Electrification",
+    "Load Growth",
+    "Associated Natural Gas",
+    "Gas-to-Oil Ratio",
+    "Takeaway Capacity",
+    "Negative Gas Price",
+    "Natural Gas Basis",
+    "Large Load Interconnection",
+    "Behind-the-Meter Gas Generation",
+    "Behind-the-Meter Generation",
+    "Co-Location",
+    "Royalty Interest",
+    "Tolling Agreement",
+    "Speed to Power",
+    "Hyperscale Data Center",
+    "Transmission Congestion",
+    "Retail Electric Provider",
+    "Counterparty Credit Risk",
+    "Off-Grid Data Center",
+    "Slot Reservation Agreement"
+  ],
+  "new_concepts": [
+    {
+      "name": "Gas Turbine Lead Time",
+      "definition": "The wait between ordering a gas turbine and delivery, which limits how soon new gas-fired generation can be built.",
+      "aliases": [
+        "turbine backlog",
+        "gas turbine shortage"
+      ]
+    },
+    {
+      "name": "Electric Frac Fleet",
+      "definition": "Hydraulic fracturing equipment powered by electricity from the grid or mobile generators instead of diesel engines, which creates large and brief power needs at well sites.",
+      "aliases": [
+        "e-frac",
+        "EFRAC"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bryan Clark",
+      "kind": "person"
+    },
+    {
+      "name": "Jared Berg",
+      "kind": "person"
+    },
+    {
+      "name": "Bracewell",
+      "kind": "company"
+    },
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Waha Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Delaware Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Midland Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Transfer",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Natural Gas Intelligence",
+      "kind": "company"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How large is the premium over Waha that in-basin generators actually pay for firm associated gas?",
+    "How will royalty owners be paid when a producer swaps gas for electricity under a tolling arrangement?",
+    "Who provides credit support when the data center developer is not itself creditworthy?",
+    "How will the rules under Senate Bill 6 change the cost advantage of behind-the-meter supply in West Texas?",
+    "How much gas would these projects take away from the volumes that planned Permian pipelines count on?"
+  ]
+}

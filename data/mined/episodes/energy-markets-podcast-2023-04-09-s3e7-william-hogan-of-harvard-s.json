@@ -1,0 +1,542 @@
+{
+  "episode_id": "energy-markets-podcast-2023-04-09-s3e7-william-hogan-of-harvard-s",
+  "one_liner": "William Hogan, co-architect of the LMP market design, argues that locational pricing works for any mix of plant costs, that western utilities adopting it for renewables proves the point, and that capacity markets do not fit it.",
+  "summary": "Bryan Lee asks Harvard economist William Hogan, who designed the US wholesale market model with Scott Harvey, whether locational marginal pricing (LMP) can survive a grid full of zero-cost renewables. Hogan starts from first principles. Once a country chooses markets over monopoly, participants act on incentives, a system operator must balance the grid in real time, and location matters because the grid is not a copper plate. The real-time market therefore has to be designed first, since every forward decision looks ahead to it. Economic dispatch already produces a marginal cost at every location, and charging that price is the only efficient answer he knows. Financial transmission rights then let people hedge between locations. The critics' worry about zero marginal cost has a theoretical answer: the design says nothing about plant costs, and when renewables run short, demand sets the price and storage dampens swings. It also has an empirical one: western utilities that opposed regional operators joined an LMP-based imbalance market because of renewables, and PJM, New England, California and Texas all tried something else first and failed. The criticism he takes most seriously is a tradeoff argument, heard in Europe, that some real-time efficiency could be given up for liquidity or easier hedging, but he has not seen a case that was worth it. He is a capacity market skeptic. The missing money comes from price caps and weak scarcity pricing, and nobody can match generators to load years ahead. Regulators should hedge customers' delivered power instead, as New Jersey does. For climate policy he prefers a carbon tax to subsidies whose implied carbon prices vary widely. He is defending his own design, and no critic is on the program.",
+  "why_it_matters": "This is a clear, short statement of why US power markets settle on locational prices, from the person most identified with the design. It gives a test for reform proposals, which is to ask what participants are paid in real time and whether location is respected, and it moves the resource adequacy question from paying generators to hedging customers.",
+  "signal": 4,
+  "pillars": [
+    "wholesale-design",
+    "capacity-adequacy",
+    "regional-markets",
+    "environmental-markets",
+    "grid-fundamentals"
+  ],
+  "guests": [
+    {
+      "name": "William Hogan",
+      "role": "Raymond Plank Research Professor of Global Energy Policy",
+      "org": "Harvard Kennedy School"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "What LMP is",
+      "summary": "Everyone at one location faces the same price, and congestion makes prices differ between locations."
+    },
+    {
+      "at": "p0009",
+      "title": "Four facts that shape the design",
+      "summary": "Participants have discretion, a system operator is needed, the grid is not a copper plate and customers care about their own location."
+    },
+    {
+      "at": "p0012",
+      "title": "Real time comes first",
+      "summary": "Forward behavior follows real-time incentives, and economic dispatch already yields the right prices."
+    },
+    {
+      "at": "p0015",
+      "title": "Contract paths and transmission rights",
+      "summary": "Power flows over all parallel paths, so financial point-to-point rights replace physical paths."
+    },
+    {
+      "at": "p0021",
+      "title": "The zero marginal cost challenge",
+      "summary": "Lee puts the critics' case; Hogan answers with theory and with the western imbalance market."
+    },
+    {
+      "at": "p0032",
+      "title": "Three kinds of criticism",
+      "summary": "Confusion, incoherent alternatives and a serious but unproven tradeoff argument."
+    },
+    {
+      "at": "p0036",
+      "title": "Missing money and capacity markets",
+      "summary": "Hogan explains the theory behind capacity markets and why he does not believe in them."
+    },
+    {
+      "at": "p0051",
+      "title": "Hedge customers, not generators",
+      "summary": "New Jersey's rolling three-year auctions for delivered power are his model."
+    },
+    {
+      "at": "p0060",
+      "title": "Carbon tax over subsidies",
+      "summary": "Subsidies ignore location and imply very uneven carbon prices; a tax works through dispatch."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In an LMP market there is a separate price for each location on the grid, the same for everyone at that location, and differences between locations come mainly from congestion with a small effect from losses.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0005",
+      "quote": "for everybody at the location the same price applies to them",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An electricity market has to be designed from real time backward, because participants with discretion plan their day-ahead and long-term decisions around what they expect to be paid or charged in real time.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0012",
+      "quote": "So you have to design the real-time market first",
+      "concepts": [
+        "Real-Time Market",
+        "Day-Ahead Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When imbalances could be settled essentially for free, as US rules allowed for a short while, participants had every reason to run out of balance and rely on the free service.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0012",
+      "quote": "imbalances could be adjusted essentially for free, then everybody would be out of imbalance pretty fast",
+      "concepts": [
+        "Real-Time Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Security-constrained economic dispatch, which monopolies already used to choose the cheapest combination of plants, automatically produces a marginal cost at each location, so a market only has to charge and pay those prices.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0014",
+      "quote": "the economic dispatch produces automatically what are called marginal costs, or locational marginal costs, or locational marginal prices",
+      "concepts": [
+        "Security-Constrained Economic Dispatch",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power does not follow a contract path. It flows over every parallel path, so one transaction can reduce the transmission capacity left for a third party who has nothing to do with it.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0016",
+      "quote": "it flows according to the laws of physics through every parallel path",
+      "concepts": [
+        "Loop Flow",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A financial transmission right covers injection at one point and withdrawal at another in a financial sense, without naming a physical path. A holder whose schedule matches the right is perfectly hedged, and under reasonable conditions the system operator carries no financial exposure from the rights.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0017",
+      "quote": "we're going to give you the right to inject at one point and take it out at another",
+      "concepts": [
+        "Financial Transmission Right",
+        "Revenue Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The LMP design does not depend on what plants cost to run, so a fleet of zero marginal cost renewables changes the resulting prices and quantities but not the design.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0025",
+      "quote": "there's nothing in the theory that depends on any of that cost structure story",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Short-Run Marginal Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Even a 100% renewable grid will sometimes be short of capacity, and in those hours the demand side sets the price under the same marginal principle. Prices stay at zero only in the fantasy case of unlimited free supply.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0026",
+      "quote": "the price will be set by the demand side, not by the supply side",
+      "concepts": [
+        "Price Responsive Demand",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage buys at low prices and sells at high ones, which pulls prices together and removes part of the volatility that variable renewables create.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0027",
+      "quote": "remove some of that volatility in the prices",
+      "concepts": [
+        "Energy Arbitrage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Western utilities that opposed joining a regional transmission organization joined the Energy Imbalance Market voluntarily because renewable growth required more coordination. It runs an economic dispatch 15 minutes ahead with locational marginal prices.",
+      "kind": "fact",
+      "speaker": "William Hogan",
+      "at": "p0028",
+      "quote": "the growth of renewables was going to require a lot more coordination across all of these regions",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM, New England, California and Texas each started with a different market design that failed, and all switched to bid-based economic dispatch with locational prices, while New York, the Midwest and SPP (when it became an RTO) began with it.",
+      "kind": "fact",
+      "speaker": "William Hogan",
+      "at": "p0029",
+      "quote": "PJM tried something else first. And it didn't work",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Security-Constrained Economic Dispatch",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The most coherent criticism of LMP is a tradeoff argument, heard in Europe, that less real-time efficiency could buy more liquidity or easier forward hedging. Hogan says he has not seen a case where the trade was worth it.",
+      "kind": "opinion",
+      "speaker": "William Hogan",
+      "at": "p0033",
+      "quote": "I haven't seen an argument where the tradeoff was worth it",
+      "concepts": [
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When Hogan worked with utilities in PJM before its market opened, he told them that a capacity market was inconsistent with the theory of the energy market and would not work, but was told that regulators wanted one. He expected it to collapse under its own weight.",
+      "kind": "fact",
+      "speaker": "William Hogan",
+      "at": "p0039",
+      "quote": "the capacity market is completely inconsistent with the theory of the case",
+      "concepts": [
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The missing money argument says that price caps, or a rule that sets price at the cost of the most expensive running plant, leave too little revenue to pay for generation. Hogan calls the second version a conceptual mistake, because price should reflect demand, scarcity and operating reserves.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0043",
+      "quote": "that doesn't generate enough money to pay for the investment in the generating plants",
+      "concepts": [
+        "Missing Money",
+        "Scarcity Pricing",
+        "Operating Reserve Demand Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Capacity markets assume that specific generators can be matched to specific load years ahead for a one-day-in-ten-years standard. Hogan argues that this cannot be done, since it cannot be done even in real time on a grid with complex flows.",
+      "kind": "opinion",
+      "speaker": "William Hogan",
+      "at": "p0050",
+      "quote": "how can we do this months and years ahead, as required by these capacity markets",
+      "concepts": [
+        "Capacity Market",
+        "One-Day-in-Ten-Years Criterion",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators worried about price spikes should require hedges for power delivered to customers and leave generators to make their own forward contracts, instead of securing capacity at the generator.",
+      "kind": "opinion",
+      "speaker": "William Hogan",
+      "at": "p0052",
+      "quote": "We should be focused on the customers, not the generators",
+      "concepts": [
+        "Resource Adequacy",
+        "Full-Requirements Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New Jersey's basic generation service buys fixed-price delivered power for small customers in annual auctions, each covering one-third of the load for three years. Hogan says it has worked for almost 20 years, though Lee notes that retail suppliers object to it.",
+      "kind": "mechanism",
+      "speaker": "William Hogan",
+      "at": "p0052",
+      "quote": "every year they have a new auction for delivered power at a fixed price for the next three years, and they do it for one-third of the load",
+      "concepts": [
+        "Basic Generation Service",
+        "Laddered Procurement",
+        "Full-Requirements Contract"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Price-responsive demand, where customers pay for what they take, is the right design. Demand response, where they are paid for what they did not take, is in Hogan's view full of problems.",
+      "kind": "opinion",
+      "speaker": "William Hogan",
+      "at": "p0059",
+      "quote": "as opposed to demand response where you pay them for what they",
+      "concepts": [
+        "Price Responsive Demand",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The carbon saved by one more megawatt-hour of renewable energy depends on location and time. Hogan recalls that PJM's five-minute marginal emission data differ by a factor of two or three at the extremes, so subsidies per megawatt-hour are an inefficient climate tool.",
+      "kind": "number",
+      "speaker": "William Hogan",
+      "at": "p0062",
+      "quote": "for the extremes, you know, it's probably a factor of two or three",
+      "concepts": [
+        "Carbon Price",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hogan recalls from the PJM market monitor's annual report that the carbon prices implied by state renewable certificate programs differ by a factor of about 50 from highest to lowest.",
+      "kind": "number",
+      "speaker": "William Hogan",
+      "at": "p0063",
+      "quote": "you get prices which differ by a factor of, I don’t know about 50 or something like that",
+      "concepts": [
+        "Implied Carbon Price",
+        "Renewable Energy Certificate",
+        "Social Cost of Carbon"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Carbon cap-and-trade programs that add price floors and ceilings, as in California, turn into carbon taxes by the back door. Hogan prefers an explicit tax because the right carbon price is better understood than the right number of permits.",
+      "kind": "opinion",
+      "speaker": "William Hogan",
+      "at": "p0069",
+      "quote": "coming in the backdoor and creating a carbon tax because what we're targeting is the price",
+      "concepts": [
+        "Cap-and-Invest",
+        "Carbon Price",
+        "Price Ceiling Unit",
+        "Auction Reserve Price"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "How far ahead the Energy Imbalance Market dispatch and prices are set",
+      "value": "15",
+      "unit": "minutes",
+      "as_of": "2023",
+      "region": "Western Interconnection",
+      "speaker": "William Hogan",
+      "at": "p0028"
+    },
+    {
+      "metric": "Contract length in New Jersey basic generation service, with one-third of load auctioned each year",
+      "value": "3",
+      "unit": "years",
+      "as_of": "2023",
+      "region": "New Jersey",
+      "speaker": "William Hogan",
+      "at": "p0052"
+    },
+    {
+      "metric": "Ratio between high and low marginal carbon savings from added renewable energy by location, as recalled",
+      "value": "2 to 3",
+      "unit": "times",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "William Hogan",
+      "at": "p0062"
+    },
+    {
+      "metric": "Ratio between highest and lowest carbon price implied by renewable certificate programs, as recalled",
+      "value": "about 50",
+      "unit": "times",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "William Hogan",
+      "at": "p0063"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Design backward from real time",
+      "explanation": "Whatever participants can earn or avoid at the last moment shapes every earlier contract. Fix the final settlement first, and day-ahead, monthly and investment decisions can build on it.",
+      "speaker": "William Hogan",
+      "at": "p0012"
+    },
+    {
+      "name": "The copper plate test",
+      "explanation": "Ask whether a policy works only if everyone sits at the same point on the grid. Single regional prices, generator-based capacity rules and flat renewable subsidies all fail that test, because location changes value.",
+      "speaker": "William Hogan",
+      "at": "p0009"
+    },
+    {
+      "name": "Hedge the delivered product",
+      "explanation": "What customers need is power at their own location at a known price. Requiring a hedge for that product lets suppliers find the mix of plants and contracts, without a regulator certifying each generator.",
+      "speaker": "William Hogan",
+      "at": "p0051"
+    },
+    {
+      "name": "Charge for the problem itself",
+      "explanation": "If emissions are the problem, put a price on emissions and let it flow through dispatch, investment and demand. Rewarding chosen solutions one by one gives uneven and often hidden prices for the same ton.",
+      "speaker": "William Hogan",
+      "at": "p0061"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether LMP fits a clean-energy grid",
+      "position": "The design is neutral to plant costs, and western experience shows that renewables increase the need for it.",
+      "against": "FERC Commissioner Mark Christie and the Tony Clark and Vince Duane paper, which call for re-examining LMP-based markets",
+      "speaker": "William Hogan",
+      "at": "p0029"
+    },
+    {
+      "topic": "Capacity markets",
+      "position": "They are inconsistent with the energy market design and try to solve a matching problem that nobody can solve.",
+      "against": "Regulators who believe a capacity market is needed for reliability",
+      "speaker": "William Hogan",
+      "at": "p0039"
+    },
+    {
+      "topic": "Paying for demand reduction",
+      "position": "Charge customers the price for what they use, and do not pay them for what they did not use.",
+      "against": "Demand response payments of the kind Lee links to former FERC chairman Jon Wellinghoff",
+      "speaker": "William Hogan",
+      "at": "p0059"
+    },
+    {
+      "topic": "State renewable subsidies",
+      "position": "A carbon tax is more efficient than subsidies that treat the grid as a copper plate.",
+      "against": "States that subsidize chosen resources inside a regional market",
+      "speaker": "William Hogan",
+      "at": "p0061"
+    }
+  ],
+  "concepts": [
+    "Locational Marginal Pricing",
+    "Security-Constrained Economic Dispatch",
+    "Real-Time Market",
+    "Day-Ahead Market",
+    "Transmission Congestion",
+    "Loop Flow",
+    "Financial Transmission Right",
+    "Revenue Adequacy",
+    "Short-Run Marginal Cost",
+    "Price Responsive Demand",
+    "Demand Response",
+    "Scarcity Pricing",
+    "Operating Reserve Demand Curve",
+    "Energy Arbitrage",
+    "Regional Transmission Organization",
+    "Capacity Market",
+    "Missing Money",
+    "One-Day-in-Ten-Years Criterion",
+    "Resource Adequacy",
+    "Full-Requirements Contract",
+    "Basic Generation Service",
+    "Laddered Procurement",
+    "Carbon Price",
+    "Cap-and-Invest",
+    "Social Cost of Carbon",
+    "Implied Carbon Price",
+    "Renewable Energy Certificate"
+  ],
+  "new_concepts": [
+    {
+      "name": "Copper Plate Assumption",
+      "definition": "The simplification that all generators and loads sit at one point with unlimited transmission between them. It ignores congestion and location, so prices and capacity rules based on it can mislead.",
+      "aliases": [
+        "copper plate",
+        "copper-plate model"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "William Hogan",
+      "kind": "person"
+    },
+    {
+      "name": "Scott Harvey",
+      "kind": "person"
+    },
+    {
+      "name": "Mark Christie",
+      "kind": "person"
+    },
+    {
+      "name": "Bryan Lee",
+      "kind": "person"
+    },
+    {
+      "name": "Harvard Kennedy School",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Imbalance Market",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Enron",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Hogan and Harvey paper defending locational marginal pricing (October 2022)",
+      "author": "William Hogan and Scott Harvey",
+      "at": "p0021"
+    },
+    {
+      "kind": "paper",
+      "title": "Stretched to the Breaking Point",
+      "author": "Tony Clark and Vince Duane",
+      "at": "p0021"
+    },
+    {
+      "kind": "other",
+      "title": "Concurring opinion in FERC docket AD21-10, Modernizing Wholesale Electricity Market Design",
+      "author": "Mark Christie",
+      "at": "p0021"
+    },
+    {
+      "kind": "report",
+      "title": "PJM market monitor annual report, table of implied social cost of carbon by state program",
+      "author": "PJM market monitor",
+      "at": "p0063"
+    }
+  ],
+  "open_questions": [
+    "How would investment be paid for in a grid where many hours clear at zero? Hogan treats this as a separate question and points to scarcity pricing and hedging without working it through.",
+    "How large would demand response to price have to be before it can set prices reliably in scarce hours?",
+    "Would mandatory hedging of delivered power deliver enough new capacity in time when load grows quickly?",
+    "What would the strongest European tradeoff argument look like with numbers for lost real-time efficiency and gained liquidity?"
+  ]
+}

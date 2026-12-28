@@ -1,0 +1,320 @@
+{
+  "episode_id": "interchange-recharged-2025-11-18-energy-policy-technology-and-utility-challenges",
+  "one_liner": "Three short vendor and developer interviews from the RE+ 2025 trade show: AES says over 90% of its pipeline is safe-harbored, Simple Thread links missing grid data to upgrade cost surprises, and Shoals stresses wiring failures.",
+  "summary": "Sylvia Leyva Martinez of Wood Mackenzie records three short talks at the RE+ 2025 solar show. Angela Amos of AES Clean Energy presents policy change as normal business. She says over 90% of the company's pipeline is already safe-harbored because of supplier choices made years earlier, and that fewer incentives may mean fewer projects across the industry but probably better ones. She also promotes Maximo, an AES robot that helps crews install panels, and says pairing solar with storage is how AES delivers firm power. Inalvis Alvarez Fernandez of the software firm Simple Thread offers the most specific argument. Developers cannot see the assumptions utilities use, so they enter the interconnection queue with their own, and the upgrade bill then comes back far above budget. Better screening before a request, with a live view of which queued projects are likely to be built, could reduce dropouts. She calls software the biggest problem in the energy transition: utility planning tools are often old, newer ones are closed, and automation earns trust when users can examine the models. Her company sells such a tool. Lindsey Williams of Shoals, which makes electrical parts for solar plants, says customers are putting heavy weight on domestic content while Treasury guidance is unsettled. She argues that wiring and connectors are a small share of project cost but cause most failures, and that solar and batteries remain cheapest and fastest to build even without incentives. She advises developers to bring suppliers in earlier. No guest is challenged on these claims, and little data is offered.",
+  "why_it_matters": "The useful part is the account of why interconnection estimates miss: developer and utility study the same point with different assumptions. The rest shows how suppliers and one large developer were presenting themselves in autumn 2025. Every guest speaks for a company with a product or pipeline to promote, so the figures are company statements and none was tested on air.",
+  "signal": 2,
+  "pillars": [
+    "project-finance-development",
+    "transmission-interconnection",
+    "federal-policy-tax",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Angela Amos",
+      "role": "Director of Commercial Strategy and Innovation",
+      "org": "AES Clean Energy"
+    },
+    {
+      "name": "Inalvis Alvarez Fernandez",
+      "role": "Senior Energy Technology Engineer",
+      "org": "Simple Thread"
+    },
+    {
+      "name": "Lindsey Williams",
+      "role": "VP of Marketing and Communications",
+      "org": "Shoals Technologies Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:05",
+      "title": "AES: policy change as routine",
+      "summary": "Amos describes safe harboring, supplier relations and a mix of technologies as protection against policy swings."
+    },
+    {
+      "at": "00:06:47",
+      "title": "Maximo and construction",
+      "summary": "AES promotes a robot that works with crews to install solar panels, for safety and cost."
+    },
+    {
+      "at": "00:13:12",
+      "title": "Simple Thread: data and automation",
+      "summary": "Alvarez Fernandez moves from grid research at EPRI to software for interconnection."
+    },
+    {
+      "at": "00:20:29",
+      "title": "Why interconnection estimates miss",
+      "summary": "Different assumptions between developers and utilities lead to upgrade costs far above budget and to dropouts."
+    },
+    {
+      "at": "00:26:43",
+      "title": "Shoals: domestic content and reliability",
+      "summary": "Williams links tax guidance to demand for US-made parts and argues that wiring deserves more attention."
+    },
+    {
+      "at": "00:35:23",
+      "title": "Advice to developers",
+      "summary": "Bring suppliers into project planning earlier, including on construction-start rules."
+    }
+  ],
+  "claims": [
+    {
+      "text": "AES says over 90% of its clean energy pipeline was already safe-harbored by autumn 2025, which it credits to supplier relationships built years earlier and not to a late rush.",
+      "kind": "number",
+      "speaker": "Angela Amos",
+      "at": "00:02:18",
+      "quote": "over 90% of our pipeline is already safe harbored",
+      "concepts": [
+        "Safe-Harbored Pipeline",
+        "Beginning of Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Amos expects that as certain US incentives go away there may be fewer projects across the industry but that those built will probably be of higher quality, which she says suits AES.",
+      "kind": "forecast",
+      "speaker": "Angela Amos",
+      "at": "00:05:43",
+      "quote": "there may be fewer product projects built across the industry, but those projects are likely to be higher quality",
+      "concepts": [
+        "Investment Tax Credit",
+        "Development Pipeline"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Large load customers of AES put time to power and reliability first, while its retail utility customers also care most that the lights stay on.",
+      "kind": "fact",
+      "speaker": "Angela Amos",
+      "at": "00:02:18",
+      "quote": "They focus on time to power, they have uh certain reliability needs",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The easiest project sites are largely taken, Amos says, so building is moving to harder places with more extreme working conditions, which is part of the case for installation robots such as AES's Maximo.",
+      "kind": "opinion",
+      "speaker": "Angela Amos",
+      "at": "00:07:53",
+      "quote": "A lot of the low-hanging fruit in terms of project build-out is already accounted for",
+      "concepts": [
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnection cost estimates miss because developers and utilities study the same connection with different assumptions, so the network upgrades that utilities require usually come in far over the developer's budget.",
+      "kind": "mechanism",
+      "speaker": "Inalvis Alvarez Fernandez",
+      "at": "00:23:34",
+      "quote": "usually those network upgrades are way off budget because the assumptions that the developer has are completely different",
+      "concepts": [
+        "Network Upgrade",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar developers cannot get a utility's view of available grid capacity on request, so they must run their own studies under several scenarios before choosing where to connect.",
+      "kind": "mechanism",
+      "speaker": "Inalvis Alvarez Fernandez",
+      "at": "00:22:32",
+      "quote": "They don't have that information. So the industry is very siloed",
+      "concepts": [
+        "Point of Interconnection",
+        "Interconnection Queue",
+        "Power Flow Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Screening a connection point against the queued projects most likely to be built, before filing, could let developers drop weak projects earlier and so reduce queue dropouts. Simple Thread sells a tool for this and presents the effect as a hope.",
+      "kind": "mechanism",
+      "speaker": "Inalvis Alvarez Fernandez",
+      "at": "00:24:36",
+      "quote": "you're also looking at maybe even diminishing the Q dropouts",
+      "concepts": [
+        "Interconnection Queue",
+        "Project Realization",
+        "Point of Interconnection"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The biggest problem in the energy transition is a software problem, Alvarez Fernandez argues: the tools that utilities and grid planners use are often outdated, difficult to use and hard to integrate. Her employer sells such software.",
+      "kind": "opinion",
+      "speaker": "Inalvis Alvarez Fernandez",
+      "at": "00:18:21",
+      "quote": "in the energy transition is a software problem",
+      "concepts": [
+        "Power Flow Model"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "New grid software is often as closed as the utilities that use it, which makes it hard to trust. Alvarez Fernandez argues that automated studies should let users inspect the models and results.",
+      "kind": "opinion",
+      "speaker": "Inalvis Alvarez Fernandez",
+      "at": "00:19:22",
+      "quote": "it's hard to trust new technology when you can't see under the hood",
+      "concepts": [
+        "Power Flow Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shoals says many of its US customers were putting extra weight on domestic content in autumn 2025 because of uncertainty over Treasury guidance. Shoals manufactures in Tennessee and gains from that demand.",
+      "kind": "fact",
+      "speaker": "Lindsey Williams",
+      "at": "00:27:44",
+      "quote": "a lot of our customers are over-emphasizing the domestic content parts of their of their business",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most failures at solar plants occur in the electrical balance of system, such as connectors, although it is a very small part of project cost and is often chosen last. This is a claim by Shoals, which sells these parts.",
+      "kind": "opinion",
+      "speaker": "Lindsey Williams",
+      "at": "00:31:12",
+      "quote": "that's where most of the failures are on solar systems, right? You see connector problems constantly",
+      "concepts": [
+        "Electrical Balance of System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Solar and batteries would still be the cheapest and fastest US power to build without any incentives, Williams says, so growing data center demand leaves no real alternative. She offers no figures.",
+      "kind": "opinion",
+      "speaker": "Lindsey Williams",
+      "at": "00:33:19",
+      "quote": "even if you take all the incentives out for the developers, for the EPCs, for the customers, we are still the lowest levelized cost of electricity",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of AES clean energy pipeline already safe-harbored",
+      "value": "over 90",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Angela Amos",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Design test life of Shoals' BLA wiring product",
+      "value": "up to 35",
+      "unit": "years",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Lindsey Williams",
+      "at": "00:29:56"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Same point, different assumptions",
+      "explanation": "When two parties model one asset without sharing inputs, their results differ and the upgrade cost comes as a surprise. Testing the project against the latest published model and the projects likely to be built, before filing, gives an earlier and more realistic view of that cost.",
+      "speaker": "Inalvis Alvarez Fernandez",
+      "at": "00:23:34"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Attention to wiring in solar design",
+      "position": "Electrical balance of system is one of the four major components of a plant and should not be treated as a minor line item.",
+      "against": "Contractors and developers who choose inverters, trackers and panels first and treat wiring as an afterthought",
+      "speaker": "Lindsey Williams",
+      "at": "00:31:12"
+    }
+  ],
+  "concepts": [
+    "Safe-Harbored Pipeline",
+    "Beginning of Construction",
+    "Development Pipeline",
+    "Investment Tax Credit",
+    "Speed to Power",
+    "Network Upgrade",
+    "Interconnection Queue",
+    "Point of Interconnection",
+    "Power Flow Model",
+    "Project Realization",
+    "Domestic Content Bonus",
+    "Prohibited Foreign Entity",
+    "Levelized Cost of Energy",
+    "Data Center",
+    "Hybrid Power Plant",
+    "Electrical Balance of System"
+  ],
+  "new_concepts": [
+    {
+      "name": "Electrical Balance of System",
+      "definition": "The wiring, connectors, combiners and related electrical parts that carry power from solar panels or batteries to the inverter, apart from the panels, trackers and inverters themselves.",
+      "aliases": [
+        "EBOS",
+        "eBOS"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "AES Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Simple Thread",
+      "kind": "company"
+    },
+    {
+      "name": "Shoals Technologies Group",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Angela Amos",
+      "kind": "person"
+    },
+    {
+      "name": "Inalvis Alvarez Fernandez",
+      "kind": "person"
+    },
+    {
+      "name": "Lindsey Williams",
+      "kind": "person"
+    },
+    {
+      "name": "Sylvia Leyva Martinez",
+      "kind": "person"
+    },
+    {
+      "name": "RE+ 2025",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How far do developers' own upgrade estimates differ from utilities' final figures, and does early screening narrow the gap?",
+    "Would utilities share queue and capacity assumptions if regulators asked them to?",
+    "What independent failure data exists for wiring and connectors compared with inverters and trackers?"
+  ]
+}

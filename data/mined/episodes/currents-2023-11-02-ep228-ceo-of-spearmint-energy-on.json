@@ -1,0 +1,474 @@
+{
+  "episode_id": "currents-2023-11-02-ep228-ceo-of-spearmint-energy-on",
+  "one_liner": "Spearmint Energy's CEO treats batteries as a trading asset like a grain silo, and says long-term offtake, not capital, is the missing piece, so private credit and transferable tax credits will finance merchant storage.",
+  "summary": "Todd Alexander of the law firm Norton Rose Fulbright interviews Andrew Waranch, a power trader who co-founded the battery developer Spearmint Energy. Waranch says battery prices fell over 90% between 2010 and 2019, which gave power the storage that traders of grain and oil always had. He expects batteries to hurt gas peakers, because they store surplus wind and solar and deliver it in the morning and evening ramps, when supply cannot rise fast enough. On financing, he chose private credit over banks for a $200 million facility backed by projects in ERCOT. Banks were perhaps cheaper but less flexible, and he expects private credit to win wherever revenue is partly merchant. Debt and equity are plentiful; what is missing is offtake of five to ten years. He doubts that banks will fill the gap, because most battery revenue comes from ancillary services, which their trading desks do not trade. Tax equity, by contrast, has adapted. Large investors did not know how to treat storage, so developers turned to hybrid structures that combine tax equity with the sale of tax credits, and demand from buyers now exceeds supply. ERCOT is attractive because it has price spikes, small sites and quicker connection, while California is mature and other regions suit projects for later in the decade. Alexander asks the hard question twice: will batteries not flatten the very peaks they live on? Waranch answers that solar will grow faster than storage can offset, so the evening ramp gets worse before it gets better. He adds that deals still need 10 to 14 service providers, and that about two thirds of industry projects fail for engineering, environmental or revenue reasons.",
+  "why_it_matters": "It is a clear record of how merchant battery finance looked in late 2023, one year after the Inflation Reduction Act: private credit in, banks out, hybrid tax equity just starting. The key assumption, that solar growth would keep the ERCOT evening peak ahead of storage, can now be tested against what happened. Waranch was financing his own projects and placing their tax credits at the time, so his account of demand is that of a seller.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "federal-policy-tax",
+    "trading-risk",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Andrew Waranch",
+      "role": "CEO and co-founder",
+      "org": "Spearmint Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:04",
+      "title": "Why a trader went into batteries",
+      "summary": "A fall in prices of over 90% gave the power market its first real storage."
+    },
+    {
+      "at": "00:02:33",
+      "title": "Effect on peakers and ramps",
+      "summary": "Batteries move surplus wind and solar into the steep morning and evening ramps."
+    },
+    {
+      "at": "00:05:40",
+      "title": "Private credit over banks",
+      "summary": "Flexibility mattered more than price for a developer with many projects moving to construction."
+    },
+    {
+      "at": "00:07:49",
+      "title": "Offtake is the missing piece",
+      "summary": "Banks do not trade ancillary services, so they cannot hedge the main source of battery revenue."
+    },
+    {
+      "at": "00:10:01",
+      "title": "Tax equity learns storage",
+      "summary": "Hybrid structures and tax credit sales grew quickly in the second half of 2023."
+    },
+    {
+      "at": "00:13:31",
+      "title": "Which markets",
+      "summary": "ERCOT leads new development, California is mature, and other regions are for later in the decade."
+    },
+    {
+      "at": "00:16:48",
+      "title": "Will batteries kill their own peak?",
+      "summary": "Waranch argues that solar growth keeps the evening ramp ahead of storage."
+    },
+    {
+      "at": "00:19:02",
+      "title": "What the IRA changed",
+      "summary": "Stacked bonus credits may reach 50%, but each deal needs many advisers."
+    },
+    {
+      "at": "00:25:33",
+      "title": "Project failure and yield",
+      "summary": "About two thirds of industry projects fail; Spearmint aims to complete two thirds."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Battery prices fell over 90% between 2010 and 2019, which Waranch gives as the reason that storage went from almost never being chosen in power market models to being economic.",
+      "kind": "number",
+      "speaker": "Andrew Waranch",
+      "at": "00:01:09",
+      "quote": "Between 2010 and 2019, prices dropped over 90%, making batteries really economic",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries do for power what silos do for grain and tanks do for oil: they let a trader store surplus and sell in shortage, which power markets could not do before.",
+      "kind": "mechanism",
+      "speaker": "Andrew Waranch",
+      "at": "00:01:09",
+      "quote": "they always have a storage component, which is the ability to balance supply and demand",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Waranch expects battery storage to be very damaging to short-duration plants such as simple-cycle gas peakers, because batteries respond faster in the hours when wind and solar are changing.",
+      "kind": "forecast",
+      "speaker": "Andrew Waranch",
+      "at": "00:02:33",
+      "quote": "tremendously detrimental to other short duration power plants, such as simple cycle gas peakers",
+      "concepts": [
+        "Peaking Power Plant",
+        "Battery Energy Storage System",
+        "Net Load Ramp"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries earn most in the morning and evening ramps, when demand rises faster than supply can follow; in ERCOT in August 2023 this showed up as extreme prices in the hours ending 19 to 21.",
+      "kind": "mechanism",
+      "speaker": "Andrew Waranch",
+      "at": "00:03:36",
+      "quote": "in the evening ramp, when the sun is going down, but before wind is uh sort of picking up, you have a real shortage",
+      "concepts": [
+        "Net Load Ramp",
+        "Scarcity Pricing",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spearmint chose private credit over banks for its $200 million facility: bank pricing was perhaps better, but private lenders gave the flexibility a developer needs to move projects one by one into construction financing.",
+      "kind": "mechanism",
+      "speaker": "Andrew Waranch",
+      "at": "00:06:47",
+      "quote": "The banks had better pricing, perhaps, but they didn't allow the flexibility",
+      "concepts": [
+        "Private Credit",
+        "Notice to Proceed",
+        "Construction Loan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Private credit suits battery projects with part contracted and part merchant revenue, while banks stay competitive for letters of credit on fully contracted assets.",
+      "kind": "opinion",
+      "speaker": "Andrew Waranch",
+      "at": "00:07:49",
+      "quote": "Any project with a sort of intermediate cash flow from part contracted part merchant, I think private credit will be the solution",
+      "concepts": [
+        "Private Credit",
+        "Merchant Storage",
+        "Letter of Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In late 2023 debt and equity for batteries were plentiful, and what was missing was offtake: hedges or tolls of five to ten years.",
+      "kind": "opinion",
+      "speaker": "Andrew Waranch",
+      "at": "00:07:49",
+      "quote": "providing long-term hedges, tolls, five to ten years, that's what's missing",
+      "concepts": [
+        "Battery Toll",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Banks cannot properly hedge a battery because its main revenue for many projects is ancillary services, which their desks do not trade; at best they offer a top-bottom swap or a partial revenue floor.",
+      "kind": "mechanism",
+      "speaker": "Andrew Waranch",
+      "at": "00:08:53",
+      "quote": "the primary revenue source for many batteries is ancillary services",
+      "concepts": [
+        "Ancillary Service",
+        "Top-Bottom Swap",
+        "Floor and Revenue Share"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large tax equity investors did not know how to treat battery storage in early 2023, which pushed storage developers toward hybrid structures that rely on selling the tax credits.",
+      "kind": "fact",
+      "speaker": "Andrew Waranch",
+      "at": "00:10:01",
+      "quote": "The existing tax equity players, the large incumbents, they really didn't know what to do with battery energy storage",
+      "concepts": [
+        "Tax Equity",
+        "Hybrid Tax Equity Transfer",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Merchant battery projects may qualify for a higher fair market value, and so a larger tax credit, because their revenue forecasts are higher; Waranch sees lenders or equity, not tax equity, as the limit on going fully merchant.",
+      "kind": "mechanism",
+      "speaker": "Andrew Waranch",
+      "at": "00:11:19",
+      "quote": "may actually be able to qualify with a higher fair market value based off that merchant revenue forecast",
+      "concepts": [
+        "Basis Step-Up",
+        "Merchant Storage",
+        "Tax Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT attracts batteries because it has no capacity mechanism and pays through volatility, price spikes and ancillary services, and because sites are small and interconnection is quicker than elsewhere.",
+      "kind": "mechanism",
+      "speaker": "Andrew Waranch",
+      "at": "00:13:31",
+      "quote": "The the design of the market without a capacity mechanism based off of volatility",
+      "concepts": [
+        "Energy-Only Market",
+        "Operating Reserve Demand Curve",
+        "Ancillary Service",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spearmint's Revolution battery in West Texas, 150 MW for two hours, needs less than 10 acres, which makes storage easier, faster and cheaper to permit than solar.",
+      "kind": "number",
+      "speaker": "Andrew Waranch",
+      "at": "00:13:31",
+      "quote": "150 megawatt two hour or about 300 uh plus megawatt-hours in West Texas",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Waranch argues that batteries will not destroy their own margins in ERCOT, because solar grows fast enough to make the evening ramp impossible to match even with more storage. This is the assumption his business rests on.",
+      "kind": "forecast",
+      "speaker": "Andrew Waranch",
+      "at": "00:18:00",
+      "quote": "the solar will continue to grow at a rate that it makes that evening ramp impossible to match",
+      "concepts": [
+        "Battery Cannibalization",
+        "Net Load Ramp",
+        "Duck Curve"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "With the energy community and domestic content bonuses, a storage project's investment tax credit can rise from 30% to 40% or perhaps 50% of cost; Waranch expects domestic content to be easier to meet by 2026.",
+      "kind": "fact",
+      "speaker": "Andrew Waranch",
+      "at": "00:20:03",
+      "quote": "now you're at not the 30%, not the 40%, but perhaps the 50% credit region",
+      "concepts": [
+        "Investment Tax Credit",
+        "Energy Community Bonus",
+        "Domestic Content Bonus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A single tax equity deal for storage commonly involves 10 to 14 outside service providers, from appraisers to insurers, which favors sophisticated developers until the structures become standard.",
+      "kind": "fact",
+      "speaker": "Andrew Waranch",
+      "at": "00:21:11",
+      "quote": "it's not uncommon to have 10, 12, even 14 service providers in a deal",
+      "concepts": [
+        "Tax Equity",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hourly matching rules for green hydrogen or green data centers would create new demand for batteries, because buyers would need clean power at dawn and dusk, between wind at night and solar by day.",
+      "kind": "mechanism",
+      "speaker": "Andrew Waranch",
+      "at": "00:24:33",
+      "quote": "it's really that sort of dawn and dusk period where you'll need to pair it or match it with a battery",
+      "concepts": [
+        "Hourly Matching",
+        "Battery Energy Storage System",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Waranch says most developers lose about a third of projects to engineering or environmental problems and a third to weak revenue; Spearmint aims to complete about two thirds by screening for revenue first.",
+      "kind": "number",
+      "speaker": "Andrew Waranch",
+      "at": "00:26:36",
+      "quote": "Most firms find about a third of their projects fail for some engineering or environmental reason",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Fall in battery prices, 2010 to 2019",
+      "value": "over 90",
+      "unit": "percent",
+      "as_of": "2019",
+      "region": null,
+      "speaker": "Andrew Waranch",
+      "at": "00:01:09"
+    },
+    {
+      "metric": "Spearmint private credit facility for ERCOT batteries",
+      "value": "200",
+      "unit": "million $",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Todd Alexander",
+      "at": "00:05:40"
+    },
+    {
+      "metric": "Length of offtake that the storage market lacks",
+      "value": "five to ten",
+      "unit": "years",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Andrew Waranch",
+      "at": "00:07:49"
+    },
+    {
+      "metric": "Power of the Revolution battery, two-hour duration",
+      "value": "150",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "West Texas",
+      "speaker": "Andrew Waranch",
+      "at": "00:13:31"
+    },
+    {
+      "metric": "Service providers in a storage tax equity deal",
+      "value": "10 to 14",
+      "unit": "firms",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Andrew Waranch",
+      "at": "00:21:11"
+    },
+    {
+      "metric": "Spearmint's target share of projects completed",
+      "value": "two-thirds, maybe 70%",
+      "unit": "share of projects",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Andrew Waranch",
+      "at": "00:26:36"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The electron silo",
+      "explanation": "Think of a battery as a trader's storage tank and not as a generator. Its value comes from how often and how sharply scarcity appears, so the owner needs trading skill as much as construction skill.",
+      "speaker": "Andrew Waranch",
+      "at": "00:04:39"
+    },
+    {
+      "name": "Find the scarce ingredient",
+      "explanation": "In a hot market list every input a deal needs: equipment, debt, equity, tax credits, offtake. The one in short supply sets the terms, and here it was a counterparty willing to take price risk for years.",
+      "speaker": "Andrew Waranch",
+      "at": "00:07:49"
+    },
+    {
+      "name": "Worse before better",
+      "explanation": "When the cause of a problem grows faster than its cure, more of the cure does not end the opportunity. The idea holds only as long as the growth rates stay in that order, so watch both.",
+      "speaker": "Andrew Waranch",
+      "at": "00:18:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Some 30 to 50 storage tax equity deals using hybrid structures will be announced by the end of 2023.",
+      "speaker": "Andrew Waranch",
+      "at": "00:11:19",
+      "quote": "There's probably 30, 40, 50 deals that will be announced by the end of the year",
+      "deadline": "2023-12-31"
+    },
+    {
+      "text": "The US tax credit transfer market will double in 2023 and again in 2024, and keep growing.",
+      "speaker": "Andrew Waranch",
+      "at": "00:10:01",
+      "quote": "tax credit, tax transfer market double this year, next year, and continue to grow",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "In ERCOT, solar growth will keep the evening ramp ahead of storage even as storage volume grows.",
+      "speaker": "Andrew Waranch",
+      "at": "00:18:00",
+      "quote": "it makes that evening ramp impossible to match, even with the growing volume of storage",
+      "deadline": null
+    },
+    {
+      "text": "The market will need 18 to 24 months from late 2023 to master hybrid tax equity structures with transferability.",
+      "speaker": "Andrew Waranch",
+      "at": "00:27:43",
+      "quote": "it will take 18 to 24 months for the space to really get their hands around",
+      "deadline": "2025-11"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether batteries will erode their own profits",
+      "position": "No, as long as solar keeps growing, because it steepens the evening ramp faster than storage can flatten it.",
+      "against": "The concern, raised by host Todd Alexander, that displacing peakers removes the price peaks that merchant batteries need",
+      "speaker": "Andrew Waranch",
+      "at": "00:18:00"
+    },
+    {
+      "topic": "Whether banks will become competitive as storage matures",
+      "position": "He does not see it happening, since banks do not trade the ancillary services that make up much of battery revenue.",
+      "against": "Todd Alexander's suggestion that standard offtake contracts will bring commercial banks back",
+      "speaker": "Andrew Waranch",
+      "at": "00:08:53"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Merchant Storage",
+    "Battery Toll",
+    "Battery Cannibalization",
+    "Storage Duration",
+    "Energy Arbitrage",
+    "Ancillary Service",
+    "Top-Bottom Swap",
+    "Floor and Revenue Share",
+    "Net Load Ramp",
+    "Duck Curve",
+    "Scarcity Pricing",
+    "Operating Reserve Demand Curve",
+    "Energy-Only Market",
+    "Peaking Power Plant",
+    "Private Credit",
+    "Construction Loan",
+    "Notice to Proceed",
+    "Letter of Credit",
+    "Tax Equity",
+    "Hybrid Tax Equity Transfer",
+    "Tax Credit Transfer",
+    "Investment Tax Credit",
+    "Energy Community Bonus",
+    "Domestic Content Bonus",
+    "Basis Step-Up",
+    "Hourly Matching",
+    "Data Center"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Spearmint Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "Andrew Waranch",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Alexander",
+      "kind": "person"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Did ERCOT solar growth in 2024 and 2025 keep evening prices high, or did storage flatten them?",
+    "Who will provide five to ten year hedges for batteries if banks do not trade ancillary services?",
+    "How far can merchant revenue forecasts raise the tax basis before the IRS objects?",
+    "What happens to battery revenue when ancillary service markets fill up?"
+  ]
+}

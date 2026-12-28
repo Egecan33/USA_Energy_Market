@@ -1,0 +1,511 @@
+{
+  "episode_id": "energy-policy-now-2023-01-31-will-new-technology-and-climate-change",
+  "one_liner": "Centrus CEO Daniel Poneman argues that net zero needs at least twice today's nuclear capacity, and that lost building practice and reliance on foreign enrichment, Russian above all for advanced fuel, stand in the way.",
+  "summary": "Andy Stone interviews Daniel Poneman, former US Deputy Energy Secretary and head of the uranium fuel company Centrus, in January 2023. Poneman says climate concern was winning over old opponents of nuclear power until the Fukushima accident in 2011 stopped the revival, and that interest is only now returning. Asked why plants cost so much more than in the 1970s, he points to 30 years without practice, larger and more tailored designs, and rules tightened after September 11 and Fukushima. China, he says, gets better by moving crews from one project to the next. After Vogtle he expects new US reactors to be advanced designs, helped by about 2.5 billion dollars from the infrastructure law and 700 million in the Inflation Reduction Act for a special fuel. That fuel, HALEU, is the core of his case. It is enriched to just under 20%, its only source is Russia, and Centrus holds the only US license to make it. The company has 16 centrifuges in Ohio, enough for about one ton a year, and says roughly 23 tons could follow about 48 months after a decision to build. Stone presses on waste, cost and timing: could small reactors arrive too late, after renewables and storage have filled the need? Poneman calls the waste small in volume and says the greater risk is too few reactors, because batteries last hours and not seasons. He closes on fuel security, comparing dependence on foreign state-owned enrichment to the problem with semiconductors.",
+  "why_it_matters": "It lays out the fuel side of the advanced reactor story, where a supply chain has to exist before reactors can run, and it shows how the invasion of Ukraine turned that gap into a security issue. Poneman has a direct stake: Centrus sells enriched fuel, holds the license he describes and would gain from federal funding. The talk is from January 2023, so its project dates, funding figures and claim about Russia need checking before use.",
+  "signal": 3,
+  "pillars": [
+    "coal-nuclear-fuel",
+    "generation",
+    "federal-policy-tax",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Daniel Poneman",
+      "role": "CEO; former US Deputy Secretary of Energy",
+      "org": "Centrus Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:13",
+      "title": "From the Energy Department to Centrus",
+      "summary": "Poneman explains the department's nuclear role and how the US privatized uranium enrichment in 1998."
+    },
+    {
+      "at": "00:05:20",
+      "title": "The revival that Fukushima stopped",
+      "summary": "Climate concern was changing minds until 2011, when Japan and Germany began shutting reactors."
+    },
+    {
+      "at": "00:08:27",
+      "title": "Why nuclear became expensive",
+      "summary": "Lost practice, complex one-off designs and tighter safety rules explain overruns; repetition explains China's lower cost."
+    },
+    {
+      "at": "00:12:53",
+      "title": "Existing fleet, advanced designs and federal support",
+      "summary": "The current fleet still matters most, while new US builds are likely to be advanced reactors backed by two recent laws."
+    },
+    {
+      "at": "00:17:13",
+      "title": "Balancing wind and solar",
+      "summary": "Reactors want to run constantly, so storing heat in salt lets them follow demand without cycling."
+    },
+    {
+      "at": "00:19:38",
+      "title": "Licensing small reactors",
+      "summary": "Standard designs and risk-based analysis could shorten reviews, a process Congress ordered in 2019."
+    },
+    {
+      "at": "00:22:16",
+      "title": "The HALEU supply gap",
+      "summary": "Advanced reactors need fuel enriched to just under 20%, available only from Russia at the time."
+    },
+    {
+      "at": "00:26:47",
+      "title": "Waste and timing doubts",
+      "summary": "Stone raises research on extra waste and the risk that small reactors come too late; Poneman disagrees."
+    },
+    {
+      "at": "00:36:45",
+      "title": "Fuel security and global momentum",
+      "summary": "The US has had no enrichment plant of its own technology since 2013, while Europe and Asia turn back toward nuclear power."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US nuclear construction became slow and costly partly because 30 years without building cost the industry its supply chains, skilled labor and practice, Poneman says.",
+      "kind": "mechanism",
+      "speaker": "Daniel Poneman",
+      "at": "00:08:27",
+      "quote": "you lose supply chains, you lose expertise, you lose craft knowledge, you lose labor pools",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large, tailor-made reactor designs raise costs because each change order in a heavily regulated industry brings another safety review, and safety rules grew stricter after September 11 and Fukushima.",
+      "kind": "mechanism",
+      "speaker": "Daniel Poneman",
+      "at": "00:09:39",
+      "quote": "Change order means further regulatory review for safety",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Stone cites Bloomberg New Energy Finance and World Nuclear Association data showing that China, then building about 20 plants, builds reactors for about a third of the US cost.",
+      "kind": "number",
+      "speaker": "Andy Stone",
+      "at": "00:10:41",
+      "quote": "those plants can be built for about a third of the cost of reactors here in the U.S.",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reactor costs fall steeply from the first unit of a design to later ones when crews move from project to project, as Poneman saw at Westinghouse sites in China.",
+      "kind": "mechanism",
+      "speaker": "Daniel Poneman",
+      "at": "00:11:44",
+      "quote": "there's an incredibly steep learning curve between building what we call the first of a kind and what we call the nth of a kind",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nuclear power supplies almost 20% of US electricity and half of its carbon-free electricity, so letting existing reactors retire would set back climate goals.",
+      "kind": "number",
+      "speaker": "Daniel Poneman",
+      "at": "00:12:53",
+      "quote": "nuclear power provides almost 20% of our nation's electricity, but half of the carbon free electricity",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "The infrastructure law provided about 2.5 billion dollars for advanced reactors. A federal program picked ten designs for further work and two to build as demonstrations: TerraPower's sodium-cooled Natrium and X-energy's gas-cooled reactor.",
+      "kind": "fact",
+      "speaker": "Daniel Poneman",
+      "at": "00:15:01",
+      "quote": "selected 10 reactor designs for further work, but two that they like best of all",
+      "concepts": [
+        "Small Modular Reactor",
+        "High-Temperature Gas-Cooled Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Inflation Reduction Act gave 700 million dollars for HALEU, a fuel enriched above the level of today's reactors but below that of submarines and weapons. Poneman says Centrus, which he runs, held the only NRC license to produce it.",
+      "kind": "fact",
+      "speaker": "Daniel Poneman",
+      "at": "00:15:01",
+      "quote": "our company Centrus Energy has the only nuclear regulatory commission license to produce",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Reactors are so capital intensive that they pay best running all the time. TerraPower's Natrium design would do so and store heat in salt when power demand is low, which gives flexible output without cycling the reactor.",
+      "kind": "mechanism",
+      "speaker": "Daniel Poneman",
+      "at": "00:18:29",
+      "quote": "they'll use that same power not to feed electrons to the grid, but to heat up salt",
+      "concepts": [
+        "Thermal Energy Storage",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small reactors could be licensed faster if identical units are produced in series and regulators use probabilistic, risk-informed analysis. Congress ordered the NRC to streamline licensing for advanced reactors in 2019, and draft rules came in 2022.",
+      "kind": "mechanism",
+      "speaker": "Daniel Poneman",
+      "at": "00:20:56",
+      "quote": "using probabilistic, risk-informed forms of analysis",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Natural uranium holds about 0.7% of the isotope U-235. Conventional reactors need 4 to 5%, many advanced designs want up to 19.75%, and anything above 20% legally counts as high enriched, with weapons risk.",
+      "kind": "mechanism",
+      "speaker": "Daniel Poneman",
+      "at": "00:23:16",
+      "quote": "people go up to 19.75%, just below the limit",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Low-Enriched Uranium",
+        "Uranium Enrichment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In January 2023 Poneman said Russia was the only source in the world of HALEU, the fuel many advanced reactors need, and that the invasion of Ukraine had sent buyers looking for alternatives.",
+      "kind": "fact",
+      "speaker": "Daniel Poneman",
+      "at": "00:24:26",
+      "quote": "And the only source of Halo today in the world is Russia",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Centrus had 16 centrifuges in Ohio able to make about one ton of HALEU a year. Poneman said the next group of 120 machines would take about 42 months from a decision and each later group about six months more, reaching roughly 23 tons a year.",
+      "kind": "number",
+      "speaker": "Daniel Poneman",
+      "at": "00:25:36",
+      "quote": "We could build from a decision to proceed the next cascade in about 42 months",
+      "concepts": [
+        "Gas Centrifuge Enrichment",
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Poneman says all the nuclear waste US reactors have ever produced would fill one football field seven yards deep, which makes it a political problem more than a physical one. He runs a nuclear fuel company.",
+      "kind": "opinion",
+      "speaker": "Daniel Poneman",
+      "at": "00:27:48",
+      "quote": "it would fill one football field seven yards deep",
+      "concepts": [
+        "Spent Nuclear Fuel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Stone raises research suggesting that small modular reactors could produce more waste per megawatt-hour than today's reactors. Poneman answers that it depends on the design, and that many newer designs aim to cut toxicity, heat or volume.",
+      "kind": "fact",
+      "speaker": "Andy Stone",
+      "at": "00:26:47",
+      "quote": "could on a per megawatt-hour of energy produced actually be greater than that of current nuclear technologies",
+      "concepts": [
+        "Small Modular Reactor",
+        "Spent Nuclear Fuel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Not all small modular reactors need new fuel. Those cooled by ordinary water, such as NuScale's and GE's BWRX-300, use standard fuel at 4 to 5% enrichment and have an existing supply chain, unlike gas- or metal-cooled designs.",
+      "kind": "fact",
+      "speaker": "Daniel Poneman",
+      "at": "00:32:18",
+      "quote": "They use standard light water reactor fuel with these lower concentrations",
+      "concepts": [
+        "Small Modular Reactor",
+        "Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Poneman rejects the idea that small reactors will arrive too late: he says batteries cover a few hours but not seasons, so the need for dispatchable carbon-free power will grow as wind and solar grow.",
+      "kind": "opinion",
+      "speaker": "Daniel Poneman",
+      "at": "00:34:26",
+      "quote": "They're okay for a few hours, they're not so good between like seasons",
+      "concepts": [
+        "Clean Firm Power",
+        "Storage Duration",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US once held about 90% of the world enrichment market but, by Poneman's account, has had no US-technology enrichment since 2013 and depends on foreign state-owned companies for such fuel. One plant in the US runs on European technology.",
+      "kind": "fact",
+      "speaker": "Daniel Poneman",
+      "at": "00:37:54",
+      "quote": "we had something like 90% of the world market, and now we are literally in last place",
+      "concepts": [
+        "Uranium Enrichment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Poneman says net zero by 2050 is out of reach without at least twice, and he believes three times, today's nuclear capacity, and points to International Energy Agency and IPCC reports.",
+      "kind": "opinion",
+      "speaker": "Daniel Poneman",
+      "at": "00:40:03",
+      "quote": "at least twice as much, I believe three times as much as is now installed",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Nuclear share of electricity",
+      "value": "almost 20",
+      "unit": "percent",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Daniel Poneman",
+      "at": "00:12:53"
+    },
+    {
+      "metric": "Nuclear share of carbon-free electricity",
+      "value": "half",
+      "unit": null,
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Daniel Poneman",
+      "at": "00:12:53"
+    },
+    {
+      "metric": "Reactors in operation worldwide",
+      "value": "about 440",
+      "unit": "reactors",
+      "as_of": "2023-01",
+      "region": "World",
+      "speaker": "Daniel Poneman",
+      "at": "00:12:53"
+    },
+    {
+      "metric": "Infrastructure law funding for advanced reactors",
+      "value": "about 2.5 billion",
+      "unit": "$",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Daniel Poneman",
+      "at": "00:13:55"
+    },
+    {
+      "metric": "Inflation Reduction Act funding for HALEU",
+      "value": "700 million",
+      "unit": "$",
+      "as_of": "2023-01",
+      "region": "United States",
+      "speaker": "Daniel Poneman",
+      "at": "00:15:01"
+    },
+    {
+      "metric": "Upper enrichment level used for advanced reactor fuel",
+      "value": "19.75",
+      "unit": "percent U-235",
+      "as_of": "2023-01",
+      "region": null,
+      "speaker": "Daniel Poneman",
+      "at": "00:23:16"
+    },
+    {
+      "metric": "Centrus HALEU demonstration output, 16 centrifuges",
+      "value": "about 1",
+      "unit": "ton/year",
+      "as_of": "2023-01",
+      "region": "Ohio",
+      "speaker": "Daniel Poneman",
+      "at": "00:25:36"
+    },
+    {
+      "metric": "Centrus HALEU output possible about 48 months after a decision to build (company estimate)",
+      "value": "roughly 23",
+      "unit": "metric tons/year",
+      "as_of": null,
+      "region": "Ohio",
+      "speaker": "Daniel Poneman",
+      "at": "00:25:36"
+    },
+    {
+      "metric": "US share of the world enrichment market in the mid-1970s, as Poneman recalls",
+      "value": "something like 90",
+      "unit": "percent",
+      "as_of": "1975",
+      "region": "United States",
+      "speaker": "Daniel Poneman",
+      "at": "00:37:54"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Nuclear building is a practiced skill",
+      "explanation": "Like tennis or a musical instrument, building reactors gets better with repetition and decays without it. A single plant after a 30-year gap says little about the cost of the tenth.",
+      "speaker": "Daniel Poneman",
+      "at": "00:08:27"
+    },
+    {
+      "name": "Run the reactor flat, vary the storage",
+      "explanation": "A plant with high fixed costs should run constantly. Put the flexibility in cheap heat storage beside it, so the system gets variable output while the expensive asset stays fully used.",
+      "speaker": "Daniel Poneman",
+      "at": "00:18:29"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "After Vogtle, new nuclear builds in the United States are likely to be advanced designs, barring something remarkable.",
+      "speaker": "Daniel Poneman",
+      "at": "00:13:55",
+      "quote": "barring something rather remarkable, is likely to be an advanced design",
+      "deadline": null
+    },
+    {
+      "text": "NuScale's first small modular reactor is expected to come online at Idaho National Laboratory in 2029, as Stone reported in January 2023.",
+      "speaker": "Andy Stone",
+      "at": "00:30:03",
+      "quote": "expected to come online at the Idaho National Laboratory in 2029",
+      "deadline": "2029-12-31"
+    },
+    {
+      "text": "Fusion will not be big, commercial or practical enough to solve the climate problem by mid-century.",
+      "speaker": "Daniel Poneman",
+      "at": "00:34:26",
+      "quote": "is not gonna be big enough, commercial enough, practical enough to save you, certainly not by mid-century",
+      "deadline": "2050"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether small reactors will come too late",
+      "position": "The need for dispatchable clean power will grow, and the larger risk is having too few reactors.",
+      "against": "The concern Stone raises that renewables, storage and hydrogen will have reduced the need by the time small reactors scale",
+      "speaker": "Daniel Poneman",
+      "at": "00:32:18"
+    },
+    {
+      "topic": "Whether more regulation means more safety",
+      "position": "Rules that duplicate work add cost and delay without adding safety, and delay has its own climate risk.",
+      "against": "The assumption that additional nuclear regulation is always safer; no holder of the view is named",
+      "speaker": "Daniel Poneman",
+      "at": "00:22:16"
+    }
+  ],
+  "concepts": [
+    "First-of-a-Kind Plant",
+    "Learning Rate",
+    "Small Modular Reactor",
+    "High-Temperature Gas-Cooled Reactor",
+    "High-Assay Low-Enriched Uranium",
+    "Low-Enriched Uranium",
+    "Uranium Enrichment",
+    "Gas Centrifuge Enrichment",
+    "Spent Nuclear Fuel",
+    "Nuclear Fuel Cycle",
+    "Clean Firm Power",
+    "Storage Duration"
+  ],
+  "new_concepts": [
+    {
+      "name": "Thermal Energy Storage",
+      "definition": "Storing energy as heat, for example in molten salt beside a reactor, so that power output can follow demand while the heat source runs steadily.",
+      "aliases": [
+        "heat storage",
+        "molten salt storage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Centrus Energy",
+      "kind": "company"
+    },
+    {
+      "name": "TerraPower",
+      "kind": "company"
+    },
+    {
+      "name": "X-energy",
+      "kind": "company"
+    },
+    {
+      "name": "NuScale Power",
+      "kind": "company"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Daniel Poneman",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Taming the Sun",
+      "author": "Varun Sivaram",
+      "at": "00:17:13"
+    },
+    {
+      "kind": "book",
+      "title": "Bill Gates's book on climate and energy (title not given on air)",
+      "author": "Bill Gates",
+      "at": "00:34:26"
+    },
+    {
+      "kind": "dataset",
+      "title": "Comparison of nuclear construction costs by country",
+      "author": "Bloomberg New Energy Finance and World Nuclear Association",
+      "at": "00:10:41"
+    }
+  ],
+  "open_questions": [
+    "At his own ratio of 16 machines per ton, 23 tons needs about three groups of 120 machines, or roughly 54 months at the stated pace by our arithmetic. What explains his 48 months?",
+    "Who commits first, HALEU producers or the reactor developers who would buy the fuel?",
+    "Do small modular reactors produce more waste per megawatt-hour, and for which designs?",
+    "Can series production of small reactors deliver the learning Poneman describes if orders are split across dozens of designs?",
+    "How much of the US cost gap with China is practice, and how much is wages, financing or regulation?"
+  ]
+}

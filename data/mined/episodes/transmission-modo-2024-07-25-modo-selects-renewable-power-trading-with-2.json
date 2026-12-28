@@ -1,0 +1,403 @@
+{
+  "episode_id": "transmission-modo-2024-07-25-modo-selects-renewable-power-trading-with-2",
+  "one_liner": "In a January 2023 interview, Julie Arnold of trading firm Dare explains how British power trading moved from cost models to weather and cross-border data, and why she expects battery income to shift to wholesale trading.",
+  "summary": "Modo Energy reissues a January 2023 talk between Quentin Scrimshire and Julie Arnold, who runs power, gas and emissions trading at Dare and has worked in the sector for 25 years. She starts with the basics. Power trades on a screen like other commodities, but it must be delivered in exact half hours with little storage, which makes prices spiky. When British retail choice began in 1998 there was about one wholesale trade a week, by phone. Traders then forecast prices from coal and gas costs and the marginal plant. Two things changed this. Wind and solar made weather the key input, and more interconnectors plus LNG tied British prices to Europe and Asia. The 2001 market redesign created a spot market, and later outage disclosure rules flooded traders with data, so the skill is now to filter it. She explains extremes simply: cold windless days bring very high prices, and too much generation brings negative ones. She also describes a liquidity spiral. High prices raise exchange margin, which makes trading dearer, cuts volume and raises volatility further. Asked if traders add value, she says they stand ready when generators and retailers do not want to trade at the same time, and admits she is biased. Dare, a trading firm with no physical assets, is now selling battery optimization. Her case is that ancillary service income is being cannibalized, so most battery revenue will soon come from wholesale markets, where trading skill matters. That view also supports her firm's product.",
+  "why_it_matters": "Two mechanisms are worth keeping: margin costs that shrink liquidity as prices rise, and battery income that moves from ancillary services to wholesale trading. All examples are British or European; whether they hold in US markets is not discussed on air. The prices and capacities date from January 2023, not from the July 2024 reissue. The battery argument comes from an optimizer describing the service it sells, on a podcast run by a battery data company.",
+  "signal": 3,
+  "pillars": [
+    "trading-risk",
+    "storage-flexibility",
+    "wholesale-design",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Julie Arnold",
+      "role": "Head of power, gas and emissions",
+      "org": "Dare"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "From statistician to trader",
+      "summary": "Arnold's path through RWE and Dare's move from oil and gas derivatives into European power."
+    },
+    {
+      "at": "00:05:26",
+      "title": "What makes power different",
+      "summary": "Power trades like other commodities but must be delivered in half-hour periods with little storage."
+    },
+    {
+      "at": "00:07:33",
+      "title": "The early British market",
+      "summary": "Retail choice in 1998 needed a wholesale market, which began with a few deals by phone."
+    },
+    {
+      "at": "00:11:50",
+      "title": "From marginal cost to weather and links",
+      "summary": "Renewables, interconnectors and LNG made price forecasting harder and more international."
+    },
+    {
+      "at": "00:18:08",
+      "title": "Spot, curve and granularity",
+      "summary": "How traders split near-term and future delivery, and why contracts get coarser further out."
+    },
+    {
+      "at": "00:24:20",
+      "title": "Spikes and negative prices",
+      "summary": "Windless cold lifts prices, and surplus generation turns them negative."
+    },
+    {
+      "at": "00:30:25",
+      "title": "Margin, liquidity and the role of traders",
+      "summary": "Collateral costs reduce trading and increase volatility; traders bridge gaps between buyers and sellers."
+    },
+    {
+      "at": "00:33:36",
+      "title": "Skills and risk control",
+      "summary": "Data handling and persistence matter most, inside firm volume and risk limits."
+    },
+    {
+      "at": "00:38:39",
+      "title": "Batteries and optimization",
+      "summary": "Dare enters storage and expects wholesale trading to replace ancillary services as the main income."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Power prices spike more than other commodity prices because power must be delivered in exact half-hour periods in Great Britain and little of it can be stored, while coal can be delivered at any point in a monthly window.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:06:32",
+      "quote": "power has to be delivered in half hourly settlement periods",
+      "concepts": [
+        "Physical Delivery",
+        "Interval Settlement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When British retail competition opened in 1998, wholesale power trading was so thin that about one trade a week took place, by telephone and on paper.",
+      "kind": "fact",
+      "speaker": "Julie Arnold",
+      "at": "00:07:33",
+      "quote": "There was literally one trade a week",
+      "concepts": [
+        "Electricity Restructuring",
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a fossil-fuel power market traders forecast prices by finding the marginal plant and projecting its coal or gas cost, which is trading dark spreads and spark spreads.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:11:50",
+      "quote": "you would need to input how you thought the gas price might move in the future, that would impact your power price",
+      "concepts": [
+        "Spark Spread",
+        "Dark Spread",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As wind and solar grow, power price forecasting depends on weather forecasts, plant location and output data. Arnold first thought this would make trading impossible but now finds the data good enough for useful predictions.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:13:57",
+      "quote": "you can make a pretty good effort to use that to predict future prices",
+      "concepts": [
+        "Electricity Price Forecasting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With unlimited interconnection, power prices would be the same across linked countries; constrained cables keep them apart. British links grew from one 2 GW cable to France, built in the 1980s, to about 7 GW in early 2023.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:16:03",
+      "quote": "If you had infinite amount of interconnection, your price across where you're interconnected to across into Europe would be the same",
+      "concepts": [
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "LNG links British power prices to Asia: gas sets much of the power price, and LNG cargoes move with global demand, so a British power trader must follow Japan and Australia.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:16:03",
+      "quote": "Our power price is connected to what's happening in Japan and Australia because of the link of the gas",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Before the 2001 redesign of the British market, pure traders were at a disadvantage to large generators, which knew when their own plants would run; the reform brought in a spot market that anyone could trade.",
+      "kind": "fact",
+      "speaker": "Julie Arnold",
+      "at": "00:18:08",
+      "quote": "if you were a pure trader in those days and you were missing out on that information, you're at a disadvantage",
+      "concepts": [
+        "Electricity Restructuring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power contracts get coarser with distance: hours or half hours trade for the first days, then whole days, weeks, months, quarters and years further along the curve.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:21:14",
+      "quote": "the closer to the spot you get, the smaller the granularity is",
+      "concepts": [
+        "Forward Curve",
+        "Futures Contract"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "British price spikes come from cold days without wind, when heating demand is high and wind output is missing at the same time.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:24:20",
+      "quote": "The generation isn't there, so the price is going to be very high when it's not windy",
+      "concepts": [
+        "Dunkelflaute",
+        "Onshore Wind Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Prices turn negative when there is too much generation, so that scheduled plants are paid to switch off. Markets that ban negative prices, as Japan's rules did when Arnold spoke, lack the signal to cut surplus output.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:25:22",
+      "quote": "if the price signal isn't there for people to switch off generation when there's too much of it",
+      "concepts": [
+        "Negative Pricing",
+        "Renewable Curtailment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "High prices and volatility can feed themselves through margin: exchanges ask for more collateral, traders cut positions because of cost and risk, liquidity falls, and volatility rises again.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:31:33",
+      "quote": "So the liquidity is lower, then the volatility increases",
+      "concepts": [
+        "Initial Margin",
+        "Variation Margin",
+        "Liquidity Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Speculative traders help power markets by being ready to buy or sell on days when generators and retailers do not want to deal with each other. Arnold, a trader, says she is probably biased.",
+      "kind": "opinion",
+      "speaker": "Julie Arnold",
+      "at": "00:32:36",
+      "quote": "that's where the traders can be useful to be there's always someone to buy and always someone to sell every day",
+      "concepts": [
+        "Liquidity Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power traders once lacked data and now have too much. After the 2001 reform and the 2011 REMIT rules on disclosing outages, the edge lies in sorting and visualizing data fast enough to trade on it.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:34:39",
+      "quote": "Now, in a way, there's too much data",
+      "concepts": [
+        "Electricity Price Forecasting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More storage reduces the swing between negative and spiking power prices and so allows more wind and other renewables to be built.",
+      "kind": "mechanism",
+      "speaker": "Julie Arnold",
+      "at": "00:39:55",
+      "quote": "The more storage we have, the better we can, the more renewables we can build",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Energy Arbitrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries are already cannibalizing British ancillary service income, and Arnold expects most battery revenue to come from wholesale trading before long. Dare sells battery optimization built on trading skill, so this view favors its own product.",
+      "kind": "forecast",
+      "speaker": "Julie Arnold",
+      "at": "00:41:58",
+      "quote": "most of the income for battery assets will come from pure wholesale market trading",
+      "concepts": [
+        "Battery Cannibalization",
+        "Ancillary Service Saturation",
+        "Optimization Agreement",
+        "Energy Arbitrage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Interconnector capacity to Great Britain",
+      "value": "about 7",
+      "unit": "GW",
+      "as_of": "2023-01",
+      "region": "Great Britain",
+      "speaker": "Julie Arnold",
+      "at": "00:16:03"
+    },
+    {
+      "metric": "Interconnector capacity to Great Britain expected by the end of the decade, as heard in the office",
+      "value": "20",
+      "unit": "GW",
+      "as_of": "2023-01",
+      "region": "Great Britain",
+      "speaker": "Julie Arnold",
+      "at": "00:16:03"
+    },
+    {
+      "metric": "First interconnector to France, commissioned about 1986",
+      "value": "2",
+      "unit": "GW",
+      "as_of": "1986",
+      "region": "Great Britain",
+      "speaker": "Julie Arnold",
+      "at": "00:15:01"
+    },
+    {
+      "metric": "Margin payment for one quarterly power position, illustrative guess",
+      "value": "a few hundred thousand",
+      "unit": "GBP",
+      "as_of": "2023-01",
+      "region": "Great Britain",
+      "speaker": "Julie Arnold",
+      "at": "00:30:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The margin and liquidity spiral",
+      "explanation": "Volatility raises collateral, collateral reduces trading, and thinner trading raises volatility.",
+      "speaker": "Julie Arnold",
+      "at": "00:31:33"
+    },
+    {
+      "name": "From scarce data to scarce attention",
+      "explanation": "When everyone can see the same information, advantage moves from owning data to filtering, organizing and acting on it. The best route into trading is therefore to work as an analyst first.",
+      "speaker": "Julie Arnold",
+      "at": "00:34:39"
+    },
+    {
+      "name": "One job: predict the future",
+      "explanation": "Arnold tells new analysts to test each task by one question: does it help predict the price for the next half hour, day, week or year.",
+      "speaker": "Julie Arnold",
+      "at": "00:19:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Most income for battery assets in Great Britain will come from wholesale market trading instead of ancillary services.",
+      "speaker": "Julie Arnold",
+      "at": "00:41:58",
+      "quote": "in the very not too distant future, most of the income for battery assets will come from pure wholesale market trading",
+      "deadline": null
+    },
+    {
+      "text": "Great Britain should have 20 GW of interconnection by the end of the decade. Arnold repeats this as something she heard at work.",
+      "speaker": "Julie Arnold",
+      "at": "00:16:03",
+      "quote": "we should have 20 gigs of interconnection by the end of this decade, apparently",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether power traders add value",
+      "position": "Traders provide liquidity that lets generators and retailers deal at different times.",
+      "against": "The common view, put by Quentin Scrimshire, that traders only skim money by buying low and selling high",
+      "speaker": "Julie Arnold",
+      "at": "00:32:36"
+    }
+  ],
+  "concepts": [
+    "Spark Spread",
+    "Dark Spread",
+    "Merit Order",
+    "Forward Curve",
+    "Futures Contract",
+    "Initial Margin",
+    "Variation Margin",
+    "Liquidity Risk",
+    "Negative Pricing",
+    "Renewable Curtailment",
+    "Battery Cannibalization",
+    "Ancillary Service Saturation",
+    "Optimization Agreement",
+    "Energy Arbitrage",
+    "Battery Energy Storage System",
+    "Electricity Price Forecasting",
+    "Electricity Restructuring",
+    "Liquefied Natural Gas",
+    "Dunkelflaute"
+  ],
+  "new_concepts": [
+    {
+      "name": "Dunkelflaute",
+      "definition": "A cold period with little wind or sun, in which power demand is high and renewable output is low.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {
+      "name": "Dare",
+      "kind": "company"
+    },
+    {
+      "name": "Julie Arnold",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "RWE",
+      "kind": "company"
+    },
+    {
+      "name": "Nord Pool",
+      "kind": "market"
+    },
+    {
+      "name": "EPEX SPOT",
+      "kind": "market"
+    },
+    {
+      "name": "New Electricity Trading Arrangements",
+      "kind": "law"
+    },
+    {
+      "name": "REMIT",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How fast does ancillary service income fall as batteries are added, and does wholesale trading income replace it or only part of it?",
+    "Can exchanges or regulators cut margin costs in a crisis without adding default risk?",
+    "Does a pure trading firm optimize batteries better than an asset-based or software-based optimizer? Arnold offers no track record.",
+    "How would Japan's market handle solar surpluses if negative prices stay forbidden?"
+  ]
+}

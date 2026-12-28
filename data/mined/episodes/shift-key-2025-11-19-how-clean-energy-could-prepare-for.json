@@ -1,0 +1,645 @@
+{
+  "episode_id": "shift-key-2025-11-19-how-clean-energy-could-prepare-for",
+  "one_liner": "Advait Arun says the AI build-out's weak point is thin revenue against short loan terms and fast-aging chips, and urges policymakers to plan now to rescue the energy assets and grid connections if it corrects.",
+  "summary": "Robinson Meyer and Jesse Jenkins interview Advait Arun of the Center for Public Enterprise, a think tank that studies public-sector economic development, about his report Bubble or Nothing. He maps four actors: AI service companies that rent data centers, the developers that build and own them, debt providers such as private credit, and chip makers. The biggest risk, he says, is the lack of demonstrable cash flow. Many similar AI services undercut each other while refinancing deadlines approach. Chips lose value each time a new model appears, so the collateral is unstable, and tenants may face several rounds of chip spending within one lease. Many construction loans are mini-perms of four to six years, which he watches more closely than share prices. If revenue fails to arrive, tenants default, data centers lose rent and lenders are hit; he thinks a flash point would most likely be in opaque private credit. AI investment is, to his understanding, more than 40% of US GDP growth in 2025. He wants policymakers to prepare for public purchases of distressed energy assets and to preserve interconnection rights, and points to the New York Power Authority's roughly 7 GW pipeline as a model. Jenkins challenges two points. He doubts gigawatt sites can be reused, because no other load is that dense, and he does not see evidence of a 2008-style systemic crisis, though a mild recession is possible. He favors large load tariffs that make developers carry the risk. Losing data center demand would hit gas turbines, coal plants and renewables alike, he argues, and advanced nuclear start-ups are especially exposed. Arun declines to say whether it is a bubble. In the news segment, Jenkins cites Ember data showing solar and wind covered global demand growth in the first three quarters of 2025, and Meyer reports that New Jersey's Leading Light Wind project has asked to cancel.",
+  "why_it_matters": "It turns a vague worry about an AI bubble into things to watch: refinancing of four-to-six-year construction loans, chip collateral values, private credit exposure and which utilities still lack large load tariffs. The rescue proposals come from a think tank focused on the public sector's role in development, and Jenkins, a host, remained unconvinced that the risk is systemic.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "project-finance-development",
+    "transmission-interconnection",
+    "federal-policy-tax",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Advait Arun",
+      "role": "Senior associate for capital markets",
+      "org": "Center for Public Enterprise"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:18",
+      "title": "The four actors in the AI build-out",
+      "summary": "AI service companies rent, developers build and own, private credit and bond investors lend, and chip makers supply."
+    },
+    {
+      "at": "00:10:47",
+      "title": "The biggest risk is missing cash flow",
+      "summary": "Price competition, chip depreciation and refinancing deadlines meet before revenue has arrived."
+    },
+    {
+      "at": "00:14:58",
+      "title": "Circular deals and who holds the chips",
+      "summary": "Large cross-investments between Nvidia, OpenAI, Oracle and CoreWeave, and contracts that shift chip risk to others."
+    },
+    {
+      "at": "00:22:23",
+      "title": "Mini-perm loans and how a failure would spread",
+      "summary": "Four-to-six-year loans, failing leases, stranded data centers and later consolidation."
+    },
+    {
+      "at": "00:29:40",
+      "title": "Exposure of the wider economy and public budgets",
+      "summary": "AI spending's share of GDP growth, tax exemptions and payments in lieu of taxes."
+    },
+    {
+      "at": "00:36:19",
+      "title": "Stranded energy assets and interconnection",
+      "summary": "Arun wants to save grid connections and energy equipment; Jenkins doubts gigawatt sites can be reused."
+    },
+    {
+      "at": "00:46:22",
+      "title": "Private credit and systemic risk",
+      "summary": "Opaque lenders hold much of the exposure, while large tech companies have the cash to buy distressed assets."
+    },
+    {
+      "at": "00:53:54",
+      "title": "What a rescue should protect",
+      "summary": "Public distressed-asset investing, the New York Power Authority model and the exposure of clean firm start-ups."
+    },
+    {
+      "at": "01:08:07",
+      "title": "Hosts' verdict and emissions",
+      "summary": "Jenkins sees a mild recession risk but not a 2008-style crisis, and says data center growth is bad for near-term emissions."
+    },
+    {
+      "at": "01:12:43",
+      "title": "Ember data and New Jersey offshore wind",
+      "summary": "Solar and wind met global demand growth in early 2025; Leading Light Wind asks to cancel."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The biggest risk in the AI data center build-out is the lack of demonstrable cash flow: competing AI services with near-identical products push prices down while refinancing deadlines approach.",
+      "kind": "opinion",
+      "speaker": "Advait Arun",
+      "at": "00:10:47",
+      "quote": "the biggest risk is just the lack of demonstrable cash flows",
+      "concepts": [
+        "Data Center",
+        "Project Finance",
+        "AI Inference Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large tech companies usually design the data centers they need but lease them from separate companies that own and operate them, which keeps long-lived assets off their balance sheets.",
+      "kind": "mechanism",
+      "speaker": "Advait Arun",
+      "at": "00:08:35",
+      "quote": "The hyperscalers step back and lease out the data center for themselves",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GPUs are weak collateral because their value is volatile and drops as Nvidia and AMD release new chips, and data center tenants may have to pay for several rounds of new GPUs within a single lease term.",
+      "kind": "mechanism",
+      "speaker": "Advait Arun",
+      "at": "00:11:50",
+      "quote": "not a stable collateral base against which to borrow",
+      "concepts": [
+        "Data Center",
+        "Collateral Requirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI companies want access to the newest GPUs without owning them: CoreWeave sells capacity through fixed-price take-or-pay contracts that pass depreciation risk to customers, and renting from Nvidia leaves that risk with Nvidia.",
+      "kind": "mechanism",
+      "speaker": "Advait Arun",
+      "at": "00:17:03",
+      "quote": "it's a take or pay contract. You pay up front, you take as much as you need",
+      "concepts": [
+        "Data Center",
+        "Special Purpose Vehicle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many data center construction loans are mini-perm loans with four-to-six-year terms, which Arun finds more instructive about when stress could appear than daily share prices.",
+      "kind": "fact",
+      "speaker": "Advait Arun",
+      "at": "00:22:23",
+      "quote": "a lot of the construction loans on data centers are what's called mini-perm loans with four to six year terms",
+      "concepts": [
+        "Mini-Perm Loan",
+        "Construction Loan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A mini-perm loan finances construction plus one or two years of early operation, usually interest-only until the property opens, and is then refinanced at maturity into a permanent loan of 10 to 30 years.",
+      "kind": "mechanism",
+      "speaker": "Advait Arun",
+      "at": "00:24:26",
+      "quote": "you refinance the whole mini perm loan at maturity for that permanent loan",
+      "concepts": [
+        "Mini-Perm Loan",
+        "Term Loan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A failure would spread in sequence: weak AI revenue makes GPU costs bite, tenants stop paying leases, data centers without replacement tenants cannot service their loans, and power contracts and sites are left stranded.",
+      "kind": "mechanism",
+      "speaker": "Advait Arun",
+      "at": "00:25:30",
+      "quote": "if leases start failing, then all of a sudden data centers are at risk of not having lease income",
+      "concepts": [
+        "Data Center",
+        "Counterparty Credit Risk",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI investment accounted for more than 40% of US GDP growth in 2025, by Arun's understanding, and one economist he cites found it contributed more to growth in the first half than consumer spending.",
+      "kind": "number",
+      "speaker": "Advait Arun",
+      "at": "00:29:40",
+      "quote": "AI investment is more than 40% of US GDP growth this year",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A set of four data centers in New Mexico valued at $165 billion will pay about $300 million in lieu of taxes, less than 1% of project value, which Arun calls a sign that local governments have not updated exemptions written for small cloud sites.",
+      "kind": "number",
+      "speaker": "Advait Arun",
+      "at": "00:32:51",
+      "quote": "the developers are only paying about 300 million dollars in lieu of taxes",
+      "concepts": [
+        "Payment in Lieu of Taxes",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Private credit is the most likely flash point in data center finance because it is opaque, is growing with money from pensions, endowments and insurers, and is exposed both to GPU loans and to construction and operation.",
+      "kind": "opinion",
+      "speaker": "Advait Arun",
+      "at": "00:48:34",
+      "quote": "if there's a flash point, it's probably here",
+      "concepts": [
+        "Private Credit",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the data center market corrects, sites with surplus interconnection rights and co-located generation could be stranded, so policymakers should prepare to step into the interconnection process and take over stranded energy technology.",
+      "kind": "opinion",
+      "speaker": "Advait Arun",
+      "at": "00:37:23",
+      "quote": "pick up stranded energy technologies in particular",
+      "concepts": [
+        "Interconnection",
+        "Surplus Interconnection Service",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A gigawatt-scale data center site would be very hard to reuse, because no other electricity consumer comes close to that power density.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:39:41",
+      "quote": "there is literally no load out there that will fill up a gigawatt demand",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Large Load",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Collateral and upfront payment rules put the risk of a no-show on the data center developer, the party that knows whether a project is real, and have led to a substantial contraction in the number of large load requests.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:39:41",
+      "quote": "a substantial contraction in the number of large load requests they're getting",
+      "concepts": [
+        "Large Load Tariff",
+        "Collateral Requirement",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load tariffs are not applied everywhere, so data center developers can still shop for utilities with older rules, and slow utilities leave their customers exposed if a promised gigawatt never arrives.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:40:45",
+      "quote": "data center developers are looking for the places where they can continue to get away with the old practices",
+      "concepts": [
+        "Large Load Tariff",
+        "Large Load Rate Impact",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A collapse in expected data center demand would lower forward power prices and hit gas turbine makers, coal plants kept open by the demand and renewables alike, not renewables disproportionately.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:57:08",
+      "quote": "that effectively will lead to a down shift in the forward price curves",
+      "concepts": [
+        "Forward Curve",
+        "Load Growth",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Advanced nuclear and other clean firm start-ups are especially exposed to an AI correction, because their funding rests on expected data center customers and they have limited cash to survive a gap.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "01:00:19",
+      "quote": "they aren't well capitalized and their runways for cash are limited",
+      "concepts": [
+        "Clean Firm Power",
+        "First-of-a-Kind Plant",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The New York Power Authority has taken struggling private renewable projects onto its own balance sheet and now has a pipeline of about 7 GW, mostly solar and batteries, which Arun offers as a model for public backstops.",
+      "kind": "fact",
+      "speaker": "Advait Arun",
+      "at": "00:58:09",
+      "quote": "seven gigawatt pipeline of renewable solar and battery mostly and some wind assets",
+      "concepts": [
+        "Development Pipeline",
+        "Public Power Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jenkins says a slowdown in data center construction could tip the US into a mild recession, but he does not yet see evidence of a systemic risk like the 2008 financial crisis.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "01:09:11",
+      "quote": "I still don't quite see the evidence for that yet",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fast electricity demand growth that does not replace fossil fuel use elsewhere is bad for near-term emissions: wind, solar and storage go to serving new load instead of pushing out coal and gas.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "01:11:23",
+      "quote": "racing to meet the growth and demand and then having nothing left to drive out coal or gas",
+      "concepts": [
+        "Load Growth",
+        "Merit Order",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ember data show that solar and wind covered all growth in global electricity demand in the first three quarters of 2025; demand rose about 2.7% while fossil generation fell about 17 TWh.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "01:12:43",
+      "quote": "solar and wind effectively covered all global electricity demand growth through Q1 through Q3 of this year",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The 2.4 GW Leading Light Wind project off New Jersey told the state regulator it sees no way to complete construction and wants to cancel, which Meyer says leaves the state with no active offshore wind project.",
+      "kind": "fact",
+      "speaker": "Robinson Meyer",
+      "at": "01:14:52",
+      "quote": "it sees no way to complete construction and wants to cancel the project",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Term of mini-perm construction loans on data centers",
+      "value": "4 to 6",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Advait Arun",
+      "at": "00:22:23"
+    },
+    {
+      "metric": "AI investment's share of US GDP growth, as Arun understands it",
+      "value": "more than 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Advait Arun",
+      "at": "00:29:40"
+    },
+    {
+      "metric": "Global data center construction spending in 2024",
+      "value": "almost 300",
+      "unit": "$ billion per year",
+      "as_of": "2024",
+      "region": "Global",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:38"
+    },
+    {
+      "metric": "Expected global data center construction spending in 2025",
+      "value": "closing in on 500",
+      "unit": "$ billion per year",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Jesse Jenkins",
+      "at": "00:27:38"
+    },
+    {
+      "metric": "Nvidia's planned investment in OpenAI",
+      "value": "up to 100",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Advait Arun",
+      "at": "00:14:58"
+    },
+    {
+      "metric": "OpenAI's deal with Oracle",
+      "value": "300",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Advait Arun",
+      "at": "00:14:58"
+    },
+    {
+      "metric": "OpenAI's payments to CoreWeave",
+      "value": "22.4",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Advait Arun",
+      "at": "00:14:58"
+    },
+    {
+      "metric": "Value of a four-data-center project in New Mexico",
+      "value": "165",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "New Mexico",
+      "speaker": "Advait Arun",
+      "at": "00:32:51"
+    },
+    {
+      "metric": "Payments in lieu of taxes for the New Mexico data centers",
+      "value": "about 300",
+      "unit": "$ million",
+      "as_of": "2025",
+      "region": "New Mexico",
+      "speaker": "Advait Arun",
+      "at": "00:32:51"
+    },
+    {
+      "metric": "Amazon US bond sale sought",
+      "value": "12",
+      "unit": "$ billion",
+      "as_of": "2025-11-17",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:49:41"
+    },
+    {
+      "metric": "New York Power Authority renewable pipeline",
+      "value": "7",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "New York",
+      "speaker": "Advait Arun",
+      "at": "00:58:09"
+    },
+    {
+      "metric": "Growth in global electricity demand, first three quarters",
+      "value": "about 2.7",
+      "unit": "percent",
+      "as_of": "2025-09",
+      "region": "Global",
+      "speaker": "Jesse Jenkins",
+      "at": "01:12:43"
+    },
+    {
+      "metric": "Change in global fossil generation, first three quarters",
+      "value": "down about 17",
+      "unit": "TWh",
+      "as_of": "2025-09",
+      "region": "Global",
+      "speaker": "Jesse Jenkins",
+      "at": "01:12:43"
+    },
+    {
+      "metric": "Change in India's fossil generation, first three quarters",
+      "value": "down 3.3",
+      "unit": "percent",
+      "as_of": "2025-09",
+      "region": "India",
+      "speaker": "Jesse Jenkins",
+      "at": "01:13:49"
+    },
+    {
+      "metric": "Capacity of the Leading Light Wind project",
+      "value": "2.4",
+      "unit": "GW",
+      "as_of": "2025-11",
+      "region": "New Jersey",
+      "speaker": "Robinson Meyer",
+      "at": "01:14:52"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Watch loan terms, not share prices",
+      "explanation": "Narratives can turn in a day, but loan maturities are fixed. To judge when a capital boom could be tested, map when construction loans must be refinanced and whether cash flow will exist by then.",
+      "speaker": "Advait Arun",
+      "at": "00:22:23"
+    },
+    {
+      "name": "Put the risk on the party that can judge it",
+      "explanation": "A utility cannot tell a real load request from a speculative one, but the developer can. Requiring cash or collateral moves the risk to the side with the information and filters out requests that are not serious.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:40:45"
+    },
+    {
+      "name": "The Minsky moment as a political choice",
+      "explanation": "The usual meaning is the point where borrowers can neither refinance nor sell assets to cover interest. Arun's reading adds that the decisive moment is when officials choose who takes the losses, so the priorities should be set beforehand.",
+      "speaker": "Advait Arun",
+      "at": "00:44:08"
+    },
+    {
+      "name": "Zero marginal cost software versus compute-heavy AI",
+      "explanation": "One more user of an online document costs almost nothing in energy, while in Meyer's description energy use scales linearly with users of AI chat products. That ties technology growth to electricity demand in a way earlier software did not.",
+      "speaker": "Robinson Meyer",
+      "at": "01:07:06"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The AI data center investment race will end in a correction at some point; Jenkins says the question is when, not whether.",
+      "speaker": "Jesse Jenkins",
+      "at": "01:08:07",
+      "quote": "that's gonna lead to a correction at some point, right? That can't sustain itself forever",
+      "deadline": null
+    },
+    {
+      "text": "For the whole of 2025, renewables will cover all growth in global electricity demand and fossil generation will be down slightly, according to Ember's expectation as relayed by Jenkins.",
+      "speaker": "Jesse Jenkins",
+      "at": "01:13:49",
+      "quote": "renewables covering all demand growth and fossil generation down slightly on the year globally",
+      "deadline": "2025-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Systemic risk from an AI correction",
+      "position": "A slowdown could cause a mild recession, but the report does not show a broad exposure at the level of a financial crisis.",
+      "against": "Advait Arun, who leans toward pessimism because private credit is opaque and widely held",
+      "speaker": "Jesse Jenkins",
+      "at": "01:09:11"
+    },
+    {
+      "topic": "Reusing data center sites after a bust",
+      "position": "Nothing else uses power at gigawatt density, so sites built for data centers would stay empty.",
+      "against": "Advait Arun's recommendation to repurpose interconnection and land, for example for a factory",
+      "speaker": "Jesse Jenkins",
+      "at": "00:39:41"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Project Finance",
+    "Mini-Perm Loan",
+    "Construction Loan",
+    "Private Credit",
+    "Large Load Tariff",
+    "Speculative Load",
+    "Interconnection",
+    "Stranded Cost",
+    "Clean Firm Power",
+    "Forward Curve",
+    "Load Growth",
+    "Payment in Lieu of Taxes",
+    "Offshore Wind Power",
+    "Sale-Leaseback"
+  ],
+  "new_concepts": [
+    {
+      "name": "Circular Financing",
+      "definition": "A pattern in which suppliers, customers and investors in one sector fund each other's purchases, so each company's growth projection depends on the others'. Used for deals among AI chip makers, cloud companies and AI developers.",
+      "aliases": [
+        "roundabouting"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Center for Public Enterprise",
+      "kind": "organization"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "OpenAI",
+      "kind": "company"
+    },
+    {
+      "name": "CoreWeave",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "New York Power Authority",
+      "kind": "organization"
+    },
+    {
+      "name": "Ember",
+      "kind": "organization"
+    },
+    {
+      "name": "Leading Light Wind",
+      "kind": "company"
+    },
+    {
+      "name": "Advait Arun",
+      "kind": "person"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Bubble or Nothing: Data Center Project Finance",
+      "author": "Advait Arun",
+      "at": "00:02:13"
+    },
+    {
+      "kind": "other",
+      "title": "Hyman Minsky's work on financial instability (the Minsky moment)",
+      "author": "Hyman Minsky",
+      "at": "00:44:08"
+    },
+    {
+      "kind": "report",
+      "title": "Ember update on global electricity generation, first three quarters of 2025 (title not given on air)",
+      "author": "Ember",
+      "at": "01:12:43"
+    },
+    {
+      "kind": "other",
+      "title": "Heatmap story on the Leading Light Wind cancellation request",
+      "author": "Jael Holzman",
+      "at": "01:14:52"
+    }
+  ],
+  "open_questions": [
+    "How much data center debt matures or must be refinanced in each year from 2027 to 2029?",
+    "How large is bank and pension exposure to data center real estate and private credit? Arun says the bank figure is not known.",
+    "How much of large tech companies' reported revenue really comes from AI products?",
+    "What could use a gigawatt-scale grid connection if a data center never arrives?",
+    "Which utilities still accept large load requests without collateral or minimum payments?"
+  ]
+}

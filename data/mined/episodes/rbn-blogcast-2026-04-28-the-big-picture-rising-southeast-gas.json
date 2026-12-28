@@ -1,0 +1,77 @@
+{
+  "episode_id": "rbn-blogcast-2026-04-28-the-big-picture-rising-southeast-gas",
+  "one_liner": "RBN says gas use in five Southeast states has outgrown their pipelines, making the region one of the few places priced above Henry Hub, just as LNG exporters compete for the same supply and new gas plants add demand.",
+  "summary": "This RBN Energy audio blog, published by Heather Wallace, opens a two-part series on gas in Mississippi, Alabama, Florida, Georgia and South Carolina. The five states produce about 0.4% of US gas but consume about 12%, some 11 Bcf/d, mainly for power generation and also for industry in Alabama, Georgia and Mississippi. Between 2008 and 2025 gas use rose 74% in Florida, 80% in Georgia and 105% in Alabama, with generators taking almost all the gain in Florida. That growth strained older pipelines and left the main regional price points among the very few in the country at a premium to Henry Hub. RBN says this is just the beginning. Southern Company signed about 10,000 MW of large load contracts in the fourth quarter of 2025 alone and plans more than 5,200 MW of new gas capacity over five years, alongside more than 4,100 MW of batteries. Florida Power & Light plans 3,946 MW of combustion turbines over ten years, with far more solar and storage. Dominion Energy South Carolina, Duke, TVA and Oglethorpe are also adding gas plants. The episode then lists pipeline projects aimed at the region: three Williams expansions of Transco, Boardwalk's Kosciusko Junction, Kinder Morgan's Mississippi Crossing and South System Expansion 4, and several from Energy Transfer. It names competition with LNG terminals in Louisiana as the larger issue but leaves gas flows, prices and the likely outcome to a later blog.",
+  "why_it_matters": "It gathers in one place the demand, plant and pipeline figures behind the Southeast premium to Henry Hub. For a buyer or generator there, the point is that regional pipelines and Louisiana export terminals draw on the same gas. RBN does not quantify the LNG competition here, and most plant and pipeline figures are company plans.",
+  "signal": 3,
+  "pillars": ["natural-gas", "generation", "demand-load-growth"],
+  "guests": [],
+  "sections": [
+    { "at": "00:01:04", "title": "Five states with little gas of their own", "summary": "Mississippi, Alabama, Florida, Georgia and South Carolina use about 12% of US gas and produce 0.4%." },
+    { "at": "00:02:18", "title": "Demand since 2008", "summary": "Power generation drove large gains in every state." },
+    { "at": "00:03:27", "title": "New load and new plants", "summary": "Southern, FPL, Duke, Dominion, TVA and Oglethorpe plan gas, storage and solar capacity." },
+    { "at": "00:06:19", "title": "Pipelines into the region", "summary": "Existing systems barely keep up, and a wave of expansions is planned." },
+    { "at": "00:08:36", "title": "The bigger picture", "summary": "Energy Transfer's plans, the price premium and competition from LNG terminals in Louisiana." }
+  ],
+  "claims": [
+    { "text": "Mississippi, Alabama, Florida, Georgia and South Carolina together produce about 0.4% of US natural gas (about 400 MMcf/d) but consume about 12% (11 Bcf/d), mostly because of gas-fired power generation.", "kind": "number", "speaker": "Heather Wallace", "at": "00:01:04", "quote": "their share of U.S. gas consumption is 30 times higher, about 12% or 11 BCF per day", "concepts": ["Power Burn", "Dry Natural Gas Production"], "confidence": "high" },
+    { "text": "Fast demand growth has strained older pipelines in the Southeast and made its price points (Southern Natural, Florida Zone 3 and Transco Zone 4) among the very few in the US where gas trades at a premium to Henry Hub.", "kind": "mechanism", "speaker": "Heather Wallace", "at": "00:01:04", "quote": "being among the very few points where gas is priced at a premium to Henry Hub", "concepts": ["Natural Gas Basis", "Takeaway Capacity", "First-of-Month Index"], "confidence": "high" },
+    { "text": "Gas consumers in Florida and other states that pull gas east through Mississippi increasingly compete for supply with LNG exporters.", "kind": "fact", "speaker": "Heather Wallace", "at": "00:00:02", "quote": "increasingly find themselves competing for supply with LNG exporters", "concepts": ["Liquefied Natural Gas", "Feedgas", "Natural Gas Basis"], "confidence": "medium" },
+    { "text": "Florida's gas use rose 74% from 2008 to 2025; power plants took almost all the gain, averaging more than 3.8 Bcf/d in 2025, or 86% of the state's gas use.", "kind": "number", "speaker": "Heather Wallace", "at": "00:02:18", "quote": "has increased by 74% since the start of the Shale era in 2008", "concepts": ["Power Burn"], "confidence": "high" },
+    { "text": "Alabama's gas use rose 105% from 2008 to 2025, to almost 2.1 Bcf/d, with power sector demand up 182% to nearly 1.3 Bcf/d.", "kind": "number", "speaker": "Heather Wallace", "at": "00:02:18", "quote": "Alabama's gas use increased by 105% from 2008 to 2025", "concepts": ["Power Burn"], "confidence": "high" },
+    { "text": "Southern Company said it signed about 10,000 MW of large load supply contracts in the fourth quarter of 2025 with Google, Meta, Microsoft and others, and that another 10,000 MW was being finalized or in late-stage talks.", "kind": "number", "speaker": "Heather Wallace", "at": "00:03:27", "quote": "it signed about 10,000 MW of new large load electricity supply contracts", "concepts": ["Large Load", "Load Growth", "Hyperscale Data Center"], "confidence": "high" },
+    { "text": "Southern's three utilities plan more than 5,200 MW of new gas-fired capacity over five years, including five combined-cycle plants of just under 800 MW each in 2029 and 2030, alongside more than 4,100 MW of batteries and 350 MW of solar.", "kind": "forecast", "speaker": "Heather Wallace", "at": "00:03:27", "quote": "are planning to have more than 5,200 MW of gas-fired capacity that will come online over the next five years", "concepts": ["Combined-Cycle Gas Turbine", "Battery Energy Storage System", "Load Growth"], "confidence": "high" },
+    { "text": "Florida Power & Light plans 3,946 MW of new gas capacity from 2026 to 2035, all combustion turbines, next to more than 12,000 MW of solar and nearly 7,500 MW of battery storage.", "kind": "forecast", "speaker": "Heather Wallace", "at": "00:04:41", "quote": "FPL plans to add another 3,946 MW of gas-fired generating capacity, all of it in the form of CTs", "concepts": ["Combustion Turbine", "Battery Energy Storage System"], "confidence": "high" },
+    { "text": "RBN doubts that FPL's plan to eliminate carbon emissions by 2045, partly by running its gas fleet on green hydrogen, will hold.", "kind": "opinion", "speaker": "Heather Wallace", "at": "00:04:41", "quote": "Time will tell if that plan holds up.", "concepts": ["Combined-Cycle Gas Turbine"], "confidence": "low" },
+    { "text": "Pipeline capacity into and through the Southeast has barely kept up with gas demand growth, although Sabal Trail gave Florida a third large inbound line in 2017 and was expanded to 1 Bcf/d in 2020.", "kind": "fact", "speaker": "Heather Wallace", "at": "00:06:19", "quote": "pipeline capacity into and through the Southeast has barely kept up with gas demand growth", "concepts": ["Interstate Natural Gas Pipeline", "Takeaway Capacity"], "confidence": "high" },
+    { "text": "Kinder Morgan plans two large Southeast gas projects: Mississippi Crossing, 2.1 Bcf/d across the middle of Mississippi, and South System Expansion 4, 1.3 Bcf/d on Southern Natural's southern main line through Alabama and Georgia.", "kind": "fact", "speaker": "Heather Wallace", "at": "00:07:27", "quote": "Kinder Morgan's plan 2.1 BCF per day Mississippi Crossing, MSX, which will move gas southeast", "concepts": ["Interstate Natural Gas Pipeline"], "confidence": "high" },
+    { "text": "Energy Transfer's proposed South Mississippi Project, offered in a late 2024 open season, would let 1 to 2 Bcf/d more gas reach the Southeast from the Carthage and Perryville hubs in East Texas and northeast Louisiana.", "kind": "fact", "speaker": "Heather Wallace", "at": "00:08:36", "quote": "that would enable 1 to 2 BCF per day more gas to move into the Southeast from the Carthage and Perryville gas hubs", "concepts": ["Pipeline Open Season", "Natural Gas Market Center"], "confidence": "high" }
+  ],
+  "numbers": [
+    { "metric": "Gas consumption in five Southeast states", "value": "11", "unit": "Bcf/d", "as_of": "2025", "region": "MS, AL, FL, GA, SC", "speaker": "Heather Wallace", "at": "00:01:04" },
+    { "metric": "Share of US gas consumption, five Southeast states", "value": "about 12", "unit": "percent", "as_of": "2025", "region": "MS, AL, FL, GA, SC", "speaker": "Heather Wallace", "at": "00:01:04" },
+    { "metric": "Growth in total gas use since 2008, Florida", "value": "74", "unit": "percent", "as_of": "2025", "region": "Florida", "speaker": "Heather Wallace", "at": "00:02:18" },
+    { "metric": "Growth in total gas use since 2008, Georgia", "value": "80", "unit": "percent", "as_of": "2025", "region": "Georgia", "speaker": "Heather Wallace", "at": "00:02:18" },
+    { "metric": "Florida power sector gas use", "value": "more than 3.8", "unit": "Bcf/d", "as_of": "2025", "region": "Florida", "speaker": "Heather Wallace", "at": "00:02:18" },
+    { "metric": "Growth in power plant gas use since 2008, Mississippi and South Carolina", "value": "153 and 274", "unit": "percent", "as_of": "2025", "region": "Mississippi and South Carolina", "speaker": "Heather Wallace", "at": "00:02:18" },
+    { "metric": "Large load contracts signed by Southern Company in one quarter", "value": "about 10,000", "unit": "MW", "as_of": "2025-12", "region": "Southeast", "speaker": "Heather Wallace", "at": "00:03:27" },
+    { "metric": "New gas-fired capacity planned by Southern's utilities over five years", "value": "more than 5,200", "unit": "MW", "as_of": "2030", "region": "Southeast", "speaker": "Heather Wallace", "at": "00:03:27" },
+    { "metric": "Combined-cycle plant approved for Duke Energy, Anderson County", "value": "1,365", "unit": "MW", "as_of": "2026-03", "region": "South Carolina", "speaker": "Heather Wallace", "at": "00:04:41" },
+    { "metric": "Kosciusko Junction Pipeline capacity", "value": "1.16", "unit": "Bcf/d", "as_of": "2026", "region": "Mississippi", "speaker": "Heather Wallace", "at": "00:07:27" },
+    { "metric": "Mississippi Crossing capacity", "value": "2.1", "unit": "Bcf/d", "as_of": "2026", "region": "Mississippi", "speaker": "Heather Wallace", "at": "00:07:27" },
+    { "metric": "Florida Gas Transmission looping project capacity, due Q4 2028", "value": "550", "unit": "MMcf/d", "as_of": "2028", "region": "Florida", "speaker": "Heather Wallace", "at": "00:07:27" }
+  ],
+  "mental_models": [],
+  "predictions": [
+    { "text": "An 82-mile looping project will raise Florida Gas Transmission's capacity by 550 MMcf/d in the fourth quarter of 2028, according to Energy Transfer's plan as RBN reports it.", "speaker": "Heather Wallace", "at": "00:07:27", "quote": "will boost the ET operated systems capacity by 550 million cubic feet per day in Q4 2028", "deadline": "2028-12-31" }
+  ],
+  "disagreements": [],
+  "concepts": ["Power Burn", "Dry Natural Gas Production", "Natural Gas Basis", "Takeaway Capacity", "First-of-Month Index", "Liquefied Natural Gas", "Feedgas", "Large Load", "Load Growth", "Hyperscale Data Center", "Combined-Cycle Gas Turbine", "Combustion Turbine", "Battery Energy Storage System", "Interstate Natural Gas Pipeline", "Pipeline Open Season", "Natural Gas Market Center", "Pipeline Looping"],
+  "new_concepts": [
+    { "name": "Pipeline Looping", "definition": "Adding a parallel length of pipe alongside an existing pipeline segment to raise its capacity, often paired with added compression.", "aliases": ["looping", "pipeline loop"] }
+  ],
+  "entities": [
+    { "name": "RBN Energy", "kind": "company" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "Florida Power & Light", "kind": "company" },
+    { "name": "Duke Energy", "kind": "company" },
+    { "name": "Tennessee Valley Authority", "kind": "agency" },
+    { "name": "Oglethorpe Power", "kind": "company" },
+    { "name": "Kinder Morgan", "kind": "company" },
+    { "name": "Mississippi Crossing", "kind": "company" },
+    { "name": "Williams Companies", "kind": "company" },
+    { "name": "Transcontinental Gas Pipe Line", "kind": "company" },
+    { "name": "Boardwalk Pipelines", "kind": "company" },
+    { "name": "Energy Transfer", "kind": "company" },
+    { "name": "Henry Hub", "kind": "market" }
+  ],
+  "references": [
+    { "kind": "other", "title": "Don't Stop Believin' (RBN blog on Williams' Transco projects)", "author": "RBN Energy", "at": "00:07:27" },
+    { "kind": "other", "title": "Family Affair (RBN blog on Kinder Morgan's Southeast projects)", "author": "RBN Energy", "at": "00:07:27" }
+  ],
+  "open_questions": [
+    "How much of the gas that now flows east through Mississippi will Louisiana LNG terminals take instead?",
+    "Will the planned pipelines remove the Southeast premium to Henry Hub, or will new power demand use the added capacity?",
+    "How much of Southern Company's contracted large load will arrive on schedule?"
+  ]
+}

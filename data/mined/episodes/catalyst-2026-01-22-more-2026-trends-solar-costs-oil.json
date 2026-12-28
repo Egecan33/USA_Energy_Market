@@ -1,0 +1,463 @@
+{
+  "episode_id": "catalyst-2026-01-22-more-2026-trends-solar-costs-oil",
+  "one_liner": "Nat Bullard and Shayle Kann read 2025 energy data against the headlines: clean energy stocks beat the market, US solar systems cost more while modules got cheaper, and oil started 2026 heavily oversupplied.",
+  "summary": "This is the second half of Shayle Kann's walk through Nat Bullard's annual slide deck. It starts with sentiment. The S&P clean energy transition index rose about 40% in 2025, twice the gain of the S&P 500 and the Nasdaq 100, which Bullard uses to say the market is neither as grim nor as rosy as people claim. Startup funding tells the other side: Carta data shows US energy startups raising just over $8 billion in 2022 and barely over $2 billion in 2025. Bullard guesses above $3 billion for 2026 and Kann, a venture investor, bets well over. On oil, Bullard cites an IEA estimate of about 5 million barrels a day of supply above demand at the start of 2026, roughly 5% of the market, and says this dampens prices and interest in heavy crude that needs large investment. On solar, Kann repeats that module prices are not system prices. Commercial and utility-scale system prices in the US rose about 9 to 10%, driven by engineering, permission, labor and tariff-laden equipment that a developer mostly cannot control. Transformers remain expensive because makers fear building inflexible capacity for uncertain demand, although Kann sees less excuse there than in gas turbines. The rest is international: Australia adding 40,000 home batteries a month under a new government plan, China building about 42% of the world's passenger vehicles, and Chinese electric truck sales growing from about 3,000 in 2020 to 81,500 in half of 2025. They close with two quotes on data center demand, both saying the forecast could be far too high or far too low.",
+  "why_it_matters": "The solar segment is the most useful for US power: it explains why falling module prices do not mean cheaper new supply, and places the cost pressure in tariffs, labor and permission. The closing quotes are a caution against treating any long-term data center forecast as a point estimate. This is a fast tour of slides, so the figures should be traced to the deck and its sources before use, and the startup rebound call comes from an investor in that market.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "generation",
+    "oil-refined-products",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Nat Bullard",
+      "role": "Energy analyst, writer and co-founder",
+      "org": "Halcyon"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:41",
+      "title": "Clean energy stocks in 2025",
+      "summary": "A clean energy index gained about 40%, double the main US indices, despite the political rhetoric."
+    },
+    {
+      "at": "00:04:03",
+      "title": "The startup slump and a bet",
+      "summary": "US energy startup funding fell from about $8 billion in 2022 to about $2 billion in 2025; both expect a rise in 2026."
+    },
+    {
+      "at": "00:08:25",
+      "title": "Oil oversupply",
+      "summary": "About 5 million barrels a day of excess supply holds prices down and weakens the case for costly heavy crude projects."
+    },
+    {
+      "at": "00:11:40",
+      "title": "Solar modules versus solar systems",
+      "summary": "Modules keep getting cheaper while US commercial and utility system prices rise."
+    },
+    {
+      "at": "00:13:42",
+      "title": "Home batteries in Australia",
+      "summary": "A government plan opened in July 2025 lifted installations to about 40,000 a month, mostly added to existing solar."
+    },
+    {
+      "at": "00:15:03",
+      "title": "Transformers are still expensive",
+      "summary": "Prices keep ticking up; makers hesitate to add capacity for uncertain demand."
+    },
+    {
+      "at": "00:16:48",
+      "title": "China's vehicles and electric trucks",
+      "summary": "China makes about 42% of passenger vehicles and is electrifying trucks quickly."
+    },
+    {
+      "at": "00:22:27",
+      "title": "Nobody knows anything",
+      "summary": "Two informed voices say data center needs could be far higher or lower than forecast."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The S&P Global clean energy transition index rose about 40% in calendar year 2025, against about 20% for both the S&P 500 and the Nasdaq 100.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:03:01",
+      "quote": "the clean energy transition index was up 40% rebased value of 100",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "US energy startup investment fell from just over $8 billion in 2022 to barely above $2 billion in 2025, according to Carta data.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:04:03",
+      "quote": "just over $8 billion in uh 2022 and barely tipped past 2 billion in 2025",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy startups took about 7% of all US startup investment in 2022 and probably about 2.5% in 2025.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:04:03",
+      "quote": "2022 US energy startups were about 7% of all US startup investment",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Companies from other fields will increasingly present themselves as energy companies, so future counts of energy startup investment will depend on what is classified as energy.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:07:01",
+      "quote": "what counts as an energy company in this context over time",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bullard cites the International Energy Agency for an estimate that global oil supply exceeded demand by about 5 million barrels a day at the beginning of 2026, about 5% of a market of a little over 100 million barrels a day.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:08:25",
+      "quote": "about 5 million barrels per day of supply in excess of demand",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "An oversupplied oil market damps prices and is one reason for weak interest in redeveloping ultra-heavy sour crude that needs very large infrastructure investment before it can flow again.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:08:25",
+      "quote": "less than robust enthusiasm for re-engaging with ultraheavy sour crude supplies",
+      "concepts": [
+        "Heavy Crude Oil",
+        "Sour Crude Oil"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar module prices are not solar system prices, and the two have recently moved in opposite directions in the United States: modules are cheaper than ever while installed cost has gone up.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:11:40",
+      "quote": "solar module prices are not solar system prices",
+      "concepts": [
+        "Installed Solar Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US commercial solar system prices rose 9% and utility-scale fixed and tracking system prices rose 9 to 10% in the latest data in Bullard's January 2026 deck, while residential prices fell 3%.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:11:40",
+      "quote": "commercial prices up 9%, utility fixed and tracking prices up 9 to 10%",
+      "concepts": [
+        "Single-Axis Tracking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US residential solar cost $3.35 a watt in Bullard's January 2026 deck, which he says is three times the cost in Australia or Germany.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:11:40",
+      "quote": "You're at $3.35 a watt, which is an embarrassing rate",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rising US solar system prices come from engineering, planning and permission, labor and tariff-affected equipment, most of which is outside a developer's control.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:11:40",
+      "quote": "engineering, planning and permission, labor, cost of equipment thanks to tariffs",
+      "concepts": [
+        "Installed Solar Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia installed about 40,000 residential battery systems a month from July through November 2025; Kann calculates that a year at that pace would reach 5% of households.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:13:42",
+      "quote": "Australia was installing 40,000 residential storage systems per month",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Australia's home battery surge followed a government plan opened in July 2025, and the batteries are mostly added to existing rooftop solar in areas with a steep duck curve.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:13:42",
+      "quote": "a new government plan that opened up only in July",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Solar",
+        "Duck Curve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transformer prices remained high and were still ticking slightly upward in the data in Bullard's January 2026 deck.",
+      "kind": "fact",
+      "speaker": "Nat Bullard",
+      "at": "00:15:03",
+      "quote": "If anything, they're still ticking slightly upward",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Transformer makers hold back from new factories for the same reason gas turbine makers do: without a clear view of future demand they do not want to add inflexible manufacturing capacity, and tariffs do not help.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:15:03",
+      "quote": "I don't want to build a bunch of inflexible manufacturing capability",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The transformer shortage has less excuse than the gas turbine shortage, because turbine making is more capital intensive and more of an oligopoly.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:16:48",
+      "quote": "Gas turbine manufacturing is even more capital intensive",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 42% of the world's passenger vehicles were made in China in the first three quarters of 2025, a higher share than Japan ever held.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:16:48",
+      "quote": "about 42% of all passenger vehicle manufacturing",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "China sold about 3,000 electric medium and heavy duty trucks in 2020 and about 81,500 in the first half of 2025; about a third of new medium duty vehicles and 10% of heavy trucks sold there are now electric.",
+      "kind": "number",
+      "speaker": "Nat Bullard",
+      "at": "00:19:50",
+      "quote": "electric, medium, and heavy duty truck sales in the year 2020",
+      "concepts": [
+        "Electrification",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Virginia-focused energy economist said in December 2024 that a forecast of data center load for about 2032 was probably wrong by a factor of two, without knowing in which direction.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:22:27",
+      "quote": "probably off by a factor of two. I just don't know which way",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "S&P clean energy transition index gain",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Nat Bullard",
+      "at": "00:03:01"
+    },
+    {
+      "metric": "US energy startup investment (Carta data)",
+      "value": "just over 8",
+      "unit": "billion $",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:04:03"
+    },
+    {
+      "metric": "US energy startup investment (Carta data)",
+      "value": "just over 2",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:04:03"
+    },
+    {
+      "metric": "Oil supply in excess of demand, IEA estimate",
+      "value": "about 5",
+      "unit": "million barrels/day",
+      "as_of": "2026-01",
+      "region": "Global",
+      "speaker": "Nat Bullard",
+      "at": "00:08:25"
+    },
+    {
+      "metric": "Residential solar system price",
+      "value": "3.35",
+      "unit": "$/W",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:11:40"
+    },
+    {
+      "metric": "Change in utility-scale solar system prices",
+      "value": "9 to 10",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:11:40"
+    },
+    {
+      "metric": "Change in commercial solar system prices",
+      "value": "9",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:11:40"
+    },
+    {
+      "metric": "Residential battery installations",
+      "value": "40,000",
+      "unit": "systems/month",
+      "as_of": "2025-11",
+      "region": "Australia",
+      "speaker": "Shayle Kann",
+      "at": "00:13:42"
+    },
+    {
+      "metric": "Share of passenger vehicles made in China, first three quarters",
+      "value": "about 42",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Nat Bullard",
+      "at": "00:16:48"
+    },
+    {
+      "metric": "Electric medium and heavy duty truck sales, first half",
+      "value": "81,500",
+      "unit": "vehicles",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Nat Bullard",
+      "at": "00:19:50"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Component price is not system price",
+      "explanation": "When one part of a system becomes very cheap, the total is set by everything else. In US solar that is engineering, permission, labor and tariffs, so a falling module price says little about the cost of new supply.",
+      "speaker": "Shayle Kann",
+      "at": "00:11:40"
+    },
+    {
+      "name": "Uncertain demand keeps equipment scarce",
+      "explanation": "A manufacturer facing high prices but unclear long-term demand may still refuse to add fixed capacity, because the factory outlives the boom. High prices alone do not end the shortage.",
+      "speaker": "Nat Bullard",
+      "at": "00:15:03"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Investment in US energy startups will be above $3 billion in 2026.",
+      "speaker": "Nat Bullard",
+      "at": "00:06:00",
+      "quote": "I'm going to call it above three this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Investment in US energy startups in 2026 will be well over $3 billion, a return to a boom, though perhaps not back to $8 billion.",
+      "speaker": "Shayle Kann",
+      "at": "00:07:01",
+      "quote": "this is going to be a return to a boom",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "New companies will enter and solve the transformer supply problem.",
+      "speaker": "Shayle Kann",
+      "at": "00:16:48",
+      "quote": "there are companies that are going to come solve this transformer problem",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "The state of clean energy markets",
+      "position": "Market data for 2025 is neither as grim nor as cheerful as people on each side say.",
+      "against": "Political rhetoric and commentators who call the sector either collapsed or booming",
+      "speaker": "Nat Bullard",
+      "at": "00:04:03"
+    },
+    {
+      "topic": "Whether transformers and turbines are the same supply problem",
+      "position": "There is less excuse for the transformer shortage, since turbine making needs more capital and is more of an oligopoly.",
+      "against": "Bullard's view that transformer supply is part and parcel of the gas turbine manufacturing problem",
+      "speaker": "Shayle Kann",
+      "at": "00:16:48"
+    }
+  ],
+  "concepts": [
+    "Heavy Crude Oil",
+    "Sour Crude Oil",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Duck Curve",
+    "Combustion Turbine",
+    "Electrification",
+    "Long-Term Load Forecast",
+    "Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Installed Solar Cost",
+      "definition": "The full price per watt of a solar system, including modules, other equipment, engineering, permitting, labor and tariffs, as opposed to the price of the module alone.",
+      "aliases": [
+        "solar system price",
+        "installed cost of solar"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Halcyon",
+      "kind": "organization"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Carta",
+      "kind": "company"
+    },
+    {
+      "name": "BYD",
+      "kind": "company"
+    },
+    {
+      "name": "Nat Bullard",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Nat Bullard's 2026 annual presentation on the state of decarbonization",
+      "author": "Nat Bullard",
+      "at": "00:23:59"
+    }
+  ],
+  "open_questions": [
+    "How much of the 9 to 10% rise in US utility-scale solar system prices comes from tariffs, and how much from labor and permission?",
+    "Will energy startup investment exceed $3 billion in 2026 on the same Carta definition, or only by counting companies that have rebranded?",
+    "Will electric truck sales in China rise as fast as electric car sales did, and to the same share?",
+    "What would make a transformer maker commit to new capacity while long-term demand is uncertain?"
+  ]
+}

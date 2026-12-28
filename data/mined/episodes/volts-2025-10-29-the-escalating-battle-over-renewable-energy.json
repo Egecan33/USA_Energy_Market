@@ -1,0 +1,621 @@
+{
+  "episode_id": "volts-2025-10-29-the-escalating-battle-over-renewable-energy",
+  "one_liner": "Two members of the group rewriting the Greenhouse Gas Protocol argue that hourly, local matching would make corporate clean power claims harder to reach but honest, and would push money to storage and clean firm power.",
+  "summary": "David Roberts speaks with Wilson Ricks of Princeton and Killian Daly of EnergyTag, both members of the working group that drafted new Scope 2 rules for the Greenhouse Gas Protocol, just after the draft came out. Under the current rules a company can buy certificates from distant grids and other seasons and report zero emissions, so big tech brands already claim to be 100 percent renewable. The draft makes three main changes: certificates must match consumption hour by hour, they must come from a grid that could plausibly have delivered the power, and output from plants that all ratepayers fund must be shared by everyone instead of claimed by one buyer. Ricks says the current system rewards the cheapest clean megawatt-hour, which is often a project that would have been built anyway, and gives no reason to buy storage, clean firm power or demand flexibility. Roberts tests the plan. Will complexity and lower scores drive voluntary buyers away? Will long-term contracts suffer? Could money move from dirty grids to clean ones? The guests answer that only the largest companies would have to report hourly, that local contracts work better as price hedges, and that a clean grid case is possible but not typical. They accept that 100 percent is very hard, and that some companies will have to explain why their score fell. Measuring real emissions impact should be reported separately, they say, because methods today can differ by a factor of 20 or more. Daly expects final rules in 2027 and a phase-in around 2030 or a little later. How existing contracts are treated is still open.",
+  "why_it_matters": "Corporate buyers are a large part of US clean energy demand, so this rulebook affects which projects can find a buyer. If the draft survives, the guests expect money to move from distant, cheap certificates toward storage, wind that fills other hours and clean firm power near the load. Both guests sit on the group that wrote the draft, and Daly runs a nonprofit focused on carbon accounting, so this is the case for the change. The worry that strict matching shrinks the market is put by Roberts, who covered it with other guests in a September episode.",
+  "signal": 4,
+  "pillars": [
+    "environmental-markets",
+    "project-finance-development",
+    "demand-load-growth",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Wilson Ricks",
+      "role": "Postdoctoral researcher and member of the Greenhouse Gas Protocol Scope 2 technical working group",
+      "org": "Princeton University"
+    },
+    {
+      "name": "Killian Daly",
+      "role": "Executive director and member of the Greenhouse Gas Protocol Scope 2 technical working group",
+      "org": "EnergyTag"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0006",
+      "title": "Where the rewrite stands",
+      "summary": "Scope 2 has a location method and a contract method; the contract method ignores time and most geography today."
+    },
+    {
+      "at": "p0016",
+      "title": "Process and timeline",
+      "summary": "A 60-day comment period, a second draft, final rules planned for 2027 and a later phase-in."
+    },
+    {
+      "at": "p0018",
+      "title": "Hourly and local matching",
+      "summary": "The case for matching, the extra administration and the limit to the largest companies."
+    },
+    {
+      "at": "p0026",
+      "title": "Will lower scores discourage buyers",
+      "summary": "Roberts worries about reputational rewards; the guests say a claim everyone can make is worth nothing."
+    },
+    {
+      "at": "p0034",
+      "title": "Effect on power purchase agreements",
+      "summary": "The guests argue that local, time-matched contracts hedge a buyer's real costs better than virtual ones."
+    },
+    {
+      "at": "p0049",
+      "title": "Clean grids and additionality",
+      "summary": "Money could go to an already clean grid; Ricks says the usual effect runs the other way."
+    },
+    {
+      "at": "p0053",
+      "title": "Standard supply service and the residual mix",
+      "summary": "Publicly funded clean power would be shared by all ratepayers, and unmatched use could no longer count as grid average."
+    },
+    {
+      "at": "p0070",
+      "title": "Exemptions, old contracts and phase-in",
+      "summary": "Small companies may keep annual accounting, and legacy contracts may be grandfathered with disclosure."
+    },
+    {
+      "at": "p0085",
+      "title": "Data centers and broken targets",
+      "summary": "Night supply is scarce, and companies set targets under easier rules."
+    },
+    {
+      "at": "p0093",
+      "title": "Inventory versus impact",
+      "summary": "Emissions impact is what people care about most and is the hardest to measure, so it should be reported apart."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Current Scope 2 rules let a company claim to be solar powered at night or buy certificates from a grid it cannot physically reach; Iceland exports green certificates across Europe although it has never exported electricity.",
+      "kind": "fact",
+      "speaker": "Killian Daly",
+      "at": "p0009",
+      "quote": "Iceland, which has never exported an electron, but it is quite a big exporter of green electricity certificates",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Market-Based Method",
+        "Unbundled Renewable Energy Certificate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "All of the major tech company brands already claim to be 100 percent renewable under the current rules, some for many years. Daly says they follow the rules, and that the zero emissions they report are absurd.",
+      "kind": "fact",
+      "speaker": "Killian Daly",
+      "at": "p0013",
+      "quote": "all of the major tech company brands are already 100% renewable and have been, some of them, for many years",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Voluntary Green Power Procurement",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The October 2025 draft of the Greenhouse Gas Protocol would require certificates to match consumption by hour, not by year, and to come from a grid from which the buyer could plausibly have received the power.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "p0018",
+      "quote": "We’re going to move from annual accounting of your energy use to hourly",
+      "concepts": [
+        "Hourly Matching",
+        "Certificate Deliverability",
+        "Scope 2 Emissions"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hourly reporting means giving 8,760 values a year instead of one for each grid. The draft would require this only of the largest companies, and the size threshold was not fully set.",
+      "kind": "fact",
+      "speaker": "Wilson Ricks",
+      "at": "p0020",
+      "quote": "rather than reporting a single number for a given grid, you’re now reporting 8,760 numbers",
+      "concepts": [
+        "Hourly Matching",
+        "Granular Certificate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Annual matching rewards whichever variable renewable gives the cheapest megawatt-hour anywhere, so corporate buyers have had no incentive to support clean firm power, storage or demand management in the same way.",
+      "kind": "mechanism",
+      "speaker": "Wilson Ricks",
+      "at": "p0023",
+      "quote": "there is no incentive for these companies to do the same thing for clean firm power, energy storage, or demand-side management",
+      "concepts": [
+        "Voluntary Green Power Procurement",
+        "Clean Firm Power",
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A standard that every company can meet at 100 percent stops rewarding effort; under stricter rules a 75 percent hourly and local match would show real achievement.",
+      "kind": "opinion",
+      "speaker": "Wilson Ricks",
+      "at": "p0027",
+      "quote": "75% hourly and location-matched clean power is a very praiseworthy achievement",
+      "concepts": [
+        "Hourly Matching",
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power purchase agreements on another grid are a weak hedge, because the resale price there may not move with the buyer's own power price; a contract on the buyer's own grid and hours can fix its real cost.",
+      "kind": "mechanism",
+      "speaker": "Wilson Ricks",
+      "at": "p0036",
+      "quote": "the price that you’re selling that power for in that other grid might be less than the price you’re paying for power in your grid, and they might not be very correlated",
+      "concepts": [
+        "Virtual Power Purchase Agreement",
+        "Basis Risk",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under hourly matching a buyer would not oversize one solar contract; it would combine a smaller solar contract with wind for other hours, or add a battery to move solar output into short hours.",
+      "kind": "mechanism",
+      "speaker": "Wilson Ricks",
+      "at": "p0035",
+      "quote": "buy a PPA from a smaller solar plant and buy a PPA from a wind plant to cover the other hours or add on a battery",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Hourly Matching",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Companies with stores spread over many grids may lose the ability to pool their load into one power contract. Ricks calls this a real problem for a small subset and expects aggregators to serve them.",
+      "kind": "opinion",
+      "speaker": "Wilson Ricks",
+      "at": "p0038",
+      "quote": "This could be a legitimate problem for a small subset of companies",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Certificate Deliverability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Europe about 80 percent of corporate power purchase agreements are physically delivered, according to Daly, unlike in the United States.",
+      "kind": "number",
+      "speaker": "Killian Daly",
+      "at": "p0041",
+      "quote": "in Europe about 80% of these PPAs are physically delivered",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Virtual Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The local matching rule could send money to a grid that is already fairly clean, with less carbon effect than building on a dirty one. Ricks concedes that this is possible but expects the opposite in general.",
+      "kind": "opinion",
+      "speaker": "Wilson Ricks",
+      "at": "p0052",
+      "quote": "The premise of that question — I think it’s likely to be the opposite",
+      "concepts": [
+        "Certificate Deliverability",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because buyers look for the cheapest certificates, they buy where renewables are already competitive and being built, so Ricks says those purchases have essentially no effect on what gets built.",
+      "kind": "mechanism",
+      "speaker": "Wilson Ricks",
+      "at": "p0052",
+      "quote": "the places where renewable energy is already the most competitive and being built, just because it has a zero or negative green premium over the fossil alternative",
+      "concepts": [
+        "Additionality",
+        "Renewable Energy Certificate",
+        "Unbundled Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The draft's standard supply service idea gives every customer a fair share of clean plants that government or regulated ratepayers paid for, so one company cannot claim the whole output of a nuclear or hydro fleet.",
+      "kind": "mechanism",
+      "speaker": "Wilson Ricks",
+      "at": "p0054",
+      "quote": "one company can’t come in and just hoover that up and claim to be 100% clean",
+      "concepts": [
+        "Standard Supply Service",
+        "Scope 2 Emissions"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Standard supply service is estimated to cover more than 75 percent of the existing large nuclear and hydro fleets in the United States, which would leave the voluntary certificate market.",
+      "kind": "number",
+      "speaker": "Wilson Ricks",
+      "at": "p0057",
+      "quote": "I’ve seen it estimated that it covers more than 75% of the existing large nuclear and hydro fleets",
+      "concepts": [
+        "Standard Supply Service",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Certificates from the standard pool in Europe cost about 0.40 euros per megawatt-hour, and half of that goes to administration, because old amortized hydro and nuclear plants set the price floor and new projects get little support.",
+      "kind": "number",
+      "speaker": "Killian Daly",
+      "at": "p0059",
+      "quote": "It’s about 40 cent euro per megawatt hour from the standard pool and half of that goes to admin fees",
+      "concepts": [
+        "Unbundled Renewable Energy Certificate",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the draft, a company could no longer count unmatched consumption as grid average power; it would use a residual mix that removes clean power already claimed by others, or default to a fossil mix, which raises reported emissions.",
+      "kind": "mechanism",
+      "speaker": "Killian Daly",
+      "at": "p0065",
+      "quote": "Now you have to go to this thing called a residual mix that takes out a lot of the claimed clean power already or defaulting to a fossil mix",
+      "concepts": [
+        "Residual Mix",
+        "Scope 2 Emissions",
+        "Location-Based Method"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 7 percent of the companies that report to CDP account for about 75 percent of the reported electricity use, which is the argument for exempting small firms from hourly reporting.",
+      "kind": "number",
+      "speaker": "Killian Daly",
+      "at": "p0071",
+      "quote": "7% of companies report about 75% of electricity consumption",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The draft would let contracts signed under the old rules count for some period, to protect trust in long-term deals, and the consultation asks whether companies must disclose that they use this provision.",
+      "kind": "fact",
+      "speaker": "Wilson Ricks",
+      "at": "p0075",
+      "quote": "allow some mechanism for companies that sign contracts under the current rules to keep counting those under the current rules for some period of time",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Scope 2 Emissions"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "There is no settled method for the carbon effect of a clean power purchase: Ricks says one method can give a result 20, 30 or 40 times higher than another, so impact claims should stay separate from the emissions inventory.",
+      "kind": "fact",
+      "speaker": "Wilson Ricks",
+      "at": "p0100",
+      "quote": "This is one method says your impact is 20, 30, 40 times greater than the other one",
+      "concepts": [
+        "Consequential Accounting",
+        "Additionality",
+        "Carbon Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Impact accounting can start a race to the bottom, as in carbon offsets: the cheapest credits come from projects that needed the money least, so they are the least likely to have changed anything.",
+      "kind": "mechanism",
+      "speaker": "Wilson Ricks",
+      "at": "p0100",
+      "quote": "the cheapest offset becomes the projects that are least likely to actually be legitimate offsets",
+      "concepts": [
+        "Consequential Accounting",
+        "Voluntary Carbon Market",
+        "Additionality"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Greenhouse Gas Protocol matters beyond voluntary claims because European law obliges companies to use it or a similar standard, so its numbers must be verifiable.",
+      "kind": "fact",
+      "speaker": "Killian Daly",
+      "at": "p0103",
+      "quote": "European companies are obliged to use the protocol or a standard similar to it",
+      "concepts": [
+        "Scope 2 Emissions"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hourly targets would reward demand response at large data centers, which can lower grid costs that ratepayers share; under annual accounting a company can ignore the hour and buy a certificate from another time.",
+      "kind": "mechanism",
+      "speaker": "Killian Daly",
+      "at": "p0114",
+      "quote": "In today’s accounting or alternative approaches, you totally ignore that problem because you can just get a REC from another time",
+      "concepts": [
+        "Demand Response",
+        "Hourly Matching",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Public comment period on the Scope 2 draft",
+      "value": "60",
+      "unit": "days",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Killian Daly",
+      "at": "p0017"
+    },
+    {
+      "metric": "Share of Irish electricity used by data centers",
+      "value": "about 25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Ireland",
+      "speaker": "Killian Daly",
+      "at": "p0031"
+    },
+    {
+      "metric": "Hourly values per grid under the draft",
+      "value": "8,760",
+      "unit": "values per year",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Wilson Ricks",
+      "at": "p0020"
+    },
+    {
+      "metric": "Share of European corporate PPAs that are physically delivered",
+      "value": "about 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Killian Daly",
+      "at": "p0041"
+    },
+    {
+      "metric": "Share of large US nuclear and hydro fleets covered by standard supply service, an estimate Ricks has seen",
+      "value": "more than 75",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Wilson Ricks",
+      "at": "p0057"
+    },
+    {
+      "metric": "Certificate price from the standard European pool",
+      "value": "about 0.40",
+      "unit": "EUR/MWh",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Killian Daly",
+      "at": "p0059"
+    },
+    {
+      "metric": "Share of reported electricity use from 7 percent of CDP reporters",
+      "value": "about 75",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Killian Daly",
+      "at": "p0071"
+    },
+    {
+      "metric": "Baseload share of a solar project under construction in Abu Dhabi",
+      "value": "97",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Abu Dhabi",
+      "speaker": "Killian Daly",
+      "at": "p0086"
+    },
+    {
+      "metric": "Ratio between results of different impact accounting methods",
+      "value": "20 to 40",
+      "unit": "times",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Wilson Ricks",
+      "at": "p0100"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The cheapest certificate buys the least change",
+      "explanation": "When all certificates give the same claim, buyers choose the cheapest, and the cheapest come from projects that did not need the money. A claim system drives new building only if it forces buyers to places and hours where clean power is hard.",
+      "speaker": "Wilson Ricks",
+      "at": "p0052"
+    },
+    {
+      "name": "Inventory and impact are different questions",
+      "explanation": "An inventory asks which emissions are in the power you use and can be checked with receipts. Impact asks how the world would differ without your action and can only be estimated. Report both, but never in one number.",
+      "speaker": "Wilson Ricks",
+      "at": "p0096"
+    },
+    {
+      "name": "Match the contract to the load and it hedges",
+      "explanation": "The closer a power contract is to a buyer's own hours and grid, the better it protects the buyer from price moves, so the finance team has its own reason to sign. Reporting rules that ask for this use a motive that already exists.",
+      "speaker": "Killian Daly",
+      "at": "p0041"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Greenhouse Gas Protocol will have a final new version of its Scope 2 rules in 2027.",
+      "speaker": "Killian Daly",
+      "at": "p0017",
+      "quote": "The idea is that 2027 is when we’ll really have a finalized new version of the protocol",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "The new hourly Scope 2 reporting will probably phase in around 2030 or a little later, not immediately after the final rules.",
+      "speaker": "Killian Daly",
+      "at": "p0086",
+      "quote": "In terms of the phase-in, probably it’ll be 2030 or a bit after that",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether strict matching reduces corporate buying",
+      "position": "A level playing field with harder targets shows who does real work, and only the largest firms carry the reporting burden.",
+      "against": "David Roberts's worry, shared by guests of his September episode, that complexity, cost and lower scores will discourage voluntary buyers",
+      "speaker": "Wilson Ricks",
+      "at": "p0027"
+    },
+    {
+      "topic": "Whether hourly matching harms power purchase agreements",
+      "position": "It encourages them, because contracts for local, time-matched power are a useful hedge.",
+      "against": "The view put by David Roberts that buyers will sign smaller contracts or have to overbuy",
+      "speaker": "Wilson Ricks",
+      "at": "p0035"
+    },
+    {
+      "topic": "Whether emissions impact can be measured",
+      "position": "A sufficiently robust and conservative system may be possible, although methods are far from agreed.",
+      "against": "David Roberts, who leans toward impossible and does not want large sums to depend on the answer",
+      "speaker": "Wilson Ricks",
+      "at": "p0100"
+    }
+  ],
+  "concepts": [
+    "Scope 2 Emissions",
+    "Hourly Matching",
+    "Renewable Energy Certificate",
+    "Granular Certificate",
+    "Certificate Deliverability",
+    "Market-Based Method",
+    "Location-Based Method",
+    "Standard Supply Service",
+    "Unbundled Renewable Energy Certificate",
+    "Voluntary Green Power Procurement",
+    "Data Center",
+    "Clean Firm Power",
+    "Virtual Power Purchase Agreement",
+    "Basis Risk",
+    "Power Purchase Agreement",
+    "Battery Energy Storage System",
+    "Additionality",
+    "Residual Mix",
+    "Consequential Accounting",
+    "Carbon Credit",
+    "Voluntary Carbon Market",
+    "Demand Response",
+    "Flexible Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Standard Supply Service",
+      "definition": "A proposed Scope 2 rule that shares the clean output of plants funded by government or regulated ratepayers among all customers on the grid, so no single buyer can claim it all.",
+      "aliases": [
+        "standard supply"
+      ]
+    },
+    {
+      "name": "Residual Mix",
+      "definition": "The generation mix left on a grid after clean power already claimed through certificates is taken out, used for consumption without a matched contract.",
+      "aliases": [
+        "residual grid mix"
+      ]
+    },
+    {
+      "name": "Consequential Accounting",
+      "definition": "An estimate of how much emissions changed because of an action, compared with a counterfactual without it, as opposed to an inventory of emissions from the power used.",
+      "aliases": [
+        "impact accounting",
+        "consequential emissions accounting"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Greenhouse Gas Protocol",
+      "kind": "organization"
+    },
+    {
+      "name": "EnergyTag",
+      "kind": "organization"
+    },
+    {
+      "name": "Princeton University",
+      "kind": "organization"
+    },
+    {
+      "name": "CDP",
+      "kind": "organization"
+    },
+    {
+      "name": "Integrity Council for the Voluntary Carbon Market",
+      "kind": "organization"
+    },
+    {
+      "name": "Bonneville Power Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Air Liquide",
+      "kind": "company"
+    },
+    {
+      "name": "Wilson Ricks",
+      "kind": "person"
+    },
+    {
+      "name": "Killian Daly",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Greenhouse Gas Protocol Scope 2 public consultation draft, October 2025",
+      "author": "Greenhouse Gas Protocol",
+      "at": "p0015"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts September 2025 episode on voluntary corporate clean energy procurement",
+      "author": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "kind": "dataset",
+      "title": "CDP company disclosures of electricity consumption",
+      "author": "CDP",
+      "at": "p0071"
+    }
+  ],
+  "open_questions": [
+    "Which companies will be large enough to have to report hourly?",
+    "How long will contracts signed under the old rules count, and will companies have to disclose them?",
+    "Will voluntary buyers purchase more or less clean power when 100 percent claims become hard to reach?",
+    "How would several gigawatt data centers in Virginia find enough clean supply at night by 2035?",
+    "Can the electricity sector agree on a method to estimate emissions impact that is not open to gaming?"
+  ]
+}

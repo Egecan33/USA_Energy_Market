@@ -1,0 +1,723 @@
+{
+  "episode_id": "open-circuit-2025-06-20-the-grid-is-smarter-why-aren",
+  "one_liner": "Arushi Sharma Frank argues that virtual power plants and flexible data centers stall for a shared reason: utility planners do not model them as dependable. She wants them procured like any other grid asset.",
+  "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton talk with Arushi Sharma Frank, a consultant and former Tesla policy lead, about why flexibility that already exists goes unused. Shah starts with waste: peaks have grown, so wires sit idle most of the time, while cars and water heaters could shift their use without anyone noticing. Sharma Frank says the obstacle is belief. Operators already dispatch distributed resources in real time, but planners who prepare for the worst contingency do not count them. She adds that utilities earn returns on capital, not on software, and that consumer-bought batteries sit outside their business model. Shah says utilities have become willing buyers and that regulators now hold things back, though he also faults the industry, which rarely offers infrastructure-grade reliability. Texas and California serve as opposites. In Texas, retailers can bid home batteries into the market like generation. In California, he says, about 3,000 MW of customer batteries has only an emergency program to join. Shah and Sharma Frank want payment by value instead of cost plus a margin. On smart meters, one industry survey found that 97% of first-generation programs gave no meaningful customer benefit, and Sharma Frank would stop new rollouts unless each dollar is tied to a result on someone's bill. On data centers, she says planners treat every load as if it were a Home Depot, although a Duke University study suggests there may be room for over 100 GW with slight curtailment. Shah would write flexibility into tariffs as a condition of connection. The hosts and the guest all favor these technologies, and no planner or regulator is there to answer.",
+  "why_it_matters": "It moves the question from whether flexible resources work to whether planning models, cost recovery rules and tariffs count them, which is where a market participant can look for change. The Texas and California comparison shows how market design decides what the same home battery can earn. The panel is one-sided: Sharma Frank advises companies in this field, Shah invests in it, and many of Shah's figures are quick estimates without sources.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "utilities-finance",
+    "demand-load-growth",
+    "regulation-institutions",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Arushi Sharma Frank",
+      "role": "Founder; former energy markets policy lead at Tesla and senior associate at the Center for Strategic and International Studies",
+      "org": "Luminary Strategies"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "A smarter grid used no better",
+      "summary": "Lacey sets out the gap between installed smart devices and meters and the little use made of them."
+    },
+    {
+      "at": "00:05:15",
+      "title": "Why flexibility is worth having",
+      "summary": "Hamilton compares the grid to an orchestra; Shah explains how peaks leave costly equipment idle and which loads can move."
+    },
+    {
+      "at": "00:12:21",
+      "title": "Planners do not trust distributed resources",
+      "summary": "Worst-case planning leaves out resources that operations teams already rely on."
+    },
+    {
+      "at": "00:18:38",
+      "title": "Three reasons the market is stuck",
+      "summary": "Utility returns on capital, weak recovery of software costs and no settled way to mix private and utility finance."
+    },
+    {
+      "at": "00:22:25",
+      "title": "Utilities as buyers, regulators as brake",
+      "summary": "Shah says utilities now want the service while regulators resist putting it in rates; advocates confuse it with energy efficiency."
+    },
+    {
+      "at": "00:29:57",
+      "title": "State action and the customer damage function",
+      "summary": "Legislatures are forcing the issue, and households buy backup power because outages now cost them more."
+    },
+    {
+      "at": "00:40:37",
+      "title": "California versus Texas",
+      "summary": "California adds programs on top of customer purchases; Texas lets retailers bid aggregated batteries into the market."
+    },
+    {
+      "at": "00:46:50",
+      "title": "Value pricing and a serious industry",
+      "summary": "Cost-plus programs hold back investment, and providers must be able to solve a whole circuit's problem."
+    },
+    {
+      "at": "00:51:10",
+      "title": "What went wrong with smart meters",
+      "summary": "First-generation meters improved billing but gave customers little; the panel wants new spending tied to outcomes."
+    },
+    {
+      "at": "01:03:34",
+      "title": "Flexible data centers",
+      "summary": "Loads are still planned as fixed, and tariffs send mixed signals about how a data center should size and behave."
+    },
+    {
+      "at": "01:15:04",
+      "title": "Three changes",
+      "summary": "Align state bodies, reach households that are behind on bills and bring unusual partners into the same room."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US grid equipment is used less as demand gets peakier: Shah puts transmission use at 35% to 40%, down from 70%, and says distribution fell from about 60% to as little as 15% in some neighborhoods. He gives no source.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:08:42",
+      "quote": "transmission grids were 70% used, now it's like 35 40% used",
+      "concepts": [
+        "Load Factor",
+        "Peak Demand",
+        "Grid Utilization Metric"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Electric vehicles are easy to shift: Shah says most are plugged in about 13 hours overnight and need roughly 3 hours of charging, yet they start at once because nothing coordinates them.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:10:43",
+      "quote": "You don't really care which three hours it charges, but because the system's so dumb, it charges right when you plug it in",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Load Flexibility",
+        "Temporal Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility operations teams already bid and dispatch distributed resources in real time, but system planners do not count them, because planning models focus on worst-case contingencies and there is no push to turn that experience into a planning asset.",
+      "kind": "mechanism",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:13:34",
+      "quote": "we do not have either the models today for system planning nor the imperative to turn operational reality from deer operations into a system asset",
+      "concepts": [
+        "N-1 Criterion",
+        "Distributed Energy Resource",
+        "Virtual Power Plant",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants that serve as infrastructure need infrastructure-grade upkeep. In Puerto Rico that means three-hour response times and batteries that are available on each circuit, not only on average.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:15:36",
+      "quote": "you actually have to have three-hour response times",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulated US utilities earn a return on capital but generally not on operating costs such as software, which leaves them little financial reason to build the systems that coordinate distributed resources.",
+      "kind": "mechanism",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:18:38",
+      "quote": "they cannot recover on the equity side for major expenses in conventional regulated markets when those expenses are not related to capital",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Averch-Johnson Effect",
+        "Rate Base"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says that by mid-2025 utilities had turned from gatekeepers into buyers of flexibility, pushed by rising demand, slow interconnection and climate risk, while their regulators resisted putting the cost in rates.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:22:25",
+      "quote": "what they're finding is that their regulators are not on board",
+      "concepts": [
+        "Virtual Power Plant",
+        "Public Utility Commission",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says PG&E's electric vehicle charging pilot was still capped at 7,000 vehicles three years on, because the California regulator would not raise the cap toward the 700,000 electric vehicles he counts in its territory.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:23:37",
+      "quote": "they refuse to raise that cap to 700,000 EVs",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Public Utility Commission",
+        "Managed Charging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even a tiny rate increase can sink a battery program politically: in Puerto Rico, Sharma Frank says a mayor's call to the governor's office about a fraction-of-a-cent increase lay behind the regulator not approving the program.",
+      "kind": "fact",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:25:37",
+      "quote": "Even a fraction of a cent increase in rates that doesn't actually look like anything real on paper can be a political reason",
+      "concepts": [
+        "Energy Affordability",
+        "Rate Rider",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Treating distributed resources as a form of energy efficiency misleads regulators and advocates, because efficiency saves kilowatt-hours while distributed resources earn their value by moving use in time.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:26:45",
+      "quote": "Deers only care about time shifting",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Temporal Flexibility",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says Texas and Florida are building virtual power plants at scale ahead of California and Massachusetts, where he blames a belief in price signals alone and a state utility department directed by the governor.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:28:38",
+      "quote": "How is it Texas and Florida that's doing it first",
+      "concepts": [
+        "Virtual Power Plant",
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Citing an RMI report for 2024, Hamilton says 10 utility commissions and 10 state legislatures acted to expand virtual power plants, and utilities in 34 states and Puerto Rico tried to grow them, though many programs remain pilots.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:29:57",
+      "quote": "utilities in 34 states in Puerto Rico have been trying to expand it",
+      "concepts": [
+        "Virtual Power Plant",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Puerto Rico's battery program rests on a line in its demand response rule: where the utility is not technologically capable of a demand response function, it must buy that service or technology from third parties.",
+      "kind": "fact",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:33:02",
+      "quote": "the utility shall procure those services or those technologies from third parties",
+      "concepts": [
+        "Demand Response",
+        "DER Aggregation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Households buy batteries, generators and solar because long outages now carry more serious health and safety consequences for them. They will buy anyway, so Sharma Frank says utilities should use those devices for the whole grid.",
+      "kind": "mechanism",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:37:36",
+      "quote": "their customer damage function has acquired a higher slope",
+      "concepts": [
+        "Value of Lost Load",
+        "Behind-the-Meter Storage",
+        "Customer Damage Function"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas's aggregated distributed resource pilot lets retail electric providers put residential batteries into the ERCOT market like generation: they model the stack, bid its capacity each day and earn from availability or real-time energy.",
+      "kind": "mechanism",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:42:01",
+      "quote": "enables residential batteries to be utilized by these energy retailers",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "Retail Electric Provider",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says California customers own about 3,000 MW of batteries whose only real program pays $2 per kWh in emergencies declared by the governor, while local community power agencies buy wholesale supply instead of paying those owners.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:43:04",
+      "quote": "you have 3,000 megawatts of behind the meter batteries that have been purchased in California that the only program that they can really operate in is getting paid $2 a kilowatt hour when there's an emergency",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Emergency Demand Response",
+        "Community Choice Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most virtual power plant programs pay cost plus a small margin instead of the value delivered, and Shah says investors hold back because they cannot tell which states will allow value pricing. He credits value pricing for deployment in Texas.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:46:50",
+      "quote": "the vast majority of these programs are cost plus programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The United States has about 130 million smart meters, and Lacey cites one industry survey in which 97% of the first generation failed to deliver meaningful customer benefits.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:10",
+      "quote": "97% failed to deliver meaningful customer benefits according to one industry survey",
+      "concepts": [
+        "Advanced Metering Infrastructure"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sharma Frank says new smart meter rollouts should stop unless each dollar is tied to an outcome on a customer's bill, through a working demand-side program, better real-time data and accurate meter locations.",
+      "kind": "opinion",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:55:58",
+      "quote": "Every dollar you spend on this thing, it has to be tied to a material outcome to someone's bill",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Smart meters are not a system for managing distributed resources: they lack sub-second and waveform data and are often mapped to the wrong transformer, so utilities also need cheap sensors and dedicated control software.",
+      "kind": "mechanism",
+      "speaker": "Arushi Sharma Frank",
+      "at": "01:00:55",
+      "quote": "AMI is not subsecond. It doesn't capture voltage fault waveform type data",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "Distributed Energy Resource Management System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utility meter data can block wholesale payment for aggregated customer resources: Shah says PJM accepts only the utility's meter data stream for FERC Order 2222 revenue, and utilities are in no hurry to supply it.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:58:12",
+      "quote": "We need the utilities AMI data stream if you actually want to get paid",
+      "concepts": [
+        "Advanced Metering Infrastructure",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Duke University study suggests the existing US grid might take over 100 GW of new load without major expansion if data centers curtail about 0.25% of the time. Lacey cites it and Sharma Frank calls it correct on the potential.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "01:03:34",
+      "quote": "we might already have the capacity for over 100 gawatts of new load without major infrastructure expansion if we can unlock flexibility",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Flexible Data Center",
+        "System Headroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities study new data centers as fixed loads, like a Home Depot store, while planning advances in variability and curtailment have gone almost entirely into studying generators.",
+      "kind": "mechanism",
+      "speaker": "Arushi Sharma Frank",
+      "at": "01:06:20",
+      "quote": "We really do for the most part just treat loads like Home Depot",
+      "concepts": [
+        "Large Load Interconnection",
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dominion proposed a tariff in Virginia that binds data centers to buy a set amount of power for 10 plus 4 years. Sharma Frank says conventional computing sites can accept 15 to 20 year terms, but AI campuses change too fast.",
+      "kind": "opinion",
+      "speaker": "Arushi Sharma Frank",
+      "at": "01:08:02",
+      "quote": "obligates uh data centers in their service territory to a 10 plus 4-year PPA",
+      "concepts": [
+        "Large Load Tariff",
+        "Data Center",
+        "Minimum Billing Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues that flexibility should be written into the terms of connection, leaving data centers free to choose how to comply, because their top executives care about being online quickly and not about the energy team's reasoning.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "01:11:31",
+      "quote": "if you're going to interconnect, you're going to be flexible in this way",
+      "concepts": [
+        "Large Load Interconnection",
+        "Large Load Tariff",
+        "Flexible Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Advanced meters installed by utilities",
+      "value": "130",
+      "unit": "million",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "First-generation smart meters that failed to deliver meaningful customer benefits, one industry survey",
+      "value": "97",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:51:10"
+    },
+    {
+      "metric": "Vehicle cap on PG&E's EV charging pilot, as stated",
+      "value": "7,000",
+      "unit": "vehicles",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Jigar Shah",
+      "at": "00:22:25"
+    },
+    {
+      "metric": "States where utilities tried to expand virtual power plants, plus Puerto Rico",
+      "value": "34",
+      "unit": "states",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:29:57"
+    },
+    {
+      "metric": "Single-family homes with some backup power, estimate",
+      "value": "around 15",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:39:05"
+    },
+    {
+      "metric": "Behind-the-meter battery capacity bought by California customers",
+      "value": "3,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Jigar Shah",
+      "at": "00:43:04"
+    },
+    {
+      "metric": "Sunrun dispatchable capacity across 17 programs",
+      "value": "about 650",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:48:09"
+    },
+    {
+      "metric": "Home batteries Sunrun plans to activate",
+      "value": "about 130,000",
+      "unit": "batteries",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:48:09"
+    },
+    {
+      "metric": "New load the existing grid could host with slight curtailment, Duke University study",
+      "value": "over 100",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "01:03:34"
+    },
+    {
+      "metric": "Curtailment time assumed for that headroom",
+      "value": "0.25",
+      "unit": "percent of the time",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "01:03:34"
+    },
+    {
+      "metric": "Households behind on their electricity bills",
+      "value": "1 in 6",
+      "unit": "households",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "01:16:36"
+    },
+    {
+      "metric": "Electric water heaters sold each year",
+      "value": "5",
+      "unit": "million",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "01:16:36"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Operational truth versus planning belief",
+      "explanation": "A resource can be used every day by the control room and still count for nothing in the plan. Money follows the plan, so the gap between what operators trust and what planners model decides what gets built.",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:13:34"
+    },
+    {
+      "name": "Customer damage function",
+      "explanation": "What a household will pay to avoid an outage rises with its length, its surprise and the lack of anywhere else to go. Where that curve steepens, people buy backup power on their own, and the grid can either use it or ignore it.",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:37:36"
+    },
+    {
+      "name": "No model, no money",
+      "explanation": "If the engineer does not model an outcome, the finance chief does not have it, investors do not see it and the regulator will not approve it. Changing the planning model comes before any price signal.",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:51:10"
+    },
+    {
+      "name": "Cost-plus versus value pricing",
+      "explanation": "Paying a provider its cost plus a small margin treats a grid service as an expense. Paying for the value it delivers lets returns match the cost it avoids, which attracts investment.",
+      "speaker": "Jigar Shah",
+      "at": "00:46:50"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "California's legislature will pass a version of SB 541, which had cleared the Senate by June 2025, and so force the state regulator to act on flexible demand.",
+      "speaker": "Jigar Shah",
+      "at": "00:34:29",
+      "quote": "there's an improvement to that bill that's going through the the Assembly right now and they're going to force them in California",
+      "deadline": null
+    },
+    {
+      "text": "California's emergency program that pays home batteries $2 per kWh is being ended in the 2025 legislative session.",
+      "speaker": "Jigar Shah",
+      "at": "00:43:04",
+      "quote": "That program, by the way, is being uh ended by this legislative session",
+      "deadline": "2025"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether price signals alone are enough",
+      "position": "Active control of devices is needed, and relying on rates has left California utilities with almost nothing on virtual power plants.",
+      "against": "The California Public Utilities Commission's view, as Shah describes it, that the right price signal will make customers shift",
+      "speaker": "Jigar Shah",
+      "at": "00:28:38"
+    },
+    {
+      "topic": "Next-generation smart meter rollouts",
+      "position": "Deployment should stop until it is tied to programs and bill outcomes.",
+      "against": "Utilities replacing first-generation meters with 15-year investments before such programs exist",
+      "speaker": "Arushi Sharma Frank",
+      "at": "00:55:58"
+    },
+    {
+      "topic": "Why providers do not solve whole-circuit needs",
+      "position": "It is a matter of what companies are paid and permitted to do; they know how to deliver.",
+      "against": "Jigar Shah's charge that companies such as Sunrun are not interested in finding the rest of the capacity a circuit needs",
+      "speaker": "Katherine Hamilton",
+      "at": "00:48:09"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Aggregate Distributed Energy Resource",
+    "Advanced Metering Infrastructure",
+    "Distributed Energy Resource Management System",
+    "N-1 Criterion",
+    "Integrated Resource Plan",
+    "Cost-of-Service Regulation",
+    "Rate Base",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Electric Vehicle Charging Load",
+    "Managed Charging",
+    "Value of Lost Load",
+    "Customer Damage Function",
+    "Behind-the-Meter Storage",
+    "Community Choice Aggregation",
+    "Retail Electric Provider",
+    "Flexible Data Center",
+    "Large Load Tariff",
+    "Large Load Interconnection",
+    "Curtailment-Enabled Headroom"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Software a utility or third party uses to locate, monitor and control many small distributed resources at feeder level, a role that smart meters alone cannot fill.",
+      "aliases": [
+        "DERMS"
+      ]
+    },
+    {
+      "name": "Managed Charging",
+      "definition": "Active control of when electric vehicles charge within the hours they are plugged in, so that charging avoids peaks on the local or bulk grid.",
+      "aliases": [
+        "EV load orchestration",
+        "smart charging"
+      ]
+    },
+    {
+      "name": "Customer Damage Function",
+      "definition": "A curve that relates the cost of a power outage to a customer to its duration, notice and alternatives, used to value investments that avoid outages.",
+      "aliases": [
+        "outage cost function"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Arushi Sharma Frank",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Renew Home",
+      "kind": "company"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "LUMA Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "RMI",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Mission:data Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Illinois Climate and Equitable Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "California Senate Bill 541",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "RMI VP3 report for 2024 on virtual power plants",
+      "author": "RMI",
+      "at": "00:28:38"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University study on grid capacity for new flexible load",
+      "author": "Tyler Norris",
+      "at": "01:03:34"
+    },
+    {
+      "kind": "other",
+      "title": "Utility Dive article on MISO, interconnection and flexible load",
+      "author": "Jigar Shah",
+      "at": "01:11:31"
+    }
+  ],
+  "open_questions": [
+    "What evidence would make a system planner count a virtual power plant in a reliability plan at the same weight as a power plant?",
+    "How should a tariff price flexibility for AI data centers that cannot say what their site will do in 15 years?",
+    "Can utilities recover the cost of coordination software in a way that competes with returns on wires?",
+    "How will the households that are behind on bills get access to devices and payments that now go mostly to wealthier customers?",
+    "Did utilities that replaced first-generation meters tie the new spending to any customer outcome?"
+  ]
+}

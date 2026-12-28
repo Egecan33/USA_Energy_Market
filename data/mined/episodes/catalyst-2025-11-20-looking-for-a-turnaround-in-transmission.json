@@ -1,0 +1,571 @@
+{
+  "episode_id": "catalyst-2025-11-20-looking-for-a-turnaround-in-transmission",
+  "one_liner": "Rob Gramlich says US transmission has better plans but no proven turnaround: the 2024 uptick was old lines finishing, and data centers will not fund a shared grid that also serves their rivals.",
+  "summary": "A year after a gloomy first interview, Shayle Kann asks Rob Gramlich of Grid Strategies whether data center money has changed US transmission. Gramlich's answer is mixed. New high-voltage line miles rose from only 55 in 2023 to about 880 in 2024, but he says the added lines were begun 10 to 15 years ago. The planning side looks better. SPP approved a 765 kV backbone, MISO, PJM and ERCOT have 765 kV plans, and California has built steadily throughout. Whether FERC Order 1920, with its 20-year regional plans, stays strong depends on commissioners who have not yet shown their hand. Kann asks why transmission has not shared in the AI spending. Gramlich says it is a public good. Hyperscalers want full network service with its reliability, but they compete so hard that none has much reason to pay for a network its rivals would use equally. He therefore wants federal leadership, and he reads the Energy Secretary's request that FERC act on large load access as proof that the administration sees AI needs the grid, although Kann notes the letter says little about building transmission. He treats the cancelled Grain Belt Express loan guarantee as one senator's intervention with the president and still expects the line to go ahead. Interregional lines are the largest gap, since no region-to-region planning body exists. Merchant developers can assemble some by voluntary subscription, but far fewer than would be optimal, so he wants the Manchin-Barrasso permitting bill. Reconductoring and grid-enhancing technologies can add headroom quickly, but do not replace new lines.",
+  "why_it_matters": "It warns against reading one good year of line miles as a trend, and gives a clear reason why private AI money goes to on-site generation and not to shared wires. Gramlich's firm works on transmission and he argues for building more of it, so his optimism on specific projects should be weighed as an advocate's view. The items to track are FERC's handling of Order 1920 compliance filings, the 765 kV plans in four regions and any interregional planning rule.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "demand-load-growth",
+    "regulation-institutions",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Rob Gramlich",
+      "role": "Founder and president",
+      "org": "Grid Strategies"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:29",
+      "title": "From 55 miles to about 880",
+      "summary": "The 2024 uptick in new high-voltage lines came from projects started 10 to 15 years earlier."
+    },
+    {
+      "at": "00:08:25",
+      "title": "FERC Order 1920",
+      "summary": "Twenty-year regional plans are required, but compliance review will decide whether the rule is strong or weak."
+    },
+    {
+      "at": "00:10:26",
+      "title": "Why AI money skips transmission",
+      "summary": "Backbone lines are background infrastructure, not the immediate need of a data center or a utility."
+    },
+    {
+      "at": "00:12:21",
+      "title": "The Energy Secretary's letter to FERC",
+      "summary": "Gramlich reads the push for large load access as evidence that the grid itself must grow."
+    },
+    {
+      "at": "00:14:42",
+      "title": "A public good among fierce rivals",
+      "summary": "Hyperscalers have little incentive to fund a network their competitors use equally, so federal leadership is needed."
+    },
+    {
+      "at": "00:18:59",
+      "title": "SPP's 765 kV backbone and Grain Belt",
+      "summary": "A large but trimmed SPP plan moves ahead while the Grain Belt loan guarantee falls to a senator's request."
+    },
+    {
+      "at": "00:21:35",
+      "title": "The outlook for line miles",
+      "summary": "Four regions are planning 765 kV lines and California, New York and New England have projects moving."
+    },
+    {
+      "at": "00:23:48",
+      "title": "Interregional lines and permitting reform",
+      "summary": "No system exists to plan between regions; the Manchin-Barrasso bill would address it."
+    },
+    {
+      "at": "00:26:24",
+      "title": "Faster technologies",
+      "summary": "High-performance conductors and grid-enhancing technologies add headroom but do not replace new lines."
+    },
+    {
+      "at": "00:28:17",
+      "title": "How merchant lines get built",
+      "summary": "Developers collect voluntary subscriptions from utilities along the route, which works for some high-value paths."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The US built only 55 miles of new high-voltage transmission in 2023, down from about 4,000 miles roughly ten years earlier, and then about 880 miles in 2024.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:05:29",
+      "quote": "Well there was an uptick to like 880ish uh miles in 2024",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The 2024 rise in completed US high-voltage lines does not show a turnaround, because the lines were begun 10 or 15 years earlier and only then finished.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:07:05",
+      "quote": "These were lines that were like begun 10 or 15 years ago",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC Order 1920 requires 20-year regional transmission plans from both grid operators and utilities outside RTOs, and Gramlich describes it as technology-neutral with no preference for renewable energy.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:08:25",
+      "quote": "proactive uh long-term transmission planning 20-year plans for each region",
+      "concepts": [
+        "Long-Term Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The force of Order 1920 will be set at the compliance stage: regions file their approaches and FERC can accept weak ones or insist on strong ones, while court challenges are still open.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:08:25",
+      "quote": "can either make it be a weak rule or remain a strong rule",
+      "concepts": [
+        "Long-Term Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Backbone transmission has missed the data center money because it is not in the bullseye of any one data center's or utility's immediate need, though every large load depends on it.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:10:26",
+      "quote": "the background infrastructure that everybody relies on",
+      "concepts": [
+        "Transmission Free-Rider Problem",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gramlich's understanding from hyperscalers and data center developers is that they all want full network transmission service with its backup and reliability, despite the press attention given to on-site generation.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:10:26",
+      "quote": "they all really, really want the full network transmission service",
+      "concepts": [
+        "Network Integration Transmission Service",
+        "Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers compete so intensely that they have little incentive to work on a transmission network their rivals would use just as much, which makes the grid a classic public good that needs federal leadership.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:14:42",
+      "quote": "the network that all of their competitors get to use just as much as they do",
+      "concepts": [
+        "Transmission Free-Rider Problem",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gramlich reads Energy Secretary Wright's request that FERC make rules on large load access to transmission as proof the administration knows AI needs the grid, since access is worth little if the grid has no capacity.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:12:21",
+      "quote": "what's access to a grid if it has no capacity for you",
+      "concepts": [
+        "Large Load Interconnection",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann objects that the Energy Secretary's letter to FERC on large load access has almost nothing in it about building transmission.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:12:21",
+      "quote": "it doesn't really have anything about transmission in it, right?",
+      "concepts": [
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SPP approved a transmission plan of about $8.6 billion with a 765 kV backbone in November 2025; Gramlich calls it huge but says it was cut back from a version closer to $20 billion.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:18:59",
+      "quote": "So, you know, it got unfortunately cut back",
+      "concepts": [
+        "765-Kilovolt Transmission",
+        "Integrated Transmission Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gramlich attributes the cancelled DOE loan guarantee for the Grain Belt Express to a senator who raised that one loan with the president, and not to a general lack of federal support for transmission.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:20:14",
+      "quote": "a senator decided to use his minutes in the Oval Office to talk about a specific loan to a specific transmission line",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Four regions, SPP, MISO, PJM and ERCOT, were planning 765 kV lines in late 2025, the first time in many decades that the highest AC voltage has been planned at this scale.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:21:35",
+      "quote": "that's four regions who are for the first time in many decades doing the highest AC voltage transmission lines",
+      "concepts": [
+        "765-Kilovolt Transmission",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California ISO is, in Gramlich's account, about the only US region that has kept building transmission without a pause.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:22:40",
+      "quote": "They're the only one who have kind of gone non-stop on transmission",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US has no system to plan transmission between neighbouring regions, such as MISO to SPP or SPP to the interior West, although Gramlich sees massive untapped value there.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:23:48",
+      "quote": "we don't really have a system in place to build interreional transmission from region to region",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Manchin-Barrasso Energy Permitting Reform Act includes a transmission title on interregional planning, the list of benefits used for cost allocation and some federal permitting; Gramlich supports it and says its Senate committee vote was strongly bipartisan.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:24:57",
+      "quote": "It has a transmission title that has a big focus on interreional transmission planning",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Transmission Cost Allocation",
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gramlich recalls the Energy Permitting Reform Act passing the Senate Energy Committee 11 to 4 with one Republican opposed. The published vote, which is outside this episode, was 15 to 4.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:24:57",
+      "quote": "11 to four. only one Republican opposed",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Permitting Reform"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Reconductoring with high-performance conductors is fast because it needs no new right-of-way, and grid-enhancing technologies such as dynamic line ratings and topology optimization add headroom quickly and fairly cheaply.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:26:24",
+      "quote": "which is very fast because you don't need a new right ofway for that",
+      "concepts": [
+        "Reconductoring",
+        "Advanced Conductor",
+        "Grid-Enhancing Technology",
+        "Dynamic Line Rating",
+        "Topology Optimization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid-enhancing technologies and reconductoring do not fully solve the transmission shortage; new lines are still needed alongside them.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:26:24",
+      "quote": "they don't fully solve the problem. It's not like you don't need new transmission as well",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Reconductoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Merchant developers such as Grid United and Invenergy build interregional lines by collecting voluntary subscriptions from utilities along the route or at its ends, going ahead only if enough of them agree to pay.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:28:17",
+      "quote": "they kind of pass the hat to utilities and say, \"Hey, would you pay this much?\"",
+      "concepts": [
+        "Merchant Transmission",
+        "Participant Funding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Voluntary subscription can fund some interregional lines on very high-value paths but, in Gramlich's view, not anywhere near the optimal amount.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:28:17",
+      "quote": "I don't think that's enough to build anywhere near the optimal amount",
+      "concepts": [
+        "Merchant Transmission",
+        "Interregional Transmission Planning",
+        "Transmission Free-Rider Problem"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New high-voltage transmission lines built in 2023",
+      "value": "55",
+      "unit": "miles",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:05:29"
+    },
+    {
+      "metric": "New high-voltage transmission lines built in 2024",
+      "value": "about 880",
+      "unit": "miles",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:05:29"
+    },
+    {
+      "metric": "New high-voltage transmission lines built about ten years earlier",
+      "value": "4,000",
+      "unit": "miles",
+      "as_of": "2013",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:05:29"
+    },
+    {
+      "metric": "Planning horizon required by FERC Order 1920",
+      "value": "20",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:08:25"
+    },
+    {
+      "metric": "Cost of the SPP transmission plan, as Kann read it",
+      "value": "about 8.6 billion",
+      "unit": "$",
+      "as_of": "2025-11",
+      "region": "SPP",
+      "speaker": "Shayle Kann",
+      "at": "00:18:59"
+    },
+    {
+      "metric": "Larger version of the SPP plan before it was cut back",
+      "value": "20 billion",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "SPP",
+      "speaker": "Rob Gramlich",
+      "at": "00:17:27"
+    },
+    {
+      "metric": "Regions planning 765 kV lines",
+      "value": "4",
+      "unit": "regions",
+      "as_of": "2025-11",
+      "region": "SPP, MISO, PJM and ERCOT",
+      "speaker": "Rob Gramlich",
+      "at": "00:21:35"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Completed miles look backward",
+      "explanation": "Line miles energized in a year reflect decisions made 10 to 15 years before. To judge where transmission is heading, look at approved plans, cost allocation and permits, not at the latest completion count.",
+      "speaker": "Rob Gramlich",
+      "at": "00:07:05"
+    },
+    {
+      "name": "Rivals do not fund the shared road",
+      "explanation": "When every buyer needs a network but each competes with the others, private money goes to assets one buyer can keep for itself, such as on-site generators. The shared asset needs a public planner or a mandatory cost share.",
+      "speaker": "Rob Gramlich",
+      "at": "00:14:42"
+    },
+    {
+      "name": "Access implies capacity",
+      "explanation": "A rule that grants large loads access to the grid is only worth something if the grid has room. A government that pushes for access has therefore made the case for expansion, whether or not it says so.",
+      "speaker": "Rob Gramlich",
+      "at": "00:12:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Grain Belt Express will go forward even without the cancelled DOE loan guarantee.",
+      "speaker": "Rob Gramlich",
+      "at": "00:20:14",
+      "quote": "I I expect will go forward. It's a great project",
+      "deadline": null
+    },
+    {
+      "text": "US transmission building could rise to a few thousand or more miles a year as current plans come together, given in answer to a question about the next two to five years.",
+      "speaker": "Rob Gramlich",
+      "at": "00:22:40",
+      "quote": "We could be getting into the a few thousand or more miles per year",
+      "deadline": null
+    },
+    {
+      "text": "Some merchant interregional lines will be built even without permitting reform, and many more would follow with reform or FERC action.",
+      "speaker": "Rob Gramlich",
+      "at": "00:28:17",
+      "quote": "I do think we will get some of those under the current regime even if we don't get permitting reform",
+      "deadline": null
+    },
+    {
+      "text": "The House will move fairly quickly on the NEPA piece of a permitting reform package.",
+      "speaker": "Rob Gramlich",
+      "at": "00:24:57",
+      "quote": "I expect to see the house moving pretty quickly on on one piece the NEPA related piece",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What the Grain Belt loan cancellation means",
+      "position": "It was a unique case of one senator raising one loan with the president, so it says little about federal support for transmission.",
+      "against": "Many people who read the cancellation as a sign that the administration does not care about transmission",
+      "speaker": "Rob Gramlich",
+      "at": "00:20:14"
+    },
+    {
+      "topic": "What data centers want from the grid",
+      "position": "Hyperscalers want full network transmission service with its reliability, not a permanent life on their own generators.",
+      "against": "Press coverage that centres on on-site generation options",
+      "speaker": "Rob Gramlich",
+      "at": "00:10:26"
+    }
+  ],
+  "concepts": [
+    "Regional Transmission Planning",
+    "Long-Term Regional Transmission Planning",
+    "Interregional Transmission Planning",
+    "Transmission Free-Rider Problem",
+    "Data Center",
+    "Network Integration Transmission Service",
+    "Behind-the-Meter Generation",
+    "Large Load Interconnection",
+    "765-Kilovolt Transmission",
+    "Integrated Transmission Plan",
+    "Federal Loan Guarantee",
+    "Transmission Cost Allocation",
+    "Reconductoring",
+    "Advanced Conductor",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Topology Optimization",
+    "Merchant Transmission",
+    "Participant Funding",
+    "Speed to Power",
+    "Permitting Reform"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Legislative or administrative change to how federal and state reviews, litigation and permits work for energy infrastructure, intended to make approvals faster and more durable.",
+      "aliases": [
+        "permitting bill",
+        "permit reform",
+        "federal permitting reform"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Grid Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "Rob Gramlich",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "Energy Permitting Reform Act",
+      "kind": "law"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Grain Belt Express",
+      "kind": "company"
+    },
+    {
+      "name": "New England Clean Energy Connect",
+      "kind": "company"
+    },
+    {
+      "name": "Grid United",
+      "kind": "company"
+    },
+    {
+      "name": "Invenergy",
+      "kind": "company"
+    },
+    {
+      "name": "Josh Hawley",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Earlier Catalyst interview with Rob Gramlich on the state of US transmission",
+      "author": "Shayle Kann",
+      "at": "00:03:58"
+    },
+    {
+      "kind": "other",
+      "title": "Letter from the Secretary of Energy to FERC proposing a rulemaking on large load access",
+      "author": "Chris Wright",
+      "at": "00:12:21"
+    }
+  ],
+  "open_questions": [
+    "Will FERC's new commissioners enforce Order 1920 or accept weak compliance filings?",
+    "How many miles of the 765 kV plans in SPP, MISO, PJM and ERCOT will survive cost allocation disputes and state challenges?",
+    "Could a hyperscaler pay for a long 765 kV line in return for faster interconnection, and what would it get if rivals also use the line?",
+    "Can an interregional planning process be created without Congress, through FERC alone?"
+  ]
+}

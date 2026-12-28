@@ -1,0 +1,622 @@
+{
+  "episode_id": "energy-capital-2025-09-24-ai-outage-risks-and-market-opportunities",
+  "one_liner": "Economist Lynne Kiesling argues that electricity's missing markets are for risk and for flexible demand, and that utilities build too slowly for data centers, which will contract for their own power, as Texas already allows.",
+  "summary": "In the second part of their interview, Doug Lewin asks Lynne Kiesling what competition in electricity should do next. She starts with what markets are for: besides allocating resources, they correct errors, because losses tell investors to move their money. In her view, dispatching generators from lowest to highest bid subject to grid limits would by itself deliver most of the benefit of restructuring. What was left out is a market for risk. Customers carry outage risk and the rate risk on regulated parts of the bill, force majeure clauses break risk sharing, and utility shareholders are largely insulated. Lewin's example is CenterPoint, which called its Hurricane Beryl performance a failure yet, as he recalls, earned about $1 billion the following year. On the demand side, she argues that people looked insensitive to price because responding was a chore and rates were averaged. Automated devices that react to prices could reveal much more flexibility without discomfort, and performance-based or price cap regulation would help. She would tie a utility's allowed return to outage scores. Turning to AI, she cites forecasts of 23% yearly growth in US data center consumption through 2030, about 400 TWh, which Lewin compares to adding another Texas. A utility that needs eight to ten years for a power plant cannot match an 18 to 24 month data center build, so she expects tech companies to contract for power, often on site, with solar and storage as the logical first step, then gas, geothermal and small reactors. In most vertically integrated states large customers are captive; in ERCOT they can contract directly. She closes by urging regulators to think in capabilities, meaning what a load can do and when, instead of peak capacity.",
+  "why_it_matters": "It offers a compact market-economics case for changing how US utilities are regulated, with two concrete levers: move outage risk onto shareholders through return penalties, and let prices reach automated devices. The case is argued by two people who favor markets, and they say little about how small customers would be protected under more exposed pricing or what price caps have achieved in practice.",
+  "signal": 3,
+  "pillars": [
+    "regulation-institutions",
+    "retail-affordability",
+    "demand-load-growth",
+    "reliability-resilience",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Lynne Kiesling",
+      "role": "Economist and historian of economics; non-resident fellow at the American Enterprise Institute",
+      "org": "Northwestern University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:38",
+      "title": "Markets correct errors, but not yet risk",
+      "summary": "Bid-based dispatch delivered most of the gains from restructuring; markets for allocating risk remain incomplete."
+    },
+    {
+      "at": "00:06:51",
+      "title": "Who paid for Uri and Beryl",
+      "summary": "Generators gained and lost in Uri, while a regulated wires utility stayed profitable after Beryl."
+    },
+    {
+      "at": "00:10:58",
+      "title": "Demand flexibility through automation",
+      "summary": "Devices that respond to prices on their own could reveal flexibility that manual response never did."
+    },
+    {
+      "at": "00:15:07",
+      "title": "Price caps and performance",
+      "summary": "Price cap regulation sets revenue and quality, then lets the utility keep some or all of its savings."
+    },
+    {
+      "at": "00:22:49",
+      "title": "The size of data center growth",
+      "summary": "Forecasts from the IEA and McKinsey point to more than a doubling by 2030."
+    },
+    {
+      "at": "00:24:23",
+      "title": "Make or buy",
+      "summary": "Utilities build too slowly for data centers, so tech firms contract for generation, often on site."
+    },
+    {
+      "at": "00:31:09",
+      "title": "The Texas advantage",
+      "summary": "ERCOT customers can contract directly with suppliers, including projects that use gas that would be flared."
+    },
+    {
+      "at": "00:33:06",
+      "title": "From capacity to capabilities",
+      "summary": "Peak megawatts misdescribe loads that can move; energy and timing matter more."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Markets correct errors as well as allocate resources: when too many gas plants are built and earn no profit, the loss tells investors to move their capital elsewhere.",
+      "kind": "mechanism",
+      "speaker": "Lynne Kiesling",
+      "at": "00:02:38",
+      "quote": "the other important role that markets play in our lives is error correction",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kiesling holds that security-constrained economic dispatch, which stacks generator bids from lowest to highest and runs the power flow, would by itself account for most of the benefit of electricity market reform.",
+      "kind": "opinion",
+      "speaker": "Lynne Kiesling",
+      "at": "00:02:38",
+      "quote": "even if you didn't do anything else, that would account for most of the benefit",
+      "concepts": [
+        "Security-Constrained Economic Dispatch"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity has very incomplete markets for risk: customers bear outage risk and the rate risk on regulated parts of the bill, while utility shareholders are insulated by the way allowed returns are set.",
+      "kind": "mechanism",
+      "speaker": "Lynne Kiesling",
+      "at": "00:02:38",
+      "quote": "we have very incomplete markets for risk allocation",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Authorized Return on Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Risk is badly allocated in power markets partly because gas suppliers can claim force majeure, a gap that Kiesling says Winter Storms Uri and Elliott revealed.",
+      "kind": "mechanism",
+      "speaker": "Lynne Kiesling",
+      "at": "00:02:38",
+      "quote": "force majeure is a big wedge that fractures risk allocation",
+      "concepts": [
+        "Pipeline Force Majeure",
+        "Winter Storm Uri",
+        "Winter Storm Elliott"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CenterPoint told hearings that its Hurricane Beryl response had failed, after a couple hundred thousand Houstonians lost power for a week, yet Lewin recalls it earning about $1 billion in net profit in the following year.",
+      "kind": "fact",
+      "speaker": "Doug Lewin",
+      "at": "00:06:51",
+      "quote": "I think they had a billion dollars in net profit in the year after Hurricane Beryl",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Storm Cost Recovery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity demand looked inelastic in the twentieth century largely because responding meant adjusting equipment by hand and customers paid averaged, fixed rates that hid real price changes.",
+      "kind": "mechanism",
+      "speaker": "Lynne Kiesling",
+      "at": "00:10:58",
+      "quote": "if you want to send me a price signal, say to turn up or down my thermostat or my air conditioner, I need to physically be there and do it",
+      "concepts": [
+        "Load Flexibility",
+        "Volumetric Rate",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In transactive energy, devices such as air conditioners, water heaters and EV chargers use the local market price as their control signal, within comfort limits the customer sets, so demand responds without anyone acting.",
+      "kind": "mechanism",
+      "speaker": "Lynne Kiesling",
+      "at": "00:10:58",
+      "quote": "You can use the price, that emergent discovered price, as the device control signal",
+      "concepts": [
+        "Transactive Energy",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kiesling expects that automation would uncover much more flexible demand than is visible now, without inconvenience or discomfort for customers.",
+      "kind": "opinion",
+      "speaker": "Lynne Kiesling",
+      "at": "00:10:58",
+      "quote": "there is a lot more latent flexibility on the demand side that would not inconvenience or discomfort consumers",
+      "concepts": [
+        "Load Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price cap regulation starts from the same revenue requirement as rate-of-return regulation, then lowers the approved revenue a little each year and leaves the utility to find the savings, provided it meets a defined quality of service.",
+      "kind": "mechanism",
+      "speaker": "Lynne Kiesling",
+      "at": "00:10:58",
+      "quote": "here's the revenue that we're going to approve you to earn, and we're going to ratchet it down by a little bit every year",
+      "concepts": [
+        "Price Cap Regulation",
+        "Revenue Requirement",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kiesling would penalize a utility's allowed return on equity according to its SAIDI and SAIFI scores, the standard measures of outage duration and frequency.",
+      "kind": "opinion",
+      "speaker": "Lynne Kiesling",
+      "at": "00:19:28",
+      "quote": "there would be a penalty structure on your ROE depending on your SAIDI and your SAIFI scores",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Authorized Return on Equity",
+        "System Average Interruption Duration Index",
+        "System Average Interruption Frequency Index"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kiesling believes MidAmerican in Iowa is a US utility under price cap regulation, with generally good performance that is not strikingly different from other utilities.",
+      "kind": "fact",
+      "speaker": "Lynne Kiesling",
+      "at": "00:20:19",
+      "quote": "generally have good performance, not strikingly different from other utilities",
+      "concepts": [
+        "Price Cap Regulation",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "McKinsey estimates US data center electricity use will grow 23% a year from 2023 to 2030, adding about 400 TWh, which Lewin compares with Texas's total consumption of about 460 TWh in the last year.",
+      "kind": "number",
+      "speaker": "Lynne Kiesling",
+      "at": "00:22:49",
+      "quote": "that itself will amount to 400 terawatt hours of additional electricity consumption",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vertically integrated utilities cannot meet tech companies' speed needs, Kiesling argues, because a data center takes 18 months to two years to build and a utility power plant eight to ten years.",
+      "kind": "mechanism",
+      "speaker": "Lynne Kiesling",
+      "at": "00:24:23",
+      "quote": "a data center build is 18 months to two years",
+      "concepts": [
+        "Speed to Power",
+        "Vertically Integrated Utility",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long equipment waits push data centers toward on-site power: Kiesling cites about seven years for gas turbines and five to six for substation transformers in September 2025.",
+      "kind": "number",
+      "speaker": "Lynne Kiesling",
+      "at": "00:28:21",
+      "quote": "gas turbines are on like a seven-year supply chain at the moment",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers below roughly 500 MW could probably start with solar and storage, which build quickly, and add gas, geothermal and small modular reactors over time, in Kiesling's view of the likely order.",
+      "kind": "forecast",
+      "speaker": "Lynne Kiesling",
+      "at": "00:28:21",
+      "quote": "start with solar and storage because you can build those quickly",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Hybrid Power Plant",
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In vertically integrated states even large loads are captive: the utility's obligation to serve has been read as the customer's obligation to be served, which blocks a third party from building generation on a data center's own land.",
+      "kind": "mechanism",
+      "speaker": "Lynne Kiesling",
+      "at": "00:30:13",
+      "quote": "we have an obligation to serve you and therefore you have an obligation to be served by us",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Behind-the-Meter Generation",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Crusoe sites data centers in the Permian partly to buy gas that would otherwise be flared for lack of pipeline and storage capacity, which turns waste gas into fuel for its own load.",
+      "kind": "fact",
+      "speaker": "Lynne Kiesling",
+      "at": "00:32:05",
+      "quote": "part of their mission is to use gas that would otherwise be flared",
+      "concepts": [
+        "Data Center",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lewin recalls a Duke University study by Tyler Norris and colleagues finding that Texas could add 15 GW of new load if that load could flex in about 1% of hours.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:33:06",
+      "quote": "it was 1% of your hours of flexible 15 gigawatts of new load coming on the system",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center growth should be discussed in energy as well as peak megawatts, because added energy use can spread grid costs over more sales while only demand in a few constrained hours drives new capacity.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:33:06",
+      "quote": "Because you're getting all that load does not mean that your peak demand is necessarily going up",
+      "concepts": [
+        "Load Factor",
+        "Net Load",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers give utilities the largest possible peak demand figure for a data center, yet most of the time the site runs at about 60 to 80% of it, according to what Kiesling hears from industry.",
+      "kind": "number",
+      "speaker": "Lynne Kiesling",
+      "at": "00:35:29",
+      "quote": "Most of the time you're going to be running at like 60 to 80% of that",
+      "concepts": [
+        "Data Center Utilization",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Global data center electricity use, IEA estimate as cited",
+      "value": "460",
+      "unit": "TWh",
+      "as_of": "2022",
+      "region": "World",
+      "speaker": "Lynne Kiesling",
+      "at": "00:22:49"
+    },
+    {
+      "metric": "Global data center electricity use, IEA forecast as cited",
+      "value": "945 to over 1,000",
+      "unit": "TWh",
+      "as_of": "2030",
+      "region": "World",
+      "speaker": "Lynne Kiesling",
+      "at": "00:22:49"
+    },
+    {
+      "metric": "US data center electricity use, compound annual growth 2023 to 2030, McKinsey estimate",
+      "value": "23",
+      "unit": "percent per year",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Lynne Kiesling",
+      "at": "00:22:49"
+    },
+    {
+      "metric": "Added US data center electricity use from 2023 to 2030, McKinsey estimate",
+      "value": "400",
+      "unit": "TWh",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Lynne Kiesling",
+      "at": "00:22:49"
+    },
+    {
+      "metric": "Total electricity consumption in Texas in the last year",
+      "value": "about 460",
+      "unit": "TWh",
+      "as_of": "2024",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:24:11"
+    },
+    {
+      "metric": "Time to build a data center",
+      "value": "18 to 24",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Lynne Kiesling",
+      "at": "00:24:23"
+    },
+    {
+      "metric": "Time for a utility to build a power plant, as an illustration",
+      "value": "8 to 10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Lynne Kiesling",
+      "at": "00:24:23"
+    },
+    {
+      "metric": "Gas turbine supply chain wait",
+      "value": "about 7",
+      "unit": "years",
+      "as_of": "2025-09",
+      "region": null,
+      "speaker": "Lynne Kiesling",
+      "at": "00:28:21"
+    },
+    {
+      "metric": "Substation transformer supply chain wait",
+      "value": "5 to 6",
+      "unit": "years",
+      "as_of": "2025-09",
+      "region": null,
+      "speaker": "Lynne Kiesling",
+      "at": "00:28:21"
+    },
+    {
+      "metric": "Typical data center demand as a share of stated peak",
+      "value": "60 to 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Lynne Kiesling",
+      "at": "00:35:29"
+    },
+    {
+      "metric": "New load Texas could add if it flexed about 1% of hours, Duke study as recalled",
+      "value": "15",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:33:06"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Markets as error correction",
+      "explanation": "Judge an institution by how it handles mistakes, not by whether it avoids them. A market turns a bad investment into a loss that redirects money; a planner or regulator has to be right the first time because no such signal arrives.",
+      "speaker": "Lynne Kiesling",
+      "at": "00:02:38"
+    },
+    {
+      "name": "Make or buy",
+      "explanation": "From transaction cost economics: a firm brings an input in-house when contracting for it is costlier than owning it. Applied to power, falling transaction costs favor data centers buying generation under long contracts over becoming power producers.",
+      "speaker": "Lynne Kiesling",
+      "at": "00:24:23"
+    },
+    {
+      "name": "Capabilities, not capacity",
+      "explanation": "Describe a load or resource by what it can do, when and where, instead of by its maximum megawatts. Peak capacity suited electromechanical equipment; digital controls make behavior the more useful measure.",
+      "speaker": "Lynne Kiesling",
+      "at": "00:35:29"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Refrigerators and other home appliances will be sold with built-in batteries within five to ten years of September 2025, because customers will pay to keep food cold in an outage.",
+      "speaker": "Doug Lewin",
+      "at": "00:06:51",
+      "quote": "Fridges just being delivered with batteries in five to ten years",
+      "deadline": "2035-09"
+    },
+    {
+      "text": "US data center electricity use will grow about 23% a year from 2023 to 2030 and add about 400 TWh, according to McKinsey's estimate.",
+      "speaker": "Lynne Kiesling",
+      "at": "00:22:49",
+      "quote": "the compound average growth rate of energy consumption from data centers is going to be 23%",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether electricity demand is inelastic",
+      "position": "Demand looked inelastic because of manual controls and averaged rates; automated response to prices would reveal much more flexibility.",
+      "against": "The long-held view that customers do not respond to electricity prices",
+      "speaker": "Lynne Kiesling",
+      "at": "00:10:58"
+    },
+    {
+      "topic": "Whether tech companies will become power producers",
+      "position": "Some of the largest firms could bring power development in-house by buying engineering and construction companies, which would also deny them to competitors.",
+      "against": "Lynne Kiesling's view that owning generation needs assets and staff unlike a tech firm's own, so they will buy through long-term contracts; she grants the case is persuasive",
+      "speaker": "Doug Lewin",
+      "at": "00:27:19"
+    },
+    {
+      "topic": "How to measure data center load",
+      "position": "Quoting AI load only in gigawatts misleads, because energy use can grow without raising demand in the few constrained hours.",
+      "against": "Common practice in Texas and elsewhere of describing AI load in megawatts and gigawatts",
+      "speaker": "Doug Lewin",
+      "at": "00:33:06"
+    }
+  ],
+  "concepts": [
+    "Security-Constrained Economic Dispatch",
+    "Cost-of-Service Regulation",
+    "Price Cap Regulation",
+    "Performance-Based Regulation",
+    "Authorized Return on Equity",
+    "Revenue Requirement",
+    "System Average Interruption Duration Index",
+    "System Average Interruption Frequency Index",
+    "Pipeline Force Majeure",
+    "Transactive Energy",
+    "Load Flexibility",
+    "Demand Response",
+    "Virtual Power Plant",
+    "Volumetric Rate",
+    "Vertically Integrated Utility",
+    "Data Center",
+    "Data Center Utilization",
+    "Load Growth",
+    "Load Factor",
+    "Net Load",
+    "Speed to Power",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Curtailment-Enabled Headroom",
+    "Hybrid Power Plant",
+    "Small Modular Reactor",
+    "Storm Cost Recovery",
+    "Winter Storm Uri",
+    "Winter Storm Elliott"
+  ],
+  "new_concepts": [
+    {
+      "name": "Price Cap Regulation",
+      "definition": "Utility regulation that fixes allowed prices or revenue for a period, usually falling by an efficiency factor, and lets the company keep some or all of the savings it finds while meeting service quality standards.",
+      "aliases": [
+        "price-cap regulation",
+        "RPI-X regulation"
+      ]
+    },
+    {
+      "name": "Transactive Energy",
+      "definition": "A design in which devices and customers trade or respond to electricity automatically, using a local market price as the control signal within limits their owners set.",
+      "aliases": [
+        "transactive energy system"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CenterPoint Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Oncor Electric Delivery",
+      "kind": "company"
+    },
+    {
+      "name": "MidAmerican Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Crusoe",
+      "kind": "company"
+    },
+    {
+      "name": "Enchanted Rock",
+      "kind": "company"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "McKinsey",
+      "kind": "company"
+    },
+    {
+      "name": "American Enterprise Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Hurricane Beryl",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Lynne Kiesling",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "The Economics of Regulation",
+      "author": "Alfred Kahn",
+      "at": "00:16:43"
+    },
+    {
+      "kind": "report",
+      "title": "IEA report on data center energy consumption",
+      "author": "International Energy Agency",
+      "at": "00:22:49"
+    },
+    {
+      "kind": "report",
+      "title": "McKinsey estimate of US data center electricity demand to 2030",
+      "author": "McKinsey",
+      "at": "00:22:49"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University study of load flexibility and grid headroom",
+      "author": "Tyler Norris and colleagues",
+      "at": "00:33:06"
+    },
+    {
+      "kind": "other",
+      "title": "Knowledge Problem",
+      "author": "Lynne Kiesling",
+      "at": "00:37:16"
+    }
+  ],
+  "open_questions": [
+    "What would a market for outage risk look like when the wires company is a regulated monopoly?",
+    "How much should a utility's allowed return fall for poor outage scores, and how would extreme weather be treated?",
+    "Who would pay a household for the grid value of a battery inside its refrigerator?",
+    "How will vertically integrated states change the obligation to serve so that large loads can contract with other suppliers?"
+  ]
+}

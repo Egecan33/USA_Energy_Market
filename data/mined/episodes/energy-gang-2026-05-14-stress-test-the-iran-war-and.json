@@ -1,0 +1,688 @@
+{
+  "episode_id": "energy-gang-2026-05-14-stress-test-the-iran-war-and",
+  "one_liner": "Speakers at ACORE's May 2026 forum describe two strains on US power, war-hit equipment inputs and transmission and turbines that lag demand, and ask for policy certainty and for cyber risk to be split from supply dependence.",
+  "summary": "Ed Crooks records six short interviews at the ACORE Finance Forum in May 2026. Trade expert Lori Ann LaRocco argues that markets watch crude and miss the petrochemical inputs behind solar panels, chips and data center coolant. Even if the Strait of Hormuz reopened at once, she expects at least a year before trade normalizes, because tankers and minesweepers are out of position. Avangrid chief executive José Antonio Miranda says transmission must come first, since it lags generation, and calls behind-the-meter supply only a temporary answer for gigawatt data centers. His request to policymakers is certainty and no retroactive changes. Harry Krejsa, who worked on China cyber policy under Trump and Biden, says a cut in oil flow is a crisis on day one, while installed solar panels and batteries keep working if imports stop. He wants cyber risk in smart equipment treated apart from dependence on simple commodities, and says the FEOC rules mix the two. Kara McNutt of Wood Mackenzie warns that the dispatchable share is falling, that ERCOT load requests are three to four times the supply that can come on, and that new gas will not offset gas retirements in the near term. She does not think renewables alone can meet the need. Solar developer Benoy Thanjan reports more interest in behind-the-meter storage, driven by a wish for independence as well as savings, and a large price gap between FEOC-compliant and other panels. ACORE's Ray Long says 2025 clean energy investment was a record and that about 166 GW is needed in four years. He asks for permitting reform, FEOC guidance and an end to agency delays.",
+  "why_it_matters": "It is a snapshot of how the industry read two shocks at once, the Hormuz closure and data center demand, before wind and solar credit deadlines in mid-2026. The most reusable idea is Krejsa's split between smart equipment and simple commodities. ACORE sponsored and hosted the episode, Miranda and Thanjan sell projects, and ACORE represents clean energy companies, so the case for faster approvals comes from interested parties. McNutt gives the main counterweight on reliability.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "transmission-interconnection",
+    "federal-policy-tax",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Lori Ann LaRocco",
+      "role": "Trade and supply chain expert, author of Trade War: Containers Don't Lie",
+      "org": null
+    },
+    {
+      "name": "José Antonio Miranda",
+      "role": "Chief executive",
+      "org": "Avangrid"
+    },
+    {
+      "name": "Harry Krejsa",
+      "role": "Director of studies",
+      "org": "Carnegie Mellon Institute for Strategy and Technology"
+    },
+    {
+      "name": "Kara McNutt",
+      "role": "Head of power and renewables consulting, Americas",
+      "org": "Wood Mackenzie"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "role": "Founder and CEO, host of the Solar Maverick podcast",
+      "org": "Reneu Energy"
+    },
+    {
+      "name": "Ray Long",
+      "role": "President and chief executive",
+      "org": "American Council on Renewable Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:02",
+      "title": "Hormuz and the hidden petrochemical supply chain",
+      "summary": "LaRocco explains why power and data center builders must trace suppliers many tiers deep and why normal trade would take at least a year to return."
+    },
+    {
+      "at": "00:17:50",
+      "title": "Avangrid on transmission first",
+      "summary": "Miranda describes the timing gap between generation and transmission and asks for certainty for investors."
+    },
+    {
+      "at": "00:27:29",
+      "title": "Vineyard Wind and the line from Canada",
+      "summary": "Avangrid's two contested New England projects are defended on price and local resource fit."
+    },
+    {
+      "at": "00:32:03",
+      "title": "China, electrotech and security",
+      "summary": "Krejsa separates oil flow risk, cyber risk and long-run input dependence."
+    },
+    {
+      "at": "00:43:08",
+      "title": "What FEOC rules are for",
+      "summary": "Krejsa says the rules could help supply diversification but are weakened by mixing two different problems."
+    },
+    {
+      "at": "00:52:07",
+      "title": "Reliability as dispatchable share falls",
+      "summary": "McNutt covers ERCOT load requests, Senate Bill 6, new gas against retirements, and nuclear timing."
+    },
+    {
+      "at": "01:00:42",
+      "title": "Behind-the-meter storage and equipment prices",
+      "summary": "Thanjan explains customer motives, revenue streams and the price gap created by FEOC compliance."
+    },
+    {
+      "at": "01:15:01",
+      "title": "ACORE's takeaways and three policy requests",
+      "summary": "Long reports strong investment and names permitting, FEOC clarity and agency delays as the obstacles."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 70,000 products are made from petroleum-based chemicals, including components of solar panels and data center chips, so the closure of the Strait of Hormuz reaches the US power industry through equipment inputs and not only through crude oil.",
+      "kind": "mechanism",
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:01:02",
+      "quote": "there are 70,000 products that are made from petro-based chemicals",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "In May 2026 between 10 and 20 vessels a day were passing the Strait of Hormuz, against about 150 to 170 before the war, on Wood Mackenzie numbers as Ed Crooks recalled them.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:04:08",
+      "quote": "somewhere between 10 and 20 are going through a day",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price shocks reach finished goods with a lag of about six months, so US inflation data in spring 2026 reflected some energy prices plus older tariff costs still working through warehouses, and war-related costs in such goods come later.",
+      "kind": "mechanism",
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:05:08",
+      "quote": "the inflation that we're seeing now was actually a result of things that happened six months ago",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reopening the Strait of Hormuz would not restore trade quickly, because a tanker needs 35 to 50 days to return from China to the Middle East and minesweepers need a month to a month and a half to arrive.",
+      "kind": "mechanism",
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:10:29",
+      "quote": "It takes anywhere from 35 to 50 days for that tanker to leave China to go back to the Middle East",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center builders that bid at a set price generally have to absorb a war-driven jump in component costs, so they need to know suppliers several tiers down.",
+      "kind": "opinion",
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:14:35",
+      "quote": "when you bid for projects, you bid on a set price",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission takes longer to deploy than new solar, wind or gas, so it should be started first; once the line exists, generation will follow.",
+      "kind": "mechanism",
+      "speaker": "José Antonio Miranda",
+      "at": "00:18:51",
+      "quote": "if the highway is there, the electrons, the generation will follow",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Behind-the-meter supply is only a temporary solution for data centers of one or two gigawatts, because round-the-clock service needs grid support, according to the head of Avangrid, a grid owner.",
+      "kind": "opinion",
+      "speaker": "José Antonio Miranda",
+      "at": "00:19:53",
+      "quote": "being behind the meter can be a temporary solution",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Co-Location",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New US combined-cycle plants ordered around 2026 would arrive in about 2030 to 2032, because turbines take four or five years to get and building the plant takes about two more.",
+      "kind": "forecast",
+      "speaker": "José Antonio Miranda",
+      "at": "00:23:01",
+      "quote": "four or five years until you can get the gas turbines",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar with battery storage is the fastest resource to deploy, but its pace is limited by the supply chain because all developers order from the same suppliers while tariffs and FEOC rules narrow the choice.",
+      "kind": "mechanism",
+      "speaker": "José Antonio Miranda",
+      "at": "00:23:01",
+      "quote": "they have a limit as well with the supply chain",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Offshore wind makes technical and economic sense in the US Northeast, but not in the Gulf, where it would compete with very cheap solar, and floating projects on the West Coast will probably take many years.",
+      "kind": "opinion",
+      "speaker": "José Antonio Miranda",
+      "at": "00:28:54",
+      "quote": "competing with solar very cheap solar",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An oil cutoff creates an energy crisis on day one, while a cutoff of Chinese solar panels and batteries would leave the equipment already installed working, so replacing one dependency with the other lowers near-term energy risk.",
+      "kind": "mechanism",
+      "speaker": "Harry Krejsa",
+      "at": "00:34:15",
+      "quote": "the solar panels and batteries that we have today would keep working exactly as you might expect",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "China has been gaining access to US critical infrastructure so that it could disrupt military mobilization and civilian services in a Taiwan crisis, says Krejsa, who worked on the issue in government. He says software bugs and stolen operator credentials are enough, without planted chips.",
+      "kind": "fact",
+      "speaker": "Harry Krejsa",
+      "at": "00:36:28",
+      "quote": "planting digital time bombs on our critical infrastructure",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "There is no evidence of intentional hardware spy chips in Chinese grid equipment, according to former cyber official Harry Krejsa, but undocumented antennas and cellular modules are turning up, probably from sloppy inventory management, and could still be exploited.",
+      "kind": "fact",
+      "speaker": "Harry Krejsa",
+      "at": "00:38:42",
+      "quote": "we do not have evidence that we have that there are intentional like hardware spy chips",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "FEOC rules could be useful for diversifying supply chains, but they are hobbled because they mix cyber risk from smart devices with dependence on inputs such as lithium, which are different problems with different solutions.",
+      "kind": "opinion",
+      "speaker": "Harry Krejsa",
+      "at": "00:45:18",
+      "quote": "we're too often combining two issues that are in fact very different",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load requests in ERCOT are three to four times the amount of supply that can come on to meet them, according to Wood Mackenzie research, though some of that demand is speculative and will fall away.",
+      "kind": "number",
+      "speaker": "Kara McNutt",
+      "at": "00:53:19",
+      "quote": "three to four times greater than the amount of supply that can come on to meet them",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Senate Bill 6 pushes data centers toward behind-the-meter supply, because handling unlimited curtailment, as Kara McNutt describes the rule, requires a robust backup system to keep operating.",
+      "kind": "mechanism",
+      "speaker": "Kara McNutt",
+      "at": "00:54:24",
+      "quote": "you need to have a pretty robust backup system in place",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Large Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood Mackenzie's view is that new-build US gas capacity will not even offset gas retirements in the near term, so gas may be changing its role less than the public discussion suggests.",
+      "kind": "forecast",
+      "speaker": "Kara McNutt",
+      "at": "00:56:54",
+      "quote": "new build gas doesn't even offset uh gas retirements in in the near term",
+      "concepts": [
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood Mackenzie's count of the global small modular reactor pipeline nearly doubled in the year to May 2026, with more than half of it in the United States.",
+      "kind": "number",
+      "speaker": "Kara McNutt",
+      "at": "00:59:15",
+      "quote": "that pipeline nearly doubled in the last year",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Commercial customers' interest in behind-the-meter storage is no longer purely financial: with the Iran conflict in the news they also want some independence from the grid for critical operations, says a developer who sells such projects.",
+      "kind": "opinion",
+      "speaker": "Benoy Thanjan",
+      "at": "01:02:50",
+      "quote": "it's not just purely a financial decision",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FEOC-compliant solar panels cost far more than other panels even after multiple tariffs on the imports, on price offers Thanjan receives from distributors.",
+      "kind": "fact",
+      "speaker": "Benoy Thanjan",
+      "at": "01:10:26",
+      "quote": "there's still a big difference in the cost differential",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some large investors and independent power producers are looking at higher-margin projects such as community solar without any investment tax credit or depreciation benefit, because that avoids the compliance issues.",
+      "kind": "fact",
+      "speaker": "Benoy Thanjan",
+      "at": "01:09:14",
+      "quote": "they're looking at projects where they don't get any of the investment tax credit",
+      "concepts": [
+        "Investment Tax Credit",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US investment in clean energy projects was higher in 2025 than in any earlier year, according to the investment trends report of ACORE, the industry group Ray Long leads.",
+      "kind": "fact",
+      "speaker": "Ray Long",
+      "at": "01:15:01",
+      "quote": "We had more investment in clean energy projects than ever before in the United States",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US will need about 166 GW of new power on the grid over the next four years, roughly 15 times New York City's peak load, in ACORE's estimate.",
+      "kind": "forecast",
+      "speaker": "Ray Long",
+      "at": "01:18:31",
+      "quote": "the need for about 166 gigawatts of um new power to be added to the grid",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long says the Iran war is raising US power prices through a knock-on effect on world energy prices, while conceding no direct correlation. He gives no figure, and host Ed Crooks says earlier that North American gas prices have hardly been affected.",
+      "kind": "opinion",
+      "speaker": "Ray Long",
+      "at": "01:30:46",
+      "quote": "there's not a direct correlation to um oil prices going up as a result of Iran, but there's a knock on effect there",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Five technologies can be built in the US at scale and speed in the next four years, transmission, solar, natural gas, wind and battery storage, because of equipment availability, in the view of ACORE's Ray Long.",
+      "kind": "opinion",
+      "speaker": "Ray Long",
+      "at": "01:26:37",
+      "quote": "there are five technologies that can actually get built at scale and at speed",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Interior Department was running basically all permits through the secretary's office in May 2026, which slows projects, according to ACORE's Ray Long.",
+      "kind": "fact",
+      "speaker": "Ray Long",
+      "at": "01:23:45",
+      "quote": "basically running all permits through the secretary's office before they move forward",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Products made from petroleum-based chemicals",
+      "value": "70,000",
+      "unit": "products",
+      "as_of": "2026-05",
+      "region": null,
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:01:02"
+    },
+    {
+      "metric": "Vessels passing the Strait of Hormuz per day during the closure",
+      "value": "10 to 20",
+      "unit": "vessels per day",
+      "as_of": "2026-05",
+      "region": "Strait of Hormuz",
+      "speaker": "Ed Crooks",
+      "at": "00:04:08"
+    },
+    {
+      "metric": "Vessels passing the Strait of Hormuz per day before the war",
+      "value": "150 to 170",
+      "unit": "vessels per day",
+      "as_of": null,
+      "region": "Strait of Hormuz",
+      "speaker": "Ed Crooks",
+      "at": "00:04:08"
+    },
+    {
+      "metric": "Price increase by US chemical companies, as stated",
+      "value": "50",
+      "unit": "%",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:05:08"
+    },
+    {
+      "metric": "Share of world helium that comes from the Gulf",
+      "value": "30",
+      "unit": "%",
+      "as_of": "2026-05",
+      "region": "Persian Gulf",
+      "speaker": "Ed Crooks",
+      "at": "00:14:35"
+    },
+    {
+      "metric": "Vineyard Wind capacity",
+      "value": "800",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "Massachusetts",
+      "speaker": "Ed Crooks",
+      "at": "00:27:29"
+    },
+    {
+      "metric": "Vineyard Wind electricity price, as stated by its owner",
+      "value": "7",
+      "unit": "cents/kWh",
+      "as_of": "2026-05",
+      "region": "Massachusetts",
+      "speaker": "José Antonio Miranda",
+      "at": "00:27:29"
+    },
+    {
+      "metric": "Capacity of Avangrid's line bringing Canadian hydropower to Massachusetts",
+      "value": "1,200",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "New England",
+      "speaker": "José Antonio Miranda",
+      "at": "00:29:59"
+    },
+    {
+      "metric": "ERCOT load requests relative to supply that can come on",
+      "value": "3 to 4",
+      "unit": "times",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Kara McNutt",
+      "at": "00:53:19"
+    },
+    {
+      "metric": "New US power needed over the next four years",
+      "value": "about 166",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Ray Long",
+      "at": "01:18:31"
+    },
+    {
+      "metric": "China's transmission upgrade spending relative to the United States last year",
+      "value": "4 to 1",
+      "unit": "ratio",
+      "as_of": "2025",
+      "region": "China and United States",
+      "speaker": "Ray Long",
+      "at": "01:27:41"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Guard the smart stuff, buy the dumb stuff, build the future",
+      "explanation": "Sort imported energy equipment by what it can do. Devices with software and connectivity, such as battery management systems, are a day-one cyber risk and need guarding. Simple components and commodities are a long-run dependency that can be bought now while domestic capacity is built.",
+      "speaker": "Harry Krejsa",
+      "at": "00:51:04"
+    },
+    {
+      "name": "Flow dependence versus stock dependence",
+      "explanation": "Oil must keep arriving every day, so a cut is an immediate crisis. Panels and batteries are bought once and keep working, so a cut in imports is a chronic problem that becomes an emergency only over time.",
+      "speaker": "Harry Krejsa",
+      "at": "00:33:04"
+    },
+    {
+      "name": "Inflation in the warehouse",
+      "explanation": "A supply shock is visible at once in energy prices but reaches manufactured goods only when stock bought at the higher cost is sold, so current inflation data mostly describe costs from about half a year earlier.",
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:05:08"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "LNG supply lost in the Gulf war will stay down for another three to five years.",
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:11:31",
+      "quote": "LNG is definitely down for another three to five years",
+      "deadline": "2029-05"
+    },
+    {
+      "text": "Trade through the Strait of Hormuz will take at least a year to normalize after it reopens.",
+      "speaker": "Lori Ann LaRocco",
+      "at": "00:11:31",
+      "quote": "it's going to take at least a year for all of that to get through",
+      "deadline": null
+    },
+    {
+      "text": "Small modular reactors at a scale of about 300 MW will begin to arrive in the United States in the 2030s, potentially the mid-2030s.",
+      "speaker": "Kara McNutt",
+      "at": "01:00:42",
+      "quote": "kind of a 2030s and and potentially mid-2030s story",
+      "deadline": "2039"
+    },
+    {
+      "text": "The first half of 2026 will potentially set a record for US clean energy projects coming online.",
+      "speaker": "Ray Long",
+      "at": "01:16:06",
+      "quote": "we expect there to be another um potentially record setting",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Replacing Middle East oil with Chinese clean technology",
+      "position": "The trade is worth making seven days a week, because installed panels and batteries keep working if imports stop, while oil must flow daily.",
+      "against": "The view that electrification only swaps one critical dependency for another",
+      "speaker": "Harry Krejsa",
+      "at": "00:33:04"
+    },
+    {
+      "topic": "Whether renewables can meet the new demand",
+      "position": "Renewable energy alone cannot meet the reliability challenge, so the role of dispatchable technologies needs more attention.",
+      "against": "The idea that renewable additions alone can solve the load growth problem; no one is named",
+      "speaker": "Kara McNutt",
+      "at": "00:53:19"
+    },
+    {
+      "topic": "Which time window matters",
+      "position": "The real problem is the next four years; 2030 and beyond is fairly easy to solve because turbine supply and new technologies will ramp up.",
+      "against": "People who frame the power shortage in a 10-year window to 2035",
+      "speaker": "Ray Long",
+      "at": "01:26:37"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Storage",
+    "Co-Location",
+    "Combined-Cycle Gas Turbine",
+    "Speed to Power",
+    "Prohibited Foreign Entity",
+    "Offshore Wind Power",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Interregional Transmission Planning",
+    "Load Interconnection Queue",
+    "Large Load",
+    "Small Modular Reactor",
+    "Virtual Power Plant",
+    "Investment Tax Credit",
+    "Load Growth",
+    "Project Certainty"
+  ],
+  "new_concepts": [
+    {
+      "name": "Dispatchable Capacity Share",
+      "definition": "The share of a power system's generating capacity that can respond on demand to changing needs, as opposed to wind and solar output that varies with the weather.",
+      "aliases": [
+        "dispatchable share",
+        "share of dispatchable generation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "American Council on Renewable Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "Avangrid",
+      "kind": "company"
+    },
+    {
+      "name": "Iberdrola",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Reneu Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Carnegie Mellon Institute for Strategy and Technology",
+      "kind": "organization"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "Lori Ann LaRocco",
+      "kind": "person"
+    },
+    {
+      "name": "José Antonio Miranda",
+      "kind": "person"
+    },
+    {
+      "name": "Harry Krejsa",
+      "kind": "person"
+    },
+    {
+      "name": "Kara McNutt",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    },
+    {
+      "name": "Ray Long",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Burgum",
+      "kind": "person"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "US Department of the Interior",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Trade War: Containers Don't Lie",
+      "author": "Lori Ann LaRocco",
+      "at": "00:01:02"
+    },
+    {
+      "kind": "paper",
+      "title": "Electrotech Moneyball",
+      "author": "Harry Krejsa and colleagues, Carnegie Mellon",
+      "at": "00:48:44"
+    },
+    {
+      "kind": "report",
+      "title": "ACORE investment trends report on 2025",
+      "author": "American Council on Renewable Energy",
+      "at": "01:15:01"
+    },
+    {
+      "kind": "report",
+      "title": "ACORE annual survey of financial institutions and developers, 2026 to 2029",
+      "author": "American Council on Renewable Energy",
+      "at": "01:15:01"
+    }
+  ],
+  "open_questions": [
+    "How much of the record clean energy activity is a pull-forward to meet the July 4, 2026 construction deadline, as Ed Crooks suggests, and how much is demand growth?",
+    "What is the data center coolant chemical that LaRocco says is in critical shortage? She could not name it.",
+    "How badly will helium shortages affect chip production?",
+    "How can FEOC rules be split so that connected devices and simple commodities are treated differently?",
+    "Can House and Senate negotiators agree a permitting package after earlier bipartisan efforts failed?"
+  ]
+}

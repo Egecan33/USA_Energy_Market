@@ -1,0 +1,541 @@
+{
+  "episode_id": "cob-tuesday-2026-04-08-the-demand-is-real-its-coming",
+  "one_liner": "Sean Kelly of Amperon calls power demand growth real but says quoted totals are overcounted, while Mary Anne Brelinsky of AlphaGen plans 500 MW of upgrades at existing plants to offer to data centers.",
+  "summary": "Maynard Holt and Michael Bradley record at the Gulf Coast Power Association conference in Houston in April 2026, hours before a US deadline to Iran. Bradley opens with markets: dated Brent near $144 to $145 a barrel, utilities up about 9% for the year, independent power producers down about 15% and small modular reactor companies down about 30%. Mary Anne Brelinsky, president and chief commercial officer of Alpha Generation, describes running 24 plants in four grid regions and six states. Winter is becoming the new summer, she says, and most of the fleet can burn two fuels. Her wish is for better forecasts, because every day's decisions rest on imperfect information about demand, outages and cloud cover. ERCOT went from just over 100,000 prices a year in its pilot to more than 26 million, which no spreadsheet can handle. Owners used to focus on efficiency; for the last two years AlphaGen's aim has been more output, and PJM's fast-track initiative lets AlphaGen add 500 MW at existing sites in Maryland and New Jersey to offer to hyperscalers. Sean Kelly, chief executive of the forecasting company Amperon, says that models must retrain hourly because demand response, batteries and equipment behind the meter keep changing demand. He calls growth real but says of a quoted 410 GW that it will not all come, since requests are counted several times. Both think politics has improved: Kelly calls keeping the lights on bipartisan, and Brelinsky says the balance of reliability, affordability and sustainability is about right. New nuclear is harder in deregulated markets because someone has to pay, she adds. The conversation is friendly. Holt discloses that his firm invested in Amperon, and both guests' companies gain from tight, volatile markets.",
+  "why_it_matters": "A fleet owner describes one source of near-term megawatts, upgrades at plants that already operate, and says she can offer them to data centers that must bring their own generation. The remark that a 410 GW request figure counts many projects more than once comes from a forecaster, but he gives no method or lower estimate.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "data-analytics",
+    "reliability-resilience",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Mary Anne Brelinsky",
+      "role": "President and chief commercial officer",
+      "org": "Alpha Generation"
+    },
+    {
+      "name": "Sean Kelly",
+      "role": "CEO and founder",
+      "org": "Amperon"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:39",
+      "title": "Markets before the Iran deadline",
+      "summary": "Oil, bonds, power stocks and the size of Iran's gas-heavy power system."
+    },
+    {
+      "at": "00:07:56",
+      "title": "Running plants in four markets",
+      "summary": "Brelinsky's path from an early ERCOT power plant to 24 plants, winter risk and dual fuel."
+    },
+    {
+      "at": "00:13:15",
+      "title": "The wish for better forecasts",
+      "summary": "Daily decisions rest on uncertain demand, weather, outages and prices."
+    },
+    {
+      "at": "00:18:05",
+      "title": "Why Amperon was started",
+      "summary": "Kelly's trading career and his bet that electrification and weather would make forecasting harder."
+    },
+    {
+      "at": "00:21:18",
+      "title": "AI in operations",
+      "summary": "Hourly retrained models, cheaper workflows and ERCOT's 26 million prices a year."
+    },
+    {
+      "at": "00:27:33",
+      "title": "From efficiency to more output",
+      "summary": "AlphaGen adds 500 MW at existing plants through PJM's fast track."
+    },
+    {
+      "at": "00:30:35",
+      "title": "How much of the demand is real",
+      "summary": "Growth is coming, but quoted totals count projects several times."
+    },
+    {
+      "at": "00:32:59",
+      "title": "Politics and nuclear",
+      "summary": "Both see more agreement on reliability; paying for nuclear is hard in deregulated markets."
+    },
+    {
+      "at": "00:43:22",
+      "title": "Resilience and emergency levers",
+      "summary": "Black start lessons from Winter Storm Uri, backup diesel, pool pumps and demand response."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Alpha Generation runs 24 power plants in four grid regions and six states, and most of its fleet can burn two fuels.",
+      "kind": "fact",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:09:42",
+      "quote": "24 power plants uh across four ISOs in six states",
+      "concepts": [
+        "Independent Power Producer",
+        "Dual-Fuel Capability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Winter is becoming the new summer for power plant owners: during Winter Storm Fern, PJM, New York, New England and Canada were all cold together and each was trying to rely on its neighbors.",
+      "kind": "mechanism",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:10:47",
+      "quote": "everybody was trying to rely on everybody else",
+      "concepts": [
+        "Winter Peaking",
+        "Correlated Failure"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Generation owners make daily commitments on imperfect information about demand, system outages, gas prices and cloud cover, and Brelinsky says that better forecasts are what she would most like to have.",
+      "kind": "opinion",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:13:15",
+      "quote": "We make decisions every day with imperfect information",
+      "concepts": [
+        "Short-Term Load Forecast",
+        "Day-Ahead Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT had just over 100,000 power prices a year in its three-zone pilot around 2001 and more than 26 million under nodal pricing, which is why spreadsheets no longer work for portfolio analysis.",
+      "kind": "number",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:24:03",
+      "quote": "there were over 26 million prices cuz we're nodal",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Nodal Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After years of making power plants more efficient, AlphaGen has spent the last two years working out how to get more output from them.",
+      "kind": "fact",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:27:33",
+      "quote": "over the last two years, we've been focused on how do we make more",
+      "concepts": [
+        "Heat Rate",
+        "Independent Power Producer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's Reliability Resource Initiative lets ready projects that raise capacity at existing plants move to the front of the interconnection queue; Brelinsky compares it to a theme park fast pass.",
+      "kind": "mechanism",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:29:16",
+      "quote": "you get to go to the front of the interconnection Q- line",
+      "concepts": [
+        "Reliability Resource Initiative",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AlphaGen has 500 MW of additional capacity to develop at its existing plants in Maryland and New Jersey, which needs investment and upgrades, and wants to contract it with hyperscalers that have to bring their own generation.",
+      "kind": "number",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:29:16",
+      "quote": "we have 500 megawatts of additionality at our existing power plants",
+      "concepts": [
+        "Reliability Resource Initiative",
+        "Hyperscale Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power demand growth is real, but not all of a roughly 410 GW figure quoted at the conference will be built, because projects are counted two, three or four times.",
+      "kind": "opinion",
+      "speaker": "Sean Kelly",
+      "at": "00:31:50",
+      "quote": "It ain't all coming",
+      "concepts": [
+        "Duplicate Load Request",
+        "Speculative Load",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand forecasts need models that retrain constantly, because demand response has changed greatly since 2018 and much solar and battery activity behind the meter is not visible to forecasters.",
+      "kind": "mechanism",
+      "speaker": "Sean Kelly",
+      "at": "00:31:50",
+      "quote": "There's a bunch of stuff going on behind the meter that we don't really we're not really privy to",
+      "concepts": [
+        "Short-Term Load Forecast",
+        "Behind-the-Meter Storage",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM demand was flat for about 20 years because of energy efficiency gains, by Kelly's account, before data centers in Virginia changed the outlook.",
+      "kind": "fact",
+      "speaker": "Sean Kelly",
+      "at": "00:19:16",
+      "quote": "PJM has been flat for like 20 years",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Paid forecasting works best where markets are both volatile and liquid. Kelly says ERCOT is Amperon's strongest market because its high price cap makes a few events a year decisive, while New York and New England have little real-time trading.",
+      "kind": "mechanism",
+      "speaker": "Sean Kelly",
+      "at": "00:40:58",
+      "quote": "You got to catch those few events per year",
+      "concepts": [
+        "System-Wide Offer Cap",
+        "Scarcity Pricing",
+        "Electricity Price Forecasting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Keeping the lights on has become a bipartisan issue, though the parties still split on renewables against gas and coal, and the one source all accept, nuclear, will take ten years or more, Kelly says.",
+      "kind": "opinion",
+      "speaker": "Sean Kelly",
+      "at": "00:34:18",
+      "quote": "energy is the only bipartisan issue we actually have out there now",
+      "concepts": [
+        "Operating Reliability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "For the first time in a decade or more, policy attention to reliability, affordability and sustainability is roughly in balance, in Brelinsky's view.",
+      "kind": "opinion",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:35:19",
+      "quote": "for the first time in a decade or more that pendulum's kind of in the right spot",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Regulated utilities have managed to build nuclear, but in deregulated markets it is harder to answer who pays, so Brelinsky points to expanding existing sites and to customers with balance sheets like Microsoft's.",
+      "kind": "mechanism",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:36:47",
+      "quote": "in the deregulated markets it's a little bit harder",
+      "concepts": [
+        "Nuclear Plant Restart",
+        "Nuclear Power Uprate",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cybersecurity is what keeps Brelinsky up at night, because water, telecom, banking and most other critical infrastructure now depend on electricity, though she says the industry has come a long way in the last couple of years.",
+      "kind": "opinion",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:26:05",
+      "quote": "most of our critical infrastructure has been electrified",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Electrification",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brelinsky recalls that ERCOT was two minutes from a blackout in Winter Storm Uri and that many black start units were broken. Outside knowledge: ERCOT's published account gives a little over four and a half minutes.",
+      "kind": "fact",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:43:22",
+      "quote": "2 minutes away from a a blackout and the black start units a lot of them were broken",
+      "concepts": [
+        "Black Start Service",
+        "Grid Resilience"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Texas has more emergency levers than new plants, Brelinsky argues: over 1,000 MW of pool pumps ran during Winter Storm Uri, and backup diesel generators can run only in an emergency and with regulators' approval.",
+      "kind": "number",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:44:26",
+      "quote": "We had over a thousand megawatts of pool pump load on",
+      "concepts": [
+        "Demand Response",
+        "Emergency Use of Back-up Generators",
+        "Direct Load Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Generation sites outlive their fuels: AlphaGen's plant at Kearny, New Jersey opened on coal in 1925, moved to oil in 1950 and gas in 1980, gained ten new gas turbines in the 2010s and is now getting a battery project.",
+      "kind": "fact",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:48:10",
+      "quote": "there's been a power generation, you know, turbine of some sort on that plant for over a hundred years",
+      "concepts": [
+        "Aeroderivative Gas Turbine",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Iran has roughly 95 GW of generation, about 85% of it gas-fired, so losing it would be comparable to losing all of California's installed capacity or all of Texas's gas plants.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:04:18",
+      "quote": "it's roughly 95 gawatt",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Power plants operated by Alpha Generation",
+      "value": "24",
+      "unit": "plants",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:09:42"
+    },
+    {
+      "metric": "Additional capacity AlphaGen can develop at existing plants",
+      "value": "500",
+      "unit": "MW",
+      "as_of": "2026-04",
+      "region": "Maryland and New Jersey",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:29:16"
+    },
+    {
+      "metric": "Individual power prices per year in ERCOT, as counted about two years earlier",
+      "value": "over 26 million",
+      "unit": "prices per year",
+      "as_of": "2024",
+      "region": "ERCOT",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:24:03"
+    },
+    {
+      "metric": "Demand figure quoted at the conference, which Kelly says will not all arrive",
+      "value": "410",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": null,
+      "speaker": "Sean Kelly",
+      "at": "00:31:50"
+    },
+    {
+      "metric": "Amperon customers",
+      "value": "165",
+      "unit": "customers",
+      "as_of": "2026-04",
+      "region": null,
+      "speaker": "Sean Kelly",
+      "at": "00:19:16"
+    },
+    {
+      "metric": "Share of ERCOT meters on Amperon's platform",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": "ERCOT",
+      "speaker": "Sean Kelly",
+      "at": "00:40:58"
+    },
+    {
+      "metric": "Pool pump load running during Winter Storm Uri",
+      "value": "over 1,000",
+      "unit": "MW",
+      "as_of": "2021-02",
+      "region": "Texas",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:44:26"
+    },
+    {
+      "metric": "States with records or near-records in Winter Storm Fern",
+      "value": "34",
+      "unit": "states",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sean Kelly",
+      "at": "00:30:35"
+    },
+    {
+      "metric": "Iran's installed generation capacity",
+      "value": "roughly 95",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "Iran",
+      "speaker": "Michael Bradley",
+      "at": "00:04:18"
+    },
+    {
+      "metric": "Dated Brent high on the day",
+      "value": "144 to 145",
+      "unit": "$/barrel",
+      "as_of": "2026-04-07",
+      "region": "Global",
+      "speaker": "Michael Bradley",
+      "at": "00:02:47"
+    },
+    {
+      "metric": "Independent power producer stocks, year to date",
+      "value": "down about 15",
+      "unit": "percent",
+      "as_of": "2026-04-07",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:04:18"
+    },
+    {
+      "metric": "Small modular reactor company stocks, year to date",
+      "value": "down around 30",
+      "unit": "percent",
+      "as_of": "2026-04-07",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:04:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Make the refinery bigger",
+      "explanation": "When demand jumps, the practical move may be to expand sites that already work, as refiners did, instead of building new ones. In PJM, ready upgrades at existing plants can also move ahead in the interconnection queue.",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:27:33"
+    },
+    {
+      "name": "Volatility and liquidity together",
+      "explanation": "A forecast is worth money only where prices move a lot and there is a market deep enough to trade on it. Check both before judging where forecasting or trading tools will pay.",
+      "speaker": "Sean Kelly",
+      "at": "00:40:58"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Interconnection queues and the matching of new generation to new load will not be fully solved within 12 months of April 2026.",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:42:08",
+      "quote": "we're not going to solve all of that in the next 12 months",
+      "deadline": "2027-04"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How much announced demand will arrive",
+      "position": "The demand is real, but the quoted 410 GW counts projects several times and will not all be built.",
+      "against": "The totals quoted at industry conferences, where companies called demand insatiable and infinite",
+      "speaker": "Sean Kelly",
+      "at": "00:31:50"
+    },
+    {
+      "topic": "Small modular reactors",
+      "position": "The business favors economies of scale, so nuclear makes most sense in regulated areas or with a very strong customer behind it.",
+      "against": "The idea, raised in a host's question, that small modular reactors rather than large plants could lead new nuclear",
+      "speaker": "Mary Anne Brelinsky",
+      "at": "00:38:25"
+    }
+  ],
+  "concepts": [
+    "Independent Power Producer",
+    "Dual-Fuel Capability",
+    "Winter Peaking",
+    "Short-Term Load Forecast",
+    "Reliability Resource Initiative",
+    "Interconnection Queue",
+    "Load Growth",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Locational Marginal Pricing",
+    "Demand Response",
+    "Black Start Service",
+    "Hyperscale Data Center",
+    "Small Modular Reactor",
+    "Grid Resilience"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Alpha Generation",
+      "kind": "company"
+    },
+    {
+      "name": "Amperon",
+      "kind": "company"
+    },
+    {
+      "name": "Veriten",
+      "kind": "company"
+    },
+    {
+      "name": "Gulf Coast Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    },
+    {
+      "name": "Mary Anne Brelinsky",
+      "kind": "person"
+    },
+    {
+      "name": "Sean Kelly",
+      "kind": "person"
+    },
+    {
+      "name": "Maynard Holt",
+      "kind": "person"
+    },
+    {
+      "name": "Michael Bradley",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What does the 410 GW figure cover, and how much remains once duplicate requests are removed?",
+    "What will AlphaGen's 500 MW of upgrades cost per kilowatt, and when will they be in service?",
+    "How accurate are commercial load forecasts in extreme cold compared with the grid operators' own?",
+    "Will anyone build a new US coal plant in the next few years? The answer on stage was only \"maybe\"."
+  ]
+}

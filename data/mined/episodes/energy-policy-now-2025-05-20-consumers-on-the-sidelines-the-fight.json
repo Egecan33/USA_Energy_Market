@@ -1,0 +1,612 @@
+{
+  "episode_id": "energy-policy-now-2025-05-20-consumers-on-the-sidelines-the-fight",
+  "one_liner": "Two Pennsylvania advocates argue that PJM's rush to new gas plants raises costs without securing reliability, and that consumers can never win in PJM's voting system and need a voice on its board.",
+  "summary": "Andy Stone talks with Patrick Cicero, former consumer advocate of Pennsylvania and now counsel for low-income customers, and John Quigley, a former state environment secretary now at the Kleinman Center, which produces the show. Quigley describes a grid moving from few large plants to many small clean ones while the rules still favor incumbents. Cicero says affordability means least cost over time, not the cheapest power today. Quigley calls the turn to new gas plants an overreaction to load forecasts, and Cicero sees a thumb on the scale for gas. Quigley notes that PJM's Reliability Resource Initiative let selected projects skip the queue, and Cicero counts about 6,100 of roughly 12,000 MW as new combined-cycle gas. They then attack the premise that gas means reliability. Quigley cites studies in which gas failures led grid problems in winter storms, and Cicero says PJM cut the credited reliability of gas from above 90% to about 63 to 70%, which he calls the real cause of the capacity crisis. Both fear that LNG exports will tie domestic gas to world prices. As alternatives Quigley lists flexible data centers, batteries, shared grid connections and solar, and says no single resource should carry everything. The last part is about power. Quigley summarizes work by Shelley Welton and colleagues that blames grid governance for unreliability. Cicero says PJM's board has no consumer representative, its votes are not public and consumer advocates are always outvoted. On the regional carbon market he stays neutral, because for him the test is whether the proceeds go back to consumers. PJM and gas generators are criticized throughout but are not represented on the program.",
+  "why_it_matters": "It is a clear statement of the consumer side of the PJM dispute in spring 2025, including a point often lost in it: part of the capacity shortage comes from crediting the same gas plants with less, not from losing plants. Both guests are advocates and agree with each other, so PJM's reasons for wanting dispatchable plants appear only in their opponents' words. Most figures are quoted from other studies and should be checked at the source.",
+  "signal": 3,
+  "pillars": [
+    "regional-markets",
+    "regulation-institutions",
+    "retail-affordability",
+    "capacity-adequacy",
+    "natural-gas"
+  ],
+  "guests": [
+    {
+      "name": "Patrick Cicero",
+      "role": "Chief Counsel; former Pennsylvania Consumer Advocate",
+      "org": "Pennsylvania Utility Law Project"
+    },
+    {
+      "name": "John Quigley",
+      "role": "Senior Fellow; former Secretary, Pennsylvania Department of Environmental Protection",
+      "org": "Kleinman Center for Energy Policy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:13",
+      "title": "What a consumer advocate does",
+      "summary": "State offices created in the 1970s represent small customers in utility cases; Cicero now represents low-income customers at a legal aid office."
+    },
+    {
+      "at": "00:06:34",
+      "title": "From few large plants to many small ones",
+      "summary": "Coal has shrunk, solar and storage lead new projects, and interconnection rules have not kept up."
+    },
+    {
+      "at": "00:09:57",
+      "title": "Reliability, affordability and climate",
+      "summary": "Cicero says all three can be met and explains least cost over time as the Pennsylvania standard."
+    },
+    {
+      "at": "00:17:36",
+      "title": "The push for new gas",
+      "summary": "Load forecasts led PJM, MISO, Texas and Pennsylvania lawmakers toward measures that favor gas plants."
+    },
+    {
+      "at": "00:23:31",
+      "title": "Is gas reliable?",
+      "summary": "Winter storm failures and PJM's lower credit for gas plants are set against the claim that gas is firm."
+    },
+    {
+      "at": "00:25:43",
+      "title": "Exports and the price of gas",
+      "summary": "Both guests expect LNG exports to raise domestic prices and expose consumers to the world market."
+    },
+    {
+      "at": "00:34:23",
+      "title": "Alternatives to a gas rush",
+      "summary": "Flexible data centers, co-location, power couples, batteries and solar."
+    },
+    {
+      "at": "00:37:43",
+      "title": "Governance and the PJM board",
+      "summary": "Fragmented institutions built around incumbents, and a voting system in which consumer advocates cannot win."
+    },
+    {
+      "at": "00:47:04",
+      "title": "RGGI and where the money goes",
+      "summary": "Cicero is neutral on carbon trading and judges it by how the proceeds are used."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Pennsylvania's Office of Consumer Advocate, created in 1976, represents small customers by statute in utility cases, because large industrial customers and utilities already had their own representatives.",
+      "kind": "fact",
+      "speaker": "Patrick Cicero",
+      "at": "00:03:15",
+      "quote": "they are the statutory representatives of uh small consumers, residential consumers",
+      "concepts": [
+        "Consumer Advocate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pennsylvania's statutory standard for buying power for customers is least cost over time, which Cicero says does not mean the lowest price at any moment and favors a blended portfolio.",
+      "kind": "mechanism",
+      "speaker": "Patrick Cicero",
+      "at": "00:15:25",
+      "quote": "tries to drive a portfolio approach to have least cost over time",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Interconnection rules were built for a few large plants and now face thousands of small ones: a former DOE official counted about 200 US plants added in 2005 and 10,000 of one megawatt or more in 2024, each as complex to connect as a large one.",
+      "kind": "mechanism",
+      "speaker": "John Quigley",
+      "at": "00:08:40",
+      "quote": "those one megawatt projects have just as much complexity from an interconnection standpoint as the 500 megawatt projects",
+      "concepts": [
+        "Interconnection Queue",
+        "Generator Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clean energy, mostly solar and storage, made up about 96% of proposed new US generation in spring 2025, which Quigley puts down to lower cost.",
+      "kind": "number",
+      "speaker": "John Quigley",
+      "at": "00:07:34",
+      "quote": "accounts for about 96% of all the proposed new generation in the country",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lawrence Berkeley National Laboratory estimated that data centers could use as much as 12% of US electricity by 2028. Quigley says planners accepted such forecasts without allowing for canceled projects or more efficient chips.",
+      "kind": "forecast",
+      "speaker": "John Quigley",
+      "at": "00:17:36",
+      "quote": "maybe even account for as much as 12% of all US electricity by as soon as 2028",
+      "concepts": [
+        "Data Center",
+        "Long-Term Load Forecast",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's Reliability Resource Initiative let about 12,000 MW of selected projects go ahead of the queue in 2025. About 6,100 MW of that was new combined-cycle gas, which Cicero reads as a preference for gas.",
+      "kind": "number",
+      "speaker": "Patrick Cicero",
+      "at": "00:32:16",
+      "quote": "6100 or so of those are new combined cycle gas plants",
+      "concepts": [
+        "Reliability Resource Initiative",
+        "Interconnection Queue",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cicero says grid operators and FERC should be neutral on fuel and select capacity by two tests: how soon it can be built, and whether it has the attributes the grid needs.",
+      "kind": "opinion",
+      "speaker": "Patrick Cicero",
+      "at": "00:32:16",
+      "quote": "we think that PJM and FERC should be fuel agnostic, right? Um, attribute first",
+      "concepts": [
+        "Resource Adequacy",
+        "Reliability Resource Initiative"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas plant failures were the main cause of grid disruption in each of five winter storms studied by the Union of Concerned Scientists, an advocacy group, over the decade before 2025.",
+      "kind": "fact",
+      "speaker": "John Quigley",
+      "at": "00:23:31",
+      "quote": "in each case, gas plant failures were essentially the primary cause of grid disruptions",
+      "concepts": [
+        "Correlated Failure",
+        "Forced Outage Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Raising the winter storm reliability of PJM's existing gas fleet from about 76% to 90 or 95% would remove any imminent capacity problem, according to a Natural Resources Defense Council calculation cited by Quigley.",
+      "kind": "number",
+      "speaker": "John Quigley",
+      "at": "00:24:41",
+      "quote": "there wouldn't be any imminent capacity problem at all in PJM",
+      "concepts": [
+        "Resource Adequacy",
+        "Forced Outage Rate"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The increase in PJM capacity prices that reached customers from June 2025 came largely from crediting gas plants with less: Cicero says their rating fell from 92 to 95% to about 63 to 70%, while installed capacity itself was still sufficient.",
+      "kind": "mechanism",
+      "speaker": "Patrick Cicero",
+      "at": "00:29:06",
+      "quote": "There was a major derating of the gas fleet from reliability of 92 to 95% to something like 63% to 70%",
+      "concepts": [
+        "Capacity Accreditation",
+        "ELCC Class Rating",
+        "Base Residual Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas pipelines serve power plants and home heating at the same time, so cold weather can cut supply to many plants at once. Cicero says PJM did not account for this enough before Winter Storm Elliott in 2022.",
+      "kind": "mechanism",
+      "speaker": "Patrick Cicero",
+      "at": "00:29:06",
+      "quote": "PJM did not sufficiently account for the risk of simultaneous plant failures in a very uh short period of time",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Correlated Failure",
+        "Winter Storm Elliott"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LNG exports could make US gas trade on a world price, as oil does. Cicero says that would hurt PJM consumers, because he puts gas at about 40 to 50% of the region's installed capacity.",
+      "kind": "mechanism",
+      "speaker": "Patrick Cicero",
+      "at": "00:31:14",
+      "quote": "rather than being priced kind of uh domestically, will be priced like oil is, will be priced internationally",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A December 2024 US Department of Energy report warned that unrestricted gas exports would raise natural gas prices by about 31% by 2050, as cited by Quigley.",
+      "kind": "number",
+      "speaker": "John Quigley",
+      "at": "00:25:43",
+      "quote": "unrestricted exports of gas are going to increase natural gas prices by about 31% by 2050",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "LNG Export Public Interest Test"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand flexibility at data centers could make room for about 100 GW of new US load without new generation, according to a Duke University study. Quigley uses it to argue that no near-term gas building is needed.",
+      "kind": "number",
+      "speaker": "John Quigley",
+      "at": "00:34:23",
+      "quote": "could allow about 100 gigawatts of new load uh to be added without building any new generation",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Flexible Data Center",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar plants can be built about twice as fast as gas plants, Quigley says, and that is before counting a gas turbine backlog he puts at five years.",
+      "kind": "number",
+      "speaker": "John Quigley",
+      "at": "00:35:24",
+      "quote": "solar power can be built twice as fast as gas fire generation. And that's even before you get into the five-year turbine backlog",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Consumer advocates take part in PJM's stakeholder process but cannot win on their own: under sector-weighted voting transmission owners can overrule them, and consumers rarely share an interest with generators.",
+      "kind": "mechanism",
+      "speaker": "Patrick Cicero",
+      "at": "00:44:55",
+      "quote": "the way that sector-weighted voting works is the transmission owners really are gonna always gonna be able to overrule anything the consumer advocates wants",
+      "concepts": [
+        "Sector-Weighted Voting",
+        "RTO Governance",
+        "Consumer Advocate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM is less accountable than a state commission, Cicero argues: it does not publish its board's votes, right-to-know laws do not apply to it, and no elected official appoints its board.",
+      "kind": "opinion",
+      "speaker": "Patrick Cicero",
+      "at": "00:44:55",
+      "quote": "They don't make the votes of their board public. There's no kind of right to know obligations associated with PJM.",
+      "concepts": [
+        "RTO Governance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Whether carbon trading helps consumers depends on the use of its proceeds. Governor Shapiro's proposed Pennsylvania program would return about 70% of revenue to consumers; money kept for the general budget would act as a hidden tax.",
+      "kind": "opinion",
+      "speaker": "Patrick Cicero",
+      "at": "00:49:09",
+      "quote": "Something in the neighborhood of 70% of that, the revenue associated with that would go back to consumers",
+      "concepts": [
+        "Auction Revenue Recycling",
+        "Cap-and-Invest",
+        "Emission Allowance"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Coal share of US electricity production",
+      "value": "15",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "John Quigley",
+      "at": "00:06:34"
+    },
+    {
+      "metric": "Gas share of US electricity",
+      "value": "about 43",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "John Quigley",
+      "at": "00:06:34"
+    },
+    {
+      "metric": "Clean energy share of proposed new US generation",
+      "value": "about 96",
+      "unit": "percent",
+      "as_of": "2025-05",
+      "region": "United States",
+      "speaker": "John Quigley",
+      "at": "00:07:34"
+    },
+    {
+      "metric": "Growth of US grid battery storage in 2024 (Quigley says 62% later in the episode)",
+      "value": "66",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "John Quigley",
+      "at": "00:07:34"
+    },
+    {
+      "metric": "Data center share of US electricity, EPRI estimate as cited",
+      "value": "about 9",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "John Quigley",
+      "at": "00:18:48"
+    },
+    {
+      "metric": "Capacity selected in PJM's Reliability Resource Initiative",
+      "value": "about 12,000",
+      "unit": "MW",
+      "as_of": "2025-05",
+      "region": "PJM",
+      "speaker": "Patrick Cicero",
+      "at": "00:32:16"
+    },
+    {
+      "metric": "New combined-cycle gas in PJM's Reliability Resource Initiative",
+      "value": "about 6,100",
+      "unit": "MW",
+      "as_of": "2025-05",
+      "region": "PJM",
+      "speaker": "Patrick Cicero",
+      "at": "00:32:16"
+    },
+    {
+      "metric": "Battery storage in PJM's Reliability Resource Initiative (five projects)",
+      "value": "over 2",
+      "unit": "GW",
+      "as_of": "2025-05",
+      "region": "PJM",
+      "speaker": "John Quigley",
+      "at": "00:35:24"
+    },
+    {
+      "metric": "Capacity credit of PJM's gas fleet after derating, as stated by Cicero",
+      "value": "63 to 70",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Patrick Cicero",
+      "at": "00:29:06"
+    },
+    {
+      "metric": "Texas low-interest loan program for new gas plants",
+      "value": "5 billion",
+      "unit": "$",
+      "as_of": "2023",
+      "region": "Texas",
+      "speaker": "John Quigley",
+      "at": "00:20:01"
+    },
+    {
+      "metric": "Share of electricity that could be carbon-free in a still reliable PJM grid, PJM finding as cited",
+      "value": "93",
+      "unit": "percent",
+      "as_of": "2035",
+      "region": "PJM",
+      "speaker": "John Quigley",
+      "at": "00:25:43"
+    },
+    {
+      "metric": "Share of carbon revenue returned to consumers under the proposed Pennsylvania program",
+      "value": "about 70",
+      "unit": "percent",
+      "as_of": "2025-05",
+      "region": "Pennsylvania",
+      "speaker": "Patrick Cicero",
+      "at": "00:49:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Least cost over time",
+      "explanation": "Judge affordability over a long period that includes today, not by today's cheapest offer. That favors a mix of contracts and resources, because the cheapest fuel now may be the expensive one later.",
+      "speaker": "Patrick Cicero",
+      "at": "00:15:25"
+    },
+    {
+      "name": "Air traffic control should not order the planes",
+      "explanation": "A grid operator presents itself as a neutral controller. When it also chooses which projects to rush and at what price, it stops being neutral, and its choices should be examined like those of any buyer.",
+      "speaker": "Patrick Cicero",
+      "at": "00:33:22"
+    },
+    {
+      "name": "Follow the proceeds",
+      "explanation": "Judge a carbon price or similar charge by where the money goes. Returned to consumers or spent on efficiency it can help them; kept for the general budget it is a tax under another name.",
+      "speaker": "Patrick Cicero",
+      "at": "00:50:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US natural gas exports will exceed the gas used by the entire US industrial sector in 2025, for the first time.",
+      "speaker": "John Quigley",
+      "at": "00:26:46",
+      "quote": "the total value volume of US natural gas exports is going to exceed the total amount of gas consumed by the entire US industrial sector",
+      "deadline": "2025-12-31"
+    },
+    {
+      "text": "US LNG exports, which tripled in the five years to 2025, are projected to double again by 2028, a projection Quigley cites without naming its source.",
+      "speaker": "John Quigley",
+      "at": "00:25:43",
+      "quote": "They're projected to double again by 2028",
+      "deadline": "2028-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether gas means reliability",
+      "position": "Gas plants failed in winter storms, and PJM's own data show that solar with batteries can have a higher reliability value than gas.",
+      "against": "PJM, gas generators and lawmakers who treat gas as firm, quickly available supply. Stone calls gas a generally reliable resource before raising its winter record.",
+      "speaker": "John Quigley",
+      "at": "00:24:41"
+    },
+    {
+      "topic": "The cause of grid unreliability",
+      "position": "Failed governance, with separate institutions, little public input and rules that favor incumbents, is the main cause, not the change in the energy mix. Quigley is summarizing a report by Shelley Welton and colleagues.",
+      "against": "The view that replacing fossil plants with renewables makes the grid unreliable",
+      "speaker": "John Quigley",
+      "at": "00:37:43"
+    },
+    {
+      "topic": "PJM's fast track for selected projects",
+      "position": "The initiative tilts the queue toward gas, and FERC Commissioner Judy Chang, the one dissenter, noted that it did not weigh in-service dates heavily although the need is near term.",
+      "against": "PJM and the FERC majority that approved the Reliability Resource Initiative",
+      "speaker": "Andy Stone",
+      "at": "00:27:47"
+    }
+  ],
+  "concepts": [
+    "Consumer Advocate",
+    "Energy Affordability",
+    "Interconnection Queue",
+    "Generator Interconnection",
+    "Data Center",
+    "Long-Term Load Forecast",
+    "Speculative Load",
+    "Reliability Resource Initiative",
+    "Combined-Cycle Gas Turbine",
+    "Resource Adequacy",
+    "Capacity Accreditation",
+    "ELCC Class Rating",
+    "Base Residual Auction",
+    "Correlated Failure",
+    "Forced Outage Rate",
+    "Gas-Electric Coordination",
+    "Winter Storm Elliott",
+    "Liquefied Natural Gas",
+    "LNG Export Public Interest Test",
+    "Curtailment-Enabled Headroom",
+    "Flexible Data Center",
+    "Demand Response",
+    "Speed to Power",
+    "Sector-Weighted Voting",
+    "Auction Revenue Recycling",
+    "Cap-and-Invest",
+    "Emission Allowance"
+  ],
+  "new_concepts": [
+    {
+      "name": "RTO Governance",
+      "definition": "The rules that set how an RTO's board, stakeholder committees, sector votes and state bodies make decisions and file them at FERC.",
+      "aliases": [
+        "PJM governance",
+        "RTO stakeholder governance",
+        "stakeholder process"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Regional Greenhouse Gas Initiative",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Pennsylvania Office of Consumer Advocate",
+      "kind": "agency"
+    },
+    {
+      "name": "Pennsylvania Public Utility Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Pennsylvania Utility Law Project",
+      "kind": "organization"
+    },
+    {
+      "name": "Consumer Advocates of the PJM States",
+      "kind": "organization"
+    },
+    {
+      "name": "Natural Resources Defense Council",
+      "kind": "organization"
+    },
+    {
+      "name": "Union of Concerned Scientists",
+      "kind": "organization"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Patrick Cicero",
+      "kind": "person"
+    },
+    {
+      "name": "John Quigley",
+      "kind": "person"
+    },
+    {
+      "name": "Shelley Welton",
+      "kind": "person"
+    },
+    {
+      "name": "Judy Chang",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "The Key to Electric Grid Reliability: Modernizing Governance",
+      "author": "Shelley Welton and colleagues",
+      "at": "00:37:43"
+    },
+    {
+      "kind": "report",
+      "title": "Study of gas plant failures in five winter storms",
+      "author": "Union of Concerned Scientists",
+      "at": "00:23:31"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University study of load flexibility at data centers",
+      "author": "Nicholas Institute, Duke University",
+      "at": "00:34:23"
+    },
+    {
+      "kind": "report",
+      "title": "December 2024 report on the effects of LNG exports",
+      "author": "US Department of Energy",
+      "at": "00:25:43"
+    }
+  ],
+  "open_questions": [
+    "How many of the data centers behind the load forecasts will be built?",
+    "What would it cost to raise the winter reliability of PJM's existing gas plants, compared with building new ones?",
+    "Would a consumer seat on the PJM board change outcomes? Cicero himself says it would not solve everything.",
+    "How will the Pennsylvania Supreme Court rule on RGGI, and what will happen to the proposed state program?",
+    "Can projects picked for speed arrive in time when turbines are back-ordered for years?"
+  ]
+}

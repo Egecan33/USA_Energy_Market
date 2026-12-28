@@ -1,0 +1,706 @@
+{
+  "episode_id": "catalyst-2026-07-09-inside-the-ai-power-wars",
+  "one_liner": "SemiAnalysis's Jeremie Eliahou Ontiveros argues that AI labs, not hyperscalers, now drive power demand, and are pushed to bring their own generation because utilities cannot promise a firm date.",
+  "summary": "Shayle Kann asks how the power strategies of the big AI companies differ. Jeremie Eliahou Ontiveros of SemiAnalysis, which sells this research to institutional clients, ranks Google as the most sophisticated, with Amazon stepping up through nuclear and gas contracts, Meta doing the most unusual things, and Microsoft perhaps fourth. Meta serves its own workloads, so it can build tents, skip most backup generators and go behind the meter first. He then changes the question. The labs drive demand: about half of what Amazon and Microsoft build goes to OpenAI and Anthropic. Anthropic had about 1.5 GW at the end of 2025 and wants over 10 GW by 2027. For a lab power is revenue, yet utilities can push a promised gigawatt back by years without penalty, so owning generation gives more control over the date. Kann disagrees in part. He expects more new grid generation than Ontiveros does and sees transmission and distribution as the tighter limit; Ontiveros says it is both. Financing is the labs' and neoclouds' weak point. Google answers it with credit backstops, about $50 billion of obligations by his count, that let Anthropic build its own sites and buy Google's chips, and he expects Nvidia to follow. On technology, he describes a ladder from large turbines to aeroderivatives, reciprocating engines and fuel cells, with speed deciding what gets bought. Fuel cells install fast but take about two days to ramp, so he calls them poor bridge or backup power. Nuclear and next-generation geothermal deals are mostly non-binding options. He expects gas, solar and battery campuses to concentrate in West Texas, and thinks gas turbine orders may peak in 2026 because slots for 2028 are sold out.",
+  "why_it_matters": "It gives a reason beyond scarcity for on-site generation: a lab committing tens of billions of dollars needs a date it controls, and Ontiveros says a utility that slips pays no penalty. It also shows why credit support matters for securing power, since companies without investment grade ratings struggle to fund leases, turbine deposits and utility commitments. Most figures are one analyst's estimates given from memory, his firm sells research on this market, and Bloom Energy, whose fuel cells are discussed at length, is a sponsor of the show.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "transmission-interconnection",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Jeremie Eliahou Ontiveros",
+      "role": "Leads data center and energy infrastructure research",
+      "org": "SemiAnalysis"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:05",
+      "title": "How the hyperscalers differ",
+      "summary": "Google leads on trading, utility deals and flexibility; Amazon has stepped up; Meta is the boldest behind the meter; Microsoft has slipped after losing staff."
+    },
+    {
+      "at": "00:08:22",
+      "title": "Meta, backup power and bridging",
+      "summary": "Meta runs its own workloads and builds data centers with few or no backup generators, while most on-site gas is meant to bridge to a grid connection."
+    },
+    {
+      "at": "00:09:22",
+      "title": "The labs set demand",
+      "summary": "OpenAI and Anthropic take about half of Amazon and Microsoft capacity, and uncertain utility dates push them toward their own generation."
+    },
+    {
+      "at": "00:13:39",
+      "title": "Generation or wires",
+      "summary": "Kann bets that new generation will beat Ontiveros's view and that transmission and distribution are the tighter limit; Ontiveros says both are."
+    },
+    {
+      "at": "00:15:45",
+      "title": "Lab strategy and Google's backstops",
+      "summary": "The labs lack investment grade credit; Google lends its balance sheet so Anthropic can build its own sites and buy TPUs."
+    },
+    {
+      "at": "00:21:07",
+      "title": "Neoclouds and the cost of securing power",
+      "summary": "CoreWeave's contracted power has barely grown since late 2025 as financing tightened, and Nvidia may need to lend its own balance sheet."
+    },
+    {
+      "at": "00:25:28",
+      "title": "Smaller gas machines",
+      "summary": "xAI, OpenAI and Meta adopted aeroderivatives, industrial turbines and reciprocating engines in turn, while Amazon and Google put deposits with utilities."
+    },
+    {
+      "at": "00:28:34",
+      "title": "Fuel cells",
+      "summary": "Bloom's units deploy fast and its factories scale quickly, but the cells take about two days to start and suit permanent running, not backup."
+    },
+    {
+      "at": "00:32:47",
+      "title": "West Texas hybrid campuses",
+      "summary": "Land, solar and battery arbitrage point to very large campuses in West Texas that mix gas, solar, storage and perhaps wind."
+    },
+    {
+      "at": "00:36:53",
+      "title": "Nuclear, geothermal and the turbine order peak",
+      "summary": "Clean firm deals are mostly options subject to milestones, and buyers now rush for whatever equipment is available."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Ontiveros ranks Google as the most sophisticated hyperscaler on energy, citing its large trading desks, load flexibility deals with utilities and frequent appearance in the minutes of grid operator meetings.",
+      "kind": "opinion",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:03:06",
+      "quote": "I think it's fair to say that Google is the most sophisticated company",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann says Microsoft was long a clear second to Google in energy procurement but has lost a number of its energy staff. Ontiveros agrees and would now probably rank Microsoft fourth, behind Amazon and Meta.",
+      "kind": "opinion",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:06:13",
+      "quote": "I wouldn't call Microsoft now the the second. I probably would rank them fourth now",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta was probably the first of the four largest hyperscalers to adopt behind-the-meter generation at larger scale, helped by having mainly its own workloads rather than cloud customers to serve.",
+      "kind": "fact",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:03:06",
+      "quote": "Meta was probably the first among the four big guys to adopt behind the meter at bigger scale",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Columbus, Ohio, Meta fed a fast-built tent data center from two existing substations over a new medium-voltage line instead of waiting for a new substation. Because it added no supply, he expects the site to curtail on peak summer days until on-site turbines are ready.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:05:10",
+      "quote": "they're not adding new generation, they're using the same transmission line",
+      "concepts": [
+        "Speed to Power",
+        "Flexible Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta's modern data centers have no backup generators, or only a small amount relative to their load.",
+      "kind": "fact",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:08:22",
+      "quote": "You look at any one of the mod modern meta data sort. They don't have any gen sets",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most behind-the-meter gas for data centers is meant to bridge to a grid connection expected within a few years. While it runs alone it does not deliver the four nines of reliability that data centers normally provision. Kann knows of some unannounced projects that are meant to stay off the grid.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:09:22",
+      "quote": "they are using behind the meter generation to bridge to a grid connection",
+      "concepts": [
+        "Bridge Power",
+        "Behind-the-Meter Gas Generation",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About half of the data center capacity that Amazon and Microsoft build each quarter goes to OpenAI and Anthropic together, so Ontiveros treats the two cloud companies as increasingly proxies for the labs.",
+      "kind": "number",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:10:27",
+      "quote": "these guys are basically proxies increasingly for open AI and anthropic",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers across the US report the same pattern: a utility promises half a gigawatt or a gigawatt by 2027, then months later offers 100 MW in 2029 and the rest far later. The utility pays no penalty for missing the date.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:11:29",
+      "quote": "you have no penalties whatsoever if they fail in their commitment",
+      "concepts": [
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A buyer cannot commit the roughly $50 billion that a 1 GW AI data center costs while the power date is uncertain. Bringing its own generation leaves some uncertainty, but less than relying on a utility that is short of generation and has no binding duty to deliver.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:12:33",
+      "quote": "You cannot make that kind of investment decision if there's uncertainty on the timeline",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann argues that transmission and distribution, such as substation upgrades and high-voltage transformers with long lead times, constrain large loads more than generation does. Ontiveros thinks both constrain them.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:13:39",
+      "quote": "the constraint in my mind is less generation and more transmission distribution",
+      "concepts": [
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "OpenAI and Anthropic evaluate powered land themselves and hire energy staff, but they are not investment grade and cannot fund the upfront capital, which slows their move to own infrastructure and leaves a large market for hyperscalers.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:16:46",
+      "quote": "this is very capital intensive and it's upfront capex that they just can't afford",
+      "concepts": [
+        "Data Center",
+        "Data Center Credit Backstop"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google backs data center leases for Anthropic through third-party developers such as TeraWulf, Hut 8 and Cipher Mining, stepping in if Fluidstack or Anthropic fails. In return Anthropic deploys Google's TPU chips on sites outside Google Cloud.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:18:57",
+      "quote": "I'm gonna support you financially if you buy TPUs essentially",
+      "concepts": [
+        "Data Center Credit Backstop",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ontiveros puts Google's obligations in support of Anthropic's data center build-out at about $50 billion, covering roughly 4 to 5 GW, and reckons the TPU sales that follow at about $20 billion per gigawatt, or some $100 billion.",
+      "kind": "number",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:18:57",
+      "quote": "it's already 50 billion dollars of sort of obligations that they have on their balance sheets",
+      "concepts": [
+        "Data Center Credit Backstop"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CoreWeave's contracted power rose from about 1.3 GW in the fourth quarter of 2024 to about 3.5 GW, but it has added little since the third quarter of 2025, when a bond sell-off tightened high-yield financing for neoclouds.",
+      "kind": "number",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:22:17",
+      "quote": "since Q325, they haven't really been able to secure more",
+      "concepts": [
+        "Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Amazon and Google have mostly avoided large behind-the-meter projects so far and are instead the most aggressive in placing deposits with utilities across the US. Ontiveros says they account for most of the roughly 150 GW of load that utilities reported as contracted at the end of 2025.",
+      "kind": "fact",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:27:31",
+      "quote": "they're the most aggressive uh in putting deposits to every single utility in the US",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Interconnection Queue",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers were slow to see that generation would limit them, and this lifted third-party data center leasing, where the developer often solves gigawatt-scale power with on-site engines from makers such as Jenbacher, Wartsila or Bergen.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:28:34",
+      "quote": "now you're seeing the leasing markets really go up tremendously",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Reciprocating Internal Combustion Engine",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fuel cells such as Bloom Energy's run very hot and take about two days to go from zero to full output, so they work as permanent on-site power but poorly as bridge power that later becomes backup. Aeroderivative turbines and reciprocating engines can ramp fairly fast.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:29:36",
+      "quote": "it basically takes two days, you know, to go from like zero to a hundred",
+      "concepts": [
+        "Solid Oxide Fuel Cell",
+        "Bridge Power",
+        "Aeroderivative Gas Turbine",
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some bridge power projects transfer their generators to the utility once the grid connection arrives, so the machines serve the wider grid instead of being moved away or left as backup.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:30:40",
+      "quote": "upon the grid connection coming, transfers to the utility",
+      "concepts": [
+        "Bridge Power",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Installation time is an underrated part of lead time. Combined-cycle plants take a couple of years to install, while Bloom's fuel cells go in fast, which makes them the natural fallback when a permit problem blocks the planned supply.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:31:44",
+      "quote": "CCGTs take forever to install, you know, a couple years or something",
+      "concepts": [
+        "Solid Oxide Fuel Cell",
+        "Combined-Cycle Gas Turbine",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscaler contracts for new nuclear and next-generation geothermal are for the most part non-binding and subject to milestones, so they are options on long-term supply rather than a source of near-term power.",
+      "kind": "fact",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:36:53",
+      "quote": "the type of contracts that have been signed so far are for the most part non-binding",
+      "concepts": [
+        "Small Modular Reactor",
+        "Enhanced Geothermal System",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most gas turbine orders have come from utilities, with data centers as an indirect driver. With 2028 delivery slots sold out, Ontiveros says the rush is for whatever is available and works, which favors reciprocating engines, fuel cells and new turbine suppliers.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:38:58",
+      "quote": "the rush right now is to secure whatever is available and works",
+      "concepts": [
+        "Combustion Turbine",
+        "Reciprocating Internal Combustion Engine",
+        "Solid Oxide Fuel Cell",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Anthropic data center capacity",
+      "value": "1.5",
+      "unit": "GW",
+      "as_of": "2025-12",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:12:33"
+    },
+    {
+      "metric": "Anthropic data center capacity target",
+      "value": "over 10",
+      "unit": "GW",
+      "as_of": "2027",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:12:33"
+    },
+    {
+      "metric": "Capital cost of a 1 GW AI data center",
+      "value": "about 50",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:12:33"
+    },
+    {
+      "metric": "Growth in annual data center additions, illustrative",
+      "value": "about 50",
+      "unit": "percent per year",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:10:27"
+    },
+    {
+      "metric": "New gas generation expected online next year, rough estimate",
+      "value": "5 to 6",
+      "unit": "GW",
+      "as_of": "2027",
+      "region": "United States",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:11:29"
+    },
+    {
+      "metric": "New solar and battery nameplate expected online next year, rough estimate",
+      "value": "20 to 25",
+      "unit": "GW",
+      "as_of": "2027",
+      "region": "United States",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:11:29"
+    },
+    {
+      "metric": "New US generation in 2027 or 2028, accredited, Kann's off-the-cuff estimate (10 to 15 GW gas plus 20 GW solar and batteries)",
+      "value": "about 35",
+      "unit": "GW, ELCC adjusted",
+      "as_of": "2028",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:14:41"
+    },
+    {
+      "metric": "Google obligations supporting Anthropic data centers",
+      "value": "50",
+      "unit": "billion $",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:18:57"
+    },
+    {
+      "metric": "Capacity covered by Google's obligations for Anthropic",
+      "value": "4 to 5",
+      "unit": "GW",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "TPU purchases per gigawatt of data center",
+      "value": "20",
+      "unit": "billion $/GW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "CoreWeave contracted power",
+      "value": "about 3.5",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:22:17"
+    },
+    {
+      "metric": "CoreWeave contracted power, fourth quarter of 2024",
+      "value": "about 1.3",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:22:17"
+    },
+    {
+      "metric": "Reciprocating engines planned for the OpenAI and Oracle site in Shackelford County, using 4 MW units",
+      "value": "2.3",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:26:29"
+    },
+    {
+      "metric": "Load reported as contracted by US utilities, SemiAnalysis count",
+      "value": "about 150",
+      "unit": "GW",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:27:31"
+    },
+    {
+      "metric": "Fuel cell start time from zero to full output",
+      "value": "2",
+      "unit": "days",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:29:36"
+    },
+    {
+      "metric": "Annual data center additions in 2030 if growth of about 50% a year continues",
+      "value": "about 100",
+      "unit": "GW per year",
+      "as_of": "2030",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:31:44"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Power is revenue",
+      "explanation": "For an AI lab, each megawatt online is present revenue or, through training, future revenue, and without power the business does not exist. So certainty about the date weighs more than anything else in the decision to build.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:11:29"
+    },
+    {
+      "name": "The on-site generation ladder",
+      "explanation": "Buyers rank equipment in tiers: large turbines first, aeroderivatives close to or even above them, then medium and high-speed reciprocating engines, then fuel cells. How far down they go depends on their appetite for on-site power and how soon each option can arrive.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:25:28"
+    },
+    {
+      "name": "Lend the balance sheet to sell the hardware",
+      "explanation": "When customers lack credit to secure data centers and power, a supplier with a strong balance sheet can guarantee their leases and earn the return through equipment sales. Google does this with TPUs for Anthropic; Nvidia's earlier equity stakes in neoclouds left the financing burden with them.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:19:59"
+    },
+    {
+      "name": "Speed to power versus long-term capacity",
+      "explanation": "Sort hyperscaler energy deals by purpose. Engines, turbines and fuel cells buy an early date. Nuclear and geothermal buy the option of large supply later. Comparing them on one scale hides that they solve different problems.",
+      "speaker": "Shayle Kann",
+      "at": "00:37:58"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "In the second half of 2026, neocloud capacity growth will be unlocked much more by Nvidia providing its balance sheet as support.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:24:27",
+      "quote": "you'll see uh NeoCloud sort of growth be unlocked much more through the actions of Nvidia",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "SemiAnalysis's thesis is that gas turbine orders peak in 2026, as utilities order less and slots for 2028 are gone. The transcript reads \"pick\"; the argument that follows shows he means peak.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:38:58",
+      "quote": "we think gas turbine orders are gonna pick this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "New US generation connected to the grid, excluding behind-the-meter plants, will be well above what Ontiveros expects. Kann's rough figure is about 35 GW a year after accreditation in 2027 or 2028.",
+      "speaker": "Shayle Kann",
+      "at": "00:13:39",
+      "quote": "I think we'll add way more generation than you are saying that we will",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "More campuses that combine data centers with on-site gas, solar, batteries and perhaps wind will appear in West Texas toward the end of the decade.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:34:51",
+      "quote": "I think we're gonna see more of that towards the end of the decade",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether generation or wires limit data centers",
+      "position": "A large wave of grid generation is coming, so transmission and distribution are the tighter constraint.",
+      "against": "Jeremie Eliahou Ontiveros, who says too little accredited generation is being added to support the data center build-out and that both limits bind",
+      "speaker": "Shayle Kann",
+      "at": "00:13:39"
+    },
+    {
+      "topic": "Which companies to study to understand AI power demand",
+      "position": "The AI labs drive demand, and Amazon and Microsoft increasingly build on their behalf.",
+      "against": "Kann's opening framing, which starts from differences among hyperscalers",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:09:22"
+    },
+    {
+      "topic": "Gas turbine demand",
+      "position": "Orders are likely to peak in 2026 because utilities will order less and near-term slots are sold out.",
+      "against": "The market view that turbine demand keeps rising without limit, which he sums up as \"GEV Infinity\"",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:38:58"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Hyperscale Data Center",
+    "Data Center",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Load Growth",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Off-Grid Data Center",
+    "Aeroderivative Gas Turbine",
+    "Reciprocating Internal Combustion Engine",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Effective Load Carrying Capability",
+    "Small Modular Reactor",
+    "Enhanced Geothermal System",
+    "Power Purchase Agreement",
+    "Bridge Power",
+    "Solid Oxide Fuel Cell",
+    "Data Center Credit Backstop"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary on-site generation that serves a large load until its grid connection is ready.",
+      "aliases": [
+        "bridging power",
+        "bridge generation"
+      ]
+    },
+    {
+      "name": "Solid Oxide Fuel Cell",
+      "definition": "A high-temperature fuel cell that turns natural gas, biogas or hydrogen into electricity without combustion.",
+      "aliases": [
+        "SOFC",
+        "solid oxide fuel cells"
+      ]
+    },
+    {
+      "name": "Data Center Credit Backstop",
+      "definition": "A guarantee in which a company with strong credit agrees to cover a data center tenant's lease or power obligations if the tenant fails, so that a developer can finance the site.",
+      "aliases": [
+        "lease backstop",
+        "hyperscaler backstop"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "SemiAnalysis",
+      "kind": "organization"
+    },
+    {
+      "name": "Jeremie Eliahou Ontiveros",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Anthropic",
+      "kind": "company"
+    },
+    {
+      "name": "OpenAI",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "CoreWeave",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "Crusoe",
+      "kind": "company"
+    },
+    {
+      "name": "Bloom Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Lancium",
+      "kind": "company"
+    },
+    {
+      "name": "Intersect Power",
+      "kind": "company"
+    },
+    {
+      "name": "Fluidstack",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "SemiAnalysis report comparing data center build-out with new grid generation (title not given)",
+      "author": "SemiAnalysis",
+      "at": "00:10:27"
+    }
+  ],
+  "open_questions": [
+    "How much accredited generation will the US add in 2027 and 2028, and does it come closer to Kann's 35 GW or to Ontiveros's lower view?",
+    "What happens to on-site engines and fuel cells once a grid connection arrives: backup, transfer to the utility, relocation or permanent use?",
+    "Would penalties for missed connection dates change the choice between utility service and on-site generation?",
+    "How would Google's roughly $50 billion of obligations perform if Anthropic or Fluidstack could not pay?",
+    "Can data centers without backup generators serve customers that need high uptime, or does that work only for a company's own workloads?"
+  ]
+}

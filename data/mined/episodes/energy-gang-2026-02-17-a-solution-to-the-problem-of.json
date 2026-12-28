@@ -1,0 +1,495 @@
+{
+  "episode_id": "energy-gang-2026-02-17-a-solution-to-the-problem-of",
+  "one_liner": "AWS and NIPSCO explain their Indiana deal: a separate regulated generation company builds 3 GW to serve 2.4 GW of data centers, keeps the cost off other customers' books, and is meant to return about $1 billion to them over 15 years.",
+  "summary": "Ed Crooks interviews the two sides of one contract, Brandon Oyer of Amazon Web Services (AWS) and Vince Parisi of the Indiana utility NIPSCO, so this is the deal as its makers describe it. No consumer advocate or regulator takes part. The structure puts all the new generation in a separate company, the GenCo, whose only customer is NIPSCO. It would hold six to seven billion dollars of investment apart from the existing customer base, so anyone can check the books. The GenCo earns more than a regulated return if it hits performance targets and dates, and less if it is late. NIPSCO still serves AWS as a retail customer, under a negotiated special contract instead of a tariff. The promised saving, about $1 billion over 15 years, comes from AWS using transmission that already exists, which Oyer says is how the opportunity was found. Scale explains the caution: 2.4 GW of data center load would double NIPSCO's electric system. Crooks presses on the mismatch between fast-changing computing and power plants that last 30 or 40 years. Both men say 15 years balances recovering the cost with flexibility, and it can be extended. The structure also let NIPSCO order long-lead equipment while terms were still being negotiated. Oyer says the contract is for firm load and that AWS does not really see data centers as flexible, though it will consider demand response where that speeds up capacity. He prefers the grid to onsite power on cost. At the time of recording the special contract had not been approved.",
+  "why_it_matters": "It lays out one concrete answer to who pays for data center power: legal separation of the assets, a performance-based return and a credit to other customers. It also shows where the open risk sits, since the contract runs 15 years while the plants can last 30 to 40, and neither guest says who carries the cost if AWS does not renew.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "retail-affordability",
+    "utilities-finance",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Brandon Oyer",
+      "role": "Head of Americas Power and Water",
+      "org": "Amazon Web Services"
+    },
+    {
+      "name": "Vince Parisi",
+      "role": "President and Chief Operating Officer",
+      "org": "NIPSCO"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:24",
+      "title": "The backlash",
+      "summary": "At least six states have seen bills to limit data centers; both guests say other customers should not carry the cost."
+    },
+    {
+      "at": "00:10:01",
+      "title": "Why this utility said yes",
+      "summary": "Parisi points to jobs, local investment and a partner willing to answer community questions, and to moving faster inside a regulated process."
+    },
+    {
+      "at": "00:13:15",
+      "title": "How the deal works",
+      "summary": "A separate GenCo funds 3 GW of generation for 2.4 GW of load, with a return tied to performance."
+    },
+    {
+      "at": "00:18:49",
+      "title": "NIPSCO's side",
+      "summary": "The load doubles the utility's system, so six to seven billion dollars of investment is kept apart from existing customers."
+    },
+    {
+      "at": "00:22:55",
+      "title": "Why 15 years",
+      "summary": "A term long enough to recover cost and short enough to leave room for change."
+    },
+    {
+      "at": "00:26:09",
+      "title": "Equipment and regulation",
+      "summary": "Long-lead equipment was ordered during negotiation, using Indiana's alternative regulatory path and a special contract."
+    },
+    {
+      "at": "00:29:16",
+      "title": "Inside MISO",
+      "summary": "The plants run in the regional market, which also backs up AWS's supply; Oyer finds grid supply cheapest."
+    },
+    {
+      "at": "00:33:35",
+      "title": "Firm, not flexible",
+      "summary": "AWS wants firm supply and treats flexibility case by case."
+    },
+    {
+      "at": "00:35:44",
+      "title": "Can it be copied",
+      "summary": "Both would do it again, and both say it is one way and not the only one."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In the AWS and NIPSCO deal, a separate company called the GenCo funds all the generation built for the data centers: 3,000 MW of capacity to support 2,400 MW of load, with the extra serving as a reserve margin.",
+      "kind": "fact",
+      "speaker": "Brandon Oyer",
+      "at": "00:13:15",
+      "quote": "3,000 megawatts of electrical generation to support 2,400 megawatts of data center load",
+      "concepts": [
+        "Utility Generation Subsidiary",
+        "Planning Reserve Margin",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NIPSCO's GenCo earns more than a regulated rate of return if it meets AWS's performance targets and dates, and earns less if it is delayed, so the utility takes some delivery risk.",
+      "kind": "mechanism",
+      "speaker": "Brandon Oyer",
+      "at": "00:14:21",
+      "quote": "if they meet our performance targets and dates, they'll make more than a regulated rate of return",
+      "concepts": [
+        "Utility Generation Subsidiary",
+        "Authorized Return on Equity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The $1 billion or more promised to NIPSCO's other customers comes from AWS using some transmission that already exists; spare transmission capacity is also how the companies identified the opportunity.",
+      "kind": "mechanism",
+      "speaker": "Brandon Oyer",
+      "at": "00:14:21",
+      "quote": "refunding over a billion dollars over the term of this structure because we will use some existing transmission",
+      "concepts": [
+        "Fixed Cost Offset",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The GenCo will hold about six to seven billion dollars of new investment separated from NIPSCO's customer base, so the books can show that other customers are not paying for it.",
+      "kind": "number",
+      "speaker": "Vince Parisi",
+      "at": "00:19:51",
+      "quote": "about six to seven billion dollars of new investment that is completely separated from our customer base",
+      "concepts": [
+        "Ring-Fencing",
+        "Utility Generation Subsidiary",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The AWS load of 2.4 GW would about double NIPSCO's electric system, which is just under 2.4 GW and serves about 500,000 electric customers.",
+      "kind": "number",
+      "speaker": "Vince Parisi",
+      "at": "00:18:49",
+      "quote": "it's just under 2.4 gigawatts for our entire electric system right now. This deal doubles that size",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AWS's power chief says paying the GenCo a return somewhat above the regulated rate is a small price for assured delivery, and that the deal overall is not a premium to what AWS could get in another regulated market. This is the buyer's own assessment.",
+      "kind": "opinion",
+      "speaker": "Brandon Oyer",
+      "at": "00:17:48",
+      "quote": "this is not a quote unquote premium to what we would be able to get through another regulated market",
+      "concepts": [
+        "Utility Generation Subsidiary",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The GenCo's only customer is NIPSCO. NIPSCO serves AWS as a retail customer under a negotiated special contract, not a tariff, and the GenCo remains a utility regulated by the state.",
+      "kind": "fact",
+      "speaker": "Vince Parisi",
+      "at": "00:29:16",
+      "quote": "Genko's only customer is going to be NEPSCO. So Genco won't serve any retail customers",
+      "concepts": [
+        "Special Contract",
+        "Utility Generation Subsidiary"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of the February 2026 episode, Indiana regulators had not approved the NIPSCO and AWS special contract, though NIPSCO had already taken significant steps to build for the load.",
+      "kind": "fact",
+      "speaker": "Vince Parisi",
+      "at": "00:38:00",
+      "quote": "we don't have the special contract approved yet. That's still in the regulated process",
+      "concepts": [
+        "Special Contract"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The GenCo structure and Indiana's alternative regulatory process let NIPSCO buy long-lead equipment while it was still negotiating terms with AWS, instead of waiting for each commission phase.",
+      "kind": "mechanism",
+      "speaker": "Vince Parisi",
+      "at": "00:26:09",
+      "quote": "we were able to go out and procure long lead time equipment while we were working through the process of negotiating the terms",
+      "concepts": [
+        "Utility Generation Subsidiary",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NIPSCO accepted a 15-year contract for plants that may run 20 to 40 years: going past 15 to 20 years brings in different risks, anything shorter also changes the risk profile, and the agreement allows for more time.",
+      "kind": "opinion",
+      "speaker": "Vince Parisi",
+      "at": "00:24:57",
+      "quote": "for us, 15 years made enough sense given the kind of assets we'll be developing",
+      "concepts": [
+        "Special Contract",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AWS designs data center buildings to last 30 years or more, while the computing equipment inside is replaced every four to seven years.",
+      "kind": "fact",
+      "speaker": "Brandon Oyer",
+      "at": "00:22:55",
+      "quote": "the IT equipment will get changed out every four, five, six, seven years",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AWS does not really see its data centers as flexible load, because customers decide when to use them and AWS guarantees availability; it evaluates demand response case by case where that would speed up capacity.",
+      "kind": "opinion",
+      "speaker": "Brandon Oyer",
+      "at": "00:34:38",
+      "quote": "we don't really see data centers as a flexible load",
+      "concepts": [
+        "Load Flexibility",
+        "Flexible Data Center",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most AWS data centers have backup generators, and AWS says it will run them in a true grid emergency, but not as regular practice.",
+      "kind": "fact",
+      "speaker": "Brandon Oyer",
+      "at": "00:34:38",
+      "quote": "a majority of our data centers have backup emergency generation",
+      "concepts": [
+        "Emergency Use of Back-up Generators",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AWS keeps finding that a grid connection is the most cost-effective way to scale data centers, though it may do otherwise in some places when speed to market outweighs cost.",
+      "kind": "opinion",
+      "speaker": "Brandon Oyer",
+      "at": "00:31:26",
+      "quote": "being connected to the grid is the most cost effective way to scale up",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most electric infrastructure is a fixed cost, so moving more electricity through it spreads that cost over more units and can lower the cost per unit for everyone, unlike a product in short supply whose price jumps with demand.",
+      "kind": "mechanism",
+      "speaker": "Brandon Oyer",
+      "at": "00:32:32",
+      "quote": "when you shove more units of electricity through it, you can spread that fixed cost over a great greater unit base",
+      "concepts": [
+        "Fixed Cost Offset",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The new NIPSCO plants will run inside the MISO market, which decides dispatch and can also supply AWS with energy; Parisi says this adds resilience for AWS and for existing customers.",
+      "kind": "fact",
+      "speaker": "Vince Parisi",
+      "at": "00:30:24",
+      "quote": "Amazon will be able to get energy from the MISO market as well",
+      "concepts": [
+        "Resource Adequacy",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ed Crooks counted at least six states, including Oklahoma, where laws to limit data center development had been proposed by February 2026.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:03:24",
+      "quote": "at least six states where legislation to limit data center development has been proposed",
+      "concepts": [
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some utilities do not want new data centers because they fear they could not cope with fast demand growth; Crooks had heard from a developer contact that some will not answer the phone.",
+      "kind": "fact",
+      "speaker": "Ed Crooks",
+      "at": "00:10:01",
+      "quote": "they can't get utilities to answer the phone when they talk about locating in their territory",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Generation to be built by the NIPSCO GenCo for AWS",
+      "value": "3,000",
+      "unit": "MW",
+      "as_of": "2025-11",
+      "region": "Northern Indiana",
+      "speaker": "Brandon Oyer",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "AWS data center load to be served",
+      "value": "2,400",
+      "unit": "MW",
+      "as_of": "2025-11",
+      "region": "Northern Indiana",
+      "speaker": "Brandon Oyer",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Expected savings for NIPSCO's other customers over the 15-year contract",
+      "value": "about 1 billion",
+      "unit": "$",
+      "as_of": "2025-11",
+      "region": "Northern Indiana",
+      "speaker": "Vince Parisi",
+      "at": "00:19:51"
+    },
+    {
+      "metric": "Investment to be held in the GenCo",
+      "value": "6 to 7 billion",
+      "unit": "$",
+      "as_of": "2026-02",
+      "region": "Northern Indiana",
+      "speaker": "Vince Parisi",
+      "at": "00:19:51"
+    },
+    {
+      "metric": "NIPSCO electric system size",
+      "value": "just under 2.4",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "Northern Indiana",
+      "speaker": "Vince Parisi",
+      "at": "00:18:49"
+    },
+    {
+      "metric": "NIPSCO electric customers",
+      "value": "about 500,000",
+      "unit": "customers",
+      "as_of": "2026-02",
+      "region": "Northern Indiana",
+      "speaker": "Vince Parisi",
+      "at": "00:18:49"
+    },
+    {
+      "metric": "Initial term of the AWS and NIPSCO agreement",
+      "value": "15",
+      "unit": "years",
+      "as_of": "2025-11",
+      "region": "Northern Indiana",
+      "speaker": "Vince Parisi",
+      "at": "00:24:57"
+    },
+    {
+      "metric": "Design life of an AWS data center building",
+      "value": "30 plus",
+      "unit": "years",
+      "as_of": "2026-02",
+      "region": null,
+      "speaker": "Brandon Oyer",
+      "at": "00:22:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Make the separation visible",
+      "explanation": "If the worry is that ordinary customers pay for a large new load, put the new assets in a separate entity with its own books, so outsiders can check the claim instead of trusting an allocation formula.",
+      "speaker": "Vince Parisi",
+      "at": "00:19:51"
+    },
+    {
+      "name": "Pay more for on-time delivery",
+      "explanation": "A buyer whose main risk is late power can offer the builder a return above the regulated level for hitting dates and a lower one for missing them, which gives both sides a stake in the schedule.",
+      "speaker": "Brandon Oyer",
+      "at": "00:14:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "NIPSCO's existing customers will benefit by about $1 billion over the 15 years of the AWS contract.",
+      "speaker": "Vince Parisi",
+      "at": "00:19:51",
+      "quote": "benefiting to the tune of about a billion dollars over the 15 years of the contract",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Data centers as flexible load",
+      "position": "Cloud customers decide when to compute and are promised availability, so AWS wants firm supply and offers flexibility only case by case.",
+      "against": "The widely discussed idea, put by host Ed Crooks, that flexible data centers can connect faster and use the grid better",
+      "speaker": "Brandon Oyer",
+      "at": "00:33:35"
+    },
+    {
+      "topic": "Grid connection or onsite power",
+      "position": "Connecting to the grid is the cheapest way to scale, and new plants on the grid can help other users too.",
+      "against": "Talk in the industry of behind-the-meter supply and bringing your own power",
+      "speaker": "Brandon Oyer",
+      "at": "00:31:26"
+    },
+    {
+      "topic": "Whether AWS gets special treatment",
+      "position": "NIPSCO treats AWS like any other customer with the same protections; only the negotiated contract differs, and special contracts are long established.",
+      "against": "The host's suggestion that the deal bends the principle of non-discrimination among utility customers",
+      "speaker": "Vince Parisi",
+      "at": "00:28:15"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Ring-Fencing",
+    "Cost Shifting",
+    "Fixed Cost Offset",
+    "Planning Reserve Margin",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Demand Response",
+    "Emergency Use of Back-up Generators",
+    "Behind-the-Meter Generation",
+    "Speed to Power",
+    "Stranded Cost",
+    "Large Load Rate Impact",
+    "Load Growth",
+    "Authorized Return on Equity",
+    "Energy Affordability",
+    "Data Center Moratorium",
+    "Resource Adequacy"
+  ],
+  "new_concepts": [
+    {
+      "name": "Utility Generation Subsidiary",
+      "definition": "A separate regulated company under a utility's parent that builds and owns power plants for large new loads, so their cost and risk stay off the existing customers' books.",
+      "aliases": [
+        "GenCo subsidiary",
+        "NIPSCO GenCo",
+        "large load GenCo"
+      ]
+    },
+    {
+      "name": "Special Contract",
+      "definition": "A negotiated agreement between a utility and one large customer that replaces the standard tariff and usually needs approval from the state commission.",
+      "aliases": [
+        "electric service agreement",
+        "negotiated rate contract"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Northern Indiana Public Service Company",
+      "kind": "company"
+    },
+    {
+      "name": "NiSource",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Indiana Utility Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Brandon Oyer",
+      "kind": "person"
+    },
+    {
+      "name": "Vince Parisi",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Who carries the remaining cost of plants with 30 to 40 year lives if AWS leaves after year 15?",
+    "How is the $1 billion saving calculated, and is it guaranteed or an estimate?",
+    "Did Indiana regulators approve the special contract, and with what conditions?",
+    "How far above the regulated return can the GenCo earn, and how large is the penalty for delay?",
+    "Can the model work in states without Indiana's alternative regulatory path or without spare transmission capacity?"
+  ]
+}

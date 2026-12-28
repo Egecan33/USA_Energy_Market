@@ -1,0 +1,606 @@
+{
+  "episode_id": "open-circuit-2025-05-02-state-of-the-transition-tariffs-shortages",
+  "one_liner": "J.P. Morgan's Michael Cembalest says solar's boom and slow decarbonization are both true: most of the fast progress is on the existing grid, while heating, industry and transport move at a snail's pace.",
+  "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton discuss Michael Cembalest's annual energy report for J.P. Morgan. His key chart tracks the renewable share of final energy consumption, because every decarbonization effort ends up in it. Europe leads, the US moves at about half that pace, and the line rises far more slowly than the solar boom suggests. The reason, he says, is that nearly all the fast change is on the existing grid, while using electricity for heat, industry and transport moves slowly. Shah replies that both can be true: the share moves slowly while decisions made now, such as not building new gas turbine factories, shape the future. Cembalest answers as an investor: renewable companies have had poor returns and low margins, and he wants firms that earn most of their revenue from the core product, not from tax credits and carbon credit sales. On bottlenecks, he says US transmission additions are falling and that he will believe in reform when he sees it. Hamilton counters that for the SOO Green line the barrier is capital cost, not permits. Transformer and gas plant costs have jumped, which makes any ranking of cheapest power unreliable; he calls levelized cost the cocktail napkin of energy math. On AI, he expects another 18 to 24 months of spending without proof that companies will pay for it, and takes the under on power demand, because high costs will force efficiency. Shah agrees and holds to 25 GW of new AI load by 2030. On Europe, Cembalest says a faster transition has an economic price that society there has accepted. On China, renewables have mostly met new demand while emissions kept rising. He closes by warning that the US gas boom will not last forever.",
+  "why_it_matters": "It gives a sober way to read transition headlines: check the share of final energy, not only capacity additions, and check where a company's revenue comes from. In May 2025 two people with different outlooks, a cautious bank strategist and a clean energy investor, both expected AI power demand to come in below the big forecasts, which can now be tested. Figures are spoken and some are garbled in the transcript, so take exact values from the report itself.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "generation",
+    "project-finance-development",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Michael Cembalest",
+      "role": "Chairman of Market and Investment Strategy",
+      "org": "J.P. Morgan Asset & Wealth Management"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:38",
+      "title": "The state of energy data",
+      "summary": "Cembalest reports federal statistics pages going dark and worries about EIA and national laboratory output under budget cuts."
+    },
+    {
+      "at": "00:07:40",
+      "title": "The scorpion bowl chart",
+      "summary": "The renewable share of final energy consumption captures every decarbonization effort and rises slowly, even as solar additions explode."
+    },
+    {
+      "at": "00:11:14",
+      "title": "Investing in the transition",
+      "summary": "Renewable companies have had low margins and weak returns; Shah compares them with shale before capital discipline."
+    },
+    {
+      "at": "00:14:23",
+      "title": "Industrial heat and arbitrage",
+      "summary": "Much industrial energy use is at low temperatures, but storage models built on price spreads may see those spreads vanish."
+    },
+    {
+      "at": "00:20:40",
+      "title": "Transmission in a rut",
+      "summary": "Lines take 16 to 18 years. The speakers differ on whether permits, cost allocation or capital cost is the main barrier."
+    },
+    {
+      "at": "00:30:47",
+      "title": "Equipment shortages and rising costs",
+      "summary": "Transformers, gas turbines and contract prices for wind and solar have all risen, so relative cost is hard to pin down."
+    },
+    {
+      "at": "00:36:56",
+      "title": "Tariffs and the tax bill",
+      "summary": "Clean energy credits are a likely source of savings for tax cuts, and markets may be underpricing the aim of a long-term economic rebalancing."
+    },
+    {
+      "at": "00:40:11",
+      "title": "Data centers and AI",
+      "summary": "Spending continues without proof of corporate demand. Cembalest and Shah both expect less AI power demand than forecasts suggest."
+    },
+    {
+      "at": "00:48:22",
+      "title": "Europe and China",
+      "summary": "Europe shows high renewable shares at an economic cost. China adds more of everything, and its nuclear construction may decide the fate of its coal."
+    },
+    {
+      "at": "00:58:59",
+      "title": "What era is this?",
+      "summary": "Policy swings make planning hard, energy security is gaining weight, and US gas is not infinite."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The renewable share of final energy consumption is rising at about half Europe's pace in the US. The transcript gives Europe's rate as 'about6%' a year, which looks like 0.6% with the decimal point lost.",
+      "kind": "number",
+      "speaker": "Michael Cembalest",
+      "at": "00:07:40",
+      "quote": "the US is running at about half that pace",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Almost all of the fast progress in decarbonization comes from cleaning up the existing grid. Using electricity for new purposes, such as home heating, industrial energy, shipping and aviation, moves at a snail's pace.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "00:17:30",
+      "quote": "everything mo almost everything I see that falls into the the category of a faster transition has to do with the existing grid",
+      "concepts": ["Electrification"],
+      "confidence": "high"
+    },
+    {
+      "text": "Renewable energy investors have had a difficult record outside the 2021 SPAC year, and the operating margins of five or six renewable indices are low compared with other sectors J.P. Morgan invests in.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:11:14",
+      "quote": "the track record for investors in renewables if you strip out the spack year of 2021 has been quite difficult",
+      "concepts": ["Capital Discipline"],
+      "confidence": "high"
+    },
+    {
+      "text": "A business that depends on 45-series tax credits and voluntary carbon credit sales to be profitable is terrifying to an investor, Cembalest says. He wants companies that earn most of their revenue from their core product.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "00:13:07",
+      "quote": "I need to see companies that are getting the majority of their revenues from their core businesses rather than these other sources",
+      "concepts": ["Sustainable Aviation Fuel", "Voluntary Carbon Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Between half and three quarters of industrial energy use is at lower temperatures, according to different studies Cembalest has seen, which electric or stored heat could supply in several ways.",
+      "kind": "number",
+      "speaker": "Michael Cembalest",
+      "at": "00:14:23",
+      "quote": "something between a half to let's say 3/4 of all industrial energy consumption is taking place at at lower temperatures",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage businesses built on price spreads in a market without capacity payments, such as ERCOT, face a trap: the more projects chase the same spread, the faster it disappears.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "00:14:23",
+      "quote": "the arbitrage looks great, but what happens when everybody else starts doing the arbitrage going to disappear pretty quickly",
+      "concepts": ["Energy Arbitrage", "Battery Cannibalization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Miles added to the US transmission grid have fallen steadily in recent years, when most people think they should be rising. Cembalest adds that good data on grid expansion is the hardest energy data to find.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:21:47",
+      "quote": "It's been steadily declining at a time when people think it should be rising",
+      "concepts": ["Interregional Transmission Planning"],
+      "confidence": "high"
+    },
+    {
+      "text": "The TransWest line meant to carry Wyoming wind power to the California and Nevada border broke ground only after about 18 years, even with a fast-track label and most of its route on public land. Cembalest gives it another name; Shah identifies it as TransWest.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:22:49",
+      "quote": "They put a shovel in the ground last year. It's year 18",
+      "concepts": ["Interregional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long transmission lines pay back at the system level but have no natural payer. Shah says an offshore line from Boston to North Carolina would cost $20 billion and save New England customers $4 billion a year, then asks who would settle the cost allocation.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:24:51",
+      "quote": "Lord almighty like who actually does the cost allocation, right?",
+      "concepts": ["Transmission Cost Allocation", "High-Voltage Direct Current Transmission", "Interregional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "For the underground SOO Green merchant line, planned along rail and highway corridors between Iowa and Illinois, the barrier is capital cost rather than permits or siting, says Hamilton, who has worked with the project for years.",
+      "kind": "fact",
+      "speaker": "Katherine Hamilton",
+      "at": "00:26:49",
+      "quote": "It's not about permitting and sighting. That is not the issue. The issue is capital cost",
+      "concepts": ["Merchant Transmission", "High-Voltage Direct Current Transmission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York City may get less power from the Champlain Hudson line in a dry year, because local Canadian demand would come first. Cembalest calls this a gut feeling and has not confirmed the contract terms.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "00:24:51",
+      "quote": "New York City would end up being kind of subordinate to whatever local consumption of hydro was taking place in a weak hydro year",
+      "concepts": ["Conventional Hydropower", "High-Voltage Direct Current Transmission"],
+      "confidence": "low"
+    },
+    {
+      "text": "Levelized cost of energy misleads when it compares intermittent wind and solar with gas without the full cost of backup, storage and grid stabilization. Cembalest calls it the cocktail napkin of energy math and faults Lazard's version.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "00:30:47",
+      "quote": "I think levelized cost of energy is the cocktail napkin of energy math",
+      "concepts": ["Levelized Cost of Energy", "Levelized Firming Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Of roughly 47 items in the US producer price index, grid equipment such as transformers rose most over the three years to spring 2025.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:30:47",
+      "quote": "the number one increasing item over the last three years has been anything related to the grid transformer equipment",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Combined-cycle gas plant costs per kilowatt had roughly doubled over the couple of years to 2025, Cembalest says, which could itself speed up the adoption of alternatives.",
+      "kind": "number",
+      "speaker": "Michael Cembalest",
+      "at": "00:18:39",
+      "quote": "the kind of doubling of gas you know C combined the CG plant costs per kilowatt over the last couple of years",
+      "concepts": ["Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Part of the rise in solar and wind contract prices reflects batteries being added, Shah argues, so it is a better product rather than only higher cost. The cheap $30/MWh contracts had no storage and used their grid connection poorly.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:34:55",
+      "quote": "a lot of the $30 per megawatt hour stuff had no battery storage, which I would suggest was suboptimal for grid interconnection",
+      "concepts": ["Power Purchase Agreement", "Co-Located Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah expects owners of old solar sites to replace 13% efficient panels with 23% ones and add four to five hours of storage, doubling the capacity factor from 25% to 50% on the same grid connection.",
+      "kind": "forecast",
+      "speaker": "Jigar Shah",
+      "at": "00:34:55",
+      "quote": "use the exact same interconnection point but double the capacity factor from 25% to 50%",
+      "concepts": ["Solar Repowering", "Co-Located Storage", "Capacity Factor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tariffs on capital goods are as high as those on consumer goods, so they raise costs for the equipment that goes into energy infrastructure. Cembalest says import substitution has a poor record where it has been tried.",
+      "kind": "mechanism",
+      "speaker": "Michael Cembalest",
+      "at": "00:34:55",
+      "quote": "I see plenty of of tariffs and and other kinds of costs for the kind the exact kind of capital goods that feed into the energy infrastructure",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers were spending hundreds of billions of dollars a year on AI by 2025, and to justify it companies would have to buy a few hundred billion dollars a year of AI services. Cembalest calls the evidence so far a cloud of anecdotes.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "00:40:11",
+      "quote": "we're going to need to see a few hundred billion dollars a year of of corporate uh adoption of AI to be willing to pay for all this",
+      "concepts": ["Hyperscale Data Center", "AI Inference Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cembalest expects US power demand growth below the ambitious forecasts, because the cost of serving AI load will be so high that it forces efficiency into AI itself.",
+      "kind": "forecast",
+      "speaker": "Michael Cembalest",
+      "at": "00:43:18",
+      "quote": "I'm gonna take the under, which is my sense is that the cost of doing this is going to be so prohibitively high",
+      "concepts": ["Load Growth", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The last time US electricity demand was expected to soar was 2007, and consumption was unchanged by 2025, for reasons that include efficiency.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:42:13",
+      "quote": "US electricity consumption is unchanged versus what it was in 2007",
+      "concepts": ["Load Growth", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Europe's experience shows that a grid can reach a high renewable share faster, but at an economic cost, which European societies have been more willing to pay than Americans have. Deindustrialization there also has other causes.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "00:50:24",
+      "quote": "you can achieve a greater penetration of renewables on the grid and accelerated transition but that there'll be an economic cost for doing so",
+      "concepts": ["Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "China's renewables have mostly met growth in electricity demand. In absolute terms it uses more renewables, coal, gas and oil at once, and its CO2 emissions were still rising in spring 2025.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:55:17",
+      "quote": "China has effectively been investing in a lot of renewables which are meeting incremental demand growth on the grid",
+      "concepts": ["Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nuclear plants cost several times more and take about twice as long to build in developed countries as in emerging ones. Cembalest does not know the cause and calls finding it one of the most important tasks for a nuclear revival.",
+      "kind": "fact",
+      "speaker": "Michael Cembalest",
+      "at": "00:55:17",
+      "quote": "the costs are multiples higher and the time the building time frames are doubled",
+      "concepts": ["Small Modular Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US natural gas is not a permanent basis for energy security: measured as consumption against probable reserves, the US is in a weaker position than Qatar, Turkmenistan or Russia, Cembalest says.",
+      "kind": "opinion",
+      "speaker": "Michael Cembalest",
+      "at": "01:00:46",
+      "quote": "This natural gas boom is not going to last forever",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US pace of growth in renewable share of final energy, relative to Europe",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Cembalest",
+      "at": "00:07:40"
+    },
+    {
+      "metric": "Solar share of new global electricity capacity expected in a couple of years",
+      "value": "about 3/4",
+      "unit": null,
+      "as_of": "2027",
+      "region": "World",
+      "speaker": "Michael Cembalest",
+      "at": "00:09:41"
+    },
+    {
+      "metric": "Industrial energy use at lower temperatures",
+      "value": "1/2 to 3/4",
+      "unit": null,
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Michael Cembalest",
+      "at": "00:14:23"
+    },
+    {
+      "metric": "Transformer delivery times, before and after the shortage",
+      "value": "4 to 6 weeks, then multiple years",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:30:47"
+    },
+    {
+      "metric": "Cost of building gas generation, increase attributed to NextEra's CEO",
+      "value": "3",
+      "unit": "times",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:30:47"
+    },
+    {
+      "metric": "Champlain Hudson line: announced and expected in service",
+      "value": "2010 and 2026",
+      "unit": "year",
+      "as_of": "2025-05",
+      "region": "New York City",
+      "speaker": "Katherine Hamilton",
+      "at": "00:20:40"
+    },
+    {
+      "metric": "Share of New York City electricity expected from the Champlain Hudson line",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "New York City",
+      "speaker": "Katherine Hamilton",
+      "at": "00:20:40"
+    },
+    {
+      "metric": "Delivered cost of the TransWest line, against 1.8 cents",
+      "value": "4.5",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "Western United States",
+      "speaker": "Jigar Shah",
+      "at": "00:22:49"
+    },
+    {
+      "metric": "Offshore line from Boston to North Carolina: cost and annual savings for New England customers",
+      "value": "20 billion and 4 billion a year",
+      "unit": "USD",
+      "as_of": "2025",
+      "region": "ISO-NE, NYISO, PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:22:49"
+    },
+    {
+      "metric": "New AI load growth by 2030, Shah's estimate",
+      "value": "25,000",
+      "unit": "MW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:45:18"
+    },
+    {
+      "metric": "Data center consumption excluding the AI surge, 2025 and 2030, Shah's estimate (region not stated)",
+      "value": "about 170, then 340",
+      "unit": "TWh",
+      "as_of": "2030",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:45:18"
+    },
+    {
+      "metric": "AI projects under way inside JPMorgan",
+      "value": "300",
+      "unit": "projects",
+      "as_of": "2025-05",
+      "region": null,
+      "speaker": "Michael Cembalest",
+      "at": "00:40:11"
+    },
+    {
+      "metric": "Spain: solar, batteries and interconnection with France",
+      "value": "30, 1 and 3",
+      "unit": "GW",
+      "as_of": "2025-05",
+      "region": "Spain",
+      "speaker": "Unclear speaker",
+      "at": "00:52:01"
+    },
+    {
+      "metric": "European energy prices relative to the US",
+      "value": "2 to 4",
+      "unit": "times",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Stephen Lacey",
+      "at": "00:48:22"
+    },
+    {
+      "metric": "Nuclear plants under construction in China",
+      "value": "30",
+      "unit": "plants",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Jigar Shah",
+      "at": "00:55:17"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The scorpion bowl test",
+      "explanation": "Measure the transition by the renewable share of final energy consumption. Every effort, from heat pumps to hydrogen, shows up there, so it reveals whether a boom in one technology is changing the whole system.",
+      "speaker": "Michael Cembalest",
+      "at": "00:07:40"
+    },
+    {
+      "name": "Core revenue test",
+      "explanation": "Split a clean energy company's income into what customers pay for the product and what comes from tax credits and voluntary carbon credits. If the second part carries the profit, the business rests on policy and on other companies' goals, not on its market.",
+      "speaker": "Michael Cembalest",
+      "at": "00:13:07"
+    },
+    {
+      "name": "Arbitrage consumes itself",
+      "explanation": "A profitable price spread attracts capacity, and that capacity narrows the spread. Value a storage project on the spread that remains after others arrive, not on the spread seen today.",
+      "speaker": "Michael Cembalest",
+      "at": "00:14:23"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Solar will probably make up about three quarters of new global electricity capacity additions within a couple of years.",
+      "speaker": "Michael Cembalest",
+      "at": "00:09:41",
+      "quote": "in a couple years it'll probably represent 3/4 of new electricity capacity additions globally",
+      "deadline": "2027"
+    },
+    {
+      "text": "Hyperscaler AI spending will continue for another 18 to 24 months without proof of corporate adoption; after that, attention will turn to whether companies are paying for it.",
+      "speaker": "Michael Cembalest",
+      "at": "00:40:11",
+      "quote": "I think we've got another 18 to 24 months of of that continued spend without the proof statement of adoption on the corporate side",
+      "deadline": "2027-05"
+    },
+    {
+      "text": "AI will add about 25,000 MW of new load by 2030, well below the larger forecasts.",
+      "speaker": "Jigar Shah",
+      "at": "00:45:18",
+      "quote": "I've been sticking to my number of 25,000 megawatts of new load growth by 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "Deals like the one between Talen and Amazon, which pairs a data center with an existing nuclear plant, will not be done in the future.",
+      "speaker": "Michael Cembalest",
+      "at": "00:43:18",
+      "quote": "I don't think the tail energy Amazon on deal can will be done in the future",
+      "deadline": null
+    },
+    {
+      "text": "The Champlain Hudson Power Express line from Quebec to New York City will be energized by 2026.",
+      "speaker": "Katherine Hamilton",
+      "at": "00:20:40",
+      "quote": "it is finally going to be energized by 2026",
+      "deadline": "2026"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How to judge the speed of the transition",
+      "position": "Investment decisions being made now, such as not building new gas turbine or engine factories, will have large effects even if current shares move slowly.",
+      "against": "Michael Cembalest's focus on the slow rise in the renewable share of final energy; he agrees with the point but stresses poor investor returns",
+      "speaker": "Jigar Shah",
+      "at": "00:09:41"
+    },
+    {
+      "topic": "Why wind and solar contract prices have risen",
+      "position": "Much of the rise comes from added battery storage, which makes the product better and uses the grid connection well.",
+      "against": "Michael Cembalest's reading of LevelTen data as part of a general increase in costs",
+      "speaker": "Jigar Shah",
+      "at": "00:34:55"
+    },
+    {
+      "topic": "What blocks new transmission lines",
+      "position": "For SOO Green the barrier is capital cost, and a transmission tax credit would have helped.",
+      "against": "The view, stressed by Cembalest, that a maze of federal, state and local approvals is the obstacle",
+      "speaker": "Katherine Hamilton",
+      "at": "00:26:49"
+    },
+    {
+      "topic": "Levelized cost comparisons",
+      "position": "Published levelized costs did not fairly count the cost of intermittency, and the later adjustment is token and undisclosed.",
+      "against": "Lazard's annual levelized cost of energy report",
+      "speaker": "Michael Cembalest",
+      "at": "00:30:47"
+    }
+  ],
+  "concepts": [
+    "Electrification",
+    "Capital Discipline",
+    "Sustainable Aviation Fuel",
+    "Voluntary Carbon Market",
+    "Energy Arbitrage",
+    "Battery Cannibalization",
+    "Interregional Transmission Planning",
+    "Transmission Cost Allocation",
+    "High-Voltage Direct Current Transmission",
+    "Merchant Transmission",
+    "Conventional Hydropower",
+    "Levelized Cost of Energy",
+    "Levelized Firming Cost",
+    "Combined-Cycle Gas Turbine",
+    "Power Purchase Agreement",
+    "Co-Located Storage",
+    "Capacity Factor",
+    "Hyperscale Data Center",
+    "AI Inference Workload",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Energy Affordability",
+    "Small Modular Reactor",
+    "Negative Pricing",
+    "Nuclear Plant Restart"
+  ],
+  "new_concepts": [
+    {
+      "name": "Final Energy Consumption",
+      "definition": "Energy delivered to end users for heat, transport, industry and power, after conversion losses. The renewable share of it is a broad measure of how far an energy system has decarbonized.",
+      "aliases": ["final energy", "renewable share of final energy"]
+    },
+    {
+      "name": "Solar Repowering",
+      "definition": "Replacing old panels at an existing solar site with more efficient ones, often with added batteries, while keeping the same grid connection.",
+      "aliases": ["solar repower", "repowered solar site"]
+    }
+  ],
+  "entities": [
+    { "name": "JPMorgan Chase", "kind": "company" },
+    { "name": "Lazard", "kind": "company" },
+    { "name": "LevelTen Energy", "kind": "company" },
+    { "name": "NextEra Energy", "kind": "company" },
+    { "name": "GE Vernova", "kind": "company" },
+    { "name": "Talen Energy", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "Champlain Hudson Power Express", "kind": "company" },
+    { "name": "SOO Green", "kind": "company" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "Iberian Blackout", "kind": "event" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Michael Cembalest", "kind": "person" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Katherine Hamilton", "kind": "person" },
+    { "name": "Stephen Lacey", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Heliocentrism: Objects may be further away than they appear (annual energy paper, 2025)",
+      "author": "Michael Cembalest, J.P. Morgan",
+      "at": "00:05:38"
+    },
+    {
+      "kind": "report",
+      "title": "Levelized cost of energy report",
+      "author": "Lazard",
+      "at": "00:30:47"
+    },
+    {
+      "kind": "dataset",
+      "title": "LevelTen PPA price data for wind and solar",
+      "author": "LevelTen Energy",
+      "at": "00:32:49"
+    },
+    {
+      "kind": "report",
+      "title": "The New Joule Order",
+      "author": "Jeff Currie, Carlyle",
+      "at": "00:58:59"
+    }
+  ],
+  "open_questions": [
+    "Will corporate spending on AI reach a few hundred billion dollars a year by 2027?",
+    "Does the Champlain Hudson contract give New York City firm supply in a dry year in Quebec?",
+    "Why do nuclear plants cost several times more in developed countries than in emerging ones?",
+    "How much of the rise in wind and solar contract prices comes from added storage and how much from higher costs?",
+    "When China's nuclear plants under construction start, will its coal use fall?"
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "episode_id": "transmission-modo-2026-01-15-the-art-of-origination-offtake-and",
+  "one_liner": "SSE's origination manager Josh Brown explains how a large British offtaker prices risk in PPAs and battery tolls, and warns that subsidy rules at zero prices could badly hurt buyers who settle on the day-ahead price.",
+  "summary": "Ed Porter of Modo Energy interviews Josh Brown, who runs origination in SSE's energy markets division in Great Britain. His team signs PPAs, battery floors and tolls with third parties, trades structured products and sells the group's green certificates. Brown says pricing a battery deal is a negotiation between what the developer needs, what SSE believes about future revenue, and what rival offtakers would pay. Batteries are a self-cannibalizing market, though more renewables without matching grid should add volatility. A signed price is far from the end: approvals and contract talks mean a toll takes about nine months to a year. He separates a floor, where the offtaker must do what is best for that asset, from a toll, where the offtaker holds the keys and more of the downside but can use the battery for its whole portfolio. On green certificates, where SSE is a net seller, he thinks hourly matching is a question of when, not if, but has seen little evidence that buyers pay more in scarce hours and fears lower average prices and smaller firms dropping out. Porter counters that hourly certificates would value flexible assets such as pumped hydro. Brown then describes what shapes GB deals now: 20-year CfDs, imbalance risk, capture rates and who carries negative prices. He says some developers of co-located sites have not worked out how the two assets would operate together. He ends with the risk he sees as underrated. When the day-ahead price clears near zero, CfD-backed generators may fail to sell there and then run within the day, pushing that price down while the offtaker still settles on the day-ahead price. Brown thinks a balancing market reform, P462, might help; Porter thinks it would make things worse.",
+  "why_it_matters": "The view from the buyer's side is rare, and it shows why agreement on price is a small part of getting a battery toll signed. The CfD warning is the most original point: a support rule that switches off at a zero day-ahead price can move risk to whoever buys the power, and that cost can return as higher strike prices. The setting is Great Britain, so for US readers the value lies in the contract logic, not the numbers. Brown speaks for a company that is structurally a seller of certificates and an owner of flexible hydro.",
+  "signal": 4,
+  "pillars": [
+    "project-finance-development",
+    "trading-risk",
+    "storage-flexibility",
+    "environmental-markets",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Josh Brown",
+      "role": "Origination Team Manager, Energy Markets",
+      "org": "SSE"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:04",
+      "title": "What an origination team does",
+      "summary": "Brown describes SSE's market-facing hub, which handles PPAs, battery optimization, structured products and green certificates for its own and third-party assets."
+    },
+    {
+      "at": "00:05:34",
+      "title": "SSE's view of batteries",
+      "summary": "SSE builds and contracts batteries, but sees a self-cannibalizing market whose saturation is balanced against volatility from renewables."
+    },
+    {
+      "at": "00:08:53",
+      "title": "Agreeing a price",
+      "summary": "Early price views show whether a deal is possible; the developer's needs, the offtaker's view and rival bids all matter."
+    },
+    {
+      "at": "00:13:09",
+      "title": "Internal approval and the time to sign",
+      "summary": "Valuation, risk, legal and trading teams must back a deal, so a toll takes about nine months to a year."
+    },
+    {
+      "at": "00:16:25",
+      "title": "Floors versus tolls in a portfolio",
+      "summary": "A floor ties the offtaker to the asset's own best result; a toll gives freedom and more downside."
+    },
+    {
+      "at": "00:17:25",
+      "title": "ROCs, REGOs and hourly matching",
+      "summary": "Brown explains the certificates and worries that hourly matching will lower prices and drive smaller buyers away; Porter sees a fair price for flexibility."
+    },
+    {
+      "at": "00:28:46",
+      "title": "PPAs, CfDs and risk warehousing",
+      "summary": "The next CfD round, imbalance risk, capture rates and negative price clauses shape current contracts."
+    },
+    {
+      "at": "00:37:00",
+      "title": "Co-location and portfolio limits",
+      "summary": "Sharing a grid connection saves cost but complicates operation; SSE has a core battery volume tied to wind exposure and judges the rest on its own merits."
+    },
+    {
+      "at": "00:44:33",
+      "title": "The CfD zero-price problem",
+      "summary": "Brown and Porter discuss how CfD-backed volume could move from day-ahead to intraday trading and hurt offtakers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A battery toll in Great Britain takes about nine months to a year from first discussion to a signed contract at SSE, and Modo Energy's host has heard similar figures from others.",
+      "kind": "number",
+      "speaker": "Josh Brown",
+      "at": "00:15:25",
+      "quote": "From initial discussion to kind of getting the contract signed, maybe like nine months to a year",
+      "concepts": [
+        "Battery Toll"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries form a self-cannibalizing market in which added capacity saturates the services they sell, so an offtaker tests many scenarios against its fundamental view.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:07:50",
+      "quote": "fundamentally it's a self cannibalizing market",
+      "concepts": [
+        "Battery Cannibalization",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Renewables are being added faster than the grid to carry them, which should raise volatility and partly offset battery saturation in Great Britain.",
+      "kind": "forecast",
+      "speaker": "Josh Brown",
+      "at": "00:08:53",
+      "quote": "there's going to be a whole bunch of more renewables coming on and not uh commensurate build out of of grid",
+      "concepts": [
+        "Battery Cannibalization",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three views set the price of a battery offtake deal: the return the developer needs, the value and downside the offtaker sees in its own portfolio, and what rival offtakers would pay.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:10:54",
+      "quote": "If your view is markedly different from that of your peers, then that's something you also need to consider",
+      "concepts": [
+        "Battery Toll",
+        "Floor and Revenue Share"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Getting everyone inside the offtaker to stand behind one view of value is often the hardest part of origination, since valuation, risk, fundamentals, settlement, regulation and legal teams all take part.",
+      "kind": "opinion",
+      "speaker": "Josh Brown",
+      "at": "00:12:08",
+      "quote": "it's getting a view that everyone's happy with kind of standing behind",
+      "concepts": [
+        "Battery Toll"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under a battery floor, the optimizer is benchmarked against the wider market and must do what is best for that asset, even when another action would suit the offtaker's own portfolio better.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:16:25",
+      "quote": "What's best for that asset might not necessarily be what's best for your own portfolio",
+      "concepts": [
+        "Floor and Revenue Share",
+        "Optimization Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under a battery toll, the offtaker controls the asset and carries far more of the downside, but it may run the battery in ways that lose money for the asset alone and pay off across the portfolio.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:17:25",
+      "quote": "You've effectively could have been handed the keys and you can kind of do what you want with it",
+      "concepts": [
+        "Battery Toll",
+        "Physical Toll"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "SSE is a net seller of British green certificates because its generation exceeds its supply demand, and it finds ROCs hard to sell far ahead because there are few buyers and the sums are large.",
+      "kind": "fact",
+      "speaker": "Josh Brown",
+      "at": "00:19:36",
+      "quote": "there's a few buyers and uh people don't buy that far out",
+      "concepts": [
+        "Energy Attribute Certificate",
+        "Liquidity Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A move from annual to hourly matching of REGO certificates is a question of when rather than if, in the personal view of SSE's origination manager.",
+      "kind": "forecast",
+      "speaker": "Josh Brown",
+      "at": "00:21:44",
+      "quote": "it's a question of when and not if that we move to a more kind of hourly certificate system",
+      "concepts": [
+        "Hourly Matching",
+        "Energy Attribute Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SSE's origination manager has seen little evidence that buyers will pay a premium for certificates in hours of green scarcity, even though flexible hydro certificates should then be worth far more on supply and demand.",
+      "kind": "fact",
+      "speaker": "Josh Brown",
+      "at": "00:21:44",
+      "quote": "we've seen very little evidence that people are willing to pay a premium during periods of green scarcity",
+      "concepts": [
+        "Hourly Matching",
+        "Energy Attribute Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hourly certificates could lower average REGO prices, because solar and offshore wind output is concentrated in the same hours, and that would make certificate income harder to count on in a wind farm's business case.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:22:51",
+      "quote": "So generally it might depress prices uh on like an average basis",
+      "concepts": [
+        "Hourly Matching",
+        "Energy Attribute Certificate",
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hourly matching may discourage smaller businesses from buying green certificates at all, because a partial claim could expose them to accusations of greenwashing.",
+      "kind": "opinion",
+      "speaker": "Josh Brown",
+      "at": "00:23:56",
+      "quote": "opening myself up to accusations that I'm greenwashing or whatever, I just won't bother",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hourly green certificates would reward pumped hydro and batteries for moving renewable output into scarce hours, a value that annual matching does not show, argues Modo Energy's Ed Porter.",
+      "kind": "mechanism",
+      "speaker": "Ed Porter",
+      "at": "00:26:21",
+      "quote": "that pumped hydro is then being fairly valued for the flexibility it brings through",
+      "concepts": [
+        "Hourly Matching",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For CfD-backed renewable sites, offtakers usually offer a route-to-market PPA that covers only the imbalance between the day-ahead position and delivery at a fixed price, and with 20-year CfDs these contracts could also run for 20 years.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:29:48",
+      "quote": "you're just covering uh the imbalance at the day ahead to delivery position at a at a fixed price",
+      "concepts": [
+        "Contract for Differences",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a fixed-price, pay-as-produced PPA, the offtaker must hedge price and volume, and the capture rate is an underrated risk because it moves a lot and can cause heavy losses.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:30:49",
+      "quote": "it fluctuates a lot and it can absolutely hammer you",
+      "concepts": [
+        "Value Factor",
+        "Volume Risk",
+        "Power Purchase Agreement",
+        "Shape Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Corporate PPAs in Great Britain tend to move opposite to CfD awards: they have been quiet for a couple of years, and a less successful CfD round could bring them back.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:33:28",
+      "quote": "you could see a pickup of corporate PPAs which has been pretty quiet in the last couple of years",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Contract for Differences"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Who bears negative prices has become a much more contested PPA clause than a few years ago, because such prices are more frequent and more renewable capacity is expected.",
+      "kind": "fact",
+      "speaker": "Josh Brown",
+      "at": "00:34:47",
+      "quote": "negative pricing is is managed is way more of a hot topic now in PPAs than it was a few years ago",
+      "concepts": [
+        "Negative Pricing",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More offtakers in Great Britain now seem able to offer battery tolls and floors, so competition has grown, and SSE puts weight on whether a developer has built a battery before.",
+      "kind": "fact",
+      "speaker": "Josh Brown",
+      "at": "00:35:49",
+      "quote": "seems like there's more people able to toll and floor",
+      "concepts": [
+        "Battery Toll",
+        "Floor and Revenue Share"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers of co-located solar and battery sites may underestimate how the two assets interact: if the solar has a CfD and first call on the shared export limit, a trader cannot easily tell how much battery volume it can offer.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:39:14",
+      "quote": "the solar's just gonna fill its boots and whatever, and then the battery will sit second order",
+      "concepts": [
+        "Co-Located Storage",
+        "Contract for Differences"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SSE was happy to take battery capacity up to a level that met a core need from its wind exposure; beyond that, each battery deal has to stand on its own commercial merits.",
+      "kind": "fact",
+      "speaker": "Josh Brown",
+      "at": "00:41:23",
+      "quote": "anything other than that, it has to stand on its two own two legs kind of commercially",
+      "concepts": [
+        "Battery Toll",
+        "Asset-Backed Trading"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When the British day-ahead price clears near zero, CfD-backed volume may not sell there and may instead run within the day and push that price down, while the offtaker still settles its PPA on the higher day-ahead price and takes the loss.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:45:34",
+      "quote": "you might not be able to sell all that volume at day ahead, and then within day, everything comes on",
+      "concepts": [
+        "Contract for Differences",
+        "Negative Pricing",
+        "Day-Ahead Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If offtakers price the CfD zero-price risk into route-to-market fees, developers either earn less than planned or bid a higher strike price; Brown's example has the fee rising from £2.50 to somewhere between £4 and £5, units not stated.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:48:53",
+      "quote": "Or they build it in and they need a higher strike price",
+      "concepts": [
+        "Contract for Differences",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Time from first discussion to a signed battery toll",
+      "value": "maybe 9 to 12",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Josh Brown",
+      "at": "00:15:25"
+    },
+    {
+      "metric": "Flexible hydro managed by SSE",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Josh Brown",
+      "at": "00:06:36"
+    },
+    {
+      "metric": "REGO price for compliance period CP24",
+      "value": "about 0.40",
+      "unit": "£/certificate",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Josh Brown",
+      "at": "00:22:51"
+    },
+    {
+      "metric": "Battery capacity SSE contracted in the last couple of years",
+      "value": "over 2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Josh Brown",
+      "at": "00:43:32"
+    },
+    {
+      "metric": "CfD-backed assets SSE contracted in the last couple of years",
+      "value": "3",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Josh Brown",
+      "at": "00:43:32"
+    },
+    {
+      "metric": "Length of a CfD in the new allocation round",
+      "value": "20",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "Great Britain",
+      "speaker": "Josh Brown",
+      "at": "00:29:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three prices behind every offtake deal",
+      "explanation": "Work out the number the developer needs, the number your own portfolio supports and the number the rest of the market would pay. If the first two are far apart, stop early; if your view differs sharply from your peers', ask why before you win.",
+      "speaker": "Josh Brown",
+      "at": "00:10:54"
+    },
+    {
+      "name": "Floor or keys",
+      "explanation": "A floor gives the owner security while the offtaker must serve the single asset. A toll hands over the keys, with more downside and the freedom to use the asset for a whole portfolio. Choose by who can use that freedom.",
+      "speaker": "Josh Brown",
+      "at": "00:17:25"
+    },
+    {
+      "name": "Warehousing risk",
+      "explanation": "An offtaker is paid to hold a named risk that the generator or its lenders do not want, such as imbalance after the day-ahead auction. Every contract structure is an answer to which party stores which risk and at what fee.",
+      "speaker": "Josh Brown",
+      "at": "00:30:49"
+    },
+    {
+      "name": "Rules at zero move the problem",
+      "explanation": "When support stops at a set price in one market, trading adapts around that line and the surplus appears in the next market along, here from day-ahead to intraday and then balancing.",
+      "speaker": "Ed Porter",
+      "at": "00:46:43"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Great Britain will move from annual matching of green certificates to a more hourly system.",
+      "speaker": "Josh Brown",
+      "at": "00:21:44",
+      "quote": "it's a question of when and not if that we move to a more kind of hourly certificate system",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether P462 would ease the CfD zero-price problem",
+      "position": "P462 makes it worse, because prices could go from zero day-ahead to deeply negative intraday and back up in the balancing mechanism.",
+      "against": "Josh Brown's suggestion that P462, by changing how balancing prices are structured, could alleviate the problem; Brown appears to accept the objection",
+      "speaker": "Ed Porter",
+      "at": "00:46:43"
+    },
+    {
+      "topic": "Whether hourly green certificates help or harm",
+      "position": "Hourly matching risks lower average prices, more complexity and smaller buyers leaving, and buyers have shown little willingness to pay for scarce hours.",
+      "against": "Ed Porter's view that hourly certificates would value flexible assets fairly, and that the lack of a premium follows from today's annual rules",
+      "speaker": "Josh Brown",
+      "at": "00:21:44"
+    }
+  ],
+  "concepts": [
+    "Battery Toll",
+    "Battery Cannibalization",
+    "Ancillary Service Saturation",
+    "Battery Energy Storage System",
+    "Floor and Revenue Share",
+    "Optimization Agreement",
+    "Physical Toll",
+    "Energy Attribute Certificate",
+    "Liquidity Risk",
+    "Hourly Matching",
+    "Offshore Wind Power",
+    "Pumped Storage Hydropower",
+    "Contract for Differences",
+    "Power Purchase Agreement",
+    "Value Factor",
+    "Volume Risk",
+    "Shape Risk",
+    "Negative Pricing",
+    "Co-Located Storage",
+    "Asset-Backed Trading",
+    "Day-Ahead Market"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "SSE",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Ofgem",
+      "kind": "agency"
+    },
+    {
+      "name": "UK Allocation Round 7",
+      "kind": "event"
+    },
+    {
+      "name": "EnergyTag",
+      "kind": "organization"
+    },
+    {
+      "name": "Josh Brown",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Porter",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Transmission episode with Killian Daly on 24/7 matching",
+      "author": "Modo Energy",
+      "at": "00:20:39"
+    },
+    {
+      "kind": "other",
+      "title": "P462, proposed change to balancing mechanism pricing in Great Britain",
+      "author": null,
+      "at": "00:45:34"
+    }
+  ],
+  "open_questions": [
+    "How large is the loss for an offshore wind offtaker when CfD volume moves from day-ahead to intraday trading, and how often would it happen?",
+    "Would selling day-ahead and buying back intraday be enough to correct the price gap that Brown describes?",
+    "Will any buyer pay a real premium for certificates from hours with little renewable output?",
+    "Who should carry negative price risk in a corporate PPA so that the generator can still be financed?",
+    "How should a co-located battery be traded when the solar plant has first call on the export limit?"
+  ]
+}

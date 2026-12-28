@@ -1,0 +1,537 @@
+{
+  "episode_id": "energy-capital-2026-05-06-process-is-killing-texas-data-center",
+  "one_liner": "Maura Yates, whose retail firm manages over 3 GW of large load in ERCOT, says time to contract and time to power, not technology, are what hold data centers back, and that several of them take the power terms they are given.",
+  "summary": "Josh Rhodes interviews Maura Yates, chief executive and co-founder of Mothership Energy, a Texas retail provider. Mothership began as a white-label retailer meant to give rooftop solar and battery customers one bill and one counterparty. It later sold a residential book of roughly 100,000 meters, because residential load drives volatility and leaves the retailer short the market, and perhaps one or two large meters can replace the same capacity. Large load work started with bitcoin miners that had little cash, which forced the firm into unusual contract structures and strict risk limits. Data center deals have not standardized: tenants, lenders, metering layouts and views on curtailment all differ, and the firm has more than 39 contract templates. Asked what would help, Yates points to process. Developers are waiting to contract and to connect, and no new technology changes that, though she admits she has no great solution and defends ERCOT's effort. On co-location she reads the Texas commission's Goodnight ruling for Crusoe as a possible precedent: the load must be able to shed fully, on-site wind and thermal output must be available to the grid, and the load may not sell demand response or ancillary services. She expects co-location to keep growing because its perceived bottlenecks are smaller. She then argues that several data center companies are data people, not power people. Many run on index pricing, which works until prices jump, and she cites a listed company that shareholders criticized in 2023 over a poor hedging strategy. Mothership now sells access to its own forward curves and settlement data. She expects more transmission-scale distributed supply, more batteries at data centers, less price volatility, and an ERCOT large load answer that protects other ratepayers.",
+  "why_it_matters": "It shows the Texas large load market from the desk that writes the retail contracts: the layout of meters, lender rights and curtailment choices all shape the paper. The reading of the Goodnight ruling is useful as an early signal, but it is one market participant's summary from a moment when the rules were still moving. Yates sells contracting services and the Eclipse data platform, so her case that data centers need better contracts and price visibility is also a sales case.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "regional-markets",
+    "trading-risk",
+    "transmission-interconnection",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Maura Yates",
+      "role": "Co-founder and chief executive",
+      "org": "Mothership Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "From utility to developer to retailer",
+      "summary": "Yates explains how working on both sides of deals shaped Mothership as a deal shop."
+    },
+    {
+      "at": "p0007",
+      "title": "The original problem: a split customer experience",
+      "summary": "Solar customers got two bills in two languages, so Mothership set out to help solar firms become retailers."
+    },
+    {
+      "at": "p0014",
+      "title": "Option one and option two retail licenses",
+      "summary": "Option two lets a load of one megawatt or more attest that it serves itself, with lighter regulation."
+    },
+    {
+      "at": "p0017",
+      "title": "Leaving residential load",
+      "summary": "Residential load is volatile and hard to hedge at a price customers accept, so the firm sold its book."
+    },
+    {
+      "at": "p0020",
+      "title": "Into bitcoin and data centers",
+      "summary": "Cash-poor miners in 2022 and 2023 forced creative structures under strict risk limits."
+    },
+    {
+      "at": "p0024",
+      "title": "Why no two data center deals match",
+      "summary": "Tenants, lenders, metering and curtailment choices produce more than 39 contract templates."
+    },
+    {
+      "at": "p0028",
+      "title": "Process, not technology",
+      "summary": "Time to contract and time to interconnect are what Yates says is killing projects."
+    },
+    {
+      "at": "p0032",
+      "title": "Netting, co-location and the Goodnight ruling",
+      "summary": "The Senate Bill 6 rulemaking turns to net metering and demand management, with the Crusoe case as a marker."
+    },
+    {
+      "at": "p0040",
+      "title": "Data center people, not power people",
+      "summary": "Some hyperscalers have deep power desks; several other data center companies take the terms they are given."
+    },
+    {
+      "at": "p0043",
+      "title": "Index exposure, hedging and Eclipse",
+      "summary": "Mothership opened its internal curves and settlement tools so customers can see when to hedge."
+    },
+    {
+      "at": "p0055",
+      "title": "The next version of the grid",
+      "summary": "Yates expects local supply at transmission scale, more batteries at data centers and an ERCOT fix that shields other customers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Yates says what is killing Texas data center projects is the time to contract and the time to power, so the innovation the market needs is in process and not in technology.",
+      "kind": "opinion",
+      "speaker": "Maura Yates",
+      "at": "p0028",
+      "quote": "What’s killing these projects is the time to contract and the time to power",
+      "concepts": [
+        "Speed to Power",
+        "Large Load Interconnection",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yates concedes that she does not have a great solution for the slow large load process in ERCOT, and says ERCOT is doing the best it can during a massive market shift.",
+      "kind": "opinion",
+      "speaker": "Maura Yates",
+      "at": "p0028",
+      "quote": "I don’t necessarily have a great solution because we’re in this place where our market’s undergoing a massive shift",
+      "concepts": [
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mothership Energy had over 39 data center contract templates at its last count, because projects differ in metering layout, number of tenants behind one interconnection point, and willingness to curtail.",
+      "kind": "number",
+      "speaker": "Maura Yates",
+      "at": "p0025",
+      "quote": "we had over 39 templates of data center contracts",
+      "concepts": [
+        "Data Center",
+        "Co-Location",
+        "Point of Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center power contracts resist standardization because the developer's tenant and lender each bring their own requirements, for example a lender that wants certain step-in rights.",
+      "kind": "mechanism",
+      "speaker": "Maura Yates",
+      "at": "p0024",
+      "quote": "certain lenders like to see something a certain way in a contract",
+      "concepts": [
+        "Data Center",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Residential load leaves a Texas retailer short the market when prices spike, because that load itself drives the volatility, and a fully hedged residential rate is one customers will not pay.",
+      "kind": "mechanism",
+      "speaker": "Maura Yates",
+      "at": "p0017",
+      "quote": "I can create a retail rate for a resi customer that has me de-risked, but that’s not a rate a resi customer is gonna pay",
+      "concepts": [
+        "Retail Electric Provider",
+        "Volume Risk",
+        "Shape Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mothership sold a residential book of around 100,000 meters to Atlantic Energy and says perhaps one or two large load meters can replace the same capacity.",
+      "kind": "number",
+      "speaker": "Maura Yates",
+      "at": "p0017",
+      "quote": "the book that we sold to Atlantic was a rather large book of RCEs and it seems like 100,000 meters",
+      "concepts": [
+        "Retail Electric Provider",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An option two retail license in Texas lets a load of one megawatt or more attest that it serves itself, with lighter regulatory requirements than an option one license, and Yates expects the number of option two retailers to grow.",
+      "kind": "mechanism",
+      "speaker": "Maura Yates",
+      "at": "p0014",
+      "quote": "You can become your own, with an attestation, a retailer designed for just one megawatt and above loads",
+      "concepts": [
+        "Retail Electric Provider",
+        "Large Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mothership entered large load through bitcoin miners, which were short of cash at a time of high 2022 gas and 2023 summer power prices, so it had to find ways to manage risk without much cash from the customer.",
+      "kind": "fact",
+      "speaker": "Maura Yates",
+      "at": "p0022",
+      "quote": "how do we manage risk on a low cash portfolio",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Collateral Requirement",
+        "Counterparty Credit Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yates says rooftop solar and storage stayed small in Texas before Winter Storm Uri because the value proposition was too complicated: customers dealt with a solar company and a retailer that explained the same power in different terms.",
+      "kind": "opinion",
+      "speaker": "Maura Yates",
+      "at": "p0008",
+      "quote": "the value proposition is too complicated. It’s still too much of a bifurcated experience for the customer",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Winter Storm Uri"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Yates's account of the Texas commission's ruling on Crusoe's co-located Goodnight project, the data center must be able to shed its whole load and all on-site wind and thermal generation must be available to the grid at full capacity.",
+      "kind": "fact",
+      "speaker": "Maura Yates",
+      "at": "p0036",
+      "quote": "that data center, needs to be able to fully shed and come off",
+      "concepts": [
+        "Co-Location",
+        "Behind-the-Meter Generation",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yates says the Goodnight ruling requires the load to be available for curtailment in an emergency and bars it from demand response and ancillary service programs.",
+      "kind": "fact",
+      "speaker": "Maura Yates",
+      "at": "p0036",
+      "quote": "you can’t participate in any demand response or ancillary service programs",
+      "concepts": [
+        "Demand Response",
+        "Ancillary Service",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Applying the full-availability condition to wind is contested, Yates says, because Senate Bill 6 may have been aimed at dispatchable generation and not at renewables.",
+      "kind": "opinion",
+      "speaker": "Maura Yates",
+      "at": "p0036",
+      "quote": "maybe it was more designed towards dispatchable generation, not necessarily renewables",
+      "concepts": [
+        "Co-Location",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yates expects a continued push for co-location and behind-the-meter supply in Texas because the perceived bottlenecks are smaller there than in front of the meter.",
+      "kind": "forecast",
+      "speaker": "Maura Yates",
+      "at": "p0036",
+      "quote": "we are going to continue to see a huge drive and push for co-location and behind the meter, simply because the perceived bottlenecks there are less",
+      "concepts": [
+        "Co-Location",
+        "Behind-the-Meter Generation",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes says his understanding is that a large load in ERCOT cannot net its own battery or generation at the point of interconnection; Yates answers that some interconnection paths allow netting and others do not, and that the rules were still changing as they spoke.",
+      "kind": "fact",
+      "speaker": "Maura Yates",
+      "at": "p0038",
+      "quote": "there will still be pathways to netting in several of these interconnections, but there’s also pathways for non-netted resources",
+      "concepts": [
+        "Point of Interconnection",
+        "Co-Location",
+        "Controllable Load Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yates says electricity is a data center's largest expense after hardware, yet several data center companies accept the terms they are offered because they are data people, not power people.",
+      "kind": "opinion",
+      "speaker": "Maura Yates",
+      "at": "p0040",
+      "quote": "several data center companies are data center people, not power people",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some hyperscalers have large power teams that sign long-term virtual PPAs, but Yates says they are less active in short-term hedges and cash positions than a true power marketer.",
+      "kind": "fact",
+      "speaker": "Maura Yates",
+      "at": "p0040",
+      "quote": "not necessarily papering a lot of the short-term hedges or cash positions",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Virtual Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yates recalls a large listed data center company that shareholders criticized in summer 2023 after a poor hedging strategy; her illustration is a $120 hedge against real-time blocks clearing near 70.",
+      "kind": "fact",
+      "speaker": "Maura Yates",
+      "at": "p0042",
+      "quote": "real time was clearing 70 blocks, they put on $120 hedge",
+      "concepts": [
+        "Fixed-Shape Hedge",
+        "Real-Time Market"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Most data centers Yates sees in ERCOT were buying on index pricing in spring 2026, which she considers fine until prices move and everyone wants to hedge at once.",
+      "kind": "opinion",
+      "speaker": "Maura Yates",
+      "at": "p0043",
+      "quote": "Right now, most of them are writing index. But as we’ve experienced before, the market changes",
+      "concepts": [
+        "Real-Time Market",
+        "Forward Curve",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large loads can check their own bills by shadow settling interval data against telemetry and prices, but Yates says retail providers typically keep the data needed for that to themselves.",
+      "kind": "mechanism",
+      "speaker": "Maura Yates",
+      "at": "p0048",
+      "quote": "typically that data for validation is totally gate-kept by an REP",
+      "concepts": [
+        "Retail Electric Provider",
+        "Interval Settlement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New data centers that cannot go behind the meter are asking for physical hedges tied to a specific power plant, in Yates's example for 15 years, so they know a particular asset will run for them.",
+      "kind": "fact",
+      "speaker": "Maura Yates",
+      "at": "p0049",
+      "quote": "for those that can’t go behind the meter, they’re wanting asset specific physical hedges",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yates says solar developers often negotiate power sales without live prices, although a five-year around-the-clock or on-peak product can move $2 to $3 overnight.",
+      "kind": "number",
+      "speaker": "Maura Yates",
+      "at": "p0051",
+      "quote": "even an on peak product for a five year term that can move two to $3 overnight",
+      "concepts": [
+        "Forward Curve",
+        "Power Purchase Agreement",
+        "On-Peak Block"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Large load contracted and managed by Mothership Energy",
+      "value": "over 3",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "p0001"
+    },
+    {
+      "metric": "Data center contract templates at Mothership Energy",
+      "value": "over 39",
+      "unit": "templates",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Maura Yates",
+      "at": "p0025"
+    },
+    {
+      "metric": "Residential book sold to Atlantic Energy",
+      "value": "about 100,000",
+      "unit": "meters",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Maura Yates",
+      "at": "p0017"
+    },
+    {
+      "metric": "Minimum load size for an option two retail license",
+      "value": "1",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "Texas",
+      "speaker": "Maura Yates",
+      "at": "p0014"
+    },
+    {
+      "metric": "Possible overnight move in a five-year on-peak or around-the-clock power product",
+      "value": "2 to 3",
+      "unit": "$ (per MWh implied, unit not stated)",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Maura Yates",
+      "at": "p0051"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Sit on both sides of the deal",
+      "explanation": "A transaction works when you know what each side needs in order to sign. Yates started from the question of what gets a customer to transact, then built the product around that answer, and applied the same method first to rooftop solar and later to data centers.",
+      "speaker": "Maura Yates",
+      "at": "p0004"
+    },
+    {
+      "name": "Know your worth before you ask for a price",
+      "explanation": "A seller or buyer who opens with a question about what the other side would pay is a price taker. Pricing the product on your own forward curve first gives you a level at which to walk away.",
+      "speaker": "Maura Yates",
+      "at": "p0050"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT will solve the large load problem in a way that does not put other ratepayers at risk.",
+      "speaker": "Maura Yates",
+      "at": "p0055",
+      "quote": "ERCOT’s gonna figure out the large load issue and they’re gonna do it in a way that doesn’t add liability concerns",
+      "deadline": null
+    },
+    {
+      "text": "Data centers in ERCOT will install many more batteries and on-site generation, because they will be required to curtail and will have no other option.",
+      "speaker": "Maura Yates",
+      "at": "p0056",
+      "quote": "data centers are going to be left with no other option than go install your battery",
+      "deadline": null
+    },
+    {
+      "text": "Much of the price volatility in ERCOT will leave the market as many more batteries are deployed.",
+      "speaker": "Maura Yates",
+      "at": "p0056",
+      "quote": "I think a lot of vols going to exit the market",
+      "deadline": null
+    },
+    {
+      "text": "The number of option two retail providers in Texas, the license for loads of one megawatt and above, will grow.",
+      "speaker": "Maura Yates",
+      "at": "p0015",
+      "quote": "we anticipate seeing a growth of option two retailers in the future",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What data center development needs most",
+      "position": "Better technology is not the missing piece; faster contracting and interconnection processes are.",
+      "against": "The common habit of looking to technology for innovation in the power market",
+      "speaker": "Maura Yates",
+      "at": "p0028"
+    },
+    {
+      "topic": "Buying data center power on index",
+      "position": "Index works until it does not, and there is always a right price to hedge.",
+      "against": "Data center customers that prefer to run on index pricing",
+      "speaker": "Maura Yates",
+      "at": "p0043"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Large Load Interconnection",
+    "Data Center",
+    "Co-Location",
+    "Point of Interconnection",
+    "Project Finance",
+    "Retail Electric Provider",
+    "Volume Risk",
+    "Shape Risk",
+    "Large Load",
+    "Cryptocurrency Mining Load",
+    "Collateral Requirement",
+    "Counterparty Credit Risk",
+    "Distributed Energy Resource",
+    "Winter Storm Uri",
+    "Behind-the-Meter Generation",
+    "Demand Response",
+    "Ancillary Service",
+    "Controllable Load Resource",
+    "Hyperscale Data Center",
+    "Virtual Power Purchase Agreement",
+    "Fixed-Shape Hedge",
+    "Real-Time Market",
+    "Forward Curve",
+    "Interval Settlement",
+    "Power Purchase Agreement",
+    "On-Peak Block"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Mothership Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Maura Yates",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "PGRR145",
+      "kind": "law"
+    },
+    {
+      "name": "Batch Zero",
+      "kind": "event"
+    },
+    {
+      "name": "Crusoe",
+      "kind": "company"
+    },
+    {
+      "name": "Atlantic Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast conversation with ERCOT chief executive Pablo Vegas",
+      "author": "Energy Capital Podcast",
+      "at": "p0030"
+    }
+  ],
+  "open_questions": [
+    "Will the conditions in the Goodnight ruling become the general rule for co-located load under Senate Bill 6, including for renewables?",
+    "Which ERCOT interconnection paths will let a large load net its own battery or generation at the point of interconnection?",
+    "What concrete process change would cut the time to contract and to connect, given that Yates says she has no great solution?",
+    "How exposed are ERCOT data centers on index pricing if real-time prices rise sharply?"
+  ]
+}

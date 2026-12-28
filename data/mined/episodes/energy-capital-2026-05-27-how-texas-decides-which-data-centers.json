@@ -1,0 +1,538 @@
+{
+  "episode_id": "energy-capital-2026-05-27-how-texas-decides-which-data-centers",
+  "one_liner": "Tiffany Wu explains that ERCOT's batch zero sorts large loads by study status and a $50,000/MW deposit, but stakeholders voted on the process before the refund, fee and transmission charge rules were written.",
+  "summary": "Joshua Rhodes talks with Tiffany Wu, a consultant at McAdams Energy Group and former adviser to a Texas utility commissioner, the day after ERCOT's Technical Advisory Committee approved batch zero. Wu says SB6 answers two worries: many very large loads arriving through one-by-one utility studies, and crypto miners avoiding transmission costs by shutting off in the four summer peaks. Batch zero splits projects into base load, whose studies ERCOT approved and which signed interconnection agreements, and studied loads, which get an allocation over a five to six year plan. The contested part is history: some utilities sent customers through transmission planning instead of the load study, and it was not clear that this would be enough. Loads post $50,000 per MW before any study, see their allocation, and then choose whether to stay. A March 2026 PUC proposal would turn that deposit into a fee at the commitment gate and refund only 20% to those who leave, but later guidance is in neither the rule nor PGRR 145. ERCOT then refines the study and sends a transmission plan to the regional planning group, finishing in September or December 2027. Loads that want more than their allocation can agree to drop back in tight periods or bring generation. The second half covers cost. The PUC is considering twelve coincident peaks in place of four for everyone. Its staff also propose a minimum charge for large loads based on contracted peak, with a range Wu recalls as 50% to 80%, possibly for 15 years. Wu notes the trade-off: demand response cuts peaks and therefore the need for wires, and a charge on contracted capacity removes much of that reason to respond. She adds that a deposit turned fee plus a minimum charge could bill loads twice for the same thing.",
+  "why_it_matters": "Anyone with a Texas large load project needs three separate answers: whether it counts as base load, how much of $50,000 per MW is lost on exit, and whether flexibility still lowers its transmission bill. At the time of recording the refund terms and the transmission charge were still unwritten. The level of the minimum charge will also show how much of the 4CP demand response incentive survives.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regional-markets",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Tiffany Wu",
+      "role": "Energy markets and regulatory consultant; former adviser to PUCT Commissioner Will McAdams",
+      "org": "McAdams Energy Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0006",
+      "title": "What SB6 was meant to fix",
+      "summary": "Serial utility studies could not handle the number and size of new loads, and crypto miners were avoiding transmission costs."
+    },
+    {
+      "at": "p0009",
+      "title": "The 75 MW threshold and the 445 GW queue",
+      "summary": "Loads just under the threshold are not counted in the queue figure, and about 330 GW likely falls outside batch zero."
+    },
+    {
+      "at": "p0017",
+      "title": "Status of batch zero",
+      "summary": "TAC rejected an alternative and approved ERCOT's version; the board and the PUC still had to vote."
+    },
+    {
+      "at": "p0023",
+      "title": "Who gets in: base load and studied load",
+      "summary": "Approved studies and signed agreements decide base load status, which hurt projects sent down the transmission planning path."
+    },
+    {
+      "at": "p0034",
+      "title": "Deposit, study and commitment gate",
+      "summary": "A $50,000 per MW security comes before the study; how much is refundable after the allocation is unresolved."
+    },
+    {
+      "at": "p0048",
+      "title": "Refinement and timeline",
+      "summary": "A second pass studies only committed loads and produces a transmission plan by September or December 2027."
+    },
+    {
+      "at": "p0060",
+      "title": "PCLR and bring-your-own-generation options",
+      "summary": "Two pathways let a load use more than its allocation, but neither speeds entry to the batch."
+    },
+    {
+      "at": "p0068",
+      "title": "Building the wires and the 765 kV debate",
+      "summary": "Buildable transmission is limited, routing still needs commission approval and some senators question the 765 kV lines."
+    },
+    {
+      "at": "p0076",
+      "title": "Batch one",
+      "summary": "Wu expects a similar design with time to fix the confusion between load studies and regional planning."
+    },
+    {
+      "at": "p0082",
+      "title": "From 4CP to a contracted-capacity charge",
+      "summary": "The PUC is weighing 12CP for all and a minimum transmission charge for large loads, which weakens the demand response incentive."
+    },
+    {
+      "at": "p0105",
+      "title": "The first reliability standard study",
+      "summary": "The study waits for batch zero so that it can use its load forecast, and may lead to more market changes."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Texas large loads used to ask their transmission or distribution provider to connect, and each provider studied one project at a time; ERCOT came to see a possible reliability issue in how many loads were arriving and how big each was.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0007",
+      "quote": "Historically they were working on one project at a time and TSPs were conducting the studies",
+      "concepts": ["Serial Interconnection Study", "Large Load Interconnection", "Operating Reliability"],
+      "confidence": "high"
+    },
+    {
+      "text": "SB6 aims to standardize how large loads interconnect in ERCOT, to support business development, and to make sure that those who connect pay their fair share of interconnection costs.",
+      "kind": "fact",
+      "speaker": "Tiffany Wu",
+      "at": "p0008",
+      "quote": "they’re also trying to make sure that whoever does come into the system will pay their fair share",
+      "concepts": ["Large Load Interconnection", "Cost Causation"],
+      "confidence": "high"
+    },
+    {
+      "text": "SB6 sets 75 MW as the large load threshold and lets the PUC lower it. The PUC first wanted 25 MW for its load forecasting rule, but several parties objected that this would capture too much and be too burdensome.",
+      "kind": "fact",
+      "speaker": "Tiffany Wu",
+      "at": "p0010",
+      "quote": "They originally wanted twenty-five megawatts for the load forecasting rulemaking",
+      "concepts": ["Large Load", "Long-Term Load Forecast"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's count of about 445 GW of large loads leaves out projects under 75 MW, and about 330 GW of it likely will not be included in batch zero.",
+      "kind": "number",
+      "speaker": "Tiffany Wu",
+      "at": "p0014",
+      "quote": "about three hundred and thirty gigawatts that likely won’t be included in batch zero",
+      "concepts": ["Load Interconnection Queue", "Batch Study", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's Technical Advisory Committee approved ERCOT's batch zero revision request with 100% support in May 2026, after an alternative version won only 30% of stakeholders. The ERCOT board (June 1) and then the PUC still had to approve it.",
+      "kind": "fact",
+      "speaker": "Tiffany Wu",
+      "at": "p0018",
+      "quote": "Only 30% of stakeholders approved that alternative",
+      "concepts": ["Batch Study"],
+      "confidence": "high"
+    },
+    {
+      "text": "To count as base load in batch zero, a project needed two things by a cutoff date: studies approved through ERCOT's large load interconnection process, and a signed interconnection agreement with the utility. PUC criteria under SB6, such as site control and financial obligations, come on top.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0028",
+      "quote": "whether or not you were approved through the ERCOT large load interconnection process",
+      "concepts": ["Batch Study", "Large Load Interconnection", "Site Control"],
+      "confidence": "high"
+    },
+    {
+      "text": "Much of the controversy before the TAC vote came from loads whose utilities told them to go through regional transmission planning instead of the large load study. Wu does not think it was clear, even in mid-December 2025, that the planning route would be enough to get them interconnected.",
+      "kind": "fact",
+      "speaker": "Tiffany Wu",
+      "at": "p0028",
+      "quote": "let’s not do the large load interconnection process. Let’s go through the transmission process",
+      "concepts": ["Large Load Interconnection", "Regional Transmission Planning", "Batch Study"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The two older ERCOT paths each left a gap: loads that went through the large load study were studied but had no transmission project behind them, and loads that went through regional planning had transmission projects but were not studied one by one by ERCOT.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0051",
+      "quote": "They have transmission projects, but they weren’t studied one by one by ERCOT",
+      "concepts": ["Large Load Interconnection", "Regional Transmission Planning"],
+      "confidence": "high"
+    },
+    {
+      "text": "A load must post a $50,000 per MW financial security to enter ERCOT's batch zero before any study is run. After the first study it learns its allocation and decides whether to continue.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0035",
+      "quote": "post a fifty thousand dollar per megawatt financial security. And that’s before they perform any study",
+      "concepts": ["Batch Study", "Collateral Requirement", "Commercial Readiness Deposit"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under the PUC's March 12, 2026 proposal in Project 58481, the $50,000 per MW security becomes a cash fee at the commitment gate, and the load also pays a contribution in aid of construction for the equipment that connects it to the grid.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0039",
+      "quote": "that’s a cash payment of fifty thousand dollars per megawatt, plus what we call a contribution in aid of construction",
+      "concepts": ["Contribution in Aid of Construction", "Collateral Requirement", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "In the PUC's March 2026 proposal, a load that left at the commitment deadline would get back only 20% of its $50,000 per MW. Rhodes works that out as about $40,000 per MW lost.",
+      "kind": "number",
+      "speaker": "Tiffany Wu",
+      "at": "p0041",
+      "quote": "only twenty percent of that fifty thousand dollars per megawatt would have been refundable",
+      "concepts": ["Collateral Requirement", "Speculative Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "PGRR 145 only says that a load must post financial security. How much is refundable, and what happens if a load does not get its full allocation, was not detailed when stakeholders voted, so capital goes at risk under unfinished rules.",
+      "kind": "fact",
+      "speaker": "Tiffany Wu",
+      "at": "p0043",
+      "quote": "how much of it is refundable, what happens if you don’t get your full allocation",
+      "concepts": ["Collateral Requirement", "Batch Study"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT moved from serial to batch studies because under serial study a project had to be restudied when others joined ahead of it. The second, narrower study after the commitment gate is meant to be a refinement, not another full restudy.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0049",
+      "quote": "this is not a full restudy because otherwise we’re just codifying restudies",
+      "concepts": ["Batch Study", "Serial Interconnection Study", "Cluster Restudy"],
+      "confidence": "high"
+    },
+    {
+      "text": "Wu puts batch zero at up to about 30 GW of base load and about 90 GW of studied load. She gives the total as 130 GW, though her two figures add to 120.",
+      "kind": "number",
+      "speaker": "Tiffany Wu",
+      "at": "p0059",
+      "quote": "the maximum amount that would be base load is around thirty gigawatts",
+      "concepts": ["Batch Study", "Load Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A provisional controllable load resource may draw more than its ERCOT allocation if it promises to come down to that allocation in tight periods; a withdrawal-limited private use network does the same with its own generation. Neither status gets a load into the batch faster.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0063",
+      "quote": "in tight periods, I promise to come down to a hundred megawatts",
+      "concepts": ["Provisional Controllable Load Resource", "Withdrawal-Limited Private Use Network", "Load Flexibility", "Controllable Load Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batch zero does not study every load that asks because only a limited amount of transmission can be built, and after the study many lines will likely still need routing approval at the PUC, which sets their final cost.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0071",
+      "quote": "there’s a limited amount of transmission that will be able to be built",
+      "concepts": ["Batch Study", "Certificate of Public Convenience and Necessity", "Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some senators recently wrote to ask whether all of the 765 kV lines are necessary for the Permian Basin reliability plan. Wu sees a risk in too much argument over which loads are real, since those loads are the reason the transmission is needed.",
+      "kind": "opinion",
+      "speaker": "Tiffany Wu",
+      "at": "p0073",
+      "quote": "whether or not all of the 765 KV lines are even necessary for the Permian Basin reliability plan",
+      "concepts": ["765-Kilovolt Transmission", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under ERCOT's four coincident peak method, each transmission customer's share of system use in four 15-minute summer peak periods sets its transmission costs for the next year, so industrial users that forecast those periods and shut down pay less.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0089",
+      "quote": "in those four 15-minute periods that were at the highest use across the system, what percentage can be associated with each customer",
+      "concepts": ["Four Coincident Peak", "Transmission Cost Allocation", "Demand Response"],
+      "confidence": "high"
+    },
+    {
+      "text": "Residential customers in competitive areas of Texas cannot avoid 4CP costs: they pay for transmission on their energy use, whatever the hour, while crypto miners could shut off and avoid it.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0089",
+      "quote": "residential customers, we don’t have the option in competitive areas to avoid 4 CP",
+      "concepts": ["Four Coincident Peak", "Cost Shifting", "Cryptocurrency Mining Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "PUC staff propose charging large loads for transmission on their contracted peak capacity even if they cut demand at the summer peaks, which Wu says would make the demand response incentive almost evaporate.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0092",
+      "quote": "the large loads are going to be charged based off of their contracted peak capacity",
+      "concepts": ["Contract Demand", "Transmission Cost Allocation", "Demand Response", "Minimum Billing Demand"],
+      "confidence": "high"
+    },
+    {
+      "text": "Moving from four to twelve coincident peaks would apply to every ERCOT transmission customer, while the minimum transmission charge, Wu thinks, would apply only to large loads.",
+      "kind": "fact",
+      "speaker": "Tiffany Wu",
+      "at": "p0096",
+      "quote": "for the change from four CP to twelve CP, that’s going to change for everybody",
+      "concepts": ["Four Coincident Peak", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wu recalls a proposed range of 50% to 80% of contracted demand for the minimum transmission charge. At 50%, a load that used 40% at the peak still pays for 50%, and above the floor the coincident peak sets the charge, so some reason to cut demand remains.",
+      "kind": "mechanism",
+      "speaker": "Tiffany Wu",
+      "at": "p0098",
+      "quote": "if you only used forty percent of the demand during coincident peak, you would still have to be charged fifty percent",
+      "concepts": ["Minimum Billing Demand", "Four Coincident Peak", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Charging large loads both a $50,000 per MW interconnection fee and an ongoing minimum transmission charge would collect twice for what Wu thinks is the same thing, so the fee is likely not needed if the minimum charge is adopted.",
+      "kind": "opinion",
+      "speaker": "Tiffany Wu",
+      "at": "p0100",
+      "quote": "you’d be paying up front and you’d be paying after you’ve connected as well for, I think the same thing",
+      "concepts": ["Minimum Billing Demand", "Transmission Cost Allocation", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas is running its reliability standard study for the first time in 2026, and it waits for batch zero to start so that it can use that process as its load forecast. The result may lead the PUC and ERCOT to seek more market changes.",
+      "kind": "fact",
+      "speaker": "Tiffany Wu",
+      "at": "p0106",
+      "quote": "wait until batch zero process kicks off so that they can use that as the load forecast for the reliability standard",
+      "concepts": ["Reliability Standard Assessment", "Resource Adequacy", "Long-Term Load Forecast"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Large loads asking to connect to ERCOT",
+      "value": "445",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "p0013"
+    },
+    {
+      "metric": "Queued large load likely outside batch zero",
+      "value": "about 330",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Tiffany Wu",
+      "at": "p0014"
+    },
+    {
+      "metric": "Large load threshold in SB6",
+      "value": "75",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Josh Rhodes",
+      "at": "p0009"
+    },
+    {
+      "metric": "Threshold the PUC first wanted for load forecasting",
+      "value": "25",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Tiffany Wu",
+      "at": "p0010"
+    },
+    {
+      "metric": "TAC support for the alternative batch zero language",
+      "value": "30",
+      "unit": "percent of stakeholders",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Tiffany Wu",
+      "at": "p0018"
+    },
+    {
+      "metric": "Financial security to enter batch zero",
+      "value": "50,000",
+      "unit": "$/MW",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Tiffany Wu",
+      "at": "p0035"
+    },
+    {
+      "metric": "Refundable share on exit at the commitment gate, March 2026 proposal",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2026-03-12",
+      "region": "Texas",
+      "speaker": "Tiffany Wu",
+      "at": "p0041"
+    },
+    {
+      "metric": "Maximum base load in batch zero",
+      "value": "around 30",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Tiffany Wu",
+      "at": "p0059"
+    },
+    {
+      "metric": "Studied and allocated load in batch zero",
+      "value": "about 90",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "ERCOT",
+      "speaker": "Tiffany Wu",
+      "at": "p0059"
+    },
+    {
+      "metric": "Proposed minimum transmission charge, share of contracted demand",
+      "value": "50 to 80",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "Texas",
+      "speaker": "Tiffany Wu",
+      "at": "p0098"
+    },
+    {
+      "metric": "Possible length of the minimum transmission charge",
+      "value": "15",
+      "unit": "years of operation",
+      "as_of": "2026-05",
+      "region": "Texas",
+      "speaker": "Tiffany Wu",
+      "at": "p0104"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Show the offer, then ask for the commitment",
+      "explanation": "A batch process takes a deposit, studies all entrants together, tells each what it would get, and only then asks for a larger commitment. The final study covers just those who stayed, which is meant to avoid another full round of restudies.",
+      "speaker": "Tiffany Wu",
+      "at": "p0049"
+    },
+    {
+      "name": "A minimum charge trades demand response for cost recovery",
+      "explanation": "A floor at 100% of contracted demand gives no reason to cut use at the peak. Below 100% some incentive survives, so the percentage sets how much flexibility is kept and how much cost each load is sure to carry.",
+      "speaker": "Josh Rhodes",
+      "at": "p0099"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT's batch zero, through regional planning comments and board approval, will finish in September 2027, or in December 2027 if later years are studied in more detail.",
+      "speaker": "Tiffany Wu",
+      "at": "p0057",
+      "quote": "It was either gonna be September twenty twenty seven or it’s December twenty twenty seven",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "The ERCOT board will approve the batch zero revision request at its June 1, 2026 meeting.",
+      "speaker": "Tiffany Wu",
+      "at": "p0020",
+      "quote": "which I assume they will approve, the revision request",
+      "deadline": "2026-06-30"
+    },
+    {
+      "text": "ERCOT's batch one, the round after batch zero, will not start until about spring 2027.",
+      "speaker": "Tiffany Wu",
+      "at": "p0079",
+      "quote": "batch one won’t get started until I think the spring of twenty twenty seven or something like that",
+      "deadline": "2027-06-30"
+    },
+    {
+      "text": "A provisional controllable load resource with a 200 MW contract and a 100 MW allocation will pay transmission charges on the full 200 MW once the Texas rule is written.",
+      "speaker": "Tiffany Wu",
+      "at": "p0094",
+      "quote": "that rule’s not written yet, so it’s possible it may be different, but that’s how I expect it would go",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Allocating transmission cost on contracted capacity",
+      "position": "There is a trade-off: demand response exists to lower peak load so that less infrastructure is needed, and charging on contracted capacity removes most of that incentive.",
+      "against": "PUC staff's proposal to charge large loads on contracted peak capacity",
+      "speaker": "Tiffany Wu",
+      "at": "p0090"
+    },
+    {
+      "topic": "Forfeiting most of the deposit at the commitment gate",
+      "position": "Stakeholders told PUC staff that keeping only 20% of the deposit refundable is a huge risk, above all for future batches whose loads arrive with no earlier study.",
+      "against": "The March 12, 2026 PUC proposal in Project 58481",
+      "speaker": "Tiffany Wu",
+      "at": "p0041"
+    }
+  ],
+  "concepts": [
+    "Batch Study",
+    "Large Load Interconnection",
+    "Large Load",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Serial Interconnection Study",
+    "Contribution in Aid of Construction",
+    "Collateral Requirement",
+    "Four Coincident Peak",
+    "Transmission Cost Allocation",
+    "Contract Demand",
+    "Minimum Billing Demand",
+    "Demand Response",
+    "Controllable Load Resource",
+    "Provisional Controllable Load Resource",
+    "Withdrawal-Limited Private Use Network",
+    "765-Kilovolt Transmission",
+    "Regional Transmission Planning",
+    "Certificate of Public Convenience and Necessity",
+    "Cryptocurrency Mining Load",
+    "Reliability Standard Assessment",
+    "Site Control"
+  ],
+  "new_concepts": [
+    {
+      "name": "Provisional Controllable Load Resource",
+      "definition": "An ERCOT option that lets a large load draw more than its transmission allocation until its upgrades are built, on condition that it drops back to the allocation when the grid is tight.",
+      "aliases": ["PCLR", "provisional CLR"]
+    },
+    {
+      "name": "Withdrawal-Limited Private Use Network",
+      "definition": "An ERCOT option for a large load that brings its own generation, where net withdrawal from the grid is held to the allocated amount while on-site supply covers the rest.",
+      "aliases": ["WL-PUN", "bring-your-own-generation private use network"]
+    }
+  ],
+  "entities": [
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Public Utility Commission of Texas", "kind": "agency" },
+    { "name": "Batch Zero", "kind": "event" },
+    { "name": "Texas Senate Bill 6", "kind": "law" },
+    { "name": "PGRR145", "kind": "law" },
+    { "name": "Permian Basin", "kind": "market" },
+    { "name": "McAdams Energy Group", "kind": "company" },
+    { "name": "Tiffany Wu", "kind": "person" },
+    { "name": "Josh Rhodes", "kind": "person" },
+    { "name": "Pablo Vegas", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast episode with Eric Goff on ERCOT policy and the large load process",
+      "author": "Energy Capital Podcast",
+      "at": "p0005"
+    },
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast episode with Pablo Vegas",
+      "author": "Energy Capital Podcast",
+      "at": "p0032"
+    },
+    {
+      "kind": "other",
+      "title": "PUC Project 58481 proposal for publication on large load interconnection standards, filed March 12",
+      "author": "Public Utility Commission of Texas",
+      "at": "p0039"
+    },
+    {
+      "kind": "report",
+      "title": "S&P study on electrification of oil and gas in the Permian and Delaware basins",
+      "author": "S&P",
+      "at": "p0074"
+    }
+  ],
+  "open_questions": [
+    "How much of the $50,000 per MW will be refundable, and will a load that receives only part of its allocation be treated differently?",
+    "Will the minimum transmission charge land nearer 50% or 80% of contracted demand, and for how many years?",
+    "If the minimum charge is adopted, will the $50,000 per MW interconnection fee be dropped?",
+    "How many projects just under 75 MW are seeking to connect outside the batch process?",
+    "Will loads that use the provisional or private use network options be able to sell ancillary services, as the netted network idea Rhodes describes would allow?",
+    "How will ERCOT set allocations for years five and six, before the needed transmission exists?"
+  ]
+}
