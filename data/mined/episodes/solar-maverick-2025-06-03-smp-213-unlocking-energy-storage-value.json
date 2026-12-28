@@ -2,7 +2,7 @@
   "episode_id": "solar-maverick-2025-06-03-smp-213-unlocking-energy-storage-value",
   "one_liner": "Brattle's Serena Patel names two PJM market changes that would help batteries most: let them bid the opportunity cost of discharging early, and pay for ramping and uncertainty reserves instead of out-of-market fixes.",
   "summary": "In a live interview at a mid-Atlantic solar and storage conference in May 2025, Benoy Thanjan asks Serena Patel about a Brattle report on energy storage market design, written for the American Clean Power Association. Patel says the authors picked reforms that can be acted on now and give storage developers the most value for the least effort. For PJM two stand out. The first is opportunity cost bidding. A battery has limited duration, so energy sold in a low-price hour cannot be sold in a later high-price hour. That lost sale is a real cost, but PJM's market power rules, written for conventional generators, do not let batteries put it in their offers. Other grid operators have found ways to control market power and still allow it. The second is new reserve products for uncertainty and for ramps. Today operators often handle uncertainty by paying generators outside the market to stay online, which is costly and suppresses the price signals that would reward flexible resources. Patel adds a third idea that is not strictly market design: when a large plant retires and leaves a local reliability gap, PJM could run an all-source competition instead of paying the plant to stay under an expensive contract while transmission is built. She does not know how long the changes would take, but says PJM has shown interest in the reserves, has a task force on them and can copy lessons from other operators. She urges developers to join the stakeholder process.",
-  "why_it_matters": "It gives a compact explanation of why a battery's true cost in an hour is the later sale it gives up, and why offer rules built on fuel cost miss that. The report was paid for by a clean power trade association, no dollar value is given for either reform, and the market power concern behind PJM's rule is mentioned but not argued.",
+  "why_it_matters": "It gives a compact explanation of why a battery's true cost in an hour is the later sale it gives up, and why offer rules written for conventional generators miss that. The report was paid for by a clean power trade association, no dollar value is given for either reform, and the market power concern behind PJM's rule is mentioned but not argued.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -75,7 +75,7 @@
       "confidence": "high"
     },
     {
-      "text": "PJM's offer rules disadvantage storage by origin rather than intent: they were written to control the market power of traditional generators, whose costs work differently.",
+      "text": "PJM's offer rules disadvantage storage by origin rather than intent: they were written to control the market power of traditional generators.",
       "kind": "mechanism",
       "speaker": "Serena Patel",
       "at": "00:05:16",
@@ -204,7 +204,7 @@
   "mental_models": [
     {
       "name": "A battery's fuel is the sale it gives up",
-      "explanation": "A conventional plant's offer is built on fuel. A battery's real cost in any hour is the best later price it can no longer reach once it is empty, so rules that only accept physical costs misprice it.",
+      "explanation": "A battery's real cost in any hour is the later high price it can no longer reach once it is empty, so rules that do not let it bid that cost misprice it. The comparison with fuel in the name is the miner's; Patel only says the rules were built for traditional generators.",
       "speaker": "Serena Patel",
       "at": "00:05:16"
     },

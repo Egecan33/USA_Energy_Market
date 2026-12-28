@@ -1,6 +1,6 @@
 {
   "episode_id": "solar-maverick-2026-06-04-smp-285-how-battery-storage-is",
-  "one_liner": "Convergent's CFO says customer-sited batteries can earn mid-teens project returns against 7% to 9% at utility scale, but only if overhead per project is kept low and many small projects are financed as one portfolio.",
+  "one_liner": "Convergent's CFO says customer-sited batteries can earn mid-teens project returns against 7% to 9% at utility scale; the hard part is keeping overhead low and financing many small projects as one portfolio.",
   "summary": "Russell Laplante, chief financial officer of Convergent Energy and Power, explains how a distributed battery company makes and finances its money. He moved from utility-scale wind and solar because project returns there are competed down to about 7% to 9%, while distributed projects can reach the mid-teens. The catch is overhead: small projects generate little value each, so success depends on net present value per dollar of overhead. Convergent, by his account, has deployed over $1 billion and has 800 MW operating, in construction or in development. It earns money in two main ways. Utilities pay a toll for batteries that they dispatch, often to defer grid upgrades. Commercial and industrial customers share the savings when a battery cuts their measured peak, which lowers capacity and transmission charges for the following year. The toll is steady; shared savings are closer to merchant, because they depend on predicting peaks and on where those charges go. The financing tools match utility scale (tax equity, partnership flips, back leverage and mini-perms), but no single small project could bear the transaction costs, so everything is pooled. He then turns to demand. Data centers care more about getting connected quickly than about power price, and a battery can help one work within the share of its load the grid can serve at first. On policy, storage kept its investment tax credit for about a decade, which he thinks spares it the repricing ahead for wind and solar. Current projects were safe harbored in 2025; he expects the first financings under the new foreign entity rules to be messy but workable.",
   "why_it_matters": "It gives a finance chief's view of why customer-sited storage is hard to scale even when project returns look high, and which revenue counts as contracted. The return, savings and pipeline figures come from the company itself and were not tested by the host. He also does not say how often a peak forecast misses, although his shared-savings model depends on it.",
   "signal": 3,
@@ -183,8 +183,8 @@
       "text": "Lenders size debt on a storage portfolio with separate debt service coverage ratios, one for contracted cash flow and a stricter one for merchant-like revenue, so the portfolio must hold enough contracted revenue to support the loan.",
       "kind": "mechanism",
       "speaker": "Russell Laplante",
-      "at": "00:25:21",
-      "quote": "they're generally sized based on debt service coverage ratio",
+      "at": "00:26:31",
+      "quote": "there'll be one DSCR for for contracted cash flow",
       "concepts": [
         "Debt Service Coverage Ratio",
         "Merchant Exposure Cap"
@@ -378,7 +378,7 @@
       "at": "00:30:08"
     },
     {
-      "metric": "Growth in electricity demand over the next 25 years in the higher forecasts he has seen",
+      "metric": "Growth in electricity demand over the next 25 years in a couple of the forecasts he cites",
       "value": "50",
       "unit": "percent",
       "as_of": "2026",
@@ -399,7 +399,7 @@
   "mental_models": [
     {
       "name": "Value per unit of overhead",
-      "explanation": "Judge a distributed energy business by the net present value it creates for each dollar of people and administration, not by project returns alone. High returns on tiny projects can still lose money for the company.",
+      "explanation": "Judge a distributed energy business by the net present value it creates for each dollar of people and administration, not by project returns alone. By inference, high returns on tiny projects can still leave the company short.",
       "speaker": "Russell Laplante",
       "at": "00:14:08"
     },
@@ -411,7 +411,7 @@
     },
     {
       "name": "Assembly line versus one-off",
-      "explanation": "Large projects can absorb custom work because each one carries the cost. Small projects need standard designs, contracts and tracking, so that the effort of the tenth is far below that of the first.",
+      "explanation": "Large projects can absorb custom work because each one carries the cost. Small projects need a repeatable program, and software that shares each project's stage, budget and schedule, so that each one uses little people time.",
       "speaker": "Russell Laplante",
       "at": "00:45:31"
     }

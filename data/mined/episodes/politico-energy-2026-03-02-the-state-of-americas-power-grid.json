@@ -1,7 +1,7 @@
 {
   "episode_id": "politico-energy-2026-03-02-the-state-of-americas-power-grid",
   "one_liner": "EEI chief Drew Maloney argues that rising power bills are a state-by-state problem centered on PJM, and that regulated utilities can serve data centers under large load agreements that protect other customers.",
-  "summary": "Zack Colman presses Drew Maloney, who heads the Edison Electric Institute, the trade group for investor-owned utilities, on bills, data centers and federal policy. Maloney's main argument is that there is no single national price problem. He cites a study EEI did with Charles River Associates: 68% of states kept power prices below inflation, and data centers have not raised costs outside the mid-Atlantic. Where prices rose, he gives local causes: wildfires and net metering in California, too little gas pipeline capacity in the Northeast, and a shortage of new generation in PJM, where utilities own only wires. Colman objects that PJM is the country's most populated grid region. On data centers, Maloney points to large load agreements, passed in 19 states and pending in nine, that are meant to keep costs and stranded assets away from other customers. He reads the White House ratepayer pledge broadly: bringing your own power can mean buying it as well as building it, and most data centers want the reliability of the grid. Colman counters with 56 GW of planned off-grid data centers; Maloney replies that utilities have already connected 31 GW. He is not worried about federal overreach, expects states to keep regulating retail service and expects FERC to concentrate on fixing PJM, and he backs keeping existing coal plants open longer because of load growth. Asked if tech companies are killing the utility model, he says this will be remembered as a building period for regulated utilities. He does not say directly whether the president addressed the pain of higher bills, or why utilities did not sign the pledge.",
+  "summary": "Zack Colman presses Drew Maloney, who heads the Edison Electric Institute, the trade group for investor-owned utilities, on bills, data centers and federal policy. Maloney's main argument is that there is no single national price problem. He cites a study EEI did with Charles River Associates: 68% of states kept power prices below inflation, and data centers have not raised costs outside the mid-Atlantic. Where prices rose, he gives local causes: wildfires and net metering in California, too little gas pipeline capacity in the Northeast, and a shortage of new generation in PJM, where utilities own only wires. Colman objects that PJM is the country's most populated grid region. On data centers, Maloney points to large load agreements, passed in 19 states and pending in nine, that are meant to keep costs and stranded assets away from other customers. He reads the White House ratepayer pledge broadly: bringing your own power can mean buying it as well as building it, and most data centers want the reliability of the grid. Colman counters with 56 GW of planned off-grid data centers; Maloney replies that utilities have already connected 31 GW. He is not too worried about federal overreach, expects states to keep regulating retail service and expects FERC to concentrate on fixing PJM, and he backs keeping existing coal plants open longer because of load growth. Asked if tech companies are killing the utility model, he says this will be remembered as a building period for regulated utilities. He does not say directly whether the president addressed the pain of higher bills, or why utilities did not sign the pledge.",
   "why_it_matters": "This is the utility lobby's position in early 2026 in its own words, and it shows which arguments its members will take to state commissions: averages by state, local causes and data center savings claims. The study, the savings figures and the request to build generation in PJM all come from parties with a stake in the outcome.",
   "signal": 3,
   "pillars": [
@@ -109,7 +109,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Data centers have not raised power costs in most places where they have been built, according to EEI's Charles River study, apart from the generation-constrained mid-Atlantic; Colman notes that this is the country's most populated grid region.",
+      "text": "Data centers have not driven power costs in many of the places where they are being built, according to EEI's Charles River study, apart from the generation-constrained mid-Atlantic; Colman notes that this is the country's most populated grid region.",
       "kind": "fact",
       "speaker": "Drew Maloney",
       "at": "00:12:51",
@@ -215,7 +215,7 @@
       "confidence": "medium"
     },
     {
-      "text": "EEI is not worried about FERC's large load rulemaking taking over state authority: Maloney expects retail service to stay under state regulation and FERC to focus on fixing PJM.",
+      "text": "EEI is not too worried about FERC's large load rulemaking taking over state authority: Maloney expects retail service to stay under state regulation and FERC to focus on fixing PJM.",
       "kind": "forecast",
       "speaker": "Drew Maloney",
       "at": "00:20:19",
@@ -366,7 +366,7 @@
   "mental_models": [
     {
       "name": "There is no national power price",
-      "explanation": "Split a national rate trend by region and look for the local cost driver, such as wildfire, pipelines or generation shortage, before choosing a remedy. The limit of the method is that a count of states ignores how many people live in each.",
+      "explanation": "Split a national rate trend by region and look for the local cost driver, such as wildfire, pipelines or generation shortage, before choosing a remedy. Host Zack Colman, not Maloney, points to the limit: the exception, the mid-Atlantic, is the most populated grid region.",
       "speaker": "Drew Maloney",
       "at": "00:03:18"
     }
@@ -397,7 +397,7 @@
   "disagreements": [
     {
       "topic": "Whether data centers will leave the grid",
-      "position": "Data center companies want grid reliability and fuel diversity, so off-grid plants will be a minority.",
+      "position": "Data center companies want grid reliability and fuel diversity, so while some will probably build their own plants, they will still want a grid connection.",
       "against": "Zack Colman's reading of the 56 GW off-grid pipeline and the White House pledge as a threat to utilities",
       "speaker": "Drew Maloney",
       "at": "00:16:02"
@@ -415,6 +415,13 @@
       "against": "President Trump's description of the grid as old and unable to handle new demand",
       "speaker": "Drew Maloney",
       "at": "00:05:23"
+    },
+    {
+      "topic": "What drives electricity bills up",
+      "position": "It depends on the state; in the mid-Atlantic the driver is scarce generation, not the wires.",
+      "against": "Zack Colman's suggestion that maintaining transmission and distribution, the poles and wires, is what raises costs for many people",
+      "speaker": "Drew Maloney",
+      "at": "00:07:32"
     }
   ],
   "concepts": [

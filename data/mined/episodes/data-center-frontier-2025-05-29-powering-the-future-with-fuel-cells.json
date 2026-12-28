@@ -1,7 +1,7 @@
 {
   "episode_id": "data-center-frontier-2025-05-29-powering-the-future-with-fuel-cells",
   "one_liner": "Bloom Energy's Bala Naidu pitches gas-fed solid oxide fuel cells for data centers: power in two to six months, about 30% less gas than engines or turbines and under 10 cents, by the company's own figures.",
-  "summary": "Bala Naidu, vice president at fuel cell maker Bloom Energy, makes the company's case for on-site power at data centers. Buyers, he says, look at power density, air emissions, noise, power quality and cost. Solid oxide fuel cells run on natural gas and can also use hydrogen or biogas. On density, he claims 50 to 100 MW per acre. On fuel, he claims about 60% electrical efficiency when new, against the low 40s for engines and turbines, which means about 30% less gas and carbon dioxide for the same power. On speed, he says a data hall can have power in two to six months, while turbine buyers wait a couple of years or more, and that Bloom's supply chain avoids precious metals. Modules start at 325 kW, so capacity can grow with the load, and systems can run islanded until a grid connection arrives. Bloom has close to 1.4 GW deployed worldwide, near 300 MW of it in data centers, and is raising production from about 1 GW a year to 2 to 3 GW. He puts cost at under 10 cents, depending on the gas price. The limits he mentions are practical: some sites need a last mile of gas pipeline, and customers often do not know how their load will ramp, so Bloom sizes about 10% extra. The host asks about capital, operating and maintenance costs, but gets no figures for them. The episode is a vendor interview without challenge.",
+  "summary": "Bala Naidu, vice president at fuel cell maker Bloom Energy, makes the company's case for on-site power at data centers. Buyers, he says, look at power density, air emissions, noise, power quality and cost. Solid oxide fuel cells run on natural gas and can also use hydrogen or biogas. On density, he claims 50 to 100 MW per acre. On fuel, he claims about 60% electrical efficiency when new, against the low 40s for engines and turbines, which means about 30% less gas and carbon dioxide for the same power. On speed, he says a data hall can have power in two to six months, while turbine buyers wait a couple of years or more, and that Bloom's supply chain avoids precious metals. Modules start at 325 kW, so capacity can grow with the load, and systems can run islanded until a grid connection arrives. Bloom has close to 1.4 GW deployed worldwide, near 300 MW of it in data centers, and is raising production from about 1 GW a year to 2 to 3 GW. He puts cost at under 10 cents, depending on the gas price. The limits he mentions are practical: some sites need a last mile of gas pipeline, and customers often do not know how their load will ramp. Bloom usually installs about 10% extra to cover added demand and forced outages. The host asks about capital, operating and maintenance costs, but gets no figures for them. The episode is a vendor interview without challenge.",
   "why_it_matters": "It is a compact record of what Bloom was promising data center customers in May 2025, with numbers that can be checked against filings and project results. Speed is the main argument: a costlier or less familiar source can win if the alternatives take years. Naidu works for the manufacturer, so every performance and cost figure here is a sales claim until confirmed elsewhere.",
   "signal": 2,
   "pillars": [
@@ -45,7 +45,7 @@
     {
       "at": "00:12:06",
       "title": "Scale and lessons learned",
-      "summary": "Factory capacity is growing, and uncertain load profiles lead to extra modules and load following."
+      "summary": "Factory capacity is growing, and uncertain load profiles call for load following, and about 10% spare capacity covers extra demand and outages."
     }
   ],
   "claims": [
@@ -142,7 +142,7 @@
       "confidence": "high"
     },
     {
-      "text": "Early data center load is hard to predict: at some islanded sites the planned load does not materialize, so Bloom relies on units that follow load between 30% and 100% and usually installs about 10% more capacity than requested.",
+      "text": "Early data center load is hard to predict: at some islanded sites the planned load does not materialize, so Bloom relies on units that follow load between 30% and 100%. Separately, it usually installs about 10% more capacity than requested to cover extra demand and forced outages.",
       "kind": "fact",
       "speaker": "Bala Naidu",
       "at": "00:14:20",

@@ -2,7 +2,7 @@
   "episode_id": "oil-markets-2023-04-05-opec-oil-production-cuts-shake-oil",
   "one_liner": "Platts editors explain why the surprise OPEC+ cuts of April 2023, announced at 1.66 million b/d, were expected to remove only 800,000 to 1 million b/d, and why most of the squeeze falls on sour crude.",
   "summary": "Joel Hanley and three Platts colleagues discuss the voluntary cuts that OPEC+ members announced on April 2, 2023. Rosemary Griffin explains the structure. Russia had already cut 500,000 barrels a day in March after the EU embargo and the G7 price cap. Now it extended that cut to the end of 2023 and nine other members joined, for 1.66 million barrels a day in total, on top of earlier group quotas. The group speaks of market stability, but the Kremlin spoke openly about keeping prices at a certain level, and Russia's budget leans more on oil and gas than before the war. Dated Brent rose more than six dollars in a day, according to Sam Angell, and physical premiums and derivatives rose too. Luke Stuart says about 90 percent of the cuts affect sour grades, so Asian refiners who depend on Middle Eastern and Russian crude face the most competition, especially in the second half of the year when Chinese demand is expected to recover. In Europe refiners had already lost Russian Urals and were blending substitutes. A court ruling that stopped Kurdish exports through Turkey took away about 450,000 more barrels of sour crude, though flows were reported to be resuming. Griffin then gives the caution behind the headline. OPEC+ was already producing almost two million barrels a day below its caps, so analysts expected the new cuts to remove only 800,000 to one million barrels a day in practice. She adds that more countries could join, and that disruptions in Kazakhstan, Iraq and Russia are a further risk to supply.",
-  "why_it_matters": "It shows how to read an OPEC+ announcement: subtract the output the group was already failing to produce, then ask which grade of crude is lost. The answer here, mostly sour barrels, explains why Asian and Mediterranean refiners feel a cut more than the headline price suggests. The speakers work for the agency that publishes several of the price assessments they quote.",
+  "why_it_matters": "It shows how to read an OPEC+ announcement: check how far the group already produces below its caps, then ask which grade of crude is lost. The answer here, mostly sour barrels, is why Asian refiners were expected to face the most competition and why European sour supply, already tight, was a worry. The speakers work for the agency that publishes several of the price assessments they quote.",
   "signal": 3,
   "pillars": [
     "oil-refined-products",
@@ -379,12 +379,21 @@
       "region": "Europe",
       "speaker": "Joel Hanley",
       "at": "00:11:09"
+    },
+    {
+      "metric": "Share of the announced cuts from Saudi Arabia and Russia together",
+      "value": "around 1",
+      "unit": "million b/d",
+      "as_of": "2023-04-02",
+      "region": "OPEC+",
+      "speaker": "Joel Hanley",
+      "at": "00:00:00"
     }
   ],
   "mental_models": [
     {
       "name": "Announced cut against real cut",
-      "explanation": "A quota cut removes oil only if the country was producing at its quota. Take the announced figure, subtract the output already missing, and use the rest to judge the effect on supply.",
+      "explanation": "A quota cut removes oil only if the country was producing at its quota. Set the announced figure beside the output already missing before judging the effect on supply. Griffin gives both figures but no formula; the rule is inferred from them.",
       "speaker": "Rosemary Griffin",
       "at": "00:13:23"
     },

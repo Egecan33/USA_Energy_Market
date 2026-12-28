@@ -320,7 +320,7 @@
       "confidence": "low"
     },
     {
-      "text": "One kilogram of HALU at up to 20% needs around 40 to 45 kilograms of natural uranium, passing through about 4.5 kilograms of LEU. Seely also says 4.5 kilograms of natural uranium make one kilogram of LEU, which does not fit that chain, so treat the LEU feed figure as a slip.",
+      "text": "One kilogram of HALU at up to 20% needs around 40 to 45 kilograms of natural uranium, passing through about 4.5 kilograms of LEU. Seely also says 4.5 kilograms of natural uranium make one kilogram of LEU, which does not fit that chain, so check both feed figures before using them.",
       "kind": "number",
       "speaker": "Michael Seely",
       "at": "00:58:26",
@@ -330,7 +330,7 @@
         "Uranium Enrichment",
         "Separative Work Unit"
       ],
-      "confidence": "medium"
+      "confidence": "low"
     },
     {
       "text": "Most of the enrichment work for HALU is spent getting from natural uranium to about 5%. Seely puts that step at about 36 SWU and the step to 20% at about six more, and cites Centrus for a ratio of about six LEU cascades feeding each HALU cascade.",
@@ -393,6 +393,18 @@
         "Nuclear Fuel Fabrication"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Keefer understands the real risk at enrichment sites to be hydrofluoric acid more than criticality. Seely says that in conversion and deconversion the reaction with water gives off heat but is slow and controllable, that leaks must not happen, and that visitors are normally kept out of those areas.",
+      "kind": "opinion",
+      "speaker": "Michael Seely",
+      "at": "01:12:05",
+      "quote": "it's manageable, but it does have to be carefully controlled",
+      "concepts": [
+        "Uranium Hexafluoride",
+        "Deconversion"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -652,6 +664,7 @@
     "Who will place the first multi-year HALU order large enough for an enricher to build on without a Department of Energy guarantee?",
     "How much would LEU Plus have to save on outages and replacement power to cover a fuel premium of 1.5 to 2.5 times?",
     "Which facilities will be licensed to fabricate fuel above 5% at commercial scale, and what will the smaller batches cost?",
-    "The show notes say HALU takes six times the separative work of conventional fuel, while Seely describes six more SWU and a six-to-one cascade ratio. Which figure is right for a kilogram of product?"
+    "The show notes say HALU takes six times the separative work of conventional fuel, while Seely describes six more SWU and a six-to-one cascade ratio. Which figure is right for a kilogram of product?",
+    "How much natural uranium does one kilogram of LEU take? Seely says about 4.5 kilograms, but his HALU chain of 40 to 45 kilograms of natural uranium for about 4.5 kilograms of LEU implies about ten."
   ]
 }

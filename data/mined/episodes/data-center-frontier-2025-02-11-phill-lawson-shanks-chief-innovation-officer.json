@@ -2,7 +2,7 @@
   "episode_id": "data-center-frontier-2025-02-11-phill-lawson-shanks-chief-innovation-officer",
   "one_liner": "Aligned's Phill Lawson-Shanks calls small reactors inevitable for data centers, sees transmission as a bigger obstacle than generation, and predicts gas engines will fill the gap and later replace diesel backup.",
   "summary": "This friendly trade interview, apparently recorded in December 2024, features the chief innovation officer of Aligned Data Centers, which leases large sites to cloud companies. Phill Lawson-Shanks first describes how demand changed. Hyperscalers used to buy in cycles of about 18 months; the pandemic and then ChatGPT turned that into a race. Training large language models could be done wherever power was available. He expects AI agents to need three things at once: dense computing, low delay and utility-scale power, because they must sit near the cloud data they draw on. Existing city data centers would suit this, but they are full and often not designed for such density. He says liquid cooling handles about 70% to 80% of the heat, so air systems remain necessary, and a hall now built for 6 MW might hold 12 or 24 MW in the same space. On power, he calls nuclear for data centers inevitable, praising Oklo's design a day after its announcement of up to 12 GW with Switch, though he puts it a few years away with licensing still ahead. His sharper point is that generation is less of a problem than transmission, which he says typically takes 12 years to build, so a new source close to the site is attractive. Until reactors arrive, he expects gas reciprocating engines to run sites and later to replace diesel backup. He describes hydrogen as a way to move energy, not a source. The rest covers tracking embodied carbon, where he says North America lags, and growth in Latin America, where Aligned's waterless cooling suits dry Santiago.",
-  "why_it_matters": "It records what a large data center landlord was telling the trade press at the end of 2024: transmission time, not generation, drives interest in power next to the site. The sequence he predicts, gas engines first, reactors later, engines kept as backup, can be checked against what the industry builds. He sells data center space and gives no costs, so the nuclear claims are enthusiasm, not analysis.",
+  "why_it_matters": "It records what a large data center landlord was telling the trade press at the end of 2024: transmission time, not generation, drives interest in power next to the site. The sequence he predicts, gas engines first, reactors later, engines kept as backup, can be checked against what the industry builds. He sells data center space, was joining the editorial advisory board of the show's own 2025 Trends Summit and gives no costs, so the nuclear claims are enthusiasm, not analysis.",
   "signal": 2,
   "pillars": [
     "demand-load-growth",
@@ -67,7 +67,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Data center operators are drawn to power sources next to their sites because a nearby generator avoids the long wait for transmission.",
+      "text": "Phill Lawson-Shanks of Aligned Data Centers is drawn to new power sources next to a site because transmission typically takes about 12 years to build.",
       "kind": "mechanism",
       "speaker": "Phill Lawson-Shanks",
       "at": "00:21:20",
@@ -79,7 +79,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Small reactors for data centers are inevitable, in the view of Aligned's innovation chief, but still a few years away because designs need Nuclear Regulatory Commission approval and each site needs 12 to 18 months of certification.",
+      "text": "Small reactors for data centers are inevitable, in the view of Aligned's innovation chief, but still a few years away because designs need Nuclear Regulatory Commission approval and certifying the land can take another 12 to 18 months.",
       "kind": "forecast",
       "speaker": "Phill Lawson-Shanks",
       "at": "00:20:18",

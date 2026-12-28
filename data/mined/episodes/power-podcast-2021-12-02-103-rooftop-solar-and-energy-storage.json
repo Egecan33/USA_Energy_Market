@@ -237,6 +237,17 @@
         "Behind-the-Meter Storage"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Waller says Nevada and Arizona ended net metering and then reversed after opposition, and that Duke Energy, in his home state, just extended it because it sees savings, while Michigan, Georgia and Tennessee do not have it.",
+      "kind": "fact",
+      "speaker": "Jayson Waller",
+      "at": "00:20:16",
+      "quote": "you saw Arizona flip the switch, say we're not gonna do net metering, and then they turn around and flipped it back",
+      "concepts": [
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -333,8 +344,8 @@
   ],
   "mental_models": [
     {
-      "name": "Price of power times output, not sunshine",
-      "explanation": "Rank a rooftop solar market by local retail price multiplied by expected output. A cloudy state with expensive power can beat a sunny one with cheap power.",
+      "name": "Price of power before sunshine",
+      "explanation": "Rank a rooftop solar market by weighing the local retail price against expected output, not by sunshine alone. A cloudy state with expensive power can beat a sunny one with cheap power.",
       "speaker": "Jayson Waller",
       "at": "00:08:37"
     },

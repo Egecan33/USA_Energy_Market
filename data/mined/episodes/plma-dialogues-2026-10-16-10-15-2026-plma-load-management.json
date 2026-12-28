@@ -1,7 +1,7 @@
 {
   "episode_id": "plma-dialogues-2026-10-16-10-15-2026-plma-load-management",
   "one_liner": "Two load management specialists set virtual power plants against hourly prices and mostly agree: control suits homes and feeder emergencies, prices suit large customers who already manage their energy, and each should borrow from the other.",
-  "summary": "This is a short follow-up to two debates held by PLMA, a load management industry group. Eric Van Orden moderates; he and John Powers are PLMA board members, and Ari Cornelis of Cadmus is a member. Virtual power plants here mean utility control of customer devices, and dynamic rates mean prices such as day-ahead hourly ones. Powers says hourly pricing gets too little attention. Customers already know surge and happy hour prices, and with enough automation hourly rates let them save in ways that control programs cannot. Cornelis wants the gap narrowed: control programs should be open to any device and recruit capacity at a stated price, while rates should reflect local distribution limits as well as wholesale prices. Both hold that grid benefits depend on what customers get, since unhappy customers leave. Powers thinks a price signal is more likely to persist in a system emergency, but grants that prices do not work well down at feeder level, where switching devices off directly beats losing the feeder. Cornelis raises Griddy, the Texas retailer whose customers faced prices near $10 per kWh in February 2021 and which went bankrupt. Powers replies that tariffs can be revenue neutral with capped prices, and that either approach can be designed badly. They end in agreement that homes and small businesses mostly fit control programs and large customers fit prices, with exceptions. No measured results are cited.",
+  "summary": "This is a short follow-up to two debates held by PLMA, a load management industry group. Eric Van Orden moderates; he and John Powers are PLMA board members, and Ari Cornelis of Cadmus is a member. Virtual power plants here mean utility control of customer devices, and dynamic rates mean prices such as day-ahead hourly ones. Powers says hourly pricing gets too little attention. Customers already know surge and happy hour prices, and with enough automation hourly rates let them save in ways that control programs cannot. Cornelis wants the gap narrowed: control programs should be open to any device and recruit capacity at a stated price, while rates should reflect local distribution limits as well as wholesale prices. Both hold that grid benefits depend on what customers get, since unhappy customers leave. Powers thinks a price signal is more likely to persist in a system emergency, but grants that prices do not work well down at feeder level, where switching devices off directly beats losing the feeder, and that direct control is probably better in some system emergencies too. Cornelis raises Griddy, the Texas retailer whose customers faced prices near $10 per kWh in February 2021 and which went bankrupt. Powers replies that tariffs can be revenue neutral with capped prices, and that either approach can be designed badly. They end in agreement that homes and small businesses mostly fit control programs and large customers fit prices, with exceptions. No measured results are cited.",
   "why_it_matters": "It offers a simple sorting rule for flexible load programs: who controls the equipment well enough to act on a price, and at what level of the grid the problem sits. That helps a utility or regulator decide where to spend on dispatch platforms and where to change rates. The episode has no data on load response, so it frames the question rather than settling it.",
   "signal": 3,
   "pillars": [
@@ -135,7 +135,7 @@
       "confidence": "low"
     },
     {
-      "text": "Prices are a poor tool at feeder level in an emergency, Powers concedes; turning equipment off directly, even if customers dislike it, is better than losing the whole feeder.",
+      "text": "Prices are a poor tool at feeder level in an emergency, Powers concedes; turning equipment off directly, even if customers dislike it, is better than losing the whole feeder. He adds that direct control is probably better in some kinds of system emergency as well.",
       "kind": "opinion",
       "speaker": "John Powers",
       "at": "00:08:01",
@@ -244,8 +244,8 @@
   "disagreements": [
     {
       "topic": "Whether hourly prices suit residential customers",
-      "position": "Customers already understand varying prices and gain from hourly rates once automation is in place.",
-      "against": "Cornelis's view that many homes would struggle if put on a day-ahead dynamic rate by default",
+      "position": "Customers already understand varying prices and gain from hourly rates once automation is in place. He later agrees that most homes today, probably the great majority, fit outside control better.",
+      "against": "Cornelis's view that it is hard to expect all homes to manage a day-ahead dynamic rate if put on it by default",
       "speaker": "John Powers",
       "at": "00:04:52"
     },

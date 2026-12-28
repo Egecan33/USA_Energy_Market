@@ -2,7 +2,7 @@
   "episode_id": "build-repeat-2026-10-07-live-from-climate-week-how-redwood",
   "one_liner": "Claire McConnell of Redwood Materials says used electric vehicle packs, sold with a capacity guarantee, can power AI data centers with solar off-grid or help them connect sooner, and points to a 63 MWh site in Nevada.",
   "summary": "Claire McConnell runs energy storage business development at Redwood Materials, and host James McWalter's company Paces works with Redwood, so this live recording is a friendly vendor interview. She says the storage business began when electric vehicle packs came back with useful life left just as AI data centers hit limits on grid access. Redwood recycles about 20 GWh of battery material a year and projects that repurposed packs could serve up to half of the North American storage market by 2030. She frames delay as lost revenue: $25 to $40 million a month for a 100 MW data center. Storage helps in two ways, by qualifying a load for faster interconnection when it brings its own capacity, as in SPP, or by running it off-grid with solar. Cheaper batteries make eight-hour and 24-hour uses pay. The example is a 63 MWh second-life battery with solar that has powered Crusoe's modular data centers in Nevada for about a year at over 99.2% availability, and, she says, at lower cost than the grid. Redwood guarantees state of health and swaps packs, so it carries the degradation risk. Going off-grid shifts the risk to permitting and equipment, but those can run in parallel. She expects renewables plus storage to become the standard fast path, with gas as backup. In audience questions she says the core technology is a manager that lets packs of different makes work as one system. Land needs and local opposition come up, but no independent cost data does.",
-  "why_it_matters": "It puts a number on the cost of waiting for the grid and gives an operating example of second-life batteries serving a data center, which is rarer than announcements. The figures on lost revenue, availability, cost and 2030 market share all come from the seller. The capacity guarantee is the detail to check, because it decides who pays if used packs age faster than expected.",
+  "why_it_matters": "It puts a number on the cost of waiting for the grid and gives an operating example of second-life batteries serving a data center. The figures on lost revenue, availability, cost and 2030 market share all come from the seller. The capacity guarantee is the detail to check, because it decides who pays if used packs age faster than expected.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -133,7 +133,7 @@
       "confidence": "medium"
     },
     {
-      "text": "A 63 MWh battery made only of repurposed electric vehicle packs, paired with solar, has powered Crusoe's modular AI data centers at Redwood's Nevada campus for about a year at over 99.2% availability, Redwood reports.",
+      "text": "A 63 MWh battery made only of repurposed electric vehicle packs, paired with solar, has powered Crusoe's modular AI data centers at Redwood's Nevada campus for about a year at over 99.2% availability, Redwood reports. It calls the site the largest second-life installation in the world and says Crusoe has greatly expanded the partnership.",
       "kind": "number",
       "speaker": "Claire McConnell",
       "at": "00:07:51",
@@ -158,7 +158,7 @@
       "confidence": "high"
     },
     {
-      "text": "Going off-grid replaces interconnection risk with permitting and equipment supply risk, which McConnell considers easier because those steps can run in parallel and do not depend on a single queue.",
+      "text": "Going off-grid replaces interconnection risk with permitting and equipment supply risk, which McConnell sees as having some benefits, because those steps can hopefully run in parallel and permitting does not depend on a single queue.",
       "kind": "opinion",
       "speaker": "Claire McConnell",
       "at": "00:12:09",
@@ -296,7 +296,7 @@
       "at": "00:07:51"
     },
     {
-      "metric": "Cost of piping water to a New Mexico data center project",
+      "metric": "Cost of getting water into a closed-loop New Mexico project, which the host equates to 20 days of revenue",
       "value": "20 to 30",
       "unit": "$ million",
       "as_of": "2026",
@@ -308,13 +308,13 @@
   "mental_models": [
     {
       "name": "Price delay in lost revenue",
-      "explanation": "Turn months of waiting into forgone revenue and compare that with the cost of any shortcut. McWalter's example is trucking in water once instead of paying $20 to $30 million for a pipe, because the pipe's cost equals weeks of revenue.",
+      "explanation": "Turn months of waiting into forgone revenue and compare that with the cost of any shortcut. McWalter's example is a closed-loop site in New Mexico: spending $20 to $30 million to get the water in equals only about 20 days of deferred revenue, so it can simply be trucked in.",
       "speaker": "Claire McConnell and James McWalter",
       "at": "00:06:46"
     },
     {
       "name": "Trade one serial queue for parallel tasks",
-      "explanation": "An interconnection queue is a single line nobody can speed up. Permits and equipment are also risks, but they can be worked on at the same time, so a plan with more tasks can still finish sooner.",
+      "explanation": "An interconnection queue is a single process that a project has to wait for. Permits and equipment are also risks, but they can be worked on at the same time, so a plan with more tasks can still finish sooner.",
       "speaker": "Claire McConnell",
       "at": "00:12:09"
     }

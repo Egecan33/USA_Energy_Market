@@ -76,7 +76,7 @@
   ],
   "claims": [
     {
-      "text": "Before the IRA, a US battery had no investment tax credit of its own and had to show that it charged from a renewable source at least 75% of the time, which is the main reason storage was paired with solar.",
+      "text": "Before the IRA, a US battery had no investment tax credit of its own and had to show that it charged from a renewable source at least 75% of the time, which is the main reason storage was paired with solar. She adds that solar with storage still makes sense and is a large part of the projects her team looks at.",
       "kind": "mechanism",
       "speaker": "Swetha Sundaram",
       "at": "00:29:10",
@@ -103,7 +103,7 @@
       "confidence": "high"
     },
     {
-      "text": "By mid-2024 about half of the projects that RWE's storage engineering team was looking at were standalone batteries, as host Nico Johnson repeats from what Sundaram told him before the recording.",
+      "text": "By mid-2024 about half of the projects that RWE's engineering teams were looking at were standalone batteries, as host Nico Johnson repeats from what Sundaram told him before the recording.",
       "kind": "number",
       "speaker": "Nico Johnson",
       "at": "00:28:09",
@@ -175,7 +175,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Lebowitz said in August 2024 that lithium-ion had overtaken pumped storage within the past few months. He gave neither the region nor whether he meant power or energy.",
+      "text": "In an episode published in August 2024 Lebowitz said lithium-ion had overtaken pumped storage within the past few months. He spoke of \"a megawatt or a megawatt-hour basis\" without saying which one he meant, and gave no region.",
       "kind": "fact",
       "speaker": "Drew Lebowitz",
       "at": "00:26:03",
@@ -224,13 +224,25 @@
       "confidence": "medium"
     },
     {
-      "text": "Off-grid does not mean small: some mines pair about 50 MW of solar with a 30 MW battery and run without a grid connection.",
+      "text": "Off-grid does not mean small: Lebowitz gives the example of a mining application that couples 50 MW of solar with a 30 MW battery.",
       "kind": "number",
       "speaker": "Drew Lebowitz",
       "at": "00:37:40",
       "quote": "there's a 50 megawatt PV coupled with a 30 megawatt battery",
       "concepts": [
         "Hybrid Power Plant",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tax credits are a big driver of US storage projects but not a condition for growth: Lebowitz says Australia, Chile, South Korea and China have no tax credit system like the US one and are still building massive projects.",
+      "kind": "opinion",
+      "speaker": "Drew Lebowitz",
+      "at": "00:40:10",
+      "quote": "they don't have a tax credit system the way we do in the US, but they're still building massive projects",
+      "concepts": [
+        "Investment Tax Credit",
         "Battery Energy Storage System"
       ],
       "confidence": "medium"
@@ -360,11 +372,11 @@
       "at": "00:29:10"
     },
     {
-      "metric": "Share of projects under review by RWE storage engineers that are standalone",
+      "metric": "Share of projects under review by RWE engineering teams that are standalone",
       "value": "fully half",
       "unit": null,
       "as_of": "2024",
-      "region": "United States",
+      "region": null,
       "speaker": "Nico Johnson",
       "at": "00:28:09"
     },
@@ -471,7 +483,7 @@
   "mental_models": [
     {
       "name": "A battery sells choices, not energy",
-      "explanation": "Wind and solar earn by producing. A battery loses energy and earns by choosing which service to provide at each moment, so the control and data layer decides much of its value.",
+      "explanation": "Wind and solar earn by producing. A battery loses energy and earns by choosing which service to provide at each moment, so controls and data processing are a huge part of a battery project.",
       "speaker": "Drew Lebowitz",
       "at": "00:22:56"
     },

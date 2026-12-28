@@ -1,8 +1,8 @@
 {
   "episode_id": "ogj-reenterprised-2026-03-03-then-now-structural-shifts-in-oil",
   "one_liner": "US crude imports fell only from 7.2 to 6.6 million barrels a day between 1995 and 2024, but their purpose changed: refineries built for heavy crude now import by quality, mostly from Canada, while light shale oil is exported.",
-  "summary": "This short scripted episode, narrated by Laura Bell-Hammer of Oil & Gas Journal, compares US crude imports in 1995 and today, mostly with Energy Information Administration data. In 1995 imports averaged 7.2 million barrels a day and filled a gap left by falling domestic output. They were split almost evenly between OPEC and other suppliers. Saudi Arabia and Mexico each sent about 1.3 million barrels a day, Venezuela 1.2 million and Canada about 1 million. Gulf Coast refiners invested in cokers and other units suited to heavy, sour crude, some of them set up specifically for Venezuelan barrels, and that spending locked in the trade. Then shale production raised US output above 13 million barrels a day by 2024 and the country became a net exporter of petroleum. Imports did not disappear, because refineries still need heavier grades than shale provides, so the country buys heavy crude and sells light crude and products. The suppliers did change. Canada now provides more than 62% of imports, about 4.1 million barrels a day, and nearly all crude used in Midwest refineries, mostly by pipeline. OPEC's share is down to about 15%, and Mexico's volumes have dropped with its production. Venezuela shows the effect of policy: flows went to about zero after the 2019 sanctions, partly returned under licenses, and could rise in 2026, as press reports say Valero, Phillips 66 and Citgo seek more or direct cargoes, though compliance and logistics remain obstacles. The conclusion is that dependence has become selective buying, shaped by investments made decades earlier.",
-  "why_it_matters": "It explains why record US production has not ended crude imports: the refining system was built for a different kind of oil. The other side, not raised in the episode, is that one supplier now provides over 60% of imports, which is a concentration of its own. A few percentages in the script do not match its own volumes, so work from the volumes.",
+  "summary": "This short scripted episode, narrated by Laura Bell-Hammer of Oil & Gas Journal, compares US crude imports in 1995 and today, mostly with Energy Information Administration data. In 1995 imports averaged 7.2 million barrels a day and filled a gap left by falling domestic output. They were split almost evenly between OPEC and other suppliers. Saudi Arabia and Mexico each sent about 1.3 million barrels a day, Venezuela 1.2 million and Canada about 1 million. Gulf Coast refiners invested in cokers and other units suited to heavy, sour crude, many of them set up specifically for Venezuelan barrels, and that spending locked in the trade. Then shale production raised US output above 13 million barrels a day by 2024 and the country became a net exporter of petroleum. Imports did not disappear, because refineries still need heavier grades than shale provides, so the country buys heavy crude and sells light crude and products. The suppliers did change. Canada now provides more than 62% of imports, about 4.1 million barrels a day, and nearly all crude used in Midwest refineries, mostly by pipeline. OPEC's share is down to about 15%, and Mexico's volumes have dropped with its production. Venezuela shows the effect of policy: flows went to about zero after the 2019 sanctions, partly returned under licenses, and could rise in 2026, as press reports say Valero, Phillips 66 and Citgo seek more or direct cargoes, though compliance and logistics remain obstacles. The conclusion is that dependence has become selective buying, shaped by investments made decades earlier.",
+  "why_it_matters": "It explains why record US production has not ended crude imports: the refining system was built for a different kind of oil. The other side, not raised in the episode, is that one supplier now provides over 60% of imports, which is a concentration of its own. The script's 50% fall for Mexican crude does not match its own volumes, so check that figure before using it.",
   "signal": 3,
   "pillars": [
     "oil-refined-products"
@@ -47,7 +47,7 @@
   ],
   "claims": [
     {
-      "text": "US crude imports averaged 7.2 million barrels a day in 1995 and about 6.6 million in 2024, a fall of roughly 9%, even though US production reached record levels.",
+      "text": "US crude imports averaged 7.2 million barrels a day in 1995 and about 6.6 million in 2024, a fall of roughly 9%, while overall petroleum consumption kept growing.",
       "kind": "number",
       "speaker": "Laura Bell-Hammer",
       "at": "00:10:01",
@@ -111,7 +111,7 @@
       "concepts": [
         "Petroleum Administration for Defense District"
       ],
-      "confidence": "medium"
+      "confidence": "low"
     },
     {
       "text": "Pipeline supply from Canada reduces US refiners' exposure to shipping risk and freight swings compared with seaborne imports.",
@@ -409,6 +409,8 @@
     }
   ],
   "open_questions": [
+    "The script gives Mexican crude deliveries of 1.3 million barrels a day in 1995 and 464,000 in 2024 but calls that a 50% fall. Which of the three figures is wrong?",
+    "Does the statement that nearly all crude processed in the Midwest comes from Canada mean all crude, or only imported crude?",
     "How much Canadian heavy crude would Gulf Coast refiners replace if Venezuelan supply grew again?",
     "What would US refiners do if Canadian supply were interrupted, now that it provides over 60% of imports?",
     "Will any refiner invest to run more light shale crude, or do margins still favor heavy imports?",

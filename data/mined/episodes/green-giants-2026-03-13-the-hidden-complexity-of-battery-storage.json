@@ -2,7 +2,7 @@
   "episode_id": "green-giants-2026-03-13-the-hidden-complexity-of-battery-storage",
   "one_liner": "TWAICE's Lennart Hinrichs says grid batteries often underperform because of imbalances and errors that owners cannot see, and that a few bad cells can pull a whole site below nameplate.",
   "summary": "Lennart Hinrichs runs the Americas for TWAICE, which sells battery analytics, and he argues that a storage site is far harder to run than its white containers suggest. The company began with electric cars in 2018 and moved to grid storage as projects grew from 30 MWh to gigawatt-hours. The question also changed: first cell degradation, then fires, and now usable energy, meaning how much capacity is lost to imbalances, state-of-charge errors and faulty parts, and how much can be recovered. He explains imbalance with glasses filled through one pipe: charging stops when the first glass is full and discharging stops when the first is empty, so the rest goes unused. In a California case, about 25 faulty units kept a site with roughly 30% overbuild below nameplate; replacing them returned about $1 million a year. Overbuild hides such faults early on, but they grow. He cites a TWAICE survey in which 85% of operators say they have their data, yet using it remains a main challenge, and a study with EPRI in which only 11% of battery fires were tied to the cell. He then turns to scaling. One engineer's dashboard works for a pilot and not for a mixed portfolio, and owners must decide which parts of the value chain to own, how service agreements can be enforced and what happens if a supplier fails, as Powin did. One tolling owner sends the same invoice each month because it does not know its own cycling or availability. He ends with load growth, data centers and a shortage of skilled people. His examples come from his company's own customers and contacts.",
-  "why_it_matters": "It gives storage owners and lenders a list of places where capacity disappears between the cell and the point of interconnection, and it links those losses to penalties, warranties and tolling invoices. The points on service agreements that a supplier can hardly breach, and on guarantees lost when a supplier fails, apply to contracts signed before construction. The guest sells the remedy, so the revenue figures are vendor figures.",
+  "why_it_matters": "It gives storage owners and lenders a list of places where capacity disappears between the cell and the point of interconnection, and it links those losses to penalties, warranties and tolling invoices. The points on service agreements that a supplier can hardly breach, and on guarantees lost when a supplier fails, concern contracts that are fixed up front. The guest sells the remedy, so the revenue figures are vendor figures.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -151,6 +151,17 @@
         "Liquidated Damages"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "At a second California storage site TWAICE's software did not really improve performance, but by the vendor's account it let staff plan maintenance instead of chasing alerts, and root cause analysis that used to take two months was available at once.",
+      "kind": "fact",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:21:32",
+      "quote": "root cause analysis that used to take us two months to figure out what went wrong, suddenly were available",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
     },
     {
       "text": "A 30 MWh battery system in Germany produces in the order of two billion cell data points a day, which Hinrichs says is magnitudes more than anything seen in solar.",

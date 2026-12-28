@@ -1,7 +1,7 @@
 {
   "episode_id": "interchange-recharged-2025-04-08-are-current-legal-frameworks-too-restrictive",
   "one_liner": "The $85 carbon capture credit works for pure CO2 streams such as ethanol and gas processing, but mostly not for power, steel or cement; pipelines, storage permits and leak liability are the other hurdles.",
-  "summary": "Sylvia Leyva Martinez talks with Liz McGinley, a tax partner at Bracewell, and Peter Findlay, who runs carbon capture economics at Wood Mackenzie. McGinley thinks the Section 45Q credit is safer than other Inflation Reduction Act credits because it dates from 2008 and supports many projects under way. The guests then split the industry in two. Pre-combustion sources such as gas processing, ethanol and ammonia have nearly pure CO2, cheap equipment and enough support from the credit. Post-combustion sources such as power, steel and cement have dilute emissions and costlier equipment. Findlay is blunter: $85 a ton lasts only 12 years while plants must run 20 to 30, which makes it worth about $50 to $55. On contracts, McGinley explains that only the owner of the capture equipment earns the credit, so its value is shared through transport and storage fees, and that direct pay for five years and later sale of credits opened new money. A first tax equity deal funded by Bank of America is seen as a milestone. Next come permits. Capture is easy to permit, CO2 pipelines are approved state by state and have stopped projects, and Class VI storage permits have been slow at EPA, though state primacy may speed them up. Contracts must share the risk of delay and of leaks, which can cancel past credits. Findlay's final test is belief: a buyer of this equipment needs someone to value decarbonization for 15 to 20 years. Both advise early community work, and Findlay adds that landowners need to see a real benefit. He admits he is biased, but expects support to hold and hopes that oil recovery will get the same credit as storage.",
+  "summary": "Sylvia Leyva Martinez talks with Liz McGinley, a tax partner at Bracewell, and Peter Findlay, who runs carbon capture economics at Wood Mackenzie. McGinley thinks the Section 45Q credit is safer than other Inflation Reduction Act credits because it dates from 2008 and supports many projects under way. The guests then split the industry in two. Pre-combustion sources such as gas processing, ethanol and ammonia have nearly pure CO2 and cheaper equipment, and the credit covers much of the support they need. Post-combustion sources such as power, steel and cement have dilute emissions and costlier equipment. Findlay is blunter: $85 a ton, though inflation adjusted, lasts only 12 years while plants must run 20 to 30, which makes it worth about $50 to $55. On contracts, McGinley explains that only the owner of the capture equipment earns the credit, so its value is shared through transport and storage fees, and that direct pay for five years and later sale of credits opened new money. A first tax equity deal funded by Bank of America is seen as a milestone. Next come permits. Capture is easy to permit, CO2 pipelines are approved state by state and have stopped projects, and Class VI storage permits have been slow at EPA, though state primacy may speed them up. Contracts must share the risk of delay and of leaks, which can cancel past credits. Findlay's final test is belief: a buyer of this equipment needs someone to value decarbonization for 15 to 20 years. Both advise early community work, and Findlay adds that landowners need to see a real benefit. He admits he is biased, but expects support to hold and hopes that oil recovery will get the same credit as storage.",
   "why_it_matters": "It gives a usable test for any carbon capture announcement: how pure is the CO2, who stacks which incentives on top of 45Q, and who holds the pipeline and leakage risk. The figures come from people who sell advice to this industry, and the talk predates the 2025 tax law, so credit terms need a check against current rules.",
   "signal": 4,
   "pillars": [
@@ -104,7 +104,7 @@
       "confidence": "high"
     },
     {
-      "text": "The $85 a ton 45Q credit runs only 12 years while projects usually need 20 to 30 years, so over the project life it is worth about $50 to $55 a ton, by Findlay's estimate, too little for most US post-combustion projects.",
+      "text": "The $85 a ton 45Q credit is inflation adjusted but runs only 12 years while projects usually need 20 to 30 years, so over the project life it is worth about $50 to $55 a ton, by Findlay's estimate, too little for most US post-combustion projects.",
       "kind": "number",
       "speaker": "Peter Findlay",
       "at": "00:09:17",
@@ -161,11 +161,23 @@
       "confidence": "high"
     },
     {
-      "text": "The first tax equity partnership in US carbon capture closed in 2024 with Bank of America, a milestone because such projects lack the bankability of renewables; tax equity also turns depreciation into value.",
+      "text": "The first tax equity partnership in US carbon capture closed in 2024 with Bank of America, a milestone because such projects lack the bankability of renewables.",
       "kind": "fact",
       "speaker": "Peter Findlay",
       "at": "00:14:06",
       "quote": "our first in the industry tax equity partner deal uh last year that the Bank of America funded",
+      "concepts": [
+        "Tax Equity",
+        "Tax Credit Monetization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tax equity could be especially useful for post-combustion carbon capture, McGinley says, because a partnership can pass most of the depreciation deductions to an investor as well as the 45Q credits when the developer cannot use them.",
+      "kind": "mechanism",
+      "speaker": "Liz McGinley",
+      "at": "00:15:09",
+      "quote": "it also allows you to monetize the depreciation",
       "concepts": [
         "Tax Equity",
         "Tax Credit Monetization"
@@ -302,12 +314,24 @@
       "confidence": "high"
     },
     {
-      "text": "Early carbon capture developers underestimated community relations; local work has to begin early, and residents along a route need to see an economic benefit and not only hear that a pipeline is safe.",
+      "text": "Early carbon capture developers underestimated community relations, McGinley says; state and local work has to begin early, and people need to understand which risks of pipelines and storage sites are real.",
       "kind": "opinion",
       "speaker": "Liz McGinley",
       "at": "00:39:27",
       "quote": "in the early projects, developers underestimated the importance of that",
       "concepts": [
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Landowners will try to block a CO2 pipeline that is merely acceptable and brings them no benefit, Findlay says, so developers need residents to see an economic boost for their community, not only a cash payout.",
+      "kind": "opinion",
+      "speaker": "Peter Findlay",
+      "at": "00:41:27",
+      "quote": "if there's no benefit to me I'm just gonna try to block it",
+      "concepts": [
+        "Right-of-Way",
         "Carbon Capture and Storage"
       ],
       "confidence": "medium"
@@ -419,7 +443,7 @@
   "mental_models": [
     {
       "name": "The carbon capture financial stack",
-      "explanation": "Add 45Q, grants, any product premium, fuel standard credits and voluntary market income, then compare the total over the project life with capture, transport and storage cost. If the stack is short at any point in the project life, the project does not go ahead.",
+      "explanation": "Add 45Q, grants, any product premium, fuel standard credits and voluntary market income, then compare the total over the project life with capture, transport and storage cost. If the stack does not exceed the cost over the life of the project, the project does not go ahead.",
       "speaker": "Peter Findlay",
       "at": "00:33:56"
     },

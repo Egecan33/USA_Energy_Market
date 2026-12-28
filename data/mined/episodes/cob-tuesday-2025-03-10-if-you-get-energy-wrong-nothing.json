@@ -1,7 +1,7 @@
 {
   "episode_id": "cob-tuesday-2025-03-10-if-you-get-energy-wrong-nothing",
-  "one_liner": "New Energy Secretary Chris Wright sets out his case for more gas, open coal plants and faster building: judge an energy system by how well it serves people, and by what it delivers at peak demand.",
-  "summary": "Weeks into the job and at the start of CERAWeek 2025, Energy Secretary Chris Wright explains his approach to Veriten's Maynard Holt and Mike Bradley, who introduce him as a good friend. He says gas supplied about 40% of the growth in world energy use over 15 years, while the US went from the largest net importer to the largest net exporter with far fewer rigs. From that history he argues that doubling US exports in five or six years need not raise prices at home. On electricity, he says average prices rose more than 20% in four years with little demand growth, and blames political mandates for weather-dependent sources. His main evidence is one hour: PJM's peak before dawn on 21 January 2025, when gas supplied 44%, nuclear and coal 22% each, and wind and solar 2% together. Because AI will add large demand, he wants existing plants kept open and new supply added fast, so data centers do not outbid households. He describes two blocked pipelines, Constitution and Northeast Supply Enhancement, as simple fixes for New England and Long Island, and Puerto Rico's grid as an urgent case study. Europe is his warning: he says most of Britain's emission cut came from using less energy as industry moved abroad. Nuclear needs a government nudge and will not solve the next five or ten years. On climate he accepts that carbon dioxide is warming the planet, but says net zero by 2050 has no chance and costs far more than it returns. He admits the limits of his office too: lasting change goes through Congress, and he will not remove everything he would like to.",
+  "one_liner": "New Energy Secretary Chris Wright sets out his case for more gas, keeping existing power plants open and faster building: judge an energy system by how well it serves people, and by what it delivers at peak demand.",
+  "summary": "Weeks into the job and at the start of CERAWeek 2025, Energy Secretary Chris Wright explains his approach to Veriten's Maynard Holt and Mike Bradley, who introduce him as a good friend. He says gas supplied about 40% of the growth in world energy use over 15 years, while the US went from the largest net importer to the largest net exporter with far fewer rigs. From that history he argues that doubling US exports in five or six years need not raise prices at home. On electricity, he says average prices rose more than 20% in four years with little demand growth, and blames political mandates for weather-dependent sources. His main evidence is one hour: PJM's peak before dawn on 21 January 2025, when gas supplied 44%, nuclear and coal 22% each, and wind and solar 2% together. Because AI will add large demand, he wants existing plants kept open and new supply added fast, so data centers do not outbid households. He describes two blocked pipelines, Constitution and Northeast Supply Enhancement, as simple fixes for New England and Long Island, and Puerto Rico's grid as an urgent case study. Europe is his warning: he says most of Britain's emission cut came from using less energy as industry moved abroad. Nuclear needs a government nudge and will not solve the next five or ten years. On climate he accepts that carbon dioxide is warming the planet, but says there is zero chance of solving it by 2050 and that trying costs far more than it returns. He admits the limits of his office too: lasting change goes through Congress, and he will not remove everything he would like to.",
   "why_it_matters": "This is an early statement of the reasoning Wright brought to the department: peak-hour delivery as the test of a resource, supply growth as the answer to data center demand, and pipelines as the cure for Northeast costs. Several of the statistics are given without sources by an official who previously led Liberty Energy, so they need checking before reuse.",
   "signal": 3,
   "pillars": [
@@ -67,7 +67,7 @@
     {
       "at": "00:42:20",
       "title": "Climate views",
-      "summary": "Warming is real, but Wright rejects a 2050 net-zero goal on cost and feasibility."
+      "summary": "Warming is real, but Wright sees zero chance of solving it by 2050 and calls the attempt too costly."
     }
   ],
   "claims": [
@@ -149,7 +149,7 @@
       "concepts": [
         "Peak Demand"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Peak demand is the design criterion for a power grid, Wright argues, so a source absent at the peak leaves the need for all other plants unchanged and makes the whole system more expensive.",
@@ -209,7 +209,7 @@
       "confidence": "low"
     },
     {
-      "text": "Puerto Rico had received about $18 billion from Congress to rebuild its grid after the hurricane seven years earlier, but almost none was spent, while power cost about 40 cents per kWh with frequent blackouts. Wright blames the prior administration's choice to fund only renewables.",
+      "text": "Congress allocated about $18 billion, by Wright's recollection, to rebuild Puerto Rico's grid after the hurricane seven years earlier, but almost none was spent, while power cost about 40 cents per kWh with frequent blackouts. Wright blames the prior administration's choice to fund only renewables.",
       "kind": "opinion",
       "speaker": "Chris Wright",
       "at": "00:22:12",
@@ -283,9 +283,7 @@
       "speaker": "Chris Wright",
       "at": "00:34:16",
       "quote": "it's you can stop going in a crazy Direction but it's harder to go backwards",
-      "concepts": [
-        "Federal Permitting Nexus"
-      ],
+      "concepts": [],
       "confidence": "high"
     },
     {
@@ -561,7 +559,6 @@
     "Takeaway Capacity",
     "Carbon Leakage",
     "Clean Firm Power",
-    "Federal Permitting Nexus",
     "Independent Power Producer"
   ],
   "new_concepts": [],
@@ -635,6 +632,7 @@
     "If scale alone kept gas cheap, why was the 12-month strip up about 30% in early 2025?",
     "How do the department's own export studies compare with his estimate of 15 or 16 more rigs for doubled exports?",
     "How much of Puerto Rico's $18 billion was obligated or spent by March 2025, and on which projects?",
-    "What share of the drop in UK energy use came from efficiency and not from lost industry?"
+    "What share of the drop in UK energy use came from efficiency and not from lost industry?",
+    "Do PJM's own records confirm the date, the hour (Wright says 4 or 5 a.m.) and the fuel shares he gives for the 21 January 2025 peak?"
   ]
 }

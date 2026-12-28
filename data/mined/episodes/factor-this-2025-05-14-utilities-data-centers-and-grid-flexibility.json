@@ -1,7 +1,7 @@
 {
   "episode_id": "factor-this-2025-05-14-utilities-data-centers-and-grid-flexibility",
   "one_liner": "West Monroe consultant Sam Uyeno argues that steady data center load can hold down other customers' rates by spreading grid costs, provided utilities serve it mostly from infrastructure they already have.",
-  "summary": "Paul Gerke shares a background conversation with Sam Uyeno, a partner at the consulting firm West Monroe, that was not planned as an episode. Uyeno calls the rush of data center requests both a blessing and a bane for utilities. Before it, they faced rising costs from cleaning up their grids and had few new customers to share them. Large new loads bring revenue that can offset existing customers' prices, and always-on computing is a steady load that is easier to match. The bane is speed: utility processes and regulatory precedent were never built for it, and planners cannot easily tell real requests from aspirational ones or trust the ramp each developer forecasts. When Gerke asks what a customer facing higher rates gains, Uyeno answers with utilization. A smooth load on existing or slightly expanded infrastructure earns the most revenue for the least new building, while peaks force construction that sits idle. Flexibility helps in two ways: accepting less power at first for an earlier connection, or moving computing work to later hours. He supports co-location where queues are long, but admits that reliable on-site power today mostly means gas, and that carbon goals will likely slip in the short and perhaps medium term. Transformers, turbines and trade policy add delay. He closes on hopeful pilots, among them a planned San Jose community that would reuse data center heat. The claims on rates are reasoning, not measured results, and the firm advises on this kind of work.",
+  "summary": "Paul Gerke shares a background conversation with Sam Uyeno, a partner at the consulting firm West Monroe, that was not planned as an episode. Uyeno calls the rush of data center requests both a blessing and a bane for utilities. Before it, they faced rising costs from cleaning up their grids and had few new customers to share them. Large new loads bring revenue that can offset existing customers' prices, and always-on computing is a steady load that is easier to match. The bane is speed: utility processes and regulatory precedent were never built for it, and planners cannot easily tell real requests from aspirational ones or trust the ramp each developer forecasts. When Gerke asks what a customer facing higher rates gains, Uyeno answers with utilization. A smooth load on existing or slightly expanded infrastructure earns the most revenue for the least new building, while peaks force construction that may not be used all the time. Flexibility helps in two ways: accepting less power at first for an earlier connection, or moving computing work to later hours. He supports co-location where queues are long, but admits that reliable on-site power today mostly means gas, and that carbon goals will likely slip in the short and perhaps medium term. Transformers, turbines and trade policy add delay. He closes on hopeful pilots, among them a planned San Jose community that would reuse data center heat. The claims on rates are reasoning, not measured results, and the firm advises on this kind of work.",
   "why_it_matters": "It sets out in plain terms a common argument for welcoming data centers: fixed costs shared over more sales. The same reasoning shows its limit, because the benefit disappears if new load needs large new infrastructure or never arrives. That makes utilization and the quality of load requests the points to check in any claim that data centers lower rates.",
   "signal": 2,
   "pillars": [
@@ -110,7 +110,7 @@
       "confidence": "high"
     },
     {
-      "text": "Existing customers gain when new load is smooth and fits existing or slightly expanded infrastructure, because it brings the most revenue for the least building. Uneven load forces utilities to build for peaks that are rarely used.",
+      "text": "Existing customers gain when new load is smooth and fits existing or slightly expanded infrastructure, because it brings the most revenue for the least building. Uneven load makes utilities build for the highest peaks, and that equipment may not be used all day or all year.",
       "kind": "mechanism",
       "speaker": "Sam Uyeno",
       "at": "00:08:07",
@@ -153,6 +153,17 @@
       "quote": "an overwhelming majority of those come from outside of the US, and those all have their own cues as well",
       "concepts": [
         "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI is being piloted in grid planning, for example in the project Uyeno calls Tapestry, to help utilities and regional transmission operators work out where projects can be sited and what the grid can host. He thinks AI can also speed up interconnection.",
+      "kind": "fact",
+      "speaker": "Sam Uyeno",
+      "at": "00:13:02",
+      "quote": "projects and pilots in the works where AI is being used for for grid planning",
+      "concepts": [
+        "Load Interconnection Queue"
       ],
       "confidence": "medium"
     },
@@ -215,7 +226,7 @@
     },
     {
       "name": "Trade size for speed",
-      "explanation": "A customer that accepts less than its full load at the start can connect earlier. The question to ask a developer is how much capacity it would give up for each year gained.",
+      "explanation": "A customer that accepts less than its full load at the start can connect earlier. Uyeno puts it as a question to the developer: would you connect sooner and give up some of the load you need at full capacity?",
       "speaker": "Sam Uyeno",
       "at": "00:06:00"
     }

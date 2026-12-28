@@ -1,7 +1,7 @@
 {
   "episode_id": "politico-energy-2026-09-18-dems-make-their-energy-affordability-pitch",
   "one_liner": "Before the 2026 midterms a group of House Democrats offered an energy agenda built on affordability with little on climate, while a data center cost bill that passed the House 417 to 3 stalled in the Senate.",
-  "summary": "POLITICO reporters Josh Siegel and Amelia Davidson review a week of energy politics in Congress in September 2026. The Sustainable Energy and Environment Coalition, a group of House Democrats, released its Thriving Economy Project, a document of more than 250 pages with what the group says are over 800 policy ideas for a possible Democratic House in 2027. Representative Kathy Castor led it, and it is not yet endorsed by leader Hakeem Jeffries. Davidson says the authors chose smaller, economic ideas on purpose. President Trump would still be in office, so the text says little about climate change, wind or solar. Republicans had their own trouble. The House left for its campaign recess without passing any fuel price bill, after the Freedom Caucus pushed to suspend the gas or diesel tax and members could not agree on a text. The Ratepayer Protection Act, which deals with the energy cost of data centers, passed the House by 417 to 3 on Wednesday night. On Thursday Republican senators tried to pass it quickly by voice vote, and Senator Martin Heinrich blocked it. He called it messaging, since it only tells states to consider certain protections, and proposed that FERC write rules to make technology companies pay for grid upgrades. The reporters see this as a sign of how hard bipartisan energy law is, even with broad agreement on the problem, and as partly election politics: Senator Jon Husted of Ohio, who carried the bill, faces a hard race. They expect other data center proposals to follow.",
+  "summary": "POLITICO reporters Josh Siegel and Amelia Davidson review a week of energy politics in Congress in September 2026. The Sustainable Energy and Environment Coalition, a group of House Democrats, released its Thriving Economy Project, a document of more than 250 pages with what the group says are over 800 policy ideas for a possible Democratic House in 2027. Representative Kathy Castor led it, and it is not yet endorsed by leader Hakeem Jeffries. Davidson says the authors chose smaller, economic ideas on purpose. President Trump would still be in office, so the text says little about climate change, wind or solar. Republicans had their own trouble. The House left for its campaign recess without passing any fuel price bill, after the Freedom Caucus pushed to suspend the gas or diesel tax and members could not agree on a text. The Ratepayer Protection Act, which deals with the energy cost of data centers, passed the House by 417 to 3 on Wednesday night. On Thursday Republican senators tried to pass it quickly by voice vote, and Senator Martin Heinrich blocked it. He called it messaging, since it only tells states to consider certain protections, and proposed that FERC write rules to make technology companies pay for grid upgrades. The reporters see this as a sign of how hard bipartisan energy law is, even with broad agreement on the problem, and as partly election politics: Senator Jon Husted of Ohio, who carried the bill, faces a hard race. Davidson notes that other proposals are circulating, some of them bipartisan, that might give the federal government more enforcement power.",
   "why_it_matters": "It marks the dividing line in federal data center policy in late 2026: guidance to states against binding FERC rules on who pays for grid upgrades. A near-unanimous House vote did not settle that question. It also shows that affordability, not climate, had become the language both parties use for energy before the election.",
   "signal": 2,
   "pillars": [
@@ -133,6 +133,18 @@
       "confidence": "high"
     },
     {
+      "text": "Besides Heinrich's plan, a couple of other bipartisan data center proposals were circulating in Congress in September 2026 that might go further in giving the federal government power to make data centers pay for grid upgrades.",
+      "kind": "fact",
+      "speaker": "Amelia Davidson",
+      "at": "00:08:06",
+      "quote": "There's also a couple other bipartisan proposals",
+      "concepts": [
+        "Data Center",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "The stall shows that broad agreement on data center costs does not lead easily to law, because the parties differ on federal enforcement and the November 2026 election raised the stakes.",
       "kind": "opinion",
       "speaker": "Amelia Davidson",
@@ -187,7 +199,7 @@
   "mental_models": [
     {
       "name": "Guidance or mandate",
-      "explanation": "When a bill draws almost no opposition, check whether it binds anyone. A text that asks states to consider protections can pass easily and still leave the main question, who pays, unanswered.",
+      "explanation": "An inference from Davidson's account, not her words: when a bill draws almost no opposition, check whether it binds anyone. The Ratepayer Protection Act asked states to consider guardrails, passed the House by 417 to 3 and still left the main question, who pays, unanswered.",
       "speaker": "Amelia Davidson",
       "at": "00:04:43"
     }

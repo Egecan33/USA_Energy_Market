@@ -181,6 +181,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Russel Treat doubts that most data centers will be built in PJM's area despite its 60% growth forecast, because power costs too much there; he expects them closer to fuel sources and where permitting is easier. He calls it his own assertion.",
+      "kind": "opinion",
+      "speaker": "Russel Treat",
+      "at": "00:20:23",
+      "quote": "most of the data center build is not going to happen in that area because the cost of power is too high",
+      "concepts": [
+        "Data Center",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "Gas will be a critical part of serving data centers and factories for at least five to ten years, according to API's gas markets head, because these loads run around the clock and new combined-cycle plants can run about 90% of the time.",
       "kind": "forecast",
       "speaker": "Rob Jennings",
@@ -367,7 +379,7 @@
   "mental_models": [
     {
       "name": "Rules written for flat demand",
-      "explanation": "Renewable targets, permitting pace and rate expectations set in a no-growth period worked because each new megawatt replaced an old one. When load grows, the same rule needs two megawatts instead of one, so check when a policy was written before assuming it still works.",
+      "explanation": "State renewable targets set in a no-growth period were simple to meet because each new megawatt replaced an old one. When load grows, the same rule needs two megawatts instead of one, so check when a policy was written before assuming it still works.",
       "speaker": "Rob Jennings",
       "at": "00:31:22"
     },

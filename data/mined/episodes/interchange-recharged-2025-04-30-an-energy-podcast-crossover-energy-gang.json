@@ -1,7 +1,7 @@
 {
   "episode_id": "interchange-recharged-2025-04-30-an-energy-podcast-crossover-energy-gang",
   "one_liner": "EPRI's Rob Chapman says 1% of hours absorbs 8 to 10% of utility spending, so flexible devices and data centers can protect affordability; Ed Crooks counters that few data centers or virtual power plants flex at scale today.",
-  "summary": "In a joint Energy Gang and Interchange Recharged episode from Wood Mackenzie's April 2025 solar and storage summit, Rob Chapman of EPRI argues that flexibility is critical to keeping electricity affordable. About 1% of the year's hours are peak hours, he says, yet they absorb 8 to 10% of utility investment. He describes the Mercury Consortium, which EPRI launched with Kraken: a common specification, testing and label, similar to Bluetooth, so that chargers, heat pumps and thermostats can join utility programs even if a vendor leaves the market. Sylvia Leyva Martinez adds that renewables face long queues and costly network upgrades, and Chapman says they also need transmission and clean firm power. Ed Crooks then takes the skeptical side. Technology companies talk about flexible data centers, but people go quiet when he asks who is actually doing it, and residential pilots have mostly not gone well. Chapman grants that the proof has to come from demonstrations, which EPRI's DCFlex program is preparing with Meta, Google, Microsoft and Amazon. His case is economic: a hyperscaler that is told it cannot have power on time will offer flexibility to get it, and sites have, he is told, about a megawatt of backup for each megawatt of load. For homes, he compares shared energy devices with Uber and Airbnb and says people will take part if they are paid and stay comfortable. The last part covers cost pressure. Turbine waits of about five years, tariffs, possible loss of tax credits and rising capacity prices all push bills up, and Leyva Martinez says uncertainty, more than tariffs themselves, is what stops contracts from being signed.",
+  "summary": "In a joint Energy Gang and Interchange Recharged episode from Wood Mackenzie's April 2025 solar and storage summit, Rob Chapman of EPRI argues that flexibility is critical to keeping electricity affordable. About 1% of the year's hours are peak hours, he says, yet they absorb 8 to 10% of utility investment. He describes the Mercury Consortium, which EPRI launched with Kraken: a common specification, testing and label, similar to Bluetooth, so that chargers, heat pumps and thermostats can join utility programs even if a vendor leaves the market. Sylvia Leyva Martinez adds that renewables face long queues and costly network upgrades, and Chapman says they also need transmission and clean firm power. Ed Crooks then takes the skeptical side. Technology companies talk about flexible data centers, but people go quiet when he asks who is actually doing it, and residential pilots have mostly not gone well. Chapman grants that the proof has to come from demonstrations, which EPRI's DCFlex program is preparing with Meta, Google, Microsoft and Amazon. His case is economic: a hyperscaler that is told it cannot have power on time will offer flexibility to get it, and sites have, he is told, about a megawatt of backup for each megawatt of load. For homes, he compares shared energy devices with Uber and Airbnb and says people will take part if they are paid and stay comfortable. The last part covers cost pressure. Crooks lists tariffs, the possible loss of tax credits and rising capacity prices, Chapman adds turbine waits of about five years, and Leyva Martinez says uncertainty, more than tariffs themselves, is what stops contracts from being signed.",
   "why_it_matters": "The peak-hour figure is a simple way to explain why flexibility has value to a utility that earns on capital. The exchange also marks where the evidence stood in April 2025: strong motive, little operating proof. EPRI is a non-profit, but it runs both programs that Chapman recommends, so its demonstrations should be judged on published results.",
   "signal": 3,
   "pillars": [
@@ -79,7 +79,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Separate software interfaces for each manufacturer make device flexibility hard to scale. When one EV charging provider left the US and took its software, customers could no longer join demand response programs and utilities lost the resource, although the chargers still worked.",
+      "text": "Separate software interfaces for each manufacturer make device flexibility hard to scale. When one EV charging provider left the US and took its software, customers could no longer join demand response programs and utilities lost the resource, although the chargers themselves were still in place.",
       "kind": "mechanism",
       "speaker": "Rob Chapman",
       "at": "00:03:04",
@@ -212,6 +212,18 @@
         "Enhanced Geothermal System"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Upgrading low and moderate income homes with efficient or flexible electric appliances could free capacity for a data center in the same community, Chapman suggests as one creative option. He gives no cost, size or example.",
+      "kind": "opinion",
+      "speaker": "Rob Chapman",
+      "at": "00:21:08",
+      "quote": "we can free up some capacity. Can't we take advantage of that capacity and apply it to a data center",
+      "concepts": [
+        "Load Flexibility",
+        "Data Center"
+      ],
+      "confidence": "low"
     },
     {
       "text": "Technology companies plan for AI over two to four years, so over the next five years or so Crooks expects them to rely on what can be built now: solar, storage, wind, natural gas and diesel backup.",

@@ -61,7 +61,7 @@
   ],
   "claims": [
     {
-      "text": "A virtual power plant is a group of distributed energy resources, such as storage and building controls, that is dispatched together and can serve in place of a power plant, mostly by lowering load when the grid is short.",
+      "text": "A virtual power plant is a group of distributed energy resources, such as storage and building controls, that is dispatched together and can serve in place of a power plant, by reducing load or using those resources when the grid needs more power.",
       "kind": "fact",
       "speaker": "Dana Guernsey",
       "at": "00:02:12",
@@ -231,6 +231,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Virtual power plants will be central to an energy transition with far more renewables, and in five years people will say they enabled the needed load growth and supported reliability, predicts Guernsey, whose company sells this service.",
+      "kind": "forecast",
+      "speaker": "Dana Guernsey",
+      "at": "00:23:42",
+      "quote": "Five years from now, we'll look back and we'll say we enabled the load growth we needed",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "Laurent Segalen doubts the profitability of demand platforms: EnerNOC may not have grown after Enel bought it, Swell Energy failed after raising $100 million, and customers with their own batteries may manage without a platform.",
       "kind": "opinion",
       "speaker": "Laurent Segalen",
@@ -317,7 +328,7 @@
   "mental_models": [
     {
       "name": "The lasagna of flexibility",
-      "explanation": "Build a reliable resource from layers with different limits. Some loads can be called every day for minutes, others only in rare events, and the stack is worth more than any single layer.",
+      "explanation": "Host Laurent Segalen compares the customer mix to a lasagna: a lower layer that can be called every day, and others that are more complex. Guernsey's point is that stacking assets with different strengths and weaknesses gives a sum better than its parts.",
       "speaker": "Dana Guernsey",
       "at": "00:07:10"
     },

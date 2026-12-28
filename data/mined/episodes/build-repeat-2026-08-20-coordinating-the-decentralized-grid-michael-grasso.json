@@ -2,7 +2,7 @@
   "episode_id": "build-repeat-2026-08-20-coordinating-the-decentralized-grid-michael-grasso",
   "one_liner": "GridRails founder Michael Grasso argues that virtual power plants stay small because utilities lack simple tools and consumers dislike rigid programs, and that plain price incentives would do more than added structure.",
   "summary": "Michael Grasso ran residential virtual power plants at Sunrun and Sunnova before founding GridRails, a software platform sold to load-serving entities. It is meant to connect distributed devices, show their status, control them and settle payments in one system, and he uses the interview to explain and sell it.\n\nHe starts from the gap in participation. Host James McWalter cites roughly 11 million Americans in demand response, and Grasso says this is only about 20% of the opportunity. He calls it a two-sided problem: grid operators have not had simple tools to build programs, and consumers have not been drawn to the ones on offer. His answer is to act on live price and grid signals and to show consumers what they earn as it happens.\n\nThe argument widens to coordination. New load is decentralized, from vehicle fleets to edge data centers on the distribution network, so central supply alone will not solve local congestion. A static rule, such as assuming high demand every day between 4 and 9 p.m., wastes renewable output that flexible devices could take. Edge data centers can help balance an area, but the community around them will keep changing, so coordination does not end once they connect.\n\nOn regulation he welcomes the 34 states that now have some structured virtual power plant program, which he links to FERC Order 2222. He then argues that the structure itself holds participation back. A utility should be free to offer a few cents off when there is surplus power, and to pay for cuts when there is not, at any hour. No results, customers or prices for GridRails are given; he says commercial sales are at an early stage.",
-  "why_it_matters": "It states clearly a criticism often heard from program operators: that rules written to create virtual power plants can also keep them small. The evidence is thin, since it comes from a founder at the start of selling software to the utilities he describes, so the 20% share and the claim about structure need independent support.",
+  "why_it_matters": "It states clearly a criticism from someone who has run such programs: that rules written to create virtual power plants can also keep them small. The evidence is thin, since it comes from a founder at the start of selling software to the utilities he describes, so the 20% share and the claim about structure need independent support.",
   "signal": 2,
   "pillars": [
     "storage-flexibility",
@@ -89,7 +89,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Grasso, who ran large residential virtual power plants, says no tool he used was simple for both fleet operator and consumer and also showed consumers in real time what their participation earned.",
+      "text": "Grasso, who ran large residential virtual power plants and now sells a platform of his own, says no tool he used was simple for both fleet operator and consumer and also showed consumers in real time what their participation earned.",
       "kind": "opinion",
       "speaker": "Michael Grasso",
       "at": "00:05:18",
@@ -182,11 +182,11 @@
       "confidence": "medium"
     },
     {
-      "text": "Fixed windows, such as assuming high demand from 4 to 9 p.m., ignore weather and local conditions on the day, so renewable output is curtailed when flexible devices could have used it.",
+      "text": "Fixed windows, such as assuming high demand from 4 to 9 p.m., ignore what is happening in the local market on the day, such as over- or underproduction, so renewable output is curtailed when flexible devices could have used it.",
       "kind": "mechanism",
       "speaker": "Michael Grasso",
       "at": "00:20:31",
-      "quote": "we live in a very static world",
+      "quote": "we can't have any renewables between four and nine p.m.",
       "concepts": [
         "Renewable Curtailment",
         "Time-of-Use Rate"

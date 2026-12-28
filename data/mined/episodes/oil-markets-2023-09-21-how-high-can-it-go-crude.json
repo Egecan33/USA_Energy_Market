@@ -1,7 +1,7 @@
 {
   "episode_id": "oil-markets-2023-09-21-how-high-can-it-go-crude",
   "one_liner": "In September 2023 Platts reporters explain crude near $95 by extended Saudi and Russian cuts, strong Chinese demand and low stocks, while European diesel rose about 30% although its own demand was weak.",
-  "summary": "Dated Brent was at a ten-month high near $95 a barrel, and three Platts reporters explain why. Robert Perkins lists the fundamentals: Saudi Arabia and Russia extended 1.3 million barrels a day of cuts to the end of the year, demand is strong in China and the US, and stocks are below their five-year average, with a fourth quarter deficit of up to 3 million barrels a day in some forecasts. Sam Angell turns to the physical market. Europe lost Russian Urals, its main medium sour crude, and OPEC+ is holding back similar grades, so it leans on lighter crude, including new streams from Guyana and Brazil, which are imperfect substitutes. Norway's Johan Sverdrup reached a record in August and traded above light sweet grades such as Ekofisk for what he calls really the first time ever, though the usual order partly returned in September. Sasha Foss explains diesel. Europe is structurally short, has lost its nearby Russian supply and must outbid others for cargoes from the Middle East and the US Gulf Coast. Winter quality worries, stocks that did not build over the summer and approaching refinery maintenance add volatility. Yet diesel demand is poor because of high interest rates, so prices could rise further if demand recovered. Perkins closes with forecasts: the IEA sees 2023 demand growing 2.2 million barrels a day, about three quarters of it from China, with growth of just over 1 million in 2024. S&P Global raised its fourth quarter Dated Brent forecast to $95 to $100.",
+  "summary": "Dated Brent was at a ten-month high near $95 a barrel, and three Platts reporters explain why. Robert Perkins lists the fundamentals: Saudi Arabia and Russia extended 1.3 million barrels a day of cuts to the end of the year, demand is strong in China and the US, and stocks are below their five-year average, with a fourth quarter deficit of up to 3 million barrels a day in some forecasts. Sam Angell turns to the physical market. Europe lost Russian Urals, traditionally a very significant stream of medium sour crude, and OPEC+ is holding back similar grades, so it leans on lighter crude, including new streams from Guyana and Brazil, which are imperfect substitutes. Norway's Johan Sverdrup reached a record in August and traded above light sweet grades such as Ekofisk for what he calls really the first time ever, though the usual order partly returned in September. Sasha Foss explains diesel. Europe is structurally short, has lost its nearby Russian supply and must outbid others for cargoes from the Middle East and the US Gulf Coast. Winter quality worries, stocks that did not build over the summer and approaching refinery maintenance add volatility. Yet diesel demand is poor because of high interest rates, so prices could rise further if demand recovered. Perkins closes with forecasts: the IEA sees 2023 demand growing 2.2 million barrels a day, about three quarters of it from China, with growth of just over 1 million in 2024. S&P Global raised its fourth quarter Dated Brent forecast to $95 to $100.",
   "why_it_matters": "It shows how a shortage of medium sour crude, together with the loss of Russian diesel, can lift diesel prices even when diesel demand is weak. It also keeps a dated set of forecasts, among them $95 to $100 for the fourth quarter of 2023, against which the bullish mood of that month can be scored.",
   "signal": 3,
   "pillars": [
@@ -75,7 +75,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Europe lost its main stream of medium sour crude with the embargo on Russian Urals and turned to lighter, sweeter grades, including new flows from Guyana and Brazil, which are imperfect replacements.",
+      "text": "Europe lost a very significant stream of medium sour crude with the embargo on Russian Urals and turned to lighter, sweeter grades, including new flows from Guyana and Brazil, which are imperfect replacements.",
       "kind": "mechanism",
       "speaker": "Sam Angell",
       "at": "00:03:11",
@@ -157,22 +157,22 @@
       "confidence": "medium"
     },
     {
-      "text": "Oil stocks measured in days of demand looked even tighter than in absolute barrels, because world demand was more than 2 million barrels a day higher than when stocks were last at a similar level.",
-      "kind": "mechanism",
+      "text": "Crude and product stocks in OECD countries fell to a 13-month low in August 2023, well below the five-year average, according to IEA data.",
+      "kind": "number",
       "speaker": "Robert Perkins",
-      "at": "00:09:44",
-      "quote": "when you measure those stop levels in days of for demand, it again is looking a lot tighter",
+      "at": "00:08:33",
+      "quote": "in August uh to a 13-month low",
       "concepts": [
         "Days of Supply"
       ],
       "confidence": "medium"
     },
     {
-      "text": "Crude and product stocks in OECD countries fell to a 13-month low in August 2023, well below the five-year average, according to IEA data.",
-      "kind": "number",
+      "text": "Oil stocks measured in days of demand looked even tighter than in absolute barrels, because world demand was more than 2 million barrels a day higher than when stocks were last at a similar level.",
+      "kind": "mechanism",
       "speaker": "Robert Perkins",
-      "at": "00:08:33",
-      "quote": "in August uh to a 13-month low",
+      "at": "00:09:44",
+      "quote": "when you measure those stop levels in days of for demand, it again is looking a lot tighter",
       "concepts": [
         "Days of Supply"
       ],
@@ -255,8 +255,8 @@
   ],
   "mental_models": [
     {
-      "name": "Quality shortage inside a volume balance",
-      "explanation": "A market can have enough barrels and still lack the right ones. When medium sour crude is scarce, sour grades can trade above sweet ones and products made from them, mainly diesel, tighten first.",
+      "name": "Crude quality, not only volume",
+      "explanation": "Barrels are not interchangeable. When medium sour crude is scarce, lighter and sweeter grades are imperfect replacements, so sour grades can trade above sweet ones. Sasha Foss adds the link to diesel: the heavier crude being held back yields more middle distillate.",
       "speaker": "Sam Angell",
       "at": "00:03:11"
     },

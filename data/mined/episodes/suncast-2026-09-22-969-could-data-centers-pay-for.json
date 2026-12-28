@@ -141,12 +141,14 @@
     {"metric": "Claimed time to build the distributed capacity", "value": "2", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "Barry Cinnamon", "at": "00:05:13"},
     {"metric": "Capacity in California credited mainly to rooftop solar", "value": "15", "unit": "GW", "as_of": null, "region": "California", "speaker": "Barry Cinnamon", "at": "00:03:09"},
     {"metric": "Installed cost of solar and storage in Australia, from the previous episode", "value": "2", "unit": "$/W", "as_of": "2026", "region": "Australia", "speaker": "Nico Johnson", "at": "00:00:00"},
-    {"metric": "Share of an apartment's use that an 800-watt kit could offset", "value": "20", "unit": "percent", "as_of": "2026", "region": "United States", "speaker": "Barry Cinnamon", "at": "00:14:28"}
+    {"metric": "Installed cost of solar and storage in the US, from the previous episode, as transcribed (doubtful beside $2 a watt in Australia)", "value": "closer to 550", "unit": "$/W", "as_of": "2026", "region": "United States", "speaker": "Nico Johnson", "at": "00:00:00"},
+    {"metric": "Share of an apartment's use that an 800-watt kit could offset", "value": "20", "unit": "percent", "as_of": "2026", "region": "United States", "speaker": "Barry Cinnamon", "at": "00:14:28"},
+    {"metric": "Yearly value to a family of a plug-in solar kit funded by the state of California, as the host recalls an earlier podcast analysis", "value": "1,000", "unit": "$ per year", "as_of": null, "region": "California", "speaker": "Nico Johnson", "at": "00:14:28"}
   ],
   "mental_models": [
     {
       "name": "Walnuts and peanuts",
-      "explanation": "A jar full of walnuts still has room for peanuts. A grid with no space for another large plant may still take many small ones close to the load. The picture ignores limits on local lines, so it is a prompt and not a proof.",
+      "explanation": "A jar full of walnuts still has room for peanuts. A grid with no space for another large plant may still take many small ones close to the load.",
       "speaker": "Barry Cinnamon",
       "at": "00:03:09"
     }
@@ -201,6 +203,7 @@
     "What payment per kW would a data center make, and through which billing system?",
     "Does the $1 a watt include the customer's own spending, or only the data center's share?",
     "What evidence supports the 15 GW figure for California, and how much came from rooftops?",
-    "Did California pass a plug-in solar law in its 2026 session?"
+    "Did California pass a plug-in solar law in its 2026 session?",
+    "What US cost of solar and storage did part one give? The transcript reads $550 a watt, which cannot be compared sensibly with $2 a watt in Australia."
   ]
 }

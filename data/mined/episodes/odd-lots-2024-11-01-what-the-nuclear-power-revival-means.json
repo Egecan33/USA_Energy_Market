@@ -75,7 +75,7 @@
   ],
   "claims": [
     {
-      "text": "The uranium market is about 200 million pounds a year, or 100,000 tons, so ten years of world uranium supply would fit in one year of copper output from Escondida, the largest copper mine.",
+      "text": "The uranium market is about 200 million pounds a year, or 100,000 tons, so ten years of world uranium supply would fit in one year of copper output from Escondida, the largest copper mine. He says \"one hundred thousand kilotons\", but his own division of pounds by 2,000 gives 100,000 tons.",
       "kind": "number",
       "speaker": "Bob Brackett",
       "at": "00:07:58",
@@ -83,7 +83,7 @@
       "concepts": [
         "Uranium Ore Concentrate"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Most uranium is drilled for rather than mined in pits: wells send fluid into a sandstone reservoir and the dissolved uranium is pumped up and processed into yellowcake.",
@@ -282,6 +282,17 @@
       "concepts": [
         "Secondary Uranium Supply",
         "Strategic Uranium Reserve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New uranium supply should start with mines reactivated in the US and Canada, which need little capital and are closer to home, while Brackett expects the larger volumes to come in the end from Namibia, Russia and Kazakhstan.",
+      "kind": "forecast",
+      "speaker": "Bob Brackett",
+      "at": "00:17:02",
+      "quote": "Russia, Kazakhstan have endowments, and that's where this supply is ultimately going to come from",
+      "concepts": [
+        "Uranium Ore Concentrate"
       ],
       "confidence": "medium"
     }
@@ -547,6 +558,7 @@
     "How high could uranium go if neither substitution nor demand destruction limits it and no accident occurs?",
     "Will falling solar and battery costs weaken the appetite for nuclear power, as Tracy Alloway suggests?",
     "Will tech company money bring small modular reactors forward enough to change uranium demand?",
-    "Will most new lithium come from old oil fields through direct extraction or from high-altitude brines?"
+    "Will most new lithium come from old oil fields through direct extraction or from high-altitude brines?",
+    "Is annual world uranium supply 100,000 tons? Brackett says \"one hundred thousand kilotons\", which does not fit the 200 million pounds he starts from."
   ]
 }
