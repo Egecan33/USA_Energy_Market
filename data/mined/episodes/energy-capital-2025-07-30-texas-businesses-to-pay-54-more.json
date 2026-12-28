@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-capital-2025-07-30-texas-businesses-to-pay-54-more",
   "one_liner": "Energy Innovation's model finds that the 2025 budget law costs Texas 77 GW of new wind and solar in a decade against 2.5 GW of added gas, leaving large users paying 54% more than they would have without the law.",
-  "summary": "Doug Lewin interviews Dan O'Brien, senior modeling analyst at Energy Innovation, about the group's model of the July 2025 federal budget law. The biggest effect is the repeal and shortening of clean electricity tax credits. Texas loses more capacity than any other state: about 77 GW over ten years, roughly two thirds solar and one third wind, with most of the loss in the early 2030s. The model adds only about 2.5 GW of gas, because developers cannot get turbines for the next four or five years. Existing combined-cycle plants run more hours instead. O'Brien says their capacity factor would have fallen into the 30s by the 2030s with the credits, and rises to 50% to 60% without them. More gas burn raises gas prices, and power prices follow: about 20% for Texas households, or $480 a year by 2035, and 54% for large users, whose bills hold fewer fixed delivery costs. O'Brien stresses that these figures compare two futures, not the future with today. Texas also loses about 94,000 jobs net by 2035. The results rest on assumptions. Approved projects are assumed to start construction early and keep the credit, so strict Treasury guidance would bring higher prices sooner. O'Brien did not have his demand forecast at hand, although Lewin says it matters a lot. Both men criticize the law and favor a gradual phase-out of credits over a cliff.",
+  "summary": "Doug Lewin interviews Dan O'Brien, senior modeling analyst at Energy Innovation, about the group's model of the July 2025 federal budget law. The biggest effect is the repeal and shortening of clean electricity tax credits. Texas loses more capacity than any other state: about 77 GW over ten years, roughly two thirds solar and one third wind, with most of the loss in the early 2030s. The model adds only about 2.5 GW of gas, because developers cannot get turbines for the next four or five years. Existing combined-cycle plants run more hours instead. O'Brien says their capacity factor would have fallen into the 30s by the 2030s with the credits, and rises to 50% to 60% without them. More gas burn raises gas prices, and power prices follow: about 20% for Texas households, or $480 a year by 2035, and 54% for large users, whose bills hold fewer fixed delivery costs. O'Brien stresses that these figures compare two futures, not the future with today, and expects data centers and steel mills to look to cheaper states. Texas also loses about 94,000 jobs net by 2035. The results rest on assumptions. Approved projects are assumed to start construction early and keep the credit, so strict Treasury guidance would bring higher prices sooner. O'Brien did not have his demand forecast at hand, although Lewin says it matters a lot. Both men criticize the law and favor a gradual phase-out of credits over a cliff.",
   "why_it_matters": "The 54% in the title is easy to misread. It is the gap between a modeled world with the law and one without it, not a rise from today's price, and the year it applies to is not stated on air. The useful mechanism is that lost renewables are replaced mainly by running existing gas plants harder, which exposes Texas to gas prices. The model's demand assumption was not stated on air, and nobody in the episode argues for the law, so the result needs checking against other models.",
   "signal": 3,
   "pillars": [
@@ -169,6 +169,17 @@
       "confidence": "medium"
     },
     {
+      "text": "A price gap of about 50% would cost Texas new industry, O'Brien argues: most of a data center's operating cost is power, and steel mills and other electricity-heavy manufacturers would go to cheaper states or leave the US.",
+      "kind": "opinion",
+      "speaker": "Dan O'Brien",
+      "at": "00:21:56",
+      "quote": "you're not going to be a state that's attracting new data centers",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Household power prices rise by a smaller percentage than industrial ones when generation costs jump, because households also pay for transmission and distribution, which do not change with fuel.",
       "kind": "mechanism",
       "speaker": "Dan O'Brien",
@@ -259,6 +270,15 @@
     {
       "metric": "Modeled loss of wind capacity against no law",
       "value": "23",
+      "unit": "GW",
+      "as_of": "2035",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Modeled loss of battery capacity against no law",
+      "value": "3",
       "unit": "GW",
       "as_of": "2035",
       "region": "Texas",

@@ -229,7 +229,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Demand response programs differ in how small a device may be: an aggregator may need about 100 kW in total while each meter needs almost nothing, and Massachusetts enrolls the device itself, not the meter.",
+      "text": "Demand response programs differ in how small a device may be: an aggregator may need about 100 kW in total while each meter needs almost nothing, which he thinks is Con Edison's approach; the New York grid operator may require about 10 kW per meter or device; and Massachusetts enrolls the device itself, not the meter.",
       "kind": "fact",
       "speaker": "James McGinniss",
       "at": "00:26:35",
@@ -251,6 +251,18 @@
         "Virtual Power Plant",
         "Data Center",
         "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "McGinniss does not see plug-in batteries as only tiny apartment devices: in commercial use he sees paths to the size of one or several Powerwalls, with 5, 10 or 20 kW systems deployed through outlets, depending on regulation.",
+      "kind": "forecast",
+      "speaker": "James McGinniss",
+      "at": "00:30:48",
+      "quote": "we see paths to do power wall size or multiple power walls",
+      "concepts": [
+        "Plug-In Battery",
+        "Behind-the-Meter Storage"
       ],
       "confidence": "medium"
     },
@@ -362,7 +374,7 @@
   "mental_models": [
     {
       "name": "Use the connection that already exists",
-      "explanation": "When a new connection is slow and costly, look for one that is already approved and unused. A wall outlet is a small version of this; any product that fits an existing connection skips the queue, the permit and the specialist.",
+      "explanation": "When a new connection is slow and costly, look for one that is already approved and unused. A wall outlet is a small version of this; a product that fits an existing connection can avoid the interconnection request and the panel work, though other permits may still apply.",
       "speaker": "James McGinniss",
       "at": "00:05:52"
     },
@@ -405,7 +417,7 @@
     },
     {
       "topic": "Whether non-exporting plug-in batteries need permission",
-      "position": "A certified plug-in battery that never exports can be used under current code without an interconnection agreement.",
+      "position": "Certified plug-in products can already be used under the current electrical code; whether a system that never exports needs an interconnection agreement is, to him, an open and interesting question.",
       "against": "Some utility people who say that any such device is interconnected and needs a permit",
       "speaker": "James McGinniss",
       "at": "00:11:32"

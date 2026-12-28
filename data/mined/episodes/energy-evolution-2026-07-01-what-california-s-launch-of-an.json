@@ -46,7 +46,7 @@
     {
       "at": "00:13:28",
       "title": "Who joins next",
-      "summary": "Portland General Electric is due in October 2026, others in 2027 and 2028, and NV Energy has state approval."
+      "summary": "Portland General Electric is due in October 2026, others in 2027 and 2028, and NV Energy has state approval but has not yet signed."
     },
     {
       "at": "00:17:38",
@@ -159,7 +159,7 @@
       "confidence": "high"
     },
     {
-      "text": "Nevada regulators approved NV Energy's application to join EDAM by mid-2026, and Idaho Power was finishing an analysis that had earlier leaned toward it, according to Mainzer.",
+      "text": "Nevada regulators approved NV Energy's application to join EDAM by mid-2026, but the utility still had to sign its implementation agreement. Idaho Power was finishing an analysis that had earlier leaned toward joining, according to Mainzer.",
       "kind": "fact",
       "speaker": "Elliot Mainzer",
       "at": "00:14:33",
@@ -238,6 +238,18 @@
       "concepts": [
         "Operating Reliability",
         "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shared Western markets can limit price increases as well as support reliability, because available resources can be moved to where they are needed, Miller says. His group, the Western Power Trading Forum, advocates these markets.",
+      "kind": "mechanism",
+      "speaker": "Scott Miller",
+      "at": "00:30:32",
+      "quote": "being able to move them around to where they're needed helps keep prices from going higher than they need to be",
+      "concepts": [
+        "Energy Affordability",
+        "Day-Ahead Market"
       ],
       "confidence": "medium"
     },
@@ -328,7 +340,7 @@
   "mental_models": [
     {
       "name": "Read the settlement rules first",
-      "explanation": "To understand a power market, start with who gets paid what and when. Dispatch can work well while billing errors destroy trust, and participants stay only when the invoice is right.",
+      "explanation": "To understand a power market, start with who gets paid what and when. Dispatch over a wide area is one side of a market and billing is the other: participants are much more willing to trade once they have confidence in what they are billed and paid.",
       "speaker": "Scott Miller",
       "at": "00:25:09"
     },

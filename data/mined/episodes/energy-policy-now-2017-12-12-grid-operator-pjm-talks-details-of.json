@@ -2,7 +2,7 @@
   "episode_id": "energy-policy-now-2017-12-12-grid-operator-pjm-talks-details-of",
   "one_liner": "PJM's Stu Bresler explains the grid operator's 2017 plan to let inflexible units it commits set energy prices, and defends it against the charge that it raises costs to help coal and nuclear plants.",
   "summary": "In December 2017 the Department of Energy had asked FERC to guarantee cost recovery for plants with 90 days of fuel on site. Stu Bresler of PJM says there is no link between that fuel supply and avoided outages, and that the rule would take half of PJM's capacity out of market discipline. PJM offers price formation reform in its place. Christina Simeone of the Kleinman Center questions him closely. When PJM started locational marginal pricing in 1998, it assumed that units unable to change output could not set the price, because this was simple and any other method was too hard to compute. Costs that prices miss are paid as uplift, which market participants cannot predict. Demand growth and costly gas once hid the flaw; flat demand and cheap gas have exposed it. The proposal, an extended form of LMP using integer relaxation, would let every unit PJM commits set price and would include startup and no-load costs. Self-scheduled units stay excluded. Simeone presses on cost: uplift would fall by $80 million a year while energy payments rise by $440 million to $1.4 billion. Bresler says that is the wrong comparison, since the aim is the most accurate price. She asks why costly plants should not simply retire when reserves are 23%, and whether reform is premature. He agrees that uneconomic plants should retire and that PJM has no reliability problem, but says accurate prices are never premature. He argues that flexible plants would gain too, leaves a load-following product for later, and denies that the plan is a bailout.",
-  "why_it_matters": "It is a plain explanation, from the operator itself, of why an electricity price can fall below the cost of units needed to serve load, and of what changes when those units may set it. The trade is visible in the numbers: a modest cut in uplift against a much larger rise in energy payments, which consumers would bear and generators receive. Bresler was arguing for his own organization's proposal, and no consumer or independent economist was on air. This is a 2017 record, so later rule changes are not reflected.",
+  "why_it_matters": "It is a plain explanation, from the operator itself, of why an electricity price can fall below the cost of units needed to serve load, and of what changes when those units may set it. The trade is visible in the numbers: a modest cut in uplift against a much larger rise in energy payments, which would add to generator revenues. Bresler was arguing for his own organization's proposal, and no consumer or independent economist was on air. This is a 2017 record, so later rule changes are not reflected.",
   "signal": 4,
   "pillars": [
     "wholesale-design",
@@ -271,6 +271,30 @@
         "Fast-Start Pricing"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Asked whether extended LMP is understood well enough for market-wide use, Bresler answers that other grid operators have used it successfully and cut uplift, and that Harvard's William Hogan wrote a letter of support for PJM's paper.",
+      "kind": "opinion",
+      "speaker": "Stu Bresler",
+      "at": "00:31:55",
+      "quote": "other ISOs and RTOs have already started down this path and have done so successfully",
+      "concepts": [
+        "Extended Locational Marginal Pricing",
+        "Uplift"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's 2017 price formation proposal also includes enhanced shortage pricing, which Bresler mentions only in passing near the end.",
+      "kind": "fact",
+      "speaker": "Stu Bresler",
+      "at": "00:33:59",
+      "quote": "part of our proposal as well is enhanced shortage pricing",
+      "concepts": [
+        "Scarcity Pricing",
+        "Price Formation"
+      ],
+      "confidence": "high"
     }
   ],
   "numbers": [

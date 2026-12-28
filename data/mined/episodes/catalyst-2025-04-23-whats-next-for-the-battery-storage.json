@@ -2,7 +2,7 @@
   "episode_id": "catalyst-2025-04-23-whats-next-for-the-battery-storage",
   "one_liner": "In an episode paid for by Powin, its CEO Jeff Waters says US storage demand is strong but frozen by tariff and tax credit uncertainty, and that the US can only build a battery industry by partnering with Chinese firms.",
   "summary": "This is partner content: Powin, a US storage integrator, paid for the episode, and its CEO Jeff Waters is the only guest. Stephen Lacey interviews him in spring 2025. Waters opens with semiconductors. Japan, then Taiwan and Korea, built industries by using tariffs, joint ventures and universities to bring in foreign know-how, and he says China did the same with solar and batteries. He concludes that the US should partner with Chinese companies through licensing or plants on US soil, and calls the opposite view ridiculous. On demand, he credits electrification and now data centers, and argues that storage fills the gap because small modular reactors may arrive in the mid-2030s and gas turbines ordered now around 2030. Projects have grown from 100 to 300 MWh to 1 or 2 GWh, because battery costs fell by nearly half and developers want to make full use of scarce interconnections. Growth has moved from standalone trading toward batteries co-located with renewables, since the ERCOT and CAISO trading markets are fairly saturated. The harder part is policy. He describes the US market as in suspended animation for about a year, with buyers, developers and integrators each trying to pass tariff risk to the next. He expects utilities that must build to do so anyway, with the cost passed on to ratepayers. Stability matters more to him than the level of support. He expects lithium iron phosphate to stay dominant, with more 8 to 12 hour projects, and sees sodium as promising but unproven on cost.",
-  "why_it_matters": "The useful parts are the seller's description of how tariff risk is pushed along the contract chain and why projects are sized to the interconnection. Read the optimism with care, because this is sponsored content from a company that sells storage systems. Checked 2026-12-28 against Bloomberg Law and Energy-Storage.news: Powin, another storage supplier, filed for Chapter 11 in New Jersey in June 2025, about two months later.",
+  "why_it_matters": "The useful parts are the seller's description of how tariff risk is pushed along the contract chain and why projects are sized to the interconnection. Read the optimism with care, because this is sponsored content from a company that sells storage systems. Checked 2026-12-28 against Bloomberg Law and Energy-Storage.news: Powin itself, the guest's company and the sponsor, filed for Chapter 11 in New Jersey in June 2025, about two months later.",
   "signal": 2,
   "pillars": [
     "storage-flexibility",
@@ -203,6 +203,17 @@
         "Battery Energy Storage System"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Policy is what worries Waters most: he says the storage industry should expect two really bad years in every five or six, usually because of policy. Companies need to adapt to tax credit, tariff and content rule changes, and to move to other supply chains if China shuts off exports.",
+      "kind": "opinion",
+      "speaker": "Jeff Waters",
+      "at": "00:17:04",
+      "quote": "if we do have a shutdown coming out of China, are we able to pivot to other supply chains",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -291,7 +302,7 @@
   "mental_models": [
     {
       "name": "Follow the risk down the contract chain",
-      "explanation": "When a cost cannot be forecast, each party tries to hand it to the next: buyer to developer, developer to integrator, integrator to cell supplier. If nobody's margin can carry it, the market stops, even though demand has not changed.",
+      "explanation": "When a cost cannot be forecast, each party tries to hand it to the next: buyer to developer, then developer to integrator and cell supplier. If nobody's margin can carry it, the market stops, even though demand has not changed.",
       "speaker": "Jeff Waters",
       "at": "00:12:05"
     },

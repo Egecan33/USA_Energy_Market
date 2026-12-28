@@ -222,7 +222,7 @@
       "confidence": "high"
     },
     {
-      "text": "Weak backbone transmission raises the network upgrade cost charged to each new generator, so late lines either make projects unprofitable or leave their output undelivered and congestion costs higher.",
+      "text": "Weak backbone transmission raises the network upgrade cost charged to each new generator, so late lines can make projects unprofitable, or leave their output undelivered and congestion costs higher.",
       "kind": "mechanism",
       "speaker": "Aubrey Johnson",
       "at": "00:25:45",
@@ -278,6 +278,17 @@
       "concepts": [
         "Regional Transmission Planning",
         "Transmission Cost Allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO's planned Tranche 4 is meant to increase power transfer between its Midwest and South subregions, which agreements with the so-called joint parties limit today. Johnson calls this very important in emergency conditions.",
+      "kind": "fact",
+      "speaker": "Aubrey Johnson",
+      "at": "00:30:55",
+      "quote": "expanding the ability for energy to flow between our two subregions, which today is contractually limited",
+      "concepts": [
+        "Long Range Transmission Planning"
       ],
       "confidence": "high"
     }
@@ -404,13 +415,13 @@
   "mental_models": [
     {
       "name": "Least-regrets portfolio",
-      "explanation": "Design infrastructure to the middle scenario, then test whether it still pays off in the low one. If it does, higher demand only adds value and the main regret, overbuilding, is limited.",
+      "explanation": "Design infrastructure to the middle scenario, then test whether it still pays off in the low one. If it does, the portfolio works under several cases, and higher demand only adds value.",
       "speaker": "Aubrey Johnson",
       "at": "00:10:10"
     },
     {
       "name": "Solve who pays first",
-      "explanation": "Planning, siting and permitting all depend on cost allocation, so agree on it before asking for approval and not after the lines are chosen.",
+      "explanation": "Planning, siting and permitting all depend on cost allocation, so agree on it before asking the board for approval.",
       "speaker": "Aubrey Johnson",
       "at": "00:15:42"
     },

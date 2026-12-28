@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-markets-podcast-2021-02-24-s1e2-all-eyes-are-upon-texas",
   "one_liner": "Soon after the February 2021 Texas blackout, former FERC chairman Jon Wellinghoff calls it a regulatory failure to require weatherization, not a market failure, and argues for more competition at every level of the grid.",
-  "summary": "Bryan Lee, who once worked in FERC's press office, talks with former FERC chairman Jon Wellinghoff shortly after the Texas outages. Wellinghoff rejects the claim that the market failed. Prices rose as they should when supply disappears. Supply disappeared because generators and gas facilities had not followed the advice given by FERC and NERC after a cold-weather outage in 2011. He therefore blames regulators, who should have ordered weatherization and made sure it was paid for, since higher prices alone may or may not have done it. Renewables were a small part of the shortfall, he says, and many small units are more robust than a few large ones. The event did change his mind on one point. He had come to like the energy-only design, but now leans toward some resource adequacy rule, such as California's requirement that each supplier show it has capacity. The rest is an agenda for reform. FERC should spread regional grid operators and one standard market design across the country, which he sees as necessary for a clean grid by 2035. It should end the option for states to bar their customers from selling demand response, which he now regrets allowing. It should complete Order 2222, and revive competition in transmission, which Order 1000 promised but exceptions and state laws blocked. He supports the constitutional challenge to Minnesota's law favoring local utilities. He also wants independent operators for distribution grids, with utilities reduced to wires companies. On consumers he is less sure of open markets: exposing households to wholesale prices, with bills of thousands of dollars, was unconscionable because customers did not understand the risk.",
+  "summary": "Bryan Lee, who once worked in FERC's press office, talks with former FERC chairman Jon Wellinghoff shortly after the Texas outages. Wellinghoff rejects the claim that the market failed. Prices rose as they should when supply disappears. Supply disappeared because generators and gas facilities had not followed the advice given by FERC and NERC after a cold-weather outage in 2011. He therefore blames regulators, who should have ordered weatherization and made sure it was paid for, since higher prices alone may or may not have done it. Renewables were a small part of the shortfall, he says, and many small units are more robust than a few large ones. The event did change his mind on one point. He had come to like the energy-only design, but now leans toward some resource adequacy rule, such as California's requirement that each supplier show it has capacity. The rest is an agenda for reform. FERC should spread regional grid operators and one standard market design across the country, which he sees as necessary for a clean grid by 2035. It should end the option for states to bar their customers from selling demand response, which he now regrets allowing. It should complete Order 2222, and revive competition in transmission, which Order 1000 promised but exceptions and state laws blocked. He supports the constitutional challenge to Minnesota's law favoring local utilities. He also wants independent operators for distribution grids, with utilities reduced to wires companies. On consumers he wants stronger protection: exposing households to wholesale prices, with bills of thousands of dollars, was unconscionable because customers did not understand the risk.",
   "why_it_matters": "It captures the argument over Texas in its first days, from someone with direct knowledge of the 2011 warning. The distinction he draws still helps: a price signal can show scarcity and yet fail to make anyone prepare for a rare event, so weatherization needed a rule. He is an advocate of organized markets who had a large technology company as a client at the time, and his account of causes came before any official review of the 2021 event.",
   "signal": 4,
   "pillars": [
@@ -71,6 +71,15 @@
     }
   ],
   "claims": [
+    {
+      "text": "According to Wellinghoff, large coal, gas and nuclear plants are not flexible, cheap or clean enough for a decarbonizing grid. Solar or wind with storage, he says, can compete with natural gas and give similar reliability when combined with demand response.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0016",
+      "quote": "Today, you can put in solar or wind, plus storage and it can compete with the next-cheapest baseload resource",
+      "concepts": [],
+      "confidence": "medium"
+    },
     {
       "text": "The February 2021 Texas blackout was not a market failure: prices rose sharply because supply collapsed, and supply collapsed because generators and others had not weatherized after the 2011 cold-weather outage.",
       "kind": "opinion",
@@ -212,7 +221,7 @@
       "confidence": "high"
     },
     {
-      "text": "Wellinghoff regrets that FERC let states bar customers from selling demand response, calls it a political convenience rather than a legal right, and says FERC could remove it as it did for storage and energy efficiency.",
+      "text": "Wellinghoff regrets that FERC let states bar customers from selling demand response, calls it a political convenience rather than a legal right, and says FERC could remove it, since it allows no such opt-out for storage or energy efficiency.",
       "kind": "opinion",
       "speaker": "Jon Wellinghoff",
       "at": "p0075",
@@ -271,7 +280,7 @@
       "confidence": "high"
     },
     {
-      "text": "Wellinghoff, who joined a Supreme Court brief on the case, believes Minnesota's law reserving transmission for local utilities violates the Commerce Clause because the lines carry interstate commerce.",
+      "text": "Wellinghoff, who has an amicus brief in the case at the Supreme Court, believes Minnesota's law reserving transmission for local utilities violates the Commerce Clause because the lines carry interstate commerce.",
       "kind": "opinion",
       "speaker": "Jon Wellinghoff",
       "at": "p0109",
@@ -279,6 +288,30 @@
       "concepts": [
         "Right of First Refusal",
         "Competitive Transmission Process"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dynamic line rating, load-flow control and topology software can cut the cost of transmission upgrades and ease congestion, Wellinghoff says; they are used in the UK, Australia and Europe but not enough in the US.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0089",
+      "quote": "we’re not doing it enough in this country that can lower the cost of these transmission infrastructure upgrades",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Dynamic Line Rating",
+        "Topology Optimization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wellinghoff wants independent operators considered for distribution grids too, as exist at the wholesale level, so that more companies can compete to serve consumers behind the meter and the grid itself.",
+      "kind": "opinion",
+      "speaker": "Jon Wellinghoff",
+      "at": "p0096",
+      "quote": "consider looking at independent operators at the distribution level as well",
+      "concepts": [
+        "Independent Distribution Operator"
       ],
       "confidence": "medium"
     }
@@ -303,7 +336,7 @@
       "at": "p0097"
     },
     {
-      "metric": "Typical household payment that rose to about $3,000 a month in the Texas freeze",
+      "metric": "Household payment before it rose to about $3,000 a month in the Texas freeze, Wellinghoff's example",
       "value": "30",
       "unit": "$/month",
       "as_of": "2021-02",
@@ -500,7 +533,7 @@
     {
       "kind": "other",
       "title": "Amicus brief to the US Supreme Court on Minnesota's transmission right of first refusal",
-      "author": "Jon Wellinghoff and others",
+      "author": "Jon Wellinghoff",
       "at": "p0105"
     }
   ],

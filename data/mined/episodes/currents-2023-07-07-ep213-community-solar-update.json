@@ -1,7 +1,7 @@
 {
   "episode_id": "currents-2023-07-07-ep213-community-solar-update",
   "one_liner": "Developer Aaron Halimi argues that community solar carries less offtake risk than utility-scale solar because subscribers can be replaced, and that higher rates and margins per watt pay for its extra work.",
-  "summary": "Todd Alexander of Norton Rose Fulbright interviews Aaron Halimi, founder of Renewable Properties, which develops 1 to 20 MW solar projects. Halimi defines community solar as remote, distribution-connected projects whose output is sold by subscription to renters, small businesses and others who cannot put panels on a roof, usually at a discount of about 10%. His main argument is about offtake. A 5 MW project may have a thousand subscribers, and one who leaves can be replaced, while a utility-scale project often depends on one utility. Alexander presses him on the cost of finding and keeping subscribers. Halimi says rates tied to retail prices leave room for it, that specialist firms now carry the work, and that people leave early or not at all, much like customers opting out of community choice programs. On California, he expects a decision from the utilities commission by the third quarter of 2023 and wants consolidated billing, no small cap and fair pricing of solar and storage. He describes the Inflation Reduction Act bonuses for energy communities and for low-income subscribers. Permitting is somewhat easier for a 35-acre project than for hundreds of acres, but the same land use fights apply, often with fellow environmentalists, and California is the hardest of the 15 or so states where he works. Interconnection is usually faster at distribution level, though Massachusetts, Minnesota and New York are congested. Alexander notes that transaction costs do not shrink with project size. Halimi's answer is that not all megawatts are equal: a small project with a high margin can earn as much as a large one, if deals are standardized.",
+  "summary": "Todd Alexander of Norton Rose Fulbright interviews Aaron Halimi, founder of Renewable Properties, which develops 1 to 20 MW solar projects. Halimi defines community solar as remote, distribution-connected projects whose output is sold by subscription to renters, small businesses and others who cannot put panels on a roof, usually at a discount of about 10%. His main argument is about offtake. A 5 MW project may have a thousand subscribers, and one who leaves can be replaced, while a utility-scale project often depends on one utility. Alexander presses him on the cost of finding and keeping subscribers. Halimi says rates tied to retail prices leave room for it, that specialist firms now carry the work, and that people leave early or not at all, much like customers opting out of community choice programs. On California, he expects a decision from the utilities commission by the third quarter of 2023 and wants consolidated billing, no small cap and fair pricing of solar and storage. He describes the Inflation Reduction Act bonuses for energy communities and for low-income subscribers. Permitting is somewhat easier for a 35-acre project than for hundreds of acres, but the same land use fights apply, and the opponents can be fellow environmentalists. California is the hardest of the 15 or so states where he works. Interconnection is usually faster at distribution level, though Massachusetts, Minnesota and New York are congested. Alexander notes that transaction costs do not shrink with project size. Halimi's answer is that not all megawatts are equal: a small project with a high margin can earn as much as a large one, if deals are standardized.",
   "why_it_matters": "It shows how a small-project developer thinks about risk: many replaceable customers against one large buyer, and margin per watt against scale. It also records what the industry hoped for from California's program and the federal low-income bonus in mid-2023. Halimi says he may be biased, since this is his business, and he gives no churn or return data to support the main claim.",
   "signal": 3,
   "pillars": [
@@ -197,7 +197,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Many times the people opposing solar projects are fellow environmentalists or groups focused on conserving land and farmland.",
+      "text": "Halimi says friends and colleagues are often shocked to hear that the people standing in the way of solar projects are fellow environmentalists or people focused on conserving land and farmland.",
       "kind": "opinion",
       "speaker": "Aaron Halimi",
       "at": "00:18:52",
@@ -220,7 +220,7 @@
       "confidence": "high"
     },
     {
-      "text": "Transaction costs do not fall in proportion to project size, so a small solar project must carry a relatively larger share of legal, financing and engineering costs.",
+      "text": "Transaction costs do not fall in proportion to project size, so a small solar project has to bear relatively more transaction cost to be viable.",
       "kind": "mechanism",
       "speaker": "Todd Alexander",
       "at": "00:19:59",
@@ -238,6 +238,17 @@
       "quote": "go develop a five megawatt project with a dollar development margin",
       "concepts": [
         "Developer Fee",
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Halimi, who says he is probably biased, has never been more bullish about US community solar in mid-2023. He points to strong subscriber demand and to Inflation Reduction Act incentives for projects of 5 MW or less, and names state programs, interconnection and permitting as what may slow growth.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:22:14",
+      "quote": "I'm probably biased, but I've never been more bullish about the prospects of community solar in the United States",
+      "concepts": [
         "Community Solar"
       ],
       "confidence": "medium"
@@ -320,13 +331,13 @@
   "mental_models": [
     {
       "name": "Not all megawatts are created equal",
-      "explanation": "Judge a development business by margin per watt times volume, not by megawatts. Small projects can match large ones in profit, but only if standard documents and repeat partners keep transaction costs from eating the margin.",
+      "explanation": "Judge a development business by margin per watt times volume, not by megawatts. Small projects can match large ones in profit, but only if a clearly defined, repeatable type of project and consistent finance partners keep transaction costs from eating the margin.",
       "speaker": "Aaron Halimi",
       "at": "00:21:06"
     },
     {
       "name": "Many replaceable customers against one strong one",
-      "explanation": "Offtake risk depends on how easily a lost buyer can be replaced as well as on the buyer's credit. A pool of small subscribers loses a little at a time, while a single buyer is an all or nothing event.",
+      "explanation": "Offtake risk depends on how easily a lost buyer can be replaced. A pool of small subscribers can be refilled one by one, while a single utility that stops buying leaves the project stuck; Todd Alexander adds that this is an all or nothing event.",
       "speaker": "Aaron Halimi",
       "at": "00:04:27"
     }

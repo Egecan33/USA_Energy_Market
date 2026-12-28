@@ -1,7 +1,7 @@
 {
   "episode_id": "volts-2024-12-20-the-promise-of-residential-vpps",
   "one_liner": "Renew Home CEO Ben Brown argues that smart thermostats already in homes, not batteries or EVs, are the fastest way to gigawatt-scale virtual power plants, and points to a 1 GW deal with NRG in Texas.",
-  "summary": "David Roberts interviews Ben Brown, CEO of Renew Home, a company formed from Google's Nest Renew and OhmConnect, about its deal with NRG Energy to build a 1 GW residential virtual power plant (VPP) in Texas. The target is more than 600,000 homes, mostly with Nest and Vivint thermostats, and Brown says it costs a tenth of a gas plant. Roberts asks whether moving air conditioning in time is just demand response. Brown answers that a house is a thermal battery and that hundreds of thousands of homes together can follow the same load shapes as a power plant. His main argument is about scale and timing. Heating and cooling is half of home energy use, the devices are already installed and online, and EVs and storage will not grow fast enough in the next five years. Renew Home counts five million households and 3 GW of flexible capacity, though he concedes that part of it is not yet in programs where the grid can value it. Enrollment works, he says, when linking the utility account is a normal step of device setup, and he claims 70 to 80% engagement against the 3 to 5% utilities report. Roberts presses on data and lock-in, and doubts that click-through consent protects anyone. Brown points to opt-outs, transparency and the Matter standard, but defends some lock-in where a company subsidizes a battery. He wants regulators to let utilities count VPPs as accredited capacity, which FERC Order 2222 has not yet delivered everywhere. Small, constant adjustments can shape demand to variable supply, not only cut peaks. All performance figures come from the company, and Brown gives no average dollar saving for participants.",
+  "summary": "David Roberts interviews Ben Brown, CEO of Renew Home, a company formed from Google's Nest Renew and OhmConnect, about its deal with NRG Energy to build a 1 GW residential virtual power plant (VPP) in Texas. The target is more than 600,000 homes, mostly with Nest and Vivint thermostats, and Brown says it costs a tenth of a gas plant. Roberts asks whether moving air conditioning in time is just demand response. Brown answers that a house is a thermal battery and that hundreds of thousands of homes together can follow the same load shapes as a power plant. His main argument is about scale and timing. Heating and cooling is half of home energy use, the devices are already installed and online, and EVs and storage will not grow fast enough in the next five years. Renew Home counts five million households and 3 GW of flexible capacity, though he concedes that part of it is not yet in programs where the grid can value it. Enrollment works, he says, when linking the utility account is a normal step of device setup, and he claims 70 to 80% engagement against the 3 to 5% utilities report. Roberts presses on data and lock-in, and doubts that click-through consent protects anyone. Brown points to opt-outs, transparency and the Matter standard, but defends some lock-in where a company subsidizes a battery. He wants regulators to let utilities count VPPs as accredited capacity, and says FERC Order 2222 is not yet fully set up across all grid operators. Small, constant adjustments can shape demand to variable supply, not only cut peaks. All performance figures come from the company, and Brown gives no average dollar saving for participants.",
   "why_it_matters": "It sets out the thermostat-first case for VPPs, with numbers that can be checked later: 1 GW and 600,000 homes in Texas, and 3 GW of national capacity that is not fully in paid programs. It also shows what Brown wants from regulators, which is a clear way to accredit this capacity and to pay the customers who provide it. Brown sells this service, so the cost and enrollment claims need outside evidence.",
   "signal": 3,
   "pillars": [
@@ -201,7 +201,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Some customer lock-in is needed when a company or utility pays upfront for a battery that will serve in a virtual power plant for 10 to 15 years, because otherwise the subsidy cannot be recovered.",
+      "text": "Some lasting tie to the customer has benefits when a company or utility pays upfront for a battery that will serve in a virtual power plant for 10 to 15 years, says Brown, who counts his own company among the payers: without it, a full subsidy is very hard to offer.",
       "kind": "mechanism",
       "speaker": "Ben Brown",
       "at": "p0050",
@@ -251,7 +251,7 @@
       "confidence": "medium"
     },
     {
-      "text": "A resource spread over hundreds of thousands of homes is redundant and can target local grid needs, and each home needs only a small change, which keeps customers in control and opt-outs low, according to Brown.",
+      "text": "A resource spread over hundreds of thousands of homes is redundant and can target local grid needs, according to Brown. Customers can always change the thermostat back, and the large number of homes balances out those who do.",
       "kind": "mechanism",
       "speaker": "Ben Brown",
       "at": "p0097",
@@ -288,7 +288,7 @@
       "confidence": "high"
     },
     {
-      "text": "Renew Home's platform made three billion energy shifts in the past year, which may last only 15 or 30 minutes each, moving use away from expensive or dirtier hours instead of answering about ten critical events a year.",
+      "text": "Renew Home's platform made three billion energy shifts last year. A shift may last only 15 or 30 minutes and moves use away from expensive or dirtier hours, in addition to the roughly ten critical events that demand response programs already serve.",
       "kind": "number",
       "speaker": "Ben Brown",
       "at": "p0121",
@@ -452,7 +452,7 @@
     },
     {
       "name": "Shape, do not only shift",
-      "explanation": "Old demand response moves a block of load away from a rare event. Automatic control lets demand follow supply all day in small steps, which is worth more as supply becomes variable.",
+      "explanation": "Old demand response moves a block of load away from a rare event. Automatic control shapes demand all day in small steps. Roberts takes the idea from a Renew Home position paper, and Brown adds that with variable supply demand should respond to the grid and not only be flat.",
       "speaker": "David Roberts",
       "at": "p0118"
     }

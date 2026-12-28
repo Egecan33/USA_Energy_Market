@@ -170,7 +170,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Australia inspects rooftop solar on a statistical basis, with no pre-inspection, and relies on a training and certification process for all installers.",
+      "text": "Australia does not inspect rooftop solar before installation. Griffith says the great majority of systems are inspected, but also that inspection is done statistically, backed by a training and certification process for all installers.",
       "kind": "fact",
       "speaker": "Saul Griffith",
       "at": "p0056",
@@ -178,7 +178,7 @@
       "concepts": [
         "Behind-the-Meter Solar"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Australia's small-scale scheme, started in 2011, pays an incentive based on location, system size and the years left until 2030, so support shrinks every year and ends on a date chosen as the point where solar should beat the grid without help.",
@@ -322,6 +322,19 @@
         "Energy Affordability"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Griffith argues that rooftop solar at 2 to 3 US cents a kWh plus battery storage heading toward 5 cents beats the price of electricity everywhere in the US. He adds that rooftop solar cannot do the whole job and that he does not encourage people to leave the grid.",
+      "kind": "opinion",
+      "speaker": "Saul Griffith",
+      "at": "p0211",
+      "quote": "Levelized cost of storage looks like it’s going to hit 5 cents a kilowatt hour",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Behind-the-Meter Storage",
+        "Levelized Cost of Storage"
+      ],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -455,7 +468,7 @@
   "mental_models": [
     {
       "name": "Delay becomes marketing cost",
-      "explanation": "Every week between a customer's yes and a working system gives time for doubt. Cancelled sales are paid for by the ones that close, so slow approvals appear in the accounts as customer acquisition cost.",
+      "explanation": "Every week between a customer's yes and a working system gives time for doubt, and some buyers pull out. Slow permits, inspection and interconnection therefore appear in the accounts as customer acquisition cost.",
       "speaker": "Saul Griffith",
       "at": "p0151"
     },
@@ -474,7 +487,7 @@
   ],
   "predictions": [
     {
-      "text": "Australia's battery rebate pool, which Griffith thinks was planned for about five years, will be used up by the middle of 2026, a projection he passes on from others.",
+      "text": "Australia's battery rebate pool, which Griffith thinks was planned for about five years, will be used up by the middle of 2026, a projection he passes on from others. He adds that the program may end up being evergreen.",
       "speaker": "Saul Griffith",
       "at": "p0088",
       "quote": "in under one year they’ll clear all of those batteries",
@@ -543,7 +556,8 @@
     "Vertically Integrated Utility",
     "Plug-In Solar",
     "Energy Affordability",
-    "Natural Monopoly"
+    "Natural Monopoly",
+    "Levelized Cost of Storage"
   ],
   "new_concepts": [
     {

@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-unplugged-aurora-2025-06-24-ep-249-the-data-centre-surge",
   "one_liner": "Aurora sees global data center power use rising to about 900 TWh by 2030, and argues that fast grid access and reliability matter more than cheap power in where data centers go and how they are supplied.",
-  "summary": "Two Aurora colleagues discuss the firm's work on data centers: Richard Howard, global research director, and Malavika Gode, who managed a multi-client UK study. They start with scale. Aurora puts 2024 global use at roughly 400 to 700 TWh, admits the figure is hard to pin down, and has a central expectation of around 900 TWh by 2030, close to 100 TWh of growth a year. Forecasts by others run from 50 to 60% growth to a trebling. The load is hard to serve because it is concentrated: one 100 MW site matches a quarter of a million households. On location, operators want fast grid access, firm supply, closeness to users, cheap power and green power, weighted differently by type. All want a quick connection, on a two to three year build schedule, while UK waits reportedly reach 10 years. Energy is typically about 5% of total cost, in Howard's understanding, so price is not the main driver. On supply, most data centers buy grid power, some with certificates. Hourly matched green contracts cost a premium because they require overprocurement; onsite generation can be cheaper than grid power in the cases they studied because it avoids non-wholesale charges. Hybrids start on onsite supply and turn it into backup once the grid arrives. The remedy they propose is coordination: Dublin, where data centers reached nearly a quarter of city demand and new connections were halted until 2028, is the warning, and Spain the more proactive case, though its 2025 blackout raised doubts. Both see a financial wildcard: AI spending could be cut back if investors stop believing it can be monetized.",
+  "summary": "Two Aurora colleagues discuss the firm's work on data centers: Richard Howard, global research director, and Malavika Gode, who managed a multi-client UK study. They start with scale. Aurora puts 2024 global use at roughly 400 to 700 TWh, admits the figure is hard to pin down, and has a central expectation of around 900 TWh by 2030, close to 100 TWh of growth a year. Forecasts by others run from 50 to 60% growth to a trebling. The load is hard to serve because it is concentrated: one 100 MW site matches a quarter of a million households. On location, operators want fast grid access, firm supply, closeness to users, cheap power and green power, weighted differently by type. All want a quick connection, on a two to three year build schedule, while UK waits reportedly reach 10 years. Energy is typically about 5% of total cost, in Howard's understanding, so price is not the main driver. On supply, most data centers buy grid power, some with certificates. Hourly matched green contracts cost a premium because they require overprocurement; onsite generation can be cheaper than grid power in the cases they studied because it avoids non-wholesale charges. Hybrids start on onsite supply and turn it into backup once the grid arrives. The remedy they propose is coordination: Dublin, where data centers reached nearly a quarter of city demand and new connections were halted until 2028, is the warning, and Spain the more proactive case, though its 2025 blackout raised doubts. Among the wildcards, Gode names a bursting AI bubble and Howard a financial one: spending could be cut back if people stop believing in the commercial model.",
   "why_it_matters": "Most of the detail is British and European, so for a US reader the value is in the framework: a ranked list of what data centers want from power, the cost logic of each supply option, and Dublin as an example of a hub that ran out of grid. Both speakers work for Aurora, which sells this research and advice, and the cost comparisons are described without figures. Howard names Northern Virginia as a leading hub that has almost become a victim of its own success.",
   "signal": 3,
   "pillars": [
@@ -233,6 +233,18 @@
       "concepts": [
         "Battery Energy Storage System",
         "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gode says faster data center growth in the UK needs more strategic coordination: policymakers, networks, generators and data centers should agree on suitable sites for AI growth zones, include data centers in energy plans and connection reform, and make data on grid access more available.",
+      "kind": "opinion",
+      "speaker": "Malavika Gode",
+      "at": "00:27:29",
+      "quote": "there needs to be more strategic coordination across stakeholders in this industry",
+      "concepts": [
+        "Data Center",
+        "Large Load Interconnection"
       ],
       "confidence": "medium"
     },

@@ -1,8 +1,8 @@
 {
   "episode_id": "open-circuit-2025-06-20-the-grid-is-smarter-why-aren",
   "one_liner": "Arushi Sharma Frank argues that virtual power plants and flexible data centers stall for a shared reason: utility planners do not model them as dependable. She wants them procured like any other grid asset.",
-  "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton talk with Arushi Sharma Frank, a consultant and former Tesla policy lead, about why flexibility that already exists goes unused. Shah starts with waste: peaks have grown, so wires sit idle most of the time, while cars and water heaters could shift their use without anyone noticing. Sharma Frank says the obstacle is belief. Operators already dispatch distributed resources in real time, but planners who prepare for the worst contingency do not count them. She adds that utilities earn returns on capital, not on software, and that consumer-bought batteries sit outside their business model. Shah says utilities have become willing buyers and that regulators now hold things back, though he also faults the industry, which rarely offers infrastructure-grade reliability. Texas and California serve as opposites. In Texas, retailers can bid home batteries into the market like generation. In California, he says, about 3,000 MW of customer batteries has only an emergency program to join. Shah and Sharma Frank want payment by value instead of cost plus a margin. On smart meters, one industry survey found that 97% of first-generation programs gave no meaningful customer benefit, and Sharma Frank would stop new rollouts unless each dollar is tied to a result on someone's bill. On data centers, she says planners treat every load as if it were a Home Depot, although a Duke University study suggests there may be room for over 100 GW with slight curtailment. Shah would write flexibility into tariffs as a condition of connection. The hosts and the guest all favor these technologies, and no planner or regulator is there to answer.",
-  "why_it_matters": "It moves the question from whether flexible resources work to whether planning models, cost recovery rules and tariffs count them, which is where a market participant can look for change. The Texas and California comparison shows how market design decides what the same home battery can earn. The panel is one-sided: Sharma Frank advises companies in this field, Shah invests in it, and many of Shah's figures are quick estimates without sources.",
+  "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton talk with Arushi Sharma Frank, a consultant and former Tesla policy lead, about why flexibility that already exists goes unused. Shah starts with waste: peaks have grown, so wires sit idle most of the time, while cars and water heaters could shift their use without anyone noticing. Sharma Frank says the obstacle is belief. Operators already dispatch distributed resources in real time, but planners who prepare for the worst contingency do not count them. She adds that utilities earn returns on capital, not on software, and that consumer-bought batteries sit outside their business model. Shah says utilities have become willing buyers and that regulators now hold things back, though he also faults the industry, much of which does not yet offer infrastructure-grade reliability. Texas and California serve as opposites. In Texas, retailers can bid home batteries into the market like generation. In California, he says, about 3,000 MW of customer batteries has only an emergency program to join. Shah and Sharma Frank want payment by value instead of cost plus a margin. On smart meters, one industry survey found that 97% of first-generation meters gave no meaningful customer benefit, and Sharma Frank would stop new rollouts unless each dollar is tied to a result on someone's bill. On data centers, she says planners treat every load as if it were a Home Depot, although a Duke University study suggests there may be room for over 100 GW with slight curtailment. Shah would write flexibility into tariffs as a condition of connection. The hosts and the guest all favor these technologies, and no planner or regulator is there to answer.",
+  "why_it_matters": "It moves the question from whether flexible resources work to whether planning models, cost recovery rules and tariffs count them, which is where a market participant can look for change. The Texas and California comparison shows how market design decides what the same home battery can earn. The panel is one-sided: Sharma Frank advises companies in this field and helped set up the Texas and Puerto Rico battery programs she praises, Shah invests in it, and many of Shah's figures are quick estimates without sources.",
   "signal": 4,
   "pillars": [
     "storage-flexibility",
@@ -207,7 +207,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Citing an RMI report for 2024, Hamilton says 10 utility commissions and 10 state legislatures acted to expand virtual power plants, and utilities in 34 states and Puerto Rico tried to grow them, though many programs remain pilots.",
+      "text": "Citing an RMI report for 2024, Hamilton says 10 utility commissions and 10 state legislatures acted to expand virtual power plants, and utilities in 34 states and Puerto Rico tried to grow them. The advocacy group Solar United Neighbors told her that many programs are stuck as pilots.",
       "kind": "number",
       "speaker": "Katherine Hamilton",
       "at": "00:29:57",
@@ -379,6 +379,30 @@
         "Large Load Tariff",
         "Flexible Data Center",
         "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sharma Frank says a state's governor's office, regulator, utilities and system planners need one shared position on distributed resources, because lawmakers, utility investors and engineers now often hear different theories about them.",
+      "kind": "opinion",
+      "speaker": "Arushi Sharma Frank",
+      "at": "01:15:04",
+      "quote": "one theory about deers that is getting profered in a legislative session and then a different theory all together",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah warns that flexibility programs will serve data centers and wealthy households first unless they are deliberately opened to every customer class, including the one in six households he says are behind on their electricity bills.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "01:16:36",
+      "quote": "one in six households that are behind on their electricity bills",
+      "concepts": [
+        "Energy Affordability",
+        "Virtual Power Plant"
       ],
       "confidence": "medium"
     }

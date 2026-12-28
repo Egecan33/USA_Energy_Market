@@ -2,7 +2,7 @@
   "episode_id": "energy-markets-podcast-2022-12-14-s2e23-with-a-study-finding-an",
   "one_liner": "CAISO's Mark Rothleder presents a West-wide day-ahead market as a step that shares supply and reserves without giving up local control, and as the road any future RTO would take, or a stopping point short of one.",
   "summary": "Bryan Lee interviews Mark Rothleder, chief operating officer of the California ISO, which is designing the Extended Day-Ahead Market (EDAM) discussed here. He describes a study by the consultant Energy Strategies that puts the value of a day-ahead market across the whole Western Interconnection at about $1.2 billion a year. About $540 million is operational, from supply and load reaching each other with less friction, and about $650 million is capacity, since areas that peak at different hours need less capacity together than apart. The study went beyond an earlier state-led one by sharing an imbalance reserve and removing hurdle rates between areas. Rothleder stresses that EDAM is not an RTO: balancing areas keep reliability duties, control of transmission, planning and resource adequacy. He knows of no other region that built a day-ahead market before an RTO, but notes that the Western real-time imbalance market was new too, now covers about 78% of the West and has produced about $3 billion in benefits since 2014. Some utilities may never go further than EDAM, and he says that is fine. Old resistance to organized markets has weakened because the resource mix is changing, and he says the talks come from utilities and regions, not from regulators. The second half turns to operations in California. Batteries grew from a few hundred megawatts to over 4,400 MW and now move midday surplus into the evening. Trouble comes from extreme weather that stretches all resources and breaks the assumptions behind loss-of-load studies, so he sees a need for extra capacity, a state strategic reserve and perhaps some delayed retirements. For demand, he prefers prices sent straight to devices over asking people to act.",
-  "why_it_matters": "It is an early statement of the logic behind EDAM from the operator that would run it: capture the trading and diversity gains first and leave governance for later. The savings are modeled, assume that all 38 balancing areas join and that friction between them is removed, and were promoted by the party offering the market, so actual results should be compared with a smaller footprint. The point about outdated inputs to reliability studies still applies to any one-in-ten standard.",
+  "why_it_matters": "It is an early statement of the logic behind EDAM from the operator that would run it: capture the trading and diversity gains first and leave transmission control and joint planning for later. The savings are modeled, assume that all 38 balancing areas join and that friction between them is removed, and were promoted by the party offering the market, so actual results should be compared with a smaller footprint. The point about outdated inputs to reliability studies still applies to any one-in-ten standard.",
   "signal": 3,
   "pillars": [
     "wholesale-design",
@@ -51,7 +51,7 @@
     {
       "at": "p0040",
       "title": "Demand, devices and security",
-      "summary": "Automatic price response is preferred over manual demand response, with cybersecurity and physical hardening as conditions."
+      "summary": "Automatic price response is preferred over manual demand response, provided devices are secure; physical hardening of the grid is expected to continue."
     }
   ],
   "claims": [
@@ -240,6 +240,18 @@
         "Price Responsive Demand"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Rothleder calls the Inflation Reduction Act another accelerant to the transition: he expects it to add renewables and probably help fund transmission in the West, which makes an efficient regional market more useful for moving that supply to demand.",
+      "kind": "opinion",
+      "speaker": "Mark Rothleder",
+      "at": "p0026",
+      "quote": "it just is another accelerant to the transition",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Day-Ahead Market"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -328,13 +340,13 @@
   "mental_models": [
     {
       "name": "Take the trading gains first",
-      "explanation": "Regional integration can be split into steps, with real-time balancing, then day-ahead scheduling, then shared control. Each step gives a benefit by itself, and members can stop where the loss of local control outweighs the gain.",
+      "explanation": "Regional integration can be split into steps, with real-time balancing, then day-ahead scheduling, then shared control. Each step gives a benefit by itself, and some members may go no further than the day-ahead step.",
       "speaker": "Mark Rothleder",
       "at": "p0020"
     },
     {
       "name": "Diversity as capacity",
-      "explanation": "Pooling areas with different peak hours lowers the capacity they need together. The benefit comes from the difference in timing, so it shrinks if every area peaks in the same hour.",
+      "explanation": "Pooling areas with different peak hours lowers the capacity they need together. The benefit comes from the difference in timing.",
       "speaker": "Mark Rothleder",
       "at": "p0006"
     },

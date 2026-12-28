@@ -4,93 +4,610 @@
   "summary": "Alejandro de Diego of Modo Energy interviews Keith Collins, ERCOT's vice president of commercial operations, shortly after the RTC+B launch on December 5, 2025. Collins calls ERCOT an air traffic controller that uses markets to get reliable outcomes. In his account, prices that average about $30/MWh but can reach $5,000 drew in batteries, and the connect and manage process let them join quickly. Storage then became a victim of its own success: with more than 10 GW added in a couple of years, spikes on a tight day are now closer to $300. Batteries supply about half of reserves on average and at times nearly all of regulation, so they increasingly compete with each other. The weakness Collins sees is timing. An energy-only market signals when the event is already happening, like leaving a house once it is on fire, while data center growth needs signals in advance. Raising scarcity prices through the operating reserve demand curve lifts every resource, including solar, wind and short-duration storage, when ERCOT wants longer-duration dispatchable supply. Hence DRRS, an ancillary service for resources that can start within two hours and run for four, with a release factor that lets them also sell energy and other services. Batteries are not in the current design, though the Texas commission could include them. Collins insists that ERCOT does not want a capacity market. Because new supply may take several years, he also wants a program for home thermostats and pool pumps. RTC+B, which weighs energy against reserves in real time, is estimated to save more than $2 billion a year, and 765 kV lines should bring power to West Texas around 2030. He ends with a caution from Alan Greenspan: he believes in markets, but they have blind spots, and ERCOT must act when they miss reliability.",
   "why_it_matters": "It is the ERCOT market designer's own account of why price spikes are no longer seen as enough: storage has flattened them and load growth needs earlier signals. For battery investors, two points stand out: DRRS as designed at the time left storage out, and reserve markets are already crowded with batteries. The savings and timing figures are ERCOT's own estimates, given days after launch.",
   "signal": 4,
-  "pillars": ["wholesale-design", "regional-markets", "storage-flexibility", "capacity-adequacy", "demand-load-growth"],
+  "pillars": [
+    "wholesale-design",
+    "regional-markets",
+    "storage-flexibility",
+    "capacity-adequacy",
+    "demand-load-growth"
+  ],
   "guests": [
-    {"name": "Keith Collins", "role": "Vice President of Commercial Operations", "org": "ERCOT"}
+    {
+      "name": "Keith Collins",
+      "role": "Vice President of Commercial Operations",
+      "org": "ERCOT"
+    }
   ],
   "sections": [
-    {"at": "00:02:09", "title": "What ERCOT does", "summary": "ERCOT runs the grid for most of Texas and uses markets to balance reliability and affordability."},
-    {"at": "00:04:09", "title": "Uri, winterization and data centers", "summary": "Uri put resource adequacy and plant winterization first; data center demand is now arriving at unprecedented scale."},
-    {"at": "00:08:22", "title": "Energy-only price signals", "summary": "Spikes to $5,000/MWh and connect and manage pulled in storage quickly, but signals arrive only when the event does."},
-    {"at": "00:11:38", "title": "Batteries as victims of their own success", "summary": "More than 10 GW of storage cut spikes; value sits in the evening net peak, and reserves are now crowded with batteries."},
-    {"at": "00:18:12", "title": "DRRS and resource adequacy", "summary": "A two-part ancillary service is meant to cover uncertainty and support longer-duration dispatchable supply without a capacity market."},
-    {"at": "00:25:34", "title": "Residential demand response", "summary": "Thermostats and pool pumps are a gap in ERCOT's programs and could be reached sooner than new supply."},
-    {"at": "00:27:39", "title": "RTC+B launch", "summary": "Real-time co-optimization went live on December 5 with a single battery model and virtual ancillary service bids."},
-    {"at": "00:31:44", "title": "West Texas congestion and 765 kV", "summary": "New 765 kV lines should bring distant generation to the growing West zone around 2030."},
-    {"at": "00:33:54", "title": "Lessons from other markets", "summary": "Market design has to fit the region; others can learn from ERCOT's price signals and ERCOT from New England's dual-fuel experience."},
-    {"at": "00:40:36", "title": "Five to ten years out", "summary": "Data center load dominates the first years; new transmission, new resources and home batteries matter later."},
-    {"at": "00:44:45", "title": "Blind spots in markets", "summary": "Greenspan's reflection on the credit crisis is Collins's reason to act when markets miss reliability."}
+    {
+      "at": "00:02:09",
+      "title": "What ERCOT does",
+      "summary": "ERCOT runs the grid for most of Texas and uses markets to balance reliability and affordability."
+    },
+    {
+      "at": "00:04:09",
+      "title": "Uri, winterization and data centers",
+      "summary": "Uri put resource adequacy and plant winterization first; data center demand is now arriving at unprecedented scale."
+    },
+    {
+      "at": "00:08:22",
+      "title": "Energy-only price signals",
+      "summary": "Spikes to $5,000/MWh and connect and manage pulled in storage quickly, but signals arrive only when the event does."
+    },
+    {
+      "at": "00:11:38",
+      "title": "Batteries as victims of their own success",
+      "summary": "More than 10 GW of storage cut spikes; value sits in the evening net peak, and reserves are now crowded with batteries."
+    },
+    {
+      "at": "00:18:12",
+      "title": "DRRS and resource adequacy",
+      "summary": "A two-part ancillary service is meant to cover uncertainty and support longer-duration dispatchable supply without a capacity market."
+    },
+    {
+      "at": "00:25:34",
+      "title": "Residential demand response",
+      "summary": "Thermostats and pool pumps are a gap in ERCOT's programs and could be reached sooner than new supply."
+    },
+    {
+      "at": "00:27:39",
+      "title": "RTC+B launch",
+      "summary": "Real-time co-optimization went live on December 5 with a single battery model and virtual ancillary service bids."
+    },
+    {
+      "at": "00:31:44",
+      "title": "West Texas congestion and 765 kV",
+      "summary": "New 765 kV lines should bring distant generation to the growing West zone around 2030."
+    },
+    {
+      "at": "00:33:54",
+      "title": "Lessons from other markets",
+      "summary": "Market design has to fit the region; others can learn from ERCOT's price signals and ERCOT from New England's dual-fuel experience."
+    },
+    {
+      "at": "00:40:36",
+      "title": "Five to ten years out",
+      "summary": "Data center load dominates the first years; new transmission, new resources and home batteries matter later."
+    },
+    {
+      "at": "00:44:45",
+      "title": "Blind spots in markets",
+      "summary": "Greenspan's reflection on the credit crisis is Collins's reason to act when markets miss reliability."
+    }
   ],
   "claims": [
-    {"text": "ERCOT energy prices average about $30/MWh but can reach up to $5,000/MWh, and ERCOT's Collins credits that signal, together with connect and manage interconnection, for the fast growth of storage in Texas over about four years.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:09:28", "quote": "five up to $5,000 per megawatt-hour, when on average they're more close closer to about $30 a megawatt-hour", "concepts": ["Energy-Only Market", "Scarcity Pricing", "Connect and Manage", "Battery Energy Storage System"], "confidence": "high"},
-    {"text": "ERCOT's energy-only market sends its price signal when a shortage happens, not before; Collins compares this to leaving the house once it is on fire and says data center growth needs signals further in advance.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:10:38", "quote": "the signals are sent when the event happens. That's like leaving your house when it's on fire", "concepts": ["Energy-Only Market", "Resource Adequacy"], "confidence": "high"},
-    {"text": "More than 10 GW of new storage in a couple of years cut ERCOT's price spikes from near $5,000/MWh to nearer $300/MWh on a tight system day, making storage developers victims of their own success.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:11:38", "quote": "Now they've come down and are closer to, let's say, $300 on a tight system day", "concepts": ["Battery Cannibalization", "Scarcity Pricing"], "confidence": "medium"},
-    {"text": "ERCOT's highest prices have moved from the late-afternoon demand peak to the net peak, around 8 to 9 p.m. in summer, because over 35 GW of solar fades as demand stays high; this is when batteries earn most.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:14:46", "quote": "That tends to be highest around 8 p.m. to 9 p.m. on a summer day", "concepts": ["Net Load", "Energy Arbitrage"], "confidence": "high"},
-    {"text": "Batteries supply on average about 50% of ERCOT's reserve products and at times almost 100% of regulation, a large shift from four or five years earlier.", "kind": "number", "speaker": "Keith Collins", "at": "00:17:09", "quote": "on average, 50% of all of our reserve markets come from energy storage", "concepts": ["Ancillary Service", "Frequency Regulation", "Ancillary Service Saturation"], "confidence": "high"},
-    {"text": "When storage supplies nearly all of a reserve market, batteries set prices against each other instead of against gas or coal plants, which changes the value they can earn.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:17:09", "quote": "energy storage resources competing with energy storage resources rather than energy storage resources competing with other technologies", "concepts": ["Ancillary Service Saturation", "Battery Cannibalization"], "confidence": "high"},
-    {"text": "ERCOT's market design lead says the market is efficient but reliability is not where ERCOT would like it to be, after a shift away from dispatchable thermal resources.", "kind": "opinion", "speaker": "Keith Collins", "at": "00:19:18", "quote": "what we've noticed is that the reliability is not where we'd like it to be", "concepts": ["Resource Adequacy", "Dispatchable Generation"], "confidence": "high"},
-    {"text": "ERCOT's DRRS design has two parts: an uncertainty reserve sized to swings in wind, solar and demand, supplied by resources that start within two hours and can stay online for four, and a second part aimed at resource adequacy.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:20:20", "quote": "we need resources that can start up within two hours and that have the ability to be online for four hours", "concepts": ["Dispatchable Reliability Reserve Service", "Ancillary Service"], "confidence": "high"},
-    {"text": "At the time of the interview ERCOT's DRRS design left out energy storage; Collins says storage would be included if the Public Utility Commission of Texas decides so.", "kind": "fact", "speaker": "Keith Collins", "at": "00:20:20", "quote": "at least right now, the the current design does not include energy storage resources", "concepts": ["Dispatchable Reliability Reserve Service", "Battery Energy Storage System"], "confidence": "high"},
-    {"text": "A release factor lets a resource provide DRRS at the same time as energy and other ancillary services, which is how ERCOT means to send an adequacy signal to dispatchable plants through an ancillary service.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:21:20", "quote": "this release factor allows resources to effectively provide DRS simultaneously with energy and other ANSLA services", "concepts": ["Dispatchable Reliability Reserve Service", "Resource Adequacy"], "confidence": "high"},
-    {"text": "ERCOT's operating reserve demand curve supports adequacy by raising prices in scarcity, but that lifts every resource, including solar, wind and short-duration storage, when ERCOT wants longer-duration dispatchable supply.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:22:25", "quote": "when you increase that price, you tend to increase the value of all resources", "concepts": ["Operating Reserve Demand Curve", "Scarcity Pricing", "Dispatchable Reliability Reserve Service"], "confidence": "high"},
-    {"text": "ERCOT says it does not want a capacity market; Collins points to the constant rule changes in other regions and to a Texas market culture that would not support one.", "kind": "opinion", "speaker": "Keith Collins", "at": "00:22:25", "quote": "We do not want to create a capacity market or a capacity construct", "concepts": ["Capacity Market", "Energy-Only Market"], "confidence": "high"},
-    {"text": "Even with DRRS in place, supply chain limits mean new generation could take several years to respond, so ERCOT is designing a program for home thermostats and pool pumps, which people already have.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:26:36", "quote": "because of supply chain issues, it could take several years before we reap the benefits", "concepts": ["Demand Response", "Virtual Power Plant"], "confidence": "medium"},
-    {"text": "ERCOT launched real-time co-optimization plus batteries on December 5, 2025: its model now decides in real time whether each resource should provide energy or reserves, a trade-off it did not make before.", "kind": "fact", "speaker": "Keith Collins", "at": "00:28:40", "quote": "the optimization of our model is trading off between whether a resource should be an energy provider or should it be a reserve provider", "concepts": ["Real-Time Co-Optimization", "Co-Optimization"], "confidence": "high"},
-    {"text": "ERCOT estimates that real-time co-optimization could save its market more than $2 billion a year; this was ERCOT's own estimate at launch, not a measured result.", "kind": "number", "speaker": "Keith Collins", "at": "00:28:40", "quote": "we've estimated the potential savings on an annual basis to be in excess of $2 billion", "concepts": ["Real-Time Co-Optimization"], "confidence": "medium"},
-    {"text": "ERCOT's RTC+B models a battery as one resource instead of separate charging and discharging pieces, and lets traders place virtual bids on ancillary services between the day-ahead and real-time markets.", "kind": "fact", "speaker": "Keith Collins", "at": "00:30:42", "quote": "so there were two elements. Now there's just one", "concepts": ["Real-Time Co-Optimization", "Virtual Ancillary Position", "Virtual Bidding"], "confidence": "high"},
-    {"text": "ERCOT's western zone has historically had higher prices because of transmission limits and is gaining load, so ERCOT backs 765 kV lines to bring in generation from elsewhere, at a higher total cost but with higher benefits over time.", "kind": "mechanism", "speaker": "Keith Collins", "at": "00:32:46", "quote": "the cost may be more, but over time the benefits are higher", "concepts": ["765-Kilovolt Transmission", "Transmission Congestion"], "confidence": "medium"},
-    {"text": "Texas generators keep much of their equipment outdoors, unlike plants in colder states such as North Dakota, so winterization after Winter Storm Uri relies on heaters around critical equipment and windbreaks.", "kind": "fact", "speaker": "Keith Collins", "at": "00:07:16", "quote": "In Texas, a lot of the equipment is out in the open, so it is exposed to colder temperatures", "concepts": ["Generator Weatherization"], "confidence": "high"},
-    {"text": "During Winter Storm Uri the Southwest Power Pool could draw on connections with neighboring grids while ERCOT is effectively an electrical island, says Collins, who was SPP's market monitor at the time.", "kind": "fact", "speaker": "Keith Collins", "at": "00:37:14", "quote": "the Southwest Power Pool was able to benefit from its interconnections with other grids", "concepts": ["Resource Adequacy"], "confidence": "high"},
-    {"text": "A market design built for one region works less well when imposed on another, because results depend on the structure of the companies in it and their willingness to try different designs, in Collins's experience at four grid operators.", "kind": "opinion", "speaker": "Keith Collins", "at": "00:37:14", "quote": "trying to find a solution that works for that particular region is more effective than trying to use a solution created in another region", "concepts": ["Capacity Market"], "confidence": "medium"},
-    {"text": "ERCOT sees widespread home batteries as an opportunity if they join a program and respond to price signals, and as a challenge if their operation stays invisible to the grid operator.", "kind": "opinion", "speaker": "Keith Collins", "at": "00:42:38", "quote": "It's better to have those visibility on those resources than to lack the visibility on those resources", "concepts": ["Aggregate Distributed Energy Resource", "Behind-the-Meter Storage"], "confidence": "medium"}
+    {
+      "text": "ERCOT energy prices average about $30/MWh but can reach up to $5,000/MWh, and ERCOT's Collins credits that signal, together with connect and manage interconnection, for the fast growth of storage in Texas over about four years.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:09:28",
+      "quote": "five up to $5,000 per megawatt-hour, when on average they're more close closer to about $30 a megawatt-hour",
+      "concepts": [
+        "Energy-Only Market",
+        "Scarcity Pricing",
+        "Connect and Manage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's energy-only market sends its price signal when a shortage happens, not before; Collins compares this to leaving the house once it is on fire and says data center growth needs signals further in advance.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:10:38",
+      "quote": "the signals are sent when the event happens. That's like leaving your house when it's on fire",
+      "concepts": [
+        "Energy-Only Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More than 10 GW of new storage in a couple of years cut ERCOT's price spikes from near $5,000/MWh to nearer $300/MWh on a tight system day, making storage developers victims of their own success.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:11:38",
+      "quote": "Now they've come down and are closer to, let's say, $300 on a tight system day",
+      "concepts": [
+        "Battery Cannibalization",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's highest prices have moved from the late-afternoon demand peak to the net peak, around 8 to 9 p.m. in summer, because over 35 GW of solar fades as demand stays high; this is when batteries earn most.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:14:46",
+      "quote": "That tends to be highest around 8 p.m. to 9 p.m. on a summer day",
+      "concepts": [
+        "Net Load",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries supply on average about 50% of ERCOT's reserve products and at times almost 100% of regulation, a large shift from four or five years earlier.",
+      "kind": "number",
+      "speaker": "Keith Collins",
+      "at": "00:17:09",
+      "quote": "on average, 50% of all of our reserve markets come from energy storage",
+      "concepts": [
+        "Ancillary Service",
+        "Frequency Regulation",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When storage supplies nearly all of a reserve market, batteries set prices against each other instead of against gas or coal plants, which changes the value they can earn.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:17:09",
+      "quote": "energy storage resources competing with energy storage resources rather than energy storage resources competing with other technologies",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Battery Cannibalization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's market design lead says the market is efficient but reliability is not where ERCOT would like it to be, after a shift away from dispatchable thermal resources.",
+      "kind": "opinion",
+      "speaker": "Keith Collins",
+      "at": "00:19:18",
+      "quote": "what we've noticed is that the reliability is not where we'd like it to be",
+      "concepts": [
+        "Resource Adequacy",
+        "Dispatchable Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's DRRS design has two parts: an uncertainty reserve sized to swings in wind, solar and demand, supplied by resources that start within two hours and can stay online for four, and a second part aimed at resource adequacy.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:20:20",
+      "quote": "we need resources that can start up within two hours and that have the ability to be online for four hours",
+      "concepts": [
+        "Dispatchable Reliability Reserve Service",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "At the time of the interview ERCOT's DRRS design left out energy storage; Collins says storage would be included if the Public Utility Commission of Texas decides so.",
+      "kind": "fact",
+      "speaker": "Keith Collins",
+      "at": "00:20:20",
+      "quote": "at least right now, the the current design does not include energy storage resources",
+      "concepts": [
+        "Dispatchable Reliability Reserve Service",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A release factor lets a resource provide DRRS at the same time as energy and other ancillary services, which is how ERCOT means to send an adequacy signal to dispatchable plants through an ancillary service.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:21:20",
+      "quote": "this release factor allows resources to effectively provide DRS simultaneously with energy and other ANSLA services",
+      "concepts": [
+        "Dispatchable Reliability Reserve Service",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's operating reserve demand curve supports adequacy by raising prices in scarcity, but that lifts every resource, including solar, wind and short-duration storage, when ERCOT wants longer-duration dispatchable supply.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:22:25",
+      "quote": "when you increase that price, you tend to increase the value of all resources",
+      "concepts": [
+        "Operating Reserve Demand Curve",
+        "Scarcity Pricing",
+        "Dispatchable Reliability Reserve Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT says it does not want a capacity market; Collins points to the constant rule changes in other regions and to a Texas market culture that would not support one.",
+      "kind": "opinion",
+      "speaker": "Keith Collins",
+      "at": "00:22:25",
+      "quote": "We do not want to create a capacity market or a capacity construct",
+      "concepts": [
+        "Capacity Market",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Even with DRRS in place, supply chain limits mean new generation could take several years to respond, so ERCOT is designing a program for home thermostats and pool pumps, which people already have.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:26:36",
+      "quote": "because of supply chain issues, it could take several years before we reap the benefits",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT launched real-time co-optimization plus batteries on December 5, 2025: its model now decides in real time whether each resource should provide energy or reserves, a trade-off it did not make before.",
+      "kind": "fact",
+      "speaker": "Keith Collins",
+      "at": "00:28:40",
+      "quote": "the optimization of our model is trading off between whether a resource should be an energy provider or should it be a reserve provider",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Co-Optimization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT estimates that real-time co-optimization could save its market more than $2 billion a year; this was ERCOT's own estimate at launch, not a measured result.",
+      "kind": "number",
+      "speaker": "Keith Collins",
+      "at": "00:28:40",
+      "quote": "we've estimated the potential savings on an annual basis to be in excess of $2 billion",
+      "concepts": [
+        "Real-Time Co-Optimization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's RTC+B models a battery as one resource instead of separate charging and discharging pieces, and lets traders place virtual bids on ancillary services between the day-ahead and real-time markets.",
+      "kind": "fact",
+      "speaker": "Keith Collins",
+      "at": "00:30:42",
+      "quote": "so there were two elements. Now there's just one",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Virtual Ancillary Position",
+        "Virtual Bidding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's western zone has historically had higher prices because of transmission limits and is gaining load, so ERCOT backs 765 kV lines to bring in generation from elsewhere, at a higher total cost but with higher benefits over time.",
+      "kind": "mechanism",
+      "speaker": "Keith Collins",
+      "at": "00:32:46",
+      "quote": "the cost may be more, but over time the benefits are higher",
+      "concepts": [
+        "765-Kilovolt Transmission",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas generators keep much of their equipment outdoors, unlike plants in colder states such as North Dakota, so winterization after Winter Storm Uri relies on heaters around critical equipment and windbreaks.",
+      "kind": "fact",
+      "speaker": "Keith Collins",
+      "at": "00:07:16",
+      "quote": "In Texas, a lot of the equipment is out in the open, so it is exposed to colder temperatures",
+      "concepts": [
+        "Generator Weatherization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During Winter Storm Uri the Southwest Power Pool could draw on connections with neighboring grids while ERCOT is effectively an electrical island, says Collins, who was SPP's market monitor at the time.",
+      "kind": "fact",
+      "speaker": "Keith Collins",
+      "at": "00:37:14",
+      "quote": "the Southwest Power Pool was able to benefit from its interconnections with other grids",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A market design built for one region works less well when imposed on another, because results depend on the structure of the companies in it and their willingness to try different designs, in Collins's experience at four grid operators.",
+      "kind": "opinion",
+      "speaker": "Keith Collins",
+      "at": "00:37:14",
+      "quote": "trying to find a solution that works for that particular region is more effective than trying to use a solution created in another region",
+      "concepts": [
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT sees widespread home batteries as an opportunity if they join a program and respond to price signals, and as a challenge if their operation stays invisible to the grid operator.",
+      "kind": "opinion",
+      "speaker": "Keith Collins",
+      "at": "00:42:38",
+      "quote": "It's better to have those visibility on those resources than to lack the visibility on those resources",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT spent the past year working with stakeholders on a market design framework that names the attributes it wants, such as flexibility, dispatchability, resiliency, affordability and efficiency, and uses it to judge products like DRRS.",
+      "kind": "fact",
+      "speaker": "Keith Collins",
+      "at": "00:43:41",
+      "quote": "over the past year, we've been working with stakeholders to describe a framework to help us identify what attributes we want our market to have",
+      "concepts": [
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    }
   ],
   "numbers": [
-    {"metric": "Average ERCOT energy price, approximate", "value": "about 30", "unit": "$/MWh", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:09:28"},
-    {"metric": "Upper reach of ERCOT price signals", "value": "up to 5,000", "unit": "$/MWh", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:09:28"},
-    {"metric": "Price on a tight system day after storage growth", "value": "closer to 300", "unit": "$/MWh", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:11:38"},
-    {"metric": "New storage added over the last couple of years", "value": "over 10", "unit": "GW", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:11:38"},
-    {"metric": "Installed solar, nameplate", "value": "over 35", "unit": "GW", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:14:46"},
-    {"metric": "System peak demand", "value": "around 86", "unit": "GW", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:14:46"},
-    {"metric": "Typical reserve price when energy is about $30/MWh, illustrative", "value": "10 or less", "unit": "$/MWh", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:16:03"},
-    {"metric": "Average share of reserve markets supplied by storage", "value": "50", "unit": "percent", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:17:09"},
-    {"metric": "Share of regulation supplied by storage at times", "value": "almost 100", "unit": "percent", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:16:03"},
-    {"metric": "DRRS maximum start-up time", "value": "2", "unit": "hours", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:20:20"},
-    {"metric": "DRRS required run time", "value": "4", "unit": "hours", "as_of": "2025", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:20:20"},
-    {"metric": "Estimated annual savings from RTC+B, ERCOT estimate at launch", "value": "more than 2", "unit": "billion $/year", "as_of": "2025-12", "region": "ERCOT", "speaker": "Keith Collins", "at": "00:28:40"}
+    {
+      "metric": "Average ERCOT energy price, approximate",
+      "value": "about 30",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:09:28"
+    },
+    {
+      "metric": "Upper reach of ERCOT price signals",
+      "value": "up to 5,000",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:09:28"
+    },
+    {
+      "metric": "Price on a tight system day after storage growth",
+      "value": "closer to 300",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:11:38"
+    },
+    {
+      "metric": "New storage added over the last couple of years",
+      "value": "over 10",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:11:38"
+    },
+    {
+      "metric": "Installed solar, nameplate",
+      "value": "over 35",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:14:46"
+    },
+    {
+      "metric": "System peak demand",
+      "value": "around 86",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:14:46"
+    },
+    {
+      "metric": "Typical reserve price when energy is about $30/MWh, illustrative",
+      "value": "10 or less",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:16:03"
+    },
+    {
+      "metric": "Average share of reserve markets supplied by storage",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:17:09"
+    },
+    {
+      "metric": "Share of regulation supplied by storage at times",
+      "value": "almost 100",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:16:03"
+    },
+    {
+      "metric": "DRRS maximum start-up time",
+      "value": "2",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:20:20"
+    },
+    {
+      "metric": "DRRS required run time",
+      "value": "4",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:20:20"
+    },
+    {
+      "metric": "Estimated annual savings from RTC+B, ERCOT estimate at launch",
+      "value": "more than 2",
+      "unit": "billion $/year",
+      "as_of": "2025-12",
+      "region": "ERCOT",
+      "speaker": "Keith Collins",
+      "at": "00:28:40"
+    }
   ],
   "mental_models": [
-    {"name": "Leaving the house when it is on fire", "explanation": "A price that rises only during the shortage tells people to act when it is too late to build. Ask of any market signal whether it arrives before the response time of the resource it is meant to call.", "speaker": "Keith Collins", "at": "00:10:38"},
-    {"name": "Victim of its own success", "explanation": "High prices attract a technology until its own volume removes the spikes and it competes mainly with copies of itself. Judge a market by who the marginal competitor is, not only by its past prices.", "speaker": "Keith Collins", "at": "00:11:38"},
-    {"name": "Fit the design to the region", "explanation": "Several designs can reach the same outcome. What works depends on the structure of the participants and what they will accept, so a local solution tends to beat one imported from another market.", "speaker": "Keith Collins", "at": "00:37:14"}
+    {
+      "name": "Leaving the house when it is on fire",
+      "explanation": "A price that rises only during the shortage tells people to act when it is too late to build. Collins wants better signals in advance of an event, for example ahead of data center load growth.",
+      "speaker": "Keith Collins",
+      "at": "00:10:38"
+    },
+    {
+      "name": "Victim of its own success",
+      "explanation": "High prices attract a technology until its own volume removes the spikes and it competes mainly with copies of itself.",
+      "speaker": "Keith Collins",
+      "at": "00:11:38"
+    },
+    {
+      "name": "Fit the design to the region",
+      "explanation": "Several designs can reach the same outcome. What works depends on the structure of the participants and what they will accept, so a local solution tends to beat one imported from another market.",
+      "speaker": "Keith Collins",
+      "at": "00:37:14"
+    }
   ],
   "predictions": [
-    {"text": "The approved 765 kV projects in the western part of ERCOT's grid are likely to be developed around 2030, with benefits in the early 2030s.", "speaker": "Keith Collins", "at": "00:33:54", "quote": "the western part of our grid around 2030 is when those projects are likely to be developed", "deadline": "2030"}
+    {
+      "text": "The approved 765 kV projects in the western part of ERCOT's grid are likely to be developed around 2030, with benefits in the early 2030s.",
+      "speaker": "Keith Collins",
+      "at": "00:33:54",
+      "quote": "the western part of our grid around 2030 is when those projects are likely to be developed",
+      "deadline": "2030"
+    }
   ],
   "disagreements": [
-    {"topic": "Whether ERCOT needs a capacity market", "position": "ERCOT should promote resource adequacy through an ancillary service, DRRS, and does not want a capacity market or construct.", "against": "The capacity market model used in other US regions, which Collins says is always being adjusted", "speaker": "Keith Collins", "at": "00:22:25"},
-    {"topic": "How far markets alone can be trusted", "position": "Markets can have blind spots, so ERCOT must check that they deliver reliability and act when they do not.", "against": "The belief in fully rational market actors that Alan Greenspan said the credit crisis had undermined", "speaker": "Keith Collins", "at": "00:44:45"}
+    {
+      "topic": "Whether ERCOT needs a capacity market",
+      "position": "ERCOT should promote resource adequacy through an ancillary service, DRRS, and does not want a capacity market or construct.",
+      "against": "The capacity market model used in other US regions, which Collins says is always being adjusted",
+      "speaker": "Keith Collins",
+      "at": "00:22:25"
+    },
+    {
+      "topic": "How far markets alone can be trusted",
+      "position": "Markets can have blind spots, so ERCOT must check that they deliver reliability and act when they do not.",
+      "against": "The belief in fully rational market actors that Alan Greenspan said the credit crisis had undermined",
+      "speaker": "Keith Collins",
+      "at": "00:44:45"
+    }
   ],
-  "concepts": ["Energy-Only Market", "Scarcity Pricing", "Connect and Manage", "Battery Energy Storage System", "Battery Cannibalization", "Resource Adequacy", "Net Load", "Energy Arbitrage", "Ancillary Service", "Ancillary Service Saturation", "Frequency Regulation", "Operating Reserve Demand Curve", "Dispatchable Reliability Reserve Service", "Dispatchable Generation", "Capacity Market", "Demand Response", "Virtual Power Plant", "Aggregate Distributed Energy Resource", "Real-Time Co-Optimization", "Co-Optimization", "Virtual Ancillary Position", "Virtual Bidding", "765-Kilovolt Transmission", "Transmission Congestion", "Generator Weatherization", "Behind-the-Meter Storage", "Dual-Fuel Capability", "Data Center"],
+  "concepts": [
+    "Energy-Only Market",
+    "Scarcity Pricing",
+    "Connect and Manage",
+    "Battery Energy Storage System",
+    "Battery Cannibalization",
+    "Resource Adequacy",
+    "Net Load",
+    "Energy Arbitrage",
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "Frequency Regulation",
+    "Operating Reserve Demand Curve",
+    "Dispatchable Reliability Reserve Service",
+    "Dispatchable Generation",
+    "Capacity Market",
+    "Demand Response",
+    "Virtual Power Plant",
+    "Aggregate Distributed Energy Resource",
+    "Real-Time Co-Optimization",
+    "Co-Optimization",
+    "Virtual Ancillary Position",
+    "Virtual Bidding",
+    "765-Kilovolt Transmission",
+    "Transmission Congestion",
+    "Generator Weatherization",
+    "Behind-the-Meter Storage",
+    "Dual-Fuel Capability",
+    "Data Center"
+  ],
   "new_concepts": [
-    {"name": "Dispatchable Reliability Reserve Service", "definition": "ERCOT ancillary service under design for resources that can start within two hours and run for at least four, meant to cover forecast uncertainty and, through a release factor, to support resource adequacy without a capacity market.", "aliases": ["DRRS"]},
-    {"name": "Dispatchable Generation", "definition": "Generation that can be started and adjusted on command, such as thermal plants, as opposed to wind and solar output that depends on the weather.", "aliases": ["dispatchable capacity", "dispatchable resources"]},
-    {"name": "Generator Weatherization", "definition": "Heaters, windbreaks, enclosures and similar measures that keep power plant equipment working in freezing weather.", "aliases": ["power plant weatherization", "winterization"]}
+    {
+      "name": "Dispatchable Reliability Reserve Service",
+      "definition": "ERCOT ancillary service under design for resources that can start within two hours and run for at least four, meant to cover forecast uncertainty and, through a release factor, to support resource adequacy without a capacity market.",
+      "aliases": [
+        "DRRS"
+      ]
+    },
+    {
+      "name": "Dispatchable Generation",
+      "definition": "Generation that can be started and adjusted on command, such as thermal plants, as opposed to wind and solar output that depends on the weather.",
+      "aliases": [
+        "dispatchable capacity",
+        "dispatchable resources"
+      ]
+    },
+    {
+      "name": "Generator Weatherization",
+      "definition": "Heaters, windbreaks, enclosures and similar measures that keep power plant equipment working in freezing weather.",
+      "aliases": [
+        "power plant weatherization",
+        "winterization"
+      ]
+    }
   ],
   "entities": [
-    {"name": "Electric Reliability Council of Texas", "kind": "market"},
-    {"name": "Public Utility Commission of Texas", "kind": "agency"},
-    {"name": "Southwest Power Pool", "kind": "market"},
-    {"name": "California Independent System Operator", "kind": "market"},
-    {"name": "New York Independent System Operator", "kind": "market"},
-    {"name": "ISO New England", "kind": "market"},
-    {"name": "Energy Imbalance Market", "kind": "market"},
-    {"name": "Modo Energy", "kind": "company"},
-    {"name": "Tesla", "kind": "company"},
-    {"name": "Keith Collins", "kind": "person"},
-    {"name": "Alejandro de Diego", "kind": "person"},
-    {"name": "Alan Greenspan", "kind": "person"},
-    {"name": "Winter Storm Uri", "kind": "event"},
-    {"name": "ERCOT RTC+B Go-Live", "kind": "event"}
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Imbalance Market",
+      "kind": "market"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Keith Collins",
+      "kind": "person"
+    },
+    {
+      "name": "Alejandro de Diego",
+      "kind": "person"
+    },
+    {
+      "name": "Alan Greenspan",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "ERCOT RTC+B Go-Live",
+      "kind": "event"
+    }
   ],
   "references": [],
   "open_questions": [

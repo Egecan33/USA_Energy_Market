@@ -1,64 +1,347 @@
 {
   "episode_id": "rbn-blogcast-2026-05-14-keep-pushin-venezuelas-crude-oil-terminals",
   "one_liner": "RBN says Venezuela's oil exports are held back by worn-out terminals, above all Jose, where simple repairs and better scheduling could add 200,000 to 400,000 barrels per day within a year.",
-  "summary": "This RBN blog, written by Lisa Scheidler and read aloud, looks at Venezuela's export terminals after US forces removed President Maduro at the start of 2026. Exports of crude and products fell to near 100,000 barrels per day in early January, recovered to about 1.1 million in March and briefly touched 1.4 million in early April. A looser US framework replaced sanctions, US imports reached 588,000 barrels per day in one May week, and Indian refiners took cargoes that used to go to China. One of the biggest limits is logistics. The Jose terminal in the east handles 70% to 90% of shipments and is one of the only ports that can load very large crude carriers. It could in theory move 2 million barrels per day but has recently run at 500,000 to 800,000 because of damaged loading arms and berths, power failures, short storage and scarce diluent. The Lake Maracaibo system is shallow and corroded, so tankers load partly or transfer cargo at sea. Refinery-linked terminals depend on refineries that run far below capacity. RBN then lists repairs by time. In less than a year, basic fixes at Jose and faster scheduling and payment could add 200,000 to 400,000 barrels per day. Over six months to three years, tanks, berths, pipelines and local power need rebuilding. Beyond three years, a stronger and more diverse network would likely need tens of billions of dollars from outside. The blog ends with a caution that Venezuela remains an exceedingly difficult place to operate.",
+  "summary": "This RBN blog, written by Lisa Scheidler and read aloud, looks at Venezuela's export terminals after US forces removed President Maduro at the start of 2026. Exports of crude and products fell to near 100,000 barrels per day in early January, recovered to about 1.1 million in March and briefly touched 1.4 million in early April. A looser US framework replaced sanctions, US imports reached 588,000 barrels per day in one May week, and Indian refiners took cargoes that used to go to China. One of the biggest limits is logistics. The Jose terminal in the east handles 70% to 90% of shipments and is one of the only ports that can load very large crude carriers. It could in theory move 2 million barrels per day but has recently run at 500,000 to 800,000 because of damaged loading arms and berths, power failures, short storage and scarce diluent. The Lake Maracaibo system is shallow and corroded, so tankers load partly or transfer cargo at sea. Other terminals depend on refinery output, and the Paraguana complex runs far below capacity. RBN then lists repairs by time. In less than a year, basic fixes at Jose and faster scheduling and payment could add 200,000 to 400,000 barrels per day. Over six months to three years, tanks, berths, pipelines and local power need rebuilding. Beyond three years, a stronger and more diverse network would likely need tens of billions of dollars from outside. The blog ends with a caution that Venezuela remains an exceedingly difficult place to operate.",
   "why_it_matters": "It separates cheap barrels from expensive ones. The first few hundred thousand barrels per day depend on repairs, paperwork and backup power, while anything larger needs years of capital in a risky country. That order helps to judge claims about how fast Venezuelan heavy crude can return to US Gulf Coast refiners. The volumes are RBN's estimates, and the blog gives no source for its ranges.",
   "signal": 3,
-  "pillars": ["oil-refined-products"],
+  "pillars": [
+    "oil-refined-products"
+  ],
   "guests": [],
   "sections": [
-    {"at": "00:02:08", "title": "Exports collapse and rebound", "summary": "Shipments fell to near 100,000 barrels per day in January and passed 1 million by March 2026."},
-    {"at": "00:03:09", "title": "Jose, the main hub", "summary": "One terminal handles most exports and runs far below its nameplate because of damage, power and storage problems."},
-    {"at": "00:04:12", "title": "Lake Maracaibo", "summary": "Shallow water and corroded equipment keep volumes low and force partial loading or transfers at sea."},
-    {"at": "00:06:21", "title": "Refinery-linked terminals", "summary": "Paraguana and Puerto La Cruz docks depend on refineries that run at a fraction of capacity."},
-    {"at": "00:07:24", "title": "Short-term fixes", "summary": "Repairs, scheduling and temporary power could add 200,000 to 400,000 barrels per day within a year."},
-    {"at": "00:08:24", "title": "Medium and long-term work", "summary": "Tanks, berths, pipelines, diluent and power come next, then a new network costing tens of billions of dollars."}
+    {
+      "at": "00:02:08",
+      "title": "Exports collapse and rebound",
+      "summary": "Shipments fell to near 100,000 barrels per day in January and passed 1 million by March 2026."
+    },
+    {
+      "at": "00:03:09",
+      "title": "Jose, the main hub",
+      "summary": "One terminal handles most exports and runs far below its nameplate because of damage, power and storage problems."
+    },
+    {
+      "at": "00:04:12",
+      "title": "Lake Maracaibo",
+      "summary": "Shallow water and corroded equipment keep volumes low and force partial loading or transfers at sea."
+    },
+    {
+      "at": "00:06:21",
+      "title": "Refinery-linked terminals",
+      "summary": "Paraguana docks are held back by a refining complex that runs at a fraction of capacity; Puerto La Cruz docks are also fed through a refinery."
+    },
+    {
+      "at": "00:07:24",
+      "title": "Short-term fixes",
+      "summary": "Repairs, scheduling and temporary power could add 200,000 to 400,000 barrels per day within a year."
+    },
+    {
+      "at": "00:08:24",
+      "title": "Medium and long-term work",
+      "summary": "Tanks, berths, pipelines, diluent and power come next, then a new network costing tens of billions of dollars."
+    }
   ],
   "claims": [
-    {"text": "Venezuela's exports of crude and refined products fell to near 100,000 barrels per day in early January 2026, then recovered to about 1.1 million in March, the highest in about six months, with a brief peak near 1.4 million in early April.", "kind": "number", "speaker": "Lisa Scheidler", "at": "00:02:08", "quote": "exports climbed to around 1.1 million barrels per day in March", "concepts": ["Heavy Crude Oil"], "confidence": "high"},
-    {"text": "US imports of Venezuelan crude reached 588,000 barrels per day in the week ended May 8, 2026, the highest since 2019.", "kind": "number", "speaker": "Lisa Scheidler", "at": "00:03:09", "quote": "588,000 barrels per day in the week ended May 8, the highest since 2019", "concepts": ["Heavy Crude Oil"], "confidence": "high"},
-    {"text": "The Trump administration replaced sanctions on Venezuela with a looser framework for structured sales, which brought back US buyers and let Indian refiners take cargoes that used to go mostly to China.", "kind": "fact", "speaker": "Lisa Scheidler", "at": "00:03:09", "quote": "taking barrels that previously moved largely to China", "concepts": ["Heavy Crude Oil"], "confidence": "medium"},
-    {"text": "Venezuela's Jose terminal handles 70% to 90% of the country's oil shipments and is one of its only ports able to load very large crude carriers, so problems there limit the whole country.", "kind": "fact", "speaker": "Lisa Scheidler", "at": "00:03:09", "quote": "handling 70% to 90% of total shipments", "concepts": ["Very Large Crude Carrier"], "confidence": "high"},
-    {"text": "The Jose terminal has a theoretical capacity of up to 2 million barrels per day, ran closer to 1.4 million in the past and has recently moved 500,000 to 800,000 because of worn-out equipment and bottlenecks.", "kind": "number", "speaker": "Lisa Scheidler", "at": "00:04:12", "quote": "historical operations have been closer to 1.4 million barrels per day", "concepts": ["Very Large Crude Carrier"], "confidence": "medium"},
-    {"text": "Orinoco crude is so dense that it must be blended with a diluent such as condensate or upgraded to synthetic crude before it moves easily, and RBN lists diluent supply among the constraints at the Jose terminal.", "kind": "mechanism", "speaker": "Lisa Scheidler", "at": "00:02:08", "quote": "it needs to be blended with a diluent, typically condensate or natural gasoline", "concepts": ["Heavy Crude Oil", "Diluent"], "confidence": "high"},
-    {"text": "Lake Maracaibo's terminals are too shallow for the largest tankers, so ships load partly and top off elsewhere or transfer cargo at sea, which adds time and cost.", "kind": "mechanism", "speaker": "Lisa Scheidler", "at": "00:05:16", "quote": "Tankers may load only partially so they don't sit too deep in the water", "concepts": ["Ship-to-Ship Transfer", "Very Large Crude Carrier"], "confidence": "high"},
-    {"text": "The Lake Maracaibo export system might handle 300,000 to 600,000 barrels per day but runs nearer 200,000 to 300,000, and spills and mechanical failures tend to rise when more is pushed through.", "kind": "number", "speaker": "Lisa Scheidler", "at": "00:05:16", "quote": "is operating at closer to 200 to 300,000 barrels per day", "concepts": ["Heavy Crude Oil"], "confidence": "medium"},
-    {"text": "Venezuela's refinery-linked terminals at Paraguana are underused because the refineries run at a fraction of capacity, not because the docks are too small.", "kind": "mechanism", "speaker": "Lisa Scheidler", "at": "00:06:21", "quote": "the setup is tied directly to refinery performance, which is the constraint", "concepts": ["Refinery Utilization"], "confidence": "medium"},
-    {"text": "Basic repairs at Jose to loading arms, pumps, valves, power and idle berths are the fastest path to about 100,000 to 300,000 barrels per day of extra Venezuelan exports.", "kind": "forecast", "speaker": "Lisa Scheidler", "at": "00:07:24", "quote": "the fastest path to roughly 100 to 300,000 barrels per day of additional exports", "concepts": ["Heavy Crude Oil"], "confidence": "medium"},
-    {"text": "Better cargo scheduling and faster contracts and payments could add about 100,000 barrels per day, because it is not uncommon for Venezuelan cargoes to miss loading windows over paperwork and logistics and not for lack of crude.", "kind": "mechanism", "speaker": "Lisa Scheidler", "at": "00:08:24", "quote": "miss their loading window because of logistics and paperwork, not a lack of crude", "concepts": [], "confidence": "medium"},
-    {"text": "Restoring reliable power to most Venezuelan crude export sites would take about three years, through grid repairs together with on-site generation.", "kind": "forecast", "speaker": "Lisa Scheidler", "at": "00:09:30", "quote": "a roughly three-year timeframe is reasonable to restore functional reliability to most crude export facilities", "concepts": ["Behind-the-Meter Generation"], "confidence": "medium"},
-    {"text": "Rebuilding Venezuela's export system into a more diverse and resilient network over three to ten or more years would likely need tens of billions of dollars of outside investment.", "kind": "number", "speaker": "Lisa Scheidler", "at": "00:09:30", "quote": "would likely require tens of billions of dollars of external investment", "concepts": [], "confidence": "medium"}
+    {
+      "text": "Venezuela's exports of crude and refined products fell to near 100,000 barrels per day in early January 2026, then recovered to about 1.1 million in March, the highest in about six months, with a brief peak near 1.4 million in early April.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:08",
+      "quote": "exports climbed to around 1.1 million barrels per day in March",
+      "concepts": [
+        "Heavy Crude Oil"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US imports of Venezuelan crude reached 588,000 barrels per day in the week ended May 8, 2026, the highest since 2019.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:09",
+      "quote": "588,000 barrels per day in the week ended May 8, the highest since 2019",
+      "concepts": [
+        "Heavy Crude Oil"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Trump administration replaced sanctions on Venezuela with a looser framework for structured sales, which brought back US buyers and let Indian refiners take cargoes that used to go mostly to China.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:09",
+      "quote": "taking barrels that previously moved largely to China",
+      "concepts": [
+        "Heavy Crude Oil"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Venezuela's Jose terminal handles 70% to 90% of the country's oil shipments and is one of its only ports able to load very large crude carriers, so problems there limit the whole country.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:09",
+      "quote": "handling 70% to 90% of total shipments",
+      "concepts": [
+        "Very Large Crude Carrier"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Part of the early 2026 export rebound came from producers such as Chevron drawing down inventories built up in late 2025. Venezuela's crude output is still below 1 million barrels per day, about a quarter of its former level.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:09",
+      "quote": "drawn down inventories that built up during the late 2025 disruptions",
+      "concepts": [
+        "Heavy Crude Oil"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Jose terminal has a theoretical capacity of up to 2 million barrels per day, ran closer to 1.4 million in the past and has recently moved 500,000 to 800,000 because of worn-out equipment and bottlenecks.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:12",
+      "quote": "historical operations have been closer to 1.4 million barrels per day",
+      "concepts": [
+        "Very Large Crude Carrier"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Orinoco crude is so dense that it must be blended with a diluent such as condensate or upgraded to synthetic crude before it moves easily, and RBN lists diluent supply among the constraints at the Jose terminal.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:08",
+      "quote": "it needs to be blended with a diluent, typically condensate or natural gasoline",
+      "concepts": [
+        "Heavy Crude Oil",
+        "Diluent"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lake Maracaibo's terminals are too shallow for the largest tankers, so ships load partly and top off elsewhere or transfer cargo at sea, which adds time and cost.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:16",
+      "quote": "Tankers may load only partially so they don't sit too deep in the water",
+      "concepts": [
+        "Ship-to-Ship Transfer",
+        "Very Large Crude Carrier"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Lake Maracaibo export system might handle 300,000 to 600,000 barrels per day but runs nearer 200,000 to 300,000, and spills and mechanical failures tend to rise when more is pushed through.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:16",
+      "quote": "is operating at closer to 200 to 300,000 barrels per day",
+      "concepts": [
+        "Heavy Crude Oil"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Venezuela's refinery-linked terminals at Paraguana are underused because the refineries run at a fraction of capacity, not because the docks are too small.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:21",
+      "quote": "the setup is tied directly to refinery performance, which is the constraint",
+      "concepts": [
+        "Refinery Utilization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Basic repairs at Jose to loading arms, pumps, valves, power and idle berths are the fastest path to about 100,000 to 300,000 barrels per day of extra Venezuelan exports.",
+      "kind": "forecast",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:24",
+      "quote": "the fastest path to roughly 100 to 300,000 barrels per day of additional exports",
+      "concepts": [
+        "Heavy Crude Oil"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Better cargo scheduling and faster contracts and payments could add about 100,000 barrels per day, because it is not uncommon for Venezuelan cargoes to miss loading windows over paperwork and logistics and not for lack of crude.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:08:24",
+      "quote": "miss their loading window because of logistics and paperwork, not a lack of crude",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Restoring reliable power to most Venezuelan crude export sites would take about three years, through grid repairs together with on-site generation.",
+      "kind": "forecast",
+      "speaker": "Lisa Scheidler",
+      "at": "00:09:30",
+      "quote": "a roughly three-year timeframe is reasonable to restore functional reliability to most crude export facilities",
+      "concepts": [
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rebuilding Venezuela's export system into a more diverse and resilient network over three to ten or more years would likely need tens of billions of dollars of outside investment.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:09:30",
+      "quote": "would likely require tens of billions of dollars of external investment",
+      "concepts": [],
+      "confidence": "medium"
+    }
   ],
   "numbers": [
-    {"metric": "Venezuelan crude and product exports, low point", "value": "near 100,000", "unit": "barrels per day", "as_of": "2026-01", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:02:08"},
-    {"metric": "Venezuelan crude and product exports, monthly level", "value": "around 1.1 million", "unit": "barrels per day", "as_of": "2026-03", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:02:08"},
-    {"metric": "Venezuelan crude and product exports, brief peak", "value": "around 1.4 million", "unit": "barrels per day", "as_of": "2026-04", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:02:08"},
-    {"metric": "US imports of Venezuelan crude, week ended May 8", "value": "588,000", "unit": "barrels per day", "as_of": "2026-05-08", "region": "United States", "speaker": "Lisa Scheidler", "at": "00:03:09"},
-    {"metric": "Jose terminal share of Venezuelan shipments", "value": "70 to 90", "unit": "percent", "as_of": "2026-05", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:03:09"},
-    {"metric": "Jose terminal theoretical capacity", "value": "up to 2 million", "unit": "barrels per day", "as_of": "2026-05", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:04:12"},
-    {"metric": "Jose terminal recent throughput", "value": "500,000 to 800,000", "unit": "barrels per day", "as_of": "2026-05", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:04:12"},
-    {"metric": "Lake Maracaibo export throughput", "value": "200,000 to 300,000", "unit": "barrels per day", "as_of": "2026-05", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:05:16"},
-    {"metric": "Extra exports possible within a year from quick fixes, RBN estimate", "value": "200,000 to 400,000", "unit": "barrels per day", "as_of": "2026-05", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:07:24"},
-    {"metric": "Outside investment needed for a long-term rebuild of export facilities", "value": "tens of billions", "unit": "$", "as_of": "2026-05", "region": "Venezuela", "speaker": "Lisa Scheidler", "at": "00:09:30"}
+    {
+      "metric": "Venezuelan crude and product exports, low point",
+      "value": "near 100,000",
+      "unit": "barrels per day",
+      "as_of": "2026-01",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "Venezuelan crude and product exports, monthly level",
+      "value": "around 1.1 million",
+      "unit": "barrels per day",
+      "as_of": "2026-03",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "Venezuelan crude and product exports, brief peak",
+      "value": "around 1.4 million",
+      "unit": "barrels per day",
+      "as_of": "2026-04",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "US imports of Venezuelan crude, week ended May 8",
+      "value": "588,000",
+      "unit": "barrels per day",
+      "as_of": "2026-05-08",
+      "region": "United States",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "Jose terminal share of Venezuelan shipments",
+      "value": "70 to 90",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:09"
+    },
+    {
+      "metric": "Jose terminal theoretical capacity",
+      "value": "up to 2 million",
+      "unit": "barrels per day",
+      "as_of": "2026-05",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:12"
+    },
+    {
+      "metric": "Jose terminal recent throughput",
+      "value": "500,000 to 800,000",
+      "unit": "barrels per day",
+      "as_of": "2026-05",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:12"
+    },
+    {
+      "metric": "Lake Maracaibo export throughput",
+      "value": "200,000 to 300,000",
+      "unit": "barrels per day",
+      "as_of": "2026-05",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:16"
+    },
+    {
+      "metric": "Extra exports possible within a year from quick fixes, RBN estimate",
+      "value": "200,000 to 400,000",
+      "unit": "barrels per day",
+      "as_of": "2026-05",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:24"
+    },
+    {
+      "metric": "Outside investment needed for a long-term rebuild of export facilities",
+      "value": "tens of billions",
+      "unit": "$",
+      "as_of": "2026-05",
+      "region": "Venezuela",
+      "speaker": "Lisa Scheidler",
+      "at": "00:09:30"
+    }
   ],
   "mental_models": [
-    {"name": "Repair, restore, rebuild", "explanation": "Sort recovery work by time and cost: broken parts and paperwork first, then lost capacity, then new design. The first barrels are cheap and fast, and each later step needs more capital and more trust in the country.", "speaker": "Lisa Scheidler", "at": "00:07:24"}
+    {
+      "name": "Repair, restore, rebuild",
+      "explanation": "Sort recovery work by time and cost: broken parts and paperwork first, then lost capacity, then new design. The first barrels are cheap and fast, and each later step needs more capital and more trust in the country.",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:24"
+    }
   ],
   "predictions": [],
   "disagreements": [],
-  "concepts": ["Heavy Crude Oil", "Very Large Crude Carrier", "Ship-to-Ship Transfer", "Refinery Utilization", "Behind-the-Meter Generation"],
+  "concepts": [
+    "Heavy Crude Oil",
+    "Very Large Crude Carrier",
+    "Ship-to-Ship Transfer",
+    "Refinery Utilization",
+    "Behind-the-Meter Generation"
+  ],
   "new_concepts": [
-    {"name": "Diluent", "definition": "A light hydrocarbon such as condensate or natural gasoline that is blended into extra-heavy crude so that it can flow through pipelines and be loaded on ships.", "aliases": ["diluent blending", "crude diluent"]}
+    {
+      "name": "Diluent",
+      "definition": "A light hydrocarbon such as condensate or natural gasoline that is blended into extra-heavy crude so that it can flow through pipelines and be loaded on ships.",
+      "aliases": [
+        "diluent blending",
+        "crude diluent"
+      ]
+    }
   ],
   "entities": [
-    {"name": "RBN Energy", "kind": "company"},
-    {"name": "Lisa Scheidler", "kind": "person"},
-    {"name": "Chevron Corporation", "kind": "company"},
-    {"name": "Shell plc", "kind": "company"},
-    {"name": "Halliburton", "kind": "company"}
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Lisa Scheidler",
+      "kind": "person"
+    },
+    {
+      "name": "Chevron Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Shell plc",
+      "kind": "company"
+    },
+    {
+      "name": "Halliburton",
+      "kind": "company"
+    }
   ],
   "references": [
-    {"kind": "report", "title": "RBN drill-down report on Venezuela, first of 2026", "author": "RBN Energy", "at": "00:01:05"}
+    {
+      "kind": "report",
+      "title": "RBN drill-down report on Venezuela, first of 2026",
+      "author": "RBN Energy",
+      "at": "00:01:05"
+    }
   ],
   "open_questions": [
     "Will repairs at Jose be funded and finished within a year, and by whom?",

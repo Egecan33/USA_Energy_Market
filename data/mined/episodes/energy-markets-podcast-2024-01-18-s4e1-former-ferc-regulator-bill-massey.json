@@ -26,7 +26,7 @@
     {
       "at": "p0031",
       "title": "The California crisis and Standard Market Design",
-      "summary": "A bad design let prices run; caps ended it in 2001 and led FERC to propose a common market model."
+      "summary": "A bad design let prices run; price caps ended it, and the crisis led FERC to propose a common market model."
     },
     {
       "at": "p0052",
@@ -204,7 +204,7 @@
       "confidence": "high"
     },
     {
-      "text": "Courts upheld FERC's rules on demand response, regional transmission planning and storage on distribution systems because these are practices that affect wholesale rates, even though the Federal Power Act does not mention them.",
+      "text": "Courts upheld FERC's rules on demand response, regional transmission planning and storage on distribution systems because these are practices that affect wholesale rates. Massey notes that the Federal Power Act does not mention demand response, and that utilities said the same of regional planning.",
       "kind": "mechanism",
       "speaker": "Bill Massey",
       "at": "p0092",
@@ -277,6 +277,17 @@
         "Competitive Transmission Process"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Massey wants a lot more transmission and accepts that it is expensive, but says studies he has read, including one from Princeton, argue that it lowers consumer rates over time by bringing zero-fuel-cost power such as wind and solar to market.",
+      "kind": "opinion",
+      "speaker": "Bill Massey",
+      "at": "p0106",
+      "quote": "investments and transmission will actually lower rates for consumers",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -299,8 +310,8 @@
       "at": "p0041"
     },
     {
-      "metric": "Wholesale price in the first week of the California crisis, before and after the first spike, from memory",
-      "value": "30 to 280",
+      "metric": "Wholesale price in the first week of the California crisis, before and during the first spikes, from memory",
+      "value": "30 to 280, then several thousand",
       "unit": "$/MWh",
       "as_of": "2000",
       "region": "California",
@@ -557,6 +568,7 @@
     "Which existing FERC rules rest on the thinnest statutory text if the major questions doctrine is applied strictly?",
     "Would a revived Standard Market Design face less opposition now that western markets are forming voluntarily?",
     "How much of the wholesale price decline in RTO markets came from competition and how much from cheap gas?",
-    "Will the Supreme Court decide whether a state right of first refusal for transmission violates the Commerce Clause?"
+    "Will the Supreme Court decide whether a state right of first refusal for transmission violates the Commerce Clause?",
+    "The transcript dates FERC's soft price cap to April 2021, although the crisis it ended began in 2000. When did the caps take effect?"
   ]
 }

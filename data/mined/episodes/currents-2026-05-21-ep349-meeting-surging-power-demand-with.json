@@ -1,7 +1,7 @@
 {
   "episode_id": "currents-2026-05-21-ep349-meeting-surging-power-demand-with",
   "one_liner": "Two PEI Global Partners bankers say data center load and a five-to-seven-year build cycle have made existing US gas plants scarce, lifting multiples, bringing back long-term PPAs and drawing private credit into turbine deposits.",
-  "summary": "Todd Alexander of Norton Rose Fulbright asks John Bills and Adil Sener of PEI Global Partners, an investment bank that sells and finances power assets, why gas plants are in demand again. Sener's account is that almost 15 years of flat load made it reasonable to retire thermal plants and add wind and solar, and that almost no one foresaw data center growth. New baseload takes five to seven years, so for roughly five years existing plants are scarce. Alexander plays devil's advocate: the load is a projection, supply may catch up, and gas could fall out of favor again before investors earn their return. Sener concedes the sector is cyclical and at the right end of its cycle, but says buyers no longer fear being the last owner, because gas is now seen as lasting for decades. He explains deal prices through arbitrage: newer combined cycles trade privately at about 8 to 9 times EBITDA while listed power producers trade at 11 or more. Regulated utilities and sponsor-backed platforms also bid. For new plants, combined-cycle costs of $2,500 to $3,000/kW rule out fully merchant builds in many markets, but 20-year contracts have appeared where hyperscaler load aligns. Turbines are the bottleneck, with most deliveries they see falling between 2031 and 2033, so developers borrow from private credit against equipment deposits and turn to refurbished units and less efficient engines. On carbon, Bills quotes a hyperscaler whose long-term goals stand but whose computing needs come first. Sener expects elevated prices in the near term and some form of policy intervention, and cites the PJM price cap as an early sign.",
+  "summary": "Todd Alexander of Norton Rose Fulbright asks John Bills and Adil Sener of PEI Global Partners, an investment bank that sells and finances power assets, why gas plants are in demand again. Sener's account is that almost 15 years of flat load made it reasonable to retire thermal plants and add wind and solar, and that almost no one foresaw data center growth. New baseload takes five to seven years, so for roughly five years existing plants are scarce. Alexander plays devil's advocate: the load is a projection, supply may catch up, and gas could fall out of favor again before investors earn their return. Sener concedes the sector is cyclical and at the right end of its cycle, but says buyers no longer fear being the last owner, because gas is now seen as lasting for decades. He explains deal prices through arbitrage: newer combined cycles trade privately at about 8 to 9 times EBITDA while listed power producers trade at 11 or more. Regulated utilities and sponsor-backed platforms also bid. For new plants, combined-cycle costs of $2,500 to $3,000/kW rule out fully merchant builds in many markets, but 20-year contracts have appeared where hyperscaler load aligns. Turbines are the bottleneck, with most deliveries they see falling between 2031 and 2033, so developers borrow from private credit against equipment deposits and turn to refurbished units and less efficient engines. On carbon, Bills quotes a hyperscaler whose long-term goals stand but whose computing needs come first, and Sener calls the present shift a recalibration of a lasting trend toward decarbonization. Sener expects elevated prices in the near term and some form of policy intervention, and cites the PJM price cap as an early sign.",
   "why_it_matters": "It gives a deal-maker's snapshot of May 2026 pricing for gas plants, both existing (EBITDA multiples) and new ($/kW and delivery years), and shows where financing risk has moved: into equipment deposits made well before a power contract is signed. The speakers earn fees on these sales and financings, and they offer no data source for their multiples or delivery dates, so treat the figures as an adviser's view of its own deal flow.",
   "signal": 3,
   "pillars": [
@@ -146,7 +146,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Three buyer groups stand out in large 2026 auctions of baseload plants: listed independent power producers, regulated utilities filling supply gaps they see from data center talks, and sponsor-backed private companies approaching the scale for an IPO.",
+      "text": "Three buyer groups stand out in large 2026 auctions of baseload plants: listed independent power producers, regulated utilities filling supply gaps they see from data center talks, and sponsor-backed private companies, some of which are nearing the scale for an IPO.",
       "kind": "fact",
       "speaker": "Adil Sener",
       "at": "00:09:55",
@@ -209,7 +209,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Developers are filling the turbine gap with refurbished engines, overseas units converted to US standards and less efficient high heat rate machines, because many of these customers value reliability far above an incremental cost.",
+      "text": "Developers are filling the turbine gap with refurbished engines, overseas units converted to US standards and less efficient high heat rate machines, because many of these customers value reliability far above an incremental cost. On one manufacturer's availability list even the earlier deliveries, in 2028 or 2029, were such less efficient engines.",
       "kind": "mechanism",
       "speaker": "John Bills",
       "at": "00:16:56",
@@ -260,6 +260,15 @@
       "at": "00:25:35",
       "quote": "even the PGM capacity auction price cap is earlier signs of what you are just describing",
       "concepts": ["Capacity Market", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sener regards decarbonization as a secular trend that holds in the long term, and sees the present turn to gas, including peakers and engines for data centers, as a recalibration of it.",
+      "kind": "opinion",
+      "speaker": "Adil Sener",
+      "at": "00:24:34",
+      "quote": "In the long term, I think the trend towards decarbonization is secular and it's there",
+      "concepts": ["Data Center"],
       "confidence": "medium"
     }
   ],
@@ -352,7 +361,7 @@
     },
     {
       "name": "The last-holder question",
-      "explanation": "An asset's value depends on whether today's buyer believes there will be another buyer at the end of the holding period. When that belief returns, prices rise even without a change in near-term cash flow.",
+      "explanation": "An asset's value depends on whether today's buyer believes there will be another buyer at the end of the holding period. Sener names this longer outlook, next to strong near-term markets, as part of why valuations are rising.",
       "speaker": "Adil Sener",
       "at": "00:05:29"
     }

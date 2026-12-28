@@ -2,7 +2,7 @@
   "episode_id": "usea-power-sector-2025-10-17-usea-power-sector-podcast-episode-184",
   "one_liner": "NRDC's Kelsie Gomanie says California's AB 825 clears one of the biggest obstacles to wider western power markets by letting an independent regional body, not CAISO's board, set the rules for the EIM and EDAM.",
   "summary": "Only the free part of this interview was published; the final exchange is for subscribers. Herman Trabish talks with Kelsie Gomanie, western markets advocate at NRDC's Sustainable FERC Project, which supports regional markets. She starts with the Energy Imbalance Market, which CAISO launched in 2014 with PacifiCorp as the first participant. Utilities pooled real-time balancing instead of each doing it alone. It now covers about 80% of the western region and, she says, has saved customers more than $7 billion. Trabish adds the limit: it is a real-time market, and Gomanie agrees that it handles less than 10% of electricity transactions. The day-ahead market, EDAM, due in 2026, would reach a much larger share. The obstacle was governance. CAISO's board is appointed by California's governor, and utilities elsewhere liked the market benefits but did not want to be tied to California politics. The Pathways Initiative answered with a new regional organization with an independent board that takes over rulemaking for both markets. AB 825 authorizes California's utilities to join, keeps climate law, procurement, transmission planning and resource adequacy with each state, and keeps participation voluntary. Gomanie describes the end point as a staircase: real time, then day ahead, then a full regional transmission organization that also plans the grid. She stresses that Pathways covers only the first two steps and is not an RTO, though the door was left open on purpose.",
-  "why_it_matters": "It explains in plain terms what AB 825 does and does not do: it moves rulemaking for two voluntary markets and does not create a western RTO. The savings figures come from an advocate and are not sourced on air. The host mentions the worries of California labor and of fossil fuel producers in the Northwest, but the free part gives no opponent a voice.",
+  "why_it_matters": "It explains in plain terms what AB 825 does and does not do: it lets California's utilities join a new regional organization that makes the rules for two voluntary markets, and it does not create a western RTO. The savings figures come from an advocate and are not sourced on air. The host mentions the worries of California labor and of fossil fuel producers in the Northwest, but the free part gives no opponent a voice.",
   "signal": 3,
   "pillars": [
     "regional-markets",
@@ -12,7 +12,7 @@
   "guests": [
     {
       "name": "Kelsie Gomanie",
-      "role": "Western markets advocate, Sustainable FERC Project",
+      "role": "Western markets advocate, Sustainable FERC Project; before 2022 a government affairs analyst at a multinational energy developer and operator",
       "org": "Natural Resources Defense Council"
     }
   ],
@@ -56,7 +56,7 @@
       "confidence": "high"
     },
     {
-      "text": "By late 2025 the western Energy Imbalance Market covered about 80% of the western region, from the Pacific Northwest to the desert Southwest.",
+      "text": "By late 2025 the western Energy Imbalance Market covered about 80% of the western region, from the Pacific Northwest to the desert Southwest; Trabish restates this as 80% of the electricity used in the West, and Gomanie agrees.",
       "kind": "number",
       "speaker": "Kelsie Gomanie",
       "at": "00:01:25",
@@ -148,7 +148,7 @@
       "confidence": "high"
     },
     {
-      "text": "AB 825 took long to write because stakeholders had to be satisfied, says Trabish: California labor worried about jobs leaving the state, and some fossil fuel producers in the Pacific Northwest worried about California-style limits.",
+      "text": "AB 825 took a lot of work to write because stakeholders had to be satisfied, says Trabish: California labor worried about jobs leaving the state, and some fossil fuel producers in the Pacific Northwest worried about California-style limits.",
       "kind": "fact",
       "speaker": "Herman K. Trabish",
       "at": "00:11:35",
@@ -192,11 +192,23 @@
         "Regional Transmission Planning"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "The day-ahead market EDAM can use existing renewable plants more efficiently, says Gomanie, whose employer supports regional markets: it reduces solar and wind curtailment and reliance on fossil fuels, and so cuts greenhouse gas emissions.",
+      "kind": "mechanism",
+      "speaker": "Kelsie Gomanie",
+      "at": "00:16:12",
+      "quote": "reduce solar and wind curtailment and reduce reliance on fossil fuels",
+      "concepts": [
+        "Extended Day-Ahead Market",
+        "Renewable Curtailment"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
     {
-      "metric": "Share of the western region covered by the Energy Imbalance Market",
+      "metric": "Share of the western region covered by the Energy Imbalance Market, which Trabish restates as a share of electricity used in the West",
       "value": "about 80",
       "unit": "percent",
       "as_of": "2025-10",

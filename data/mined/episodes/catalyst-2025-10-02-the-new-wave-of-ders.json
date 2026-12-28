@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2025-10-02-the-new-wave-of-ders",
   "one_liner": "Voltus CEO Dana Guernsey says demand response has gone from an emergency tool to a resource dispatched every day, and pitches a new product in which data centers pay for local virtual power plants to win grid capacity sooner.",
-  "summary": "Shayle Kann talks with Dana Guernsey, co-founder and CEO of the demand response aggregator Voltus, in the week it launched a product called Bring Your Own Capacity. She traces the field from utility programs that phoned large factories in a crisis, to aggregators such as EnerNOC, helped by FERC orders that valued a megawatt of reduced demand like a megawatt of supply. Today, she says, Voltus is dispatched every day of the year, with over 50 kinds of business customers plus homes, and batteries are among its fastest-growing resources. Payments are spreading across the year because peaks now come in winter and shoulder months, and because PJM and New York call their capacity programs again and again. Voltus works in every open market in North America to manage price swings it cannot predict. Asked why demand response was flat in PJM's last auction, she points to accreditation rules, the time needed to sign customers and later incremental auctions, and warns against reading too much into one result. She would first fix data access: consumers often cannot get data from the smart meters they paid for. The new product has a data center pay Voltus to build demand-side capacity in the constrained zone; the accredited megawatts go to the utility, which can then accept the load. She says it should be faster, cheaper and cleaner than a new gas plant, since turbines are on back order until about 2030, and that the grid has a utilization problem, not only a supply problem. She sells the product, and no price, volume or customer for it is given.",
+  "summary": "Shayle Kann talks with Dana Guernsey, co-founder and CEO of the demand response aggregator Voltus, in the week it launched a product called Bring Your Own Capacity. She traces the field from utility programs that phoned large factories in a crisis, to aggregators such as EnerNOC, helped by FERC orders that valued a megawatt of reduced demand like a megawatt of supply. Today, she says, Voltus is dispatched every day of the year, with over 50 kinds of business customers plus homes, and batteries are among its fastest-growing resources. Payments are spreading across the year because peaks now come in winter and shoulder months, and because PJM and New York call their capacity programs again and again. Voltus works in every open market in North America to manage price swings it cannot predict. Asked why demand response was flat in PJM's last auction, she points to accreditation rules, the time needed to sign customers and later incremental auctions, and warns against reading too much into one result. She would first fix data access: in many territories it is hard, even for the consumer, to get data from smart meters that ratepayers paid for. The new product has a data center pay Voltus to build demand-side capacity in the constrained zone; the accredited megawatts go to the utility, which can then accept the load. She says it should be faster, cheaper and cleaner than a new gas plant, since turbines are on back order until about 2030, and that the grid has a utilization problem, not only a supply problem. She sells the product, and no price, volume or customer for it is given.",
   "why_it_matters": "It lays out how a third party could fund accredited demand-side capacity for a data center inside existing PJM-style rules, and who would pay for it, build it and receive it. The cost and speed advantages are the seller's claims from launch week. The hard parts, such as how demand response is accredited and whether enough can be found in one zone, are raised but not answered with numbers.",
   "signal": 4,
   "pillars": [
@@ -287,6 +287,17 @@
         "Demand Response"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants should in principle cost a data center less than new generation, but signing up customers has a cost that is not obvious, Kann says. Guernsey answers that Voltus prices below the alternative and gives no figure.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:34:53",
+      "quote": "In principle, I would think so, but there's a customer acquisition cost associated with it",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -361,7 +372,7 @@
     {
       "topic": "Flat demand response in PJM's auction",
       "position": "One auction is a poor signal, because counting rules changed and capacity can still be sold in incremental auctions.",
-      "against": "The reading, raised by Shayle Kann, that load-side participation stalled despite record prices",
+      "against": "The reading, raised by Shayle Kann, that load-side participation stayed flat although prices spiked again",
       "speaker": "Dana Guernsey",
       "at": "00:23:20"
     },

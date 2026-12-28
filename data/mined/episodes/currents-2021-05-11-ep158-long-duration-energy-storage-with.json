@@ -1,7 +1,7 @@
 {
   "episode_id": "currents-2021-05-11-ep158-long-duration-energy-storage-with",
   "one_liner": "Highview Power's chief executive pitches liquid air storage as cheaper than lithium-ion beyond about six hours, trading lower efficiency for long life and real inertia, but says nobody has yet settled who pays for long storage.",
-  "summary": "Todd Alexander interviews Javier Cavada, chief executive of Highview Power, in May 2021, so the claims are a vendor's. The technology cools and compresses ordinary air until it turns liquid at about minus 196 degrees Celsius, keeps it in low-pressure tanks, then lets it warm and expand through a turbine to make power. All the equipment is standard in the oil and gas industry. Cavada's main economic point is that power and duration are bought separately. The turbine is a fixed cost and more hours only need more tanks, so cost per megawatt-hour falls with size, while lithium-ion cost rises in a straight line. He puts the crossover at about six hours. The price is efficiency: 50 to 70% of the energy comes back, against 80 to 90% for batteries. In exchange he offers a 30 to 40 year life without degradation, no fire risk, a smaller site and spinning machines that supply inertia, which batteries can only imitate. He says the technology was proven about ten years earlier but had no market until wind and solar grew. He says every utility and operator wants such storage, yet asks who will pay to absorb energy and deliver it later, and calls on policymakers for a mechanism that makes projects bankable. Highview had raised a little over $70 million, planned a raise about ten times larger that summer, and had projects under development in four US states, none in construction. He also claims storage would have prevented the February 2021 Texas crisis, without explaining how.",
+  "summary": "Todd Alexander interviews Javier Cavada, chief executive of Highview Power, in May 2021, so the claims are a vendor's. The technology cools and compresses ordinary air until it turns liquid at about minus 196 degrees Celsius, keeps it in low-pressure tanks, then lets it warm and expand through a turbine to make power. All the equipment is standard in the oil and gas industry. Cavada's main economic point is scale: more hours only need more tanks, so cost per megawatt-hour falls with size, while lithium-ion grows in a straight line. He puts the crossover at about six hours. The price is efficiency: 50 to 70% of the energy comes back, against 80 to 90% for batteries. In exchange he offers a 30 to 40 year life without degradation, no fire risk, a smaller site and spinning machines that supply inertia, which batteries can only imitate. He says the technology was proven about ten years earlier but had no market until wind and solar grew. He says every utility and operator wants such storage, yet asks who will pay to absorb energy and deliver it later, and calls on policymakers for a mechanism that makes projects bankable. Highview had raised a little over $70 million, planned a raise about ten times larger that summer, and had projects under development in four US states, none in construction, while some in Europe were already being built. He also claims storage would have prevented the February 2021 Texas crisis, without explaining how.",
   "why_it_matters": "It is a clear 2021 statement of the case for long-duration storage and of the gap that held it back: the service was wanted but no market paid for it. The crossover at six hours and the efficiency range give two numbers to test against today's battery prices. No cost per megawatt-hour is given for either technology.",
   "signal": 3,
   "pillars": [
@@ -167,10 +167,10 @@
         "Long-Duration Energy Storage",
         "Missing Money"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "In May 2021 Highview was developing projects in California, Arizona, Texas and Vermont, but had not started construction on any of them.",
+      "text": "In May 2021 Highview was developing projects in California, Arizona, Texas and Vermont but had not started construction on any of them, while in Europe it already had projects in construction.",
       "kind": "fact",
       "speaker": "Javier Cavada",
       "at": "00:23:52",
@@ -302,7 +302,7 @@
   "mental_models": [
     {
       "name": "Buy power and hours separately",
-      "explanation": "Split storage cost into the machine that sets power and the reservoir that sets hours. Where the reservoir is cheap, long storage costs little more than short; where every hour needs another cell, cost rises in a straight line. The crossover between them decides which wins.",
+      "explanation": "Cavada does not put it in these words, but his argument splits storage cost into the machine that sets power and the reservoir that sets hours. Where the reservoir is cheap, long storage costs little more than short; where every hour needs another cell, cost rises in a straight line. The crossover between them decides which wins.",
       "speaker": "Javier Cavada",
       "at": "00:16:25"
     },

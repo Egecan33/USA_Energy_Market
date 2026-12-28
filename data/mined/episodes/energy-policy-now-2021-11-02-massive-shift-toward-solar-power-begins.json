@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-policy-now-2021-11-02-massive-shift-toward-solar-power-begins",
   "one_liner": "In late 2021 Mike Borgatti says PJM's 240 GW queue shows renewables replacing gas as the next investment cycle, though only 15 to 20 percent of projects get built and studies take over four years.",
-  "summary": "Andy Stone and Mike Borgatti of the consultancy Gabel Associates look at PJM's interconnection queue in November 2021. PJM peaks near 150 GW, and about 240 GW waited in line, including over 100 GW of solar. Borgatti gives three causes: state mandates and federal tax credits, corporate buyers, and, most of all, falling costs. He is careful about what the queue means. Only 15 to 20 percent of projects reach operation, and the rate is probably lower for renewables, partly because developers split one plant into several requests to match whatever a buyer will take. That habit overloads a process built twenty years earlier for a few large plants, so studies that should take two years take four or more. Network upgrades are the other barrier. Each study assumes that every earlier project gets built, which gives some New Jersey offshore wind projects upgrade bills in the billions, so New Jersey is testing a planned approach with PJM. New gas is fading because renewables have willing buyers and because efficient gas plants have already pushed power prices too low to support more. On capacity rules, he recounts how the minimum offer price rule was widened in 2019 and nearly removed by September 2021, and notes that about 1,500 MW of new wind and solar cleared even under the strict version. He ends with a five-year forecast: coal very close to gone, a system mostly of gas and nuclear with more renewables, and batteries paired with new projects. Stone discloses that he works with Gabel, and Borgatti describes himself as a big fan of clean energy.",
+  "summary": "Andy Stone and Mike Borgatti of the consultancy Gabel Associates look at PJM's interconnection queue in November 2021. PJM peaks near 150 GW, and about 240 GW waited in line, including over 100 GW of solar. Borgatti gives three causes: state mandates and federal tax credits, corporate buyers, and, most of all, falling costs. He is careful about what the queue means. Only 15 to 20 percent of projects reach operation, and the rate is probably lower for renewables, partly because developers split one plant into several requests to match whatever a buyer will take. That habit overloads a process built twenty years earlier for a few large plants, so studies that should take two years take four or more. Network upgrades are the other barrier. Each study assumes that every earlier project gets built, which puts billion-dollar price tags on some New Jersey offshore wind studies, so New Jersey is testing a planned approach with PJM. New gas is fading because renewables have willing buyers and because efficient gas plants have already pushed power prices too low to support more. On capacity rules, he recounts how the minimum offer price rule was widened in 2019 and nearly removed by September 2021, and notes that about 1,500 MW of new wind and solar cleared even under the strict version. He ends with a five-year forecast: coal very close to gone, a system mostly of gas and nuclear with more renewables, and batteries paired with new projects. Stone discloses that he works with Gabel, and Borgatti describes himself as a big fan of clean energy.",
   "why_it_matters": "It is a dated record of how an informed market adviser saw PJM in late 2021, and he asks on air to be checked in five years. The explanation of why queue totals overstate supply still holds as a method. Checked 2026-12-28 against PJM reports: coal was still about 20% of installed capacity at the end of 2025, and most of the capacity PJM fast-tracked in May 2025 was gas, so the forecasts for coal and gas did not work out as described.",
   "signal": 3,
   "pillars": [
@@ -132,7 +132,7 @@
       "confidence": "medium"
     },
     {
-      "text": "PJM studies each project as if every project ahead of it will be built. Where projects cluster around a policy goal, such as New Jersey offshore wind, the assigned upgrade costs can reach billions of dollars, far above what he thinks would be needed in practice.",
+      "text": "PJM studies each project as if every project ahead of it will be built. Where projects cluster around a policy goal, such as New Jersey offshore wind, studies can carry billion-dollar price tags, far above what he thinks would be needed in practice.",
       "kind": "mechanism",
       "speaker": "Mike Borgatti",
       "at": "p0034",
@@ -265,6 +265,18 @@
       "concepts": [
         "Planned Coal Retirement",
         "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Queue overload is a national problem for US grid operators, Borgatti says, with PJM probably the most challenged because of how it processes its queue and how fast renewable requests have grown.",
+      "kind": "opinion",
+      "speaker": "Mike Borgatti",
+      "at": "p0049",
+      "quote": "PJM is probably the most challenged as a result of the way they process their queue",
+      "concepts": [
+        "Interconnection Queue",
+        "Regional Transmission Organization"
       ],
       "confidence": "medium"
     }

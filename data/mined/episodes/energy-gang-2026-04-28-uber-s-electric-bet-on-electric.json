@@ -1,6 +1,6 @@
 {
   "episode_id": "energy-gang-2026-04-28-uber-s-electric-bet-on-electric",
-  "one_liner": "Two Uber executives say the cost and scarcity of public charging holds back EV drivers, while its robotaxi charging sites are steady loads of three to eight megawatts that need new transformers and sometimes stopgap gas power.",
+  "one_liner": "Two Uber executives say the cost and scarcity of public charging holds back EV drivers, while its robotaxi charging sites are steady loads of three to eight megawatts that sometimes need new transformers or stopgap gas power.",
   "summary": "Ed Crooks and Amy Myers Jaffe interview Andrew Cornelia, Uber's head of electrification, and Samarth Kedrawal, its head of fleet and autonomous vehicles, during the oil price shock of the Iran war. Cornelia says EVs already cost drivers less over the vehicle's life in some markets while fares stay about the same, so drivers keep more. The barrier is charging. Uber drivers adopt EVs five times faster than the general population but mostly charge in public, where charging can be 30 to 40% of monthly ownership cost. Uber's answer is routing in the app, discounts of 30 to 40% from chosen networks in return for steering demand to them, spread-out payments for home chargers, and financial backstops so charging companies will build in dense cities. Crooks brings the counter-evidence: London drivers tell him about queues and fast-charging prices that leave little saving. Kedrawal then describes autonomous fleets. They are electric because cars that run 16 to 20 hours a day favor low running costs. Uber is taking control of depots and of inner-city pit stops with 10 to 30 chargers. Many sites need three to five megawatts, some eight, and run at upwards of 65% utilization, so for now the load is steady rather than flexible. Some sites needed new transformers, and Uber bridges the wait for a connection with temporary liquefied natural gas. Selling power back from parked fleets is seen as years if not decades away. On vehicles, Cornelia and Jaffe link faster adoption to cheap Chinese models, which the US keeps out: about 10% of Uber's US miles are electric against 20% in Europe and more than 40% in London. The company's claims about driver earnings and growth are its own figures, given without data on air.",
   "why_it_matters": "Autonomous fleet charging is a new kind of urban load: small next to a data center, but steady, in distribution-constrained places and already asking for new transformers. The interview gives rare operator figures for site size and utilization, and shows the same bridge-power habit that data centers have. All operating figures come from Uber executives describing their own strategy.",
   "signal": 3,
@@ -315,6 +315,17 @@
         "Robotaxi"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Jaffe expects autonomous vehicles to become more and more popular in cities if public anxiety about them is overcome, and says a climate resilience plan will be critical to their business success.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:58:13",
+      "quote": "what's your climate resilience plan for AVs, I think is gonna be very critical to the business success of them",
+      "concepts": [
+        "Robotaxi"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [

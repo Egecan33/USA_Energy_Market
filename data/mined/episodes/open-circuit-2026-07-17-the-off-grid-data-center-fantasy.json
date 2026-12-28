@@ -2,7 +2,7 @@
   "episode_id": "open-circuit-2026-07-17-the-off-grid-data-center-fantasy",
   "one_liner": "Voltus SVP Tim Hade argues that 40 GW of behind-the-meter data center power by 2028 cannot be built in time, and that using the existing grid better through load flexibility and batteries is the only option at scale for three to five years.",
   "summary": "Stephen Lacey, Jigar Shah and guest co-host Tim Hade test a SemiAnalysis projection of over 40 GW of behind-the-meter power at US data centers by 2028. Hade, whose commercial battery software start-up Brightfield AI was bought by Voltus in June 2026, accepts the report's estimate of about 80 GW of new data center demand but not its answer. He says an off-grid site means building your own grid, that the power electronics are most of the difficulty, that such projects take 36 to 48 months at best, and that some parts have 200-week lead times. He knows of only one large islanded data center ever built, Colossus, and it now has a grid connection. He expects perhaps 10 GW in a best case, most of it not online in 2028. Shah adds that investors doubt off-grid sites work, that each design fix adds cost, and that going off-grid tightens supply chains without spreading grid costs over more sales. Their alternative is the grid already built, which Hade says runs at 30% to 40% average utilization. Batteries and flexible load can cover the peak hours, and Hade wants batteries on the distribution system because transmission queues run four to nine years. Lacey raises the counterargument that battery capacity value declines as more are added; Shah answers that costs are falling and that batteries earn four other revenue streams. Hade concedes that load flexibility is exceptionally hard and needs market reform and software. All three discuss a Rhodium Group framework that ranks grid-connected clean firm power best and permanent off-grid gas worst. Hade finds it directionally correct, while Shah calls it a 2023 conversation of little use to governors. Both accept a role for on-site gas that starts as a bridge and later runs as a peaker. SemiAnalysis is not on the show to respond.",
-  "why_it_matters": "The episode gives a concrete way to test behind-the-meter forecasts: subtract what is not already permitted, financed and under construction, then check part lead times and labor. It also shows where the argument is weaker. Hade sells load flexibility and Shah is an investor, their headroom figure is second-hand, and Hade answers a behind-the-meter forecast as if it were a forecast of fully islanded sites.",
+  "why_it_matters": "The episode gives a concrete way to test behind-the-meter forecasts: subtract what is not already permitted, financed and under construction, then check part lead times and labor. It also shows where the argument is weaker. Hade sells load flexibility, Shah is an investor and the producer, Latitude Media, promotes its own flexibility conference in the episode. Their headroom figure is second-hand, and Hade answers a behind-the-meter forecast as if it were a forecast of fully islanded sites.",
   "signal": 3,
   "pillars": [
     "demand-load-growth",
@@ -298,6 +298,24 @@
       "at": "01:04:28",
       "quote": "are deliberately blaming the data centers for those rate increases",
       "concepts": ["Large Load Rate Impact", "Rate Request", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah worries that batteries will go only to industrial sites. He wants them in homes, churches, food banks, schools and emergency centers too, because data centers need the trust of the communities they enter.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:49:12",
+      "quote": "we don't focus on figuring out how to give people residential home batteries",
+      "concepts": ["Battery Energy Storage System", "Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade says he read that New York's governor became the first to sign a formal data center moratorium, in July 2026, and thinks it lasts one year.",
+      "kind": "fact",
+      "speaker": "Tim Hade",
+      "at": "01:03:19",
+      "quote": "became the first governor to sign uh a formal data center moratorium, which I think is for one year",
+      "concepts": ["Data Center Moratorium"],
       "confidence": "medium"
     }
   ],

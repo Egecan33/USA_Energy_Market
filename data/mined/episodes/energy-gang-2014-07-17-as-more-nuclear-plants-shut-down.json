@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-gang-2014-07-17-as-more-nuclear-plants-shut-down",
   "one_liner": "In July 2014 Jigar Shah and Katherine Hamilton argue that utilities fill a nuclear gap with gas because big assets are easier to recover in rates; Australia's overbuilt grid serves as the warning.",
-  "summary": "Stephen Lacey, Katherine Hamilton and Jigar Shah discuss three stories from July 2014. The first is how California will replace the 2,200 MW San Onofre nuclear plant, closed in 2013. San Diego Gas & Electric proposes 600 MW of gas at about $2 billion. Shah says a plant that size should cost $750 to $800 million, so the rest must be wires, and that the utility wants to add to its rate base. Hamilton says one large gas plant is simply easier to recover in rates than many small demand-side resources, though the need is not until 2022. Shah predicts customers will pay twice, once for gas and again for storage and efficiency. Lacey pushes back: other California gas plants will retire under cooling rules, preferred resources would still fill about half the gap, and there is no good example yet of renewables and demand-side options fully replacing many closed reactors. The second story is Australia, where a magazine investigation blamed network spending of $45 billion, about half of it unneeded, for sharp price rises. Network charges were 51% of bills, against 9% for the carbon tax and 5% for renewable targets. States that owned the networks wrote the rules a federal regulator then enforced, and demand fell instead of growing. Third, Hamilton reports from a meeting of state regulators, where the mood had moved toward accepting change after a court ruling on demand response, New York's reforms and new EPA carbon targets. The show closes with a Wisconsin fight over fixed charges. No utility, nuclear operator or regulator takes part.",
-  "why_it_matters": "The episode is a dated but useful record of the 2014 case against overbuilding, made when US demand had been falling. Shah expected electricity use to keep falling for a decade and gas plants to become stranded, so it can be scored against what happened. All the arguments lean one way: Shah founded a solar company, Hamilton is a partner at a consulting firm, and several of Shah's cost figures are given without a source that can be checked.",
+  "summary": "Stephen Lacey, Katherine Hamilton and Jigar Shah discuss three stories from July 2014. The first is how California will replace the 2,200 MW San Onofre nuclear plant, closed in 2013. San Diego Gas & Electric plans to procure 600 MW of gas, at a cost Shah puts at $2 billion or more. A plant that size should cost $750 to $800 million, he says, so the rest must be wires, and the utility wants to add to its rate base. Hamilton says one large gas plant is simply easier to recover in rates than many small demand-side resources, though the need is not until 2022. Shah predicts customers will pay twice, once for gas and again for storage and efficiency. Lacey pushes back: other California gas plants will retire under cooling rules, preferred resources would still fill about half the gap, and there is no good example yet of renewables and demand-side options fully replacing many closed reactors. The second story is Australia, where a magazine investigation blamed network spending of $45 billion, about half of it unneeded, for sharp price rises. Network charges were 51% of bills, against 9% for the carbon tax and 5% for renewable targets. States that owned the networks wrote the rules a federal regulator then enforced, and demand fell instead of growing. Third, Hamilton reports from a meeting of state regulators, where the mood had moved toward accepting change after a court ruling on demand response, New York's reforms and new EPA carbon targets. The show closes with a Wisconsin fight over fixed charges. No utility, nuclear operator or regulator takes part.",
+  "why_it_matters": "The episode is a dated but useful record of the 2014 case against overbuilding, made when US demand had been falling. Shah expected electricity use to keep falling for a decade and gas plants to become stranded, so it can be scored against what happened. Shah and Hamilton lean the same way, and only Lacey pushes back: Shah founded a solar company, Hamilton is a partner at a consulting firm, and several of Shah's cost figures are given without a source that can be checked.",
   "signal": 3,
   "pillars": [
     "utilities-finance",
@@ -117,7 +117,7 @@
       "confidence": "medium"
     },
     {
-      "text": "The 600 MW San Diego gas plan was put at about $2 billion. Shah says a gas plant normally cost $1.20 to $1.50 a watt, or about $750 to $800 million, and concludes that the rest must be transmission and distribution.",
+      "text": "Shah puts the 600 MW San Diego gas plan at $2 billion or more. He says a gas plant normally cost $1.20 to $1.50 a watt, or about $750 to $800 million, and concludes that the rest must be transmission and distribution.",
       "kind": "number",
       "speaker": "Jigar Shah",
       "at": "00:11:59",
@@ -151,6 +151,18 @@
         "Demand Response"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Building many gas plants would raise electricity rates by about 5% a year for two decades, against about 3% with an earlier switch to alternatives, Shah says. He credits the 5% to McKinsey and Navigant but names no study.",
+      "kind": "forecast",
+      "speaker": "Jigar Shah",
+      "at": "00:18:38",
+      "quote": "it's gonna raise rates by five percent a year every year for the next two decades",
+      "concepts": [
+        "Energy Affordability",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "low"
     },
     {
       "text": "A federal energy scenario with nuclear maintenance costs rising about 3% a year and no licenses beyond 60 years would close more reactors and raise US emissions by up to 5%, as reported by Lacey from an analysis by journalist Brad Plumer.",
@@ -361,7 +373,7 @@
   "mental_models": [
     {
       "name": "Paying twice for insurance",
-      "explanation": "Leaders unsure of new technology buy a conventional plant as a hedge. If the new resources then arrive anyway, customers carry both, and the hedge becomes the stranded asset. The cost of a hedge includes the case in which it was not needed.",
+      "explanation": "Leaders unsure of new technology buy a conventional plant as a hedge. If the new resources then arrive anyway, customers carry both, and the hedge becomes the stranded asset.",
       "speaker": "Jigar Shah",
       "at": "00:13:04"
     },

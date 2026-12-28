@@ -2,7 +2,7 @@
   "episode_id": "energy-capital-2026-01-08-more-power-that-s-faster-and",
   "one_liner": "In a year-end roundtable, Josh Rhodes and Matt Boms name data center load as the Texas energy story of 2025, and Rhodes warns that buying infrastructure at peak prices will weigh on customers for a long time.",
   "summary": "This is the first roundtable of the Energy Capital Podcast, with hosts Matt Boms and Josh Rhodes and Micalah Spenrath of the Houston Advanced Research Center. It is a light conversation that starts with career stories and turns to 2025. Spenrath names federal policy as her top story, especially changes to wind, solar, batteries and the Solar for All program. Rhodes and Boms name load. Rhodes sets a peak of 85.5 GW against 225 GW of large load in the queue by 2030 and says the grid cannot be tripled in five years, although Texas is still approving 765 kV lines. Boms credits ERCOT with adjusting load projections he says utilities could inflate under House Bill 5066, and Spenrath credits the Public Utility Commission and ERCOT for work on Senate Bill 6. On resources, Rhodes expects data centers that now pay for speed to compete later on the unit cost of energy, which he thinks favors solar and storage. He ties affordability to timing: gas plants cost about two and a half times what they did a few years ago and transformers about double, so buying now locks in high prices for a long time. The group then discusses local pushback against 765 kV lines and renewable siting. Rhodes puts total landowner payments and taxes from renewables and storage at about $50 billion, says transmission is harder because it is more diffuse, and Spenrath asks for balance and fair compensation. They close on distributed batteries, clean firm power, critical minerals and Texas's backup power program as things to watch in 2026.",
-  "why_it_matters": "The useful idea is Rhodes's comparison with buying a house at the top of the market: infrastructure bought at peak prices stays in rates after the market corrects, so who shares the cost matters as much as how fast it is built. The rest is a snapshot of how the three saw the market at the end of 2025. All of them speak in favor of renewables, storage or distributed resources, and no opposing view is present.",
+  "why_it_matters": "The useful idea is Rhodes's comparison with buying a house at the top of the market: infrastructure bought at peak prices stays in rates after the market corrects, which raises the question of how to share the cost. The rest is a snapshot of how the three saw the market at the end of 2025. All of them speak in favor of renewables, storage or distributed resources, and no opposing view is present.",
   "signal": 2,
   "pillars": [
     "demand-load-growth",
@@ -56,7 +56,18 @@
   ],
   "claims": [
     {
-      "text": "ERCOT's peak demand was about 85.5 GW at the end of 2025 while about 225 GW of large load sat in the queue for 2030, and Rhodes argues there is no way to triple the grid in five years.",
+      "text": "Spenrath's biggest energy story of 2025 was federal policy: changes affecting wind, solar, batteries and the Solar for All program followed the One Big Beautiful Bill Act, and she calls them fairly negative for renewables.",
+      "kind": "opinion",
+      "speaker": "Micalah Spenrath",
+      "at": "00:08:16",
+      "quote": "the changes to federal policy related to a lot of different energy technologies",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's peak demand stands at about 85.5 GW, against about 225 GW of large load in the queue by 2030, Rhodes said at the end of 2025, and he argues there is no way to triple the grid in five years.",
       "kind": "number",
       "speaker": "Josh Rhodes",
       "at": "00:09:52",
@@ -107,7 +118,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Natural gas power plants cost about two and a half times what they did a few years ago, and transformers about double, according to Rhodes at the end of 2025.",
+      "text": "Natural gas power plants cost about two and a half times what they did a few years ago, and transformers about double, according to Rhodes at the end of 2025. He is also a commissioner for Austin Energy and speaks in that role here.",
       "kind": "number",
       "speaker": "Josh Rhodes",
       "at": "00:16:39",
@@ -252,7 +263,7 @@
   "mental_models": [
     {
       "name": "Buying the house at the top of the market",
-      "explanation": "Infrastructure bought at peak prices is a fixed principal that customers keep paying after prices fall. Speed therefore has a long-lived cost, and the question of who shares it should be settled before the purchase.",
+      "explanation": "Infrastructure bought at peak prices is a fixed principal that customers keep paying after prices fall. Speed therefore has a long-lived cost, and Rhodes asks how that cost can be shared or the work done differently than in the past.",
       "speaker": "Josh Rhodes",
       "at": "00:16:39"
     }

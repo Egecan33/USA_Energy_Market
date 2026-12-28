@@ -1,6 +1,6 @@
 {
   "episode_id": "rbn-blogcast-2026-10-09-long-time-whats-driving-the-gulf",
-  "one_liner": "RBN explains why Gulf Coast gas storage rates have risen from 5 cents toward 30 cents per dekatherm a month: LNG terminals are buying fast salt cavern space as insurance against outages, and traders are priced out.",
+  "one_liner": "RBN explains why Gulf Coast gas storage rates have risen from 5 cents toward 30 cents per dekatherm a month: LNG terminals are buying fast salt cavern space as insurance against outages, and are pricing traders out.",
   "summary": "This is an audio version of an RBN Energy blog by Housley Carr, the second part of a series on Gulf Coast gas storage. More than 350 Bcf of capacity is under development, mostly extra salt caverns at existing sites in coastal Texas and Louisiana. The blog follows the price of firm storage, the fixed monthly fee for reserved space. In the late 2000s it was above 15 cents per dekatherm per month, as storage was built for LNG imports that never came. By 2020 oversupply had cut it to 5 cents, little more than owners' costs. Winter Storm Uri in 2021 showed the value of stored gas, and LNG export terminals then took most of the spare capacity. Rates passed 20 and 25 cents and moved toward 30. Terminals pay because a tripped liquefaction train leaves at least several hundred million cubic feet a day with nowhere to go; dumped on the spot market, that gas would crush prices and could cost the operator millions or tens of millions of dollars. Gas-fired generators, especially those tied to data centers, want the opposite service, fast withdrawal when pipeline supply fails. Traders who live on price spreads are increasingly priced out and turn to interruptible storage. Most storage for LNG projects starting through 2028 is already arranged. RBN expects that tens of Bcf more will be needed within five years, mainly for projects starting in 2029 to 2031, nearly all of it in salt caverns and at first at existing sites. It calls the total a moving target. RBN sells the market reports it cites, and the blog does not discuss what happens to rates if LNG projects slip.",
   "why_it_matters": "It shows a change in who sets the storage price. LNG terminals that insure against large operating losses can pay rates that traders who live on price spreads cannot. Power generators that need backup gas for data centers want space in the same kind of fast salt caverns.",
   "signal": 3,
@@ -186,8 +186,8 @@
       "confidence": "medium"
     },
     {
-      "text": "New Gulf Coast storage should be built first beside existing salt caverns, where brine ponds, header systems and pipeline links are in place; new sites face harder economics and may have to wait until the best expansions are done.",
-      "kind": "opinion",
+      "text": "RBN expects at least the next group of Gulf Coast storage projects to be built beside existing salt caverns, where brine ponds, header systems and pipeline links are in place; new sites face harder economics and may have to wait until the best expansions are done.",
+      "kind": "forecast",
       "speaker": "Housley Carr",
       "at": "00:06:40",
       "quote": "we expect at least the next tranche projects will be brownfield ones",
@@ -211,7 +211,7 @@
       "metric": "Firm storage rate, second half of the 2000s",
       "value": "above 15",
       "unit": "cents/Dth per month",
-      "as_of": "2008",
+      "as_of": null,
       "region": "US Gulf Coast",
       "speaker": "Housley Carr",
       "at": "00:02:13"
@@ -342,7 +342,7 @@
   "open_questions": [
     "What happens to storage rates if LNG projects planned for 2029 to 2031 are delayed or cancelled?",
     "How much storage will gas plants built for data centers contract for, and will they pay LNG-level rates?",
-    "How many days of feedgas should an LNG terminal be able to store? RBN says there is no fixed rule.",
+    "How many days of feedgas should an LNG terminal be able to store? RBN says there is no hard rule, but that many operators want at least a few days' worth.",
     "At what rate do new-site salt caverns become economic?"
   ]
 }

@@ -2,7 +2,7 @@
   "episode_id": "shift-key-2025-04-30-how-texas-could-destroy-its-electricity",
   "one_liner": "Doug Lewin argues that 2025 Texas bills forcing each wind and solar project to carry its own backup would raise costs for all consumers, because reliability is bought for a system, not for one plant.",
   "summary": "Robinson Meyer and Jesse Jenkins ask Doug Lewin, an Austin clean energy consultant and newsletter writer, about bills before the Texas legislature in April 2025. Lewin first sets out the grid: about 40 GW of wind, 30 GW of solar and 11 GW of storage, with load already growing. He credits policy as well as economics, naming the 1999 restructuring law, the renewable standard, the 2005 transmission build-out and the energy-only market. Business has caught up, he says, including oil companies that want grid power for the Permian. The bills come in several kinds. Firming bills would require individual projects to have backup, in one case around the clock for solar and applied to existing plants. Senate Bill 388 would make half of new capacity dispatchable and exclude batteries. Senate Bill 819 would create a permitting regime at the utility commission. Jenkins estimates that pairing each project with gas would double or triple its cost while turbines are scarce. Both answer the sponsors' reasons as Lewin reports them. A commission study did not find added backup costs, ancillary service needs follow the largest generator, and gas failures were the main problem in Winter Storm Uri. Lewin does not deny real reliability trouble: scarcity has moved to summer evenings and winter cold, and a repeat of Uri could bring about 100 GW of demand that the grid could not meet. His answer is demand response, efficiency and flexible data centers. One firming bill had passed committee 8 to 7, and he thought cooler heads were starting to prevail. No sponsor of the bills was on the show.",
-  "why_it_matters": "Resource-specific firming is an idea Lewin expects to spread to other states, and this episode gives the clearest case against it: backup sized to system risk costs less than backup sized to each plant. It also shows how a retroactive rule would reach ordinary businesses through change-in-law clauses in power contracts. Lewin advises clients on clean energy and speaks as an opponent of the bills, and the cost estimates come from him, from Jenkins or from studies by business groups on the same side.",
+  "why_it_matters": "Resource-specific firming is an idea Lewin expects to spread to other states, and this episode gives a detailed case against it: backup sized to system risk costs less than backup sized to each plant. It also shows how a retroactive rule would reach ordinary businesses through change-in-law clauses in power contracts. Lewin advises clients on clean energy and speaks as an opponent of the bills, and the cost estimates come from him, from Jenkins or from studies by business groups on the same side.",
   "signal": 3,
   "pillars": [
     "regional-markets",
@@ -294,6 +294,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Most projections, even midline ones, put future Texas load growth at 9% or 10%, Lewin says, roughly the pace of the 1950s and 1960s when air conditioning was arriving. He names no source.",
+      "kind": "forecast",
+      "speaker": "Doug Lewin",
+      "at": "00:41:05",
+      "quote": "most of the projections, even the midline projections, are Texas will be at a nine or 10% growth",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "An Aurora Energy Research study for the Texas Association of Business found that some of the bills could lead to up to 3 GW of summer outages and add about $200 a year to residential bills, as cited by Lewin.",
       "kind": "number",
       "speaker": "Doug Lewin",
@@ -421,7 +432,7 @@
   "mental_models": [
     {
       "name": "Firm the system, not the plant",
-      "explanation": "Plants fail at different times and for different reasons, so shared backup covers many of them. Assigning backup plant by plant buys the same insurance many times over. Set reserves by the risk of the whole and then argue about cost shares.",
+      "explanation": "Set the amount of backup by the risk the whole system faces, not by the type of each resource. Making every plant carry its own backup is far less economically efficient; a hearing witness Lewin quotes called the result a thousand mini ERCOTs.",
       "speaker": "Doug Lewin",
       "at": "00:16:55"
     },

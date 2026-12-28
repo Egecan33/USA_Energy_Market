@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-capital-2025-11-19-how-ai-data-centers-can-go",
   "one_liner": "Emerald AI founder Varun Sivaram argues that AI data centers able to cut power on a grid signal can connect faster and spread fixed grid costs, citing a Phoenix test that held a 25% cut for three hours.",
-  "summary": "Doug Lewin interviews Varun Sivaram, founder of Emerald AI, which sells software that makes data center load controllable, so the case comes from an interested party. Sivaram sets out two paths. On the villain path, data centers raise bills and strain the grid, and communities refuse them. On the hero path, they use spare capacity and cut load when it is needed. His evidence is a test at an Oracle data center in Phoenix with EPRI, NVIDIA and Salt River Project: on a utility signal, a GPU cluster running a mix of AI work cut power by 25% for three hours, with controlled ramps and no rebound above baseline. He sorts flexibility into four kinds: slowing or pausing jobs, moving them to another site, using on-site resources such as batteries, and paying neighbors for theirs. Emerald handles the first three. Compute and batteries complement each other, because a battery must recharge between events while compute can respond several times a day. The affordability argument is arithmetic: rates rise when the cost of new kilowatts grows faster than revenue from new kilowatt-hours, and flexible load reverses that. Lewin says Texas already shows the pattern, with energy use up 11% to 12% over two years and no peak above 2023. For ERCOT, Sivaram backs a proposal by an Emerald adviser to extend connect and manage to load, and cites a Duke study that finds 10 to 15 GW of headroom for about 0.5% curtailment. He also states the limit: data centers will not accept open-ended curtailment, so the framework needs guardrails. On climate, he thinks AI could use a quarter of grid power within 10 to 15 years, and that flexibility buys time for nuclear and geothermal.",
+  "summary": "Doug Lewin interviews Varun Sivaram, founder of Emerald AI, which sells software that makes data center load controllable, so the case comes from an interested party. Sivaram sets out two paths. On the villain path, data centers raise bills and strain the grid, and communities refuse them. On the hero path, they use spare capacity and cut load when it is needed. His evidence is a test at an Oracle data center in Phoenix with EPRI, NVIDIA and Salt River Project: on a utility signal, a GPU cluster running a mix of AI work cut power by 25% for three hours, with controlled ramps and no rebound above baseline. He sorts flexibility into four kinds: slowing or pausing jobs, moving them to another site, using on-site resources such as batteries, and paying neighbors for theirs. Emerald handles the first three. Compute and batteries complement each other, because a battery must recharge between events while compute can respond several times a day. The affordability argument is arithmetic: rates rise when the cost of new kilowatts grows faster than revenue from new kilowatt-hours, and flexible load reverses that. Lewin says Texas already shows the pattern, with energy use up 11% to 12% over two years and no peak above 2023. For ERCOT, Sivaram backs a proposal by an Emerald adviser to extend connect and manage to load, and cites a Duke study by Tyler Norris that finds 10 to 15 GW of headroom for about 0.5% curtailment; he later names a Tyler among Emerald's senior advisors. He also states the limit: data centers will not accept open-ended curtailment, so the framework needs guardrails. On climate, he thinks AI could use a quarter of grid power within 10 to 15 years, and that flexibility buys time for nuclear and geothermal.",
   "why_it_matters": "It gives one concrete test result to set against the common claim that AI load cannot flex, and a clear test for bills: does revenue from new energy use outpace the cost of new capacity? The evidence is early. The Phoenix test covered one GPU cluster, the California case was a simulation, and most of the claims come from a founder whose investors and advisers appear in the story.",
   "signal": 3,
   "pillars": [
@@ -175,7 +175,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Citing a Duke study by Tyler Norris, Sivaram says ERCOT has 10 to 15 GW of headroom that flexible load could use, with cuts of about 25% for a couple of hours at a time and 200 or fewer hours a year, on the order of 0.5% curtailment.",
+      "text": "Citing a Duke study by Tyler Norris, Sivaram says ERCOT has 10 to 15 GW of headroom that flexible load could use, with cuts of about 25% for a couple of hours at a time and 200 or fewer hours a year, on the order of 0.5% curtailment. He later lists a Tyler, by first name only, among Emerald's senior advisors, so the study may not be independent of his company.",
       "kind": "number",
       "speaker": "Varun Sivaram",
       "at": "00:40:35",
@@ -200,6 +200,18 @@
       "quote": "there are limits to what data centers are going to be willing to tolerate",
       "concepts": ["Connect and Manage", "Large Load Interconnection", "Load Flexibility"],
       "confidence": "high"
+    },
+    {
+      "text": "Energy Secretary Chris Wright has directed FERC to consider a rulemaking notice that could speed the interconnection of flexible loads, which Sivaram welcomes as a federal version of the ERCOT approach.",
+      "kind": "fact",
+      "speaker": "Varun Sivaram",
+      "at": "00:40:35",
+      "quote": "to potentially speed the interconnection of flexible loads",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "An official ERCOT presentation to the PUC in autumn 2025 said that large loads willing to adjust consumption could have an opportunity to interconnect before transmission or resource additions are in place.",
@@ -351,7 +363,7 @@
   "disagreements": [
     {
       "topic": "Whether AI data centers can flex at all",
-      "position": "Almost all AI uses have some temporal or spatial flexibility, and without power the chips earn nothing, so flexibility that brings an earlier connection is worth having.",
+      "position": "Almost all AI uses have some temporal or spatial flexibility, and waiting in the interconnection queue costs billions of dollars, so flexibility that brings an earlier connection is worth having.",
       "against": "The view Lewin often hears, that chips are too expensive to run at less than 100%",
       "speaker": "Varun Sivaram",
       "at": "00:17:57"

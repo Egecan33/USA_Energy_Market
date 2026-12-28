@@ -1,7 +1,7 @@
 {
   "episode_id": "rbn-blogcast-2026-05-01-the-big-picture-the-coming-battle",
   "one_liner": "RBN's Housley Carr argues that new pipelines into the US Southeast ease the transport problem but not the supply one: the region will compete for the same gas as Louisiana's LNG terminals.",
-  "summary": "This is a narrated RBN blog by Housley Carr, the second in a series. It uses RBN's own Arrow model, a product the company sells, and gives no price forecast. Gas demand along the Gulf Coast is rising from LNG terminals, data centers, industry and new power plants as far east as Florida, and that growth is treated as settled. What is open is where the gas will come from. The Southeast, here Mississippi, Alabama, Florida, Georgia and South Carolina, already has some of the few trading points priced above Henry Hub for most of the year. Seven projects from Williams, Boardwalk, Kinder Morgan and Energy Transfer are planned, with the dated ones between late 2027 and 2030. They ease the pipeline constraint, but buyers will then face stronger competition for the gas itself. The biggest rivals are LNG terminals in Louisiana and just across the Texas line: five already use more than 11 Bcf/d together, and two more are coming. Power plants matter less by volume. Ten combined-cycle plants that Entergy is developing for Meta's Hyperion data center would use roughly 1 to 1.2 Bcf/d, against about 4 for Sabine Pass alone. The model shows the shift already under way in South Louisiana. As Plaquemines LNG grows and the first phase of CP2 starts, net flow from there to the Southeast should average under 1 Bcf/d in 2026 and 2027, and turn into net inflow in summer and in the shoulder months. Flow from Northeast Louisiana is expected to hold near 5 Bcf/d. Further east, Transco now brings Marcellus and Utica gas south as far as the Georgia and South Carolina border. The blog expects the contest to intensify every year into the 2030s. The closing part is about an Elton John album and is not extracted.",
+  "summary": "This is a narrated RBN blog by Housley Carr, the second in a series. It uses RBN's own Arrow model (RBN offers market reports and consulting) and gives no price forecast. Gas demand along the Gulf Coast is rising from LNG terminals, data centers, industry and new power plants as far east as Florida, and that growth is treated as settled. What is open is where the gas will come from. The Southeast, here Mississippi, Alabama, Florida, Georgia and South Carolina, already has some of the few trading points priced above Henry Hub for most of the year. Seven projects from Williams, Boardwalk, Kinder Morgan and Energy Transfer are planned, with the dated ones between late 2027 and 2030. They ease the pipeline constraint, but buyers will then face stronger competition for the gas itself. The biggest rivals are LNG terminals in Louisiana and just across the Texas line: five already use more than 11 Bcf/d together, and two more are coming. Power generators and other gas users in Tennessee, North Carolina and Virginia compete as well. Power plants matter less by volume. Ten combined-cycle plants that Entergy is developing for Meta's Hyperion data center would use roughly 1 to 1.2 Bcf/d, against about 4 for Sabine Pass alone. The model shows the shift already under way in South Louisiana. As Plaquemines LNG grows and the first phase of CP2 starts, net flow from there to the Southeast should average under 1 Bcf/d in 2026 and 2027, and turn into net inflow in summer and in the shoulder months. Flow from Northeast Louisiana is expected to hold near 5 Bcf/d. Further east, Transco now brings Marcellus and Utica gas south as far as the Georgia and South Carolina border. The blog expects the contest to intensify every year into the 2030s. The closing part is about an Elton John album and is not extracted.",
   "why_it_matters": "It separates two problems that are easily merged: having a pipeline and having gas to put in it. For anyone who follows Southeast power or gas prices, the signal to watch is the flow between South Louisiana and the Southeast, which the model expects to reverse for part of the year as LNG terminals grow. Future flows are RBN's modeled values, and pipeline dates are company plans.",
   "signal": 3,
   "pillars": [
@@ -154,6 +154,15 @@
       "quote": "the point at which gas flows neither north nor south, has recently been hanging around the Georgia South Carolina border",
       "concepts": ["Pipeline Null Point", "Pipeline Flow Reversal"],
       "confidence": "high"
+    },
+    {
+      "text": "RBN expects the planned Kosciusko Junction and Mississippi Crossing pipelines to let considerable volumes of southbound gas on Texas Gas Transmission, Tennessee Gas Pipeline and other north-to-south systems turn toward the Southeast before they reach Northeast Louisiana.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:06:29",
+      "quote": "will enable considerable volumes of southbound gas on TGT, TGP, and other major north to south systems to shift toward the Southeast market before they reach northeastern Louisiana",
+      "concepts": ["Takeaway Capacity"],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -251,7 +260,7 @@
       "metric": "Modeled gas flow from Northeast Louisiana to the Southeast",
       "value": "about 5",
       "unit": "Bcf/d",
-      "as_of": "2027",
+      "as_of": null,
       "region": "Northeast Louisiana",
       "speaker": "Housley Carr",
       "at": "00:06:29"
@@ -269,7 +278,7 @@
   "mental_models": [
     {
       "name": "Pipe is not supply",
-      "explanation": "A new pipeline removes a transport limit and also joins its buyers to a wider contest for the same gas. Ask who else can bid for the molecules at the receiving end before counting the new capacity as security of supply.",
+      "explanation": "A new pipeline removes a transport limit and also joins its buyers to a wider contest for the same gas. A practical test, in the miner's words: ask who else can bid for the gas at the receiving end before counting the new capacity as security of supply.",
       "speaker": "Housley Carr",
       "at": "00:03:07"
     },

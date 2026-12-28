@@ -2,7 +2,7 @@
   "episode_id": "energy-gang-2025-03-04-flexible-fast-responding-and-reliable-the",
   "one_liner": "An RWE developer says cheaper lithium-ion and solar arbitrage drive the battery boom and that losing US tax credits would slow, not reverse, it; an industry council says long-duration storage needs new markets and metrics.",
   "summary": "Ed Crooks hosts Swetha Sundaram of the developer RWE, Julia Souder of the Long Duration Energy Storage Council, an industry group, and Melissa Lott of Microsoft, one of the council's members. Crooks says installed battery storage grew from about 17 GW in 2021 to about 160 GW by the end of 2024, and that Wood Mackenzie expects 1,100 GW of all storage by 2030. Sundaram credits solar growth, costs that have roughly halved in four or five years, and tax credits. Developers earn from energy arbitrage, grid services and utility capacity contracts, and mostly pair batteries with solar. The guests differ on terms: Lott reserves long duration for storage beyond 100 hours, while Souder's council starts at eight. Whether batteries displace gas peakers depends on place and policy, Sundaram says, although they cost less to operate and avoid local air pollution. Lott reminds listeners that storage does not generate energy and suits a mix of resources. On data centers, storage offers backup, peak shaving and speed, since a new gas plant ordered in early 2025 might not run before 2030. On policy, Sundaram thinks the industry is mature enough to survive the loss of the investment tax credit and higher tariffs, with higher prices and slower growth. Souder argues that long-duration storage has no single dominant supplier, but is not paid for services such as inertia and black start, and that levelized cost of storage misjudges it. The conversation is friendly and rarely tests the vendors' figures.",
-  "why_it_matters": "It records what a developer and a trade group expected in March 2025, before the outcome of the tax credit debate was known, so later data can be held against it. The disagreement over what counts as long duration also matters in practice, because targets and tenders depend on the definition. Most cost and market size figures come from parties who sell or promote storage.",
+  "why_it_matters": "It records what a developer and a trade group expected in March 2025, before the outcome of the tax credit debate was known, so later data can be held against it. The guests also disagree on what counts as long duration, so any figure for that category needs its definition beside it. Most cost and market size figures come from parties who sell or promote storage.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -267,6 +267,17 @@
       "confidence": "medium"
     },
     {
+      "text": "The US is behind many other countries on long-duration storage, says Souder, whose council represents the industry. She points to Australia's capacity investment scheme and to projects at scale in China, and welcomes state targets in Massachusetts, New York and California.",
+      "kind": "opinion",
+      "speaker": "Julia Souder",
+      "at": "00:45:06",
+      "quote": "The US is is behind many other countries in the world",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Souder argues that levelized cost of storage should not be used to judge long-duration storage and that effective load carrying capability is an imperfect measure too. She offers no replacement metric.",
       "kind": "opinion",
       "speaker": "Julia Souder",
@@ -378,7 +389,7 @@
     },
     {
       "name": "Store heat when heat is what you need",
-      "explanation": "Turning waste heat into electricity and back loses energy. If a factory uses heat, storing it directly may be the simpler choice, though it gets less attention than batteries.",
+      "explanation": "If a factory needs heat in the end, ask why its waste heat should be converted into something else first. Heat that would be thrown away can be stored directly, though it gets less attention than electricity.",
       "speaker": "Melissa Lott",
       "at": "00:48:12"
     }

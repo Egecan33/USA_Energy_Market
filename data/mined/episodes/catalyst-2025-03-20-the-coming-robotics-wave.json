@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2025-03-20-the-coming-robotics-wave",
   "one_liner": "Two investors at Energy Impact Partners argue that cheaper parts and better AI now make single-purpose robots practical for energy construction and upkeep, from stringing power lines to mounting solar panels.",
-  "summary": "Shayle Kann talks with Andy Lubershane, his partner and head of research at Energy Impact Partners, about robotics in energy and climate technology. Lubershane starts with demand. Fewer young workers, a likely tighter immigration policy and flat or falling productivity in manufacturing and construction all make physical labor harder to find. Neither of them has heard of a project that failed for lack of workers; the effect shows up as higher wages, turnover and a general drag. The bigger change is on the supply side. AI lets robots learn tasks in less predictable settings, and sensors, motors, batteries and computing have become much cheaper, with lidar down about 90% in 15 years. A robot replaces operating cost with capital, so the economics depend on high utilization and on pricing close to the human alternative. High interest rates and rising electricity prices work against it, and robotics as a service moves the financing burden to the supplier. For energy, both favor robots built for one job. Their examples are Infravision's drone system for stringing transmission conductor, drone inspection and now blade repair on wind turbines, solar module installation, mowing under panels, and clearing vegetation to prevent wildfire. Solar construction suits today's robots because the work repeats while the terrain varies only within limits. Early entrants can gain an advantage by collecting field data before rivals arrive. General-purpose humanoid robots are at least ten times harder, in Lubershane's view, and he doubts that companies selling robot foundation models will hold a lasting advantage.",
+  "summary": "Shayle Kann talks with Andy Lubershane, his partner and head of research at Energy Impact Partners, about robotics in energy and climate technology. Lubershane starts with demand. Fewer young workers, a likely tighter immigration policy and flat or falling productivity in manufacturing and construction all make physical labor harder to find. Neither of them has heard of a project that failed for lack of workers; the effect shows up as higher wages, turnover and a general drag. The bigger change is on the supply side. AI lets robots learn tasks in less predictable settings, and sensors, motors, batteries and computing have become much cheaper, with lidar down about 90% in 15 years. A robot replaces operating cost with capital, so the economics depend on high utilization and on pricing close to the human alternative. High interest rates and rising electricity prices work against it, and robotics as a service moves the financing burden to the supplier. For energy, Lubershane favors robots built for one job. The examples are Infravision's drone system for stringing transmission conductor, drone inspection and now blade repair on wind turbines, solar module installation, mowing under panels, and clearing vegetation to prevent wildfire. Solar construction suits today's robots because the work repeats while the terrain varies only within limits. Early entrants can gain an advantage by collecting field data before rivals arrive. General-purpose humanoid robots are at least ten times harder, in Lubershane's view, and he doubts that companies selling robot foundation models will hold a lasting advantage.",
   "why_it_matters": "For the power sector the point is narrow but practical: labor-heavy steps such as conductor stringing, module mounting and vegetation control are where automation may first change cost and speed. Kann and Lubershane are colleagues at a venture investor whose portfolio includes Infravision and Scythe, and no cost or speed result from a real project is given, so treat this as an investment thesis from March 2025.",
   "signal": 2,
   "pillars": [
@@ -199,6 +199,15 @@
       "quote": "at least one order of magnitude, maybe a couple orders of magnitude harder problem",
       "concepts": [],
       "confidence": "low"
+    },
+    {
+      "text": "AI lets robots be trained much faster for complex, disorderly settings where they cannot repeat one programmed motion. Lubershane says this opens uses that were not available five to seven years ago, above all in building energy projects in the field.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:11:27",
+      "quote": "what AI makes possible is to much more quickly train robots to navigate in more complex chaotic environments",
+      "concepts": [],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -224,7 +233,7 @@
   "mental_models": [
     {
       "name": "How long is the tail of strange events",
-      "explanation": "Rank an automation task by how many odd situations the machine must handle. A fixed factory arm has almost none, a city car has a very long tail, and solar field work sits between, which is where useful robots can be built relatively quickly.",
+      "explanation": "Rank an automation task by how many odd situations the machine must handle. On Kann's spectrum a fixed factory arm has almost none and a city car has a very long tail. Lubershane places solar field work between them, which is where useful robots can be built relatively quickly.",
       "speaker": "Andy Lubershane",
       "at": "00:30:53"
     },

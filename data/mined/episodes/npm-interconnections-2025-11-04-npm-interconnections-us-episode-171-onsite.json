@@ -172,7 +172,7 @@
       "confidence": "high"
     },
     {
-      "text": "Exowatt aims to sell electricity at one cent per kWh from a factory-built module that gathers sunlight with a lens and stores it as heat in bricks. This is a company goal that depends on making the units in very large numbers.",
+      "text": "Exowatt aims to generate electricity at one cent per kWh from a factory-built module that gathers sunlight with a lens and stores it as heat in bricks. This is a company goal that depends on making the units in very large numbers.",
       "kind": "opinion",
       "speaker": "Hannan Happi",
       "at": "00:14:27",
@@ -183,7 +183,7 @@
       "confidence": "low"
     },
     {
-      "text": "Happi puts new gas turbine power at 7 to 12 cents per kWh, the best nuclear projections at 12 to 14 cents, and solar with batteries, using Chinese equipment, at 6 to 8 cents even for 24-hour onsite supply. He sells solar storage and cites no source.",
+      "text": "Happi says gas turbine power starts at about 7 cents per kWh, which he calls very low, and averages maybe 12 cents. He puts the best nuclear projections at 12 to 14 cents, and solar with batteries, using Chinese equipment, at 6 to 8 cents even for 24-hour onsite supply. He sells solar storage and cites no source.",
       "kind": "number",
       "speaker": "Hannan Happi",
       "at": "00:20:08",
@@ -246,6 +246,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Emehelu recalls reading that the investor I Squared politely declined the data center business because it did not see the revenue stream. He raises it as he asks the panel whether the sector is a bubble.",
+      "kind": "fact",
+      "speaker": "Ike Emehelu",
+      "at": "00:27:02",
+      "quote": "politely decline from from this business just because we don't really see the revenue stream",
+      "concepts": [
+        "Data Center",
+        "Speculative Load"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "Campbell says only something like 40 single loads of 1 GW or more are grid-connected worldwide, all aluminum smelters with captive power or special curtailment deals, so gigawatt data centers bringing their own power is normal. He took the count from ChatGPT and said it might be slightly wrong.",
       "kind": "opinion",
       "speaker": "Duncan Campbell",
@@ -253,6 +265,17 @@
       "quote": "how many one gigawatt plus point source loads there are connected to the grid on Earth, it's something like 40",
       "concepts": [
         "Large Load Interconnection",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Happi calls the traditional grid model probably antiquated and expects that in 10 to 30 years decentralized generation could let users make their own power and live fully off the grid. His company sells an onsite power product.",
+      "kind": "forecast",
+      "speaker": "Hannan Happi",
+      "at": "00:32:23",
+      "quote": "the traditional grid model is probably antiquated",
+      "concepts": [
         "Behind-the-Meter Generation"
       ],
       "confidence": "low"
@@ -327,6 +350,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Campbell says nobody asks what happens if AI demand is not a bubble but continues for ten years. It has already hit one bottleneck after another, so he thinks it would demand technical innovation that vastly simplifies the sites.",
+      "kind": "opinion",
+      "speaker": "Duncan Campbell",
+      "at": "00:48:10",
+      "quote": "what if the amount of demand we're seeing just keeps going for 10 years",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Daum wants developers to bring utilities into onsite projects early, because the assets are useful for a long time and could be blended into the grid to the benefit of ratepayers; he also says utilities do not move fast.",
       "kind": "opinion",
       "speaker": "Charlie Daum",
@@ -368,7 +403,7 @@
     },
     {
       "metric": "Power cost from natural gas turbines, vendor estimate",
-      "value": "7 to 12",
+      "value": "starts at 7, maybe 12 on average",
       "unit": "cents/kWh",
       "as_of": "2025-10",
       "region": "United States",

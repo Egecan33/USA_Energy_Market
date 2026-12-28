@@ -338,13 +338,13 @@
     },
     {
       "name": "What the model cannot see gets no value",
-      "explanation": "Planning models that treat local grids as fixed demand will never choose resources located there. Before trusting a result that leaves an option out, check whether the model was able to pick it.",
+      "explanation": "Planning models that leave out local distribution grids cannot show what resources there are worth. Once Vibrant's model could see those grids and had local resources as an option, it chose large amounts of them.",
       "speaker": "David Roberts",
       "at": "00:06:04"
     },
     {
       "name": "Complements, not rivals",
-      "explanation": "Small local resources steady demand, which lets the grid absorb more variable output from large plants. A choice framed as one or the other can miss that each raises the value of the other.",
+      "explanation": "Small local resources steady demand, which lets the grid absorb more variable output from large plants. A choice framed as one or the other can miss that more of the small makes room for more of the large.",
       "speaker": "David Roberts",
       "at": "00:05:02"
     }

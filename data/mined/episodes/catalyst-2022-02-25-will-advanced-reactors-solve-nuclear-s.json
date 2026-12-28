@@ -152,7 +152,7 @@
       "confidence": "high"
     },
     {
-      "text": "Reactor types deliver heat at different temperatures: about 300 degrees C for conventional reactors, 500 to 600 for liquid metal, 500 to 800 for molten salt and 600 to more than 800 for gas, which decides which industrial uses they can serve.",
+      "text": "Reactor types deliver heat at different temperatures: 500 to 600 degrees C for liquid metal, 500 to 800 for molten salt and 600 to more than 800 for gas, against about 300 for conventional reactors, a figure Pierpoint gives. Higher temperatures open more markets for heat.",
       "kind": "number",
       "speaker": "Jake DeWitte",
       "at": "00:25:55",
@@ -165,7 +165,7 @@
       "confidence": "high"
     },
     {
-      "text": "Fast reactors do not slow their neutrons, so fission byproducts absorb fewer of them; they need more fuel to start but use it far more efficiently, and recycling used fuel, including waste from other reactors, becomes more practical.",
+      "text": "Fast reactors do not slow their neutrons, so fission byproducts absorb fewer of them; they need a little more fuel but use it much more efficiently, and recycling used fuel, including waste from other reactors, becomes more practical.",
       "kind": "mechanism",
       "speaker": "Jake DeWitte",
       "at": "00:29:11",
@@ -294,6 +294,18 @@
         "Nuclear Fuel Reprocessing",
         "Spent Nuclear Fuel",
         "Fast Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reactors make heat much more cheaply than electricity, so small modular reactors and microreactors could supply industrial sites with heat directly and help decarbonize them, argues DeWitte, whose company develops microreactors.",
+      "kind": "mechanism",
+      "speaker": "Jake DeWitte",
+      "at": "00:19:26",
+      "quote": "they actually produce heat much more cheaply than they even produce electricity",
+      "concepts": [
+        "Small Modular Reactor",
+        "Microreactor"
       ],
       "confidence": "medium"
     }

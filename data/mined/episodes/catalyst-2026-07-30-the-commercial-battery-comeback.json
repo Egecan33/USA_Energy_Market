@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2026-07-30-the-commercial-battery-comeback",
   "one_liner": "Voltus's Tim Hade argues commercial batteries are becoming worth buying as capacity value rises, hardware gets about a third cheaper and AI cuts deal costs, but serving data centers depends on aggregating many small sites.",
-  "summary": "Shayle Kann opens with a pattern: commercial and industrial (C&I) solar lost to residential and utility scale, and storage has so far repeated it. Tim Hade, who co-founded Brightfield and sold it to the aggregator Voltus, says roughly 90% of the storage added in five years is utility scale and 10% residential, so C&I is close to nothing. His diagnosis is economics. Commercial customers run a cost-benefit test, and early projects by firms such as Stem worked only in edge cases with heavy state subsidies. He sets a rule of thumb: a 5% cut in net electricity spend starts a conversation and 10% makes a good project. On revenue he names four streams: time-of-use arbitrage, demand charge management, ancillary services and capacity. The last has changed most, because PJM prices rose about elevenfold and hyperscalers can now sign bilateral capacity deals outside the auction cap. Kann counters that batteries have already flattened arbitrage in ERCOT. Hade agrees that owners there are not rewarded for the value they give the grid and calls it a market design problem. On cost, the investment tax credit survived the 2025 budget law and system hardware fell about 30% in 18 months, though few products exist between 100 kW and 1 MW. Half of an illustrative $800/kWh project is soft cost. Hade says AI agents have cut his transaction costs from $200 to between $25 and $50 per kWh, and he expects installation costs to halve in five years. Kann's last challenge is scale: one data center needs hundreds of megawatts, about the size of today's whole C&I fleet. Hade's answer is aggregation, and he admits it remains the open question. Kann discloses that his firm co-led Brightfield's seed round.",
+  "summary": "Shayle Kann opens with a pattern: commercial and industrial (C&I) solar lost to residential and utility scale, and storage has so far repeated it. Tim Hade, who co-founded Brightfield and sold it to the aggregator Voltus, says roughly 90% of the storage added in five years is utility scale and 10% residential, so C&I is close to nothing. His diagnosis is economics. Commercial customers run a cost-benefit test, and early projects by firms such as Stem worked only in edge cases with heavy state subsidies. He sets a rule of thumb: a 5% cut in net electricity spend starts a conversation and 10% makes a good project. On revenue he names four streams: time-of-use arbitrage, demand charge management, ancillary services and capacity. The last has changed most, because PJM prices rose about elevenfold and hyperscalers can now sign bilateral capacity deals outside the auction cap. Kann counters that batteries have already flattened arbitrage in ERCOT. Hade agrees that owners there are not rewarded for the value they give the grid and calls it a market design problem. On cost, the investment tax credit survived the 2025 budget law and system hardware fell about 30% in 18 months, though few products exist between 100 kW and 1 MW. Half of an illustrative $800/kWh project, roughly after the tax credit, is soft cost. Hade says AI agents have cut his transaction costs from $200 to between $25 and $50 per kWh, and he expects installation costs to halve in five years. Kann's last challenge is scale: one data center needs hundreds of megawatts, about the size of today's whole C&I fleet. Hade's answer is aggregation, and he admits it remains the open question. Kann discloses that his firm co-led Brightfield's seed round.",
   "why_it_matters": "It gives a usable cost and revenue stack for mid-size customer-sited batteries, a segment that rarely gets its own numbers, and it ties the case to hyperscalers paying for capacity bilaterally in PJM. The figures come from someone who sells these projects and works for the aggregator that would bundle them, and the interviewer's firm was an investor, so treat them as a seller's case to test against real quotes.",
   "signal": 3,
   "pillars": [
@@ -264,7 +264,7 @@
       "confidence": "medium"
     },
     {
-      "text": "In Hade's illustrative $800/kWh commercial battery project, hardware is $300 to $400, software about $100, installation about $200 and transaction costs about $200, so soft cost is about half the total.",
+      "text": "In Hade's illustrative $800/kWh commercial battery project, which he describes as sort of after the tax credit, hardware is $300 to $400, software about $100, installation about $200 and transaction costs about $200, so soft cost is about half the total.",
       "kind": "number",
       "speaker": "Tim Hade",
       "at": "00:27:52",
@@ -437,7 +437,7 @@
       "at": "00:25:48"
     },
     {
-      "metric": "Average commercial battery project cost, illustrative",
+      "metric": "Average commercial battery project cost, illustrative, sort of after the tax credit",
       "value": "800",
       "unit": "$/kWh",
       "as_of": "2026",
@@ -559,8 +559,7 @@
       "name": "Soft Costs",
       "definition": "Project costs other than equipment, such as customer acquisition, permitting, interconnection filings, contracting, financing and installation labor, which weigh most on small and mid-sized projects.",
       "aliases": [
-        "soft cost",
-        "transaction cost"
+        "soft cost"
       ]
     }
   ],

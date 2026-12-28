@@ -1,7 +1,7 @@
 {
   "episode_id": "epri-current-2025-10-22-62-whats-next-for-advanced-reactors",
   "one_liner": "Two people behind the EPRI and NEI Advanced Reactor Roadmap say policy, fuel funding and tech-company interest have moved fast since 2023, yet the firm reactor orders they expected by late 2025 have not come.",
-  "summary": "Samantha Gillman hosts two people behind the North American Advanced Reactor Roadmap, first issued in 2023 and updated in 2025: Chad Boyer of EPRI and Alison Krager Hahn of the Nuclear Energy Institute, the industry's trade group. Both say the plan itself has hardly changed. What changed is the setting. The roadmap began with reactors not cooled by water, then took in small light-water designs, and now also covers gigawatt-scale plants. It counts any design whose safety relies on inherent or passive features, including the new units in Georgia. The reference goal is 300 GW of new US nuclear capacity, which Boyer says would quadruple today's fleet and may still fall short of data center demand, though he adds that current demand estimates may be too aggressive. Krager Hahn lists progress: more than $2 billion of federal money for domestic fuel, tax credits and the loan office preserved, action in 25 states, and $350 million from Texas. She picks emergency planning as the area of most industry progress, because crediting passive safety could shrink the planning zone from about 10 miles to the site boundary and let plants sit nearer to load. Boyer names project execution as the area needing huge improvement and hopes owners such as Dow and Shell bring large-project skill. His most telling remark is about orders. Two years ago the authors thought they would be discussing a second wave by now, and they are surprised none has come. Workforce training and supply chain investment both wait on that order book, so he calls the present a wait-and-see period.",
+  "summary": "Samantha Gillman hosts two people behind the North American Advanced Reactor Roadmap, first issued in 2023 and updated in 2025: Chad Boyer of EPRI and Alison Krager Hahn of the Nuclear Energy Institute, the industry's trade group. Both say the plan itself has hardly changed. What changed is the setting. The roadmap began with reactors not cooled by water, then took in small light-water designs, and now also covers gigawatt-scale plants. It counts any design whose safety relies on inherent or passive features, including the new units in Georgia. The reference goal is 300 GW of new US nuclear capacity, which Boyer says would quadruple today's fleet and may still fall short of data center demand, though he adds that current demand estimates may be too aggressive. Krager Hahn lists progress: more than $2 billion of federal money for domestic fuel, tax credits and the loan office preserved, action in 25 states, and $350 million from Texas. She names emergency planning as an area where industry is making a lot of progress, because crediting passive safety could shrink the planning zone from about 10 miles to the site boundary and let plants sit nearer to load. Boyer names project execution as the area needing huge improvement and hopes owners such as Dow and Shell bring large-project skill. His most telling remark is about orders. Two years ago the authors thought they would be discussing a second wave by now, and they are surprised none has come. Workforce training and supply chain investment both wait on that order book, so he calls the present a wait-and-see period.",
   "why_it_matters": "It is a candid status check from the people who track the industry's own plan: support and announcements are plentiful, while orders, which everything else in the plan depends on, are not. That makes the order book the measure to watch. Both guests work for organizations that serve or represent the nuclear industry, so the list of wins should be read with that in mind.",
   "signal": 3,
   "pillars": [
@@ -63,6 +63,15 @@
       "quote": "we thought we would have orders in hand right now we'd be talking about the second wave of orders",
       "concepts": ["Reactor Order Book", "Advanced Reactor"],
       "confidence": "high"
+    },
+    {
+      "text": "Boyer's easy marker of success for 2035 is about 100 reactor projects close to coming online. The harder question, he says, is which signs today show that the industry is on that path.",
+      "kind": "opinion",
+      "speaker": "Chad Boyer",
+      "at": "00:17:19",
+      "quote": "the easy one by 2035 is you see like you know 100 projects",
+      "concepts": ["Advanced Reactor", "Reactor Order Book"],
+      "confidence": "medium"
     },
     {
       "text": "Workforce and supply chain growth for new reactors both wait on orders: people train only when jobs exist, and suppliers invest only when they can see an order book.",
@@ -164,7 +173,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Texas legislators approved $350 million for new nuclear projects, one of the largest state commitments of its kind.",
+      "text": "Texas legislators approved $350 million for new nuclear projects, one of the largest commitments of its kind, according to Krager Hahn.",
       "kind": "number",
       "speaker": "Alison Krager Hahn",
       "at": "00:10:42",
@@ -268,7 +277,7 @@
   "mental_models": [
     {
       "name": "The order book comes first",
-      "explanation": "Suppliers, training programs and lenders all respond to firm orders rather than to interest. Judge progress in a new reactor industry by signed orders, because the other parts of the plan cannot move far without them.",
+      "explanation": "Suppliers and training programs both respond to firm orders rather than to interest. Judge progress in a new reactor industry by signed orders, because the other parts of the plan cannot move far without them.",
       "speaker": "Chad Boyer",
       "at": "00:18:28"
     }
@@ -313,7 +322,7 @@
     },
     {
       "name": "Reactor Order Book",
-      "definition": "The set of firm orders for new reactors that suppliers, training programs and lenders rely on before they invest in capacity.",
+      "definition": "The set of firm orders for new reactors that suppliers want to see before they invest in capacity, and that creates the jobs people train for.",
       "aliases": ["nuclear order book", "reactor orders"]
     },
     {

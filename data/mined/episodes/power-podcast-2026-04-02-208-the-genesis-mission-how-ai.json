@@ -1,7 +1,7 @@
 {
   "episode_id": "power-podcast-2026-04-02-208-the-genesis-mission-how-ai",
-  "one_liner": "DOE's Dario Gil says AI models trained on trusted simulations can run up to 10,000 times faster, which could shorten fusion design and grid studies, while AI's own growth is now limited by the supply of energy.",
-  "summary": "Aaron Larson interviews Dario Gil, DOE Under Secretary for Science and director of the Genesis Mission, a federal program launched in November 2025. Its stated aim is to double the productivity of US research and development within a decade, through a shared computing platform, a set of national challenges and changes in university teaching. Gil explains the central method with fusion. Physicists have simulation codes that match experiments well but take days to months to run. A neural network trained on their output, called a surrogate model, can give predictions 1,000 to 10,000 times faster, so engineers could test designs in hours. He then gives two grid examples. Grid operators told DOE that 80 to 90% of interconnection applications are deficient, and a DOE program is developing AI agents to correct them before submission, which it estimates could let studies begin up to a year earlier. At Brookhaven, an emulator called GridFM could cut a planning study of the Texas grid from 20 years of computing to about two months. Larson asks how this fits with AI's own power demand. Gil answers that energy now sets the pace of AI. He lists better use of the grid, firm generation, on-site power for data centers, nuclear energy, later fusion, and more efficient chips. New AI clusters at Argonne and Oak Ridge, built with companies such as NVIDIA, Oracle and AMD, were due to run in 2026, with a much larger one at Argonne in 2027. Success for him would mean 50 to 100 advances comparable to AlphaFold in three to five years. He speaks for the program he runs, and most of the gains he describes are expected, not yet achieved.",
+  "one_liner": "DOE's Dario Gil says AI models trained on trusted simulations can run up to 10,000 times faster in fusion and about 100 times faster in grid studies, while AI's own growth is now limited by the supply of energy.",
+  "summary": "Aaron Larson interviews Dario Gil, DOE Under Secretary for Science and director of the Genesis Mission, a federal program launched in November 2025. Gil came to DOE after 22 years at IBM, where he was a senior vice president and director of IBM Research. Its stated aim is to double the productivity of US research and development within a decade, through a shared computing platform, a set of national challenges and changes in university teaching. Gil explains the central method with fusion. Physicists have simulation codes that match experiments well but take days to months to run. A neural network trained on their output, called a surrogate model, can give predictions 1,000 to 10,000 times faster, so engineers could test designs in hours. He then gives two grid examples. Grid operators told DOE that 80 to 90% of interconnection applications are deficient, and a DOE program is developing AI agents to correct them before submission, which it estimates could let studies begin up to a year earlier. At Brookhaven, an emulator called GridFM could cut a planning study of the Texas grid from 20 years of computing to about two months. Larson asks how this fits with AI's own power demand. Gil answers that energy now sets the pace of AI. He lists better use of the grid, firm generation, on-site power for data centers, nuclear energy, later fusion, and more efficient chips. New AI clusters at Argonne and Oak Ridge, built with companies such as NVIDIA, Oracle and AMD, were due to run in 2026, with a much larger one at Argonne in 2027. Success for him would mean 50 to 100 advances comparable to AlphaFold in three to five years. He speaks for the program he runs, and most of the gains he describes are expected, not yet achieved.",
   "why_it_matters": "For power markets the useful part is narrow. If 80 to 90% of interconnection requests arrive with errors, some of the queue delay may come from paperwork that software could fix. The faster grid model matters for a similar reason, since planners today can test only one or two locations for a large load. Both results were estimates from the agency behind the projects, with no independent test cited, and Larson did not press on what happens if an emulator is wrong.",
   "signal": 3,
   "pillars": [
@@ -194,6 +194,18 @@
       "quote": "we have 50 to 100 AlphaFold examples across all domains of science",
       "concepts": [],
       "confidence": "high"
+    },
+    {
+      "text": "After decades of flat to slightly declining US electricity demand, Gil says the country will need to add hundreds of gigawatts to power data centers, reindustrialization and other national goals. He gives no date or source.",
+      "kind": "forecast",
+      "speaker": "Dario Gil",
+      "at": "00:13:15",
+      "quote": "hundreds of gigawatts of compute compute capacity to power the data centers of the future and reindustrialization",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -270,7 +282,7 @@
     },
     {
       "name": "Count the scenarios before trusting the study",
-      "explanation": "Multiply locations, contingencies, load days and time steps to see how many cases a full planning study needs. If the solver can handle only a few, the plan reflects computing limits as well as engineering.",
+      "explanation": "Multiply locations, contingencies, load days and time steps to see how many cases a full planning study needs. If the solver can handle only a few, the plan reflects computing limits as well as engineering. The last step is the miner's inference.",
       "speaker": "Dario Gil",
       "at": "00:11:12"
     }

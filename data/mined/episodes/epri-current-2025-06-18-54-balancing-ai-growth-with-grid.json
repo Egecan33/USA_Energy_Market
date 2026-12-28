@@ -1,6 +1,6 @@
 {
   "episode_id": "epri-current-2025-06-18-54-balancing-ai-growth-with-grid",
-  "one_liner": "EPRI and Google say data centers can cut load for short periods when the grid is stressed, and that the missing pieces are proof on live sites, utility programs and a common signal protocol.",
+  "one_liner": "EPRI and Google say data centers can cut load when the grid is stressed, and that the missing pieces are proof on live sites, utility programs and a common signal protocol.",
   "summary": "EPRI's David Porter and Google's Briana Kobor explain DCFlex, an EPRI program to test whether data centers can act as flexible load. Both start from a timing mismatch: tech companies can build large sites much faster than utilities can serve them, while transmission needs, old equipment and crowded generation queues were already slowing the grid. Porter does not claim constant flexibility, only help at the times when the grid needs it. The program has four work streams: how different data centers can flex, utility programs and incentives, forecasting tools for planners, and supply options such as bridge power. The first five projects all run on production sites. Google will work with Duke Energy at Lenoir, North Carolina, using software alone to delay or move non-urgent computing. A site in Arizona aims to cut its load by 25%. Projects in France and Texas test ancillary services, and a fifth, at several US sites, tests hydrotreated vegetable oil in place of diesel in backup generators. Kobor traces Google's tool to its 2020 carbon-free energy goal and says it has already cut demand in Europe, Taiwan and three US regions, though today's requests often go by email and phone. She also states the limits: flexibility depends on what a site runs, and it is only part of the answer. No test results are given. The episode is EPRI's own show, Google is a participant in the program, and no utility, regulator or skeptic is heard.",
   "why_it_matters": "It shows what stood between a promising idea and a planning resource in mid-2025: utility planners have tended to discount customer flexibility, and Google's own load cuts were still arranged by email and phone. For anyone counting on flexible data centers to free grid capacity, the tests to watch are the notice given, how long the cut lasts and whether customers' work suffers.",
   "signal": 3,
@@ -139,7 +139,7 @@
       "confidence": "medium"
     },
     {
-      "text": "All of the first DCFlex projects run in production data centers, not in a laboratory, which makes the evidence stronger but puts the participating companies' operations at risk during tests.",
+      "text": "All of the first DCFlex projects run in production data centers, not in a laboratory. Porter says the participating companies take on a lot of risk by doing so.",
       "kind": "fact",
       "speaker": "David Porter",
       "at": "00:14:16",
@@ -231,7 +231,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Google is investing in enhanced geothermal and advanced nuclear, but Kobor says these are still a couple of years out and that energy efficiency and demand response are the only clean flexible resources available at scale today. She does not mention batteries.",
+      "text": "Google is investing in enhanced geothermal and advanced nuclear, but Kobor says these are still a couple of years out and that energy efficiency and demand response are the only clean flexible resources available at scale today. She does not weigh batteries against them here.",
       "kind": "opinion",
       "speaker": "Briana Kobor",
       "at": "00:27:31",
@@ -241,6 +241,18 @@
         "Enhanced Geothermal System"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Kobor argues that if data centers with a high load factor can cut their use at the peak, all ratepayers benefit, because grid assets are better used and renewables are easier to integrate.",
+      "kind": "opinion",
+      "speaker": "Briana Kobor",
+      "at": "00:27:31",
+      "quote": "if we can really start to reduce on the peak, we start to see massive benefits for all ratepayers for better utilization of assets",
+      "concepts": [
+        "Load Factor",
+        "Demand Response"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -275,7 +287,7 @@
   "mental_models": [
     {
       "name": "Three tests for flexible computing",
-      "explanation": "Ask whether the load really falls when called, whether customers still get their products on time while it does, and how long the cut can last. A site that passes only the first is not yet something a planner can rely on.",
+      "explanation": "Ask whether the load really falls when called, whether customers still get their products on time while it does, and how long the cut can last.",
       "speaker": "David Porter",
       "at": "00:15:24"
     },

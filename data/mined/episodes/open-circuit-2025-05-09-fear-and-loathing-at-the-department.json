@@ -2,7 +2,7 @@
   "episode_id": "open-circuit-2025-05-09-fear-and-loathing-at-the-department",
   "one_liner": "A hundred days into Trump's second term, the panel says DOE is losing the staff who underwrite loans, run projects and model the grid, which leaves even the administration's own energy priorities without enough people to carry them out.",
   "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton are joined by Latitude Media reporter Maeve Allsup to take stock of the Department of Energy in May 2025. Hamilton and Shah start with what was built. Congress gave DOE $97 billion through two laws, about 94% of it committed by the handover, and the loan office Shah ran grew from about 84 people to more than 400 as its lending authority rose to $400 billion. Shah says that growth was needed because loans to critical minerals or fuels with market-priced offtake are far harder to underwrite than solar farms with 20-year contracts. Allsup grants that a shift in ideology was expected. What she calls unprecedented is the confusion in instructions, the silence towards companies with signed awards, and career experts who feel their knowledge is dismissed. DOGE staff arrived in February, power marketing staff were laid off and quickly rehired, and a wave of resignations came at the end of April. The panel then compares cuts with priorities. The grid deployment office is hollowed out while the department promotes transmission and AI. Loans for coal plants are proposed, though Shah puts rebuilt coal at $95 to $120 per MWh and Hamilton doubts the statute allows it. Utilities with conditional commitments and the Grain Belt line wait without answers. The longer-term cost they describe is trust: manufacturers told Allsup they are holding off on factory expansions, scientists are being recruited abroad, and Shah says no private body can replace the national labs' grid modelling. Hamilton expects Congress to reject the president's budget, but asks who will be left to spend the money.",
-  "why_it_matters": "It shows that federal energy lending depends on a specific skill, underwriting projects without fixed-price offtake, that took four years to hire and was leaving within months. The account is one-sided: Shah ran the loan office under Biden, Hamilton once worked at DOE's renewable energy lab, Allsup relies on unnamed staff, and nobody from the administration speaks. Staff counts and loan statuses are a snapshot from early May 2025 and changed quickly, so check them against later records.",
+  "why_it_matters": "It shows that federal energy lending depends on a specific skill, underwriting projects without fixed-price offtake, that took four years to hire and was leaving within months. The account is one-sided: Shah ran the loan office under Biden and is a clean energy investor, Hamilton once worked at DOE's renewable energy lab, Allsup relies on unnamed staff, and nobody from the administration speaks. Staff counts and loan statuses are a snapshot from early May 2025 and changed quickly, so check them against later records.",
   "signal": 3,
   "pillars": [
     "federal-policy-tax",
@@ -246,7 +246,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Uncertainty over whether the Loan Programs Office is open makes it very hard for geothermal developers to raise equity, because investors do not know where the senior debt for billions of dollars of projects would come from.",
+      "text": "Uncertainty over whether the Loan Programs Office is open makes it very hard for geothermal developers to raise money, because people do not know where the senior debt for billions of dollars of projects would come from.",
       "kind": "mechanism",
       "speaker": "Jigar Shah",
       "at": "00:37:43",
@@ -306,6 +306,15 @@
         "Combined-Cycle Gas Turbine"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Allsup says the people she talks to at DOE do not believe Energy Secretary Chris Wright is steering the department, and have no sense that he has the final say on much of anything.",
+      "kind": "fact",
+      "speaker": "Maeve Allsup",
+      "at": "00:47:40",
+      "quote": "there is no sense that he has the final say on pretty much anything",
+      "concepts": [],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -421,19 +430,19 @@
   "mental_models": [
     {
       "name": "The relay from lab to scale",
-      "explanation": "Each DOE office covers one stage: ARPA-E for early ideas, the technology offices for testing, the demonstration and grid offices for first projects, the loan office for scale. Removing one stage strands what the earlier stages paid for.",
+      "explanation": "Each DOE office covers one stage: ARPA-E for early ideas, the technology offices for testing, the demonstration and grid offices for first projects, the loan office for scale.",
       "speaker": "Katherine Hamilton",
       "at": "00:37:43"
     },
     {
       "name": "Offtake decides the underwriting",
-      "explanation": "The difficulty of a public energy loan comes less from the technology than from who has promised to buy the output and at what price. A 20-year fixed contract is simple to lend against; a buyer who pays the market price is not.",
+      "explanation": "How risky a public energy loan is depends on who has promised to buy the output and at what price. A 20-year fixed contract is simple to lend against; a buyer who pays the market price is not.",
       "speaker": "Jigar Shah",
       "at": "00:11:41"
     },
     {
       "name": "Leaders leave first, then everyone",
-      "explanation": "When pressure removes senior staff, the people below lose both direction and confidence, and further exits speed up. A target headcount set at the start can be overshot because nobody wants to be last on a sinking ship.",
+      "explanation": "When pressure removes senior staff, the people below lose both direction and confidence, and further exits speed up. People told her they did not want to be the only one left on a sinking ship.",
       "speaker": "Maeve Allsup",
       "at": "00:26:00"
     }
@@ -447,7 +456,7 @@
       "deadline": null
     },
     {
-      "text": "Clean energy will remain more than 90% of what is added to the US grid despite the cuts at DOE.",
+      "text": "Shah, a clean energy investor, thinks clean energy will still be more than 90% of what is added to the US grid despite the cuts at DOE.",
       "speaker": "Jigar Shah",
       "at": "00:46:02",
       "quote": "I still think we're going to be 90 plus% of everything that gets added to the grid",
@@ -464,7 +473,7 @@
     },
     {
       "topic": "Lending for coal plants",
-      "position": "New coal power is not cheap, so it cannot be about affordability, and the purpose is unclear.",
+      "position": "Rebuilt coal power is not cheap, so he is not sure that affordability is the aim, and the purpose is unclear.",
       "against": "The president's executive order on using the loan office to rebuild coal plants",
       "speaker": "Jigar Shah",
       "at": "00:34:09"

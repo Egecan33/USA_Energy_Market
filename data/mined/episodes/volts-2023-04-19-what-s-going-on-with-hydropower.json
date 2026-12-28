@@ -1,7 +1,7 @@
 {
   "episode_id": "volts-2023-04-19-what-s-going-on-with-hydropower",
   "one_liner": "DOE's Jennifer Garson says big new US dams are most likely over, and that the real water power prospects are relicensing today's fleet, powering existing dams and building closed-loop pumped storage, with marine energy small for a decade.",
-  "summary": "David Roberts interviews Jennifer Garson, who heads the Department of Energy's Water Power Technologies Office, in April 2023. She says large conventional dams are most likely tapped out in the US. The remaining potential lies in assets that exist. Only 3% of 90,000 dams have power, and upgrades, non-powered dams and some new stream reaches could add about 13 GW. The obstacles are capital cost, customers' willingness to pay, and licensing that involves more agencies than nuclear does. Up to about half of the fleet faces relicensing within ten years, and power is lost if owners cannot get through. On drought, the western fleet kept 80% of average generation in the worst drought this century, although reservoirs helped, and long-term studies project slightly higher output on average with less summer runoff in places. Small hydro costs more, roughly 70 dollars against 20 for solar as she states it, so its case rests on firm power and on places with few alternatives. Pumped storage supplies about 93% of US storage from 43 plants. Garson says her office found more than 15,000 possible closed-loop sites, but how many are practical was still being studied. High upfront cost, contracts shorter than the life of the asset, and the question of whether to build before the wind and solar exist hold projects back. She warns against relying only on storage technologies still at pilot scale. On marine energy, tidal is more mature than wave, grid scale is a question for after the next ten years, and the early value is in ocean sensors and remote communities that burn costly diesel.",
+  "summary": "David Roberts interviews Jennifer Garson, who heads the Department of Energy's Water Power Technologies Office, in April 2023. She says large conventional dams are most likely tapped out in the US. The remaining potential lies in assets that exist. Only 3% of 90,000 dams have power, and upgrades, non-powered dams and some new stream reaches could add about 13 GW. The obstacles are capital cost, customers' willingness to pay, and licensing that involves more agencies than nuclear does. Up to about half of the fleet faces relicensing within ten years, and power is lost if owners cannot get through. On drought, the western fleet kept 80% of average generation in the worst drought this century, although reservoirs helped, and long-term studies project slightly higher output on average with less summer runoff in places. Small hydro costs more, roughly 70 dollars \"a megawatt\" against 20 for solar as she states it, probably meaning per MWh, so its case rests on firm power and on places with few alternatives. Pumped storage supplies about 93% of US storage from 43 plants. Garson says her office found more than 15,000 possible closed-loop sites, but how many are practical was still being studied. High upfront cost, contracts shorter than the life of the asset, and the question of whether to build before the wind and solar exist hold projects back. She warns against relying only on storage technologies still at pilot scale. On marine energy, tidal is more mature than wave, grid scale is a question for after the next ten years, and the early value is in ocean sensors and remote communities that burn costly diesel. Her office also funds wave-powered desalination.",
   "why_it_matters": "It gives a compact map of where water power could still grow and what blocks each part, from the official who funds the research. Relicensing is the point to keep: the risk is losing firm capacity already in service, not only failing to add more. Garson's office exists to advance these technologies, so her potential figures need care, and she says herself that practical feasibility for pumped storage is still being analyzed. All data are from early 2023.",
   "signal": 3,
   "pillars": [
@@ -41,12 +41,12 @@
     {
       "at": "p0036",
       "title": "Drought and climate",
-      "summary": "Fleet-wide output has held up better than headlines suggest, while seasonal timing will shift."
+      "summary": "Fleet-wide output has held up better than headlines suggest, while seasonal timing is projected to shift."
     },
     {
       "at": "p0041",
       "title": "Small hydro economics",
-      "summary": "Higher cost, justified by firm output and local value."
+      "summary": "Higher cost, with a case that rests on firm output and local value."
     },
     {
       "at": "p0051",
@@ -110,7 +110,7 @@
       "confidence": "high"
     },
     {
-      "text": "US hydropower generation could grow by about 13 GW through upgrades at existing plants, power at non-powered dams and some new stream sites, with an early estimate of about 36 GW more in new pumped storage.",
+      "text": "US hydropower capacity could grow by about 13 GW through upgrades at existing plants, power at non-powered dams and some new stream sites, with an early estimate of about 36 GW more in new pumped storage.",
       "kind": "number",
       "speaker": "Jennifer Garson",
       "at": "p0021",
@@ -167,7 +167,7 @@
       "confidence": "high"
     },
     {
-      "text": "Long-term average runoff and hydropower output are projected to rise slightly across the continental US, but some summer runoff is projected to fall by mid-century, which may shift hydropower's role from summer toward spring or winter.",
+      "text": "A 2022 Oak Ridge assessment, which Garson says looked specifically at the Power Marketing Administrations, projects long-term average runoff and hydropower output to rise slightly across the continental US, but some summer runoff to fall by mid-century, which may shift hydropower's role from summer toward spring or winter.",
       "kind": "forecast",
       "speaker": "Jennifer Garson",
       "at": "p0039",
@@ -178,7 +178,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Small hydropower costs roughly $70 against about $20 for solar per unit of energy, as Garson states it, so its investment case depends on customers paying more for firm, flexible power and local benefits.",
+      "text": "Small hydropower costs roughly $70 \"per megawatt\" against about $20 for solar, as Garson states it (she probably means per MWh), so its investment case depends on customers paying more for firm, flexible power and local benefits.",
       "kind": "mechanism",
       "speaker": "Jennifer Garson",
       "at": "p0050",
@@ -246,6 +246,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Closed-loop pumped storage does not really compete for fresh water, Garson argues, because evaporation is small and the reservoirs only have to be kept filled, while fossil and nuclear plants need a lot of water. She does count water availability as a top concern in the West.",
+      "kind": "mechanism",
+      "speaker": "Jennifer Garson",
+      "at": "p0087",
+      "quote": "you're not really competing for fresh water availability. You're just trying to keep the reservoirs filled",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Marine energy stalls between pilot and market because proof requires costly projects in the ocean that venture and philanthropic money often avoid, so federal funding has to carry much of the early risk.",
       "kind": "mechanism",
       "speaker": "Jennifer Garson",
@@ -255,6 +266,17 @@
         "First-of-a-Kind Plant"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Wave power could run small desalination systems, first for uses such as disaster relief. After a three-year prize and during a $10 million solicitation in 2023, Garson saw the most promise in hydraulic designs that use wave pressure to push seawater through membranes.",
+      "kind": "opinion",
+      "speaker": "Jennifer Garson",
+      "at": "p0112",
+      "quote": "there are a number of really promising solutions that, particularly on the hydraulic side",
+      "concepts": [
+        "Marine Energy"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Marine energy's early value is in small uses, such as ocean sensors and remote communities on costly diesel, where power at 50 to 60 cents per kWh would still be a substantial saving.",
@@ -356,6 +378,15 @@
       "region": "United States",
       "speaker": "Jennifer Garson",
       "at": "p0100"
+    },
+    {
+      "metric": "US marine energy potential as a share of all US power generation, as Garson states it",
+      "value": "57",
+      "unit": "%",
+      "as_of": "2023-04",
+      "region": "United States",
+      "speaker": "Jennifer Garson",
+      "at": "p0102"
     }
   ],
   "mental_models": [
@@ -505,6 +536,7 @@
     "How much closed-loop pumped storage is practical once cost, water, land and transmission are counted?",
     "Garson says half of the fleet is federal and that up to about 50% of the fleet is up for relicensing. Is the second figure a share of the whole fleet or only of the non-federal part?",
     "How would western output hold up in a drought if reservoirs were already low? DOE was still analyzing this.",
-    "The transcript gives $110 billion for marine energy in the infrastructure law, with parts of $40 and $70.4. Her complaint about low funding suggests millions were meant. What is the correct figure?"
+    "The transcript gives $110 billion for marine energy in the infrastructure law, with parts of $40 and $70.4. Her complaint about low funding suggests millions were meant. What is the correct figure?",
+    "Garson gives small hydropower at about $70 and solar at about $20 \"per megawatt\". Does she mean per megawatt-hour, and are both figures full costs?"
   ]
 }

@@ -2,7 +2,7 @@
   "episode_id": "columbia-energy-exchange-2026-09-15-six-months-in-iran-war-widens",
   "one_liner": "Daniel Sternoff says the buffers that hid the Hormuz shock for six months are mostly gone and diesel lacks refining capacity, not only crude; Richard Nephew doubts that serious talks with Iran will restart soon.",
   "summary": "Jason Bordoff asks Daniel Sternoff, Karen Young and Richard Nephew, colleagues at Columbia's Center on Global Energy Policy, why prices are rising again in September 2026. Sternoff says the market deficit is about five million barrels a day and Brent is near $107, up about $30 since the US-Iran memorandum collapsed in July. For six months a prior surplus, emergency stock releases, oil at sea and lower Chinese refinery runs covered the loss. Those are nearly spent. Stocks still exist, but they are being drawn with no equal release to follow. Diesel is worse. Gulf refining is cut off, Ukrainian strikes led Russia to ban diesel exports, and US refineries already run at 97% to 98%, so a crack spread above $100 a barrel cannot bring more supply and prices must reduce demand. Bypass routes are failing too. Young explains that Saudi Arabia is squeezed on both coasts after a strike on its East-West pipeline, launched from Iraq, and Houthi gains in Yemen, while the Gulf states drift toward separate deals with Iran. Sternoff puts Hormuz flows at five to six million barrels a day, below official claims, using dark transits under US Navy cover. Nephew argues that Iran concluded from its losses since 2023 that restraint failed and escalation works. The blockade hurts its economy, but he thinks its leaders expect Washington to give in first. He sees two endings: concessions that give Iran some control of the strait, or a much larger US commitment. Europe also enters winter with gas storage only in the high 70s percent.",
-  "why_it_matters": "It explains why a crude stock release no longer calms prices: emergency systems hold mostly crude, while the shortage is in diesel and in refining capacity. For the US that means record diesel prices with limited domestic remedies, and for gas it means European and Asian buyers compete for LNG through winter. The transit and deficit figures are the speakers' estimates from satellite and trade data during a war, with many ships hiding their position.",
+  "why_it_matters": "It explains why a crude stock release no longer calms prices: emergency systems hold mostly crude, while the shortage is in diesel and in refining capacity. For the US that means record diesel prices with limited domestic remedies, and for gas it means European and Asian buyers compete for LNG through winter. The transit and deficit figures are Sternoff's estimates during a war in which many ships hide their position; he ties the transit range to satellite data on loadings and gives no source for the deficit.",
   "signal": 4,
   "pillars": [
     "oil-refined-products",
@@ -99,7 +99,7 @@
       "confidence": "high"
     },
     {
-      "text": "Prices react to how fast inventories fall and whether anything will refill them, not only to the amount left. With US reserve releases ending near 300 million barrels, the market had only commercial stocks left to draw.",
+      "text": "Prices react to how fast inventories fall and whether anything will refill them, not only to the amount left. The US reserve still held a little under 300 million barrels in September 2026, but releases were ending and Sternoff says another big tranche would cut into bone, so the draw falls on commercial stocks.",
       "kind": "mechanism",
       "speaker": "Daniel Sternoff",
       "at": "00:06:35",
@@ -173,7 +173,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Oil passing through Hormuz in mid-September 2026 was probably five to six million barrels a day, after a peak near seven a month earlier. That is above the early summer but below the nine million that Energy Secretary Chris Wright had claimed.",
+      "text": "Oil passing through Hormuz in mid-September 2026 was probably five to six million barrels a day. That is more than two months earlier but less than in August, when flows may have reached eight million, and it is below the nine million that Energy Secretary Chris Wright had claimed.",
       "kind": "number",
       "speaker": "Daniel Sternoff",
       "at": "00:37:17",
@@ -210,7 +210,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Saudi Arabia's bypass of Hormuz broke down in September 2026: its East-West pipeline, which can carry seven million barrels a day but never exported that much, was hit from Iraq while Houthi forces advanced along Yemen's Red Sea coast.",
+      "text": "Saudi Arabia's bypass of Hormuz was carrying less than two million barrels a day in September 2026. Its East-West pipeline, which can carry seven million but never exported that much, was hit from Iraq while Houthi forces advanced along Yemen's Red Sea coast.",
       "kind": "fact",
       "speaker": "Karen Young",
       "at": "00:19:01",
@@ -405,6 +405,24 @@
       "at": "00:19:01"
     },
     {
+      "metric": "Saudi crude bypassing Hormuz by the East-West pipeline, at peak",
+      "value": "a little more than 3.5 million",
+      "unit": "barrels per day",
+      "as_of": "2026",
+      "region": "Saudi Arabia",
+      "speaker": "Daniel Sternoff",
+      "at": "00:12:06"
+    },
+    {
+      "metric": "Saudi crude bypassing Hormuz by the East-West pipeline, mid-September",
+      "value": "probably below 2 million",
+      "unit": "barrels per day",
+      "as_of": "2026-09",
+      "region": "Saudi Arabia",
+      "speaker": "Daniel Sternoff",
+      "at": "00:12:06"
+    },
+    {
       "metric": "Mariners killed on ships in Hormuz during the crisis, International Maritime Organization count as recalled",
       "value": "21",
       "unit": "deaths",
@@ -426,7 +444,7 @@
   "mental_models": [
     {
       "name": "Buffers delay a shock, they do not cancel it",
-      "explanation": "A supply loss first shows up in stocks, spare capacity and emergency cuts. Prices stay calm until the pace of draws shows that nothing will refill them, so list the buffers and their end dates before calling a crisis harmless.",
+      "explanation": "A supply loss is first covered by surplus stocks, oil on the water, reserve releases and emergency cuts in refinery runs. Prices stay calm until those buffers run down and the pace of inventory draws shows that nothing will refill them.",
       "speaker": "Daniel Sternoff",
       "at": "00:04:17"
     },

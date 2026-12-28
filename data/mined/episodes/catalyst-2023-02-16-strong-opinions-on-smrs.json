@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2023-02-16-strong-opinions-on-smrs",
   "one_liner": "Reactor developer Bret Kugelmass argues that most SMRs are neither small nor modular, that 2023's licensing headlines mean little, and that old incentives and US regulation, not physics, made nuclear expensive.",
-  "summary": "Shayle Kann interviews Bret Kugelmass, CEO of the reactor developer Last Energy and host of the podcast Titans of Nuclear, in February 2023. Kann warns that his guest throws grenades and that he does not agree with all of them. Kugelmass starts with labels: designs sold as small modular reactors have grown to 300 MW and more and rely mostly on traditional construction, so they lose the learning that small, repeated units were meant to bring. He calls almost everything outside traditional reactors public relations. Designs with proven technology might be built in five to ten years, while those that change chemistry, fuel or materials will come in the mid-2030s, if ever, because one new alloy means new welding codes, insurance standards and training. He dismisses NuScale's design certificate as having no legal weight and covering an abandoned 50 MW version, but gives some credit to Ontario Power Generation's contract with GE Hitachi. He blames the Nuclear Regulatory Commission's structure, not its people: a safety-only mandate cannot weigh benefits against risk. The deeper cause, in his account, is cost-plus regulation, which from 1968 to 1978 rewarded slow and costly building and raised prices tenfold. He points to Wisconsin's Point Beach plant, built in three years for under $1,000 per kW, as proof of what is possible. He is pessimistic about the United States, hopeful about Poland, and pitches his own answer: a 20 MW plant of standard parts costing under $100 million. Nearly all of this is one developer's view of his rivals and his regulator. Kann questions the labels but not the cost history, and nobody speaks for the NRC or for the safety gains that added cost may have bought.",
+  "summary": "Shayle Kann interviews Bret Kugelmass, CEO of the reactor developer Last Energy and host of the podcast Titans of Nuclear, in February 2023. Kann warns that his guest throws grenades and that he does not agree with all of them. Kugelmass starts with labels: designs sold as small modular reactors have grown to 300 MW and more and rely mostly on traditional construction, so they lose the learning that small, repeated units were meant to bring. He calls almost everything outside traditional reactors public relations. Designs with proven technology might be built in five to ten years, while those that change chemistry, fuel or materials will probably not come online before the mid-2030s, if ever, because one new alloy means new welding codes, insurance standards and training. He dismisses NuScale's design certificate as having no legal weight and covering an abandoned 50 MW version, but gives some credit to Ontario Power Generation's contract with GE Hitachi. He blames the Nuclear Regulatory Commission's structure, not its people: a safety-only mandate cannot weigh benefits against risk. The deeper cause, in his account, is cost-plus regulation, which from 1968 to 1978 rewarded slow and costly building and raised prices tenfold. He points to Wisconsin's Point Beach plant, built in three years for under $1,000 per kW, as proof of what is possible. He is pessimistic about the United States, hopeful about Poland, and pitches his own answer: a 20 MW plant of standard parts costing under $100 million. Nearly all of this is one developer's view of his rivals and his regulator. Kann questions the labels but not the cost history, and nobody speaks for the NRC or for the safety gains that added cost may have bought.",
   "why_it_matters": "It is a sharp statement of the case that nuclear's problem is delivery and incentives, not reactor design, and it gives a test for any SMR headline: is it a license or a certificate, is the design proven, and is the plant really small. Kugelmass competes with the companies he criticizes, and several of his figures are rounded or absolute, so treat them as an argument to check and not as data.",
   "signal": 3,
   "pillars": [
@@ -25,7 +25,7 @@
     {
       "at": "00:08:43",
       "title": "What is really being built",
-      "summary": "Only traditional reactors, mainly in China; the rest is announcements."
+      "summary": "Only traditional reactors, such as those in China; the rest is announcements."
     },
     {
       "at": "00:11:04",
@@ -143,7 +143,7 @@
       "confidence": "medium"
     },
     {
-      "text": "NuScale's 2023 NRC approval was a design certificate, not a license to build. Kugelmass says it has no legal standing and that a license was still four to ten years and at least $500 million away. As outside context, a certificate does settle design questions for later applications.",
+      "text": "NuScale's 2023 NRC approval was a design certificate, not a license to build. Kugelmass says it has no legal standing and that a license was still four to ten years and at least $500 million away.",
       "kind": "opinion",
       "speaker": "Bret Kugelmass",
       "at": "00:21:44",
@@ -221,6 +221,17 @@
         "Energy Security"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Kugelmass is bearish on nuclear in the US, but expects things to change drastically there once new reactors are proven in the rest of the world, because national pride could overcome institutional inertia.",
+      "kind": "forecast",
+      "speaker": "Bret Kugelmass",
+      "at": "00:31:12",
+      "quote": "once it's proven out in the rest of the world I think things will drastically change here",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
     },
     {
       "text": "Point Beach 1 and 2 in Wisconsin, two units of about 550 MW, were built in three years for $733 million in 2020 dollars, under $1,000 per kW, and still run. Kugelmass uses them as proof that nuclear can be cheap.",
@@ -524,6 +535,7 @@
     "How much of the cost rise from 1968 to 1978 came from cost-plus incentives, and how much from new safety rules, inflation and larger designs?",
     "Could a plant like Point Beach be licensed today, and what would it cost with current labor and safety requirements?",
     "Can a 20 MW reactor compete on price outside remote and defense markets?",
-    "What would a dual mandate for the NRC look like, and who would judge the trade-off between safety and benefit?"
+    "What would a dual mandate for the NRC look like, and who would judge the trade-off between safety and benefit?",
+    "What legal weight does an NRC design certificate carry when a later license application uses the design? Kugelmass says none, and nobody tests that on air."
   ]
 }

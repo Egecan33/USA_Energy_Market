@@ -1,8 +1,8 @@
 {
   "episode_id": "rbn-blogcast-2025-10-28-sensitive-kind-gas-producers-mitigate-sensitivity",
   "one_liner": "RBN's gas price sensitivity metric shows that hedging and midstream or utility income cut the average exposure of 24 US producers from 50% to 29%, with Antero most exposed at 62%.",
-  "summary": "This RBN blog by Nick Cacchione, read aloud on October 28, 2025, introduces a metric for how much a producer's earnings and cash flow move with the natural gas price. It follows an earlier one for oil, made after the EIA forecast an average WTI price of $47.77 for 2026. RBN covers 37 public producers but leaves out the oil-weighted group, where gas matters little, and studies 24 gas-weighted and diversified companies. The metric starts with the share of gas in production, 50% on average. It then subtracts income that does not depend on commodity prices, such as a utility or pipelines, and the share of gas output hedged against benchmark prices. The average falls to 29%. National Fuel Gas drops from 100% to 8.2% because of its utility and hedges, and CNX from 93% to 13.6% because it hedges about 85%. Antero is highest at 62% and hedges only about 5%. The blog then sets sensitivity against debt. Comstock stands out with 51% debt to capital and 49% sensitivity. Antero and Range have low debt, which gives them the confidence to let cash flow move with prices, while CNX and Crescent have more debt and hedge heavily. The text also names the limits: hedging costs money, above all in lost upside, positions change over time, basis hedges are left out and the type of hedge is not considered. It ends with the EIA's higher 2025 production forecast of 107.3 Bcf/d, which it expects to raise questions about 2026 plans.",
-  "why_it_matters": "The metric offers a quick way to compare how a gas price move reaches different producers, and pairing it with debt shows who has the least room for a price fall. It is a snapshot of estimated 2025 hedges, so the ranking needs new hedge data before it is used for a later year.",
+  "summary": "This RBN blog by Nick Cacchione, read aloud on October 28, 2025, introduces a metric for how much a producer's earnings and cash flow move with the natural gas price. It follows an earlier one for oil, made after the EIA forecast an average WTI price of $47.77 for 2026. RBN covers 37 public producers but leaves out the oil-weighted group, where gas matters little, and studies 24 gas-weighted and diversified companies. The metric starts with the share of gas in production, 50% on average. It then subtracts income that does not depend on commodity prices, such as a utility or pipelines, and the share of gas output hedged against benchmark prices. The average falls to 29%. National Fuel Gas drops from 100% to 8.2% because of its utility and hedges, and CNX from 93% to 13.6% because it hedges about 85%. Antero is highest at 62% and hedges only about 5%. The blog then sets sensitivity against debt. Comstock stands out with 51% debt to capital and 49% sensitivity. Antero and Range have low debt, which gives them the confidence to let cash flow move with prices, while CNX and Crescent have more debt and hedge heavily. The text also names the limits: hedging costs money, above all in lost upside, positions change over time, basis hedges are left out and the type of hedge is not considered. It ends with the EIA's lower price forecast for January 2026 and beyond, put down largely to a higher 2025 production forecast of 107.3 Bcf/d, and expects that price cut to raise analyst questions about 2026 plans.",
+  "why_it_matters": "The metric offers a quick way to compare how a gas price move reaches different producers, and pairing it with debt shows which companies carry high exposure and high debt together. It is a snapshot of estimated 2025 hedges, so the ranking needs new hedge data before it is used for a later year.",
   "signal": 3,
   "pillars": [
     "natural-gas",
@@ -164,7 +164,7 @@
       "confidence": "medium"
     },
     {
-      "text": "In October 2025 the EIA cut its January gas price forecast by 50 cents per MMBtu, citing as a major factor a higher 2025 US production forecast of 107.3 Bcf/d.",
+      "text": "By late October 2025 the EIA had recently cut its January gas price forecast by 50 cents per MMBtu, citing as a major factor a higher 2025 US production forecast of 107.3 Bcf/d.",
       "kind": "fact",
       "speaker": "Nick Cacchione",
       "at": "00:08:56",
@@ -297,7 +297,7 @@
     },
     {
       "name": "Sensitivity against debt, in four boxes",
-      "explanation": "Plot price exposure on one axis and debt on the other. High on both means a price fall can hurt a company with little room to absorb it. Low debt with high exposure is a choice, and high debt with low exposure shows hedging at work.",
+      "explanation": "Plot price exposure on one axis and debt on the other, with the averages as dividing lines. Comstock stands out as high on both. Antero and Range combine low debt with high exposure, while CNX and Crescent have more debt and hedge heavily. That the first group has the least room for a price fall is the miner's inference.",
       "speaker": "Nick Cacchione",
       "at": "00:06:41"
     }
