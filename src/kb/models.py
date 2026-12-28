@@ -21,7 +21,8 @@ class Show(BaseModel):
 
     id: str
     name: str
-    hosts: list[str] = Field(default_factory=list)
+    hosts: list[str] = Field(default_factory=list)  # the current line-up
+    past_hosts: list[str] = Field(default_factory=list)  # "Name (last heard 2025-12)"
     publisher: str | None = None
     rss: str | None = None
     apple_id: int | None = None

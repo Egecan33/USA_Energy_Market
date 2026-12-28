@@ -43,7 +43,7 @@ who hosted this episode. An empty list means the show rotates hosts or authors (
 Blogcast, NGI's Hub & Flow). When the episode introduces an interim or guest host, attribute to
 that person, as COB Tuesday did with Arjun Murti and Jeff Tillery. Spell a usual host the way
 the registry does (`Michael Bradley`, `Josh Rhodes`), so one person keeps one name across
-extractions.
+extractions. A `past_hosts:` line names earlier hosts and the last month we heard them on air.
 
 A packet line `coverage:` means the publisher only released a free preview of a paid episode.
 Say so in the summary, keep claims to what the preview contains, and never read a missing

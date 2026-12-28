@@ -1447,6 +1447,18 @@ def test_packet_gives_a_mining_agent_paths_and_metadata(kb_root):
     assert fields["taxonomy"] == str(paths.registry / "taxonomy.yaml")
 
 
+def test_packet_names_past_hosts_only_when_there_are_any(kb_root):
+    assert "past_hosts" not in packet_fields(run("packet", TIMED))
+    registry = get_paths().registry / "podcasts.yaml"
+    text = registry.read_text("utf-8")
+    assert "hosts: [Ann Rivera]" in text
+    line = "hosts: [Ann Rivera]\n    past_hosts: [Bo Chen (last heard 2023-12)]"
+    registry.write_text(text.replace("hosts: [Ann Rivera]", line), "utf-8")
+    fields = packet_fields(run("packet", TIMED))
+    assert fields["hosts"] == "Ann Rivera"
+    assert fields["past_hosts"] == "Bo Chen (last heard 2023-12)"
+
+
 def test_packet_keeps_a_description_on_one_line(kb_root):
     assert packet_fields(run("packet", TIMED))["description"] == (
         "Why capacity prices jumped and who pays."

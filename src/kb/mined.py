@@ -697,6 +697,7 @@ def _episode_packet(episode: Episode, library: Library) -> dict[str, object]:
         "date": episode.date,
         "title": episode.title,
         "hosts": ", ".join(show.hosts) if show else "",
+        **({"past_hosts": ", ".join(show.past_hosts)} if show and show.past_hosts else {}),
         "description": episode.description,
         "paragraphs": len(view.paragraphs),
         "taxonomy": library.paths.registry / "taxonomy.yaml",
