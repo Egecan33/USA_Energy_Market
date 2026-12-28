@@ -130,6 +130,20 @@
       "concepts": ["Hybrid Power Plant", "Market Value of Renewable Generation", "Ancillary Service"]
     },
     {
+      "text": "Averaged nationally over 2020 to 2025, the idealized value of solar plus battery plants exceeded their LCOE by $32/MWh with investment tax credits and by $12/MWh without them. This differs by region: modeled costs exceeded optimized value in ISO-NE and NYISO, and storage retrofits in the non-ISO West often cost more than their potential value.",
+      "kind": "number",
+      "page": 77,
+      "quote": "investment tax credits (net value of $32/MWh) and",
+      "concepts": ["Hybrid Power Plant", "Market Value of Renewable Generation", "Levelized Cost of Energy", "Investment Tax Credit"]
+    },
+    {
+      "text": "For recent projects, levelized wholesale energy and capacity value exceeded PPA prices in CAISO, SPP, MISO, PJM and the non-ISO Southeast, while PPA prices were higher than market value in ERCOT, NYISO and ISO-NE. The report does not project future value: it levelizes market value from the start of operation to 2025 as a proxy for the whole contract.",
+      "kind": "fact",
+      "page": 63,
+      "quote": "projects exceeded PPA prices in CAISO, SPP, MISO, PJM, and",
+      "concepts": ["Power Purchase Agreement", "Market Value of Renewable Generation"]
+    },
+    {
       "text": "Solar capacity seeking interconnection fell 19% to 773 GW at the end of 2025, the second yearly decline in a row, with 126 GW of new entries. Of the solar in queues, 243 GW holds a draft or executed interconnection agreement, though the report notes many projects still withdraw after that.",
       "kind": "number",
       "page": 14,
@@ -166,7 +180,7 @@
     },
     {
       "name": "Idealized value is a ceiling",
-      "explanation": "A battery model with perfect hindsight shows what a hybrid plant could earn at most as a price-taker. The gap to real revenue comes from forecast error, limited use of ancillary service markets and less flexible dispatch, so it should not be read as a revenue forecast."
+      "explanation": "A battery model with perfect hindsight shows the most a hybrid plant could earn as a price-taker from energy, capacity and ancillary services. Day-ahead to real-time arbitrage, renewable energy certificates, tolling agreements and state incentives are not counted. The gap to real revenue comes from forecast error, limited use of ancillary service markets and less flexible dispatch, so it should not be read as a revenue forecast."
     }
   ],
   "limitations": [

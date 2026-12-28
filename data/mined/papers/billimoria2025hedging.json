@@ -3,8 +3,8 @@
   "kind": "paper",
   "fulltext": true,
   "one_liner": "Long-term power hedges may be scarce because coal, gas and diesel prices spike together; in a model of Australia's market, a solvent thermal supplier must charge 2 to 3 times expected value, and a more renewable mix lowers that.",
-  "summary": "The paper asks why long-term hedges are hard to buy in scarcity-priced electricity markets. It borrows from insurance theory, where fat tails, tail dependence and micro-correlations (the 'unholy trinity') can make a risk so expensive to cover that customers rationally go without. The supplied text is the April 2024 Oxford Institute for Energy Studies working paper, not the later journal article.\n\nUsing Australian National Electricity Market data, the authors find signs of fat tails in power, gas, coal and diesel prices, and a rising chance that coal and diesel are extreme when gas is. They do not find the same pattern in plant or renewable availability, though their data contain few freezing events.\n\nA stochastic equilibrium model with one risk-averse supplier and one risk-averse consumer then prices a full-volume retail hedge over 237 monthly scenarios. In the thermal-dominated case, a risk-neutral supplier would sell near expected value but would lose money in about 26% of scenarios. A supplier cautious enough to stay solvent needs roughly two to three times the expected value. Consumer demand for the hedge jumps from nothing to most of load with small changes in risk attitude.\n\nAdding wind, solar and storage lowers the minimum hedge price, by about 14% between the low and mid renewable cases for the most risk-averse supplier shown, and by only about 2% more in the high case. The reason given is tail diversity: renewable output still earns when fuel costs are extreme.\n\nThe authors stress that this is one case study without network limits, climate change effects or long-term fuel contracts, and with renewable capital costs discounted to break even.",
-  "why_it_matters": "It offers a supply-side explanation for missing long-term contracts, next to the usual ones of retailer credit, subsidies and weak customer demand. Once the seller's own solvency is counted, a high hedge price can reflect fuel tail risk. It also shows, for one modeled market, that spot prices can become more volatile with renewables while the portfolio becomes easier to hedge.",
+  "summary": "The paper asks why long-term hedges are hard to buy in scarcity-priced electricity markets. It borrows from insurance theory, where fat tails, tail dependence and micro-correlations (the 'unholy trinity') can make a risk so expensive to cover that customers rationally go without. The supplied text is the April 2024 Oxford Institute for Energy Studies working paper, not the later journal article.\n\nUsing Australian National Electricity Market data, the authors find signs of fat tails in power, gas, coal and diesel prices, and a higher chance at the 95th percentile than at the median that coal and diesel are extreme when gas is. They do not find the same pattern in plant or renewable availability, though their data contain few freezing events.\n\nA stochastic equilibrium model with one risk-averse supplier and one risk-averse consumer then prices a full-volume retail hedge over 237 monthly scenarios. In the thermal-dominated case, a risk-neutral supplier would sell near expected value but would lose money in about 26% of scenarios. A supplier cautious enough to stay solvent needs roughly two to three times the expected value. Consumer demand for the hedge jumps from nothing to most of load with small changes in risk attitude.\n\nAdding wind, solar and storage lowers the minimum hedge price, by about 14% between the low and mid renewable cases for the most risk-averse supplier shown, and by only about 2% more in the high case. The reason given is tail diversity: renewable output still earns when fuel costs are extreme.\n\nThe authors stress that this is one case study without network limits, climate change effects or long-term fuel contracts, and with renewable capital costs discounted to break even.",
+  "why_it_matters": "It offers a supply-side explanation for missing long-term contracts, next to the usual ones of retailer credit, market structure and weak customer demand. Once the seller's own solvency is counted, a high hedge price can reflect fuel tail risk. It also shows, for one modeled market, that spot prices can become more volatile with renewables while the portfolio becomes easier to hedge.",
   "signal": 4,
   "pillars": [
     "trading-risk",
@@ -29,14 +29,14 @@
       "concepts": ["Tail Dependence", "Fat-Tailed Distribution"]
     },
     {
-      "text": "Australian gas, coal and diesel prices show heavy and possibly fat tails: the average excess over a threshold keeps growing above about $10/GJ for gas, $5/GJ for coal and $35/GJ for diesel. The authors infer that unhedged fuel volatility would reasonably have added to extreme power prices.",
+      "text": "Australian gas, coal and diesel prices show heavy and possibly fat tails: the average excess over a threshold keeps growing above about $10/GJ for gas, $5/GJ for coal and $35/GJ for diesel. At still higher prices (about $25 to $30/GJ for gas, $10/GJ for coal and $40 for diesel) it falls again, which the authors discount because the data there are sparse. The authors infer that unhedged fuel volatility would reasonably have added to extreme power prices.",
       "kind": "fact",
       "page": 13,
       "quote": "The graphs demonstrate a sharply increasing trend above thresholds of ~$10/GJ for gas, $5/GJ for coal\nand $35/GJ for diesel. This is indicative of heavy-, and possibly fat-tailed behaviour.",
       "concepts": ["Fat-Tailed Distribution"]
     },
     {
-      "text": "Fuel extremes cluster in Australian daily data. When gas is above its median, coal is above its own median with probability 0.71; at the 95th percentile the figure is 0.81. For diesel given gas it rises from 0.48 to 0.80. The authors say the pattern is not limited to the 2022 supply crisis.",
+      "text": "Fuel extremes cluster in Australian daily data. When gas is above its median, coal is above its own median with probability 0.71; at the 95th percentile the figure is 0.81. For diesel given gas the figures are 0.48 and 0.80. The rise is not steady: at the 75th percentile both are lower than at the median, 0.67 and 0.37. The authors say the pattern is not limited to the 2022 supply crisis.",
       "kind": "number",
       "page": 15,
       "quote": "0.71; at the 75th percentile a similar level of 0.67 is observed, while at the 95th percentile (P95) this\nincreases to 0.81.",
@@ -99,7 +99,7 @@
       "concepts": ["Tail Dependence", "Contract for Differences"]
     },
     {
-      "text": "More renewables do not make modeled spot prices calm. From the thermal to the high renewable case, the standard deviation of monthly prices rises from $63 to $75/MWh and kurtosis from 18 to 100, while the 95th percentile falls from $174 to $114/MWh. The 99th percentile is slightly higher, $346 against $329.",
+      "text": "More renewables do not make modeled spot prices calm. From the thermal to the high renewable case, the standard deviation of monthly prices rises from $63 to $75/MWh, after dipping to $60 and $58 in the low and mid cases, and kurtosis rises from 18 to 100, while the 95th percentile falls from $174 to $114/MWh. The 99th percentile is slightly higher, $346 against $329.",
       "kind": "number",
       "page": 21,
       "quote": "α = 0.95  174  193  151  114  105  111",
@@ -222,6 +222,7 @@
     "Would the thermal case still need a price of two to three times expected value if long-term fixed-price fuel contracts were available?",
     "Do the results hold in regions with correlated gas failures in winter freezes, which this Australian record barely contains?",
     "How much of the improvement comes from storage, and how much from wind and solar?",
-    "Does the 2025 journal version change the model, the parameters or the headline figures?"
+    "Does the 2025 journal version change the model, the parameters or the headline figures?",
+    "What does \"two to three times\" multiply? Two to three times the $66/MWh average spot price is $132 to $198 (calculation made for this extraction), while page 22 gives $150 to $225/MWh."
   ]
 }

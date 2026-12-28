@@ -13,7 +13,7 @@
     "data-analytics"
   ],
   "question": "How does the temporal flexibility of data center load change power system operations, investment, retirements, cost and CO2 emissions in the Mid-Atlantic, Texas and WECC under projected 2030 load?",
-  "method": "Scenario modeling, not measurement. The authors modify GenX, a mixed integer linear capacity expansion model that minimizes annual system cost over a representative year with perfect foresight. Data center load follows EPRI's High Growth case for 2030 and is flat by hour. Shiftable load is treated like storage, limited by a shifting horizon (1 to 24 hours) and a flexible share (1% to 100% of a shiftable part equal to 20% of load). Results are compared with a no-flexibility run and, for emissions, with a run without data center growth. Inputs come through PowerGenome: NREL ATB 2022 costs, EIA Form 860 plants, NREL load profiles, AEO 2022 fuel costs for 2030 and EPA zones and transfer limits. Inflation Reduction Act credits are included, and coal, nuclear and hydro cannot be added. Mid-Atlantic net imports are fixed at 2022 hourly values. The working paper and its supplement were read in full (35 pages). Several tables and all charts have no readable values in the extracted text.",
+  "method": "Scenario modeling, not measurement. The authors modify GenX, a mixed integer linear capacity expansion model that minimizes annual system cost over a representative year with perfect foresight. Data center load follows EPRI's High Growth case for 2030 and is flat by hour. The three regions together host 82% of projected 2030 US data center demand (p.4). Shiftable load is treated like storage, limited by a shifting horizon (1 to 24 hours) and a flexible share (1% to 100% of a shiftable part equal to 20% of load). Results are compared with a no-flexibility run and, for emissions, with a run without data center growth. Inputs come through PowerGenome: NREL ATB 2022 costs, EIA Form 860 plants, NREL load profiles, AEO 2022 fuel costs for 2030 and EPA zones and transfer limits. Inflation Reduction Act credits are included, and coal, nuclear and hydro cannot be added. Mid-Atlantic net imports are fixed at 2022 hourly values. The working paper and its supplement were read in full (35 pages). Several tables and all charts have no readable values in the extracted text.",
   "findings": [
     {
       "text": "In the modeled 2030 systems, data center flexibility lowers total annual system cost in every scenario: by up to 4% in the Mid-Atlantic, 5% in Texas and 2% in WECC, compared with the same data center load without flexibility. The figure covers investment, operation, fuel and startup costs net of tax credits, but no cost for shifting the computing work itself.",
@@ -34,6 +34,16 @@
       "concepts": [
         "Temporal Flexibility",
         "Load Flexibility"
+      ]
+    },
+    {
+      "text": "Where the modeled savings come from differs by region. In the Mid-Atlantic they come from less investment in new gas and the retirement of part of the coal fleet, which avoid fuel and fixed O&M costs, while variable O&M rises because the remaining coal plants run more. In Texas they come from lower fuel and variable O&M spending on thermal plants, which requires more investment in new wind. WECC is similar to Texas, but the added investment is mainly in solar.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "the savings come from a reduction of investments in new natural gas",
+      "concepts": [
+        "Flexible Data Center",
+        "Capacity Expansion Model"
       ]
     },
     {

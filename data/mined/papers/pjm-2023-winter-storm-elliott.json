@@ -74,7 +74,7 @@
       ]
     },
     {
-      "text": "Winter paperwork did not predict performance. Before the storm 99 percent of generation resource owners had verified a cold weather checklist (p.18), yet in the freeze-related analysis 21,355 MW was forced out at or above the unit's reported Cold Weather Operating Limit and 18,544 MW below it. Seventeen units (3,113 MW) failed more than 20°F above their limit, which PJM says may mean the limit was overestimated or unrealistic. Wind chill was a better indicator of risk than actual temperature (p.63).",
+      "text": "Completed checklists and reported temperature limits did not prevent freeze-related failures. Before the storm 99 percent of generation resource owners had verified a cold weather checklist (p.18), yet in the freeze-related analysis 21,355 MW was forced out at or above the unit's reported Cold Weather Operating Limit and 18,544 MW below it. PJM says the majority (13,349 MW) failed within 10°F of the limit. Seventeen units (3,113 MW) failed more than 20°F above it, which PJM says may mean the owner overestimated what the unit could do or gave an unrealistic limit. Wind chill was a better indicator of risk than actual temperature (p.63).",
       "kind": "number",
       "page": 63,
       "quote": "21,355 MW of generation incurred a forced outage at or above their limit",
@@ -166,7 +166,7 @@
       ]
     },
     {
-      "text": "PJM argues that cutting every non-firm export would not have avoided the emergency actions. Its sum compares the MW those actions produced with non-firm exports in the same hours: 3,472 MW against at most 1,683 MW on December 23, leaving a gap of at least 1,789 MW, and 5,279 MW against 591 to 2,359 MW on December 24, a gap of 2,920 to 4,688 MW (p.52). PJM curtailed over 45,000 MWh of exports on December 24, firm ones included, and was briefly a net importer (p.51). It says its non-firm exports likely spared TVA, the Duke utilities and LG&E/KU further load shedding (pp.53-55).",
+      "text": "PJM argues that cutting every non-firm export would not have avoided the emergency actions. Its sum compares the MW those actions produced with non-firm exports in the same hours: 3,472 MW against at most 1,683 MW on December 23, leaving a gap of at least 1,789 MW, and 5,279 MW against 591 to 2,359 MW on December 24, a gap of 2,920 to 4,688 MW (p.52). PJM curtailed over 45,000 MWh of exports on December 24, firm ones included, and was briefly a net importer. It also says it chose to limit export cuts over midnight because of conditions in the south, and that this limited its ability to refill pumped storage (p.51). It says its non-firm exports likely spared TVA, the Duke utilities and LG&E/KU further load shedding (pp.53-55).",
       "kind": "number",
       "page": 52,
       "quote": "even if the operators had cut all non-firm exports, there would have been a deficit of at least 1,789 MW",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "text": "Not all of the fleet struggled. Nuclear and hydro had availability rates of 98 and 95 percent. Wind on average ran above its expected capacity, valued at 13 percent of installed capacity for 2022/2023, and PJM says that is not unexpected on the coldest winter days. Solar, valued at 38 percent, met its value only in a few afternoon hours, away from the demand peaks (pp.64-66).",
+      "text": "Not all of the fleet struggled. Nuclear and hydro had availability rates of 98 and 95 percent. Wind on average ran above its expected capacity, valued at 13 percent of installed capacity for 2022/2023, and PJM says that is not unexpected on the coldest winter days. Solar, valued at 38 percent, met its value only in a few afternoon hours, away from the demand peaks. PJM adds that summer is the reverse: wind is low and solar output high at the hottest peaks (pp.64-66).",
       "kind": "number",
       "page": 65,
       "quote": "wind generation on average performed above its expected capacity",
@@ -251,7 +251,7 @@
       ]
     },
     {
-      "text": "The real-time system energy price hit its $3,700/MWh cap on both days, and congestion took zonal prices to about $4,300 on December 24 (pp.80-81, 85-86). PJM recorded 71 five-minute shortage intervals on December 23 and 134 on December 24 (pp.84-85). Day-ahead prices had shown no shortage, peaking at $224 and $259/MWh, and day-ahead cleared demand for December 23 was about 10,400 MW below metered load at the peak (pp.72-73, 87).",
+      "text": "The real-time system energy price hit its $3,700/MWh cap on both days, and congestion took zonal prices to about $4,300 on December 24 (pp.80-81, 85-86). On December 23, 27 of 35 active transmission constraints reached their penalty factor for at least one interval, and on December 24, 28 of 42 (p.81). PJM recorded 71 five-minute shortage intervals on December 23 and 134 on December 24 (pp.84-85). Day-ahead prices had shown no shortage, peaking at $224 and $259/MWh, and day-ahead cleared demand for December 23 was about 10,400 MW below metered load at the peak (pp.72-73, 87).",
       "kind": "number",
       "page": 80,
       "quote": "Real-Time LMPs across the system rose as high as $3,700/MWh on both days",
@@ -260,7 +260,18 @@
         "Reserve Penalty Factor",
         "Locational Marginal Pricing",
         "Two-Settlement System",
-        "Day-Ahead to Real-Time Spread"
+        "Day-Ahead to Real-Time Spread",
+        "Transmission Constraint Penalty Factor"
+      ]
+    },
+    {
+      "text": "Most of the uplift on the two days was due to generators PJM scheduled to run in real time for reliability. PJM names four contributing factors: high gas prices; gas delivery restrictions and gas-day timing, which made it hold units at fixed output or commit them before the day-ahead market; extra units scheduled for expected outages, which can lower energy prices and so raise uplift; and volatile imports and exports (pp.102-103).",
+      "kind": "mechanism",
+      "page": 102,
+      "quote": "A majority of the uplift cost on Dec. 23 and Dec. 24, as shown Figure 85, was due to generators scheduled by PJM\nrunning in real time to meet reliability needs.",
+      "concepts": [
+        "Uplift",
+        "Gas-Electric Coordination"
       ]
     },
     {
@@ -303,7 +314,7 @@
     "Penalty, shortfall and bonus figures reflect the May 2023 billing statement. PJM says they create no settled expectation and may change (p.105); billing was due to run through November 2023 (p.126).",
     "Outage causes come from owners' tickets, and PJM does not validate them. eDART and GADS totals first differed by 5,000 to 10,000 MW, and nearly 300 new tickets for more than 21,000 MW of reductions were filed after the event (p.67).",
     "The link between cold and equipment failure is stated as likely, not measured. The recent-run comparison and the fuel-security comparison are simple rates from one event, without controls.",
-    "Many charts are images that did not survive extraction. Unread are the hourly outage profiles by cause (Figures 31 to 37), MWh by fuel and cause (Figures 38 and 39), uplift by zone (Figure 85) and the full fuel shares behind Figures 89 and 90. The text gives no dollar total for uplift.",
+    "Many charts are images that did not survive extraction. Unread are the hourly outage profiles by cause and by day-ahead commitment (Figures 31 to 36), MWh by fuel and cause (Figures 37 and 39), availability by fuel (Figure 38), uplift by zone (Figure 85) and the full fuel shares behind Figures 89 and 90. The text gives no dollar total for uplift.",
     "The effect of the public Call for Conservation is not measured. PJM says it appeared to reduce demand but is difficult to measure precisely (p.128).",
     "The report covers only PJM. Statements about neighbors' load shedding are PJM's account, and what they would have shed without its exports is a judgment.",
     "The status of recommendations and stakeholder processes is as of July 2023."
@@ -515,6 +526,7 @@
     "How is the FTR surplus defined? Page 83 gives $130.3 million of day-ahead congestion, $99.0 million of target credits and a $33.9 million surplus, and the first two differ by about $31.3 million.",
     "What share of the equipment failures did the cold cause? The report says it had begun work with the Independent Market Monitor to understand why units failed (p.61).",
     "Would earlier recall of maintenance outages and commitment of long-lead units have eased December 24? The report explains why PJM did not do so for December 23 but does not test the alternative.",
-    "How would shortfalls and charges change if exports were taken out of the balancing ratio? The question goes to stakeholders without an estimate (pp.12, 108)."
+    "How would shortfalls and charges change if exports were taken out of the balancing ratio? The question goes to stakeholders without an estimate (pp.12, 108).",
+    "How many MW failed near their temperature limit? Page 63 calls 13,349 MW within 10°F the majority, but the two totals on the same page, 21,355 MW at or above the limit and 18,544 MW below it, add up to 39,899 MW (sum made for this extraction)."
   ]
 }

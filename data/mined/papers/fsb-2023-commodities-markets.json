@@ -3,7 +3,7 @@
   "kind": "report",
   "fulltext": true,
   "one_liner": "The 2022 commodity shock caused a spike in margin calls that markets largely absorbed, but the FSB says firms cut funding risk by taking on more credit and market risk in a concentrated, leveraged and partly opaque system.",
-  "summary": "The Financial Stability Board (FSB) looks at how stress in crude oil, natural gas and wheat markets could spread to the financial system after Russia's invasion of Ukraine in February 2022. It uses trade repository data, mostly for European gas, plus margin, bank exposure and survey data and market intelligence. Electricity markets are not covered.\n\nThe shock worked through liquidity first. Higher prices and volatility raised margin requirements, some clearing members asked clients for more than the clearing houses did, and trading liquidity thinned. Commodity firms drew on bank credit lines and other borrowing. The system as a whole was largely able to absorb this, with limited effect on the rest of finance. The exception was the London Metal Exchange nickel market, where trading was suspended and trades were cancelled.\n\nFirms then adapted. Some activity in Europe moved from centrally cleared exchange trading to largely uncleared bilateral trades, which need less margin but carry more counterparty credit risk. There are also signs that some firms hedged less, or with poorer matches, which raises market risk. The evidence on the size of the shift is mixed.\n\nThe report's main takeaway is concentration: a few traders, lending banks, clearing members, clearing houses and principal trading firms carry much of the activity. Together with leverage, uneven margin practice and opaque bilateral markets, this could spread losses. Bank exposure to commodity traders looks manageable in aggregate but is much higher at some banks.\n\nThe FSB calls for continued monitoring, better preparation by commodity firms for sudden margin calls, and work on data gaps that make these channels hard to measure.",
+  "summary": "The Financial Stability Board (FSB) looks at how stress in crude oil, natural gas and wheat markets could spread to the financial system after Russia's invasion of Ukraine in February 2022. It uses trade repository data, mostly for European gas, plus margin, bank exposure and survey data and market intelligence. Electricity markets are not covered.\n\nThe shock worked through liquidity first. Higher prices and volatility raised margin requirements, some clearing members asked clients for more than the clearing houses did, and trading liquidity thinned. Commodity firms drew on bank credit lines and other borrowing. The system as a whole was largely able to absorb this, with limited effect on the rest of finance. The exception was the London Metal Exchange nickel market, where trading was suspended and trades were cancelled.\n\nFirms then adapted. Some activity in Europe moved from centrally cleared exchange trading to largely uncleared bilateral trades, which can need less margin but tend to carry more counterparty credit risk. There are also signs that some firms hedged less, or with poorer matches, which raises market risk. The evidence on the size of the shift is mixed.\n\nThe report's main takeaway is concentration: a few traders, lending banks, clearing members, clearing houses and principal trading firms carry much of the activity. Together with leverage, uneven margin practice and opaque bilateral markets, this could spread losses. Bank exposure to commodity traders looks manageable in aggregate but is much higher at some banks.\n\nThe FSB calls for continued monitoring of commodity markets and of how well commodity firms are prepared for sudden margin increases, and for work on data gaps that make these channels hard to measure.",
   "why_it_matters": "It documents, with figures, how a price shock becomes a cash shock for hedgers, and why avoiding margin does not remove the risk but moves it to counterparties or to an open price position. Electricity generators and gas suppliers appear in the report as gas consumers, although power markets themselves are out of scope.",
   "signal": 4,
   "pillars": [
@@ -77,7 +77,7 @@
       "concepts": ["Liquidity Risk"]
     },
     {
-      "text": "Bank lending to 27 large commodity traders equals 2 to 6% of common equity tier 1 capital for the euro area, UK and US banking sectors (Q2 2022). The five largest euro area lenders to these traders average 15%, with similar levels at Swiss banks.",
+      "text": "Bank credit exposure (term loans, trade credit and committed credit lines) to 27 large commodity traders equals 2 to 6% of common equity tier 1 capital for the euro area, UK and US banking sectors (Q2 2022). The five largest euro area lenders to these traders average 15%, with similar levels at Swiss banks.",
       "kind": "number",
       "page": 23,
       "quote": "banking sectors in the Euro area, UK and US are relatively limited at 2-6% of common equity\ntier 1 (CET1) capital (Graph 10, panel 1). 21 Nevertheless, some individual banks can have much\nhigher exposures, with the five banks lending the most to commodities traders having an average\nexposure of 15% of CET1 in the Euro area",
@@ -172,18 +172,18 @@
     },
     {
       "name": "Follow the cash chain",
-      "explanation": "Margin runs from clearing house to clearing member to client, and often back to a bank credit line. Stress shows at the link that must pay first on short notice, so timing and any extra multiplier matter as much as the final gain or loss on the position."
+      "explanation": "Margin runs from clearing house to clearing member to client, and often back to a bank credit line. Stress shows at the link that must pay first on short notice. It follows that timing and any extra multiplier can matter as well as the final gain or loss on the position (miner's inference)."
     },
     {
       "name": "Fine on average, concentrated underneath",
-      "explanation": "Sector totals can look manageable while a few banks, traders or clearing members hold most of the exposure. The report checks each average against the top five or a concentration index."
+      "explanation": "Sector totals can look manageable while a few banks, traders or clearing members hold most of the exposure. The report sets several of its totals against the largest five firms or a concentration index."
     }
   ],
   "limitations": [
     "Electricity markets are explicitly excluded because they tend to be more domestic. Any use for power trading is an extension by the reader.",
     "The mapping covers mainly European oil and gas derivatives. Physically settled energy trades on organized trading facilities are missing from the trade repository data, though the report says they are a significant part of energy firms' non-cleared hedging.",
     "Gross notional figures overstate risk because they ignore netting and can count intermediated trades more than once. The report says this about its own bank exposure range of 220 to 310% of core capital.",
-    "Several key points rest on market intelligence without published numbers, including client margin multipliers, use of credit lines and reduced hedging. How clients funded margin calls is largely unknown.",
+    "Several key points rest on market intelligence with little published data, including client margin multipliers, use of credit lines and reduced hedging. How clients funded margin calls is largely unknown.",
     "Margin data use different regulator methods, are not comprehensive and cannot be used to compare the size of initial margin between regions.",
     "The report leaves out the macroeconomic effects of higher commodity prices and any indirect financial stability effect from them.",
     "It dates from February 2023 and describes 2022 conditions. It does not test how later margin or market structure changes would perform."
@@ -224,7 +224,7 @@
     {
       "name": "Over-the-Counter Derivative",
       "definition": "A derivative agreed bilaterally rather than on an exchange, with flexible terms and margin that may be lower or not required when the trade is not cleared.",
-      "aliases": ["OTC derivative", "bilateral derivative", "uncleared derivative"]
+      "aliases": ["OTC derivative", "bilateral derivative"]
     },
     {
       "name": "Exchange for Physical",

@@ -4,7 +4,7 @@
   "fulltext": true,
   "one_liner": "EIA's 11 cases project U.S. electricity use growing 0.9% to 1.6% a year through 2050 with data centers a major factor, while gas resource, technology cost and EPA rule assumptions shape the generation mix.",
   "summary": "The Annual Energy Outlook 2026 runs a baseline and ten side cases through EIA's National Energy Modeling System to 2050. EIA says the results are not predictions. It renamed the Reference case the Counterfactual Baseline because readers kept taking it for the most likely case. Most cases, including the baseline, hold laws and rules as of December 2025, so the 2024 power plant carbon rule and the vehicle tailpipe standards stay in force there.\n\nTotal energy use stays flat or falls slightly in most cases, but electricity does not. After 15 nearly flat years, demand rose 2.1% a year over the last five, and EIA projects 0.9% to 1.6% a year through 2050. Electric vehicles and data center servers supply 50% to 80% of that growth. Generation rises 25% to 50% and capacity 50% to 90%.\n\nGas, wind and solar reach around 80% of generation in most cases, from about 60% in 2025. Wind additions are very sensitive to gas prices, solar less so. Coal falls below 1% of generation with the 2024 rules and to about 5% without them. Nuclear stays flat in most cases, and EIA explains that its model is not built to judge technologies still in development.\n\nDry gas production rises from 107 Bcf/d in 2025 to 133 to 151 Bcf/d in most cases, with LNG exports the fastest-growing source of demand. Henry Hub prices increase through the early 2030s, remaining between $5 and $6 per MMBtu in most cases. Crude output drifts down to 12.4 to 12.7 million b/d in most cases. Removing the vehicle rules cuts the electric share of light-duty vehicles in 2050 from about 40% to 46% down to about 18%, and lifts oil use, Brent prices and LNG exports.",
-  "why_it_matters": "This is the federal set of long-term cases, prepared for federal, state and local governments, industry and other planners. Its value lies in the differences between cases: how much of the 2050 picture turns on gas geology, on EPA rules for power plants and vehicles, and on the assumed growth of AI servers. Quoting the baseline as EIA's forecast misreads it, by EIA's own account.",
+  "why_it_matters": "This is the federal set of long-term cases, used by federal, state and local governments, industry and other planners. Its value lies in the differences between cases: how much of the 2050 picture turns on gas geology, on federal rules for power plants and vehicles, and on the assumed growth of AI servers. Quoting the baseline as EIA's forecast misreads it, by EIA's own account.",
   "signal": 4,
   "pillars": [
     "demand-load-growth",
@@ -188,7 +188,7 @@
       ]
     },
     {
-      "text": "Without the EPA tailpipe standards for model years 2027 to 2032, electric vehicles are about 18% of U.S. light-duty vehicles on the road in 2050, against about 40% to 46% in cases that keep them. All cases already include the early end of the clean vehicle tax credits.",
+      "text": "Without the EPA tailpipe standards for model years 2027 to 2032, electric vehicles are about 18% of U.S. light-duty vehicles on the road in 2050, against about 40% to 46% in cases that keep them. All cases already include the early end of the clean vehicle tax credits. The cases without them also drop the NHTSA fuel economy standards for model year 2027 and later (p.8), so the gap is not the effect of the EPA standards alone.",
       "kind": "forecast",
       "page": 14,
       "quote": "Electric vehicle share of the light-duty vehicle stock decreases from about 40%–46% in 2050 in\nour cases that incorporate those policies to about 18% in cases that eliminate them.",
@@ -234,7 +234,7 @@
     },
     {
       "name": "Sales turn fast, the stock turns slowly",
-      "explanation": "Light-duty battery electric vehicles reach 50% of sales by 2032 in most cases, but need another 28 years to reach 46% of vehicles on the road, because vehicles last 18 to 28 years on average. A change in what people buy takes decades to appear in fuel and power demand."
+      "explanation": "Light-duty battery electric vehicles reach 50% of sales by 2032 in most cases, but EIA says they need another 28 years to reach 46% of vehicles on the road, because vehicles last 18 to 28 years on average. The 28 years looks doubtful: it would end in 2060, after the model horizon, and the same page gives 46% as the top of the 2050 range (p.14). A change in what people buy takes decades to appear in fuel and power demand."
     },
     {
       "name": "Peak drives grid cost, sales carry it",
@@ -374,6 +374,7 @@
     "How much of the higher gas use in AEO2026 comes from the new hour grouping rather than from demand growth?",
     "What would the cases show if high data center demand and low gas supply happened together?",
     "How will EIA represent the 400 GW nuclear goal and advanced reactors once projects report construction plans?",
-    "Is recent demand growth of 2.1% a year the start of a faster path or a spike that fades to the projected 0.9% to 1.6%?"
+    "Is recent demand growth of 2.1% a year the start of a faster path or a spike that fades to the projected 0.9% to 1.6%?",
+    "How long do electric vehicles take to go from half of sales to 46% of the vehicle stock? Page 14 says an additional 28 years after 2032, but also gives 40% to 46% of the stock in 2050, which is 18 years after 2032."
   ]
 }

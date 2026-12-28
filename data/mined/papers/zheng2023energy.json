@@ -154,6 +154,17 @@
       ]
     },
     {
+      "text": "When the battery's real limits depend on SoC, more segments again gave lower system cost, average price and price volatility in the ISO New England test, and the improvement over one segment was larger than with constant parameters. One-segment bidding still earned storage more at low capacity. Modeling segments also improved system cost savings in multi-period dispatch (p. 9).",
+      "kind": "mechanism",
+      "page": 8,
+      "quote": "costs, average price, and price volatility. Yet, the improvement",
+      "concepts": [
+        "SoC Segment Bidding",
+        "State of Charge",
+        "Price Formation"
+      ]
+    },
+    {
       "text": "Adding segments has negligible effect on solution time when battery parameters do not depend on SoC, because the problem stays a linear program. With SoC-dependent parameters the problem is non-convex, needs binary variables and takes significantly longer to solve.",
       "kind": "fact",
       "page": 9,

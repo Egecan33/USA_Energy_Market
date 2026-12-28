@@ -220,7 +220,7 @@
     },
     {
       "name": "Turn scarcity into steps",
-      "explanation": "The model cannot see a turbine queue or a crowded battery market directly, so it uses blocks. Capital cost rises after set volumes, and battery capacity credit drops after set volumes. When a result stops right at one of these volumes, check whether it has hit a block edge (our advice, based on Tables 4-13 and 4-31)."
+      "explanation": "Capital cost rises after set volumes, and battery capacity credit drops after set volumes. The document does not say why; our inference is that the blocks stand in for limits such as equipment supply or a crowded battery market. When a result stops right at one of these volumes, check whether it has hit a block edge (our advice, based on Tables 4-13 and 4-31)."
     },
     {
       "name": "A legal date and a modeled date are different things",

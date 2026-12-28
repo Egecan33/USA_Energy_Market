@@ -3,7 +3,7 @@
   "kind": "report",
   "fulltext": true,
   "one_liner": "The Reshoring Initiative counts about 247,000 US factory jobs announced in 2025, down 5 percent, 61 percent of them in the South, and projects 309,000 for 2026 from half a year of data.",
-  "summary": "The Reshoring Initiative, a nonprofit that promotes US manufacturing and sells access to its case database, counts jobs announced by US companies bringing production home and by foreign companies investing in US plants. It records 247,063 jobs in 2025, 62 percent from reshoring. The cover says that is down 5 percent, while the text calls it essentially level with 2024. Based on the first half of 2026 it projects about 309,000 jobs for the year.\n\nThe mix changed. Transportation equipment rose from 9 to 20 percent of jobs and took first place. Computers and electronics, which includes chips, fell from 35 to 18 percent, and electrical equipment, which includes electric vehicle batteries, from 31 to 15 percent. The South took 61 percent of 2025 jobs, led by Texas. Early 2026 data move the West into second place, driven by very large announcements from three companies.\n\nCompanies most often cited local supply chains, customers and skilled workers. Tariff citations jumped from 11 to 146 in 2025, then fell in early 2026 after the Supreme Court ruled against the emergency-powers tariffs. The authors warn that public statements may reflect politics as well as economics.\n\nThey argue that tariffs alone are a crude tool and see an overvalued dollar as the main cause of the US cost gap. They want a lower dollar, workforce training, automation and stable policy.\n\nThe figures are announcements, adjusted upward for estimated underreporting. The authors estimate that 1.8 million of 2.8 million jobs announced since 2010 have been filled. The report gives no electricity demand, investment value or project timing.",
+  "summary": "The Reshoring Initiative, a nonprofit that promotes US manufacturing and sells access to its case database, counts jobs announced by US companies bringing production home and by foreign companies investing in US plants. It records 247,063 jobs in 2025, 62 percent from reshoring. The cover says that is down 5 percent, while the text calls it essentially level with 2024. Based on the first half of 2026 it projects about 309,000 jobs for the year.\n\nThe mix changed. Transportation equipment rose from 9 to 20 percent of jobs and took first place. Computers and electronics, which includes chips, fell from 35 to 18 percent, and electrical equipment, which includes electric vehicle batteries, from 31 to 15 percent. The South took 61 percent of 2025 jobs, led by Texas. Early 2026 data move the West into second place, driven by very large announcements from three companies.\n\nCompanies most often cited local supply chains, customers and skilled workers. Tariff citations jumped from 11 to 146 in 2025, then fell in early 2026 after the Supreme Court ruled against the emergency-powers tariffs. The authors warn that public statements may reflect politics as well as economics.\n\nThey argue that tariffs alone are a crude tool and see an overvalued dollar as the main cause of the US cost gap. They want a lower dollar, workforce training, automation and stable policy.\n\nThe figures are announcements, adjusted upward for estimated underreporting. The authors estimate that 1.8 million of 2.8 million jobs announced since 2010 have been filled. The report gives no electricity demand, no investment value by project and no project timing.",
   "why_it_matters": "For power demand this is an early and indirect signal: it shows which regions and industries are announcing factories, before any load appears. The report itself counts jobs, not megawatts, and does not discuss grid load. Its totals are announcements collected by an advocate for reshoring, so they suggest where to look and not how much load to expect.",
   "signal": 3,
   "pillars": [
@@ -69,6 +69,15 @@
       ]
     },
     {
+      "text": "Chemicals, the group that includes pharmaceuticals, rose from 9 percent of announced jobs in 2024 to 15 percent in 2025 (37,265 jobs), with 12 percent in the 2026 projection. The report calls pharmaceuticals a major growth industry, but says some of this investment is probably an effort to minimize tariffs and ease pressure to lower US drug prices, and that many large plans remain conditional on policy.",
+      "kind": "number",
+      "page": 9,
+      "quote": "3      Chemicals (incl. pharmaceuticals)                        37,265    269       9%         15%     12%",
+      "concepts": [
+        "Reshoring"
+      ]
+    },
+    {
       "text": "Data centers are not counted as manufacturing, but the report calls the equipment that goes into them an important driver of factory investment in chips, electrical equipment, power systems, cooling and networking hardware. It gives no job figure for this effect.",
       "kind": "mechanism",
       "page": 11,
@@ -110,6 +119,15 @@
       "kind": "number",
       "page": 20,
       "quote": "This shift likely reflects continued\ngeopolitical uncertainty, high energy costs in parts of Europe, tariffs, and the growing\nattractiveness of locating production closer to the U.S. consumer market.",
+      "concepts": [
+        "Reshoring"
+      ]
+    },
+    {
+      "text": "The report counts more than 240,000 announced jobs a year for five years, but the investment data it reprints declined. Manufacturing inward foreign direct investment in the US fell from $142.6 billion in 2022 to $115.1 billion in 2023 and $109.6 billion in 2024 (current dollars, OECD data). The report cautions that these figures include acquisitions, reinvested earnings and intercompany transactions, so they do not directly measure new factories.",
+      "kind": "number",
+      "page": 18,
+      "quote": "United States                                           142.6        115.1            109.6",
       "concepts": [
         "Reshoring"
       ]
