@@ -3,7 +3,7 @@ id: muzayedesiz-yeterlilik
 track: kapasite
 title: "Adequacy without auctions: ERCOT, California and SPP"
 minutes: 25
-status: taslak
+status: dogrulandi
 as_of: 2026-12-28
 updated: 2026-12-28
 labs: []
@@ -48,6 +48,21 @@ sources:
   - title: "Analysis Group, Education on CAISO Resource Adequacy Construct (2025-10-29)"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/sacmstf/2025/20251029/20251029-item-02---analysis-group-education-on-caiso-resource-adequacy-construct---presentation.pdf"
     section: "Slayt 1-5: Slice of Day, en kötü gün tanımı, LSE payı, depolama şarjı. İkincil kaynak, CPUC rehberine dayanır"
+  - title: "CPUC, 2027 Resource Adequacy and Slice of Day Guide (2026-09-18)"
+    url: "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/2027-resource-adequacy-filing-guide-final.pdf"
+    section: "4, s. 13; 5.1, s. 13; 5.3-5.4, s. 14-15; 6.2, s. 19-20"
+  - title: "CPUC, 2026 Resource Adequacy and Slice of Day Guide (2025-09-23)"
+    url: "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/2026-ra-slice-of-day-filing-guide.pdf"
+    section: "5.1, s. 15; 5.3-5.4, s. 16-17; 6.2, s. 20"
+  - title: "CPUC, Showing Template User's Guide, revision 39 (2026-09-18)"
+    url: "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/sod-template-users-guide-version-39.pdf"
+    section: "s. 16-18; s. 28-29; Storage Excess Capacity, s. 31-33; Custom Profile ve Storage Daily Energy, s. 33-34; s. 43"
+  - title: "CPUC, D.25-06-048 (2025-06-26)"
+    url: "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M571/K237/571237404.PDF"
+    section: "OP 6, s. 123; s. 37-39"
+  - title: "CPUC, D.26-07-008 (2026-07-02)"
+    url: "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K575/610575803.PDF"
+    section: "s. 28; Conclusion of Law 20, s. 195; OP 6, s. 197; OP 24, s. 204"
   - title: "California Energy Commission, taslak personel raporu CEC-200-2026-011-SD (2026-06-30)"
     url: "https://autl.assembly.ca.gov/system/files/2026-07/tn271113_20260630t142353_cerro-2026-draft-staff-report-1.pdf"
     section: "PDF s. 33-34, 45: Slice of Day, PRM %17 ve %18, effective PRM, ortalama RA fiyatları"
@@ -138,10 +153,10 @@ quiz:
     choices: ["2.4 million dollars", "3.2 million dollars", "3.6 million dollars", "4.2 million dollars"]
     answer: 1
     why: "Each hour's credit is min(A, B). 20 hours × min(350, 300) = 6,000. 10 hours × min(200, 300) = 2,000. Total 8,000 credits × 400 dollars = 3.2 million dollars. 3.6 million dollars either credits the availability above the forward sale or counts the short hours in full. Conditions 4 and 5 of the statute rule out both."
-  - q: "An LSE's evening gap is 500, 500 and 440 MW over three hours. Its battery offers 100 MW of power and 180 MWh of deliverable energy. Ignoring the charging constraint, what is the smallest flat purchase needed, in MW?"
-    choices: ["380", "400", "420", "440"]
-    answer: 2
-    why: "Call the flat purchase x. The battery covers the area above x. (500 − x) + (500 − x) + (440 − x) = 180 gives x = 420. The hourly cuts are 80, 80 and 20 MW, under the 100 MW limit. In this test the battery is worth 80 MW, not 100. 400 is peak-test thinking and would need 240 MWh. Over three hours, energy binds, not power."
+  - q: "A California LSE's evening gap is 500, 500 and 440 MW over three hours. Its battery has 100 MW of power and 180 MWh of energy, and there is plenty of excess capacity to charge it. Counted as the CPUC's template counts it, what is the smallest flat purchase needed, in MW?"
+    choices: ["400", "420", "440", "455"]
+    answer: 3
+    why: "The template caps the battery at its NQC in every hour. NQC = min(180 / 4, 100) = 45 MW, so the purchase is 500 − 45 = 455 MW. In the third hour the gap of 440 is already covered, and the battery shows only 90 of its 180 MWh. 400 uses the full 100 MW and would need 240 MWh. 420 spreads the 180 MWh over the three hours, which is what the energy alone would allow: (500 − x) + (500 − x) + (440 − x) = 180. The template does not accept its 80 MW an hour."
   - q: "An SPP LRE in summer 2026. Peak 1,000 MW, firm purchases 50, firm sales 0, DR 20. The base PRM is 16% and the ACAP PRM is 7.06%. Accredited capacity is 980 MW. How many MW is it Deficient?"
     choices: ["0", "15.7", "37.1", "98.8"]
     answer: 1
@@ -209,9 +224,9 @@ CAISO runs no central auction. LSEs buy capacity through bilateral contracts and
 
 The PRM (Planning Reserve Margin) is the safety margin added on top of the forecast. In October, each LSE shows 90% of its system RA for May to September of the following year. It also shows 100% of its local RA and 90% of its flexible RA for every month of that year. Monthly showings at 100% of system and flexible RA follow. Deliverability is a prerequisite, and "energy-only" resources do not count toward RA. AB 2369 proposed to give energy-only resources a role in planning and procurement. The governor vetoed it on 2026-09-27 and called it premature, because CAISO was still studying those resources.
 
-Slice of Day (SOD) began with the 2025 compliance year. Other markets test one number for a season or a year. SOD tests every hour of one day in each month. The California Assembly's analysis calls it the most stressed day. The Analysis Group deck describes it as the day that contains the highest coincident peak hour. This shows whether the portfolio holds up when solar fades in the evening.
+Slice of Day (SOD) began with the 2025 compliance year. Other markets test one number for a season or a year. SOD tests every hour of one day in each month. The CPUC's guide defines it as the day with the month's highest coincident peak load forecast ([2027 guide](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/2027-resource-adequacy-filing-guide-final.pdf), 5.1, p. 13). The load is net of behind-the-meter resources. Wind and solar on the grid count as supply. This shows whether the portfolio holds up when solar fades in the evening.
 
-A battery also cannot just discharge. The Assembly's analysis says SOD has storage charging requirements but does not spell them out. The Analysis Group deck does, citing the CPUC's filing guide: the LSE has to show enough non-storage capacity to charge its storage, losses included. Example 4 shows how many MW this difference is worth.
+A battery also cannot just discharge. The LSE has to show enough non-storage capacity above its requirement to charge the battery, losses included (5.4, p. 15). The CPUC's filing template also caps what the battery may show in any hour at its NQC (Net Qualifying Capacity), which is its energy divided by four ([User's Guide](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/sod-template-users-guide-version-39.pdf), p. 33). Example 4 shows how many MW this costs a two-hour battery.
 
 ### SPP: a seasonal balance sheet
 
@@ -248,10 +263,10 @@ The reported margins are for SPP's eastern balancing area, in accredited terms. 
 | 2025-12-05 | Emergency Pricing Program in its current form, NPRR 1216 Phase 1 | In force |
 | 2025-12-10 | NPRR 1310 tabled | Pending on 2026-12-28 |
 | 2025-12-05 | SPP workbook manual v11 | In force |
-| 2026 and 2027 | CPUC PRM 18%, previously 17% | In force, per the CEC and CAISO. The CPUC decision was not read |
+| 2026 and 2027 | CPUC PRM 18%, previously 17% | In force. [D.25-06-048](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M571/K237/571237404.PDF), OP 6, p. 123 |
 | 2026-04-01 | SPP Attachment AA §5 and §14: requirement and payment in accredited capacity | In force |
 | 2026-04-26 | SPP CONE \$139.85/kW-yr, Attachment AA §13 | In force |
-| 2026-06-01 | CPUC proposed decision in R.25-10-003: Local for 2027-2029, Flexible for 2027. It again rejects trading of hourly obligations | Proposed decision. The final decision was not read |
+| 2026-06-01 | CPUC proposed decision in R.25-10-003: Local for 2027-2029, Flexible for 2027. It again rejects trading of hourly obligations | Decided as [D.26-07-008](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K575/610575803.PDF) on 2026-07-02, which also rejects the trading (Conclusion of Law 20, p. 195). Its Local and Flexible amounts were not checked for this lesson |
 | 2026-07-09 | PUCT approved NPRR 1309, which creates DRRS | Approved. Applies once ERCOT's systems are ready |
 | 2026-07-10 | NPRR 1315, extra capacity purchases by ERCOT | In force |
 | 2026-08 to 12 | ERCOT reliability standard assessment: results in August and decisions from October to December | Schedule in the monitor's June 2026 report, subject to change. No result was found |
@@ -260,9 +275,9 @@ The reported margins are for SPP's eastern balancing area, in accredited terms. 
 ## Calculation
 
 ::: dikkat
-**An evidence limit that holds for the whole lesson.** Section 1 rests on rule text and ERCOT's protocols, section 3 on statute text and section 5 on SPP's tariff. The CPUC's site did not open on 2026-12-28, so no CPUC decision was read. Section 4 rests on a California Energy Commission staff report, committee analyses of the California legislature and a CAISO filing. Each section states its own status.
+**An evidence limit that holds for the whole lesson.** Section 1 rests on rule text and ERCOT's protocols, section 3 on statute text and section 5 on SPP's tariff. Section 4 rests on the CPUC's filing guides for 2026 and 2027, the guide to its filing template and two CPUC decisions, all read on 2026-12-28. Each section states its own status.
 
-This lesson stays a draft because of one point: how storage counts under SOD. The CPUC's filing guide sets those rules, including the one that an LSE must charge its storage from its own other capacity, losses included. We could not read the guide, and we found no state agency or CAISO text that states them. The storage terms in section 4's formulas and the battery steps of Example 4 depend on them.
+On one point the CPUC's documents disagree: the MW a battery may show in one hour. D.26-07-008 (p. 28) says Pmax, the battery's full power. The template accepts no more than the NQC. This lesson counts as the template does, because that is the file an LSE submits, and Example 4 gives both results.
 :::
 
 ### 1. Peaker Net Margin and the offer cap
@@ -360,23 +375,28 @@ The statute's other conditions set the edges of the calculation. The cost of int
 
 ### 4. Slice of Day
 
-Status: in force. Without its storage terms, the first line is the rule as the state's documents describe it: each LSE covers its own hourly load plus the PRM, in all 24 hours of the most stressed day of each month. The storage terms $D_h$ and $C_h$ and the whole second line are our own battery arithmetic. They apply the charging rule, for which we have only the consultant's deck. The CPUC's filing guide may set the details differently, so do not file from this formula. Penalty amounts were not read.
+Status: in force. The CPUC runs two separate tests on the most stressed day of each month. In the first, the LSE covers its load plus the PRM in all 24 hours. In the second, its excess capacity over the whole day, added up, covers the energy that charges its storage. The second test does not ask in which hours the excess falls ([User's Guide](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/sod-template-users-guide-version-39.pdf), pp. 31-32). Penalty amounts were not read.
 
 ::: formul
-$$\forall h,\ m: \quad \sum_{r} \mathrm{NQC}_{r,h,m} + D_h - C_h \ge L_{h,m} \times (1 + \mathrm{PRM})$$
+$$\forall h,\ m: \quad \sum_{r} \mathrm{NQC}_{r,h,m} + D_{h,m} \ge R_{h,m}, \qquad R_{h,m} = L_{h,m}\,(1 + \mathrm{PRM})$$
 
-$$E_h = E_{h-1} + \sqrt{\eta}\, C_h - \frac{D_h}{\sqrt{\eta}}, \qquad 0 \le E_h \le \bar{E}, \qquad 0 \le C_h, D_h \le \bar{P}$$
+$$\sum_{h=1}^{24} \max\left(0,\ \sum_{r} \mathrm{NQC}_{r,h,m} - R_{h,m}\right) \ge \frac{1}{\eta} \sum_{h=1}^{24} D_{h,m}$$
+
+$$0 \le D_{h,m} \le \mathrm{NQC}_S = \min\left(\frac{\bar{E}}{4},\ \bar{P}\right), \qquad \sum_{h=1}^{24} D_{h,m} \le \bar{E}$$
 :::
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $\mathrm{NQC}_{r,h,m}$ | Counted capacity of resource $r$ in hour $h$ of month $m$ | MW | CEC report, PDF pp. 33-34 |
-| $D_h, C_h$ | Storage discharge and charging. Charging comes from the LSE's own surplus | MW | Analysis Group, slide 5. No state or CAISO text |
-| $L_{h,m}$ | The LSE's hourly forecast on the month's worst-day profile | MW | Assembly analyses |
-| PRM | 18% for 2026 and 2027 | ratio | CEC report, PDF p. 34 |
-| $E_h$ | State of charge at the end of the hour | MWh | Our arithmetic |
-| $\eta$ | Round-trip efficiency | ratio | Illustrative value |
-| $\bar{E}, \bar{P}$ | Battery energy and power limits | MWh, MW | Illustrative value |
+| $\mathrm{NQC}_{r,h,m}$ | Counted capacity of non-storage resource $r$ in hour $h$ of month $m$ | MW | 2027 guide, 5.4, p. 15 |
+| $D_{h,m}$ | Storage discharge the LSE shows in hour $h$. It chooses the hours | MW | User's Guide, pp. 17, 33 |
+| $R_{h,m}$ | Hourly requirement. The year-ahead showing asks for 90% of it, the monthly one for all | MW | User's Guide, pp. 28-29 |
+| $L_{h,m}$ | The LSE's hourly forecast on the month's worst day | MW | 2027 guide, 5.1, p. 13 |
+| PRM | 18% for 2026 and 2027 | ratio | D.25-06-048, OP 6, p. 123 |
+| $\eta$ | Round-trip efficiency. All losses sit on the charging side | ratio | User's Guide, pp. 31-32 |
+| $\mathrm{NQC}_S$ | Counted capacity of the battery | MW | 2026 guide, 6.2, p. 20 |
+| $\bar{E}, \bar{P}$ | Battery energy per cycle, and its maximum power | MWh, MW | Illustrative values |
+
+The formulas are for one battery with one cycle a day. The template also checks that the state of charge never falls below zero over two identical days (p. 43). For 2027 the NQC uses the maximum minus the minimum continuous energy limit, divided by four ([D.26-07-008](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K575/610575803.PDF), OP 6, p. 197). Storage of eight hours or more needs less charging energy from 2027, and a charging shortfall is penalized (OP 24, p. 204).
 
 The PRM was 17% for 2025 and is 18% for 2026 and 2027. The CEC splits the 18% into 6% operating reserves, 5% outages and 7% demand variability. On top of it, the CPUC told the investor-owned utilities to buy another 1,260 to 2,300 MW for June to October, called an "effective PRM". CAISO's comments of 2025-06-11 give the same 18% and the same range for 2026, and argue that they fall short. The study they cite, by the CPUC's Energy Division, needs at least 21% in summer and 20% off-peak for a loss of load expectation of 0.1. That is CAISO's position in the proceeding, not a rule.
 
@@ -426,8 +446,8 @@ The LRE pays the larger of the two seasonal amounts, not the sum. The factor loo
 | Test | None. The outcome is measured in the event | Monthly, every hour of the worst day | Seasonal, a single number |
 | Signal | Energy and reserve prices. The VOLL caps them, \$5,000 today | Bilateral contract prices. Yearly averages are published, no clearing price | Deficiency payment: MW short × CONE × 125%, 150% or 200% |
 | Unit | \$/MWh | \$/kW-month contracts | \$/kW-yr CONE, 139.85 in the tariff |
-| Storage | Earns through price; RTC models the state of charge | Charging is inside the test | Accredited by ELCC |
-| If it falls short | Scarcity and load shed | Penalty, amount not read | Deficiency payment |
+| Storage | Earns through price; RTC models the state of charge | Counted up to its NQC, energy / 4. Charging is inside the test | Accredited by ELCC |
+| If it falls short | Scarcity and load shed | Penalty, amount not read. From 2027 a charging shortfall is penalized too | Deficiency payment |
 
 ## Example
 
@@ -522,33 +542,33 @@ Revenue: 11,400 × 416.67 = **\$4.75 million**. Without the min, credits would c
 ### Example 4: Slice of Day
 
 ::: ornek
-**Illustrative values.** A made-up LSE on a made-up day. Load peaks at 973 MW in the evening. PRM 18%. Firm resources 620 MW. Solar peaks at 400 MW and is at zero by hour 18. One battery: 120 MW, 240 MWh, 88% round-trip efficiency. Assume the LSE buys its remaining need with a contract that is flat across the day. Question: what is the smallest flat purchase, in MW? The problem is an LP, solved with HiGHS, and the state of charge returns to its starting level at the end of the day. The battery steps apply the charging rule from the consultant's deck.
+**Illustrative values.** A made-up LSE on a made-up day. Load peaks at 973 MW in the evening. PRM 18%. Firm resources 620 MW. Solar peaks at 400 MW and is at zero by hour 18. One battery: 120 MW, 240 MWh, 88% round-trip efficiency, one cycle a day. Assume the LSE buys its remaining need with a contract that is flat across the day. Question: what is the smallest flat purchase, in MW, when the battery is counted as the CPUC's template counts it?
 
 **1. Peak requirement.** 973.2 × 1.18 = **1,148 MW**, at hour 18. At a PRM of 17% it would be 1,139, and at 15%, 1,119.
 
 **2. Gap without the battery.** Gap = requirement − firm − solar. The worst hour is 18: 1,148.4 − 620 − 0 = **528.4 MW**.
 
-**3. LP result.** The smallest flat purchase is **434.3 MW**.
+**3. The battery's limit.** NQC = min(240 / 4, 120) = **60 MW**. The template accepts no more than this in any hour.
 
-| Hour | Load | Requirement | Solar | Gap without battery | Gap − purchase | Discharge | Charge | End-of-hour charge |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 15 | 784.7 | 925.9 | 292.3 | 13.6 | −420.7 | 0 | 120.0 | 112.6 |
-| 16 | 852.1 | 1,005.5 | 207.8 | 177.6 | −256.7 | 0 | 120.0 | 225.1 |
-| 17 | 924.8 | 1,091.2 | 107.9 | 363.3 | −71.0 | 0 | 15.8 | 240.0 |
-| 18 | 973.2 | 1,148.4 | 0 | 528.4 | 94.1 | 94.1 | 0 | 139.7 |
-| 19 | 973.2 | 1,148.4 | 0 | 528.4 | 94.1 | 94.1 | 0 | 39.3 |
-| 20 | 924.8 | 1,091.2 | 0 | 471.2 | 36.9 | 36.9 | 0 | 0 |
-| 21 | 852.1 | 1,005.5 | 0 | 385.5 | −48.9 | 0 | 0 | 0 |
+**4. Smallest flat purchase.** 528.4 − 60 = **468.4 MW**.
 
-The charging hours are one solution among several. Charging is free, so it could also shift to midday. The result does not change.
+| Hour | Load | Requirement | Solar | Gap without battery | Gap − purchase | Shown discharge | Excess |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 15 | 784.7 | 925.9 | 292.3 | 13.6 | −454.8 | 0 | 454.8 |
+| 16 | 852.1 | 1,005.5 | 207.8 | 177.6 | −290.8 | 0 | 290.8 |
+| 17 | 924.8 | 1,091.2 | 107.9 | 363.3 | −105.1 | 0 | 105.1 |
+| 18 | 973.2 | 1,148.4 | 0 | 528.4 | 60.0 | 60.0 | 0 |
+| 19 | 973.2 | 1,148.4 | 0 | 528.4 | 60.0 | 60.0 | 0 |
+| 20 | 924.8 | 1,091.2 | 0 | 471.2 | 2.8 | 2.8 | 0 |
+| 21 | 852.1 | 1,005.5 | 0 | 385.5 | −83.0 | 0 | 83.0 |
 
-**4. Why the battery counts as 94.1 MW, not 120.** Energy binds, not power. Deliverable energy from a full charge is 240 × $\sqrt{0.88}$ = 225.1 MWh. Energy drawn in to charge is 240 / $\sqrt{0.88}$ = 255.8 MWh. The gap spreads over three hours: 94.1 + 94.1 + 36.9 = 225.1 MWh. The battery cannot shave the peak by 120 MW, because then its energy would not last three hours.
+**5. Charging test.** The shown discharge is 60 + 60 + 2.8 = 122.8 MWh. It needs 122.8 / 0.88 = **139.5 MWh** of excess. The excess in this table alone is 933.7 MWh, so the test passes.
 
-Value = 528.4 − 434.3 = **94.1 MW**. A single-hour peak test would count 120 MW and leave the purchase at 408.4 MW. That 25.9 MW gap is a real evening shortfall.
+**6. Why the battery counts as 60 MW, not 120.** The NQC spreads its energy over four hours, however short the gap is. A single-hour peak test would count 120 MW and leave the purchase at 408.4 MW. If full power were allowed, as D.26-07-008 describes it, energy would be the limit: 99.1 + 99.1 + 41.8 = 240 MWh, and the purchase would be 429.4 MW. The template does not accept those 99.1 MW.
 
-**5. Duration.** At the same power, a 480 MWh battery carries the full 120 MW, and the purchase becomes 408.4 MW. 960 MWh adds nothing more, because now power binds.
+**7. Duration.** At the same power, a 480 MWh battery has an NQC of 120 MW, and the purchase becomes 408.4 MW. 960 MWh adds nothing more, because now power binds.
 
-**6. Money.** Illustrative contract price: \$8/kW-month. It only shows the calculation. The CEC reports weighted averages of \$14.51 for 2024 and \$11.87 for 2025. Using unrounded values, the battery's 94.1155 MW is worth 94.1155 × 1,000 × 8 = **\$752,924** a month. The 434.3158 MW purchase costs \$3,474,526, and the 528.4313 MW purchase without the battery costs \$4,227,450.
+**8. Money.** Illustrative contract price: \$8/kW-month. It only shows the calculation. The CEC reports weighted averages of \$14.51 for 2024 and \$11.87 for 2025. The battery's 60 MW is worth 60 × 1,000 × 8 = **\$480,000** a month. Using unrounded values, the 468.4313 MW purchase costs \$3,747,450, and the 528.4313 MW purchase without the battery costs \$4,227,450.
 :::
 
 ### Example 5: SPP

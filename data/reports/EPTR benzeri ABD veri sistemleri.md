@@ -2674,7 +2674,7 @@ $$
 SOC_{h+1}=SOC_h+\eta_cCh_h\Delta t-Dis_h\Delta t/\eta_d
 $$
 
-Counted MW resmi NQC'nin tam uygulanışı değildir; şarjın hangi gösterimde karşılandığı doğrulanmadı. Temsilî peak 973 MW ×1,18=**1.148,14 MW**, 620 firm MW ile solar sıfırken gap 528,14; 120 MW battery tek saatte gap'i en fazla 120 azaltabilir, ertesi saatin enerjisi SOC'a bağlıdır. Araştırmanın tam 24 saat LP'si kendi varsayımlarıyla 434,32 MW flat alım bulmuştu; bu bir compliance doğrulaması veya kamu RA fiyatı değildir. RA sözleşmeleri bilateral, penalty/RAAIM güncel denklemi açık iş olarak kalır.
+Counted MW resmi NQC'nin tam uygulanışı değildir; bu denklemler CPUC testinden daha sıkıdır. CPUC şablonu bataryayı her saat NQC'siyle, yani enerji / 4 ile sınırlar ve günün toplam fazlasını şarj enerjisiyle karşılaştırır ([User's Guide rev. 39](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/sod-template-users-guide-version-39.pdf), s. 31-33). `muzayedesiz-yeterlilik` dersi hesabı gösterir. Temsilî peak 973 MW ×1,18=**1.148,14 MW**, 620 firm MW ile solar sıfırken gap 528,14; 120 MW battery tek saatte gap'i en fazla 120 azaltabilir, ertesi saatin enerjisi SOC'a bağlıdır. Araştırmanın tam 24 saat LP'si kendi varsayımlarıyla 434,32 MW flat alım bulmuştu; bu bir compliance doğrulaması veya kamu RA fiyatı değildir. RA sözleşmeleri bilateral, penalty/RAAIM güncel denklemi açık iş olarak kalır.
 
 **SPP.** [Resource Adequacy Workbook v11, 2025-12-05](https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx) **[B]**:
 

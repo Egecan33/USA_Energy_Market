@@ -795,6 +795,10 @@ The excess in hours 15 to 21 alone covers the charging energy in all three rows.
 and 180 MWh battery has the same issue: its NQC is 45 MW, so under the template the answer is 455 MW and not 420.
 The lesson can keep both as general examples if it says they are not the CPUC count.
 
+**Applied on 2026-12-28.** The lesson now states the two tests, counts the battery at its NQC in Example 4
+and in the quiz, and names the point on which the decision and the template disagree. A second calculation
+with the unrounded load profile gives 139.5 MWh of charging energy for the template row, not 139.6.
+
 [np2]: https://www.ercot.com/files/docs/2024/06/28/02-120126_Nodal.docx
 [np4]: https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx
 [np6]: https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx

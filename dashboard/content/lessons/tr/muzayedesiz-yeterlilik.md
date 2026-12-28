@@ -3,7 +3,7 @@ id: muzayedesiz-yeterlilik
 track: kapasite
 title: "Müzayedesiz yeterlilik: ERCOT, Kaliforniya, SPP"
 minutes: 25
-status: taslak
+status: dogrulandi
 as_of: 2026-12-28
 updated: 2026-12-28
 labs: []
@@ -47,6 +47,21 @@ sources:
   - title: "Analysis Group, Education on CAISO Resource Adequacy Construct (2025-10-29)"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/sacmstf/2025/20251029/20251029-item-02---analysis-group-education-on-caiso-resource-adequacy-construct---presentation.pdf"
     section: "Slayt 1-5: Slice of Day, en kötü gün tanımı, LSE payı, depolama şarjı. İkincil kaynak, CPUC rehberine dayanır"
+  - title: "CPUC, 2027 Resource Adequacy and Slice of Day Guide (2026-09-18)"
+    url: "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/2027-resource-adequacy-filing-guide-final.pdf"
+    section: "4, s. 13; 5.1, s. 13; 5.3-5.4, s. 14-15; 6.2, s. 19-20"
+  - title: "CPUC, 2026 Resource Adequacy and Slice of Day Guide (2025-09-23)"
+    url: "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/2026-ra-slice-of-day-filing-guide.pdf"
+    section: "5.1, s. 15; 5.3-5.4, s. 16-17; 6.2, s. 20"
+  - title: "CPUC, Showing Template User's Guide, revision 39 (2026-09-18)"
+    url: "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/sod-template-users-guide-version-39.pdf"
+    section: "s. 16-18; s. 28-29; Storage Excess Capacity, s. 31-33; Custom Profile ve Storage Daily Energy, s. 33-34; s. 43"
+  - title: "CPUC, D.25-06-048 (2025-06-26)"
+    url: "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M571/K237/571237404.PDF"
+    section: "OP 6, s. 123; s. 37-39"
+  - title: "CPUC, D.26-07-008 (2026-07-02)"
+    url: "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K575/610575803.PDF"
+    section: "s. 28; Conclusion of Law 20, s. 195; OP 6, s. 197; OP 24, s. 204"
   - title: "California Energy Commission, taslak personel raporu CEC-200-2026-011-SD (2026-06-30)"
     url: "https://autl.assembly.ca.gov/system/files/2026-07/tn271113_20260630t142353_cerro-2026-draft-staff-report-1.pdf"
     section: "PDF s. 33-34, 45: Slice of Day, PRM %17 ve %18, effective PRM, ortalama RA fiyatları"
@@ -137,10 +152,10 @@ quiz:
     choices: ["$2.4 milyon", "$3.2 milyon", "$3.6 milyon", "$4.2 milyon"]
     answer: 1
     why: "Her saatin kredisi min(A, B). 20 saat × min(350, 300) = 6,000. 10 saat × min(200, 300) = 2,000. Toplam 8,000 kredi × $400 = $3.2 milyon. $3.6 milyon ya fazla hazır olmayı kredilendirir ya da eksik saatleri sayar. Yasanın 4. ve 5. şartı ikisini de kapatır."
-  - q: "Bir LSE'nin akşam açığı üç saatte 500, 500 ve 440 MW. Bataryası 100 MW güç ve 180 MWh teslim edilebilir enerji sunuyor. Şarj kısıtı yok sayılırsa, gereken en küçük düz alım kaç MW'tır?"
-    choices: ["380", "400", "420", "440"]
-    answer: 2
-    why: "Düz alım x olsun. Batarya x'in üstünde kalan alanı kapatır. (500 − x) + (500 − x) + (440 − x) = 180 denklemi x = 420 verir. Saatlik kesme 80, 80 ve 20 MW, yani 100 MW sınırının altında. Batarya bu testte 100 değil 80 MW değer. 400, tepe testi düşüncesidir ve 240 MWh ister. Üç saat boyunca güç değil enerji bağlar."
+  - q: "Kaliforniya'da bir LSE'nin akşam açığı üç saatte 500, 500 ve 440 MW. Bataryası 100 MW güç ve 180 MWh enerji taşıyor, onu şarj edecek fazla kapasite bol. Batarya CPUC şablonunun saydığı gibi sayılırsa, gereken en küçük düz alım kaç MW'tır?"
+    choices: ["400", "420", "440", "455"]
+    answer: 3
+    why: "Şablon bataryayı her saat NQC'siyle sınırlar. NQC = min(180 / 4, 100) = 45 MW, alım 500 − 45 = 455 MW olur. Üçüncü saatteki 440 MW'lık açık zaten kapanmıştır ve batarya 180 MWh'nin yalnız 90'ını gösterir. 400, 100 MW'ın tamamını sayar ve 240 MWh ister. 420, 180 MWh'yi üç saate yayar, yani yalnız enerjinin izin verdiği sonuçtur: (500 − x) + (500 − x) + (440 − x) = 180. Şablon bunun saatte 80 MW'ını kabul etmez."
   - q: "SPP LRE'si, yaz 2026. Peak 1,000 MW, firm purchases 50, firm sales 0, DR 20. Base PRM %16, ACAP PRM %7.06. Akredite kapasite 980 MW. Deficient kaç MW'tır?"
     choices: ["0", "15.7", "37.1", "98.8"]
     answer: 1
@@ -208,9 +223,9 @@ CAISO merkezi müzayede yapmaz. LSE'ler kapasiteyi ikili sözleşmeyle alır ve 
 
 PRM (Planning Reserve Margin) tahminin üstüne eklenen güvenlik payıdır. Ekim ayında LSE ertesi yılın Mayıs ile Eylül ayları için system RA'nın %90'ını gösterir. Aynı yılın her ayı için local'in %100'ünü ve flexible'ın %90'ını da gösterir. Sonra system ve flexible için aylık %100 gösterim gelir. Deliverability ön şarttır, "energy-only" kaynaklar RA'ya sayılmaz. AB 2369, energy-only kaynaklara planlama ve alımda yer vermeyi önerdi. Vali 2026-09-27'de tasarıyı erken bularak veto etti, çünkü CAISO bu kaynakları hâlâ inceliyordu.
 
-Slice of Day (SOD) 2025 uyum yılında başladı. Diğer piyasalar mevsim ya da yıl için tek sayı test eder. SOD ise her ayın bir gününü saat saat test eder. California Assembly analizi bu güne en stresli gün der. Analysis Group sunumu onu en yüksek eşzamanlı tepe saatini içeren gün diye tarif eder. Böylece güneş akşam kaybolunca portföyün ayakta kalıp kalmadığı görünür.
+Slice of Day (SOD) 2025 uyum yılında başladı. Diğer piyasalar mevsim ya da yıl için tek sayı test eder. SOD ise her ayın bir gününü saat saat test eder. CPUC rehberi bu günü, ayın en yüksek eşzamanlı tepe yük tahminini içeren gün diye tanımlar ([2027 rehberi](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/2027-resource-adequacy-filing-guide-final.pdf), 5.1, s. 13). Yük, sayaç arkası kaynaklar düşülmüş yüktür. Şebekedeki rüzgar ve güneş arz tarafında sayılır. Böylece güneş akşam kaybolunca portföyün ayakta kalıp kalmadığı görünür.
 
-Batarya da yalnız boşalmaz. Assembly analizi SOD'de depolama şarjı gereksinimleri olduğunu söyler ama ayrıntısını vermez. Ayrıntıyı, CPUC'nin başvuru rehberini kaynak gösteren Analysis Group sunumu verir: LSE, depolamasını kayıplarıyla birlikte şarj edecek kadar depolama dışı kapasite göstermek zorundadır. Örnek 4 bu farkın kaç MW ettiğini gösterir.
+Batarya da yalnız boşalmaz. LSE, gereksiniminin üstünde, bataryayı kayıplarıyla birlikte şarj edecek kadar depolama dışı kapasite göstermek zorundadır (5.4, s. 15). CPUC'nin başvuru şablonu ayrıca bataryanın her saat gösterebileceği gücü NQC (Net Qualifying Capacity) ile sınırlar. NQC, enerjisinin dörtte biridir ([User's Guide](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/sod-template-users-guide-version-39.pdf), s. 33). Örnek 4 bunun iki saatlik bir bataryaya kaç MW'a mal olduğunu gösterir.
 
 ### SPP: mevsimlik bilanço
 
@@ -247,10 +262,10 @@ Bildirilen marjlar SPP'nin doğu dengeleme alanı içindir ve akredite kapasitey
 | 2025-12-05 | Emergency Pricing Program bugünkü biçimiyle, NPRR 1216 Phase 1 | Yürürlükte |
 | 2025-12-10 | NPRR 1310'un görüşmesi ertelendi (tabled) | 2026-12-28'de askıda |
 | 2025-12-05 | SPP workbook kılavuzu v11 | Yürürlükte |
-| 2026 ve 2027 | CPUC PRM %18, önceki %17 | Yürürlükte, CEC ve CAISO'ya göre. CPUC kararı okunmadı |
+| 2026 ve 2027 | CPUC PRM %18, önceki %17 | Yürürlükte. [D.25-06-048](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M571/K237/571237404.PDF), OP 6, s. 123 |
 | 2026-04-01 | SPP Attachment AA §5 ve §14: gereksinim ve ödeme akredite kapasiteyle | Yürürlükte |
 | 2026-04-26 | SPP CONE \$139.85/kW-yr, Attachment AA §13 | Yürürlükte |
-| 2026-06-01 | CPUC'nin R.25-10-003 karar taslağı: Local 2027-2029, Flexible 2027. Saatlik yükümlülük ticaretini yine reddeder | Karar taslağı. Nihai karar okunmadı |
+| 2026-06-01 | CPUC'nin R.25-10-003 karar taslağı: Local 2027-2029, Flexible 2027. Saatlik yükümlülük ticaretini yine reddeder | 2026-07-02'de [D.26-07-008](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K575/610575803.PDF) olarak karara bağlandı, karar da ticareti reddeder (Conclusion of Law 20, s. 195). Local ve Flexible miktarları bu ders için kontrol edilmedi |
 | 2026-07-09 | PUCT, DRRS'yi kuran NPRR 1309'u onayladı | Onaylandı. ERCOT'un sistemleri hazır olunca uygulanacak |
 | 2026-07-10 | NPRR 1315, ERCOT'un ek kapasite alımı | Yürürlükte |
 | 2026-08 ile 12 | ERCOT güvenilirlik standardı değerlendirmesi: Ağustos'ta sonuçlar, Ekim-Aralık'ta kararlar | Monitörün Haziran 2026 raporundaki takvim, değişebilir. Sonuç bulunamadı |
@@ -259,9 +274,9 @@ Bildirilen marjlar SPP'nin doğu dengeleme alanı içindir ve akredite kapasitey
 ## Hesap
 
 ::: dikkat
-**Kanıt sınırı, ders boyunca geçerli.** 1. bölüm kural metnine ve ERCOT protokollerine, 3. bölüm yasa metnine, 5. bölüm SPP tarifesine dayanır. CPUC'nin sitesi 2026-12-28'de açılmadı, bu yüzden hiçbir CPUC kararı okunmadı. 4. bölüm California Energy Commission personel raporuna, Kaliforniya meclisinin komisyon analizlerine ve bir CAISO görüşüne dayanır. Her bölüm kendi durumunu söyler.
+**Kanıt sınırı, ders boyunca geçerli.** 1. bölüm kural metnine ve ERCOT protokollerine, 3. bölüm yasa metnine, 5. bölüm SPP tarifesine dayanır. 4. bölüm CPUC'nin 2026 ve 2027 başvuru rehberlerine, başvuru şablonunun kılavuzuna ve iki CPUC kararına dayanır. Hepsi 2026-12-28'de okundu. Her bölüm kendi durumunu söyler.
 
-Bu ders tek bir nokta yüzünden taslak kalıyor: depolamanın SOD'de nasıl sayıldığı. Bu kuralları CPUC'nin başvuru rehberi koyar. LSE'nin depolamasını kayıplarıyla birlikte kendi diğer kapasitesinden şarj etme zorunluluğu da oradadır. Rehberi okuyamadık, bu kuralları yazan bir eyalet kurumu ya da CAISO metni de bulamadık. 4. bölümdeki formüllerin depolama terimleri ve Örnek 4'ün batarya adımları onlara dayanır.
+CPUC belgeleri tek bir noktada birbirini tutmaz: bataryanın bir saatte gösterebileceği MW. D.26-07-008 (s. 28) Pmax der, yani bataryanın tam gücü. Şablon ise NQC'den fazlasını kabul etmez. Bu ders şablon gibi sayar, çünkü LSE'nin verdiği dosya odur. Örnek 4 iki sonucu da verir.
 :::
 
 ### 1. Peaker Net Margin ve offer cap
@@ -359,23 +374,28 @@ Yasanın diğer şartları hesabın sınırlarını çizer. Tavandan ara çözü
 
 ### 4. Slice of Day
 
-Durum: yürürlükte. Depolama terimleri olmadan ilk satır, eyalet belgelerinin anlattığı kuraldır: her LSE kendi saatlik yükünü artı PRM'i, her ayın en stresli gününün 24 saatinde karşılar. $D_h$ ve $C_h$ depolama terimleri ile ikinci satırın tamamı bizim batarya aritmetiğimizdir. Bunlar şarj kuralını uygular ve o kural için elimizde yalnız danışman sunumu var. CPUC'nin başvuru rehberi ayrıntıyı başka kurabilir, bu yüzden bu formülle dosya hazırlama. Ceza tutarları okunmadı.
+Durum: yürürlükte. CPUC, her ayın en stresli gününde iki ayrı test yapar. Birincisinde LSE, yükünü artı PRM'i 24 saatin hepsinde karşılar. İkincisinde, gün boyu toplanan fazla kapasitesi depolamasını şarj eden enerjiyi karşılar. İkinci test fazlanın hangi saatlere düştüğüne bakmaz ([User's Guide](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/sod-template-users-guide-version-39.pdf), s. 31-32). Ceza tutarları okunmadı.
 
 ::: formul
-$$\forall h,\ m: \quad \sum_{r} \mathrm{NQC}_{r,h,m} + D_h - C_h \ge L_{h,m} \times (1 + \mathrm{PRM})$$
+$$\forall h,\ m: \quad \sum_{r} \mathrm{NQC}_{r,h,m} + D_{h,m} \ge R_{h,m}, \qquad R_{h,m} = L_{h,m}\,(1 + \mathrm{PRM})$$
 
-$$E_h = E_{h-1} + \sqrt{\eta}\, C_h - \frac{D_h}{\sqrt{\eta}}, \qquad 0 \le E_h \le \bar{E}, \qquad 0 \le C_h, D_h \le \bar{P}$$
+$$\sum_{h=1}^{24} \max\left(0,\ \sum_{r} \mathrm{NQC}_{r,h,m} - R_{h,m}\right) \ge \frac{1}{\eta} \sum_{h=1}^{24} D_{h,m}$$
+
+$$0 \le D_{h,m} \le \mathrm{NQC}_S = \min\left(\frac{\bar{E}}{4},\ \bar{P}\right), \qquad \sum_{h=1}^{24} D_{h,m} \le \bar{E}$$
 :::
 
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
-| $\mathrm{NQC}_{r,h,m}$ | $r$ kaynağının $m$ ayı, $h$ saatinde sayılan kapasitesi | MW | CEC raporu, PDF s. 33-34 |
-| $D_h, C_h$ | Depolamanın boşalması ve şarjı. Şarj, LSE'nin kendi fazlasından | MW | Analysis Group, slayt 5. Eyalet ya da CAISO metni yok |
-| $L_{h,m}$ | LSE'nin ayın en kötü gün profilindeki saatlik tahmini | MW | Assembly analizleri |
-| PRM | 2026 ve 2027 için %18 | oran | CEC raporu, PDF s. 34 |
-| $E_h$ | Saat sonu şarj durumu | MWh | Bizim aritmetiğimiz |
-| $\eta$ | Çevrim verimi (round-trip) | oran | Örnek değer |
-| $\bar{E}, \bar{P}$ | Batarya enerji ve güç sınırı | MWh, MW | Örnek değer |
+| $\mathrm{NQC}_{r,h,m}$ | Depolama dışı $r$ kaynağının $m$ ayı, $h$ saatinde sayılan kapasitesi | MW | 2027 rehberi, 5.4, s. 15 |
+| $D_{h,m}$ | LSE'nin $h$ saatinde gösterdiği depolama boşalması. Saatleri LSE seçer | MW | User's Guide, s. 17, 33 |
+| $R_{h,m}$ | Saatlik gereksinim. Yıl öncesi gösterim bunun %90'ını, aylık gösterim tamamını ister | MW | User's Guide, s. 28-29 |
+| $L_{h,m}$ | LSE'nin ayın en kötü günündeki saatlik tahmini | MW | 2027 rehberi, 5.1, s. 13 |
+| PRM | 2026 ve 2027 için %18 | oran | D.25-06-048, OP 6, s. 123 |
+| $\eta$ | Çevrim verimi (round-trip). Kayıpların tamamı şarj tarafındadır | oran | User's Guide, s. 31-32 |
+| $\mathrm{NQC}_S$ | Bataryanın sayılan kapasitesi | MW | 2026 rehberi, 6.2, s. 20 |
+| $\bar{E}, \bar{P}$ | Bataryanın çevrim başına enerjisi ve en yüksek gücü | MWh, MW | Örnek değerler |
+
+Formüller günde bir çevrim yapan tek batarya içindir. Şablon ayrıca şarj durumunun birbirinin aynı iki gün boyunca sıfırın altına inmediğini kontrol eder (s. 43). 2027 için NQC, en yüksek ile en düşük sürekli enerji sınırının farkının dörtte biridir ([D.26-07-008](https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K575/610575803.PDF), OP 6, s. 197). Sekiz saat ve üstü depolama 2027'den itibaren daha az şarj enerjisi ister, şarj eksiği de cezalıdır (OP 24, s. 204).
 
 PRM 2025 için %17 idi, 2026 ve 2027 için %18'dir. CEC %18'i %6 işletme rezervi, %5 arıza ve %7 talep oynaklığı olarak ayırır. CPUC bunun üstüne, yatırımcı sahipli dağıtım şirketlerinden (IOU) Haziran ile Ekim için 1,260 ile 2,300 MW daha almalarını istedi. Buna "effective PRM" denir. CAISO'nun 2025-06-11 tarihli görüşü 2026 için aynı %18'i ve aynı aralığı verir, ama bunların yetmediğini savunur. Dayandığı CPUC Energy Division çalışması, 0.1 loss of load expectation için yazın en az %21, off-peak dönemde %20 ister. Bu, CAISO'nun davadaki görüşüdür, kural değildir.
 
@@ -425,8 +445,8 @@ LRE iki mevsimlik tutarın toplamını değil, büyüğünü öder. Çarpan böl
 | Test | Yok. Sonuç olayda ölçülür | Aylık, en kötü günün her saati | Mevsimlik, tek sayı |
 | Sinyal | Enerji ve rezerv fiyatı. Tavanı VOLL'dur, bugün \$5,000 | İkili kontrat fiyatı. Yıllık ortalamalar yayımlanır, takas fiyatı yok | Deficiency ödemesi: eksik MW × CONE × %125, %150 ya da %200 |
 | Birim | \$/MWh | \$/kW-month sözleşme | \$/kW-yr CONE, tarifede 139.85 |
-| Depolama | Fiyatla kazanır, RTC şarj durumunu modele alır | Şarjı testin içinde | ELCC ile akredite edilir |
-| Sonucu olmazsa | Kıtlık ve yük atma | Ceza, tutarı okunmadı | Deficiency ödemesi |
+| Depolama | Fiyatla kazanır, RTC şarj durumunu modele alır | NQC'si kadar sayılır, enerji / 4. Şarjı testin içinde | ELCC ile akredite edilir |
+| Sonucu olmazsa | Kıtlık ve yük atma | Ceza, tutarı okunmadı. 2027'den itibaren şarj eksiği de cezalı | Deficiency ödemesi |
 
 ## Örnek
 
@@ -521,33 +541,33 @@ Gelir 11,400 × 416.67 = **\$4.75 milyon**. min olmasaydı kredi 12,400 çıkard
 ### Örnek 4: Slice of Day
 
 ::: ornek
-**Örnek değerler.** Kurgu bir LSE, kurgu bir gün. Yük akşam 973 MW'ta tepe yapar. PRM %18. Firm kaynak 620 MW. Güneş tepesi 400 MW, saat 18'de sıfır. Bir batarya: 120 MW, 240 MWh, %88 çevrim verimi. LSE'nin kalan ihtiyacını gün boyu düz bir kontratla aldığını varsay. Soru: en küçük düz alım kaç MW? Problem bir LP, HiGHS ile çözüldü, şarj durumu gün sonunda başa döner. Batarya adımları, danışman sunumundaki şarj kuralını uygular.
+**Örnek değerler.** Kurgu bir LSE, kurgu bir gün. Yük akşam 973 MW'ta tepe yapar. PRM %18. Firm kaynak 620 MW. Güneş tepesi 400 MW, saat 18'de sıfır. Bir batarya: 120 MW, 240 MWh, %88 çevrim verimi, günde bir çevrim. LSE'nin kalan ihtiyacını gün boyu düz bir kontratla aldığını varsay. Soru: batarya CPUC şablonunun saydığı gibi sayılınca en küçük düz alım kaç MW?
 
 **1. Tepe gereksinimi.** 973.2 × 1.18 = **1,148 MW**, saat 18. PRM %17 olsa 1,139, %15 olsa 1,119.
 
 **2. Bataryasız açık.** Açık = gereksinim − firm − güneş. En kötü saat 18: 1,148.4 − 620 − 0 = **528.4 MW**.
 
-**3. LP sonucu.** En küçük düz alım **434.3 MW**.
+**3. Bataryanın sınırı.** NQC = min(240 / 4, 120) = **60 MW**. Şablon hiçbir saatte bundan fazlasını kabul etmez.
 
-| Saat | Yük | Gereksinim | Güneş | Bataryasız açık | Açık − alım | Boşalma | Şarj | Saat sonu şarj |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 15 | 784.7 | 925.9 | 292.3 | 13.6 | −420.7 | 0 | 120.0 | 112.6 |
-| 16 | 852.1 | 1,005.5 | 207.8 | 177.6 | −256.7 | 0 | 120.0 | 225.1 |
-| 17 | 924.8 | 1,091.2 | 107.9 | 363.3 | −71.0 | 0 | 15.8 | 240.0 |
-| 18 | 973.2 | 1,148.4 | 0 | 528.4 | 94.1 | 94.1 | 0 | 139.7 |
-| 19 | 973.2 | 1,148.4 | 0 | 528.4 | 94.1 | 94.1 | 0 | 39.3 |
-| 20 | 924.8 | 1,091.2 | 0 | 471.2 | 36.9 | 36.9 | 0 | 0 |
-| 21 | 852.1 | 1,005.5 | 0 | 385.5 | −48.9 | 0 | 0 | 0 |
+**4. En küçük düz alım.** 528.4 − 60 = **468.4 MW**.
 
-Şarj saatleri çözümlerden biridir. Şarj bedava olduğu için öğlene de kayabilir. Sonuç değişmez.
+| Saat | Yük | Gereksinim | Güneş | Bataryasız açık | Açık − alım | Gösterilen boşalma | Fazla |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 15 | 784.7 | 925.9 | 292.3 | 13.6 | −454.8 | 0 | 454.8 |
+| 16 | 852.1 | 1,005.5 | 207.8 | 177.6 | −290.8 | 0 | 290.8 |
+| 17 | 924.8 | 1,091.2 | 107.9 | 363.3 | −105.1 | 0 | 105.1 |
+| 18 | 973.2 | 1,148.4 | 0 | 528.4 | 60.0 | 60.0 | 0 |
+| 19 | 973.2 | 1,148.4 | 0 | 528.4 | 60.0 | 60.0 | 0 |
+| 20 | 924.8 | 1,091.2 | 0 | 471.2 | 2.8 | 2.8 | 0 |
+| 21 | 852.1 | 1,005.5 | 0 | 385.5 | −83.0 | 0 | 83.0 |
 
-**4. Batarya neden 120 değil 94.1 MW eder.** Bağlayan güç değil, enerjidir. Tam şarjdan teslim edilebilir enerji 240 × $\sqrt{0.88}$ = 225.1 MWh. Şarja giren enerji 240 / $\sqrt{0.88}$ = 255.8 MWh. Açık üç saate yayılır: 94.1 + 94.1 + 36.9 = 225.1 MWh. Batarya tepeyi 120 MW kesemez, çünkü o zaman enerjisi üç saate yetmez.
+**5. Şarj testi.** Gösterilen boşalma 60 + 60 + 2.8 = 122.8 MWh. Bunun için 122.8 / 0.88 = **139.5 MWh** fazla gerekir. Yalnız bu tablodaki fazla 933.7 MWh, yani test geçilir.
 
-Değer = 528.4 − 434.3 = **94.1 MW**. Tek saatlik tepe testi 120 MW sayardı ve alımı 408.4 MW bırakırdı. Bu 25.9 MW'lık açık gerçek bir akşam eksiğidir.
+**6. Batarya neden 120 değil 60 MW sayılır.** NQC, açık ne kadar kısa olursa olsun enerjiyi dört saate böler. Tek saatlik tepe testi 120 MW sayardı ve alımı 408.4 MW bırakırdı. D.26-07-008'in anlattığı gibi tam güç kabul edilseydi sınır enerji olurdu: 99.1 + 99.1 + 41.8 = 240 MWh, alım 429.4 MW. Şablon bu 99.1 MW'ı kabul etmez.
 
-**5. Süre.** Aynı güçte 480 MWh batarya 120 MW'ın tamamını taşır, alım 408.4 MW olur. 960 MWh daha fazlasını getirmez, çünkü bu kez güç bağlar.
+**7. Süre.** Aynı güçte 480 MWh bataryanın NQC'si 120 MW'tır, alım 408.4 MW olur. 960 MWh daha fazlasını getirmez, çünkü bu kez güç bağlar.
 
-**6. Para.** Örnek kontrat fiyatı \$8/kW-month. Yalnız hesabı gösterir. CEC ağırlıklı ortalamayı 2024 için \$14.51, 2025 için \$11.87 verir. Yuvarlanmamış değerlerle bataryanın 94.1155 MW'ı ayda 94.1155 × 1,000 × 8 = **\$752,924** eder. 434.3158 MW alım \$3,474,526, bataryasız 528.4313 MW alım \$4,227,450 tutar.
+**8. Para.** Örnek kontrat fiyatı \$8/kW-month. Yalnız hesabı gösterir. CEC ağırlıklı ortalamayı 2024 için \$14.51, 2025 için \$11.87 verir. Bataryanın 60 MW'ı ayda 60 × 1,000 × 8 = **\$480,000** eder. Yuvarlanmamış değerlerle 468.4313 MW alım \$3,747,450, bataryasız 528.4313 MW alım \$4,227,450 tutar.
 :::
 
 ### Örnek 5: SPP

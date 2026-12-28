@@ -165,8 +165,8 @@ Last updated 2026-12-28.
   the first live run stored 13. `EIA_API_KEY` is read from the environment or `.env`. Turning on the
   schedule (docs/usgrid-snapshots.md) is the owner's step; a week of MISO pairs needs about two weeks.
 - #3: all 71 lessons were audited against primary documents on 2026-12-28, claim by claim, one note per
-  track in data/research_notes/audits/lessons-2026-12-28-*.md. 70 are `dogrulandi`. `muzayedesiz-yeterlilik`
-  stays `taslak`: CPUC's Slice of Day filing guide has not been read. What a lesson could not check is
+  track in data/research_notes/audits/lessons-2026-12-28-*.md. All 71 are `dogrulandi`; the last, `muzayedesiz-yeterlilik`,
+  was corrected once the CPUC's Slice of Day guides and decisions were read. What a lesson could not check is
   written in the lesson itself. Guides, notes, labs and the EPTR report carry the same corrections.
   PJM's penalty question is settled: FERC accepted one RTO-wide charge rate from 2026/27
   (190 FERC ¶ 61,088).
@@ -183,7 +183,7 @@ Last updated 2026-12-28.
   is unverified; make-whole beyond ERCOT's day-ahead payment is open. Eleven lessons were checked in
   data/research_notes/audits/closed-sources-2026-12-28.md and the lessons carry its corrections. It also gives ERCOT and CAISO day-ahead times, settlement calendars and price-correction
   deadlines, and how California's Slice of Day test counts a battery. The CPUC's template caps a battery
-  at its NQC in every hour, so Example 4 and one quiz answer in `muzayedesiz-yeterlilik` need a fix or a note.
+  at its NQC in every hour; Example 4 in `muzayedesiz-yeterlilik` counts it that way.
 - #7: five more episodes mined (219 extractions). #8: Day-Ahead Market and Spark Spread are full
   draft notes; ERCOT and CAISO gate times are unverified.
 - `kb` runs on Windows: file locks in `kb.locks`, Unix line endings everywhere. Tests that need
@@ -258,7 +258,7 @@ live transcript or manifest files.
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English derivative done 2026-11-04 (#9): vault/70 Field Guides/US Market Data Systems Field Guide.md, draft; retain source gaps |
-| Dashboard | 71 Turkish and 71 English lessons (70 verified, 1 draft), 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | English complete (#2 closed); primary audit done 2026-12-28 (#3) |
+| Dashboard | 71 Turkish and 71 English lessons (all verified), 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | English complete (#2 closed); primary audit done 2026-12-28 (#3) |
 | Field guides | 21 written (US Market Data Systems added 2026-11-04); primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
 | Vault | 8,894 notes; lint zero errors / 3,383 warnings (on Windows set `KB_ROOT` to `\\?\` plus the full repo path, or notes with long names are skipped); six seed hubs rewritten as full drafts | Synthesize more seed hubs and reduce orphan warnings (#8) |
 | US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 58-key catalog over gridstatus 0.37 and PUDL, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Next: switch on the daily snapshot, uplift charges, CEMS and FERC 714 |
