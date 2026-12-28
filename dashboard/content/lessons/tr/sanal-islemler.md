@@ -3,67 +3,85 @@ id: sanal-islemler
 track: ftr
 title: "Sanal teklifler: INC, DEC, UTC"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [sanal-teklif]
 sources:
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 3"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "s. 245-246 (INC, DEC, UTC kârı ve uplift), Tablolar 3-31, 3-46, 3-47, 3-49, PDF s. 44, 47-51, 70, 75-76"
+    section: "s. 245-246 (INC, DEC, UTC kârı ve uplift), Tablolar 3-31, 3-46, 3-47, 3-49, PDF s. 44, 47-51, 70, 73, 75-76"
     date: "2026"
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
-    section: "s. 369, Tablo 4-13 (PDF s. 16), Tablo 4-14"
+    section: "Tablo 4-13 (PDF s. 16), Tablo 4-14 (PDF s. 17)"
+    date: "2026"
+  - title: "Monitoring Analytics, PJM Q3 2026 State of the Market Report, Section 4"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf"
+    section: "s. 340, Tablo 4-15 (ocak-eylül oranları), Tablo 4-16"
     date: "2026"
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "s. 36 (UTC, INC ve DEC kısıtlama önerileri)"
+    section: "PDF s. 36 (UTC, INC ve DEC kısıtlama önerileri), PDF s. 37-38 (2026-05-26 UTC kârı)"
     date: "2026"
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
     section: "PDF s. 79 (false arbitrage)"
     date: "2026"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§3.8, §5.3.1, §5.3.2.2-§5.3.2.5, §8.2.1, §8.2.2, §9.2.2"
-    date: "2026-03-01"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+    section: "§3.8, §5.3.1, §5.3.2.1-§5.3.2.5, §5.3.6, §8.2.1, §8.2.2, §9.2.2; Rev. 84 notu (EL14-37)"
+    date: "2026-12-01"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "§2.3.2.2 (3,000 segment), §2.3.2.3 (UTC toplam LMP farkıyla temizlenir)"
-    date: "2026-07-28"
+    date: "2026-12-01"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
-    section: "§1.10.1A(c-1), (c-2), (c-3), damga tarihi 2026-10-01"
-    date: "2026-10-01"
-  - title: "PJM Manual 29: Billing"
+    section: "§1.10.1A(c-1), (c-2), (c-3), damga 2026-12-01, dosya ER26-3759-000"
+    date: "2026-12-01"
+  - title: "PJM Manual 29: Billing, Rev. 32"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
     section: "Operating Reserve (Day-ahead) ve (Balancing) fatura kalemleri"
-  - title: "MISO BPM-005 Market Settlements, MS-OP-029 r59"
+    date: "2025-05-21"
+  - title: "PJM Data Miner 2 API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "da_hrl_lmps, rt_hrl_lmps, rt_fivemin_hrl_lmps, hrl_da_incs_decs, day_inc_dec_utc, prelim_or_rates alanları; arşiv süreleri"
+  - title: "MISO BPM-005 Market Settlements r29 ve MS-OP-029 r61"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "B.11, B.13, D.14, D.17, §2.8.3"
-    date: "2026-07-01"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+    section: "MS-OP-029 B.11, B.13, D.14, D.17 (s. 128-129, 287-307, 323); BPM-005 §2.8.3"
+    date: "2026-11-11"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "Attachment B §4.1 (day-ahead denge denklemi)"
-    date: "2025-09-30"
+    section: "Attachment B §4.1 (amaç fonksiyonu), §4.2.5.1 (day-ahead denge denklemi), s. 124-125"
+    date: "2026-09-30"
   - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
     section: "§2.6.3, §2.7.3"
+    date: "2026-09-18"
+  - title: "SPP Integrated Marketplace Protocols 121"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.2.2.6, s. 142 (Virtual Energy Offer verilebilen Settlement Location'lar)"
+    date: "2026-11-03"
+  - title: "SPP Markets Public Data Guide and Samples v36"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "Virtual Clearing by MOA, DA-VC örnek dosyası"
+    date: "2026-09-17"
   - title: "NYISO Market Services Tariff"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "Tanımlar, §4.5.1, §6.3"
-    date: "2026-10-29"
+    section: "Tanımlar, §4.5.1, §4.5.4, §6.3"
+    date: "2025-10-31"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "Scheduling kuralları madde (k) Virtuals, III.3.2.1(a)"
+    section: "Scheduling kuralları madde (k) Virtuals, III.3.2.1(a), (d), (f), (g), PDF s. 80, 120-126"
+    date: "2026-11-01"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
     section: "Tablo 2, Tablo 3, s. 36-37, PDF s. 14, 62-63, öneri 2012-5"
     date: "2026-07"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 54-55 (PTP Obligation), PDF s. 160-162 (virtual AS), öneri 2020-4"
+    section: "s. 54-55 (PTP Obligation, PDF s. 76-77), PDF s. 74, 160-162 (virtual AS), öneri 2020-4"
     date: "2026-06"
   - title: "Potomac Economics, ISO-NE 2025 External Market Monitor Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
@@ -75,11 +93,11 @@ sources:
     date: "2026"
   - title: "Jha ve Wolak, Can Forward Commodity Markets Improve Spot Market Performance?, AEJ: Policy, 2023"
     url: "https://doi.org/10.1257/pol.20200234"
-    section: "California'da finansal işlemlerin etkisi"
-    date: "2023"
-  - title: "gridstatus istemci kodu"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM ve ERCOT feed ve alan adları, ikincil kaynak"
+    section: "Özet, 15(2), s. 292-330 (yayıncı sayfasından)"
+    date: "2023-05"
+  - title: "ERCOT api-specs, pubapi-apim-api.json"
+    url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
+    section: "NP3-909-ER, NP3-966-ER, NP4-194-CD (PTP Obligation teklif ve ödülleri)"
 quiz:
   - q: "PJM Doğu bölgesinde 20 MW INC. DA LMP 40.00 $/MWh, 12 aralığın RT ortalaması 36.50 $/MWh. Uplift oranı 3.121 $/MWh. İdari ücret yok. Net kâr kaç dolar?"
     choices: ["7.58", "70.00", "132.42"]
@@ -111,15 +129,15 @@ Sanal teklif (virtual bid), arkasında santral ya da yük olmayan bir day-ahead 
 
 ABD piyasaları iki aşamada uzlaşır. DA'da temizlenen MW, DA LMP'siyle ödenir. RT'de fiili MW ile DA MW arasındaki fark, RT LMP'siyle ödenir. Sanal işlemde fiili MW sıfırdır. Bu yüzden DA pozisyonunun tamamı RT'de sapma olarak görünür ve ters yönde kapanır. Trader teslimat yapmaz, kapanış emri vermez.
 
-MISO bunu açık yazar: "The Real-Time virtual schedule volume is equal to the Day-Ahead volume multiplied by minus one." SPP de aynı şeyi söyler: temizlenen sanal işlemler RTBM'de (Real-Time Balancing Market) DA tutarının negatifi kadar sapma yaratır.
+MISO bunu açık yazar: RT sanal hacmi, DA hacminin eksi birle çarpımıdır ("multiplied by minus one"). SPP'nin uzlaştırma formülü de aynısını yapar: RT tutarı, temizlenen DA miktarı çarpı RT LMP çarpı −1'dir.
 
 Karşı taraf bir kişi değildir, piyasanın kendisidir. Kâr etmek için geçilecek eşik (hurdle) uplift ve idari ücretlerdir.
 
 ### Day-ahead'de nasıl temizlenir
 
-Sanal teklifler DA enerji dengesine fiziksel tekliflerle birlikte girer. MISO'nun denge denklemi virtual supply ve virtual demand terimlerini açıkça taşır. INC bir arz teklifi gibi davranır, DEC bir talep teklifi gibi. ISO-NE de Decrement Bid'i Day-Ahead Load Obligation, Increment Offer'ı Day-Ahead Generation Obligation sayar.
+Sanal teklifler DA enerji dengesine fiziksel tekliflerle birlikte girer. MISO'nun denge kısıtı virtual supply ve virtual demand terimlerini açıkça taşır. INC bir arz teklifi gibi davranır, DEC bir talep teklifi gibi. ISO-NE de Decrement Bid'i Day-Ahead Load Obligation, Increment Offer'ı Day-Ahead Generation Obligation sayar.
 
-PJM'in sınırları şunlardır (Operating Agreement damgası 2026-10-01):
+PJM'in sınırları şunlardır (Operating Agreement damgası 2026-12-01):
 
 - INC ve DEC, hub'larda, fiziksel üretim ya da yükün uzlaştığı düğümlerde, residual metered load (RML) noktalarında ve interface'lerde verilir.
 - Fiyat sınırı 2,000 dolar/MWh'tır.
@@ -131,13 +149,13 @@ Teklif ayrıca kredi eleğinden geçer. O hesap teminat ve müsadere dersindedir
 
 Trader RT'nin DA'nın altında kalacağını bekliyorsa INC verir. Ek arz DA fiyatını düşürür. RT'nin DA'nın üstüne çıkacağını bekliyorsa DEC verir. Ek talep DA fiyatını yükseltir. Her iki durumda fark daralır. MISO IMM (Independent Market Monitor) bu yüzden sanal işlemlerin faydasının kârla ölçülünce eksik göründüğünü söyler: fiyatlar yakınlaştıkça kâr düşer.
 
-Fayda iddiasının kanıtı karışıktır. Jha ve Wolak, California'da finansal işlemler başladıktan sonra DA fiyatlarının RT'yi daha iyi yansıttığını buldu. MISO IMM 2025'te işlemlerin yüzde 57'sini verimliliği artıran olarak sınıfladı. Aynı tablo 103.1 milyon dolarlık kârı "rent seeking" sayar, yani modellenmemiş kısıt ya da kayıp faktöründen gelen kâr. Tablonun satırlarını topladığımızda net yakınlaştırıcı kâr 22.5 milyon dolar çıkar; bu toplam monitörün değil, bizim hesabımızdır.
+Fayda iddiasının kanıtı karışıktır. Jha ve Wolak, California'da finansal işlemler başladıktan sonra DA fiyatlarının RT'yi daha iyi yansıttığını buldu. MISO IMM 2025'te işlemlerin yüzde 57'sini verimliliği artıran olarak sınıfladı ve net yakınlaştırıcı kârı 22.5 milyon dolar olarak veriyor. Aynı tablonun toplam satırları 103.1 milyon dolarlık "rent seeking" kârı da gösterir, yani modellenmemiş kısıt ya da kayıp faktöründen gelen kâr.
 
 ### UTC: iki noktalı pozisyon
 
 UTC, kaynakta (source) satış ve varışta (sink) aynı MW'lık alımı tek teklifte birleştirir. Teklifin fiyatı bir LMP değil, en yüksek DA farkıdır. Tarife bunu "+/- \$50/MWh" ile sınırlar. Aynı MW iki uçta eşleştiği için enerji fiyatı riski kalmaz. Geriye tıkanıklık ve kayıp farkı kalır.
 
-UTC'nin yeri daralmıştır. Şubat 2018 tarihli FERC kararı onu hub, RML ve interface'lerle sınırladı, 46 aggregate kaldı. UTC'ler 2020-11-01'den beri uplift öder. Bu, EL14-37 dosyasına uyum değişikliğidir. 2026 ilk yarıda temizlenen UTC hacmi 33.6 milyon MWh oldu, bir önceki yılın aynı döneminden yüzde 23.5 düşük.
+UTC'nin yeri daralmıştır. Şubat 2018 tarihli FERC kararı onu hub, RML ve interface'lerle sınırladı, 46 aggregate kaldı. UTC'ler 2020-11-01'den beri uplift öder. Bu, EL14-37 dosyasına uyum değişikliğidir (M28 Rev. 84). 2026 ilk yarıda temizlenen UTC hacmi 33.6 milyon MWh oldu, bir önceki yılın aynı döneminden yüzde 23.5 düşük.
 
 ### Uplift neden sanal işleme biner
 
@@ -151,7 +169,7 @@ Oran işlemden sonra, günlük olarak hesaplanır. Trader teklif verirken maliye
 - 2026 ilk yarıda UTC teklif MW'ı yüzde 18.0, temizlenen MW yüzde 23.5 düştü.
 - 2026-05-26: tek günde 24.5 milyon dolarlık UTC kârı. Ayrıntı aşağıdaki uyarıdadır.
 - ERCOT'ta virtual ancillary service işlemleri RTC+B ile başladı.
-- PJM OA Schedule 1 §1.10 damgası 2026-10-01'dir. Bu damganın ardındaki başvuru okunmadı, yani hangi hükmün değiştiği bilinmiyor.
+- PJM OA Schedule 1 §1.10 damgası 2026-12-01'dir (dosya ER26-3759-000). Yukarıdaki sınırlar bu metinden okundu. Başvurunun kendisi okunmadı.
 
 ## Hesap
 
@@ -173,9 +191,11 @@ $$\overline{LMP}^{RT}_{n,h}=\frac{1}{12}\sum_{i=1}^{12}LMP^{RT}_{n,i}$$
 | $LMP^{RT}_{n,i}$ | $i$ beş dakikalık aralığındaki RT LMP | \$/MWh | M28 §8.2.1 |
 | $\overline{LMP}^{RT}_{n,h}$ | RT kapanışı. PJM saatlik DA MW'ını 12 aralığa düz dağıtır, bu yüzden basit ortalamadır | \$/MWh | M28 §3.8, §8.2.1 |
 | $u_h$ | Uplift oranı, aşağıda | \$/MWh | M28 §5.3, IMM Tablo 4-14 |
-| $f$ | İdari ücretler | \$ | Oran notlarda yok |
+| $f$ | İdari ücretler | \$ | Bu derste yok, monitörün kâr tabloları da bunları dışarıda bırakır |
 
 LMP'nin üç bileşeni de (enerji, tıkanıklık, kayıp) uzlaşır. INC, teklif fiyatı DA LMP'sine eşit ya da altındaysa temizlenir. DEC, teklif fiyatı DA LMP'sine eşit ya da üstündeyse temizlenir. Temizlenen işlem teklif fiyatından değil, DA LMP'sinden uzlaşır.
+
+PJM'de bir ayrıntı daha var. Fast-start fiyatlaması 2021-09-01'de başladığından beri sanal işlemler day-ahead **dispatch run** fiyatlarıyla temizlenir, ama **pricing run** fiyatlarıyla uzlaşır. İkisi genelde yakındır. Ayrıştıklarında bir DEC yayımlanan DA LMP'nin altında, bir INC de üstünde bir teklifle temizlenebilir.
 
 ### MISO ve SPP yazımı
 
@@ -187,7 +207,7 @@ $$\text{DA\_VIRT\_EN\_HR}=\sum\left(\text{DA\_VSCHD}\times\text{DA\_LMP\_EN}\rig
 $$\text{RtVEnergy5minAmt}=\left(\text{RtLmp5minPrc}\times\sum_t\frac{\text{DaClrdVHrlyQty}}{12}\right)(-1)$$
 :::
 
-NYISO'nun metni Load Zone için yazılmıştır: "The Actual Energy Injection in a Load Zone by a Customer scheduled Day-Ahead to sell Energy in a Virtual Transaction is zero". Müşteri DA miktarı için zone'un Real-Time LBMP'sini öder (MST §4.5.1).
+NYISO'nun metni Load Zone için yazılmıştır. Sanal satışın fiili enjeksiyonunu sıfır sayar ve müşteri DA miktarı için zone'un Real-Time LBMP'sini öder (MST §4.5.1). Sanal alımda ödeme aynı biçimde ters yönde yapılır (§4.5.4).
 
 ### UTC
 
@@ -208,7 +228,7 @@ $$S_h=\left(C_{k,h}-C_{s,h}\right)+\left(L_{k,h}-L_{s,h}\right)$$
 | $S^{DA}_h$, $S^{RT}_h$ | Toplam LMP farkı, varış eksi kaynak | \$/MWh | M11 §2.3.2.3: "cleared based on the total LMP price difference" |
 | $C$, $L$ | Tıkanıklık ve kayıp fiyatı | \$/MWh | M28 §8.2.2, §9.2.2 |
 
-Üçüncü satır, UTC'nin kaynakta INC artı varışta DEC olduğunu söyler. IMM de kârı iki bacağın neti olarak tanımlar. Son satır enerjinin neden düştüğünü gösterir: sistem enerji fiyatı iki uçta aynıdır. Temizleme eşitsizliği, OA metnindeki "the maximum difference" ifadesinin notlardaki okunuşudur, tarifede formül olarak yazılı değildir.
+Üçüncü satır, UTC'nin kaynakta INC artı varışta DEC olduğunu söyler. IMM de kârı iki bacağın neti olarak tanımlar. Son satır enerjinin neden düştüğünü gösterir: sistem enerji fiyatı iki uçta aynıdır. Temizleme eşitsizliği, OA kuralının sembolle yazılışıdır: PJM bir UTC'yi ancak fark katılımcının verdiği üst sınırın içindeyse ("within the maximum amount") programlar. UTC kısmen de temizlenebilir.
 
 ### PJM uplift oranı
 
@@ -255,12 +275,12 @@ Bir balancing kredisi her zaman sapmaya yazılmaz. PJM'in Balancing Operating Re
 | Piyasa | Ürün | Nerede | Kapanış fiyatı | Kaynak |
 |---|---|---|---|---|
 | PJM | INC, DEC, UTC | Hub, uzlaşan düğüm, RML, interface. UTC yalnız hub, RML, interface | 12 beş dakikalık LMP'nin ortalaması | M28 §3.8, OA Sch. 1 §1.10.1A |
-| MISO | Virtual Bid, Virtual Offer | CPNode. Asset Owner bazında netleşir | Saatlik RT Ex-Post LMP | MS-OP-029 r59 D.17, BPM-005 §2.8.3 |
-| SPP | Temizlenen virtual | Notlar yeri ayrıntılı vermiyor | 5 dakikalık LMP, DA miktarı 12'ye bölünür | Settlements Guide 3.1 §2.6.3, §2.7.3 |
+| MISO | Virtual Bid, Virtual Offer | CPNode. Asset Owner bazında netleşir | Saatlik RT Ex-Post LMP | MS-OP-029 r61 D.17, BPM-005 §2.8.3 |
+| SPP | Virtual Energy Bid, Virtual Energy Offer | Teklif kabul eden her Settlement Location; iletim varlığı sayılan depolama ve West DC Tie'ların AC uçları hariç | 5 dakikalık LMP, DA miktarı 12'ye bölünür | Protocols 121 §4.2.2.6, Settlements Guide 3.1 §2.6.3, §2.7.3 |
 | NYISO | Virtual Load, Virtual Supply | "a load bus specified for Virtual Transactions". Uzlaştırma metni Load Zone için | Zone Real-Time LBMP | MST tanımlar, §4.5.1 |
-| ISO-NE | Increment Offer, Decrement Bid | Yalnız DA piyasası, teklifte miktar, yer ve fiyat zorunlu | Ayrıntı okunmadı | Market Rule 1, madde (k) |
+| ISO-NE | Increment Offer, Decrement Bid | Yalnız DA piyasası, teklifte miktar, yer ve varsa fiyat yazılır | DA pozisyonundan sapmaya 5 dakikalık RT LMP | Market Rule 1, madde (k), III.3.2.1(a), (d), (g) |
 | ERCOT | DAM PTP Obligation ve "an energy-only, or virtual, bid or offer" | Settlement point | DA farkıyla alınır, RT farkıyla tasfiye edilir | ERCOT IMM, s. 54-55 |
-| CAISO | Convergence bid | Kurallar okunamadı | Okunamadı | Host erişilemedi |
+| CAISO | Convergence bid | Doğrulanmadı: caiso.com bu ağı reddetti | Doğrulanmadı | Yok |
 
 Spread ürünü de piyasaya göre değişir. MISO'da yoktur. MISO IMM "Introduce a virtual spread product" önerisini 2012-5 numarasıyla hâlâ listeler. Trader'lar eşleşmiş arz ve talep verir. IMM bunlara "matched" der. Bu işlemler RSG sapma ödemesinden kaçınır, enerji fiyatı riski taşımaz ve 2025'te ortalama 1,694 MW oldu. ERCOT'ta en yakın ürün PTP Obligation'dır. ERCOT IMM'e göre 2025'te RT'de DA maliyetinden yüzde 10.9 fazla ödedi. IMM'in açık önerisi 2020-4, PTP teklifine ücret koymaktır.
 
@@ -391,7 +411,7 @@ Netleşme etkisi, aynı temsilî mantıkla:
 :::
 
 ::: dikkat
-**3.121 dolar eşik değildir, geçmiş ortalamadır.** Bu sayı günlük oranların basit ortalamasıdır. 2026 ilk yarıda yalnız LOC oranı bir günde 31.756 \$/MWh'a çıktı, ortalaması 0.875 iken. O gün 50 MW INC için yalnız LOC \$1,587.80 tutar, 1. örnekteki brüt kârın 4.35 katı. Tipik gün muhtemelen ortalamanın çok altındadır. Dağılımı görmeden ortalamayı teklif eşiği olarak kullanma. Toplama Dispatch Differential LOC oranı da girmedi. Ortalaması 0.002 \$/MWh'tır ve Tablo 4-14 bu oranı kimin ödediğini listelemez.
+**3.121 dolar eşik değildir, geçmiş ortalamadır.** Bu sayı, gün gün ve işlemden sonra belirlenen oranların ortalamasıdır. Döneme göre değişir: ocak-eylül 2026 için aynı toplam Doğu INC'de 3.092, Batı INC'de 2.152 \$/MWh'tır. Günlük dağılımı görmeden ortalamayı teklif eşiği olarak kullanma. Data Miner'daki `prelim_or_rates` feed'i bu oranların bir kısmını gün gün verir. Bu ders tablonun en düşük ve en yüksek sütunlarını kullanmaz, çünkü orada basılı RTO Deviation en yüksek değeri kendi ortalamasının altındadır. Dispatch Differential LOC oranı (ortalaması 0.002 \$/MWh) toplama bilerek girmedi: M28 §5.3.6 bunu sanal işlemlere değil, real-time yüke ve ihracata yazar.
 :::
 
 ::: dikkat
@@ -413,16 +433,17 @@ DA LMP'yi 56.60 dolara çek, farkın banda düşünce iki tarafın da zarar etti
 ::: veri
 | Sistem | Rapor ya da feed | Alan | Kontrol |
 |---|---|---|---|
-| PJM, fiyat | Data Miner 2 `da_hrl_lmps`, `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | `total_lmp_da`, `congestion_price_da`, `marginal_loss_price_da` ve `_rt` sürümleri, `pnode_id` | API anahtarı gerekir, çağrılmadı. Alan adı ikincil kaynaktan. `rt_fivemin_hrl_lmps` 186 günde arşive gider |
+| PJM, fiyat | Data Miner 2 `da_hrl_lmps`, `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | `total_lmp_da`, `congestion_price_da`, `marginal_loss_price_da` ve `_rt` sürümleri, `pnode_id` | API anahtarı gerekir, çağrılmadı. Alan adları PJM'in API kılavuzundan. Beş dakikalık LMP'ler 186, saatlik feed'ler 731 gün sonra arşive gider |
 | PJM, teklif | `hrl_da_incs_decs`, `day_inc_dec_utc` | Fiyat noktası bazında toplam, kimlik yok. İkincisi günlük sanal MWh | Düğüm bazında temizlenen sanal işlem için açık feed bulunamadı |
-| PJM, uplift | Fatura kalemleri "Operating Reserve (Day-ahead) charges", "Operating Reserve (Balancing) charges" | Katılımcıya özel | Günlük oran feed'inin adı doğrulanamadı |
-| PJM, istatistik | IMM Tablolar 3-31, 3-46, 3-47, 3-49, 4-13, 4-14 | Hacim, kârlı işlem payı, oranlar | Rapor okundu. Tablo 4-13'te RTO Deviation Max hücresi baskı hatasıdır, ortalamaları kullan |
-| MISO | `YYYYMMDD_bids_cb.zip`, 90 gün sonra | `Market Participant Code` (maskeli), `MW`, `LMP`, tip D decrement, I increment | Canlı okundu |
-| MISO | `_da_ex_rg.xlsx` | Day-Ahead Cleared Demand, Cleared Generation Physical and Virtual, bölge bazında saatlik | Dosya adı notta |
+| PJM, uplift oranı | Data Miner 2 `prelim_or_rates` | `operating_reserve_date`, `da_operating_reserve_rate`, `rto_bal_op_res_dev_rate`, `east_bal_op_res_dev_rate`, `west_bal_op_res_dev_rate` | Günlük ve ön değer. Alan listesinde LOC ve canceled resources oranı yok |
+| PJM, uplift faturası | Kalemler "Operating Reserve (Day-ahead) charges", "Operating Reserve (Balancing) charges" | Katılımcıya özel | M29 Rev. 32 |
+| PJM, istatistik | IMM Tablolar 3-31, 3-46, 3-47, 3-49, 4-13, 4-14 | Hacim, kârlı işlem payı, oranlar | Rapor okundu. Tablo 4-13'te RTO Deviation en yüksek değeri ortalamanın altında, bu yüzden yalnız ortalamaları kullan |
+| MISO | `YYYYMMDD_bids_cb.zip`, 90 gün sonra | `Market Participant Code` (maskeli), `MW`, `LMP`, tip D decrement, I increment | 2026-09-01 dosyası açıldı. Harfler veriyle uyuşuyor: D satırı teklif LMP'ye eşit ya da üstündeyse, I satırı eşit ya da altındaysa temizleniyor |
+| MISO | `YYYYMMDD_da_ex_rg.xlsx` | Temizlenen talep ve arz, fiziksel ve virtual, saatlik | 2026-11-01 dosyası açıldı. Virtual sütunları her bölge satırında sistem toplamını tekrarlıyor |
 | MISO | Uzlaştırma kalemleri | `DA_VIRT_EN`, `RT_VIRT_EN` | Katılımcı verisi |
-| SPP | `Markets/DA/Market_Clearing/`, `VirtualClearingByMOA/`, `DA-VC` | MOA ve zone bazında virtual temizleme | Alan adı notta. Uzlaştırma kalemleri `DaVEnergyHrlyAmt`, `RtVEnergy5minAmt` |
+| SPP | `Markets/DA/VirtualClearingByMOA/`, `DA-VC-YYYYMMDDHHMM.csv` | Saat ve MOA (Member Operating Area) bazında `Cleared Virtual Bid` ve `Cleared Virtual Offer` | SPP'nin veri kılavuzundan ve örnek dosyasından. Canlı portal yanıt vermedi. Uzlaştırma kalemleri: `DaVEnergyHrlyAmt`, `RtVEnergy5minAmt` |
 | NYISO | Teklif verisi, isimsiz, üç ay gecikmeli | Virtual Transaction teklifleri | MST §6.3 |
-| ERCOT | DAM PTP Obligation bids ve awards raporları | Teklif ve ödül | Rapor adı ikincil kaynaktan |
+| ERCOT | NP3-966-ER (60 günlük PTP Obligation teklif ve ödülleri), NP3-909-ER (2 günlük teklifler), NP4-194-CD (settlement point bazında sonuç) | Teklif ve ödül | Rapor numaraları ERCOT'un api-specs dosyasından |
 
 **PJM kapanışını kendin kur.** `rt_fivemin_hrl_lmps` içinden `total_lmp_rt` değerini 12 aralık için al, basit ortalamasını çıkar, aynı düğümün `total_lmp_da` değerinden çıkar. Sonuç, MWh başına brüt INC kârıdır.
 
@@ -436,7 +457,7 @@ DA LMP'yi 56.60 dolara çek, farkın banda düşünce iki tarafın da zarar etti
 | SPP | 11.6 | 1.80 | 16.7 | 3.60 |
 | PJM | 5.9 | 1.01 | 6.0 | 1.24 |
 
-PJM 2026 ilk yarı, IMM: temizlenen 2,768,804 INC'nin yüzde 55.1'i, 2,379,925 DEC'in yüzde 31.2'si, 3,344,926 UTC'nin yüzde 42.1'i kârlıydı, idari ücretler hariç. UTC'lerin yüzde 64.2'si kaynakta, yüzde 33.3'ü varışta, yüzde 9.4'ü iki uçta kârlıydı. Kâr INC'de 58.1, DEC'te 26.7, UTC'de 77.2 milyon dolar. Ödenen uplift sırasıyla 29.8, 39.9, 49.1 milyon dolar. Notlar bu kârın uplift sonrası mı olduğunu söylemiyor, bu yüzden ikisini birbirinden çıkarma. SPP'de 2025 sanal kârı brüt 261 milyon, net 123.3 milyon dolardı. Brüt kârın yüzde 52.8'i ücret ve uplift'e gitti.
+PJM 2026 ilk yarı, IMM: temizlenen 2,768,804 INC'nin yüzde 55.1'i, 2,379,925 DEC'in yüzde 31.2'si, 3,344,926 UTC'nin yüzde 42.1'i kârlıydı, idari ücretler hariç. UTC'lerin yüzde 64.2'si kaynakta, yüzde 33.3'ü varışta, yüzde 9.4'ü iki uçta kârlıydı. Kâr INC'de 58.1, DEC'te 26.7, UTC'de 77.2 milyon dolar. Ödenen uplift sırasıyla 29.8, 39.9, 49.1 milyon dolar. Kâr rakamları zaten uplift sonrasıdır, bu yüzden bir daha çıkarma. UTC satırı bunu gösterir: kaynak bacağı 76.0 artı varış bacağı 50.2 eksi uplift 49.1, yuvarlamayla 77.2 eder. SPP'de 2025 sanal kârı brüt 261 milyon, net 123.3 milyon dolardı. Brüt kârın yüzde 52.8'i ücret ve uplift'e gitti.
 
 PJM'de temizlenen INC ve DEC MWh'ının yüzde 96.6'sı finansal katılımcılardandır (2026 ilk yarı).
 :::

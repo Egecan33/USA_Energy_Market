@@ -3,54 +3,57 @@ id: kayip-firsat
 track: uzlasma
 title: "Lost opportunity cost credits"
 minutes: 15
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [fast-start]
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, yürürlük 2026-03-01"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§5.2.6 (LOC), §5.2.9, PDF s. 60-61 (Dispatch Differential LOC), §5.3.2.3, PDF s. 64-65 (üretici sapması), §4.2 (regülasyon LOC), §6 (Synchronized Reserve LOC)"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137, yürürlük 2026-07-28"
+    section: "§5.2.6, PDF s. 56-59 (LOC), §5.2.9, PDF s. 64-65 (Dispatch Differential LOC), §5.3.2.3, PDF s. 68-69 (üretici sapması), §5.3.6, PDF s. 71 (ödeyen), §4.2.2, PDF s. 34-40 (regülasyon LOC), §6.2.3, PDF s. 76-77 (Synchronized Reserve LOC)"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.1 (pricing run), §2.7.1 (composite offer)"
+    section: "§2.7.1, PDF s. 69-70 (pricing run, composite offer), §3.6, PDF s. 99-100 (regülasyon fırsat maliyeti)"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "§2.2 (Integer Relaxation, yürürlük 2022-05-01), §2.2A (fast-start, ER19-2722-005)"
+    section: "§2.2 (Integer Relaxation), §2.2A (fast-start, yürürlük 2021-09-01, ER19-2722-005)"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec4.pdf"
-    section: "PDF s. 2 (2025 uplift kalemleri)"
+    section: "PDF s. 2 (LOC'un kaynağı), Table 4-1, PDF s. 7 (2025 uplift kalemleri)"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
-    section: "Table 4-13, PDF s. 16 (oranlar); Table 4-14, s. 369 (kim hangi oranı öder)"
-  - title: "PJM Manual 29: Billing"
+    section: "Table 4-6, PDF s. 13 (aylık LOC kredileri); Table 4-13, PDF s. 16 (ortalama oranlar); Table 4-14, PDF s. 17 (kim hangi oranı öder)"
+  - title: "PJM Manual 29: Billing, Rev. 32, yürürlük 2025-05-21"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
-    section: "Operating Reserve fatura satırları"
+    section: "§2.2, PDF s. 13 (Operating Reserve fatura satırları)"
   - title: "NYISO Market Services Tariff, Attachment J, yürürlük 2025-10-31, ER26-1265-000"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§25.1-25.3 (DAMAP), §4.1.3.3 (Resource-Specific Uplift Report). §25.4-25.5 okunmadı"
+    section: "§25.1-25.5, PDF s. 913-926 (DAMAP), §4.1.3.3 (Resource-Specific Uplift Report)"
+  - title: "NYISO OATT, Rate Schedule 1, yürürlük 2025-10-31"
+    url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
+    section: "§6.1.10 (DAMAP maliyetini kim öder)"
   - title: "Potomac Economics, 2025 NYISO State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "Figure A-93 (uplift kategorileri)"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+    section: "PDF s. 94-95; Figure A-93, PDF s. 343 (uplift kategorileri)"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
     section: "§5.2"
-  - title: "MISO MS-OP-029 r59, yürürlük 2026-07-01, BPM-005 r29 paketi"
+  - title: "MISO MS-OP-029 r61, yürürlük 2026-11-11, BPM-005 r29 paketi"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
     section: "D.16.3, PDF s. 322 (RT_PV_MWP)"
   - title: "ISO-NE Market Rule 1, Appendix F, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf"
-    section: "§III.F.3.1.2, §III.F.4"
+    section: "§III.F.2.2.5, PDF s. 25-27; §III.F.2.3.10, PDF s. 40-41; §III.F.3.1.2, PDF s. 45-46; §III.F.4"
   - title: "ISO-NE Market Rule 1, Section III, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.2.7A(b) (reserve opportunity cost)"
-  - title: "SPP Integrated Marketplace Protocols 120a, 2026-10-16"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
-    section: "§8.2.2.9"
-  - title: "PJM Data Miner API Guide"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-17"
+    url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
+    section: "§2.7.9, PDF s. 429-436 (Real-Time Out-Of-Merit Amount); §2.7.46, PDF s. 730"
+  - title: "PJM Data Miner API Guide, Version 15, 2026-02-10"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
-    section: "prelim_or_rates, uplift_credits_by_zone, uplift_charges_by_zone, gen_specific_uplift_credit"
+    section: "prelim_or_rates (s. 39), uplift_by_zone, uplift_charges_by_zone (s. 48), gen_specific_uplift_credit (s. 23)"
 quiz:
   - q: "A unit offers a flat $28/MWh and its EcoMax is 150 MW. Its set point is 120 MW and the meter also reads 120 MW. LMP is $58. How many dollars is DDLOC for one 5-minute interval?"
     choices: ["75", "900", "3,600", "4,500"]
@@ -74,18 +77,19 @@ quiz:
     why: "NYISO sums within the hour first and applies the zero floor afterwards: max(0, 6 × 30 - 6 × 10) = 120. The negative intervals eat into the positive ones. A per-interval floor wipes out the negatives: 6 × 30 = 180. The 60-dollar difference comes from the netting window alone."
 ---
 
-A lost opportunity cost (LOC) is the margin a unit misses between the MW it would want to produce at the LMP and the MW the operator gives it. An LOC credit pays that margin to the unit. Make-whole covers a loss; LOC covers profit the unit was not allowed to earn. That is why a unit can receive the credit in an hour when it is already profitable. Without the credit, the LMP says "produce more" while the set point says "hold", and the unit has no financial reason to follow the instruction. This lesson builds the calculation on PJM, because it is the market whose formula can be read in full. In PJM in 2025, LOC came to \$43.0 million and Dispatch Differential LOC (DDLOC) to \$2.1 million, out of \$764.8 million in total energy uplift. The share is small, but the bill goes to those who deviate: the LOC rate averaged \$0.875/MWh in the first half of 2026 and peaked at \$31.756/MWh. For a virtual trader, that is a direct cost.
+A lost opportunity cost (LOC) is the margin a unit misses between the MW it would want to produce at the LMP and the MW the operator gives it. An LOC credit pays that margin to the unit. Make-whole covers a loss; LOC covers profit the unit was not allowed to earn. That is why a unit can receive the credit in an hour when it is already profitable. Without the credit, the LMP says "produce more" while the set point says "hold", and the unit has no financial reason to follow the instruction. This lesson builds the calculation on PJM, which writes out both kinds of credit in full. In PJM in 2025, LOC came to \$43.0 million and Dispatch Differential LOC (DDLOC) to \$2.1 million, out of \$764.8 million in total energy uplift. The share is small, but the bill goes to those who deviate: the LOC rate averaged \$0.875/MWh in the first half of 2026, up from \$0.114/MWh a year earlier. For a virtual trader, that is a direct cost.
 
 ## How it works
 
 ### Two signals collide
 
-A unit's profitable output is read off its offer curve: the last MW at which the LMP stays above the offer. PJM calls this the Desired MW. The set point, on the other hand, comes from SCED (security-constrained economic dispatch). When price and MW come out of the same solution, the two match. They come apart in two cases.
+A unit's profitable output is read off its offer curve: the last MW at which the LMP stays above the offer. PJM calls this the Desired MW. The set point, on the other hand, comes from SCED (security-constrained economic dispatch). When price and MW come out of the same solution, the two match. They come apart in three cases.
 
-- **The operator moves the unit down.** A unit curtailed on PJM's instruction wants to produce more at the LMP but cannot. The credit for this is the general LOC (M28 §5.2.6).
+- **The operator moves the unit down.** A unit reduced on PJM's instruction, for a transmission constraint or another reliability reason, wants to produce more at the LMP but cannot. The credit for this is the general LOC (M28 §5.2.6.1).
+- **A day-ahead unit is not called.** A combustion turbine or diesel cleared day-ahead, but PJM does not start it. It must buy its position back at the RT LMP. If it qualifies as a Flexible Resource (start-up plus notification and minimum run time of two hours or less), PJM credits each interval at least $(LMP^{RT}-LMP^{DA})\times MW^{DA}/12$ when that is positive (M28 §5.2.6.3). Rev. 105 rewrote the eligibility rules on 2026-12-01. In 2025 this case was the source of 62.8 percent of LOC dollars.
 - **Price and MW come from different runs.** Under fast-start pricing, the MW comes from the dispatch run and the price from the pricing run. The mechanism is covered in [Dispatch runs, pricing runs and fast-start pricing](#ders-pricing-run). PJM's rule took effect on 2021-09-01 (ER19-2722-005). The pricing run raises the price but leaves the set point where it was. A cheap unit wants more at the new price, and dispatch holds it back. The credit for this is DDLOC (M28 §5.2.9).
 
-PJM gives the reason for the second credit: it exists so that resources dispatched down "continue to follow PJM's dispatch instructions". The credit is a by-product of the pricing rule.
+PJM gives the reason for DDLOC: it exists so that resources dispatched down "continue to follow PJM's dispatch instructions". The credit is a by-product of the pricing rule.
 
 ### What the credit does: make the unit indifferent
 
@@ -102,13 +106,13 @@ Both can arise in the same hour. Fast-start pricing shrinks make-whole and grows
 
 ### Who receives, who pays
 
-- **Who receives DDLOC.** "Only pool-scheduled or dispatchable self-scheduled resources that are dispatched for energy only by PJM" (M28 §5.2.9). A pool-scheduled unit is one whose schedule PJM sets.
-- **Who pays DDLOC.** Real-time load plus exports. The market monitor's (IMM, Independent Market Monitor) Table 4-14 does not list the payers of this rate; that comes from reading Manual 28.
-- **Who pays LOC.** Those with balancing deviations. INCs, which are virtual offers to sell, pay the LOC rate: "The INCs are responsible for paying the RTO deviation rate, the regional deviation rate, the LOC rate, and the canceled resources rate". UTCs (up-to congestion transactions) do not pay the LOC or canceled resources rates (Table 4-14).
+- **Who receives DDLOC.** Pool-scheduled units and dispatchable self-scheduled units, but only while PJM dispatches them for energy alone. A unit that provides regulation or reserves, or that PJM dispatches manually for a constraint, does not qualify (M28 §5.2.9). A pool-scheduled unit is one whose schedule PJM sets.
+- **Who pays DDLOC.** Real-time load plus exports, across the whole RTO (M28 §5.3.6).
+- **Who pays LOC.** Those with balancing deviations. In Table 4-14 of the market monitor (IMM, Independent Market Monitor), load, generation, imports, exports, INCs and DECs (virtual offers to sell and bids to buy) all pay the LOC rate. UTCs (up-to congestion transactions) pay the RTO and regional deviation rates, but not the LOC or canceled resources rates.
 
 ### Reserves and regulation
 
-The same loss arises in ancillary services. When a unit is held back from energy to carry reserves or regulation, it misses margin. Co-optimization puts that margin into the price. MISO says so plainly: because the cost is recovered through the price, "the separate calculation of Opportunity Costs is unnecessary" (BPM-002 §5.2). That sentence is about the marginal unit. ISO-NE defines reserve opportunity cost as the LMP minus the offer of the redispatched resource (III.2.7A(b)). PJM pays a separate LOC credit on top of the price. The details are in [Regulation payments: Order 755 and PJM](#ders-regulasyon-pjm).
+The same loss arises in ancillary services. When a unit is held back from energy to carry reserves or regulation, it misses margin. Co-optimization puts that margin into the price. MISO says so plainly: because the clearing price already covers each resource's offer and opportunity cost, it does not calculate the opportunity cost separately (BPM-002 §5.2). ISO-NE defines reserve opportunity cost as the LMP minus the offer of the redispatched resource (III.2.7A(b)). PJM pays a separate LOC credit on top of the price. The details are in [Regulation payments: Order 755 and PJM](#ders-regulasyon-pjm).
 
 ## Calculation
 
@@ -130,9 +134,9 @@ $$DDLOC=\max\big(RAC^{price}-RAC^{disp},\ 0\big),\qquad DDLOC^{interval}=\frac{D
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $\text{LOC Dev}$ | Desired MW on the final offer minus actual MW | MW | M28 §5.2.6 |
+| $\text{LOC Dev}$ | Desired MW on the final offer minus actual MW. Desired MW is capped at EcoMax and the stability limit, and reduced by reserve and regulation assignments | MW | M28 §5.2.6.1 |
 | $LMP_{u,i}$ | Real-time LMP at the unit's bus | \$/MWh | Same |
-| $\text{Total LOC Offer}$ | Offer cost of the LOC Dev MW | \$/hour | Same |
+| $\text{Total LOC Offer}$ | Offer cost of the LOC Dev MW, on the higher of the committed and the final offer | \$/hour | Same |
 | 12 | Number of 5-minute intervals in an hour | | Same |
 | $Q^{exp}$ | Expected MW: the Desired MW at the LMP on the final offer | MW | M28 §5.2.9 |
 | $Q^{disp}$ | SCED set point | MW | Same |
@@ -164,7 +168,7 @@ $$\text{Rate}^{dev}_{r,d}=\frac{\text{Credits}^{dev}_{r,d}}{\sum_{p}\text{Dev}_{
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $r$, $d$, $p$ | Region, day, participant | | M28 §5.3.1-5.3.2.5 |
+| $r$, $d$, $p$ | Region, day, participant | | M28 §5.3.2.2-5.3.2.5 |
 | $\text{Credits}^{dev}$ | Credits assigned to deviations | \$ | Same |
 | $\text{Dev}$ | The participant's deviation, netted by location | MWh | Same |
 
@@ -173,11 +177,11 @@ Generator deviations have their own gates. A dispatchable unit counts as off dis
 ### The same pattern in ancillary services
 
 ::: formul
-Synchronized reserve (M28 §6):
+Synchronized reserve (M28 §6.2.3):
 
 $$\text{SR LOC Credit}=\max(\text{SR Cost}-\text{SR Credit},\ 0)$$
 
-Regulation, interval $t$ (M28 §4.2):
+Regulation, interval $t$ (M28 §4.2.2):
 
 $$C^{LOC}_{r,t}=\max\Big(\frac{Offer+OC^{intra}+OC^{shoulder}}{12}-\big(C^{cap}_{r,t}+C^{mile}_{r,t}\big),\ 0\Big)$$
 :::
@@ -185,10 +189,10 @@ $$C^{LOC}_{r,t}=\max\Big(\frac{Offer+OC^{intra}+OC^{shoulder}}{12}-\big(C^{cap}_
 | Term | Meaning | Unit |
 |---|---|---|
 | $Offer$ | Regulation offer cost | \$/hour |
-| $OC^{intra}$, $OC^{shoulder}$ | M28's two opportunity cost terms, not broken out here | \$/hour |
+| $OC^{intra}$, $OC^{shoulder}$ | Opportunity cost while regulating, multiplied by the performance score, and opportunity cost in the two intervals before and after the assignment | \$/hour |
 | $C^{cap}$, $C^{mile}$ | Capability and mileage credits | \$, 5 minutes |
 
-On the regulation side the rule is new. Since Phase 1, which started on 2025-10-01, LOC tracks the Tracking Ramp-Limited Desired MW. Phase 2 took effect on 2026-12-01 (M11 Rev. 138, M28 Rev. 105) and split regulation into RegUp and RegDn: LOC is priced separately for each, and settlement computes one LOC credit over both. If a resource holds one product and its interval performance score is below 25 percent, both the credit and the LOC are zero. With both products, the LOC test uses the MW-weighted average score.
+On the regulation side the rule is new. Since Phase 1, which started on 2025-10-01, LOC tracks the Tracking Ramp-Limited Desired MW. Phase 2 took effect on 2026-12-01 (M11 Rev. 138, M28 Rev. 105) and split regulation into RegUp and RegDn: LOC is priced separately for each, and settlement computes one LOC credit over both. If a resource holds one product and its interval performance score is below 25 percent, both the credit and the LOC are zero. With both products, the LOC test uses the MW-weighted average score. Self-scheduled regulation gets no LOC credit.
 
 ### How the US markets differ
 
@@ -196,14 +200,15 @@ On the regulation side the rule is new. Since Phase 1, which started on 2025-10-
 |---|---|---|---|---|---|
 | PJM | LOC | Formula above | 5 minutes | Deviations | M28 §5.2.6 |
 | PJM | DDLOC | RAC difference | 5 minutes | Real-time load + exports | M28 §5.2.9 |
-| NYISO | DAMAP | Against the day-ahead margin, see below | Hour | Not read | MST Att. J §25.1-25.3 |
-| MISO | No item for the marginal unit; the opportunity cost is in the price | | | Price | BPM-002 §5.2 |
-| MISO | DA_MAP inside Price Volatility Make-Whole (`RT_PV_MWP`) | Scaled by performance factor | Hour | `MISO_PV_MWP_UPLIFT`, inside Revenue Neutrality Uplift | MS-OP-029 D.16.3 |
-| ISO-NE | Real-Time Dispatch LOC, rapid response pricing opportunity cost | Formula not read | | Real-Time Load Obligation | App. F §III.F.3.1.2 |
-| SPP | Make-whole payments | Formula not derived | | | Protocols 120a §8.2.2.9 |
-| ERCOT, CAISO | Not read | | | | |
+| NYISO | DAMAP | Against the day-ahead margin, see below | Hour | Withdrawals: in the local subzone for local reliability, statewide for the rest | MST Att. J §25.1-25.5; OATT §6.1.10 |
+| MISO | No separate item for reserves; the opportunity cost is in the price | | | Price | BPM-002 §5.2 |
+| MISO | DA_MAP inside Price Volatility Make-Whole (`RT_PV_MWP`) | Scaled by a performance factor and a ramp rate factor | Hour | `MISO_PV_MWP_UPLIFT`, inside Revenue Neutrality Uplift | MS-OP-029 D.16.3 |
+| ISO-NE | Real-Time Dispatch LOC | Net revenue at the Economic Dispatch Point minus the higher of net revenue at the metered and at the dispatched MW; energy plus reserves | Interval | Real-Time Load Obligation | App. F §III.F.2.2.5, §III.F.3.1.2(h) |
+| ISO-NE | Rapid Response Pricing Opportunity Cost | The same comparison while a fast-start (Rapid Response Pricing) asset is committed. It reduces the item above | 5 minutes | Real-Time Load Obligation | App. F §III.F.2.3.10, §III.F.3.1.2(e) |
+| SPP | Real-Time Out-of-Merit, `RtOom5minAmt` | On a down instruction: max(0, RT LMP - DA LMP) × the DA MW the instruction took away | Interval | Metered generation and load, imports, exports and virtuals, by MWh | Settlements Guide 3.1 §2.7.9, §2.7.46 |
+| ERCOT, CAISO | Not covered; the rule texts could not be opened | | | | |
 
-NYISO's item asks a different question. PJM's general LOC looks at the profitable output at the LMP. NYISO's Day-Ahead Margin Assurance Payment (DAMAP) protects the margin on a position already sold day-ahead. It exists so that this margin is not lost when the unit is moved down in real time.
+NYISO's item asks a different question. PJM's general LOC looks at the profitable output at the LMP. NYISO's Day-Ahead Margin Assurance Payment (DAMAP) protects the margin on a position already sold day-ahead. It exists so that this margin is not lost when the unit is moved down in real time. SPP's Out-of-Merit payment asks the same question; ISO-NE's two items ask PJM's.
 
 ::: formul
 Unit with an injection schedule, hour $h$:
@@ -225,14 +230,14 @@ $$CDMAP^{en}_i=\min\Big\{\Big[(DAS-UL_i)\,RTP_i+\int_{DAS}^{UL_i}RTB\,dq\Big]\fr
 | $RTP_i$ | Real-time price | \$/MWh |
 | $DAB$, $RTB$ | Day-ahead and real-time offer curve | \$/MWh |
 | $S_i$ | Interval length | seconds |
-| $UL_i$ | $\min(RTS_i,\max(AE_i,EOP_i))$ | MW |
+| $UL_i$ | $\min(RTS_i,\max(AE_i,EOP_i))$ when $RTS_i\ge EOP_i\ge DAS$, otherwise $\max(RTS_i,\min(AE_i,EOP_i))$ | MW |
 | $LL_i$ | $\max(\min(\max(RTS_i,\min(AE_i,EOP_i)),DAS),0)$ when $RTS_i<EOP_i$, otherwise $\max(\min(RTS_i,\max(AE_i,EOP_i),DAS),0)$ | MW |
 | $EOP_i$, $AE_i$ | Economic Operating Point, actual energy term | MW |
 
-The source is MST Att. J §25.1-25.3. The tariff's text layer garbles the integral signs, so the integral form rests on this reading. $CDMAP$ can be negative and eats into the positive intervals within the hour. That is the difference from PJM's per-interval floor. §25.4 and §25.5 limit the payment and were not read.
+The source is MST Att. J §25.3, read from the page image. $CDMAP$ can be negative and eats into the positive intervals within the hour. That is the difference from PJM's per-interval floor. Two rules limit the payment. A unit that lags its Base Point beyond the persistent under-generation tolerance gets nothing for that interval (§25.4). If the supplier asks for a derate, $DAS$ is reduced before the calculation (§25.5).
 
 ::: dikkat
-**LOC and DDLOC are two separate items.** One pays for the operator's curtailment, the other for the gap between the pricing run and the dispatch run. In PJM in 2025, LOC was 20.5 times DDLOC. Do not put the LOC total down to fast-start.
+**LOC and DDLOC are two separate items.** One pays for the operator's curtailment and for day-ahead turbines that were not called, the other for the gap between the pricing run and the dispatch run. In PJM in 2025, LOC was 20.5 times DDLOC. Do not put the LOC total down to fast-start.
 
 **Pricing-run MW and Desired MW are not the same thing.** $Q^{exp}$ is read from the final offer and the LMP. In examples A and C the two numbers coincide because the offers are flat.
 
@@ -312,7 +317,7 @@ The last column shows how the formula is designed. Following the instruction pay
 1. Hourly rate: 40 × 62 - 40 × 45 = \$680.
 2. Per interval, 680 / 12 = **\$56.67**. Over one hour, **\$680.00**.
 3. If the LMP falls to \$45, the credit is zero. No margin is lost.
-4. Charge this credit to the day's 30 MWh of deviations: two load-serving entities with 14 and 6, one INC with 6, and an off-dispatch generator with 4. The rate is 680 / 30 = **\$22.67/MWh**. Payments: \$317.33, \$136.00, \$136.00, \$90.67.
+4. Charge this credit to the day's 30 MWh of deviations: two load-serving entities with 14 and 5, one INC with 6, and an off-dispatch generator with 5. The rate is 680 / 30 = **\$22.67/MWh**. Payments: \$317.33, \$113.33, \$136.00, \$113.33. With 4 MWh in the hour the generator would have been below the 5 MWh gate and paid nothing.
 5. Part A's \$1,050 DDLOC, by contrast, is charged to 220 MWh of load: **\$4.77/MWh**.
 
 These rates come from toy volumes. The real rates are in part H.
@@ -323,7 +328,7 @@ The hourly total is 450 - 37.50 = **\$412.50**. With a per-interval floor it wou
 
 In MISO the same job runs through a performance factor. A DA_MAP of -\$400 is a payment in MISO's sign convention. If both factors are 1, the payment is \$400; with `PERF_FCT` at 0.75, it is \$300.
 
-A PJM regulation example: a 109.125 MW steam unit, offer \$1,663.06/hour, opportunity cost \$3,830.29/hour. Per interval, (1,663.06 + 3,830.29) / 12 = \$457.78. The clearing credit is \$535.46. The LOC credit is **\$0**, because the uniform price already covers this cost.
+A PJM regulation example, with the figures of [Regulation payments: Order 755 and PJM](#ders-regulasyon-pjm): a 109.125 MW steam unit, offer \$1,663.06/hour, opportunity cost \$3,830.29/hour. Per interval, (1,663.06 + 3,830.29) / 12 = \$457.78. The clearing credit is \$535.46. The LOC credit is **\$0**, because the uniform price already covers this cost.
 
 **H. Real numbers, PJM.**
 
@@ -333,14 +338,14 @@ A PJM regulation example: a 109.125 MW steam unit, offer \$1,663.06/hour, opport
 | DDLOC, 2025 | \$2.1 million, 0.27% of uplift | Same |
 | LOC rate, first-half 2025 average | \$0.114/MWh | IMM Q2 2026 Table 4-13 |
 | LOC rate, first-half 2026 average | \$0.875/MWh, 7.68 times | Same |
-| LOC rate, first-half 2026 maximum | \$31.756/MWh | Same |
-| DDLOC rate, first half 2026 | average \$0.002, maximum \$0.064/MWh | Same |
+| DDLOC rate, first-half 2026 average | \$0.002/MWh | Same |
+| CTs and diesels not called in real time, 2025 | 62.8% of LOC | IMM 2025 §4, PDF p. 2 |
 
-A 50 MWh INC in the East region, at first-half 2026 averages: the rate is 1.288 + 0.958 + 0.875 = **\$3.121/MWh**, and the amount **\$156.05**. The LOC share is \$43.75, or 28.0 percent. On the day of the highest LOC rate, this item alone comes to 50 × 31.756 = **\$1,587.80**. A UTC sinking at the same location pays no LOC; its rate is \$2.246/MWh.
+A 50 MWh INC in the East region, at first-half 2026 averages: the rate is 1.288 + 0.958 + 0.875 = **\$3.121/MWh**, and the amount **\$156.05**. The LOC share is \$43.75, or 28.0 percent. A UTC sinking at the same location pays no LOC; its rate is \$2.246/MWh.
 :::
 
 ::: dikkat
-**An average rate is not a hurdle.** \$0.875 is a simple average of daily rates and includes a \$31.756 peak. A typical day is most likely well below it. The rate is not known in advance, because it depends on that day's credits and deviation volume.
+**An average rate is not a hurdle.** \$0.875 is a simple average of daily rates, and the money is concentrated: January 2026 alone holds \$91.0 million of the \$144.5 million in first-half LOC credits (IMM Table 4-6). A typical day is most likely well below the average. The rate is not known in advance, because it depends on that day's credits and deviation volume.
 
 **In the toy example DDLOC is 58.3 percent of uplift; in PJM in 2025 it was 0.27 percent.** The example shows the mechanism, not the scale.
 :::
@@ -356,16 +361,16 @@ In the "Example, 220 MW" preset, read the `A lost opportunity cost, LOC` row. Th
 ::: veri
 | System | Report or feed | Field | Note |
 |---|---|---|---|
-| PJM | IMM Q2 2026 Section 4, Table 4-13 | `Lost opportunity cost`, `Dispatch differential LOC` | \$/MWh, average and maximum |
+| PJM | IMM Q2 2026 Section 4, Table 4-13 | `Lost opportunity cost`, `Dispatch differential LOC` | \$/MWh, average |
 | PJM | IMM 2025 Section 4, PDF p. 2 | Uplift items, \$ | Annual total |
-| PJM | Data Miner `prelim_or_rates` | Balancing deviation rates | Daily rate. Can change until the fifth business day of the following month. Not confirmed to carry the LOC rate separately |
-| PJM | Data Miner `uplift_credits_by_zone`, `uplift_charges_by_zone` | Credits and charges by zone | |
-| PJM | Data Miner `gen_specific_uplift_credit` | `generator`, zone, `pnode_id`, category, credit | Monthly, one month behind, FERC Order 844 |
+| PJM | Data Miner `prelim_or_rates` | Balancing deviation rates | Daily rate. Can change until the fifth business day of the following month. It has reliability and deviation rates only, no LOC rate |
+| PJM | Data Miner `uplift_by_zone`, `uplift_charges_by_zone` | `lost_opportunity_cost_credit`, `operating_reserve_credit_bal`; `charge_category`, `uplift_charges` | Daily values by zone. The credit feed shows LOC separately |
+| PJM | Data Miner `gen_specific_uplift_credit` | `generator`, `zone`, `pnode_id`, `credit_category`, `uplift_credit` | By unit, under FERC Order 844 |
 | PJM | Manual 29 bill line | "Operating Reserve (Balancing) charges" | Participant-specific |
 | NYISO | Potomac 2025 SOM, Figure A-93 | DAMAP category | For monthly totals by generator, the Resource-Specific Uplift Report, no later than 90 days after month end (MST 4.1.3.3) |
-| ISO-NE | `monthlyassetncpc?month=YYYYMM` | Asset name, Day-Ahead and Real-Time Credit | Daily. About 4 months behind. No separate LOC item |
-| MISO | `YYYYMMDD_Total_Uplift_by_Resource.xlsx` | CPNode name | `RT_PV_MWP` is participant-specific; its total sits inside `MISO_PV_MWP_UPLIFT` |
+| ISO-NE | Resource-Specific NCPC Report, `monthlyassetncpc?month=YYYYMM` | Asset name, credit | Monthly total by asset, due within 90 days of month end (App. F §III.F.4.2). No separate LOC item |
+| MISO | `YYYYMMDD_Total_Uplift_by_Resource.xlsx` | CPNode name | One file a month, dated the first of the month. `RT_PV_MWP` is participant-specific; its total sits inside `MISO_PV_MWP_UPLIFT` |
 | SPP | Settlements public reports | Make Whole Payment, Zonal and Resource Uplift | |
 
-The 5-minute unit calculation cannot be rebuilt from the outside. The set point, meter and final offer are never public at the same time. What is visible from outside are rates and totals. The PJM fields were read from the API guide; the API returned 403 without a key, so whether the `category` values report LOC separately was not tested. In the maximum column of Table 4-13, the RTO deviation row is a print error that repeats the canceled resources row. Read the \$31.756 figure with that in mind as well.
+The 5-minute unit calculation cannot be rebuilt from the outside. The set point, meter and final offer are never public at the same time. What is visible from outside are rates and totals. The PJM fields were read from the API guide; the API returned 403 without a key, so whether the `credit_category` values report LOC separately was not tested. This lesson does not use the maximum column of Table 4-13: the RTO deviation maximum printed there is below that rate's own average and repeats the canceled resources row.
 :::

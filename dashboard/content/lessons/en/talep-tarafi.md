@@ -3,9 +3,9 @@ id: talep-tarafi
 track: rezerv
 title: "Demand response: Order 745 and the net benefits test"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
@@ -14,7 +14,7 @@ sources:
     section: "(g)(1)(v)"
   - title: "FERC Order No. 745, 76 FR 16658, 2011-03-24, yürürlük 2011-04-25"
     url: "https://www.govinfo.gov/content/pkg/FR-2011-03-24/pdf/2011-6490.pdf"
-    section: "76 FR 16671, dipnot 161"
+    section: "76 FR 16671, P 79-81, dipnot 161-163"
   - title: "FERC v. Electric Power Supply Association, ABD Yüksek Mahkemesi, 2016-01-25"
     url: "https://www.law.cornell.edu/supremecourt/text/14-840"
     section: "Karar metni"
@@ -24,57 +24,81 @@ sources:
   - title: "SPP Net Benefits Test Documentation and History, Mayıs 2012"
     url: "https://www.spp.org/documents/31617/Net%20Benefits%20Test%20Documentation%20and%20History.pdf"
     section: "Eğri formu, FAF, FAO, ek örnekler"
-  - title: "SPP Net Benefit Test Results Summary, All Hours, Kasım 2026"
-    url: "https://www.spp.org/documents/78008/Net%20Benefit%20Test%20Results%20Summary_All_hours_Nov2026.docx"
-    section: "Aylık eşik serisi, Kasım 2025 ile Kasım 2026"
-  - title: "SPP Net Benefits Test sayfası, 2026-11-01'de okundu"
+  - title: "SPP Tariff, Attachment AE 3.9, sayfa yürürlüğü 2018-06-05, ER12-1179-026"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12255.pdf"
+    section: "3.9"
+  - title: "SPP Tariff, Attachment AE 8.5.24, sayfa yürürlüğü 2026-04-01, ER24-2184-003"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12256.pdf"
+    section: "8.5.24 (day-ahead ödeme), real-time karşılığı 8.6.21"
+  - title: "SPP Tariff, Attachment AE 8.5.25, sayfa yürürlüğü 2026-04-01, ER26-988-000"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12257.pdf"
+    section: "8.5.25 (maliyet dağıtımı), real-time karşılığı 8.6.22"
+  - title: "SPP başvurusu, Docket ER22-1697-004, 2025-11-14"
+    url: "https://spp.org/documents/75298/20251114_third%20compliance%20filing%20-%20order%20no.%202222%20compliance%20filing_er22-1697-004.pdf"
+    section: "PDF s. 5"
+  - title: "SPP Integrated Marketplace Protocols, Rev. 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "4.1.9, 4.2.2.5.1(7), 4.2.2.5.2(6)"
+  - title: "SPP Net Benefit Test Results Summary, All Hours, Ocak 2027"
+    url: "https://www.spp.org/documents/78557/Net%20Benefit%20Test%20Results%20Summary_All_hours_Jan2027.docx"
+    section: "Aylık eşik serisi, Ocak 2026 ile Ocak 2027"
+  - title: "SPP Net Benefits Test sayfası, 2026-12-28'de okundu"
     url: "https://www.spp.org/markets-operations/net-benefits-test/"
     section: "Aylık sonuçlar"
-  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 137, 2026-07-28"
+  - title: "PJM Net Benefits Test sonuçları, Ocak 2010 ile Ocak 2027, 2026-12-28'de okundu"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/demand-response/net-benefits/net-benefits-historical-results.csv"
+    section: "Test_Results sütunu"
+  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 138, 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "10.2.5, 10.3.4, PDF s. 191-192"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, 2026-03-01"
+    section: "10.2.5, 10.3.4, 10.4.2, PDF s. 187, 193-200"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "11"
+    section: "11.2.2, PDF s. 119-124"
   - title: "PJM Operating Agreement, Schedule 1, sayfa yürürlüğü 2026-02-02, ER26-284-000"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
-    section: "3.3A.2, 3.3A.3, 3.3A.4"
+    section: "3.3A.2, 3.3A.3, 3.3A.4, 3.3A.5, PDF s. 404-411"
   - title: "ISO-NE Market Rule 1, Section III.1, sayfa yürürlüğü 2026-11-01, ER26-105-000"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.1.10.1A, Demand Reduction Offers ve Demand Reduction Threshold Price, PDF s. 79"
-  - title: "MISO BPM-026 Demand Response, r14"
+    section: "III.1.10.1A(e) ve (f), PDF s. 77-79"
+  - title: "MISO Tariff Module C, Energy and Operating Reserve Markets, 2026-12-28'de okundu"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_C_-_Energy_and_Operating_Reserve_Markets.pdf"
+    section: "38.7.1, 39.2.5, 39.2.5A, 39.3.2C, 40.3.3.1, 40.3.3.4"
+  - title: "MISO BPM-026 Demand Response, r14, 2026-07-01"
     url: "https://cdn.misoenergy.org/BPM-026%20Demand%20Response49596.zip"
-    section: "Net Benefits Price Threshold, maliyet dağıtımı"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, 2025-09-30"
-    url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "Energy Offer Price Floor, DRR Type I ve II"
+    section: "4.10, PDF s. 65-67"
+  - title: "MISO DR and LMR Reforms Workshop, 2026-08-24"
+    url: "https://cdn.misoenergy.org/20260824%20DR%20and%20LMR%20Reforms%20Workshop%20Presentation_UPDATED777023.pdf"
+    section: "LMR Penalties, ER26-1882, slayt 3-4"
   - title: "NYISO Market Administration and Control Area Services Tariff"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "4.5.7.1"
-  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 6"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec6.pdf"
-    section: "Demand response gelirleri, ödeme yapısı, s. 488-489"
+    section: "4.5.7.1, 4.5.7.2, PDF s. 162-163"
+  - title: "Monitoring Analytics, PJM State of the Market, Ocak-Eylül 2026, Section 6"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec6.pdf"
+    section: "Demand response gelirleri, ödeme yapısı, PDF s. 1, 9, 40, 49"
+  - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 6"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec6.pdf"
+    section: "2025 gelirleri, PDF s. 1"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
-    section: "s. xvi"
+    section: "s. xvi, PDF s. 22"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 14, 37"
+    section: "s. 37, 43, PDF s. 59, 65"
   - title: "PJM Inside Lines, Providing reliable electricity in a new reality, 2026-10-15"
     url: "https://insidelines.pjm.com/providing-reliable-electricity-in-a-new-reality/"
     section: "2026 demand response günleri"
+  - title: "PJM Demand Response sayfası, olay raporları, 2026-12-28'de okundu"
+    url: "https://www.pjm.com/markets-and-operations/demand-response"
+    section: "2026: 25 Ocak, 18-19 Mayıs, 2-3 Temmuz, 1 ve 17 Eylül, 13-14 Ekim"
   - title: "ISO-NE Day-Ahead LMP dosyası, 2026-10-01"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261001.csv"
     section: "Demand response zone satırları"
   - title: "PJM Data Miner"
     url: "https://dataminer2.pjm.com/list"
     section: "da_hrl_lmps, rt_hrl_lmps"
-  - title: "Utility Dive, Google ve Voltus, PJM DR gelirleri, 2025 (ikincil kaynak)"
-    url: "https://www.utilitydive.com/news/google-voltus-vpp-virtual-power-pjm/833717/"
-    section: "523.5 milyon dolar"
   - title: "Utility Dive, FERC ve MISO LMR cezaları, 2026-10-28 (ikincil kaynak)"
     url: "https://www.utilitydive.com/news/ferc-miso-penalties-demand-side-resource-lmr/873006/"
-    section: "Yeni cezalar, başlangıç 2027-06-01"
+    section: "FERC kararı 2026-10-23"
   - title: "RFF, US Electricity Markets 101 (ikincil kaynak)"
     url: "https://www.rff.org/publications/explainers/us-electricity-markets-101/"
     section: "ERCOT ve FERC yetkisi"
@@ -93,7 +117,7 @@ quiz:
   - q: "In PJM, a month's NBT is 30 dollars/MWh. In one hour the zone's day-ahead LMP is 31 dollars/MWh and a CSP clears 8 MWh. The same zone's average real-time LMP is 28 dollars/MWh. What happens?"
     choices: ["The credit is zero, because the real-time LMP is below the threshold", "The CSP receives 248 dollars, and buyers in this zone are left out of the cost allocation", "The CSP receives 248 dollars, and buyers in this zone pay for it", "The CSP receives 224 dollars, because the real-time price replaces the day-ahead price"]
     answer: 1
-    why: "There are two separate tests. The credit looks at day-ahead LMP: 31 ≥ 30, so 8 × 31 = 248 dollars. The allocation looks at the real-time average: 28 < 30, so this zone is not in the set Z and the credit is spread over the other eligible zones. Any deviation from the cleared quantity settles separately at real-time LMP."
+    why: "There are two separate tests. The credit looks at day-ahead LMP: 31 ≥ 30, so 8 × 31 = 248 dollars. The allocation looks at the real-time average: 28 < 30, so this zone is not in the set Z and the credit is spread over the other eligible zones. If the CSP cuts less than the cleared 8 MWh, the shortfall is charged separately at real-time LMP."
   - q: "In an event hour the CBL is 1,000 kWh. Over the window before the event, the customer averaged 960 kWh while the CBL for the same hours averaged 900 kWh. The meter reads 750 kWh. LMP is 80 dollars/MWh and above the threshold. How many dollars is the payment?"
     choices: ["20.00 dollars", "24.80 dollars", "15.20 dollars", "60.00 dollars"]
     answer: 1
@@ -104,7 +128,7 @@ quiz:
     why: "FAO = 0.1 × 40 + 0.9 × 0.8 × 40 = 32.80. The 10 percent share acts like the part of the offer that does not depend on fuel. 33.20 is PJM's 85 percent rule, not SPP's. 32.00 scales the whole offer; in ISO-NE it is the threshold itself, not each offer, that is multiplied by the index ratio."
 ---
 
-Demand response (DR) means a customer cuts its load when the system needs it and earns money in the market for that cut, as if it were a source of supply. The backbone of the US rule is FERC's 2011 Order 745: an RTO or ISO pays full LMP to DR that can balance supply and demand, but only when a monthly test finds the payment cost-effective. This matters because the market pays an energy price to a resource that is not a power plant, and where that money comes from has to be shown with arithmetic. In PJM, DR payments flowing through CSPs were 523.5 million dollars in 2025. They reached 387.8 million dollars in the first half of 2026, and 85% of that was emergency DR. PJM called on DR on nine days in 2026.
+Demand response (DR) means a customer cuts its load when the system needs it and earns money in the market for that cut, as if it were a source of supply. The backbone of the US rule is FERC's 2011 Order 745: an RTO or ISO must pay full LMP to DR that can balance supply and demand, when a monthly test finds the payment cost-effective. This matters because the market pays an energy price to a resource that is not a power plant, and where that money comes from has to be shown with arithmetic. In PJM, total DR revenue was 523.6 million dollars in 2025 and 577.7 million dollars in the first nine months of 2026. Of the 2026 figure, 86.2% was emergency DR, which is mostly capacity revenue. PJM called on DR on nine days in 2026, the last of them October 14.
 
 ## How it works
 
@@ -112,16 +136,16 @@ A customer that offers DR does not sell electricity. It gets paid for electricit
 
 **Is a payment made.** 18 CFR 35.28(g)(1)(v) sets two conditions. The DR must have the "capability to balance supply and demand", and the payment must be found "cost-effective" by a net benefits test the Commission has accepted. The reason for the test is the billing unit effect. Money paid to DR is collected from the remaining buyers. Because load fell, roughly the same total bill is now spread over fewer MWh. The lower LMP saves buyers money; the shrinking billing base costs them money. The test is about the difference between the two.
 
-**The threshold is monthly.** No RTO looks at the actual hours of the month. It takes offers from the same month last year, adjusts them for expected fuel prices, derives a smooth supply curve, and finds a single price on that curve. In hours below that price, the benefit does not cover the cost. PJM (OA Schedule 1 3.3A.4), NYISO (MST 4.5.7.1), MISO and ISO-NE must post it by the 15th of the prior month. SPP's own 2012 documentation sets the same deadline, but its current Attachment AE text was not read. CAISO's posting rule was not read either, because caiso.com did not resolve on 2026-11-04. Either way it is a rule set in advance that cannot see conditions hour by hour.
+**The threshold is monthly.** The test does not look at the actual hours of the month. The usual recipe takes offers from the same month last year, adjusts for expected fuel prices, derives a smooth supply curve, and finds a single price on that curve. MISO instead fits a regression to historical offers, with fuel prices among the variables. In hours below the threshold, the curve says the benefit does not cover the cost. Order 745 (P 79) has every RTO and ISO update the value by the 15th of the preceding month. The rules of PJM (OA Schedule 1 3.3A.4), NYISO (MST 4.5.7.1), MISO (Module C 38.7.1), ISO-NE (MR1 III.1.10.1A(f)) and SPP (Attachment AE 3.9) carry the same date. It is a rule set in advance that cannot see conditions hour by hour.
 
 **How many MWh.** A meter measures consumption, not curtailment. The curtailment is the difference between what the customer would have used without DR, an estimate, and what the meter reads. That estimate is called the customer baseline load (CBL). The whole payment rests on this counterfactual.
 
-**Who pays.** In PJM the DR energy payment is not part of LMP; it is collected as uplift. The bill goes to real-time buyers and exports in the zones that pass the net benefits test.
+**Who pays.** In PJM the DR energy payment is not part of LMP; it is collected as uplift. The bill goes to real-time load in the zones that pass the net benefits test and to real-time exports from PJM.
 
 On the legal side, FERC v. EPSA (2016-01-25) held that FERC can regulate DR payments in the wholesale market. The reasoning was that the rule governs wholesale payments and FERC "has not regulated retail sales". The decision also upheld paying full LMP rather than LMP minus the retail rate.
 
 ::: dikkat
-**Order 745 is not all of US DR.** This test covers only economic DR in the energy market. Most of the money is elsewhere. In PJM, 85% of DR revenue in the first half of 2026 came from emergency DR. In MISO, about 95% of DR is Load Modifying Resources, which can be used only after an emergency is declared. MISO's new penalties for these resources, largely approved by FERC on 2026-10-23, start on 2027-06-01. ERCOT is outside FERC's tariff jurisdiction, and load there works mostly through reserves: at the end of 2025, 505 non-controllable load resources held 10,550 MW and provided 1,480 MW of RRS on average. DR on the capacity side is the subject of the capacity lesson.
+**Order 745 is not all of US DR.** This test covers only economic DR in the energy market. Most of the money is elsewhere. In PJM, 86.2% of DR revenue in the first nine months of 2026 came from emergency DR, capacity revenue included. In MISO, almost 95% of DR is Load Modifying Resources, which can be used only after an emergency is declared. MISO's new penalties for these resources (ER26-1882) start on 2027-06-01; Utility Dive reported that FERC largely approved them on 2026-10-23, and the order itself was not read. ERCOT is outside FERC's tariff jurisdiction, and load there works mostly through reserves: at the end of 2025, 505 non-controllable load resources held 10,550 MW and provided 1,480 MW of RRS on average. DR on the capacity side is the subject of the capacity lesson.
 :::
 
 ## Calculation
@@ -168,14 +192,14 @@ $$DRTP=P_{th}\times\frac{FPI_c}{FPI_h}$$
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $x$ | Cumulative quantity along the supply curve | GW | SPP NBT documentation |
+| $x$ | Cumulative quantity along the supply curve. SPP's document uses MWh; this lesson uses GW to keep the coefficients readable | GW | SPP NBT documentation |
 | $P(x)$ | Smoothed supply curve | \$/MWh | SPP NBT documentation, PJM M11 10.3.4 |
 | $A,B,C,D,F,G$ | Regression coefficients. SPP's form is a cubic polynomial plus an exponential term | Depends on the unit of $x$ | SPP NBT documentation |
 | $x^*$ | Threshold quantity | GW | PJM M11 10.3.4: "the price elasticity of supply is equal to 1" |
 | $P(x^*)$ | Threshold price, the month's single value | \$/MWh | PJM M11 10.3.4 |
 | $O$ | Offer in the reference month | \$/MWh | SPP NBT documentation |
 | $FAF$ | Fuel adjustment factor: study-month futures price over the reference-month average spot price | dimensionless | SPP NBT documentation |
-| $FAO$ | Fuel-adjusted offer. SPP's coefficients come from the 2012 document | \$/MWh | SPP NBT documentation |
+| $FAO$ | Fuel-adjusted offer. SPP's 10% and 90% come from its 2012 document; the tariff says only "typical share of fuel costs" | \$/MWh | SPP NBT documentation, Attachment AE 3.9 |
 | $P_{th}$ | The threshold ISO-NE derives from the historical curve | \$/MWh | ISO-NE MR1 III.1.10.1A |
 | $FPI_h$ | Fuel price index for the same month last year | index | ISO-NE MR1 III.1.10.1A |
 | $FPI_c$ | Fuel price index for the current month | index | ISO-NE MR1 III.1.10.1A |
@@ -193,13 +217,13 @@ The text of M11 says "reference spot to study forward", but the manual's own exa
 
 | Market | Name | Fuel adjustment | Share scaled | Below the threshold | Source |
 |---|---|---|---|---|---|
-| PJM | Net Benefits Threshold | Forward over spot, three fuels | 85% of the offer | "will not be compensated" if the day-ahead LMP is below it | M11 10.3.4, M28 11 |
-| SPP | Demand Reduction Threshold Price | Futures over spot: coal, gas, oil | 90% of the offer | Attachment AE text not read | SPP NBT documentation |
-| ISO-NE | Demand Reduction Threshold Price | The lesser of the gas and heating oil indexes | The whole threshold | An offer below the threshold counts as equal to it in the LMP calculation | MR1 III.1.10.1A |
-| MISO | Net Benefits Price Threshold | Not read | Not read | Energy Offer Price Floor for DRR Type I and II. The cost stays with the LSE behind the DRR | BPM-026 r14, BPM-002 r26 |
-| NYISO | Monthly Net Benefit Threshold | "changes in fuel prices" | Not stated | "not cost-effective" | MST 4.5.7.1 |
+| PJM | Net Benefits Threshold | Forward over spot, three fuels | 85% of the offer | No energy credit. Day-ahead LMP is tested for cleared MWh, five-minute real-time LMP for the rest | M11 10.3.4, M28 11.2.2 |
+| SPP | Demand Reduction Threshold Price | Futures over spot: coal, gas, oil | 90% of the offer | An offer may not be below the threshold. DR that follows dispatch is always paid LMP | Attachment AE 3.9, 8.5.24, 8.6.21, Protocols 121 4.2.2.5 |
+| ISO-NE | Demand Reduction Threshold Price | The lesser of the gas and heating oil indexes | The whole threshold | An offer may not be below the threshold. A lower price counts as equal to it in clearing and in the LMP calculation | MR1 III.1.10.1A |
+| MISO | Net Benefits Price Threshold | Coal and gas prices are variables in the regression | No fixed share | The threshold is the energy offer floor for DRR Type I and II. No energy credit when LMP is below it | Module C 38.7.1, 39.2.5, 39.2.5A, 39.3.2C |
+| NYISO | Monthly Net Benefit Threshold | "changes in fuel prices" | Not stated | An offer may be below it. No energy payment when the real-time LBMP is below it, unless the reduction was dispatched for reliability | MST 4.5.7.1, 4.5.7.2 |
 
-ISO-NE posts the threshold by the 15th of the prior month, together with the index values it used. The indexes are computed three business days before the start of the month preceding the effective month. MISO uses the same 15th-of-the-month deadline. So do PJM ("no later than the 15th day of the preceding calendar month", OA Schedule 1 3.3A.4) and NYISO ("by the 15th of the preceding month", MST 4.5.7.1). For SPP the deadline comes from its 2012 Net Benefits Test documentation, not from tariff text.
+ISO-NE posts the index values it used together with the threshold. The indexes are computed three business days before the start of the month preceding the effective month. SPP finds a threshold on several smoothed curves and takes their average.
 
 ### PJM CBL: how many MWh were reduced
 
@@ -221,33 +245,35 @@ $$Red_h=CBL_h+SAA-L^{meter}_h$$
 | $CBL_h$ | Baseline for hour $h$ | kWh | OA Sch. 1 3.3A.2 |
 | $W$ | The 3-hour window ending 1 hour before the event starts | set of hours | OA Sch. 1 3.3A.3 |
 | $L^{event}_h$ | Consumption on the event day in the window hours | kWh | OA Sch. 1 3.3A.3 |
-| $SAA$ | Symmetric Additive Adjustment: corrects the baseline to the customer's pre-event level on the event day | kWh | OA Sch. 1 3.3A.3, M11 10.2.5 |
+| $SAA$ | Symmetric Additive Adjustment: corrects the baseline to the customer's pre-event level on the event day | kWh | OA Sch. 1 3.3A.3, M11 10.4.2 |
 | $L^{meter}_h$ | Meter reading in the event hour | kWh | OA Sch. 1 3.3A.2 |
 | $Red_h$ | Reduction used for payment | kWh | OA Sch. 1 3.3A.2 |
 
-Weekends and holidays use the highest 2 of 3 days. M11 10.2.5 calls this method "3 Day Type with Symmetric Additive Adjustment" and caps RRMSE, the relative measure of baseline error, at 20%. This page of the method took effect on 2026-02-02 under ER26-284-000. Ranking days by usage over the event hours is a reading of the phrase "average daily event period usage". Baseline rules for MISO, NYISO, ISO-NE and SPP are not covered in this lesson.
+On weekends and holidays the baseline is the average of the highest 2 of the 3 most recent days of the same type: Saturdays are one type, Sundays and NERC holidays the other. M11 10.4.2 calls this method "3 Day Type with Symmetric Additive Adjustment", and it drops the day with the lowest average usage over the event hours. M11 10.2.5 asks for an RRMSE, the relative measure of baseline error, of no more than 20% unless PJM approves otherwise. This page of the method took effect on 2026-02-02 under ER26-284-000. Baseline rules for MISO, NYISO, ISO-NE and SPP are not covered in this lesson.
 
 ### PJM credit and cost allocation
 
 ::: formul
 $$Credit=\begin{cases}Q^{DA}\cdot LMP^{DA} & LMP^{DA}\ge NBT\\ 0 & \text{otherwise}\end{cases}$$
 
-$$Charge_p=\text{Total Credits}\times\frac{Load_p+Exports_p}{\sum_{z\in Z}Load_z+Exports},\qquad Z=\{z:\ \overline{LMP}^{RT}_z> NBT\}$$
+$$Charge_p=\text{Total Credits}\times\frac{Load_p+Exports_p}{\sum_{z\in Z}Load_z+Exports},\qquad Z=\{z:\ \overline{LMP}^{RT}_z\ge NBT\}$$
 :::
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $Q^{DA}$ | Reduction cleared day-ahead | MWh | M28 11 |
-| $LMP^{DA}$ | Applicable zonal or aggregate day-ahead LMP | \$/MWh | M28 11 |
-| $NBT$ | That month's Net Benefits Threshold | \$/MWh | M11 10.3.4, M28 11 |
-| $Load_p$ | Participant $p$'s real-time load in the eligible zones | MWh | M28 11 |
-| $Exports_p$ | Participant $p$'s real-time exports | MWh | M28 11 |
-| $Z$ | Zones whose average real-time LMP is above the threshold | set of zones | M28 11 |
-| $Charge_p$ | The share billed to the participant | \$ | M28 11 |
+| $Q^{DA}$ | Reduction cleared day-ahead | MWh | M28 11.2.2 |
+| $LMP^{DA}$ | Applicable zonal or aggregate day-ahead LMP | \$/MWh | M28 11.2.2 |
+| $NBT$ | That month's Net Benefits Threshold | \$/MWh | M11 10.3.4, M28 11.2.2 |
+| $Load_p$ | Participant $p$'s real-time load in the eligible zones | MWh | M28 11.2.2 |
+| $Exports_p$ | Participant $p$'s real-time exports from PJM | MWh | M28 11.2.2 |
+| $Z$ | Zones whose load-weighted average real-time LMP for the hour is at or above the threshold | set of zones | OA Sch. 1 3.3A.5, M28 11.2.2 |
+| $Charge_p$ | The share billed to the participant | \$ | M28 11.2.2 |
 
-Any quantity that deviates from the day-ahead schedule settles at real-time LMP. This is where the markets part ways. PJM pays nothing below the threshold. MISO keeps dispatching the DR but changes who bears the cost: when LMP is at or above the threshold, real-time buyers in the Reserve Zones that benefit pay; when it is below, the LSE behind the DRR pays.
+A shortfall against the day-ahead schedule is charged at real-time LMP. Reduction beyond the schedule is paid at the five-minute real-time LMP, and only in intervals where that LMP is at or above the threshold. M28 also adjusts the metered reduction for losses; the examples below leave that out.
 
-M11 Rev. 136 changed the economic DR parameters under ER24-3135, and Rev. 137 changed the rules for regulation-only economic load response under ER26-846. FERC approved that second rule on 2026-05-05. The effect of the two revisions on the text used in this lesson was not compared line by line.
+This is where the markets part ways. Below the threshold PJM and MISO give no energy credit. At or above it, MISO collects the cost of the extra real-time reduction from real-time buyers in the Reserve Zones that benefit (Module C 40.3.3.1). BPM-026 4.10 adds that below the threshold the LSE serving the load behind the DRR is charged. SPP is different: its payment formula has no threshold in it (Attachment AE 8.5.24 and 8.6.21), and SPP told FERC on 2025-11-14 that DR that follows dispatch always gets LMP. SPP spreads the cost over all net energy withdrawals in the balancing authority area (8.5.25, 8.6.22).
+
+M11 Rev. 136 (2025-10-01, ER24-3135) changed 10.3. Rev. 137 (2026-07-28, ER26-846) changed 10.2.2 and 10.2.3 for regulation-only economic load response, which FERC accepted on 2026-05-05. The text used here was read in Rev. 138, which does not change Section 10.
 
 ::: dikkat
 **LMP is not the customer's whole gain.** When the customer curtails, its retail bill for that MWh also falls. For example, if the retail energy price is \$70/MWh and LMP is \$62/MWh, the customer's incentive to curtail is \$132/MWh. This is where the objection from advocates of paying LMP minus the retail price comes from. Order 745 and FERC v. EPSA kept full LMP. Because the payment depends on the CBL, any baseline error turns directly into money.
@@ -320,13 +346,14 @@ ISO-NE scales the threshold, not the offers. With a historical threshold of \$30
 :::
 
 ::: ornek
-**4. A real series: SPP's thresholds.** These numbers are real. The reference months run from November 2024 to November 2025, and the study months from November 2025 to November 2026. All hours, \$/MWh.
+**4. A real series: the SPP and PJM thresholds.** These numbers are real, read on 2026-12-28. The study months run from January 2026 to January 2027, and the reference month is the same month one year earlier. All in \$/MWh.
 
-| Nov-25 | Dec-25 | Jan-26 | Feb-26 | Mar-26 | Apr-26 | May-26 | Jun-26 | Jul-26 | Aug-26 | Sep-26 | Oct-26 | Nov-26 |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 35.13 | 41.30 | 34.96 | 32.24 | 35.20 | 39.50 | 54.53 | 41.25 | 31.24 | 36.52 | 25.19 | 32.48 | **29.18** |
+| | Jan-26 | Feb-26 | Mar-26 | Apr-26 | May-26 | Jun-26 | Jul-26 | Aug-26 | Sep-26 | Oct-26 | Nov-26 | Dec-26 | Jan-27 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| SPP, all hours | 34.96 | 32.24 | 35.20 | 39.50 | 54.53 | 41.25 | 31.24 | 36.52 | 25.19 | 32.48 | 29.18 | 33.14 | **55.56** |
+| PJM | 31.65 | 26.71 | 25.00 | 24.05 | 21.79 | 21.52 | 24.28 | 23.20 | 17.47 | 18.36 | 23.22 | 24.47 | **19.80** |
 
-The thirteen values average \$36.06. The low is \$25.19 and the high \$54.53, a ratio of 2.16. SPP's threshold for November 2026 is \$29.18. Within one year the threshold moves by more than a factor of two.
+SPP's thirteen values average \$37.00, from a low of \$25.19 to a high of \$55.56, a ratio of 2.21. PJM's average \$23.19, from \$17.47 to \$31.65, a ratio of 1.81. For January 2027 SPP's threshold is \$55.56 and PJM's \$19.80. The threshold belongs to one market and one month, so never carry it over to another.
 :::
 
 ::: ornek
@@ -360,7 +387,7 @@ The thirteen values average \$36.06. The low is \$25.19 and the high \$54.53, a 
 
 Both LMPs are assumed to be above the NBT. Without the SAA the reductions would be 301.25 and 272.50 kWh and the payment \$50.68, a difference of \$6.34.
 
-**e. Settling against the day-ahead schedule.** Suppose the same customer cleared 0.300 MWh for HE15 at \$80 and 0.350 MWh for HE16 at \$88 day-ahead. Both hours are above the threshold.
+**e. Settling against the day-ahead schedule.** Suppose the same customer cleared 0.300 MWh for HE15 at \$80 and 0.350 MWh for HE16 at \$88 day-ahead. Both hours are above the threshold, and each hour's real-time LMP is the same in all five-minute intervals.
 
 | Hour | Day-ahead credit, \$ | Deviation, MWh | RT LMP, \$/MWh | Balancing, \$ | Hour total, \$ |
 |---|---:|---:|---:|---:|---:|
@@ -374,9 +401,9 @@ In HE16 the customer fell short. The shortfall settles as if the customer bought
 ::: ornek
 **6. Credit and allocation, illustrative.** In one hour, 10 MWh clears at \$62. The NBT is \$30.
 
-$Credit$ = 10 × 62 = 620 dollars. Had LMP been \$25, the PJM credit would be \$0. In MISO, in that case, the \$250 for the 10 MWh would stay with the LSE behind the DRR.
+$Credit$ = 10 × 62 = 620 dollars. Had LMP been \$25, the PJM credit would be \$0, and MISO's rule would give \$0 as well.
 
-In two zones whose real-time average is above the threshold, load is 18,000 and 12,000 MWh, 30,000 MWh in total. A third zone has 10,000 MWh, but its average is below the threshold, so it stays out of the denominator. A participant with 1,200 MWh has a 4% share.
+In two zones whose real-time average is above the threshold, load is 18,000 and 12,000 MWh, 30,000 MWh in total, and there are no exports in this hour. A third zone has 10,000 MWh, but its average is below the threshold, so it stays out of the denominator. A participant with 1,200 MWh has a 4% share.
 
 $$Charge_p=620\times\frac{1{,}200}{30{,}000}=\$24.80$$
 
@@ -394,11 +421,11 @@ Had the third zone been wrongly included in the denominator, the result would ha
 ## Where to find it in the data
 
 ::: veri
-**SPP.** The [Net Benefits Test page](https://www.spp.org/markets-operations/net-benefits-test/) posts results once a month. File: `Net Benefit Test Results Summary_All_hours_Nov2026.docx`. Field: monthly threshold, all hours, \$/MWh. The November 2026 value is \$29.18.
+**SPP.** The [Net Benefits Test page](https://www.spp.org/markets-operations/net-benefits-test/) posts results once a month. File: `Net Benefit Test Results Summary_All_hours_Jan2027.docx`. Field: monthly threshold, all hours, \$/MWh. The January 2027 value is \$55.56.
 
-**PJM.** The threshold is posted on pjm.com. The prices to compare it with are in the `da_hrl_lmps` and `rt_hrl_lmps` feeds in Data Miner 2: hourly, by `pnode_id`, with energy, congestion and loss columns. Credit and allocation amounts stay in each participant's settlement statement and are not public. CBL inputs are private as well. For public totals, see [Monitoring Analytics Section 6](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec6.pdf): DR revenue, the emergency share and the payment structure are there.
+**PJM.** The [Demand Response page](https://www.pjm.com/markets-and-operations/demand-response) posts the monthly thresholds since 2010 in `net-benefits-historical-results.csv`, with the columns `Year`, `Effective_Month` and `Test_Results`; a few months of 2011, 2012 and 2014 are missing. The January 2027 value is \$19.80. The prices to compare it with are in the `da_hrl_lmps` and `rt_hrl_lmps` feeds in Data Miner 2: hourly, by `pnode_id`, with energy, congestion and loss columns. A single participant's credits and charges are on its settlement statement and are not public. CBL inputs are private as well. For public totals, see [Monitoring Analytics Section 6](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec6.pdf): DR revenue, the emergency share, the payment structure and charges by zone (Table 6-34) are there.
 
-**MISO.** The NBPT is posted under market settlements by the 15th of the prior month.
+**MISO.** The NBPT is posted on the Market Settlements page, under "Net Benefits", by the 15th of the prior month.
 
 **ISO-NE.** The threshold is posted on the website with its index values by the 15th of the prior month. DR price points are in the day-ahead LMP file: in `WW_DALMP_ISO_20261001.csv`, 20 of the 1,207 locations for 2026-10-01 are demand response zones.
 :::

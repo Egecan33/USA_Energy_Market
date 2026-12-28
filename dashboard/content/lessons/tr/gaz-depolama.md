@@ -3,16 +3,16 @@ id: gaz-depolama
 track: gaz
 title: "Depolama değeri: intrinsic ve extrinsic"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: []
 sources:
   - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule FS (2026-04-01'den geçerli)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "Sheet 61, Market Area ve Production Area, Docket RP26-589-000, düzenleme tarihi 2026-02-27"
-  - title: "EIA Weekly Natural Gas Storage Report, 2026-10-29 yayını"
-    url: "https://ir.eia.gov/ngs/ngs.html"
-    section: "2026-10-23 ile biten hafta, bölge tablosu"
+    section: "Sheet 61 (Docket RP26-589-000, düzenleme tarihi 2026-02-27); Rate Schedule FS §3.4, §4.1, §4.3, §5.1"
+  - title: "EIA WNGSR geçmiş dosyası, beş yıllık istatistik ve standart hata dosyası (2026-12-23 yayını)"
+    url: "https://ir.eia.gov/ngs/ngshistory.xls"
+    section: "2026-10-16 ve 2026-10-23 haftaları; ngsstats.xls ve cvhistory.xls aynı klasördedir"
   - title: "EIA WNGSR metodolojisi (son güncelleme 2018-09-10)"
     url: "https://ir.eia.gov/ngs/methodology.html"
     section: "Örneklem, tahmin, beş yıllık ortalama"
@@ -23,8 +23,14 @@ sources:
     url: "https://ir.eia.gov/ngs/notes.html"
     section: "Implied flow ve yeniden sınıflandırma"
   - title: "EIA Short-Term Energy Outlook, Ekim 2026"
-    url: "https://www.eia.gov/outlooks/steo/report/natgas.php"
-    section: "Henry Hub tahmini: Nisan 2027 ve Aralık 2027"
+    url: "https://www.eia.gov/outlooks/steo/archives/oct26.pdf"
+    section: "Natural gas prices: Nisan 2027 ve Aralık 2027 tahmini"
+  - title: "EIA, The Basics of Underground Natural Gas Storage"
+    url: "https://www.eia.gov/naturalgas/storage/basics/"
+    section: "Depo tipleri, çevrim hızı"
+  - title: "18 CFR 284.501-284.503, depolama için market-based rate"
+    url: "https://www.law.cornell.edu/cfr/text/18/284.503"
+    section: "Başvuru koşulu"
   - title: "EIA Today in Energy, depolama kapasitesi (2026-06-03)"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67745"
     section: "Lower 48 tasarım kapasitesi"
@@ -34,6 +40,12 @@ sources:
   - title: "EIA Today in Energy (2026-04-28)"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67604"
     section: "Henry Hub ve bol depo stoku"
+  - title: "Löhndorf ve Wozabal 2017, Gas Storage Valuation in Incomplete Markets"
+    url: "https://optimization-online.org/wp-content/uploads/2017/02/5863.pdf"
+    section: "Giriş ve §2.3: intrinsic, rolling intrinsic"
+  - title: "Abudurexiti, He, Hu ve Sayit 2024, arXiv:2109.05431v3"
+    url: "https://arxiv.org/pdf/2109.05431"
+    section: "Appendix A, denklem 67-68: Kirk formülü ve Margrabe"
   - title: "Secomandi 2010, Management Science 56:449-467"
     url: "https://doi.org/10.1287/mnsc.1090.1049"
     section: "Intrinsic yöntem. Kayıt DOI ile doğrulandı, metin okunmadı"
@@ -58,7 +70,7 @@ quiz:
   - q: "Rolling intrinsic sonucu 1.159.038 USD, standart hata 8.106 USD. Intrinsic 1.076.868 USD, yani belirlidir. Extrinsic için hangi cümle doğrudur?"
     choices: ["Extrinsic tam 82.169 USD'dir ve hedge ile kilitlenmiştir", "Yaklaşık iki standart hata bandı 65.958 ile 98.381 USD'dir. Aylık adım günlük esnekliği görmediği için yüksek çevrimli depoda düşük tahmindir", "Extrinsic negatif olabilir, çünkü bant sıfırı kapsar", "Standart hata iki katına çıkarılır, çünkü iki sayı çıkarılıyor"]
     answer: 1
-    why: "Intrinsic belirlidir, yani farkın belirsizliği yalnız Monte Carlo'dan gelir. Bant 82.169 ± 2 × 8.106, yani yuvarlanmamış girdilerle 65.958 ile 98.381 USD eder. Bağımsız bir denetim 1.500 çiftle 1.154.933 buldu, bu da 78.065 extrinsic demektir ve bant içindedir. Extrinsic kilitli değildir, spread'leri işleyerek kazanılır. Model aylık adımlı olduğu için salt cavern'in ana değerini, yani günlük esnekliği ölçmez."
+    why: "Intrinsic belirlidir, yani farkın belirsizliği yalnız Monte Carlo'dan gelir. Bant 82.169 ± 2 × 8.106, yani yuvarlanmamış girdilerle 65.958 ile 98.381 USD eder. Bağımsız bir denetim 1.500 çiftle 1.154.933 buldu, bu da 78.065 extrinsic demektir ve bant içindedir. Extrinsic kilitli değildir, spread'leri işleyerek kazanılır. Model aylık adımlı olduğu için salt cavern'in kullanabildiği günlük esnekliği ölçmez."
   - q: "Yaz bacağı 3,00, kış bacağı 4,00 USD/Dth. Injection ve withdrawal ücreti 0,0087, fuel payı 0,0104, faiz %5, vade 0,5 yıl. Kirk sonucu 1,0319. Time value kaçtır?"
     choices: ["0,0566", "0,0805", "0,1040", "0,0486"]
     answer: 2
@@ -75,7 +87,7 @@ Gaz depolama, gazı ucuz aylarda yeraltına basıp pahalı aylarda geri çekme i
 
 **Varlık.** Working gas (çalışan gaz), depodan çekilebilir gazdır. Base gas ise basıncı tutmak için içeride kalan gazdır. 2026-10-23'te working gas 3.724 Bcf idi. Bu, tasarım kapasitesinin yaklaşık %79,5'idir. Gerçek kullanılabilen tepe, yani demonstrated peak, genelde tasarımın altında kalır.
 
-**İki depo tipi.** Salt cavern (tuz mağarası) hızlı çevrilir. Depleted reservoir (tükenmiş rezervuar) yavaş çevrilir. Bu ayrım sektör bilgisidir, notlarda birincil kaynakla doğrulanmadı. Veride bir ipucu var. 2026-10-23 haftasında South Central salt stoku 251'den 274 Bcf'e çıktı, yani bir haftada %9,2 arttı. Nonsalt stok %2,2 arttı. Tek hafta kanıt değildir, ama fark büyüktür.
+**İki depo tipi.** Salt cavern (tuz mağarası) hızlı çevrilir. Depleted reservoir (tükenmiş rezervuar) yavaş çevrilir. EIA'nın anlatımına göre mağaralar yılda birkaç kez doldurulup boşaltılabilir. Veri de bunu gösterir. 2026-10-23 haftasında South Central salt stoku 251'den 274 Bcf'e çıktı, yani bir haftada %9,2 arttı. Nonsalt stok %2,2 arttı.
 
 **Kim ne kazanır.** Depo sahibi sabit kira alır. Kapasiteyi tutan taraf (holder veya lessee) spread'i, yani aylar arası fiyat farkını kazanır. Rate Schedule FS (Firm Storage), bir boru hattının filed (FERC'e dosyalanmış) firm depolama tarifesidir. TGP'de (Tennessee Gas Pipeline) iki sabit kalem, iki değişken kalem ve gazla ödenen bir yakıt payı vardır.
 
@@ -86,7 +98,7 @@ Gaz depolama, gazı ucuz aylarda yeraltına basıp pahalı aylarda geri çekme i
 
 **Intrinsic.** Bugünkü forward eğrisine bakarsın. Hangi ay ne kadar basıp ne kadar çekeceğini bir linear program (LP, doğrusal program) ile bulursun. Sonra yaz aylarını alır, kış aylarını satarsın. Plan hedge edilirse kâr büyük ölçüde kilitlenir. Yapı bir batarya arbitrajına benzer: stok, şarj durumudur. $1-\phi$ ise enjeksiyon verimidir. Fark, adımın ay olması ve sınırların stoka bağlı olmasıdır.
 
-**Ratchet.** Ratchet, hızın stokla değişmesidir. Depo doldukça basmak yavaşlar. Boşaldıkça çekmek yavaşlar. Bu yüzden plan "en ucuzda al, en pahalıda sat" değildir. Ratchet'ler kontrata özeldir. Bu dersteki sayılar temsilidir.
+**Ratchet.** Ratchet, hızın stokla değişmesidir. Depo doldukça basmak yavaşlar. Boşaldıkça çekmek yavaşlar. Bu yüzden plan "en ucuzda al, en pahalıda sat" değildir. Ratchet'ler kontrata özeldir ve bu dersteki doğrusal ratchet'ler temsilidir. TGP'nin FS tarifesi başka biçimdedir. Enjeksiyon, stok ne olursa olsun günde kapasitenin 1/150'siyle sınırlıdır. Conditional Deliverability alan shipper'ın üç çekiş kademesi vardır. Kademe, kapasitenin %30'unda ve %20'sinde değişir.
 
 **Extrinsic.** Yarın eğri oynar. Yaz ile kış arasındaki fark açılır ya da kapanır. Holder eski hedge'i kapatıp yeni plana geçer. Rolling intrinsic (yuvarlanan içsel) yöntemi bunu taklit eder. Her ay eğri güncellenir, LP kalan aylar için yeniden çözülür, yalnız o ayın kararı uygulanır. Eski plan yeni eğride de geçerlidir. Yani yeniden çözmek planın değerini düşüremez. Forward'lar fiyatlama ölçüsünde martingale ise eski planın beklenen değeri intrinsic'e eşittir. Bu iki gerçek birlikte $V_{RI} \ge V_I$ verir.
 
@@ -101,10 +113,10 @@ Gaz depolama, gazı ucuz aylarda yeraltına basıp pahalı aylarda geri çekme i
 | 2026-01-22 | EIA son Natural Gas Weekly Update'ini yayımladı. 2026-01-29'dan itibaren bir WNGSR Supplement kullanıyor |
 | 2026-01-30 ile biten hafta | Stok rekor 360 Bcf düştü |
 | 2026-04-01 | TGP'nin bu dersteki FS oranları yürürlüğe girdi (Docket RP26-589-000) |
-| 2026-04-28 | EIA, Henry Hub'daki %9 düşüşü sınırlı LNG ihracat artışı ve bol depo stokuyla açıkladı |
+| 2026-04-28 | EIA, Henry Hub'daki 28 Şubat'tan beri %9 düşüşü LNG ihracatındaki sınırlı artış imkanı ve bol depo stokuyla açıkladı |
 | 2026-10-23 | South Central salt stoku 274 Bcf, beş yıllık ortalamanın %11,6 altında |
 
-Notlarda 2025 veya 2026'da depolama değerlemesini değiştiren bir FERC kuralı kayıtlı değil. Tarama sınırlıydı, yani bu kesin kanıt değildir. Veri tarafında bir değişiklik var: EIA NYMEX vadelerini artık güncellemiyor.
+Veri tarafında bir değişiklik daha var: EIA, NYMEX vadeli fiyatlarını Nisan 2024'ten beri güncellemiyor.
 
 ## Hesap
 
@@ -174,22 +186,22 @@ $$NC_t = S_t - S_{t-1}, \qquad IF_t = NC_t - RC_t, \qquad D^{5y}_t = S_t - \bar 
 | $W_0$, $\beta$ | Boş depoda çekiş tavanı ve eğimi | Dth/ay, 1/ay | Kontrat, burada temsili |
 | $DF_t$ | İskonto çarpanı, ay sonuna göre | oran | Tanım |
 | $r$ | Sürekli bileşik faiz | 1/yıl | Varsayım |
-| $V_I$ | Intrinsic değer | USD | Secomandi 2010 |
+| $V_I$ | Intrinsic değer | USD | Löhndorf ve Wozabal 2017 |
 | $r_s$ | Space ücreti | USD/Dth/ay | TGP Sheet 61 |
 | $r_d$ | Deliverability ücreti | USD/Dth MDWQ/ay | TGP Sheet 61 |
 | $MDWQ$ | En yüksek günlük çekiş miktarı | Dth/gün | Kontrat |
 | $C_{fix}$ | Yıllık sabit ücret | USD | Tanım |
-| $V_{RI}$, $V_{ext}$ | Rolling değer ve extrinsic | USD | Lai, Margot, Secomandi 2010 |
+| $V_{RI}$, $V_{ext}$ | Rolling değer ve extrinsic | USD | Löhndorf ve Wozabal 2017 |
 | $\sigma_s$, $\kappa$ | Kısa vadeli oynaklık ve sönüm hızı | 1/√yıl, 1/yıl | Model parametresi |
 | $\sigma_l$ | Uzun vadeli oynaklık | 1/√yıl | Model parametresi |
 | $\tau$, $\Delta$ | Vadeye kalan süre ve adım | yıl | $\tau = T - t$, $\Delta = 1/12$ |
-| $Z_1$, $Z_2$ | Bağımsız standart normal şoklar | yok | Boogert ve de Jong 2008 |
+| $Z_1$, $Z_2$ | Bağımsız standart normal şoklar | yok | Model varsayımı |
 | $F_1$, $F_2$ | Yakın ve uzak bacak fiyatı | USD/Dth | Forward eğrisi |
 | $K$ | Bacaklar arası değişken maliyet | USD/Dth | Tanım |
 | $\sigma_1$, $\sigma_2$, $\rho$ | Bacak oynaklıkları ve korelasyon | 1/√yıl, yok | Model parametresi |
 | $T$ | Opsiyon vadesi | yıl | Tanım |
 | $N(\cdot)$ | Standart normal dağılım fonksiyonu | yok | Tanım |
-| $C$, $TV$ | Opsiyon değeri ve time value | USD/Dth | Margrabe 1978 |
+| $C$, $TV$ | Opsiyon değeri ve time value | USD/Dth | arXiv:2109.05431, denklem 68 |
 | $S_t$ | Haftalık working gas stoku | Bcf | EIA WNGSR |
 | $NC_t$ | Net change, stok farkı | Bcf | EIA WNGSR |
 | $RC_t$ | Base ve working gas arası raporlanabilir yeniden sınıflandırma | Bcf | EIA WNGSR notları |
@@ -209,12 +221,14 @@ Beş yıllık ortalama, ham rapor değerlerinin ortalaması değildir. EIA önce
 | Withdrawal | USD/Dth | 0,0087 | 0,0073 |
 | F&LR | % | 1,04 | 1,04 |
 
+Sabit ücretler kontrattaki MDWQ ve kapasite üzerinden işler, kullanılsın ya da kullanılmasın. Elektrik ücreti (EPCR) ikisinde de sıfırdır.
+
 **Pazarlar nasıl ayrılır.**
 
 | Boyut | Fark |
 |---|---|
-| Fiyat yapısı | TGP cost-based (maliyet esaslı) dosyalı tarife kullanır. Birçok bağımsız depo market-based (piyasa esaslı) fiyat kullanır. Bu ikinci kısım sektör bilgisidir |
-| Depo tipi | Salt hızlı çevrilir, bu yüzden extrinsic payı daha yüksektir. Depleted reservoir yavaş çevrilir. Bu da sektör bilgisidir |
+| Fiyat yapısı | TGP cost-based (maliyet esaslı) dosyalı tarife kullanır. Piyasa gücü olmadığını FERC'e gösteren bir depo işletmecisi market-based (piyasa esaslı) fiyat uygulayabilir (18 CFR 284.503) |
+| Depo tipi | Salt hızlı çevrilir. Planı yeniden kurma fırsatı çoktur, bu yüzden extrinsic payı normalde daha yüksektir. Depleted reservoir yavaş çevrilir |
 | Bölge | EIA beş bölge yayımlar. South Central'ı salt ve nonsalt diye ayırır |
 | Ratchet | Her kontratta ayrıdır. Bu dersin örneğinde değerin 318.228 USD'sini alır |
 | Karar adımı | Daha ince adım, daha yüksek oynaklık ve daha yüksek deliverability extrinsic payını büyütür |
@@ -230,7 +244,7 @@ Spread option mantığı hub'dan hub'a taşımaya da uyar. O zaman $F_1$ ve $F_2
 
 **Hedge edilmemiş intrinsic kilitli değildir.** Plan yalnız forward'lar işlenirse kâra dönüşür. Aksi halde eğri riskini taşırsın.
 
-**Kirk'ün tek $T$ değeri bir basitleştirmedir.** Formül iki bacağı aynı anda kapatır. Gerçekte Temmuz'da basarsın, Ocak'ı henüz görmeden. Bu yüzden Kirk sonucu bir sağlamadır, depo değeri değildir. Notlar bu ayrımın etkisini ölçmedi.
+**Kirk'ün tek $T$ değeri bir basitleştirmedir.** Formül iki bacağı aynı anda kapatır. Gerçekte Temmuz'da basarsın, Ocak'ı henüz görmeden. Bu yüzden Kirk sonucu bir sağlamadır, depo değeri değildir. Bu ders o farkın etkisini ölçmez.
 :::
 
 ## Örnek
@@ -287,7 +301,7 @@ Ters şok $Z_1$ = −1 için eski plan 1.134.789 USD, yeni plan 1.138.138 USD ed
 | $V_{ext}$ | 82.169 | 0,0822 |
 | Rolling değer, sabit ücret sonrası | 758.664 | 0,7587 |
 
-Extrinsic, rolling değerin %7,1'idir. İki standart hata bandı 65.958 ile 98.381 USD'dir. Bağımsız denetim 1.500 çift ve başka tohumla 1.154.933 USD buldu (standart hata 11.345), yani 78.065 USD extrinsic. İki sonuç uyuşur. Adımlar aylıktır, yani günlük esneklik yoktur. Yüksek çevrimli bir depo için bunu düşük tahmin say.
+Extrinsic, rolling değerin %7,1'idir. İki standart hata bandı 65.958 ile 98.381 USD'dir. Bağımsız denetim 1.500 çift ve başka tohumla 1.154.933 USD buldu (standart hata 11.345), yani 78.065 USD extrinsic. 800 çiftlik üçüncü bir koşu 1.168.250 USD verdi (standart hata 16.726). Sonuçlar uyuşur. Adımlar aylıktır, yani günlük esneklik yoktur. Yüksek çevrimli bir depo için bunu düşük tahmin say.
 
 **Adım 11, spread option sağlaması.** Temmuz 2027 alışı, Ocak 2028 satışı, değerleme 2027-04-01. $F_1$ = 2,90, $F_2$ = 4,20, $\sigma_1$ = 0,45, $\sigma_2$ = 0,60, $\rho$ = 0,70, $T$ = 0,75, $r$ = %5.
 
@@ -298,7 +312,7 @@ Extrinsic, rolling değerin %7,1'idir. İki standart hata bandı 65.958 ile 98.3
 - Kirk $C$ = **1,3198 USD/Dth**. Margrabe, $K = 0$ ile, 1,3561 verir ($\sigma$ = 0,4295).
 - İskontolu intrinsic 0,9632 × (4,20 − 2,90 − 0,0476) = 1,2063. Time value **0,1134 USD/Dth**.
 
-2.000.000 çekilişlik Monte Carlo 1,3188 verdi (standart hata 0,0011). Kirk'ün sonucu bunun bir standart hatası içindedir. Kirk formülü notlara bellekten yazıldı, makale açılmadı. Bu test sayıyı doğrular, makaleyi değil.
+2.000.000 çekilişlik Monte Carlo 1,3188 verdi (standart hata 0,0011). Kirk'ün sonucu bunun bir standart hatası içindedir. Formül yayımlanmış biçimiyle aynıdır (arXiv:2109.05431, denklem 68). Orada iki bacağın adı ters sıradadır.
 
 0,1134, rolling extrinsic 0,0822'nin biraz üstündedir. Beklenen de budur. Tek çiftin hacim sınırı ve ratchet'i yoktur.
 
@@ -329,9 +343,9 @@ Ulusal olarak fazla, hızlı depoda açık vardır. Toplam rakam bunu göstermez
 ::: veri
 **Stok.** EIA Weekly Natural Gas Storage Report (WNGSR). Perşembe 10:30 ET'de çıkar, tatil istisnaları vardır. Stok, önceki haftanın Cuma 09:00 CST değeridir, yani veri altı gün sonra yayımlanır. Form EIA-912 ile yaklaşık 80-85 operatörden örneklem alınır. Toplam haftalık değişimin standart hatası 2026-10-23 için 1,1 Bcf'tir.
 
-**Dosyalar.** [Rapor](https://ir.eia.gov/ngs/ngs.html), [JSON](https://ir.eia.gov/ngs/wngsr.json), [CSV](https://ir.eia.gov/ngs/wngsr.csv), [geçmiş](https://ir.eia.gov/ngs/ngshistory.xls), [beş yıllık istatistik](https://ir.eia.gov/ngs/ngsstats.xls). Tablo sütunları bölge, bu hafta, geçen hafta, net change, implied flow, yıl önce ve beş yıllık ortalamadır. JSON'u kullan. Seri kimlikleri `png.nw2_epg0_swo_r48_bcf.w` biçimindedir. Her seride `revision_flag_*` ve `reclassification_flag_*` alanları vardır. CSV'de BOM, CRLF, tırnaklı binlik ayırıcı ve boş sütunlar çıkar. `/secure/` adresli imzalı URL'yi saklama, sabit `/ngs/` adresinden yeniden çek.
+**Dosyalar.** [Rapor](https://ir.eia.gov/ngs/ngs.html), [JSON](https://ir.eia.gov/ngs/wngsr.json), [CSV](https://ir.eia.gov/ngs/wngsr.csv), [geçmiş](https://ir.eia.gov/ngs/ngshistory.xls), [beş yıllık istatistik](https://ir.eia.gov/ngs/ngsstats.xls), [standart hatalar](https://ir.eia.gov/ngs/cvhistory.xls). Tablo sütunları bölge, bu hafta, geçen hafta, net change, implied flow, yıl önce ve beş yıllık ortalamadır. JSON'u kullan. Seri kimlikleri `png.nw2_epg0_swo_r48_bcf.w` biçimindedir. Her seride `revision_flag_*` ve `reclassification_flag_*` alanları vardır. CSV'de BOM, CRLF, tırnaklı binlik ayırıcı ve boş sütunlar çıkar. `/secure/` adresli imzalı URL'yi saklama, sabit `/ngs/` adresinden yeniden çek.
 
-**Revizyon.** Net değişim 4 Bcf veya üzeriyse EIA revizyon yayımlar. 10 Bcf veya üzerinde döngü dışı yayın yapar: bildirim 13:00-13:10 ET, yayın 14:00 ET. Aylık kaynak EIA-191'dir ve 60 gün gecikmeli gelir.
+**Revizyon.** Operatörlerin bildirdiği düzeltmeler bir bölgede veya Lower 48'de toplam 4 Bcf veya üzeriyse EIA revizyon yayımlar. 10 Bcf veya üzerinde döngü dışı yayın yapar: bildirim 13:00-13:10 ET, yayın 14:00 ET. Yeniden sınıflandırma, büyüklüğü ne olursa olsun olağan raporu bekler. Aylık kaynak EIA-191'dir ve 60 gün gecikmeli gelir.
 
 **Oranlar.** TGP tarifesi, Sheet 61. Her boru hattı kendi tarifesini yayımlar.
 

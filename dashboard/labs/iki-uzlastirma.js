@@ -276,8 +276,8 @@
         "c72": "Deviation, MW",
         "c73": "Amount, $",
         "c74": "Credits are positive on this screen. PJM, MISO and SPP report the same balancing amount with its sign reversed as a charge; NYISO and ISO-NE report a negative credit. The cash flow is identical.",
-        "c75": "The deviation charge uses PJM rules (Manual 28 §5.3.2.3, March 2026). The reference here is the day-ahead schedule, assuming a non-dispatchable unit. A dispatchable unit is counted only after crossing the 10% off-dispatch gate, with desired MW as its reference.",
-        "c76": "3.121 $/MWh is the simple average of daily rates in the first half of 2026 (Monitoring Analytics, Q2 2026). A typical day may be lower: LOC alone reached 31.756 $/MWh. Dispatch Differential LOC, averaging 0.002, is excluded."
+        "c75": "The deviation charge uses PJM rules (Manual 28 §5.3.2.3, December 2026). The reference here is the day-ahead schedule, assuming a non-dispatchable unit. A dispatchable unit is counted only after crossing the 10% off-dispatch gate, with desired MW as its reference.",
+        "c76": "3.121 $/MWh is the simple average of daily rates in the first half of 2026 (Monitoring Analytics, Q2 2026). A typical day may be lower: January 2026 alone held 91.0 of the 144.5 million dollars of first-half LOC credits. Dispatch Differential LOC, averaging 0.002, is excluded."
       },
       "tr": {
         "c0": "Saat",
@@ -355,8 +355,8 @@
         "c72": "Sapma, MW",
         "c73": "Tutar, $",
         "c74": "Bu ekranda kredi pozitiftir. Aynı balancing tutarını PJM, MISO ve SPP işaretini çevirip charge olarak, NYISO ve ISO-NE negatif kredi olarak yazar. Para aynıdır.",
-        "c75": "Sapma payı PJM kuralıdır (Manual 28 §5.3.2.3, Mart 2026). Burada referans day-ahead programıdır, yani programa bağlı (non-dispatchable) bir ünite varsayılır. Dispatch edilebilen ünite ancak %10 off-dispatch kapısını geçince sayılır ve referansı desired MW olur.",
-        "c76": "3,121 $/MWh, 2026 ilk yarısı günlük oranlarının basit ortalamasıdır (Monitoring Analytics, Q2 2026). Tipik bir gün muhtemelen daha düşüktür: LOC oranı tek başına 31,756 $/MWh'e çıktı. Ortalama 0,002 olan Dispatch Differential LOC oranı dahil değil."
+        "c75": "Sapma payı PJM kuralıdır (Manual 28 §5.3.2.3, Aralık 2026). Burada referans day-ahead programıdır, yani programa bağlı (non-dispatchable) bir ünite varsayılır. Dispatch edilebilen ünite ancak %10 off-dispatch kapısını geçince sayılır ve referansı desired MW olur.",
+        "c76": "3,121 $/MWh, 2026 ilk yarısı günlük oranlarının basit ortalamasıdır (Monitoring Analytics, Q2 2026). Tipik bir gün muhtemelen daha düşüktür: ilk yarının 144,5 milyon dolarlık LOC kredisinin 91,0 milyonu yalnız Ocak 2026'dadır. Ortalama 0,002 olan Dispatch Differential LOC oranı dahil değil."
       }
     },
     // END LANGUAGE COPY

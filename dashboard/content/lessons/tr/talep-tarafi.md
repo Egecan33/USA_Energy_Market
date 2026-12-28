@@ -3,9 +3,9 @@ id: talep-tarafi
 track: rezerv
 title: "Talep tarafı: Order 745 ve net fayda testi"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "18 CFR 35.28, demand response compensation in energy markets"
@@ -13,7 +13,7 @@ sources:
     section: "(g)(1)(v)"
   - title: "FERC Order No. 745, 76 FR 16658, 2011-03-24, yürürlük 2011-04-25"
     url: "https://www.govinfo.gov/content/pkg/FR-2011-03-24/pdf/2011-6490.pdf"
-    section: "76 FR 16671, dipnot 161"
+    section: "76 FR 16671, P 79-81, dipnot 161-163"
   - title: "FERC v. Electric Power Supply Association, ABD Yüksek Mahkemesi, 2016-01-25"
     url: "https://www.law.cornell.edu/supremecourt/text/14-840"
     section: "Karar metni"
@@ -23,57 +23,81 @@ sources:
   - title: "SPP Net Benefits Test Documentation and History, Mayıs 2012"
     url: "https://www.spp.org/documents/31617/Net%20Benefits%20Test%20Documentation%20and%20History.pdf"
     section: "Eğri formu, FAF, FAO, ek örnekler"
-  - title: "SPP Net Benefit Test Results Summary, All Hours, Kasım 2026"
-    url: "https://www.spp.org/documents/78008/Net%20Benefit%20Test%20Results%20Summary_All_hours_Nov2026.docx"
-    section: "Aylık eşik serisi, Kasım 2025 ile Kasım 2026"
-  - title: "SPP Net Benefits Test sayfası, 2026-11-01'de okundu"
+  - title: "SPP Tariff, Attachment AE 3.9, sayfa yürürlüğü 2018-06-05, ER12-1179-026"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12255.pdf"
+    section: "3.9"
+  - title: "SPP Tariff, Attachment AE 8.5.24, sayfa yürürlüğü 2026-04-01, ER24-2184-003"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12256.pdf"
+    section: "8.5.24 (day-ahead ödeme), real-time karşılığı 8.6.21"
+  - title: "SPP Tariff, Attachment AE 8.5.25, sayfa yürürlüğü 2026-04-01, ER26-988-000"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12257.pdf"
+    section: "8.5.25 (maliyet dağıtımı), real-time karşılığı 8.6.22"
+  - title: "SPP başvurusu, Docket ER22-1697-004, 2025-11-14"
+    url: "https://spp.org/documents/75298/20251114_third%20compliance%20filing%20-%20order%20no.%202222%20compliance%20filing_er22-1697-004.pdf"
+    section: "PDF s. 5"
+  - title: "SPP Integrated Marketplace Protocols, Rev. 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "4.1.9, 4.2.2.5.1(7), 4.2.2.5.2(6)"
+  - title: "SPP Net Benefit Test Results Summary, All Hours, Ocak 2027"
+    url: "https://www.spp.org/documents/78557/Net%20Benefit%20Test%20Results%20Summary_All_hours_Jan2027.docx"
+    section: "Aylık eşik serisi, Ocak 2026 ile Ocak 2027"
+  - title: "SPP Net Benefits Test sayfası, 2026-12-28'de okundu"
     url: "https://www.spp.org/markets-operations/net-benefits-test/"
     section: "Aylık sonuçlar"
-  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 137, 2026-07-28"
+  - title: "PJM Net Benefits Test sonuçları, Ocak 2010 ile Ocak 2027, 2026-12-28'de okundu"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/demand-response/net-benefits/net-benefits-historical-results.csv"
+    section: "Test_Results sütunu"
+  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 138, 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "10.2.5, 10.3.4, PDF s. 191-192"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, 2026-03-01"
+    section: "10.2.5, 10.3.4, 10.4.2, PDF s. 187, 193-200"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "11"
+    section: "11.2.2, PDF s. 119-124"
   - title: "PJM Operating Agreement, Schedule 1, sayfa yürürlüğü 2026-02-02, ER26-284-000"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
-    section: "3.3A.2, 3.3A.3, 3.3A.4"
+    section: "3.3A.2, 3.3A.3, 3.3A.4, 3.3A.5, PDF s. 404-411"
   - title: "ISO-NE Market Rule 1, Section III.1, sayfa yürürlüğü 2026-11-01, ER26-105-000"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.1.10.1A, Demand Reduction Offers ve Demand Reduction Threshold Price, PDF s. 79"
-  - title: "MISO BPM-026 Demand Response, r14"
+    section: "III.1.10.1A(e) ve (f), PDF s. 77-79"
+  - title: "MISO Tariff Module C, Energy and Operating Reserve Markets, 2026-12-28'de okundu"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_C_-_Energy_and_Operating_Reserve_Markets.pdf"
+    section: "38.7.1, 39.2.5, 39.2.5A, 39.3.2C, 40.3.3.1, 40.3.3.4"
+  - title: "MISO BPM-026 Demand Response, r14, 2026-07-01"
     url: "https://cdn.misoenergy.org/BPM-026%20Demand%20Response49596.zip"
-    section: "Net Benefits Price Threshold, maliyet dağıtımı"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, 2025-09-30"
-    url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "Energy Offer Price Floor, DRR Type I ve II"
+    section: "4.10, PDF s. 65-67"
+  - title: "MISO DR and LMR Reforms Workshop, 2026-08-24"
+    url: "https://cdn.misoenergy.org/20260824%20DR%20and%20LMR%20Reforms%20Workshop%20Presentation_UPDATED777023.pdf"
+    section: "LMR Penalties, ER26-1882, slayt 3-4"
   - title: "NYISO Market Administration and Control Area Services Tariff"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "4.5.7.1"
-  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 6"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec6.pdf"
-    section: "Demand response gelirleri, ödeme yapısı, s. 488-489"
+    section: "4.5.7.1, 4.5.7.2, PDF s. 162-163"
+  - title: "Monitoring Analytics, PJM State of the Market, Ocak-Eylül 2026, Section 6"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec6.pdf"
+    section: "Demand response gelirleri, ödeme yapısı, PDF s. 1, 9, 40, 49"
+  - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 6"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec6.pdf"
+    section: "2025 gelirleri, PDF s. 1"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
-    section: "s. xvi"
+    section: "s. xvi, PDF s. 22"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 14, 37"
+    section: "s. 37, 43, PDF s. 59, 65"
   - title: "PJM Inside Lines, Providing reliable electricity in a new reality, 2026-10-15"
     url: "https://insidelines.pjm.com/providing-reliable-electricity-in-a-new-reality/"
     section: "2026 demand response günleri"
+  - title: "PJM Demand Response sayfası, olay raporları, 2026-12-28'de okundu"
+    url: "https://www.pjm.com/markets-and-operations/demand-response"
+    section: "2026: 25 Ocak, 18-19 Mayıs, 2-3 Temmuz, 1 ve 17 Eylül, 13-14 Ekim"
   - title: "ISO-NE Day-Ahead LMP dosyası, 2026-10-01"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261001.csv"
     section: "Demand response zone satırları"
   - title: "PJM Data Miner"
     url: "https://dataminer2.pjm.com/list"
     section: "da_hrl_lmps, rt_hrl_lmps"
-  - title: "Utility Dive, Google ve Voltus, PJM DR gelirleri, 2025 (ikincil kaynak)"
-    url: "https://www.utilitydive.com/news/google-voltus-vpp-virtual-power-pjm/833717/"
-    section: "523.5 milyon dolar"
   - title: "Utility Dive, FERC ve MISO LMR cezaları, 2026-10-28 (ikincil kaynak)"
     url: "https://www.utilitydive.com/news/ferc-miso-penalties-demand-side-resource-lmr/873006/"
-    section: "Yeni cezalar, başlangıç 2027-06-01"
+    section: "FERC kararı 2026-10-23"
   - title: "RFF, US Electricity Markets 101 (ikincil kaynak)"
     url: "https://www.rff.org/publications/explainers/us-electricity-markets-101/"
     section: "ERCOT ve FERC yetkisi"
@@ -92,7 +116,7 @@ quiz:
   - q: "PJM'de bir ayın NBT değeri 30 dolar/MWh. Bir saatte zone'un day-ahead LMP'si 31 dolar/MWh ve CSP 8 MWh clear etti. Aynı zone'un real-time ortalama LMP'si 28 dolar/MWh. Ne olur?"
     choices: ["Kredi sıfırdır, çünkü real-time LMP eşiğin altında", "CSP 248 dolar alır ve bu zone'un alıcıları maliyet dağıtımına girmez", "CSP 248 dolar alır ve maliyeti bu zone'un alıcıları öder", "CSP 224 dolar alır, çünkü real-time fiyat day-ahead fiyatın yerine geçer"]
     answer: 1
-    why: "İki ayrı test var. Kredi day-ahead LMP'ye bakar: 31 ≥ 30, yani 8 × 31 = 248 dolar. Dağıtım real-time ortalamaya bakar: 28 < 30, yani bu zone Z kümesine girmez ve kredi öteki uygun zone'lara dağılır. Clear olan miktardan sapma varsa o ayrıca real-time LMP ile uzlaşır."
+    why: "İki ayrı test var. Kredi day-ahead LMP'ye bakar: 31 ≥ 30, yani 8 × 31 = 248 dolar. Dağıtım real-time ortalamaya bakar: 28 < 30, yani bu zone Z kümesine girmez ve kredi öteki uygun zone'lara dağılır. CSP clear olan 8 MWh'ten az kısarsa eksik miktar ayrıca real-time LMP ile borç yazılır."
   - q: "Bir olay saatinde CBL 1,000 kWh. Olaydan önceki pencerede müşterinin ortalaması 960 kWh, aynı saatlerin CBL ortalaması 900 kWh. Sayaç 750 kWh okuyor. LMP 80 dolar/MWh ve eşiğin üstünde. Ödeme kaç dolar?"
     choices: ["20.00 dolar", "24.80 dolar", "15.20 dolar", "60.00 dolar"]
     answer: 1
@@ -103,7 +127,7 @@ quiz:
     why: "FAO = 0.1 × 40 + 0.9 × 0.8 × 40 = 32.80. Yüzde 10'luk kısım yakıta bağlı olmayan pay gibi durur. 33.20, PJM'in yüzde 85'lik kuralıdır ve SPP'ye ait değildir. 32.00 tüm teklifi ölçekler; ISO-NE'de ise tek tek teklif değil eşiğin kendisi endeks oranıyla çarpılır."
 ---
 
-Demand response (DR), tüketicinin sistem istediğinde yükünü kısması ve bu kısıntının bir arz kaynağı gibi piyasada para kazanmasıdır. ABD'de kuralın omurgası FERC'in 2011 tarihli Order 745 kararıdır: RTO veya ISO, dengeleme yapabilen DR'a tam LMP öder, ama yalnız aylık bir test bunu maliyet etkin bulursa. Konu önemlidir, çünkü burada santral olmayan bir kaynağa enerji fiyatı ödenir ve bu paranın nereden çıktığı hesapla gösterilmelidir. PJM'de CSP'ler üzerinden akan DR ödemesi 2025'te 523.5 milyon dolardı. 2026'nın ilk yarısında 387.8 milyon dolara ulaştı ve bunun yüzde 85'i emergency DR idi. PJM 2026'da DR'ı dokuz gün çağırdı.
+Demand response (DR), tüketicinin sistem istediğinde yükünü kısması ve bu kısıntının bir arz kaynağı gibi piyasada para kazanmasıdır. ABD'de kuralın omurgası FERC'in 2011 tarihli Order 745 kararıdır: aylık bir test ödemeyi maliyet etkin bulursa, RTO veya ISO dengeleme yapabilen DR'a tam LMP ödemek zorundadır. Konu önemlidir, çünkü burada santral olmayan bir kaynağa enerji fiyatı ödenir ve bu paranın nereden çıktığı hesapla gösterilmelidir. PJM'de toplam DR geliri 2025'te 523.6 milyon dolar, 2026'nın ilk dokuz ayında 577.7 milyon dolardı. 2026 tutarının yüzde 86.2'si emergency DR'dır ve bunun çoğu kapasite geliridir. PJM 2026'da DR'ı dokuz gün çağırdı, sonuncusu 14 Ekim'di.
 
 ## Nasıl çalışır
 
@@ -111,16 +135,16 @@ DR teklif veren müşteri elektrik satmaz, tüketmediği elektrik için para al�
 
 **Ödeme yapılacak mı.** 18 CFR 35.28(g)(1)(v) iki şart koyar. DR'ın "capability to balance supply and demand" olması gerekir ve ödeme, FERC'in kabul ettiği bir net benefits test ile "cost-effective" bulunmalıdır. Testin nedeni billing unit etkisidir. DR'a ödenen para kalan alıcılardan toplanır. Yük azaldığı için aynı toplam fatura daha az MWh'e bölünür. LMP'nin düşmesi alıcıya kazandırır, fatura tabanının daralması kaybettirir. İkisinin farkı testin konusudur.
 
-**Eşik aylıktır.** Her RTO, ayın gerçek saatlerine bakmaz. Geçen yılın aynı ayındaki teklifleri alır, yakıt beklentisine göre ayarlar, düzgün bir arz eğrisi çıkarır ve bu eğride tek bir fiyat bulur. O fiyatın altındaki saatlerde fayda maliyeti karşılamaz. PJM (OA Schedule 1 3.3A.4), NYISO (MST 4.5.7.1), MISO ve ISO-NE değeri bir önceki ayın 15'ine kadar yayımlamak zorundadır. SPP'nin kendi 2012 belgesi aynı sınırı koyar, ama güncel Attachment AE metni okunmadı. CAISO'nun yayım kuralı da okunmadı, çünkü caiso.com 2026-11-04'te çözümlenmedi. Her durumda eşik, saatlik durumu göremeyen önceden konmuş bir kuraldır.
+**Eşik aylıktır.** Test, ayın gerçek saatlerine bakmaz. Olağan yöntem geçen yılın aynı ayındaki teklifleri alır, yakıt beklentisine göre ayarlar, düzgün bir arz eğrisi çıkarır ve bu eğride tek bir fiyat bulur. MISO ise geçmiş tekliflere bir regresyon kurar ve yakıt fiyatları değişkenlerden biridir. Eşiğin altındaki saatlerde, eğriye göre fayda maliyeti karşılamaz. Order 745 (P 79) her RTO ve ISO'nun değeri bir önceki ayın 15'ine kadar güncellemesini ister. PJM (OA Schedule 1 3.3A.4), NYISO (MST 4.5.7.1), MISO (Module C 38.7.1), ISO-NE (MR1 III.1.10.1A(f)) ve SPP (Attachment AE 3.9) kuralları aynı tarihi taşır. Eşik, saatlik durumu göremeyen önceden konmuş bir kuraldır.
 
 **Kaç MWh.** Sayaç yalnız tüketimi ölçer, kısıntıyı ölçmez. Kısıntı, müşterinin DR olmasa tüketeceği tahmini miktarla sayacın farkıdır. Bu tahmine customer baseline load (CBL) denir. Bütün ödeme bu karşı varsayıma dayanır.
 
-**Parayı kim verir.** PJM'de DR enerji ödemesi LMP'nin içinde değildir, uplift olarak toplanır. Fatura, net fayda testini geçen zone'lardaki real-time alıcılara ve export'lara gider.
+**Parayı kim verir.** PJM'de DR enerji ödemesi LMP'nin içinde değildir, uplift olarak toplanır. Fatura, net fayda testini geçen zone'lardaki real-time yüke ve PJM'den çıkan real-time export'lara gider.
 
 Hukuki tarafta FERC v. EPSA (2016-01-25) kararı FERC'in toptan piyasada DR ödemesini düzenleyebileceğini söyledi. Gerekçe, kuralın toptan ödemeyi yönetmesi ve FERC'in "has not regulated retail sales" olmasıdır. Karar, LMP eksi perakende fiyat yerine tam LMP ödemesini de ayakta tuttu.
 
 ::: dikkat
-**Order 745, ABD'deki DR'ın tamamı değildir.** Bu test yalnız enerji piyasasındaki economic DR içindir. Paranın çoğu başka yerdedir. PJM'de 2026 ilk yarı DR gelirinin yüzde 85'i emergency DR'dan geldi. MISO'da DR'ın yaklaşık yüzde 95'i Load Modifying Resource'tur ve ancak emergency ilanından sonra kullanılabilir. MISO'nun bu kaynaklar için FERC'ten 2026-10-23'te büyük ölçüde onay alan yeni cezaları 2027-06-01'de başlıyor. ERCOT, FERC'in tarife yetkisi dışındadır ve yük orada ağırlıkla reserve ile çalışır: 2025 sonunda 505 non-controllable load resource 10,550 MW tutuyor, ortalama 1,480 MW RRS sağlıyordu. Kapasite tarafındaki DR, kapasite dersinin konusudur.
+**Order 745, ABD'deki DR'ın tamamı değildir.** Bu test yalnız enerji piyasasındaki economic DR içindir. Paranın çoğu başka yerdedir. PJM'de 2026'nın ilk dokuz ayında DR gelirinin yüzde 86.2'si, kapasite geliri dahil, emergency DR'dan geldi. MISO'da DR'ın yüzde 95'e yakını Load Modifying Resource'tur ve ancak emergency ilanından sonra kullanılabilir. MISO'nun bu kaynaklar için yeni cezaları (ER26-1882) 2027-06-01'de başlıyor. FERC'in bunları 2026-10-23'te büyük ölçüde onayladığını Utility Dive yazdı, kararın kendisi okunmadı. ERCOT, FERC'in tarife yetkisi dışındadır ve yük orada ağırlıkla reserve ile çalışır: 2025 sonunda 505 non-controllable load resource 10,550 MW tutuyor, ortalama 1,480 MW RRS sağlıyordu. Kapasite tarafındaki DR, kapasite dersinin konusudur.
 :::
 
 ## Hesap
@@ -167,14 +191,14 @@ $$DRTP=P_{th}\times\frac{FPI_c}{FPI_h}$$
 
 | Terim | Anlam | Birim | Kaynak |
 |---|---|---|---|
-| $x$ | Arz eğrisinde kümülatif miktar | GW | SPP NBT belgesi |
+| $x$ | Arz eğrisinde kümülatif miktar. SPP belgesi MWh kullanır, bu ders katsayılar okunaklı kalsın diye GW kullanır | GW | SPP NBT belgesi |
 | $P(x)$ | Düzleştirilmiş arz eğrisi | \$/MWh | SPP NBT belgesi, PJM M11 10.3.4 |
 | $A,B,C,D,F,G$ | Regresyon katsayıları. SPP'nin formu üçüncü derece polinom artı üstel terimdir | $x$ birimine bağlı | SPP NBT belgesi |
 | $x^*$ | Eşik miktarı | GW | PJM M11 10.3.4: "the price elasticity of supply is equal to 1" |
 | $P(x^*)$ | Eşik fiyatı, yani ayın tek değeri | \$/MWh | PJM M11 10.3.4 |
 | $O$ | Referans ayındaki teklif | \$/MWh | SPP NBT belgesi |
 | $FAF$ | Fuel adjustment factor: çalışma ayı futures fiyatı bölü referans ayı spot ortalaması | birimsiz | SPP NBT belgesi |
-| $FAO$ | Yakıta göre ayarlanmış teklif. SPP katsayıları 2012 belgesinden | \$/MWh | SPP NBT belgesi |
+| $FAO$ | Yakıta göre ayarlanmış teklif. SPP'nin %10 ve %90 payları 2012 belgesindendir, tarife yalnız "typical share of fuel costs" der | \$/MWh | SPP NBT belgesi, Attachment AE 3.9 |
 | $P_{th}$ | ISO-NE'nin geçmiş eğriden bulduğu eşik | \$/MWh | ISO-NE MR1 III.1.10.1A |
 | $FPI_h$ | Geçen yılın aynı ayının yakıt fiyat endeksi | endeks | ISO-NE MR1 III.1.10.1A |
 | $FPI_c$ | Güncel ayın yakıt fiyat endeksi | endeks | ISO-NE MR1 III.1.10.1A |
@@ -192,13 +216,13 @@ M11 metninde "reference spot to study forward" ifadesi geçer, ama kılavuzun ke
 
 | Piyasa | Adı | Yakıt ayarı | Ölçeklenen pay | Eşiğin altında | Kaynak |
 |---|---|---|---|---|---|
-| PJM | Net Benefits Threshold | Forward bölü spot, üç yakıt | Teklifin %85'i | Day-ahead LMP altındaysa "will not be compensated" | M11 10.3.4, M28 11 |
-| SPP | Demand Reduction Threshold Price | Futures bölü spot: kömür, gaz, yağ | Teklifin %90'ı | Attachment AE metni okunmadı | SPP NBT belgesi |
-| ISO-NE | Demand Reduction Threshold Price | Gaz ve heating oil endekslerinin küçüğü | Eşiğin tamamı | Eşikten düşük teklif, LMP hesabında eşiğe eşit sayılır | MR1 III.1.10.1A |
-| MISO | Net Benefits Price Threshold | Okunmadı | Okunmadı | DRR Type I ve II için Energy Offer Price Floor. Maliyet DRR'ın arkasındaki LSE'ye kalır | BPM-026 r14, BPM-002 r26 |
-| NYISO | Monthly Net Benefit Threshold | "changes in fuel prices" | Belirtilmemiş | "not cost-effective" | MST 4.5.7.1 |
+| PJM | Net Benefits Threshold | Forward bölü spot, üç yakıt | Teklifin %85'i | Enerji kredisi yok. Clear olan MWh için day-ahead LMP, kalanı için beş dakikalık real-time LMP test edilir | M11 10.3.4, M28 11.2.2 |
+| SPP | Demand Reduction Threshold Price | Futures bölü spot: kömür, gaz, yağ | Teklifin %90'ı | Teklif eşiğin altında olamaz. Dispatch'e uyan DR'a her zaman LMP ödenir | Attachment AE 3.9, 8.5.24, 8.6.21, Protocols 121 4.2.2.5 |
+| ISO-NE | Demand Reduction Threshold Price | Gaz ve heating oil endekslerinin küçüğü | Eşiğin tamamı | Teklif eşiğin altında olamaz. Daha düşük fiyat, clearing'de ve LMP hesabında eşiğe eşit sayılır | MR1 III.1.10.1A |
+| MISO | Net Benefits Price Threshold | Kömür ve gaz fiyatı regresyonda değişkendir | Sabit pay yok | Eşik, DRR Type I ve II için enerji teklif tabanıdır. LMP eşiğin altındaysa enerji kredisi yok | Module C 38.7.1, 39.2.5, 39.2.5A, 39.3.2C |
+| NYISO | Monthly Net Benefit Threshold | "changes in fuel prices" | Belirtilmemiş | Teklif eşiğin altında olabilir. Real-time LBMP eşiğin altındaysa enerji ödemesi yok, kısıntı güvenilirlik için dispatch edildiyse var | MST 4.5.7.1, 4.5.7.2 |
 
-ISO-NE eşiği bir önceki ayın 15'ine kadar, kullandığı endeks değerleriyle birlikte yayımlar. Endeksler, yürürlük ayından önceki ayın başlangıcından üç iş günü önce hesaplanır. MISO da aynı 15. gün sınırını kullanır. PJM ("no later than the 15th day of the preceding calendar month", OA Schedule 1 3.3A.4) ve NYISO ("by the 15th of the preceding month", MST 4.5.7.1) da öyle. SPP için bu sınır tarife metninden değil, 2012 tarihli Net Benefits Test belgesinden gelir.
+ISO-NE eşikle birlikte kullandığı endeks değerlerini de yayımlar. Endeksler, yürürlük ayından önceki ayın başlangıcından üç iş günü önce hesaplanır. SPP birkaç düzleştirilmiş eğride eşik bulur ve bunların ortalamasını alır.
 
 ### PJM CBL: kaç MWh azaltıldı
 
@@ -220,33 +244,35 @@ $$Red_h=CBL_h+SAA-L^{meter}_h$$
 | $CBL_h$ | $h$ saati için baseline | kWh | OA Sch. 1 3.3A.2 |
 | $W$ | Olay başlamadan 1 saat önce biten 3 saatlik pencere | saat kümesi | OA Sch. 1 3.3A.3 |
 | $L^{event}_h$ | Olay gününde pencere saatlerindeki tüketim | kWh | OA Sch. 1 3.3A.3 |
-| $SAA$ | Symmetric Additive Adjustment: olay günündeki olay öncesi seviyeye göre baseline düzeltmesi | kWh | OA Sch. 1 3.3A.3, M11 10.2.5 |
+| $SAA$ | Symmetric Additive Adjustment: olay günündeki olay öncesi seviyeye göre baseline düzeltmesi | kWh | OA Sch. 1 3.3A.3, M11 10.4.2 |
 | $L^{meter}_h$ | Olay saatindeki sayaç değeri | kWh | OA Sch. 1 3.3A.2 |
 | $Red_h$ | Ödemeye esas azaltım | kWh | OA Sch. 1 3.3A.2 |
 
-Hafta sonu ve tatillerde en yüksek 3 günün 2'si kullanılır. M11 10.2.5 bu yönteme "3 Day Type with Symmetric Additive Adjustment" der ve baseline hatasının göreli ölçüsü RRMSE için yüzde 20 üst sınır koyar. Yöntemin bu sayfası 2026-02-02'de ER26-284-000 ile yürürlüğe girdi. Kullanım sıralamasının olay saatleri üzerinden yapılması, "average daily event period usage" ifadesinin yorumudur. MISO, NYISO, ISO-NE ve SPP baseline kuralları bu derste işlenmedi.
+Hafta sonu ve tatillerde baseline, aynı türden en yakın 3 günün en yüksek 2'sinin ortalamasıdır: cumartesiler bir tür, pazarlar ve NERC tatilleri öteki türdür. M11 10.4.2 bu yönteme "3 Day Type with Symmetric Additive Adjustment" der ve olay saatlerindeki ortalama kullanımı en düşük olan günü eler. M11 10.2.5, baseline hatasının göreli ölçüsü RRMSE'nin, PJM başka bir değer onaylamadıkça yüzde 20'yi geçmemesini ister. Yöntemin bu sayfası 2026-02-02'de ER26-284-000 ile yürürlüğe girdi. MISO, NYISO, ISO-NE ve SPP baseline kuralları bu derste işlenmedi.
 
 ### PJM kredi ve maliyet dağıtımı
 
 ::: formul
 $$Credit=\begin{cases}Q^{DA}\cdot LMP^{DA} & LMP^{DA}\ge NBT\\ 0 & \text{otherwise}\end{cases}$$
 
-$$Charge_p=\text{Total Credits}\times\frac{Load_p+Exports_p}{\sum_{z\in Z}Load_z+Exports},\qquad Z=\{z:\ \overline{LMP}^{RT}_z> NBT\}$$
+$$Charge_p=\text{Total Credits}\times\frac{Load_p+Exports_p}{\sum_{z\in Z}Load_z+Exports},\qquad Z=\{z:\ \overline{LMP}^{RT}_z\ge NBT\}$$
 :::
 
 | Terim | Anlam | Birim | Kaynak |
 |---|---|---|---|
-| $Q^{DA}$ | Day-ahead'de clear olan azaltım | MWh | M28 11 |
-| $LMP^{DA}$ | Geçerli zonal veya aggregate day-ahead LMP | \$/MWh | M28 11 |
-| $NBT$ | O ayın Net Benefits Threshold değeri | \$/MWh | M11 10.3.4, M28 11 |
-| $Load_p$ | Katılımcı $p$'nin uygun zone'lardaki real-time yükü | MWh | M28 11 |
-| $Exports_p$ | Katılımcı $p$'nin real-time export'u | MWh | M28 11 |
-| $Z$ | Real-time ortalama LMP'si eşiğin üstünde olan zone'lar | zone kümesi | M28 11 |
-| $Charge_p$ | Katılımcıya kesilen pay | \$ | M28 11 |
+| $Q^{DA}$ | Day-ahead'de clear olan azaltım | MWh | M28 11.2.2 |
+| $LMP^{DA}$ | Geçerli zonal veya aggregate day-ahead LMP | \$/MWh | M28 11.2.2 |
+| $NBT$ | O ayın Net Benefits Threshold değeri | \$/MWh | M11 10.3.4, M28 11.2.2 |
+| $Load_p$ | Katılımcı $p$'nin uygun zone'lardaki real-time yükü | MWh | M28 11.2.2 |
+| $Exports_p$ | Katılımcı $p$'nin PJM'den çıkan real-time export'u | MWh | M28 11.2.2 |
+| $Z$ | O saatin yükle ağırlıklı ortalama real-time LMP'si eşikte veya üstünde olan zone'lar | zone kümesi | OA Sch. 1 3.3A.5, M28 11.2.2 |
+| $Charge_p$ | Katılımcıya kesilen pay | \$ | M28 11.2.2 |
 
-Day-ahead programından sapan miktar real-time LMP ile uzlaşır. Piyasalar burada ayrılır. PJM eşiğin altında hiç ödemez. MISO DR'ı dispatch etmeye devam eder ama maliyeti taşıyanı değiştirir: LMP eşikteyse veya üstündeyse fayda gören Reserve Zone'lardaki real-time alıcılar öder, altındaysa DRR'ın arkasındaki LSE öder.
+Day-ahead programına göre eksik kalan miktar real-time LMP ile borç yazılır. Programın üstündeki azaltım beş dakikalık real-time LMP ile ödenir, ama yalnız bu LMP'nin eşikte veya üstünde olduğu aralıklarda. M28 ayrıca ölçülen azaltımı kayıplara göre düzeltir, aşağıdaki örnekler bunu dışarıda bırakır.
 
-M11 Rev. 136 economic DR parametrelerini ER24-3135 ile, Rev. 137 ise regulation-only economic load response kurallarını ER26-846 ile değiştirdi. Bu ikinci kuralı FERC 2026-05-05'te onayladı. İki revizyonun bu derste kullanılan metne etkisi madde madde karşılaştırılmadı.
+Piyasalar burada ayrılır. Eşiğin altında PJM ve MISO enerji kredisi vermez. Eşikte veya üstünde MISO, real-time'daki ek azaltımın maliyetini fayda gören Reserve Zone'lardaki real-time alıcılardan toplar (Module C 40.3.3.1). BPM-026 4.10, eşiğin altında DRR'ın arkasındaki yüke hizmet eden LSE'ye borç yazıldığını ekler. SPP farklıdır: ödeme formülünde eşik yoktur (Attachment AE 8.5.24 ve 8.6.21) ve SPP 2025-11-14'te FERC'e, dispatch'e uyan DR'ın her zaman LMP aldığını söyledi. SPP maliyeti balancing authority area'daki bütün net enerji çekişlerine yayar (8.5.25, 8.6.22).
+
+M11 Rev. 136 (2025-10-01, ER24-3135) 10.3'ü değiştirdi. Rev. 137 (2026-07-28, ER26-846) regulation-only economic load response için 10.2.2 ve 10.2.3'ü değiştirdi, FERC bu kuralı 2026-05-05'te kabul etti. Bu derste kullanılan metin Rev. 138'den okundu ve bu revizyon Section 10'a dokunmuyor.
 
 ::: dikkat
 **LMP, müşterinin kazancının tamamı değildir.** Müşteri kısınca o MWh için perakende faturası da düşer. Örnek olarak perakende enerji fiyatı \$70/MWh ve LMP \$62/MWh ise müşterinin kısma teşviki \$132/MWh olur. LMP eksi perakende fiyat ödemesini savunanların itirazı buradan çıkar. Order 745 ve FERC v. EPSA tam LMP'yi korudu. Ödeme CBL'e bağlı olduğu için baseline hatası da doğrudan paraya dönüşür.
@@ -319,13 +345,14 @@ ISO-NE teklif değil eşik ölçekler. Geçmiş eşik \$30 ve endeks oranı 1.2 
 :::
 
 ::: ornek
-**4. Gerçek seri: SPP eşikleri.** Bu sayılar gerçektir. Referans ay Kasım 2024 ile Kasım 2025 arası, çalışma ayı Kasım 2025 ile Kasım 2026 arasıdır. Bütün saatler, \$/MWh.
+**4. Gerçek seri: SPP ve PJM eşikleri.** Bu sayılar gerçektir, 2026-12-28'de okundu. Çalışma ayları Ocak 2026 ile Ocak 2027 arasıdır, referans ay bir yıl önceki aynı aydır. Hepsi \$/MWh.
 
-| Kas-25 | Ara-25 | Oca-26 | Şub-26 | Mar-26 | Nis-26 | May-26 | Haz-26 | Tem-26 | Ağu-26 | Eyl-26 | Eki-26 | Kas-26 |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 35.13 | 41.30 | 34.96 | 32.24 | 35.20 | 39.50 | 54.53 | 41.25 | 31.24 | 36.52 | 25.19 | 32.48 | **29.18** |
+| | Oca-26 | Şub-26 | Mar-26 | Nis-26 | May-26 | Haz-26 | Tem-26 | Ağu-26 | Eyl-26 | Eki-26 | Kas-26 | Ara-26 | Oca-27 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| SPP, bütün saatler | 34.96 | 32.24 | 35.20 | 39.50 | 54.53 | 41.25 | 31.24 | 36.52 | 25.19 | 32.48 | 29.18 | 33.14 | **55.56** |
+| PJM | 31.65 | 26.71 | 25.00 | 24.05 | 21.79 | 21.52 | 24.28 | 23.20 | 17.47 | 18.36 | 23.22 | 24.47 | **19.80** |
 
-On üç değerin ortalaması \$36.06. En düşük \$25.19, en yüksek \$54.53, oran 2.16 kat. Kasım 2026 için SPP'nin ölçütü \$29.18'dir. Eşik bir yıl içinde iki katından fazla oynuyor.
+SPP'nin on üç değerinin ortalaması \$37.00, en düşüğü \$25.19, en yükseği \$55.56, oran 2.21 kat. PJM'in ortalaması \$23.19, en düşüğü \$17.47, en yükseği \$31.65, oran 1.81 kat. Ocak 2027 için SPP'nin eşiği \$55.56, PJM'in eşiği \$19.80. Eşik tek bir piyasaya ve tek bir aya aittir, başka yere taşınmaz.
 :::
 
 ::: ornek
@@ -359,7 +386,7 @@ On üç değerin ortalaması \$36.06. En düşük \$25.19, en yüksek \$54.53, o
 
 LMP'lerin NBT'nin üstünde olduğu varsayılır. SAA olmasaydı azaltım 301.25 ve 272.50 kWh, ödeme \$50.68 olurdu. Fark \$6.34'tür.
 
-**e. Day-ahead programıyla uzlaşma.** Aynı müşteri day-ahead'de HE15 için 0.300 MWh'i \$80'den, HE16 için 0.350 MWh'i \$88'den clear etsin. İki saat de eşiğin üstünde.
+**e. Day-ahead programıyla uzlaşma.** Aynı müşteri day-ahead'de HE15 için 0.300 MWh'i \$80'den, HE16 için 0.350 MWh'i \$88'den clear etsin. İki saat de eşiğin üstünde ve her saatin real-time LMP'si bütün beş dakikalık aralıklarda aynı.
 
 | Saat | Day-ahead kredi, \$ | Sapma, MWh | RT LMP, \$/MWh | Dengeleme, \$ | Saat toplamı, \$ |
 |---|---:|---:|---:|---:|---:|
@@ -373,9 +400,9 @@ HE16'da müşteri eksik kaldı. Eksik miktarı real-time fiyatla geri almış gi
 ::: ornek
 **6. Kredi ve dağıtım, örnektir.** Bir saatte 10 MWh, \$62'den clear oldu. NBT \$30.
 
-$Credit$ = 10 × 62 = \$620. LMP \$25 olsaydı PJM'de kredi \$0 olurdu. MISO'da bu durumda 10 MWh'in \$250'si DRR'ın arkasındaki LSE'ye kalırdı.
+$Credit$ = 10 × 62 = \$620. LMP \$25 olsaydı PJM'de kredi \$0 olurdu, MISO'nun kuralı da \$0 verirdi.
 
-Real-time ortalaması eşiğin üstünde olan iki zone'da yük 18,000 ve 12,000 MWh, toplam 30,000 MWh. Üçüncü zone'da 10,000 MWh var ama ortalama eşiğin altında, bu yüzden paydaya girmez. 1,200 MWh'lik katılımcının payı %4.
+Real-time ortalaması eşiğin üstünde olan iki zone'da yük 18,000 ve 12,000 MWh, toplam 30,000 MWh, ve bu saatte export yok. Üçüncü zone'da 10,000 MWh var ama ortalama eşiğin altında, bu yüzden paydaya girmez. 1,200 MWh'lik katılımcının payı %4.
 
 $$Charge_p=620\times\frac{1{,}200}{30{,}000}=\$24.80$$
 
@@ -393,11 +420,11 @@ $$Charge_p=620\times\frac{1{,}200}{30{,}000}=\$24.80$$
 ## Veride nerede görürsün
 
 ::: veri
-**SPP.** [Net Benefits Test sayfası](https://www.spp.org/markets-operations/net-benefits-test/) ayda bir sonuç yayımlar. Dosya: `Net Benefit Test Results Summary_All_hours_Nov2026.docx`. Alan: aylık eşik, bütün saatler, \$/MWh. Kasım 2026 değeri \$29.18.
+**SPP.** [Net Benefits Test sayfası](https://www.spp.org/markets-operations/net-benefits-test/) ayda bir sonuç yayımlar. Dosya: `Net Benefit Test Results Summary_All_hours_Jan2027.docx`. Alan: aylık eşik, bütün saatler, \$/MWh. Ocak 2027 değeri \$55.56.
 
-**PJM.** Eşik pjm.com'da yayımlanır. Karşılaştıracağın fiyat Data Miner 2'de `da_hrl_lmps` ve `rt_hrl_lmps` feed'lerindedir: saatlik, `pnode_id` bazında, enerji, congestion ve loss sütunlarıyla. Kredi ve dağıtım tutarları ise katılımcının settlement statement'ında kalır, kamuya açık değildir. CBL girdileri de özeldir. Kamuya açık toplam için [Monitoring Analytics Section 6](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec6.pdf) raporuna bak: DR gelirleri, emergency payı ve ödeme yapısı orada.
+**PJM.** [Demand Response sayfası](https://www.pjm.com/markets-and-operations/demand-response) 2010'dan beri aylık eşikleri `net-benefits-historical-results.csv` dosyasında yayımlar, sütunlar `Year`, `Effective_Month` ve `Test_Results`. 2011, 2012 ve 2014'ün birkaç ayı dosyada yok. Ocak 2027 değeri \$19.80. Karşılaştıracağın fiyat Data Miner 2'de `da_hrl_lmps` ve `rt_hrl_lmps` feed'lerindedir: saatlik, `pnode_id` bazında, enerji, congestion ve loss sütunlarıyla. Tek bir katılımcının kredi ve borçları kendi settlement statement'ındadır, kamuya açık değildir. CBL girdileri de özeldir. Kamuya açık toplam için [Monitoring Analytics Section 6](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec6.pdf) raporuna bak: DR gelirleri, emergency payı, ödeme yapısı ve zone bazında tutarlar (Table 6-34) orada.
 
-**MISO.** NBPT, market settlements başlığı altında ve önceki ayın 15'ine kadar yayımlanır.
+**MISO.** NBPT, Market Settlements sayfasında "Net Benefits" başlığı altında, önceki ayın 15'ine kadar yayımlanır.
 
 **ISO-NE.** Eşik endeks değerleriyle birlikte sitede, önceki ayın 15'ine kadar yayımlanır. DR fiyat noktaları day-ahead LMP dosyasındadır: `WW_DALMP_ISO_20261001.csv` içinde 2026-10-01 için 1,207 konumun 20'si demand response zone'dur.
 :::

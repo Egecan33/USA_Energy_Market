@@ -13,7 +13,7 @@ systems:
     body: |
       **Durum tarihi: 2026-11-01.** DA için `da_hrl_lmps`, yakın zamanlı RT için `rt_unverified_fivemin_lmps`, doğrulanmış seri için `rt_fivemin_hrl_lmps` ile başla. DA saatlik, RT beş dakikalıktır. `pnode_id`, `datetime_beginning_utc`, fiyat bileşenleri, `version_nbr` ve `row_is_current` birlikte saklanmalı; pnode bir santral sicil numarası değildir.
 
-      DA sonuç hedefi D-1 13:30 EPT öncesidir. API rehberi 50.000 satır/çağrı, üye olmayana 6 bağlantı/dakika verir. Uzun geçmiş arşivinde filtre ve UTC yıl sınırları değişir. `gen_specific_uplift_credit` kaynak adı taşır; RPM ve FTR auction workbook'ları API'nin yerine geçen ayrı yayınlardır.
+      DA sonuç hedefi D-1 13:30 EPT öncesidir. API rehberi 50.000 satır/çağrı, Data Miner sayfası üye olmayana 6 bağlantı/dakika verir. Uzun geçmiş arşivinde filtre ve UTC yıl sınırları değişir. `gen_specific_uplift_credit` kaynak adı taşır; RPM ve FTR auction workbook'ları API'nin yerine geçen ayrı yayınlardır.
 
       **Sınır:** kamuya açık teslimat öncesi ünite KGÜP'ü, ünite çıktısı ve katılımcı faturası yoktur. Araştırma sırasında anahtarlı API'den canlı satır okunmadı. Üye olmayanın yeniden yayımı lisans metninde yasaklanır; ücretsiz erişim yeniden dağıtım izni değildir.
 
@@ -45,7 +45,7 @@ systems:
     auth: Subscription key ve Bearer token
     summary: DAM, SCED ve gecikmeli kaynak kayıtları; beş dakikalık LMP ile on beş dakikalık settlement fiyatı ayrı ürünlerdir.
     body: |
-      **Durum tarihi: 2026-11-01.** Katalogda EMIL ürün kimliğiyle ara. `NP6-788-CD` SCED LMP, `NP6-905-CD` on beş dakikalık Settlement Point Price için başlangıçtır; DAM saatliktir. `Settlement Point`, `Electrical Bus` ve `Resource Name` farklı kimliklerdir. `RepeatedHourFlag` ve saat offset'ini koru.
+      **Durum tarihi: 2026-11-01.** Katalogda EMIL ürün kimliğiyle ara. `NP6-788-CD` SCED LMP, `NP6-905-CD` on beş dakikalık Settlement Point Price için başlangıçtır; DAM saatliktir. `Settlement Point`, `Electrical Bus` ve `Resource Name` farklı kimliklerdir. Tekrarlanan saat bayrağını (`NP6-788-CD`'de `repeatHourFlag`, `NP6-905-CD`'de `DSTFlag`) ve saat offset'ini koru.
 
       `NP3-965-ER`/`NP3-966-ER` D+60 kaynak verisi ve award'lar için, `NP1-346-ER` kesinti/derate için araştırılmalıdır. Açık API spec'inde `60_sced_smne_gen_res` ve `resourceCode` vardır; SMNE dosyasının kendisi ve birimi araştırmada okunamadı. `60_cop_all_updates` içindeki status/HSL/LSL alanları MW üretim planı değildir; eldeki spec RTC+B öncesidir.
 
@@ -62,7 +62,7 @@ systems:
     auth: Kamu dosyalarında anonim; veri host'u testte zaman aşımına düştü
     summary: DA/RTBM LMP, MCP, yük, üretim ve transfer verisi; resmî programatik yol dosya aktarımıdır.
     body: |
-      **Durum tarihi: 2026-11-01.** Veri rehberinde `da-lmp`, `rtbm-lmp`, `da-mcp`, `rtbm-mcp`, `operating-reserves` ve generation mix dosyalarını bul. DA saatlik, RTBM beş dakikalıktır. `GMTInterval`/`Interval`, `Settlement Location`, `PNode` ve `BAA` ayrımını koru; 2026-04-01 sonrası `SPP` ile RTO West `SWPW` aynı alan değildir.
+      **Durum tarihi: 2026-11-01.** Veri rehberinde `da-lmp`, `rtbm-lmp`, `da-mcp`, `rtbm-mcp`, `operating-reserves` ve generation mix dosyalarını bul. DA saatlik, RTBM beş dakikalıktır. `GMTIntervalEnd`/`Interval` (generation mix dosyalarında `GMT MKT Interval` ya da `GMTTIME`), `Settlement Location`, `PNode` ve `BAA` ayrımını koru; 2026-04-01 sonrası `SPP` ile RTO West `SWPW` aynı alan değildir.
 
       DA sonuçları 13:00 CPT sonrasında yayımlanır. Rehber Portal ve FTP yolunu rapor bazında verir; istemcilerde görülen `file-browser-api` belgelenmiş genel REST sözleşmesi değildir. Dosyalarda başlık boşluğu, farklı tarih biçimleri ve başlıksız boru-ayraçlı tablolar olabilir. Bazı dosyalar üzerine yazılır; kimlik eşleme geçmişini kendin saklamalısın.
 

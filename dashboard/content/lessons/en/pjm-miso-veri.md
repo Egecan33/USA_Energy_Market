@@ -3,18 +3,18 @@ id: pjm-miso-veri
 track: veriye-dokunma
 title: "Getting data from PJM and MISO"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
   - title: "PJM Data Miner 2 API Guide, v15, 2026-02-10"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
-    section: "Anahtar başlığı, rowCount ve startRow, 50,000 satır sınırı, row_is_current ve version_nbr, _ept ve _beginning_ alanları, download=true, 2025-11-01 güvenlik notu"
+    section: "Anahtar başlığı, rowCount ve startRow, 50,000 satır ve 366 gün sınırı, row_is_current ve version_nbr, _ept ve _beginning_ alanları, feed alan listeleri, 2025-11-01 güvenlik notu"
   - title: "PJM Data Miner 2 Historic Data Guide"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-historic-data-guide.pdf"
-    section: "Arşiv eşikleri 731 ve 186 gün, arşiv sorgusu kuralları"
+    section: "§III arşiv eşikleri 731 ve 186 gün, §IV arşiv sorgusu kuralları; type süzgeci beş dakikalık feed'de yok"
   - title: "PJM Data Miner sayfası"
     url: "https://www.pjm.com/markets-and-operations/etools/data-miner-2"
     section: "Dakikada 600 ve 6 bağlantı, iç kullanım ve üyelik metni"
@@ -26,32 +26,38 @@ sources:
     section: "§1 yeniden yayım, §3 erişimin askıya alınması"
   - title: "PJM Data Miner Release Notes"
     url: "https://www.pjm.com/markets-and-operations/etools/data-miner-2/data-miner-2-release-notes.aspx"
-    section: "18.05, 25.09, 25.11, 26.12 sürümleri"
-  - title: "PJM Manual 11, Rev. 137, yürürlük 2026-07-28"
+    section: "18.05, 25.09, 25.11, 26.12 ve 26.12.1 sürümleri; 2026-12-28'de okundu"
+  - title: "PJM Manual 11, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.10 ve §2.11 fiyat doğrulama ve yeniden hesap, §2.3.1 günlük takvim"
+    section: "§2.10 ve §2.11 fiyat doğrulama ve yeniden hesap, §2.3 günlük takvim"
+  - title: "PJM Operating Agreement, Schedule 1, ER26-3759-000, yürürlük 2026-12-01"
+    url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
+    section: "§1.10.8(e) fiyat düzeltme süreleri, PDF s. 303-304"
   - title: "PJM Manual 33, Rev. 21, yürürlük 2026-04-22"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m33.pdf"
     section: "§2 üyelik ücretleri, §6.1 toplulaştırma testi"
   - title: "PJM LMP Model sayfası ve Bus Model dosyası"
     url: "https://www.pjm.com/markets-and-operations/energy/lmp-model-info.aspx"
-    section: "Üç aylık model güncellemeleri. Bus Model, Eylül 2026, 14,099 satır"
+    section: "Üç aylık model güncellemeleri. Bus Model, 2026-09-16, 14,098 bus; hub dosyası, 2026-12-16, 12 hub"
   - title: "MISO Market Reports sayfası"
     url: "https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/"
     section: "Rapor listesi, kaldırma planının durdurulması, düzeltme paketleri"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-11-01"
     url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
-    section: "2026-11-01'de okundu, HE1 hub satırları, 2,628 düğüm, başlıkta EST notu"
+    section: "2026-12-28'de yeniden okundu, HE1 hub satırları, 2,628 düğüm, başlıkta EST notu"
   - title: "MISO real-time data API duyurusu"
     url: "https://www.misoenergy.org/markets-and-operations/rtdataapis/"
     section: "2025-12-12'den beri yalnız JSON, dakikada bir erişim ricası"
+  - title: "MISO Public API, GetRealTimeFiveMinExPost"
+    url: "https://public-api.misoenergy.org/"
+    section: "Rolling ve Previous çağrıları, 2026-12-28; 20261227_rt_lmp_prelim.csv ile karşılaştırma"
   - title: "MISO Data Exchange FAQ, KA-01489"
     url: "https://help.misoenergy.org/knowledgebase/article/KA-01489/en-us"
     section: "Kotalar, günlük yenileme, ABD dışı erişim, bakım, raporla API farkı"
   - title: "MISO Data Exchange User Guide"
     url: "https://cdn.misoenergy.org/MISO%20Data%20Exchange%20User%20Guide674561.pdf"
     section: "Hesap, abonelik, Open API dosyaları"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, yürürlük 2025-09-30"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
     section: "§5.1 (LMP bileşenleri, ex-ante ve ex-post), §9.1 (fiyat doğrulama, eksik aralık), §9.1.5.1 (saatlik ortalama)"
   - title: "MISO BPM-010 Network and Commercial Models, r22, yürürlük 2026-03-31"
@@ -59,18 +65,18 @@ sources:
     section: "EPNode ve CPNode tanımları, üç aylık model takvimi"
   - title: "MISO Day-Ahead Cleared Offers Readers Guide"
     url: "https://docs.misoenergy.org/marketreports/Day-Ahead%20Cleared%20Offers_Day-Ahead%20Cleared%20Offers%20Readers%20Guide.pdf"
-    section: "Maskeli birim kodu, sürüm harfi, üç ay"
+    section: "Sürüm 3.4, 2017-09-19: maskeli birim kodu, sürüm harfi, üç ay"
   - title: "MISO Legal and Privacy"
     url: "https://www.misoenergy.org/meet-miso/legal-and-privacy/"
     section: "Site içeriğinin yeniden yayımı"
   - title: "gridstatus istemci kodu ve CHANGELOG"
-    url: "https://github.com/gridstatus/gridstatus"
-    section: "pjm.py, miso.py, miso_api.py, 0.37.0 sonrası sertifika düzeltmesi, ikincil kaynak"
+    url: "https://github.com/gridstatus/gridstatus/blob/fc02dee6f6d1ea5b3caa5ad3530610c225077513/CHANGELOG.md"
+    section: "pjm.py, miso.py, miso_api.py, 0.37.0 sonrası sertifika düzeltmesi; main, commit fc02dee; ikincil kaynak"
 quiz:
-  - q: "A non-member wants one week of hourly prices for all 14,099 PJM buses. Each row is one bus-hour. The cap is 50,000 rows a call and 6 connections a minute. What is the minimum number of calls, and how many minutes does the pull take?"
+  - q: "A non-member wants one week of hourly prices for all 14,098 PJM buses. Each row is one bus-hour. The cap is 50,000 rows a call and 6 connections a minute. What is the minimum number of calls, and how many minutes does the pull take?"
     choices: ["47 calls, 7.83 minutes", "48 calls, 8.00 minutes", "8 calls, 48 minutes"]
     answer: 1
-    why: "The row count is 14,099 × 168 = 2,368,632. Divided by 50,000 that is 47.37, which rounds up, because the last page is a call too: 48 calls. 48 / 6 = 8.00 minutes. Skip the rounding and the 47 pages miss the last rows. The estimate rests on the Bus Model row count, not on a measured feed size."
+    why: "The row count is 14,098 × 168 = 2,368,464. Divided by 50,000 that is 47.37, which rounds up, because the last page is a call too: 48 calls. 48 / 6 = 8.00 minutes. Skip the rounding and the 47 pages miss the last rows. The estimate rests on the Bus Model row count, not on a measured feed size."
   - q: "MISO `GetRealTimeFiveMinExPost` returns an interval labelled 13:00 EST. Which column of the hourly MISO file does it belong to, and at what UTC time does it start?"
     choices: ["HE13, 17:55 UTC", "HE14, 18:00 UTC", "HE13, 18:00 UTC"]
     answer: 0
@@ -82,7 +88,7 @@ quiz:
   - q: "In the MISO ex-ante file, the ILLINOIS.HUB rows for 2026-10-30 HE18 give LMP 71.18, MCC 4.61 and MLC -3.11. What is the energy component?"
     choices: ["63.46", "71.18", "69.68"]
     answer: 2
-    why: "MISO does not publish the energy component. MEC = LMP - MCC - MLC = 71.18 - 4.61 + 3.11 = 69.68. MLC is negative, so subtracting it adds. 63.46 is the sign error. INDIANA.HUB and MICHIGAN.HUB give the same 69.68 in that hour, and that is how you check the calculation."
+    why: "The file has no energy row. MEC = LMP - MCC - MLC = 71.18 - 4.61 + 3.11 = 69.68. MLC is negative, so subtracting it adds. 63.46 is the sign error. INDIANA.HUB and MICHIGAN.HUB give the same 69.68 in that hour, and that is how you check the calculation."
   - q: "On the morning of 2026-11-01 an analyst wants to see a competitor's generation schedule for today in MISO. Which statement about the public data is true?"
     choices: ["`_da_co.zip` is published unmasked the next day", "A Data Exchange key gives output by unit", "Unit schedules are not published. The newest offer file is for market day 2026-08-03 and is masked"]
     answer: 2
@@ -97,7 +103,7 @@ A few abbreviations come up throughout. DA means day-ahead and RT means real-tim
 
 ### PJM: one store, a keyed API
 
-Data Miner offers 112 documented feeds: LMPs, ancillary service prices, load, forecasts, generation by fuel, aggregate outages, constraints, uplift, masked offers and FTR bids. The browser interface is open. The API needs a free key and a PJM tools account. A non-member emails `accountmanager@pjm.com` confirming internal use. "Data Miner 2" was renamed "Data Miner" in 2020, but the interface still lives at `dataminer2.pjm.com`.
+The API Guide of 2026-02-10 documents 112 Data Miner feeds, and releases 26.12 and 26.12.1 added six more in December 2026: LMPs, ancillary service prices, load, forecasts, generation by fuel, aggregate outages, constraints, uplift, masked offers and FTR bids. The browser interface is open. The API needs a free key and a PJM tools account. A non-member emails `accountmanager@pjm.com` confirming internal use. "Data Miner 2" was renamed "Data Miner" in 2020, but the interface still lives at `dataminer2.pjm.com`.
 
 Each feed opens through the paths `/<feed>` and `/<feed>/metadata`. Output is JSON, XML or `format=csv`. The key goes in the header:
 
@@ -108,34 +114,34 @@ Ocp-Apim-Subscription-Key: <anahtarın>
 
 This request format comes from the API Guide and the gridstatus code. Read the date filter and each feed's earliest date from the metadata path. It was not tested here with a valid key.
 
-Outside Data Miner there are three more open sources. Data Viewer shows the last 4 to 72 hours in a guest view, including the IT SCED forecast price, but it is not used for official billing values. The RPM (capacity auction), FTR (financial transmission right) and LMP Model pages offer open XLSX files. The independent market monitor, Monitoring Analytics, publishes aggregate results from confidential data. Nobody else can compute figures such as total congestion and uplift.
+Outside Data Miner there are three more open sources. Data Viewer (read on 2026-11-01) shows the last 4 to 72 hours in a guest view, including the IT SCED forecast price, but it is not used for official billing values. The RPM (capacity auction), FTR (financial transmission right) and LMP Model pages offer open XLSX files. The independent market monitor, Monitoring Analytics, publishes aggregate results from confidential data. Totals that need participant-level data, such as total congestion cost, are read from its reports.
 
 ### MISO: three channels
 
-**Market Reports** are static files under `docs.misoenergy.org/marketreports/<ad>`. There are 235 report names, no account is needed and there is no directory listing. You build the file name yourself:
+**Market Reports** are static files under `docs.misoenergy.org/marketreports/<ad>`. A catalog query on 2026-11-01 gave 235 report names. No account is needed and there is no directory listing. You build the file name yourself:
 
 ```text
 https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv
 ```
 
-Daily files start on 2023-01-01. Older data sits in monthly ZIPs: `YYYYMM_da_lmp_csv.zip` runs from 2005-04 to 2015-02, `YYYYMM_da_expost_lmp_csv.zip` from 2015-02 to 2022-12, and `YYYYMM_rt_lmp_final_csv.zip` from 2005-04 to 2022-12. A single daily DA file is 1.2 MB, and the weekly 5-minute `_5MIN_LMP.zip` is 46 MB.
+Daily files start on 2023-01-01. Older data sits in monthly ZIPs: `YYYYMM_da_lmp_csv.zip` runs from 2005-04 to 2015-02, `YYYYMM_da_expost_lmp_csv.zip` from 2015-02 to 2022-12, and `YYYYMM_rt_lmp_final_csv.zip` from 2005-04 to 2022-12. A single daily DA file is 1.2 MB, and the weekly 5-minute `_5MIN_LMP.zip` is about 45 MB.
 
 **Public API** is keyless JSON with 38 endpoints at `public-api.misoenergy.org`. The old "real-time data broker" ended on 2025-12-12, and its address now returns `no data`. On the price side it holds only today and at most yesterday, so it is not a history tool. MISO asks you not to call it more than once a minute. Numbers arrive as text, and column order changes from endpoint to endpoint.
 
 **Data Exchange** offers the Pricing API and the Load, Generation and Interchange API. It is free, and needs a MISO site account and a subscription for each API. The quota is 100 calls a minute and 24,000 a day. Exceed the minute limit and you get 429; exceed the daily quota and you get 403 with `Retry-After`. Data refreshes once a day: DA at about 18:45 GMT, RT at about 08:45 GMT. So it is not a live channel. Every other Wednesday at 15:30 EDT there is about 30 minutes of maintenance, which returns 500 errors. MISO's FAQ allows access from outside the US only through an IP whitelist.
 
-| System | Access | Cost | Status, 2026-11-01 test |
+| System | Access | Cost | Status, 2026-12-28 test |
 |---|---|---|---|
 | PJM Data Miner interface | Open | Free | Shell page responded |
-| PJM Data Miner API | Key and account | Free | 403 without a key from a non-US network. The response came from a security appliance, reason unclear |
-| PJM Data Viewer | Guest | Free | Opened |
+| PJM Data Miner API | Key and account | Free | 403 without a key, from a security appliance. From a US network on 2026-11-02 it was 401, so only the key was missing |
+| PJM Data Viewer | Guest | Free | Timed out; it opened on 2026-11-01 |
 | PJM RPM, FTR, LMP Model files | Open | Free | Opened |
 | PJM Markets Gateway, FTR Center, Capacity Exchange | Participant | Membership | Not tested |
 | MISO Market Reports | Open | Free | Opened |
 | MISO Public API | Open | Free | Opened |
-| MISO Data Exchange | Account, subscription, US or whitelisted IP | Free | 403 from a non-US network |
+| MISO Data Exchange | Account, subscription, US or whitelisted IP | Free | 403. MISO's FAQ explains a 403 as an IP outside its approved area |
 
-The tests were run from a single non-US network, without a key. Behavior from a US address may differ.
+The tests ran from one network whose exit country was not checked, without a key. Behavior from another address may differ.
 
 ### The life cycle of a price
 
@@ -146,14 +152,14 @@ A real-time price is not a single number. It passes through several stages, and 
 | Near-delivery signal, not used in settlement | `five_min_itsced_lmps`, the two-hour IT SCED look-ahead | Ex-ante: `GetExAnteLmp`, `_5min_exante_lmp.xlsx` |
 | First settlement price | `rt_unverified_fivemin_lmps`, every 5 minutes | Ex-post: `GetRealTimeFiveMinExPost`. Provisional until daily validation |
 | Verified | `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | Prelim: `_rt_lmp_prelim.csv`. The BPM says D+1 12:00 EST; live, it arrived at D+1 11:19 UTC |
-| Final | `rt_fivemin_mnt_lmps`, `rt_da_monthly_lmps`. M+1, 4th business day 10:00, last confirmed 2018 | Final: `_rt_lmp_final.csv`. By 17:00 EST on the fifth business day; live, D+4 in two samples |
+| Final | `rt_fivemin_mnt_lmps`, `rt_da_monthly_lmps`. M+1, 4th business day 10:00, last confirmed 2018 | Final: `_rt_lmp_final.csv`. By 17:00 EST on the fifth business day; live, D+2 to D+4 in five samples |
 | Later correction | Row version, `version_nbr` | Named packages, for example `July 15 2026 Pricing Correction` |
 
 In MISO, ex-ante and ex-post differ in more than timing. They are two separate pricing methods. Ex-ante comes from SCED, ex-post from SCED-Pricing (ELMP). Settlement uses only ex-post. In the 2026-11-01 DA files, 39,963 of 63,072 node-hours differed by more than half a cent, and the largest gap was \$2.53.
 
-On the day-ahead side, both operators publish results at 13:30 EPT. PJM's gate closes at 11:00 EPT and MISO's at 10:30 EPT. The MISO ex-post file arrives between 13:30 and 16:30 EPT; the live timestamp was 14:04 EDT.
+On the day-ahead side, both operators publish results by 13:30 EPT. PJM's gate closes at 11:00 EPT and MISO's at 10:30 EPT. The MISO ex-post file arrives between 13:30 and 16:30 EPT; the live timestamp was 14:04 EDT.
 
-Why does a PJM price change after the fact? Manual 11 §2.10-2.11 lists the reasons for recalculation: data entry error, software error, recording error. LPC is PJM's 5-minute price calculation. If a transmission constraint entered late affects fewer than four LPC intervals, the price stays; at four or more, it is recalculated. In MISO, if up to 11 intervals in an hour fail, their weights pass to neighbors. If the whole hour fails and the hour is unconstrained with no scarcity pricing, ex-ante replaces ex-post. If it is constrained, the price is rebuilt from the best available sources.
+Why does a PJM price change after the fact? Manual 11 §2.10-2.11 lists the reasons for recalculation: data entry error, software error, recording error. LPC is PJM's 5-minute price calculation. If a transmission constraint is logged less than four LPC intervals late, the price stays; at four or more, it is recalculated. PJM has a deadline too: corrected results must be posted by 17:00 on the 10th calendar day after D, or the first results are final (OA Schedule 1 §1.10.8(e)). In MISO, if up to 11 intervals in an hour fail, their weights pass to neighbors. If the whole hour fails and the hour is unconstrained with no scarcity pricing, ex-ante replaces ex-post. If it is constrained, the price is rebuilt from the best available sources.
 
 ### Identifiers
 
@@ -161,9 +167,9 @@ Why does a PJM price change after the fact? Manual 11 §2.10-2.11 lists the reas
 |---|---|---|
 | Lowest level | Bus, integer `pnode_id` | EPNode, for example `L CIN 08OBRIEN LD` |
 | Settlement level | The same pnodes, plus aggregates | CPNode, for example `ALTE.1ROCKGEN`, at most 14 characters |
-| Count | 14,099-row Bus Model, 12 hubs (September 2026) | 2,628 CPNodes: 1,718 Gennode, 440 Loadzone, 424 Hub, 46 Interface |
+| Count | 14,098 buses in the Bus Model of 2026-09-16, 12 hubs | 2,660 CPNodes on 2026-12-28: 1,745 Gennode, 443 Loadzone, 426 Hub, 46 Interface. Before the December 1 model there were 2,628 |
 | Type field | `pnode_type`, `pnode_subtype` | `Type` column. `.AZ` is for ARR (auction revenue right) zones |
-| Model update | Quarterly. 2026: Mar 11, Jun 10, Sep 16 | Quarterly: Mar 1, Jun 1, Sep 1, Dec 1 |
+| Model update | Quarterly. 2026: Mar 11, Jun 10, Sep 16, Dec 16 | Quarterly: Mar 1, Jun 1, Sep 1, Dec 1 |
 | Change record | `pnode`: `effective_date`, `termination_date` (9999-12-31 if active) | `aggregated-pnode?date=`, `Dead_Node_Report` |
 
 PJM gives no node coordinates. It treats location data as Critical Energy Infrastructure Information, and it publishes no grid shapefile either. In both markets you build the node-to-plant map yourself by matching names against EIA data.
@@ -174,14 +180,14 @@ PJM gives no node coordinates. It treats location data as Critical Energy Infras
 |---|---|---|
 | Energy offers | `energy_market_offers`, four months, masked | `_da_co.zip`, `_rt_co.zip`, 90 days, cleared offers only, random unit code |
 | Demand and virtual bids | `hrl_da_demand_bids`, `hrl_da_incs_decs`, aggregated by price point, no identities | `_bids_cb.zip`, 90 days, bid level, masked participant code |
-| FTR results | **Named**. 2026/27 annual round 1: 117,990 rows, 244 participants | **Named**. November 2026 monthly: 121,159 rows, 147 participants |
-| Uplift | `gen_specific_uplift_credit`, monthly, one month lag, with a `generator` field | `_Total_Uplift_by_Resource.xlsx`, named CPNode |
+| FTR results | **Named**. 2026/27 annual round 1: 117,990 rows, 244 participants | **Named**. November 2026 auction, November period: 121,159 rows, 147 participants |
+| Uplift | `gen_specific_uplift_credit`, monthly, one month lag, with a `generator` field | `_Total_Uplift_by_Resource.xlsx`, named CPNode. The file of 2026-12-01 covers September 2026 |
 | Capacity | Commitments confidential, aggregate supply curves open | ZRC (MISO capacity credit) offers after one month, unnamed |
 | Unit output, nodal load | Closed | Did not appear in any report |
 | Unit outages | Aggregate only | Aggregate only |
 | Unit schedule before delivery | None | None |
 
-Uplift is a payment that covers costs market revenue did not. This table holds two surprises. You cannot see a competitor's schedule for today, but you can see its FTR positions by name. A plant whose output is closed may have an uplift record that is open by name. MISO's mask is stable: code `A3153` is the same unit on 2026-07-31 and 2026-08-01. The leading letter shows the randomization version, so the mask can be reset one day. Whether PJM's mask is stable over time is unclear.
+Uplift is a payment that covers costs market revenue did not. This table holds two surprises. You cannot see a competitor's schedule for today, but you can see its FTR positions by name. A plant whose output is closed may have an uplift record that is open by name. MISO's mask is stable: its guide calls the unit code "a consistent number unique to each unit", and all 1,515 codes in the 2026-09-28 file are also in the 2026-09-29 file. The leading letter shows the randomization version, so the mask can be reset one day. Whether PJM's mask is stable over time is unclear.
 
 PJM's aggregate releases pass the test in M33 §6.1: data from more than three participants and an area at least as large as a transmission zone. For fuel mix it requires at least three sources per fuel.
 
@@ -204,7 +210,7 @@ $$C=\left\lceil\frac{R}{r_{max}}\right\rceil,\qquad T=\frac{C}{c}$$
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $R$ | Rows to pull | Rows | Definition |
-| $L$ | Number of locations. 14,099 for PJM buses | Locations | PJM Bus Model, September 2026 |
+| $L$ | Number of locations. 14,098 for PJM buses | Locations | PJM Bus Model, September 2026 |
 | $I$ | Intervals per day. 288 for 5-minute, 24 for hourly. 300 and 25 on the fall-back day | Intervals/day | Definition |
 | $D$ | Number of days | Days | Definition |
 | $r_{max}$ | Row cap per call, 50,000 | Rows/call | PJM API Guide |
@@ -212,7 +218,7 @@ $$C=\left\lceil\frac{R}{r_{max}}\right\rceil,\qquad T=\frac{C}{c}$$
 | $c$ | Rate limit. 600 for members, 6 for non-members | Connections/min | PJM Data Miner page |
 | $T$ | Lower bound, excluding response time | Minutes | Definition |
 
-$L$ is an estimate. 14,099 is the Bus Model row count, not the feed's row count. The feed also includes aggregates such as hubs and zones. According to the `gridstatus` notes, a historical hour returns 13,018 nodes. Confirm the real count with `totalRows`.
+$L$ is an estimate. 14,098 is the Bus Model row count, not the feed's row count. The feed also includes aggregates such as hubs and zones. According to the `gridstatus` notes, a historical hour returns 13,018 nodes. Confirm the real count with `totalRows`.
 
 In MISO the budget takes a different shape. For Market Reports the call count is the file count, one request per day. In Data Exchange both limits apply together: at 100 calls a minute, the daily quota of 24,000 runs out in $24{,}000/100=240$ minutes. MISO fixes the page size, and its value is not in the sources.
 
@@ -235,7 +241,7 @@ $$h=\left\lceil\frac{\ell}{60}\right\rceil,\qquad t^{EST}_{bas}=\ell-5\,\text{mi
 | 5 hours | Offset between EST and UTC. It does not change with daylight saving time | Hours | MISO file header, live test |
 | $\ell$ | Interval end, in minutes since midnight. Runs from 5 to 1440; the 00:00 label is the previous day's 1440 | Minutes | Live test, BPM-002 §9.1.5.1 |
 
-Two pieces of evidence show the label is the interval end. The first is the live test: the average of the 00:05-01:00 labels matched the HE1 value in `20261031_rt_lmp_prelim.csv` within 0.005 at all 2,628 nodes. The 00:00-00:55 labels missed by up to \$17.58. The second is BPM-002 §9.1.5.1, which counts the intervals of an hour from 1205 to 1300.
+Two pieces of evidence show the label is the interval end. The first is a live test, repeated on 2026-12-28: the average of the 17:05-18:00 labels matched the HE18 value in `20261227_rt_lmp_prelim.csv` within 0.005 at all 2,660 nodes. The 17:00-17:55 labels missed by up to \$15.87. The second is BPM-002 §9.1.5.1, which counts the intervals of an hour from 1205 to 1300.
 
 | Item | PJM | MISO files | MISO Public API |
 |---|---|---|---|
@@ -244,7 +250,7 @@ Two pieces of evidence show the label is the interval end. The first is the live
 | Fall-back day | 25 hours | 24 columns | 24 hours in EST |
 | Join key | `datetime_beginning_utc` | Formula above | Formula above |
 
-In MISO, market gates are in EPT and file times are in EST. Two time zones sit side by side in the same market.
+In MISO, day-ahead market gates are in EPT and file times are in EST. Two time zones sit side by side in the same market.
 
 ### From 5 minutes to the hour
 
@@ -254,7 +260,7 @@ $$LMP^{RT}_{h}=\frac{\sum_{y}\tau_y\,LMP_y}{\sum_{y}\tau_y},\qquad \sum_{y}\tau_
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $LMP_y$ | 5-minute ex-post LMP of interval $y$ | \$/MWh | MISO BPM-002 r26 §9.1.5.1 |
+| $LMP_y$ | 5-minute ex-post LMP of interval $y$ | \$/MWh | MISO BPM-002 r27 §9.1.5.1 |
 | $\tau_y$ | Interval weight, normally 5 | Minutes | Same |
 | $LMP^{RT}_{h}$ | Hourly real-time price | \$/MWh | Same. The hour column in the file |
 
@@ -265,7 +271,7 @@ The missing-interval rule is in BPM-002 §9.1.5.1:
 - **A missing first interval** passes its weight to the next one. If 1205 is missing, 1210 counts for ten minutes.
 - **A missing last interval** passes its weight to the one before. If 1300 is missing, 1255 counts for ten minutes.
 
-Weight never leaves the hour, and the total stays 60 minutes. This rule is MISO's. In PJM, with 12 clean intervals, the calculation reduces to the same simple average; these notes do not have a missing-interval rule for PJM.
+Weight never leaves the hour, and the total stays 60 minutes. This rule is MISO's. In PJM, with 12 clean intervals, the calculation reduces to the same simple average. For a failed interval M11 §2.10 recalculates the price from other data, or from a neighboring interval; it gives no weighting rule.
 
 ### Energy component
 
@@ -281,11 +287,11 @@ $$MEC_i = LMP_i - MCC_i - MLC_i$$
 
 | Item | PJM | MISO |
 |---|---|---|
-| Energy component | Published: `system_energy_price_da`, `system_energy_price_rt` | Not published, found by subtraction |
+| Energy component | Published: `system_energy_price_da`, `system_energy_price_rt` | Not in the files or the open JSON, found by subtraction. The keyed Data Exchange has a `mec` field (client code) |
 | Congestion | `congestion_price_da`, `_rt` | `Value = MCC` row |
 | Loss | `marginal_loss_price_da`, `_rt` | `Value = MLC` row |
 | Total | `total_lmp_da`, `_rt` | `Value = LMP` row |
-| Exception | `rt_unverified_fivemin_lmps` has no energy column, found by subtraction | None |
+| Exception | `rt_unverified_fivemin_lmps` and `five_min_itsced_lmps` have no energy column, found by subtraction | None |
 
 In MISO, $MEC$ is the same at every node within an hour. That makes a cheap accuracy test for a file you pulled.
 
@@ -300,11 +306,11 @@ $$D^{arsiv}=D^{bugun}-N$$
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $D$ | Market day of the offer | Date | MISO file name |
-| $D^{yayim}_{MISO}$ | Day the offer file appears. Between 06:19 and 07:19 UTC | Date | Live `Last-Modified`, five measurements |
+| $D^{yayim}_{MISO}$ | Day the offer file appears. Between 06:19 and 07:19 UTC | Date | Live `Last-Modified`, eight measurements |
 | $D^{yayim}_{PJM}$ | PJM offer release. The source says "four month delay" and gives no day count | Date | PJM Data Availability |
 | $N$ | Archive threshold. 731 for `da_hrl_lmps` and `rt_hrl_lmps`, 186 for `rt_fivemin_hrl_lmps` | Days | PJM Historic Data Guide |
 
-The archive is not just old data; it is a different kind of query. An archive query stays within a single UTC calendar year, cannot sort, and filters only by date, type, `row_is_current` and `version_nbr`. So you cannot pull the old history of a single pnode directly. A query that crosses the limit returns an error. The date range must also be under 366 days.
+The archive is not just old data; it is a different kind of query. An archive query stays within a single UTC calendar year, cannot sort, and filters only by date, type, `row_is_current` and `version_nbr`. The five-minute feed does not accept the type filter at all. So you cannot pull the old history of a single pnode directly. A query that crosses the limit returns an error. The date range must not exceed 366 days either (API Guide).
 
 ## Example
 
@@ -320,7 +326,7 @@ The archive is not just old data; it is a different kind of query. An archive qu
 | MINN.HUB | 19.65 | -5.70 | -1.83 | 27.18 |
 | ARKANSAS.HUB | 14.85 | -11.53 | -0.80 | 27.18 |
 
-$MEC$ is 27.18 at all four hubs, and in the live file it was the same at all 2,628 nodes. The basis between Indiana and Arkansas is $33.41-14.85=18.56$ dollars. Of that, $4.72-(-11.53)=16.25$ dollars is congestion and $1.51-(-0.80)=2.31$ dollars is losses.
+$MEC$ is 27.18 at all four hubs, and in the file it was the same at all 2,628 nodes in every hour. The basis between Indiana and Arkansas is $33.41-14.85=18.56$ dollars. Of that, $4.72-(-11.53)=16.25$ dollars is congestion and $1.51-(-0.80)=2.31$ dollars is losses.
 
 **Step 2. Align the hour.** Three labels for the same hour, 12:00-13:00 EST:
 
@@ -358,22 +364,22 @@ The total is 470.45, and the clean hourly price is $470.45/12=39.2042$ dollars.
 
 The label error is the largest, because it moves the jump at the end of the hour into another hour. The difference is exactly $(30.10-64.90)/12=-2.90$ dollars.
 
-**Step 4. Work out the pull budget.** PJM, $L=14{,}099$, $r_{max}=50{,}000$.
+**Step 4. Work out the pull budget.** PJM, $L=14{,}098$, $r_{max}=50{,}000$.
 
 | Pull | $R$ | $C$ | Non-member, 6/min | Member, 600/min |
 |---|---:|---:|---:|---:|
 | One bus, 1 day, 5-minute | 288 | 1 | 0.17 min | 0.1 s |
-| All buses, 1 day, hourly | 338,376 | 7 | 1.17 min | 0.7 s |
-| All buses, 1 day, 5-minute | 4,060,512 | 82 | 13.67 min | 8.2 s |
-| Fall-back day, 5-minute | 4,229,700 | 85 | 14.17 min | 8.5 s |
-| All buses, 1 year, hourly | 123,507,240 | 2,471 | 6.86 hours | 4.12 min |
-| 31 days in the archive, 5-minute | 125,875,872 | 2,518 | 6.99 hours | 4.20 min |
+| All buses, 1 day, hourly | 338,352 | 7 | 1.17 min | 0.7 s |
+| All buses, 1 day, 5-minute | 4,060,224 | 82 | 13.67 min | 8.2 s |
+| Fall-back day, 5-minute | 4,229,400 | 85 | 14.17 min | 8.5 s |
+| All buses, 1 year, hourly | 123,498,480 | 2,470 | 6.86 hours | 4.12 min |
+| 31 days in the archive, 5-minute | 125,866,944 | 2,518 | 6.99 hours | 4.20 min |
 
-In the third row the unrounded figure is $4{,}060{,}512/300{,}000=13.54$ minutes. Pages are whole numbers, so it becomes 13.67 minutes.
+In the third row the unrounded figure is $4{,}060{,}224/300{,}000=13.53$ minutes. Pages are whole numbers, so it becomes 13.67 minutes.
 
-The last row is the cost of the archive rule. For 5-minute data older than 186 days you cannot filter by pnode. Even for one pnode over 31 days, you pull the whole date range and filter on your side. The sources did not measure how much the type filter reduces this. Outside the archive, the same pnode is 1 call a day.
+The last row is the cost of the archive rule. For 5-minute data older than 186 days you cannot filter by pnode. Even for one pnode over 31 days, you pull the whole date range and filter on your side. The type filter does not help here, because this feed does not accept it. Outside the archive, the same pnode over 31 days is 8,928 rows, a single call.
 
-In MISO the same jobs are a file count. The daily DA files from 2023-01-01 to 2026-10-31 number 1,400. At 1.2 MB a file that is about 1.68 GB. The expected row count is also a check: 2,628 nodes and 3 values give 7,884 `Value` rows. The 404,712 rows in the `Rolling` call, divided by 154 intervals, come to exactly 2,628.
+In MISO the same jobs are a file count. The daily DA files from 2023-01-01 to 2026-10-31 number 1,400. At 1.2 MB a file that is about 1.68 GB. The expected row count is also a check. In the 2026-11-01 file, 2,628 nodes and 3 values give 7,884 `Value` rows, and the 404,712 rows of that day's `Rolling` call, divided by 154 intervals, come to exactly 2,628. On 2026-12-28 the same check gave 239,400 / 90 = 2,660, the new node count.
 
 **Step 5. Version filter.** In an illustrative PJM hour, 12 intervals are 40.00 dollars. One interval was first written as 100.00, then corrected to 40.00. Without the `row_is_current` filter, 13 rows come back.
 
@@ -394,7 +400,7 @@ A row count check catches this error. If you see more than 12 rows in an hour, s
 | PJM hourly archive limit | 2026-11-01 minus 731 days | About 2024-10-31 |
 | PJM 5-minute archive limit | 2026-11-01 minus 186 days | About 2026-04-29 |
 
-The archive limits are approximate, because the text does not say at what hour the threshold applies. A query that crosses the limit returns an error, so split the query on either side of it.
+The archive limits are approximate, because the text does not say at what hour the threshold applies. A query that crosses the limit returns an error, so split the query on either side of it. Repeated on 2026-12-28, the MISO rule held: `20260929_da_co.zip` returned 200 and `20260930_da_co.zip` 404.
 :::
 
 ## Where to find it in the data
@@ -414,13 +420,13 @@ The archive limits are approximate, because the text does not say at what hour t
 | Virtual bids | `hrl_da_incs_decs`, `day_inc_dec_utc` | `_bids_cb.zip`: `Market Participant Code`, `MW`, `LMP`, types F, P, D, I |
 | Uplift | `gen_specific_uplift_credit`: `generator`, `pnode_id` | `_Total_Uplift_by_Resource.xlsx` |
 
-PJM field names come from the API Guide and the gridstatus code. The PJM API was not run here with a key, and no live rows were seen. The MISO files were opened and read on 2026-11-01.
+PJM field names come from the API Guide and the gridstatus code. The PJM API was not run here with a key, and no live rows were seen. The MISO files were opened and read on 2026-11-01 and again on 2026-12-28.
 :::
 
 ::: dikkat
 **The date in a file name does not mean the same thing everywhere.** `20261030_da_expost_lmp.csv` is market day 10/30. `20261030_da_bc.xls` holds market day 10/31, and `20261030_rt_pbc.csv` holds market day 10/29. In load, fuel and constraint files the name is the publication date. Read the date from inside the file.
 
-**The MISO prelim file disappears.** On 2026-11-01 the catalog held only 5 `rt_lmp_prelim` files. The 10/27 prelim file was gone once the final arrived. If you plan to measure revisions, save daily. Differences can also show up between a report and the API: MISO treats reports as one-time snapshots and defines the API value as "correct".
+**The MISO prelim file disappears.** On 2026-12-28 only five `rt_lmp_prelim` files were there, 12/23 to 12/27. The 12/22 prelim file was gone once the final arrived. If you plan to measure revisions, save daily. Differences can also show up between a report and the API: MISO treats reports as one-time snapshots and defines the API value as "correct".
 
 **PJM may answer an old query with an old result.** According to gridstatus, Data Miner can answer a query it has already seen with the result set from that earlier time. The problem was seen after the September 2026 model update. That is why the client uses an explicit `startRow` and checks `totalRows` on every page. If `totalRows` changes between pages, restart the pull. This information is secondary.
 
@@ -434,9 +440,9 @@ PJM field names come from the API Guide and the gridstatus code. The PJM API was
 :::
 
 ::: dikkat
-**Upcoming changes, as of 2026-11-01.**
+**Recent and expected changes, as of 2026-12-28.**
 
-- **PJM, 2026-12-01.** Regulation Redesign Phase 2 took effect. RegUp and RegDn are separate products. Data Miner 26.12, in production since the same day, added four new feeds and removed the combined labels from the ancillary service LMP feeds. Code that reads the old names breaks. Release 25.09 already renamed the `reg_prices` columns.
+- **PJM, 2026-12-01.** Regulation Redesign Phase 2 took effect. RegUp and RegDn are separate products. Data Miner 26.12, in production since the same day, added four new feeds and removed the combined labels from the ancillary service LMP feeds. Code that reads the old names breaks. Release 25.09 already renamed the `reg_prices` columns. Release 26.12.1 (2026-12-21) added hourly net load and its forecast.
 - **MISO report plan, uncertain.** MISO paused its plan to remove price and load reports, but the FAQ still says "will eventually discontinue". Neither text is dated. A pipeline built only on `docs.misoenergy.org` could lose its source one day.
 - **gridstatus 0.37.0 (2026-10-23).** The PyPI release cannot connect to MISO's keyed gateway, because its certificate bundle is out of date. The fix is only on the `main` branch. For PJM it needs `PJM_API_KEY`. The code contains an embedded key taken from PJM's site; do not use it.
 - **Unversioned change.** On 2025-11-19 PJM reloaded `day_gen_capacity` data back to 2012, and this feed has no `version_nbr`. So history can change without leaving a version trail. Store each file you pull with its pull date, `Last-Modified` and, where present, `version_nbr`.

@@ -3,11 +3,11 @@ id: gaz-bazi
 track: gaz
 title: "Gaz bazı, swing ve gerçek 2026 farkları"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: []
 sources:
-  - title: "ICE Waha Basis Future, sözleşme özellikleri (2026-11-01'de okundu)"
+  - title: "ICE Waha Basis Future, sözleşme özellikleri (2026-12-28'de okundu)"
     url: "https://www.ice.com/api/productguide/spec/6590171/pdf"
     section: "Contract Description, Contract Size, Last Trading Day, Final Payment Dates"
   - title: "ICE TETCO M3 Basis Future, sözleşme özellikleri"
@@ -18,25 +18,43 @@ sources:
     section: "Final settlement price tanımı"
   - title: "ICE Waha Index Future, sözleşme özellikleri"
     url: "https://www.ice.com/api/productguide/spec/6590216/pdf"
-    section: "Reference Price A ve B, Daily Price Survey başlığı"
+    section: "Last Trading Day; Reference Price A ve B, Daily Price Survey başlığı"
   - title: "ICE Algonquin Citygates Swing, sözleşme özellikleri"
     url: "https://www.ice.com/api/productguide/spec/6590217/pdf"
-    section: "Contract Description, Last Trading Day, Listed Contracts"
+    section: "Contract Size, Last Trading Day, Listing Cycle"
   - title: "ICE Waha Physical Gas Daily Monthly, sözleşme özellikleri"
     url: "https://www.ice.com/api/productguide/spec/34598275/pdf"
     section: "Settlement tanımı"
+  - title: "ICE Henry LD1 Fixed Price Future, sözleşme özellikleri"
+    url: "https://www.ice.com/api/productguide/spec/6590258/pdf"
+    section: "Contract Size, Last Trading Day, Reference Price A"
   - title: "ICE ürün listesi"
     url: "https://www.ice.com/api/productguide/info/codes/all/csv"
     section: "Northeast Index ve Northeast Swing grupları"
   - title: "EIA, Daily Prices: Select Spot Prices for Delivery Today (SNL verisi, 2026-11-01'de okundu)"
     url: "https://www.eia.gov/todayinenergy/prices.php"
-    section: "Tablo tarih etiketi taşımaz; komşu tablolar 10/29/26"
-  - title: "EIA, Henry Hub günlük spot fiyat serisi (yayın 2026-10-28)"
+    section: "On nokta; komşu tablolar 10/29/26. Sayfa 2026-12-28'de yeniden açıldı"
+  - title: "EIA, Henry Hub günlük spot fiyat serisi (yayın 2026-12-23)"
     url: "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
-    section: "2026-01-27 ve 2026-10-27 satırları"
+    section: "2026-01-27 ve 2026-10-29 satırları"
+  - title: "EIA, Natural Gas Futures Prices: tanımlar ve veri notu"
+    url: "https://www.eia.gov/dnav/ng/TblDefs/ng_pri_fut_tbldef2.asp"
+    section: "Contract 1 tanımı: teslimat ayından üç iş günü önce"
+  - title: "CFTC basın duyurusu 5359-07 (2007-07-25), Amaranth davası"
+    url: "https://www.cftc.gov/PressRoom/PressReleases/5359-07"
+    section: "NYMEX son uzlaşma fiyatının tarifi"
+  - title: "Platts'in CFTC'ye mektubu (2009-10-26), CFTC sitesinde"
+    url: "https://www.cftc.gov/sites/default/files/idc/groups/public/@lrfederalregister/documents/frcomment/09-013c003.pdf"
+    section: "Aylık bidweek index'inin hesabı, s. 2-3"
+  - title: "Platts, Methodology and Specifications Guide, North American Natural Gas (Temmuz 2013), CME'nin CFTC'ye 13-503 sayılı dosyalamasının eki"
+    url: "https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/swapsubmissioncmegas11-6-13.pdf"
+    section: "Part III, PDF s. 14-15"
+  - title: "CFTC, Henry Financial Basis, Index ve Swing kararları, 75 FR 23718 (2010-05-04)"
+    url: "https://www.cftc.gov/sites/default/files/idc/groups/public/@lrfederalregister/documents/file/2010-10313a.pdf"
+    section: "Inside FERC ve Gas Daily fiyatlarının tarifi"
   - title: "FERC Revised Policy Statement on Natural Gas and Electric Price Indices, 87 FR 25237 (2022)"
     url: "https://www.govinfo.gov/link/fr/87/25237?link-type=pdf"
-    section: "¶11, ¶92; dipnot 3, 4, 5, 42, 98"
+    section: "¶4, ¶11, ¶39, ¶92; dipnot 4, 5, 42, 98"
   - title: "FERC geri çekme duyurusu, 90 FR 53250 (2025-11-25)"
     url: "https://www.govinfo.gov/content/pkg/FR-2025-11-25/pdf/2025-20897.pdf"
     section: "dipnot 10 ve ilgili metin"
@@ -63,13 +81,13 @@ sources:
     section: "Haber metni"
   - title: "Southern Natural Gas FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=SNG&fname=SNG_EntireTariff.pdf"
-    section: "GT&C §14.1(d)"
+    section: "GT&C §14.1(d); §41.2, AVG sütunu"
   - title: "FERC Order 704, Form No. 552, 73 FR 1014"
     url: "https://www.govinfo.gov/link/fr/73/1014?link-type=pdf"
     section: "Yıllık raporlama"
   - title: "Tennessee Gas Pipeline FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "Sheet 32, Fuel and EPCR, 2026-04-01'den geçerli; Docket RP26-589-000"
+    section: "Sheet 14-16, RP26-1329-000, 2026-11-01'den geçerli; Sheet 32, 2026-04-01'den geçerli; LMS-PA §7(c)(iii)"
 quiz:
   - q: "Tetco M3 basis kontratında 24 lot long açtın, fiyat −0,80. Inside FERC 2,10, NYMEX final 3,20 basıyor. Sonuç nedir?"
     choices: ["+18.000 USD", "−18.000 USD", "−72.000 USD", "−114.000 USD"]
@@ -102,7 +120,7 @@ Basis (baz), yerel gaz fiyatının Henry Hub fiyatından farkıdır. ABD'de tek 
 **Üç fiyat katmanı.** ABD gaz fiyatı üç katmanda okunur.
 
 - **NYMEX final ($S_{final}$).** Henry Hub vadeli kontratının son uzlaşma fiyatıdır. Kontrat teslimat ayından üç iş günü önce biter.
-- **Inside FERC ($I^{IF}_m$).** S&P'nin aylık index'idir. Bir nokta ve bir ay için tek fiyat verir. Bidweek işlemlerinden çıkar. Bidweek, ayın son beş iş günüdür ve gelecek ay kontratlarının çoğu bu pencerede işlem görür.
+- **Inside FERC ($I^{IF}_m$).** S&P'nin aylık index'idir. Bir nokta ve bir ay için tek fiyat verir. Bidweek işlemlerinden çıkar. Bidweek, ayın son beş iş günüdür ve gelecek ay kontratlarının çoğu bu pencerede işlem görür. 2021 sonbaharından beri birkaç index üreticisi bu günlerin yalnız üçünü kullanır. Bu pencere genellikle NYMEX kontratının bittiği gün kapanır (87 FR 25237 ¶39).
 - **Gas Daily ($I^{GD}_d$).** Bir nokta ve bir gün için tek fiyat verir. Ertesi gün teslimatlı sabit fiyatlı işlemlerden çıkar.
 
 Bu üç fiyat üç boşluk bırakır. Her boşluğun bir kontratı vardır.
@@ -112,8 +130,8 @@ Bu üç fiyat üç boşluk bırakır. Her boşluğun bir kontratı vardır.
 | NYMEX Henry Hub | Henry Hub'da fiziksel teslim | 10.000 MMBtu | Teslimat ayının ilk gününden üç iş günü önce |
 | ICE Henry LD1 | NYMEX son işlem günü fiyatı, cash | 2.500 MMBtu | Aynı |
 | ICE basis future | $I^{IF}_m - S_{final}$, cash | 2.500 MMBtu | Ayın ilk gününden önceki son iş günü |
-| ICE index future | Gas Daily ortalaması eksi Inside FERC, cash | 2.500 MMBtu | Notlarda yok |
-| ICE swing future | Bir günün Gas Daily fiyatı, cash | Notlarda yok | Sözleşme döneminden önceki iş günü |
+| ICE index future | Gas Daily ortalaması eksi Inside FERC, cash | 2.500 MMBtu | Ayın ilk gününden önceki son iş günü |
+| ICE swing future | Bir günün Gas Daily fiyatı, cash | 2.500 MMBtu | Sözleşme döneminden önceki iş günü |
 
 Uzlaşma zinciri tek yönlüdür. Basis, NYMEX'e ve Inside FERC'e bakar. Swing, Gas Daily'ye bakar. Pipeline cash-out hesapları NGI veya Inside FERC'e bakar.
 
@@ -121,16 +139,17 @@ Uzlaşma zinciri tek yönlüdür. Basis, NYMEX'e ve Inside FERC'e bakar. Swing, 
 
 **Cash ve fiziksel versiyon.** ICE basis future nakit uzlaşır. ICE'ın Physical Basis LD1 ürünü ise fiziksel gaz teslim eder. Fiyatı NYMEX final artı sözleşme fiyatıdır. Physical Gas Daily Monthly ürünü de aynı mantıkla çalışır. Fiyatı, ayın her takvim gününün Gas Daily midpoint ortalaması artı sözleşme fiyatıdır.
 
-**İki bacak aynı anda kapanmaz.** NYMEX üç iş günü önce biter. Basis kontratı ayın son iş gününe kadar işlem görür. Inside FERC ise ay başında yayımlanır. Aralık 2026 için bu takvim şöyledir. 11-26 tek tatil varsayıldı ve 11-27 iş günü sayıldı, çünkü borsa takvimi notlarda okunamadı.
+**İki bacak aynı anda kapanmaz.** NYMEX üç iş günü önce biter. Basis kontratı ayın son iş gününe kadar işlem görür. Inside FERC ise ay başında yayımlanır. Aralık 2026 için bu takvim şöyledir. Tarihler yukarıdaki kurallardan sayıldı. Borsanın tatil takvimi açılamadı, bu yüzden sayım 11-26'yı tek tatil, 11-27'yi iş günü kabul eder.
 
 | Tarih | Olay |
 |---|---|
 | 2026-11-23, 24, 25, 27, 30 | Bidweek, FERC tanımına göre son beş iş günü |
+| 2026-11-23, 24, 25 | Üç günlük pencere, index üreticisi bunu kullanıyorsa |
 | 2026-11-25 | NYMEX Aralık son işlem günü |
 | 2026-11-30 | ICE basis Aralık son işlem günü |
 | 2026-12-03 | ICE basis son ödeme, son işlem gününden sonraki üçüncü takas iş günü |
 
-Bundan çıkan sonuç şudur ve bu dersin çıkarımıdır. 11-27 ve 11-30'da $S_{final}$ bilinir. O iki günde basis kontratı yalnız $I^{IF}_m$ üzerine sabit fiyatlı bir pozisyon gibi davranır.
+Bundan çıkan sonuç şudur ve bu dersin çıkarımıdır. 11-27 ve 11-30'da $S_{final}$ bilinir. O iki günde basis kontratı yalnız $I^{IF}_m$ üzerine sabit fiyatlı bir pozisyon gibi davranır. Index üç günlük pencereyi kullanıyorsa ona giren işlemler de bitmiştir, yalnız yayımlanacak sayı belirsizdir.
 
 **Her hub'ın kendi kontratı vardır.** Waha, Algonquin Citygates, TETCO M3 ve Transco Zone 6 ICE ürün listesindedir. 2026-10-27 CFTC verisine göre ABD hub'ları içinde en büyük ICE basis açık pozisyonları Houston Ship Channel (896.663 lot, 2,24 milyar MMBtu), Waha (741.417 lot, 1,85 milyar MMBtu) ve Eastern Gas South'tur (736.824 lot, 1,84 milyar MMBtu). Tetco M3 169.905 lottur. Bu liste, arzın taşıma kapasitesini aştığı veya LNG talebinin toplandığı yerleri kabaca gösterir.
 
@@ -170,7 +189,7 @@ Toplam takvim gün sayısı $D$'dir. Hafta sonları dahildir. Long pozisyonları
 $$PnL_{index} = (X_{index} - X_{trade}) \cdot Q, \qquad PnL_{swing,d} = (I^{GD}_{d} - K) \cdot q_d$$
 :::
 
-**5. Günlük alıcı için tam zincir.** Bu satır notlardaki formülleri birleştiren cebirdir. Santral her gün Gas Daily'den, ay boyunca eşit hacimle alır. Aylık NYMEX ve basis hedge'ine index future ekler. $\bar I^{GD}$, takvim günlerinin ortalamasıdır.
+**5. Günlük alıcı için tam zincir.** Bu satır yukarıdaki formülleri birleştiren cebirdir. Santral her gün Gas Daily'den, ay boyunca eşit hacimle alır. Aylık NYMEX ve basis hedge'ine index future ekler. $\bar I^{GD}$, takvim günlerinin ortalamasıdır.
 
 ::: formul
 $$P_{net} = \bar I^{GD} - (S_{final} - F) - \big((I^{IF}_m - S_{final}) - B\big) - \big((\bar I^{GD} - I^{IF}_m) - X_{trade}\big) = F + B + X_{trade}$$
@@ -219,14 +238,14 @@ Faturada Dth (dekatherm), borsada MMBtu görürsün. Sektörde 1 Dth = 1 MMBtu k
 | Fiziksel basis | ICE Waha Physical Basis LD1 | NYMEX final artı sözleşme fiyatı |
 | Index future | ICE Waha Index Future | Reference Price A ortalaması eksi Reference Price B; Gas Daily her takvim günü alınır |
 | Swing | ICE Algonquin Citygates Swing | Gas Daily'nin günlük fiyatı; art arda 65 güne kadar günlük dönem |
-| Bidweek | 87 FR 25237, dipnot 42 | Ayın son beş iş günü |
+| Bidweek | 87 FR 25237, dipnot 42 ve ¶39 | Ayın son beş iş günü; birkaç üretici üç gün kullanır |
 | Index şartları | 87 FR 25237, ¶92 | Tarifede kullanılacak index için asgari likidite |
 
 **Pazarlar arası fark.** Fark hub'dan çok yayıncıdan gelir.
 
 ICE, Gas Daily "Midpoint" ile uzlaşır. TGP tarifesi cash-out girdisini NGI'nin günlük "average" değerinden alır. SNG, OFO cezasında NGI'nin "AVG" sütununu kullanır. SNG'nin aylık ortalaması ise NGI haftalık ilanları ile Inside FERC "Index" değerini birleştirir. Yani bir noktada iki ayrı günlük fiyat olabilir. Gas Daily ile kurulan hedge, NGI'ye bağlı bir cash-out faturasını tam kapatmayabilir.
 
-FERC'in tarifede kullanılacak index için 2022'de kabul ettiği testler aylık ve günlük için farklıdır. Her satırda üç koşuldan biri yeter. Aylık testte koşul son 365 günün kesintisiz 180 gününde aranır.
+FERC'in tarifede kullanılacak index için 2022'de kabul ettiği testler aylık ve günlük için farklıdır. Her satırda üç koşuldan biri yeter. İki testte de ortalama, son 365 günün kesintisiz en az 180 günü üzerinden alınır. Günlük test yalnız tatil olmayan hafta içi günleri sayar.
 
 | Index | Hacim | İşlem | Karşı taraf |
 |---|---:|---:|---:|
@@ -240,11 +259,11 @@ Raporlama gönüllüdür. FERC, 2025-11-25'te safe harbor'ı (iyi niyetli raporl
 
 **Henry Hub çarpı heat rate, yerel yakıt maliyeti değildir.** Bir santralin marjinal yakıt maliyeti yerel fiyatla hesaplanır. Örnek bölümünde aynı heat rate ile fark 9,38 USD/MWh çıkar.
 
-**Hub arası fark brüttür.** Hub fiyatları noktadadır. İki hub arasındaki fark, değişken taşıma maliyeti düşülmeden okunur. TGP'de Zone 1'den Zone 6'ya, 2,68 alış fiyatı ve dosyalanmış oranlarla $V$ = 0,3614 USD/Dth çıkar. Bu hesapta ACA bedeli temsilidir. Fark bu değerin altındaysa ek akış kazandırmaz. Hesabın tamamı boru hattı faturası dersindedir.
+**Hub arası fark brüttür.** Hub fiyatları noktadadır. İki hub arasındaki fark, değişken taşıma maliyeti düşülmeden okunur. TGP'de Zone 1'den Zone 6'ya, 2,68 alış fiyatı ve 2026-11-01'den beri geçerli oranlarla $V$ = 0,3612 USD/Dth çıkar. Bu hesapta ACA bedeli temsilidir. Fark bu değerin altındaysa ek akış kazandırmaz. Hesabın tamamı boru hattı faturası dersindedir.
 
 **Hedge raporlama riskini kaldırmaz.** Inside FERC ve Gas Daily özel anketlerdir. Hedge, fiyatı sabitler ama index'in nasıl oluştuğunu değiştirmez. FERC metni, işlem azsa geliştiricinin market assessment (işlem dışı piyasa bilgisiyle değerleme) kullanabileceğini ve sıfır raporlu hacimle bile index basılabileceğini söyler.
 
-**Bu derste doğrulanmayan üç nokta var.** Notlar $S_{final}$'ın borsa yöntemini okuyamadı, çünkü CME metni erişime kapalıydı. S&P'nin index yöntemi de okunamadı. Bu yüzden midpoint tanımı ve basis işlemlerinin dönüşümü doğrulanmış değildir. Formüller ICE sözleşme metninden gelir, index'lerin iç hesabından gelmez.
+**Üç girdi nasıl oluşur.** Formüller $S_{final}$, Inside FERC ve Gas Daily'yi yayımlanmış sayı olarak kullanır. $S_{final}$, son işlem gününde 14:00 ile 14:30 arasındaki işlemlerin hacim ağırlıklı ortalamasıdır (CFTC, 2007). Inside FERC, bidweek işlemlerinin hacim ağırlıklı ortalamasından yola çıkar (Platts'in CFTC'ye mektubu, 2009). Gas Daily, ertesi gün teslimli sabit fiyatlı işlemlerin anketidir (CFTC, 2010). Midpoint bu işlemlerin hacim ağırlıklı ortalamasıdır, en yüksek ile en düşüğün ortası değildir (Platts kılavuzu, 2013). Bu tarifler eskidir. Bugünkü CME kuralı ve S&P'nin bugünkü kılavuzu okumaya açık değildi. Buradaki hiçbir formül veya örnek onlara dayanmaz.
 :::
 
 ## Örnek
@@ -252,7 +271,7 @@ Raporlama gönüllüdür. FERC, 2025-11-25'te safe harbor'ı (iyi niyetli raporl
 ::: ornek
 **A bölümü gerçek veridir. B ile E arası örnektir, gerçek işlem değildir.** B ile E arasındaki fiyatlar temsilidir. Sayılar Python ile çalıştırıldı.
 
-**A. Gerçek günlük basis.** Kaynak EIA'nın Select Spot Prices for Delivery Today tablosudur, 2026-11-01'de okundu. Tablonun kendi tarih etiketi yoktur. Komşu tablolar 10/29/26 damgalıdır ve sayfa hafta içi güncellenir. Yani büyük olasılıkla 2026-10-30 teslimatıdır.
+**A. Gerçek günlük basis.** Kaynak EIA'nın Select Spot Prices for Delivery Today tablosudur, 2026-11-01'de okundu. Tablonun kendisi tarih taşımaz. Komşu tablolar 10/29/26 damgalıydı. EIA'nın günlük Henry Hub serisi de 2026-10-29 için 2,68 gösterir. Yani bunlar 10-29'da işlem gören, 10-30 teslimatlı fiyatlardır. Sayfa arşiv tutmaz, bu yüzden diğer dokuz fiyat o gün okunduğu haliyle durur.
 
 | Bölge | Nokta | USD/MMBtu | Basis | Henry Hub'a göre |
 |---|---|---:|---:|---:|
@@ -282,7 +301,7 @@ Kış tersine döner. PJM IMM, kuzeydoğu hub'larının 2026-01-27'de 100 USD/MM
 
 Basis −1,75'ten −1,90'a zayıfladı. NYMEX'in seviyesi bu sonucu değiştirmez, önemli olan farktır.
 
-**C. Sabit fiyat.** Tetco M3'te 100.000 MMBtu alan santral, 10 NYMEX kontratıyla $F$ = 2,90'dan ve 40 basis lotuyla $B$ = −0,50'den hedge eder. Sabit fiyat 2,90 − 0,50 = 2,40 USD/MMBtu olur. İlk satır notlardaki senaryodur. Diğer üçü denemedir.
+**C. Sabit fiyat.** Tetco M3'te 100.000 MMBtu alan santral, 10 NYMEX kontratıyla $F$ = 2,90'dan ve 40 basis lotuyla $B$ = −0,50'den hedge eder. Sabit fiyat 2,90 − 0,50 = 2,40 USD/MMBtu olur. Dört satır, dört olası ay sonudur.
 
 | $S_{final}$ | $I^{IF}_m$ | Basis | Fiziksel | NYMEX kazancı | Basis kazancı | Net USD | Net USD/MMBtu | Yalnız NYMEX |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -332,14 +351,14 @@ Index future bu farkı kapatmaz, çünkü takvim ortalamasını öder. Peaker bu
 ::: veri
 | Sonuç | Sistem | Rapor veya alan | Not |
 |---|---|---|---|
-| Günlük basis | EIA | Select Spot Prices for Delivery Today, on nokta | Ücretsiz, SNL'den izinle yayımlanır. Tek ekran görüntüsüdür, seri değildir, tarih etiketi yoktur. Farkı sen hesaplarsın |
-| Henry Hub spot | EIA | `rngwhhdD` serisi | Ücretsiz. Haftalık yayımlanır. 2026-11-01 itibarıyla son yayın 10-28, sonraki 11-04'tür |
+| Günlük basis | EIA | Select Spot Prices for Delivery Today, on nokta | Ücretsiz, SNL'den izinle yayımlanır. Tek ekran görüntüsüdür, seri değildir. Tarih tabloda değil, sayfanın başındadır. Farkı sen hesaplarsın |
+| Henry Hub spot | EIA | `rngwhhdD` serisi | Ücretsiz. Haftalık yayımlanır. 2026-12-28 itibarıyla son yayın 12-23, sonraki 12-30'dur |
 | $I^{IF}_m$ | S&P Inside FERC's Gas Market Report | `Monthly Bidweek Spot Gas Prices ($/MMBtu): Southwest: Waha : Index` | Ücretli. Ayın ilk yayın tarihinde çıkar |
 | $I^{GD}_d$ | S&P Gas Daily | `Daily Price Survey ($/MMBtu): Southwest: Waha: Midpoint` | Ücretli |
 | NGI günlük fiyat | NGI Daily Gas Price Index | "average" veya "AVG" sütunu | Ücretli. TGP ve SNG tarifeleri buna bakar |
-| $S_{final}$ | CME settlement sayfaları | Son uzlaşma fiyatı | Notlar bu sayfayı okuyamadı. EIA, NYMEX serilerini 2024-04-05'te bıraktı |
+| $S_{final}$ | CME settlement sayfaları | Son uzlaşma fiyatı | Bu sayfa açılamadı. EIA'da 2024-04-05'ten sonra NYMEX fiyatı yoktur |
 | $B_{final}$, $X_{index}$ | ICE | Uzlaşma dosyaları | Ücretli |
-| Açık pozisyon | CFTC | Commitments of Traders, `kh3c-gbw2` veri seti | Ücretsiz, hub bazında. CFTC, 2026-10-27'de raporun 2026 sonuna kadar haftada ikiye çıkacağını duyurdu |
+| Açık pozisyon | CFTC | Commitments of Traders, `kh3c-gbw2` veri seti | Ücretsiz, hub bazında. CFTC, 2026-10-27'de raporun 2026 bitmeden haftada ikiye çıkacağını duyurdu. Veride 2026-12-14'ten beri pazartesi ve çarşamba pozisyonları var |
 | Kontrat tanımları | ICE | Ürün rehberi, kontrat sayfası ve kod listesi | Ücretsiz |
 :::
 

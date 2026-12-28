@@ -136,7 +136,7 @@ labs:
       Yıllık üst sınır = 1.5 × RCP × UCAP × D. Yıllık kapasite geliri = RCP × UCAP × D.
       Örnek girdi: NetCONE 257.297 $/MW-day ICAP, D 365. Üretim ve depolama 118500, ithalat 3000, DR bonusu 500, Σ UCAP 137000. Ünite UCAP 500, gerçekleşen 120, RCP $325.
       Örnek sonuç: oran 3130.45 $/MWh, aralık 260.87, BR 0.8905, beklenen 445.26, açık 325.26, bir aralık 84850, 288 aralık 24.44 milyon, üst sınır 88.97 milyon, gelir 59.31 milyon.
-      Dikkat: tarife metni LDA Net CONE, Manual 18 RTO Net CONE diyor. Not RTO ile hesaplıyor ve bunu açık bıraktı.
+      Oran, 2026/27'den itibaren bütün bölge için RTO Net CONE ile hesaplanır (FERC, 190 FERC ¶ 61,088, ER25-682, 2025-02-14).
     notes: "13-calc-capacity-adequacy.md > Calculation 5.1: PJM Performance Assessment Intervals"
 
   - id: ftr-getirisi
@@ -213,14 +213,14 @@ labs:
     track: tarife
     lesson: zirve-bedelleri
     formula: |-
-      4CP = haziran-eylül dört zirve aralığındaki yükün ortalaması. 12CP = on iki ayın ortalaması. 1CP = yılın en yükseği.
+      4CP = haziran-eylül dört zirve aralığındaki yükün ortalaması. 12CP = on iki ayın ortalaması. 1CP = müşterinin, bölgenin 31 Ekim'de biten 12 aydaki tek zirve saatindeki yükü (PJM Manual 27, 5.2.1). Müşterinin kendi en yükseği değildir.
       Aylık bedel = belirleyici kW × tarife $/kW-ay. Yıllık bedel = aylık bedel × 12.
       Tasarruf = (normal belirleyici − kesintili belirleyici) × tarife × 12.
       Tarife: AEP Texas iletim hizmeti TCRF 5.956038 $/kW-ay, yürürlük 2026-09-29.
       Örnek 1: 4CP 45000 kW, aylık 268022, yıllık 3.216 milyon. Kesintiyle 5000 kW, aylık 29780, yıllık 0.357 milyon. Tasarruf 2.859 milyon.
       Örnek 2 aylık yük MW, ocaktan: 70, 68, 66, 72, 80, 92, 95, 96, 90, 78, 70, 72.
-      Örnek 2 sonuç: 1CP 96.00, 4CP 93.25, 12CP 79.08. Haziran-eylül 10 MW'a kesilirse 1CP 80.00, 4CP 10.00, 12CP 51.33. Aynı tarifeyle 4CP 0.71 milyon, 12CP 3.67 milyon.
-      Dikkat: 12CP bir öneridir, nihai karar notta doğrulanamadı.
+      Örnek 2 sonuç: 1CP 96.00, 4CP 93.25, 12CP 79.08. Haziran-eylül 10 MW'a kesilirse 4CP 10.00, 12CP 51.33. 1CP sistem zirvesi ağustostaysa 10.00, mayısa kayarsa 80.00. Kendi tarifeleriyle 4CP 0.71 milyon, 12CP 4.44 milyon (sistem 4CP 75000 MW, 12CP 62000 MW varsayımıyla).
+      Dikkat: T&D World, PUCT'un 12CP'yi 2026-12-17'de kabul ettiğini yazıyor. 2026-12-28'de ercot.com'da resmi metin bulunamadı, PUCT emri okunmadı. Hesap öneri metnine dayanır (§25.192(b)(2)-(4), s. 10). Yürürlükteki tarife hâlâ 4CP.
     notes: "15-calc-utility-retail-policy.md > Calculation 6: ERCOT 4CP and the proposed 12CP"
 
   - id: spark-spread

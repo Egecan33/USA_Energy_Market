@@ -3,59 +3,63 @@ id: lmp-bilesenleri
 track: fiyat
 title: "LMP'nin üç bileşeni"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: [lmp-3bara]
 sources:
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "§2.2 (ceza faktörü kuralı), §2.5.3.2 (N+1 marjinal kaynak), §2.9 ($3,700 tavanı), §2.17 (ceza değerleri)"
-    date: "2026-07-28"
+    date: "2026-12-01"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
-    section: "§2.5(c) (Congestion Price ve Loss Price tanımı)"
-    date: "2026-11-01"
+    section: "§2.5(c) (üç bileşenin tanımı, yürürlük 2023-06-01), §5.2.1(c) (day-ahead piyasasının yük ağırlıklı referans barası), §5.6.1 ve §5.6.2 (ceza faktörü, yürürlük 2023-06-01)"
+    date: "2026-12-28"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
-    section: "Section 11 (yük ağırlıklı referans, ikincil kaynak)"
+    section: "Section 11, PDF s. 1-2 (yük ağırlıklı referans sabit bir yer değildir)"
   - title: "PJM Data Miner 2 API Guide"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
-    section: "LMP sürümleri, row_is_current"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+    section: "feed ve alan adları, LMP sürümleri, row_is_current"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§5.1.1, denklem 5-1 ile 5-11, PDF s. 185-188"
-    date: "2025-09-30"
-  - title: "SPP Integrated Marketplace Protocols 120"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
-    section: "§4.5.3.1"
-    date: "2026-10-16"
+    section: "§5.1.1, denklem 5-1 ile 5-11, PDF s. 198-203"
+    date: "2026-09-30"
+  - title: "SPP Integrated Marketplace Protocols 121"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.5.3.1, PDF s. 225-226"
+    date: "2026-11-03"
   - title: "NYISO Market Services Tariff, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§2.18 (Reference Bus), §17.1.1 (LBMP), §17.1.4 (Transmission Shortage Cost)"
     date: "2026-09-16"
-  - title: "NYISO eğitim sunumu, LBMP (arama özeti üzerinden, ikincil kaynak)"
-    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
-    section: "LBMP = Energy + Loss - Congestion"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.2.5(a), III.2.6.1"
+    section: "III.2.5(a) (real-time), III.2.6.1(a) (day-ahead)"
+    date: "2026-11-01"
+  - title: "ISO-NE Tariff, Section I (tanımlar)"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_1/sect_i.pdf"
+    section: "I.2.2, Energy Component, Congestion Component, Loss Component"
     date: "2026-11-01"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-11-02"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261102.csv"
-    section: ".H.INTERNAL_HUB, HE18; 2026-11-01'de okundu"
+    section: ".H.INTERNAL_HUB, HE18; 2026-12-28'de okundu"
     date: "2026-11-01"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-11-01"
     url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
-    section: "INDIANA.HUB, HE 18; 2026-11-01'de okundu"
+    section: "INDIANA.HUB, HE 18; 2026-12-28'de okundu"
     date: "2026-11-01"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-10-30"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261030.csv"
-    section: ".H.INTERNAL_HUB, HE18"
-    date: "2026-11-01"
+    section: ".H.INTERNAL_HUB, HE18; 2026-12-28'de okundu"
+    date: "2026-10-30"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-10-30"
     url: "https://docs.misoenergy.org/marketreports/20261030_da_expost_lmp.csv"
-    section: "INDIANA.HUB, HE 18"
-    date: "2026-11-01"
+    section: "INDIANA.HUB, HE 18; 2026-12-28'de okundu"
+    date: "2026-10-30"
+  - title: "SPP Markets Public Data Guide and Samples v36"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "DA-LMP-B örnek dosyası, 2026-01-30 HE01"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
     section: "NP6-788-CD, NP6-787-CD, NP4-183-CD, NP6-86-CD"
@@ -63,12 +67,15 @@ sources:
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "PDF s. 160 (enerji ve rezerv eş optimizasyonu, 2025-12-05)"
     date: "2026-06"
-  - title: "gridstatus, açık kaynak istemci kodu (pjm.py, ikincil kaynak)"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM alan adları"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
   - title: "gridstatus, açık kaynak istemci kodu (nyiso.py, ikincil kaynak)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
-    section: "NYISO alan adları ve congestion işareti"
+    section: "NYISO alan adları"
   - title: "gridstatus, açık kaynak istemci kodu (caiso.py, ikincil kaynak)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py"
     section: "OASIS LMP_TYPE: LMP, MCE, MCC, MCL, MGHG"
@@ -88,7 +95,7 @@ quiz:
   - q: "NYISO dosyasında bir satır: energy 40.00, losses -1.20, congestion -10.00. Bu satırın LBMP değeri kaçtır?"
     choices: ["28.80, çünkü üç sütunu toplamak yeterlidir", "48.80, çünkü yayımlanan congestion ters işaretlidir", "38.80, çünkü congestion toplama girmez"]
     answer: 1
-    why: "Tarife γ = λ + γL + γC der, ama yayımlanan sütun ters işaretlidir. LBMP = energy + loss - posted congestion = 40 - 1.20 + 10 = 48.80. Bu işaret ikincil kaynaklara dayanır, canlı satırda test edilmedi. Yeni bir dosyada önce LBMP sütununu kullanarak işareti kendin doğrula."
+    why: "Tarife γ = λ + γL + γC der, ama yayımlanan sütun ters işaretlidir. LBMP = energy + loss - posted congestion = 40 - 1.20 + 10 = 48.80. NYISO'nun LBMP eğitim sunumu aynı formülü yazar (s. 8, 32), EIA'in bölge fiyatı kopyası da bunu doğrular. Yeni bir dosyada yine önce LBMP sütununu kullanarak işareti kontrol et."
   - q: "Yük bara 3'te 900 MW. Bara 1 20, bara 2 40 $/MWh teklif veriyor, ikisi de 1,000 MW. 1-3 hattının limiti 500 MW. Çözüm g1 = 600, g2 = 300, μ = 60. Tıkanıklık rantı ne kadar ve nereden kontrol edilir?"
     choices: ["30,000 dolar, μ × limit = 60 × 500 ile aynı", "20,000 dolar, 1,000 MW × (40 - 20)", "54,000 dolar, yükün toplam ödemesi"]
     answer: 0
@@ -163,20 +170,20 @@ Piyasalar özdeşlikte birleşir, ama referansta ve işarette ayrılır.
 
 | Piyasa | Özdeşlik | Referans | Dikkat |
 |---|---|---|---|
-| PJM | `total_lmp` = system energy + congestion + marginal loss. M11 ve OA üç bileşeni sözle tanımlar, $S$ ve $\mu$ denklemini vermez | Yük ağırlıklı, sabit bir yer değil (ikincil kaynak: Monitoring Analytics) | Bileşen LMP'ye eklenir |
+| PJM | `total_lmp` = system energy + congestion + marginal loss. M11 ve OA üç bileşeni sözle tanımlar, $S$ ve $\mu$ denklemini vermez | Yük ağırlıklı. OA Schedule 1 §5.2.1(c) ona "load weighted reference bus" der. Yükün dağılımıyla yer değiştirir (Monitoring Analytics) | Bileşen LMP'ye eklenir |
 | MISO | LMP = MEC + MCC + MLC | "fixed market Load distributed Reference Bus". Day-ahead ağırlığı sabit talep teklifleri, real-time ağırlığı kısa vadeli tahmin | Dosyada MEC satırı yok |
 | SPP | LMP = MEC + MLC + MCC | Dağıtılmış yük barası | MEC, Balancing Authority Area (dengeleme alanı) bazındadır, yani tek sayı olmayabilir |
-| NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | **Sabit bara:** NYPA Marcy 345 kV | Yayımlanan congestion sütunu **ters işaretlidir** |
-| ISO-NE | LMP = Energy + Congestion + Marginal Loss | Tanımı okunamadı. Enerji bileşeni her saatte tek sayıdır | Real-time LMP rezerv etkilerini de taşır (III.2.6.1) |
-| ERCOT | Raporda yalnız LMP var, bileşen alanı yok | Kaynaklarda okunamadı | Nodal Protocols erişilemedi, bileşen formülü burada verilmiyor |
+| NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | **Sabit bara:** NYPA Marcy 345 kV | Yayımlanan congestion sütunu **ters işaretlidir**: LBMP = energy + loss - posted congestion (NYISO LBMP sunumu, s. 8, 32) |
+| ISO-NE | LMP = Energy + Congestion + Marginal Loss | Tek bir referans noktası. Tarife enerji bileşenini bu noktadaki LMP olarak tanımlar, noktanın yerini yazmaz (I.2.2) | Real-time LMP rezerv etkilerini de taşır (III.2.5(a)). Day-ahead LMP yan hizmet maliyetini de taşır (III.2.6.1(a)) |
+| ERCOT | Raporda yalnız LMP var, bileşen alanı yok | Okunamadı | `ercot.com` açılamadı, bileşen formülü burada verilmiyor |
 | CAISO | LMP = MCE + MCC + MCL + MGHG | Kaynaklarda okunamadı | Dördüncü parça sera gazı (greenhouse gas) bileşenidir. Toplam veride test edilemedi |
 
 MISO aynı özdeşliği iki piyasada farklı sırayla kurar. Day-ahead'de LMP shadow price'tır ve MCC artıktır: $MCC_i=LMP_i-MEC_r-MLC_i$ (5-10). Real-time'da MEC shadow price'tır ve LMP toplamdır (5-11). Yayımlanan sayılar aynıdır.
 
-Yalın formül gerçek hesabın tamamı değildir. MISO'nun 5-7 denklemi rezerv tedarik terimleri içerir. PJM'de rezerv kıtlığı enerji bileşenine girer ve M11 §2.9 bu bileşenin tavanını \$3,700/MWh olarak koyar (\$2,000 + \$1,700), tıkanıklık ve kayıp bunun üzerine artı ya da eksi eklenir. IMM raporuna göre ERCOT 2025-12-05'ten beri enerji ve rezervi SCED içinde birlikte optimize eder. Bu tarihin iki yanındaki fiyatları aynı yapıda sayma.
+Yalın formül gerçek hesabın tamamı değildir. MISO'nun 5-7 denklemi rezerv tedarik terimleri içerir. PJM'de rezerv kıtlığı enerji bileşenine girer ve M11 §2.9 bu bileşenin tavanını \$3,700/MWh olarak koyar (\$2,000 + \$1,700), tıkanıklık ve kayıp bunun üzerine artı ya da eksi eklenir. M11 §2.2'ye göre Congestion Price da rezerv ceza faktörlerinin bir kısmını taşıyabilir. IMM raporuna göre ERCOT 2025-12-05'ten beri enerji ve rezervi SCED içinde birlikte optimize eder. Bu tarihin iki yanındaki fiyatları aynı yapıda sayma.
 
 ::: dikkat
-**$\mu$ sınırsız değildir.** Kısıt çözülemiyorsa fiyatı ceza faktörü belirler. PJM M11 §2.2: Congestion Price "is set to the specified transmission constraint penalty factor". Varsayılanlar (Rev. 137, §2.17): day-ahead dispatch run \$30,000/MWh, day-ahead pricing run \$2,000/MWh, real-time iki run \$2,000/MWh. NYISO'da kısıtın fiyatı Transmission Shortage Cost ile sınırlıdır: altı adım \$200, \$350, \$600, \$1,500, \$2,500, \$4,000 (MST §17.1.4, yürürlük 2026-09-16). Bu durumda LMP'yi ekonomi değil idari sayı belirler.
+**$\mu$ sınırsız değildir.** Kısıt çözülemiyorsa fiyatı ceza faktörü belirler. PJM M11 §2.2: Congestion Price "is set to the specified transmission constraint penalty factor". Varsayılanlar (Rev. 138, §2.17): day-ahead dispatch run \$30,000/MWh, day-ahead pricing run \$2,000/MWh, real-time iki run \$2,000/MWh. Komşu RTO ile ortak yönetilen real-time kısıtta varsayılan \$1,000/MWh ya da anlaşılan değerdir (OA Schedule 1 §5.6.2), PJM tek bir kısıt için değeri değiştirebilir. §5.6.1'e göre faktör shadow price'ı yalnız real-time piyasasında belirler, day-ahead'de çözümü mümkün kılmaya yarar. NYISO'da kısıtın fiyatı Transmission Shortage Cost ile sınırlıdır, tesislerin çoğunda altı adımla: \$200, \$350, \$600, \$1,500, \$2,500, \$4,000 (MST §17.1.4, yürürlük 2026-09-16). Bu durumda LMP'yi ekonomi değil idari sayı belirler.
 :::
 
 ## Örnek
@@ -273,9 +280,9 @@ Her ISO bileşenleri kendi adıyla yayımlar.
 | ERCOT | `NP6-788-CD`, `NP6-787-CD`, `NP4-183-CD`; kısıtlar `NP6-86-CD` | `LMP`, `SCEDTimestamp`, `settlementPoint`, `busName`; kısıtta `shadowPrice`, `constraintName`. Bileşen alanı yok |
 | CAISO OASIS | `PRC_LMP`, `PRC_RTPD_LMP`, `PRC_INTVL_LMP`, `PRC_HASP_LMP` | `LMP_TYPE`: `LMP`, `MCE`, `MCC`, `MCL`, `MGHG` |
 
-PJM, NYISO ve CAISO alan adları `gridstatus` istemcisinin kodundan gelir. Bu üç sistemin canlı satırı bu ders için açılmadı. PJM'de LMP satırları sürümlüdür, `row_is_current=true` kullanmazsan çift sayarsın.
+PJM adları PJM'in Data Miner 2 API kılavuzundan gelir. NYISO ve CAISO adları ikincil bir kaynaktan, `gridstatus` istemcisinin kodundan gelir. Bu üç sistemin canlı satırı bu ders için açılmadı. NYISO'nun ters congestion işareti, EIA'in bölge fiyatı kopyasında sınandı. Day-ahead'de congestion, Ocak 2024 ile Haziran 2025 arasında 9,312 saatte bölgeler arasında en az 5 cent ayrıldı ve hepsinde yalnız ters işaret her bölgeye aynı enerji fiyatını verdi. 2025'in 37,327 beş dakikalık gerçek zaman aralığında da sonuç aynıdır. PJM'de LMP satırları sürümlüdür, `row_is_current=true` kullanmazsan çift sayarsın.
 
-Gerçek satırlar, 2026-11-01'de indirilen dosyalardan (HE, hour ending, saat bitişi):
+Gerçek satırlar, yayımlanan dosyalardan 2026-12-28'de okundu (HE, hour ending, saat bitişi):
 
 | Dosya | Konum | Enerji | Tıkanıklık | Kayıp | LMP |
 |---|---|---:|---:|---:|---:|

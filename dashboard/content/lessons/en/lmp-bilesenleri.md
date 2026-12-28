@@ -3,61 +3,65 @@ id: lmp-bilesenleri
 track: fiyat
 title: "The three components of LMP"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [lmp-3bara]
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "§2.2 (ceza faktörü kuralı), §2.5.3.2 (N+1 marjinal kaynak), §2.9 ($3,700 tavanı), §2.17 (ceza değerleri)"
-    date: "2026-07-28"
+    date: "2026-12-01"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
-    section: "§2.5(c) (Congestion Price ve Loss Price tanımı)"
-    date: "2026-11-01"
+    section: "§2.5(c) (üç bileşenin tanımı, yürürlük 2023-06-01), §5.2.1(c) (day-ahead piyasasının yük ağırlıklı referans barası), §5.6.1 ve §5.6.2 (ceza faktörü, yürürlük 2023-06-01)"
+    date: "2026-12-28"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
-    section: "Section 11 (yük ağırlıklı referans, ikincil kaynak)"
+    section: "Section 11, PDF s. 1-2 (yük ağırlıklı referans sabit bir yer değildir)"
   - title: "PJM Data Miner 2 API Guide"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
-    section: "LMP sürümleri, row_is_current"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+    section: "feed ve alan adları, LMP sürümleri, row_is_current"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§5.1.1, denklem 5-1 ile 5-11, PDF s. 185-188"
-    date: "2025-09-30"
-  - title: "SPP Integrated Marketplace Protocols 120"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
-    section: "§4.5.3.1"
-    date: "2026-10-16"
+    section: "§5.1.1, denklem 5-1 ile 5-11, PDF s. 198-203"
+    date: "2026-09-30"
+  - title: "SPP Integrated Marketplace Protocols 121"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.5.3.1, PDF s. 225-226"
+    date: "2026-11-03"
   - title: "NYISO Market Services Tariff, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§2.18 (Reference Bus), §17.1.1 (LBMP), §17.1.4 (Transmission Shortage Cost)"
     date: "2026-09-16"
-  - title: "NYISO eğitim sunumu, LBMP (arama özeti üzerinden, ikincil kaynak)"
-    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
-    section: "LBMP = Energy + Loss - Congestion"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.2.5(a), III.2.6.1"
+    section: "III.2.5(a) (real-time), III.2.6.1(a) (day-ahead)"
+    date: "2026-11-01"
+  - title: "ISO-NE Tariff, Section I (tanımlar)"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_1/sect_i.pdf"
+    section: "I.2.2, Energy Component, Congestion Component, Loss Component"
     date: "2026-11-01"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-11-02"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261102.csv"
-    section: ".H.INTERNAL_HUB, HE18; 2026-11-01'de okundu"
+    section: ".H.INTERNAL_HUB, HE18; 2026-12-28'de okundu"
     date: "2026-11-01"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-11-01"
     url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
-    section: "INDIANA.HUB, HE 18; 2026-11-01'de okundu"
+    section: "INDIANA.HUB, HE 18; 2026-12-28'de okundu"
     date: "2026-11-01"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-10-30"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261030.csv"
-    section: ".H.INTERNAL_HUB, HE18"
-    date: "2026-11-01"
+    section: ".H.INTERNAL_HUB, HE18; 2026-12-28'de okundu"
+    date: "2026-10-30"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-10-30"
     url: "https://docs.misoenergy.org/marketreports/20261030_da_expost_lmp.csv"
-    section: "INDIANA.HUB, HE 18"
-    date: "2026-11-01"
+    section: "INDIANA.HUB, HE 18; 2026-12-28'de okundu"
+    date: "2026-10-30"
+  - title: "SPP Markets Public Data Guide and Samples v36"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "DA-LMP-B örnek dosyası, 2026-01-30 HE01"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
     section: "NP6-788-CD, NP6-787-CD, NP4-183-CD, NP6-86-CD"
@@ -65,12 +69,15 @@ sources:
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "PDF s. 160 (enerji ve rezerv eş optimizasyonu, 2025-12-05)"
     date: "2026-06"
-  - title: "gridstatus, açık kaynak istemci kodu (pjm.py, ikincil kaynak)"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM alan adları"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
   - title: "gridstatus, açık kaynak istemci kodu (nyiso.py, ikincil kaynak)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
-    section: "NYISO alan adları ve congestion işareti"
+    section: "NYISO alan adları"
   - title: "gridstatus, açık kaynak istemci kodu (caiso.py, ikincil kaynak)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py"
     section: "OASIS LMP_TYPE: LMP, MCE, MCC, MCL, MGHG"
@@ -90,7 +97,7 @@ quiz:
   - q: "A row in a NYISO file reads: energy 40.00, losses -1.20, congestion -10.00. What is the LBMP for this row?"
     choices: ["28.80, because adding the three columns is enough", "48.80, because the posted congestion has the opposite sign", "38.80, because congestion does not enter the sum"]
     answer: 1
-    why: "The tariff says γ = λ + γL + γC, but the posted column carries the opposite sign. LBMP = energy + loss - posted congestion = 40 - 1.20 + 10 = 48.80. This sign rests on secondary sources and was not tested on a live row. In a new file, check the sign yourself against the LBMP column first."
+    why: "The tariff says γ = λ + γL + γC, but the posted column carries the opposite sign. LBMP = energy + loss - posted congestion = 40 - 1.20 + 10 = 48.80. NYISO's LBMP training deck writes the same formula (pp. 8, 32), and EIA's copy of the zone prices confirms it. In a new file, still check the sign against the LBMP column first."
   - q: "Load is 900 MW at bus 3. Bus 1 offers 20 $/MWh and bus 2 offers 40 $/MWh, each with 1,000 MW. Line 1-3 is limited to 500 MW. The solution is g1 = 600, g2 = 300, μ = 60. How much is the congestion rent, and how do you check it?"
     choices: ["$30,000, the same as μ × limit = 60 × 500", "$20,000, 1,000 MW × (40 - 20)", "$54,000, the total paid by load"]
     answer: 0
@@ -165,20 +172,20 @@ The markets agree on the identity but differ on the reference and the sign.
 
 | Market | Identity | Reference | Watch for |
 |---|---|---|---|
-| PJM | `total_lmp` = system energy + congestion + marginal loss. M11 and the OA define the three components in words and do not give the $S$ and $\mu$ equation | Load-weighted, not a fixed location (secondary source: Monitoring Analytics) | The component adds to the LMP |
+| PJM | `total_lmp` = system energy + congestion + marginal loss. M11 and the OA define the three components in words and do not give the $S$ and $\mu$ equation | Load-weighted. OA Schedule 1 §5.2.1(c) calls it the "load weighted reference bus". It moves with the distribution of load (Monitoring Analytics) | The component adds to the LMP |
 | MISO | LMP = MEC + MCC + MLC | "fixed market Load distributed Reference Bus". Day-ahead weights are fixed demand bids; real-time weights are the short-term forecast | The file has no MEC row |
 | SPP | LMP = MEC + MLC + MCC | Distributed load bus | MEC is set per Balancing Authority Area, so it may not be a single number |
-| NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | **Fixed bus:** NYPA Marcy 345 kV | The posted congestion column has the **opposite sign** |
-| ISO-NE | LMP = Energy + Congestion + Marginal Loss | Definition could not be read. The energy component is a single number in each hour | Real-time LMP also carries reserve effects (III.2.6.1) |
-| ERCOT | The report has LMP only, with no component fields | Not read in the sources | The Nodal Protocols could not be accessed, so no component formula is given here |
+| NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | **Fixed bus:** NYPA Marcy 345 kV | The posted congestion column has the **opposite sign**: LBMP = energy + loss - posted congestion (NYISO LBMP deck, pp. 8, 32) |
+| ISO-NE | LMP = Energy + Congestion + Marginal Loss | A single reference point. The tariff defines the energy component as the LMP at that point and does not say where it is (I.2.2) | Real-time LMP also carries reserve effects (III.2.5(a)). Day-ahead LMP also carries ancillary service costs (III.2.6.1(a)) |
+| ERCOT | The report has LMP only, with no component fields | Not read | `ercot.com` could not be opened, so no component formula is given here |
 | CAISO | LMP = MCE + MCC + MCL + MGHG | Not read in the sources | The fourth part is the greenhouse gas (GHG) component. The sum could not be tested on data |
 
 MISO builds the same identity in a different order in each market. Day-ahead, the LMP is the shadow price and MCC is the residual: $MCC_i=LMP_i-MEC_r-MLC_i$ (5-10). In real time, MEC is the shadow price and the LMP is the sum (5-11). The published numbers are the same either way.
 
-The bare formula is not the whole of the real calculation. MISO's equation 5-7 includes reserve procurement terms. In PJM, reserve scarcity enters the energy component, and M11 §2.9 caps that component at \$3,700/MWh (\$2,000 + \$1,700); congestion and losses are added on top of it, plus or minus. According to the IMM report, ERCOT has co-optimized energy and reserves inside SCED since 2025-12-05. Do not treat prices on either side of that date as having the same structure.
+The bare formula is not the whole of the real calculation. MISO's equation 5-7 includes reserve procurement terms. In PJM, reserve scarcity enters the energy component, and M11 §2.9 caps that component at \$3,700/MWh (\$2,000 + \$1,700); congestion and losses are added on top of it, plus or minus. M11 §2.2 says the Congestion Price can carry part of the reserve penalty factors too. According to the IMM report, ERCOT has co-optimized energy and reserves inside SCED since 2025-12-05. Do not treat prices on either side of that date as having the same structure.
 
 ::: dikkat
-**$\mu$ is not unbounded.** When a constraint cannot be met, a penalty factor sets the price. PJM M11 §2.2: the Congestion Price "is set to the specified transmission constraint penalty factor". The defaults (Rev. 137, §2.17) are \$30,000/MWh in the day-ahead dispatch run, \$2,000/MWh in the day-ahead pricing run, and \$2,000/MWh in both real-time runs. In NYISO, a constraint's price is limited by the Transmission Shortage Cost, in six steps: \$200, \$350, \$600, \$1,500, \$2,500, \$4,000 (MST §17.1.4, effective 2026-09-16). In that situation an administrative number, not economics, sets the LMP.
+**$\mu$ is not unbounded.** When a constraint cannot be met, a penalty factor sets the price. PJM M11 §2.2: the Congestion Price "is set to the specified transmission constraint penalty factor". The defaults (Rev. 138, §2.17) are \$30,000/MWh in the day-ahead dispatch run, \$2,000/MWh in the day-ahead pricing run, and \$2,000/MWh in both real-time runs. A real-time constraint shared with a neighboring RTO defaults to \$1,000/MWh or an agreed value (OA Schedule 1 §5.6.2), and PJM can change the value for a single constraint. Under §5.6.1 the factor sets the shadow price in the real-time market only; in day-ahead it keeps the solution feasible. In NYISO, a constraint's price is limited by the Transmission Shortage Cost, for most facilities in six steps: \$200, \$350, \$600, \$1,500, \$2,500, \$4,000 (MST §17.1.4, effective 2026-09-16). In that situation an administrative number, not economics, sets the LMP.
 :::
 
 ## Example
@@ -275,9 +282,9 @@ Each ISO publishes the components under its own names.
 | ERCOT | `NP6-788-CD`, `NP6-787-CD`, `NP4-183-CD`; constraints in `NP6-86-CD` | `LMP`, `SCEDTimestamp`, `settlementPoint`, `busName`; for constraints, `shadowPrice`, `constraintName`. No component fields |
 | CAISO OASIS | `PRC_LMP`, `PRC_RTPD_LMP`, `PRC_INTVL_LMP`, `PRC_HASP_LMP` | `LMP_TYPE`: `LMP`, `MCE`, `MCC`, `MCL`, `MGHG` |
 
-The PJM, NYISO and CAISO field names come from the code of the `gridstatus` client. No live row from those three systems was opened for this lesson. PJM's LMP rows are versioned; if you do not use `row_is_current=true`, you will double count.
+The PJM names come from PJM's Data Miner 2 API guide. The NYISO and CAISO names come from the code of the `gridstatus` client, a secondary source. No live row from those three systems was opened for this lesson. NYISO's reversed congestion sign was tested on EIA's copy of its zone prices. Day-ahead, congestion differed between zones by at least 5 cents in 9,312 hours from January 2024 to June 2025, and in all of them only the reversed sign gave every zone the same energy price. The same holds in 37,327 five-minute real-time intervals of 2025. PJM's LMP rows are versioned; if you do not use `row_is_current=true`, you will double count.
 
-Actual rows from files downloaded on 2026-11-01 (HE means hour ending):
+Actual rows, read from the published files on 2026-12-28 (HE means hour ending):
 
 | File | Location | Energy | Congestion | Loss | LMP |
 |---|---|---:|---:|---:|---:|

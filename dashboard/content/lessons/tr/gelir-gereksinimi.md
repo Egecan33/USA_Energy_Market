@@ -3,9 +3,9 @@ id: gelir-gereksinimi
 track: tarife
 title: "Gelir gereksinimi: rate base'den kWh fiyatına"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [gelir-hesabi]
 sources:
   - title: "Transource West Virginia, PJM OATT Attachment H-26, 2027 formula template"
@@ -13,22 +13,25 @@ sources:
     section: "Page 1 lines 1-26, line 25 CWIP, page 3 lines 34-35 and notes; 12 months ended 2027-12-31"
   - title: "RAP, Electricity Regulation in the US: A Guide (2016)"
     url: "https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-electricity-regulation-US-june-2016.pdf"
-    section: "Figure 8-1; chapter 8; pp.27, 50-56, 68, 76, 88, 100-105"
+    section: "Figure 8-1; chapters 8 and 9; printed pp.27, 41-45, 49-56, 60-64, 100-105"
   - title: "18 CFR Part 101, Uniform System of Accounts"
     url: "https://www.law.cornell.edu/cfr/text/18/part-101"
-    section: "Electric Plant Instruction 3(17), AFUDC"
+    section: "Electric Plant Instruction 3(17), AFUDC; accounts 107, 419.1, 432"
   - title: "AMP Transmission, 2026 PTRR narrative"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/trans-service/jan-to-dec/2026/amp/2026-ptrr-narrative.pdf"
     section: "Section 1(b) protocol, populated worksheets"
-  - title: "S&P Global RRA, average authorized ROE, H1 2026 (2026-09-03)"
-    url: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/average-gas-roe-edges-down-as-electric-holds-firm-in-h1-2026"
-    section: "Secondary, summary only"
+  - title: "LBNL, Retail Electricity Price Trends and Drivers, 2026 edition (July 2026 update)"
+    url: "https://eta-publications.lbl.gov/sites/default/files/2026-07/retail_price_trends_2026_edition_julyupdate.pdf"
+    section: "Slide 64, authorized ROE by region 2021-2025, from S&P Global data"
   - title: "MISO Transmission Owners v. FERC, No. 25-1045 (D.C. Cir. 2026-06-05)"
     url: "https://media.cadc.uscourts.gov/opinions/docs/2026/06/25-1045-2176977.pdf"
     section: "Opinion"
-  - title: "Utility Dive, FERC cuts ISO-NE base ROE (2026-03-20)"
-    url: "https://www.utilitydive.com/news/ferc-rwe-pjm-interconnection-iso-ne-roe-eversource/815296/"
-    section: "Secondary, order of 2026-03-18"
+  - title: "NEPOOL counsel memo on FERC Opinion No. 594-A, 196 FERC ¶ 61,232 (2026-09-25)"
+    url: "https://www.iso-ne.com/static-assets/documents/100039/nepool_counsel_memo_ferc_opinion_594-a.pdf"
+    section: "Pp.1-3, Opinion No. 594 of 2026-03-19 and the refund periods"
+  - title: "NEPOOL Participants Committee litigation report (2026-10-01)"
+    url: "https://nepool.com/wp-content/uploads/2026/10/Lit_Report_20261001.pdf"
+    section: "P.20, ER26-2389, order of 2026-06-29, 195 FERC ¶ 61,258"
   - title: "Utility Dive, California ROE decision (2025-12-19)"
     url: "https://www.utilitydive.com/news/california-public-utilities-commission-return-equity-wildfires/808346/"
     section: "Secondary"
@@ -47,12 +50,12 @@ sources:
   - title: "PJM OATT Attachment H-9C, SMECO"
     url: "https://agreements.pjm.com/eTariff/transformedTariffs/oatt/Sections/30388.html"
     section: "Stated rate since 2018-05-01"
-  - title: "Texas Register, proposed 16 TAC 25.192 (2026-07-24)"
-    url: "https://www.sos.texas.gov/texreg/archive/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html"
-    section: "Proposal text"
+  - title: "16 TAC 25.192, transmission service rates in ERCOT"
+    url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-192"
+    section: "(b)(1), (c), (h)(1); text in effect since 2022-12-20"
   - title: "FPL Electric Tariff, Section 8"
     url: "https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/electric-tariff-section8.pdf"
-    section: "Sheet 8.201, Rate Schedule RS-1"
+    section: "Sheet 8.201, Rate Schedule RS-1, effective 2026-01-01, read 2026-11-01"
   - title: "18 CFR 141.1, FERC Form 1"
     url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/xml/CFR-2025-title18-vol1-sec141-1.xml"
     section: "Filing duty and due date"
@@ -64,7 +67,7 @@ sources:
     section: "Final 2025 data, released 2026-10-07"
   - title: "EIA, Electric Power Monthly, Table 5.3"
     url: "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3"
-    section: "Released 2026-10-23, preliminary"
+    section: "Released 2026-12-22, data through October 2026, preliminary"
   - title: "EIA, Electricity prices and factors affecting prices"
     url: "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
     section: "2025 US averages"
@@ -76,7 +79,7 @@ sources:
     section: "Secondary, approval share"
   - title: "Utility Dive, CWIP and ratepayers (2025-12-05)"
     url: "https://www.utilitydive.com/news/cwip-construction-work-progress-ratepayers-supercycle/807132/"
-    section: "Secondary, critics' view"
+    section: "Secondary, two critics and the proponents' view"
   - title: "AEP, Q3 2026 earnings presentation"
     url: "https://docs.aep.com/docs/newsroom/resources/earnings/2026-10/3Q26EarningsReleasePresentation.pdf"
     section: "p.26, utility view of rider and CWIP recovery"
@@ -103,7 +106,7 @@ quiz:
     why: "Sabit tahsilat 315.0 milyon dolara çıkar, kWh fiyatı (1,273.5 - 315.0) / 9,120 GWh = 10.510 ¢ olur. Fatura 25.00 + 52.55 = 77.55 dolar. Aynı değişiklikte 1,000 kWh kullanan abone 134.87 dolardan 130.10 dolara iner. Sınıf toplamı değişmez. Ayda ortalama 723.8 kWh kullanan abonenin faturası 101.07 dolarda kalır. Bunun altındakiler daha çok, üstündekiler daha az öder. 86.18, kWh fiyatını düşürmeyi unutur."
 ---
 
-Revenue requirement (gelir gereksinimi), düzenlenen bir elektrik şirketinin, yani utility'nin, bir yılda tarifeden toplamasına izin verilen dolardır. ABD'de iletim ve dağıtımın tamamı, dikey bütünleşik eyaletlerde üretim de bu hesapla fiyatlanır. Birim fiyat marjinal bir eşleşmeden doğmaz. Düzenleyici önce yıllık toplamı belirler, kWh ve kW fiyatı bu toplamdan türer. Yani bir konut faturasının kablo tarafı LMP ile değil, rate base (getiri kazanan yatırım tabanı), ROE (özkaynak getirisi) ve vergi çarpanıyla oluşur. Bu mekanizma bugün çok aktif. Utility Dive'ın aktardığı PowerLines verisine göre 2026'nın ilk üç çeyreğinde 28 eyalette 23.1 milyar dolar elektrik ve gaz artışı talep edildi. Talep sonuç değildir: aynı PowerLines verilerine göre son iki yılda talep edilen doların %58'i onaylandı.
+Revenue requirement (gelir gereksinimi), düzenlenen bir elektrik şirketinin, yani utility'nin, bir yılda tarifeden toplamasına izin verilen dolardır. ABD'de iletim ve dağıtımın tamamı, dikey bütünleşik eyaletlerde üretim de bu hesapla fiyatlanır. Birim fiyat marjinal bir eşleşmeden doğmaz. Düzenleyici önce yıllık toplamı belirler, kWh ve kW fiyatı bu toplamdan türer. Yani bir konut faturasının kablo tarafı LMP ile değil, rate base (getiri kazanan yatırım tabanı), ROE (özkaynak getirisi) ve vergi çarpanıyla oluşur. Bu mekanizma bugün çok aktif. Utility Dive'ın aktardığı PowerLines verisine göre yatırımcı sahipli şirketler 2026'nın ilk üç çeyreğinde 23.1 milyar dolar elektrik ve gaz artışı talep etti. Talep sonuç değildir: PowerLines'a göre son iki yılda talep edilen doların %58'i onaylandı (T&D World).
 
 ## Nasıl çalışır
 
@@ -188,13 +191,13 @@ Piyasalara göre aynı toplam farklı kapılardan geçer. ROE ve test year deği
 
 | Yer | Yöntem | Tarihli durum |
 |---|---|---|
-| Eyalet rate case | Dava ile belirlenen taban tarife | Ortalama elektrik ROE'si 2026 ilk yarıda %9.84, 2025'te %9.84, 2024'te %9.74. Genel davalarda medyan %9.75 (S&P RRA, ikincil) |
+| Eyalet rate case | Dava ile belirlenen taban tarife | 2021-2025 ortalama izinli ROE: CAISO'da %10.2, ISO dışı Güneydoğu'da %10.0, PJM'de %9.5, NYISO ve ISO-NE'de %9.3 (LBNL slayt 64, S&P verisi) |
 | Kaliforniya | Eyalet komisyonu, ayrı getiri kararı | 2025-12 kararı 0.30 puan kesti: PG&E %9.98, SCE %10.03, SDG&E %9.93 (ikincil) |
 | PJM formula rate | Sahip başına bir ek: H-26 Transource, H-14A AEP, H-32B AMP, H-11A FirstEnergy South | Transource 2027: ROE %10.50 |
 | PJM stated rate | Sabit tutar, yalnızca bölen değişir | SMECO H-9C: 17,086,212 dolar, 2018-05-01'den beri |
 | MISO iletim | FERC ROE'si | FERC 12.38% yerine %9.98 taban koydu. D.C. Circuit 2026-06-05'te sahiplerin başvurularını kısmen reddetti, kısmen düşürdü, Louisiana'nınkini reddetti |
-| New England iletim | FERC ROE'si | Taban 2026-03-18'de %10.57'den %9.57'ye indi, teşviklerle tavan %12.09. Sahipler 2026-04-30'da %11.39 için başvurdu, sonuç açık (ikincil) |
-| ERCOT iletim | Komisyon onaylı hizmet maliyeti ve ara güncelleme, formula rate yok | 16 TAC 25.192 öneri metni, 2026-07-24 |
+| New England iletim | FERC ROE'si | Opinion No. 594 (2026-03-19) tabanı iade yükümlülüğüyle %9.57 yaptı, Opinion No. 594-A (2026-09-24) bunu korudu. Sahiplerin yeni %11.39 tabanı 2026-06-29'da kabul edildi, 2026-11-30'a kadar askıya alındı ve yazılı incelemeye gönderildi; 2026-10-01'de hâlâ karar bekliyordu |
+| ERCOT iletim | Komisyon onaylı hizmet maliyeti ve ara güncelleme, formula rate yok | Yılda en çok iki ara güncelleme, sonraki tam incelemede mahsup (16 TAC 25.192(c), (h)) |
 
 ### AFUDC
 
@@ -212,7 +215,7 @@ $$A_e = \left[1-\frac{S}{W}\right]\left[p\frac{P}{D+P+C} + c\frac{C}{D+P+C}\righ
 | $D$, $d$ | Uzun vadeli borç, faizi | dolar, oran/yıl |
 | $P$, $p$ | Tercihli hisse, oranı | dolar, oran/yıl |
 | $C$, $c$ | Adi özkaynak, oranı | dolar, oran/yıl |
-| $W$ | Ortalama construction work in progress | dolar |
+| $W$ | Ortalama construction work in progress. Kural işlenmekte olan nükleer yakıtı ekler, asset retirement maliyetini dışarıda bırakır | dolar |
 
 Kaynak: 18 CFR Part 101, Electric Plant Instruction 3(17). Burada $p$ tercihli hisse oranıdır, vergi formülündeki $p$ değil. Formülün okunuşu basittir. İnşaatın $S/W$ kadarını kısa vadeli borç finanse eder, kalanını uzun vadeli sermaye karması. FERC formula rate'lerinde CWIP, H-26 satır 25'teki gibi rate base'e de girebilir. O durumda aynı bakiye AFUDC yerine cari getiri kazanır.
 
@@ -236,9 +239,9 @@ $$CC_c = \frac{RR_{C}\,a_{C,c}}{12\,N_c}, \qquad p_c = \frac{RR_c - 12\,N_c\,CC_
 | $CC_c$ | Aylık customer charge (sabit müşteri bedeli) | dolar/ay |
 | $p_c$ | kWh başına fiyat | dolar/kWh |
 
-Bu yapı yaygın uygulamadır, tek bir tarifenin metni değildir. RAP (bölüm 8) yaklaşımların eyaletten eyalete "vary widely" olduğunu, ortak maliyetlerde teorinin "little guidance" verdiğini yazar. NARUC'ın maliyet dağıtım kılavuzu notlarda okunmadı. Bu yüzden 4CP, 12CP ve average-and-excess gibi dağıtım yöntemlerinin ayrıntısı burada yok. Bu formül talep maliyetini de kWh fiyatına bindirir.
+Bu yapı yaygın uygulamadır, tek bir tarifenin metni değildir. RAP (bölüm 9, s.61-64) maliyetleri müşteri sayısı, tepe talep ve enerjiye göre ayırır ve her şirket için doğru tek bir yöntem olmadığını söyler. Çalışmalar tepe talebi de farklı ölçer: kimi yılın birkaç saatini, kimi birkaç ayın tepesini alır. Bu seçim maliyeti sınıflar arasında kaydırır. Bu formül talep maliyetini de kWh fiyatına bindirir.
 
-Tasarım eyalete göre değişir. FPL aylık 10.52 dolar sabit bedel ve artan ikinci kademe uygular (Sheet 8.201). Kaliforniya'da PG&E'nin gelire göre kademeli Base Services Charge'ı 2026-03-01'de çoğu müşteri için aylık 24.15 dolardan başladı (ikincil kaynak).
+Tasarım eyalete göre değişir. FPL aylık 10.52 dolar sabit bedel ve artan ikinci kademe uygular (Sheet 8.201, yürürlük 2026-01-01). [Perakende fatura dersi](#ders-perakende-fatura) tam faturaları kurar.
 
 ## Örnek
 
@@ -314,7 +317,7 @@ Toplam, uzun vadeli sermaye maliyeti %7.544'ten düşüktür, çünkü bakiyenin
 | Hizmete girişte tesis maliyeti | 1,211.1 | 1,000.0 |
 | Eklenen tutarın ilk tam yıl maliyeti | 25.1 (19.8 getiri ve vergi, 5.3 amortisman) | 0 |
 
-AFUDC yükü hizmet sonrası müşteriye taşır. CWIP inşaatı bugünkü müşteriye ödetir. Eleştirmenlere göre Vogtle'da maliyet 14 milyar dolardan yaklaşık 37 milyar dolara çıkarken CWIP, Georgia Power'a büyüyen tutar üstünden %10'un üstünde kazandırdı ve müşteriyi fiilen kredi veren yaptı (Utility Dive, 2025-12-05). Şirketler ise CWIP ve ön onaylı rider'ları riski azaltan araç olarak sunar. AEP eş zamanlı rider ve CWIP geri kazanımını artıları arasında sayar (2026 üçüncü çeyrek sunumu, s.26). İkisi de tarafların görüşüdür.
+AFUDC yükü hizmet sonrası müşteriye taşır. CWIP inşaatı bugünkü müşteriye ödetir. Manhattan Institute'un bir raporuna göre Vogtle'da maliyet 14 milyar dolardan yaklaşık 37 milyar dolara çıkarken CWIP, Georgia Power'a büyüyen tutar üstünden %10'un üstünde kazandırdı. Dönemin FERC başkanı Mark Christie iletim için daha genel bir noktaya işaret etti: CWIP müşteriyi şirketin "de facto lender"ı, yani fiili kredi vereni yapar (ikisi de Utility Dive, 2025-12-05). Şirketler ise CWIP ve ön onaylı rider'ları riski azaltan araç olarak sunar. AEP eş zamanlı rider ve CWIP geri kazanımını artıları arasında sayar (2026 üçüncü çeyrek sunumu, s.26). Bunlar görüştür, bulgu değildir.
 :::
 
 ### D. 2,735.0 milyon dolardan konut faturasına
@@ -343,7 +346,7 @@ Sabit bedel küçük tüketicinin birim fiyatını büyütür. Sınıf toplamı 
 ### E. Aynı hesabın duyarlılıkları
 
 ::: ornek
-**Örnektir.** Ayrı bir temsili şirket: rate base 10,000 milyon dolar, %52 özkaynak, ROE %9.75, borç %5.00, bileşik vergi %25, O&M 900, amortisman 420, diğer vergi 160, satış 30,000 GWh. ROE, 2026 ilk yarı medyanına ayarlandı. Yakıt dahil değil.
+**Örnektir.** Ayrı bir temsili şirket: rate base 10,000 milyon dolar, %52 özkaynak, ROE %9.75, borç %5.00, bileşik vergi %25, O&M 900, amortisman 420, diğer vergi 160, satış 30,000 GWh. Yakıt dahil değil.
 
 1. $R$ = 0.52 × %9.75 + 0.48 × %5.00 = %5.07 + %2.40 = %7.47.
 2. Getiri 747: 507 özkaynak, 240 faiz.
@@ -378,10 +381,10 @@ ROE'yi %9.80'den %10.30'a çıkar ve gelir gereksiniminin 27.1 milyon dolar artt
 |---|---|---|
 | Girdi kalemleri | FERC Form 1. Büyük elektrik şirketleri her yıl 18 Nisan'a kadar verir (18 CFR 141.1). Belediye şirketleri ve federal kurumlar vermez. XBRL 2021'den beri, öncesi DBF. PUDL'da 1994 ile 2025 arası var | H-26'nın referansları, sayfa.satır.sütun biçiminde: iletim O&M 321.112.b, amortisman 336.7.b&d, emlak vergisi 263.10.i, tercihli hisse 112.3.c |
 | Doldurulmuş formula rate | PJM formula rates sayfası (`pjm.com/markets-and-operations/billing-settlements-and-credit/formula-rates`) | Her sahibin çalışma kitabı. AMP'nin dosyası "fully populated Microsoft Excel files with formulas intact" der |
-| AFUDC bakiyeleri | FERC Form 1 inşaat çizelgeleri | Satır numarası burada yok, çünkü notlar dosyalanmış bir örnek okumadı |
+| AFUDC ve CWIP | 18 CFR Part 101'deki FERC hesapları, Form 1'de raporlanır | CWIP bakiyesi için hesap 107, AFUDC'nin özkaynak kısmı için 419.1, borç kısmı için 432 |
 | Şirket bazında satış, gelir, müşteri | EIA-861. Nihai 2025 verisi 2026-10-07'de çıktı | Detaylı veri dosyaları, yıllık |
 | Eyalet ve sektör ortalama fiyatı | EIA API `electricity/retail-sales` | Gelir, satış, müşteri sayısı, ortalama fiyat |
-| ABD ortalama fiyat | EIA Electric Power Monthly Tablo 5.3, 2026-10-23 sürümü, ön veri | 2026 yılbaşından ağustosa konut 18.19 ¢, ticari 14.04 ¢, sanayi 9.09 ¢/kWh |
+| ABD ortalama fiyat | EIA Electric Power Monthly Tablo 5.3, 2026-12-22 sürümü, ön veri | 2026 yılbaşından ekim sonuna konut 18.22 ¢, ticari 14.07 ¢, sanayi 9.14 ¢/kWh |
 
 EIA'nın 2025 ortalamaları konut 17.30 ¢, ticari 13.41 ¢, sanayi 8.62 ¢, tüm sektörler yaklaşık 13.63 ¢/kWh'tir. EIA'nın EPM tablosu 2025 konut için 17.23 ¢ verir, ürünler arasında küçük fark var.
 :::

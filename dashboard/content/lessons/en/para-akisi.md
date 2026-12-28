@@ -3,27 +3,33 @@ id: para-akisi
 track: gecis
 title: "Who pays whom: energy, capacity, transmission and uplift"
 minutes: 15
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-02
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "Table 1-9; s.5, 37-40, 83-84; Ocak-Haziran 2026"
+    section: "Table 1-9, PDF s.19-20; s.7; Ocak-Haziran 2026"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 1"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec1.pdf"
+    section: "PDF s.5, 17-18, 36; Ocak-Eylül 2026"
   - title: "Monitoring Analytics, PJM State of the Market 2025, Volume 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol1.pdf"
-    section: "s.10-12, 37, 39, 45, 85; 2025 takvim yılı"
+    section: "PDF s.12, 23, 37, 45, 85; 2025 takvim yılı"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
-    section: "Table 4-13, PDF s.16; operating reserve oranları"
+    section: "Table 4-13, PDF s.16; Winter Storm Fern, PDF s.25"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
-    section: "s.961, 2025/26 FTR kârı, sahiplik ve %55.7 denkleşme"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, effective 2026-03-01"
+    section: "PDF s.4-6, 8; 2025/26 FTR kârı, sahiplik ve %55.7 denkleşme"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, effective 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§3.4, §3.8, §5.1-5.3 (özellikle §5.2.1, s.48), §8.2, §8.4 (özellikle §8.4.1-8.4.4, s.92-95; beş aşamalı dağıtım), §9.4, §17.1"
+    section: "§3.4, §3.8, §5.1-5.3 (§5.2.1, PDF s.47), §8.2, §8.4 (§8.4.1-8.4.4, PDF s.97-100; §8.4.6), §9.2, §9.4 (PDF s.110), §17.1"
+  - title: "PJM Open Access Transmission Tariff"
+    url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
+    section: "Part III §34.1, PDF s.340; bölgenin yıllık zirvesi, oran/365"
   - title: "PJM Manual 27: Open Access Transmission Tariff Accounting, rev. 103, effective 2025-07-23"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m27.pdf"
     section: "§5.2.1-5.3"
@@ -33,21 +39,33 @@ sources:
   - title: "PJM Manual 19: Load Forecasting and Analysis, rev. 39, 2026-06-30"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m19.pdf"
     section: "§4.3, 5CP ve 1CP"
-  - title: "PJM Manual 29: Billing"
+  - title: "PJM Manual 29: Billing, rev. 32, effective 2025-05-21"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
     section: "§2, fatura satırı adları"
-  - title: "PJM Manual 06: Financial Transmission Rights"
+  - title: "PJM Manual 06: Financial Transmission Rights, rev. 35, effective 2026-09-24"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
     section: "§2.2 ARR Target Allocation, §6.1 self-scheduling"
   - title: "PJM 2026/2027 BRA report"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf"
-    section: "$329.17/MW-day, FPR 0.917"
+    section: "$329.17/MW-day, BRA FPR 0.917"
+  - title: "PJM 2026/2027 Third Incremental Auction results"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-3ia-results.xlsx"
+    section: "FZSF-FZCP sayfası: nihai FPR 0.9291; AEP ölçek katsayısı 0.961985 ve Final Zonal Capacity Price $329.08/MW-gün"
   - title: "PJM 2028/2029 BRA results report, 2026-07-14"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
-    section: "$16.4 milyar, $325.00/MW-day, FPR 0.9401, 'does not equate to a total cost to load'"
+    section: "PDF s.6-8; $16.4 milyar, $325.00/MW-day, FPR 0.9401, 'does not equate to a total cost to load'"
+  - title: "PJM 2029/2030 BRA results report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF s.7-9; $16.2 milyar, $337.83/MW-day"
+  - title: "PJM 2029/2030 BRA results workbook"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results.xlsx"
+    section: "BRA Load Pricing Results, BRA CTRs sayfaları"
+  - title: "PJM, Network Integration Transmission Service rates, 2026-01-01"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/network-integration-trans-service-january-2026.pdf"
+    section: "AEP bölgesi toplamı, $138,848.55/MW-yıl"
   - title: "AEP East 2026 projected transmission summary"
     url: "https://docs.aep.com/docs/requiredpostings/TariffFilings/2025/2026EastOpCoAnnualProjection/04%202026%20Projected%20AEP%20Summary%20v2.doc"
-    section: "AEP zone NITS $60,050.97/MW-yıl, Schedule 1A $0.0233/MWh"
+    section: "AEP Schedule 1A, $0.0233/MWh"
   - title: "PJM Members Committee, market operations report, 2026-10-28"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-05a---1-pjm-market-operations-report---presentation.pdf"
     section: "FTR funding: Eylül 2026 %88, 2026/27 yıl içi %100"
@@ -57,12 +75,18 @@ sources:
   - title: "FERC, PJM Reliability Backstop Procurement emri, 196 FERC ¶ 61,245, 2026-09-29"
     url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf"
     section: "ER26-3380-000; kabul ve 2027-02-28'e kadar askı"
-  - title: "PJM Inside Lines, amended reliability backstop proposal, 2026-10-29"
-    url: "https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/"
-    section: "Yeni kapasite maliyetinin Large Load'lara yüklenmesi"
+  - title: "PJM, ER27-454-000 cevabı, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf"
+    section: "2026-11-09 tarihli değiştirilmiş Reliability Backstop başvurusu"
   - title: "ISO-NE Internal Market Monitor, 2025 Annual Markets Report"
     url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
     section: "s.13, 2025 toptan maliyet kalemleri"
+  - title: "FERC, ISO-NE Capacity Auction Reforms emri, ER26-925-000, 2026-03-30"
+    url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
+    section: "Prompt auction kabulü, yürürlük 2026-03-31"
+  - title: "ISO-NE, Capacity Auction Reforms proje sayfası, okuma 2026-12-28"
+    url: "https://www.iso-ne.com/committees/key-projects/capacity-auction-reforms-key-project"
+    section: "2028-06-01 başlangıcı; mevsimlik CAR-SA başvurusu bekleniyor"
   - title: "Potomac Economics, ISO-NE 2025 External Market Monitor Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
     section: "s.33, toptan fiyat ve default service oranları, 2016-2025"
@@ -71,22 +95,34 @@ sources:
     section: "s.25, 99-101, 139"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
-    section: "s.13-14, 60, 62"
+    section: "PDF s.13, 66"
   - title: "Potomac Economics, 2025 State of the Market Report for NYISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "s.95; konut tedarik maliyeti 10.2¢/kWh"
+    section: "PDF s.11, konut tedarik maliyeti 10.2¢/kWh; PDF s.94-95, BPCG $81 milyon"
   - title: "SPP Market Monitoring Unit, 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
-    section: "s.15, 19, 79"
+    section: "PDF s.18-19, 79, 127, 156"
   - title: "NYISO OATT"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
-    section: "§6.1.8 Rate Schedule 1; Attachment N §20.2.1, §20.2.5"
-  - title: "MISO BPM-005, MS-OP-029 r59"
+    section: "§6.1.8 Rate Schedule 1; Attachment H §14.1, PDF s.989-992; Attachment N §20.2.5, PDF s.1488"
+  - title: "MISO BPM-005, MS-OP-029 r61, effective 2026-11-11"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "D.2, D.13"
+    section: "B.11, D.2, D.13, D.14"
+  - title: "MISO Tariff, Module B"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_B_-_Transmission_Service.pdf"
+    section: "§34.1, §34.2, PDF s.273-274"
+  - title: "SPP OATT §34.1"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/323.pdf"
+    section: "Yürürlük 2026-07-01; Load Ratio Share × Zonal ATRR / 12"
+  - title: "SPP OATT §34.4"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/326.pdf"
+    section: "Bölgenin aylık zirvesiyle eş zamanlı yük"
+  - title: "SPP OATT, Attachment AA Section 1, yürürlük 2026-04-08"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17044.pdf"
+    section: "Kaynak yeterliliği; SPP West için başlangıç 2027-01-01"
   - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.6.14-18, §2.7.20, §2.10"
+    section: "§2.6.13-18, §2.7.10, §2.7.20, §2.10"
   - title: "ISO-NE OATT Section II"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_2/oatt/sect_ii.pdf"
     section: "II.21.1, II.21.2"
@@ -96,21 +132,24 @@ sources:
   - title: "16 TAC 25.192"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-192"
     section: "4CP tanımı"
-  - title: "AEP Texas Tariff for Electric Delivery Service, effective 2026-09-29"
-    url: "https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Sept_29_2026_RAR_ITR.pdf"
-    section: "§6.1.1.1.1, §6.1.1.4"
+  - title: "T&D World, PUCT iletim maliyeti kuralı, 2026-12-18"
+    url: "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-2028-demand-surge"
+    section: "İkincil kaynak: Project 58000'de 12CP'nin 2026-12-17'de kabul edildiği haberi; PUCT emri okunmadı"
+  - title: "BPA, EIM 101 Workshop, 2018-09-13"
+    url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
+    section: "PDF s.77; EIM uplift kalemleri ve dağıtımı"
+  - title: "AEP Texas Tariff for Electric Delivery Service, 2026-11-06 edition"
+    url: "https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Nov_6-2026-TC3.pdf"
+    section: "§6.1.1.1.1, §6.1.1.2.1.1, §6.1.1.4"
   - title: "FPL tariff, Section 8, effective 2026-01-01"
     url: "https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/electric-tariff-section8.pdf"
-    section: "Sheet 8.201, 8.030"
-  - title: "EIA Short-Term Energy Outlook, October 2026"
-    url: "https://www.eia.gov/outlooks/steo/archives/oct26.pdf"
-    section: "ABD perakende ortalamaları, 2026 öngörüsü"
-  - title: "Utility Dive, PJM 2025 wholesale cost, 2026-03-13"
-    url: "https://www.utilitydive.com/news/pjm-capacity-energy-market-reliability-monitoring-analytics/814647/"
-    section: "İkincil kaynak: 2025 toplam maliyet $67 milyar, 2024 $43.5 milyar"
-  - title: "Utility Dive, PJM data centers and capacity charges, 2026-07-20"
-    url: "https://www.utilitydive.com/news/pjm-data-centers-capacity-auction-imm-bowring/825626/"
-    section: "İkincil kaynak: $6.3 milyar, dört BRA'da $29.4 milyar"
+    section: "Sheet 8.201, 8.030; 2026-11-01'de okundu, 2026-12-28'de site açılmadı"
+  - title: "Pennsylvania PUC, AEPS 2025 annual report"
+    url: "https://pennaeps.com/wp-content/uploads/2026/04/aeps-2025-report_2-5-25_final_-1.pdf"
+    section: "PDF s.13, 52; $701.9 milyon, Tier II yükümlülüğü %10"
+  - title: "EIA Short-Term Energy Outlook, December 2026"
+    url: "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
+    section: "Konut fiyatı, 2026 yıl ortalaması 18.15¢/kWh"
   - title: "EIA Today in Energy, perakende fiyatlar, 2026"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67106"
     section: "Çoğu müşteri mevsimlik ortalama maliyet öder"
@@ -131,9 +170,9 @@ quiz:
     answer: 1
     why: "Credit = max(2,200 − 700, 0) = $1,500. The rate is 1,500 / 30 = $50.00/MWh. Your 14 MWh deviation costs $700. $326.67 allocates market revenue; $1,026.67 allocates offer cost. If the same credit were classified as reliability, it would be spread over 358 MWh of load and exports at $4.19/MWh. Classification changes who pays, not the total credit."
   - q: "PJM H1 2026 total billing was $59.71 billion, while the cost table shows $114.50/MWh. The capacity line is $7,938 million and $19.61/MWh. Which interpretation is correct?"
-    choices: ["Load cost is $147.51/MWh; the table is incomplete", "Billing and cost are the same; the difference is rounding", "The table implies about 404.8 TWh and about $46.35 billion of cost; billing is 1.288 times that amount and is not cost to load", "Billing covers energy only"]
+    choices: ["Load cost is $147.54/MWh; the table is incomplete", "Billing and cost are the same; the difference is rounding", "The table's cost is about $46.34 billion over about 404.7 TWh; billing is 1.289 times that amount and is not cost to load", "Billing covers energy only"]
     answer: 2
-    why: "7,938 / 19.61 gives about 404.8 TWh. 114.50 × 404.8 TWh gives about $46.35 billion. Billing is the total amount passing through settlement and differs from cost to load. $147.51/MWh is the misleading result of dividing billing by load MWh."
+    why: "7,938 / 19.61 gives about 404.8 TWh; the published load is 404.71 TWh, and the difference is rounding. 114.50 × 404.71 TWh gives $46.34 billion, the total in Table 1-9. Billing is the total amount passing through settlement and differs from cost to load. $147.54/MWh is the misleading result of dividing billing by load MWh."
   - q: "PJM collects $9,000 of DA congestion rent in an hour. Assume no JOA adjustment, no net negative targets and one FTR per holder. Positive target allocations total $10,500 and your target is $7,500. What credit do you receive in the initial hourly allocation?"
     choices: ["$6,428.57", "$7,500.00", "$9,000.00", "$2,571.43"]
     answer: 0
@@ -148,7 +187,7 @@ The RTO acts as a clearinghouse. It collects from load, pays sellers and balance
 
 1. **The retail customer pays the LSE.** The LSE may be a utility, retail supplier or cooperative. Most customers pay a seasonal average price and do not see daily price movements.
 2. **The LSE pays the RTO for energy and congestion.** It settles at the zonal LMP in two stages: its day-ahead (DA) position at the DA price, and its deviation at the real-time (RT) price.
-3. **The LSE pays for capacity and transmission in MW.** These charges depend on its assigned MW share from a few peak hours in the previous summer, rather than its consumption in the current hour.
+3. **The LSE pays for capacity and transmission in MW.** These charges depend on an assigned MW share, not on consumption in the current hour. In PJM, five peak hours of the previous summer set the capacity share and one zonal peak hour in the previous year sets the transmission share.
 4. **The RTO pays sellers.** Generators receive the LMP at their own bus. Capacity sellers receive the clearing price. Transmission owners receive their annual revenue requirements.
 5. **Surplus revenue flows back.** Load pays its zone's higher price while generators receive their own lower prices. The congestion rent between them funds financial transmission right (FTR) and auction revenue right (ARR) holders. In PJM, the marginal loss surplus returns to load and exports.
 
@@ -156,12 +195,12 @@ Uplift follows a separate path. A single market price does not always cover a un
 
 | Flow | Who pays | Who receives | Latest dated figure |
 |---|---|---|---|
-| Energy, DA and RT | LSEs and load | Generators, through the RTO | PJM RT load cost: $41.1 billion (2025), $29.3 billion (H1 2026) |
+| Energy, DA and RT | LSEs and load | Generators, through the RTO | PJM RT load cost: $41.1 billion (2025), $47.6 billion (January to September 2026) |
 | Congestion | Load pays more than generators receive | FTR and ARR holders | PJM: $3.17 billion (2025), $3,539.7 million (H1 2026) |
 | Marginal loss surplus | Marginal pricing charges load more than actual losses cost | Load and exports in PJM | PJM returned $517 million in H1 2026 |
 | Uplift | Participant groups, by credit type | Units unable to recover their offered costs | PJM: $764.8 million (2025), $1,132.5 million (H1 2026) |
 | Ancillary services | Load | Reserve and regulation providers | ERCOT: $0.39/MWh of load (2025) |
-| Capacity | LSEs | Capacity sellers | PJM Reliability Pricing Model (RPM): $14.9 billion (2025/26). Cleared value of the 2028/29 Base Residual Auction (BRA): $16.4 billion |
+| Capacity | LSEs | Capacity sellers | PJM Reliability Pricing Model (RPM): $14.9 billion (2025/26). Cleared value of the Base Residual Auction (BRA): $16.4 billion for 2028/29, $16.2 billion for 2029/30 (December 2026) |
 | Transmission | LSEs | Transmission owners | PJM: $8,048 million in H1 2026 |
 | Virtual transactions | Parties settle the DA-RT spread | The party on the profitable side, less fees and uplift | SPP: $261 million gross, $123.3 million net (2025) |
 
@@ -173,7 +212,7 @@ Participants have different incentives. These observations cover 2025-26.
 | LSEs and states | Low total costs that can be hedged | Mon Power complained to FERC that PJM's decisions during Winter Storm Fern (January 2026) cost its customers $145 million (RTO Insider summary, 2026-10-07) |
 | Financial participants | DA-RT and congestion spreads | Financial entities held 89.2% of PJM FTRs in 2025/26. FTR profit for 2025/26 was $2.2 billion, of which $1.6 billion went to financial participants |
 | RTO | Reliability first | Load shedding is disastrous; the cost of committing extra units is spread through uplift. This is an inference, not an institutional statement |
-| Data center | A fast connection | PJM's Reliability Backstop design allocates new-capacity costs to Large Loads. FERC accepted it on 2026-09-29 and suspended it until 2027-02-28. PJM filed an amended proposal on 2026-10-29 |
+| Data center | A fast connection | PJM's Reliability Backstop design allocates new-capacity costs to Large Loads. FERC accepted it on 2026-09-29 and suspended it until 2027-02-28. PJM filed an amended proposal on 2026-11-09 (ER27-454) |
 | Market monitor | Cost discipline | PJM's monitor attributes $11.11/MWh of the H1 2026 total to data center load in the capacity market. This excludes energy and transmission effects |
 
 ## Calculation
@@ -201,7 +240,7 @@ $$Ret_{L,d}=\sum_{f}Credit_{f,d}+Credit^{ARR}_{L,d}+Credit^{Loss}_{L,d}$$
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $B_{L,d}$ | LSE's net daily ledger | $/day | Total assembled in this lesson |
-| $E_{L,d}$ | Energy charge; LMP includes congestion and losses | $/day | Manual 28 §3.8 |
+| $E_{L,d}$ | Energy charge; LMP includes congestion and losses | $/day | Manual 28 §3.8 (energy), §8.2 (congestion), §9.2 (losses) |
 | $D^{DA}_{h}$ | Cleared DA demand and decrement bids | MWh | Manual 28 §3.8 |
 | $\lambda^{DA}_{z,h}$, $\lambda^{RT}_{z,i}$ | Zonal DA LMP and 5-minute RT LMP | $/MWh | Manual 28 §3.8 |
 | $D^{RT}_{h}$ | Loss-de-rated RT load, held flat within the hour | MWh | Manual 28 §1A.1, §3.4 |
@@ -209,9 +248,9 @@ $$Ret_{L,d}=\sum_{f}Credit_{f,d}+Credit^{ARR}_{L,d}+Credit^{Loss}_{L,d}$$
 | $Q^{InSchedule}_{h}$ | Load responsibility from InSchedule, including losses | MWh | Manual 28 §3.4 |
 | $OPL_{L,d}$ | Obligation peak load: sum of customers' 5CP capacity tickets | MW | Manual 18 §7.3, Manual 19 §4.3 |
 | $FinalSF_{z}$ | Final zonal scaling factor | ratio | Manual 18 §7.3 |
-| $FPR$ | Forecast Pool Requirement | ratio | Manual 18 §7.3 |
+| $FPR$ | Forecast Pool Requirement; the final value is used for billing | ratio | Manual 18 §7.3 |
 | $FZCP_{z}$ | Final Zonal Capacity Price | $/MW-day | Manual 18 §5.9, §7.3 |
-| $PLC^{N}_{L,d}$ | Network peak load contribution, based on 1CP | MW | Manual 27 §5.2 |
+| $PLC^{N}_{L,d}$ | Network peak load contribution, based on 1CP | MW | OATT Part III §34.1, Manual 27 §5.2 |
 | $r_{z}$ | Zonal network integration transmission service (NITS) rate | $/MW-year | Manual 27 §5.2 |
 | $s_{1A}$ | Schedule 1A rate | $/MWh | Filed zonal summary |
 | $Q_{L,d}$ | Daily load | MWh | $\sum_h D^{RT}_{h}$ |
@@ -225,11 +264,11 @@ $$Ret_{L,d}=\sum_{f}Credit_{f,d}+Credit^{ARR}_{L,d}+Credit^{Loss}_{L,d}$$
 
 Indices: $L$ is the LSE, $d$ the day, $h$ the hour, $i$ the 5-minute interval and $z$ the zone.
 
-Each charge uses a different quantity. Energy uses MWh, capacity uses the 5CP ticket, and transmission uses the 1CP share. The 5CP hours are the RTO's five highest daily peaks from June through September (Manual 19 §4.3). The distribution company assigns each customer a share based on these hours, called a capacity ticket. The 1CP hour is the zone's single peak hour in the 12 months ending October 31. Balancing congestion is also allocated to load and exports (Manual 28 §8.4). That line can be positive or negative; the example omits it for simplicity.
+Each charge uses a different quantity. Energy uses MWh, capacity uses the 5CP ticket, and transmission uses the 1CP share. The 5CP hours are the RTO's five highest daily peaks on non-holiday weekdays from June through September (Manual 19 §4.3). The distribution company assigns each customer a share based on these hours, called a capacity ticket. The 1CP hour is the zone's annual peak hour, taken from the 12 months ending October 31. Balancing congestion is also allocated to load and exports (Manual 28 §8.4.6). That line can be positive or negative; the example omits it for simplicity.
 
 ### 2. The RTO balance
 
-Payments and credits balance the RTO's ledger. The congestion identity below describes a lossless DA dispatch model with binding constraints at their limits. The first three expressions cover one hour: each MW × $/MWh product includes a one-hour duration. The FTR credit formula covers only the initial hourly allocation to participants with positive targets, each holding one FTR. DA congestion rent is nonnegative; there is no MISO/NYISO Joint Operating Agreement (JOA) adjustment or net negative target. The general rule charges negative targets in full and includes the JOA adjustment in the pool; monthly and planning-year allocations follow (Manual 28 Rev. 104, effective 2026-03-01, §8.4.1-4).
+Payments and credits balance the RTO's ledger. The congestion identity below describes a lossless DA dispatch model with binding constraints at their limits. The first three expressions cover one hour: each MW × $/MWh product includes a one-hour duration. The FTR credit formula covers only the initial hourly allocation to participants with positive targets, each holding one FTR. DA congestion rent is nonnegative; there is no MISO/NYISO Joint Operating Agreement (JOA) adjustment or net negative target. The general rule charges negative targets in full and includes the JOA adjustment in the pool; monthly and planning-year allocations follow (Manual 28 Rev. 105, effective 2026-12-01, §8.4.1-4).
 
 ::: formul
 $$CR_{h}=\sum_{n}\bigl(W_{n,h}-I_{n,h}\bigr)\pi^{C}_{n,h}=\sum_{k}\mu_{k,h}F^{\max}_{k}$$
@@ -258,12 +297,12 @@ $$Rate^{dev}_{r,d}=\frac{Credits^{dev}_{r,d}}{\sum_{p}Dev_{p,r,d}}$$
 | $Credit^{OR}_{u,d}$ | Simplified operating reserve make-whole credit | $/day | Manual 28 §5.1, §5.2.1 |
 | $Offer_{u,h}$ | Start-up, no-load and energy offer | $ | Manual 28 §5.2.1 |
 | $q_{u,h}$, $\lambda_{u,h}$ | Unit's quantity and LMP | MWh, $/MWh | Manual 28 §5.2.1 |
-| $Load_{p,h}$, $Exports_{p,h}$ | Loss-de-rated RT load and RT exports paying transmission charges | MWh | Manual 28 §9.4 |
+| $Load_{p,h}$, $Exports_{p,h}$ | Loss-de-rated RT load and RT exports paying transmission charges; non-firm exports count at the ratio of the non-firm to the firm rate | MWh | Manual 28 §9.4 |
 | $TotalLossCharges_{h}$ | Total hourly loss charges | $ | Manual 28 §9.4 |
 | $Rate^{dev}_{r,d}$ | Deviation uplift rate for RTO, East or West | $/MWh | Manual 28 §5.3 |
 | $Credits^{dev}_{r,d}$, $Dev_{p,r,d}$ | Credits assigned to the pool, participant's deviation | $, MWh | Manual 28 §5.3 |
 
-The make-whole expression uses only offered cost minus energy revenue. PJM's actual Balancing Operating Reserve calculation works by operating segment and also accounts for DA and balancing values, earlier DA credits, reserve revenues, Market Revenue Neutrality Offsets (MRNO) and reactive make-whole adjustments (Manual 28 §5.2.1, p.48). Here quantity × LMP is the assumed energy revenue; earlier credits, reserve revenues, MRNO and reactive adjustments are zero.
+The make-whole expression uses only offered cost minus energy revenue. PJM's actual Balancing Operating Reserve calculation works by operating segment and also accounts for DA and balancing values, earlier DA credits, reserve revenues, Market Revenue Neutrality Offsets (MRNO) and reactive make-whole adjustments (Manual 28 §5.2.1). Here quantity × LMP is the assumed energy revenue; earlier credits, reserve revenues, MRNO and reactive adjustments are zero.
 
 PJM's Balancing Operating Reserve Cost Analysis (BORCA) classification determines whether a balancing credit is charged to deviations or to load and exports. The `uplift-mantigi` and `uplift-isolar` lessons cover uplift in detail; `ftr-temelleri` and `arr-fonlama` cover FTRs and ARRs. This lesson follows the money.
 
@@ -317,22 +356,22 @@ $Bill$ describes states where delivery and supply are separate. $Bill^{VI}$ desc
 | Market | Capacity payments | Transmission billing determinant |
 |---|---|---|
 | PJM | RPM auction, 5CP ticket, daily payment. An LSE may also supply its own capacity through Fixed Resource Requirement (FRR) | 1CP, rate/365 |
-| MISO | Module E: bilateral, self-supply or Planning Resource Auction | Primary text could not be read |
-| NYISO | Monthly spot capacity with demand curves. Local prices differ | Primary text could not be read |
-| ISO-NE | Annual forward auction. Transitioning to a prompt seasonal market from the period starting 2028-06-01. FERC accepted the first reform on 2026-03-30 | Monthly Regional Network Load × Regional Network Service rate |
-| SPP | Requires transmission customers to have adequate generation. No requirement is in force in the Western area until 2027-06-01 | Primary text could not be read |
-| ERCOT | No capacity market. Shortage pricing provides the main investment signal | June-September 4CP, postage stamp |
-| CAISO | Bilateral resource adequacy. This was not verified against a primary source | Primary text could not be read |
+| MISO | Module E: bilateral, self-supply or Planning Resource Auction | Load in the hour of the pricing zone's monthly peak × zonal rate (Module B §34.1-34.2) |
+| NYISO | Monthly spot capacity with demand curves. Local prices differ | Each transmission owner's own $/MWh Transmission Service Charge on energy withdrawn (OATT Attachment H §14.1) |
+| ISO-NE | Annual forward auction; the last one covers 2027/28. From the period starting 2028-06-01 the auction moves to shortly before the period. FERC accepted this on 2026-03-30. The seasonal design is a separate filing that ISO-NE still listed as expected on 2026-12-28 | Monthly Regional Network Load × Regional Network Service rate |
+| SPP | No capacity auction. Load Responsible Entities must hold capacity for their peak plus a reserve margin (Attachment AA). The rule applies to the Western area from 2027-01-01, first for summer 2027 | Load ratio share × one-twelfth of the zone's annual revenue requirement; load is taken at the zone's monthly peak (OATT §34.1, §34.4) |
+| ERCOT | No capacity market. Shortage pricing provides the main investment signal | June-September 4CP, postage stamp (16 TAC §25.192). T&D World reports that the PUCT adopted twelve monthly peaks (12CP) on 2026-12-17; no official text was found on ercot.com on 2026-12-28 and the PUCT order was not read |
+| CAISO | Bilateral resource adequacy (not verified against a primary source) | Not verified: caiso.com does not open for us |
 
 | Market | Uplift name and 2025 amount | Who pays | Residual revenue |
 |---|---|---|---|
 | PJM | Operating reserve, $764.8 million | DA credits: DA demand, decrement bids, up-to congestion withdrawals and exports. Balancing credits: deviations or RT load plus exports | No general residual line was found. Positive net FTR targets can be underpaid in the initial hourly allocation. Monthly and planning-year stages apply available surplus to FTR deficiencies, then ARR deficiencies; the final surplus goes to ARR holders with net positive ARR targets (Manual 28 §8.4.2-4) |
-| MISO | Revenue Sufficiency Guarantee (RSG), DA $47.8 million | DA RSG: DA withdrawals; RT RSG: three groups | Revenue Neutrality Uplift (RNU), load ratio share |
-| NYISO | Bid Production Cost Guarantee and Day-Ahead Margin Assurance, $81 million | See `uplift-isolar` | Rate Schedule 1 residual, Withdrawal Billing Units. Net congestion rent goes to transmission owners |
+| MISO | Revenue Sufficiency Guarantee (RSG), DA $47.8 million | DA RSG: DA withdrawals. RT RSG: constraint management, local voltage and reliability, then DA deviations and headroom | Revenue Neutrality Uplift (RNU), load ratio share |
+| NYISO | Bid Production Cost Guarantee, $81 million. Day-Ahead Margin Assurance is a separate payment | See `uplift-isolar` | Rate Schedule 1 residual, Withdrawal Billing Units. Net congestion rent goes to transmission owners |
 | ISO-NE | Net Commitment Period Compensation (NCPC), about $0.04 billion | By credit category | Monthly FTR rent pool |
-| SPP | Make-whole, $257 million | DA payments: DA load; Reliability Unit Commitment (RUC) payments: RT deviations | RNU spreads across all market activity, $290 million |
-| ERCOT | RUC make-whole, over $21 million | Qualified Scheduling Entities with capacity shortfalls first, then load ratio | RENA; formula unverified |
-| CAISO | Bid cost recovery; amount not found | WEIM entities choose their own allocation | BPA lists a market neutrality charge |
+| SPP | Make-whole, $257 million | DA payments: DA demand, exports and virtual bids; Reliability Unit Commitment (RUC) payments: RT deviations | RNU spreads across all market activity, $290 million |
+| ERCOT | RUC make-whole, over $21 million | Qualified Scheduling Entities with capacity shortfalls first, then load ratio | Real-Time Revenue Neutrality Allocation (RENA); its formula was not verified |
+| CAISO | Bid cost recovery; amount not found | In the Western Energy Imbalance Market, the entity passes uplift on, typically to metered demand (BPA training slides, 2018) | The same slides list market neutrality, congestion and loss offsets |
 
 ## Worked examples
 
@@ -374,7 +413,7 @@ If the credit were classified as reliability, 358 MWh of load and exports would 
 :::
 
 ::: ornek
-**Example 3: illustrative LSE with actual tariff inputs. A full daily ledger.** Consider a small LSE in the AEP zone. Actual inputs: 2026/27 FPR of 0.917 and $329.17/MW-day, AEP 2026 NITS of $60,050.97/MW-year, Schedule 1A of $0.0233/MWh, H1 2026 average uplift rates and an H1 2026 loss credit of $1.28/MWh. The remaining inputs are illustrative: load, LMP, $\phi$ = 0.02, a 110 MW capacity ticket, a 115 MW network share, a 1.02 scaling factor, ancillary services at $2.00/MWh, and a 40 MW self-scheduled FTR with on-peak and off-peak congestion spreads of $4.00 and $0.50.
+**Example 3: illustrative LSE with actual tariff inputs. A full daily ledger.** Consider a small LSE in the AEP zone. Actual inputs: the 2026/27 final scaling factor of 0.961985, final FPR of 0.9291 and Final Zonal Capacity Price of $329.08/MW-day, the zone's 2026 NITS rate of $138,848.55/MW-year, Schedule 1A of $0.0233/MWh, H1 2026 average uplift rates and an H1 2026 loss credit of $1.28/MWh. The remaining inputs are illustrative: load, LMP, $\phi$ = 0.02, a 110 MW capacity ticket, a 115 MW network share, ancillary services at $2.00/MWh, and a 40 MW self-scheduled FTR with on-peak and off-peak congestion spreads of $4.00 and $0.50.
 
 Step 1, energy:
 
@@ -385,9 +424,9 @@ Step 1, energy:
 
 Load $Q$ = 16 × 101.92 + 8 × 67.62 = 2,171.68 MWh. The energy charge is 115,600.00 + 1,541.12 = **$117,141.12**. Buying all load at RT would cost $131,461.12. The DA position saves $14,320.00 in this example.
 
-Step 2, capacity: UCAP (unforced capacity) = 110 × 1.02 × 0.917 = 102.8874 MW. Charge: 102.8874 × 329.17 = **$33,867.45**.
+Step 2, capacity: UCAP (unforced capacity) = 110 × 0.961985 × 0.9291 = 98.3158 MW. Charge: 98.3158 × 329.08 = **$32,353.77**. PJM posts these final values after the Third Incremental Auction, and the bill uses them. With the auction-stage FPR of 0.917 and price of $329.17, the charge would come out at $31,941.15, or $412.62 too low.
 
-Step 3, transmission: 115 × 60,050.97 / 365 = **$18,920.17**. Schedule 1A: 0.0233 × 2,171.68 = $50.60.
+Step 3, transmission: 115 × 138,848.55 / 365 = **$43,746.80**. Schedule 1A: 0.0233 × 2,171.68 = $50.60.
 
 Step 4, ancillary services: 2.00 × 2,171.68 = **$4,343.36**.
 
@@ -397,17 +436,17 @@ Step 6, credits: FTR, 40 × 16 × 4.00 + 40 × 8 × 0.50 = $2,720.00, assuming 1
 
 | Line | $/day | $/MWh | Share | Recipient |
 |---|---:|---:|---:|---|
-| Energy | 117,141.12 | 53.94 | 68.1% | Generators, through the RTO |
-| Capacity | 33,867.45 | 15.60 | 19.7% | Capacity sellers |
-| NITS | 18,920.17 | 8.71 | 11.0% | Transmission owners |
+| Energy | 117,141.12 | 53.94 | 59.9% | Generators, through the RTO |
+| Capacity | 32,353.77 | 14.90 | 16.6% | Capacity sellers |
+| NITS | 43,746.80 | 20.14 | 22.4% | Transmission owners |
 | Schedule 1A | 50.60 | 0.02 | 0.0% | Transmission owners |
-| Ancillary services | 4,343.36 | 2.00 | 2.5% | Reserve and regulation providers |
-| Uplift | 3,302.17 | 1.52 | 1.9% | Units unable to recover their offered costs |
-| FTR credit | −2,720.00 | −1.25 | −1.6% | Returned to the LSE |
-| Loss credit | −2,779.75 | −1.28 | −1.6% | Returned to the LSE |
-| **Net** | **172,125.12** | **79.26** | **100.0%** | |
+| Ancillary services | 4,343.36 | 2.00 | 2.2% | Reserve and regulation providers |
+| Uplift | 3,302.17 | 1.52 | 1.7% | Units unable to recover their offered costs |
+| FTR credit | −2,720.00 | −1.25 | −1.4% | Returned to the LSE |
+| Loss credit | −2,779.75 | −1.28 | −1.4% | Returned to the LSE |
+| **Net** | **195,438.08** | **89.99** | **100.0%** | |
 
-$79.26/MWh equals 7.93¢/kWh. Capacity and NITS total $52,787.61, or 30.7% of the net ledger. Totals use unrounded amounts; adding the two displayed rounded lines differs by one cent. This portion does not vary with that day's consumption. Reducing the capacity ticket by one MW saves 1.02 × 0.917 × 329.17 × 365 = $112,378.34 a year. The uplift line uses the H1 2026 average, which includes Fern.
+$89.99/MWh equals 9.00¢/kWh. Capacity and NITS total $76,100.58, or 38.9% of the net ledger. Totals use unrounded amounts; adding the two displayed rounded lines differs by one cent. This portion does not vary with that day's consumption. Reducing the capacity ticket by one MW saves 0.961985 × 0.9291 × 329.08 × 365 = $107,355.70 a year. The uplift line uses the H1 2026 average, which includes Fern.
 :::
 
 ::: ornek
@@ -421,14 +460,14 @@ $79.26/MWh equals 7.93¢/kWh. Capacity and NITS total $52,787.61, or 30.7% of th
 | Self-scheduled FTR | −1.26 | −2.85 | −1,153 | Returned to load |
 | Energy uplift | 1.44 | 2.80 | 1,133 | Units unable to recover their offered costs |
 | Marginal loss credit | −0.70 | −1.28 | −517 | Returned |
-| Unshown smaller lines, by difference | 0.91 | 1.38 | | |
+| Six smaller lines, by difference | 0.91 | 1.38 | | |
 | **Energy subtotal** | **49.21** | **72.68** | **29,415** | |
 | Capacity | 6.39 | 19.61 | 7,938 | Capacity sellers |
 | Transmission | 18.82 | 19.88 | 8,048 | Transmission owners |
 | Residual, by difference | 1.74 | 2.33 | | Other charges |
 | **Total** | **76.16** | **114.50** | | |
 
-Shares: energy 63.5%, capacity 17.1%, transmission 17.4%, residual 2.0%. A breakdown of the residual is not available in these sources.
+Shares: energy 63.5%, capacity 17.1%, transmission 17.4%, residual 2.0%. In H1 2026 the residual consists of ancillary services at $1.63/MWh ($660 million), administration at $0.69 ($280 million) and other charges at $0.01. The largest of the six smaller energy lines are balancing congestion at $0.96 and market-to-market payments at $0.29.
 
 | Charge | Increase, $/MWh | Share of total increase |
 |---|---:|---:|
@@ -439,11 +478,13 @@ Shares: energy 63.5%, capacity 17.1%, transmission 17.4%, residual 2.0%. A break
 
 Capacity has the most striking increase; energy remains the largest charge. The monitor reports the capacity difference as $13.23 because of rounding.
 
-Implied load: 7,938 / 19.61 = 404.8 TWh. Implied cost: 114.50 × 404.8 TWh = $46.35 billion. Billing is $59.71 billion, or 1.288 times that amount. Billing includes all amounts passing through settlement and differs from cost to load. These sources do not provide a line-by-line breakdown of the $13.36 billion gap.
+Load was 404.71 TWh and total cost $46.34 billion. Check: 114.50 × 404.71 TWh = $46.34 billion. Billing is $59.71 billion, or 1.289 times that amount. Billing includes all amounts passing through settlement and differs from cost to load. The report does not provide a line-by-line breakdown of the $13.37 billion gap.
 
 Money returned to load: ARR, FTR and loss credits total $7.26/MWh, or $2,938 million. The energy subtotal is net of these credits.
 
-The same distinction applies to full-year 2025: cost was $82.67/MWh, with energy at 59.6%, transmission at 22.4% and capacity at 15.8%. According to the secondary source, total cost was $67 billion, while billing was $80.49 billion.
+The same distinction applies to full-year 2025: cost was $82.67/MWh, with energy at 59.6%, transmission at 22.4% and capacity at 15.8%. Total cost was $67.04 billion, while billing was $80.49 billion.
+
+The monitor's next report extends the period. In the first nine months of 2026 the cost was $111.61/MWh, against $79.19 a year earlier, an increase of 40.9%. Total cost was $70.81 billion and billing $90.18 billion.
 :::
 
 ::: ornek
@@ -451,37 +492,37 @@ The same distinction applies to full-year 2025: cost was $82.67/MWh, with energy
 
 The shares change between wholesale and retail. Over 2016-2025, ISO-NE market prices averaged 30% of the New England residential rate, and investor-owned utilities' default-service supply averaged 44%. Default-service rates exceeded forward energy and capacity prices by 16% in 2016-2025 and 26% in 2023-2025. The monitor writes that this likely reflects supplier risk premiums and restrictive RFP rules.
 
-For a tariff-based wires bill, take an AEP Texas Central residential customer using 1,000 kWh, delivery only: 3.24 + 1,000 × 0.056898 = $60.14. If the TC-3 Refund is still in effect, the charge is $58.34. Adding illustrative energy at 9.5¢ gives a $155.14 bill, with wires at 38.8%. The vertically integrated counterpart is FPL: $133.50 before taxes for 1,000 kWh, including a $28.93 fuel charge (2026-01-01 tariff).
+For a tariff-based wires bill, take an AEP Texas Central residential customer using 1,000 kWh, delivery only: 3.24 + 1,000 × 0.056898 = $60.14. The 5.6898¢ is the sum of seven charges in the tariff book posted for 2026-11-06. The TC-3 Refund, an earlier credit, has been zero since 2026-04-30. Adding illustrative energy at 9.5¢ gives a $155.14 bill, with wires at 38.8%. The vertically integrated counterpart is FPL: $133.50 before taxes for 1,000 kWh, including a $28.93 fuel charge (2026-01-01 tariff).
 :::
 
 ::: ornek
-**Example 6: illustrative. A household's wholesale cost stack.** Consumption is 874 kWh in the AEP zone. Energy and ancillary service assumptions are illustrative; capacity and NITS rates are actual. The capacity ticket is 2.5 kW, the network share is 2.0 kW, and RPS uses Pennsylvania's $5.14/MWh figure. This example combines Pennsylvania's RPS cost with AEP-zone transmission to show the method; it does not establish the compliance charge applicable to an AEP-zone household or describe an actual bill. Amounts and totals use full precision, with displayed values rounded to nearest, ties to even (half-even). The energy rate is exactly 4.725¢/kWh, which displays as 4.72.
+**Example 6: illustrative. A household's wholesale cost stack.** Consumption is 874 kWh in the AEP zone. Energy and ancillary service assumptions are illustrative; the AEP zone's final 2026/27 capacity values and its 2026 NITS rate are actual. The capacity ticket is 2.5 kW, the network share is 2.0 kW, and RPS uses Pennsylvania's $5.14/MWh figure. This example combines Pennsylvania's RPS cost with AEP-zone transmission to show the method; it does not establish the compliance charge applicable to an AEP-zone household or describe an actual bill. Amounts and totals use full precision, with displayed values rounded to nearest, ties to even (half-even). The energy rate is exactly 4.725¢/kWh, which displays as 4.72.
 
 | Line | Calculation | $/month | ¢/kWh |
 |---|---:|---:|---:|
 | Energy | 0.874 × 45 × 1.05 | 41.30 | 4.72 |
-| Capacity | 2.5 kW × 1.02 × 0.917 × 329.17 × 365 / 12 / 1000 | 23.41 | 2.68 |
+| Capacity | 2.5 kW × 0.961985 × 0.9291 × 329.08 × 365 / 12 / 1000 | 22.37 | 2.56 |
 | Ancillary services | 0.874 × 2 | 1.75 | 0.20 |
 | Schedule 1A | 0.874 × 0.0233 | 0.02 | 0.00 |
 | RPS | 0.874 × 5.14 | 4.49 | 0.51 |
-| **Supply** | | **70.97** | **8.12** |
-| Transmission, NITS | 2.0 kW × 60,050.97 / 12 / 1000 | 10.01 | 1.15 |
-| **Including transmission** | | **80.98** | **9.27** |
+| **Supply** | | **69.92** | **8.00** |
+| Transmission, NITS | 2.0 kW × 138,848.55 / 12 / 1000 | 23.14 | 2.65 |
+| **Including transmission** | | **93.06** | **10.65** |
 
-This excludes distribution, taxes, retail margin and hedging costs. Capacity accounts for 28.9% of the 9.27¢ total.
+This excludes distribution, taxes, retail margin and hedging costs. Transmission accounts for 24.9% of the 10.65¢ total and capacity for 24.0%.
 :::
 
 ::: dikkat
 **Five traps.**
 
-- **Billing differs from cost.** $59.71 billion is the total amount passing through the RTO. Dividing it by load MWh produces a misleading $147.51/MWh.
+- **Billing differs from cost.** $59.71 billion is the total amount passing through the RTO. Dividing it by load MWh produces a misleading $147.54/MWh.
 - **BRA value differs from load's bill.** $16.4 billion is cleared MW × price. In PJM's words, this "does not equate to a total cost to load", because self-supply and bilateral hedges are not exposed to that price. For the same reason, a ledger such as Example 3 does not capture a hedged LSE's actual economics.
 - **Gross congestion differs from net load cost, and some revenue stays elsewhere.** PJM H1 2026 ARR and FTR credits were $2,421 million, against congestion of $3,539.7 million. Their ratio is 68.4%, but this simply divides two different reporting lines. The monitor's planning-year measure is 55.7% for 2025/26, which it considers inadequate.
 - **A system $/MWh average does not give your cost.** Capacity is charged in MW. With the 2028/29 FPR of 0.9401 and a scaling factor of 1, $325/MW-day translates to $12.73/MWh at a 100% load factor and $21.22/MWh at 60%.
-- **A small uplift line can hide a spike.** In PJM, Fern generated $805 million of uplift in ten days. That was 71.1% of the H1 2026 total, and $247 million went to 51 ComEd units. The average rate hides this spike.
+- **A small uplift line can hide a spike.** In PJM, Fern generated $805 million of uplift in ten days, equal to 71.1% of the H1 2026 total, and $247 million went to 51 ComEd units (the monitor's April 2026 analysis). Its Q2 report counts January 22-30 only and gives $767.8 million, or 67.8%. The average rate hides this spike.
 :::
 
-Read each figure with its period. The PJM H1 2026 figure combines capacity prices affected by data centers with Winter Storm Fern. Capacity prices were $269.92/MW-day in 2025/26 and $329.17/MW-day in 2026/27. EIA's forecast for the US residential average in 2026 is 18.21¢/kWh. This national average should not be subtracted from PJM's wholesale figure of 11.45¢/kWh. In New York, wholesale supply costs passed through to residential customers rose by 1.4 cents to 10.2¢/kWh in 2025.
+Read each figure with its period. The PJM H1 2026 figure combines capacity prices affected by data centers with Winter Storm Fern. Capacity prices were $269.92/MW-day in 2025/26 and $329.17/MW-day in 2026/27. The next three auctions all cleared at the price cap: $333.44, $325.00 and $337.83. EIA's December 2026 outlook puts the US residential average for 2026 at 18.15¢/kWh. This national average should not be subtracted from PJM's wholesale figure of 11.45¢/kWh. In New York, wholesale supply costs passed through to residential customers rose by 1.4 cents to 10.2¢/kWh in 2025.
 
 ## Where to find it in the data
 
@@ -491,9 +532,9 @@ Read each figure with its period. The PJM H1 2026 figure combines capacity price
 | Cost stack | Monitoring Analytics, PJM State of the Market quarterly reports, Section 1 | Table 1-9: Day Ahead Energy, Balancing Energy, Energy Uplift, ARR and self-scheduled FTR lines, capacity, transmission, total |
 | Total billing | Same report | Total PJM billing |
 | An LSE's ledger | PJM Market Settlements Reporting System (MSRS). Member-specific and not public | Manual 29 lines: `Spot Market Energy (Day-ahead) charges`, `Spot Market Energy (Balancing) charges`, `Transmission Congestion`, `Transmission Losses`, `Operating Reserve` |
-| LMP inputs | PJM Data Miner | `da_hrl_lmps`, `rt_fivemin_hrl_lmps`; fields `total_lmp_da`, `congestion_price_da`, `marginal_loss_price_da` and `_rt` versions. Field names come from gridstatus source code; an anonymous API request returned 403 |
-| Capacity price and factors | PJM BRA results workbook | Sheets `BRA Load Pricing Results`, `BRA CTRs`. 5CP dates appear in mid-October. Customer PLCs are not public |
-| NITS rate | PJM Billing, Settlements and Credit; AEP East annual summary | Zonal $/MW-year, Schedule 1A $/MWh |
+| LMP inputs | PJM Data Miner | `da_hrl_lmps`, `rt_fivemin_hrl_lmps`; fields `total_lmp_da`, `congestion_price_da`, `marginal_loss_price_da` and `_rt` versions. Field names come from PJM's API guide and gridstatus source code; an anonymous API request returned 403 |
+| Capacity price and factors | PJM BRA results workbook; Third Incremental Auction results workbook | Auction values: sheets `BRA Load Pricing Results`, `BRA CTRs`. Final values for billing: sheet `FZSF-FZCP`. 5CP dates appear in mid-October. Customer PLCs are not public |
+| NITS rate | PJM Billing, Settlements and Credit, NITS rate table; AEP East annual summary | Zonal $/MW-year, Schedule 1A $/MWh |
 | Uplift rate | Monitor, Section 4 | Table 4-13, rates in $/MWh |
 | FTR funding | PJM Members Committee market operations report | Monthly and planning-year funding percentages |
 | MISO detail | MISO settlement statement and public LMP files | `DA_ASSET_EN`, `RT_ASSET_EN`, `RT_LOSS_DIST`, `RT_RNU`. LMP: `YYYYMMDD_da_expost_lmp.csv`, `Type` rows `LMP`, `MCC`, `MLC` |

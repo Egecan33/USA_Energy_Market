@@ -3,20 +3,20 @@ id: cash-out
 track: gaz
 title: "Gaz dengesizliği: kademeli cash-out"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
-  - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-MA (sayfalar 248-253, 2025-10-01'den geçerli, RP25-1117)"
+  - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-MA (sayfalar 248-253, 2025-10-01'den geçerli, RP25-1117; sayfalar 254-256, 2018-10-01, RP18-1122)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
     section: "§7, §7(a), §7(b)(ii), §7(c), §7(d), §7(e), §7(g)"
-  - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-PA (2025-10-01'den geçerli, RP25-1117)"
+  - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-PA (sayfalar 266-268, 2025-10-01'den geçerli, RP25-1117)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
     section: "§7(c), §7(c)(iii), §7(d)"
   - title: "Tennessee Gas Pipeline FERC tarifesi, oran sayfaları"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "Sayfa 14-16 (2026-01-01, RP24-333-004); Sayfa 32 (2026-04-01, RP26-589-000); Sayfa 59 (2022-11-01, RP19-351-006)"
+    section: "Sayfa 14-16 (2026-11-01, RP26-1329-000); Sayfa 32 (2026-04-01, RP26-589-000); Sayfa 59 (2022-11-01, RP19-351-006)"
   - title: "Tennessee Gas Pipeline FERC tarifesi, GT&C"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
     section: "Art. VII §1, NAESB 3.3.14 aktarımı"
@@ -25,7 +25,7 @@ sources:
     section: "§14.1 (2019-09-01'den geçerli); §41.4 (2018-12-01'den geçerli)"
   - title: "El Paso Natural Gas FERC tarifesi, GT&C"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf"
-    section: "§10.2, §10.3 (2017-04-01'den geçerli); §14.1, §14.2"
+    section: "§10.2, §10.3 (2017-04-01'den geçerli); §11.1 (2023-08-01'den geçerli)"
   - title: "18 CFR 284.12, boru hattı ceza kuralı"
     url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/pdf/CFR-2025-title18-vol1-sec284-12.pdf"
     section: "§284.12(b)(2)(v)"
@@ -35,9 +35,9 @@ quiz:
     answer: 1
     why: "Her çarpan yalnız kendi dilimine uygulanır. 75,000 Dth'lik dört dilim %100, %115, %130 ve %140 ile, kalan 30,000 Dth %150 ile fiyatlanır. Toplam 1,216,440.00 dolar eder, 330,000'e bölünce 3.6862 çıkar. 4.4640, %150'yi bütün hacme yayma hatasıdır. O hata 1,473,120.00 dolarlık fatura yazar."
   - q: "TGP Market Area'da bir taraf Scheduled'dan 180,000 Dth az çekti (%12). Zone 6 teslimatı, örnekteki fiyat ve oranlar geçerli. Cash-out ve Transportation Component birlikte ne yapar?"
-    choices: ["Taraf 661,455.85 dolar öder", "Boru hattı 420,188.14 dolar öder, Transportation Component yoktur", "Boru hattı 354,676.29 dolar öder, çünkü taraf taşıma bedelini keser", "Boru hattı 485,700.00 dolar öder"]
+    choices: ["Taraf 661,419.85 dolar öder", "Boru hattı 420,188.14 dolar öder, Transportation Component yoktur", "Boru hattı 354,712.29 dolar öder, çünkü taraf taşıma bedelini keser", "Boru hattı 485,664.00 dolar öder"]
     answer: 3
-    why: "Az çeken taraf pozitif dengesizlik taşır. Boru hattı gazı LP dilimleriyle alır: 420,188.14 dolar. Transportation Component da iki yönlüdür. LMS-MA §7(c)(iii) teslimat az kaldıysa bunu boru hattının ödeyeceğini yazar: 65,511.85 dolar. Toplam 485,700.00 dolar eder."
+    why: "Az çeken taraf pozitif dengesizlik taşır. Boru hattı gazı LP dilimleriyle alır: 420,188.14 dolar. Transportation Component da iki yönlüdür. LMS-MA §7(c)(iii) teslimat az kaldıysa bunu boru hattının ödeyeceğini yazar: 65,475.85 dolar. Toplam 485,664.00 dolar eder."
   - q: "TGP'de bir delivery point günlük Scheduled 8,000 Dth, günlük dengesizlik 1,800 Dth. Bölge pozisyonu %6 ve dengesizlik aynı yönde. PAL azami oranı 0.3361 dolar/Dth. Daily Imbalance Charge kaçtır?"
     choices: ["0 dolar, çünkü 1,800 Dth küçük bir miktardır", "268.88 dolar", "672.20 dolar", "1,075.52 dolar"]
     answer: 2
@@ -47,9 +47,9 @@ quiz:
     answer: 2
     why: "N > P sistem short demektir. Long shipper sisteme yardım eder, yani minority'dedir ve bütün hacim Index'ten fiyatlanır: 60,000 × 2.80 = 168,000.00 dolar. 149,175.00, P > N durumundaki majority fiyatıdır. Yön testi burada 18,825.00 dolar eder."
   - q: "EPNG'de Scheduled 1,000,000 Dth, Month 1 dengesizliği 80,000 Dth ve boru hattı shipper'a borçlu. Doğum ayı endeksi 2.50, cash-out ayı endeksi 2.90 dolar/Dth. Month 1 eşiğinden sonra ne olur?"
-    choices: ["30,000 Dth 2.90'dan: 87,000.00 dolar, 50,000 Dth taşınır", "30,000 Dth 2.50'den: 75,000.00 dolar, 50,000 Dth taşınır", "80,000 Dth 2.50'den: 200,000.00 dolar", "30,000 Dth 2.70'ten: 81,000.00 dolar, 50,000 Dth taşınır"]
+    choices: ["30,000 Dth 2.90'dan: 87,000.00 dolar, 50,000 Dth taşınır", "30,000 Dth 2.50'nin %90'ından: 67,500.00 dolar, 50,000 Dth taşınır", "80,000 Dth 2.50'den: 200,000.00 dolar", "30,000 Dth 2.50'den: 75,000.00 dolar, 50,000 Dth taşınır"]
     answer: 1
-    why: "Yalnız %5 eşiğini aşan 30,000 Dth paraya döner. Dengesizlik %2'nin üstünde ve shipper alacaklı, bu yüzden iki aylık endeksin düşüğü geçer: 2.50. 2.90 yüksek olanıdır, borç boru hattına ise o kullanılırdı. 2.70 ortalamadır, yalnız %2 ve altında geçerlidir."
+    why: "Yalnız %5 eşiğini aşan 30,000 Dth paraya döner. Dengesizlik %2'nin üstünde ve shipper alacaklı, bu yüzden iki aylık endeksin düşüğü geçer: 2.50. %5 ile %10 arasındaki kısım bu fiyatın %90'ından alınır: 30,000 × 2.25 = 67,500.00 dolar. 75,000.00 kademeyi unutur. 2.90 yüksek olan endekstir, borç boru hattına olsaydı %110'uyla o kullanılırdı."
 ---
 
 Cash-out, bir ABD boru hattının shipper'ın dengesizliğini (imbalance) paraya çevirmesidir. Dengesizlik, shipper'ın planlanan miktarı (scheduled quantity) ile fiilen çektiği ya da verdiği gaz arasındaki farktır. Boru hattı gazın sahibi değildir, taşıyıcıdır. Bu yüzden ay sonunda kalan farkı endekse bağlı bir fiyattan satar ya da alır. TGP'de fiyat, sapma büyüdükçe kademeyle kötüleşir: short taraf yüksek fiyatın %150'sine kadar öder, long taraf düşük fiyatın %50'sine kadar alır. Gaz santrali için bu önemlidir. Yakış planla tutmazsa fark doğrudan bu faturaya düşer. Ulusal bir kural yoktur. Her interstate (eyaletler arası) boru hattı kendi tarifesini FERC'e dosyalar. Bu ders üç tarifeyi, TGP, SNG ve EPNG'yi, hesap düzeyinde işler. Her boru hattının kuralı başkadır, bu üçü yalnız örnektir.
@@ -76,7 +76,7 @@ Tek bir ulusal formül yoktur. TGP tam hesap olarak işlenir, SNG ve EPNG ondan 
 
 ### Referans fiyat
 
-TGP her Receipt Region (alım bölgesi) için günlük NGI fiyatını alır. Pencere, dengesizlik ayı artı sonraki ayın ilk yedi günüdür. Tarife 12 bölge sayar. NGI, Natural Gas Intelligence'ın "Daily Gas Price Index" yayınıdır.
+TGP her Receipt Region (alım bölgesi) için günlük NGI fiyatını alır. Pencere, dengesizlik ayı artı sonraki ayın ilk yedi günüdür. Tarife 12 bölge sayar. Bunların dördü kendi adına fiyat kullanmaz, başka bir NGI fiyatını alır. Örneğin Zone 6 300L, Transco Zone 6 NY fiyatını kullanır. NGI, Natural Gas Intelligence'ın "Daily Gas Price Index" yayınıdır.
 
 ::: formul
 $$Index_k = \frac{1}{|W_k|}\sum_{d \in W_k} p_{k,d}$$
@@ -118,7 +118,7 @@ $(x)^{+}$, $x$ ile sıfırın büyüğüdür. Boş dilim sıfır yazar.
 | $m_j$ | Kademe çarpanı, aşağıdaki tablo | oran | Aynı yer |
 | $P$ | Negatif dengesizlikte HP, pozitifte LP | dolar/Dth | Aynı yer |
 | $TC$ | Transportation Component: cash-out'un üstüne biner | dolar | LMS-MA §7(c)(iii) |
-| $c$ | Rate Schedule FT-A commodity oranı, Zone 1'den teslimat bölgesine. Zone 1 → Zone 6: 0.2075, PS/GHG sürşarjı dahil | dolar/Dth | Sayfa 14-16, 2026-01-01 |
+| $c$ | Rate Schedule FT-A commodity oranı, Zone 1'den teslimat bölgesine. Zone 1 → Zone 6: 0.2073, PS/GHG sürşarjı dahil | dolar/Dth | Sayfa 14-16, 2026-11-01 |
 | $e$ | EPCR, elektrik maliyeti oranı. Zone 1 → Zone 6: 0.0422 | dolar/Dth | Sayfa 32, 2026-04-01 |
 | $f$ | F&LR, yakıt ve kayıp oranı. Zone 1 → Zone 6: 3.95% | oran | Sayfa 32, 2026-04-01 |
 
@@ -197,10 +197,12 @@ Günlük ceza SNG'de ayrı yazılır. Boru hattı akışı sınırlayan bildirim
 
 ### EPNG: taşınan eşik
 
-EPNG (GT&C §10.3, 2017-04-01'den geçerli) kademe kullanmaz. Eşiği aşan kısmı paraya çevirir, kalanı sonraki aya taşır.
+EPNG (GT&C §10.3, 2017-04-01'den geçerli) yalnız eşiği aşan kısmı paraya çevirir, kalanı sonraki aya taşır. Eşiği aşan kısım kademeyle fiyatlanır (§10.3(d)).
 
 ::: formul
 $$Q_{cash} = \big(\lvert I\rvert - \theta\,Sch\big)^{+}$$
+
+$$CashOut = \text{Fiyat} \sum_{j=1}^{5} m_j \Big(\min(\lvert I\rvert,\ \tau_j\,Sch) - \max(\tau_{j-1},\ \theta)\,Sch\Big)^{+}$$
 
 $$\text{Fiyat} = \begin{cases} \tfrac{1}{2}(p_1 + p_2) & \lvert I\rvert \le 0.02\,Sch \\ \max(p_1, p_2) & \lvert I\rvert > 0.02\,Sch,\ \text{borç boru hattına} \\ \min(p_1, p_2) & \lvert I\rvert > 0.02\,Sch,\ \text{borç shipper'a} \end{cases}$$
 :::
@@ -211,18 +213,29 @@ $$\text{Fiyat} = \begin{cases} \tfrac{1}{2}(p_1 + p_2) & \lvert I\rvert \le 0.02
 | $\theta$ | Eşik: Month 1 %5, Month 2 %3, Month 3 %0 | oran | §10.3(a)(ii) |
 | $Sch$ | İlgili aydaki toplam planlanan miktar | Dth | §10.3(a)(ii) |
 | $Q_{cash}$ | Paraya dönen miktar. Kalan taşınır | Dth | §10.3(a)(i) |
+| $\tau_j$, $m_j$ | TGP'deki kademe sınırları ve aşağıdaki tablodaki çarpanlar | oran | §10.3(d) |
 | $p_1$ | Dengesizliğin doğduğu ayın Monthly Cash Out Index Price'ı | dolar/Dth | §10.3(b) |
 | $p_2$ | Paraya döndüğü ayın aynı endeksi | dolar/Dth | §10.3(b) |
 
-Endeks havza bazlıdır: Monthly San Juan, Monthly Permian ya da Monthly System (§10.3(c)). Tek havzası olan shipper o havzanın, birden çok havzası olan System fiyatını kullanır. Havza endeksleri NGI günlük fiyatlarının aylık ortalamasıdır. System, bu iki endeks ile California Border endeksinin ağırlıklı ortalamasıdır ve ağırlıklar çeyrekte bir güncellenir. 2,000 Dth altındaki TSA (taşıma sözleşmesi) dengesizliği eşiğe tabi değildir. Bunlar her ocakta önceki aralık System fiyatının %100'ünden kapanır (§10.3(a)(iii)). Strained ve Critical Operating Condition günlerinde ayrı ücretler işler (§11.1, §14.1).
+| Kademe | Borç boru hattına | Borç shipper'a |
+|---|---:|---:|
+| 0 ile %5 | %100 | %100 |
+| %5 üstü, %10'a kadar | %110 | %90 |
+| %10 üstü, %15'e kadar | %120 | %80 |
+| %15 üstü, %20'ye kadar | %130 | %70 |
+| %20 üstü | %140 | %60 |
+
+Tarife ilk satırı %2'den böler, iki yanda da çarpan aynıdır. Month 1'den sonra en çok %5 kalır, bu yüzden Month 2 ve Month 3 adımları normalde %100'den geçer. Önceki döneme ait ölçüm düzeltmesinden gelen miktar da %100'den geçer (§10.2(h)).
+
+Endeks havza bazlıdır: Monthly San Juan, Monthly Permian ya da Monthly System (§10.3(c)). Tek havzası olan shipper o havzanın, birden çok havzası olan System fiyatını kullanır. Havza endeksleri NGI günlük fiyatlarının aylık ortalamasıdır. System, bu iki endeks ile California Border endeksinin ağırlıklı ortalamasıdır ve ağırlıklar çeyrekte bir güncellenir. 2,000 Dth altındaki TSA (taşıma sözleşmesi) dengesizliği eşiğe tabi değildir. Bunlar her ocakta önceki aralık System fiyatının %100'ünden kapanır (§10.3(a)(iii)). Strained ve Critical Operating Condition günlerinde ayrı ücretler işler (§11.1).
 
 ### Üç tarife yan yana
 
 | Konu | TGP | SNG | EPNG |
 |---|---|---|---|
 | Küçük dengesizlik | 2,000 Dth'e kadar AP | 5,000 Dth'e kadar Index | 2,000 Dth altı ocakta kapanır |
-| Aylık kademe | Beş kademe | Beş fiyat kademesi | Yok, eşik ve taşıma var |
-| Üçüncü kademe | HP %130, LP %70 | High %125, Low %75 | Yok |
+| Aylık kademe | Beş kademe | Beş fiyat kademesi | Beş kademe, yalnız eşiği aşan kısımda; kalan taşınır |
+| Üçüncü kademe | HP %130, LP %70 | High %125, Low %75 | Endeksin %120'si ya da %80'i |
 | Sistem yönü, aylık | Bakmaz | Bakar | Bakmaz |
 | Yüzde tabanı | Planlanan | Alım ve teslimin düşüğü | Planlanan |
 | Fiyat | 37 günlük penceredeki 7 uç ortalaması | Birkaç yayın fiyatının ucu | İki aylık endeksin kötüsü |
@@ -273,10 +286,10 @@ Bu örnekteki fiyat ve hacimler temsilîdir. Kademe tabloları ve TGP oranları 
 **Transportation Component, Zone 6.**
 
 1. Yakıt: $2.7783 \times 0.0395 / 0.9605 = 0.1143$.
-2. Toplam oran: $0.2075 + 0.0422 + 0.1143 = 0.3640$ dolar/Dth.
-3. Tutar: $0.3640 \times 180{,}000 =$ **65,511.85** dolar. Bu tutar yuvarlanmamış oranla hesaplandı.
+2. Toplam oran: $0.2073 + 0.0422 + 0.1143 = 0.3638$ dolar/Dth.
+3. Tutar: $0.3638 \times 180{,}000 =$ **65,475.85** dolar. Bu tutar yuvarlanmamış oranla hesaplandı.
 
-**Nihai nakit.** Short 661,455.85 dolar öder, Dth başına 3.6748. Long 485,700.00 dolar alır, Dth başına 2.6983.
+**Nihai nakit.** Short 661,419.85 dolar öder, Dth başına 3.6746. Long 485,664.00 dolar alır, Dth başına 2.6981.
 
 **Küçük dengesizlik.** 1,900 Dth, 2,000 Dth eşiğinin altındadır. Bütün miktar AP'den geçer: **5,278.71** dolar.
 :::
@@ -327,12 +340,12 @@ Yön testi short taraf için 16,500.00, long taraf için 18,825.00 dolar eder. N
 
 | Adım | Eşik | Eşik miktarı | Paraya dönen (Dth) | Fiyat | Tutar (dolar) | Taşınan (Dth) |
 |---|---:|---:|---:|---:|---:|---:|
-| Month 1 | %5 | 50,000 | 30,000 | 2.90 | **87,000.00** | 50,000 |
+| Month 1 | %5 | 50,000 | 30,000 | 2.90 × 1.10 = 3.19 | **95,700.00** | 50,000 |
 | Month 2 | %3 | 30,000 | 20,000 | 3.10 | 62,000.00 | 30,000 |
 | Month 3 | %0 | 0 | 30,000 | 2.70 | 81,000.00 | 0 |
-| Toplam | | | 80,000 | 2.875 | 230,000.00 | |
+| Toplam | | | 80,000 | 2.984 | 238,700.00 | |
 
-Dengesizlik %2'nin üstünde olduğu için her adımda iki endeksin yükseği geçer. Hepsi $p_1$'den kapansaydı 200,000.00 dolar ederdi. Fark 30,000.00 dolardır. Shipper bu yükü payback ile azaltabilir. Boru hattı shipper'a borçlu olsaydı ilk adım 30,000 × 2.50 = 75,000.00 dolar yazardı.
+Dengesizlik %2'nin üstünde olduğu için her adımda iki endeksin yükseği geçer. Month 1'de dengesizlik %8'dir, yani %5'i aşan 30,000 Dth %110 kademesine düşer. Hepsi $p_1$'den kapansaydı 200,000.00 dolar ederdi. Fark 38,700.00 dolardır. Shipper bu yükü payback ile azaltabilir. Boru hattı shipper'a borçlu olsaydı ilk adım 30,000 × 2.50 × 0.90 = 67,500.00 dolar yazardı.
 :::
 
 ### 6. Aynı pozisyon, üç tarife
@@ -345,7 +358,7 @@ Dengesizlik %2'nin üstünde olduğu için her adımda iki endeksin yükseği ge
 | TGP | İlk 50,000 HP, kalan 10,000 %115 | 184,500.00 | 0 |
 | SNG, majority | Aynı dilimler | 184,500.00 | 0 |
 | SNG, minority ya da band içi | Tamamı Index | 168,000.00 | 0 |
-| EPNG | Yalnız eşik üstü 10,000 Dth, 3.00'ten | 30,000.00 | 50,000 |
+| EPNG | Yalnız eşik üstü 10,000 Dth, 3.00'ün %110'undan | 33,000.00 | 50,000 |
 
 Aynı short pozisyon, tarifeye göre ay sonunda çok farklı nakit çıkarır.
 :::
@@ -361,7 +374,7 @@ Aynı short pozisyon, tarifeye göre ay sonunda çok farklı nakit çıkarır.
 
 **Ay bitince fiyat belli değildir.** TGP penceresi sonraki ayın yedinci gününe kadar sürer. Son takas tarihi on yedinci iş günüdür. Yani takas son tarihine geldiğinde HP ve LP'yi hesaplayacak fiyatlar yayımlanmış olur. Bu çıkarımdır.
 
-**Transportation Component iki yönlüdür.** Fazla çeken öder, ama eksik çekene boru hattı öder (§7(c)(iii)). Kaba bir hesap bunu ceza sayarsa long tarafın nakdini 65,511.85 dolar eksik yazar.
+**Transportation Component iki yönlüdür.** Fazla çeken öder, ama eksik çekene boru hattı öder (§7(c)(iii)). Kaba bir hesap bunu ceza sayarsa long tarafın nakdini 65,475.85 dolar eksik yazar.
 
 **Boru hattı kusuru ve mücbir sebep.** Article XII olayları ya da taşıyıcının eyleminden doğan dengesizlik, yüzde hesabına girmez (§7(e)). Ayın son yedi gününde sadece TGP'nin teslim edememesinden doğan bir kısım, aylık dengesizliğin %40'ını aşıyorsa dengesizlik sonraki aya devreder (§7(c)(i)).
 :::

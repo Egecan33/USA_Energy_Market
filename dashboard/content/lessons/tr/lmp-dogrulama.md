@@ -3,40 +3,54 @@ id: lmp-dogrulama
 track: veriye-dokunma
 title: "Bir LMP dosyasını kendin doğrula"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§4.3 (ex-post uzlaştırma); §5.1.1, denklem 5-1 ile 5-11; §9.1.5.1 (saatlik ortalama); PDF s. 25 (EPT kapılar, EST dosyalar)"
-    date: "2025-09-30"
-  - title: "MISO BPM-005 Market Settlements, r29 ve MS-OP-029 r59"
+    section: "§4.3 (ex-post uzlaştırma); §5.1.1, denklem 5-1 ile 5-11; §9.1.5.1 (saatlik ortalama, eksik aralık), PDF s. 321; PDF s. 37 ve 209 (EST ve EPT)"
+    date: "2026-09-30"
+  - title: "MISO BPM-005 Market Settlements, r29 ve MS-OP-029 r61"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
     section: "§2, §2.20.5 (S7, S14, S55, S105); RT_ASSET_EN_HR ve RT_LMP_EN, PDF s. 190, 193; RES_LP_VOL, D.1, D.25; FTR, C.1"
-    date: "2026-07-01"
+    date: "2026-11-11"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.2.5(a), III.2.5(b), III.3.2.1.1"
     date: "2026-11-01"
   - title: "PJM Manual 28: Operating Agreement Accounting"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§1A, §1A.1, PDF s. 18 (yük, saatlik MWh); §3.9, §12.1 (sayaç düzeltmesi)"
+    section: "Rev. 105, §1A, §1A.1, PDF s. 18 (yük, saatlik MWh); §3.9, §12.1 (sayaç düzeltmesi)"
+    date: "2026-12-01"
   - title: "PJM Manual 6: Financial Transmission Rights, Rev. 35"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
     section: "§6.1, §8.3"
     date: "2026-09-24"
-  - title: "NYISO Market Services Tariff, yayım 2026-10-29"
+  - title: "NYISO Market Administration and Control Area Services Tariff (MST), yayım 2026-12-07"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§2.18 (Reference Bus), §17.1.1 (LBMP), §4.5.2-3 (RTD aralığı)"
     date: "2026-09-16"
-  - title: "NYISO eğitim sunumu, LBMP (arama özeti üzerinden, ikincil kaynak)"
-    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
-    section: "LBMP = Energy + Loss - Congestion"
-  - title: "SPP Integrated Marketplace Protocols 120"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
+  - title: "EIA: NYISO 5 dakikalık bölge fiyatları, 2025 1. ve 2. çeyrek"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_rt_5min_zones_2025Q1.csv"
+    section: "11 bölge için LMP, Congestion, Loss. İkinci çeyrek dosyası 2025Q2 adıyla, 2025-06-23'e kadar"
+    date: "2025-06-24"
+  - title: "EIA: PJM 5 dakikalık hub fiyatları, 2025 1. çeyrek"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/pjm_lmp_rt_5min_hubs_2025Q1.csv"
+    section: "12 hub için LMP, Energy, Congestion, Loss"
+    date: "2025-06-24"
+  - title: "EIA: CAISO 5 dakikalık trading hub fiyatları, 2025 1. çeyrek"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/caiso_lmp_rt_5min_zones_2025Q1.csv"
+    section: "NP-15, SP-15, ZP-26 için LMP, Energy, Congestion, Loss"
+    date: "2025-06-24"
+  - title: "SPP Integrated Marketplace Protocols 121"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "§4.5.3.1"
-    date: "2026-10-16"
+    date: "2026-11-03"
+  - title: "SPP Markets Public Data Guide and Samples v36.1"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "Örnek dosya DA-LMP-B-202601300100.csv"
   - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
     section: "§2.7.1"
@@ -47,13 +61,14 @@ sources:
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
     section: "NP6-788-CD, NP6-787-CD, NP6-905-CD, NP6-86-CD"
+    date: "2026-12-04"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "PDF s. 27 (15 dakikalık uzlaştırma)"
+    section: "PDF s. 27 (15 dakikalık uzlaştırma), CRR ödemesi, basılı s. 59-60"
     date: "2026-06"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
-    section: "Section 11 (yük ağırlıklı referans, ikincil kaynak)"
+    section: "Section 11 (yük ağırlıklı referans, piyasa izleyicisi)"
   - title: "Grid Status, LMP Dataset Overviews"
     url: "https://docs.gridstatus.io/data-guides/lmp-dataset-overviews.md"
     section: "NYISO işareti, ERCOT tıkanıklık vekili, operatör bazında veri setleri"
@@ -77,8 +92,8 @@ sources:
     section: "2026 saat dilimi ve CappedLMP kayıtları"
   - title: "MISO public API, GetRealTimeFiveMinExPost"
     url: "https://public-api.misoenergy.org/api/MarketPricing/GetRealTimeFiveMinExPost/Current"
-    section: "2026-11-01 13:20 EST, SIGE düğümleri"
-    date: "2026-11-01"
+    section: "2026-12-28 07:00 EST, 2,660 düğüm; /Rolling ve GetLmpConsolidatedTable ile HE 7 etiketi"
+    date: "2026-12-28"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-11-02"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261102.csv"
     section: "28,968 satır, .H.INTERNAL_HUB HE18"
@@ -87,7 +102,15 @@ sources:
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261101.csv"
     section: "30,175 satır, 25 saat, 02X"
     date: "2026-11-01"
-  - title: "ISO-NE beş dakikalık LMP dosyası, 2026-10-15 HE18"
+  - title: "ISO-NE day-ahead LMP dosyası, 2026-10-30"
+    url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261030.csv"
+    section: ".H.INTERNAL_HUB HE18"
+    date: "2026-12-28"
+  - title: "ISO-NE beş dakikalık final LMP dosyası, 2026-10-15 HE18"
+    url: "https://www.iso-ne.com/static-transform/csv/histRpts/5min-rt-final/lmp_5min_20261015_17-18.csv"
+    section: "Location ID 4011 (.I.ROSETON 345 1), üç düzeltilmiş aralık"
+    date: "2026-12-28"
+  - title: "ISO-NE beş dakikalık prelim LMP dosyası, 2026-10-15 HE18"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/5min-rt-prelim/lmp_5min_20261015_17-18.csv"
     section: "Location ID 4000, 12 aralık"
     date: "2026-11-01"
@@ -115,11 +138,11 @@ quiz:
   - q: "Aynı saatte iki düğüm var. Sink: LMP 78, MCC 30, MLC -2. Source: LMP 58, MCC 5, MLC 3. Source'tan sink'e 10 MW'lık bir FTR o saat ne öder?"
     choices: ["200 dolar, çünkü LMP farkı 20", "250 dolar, çünkü tıkanıklık farkı 25", "50 dolar, çünkü kayıp farkı 5", "780 dolar, çünkü sink fiyatı 78"]
     answer: 1
-    why: "FTR yalnız day-ahead congestion farkını öder: 10 × (30 - 5) = 250. LMP farkı 20'dir, çünkü kayıp farkı -5 de LMP farkının içindedir: 25 - 5 = 20. PJM Manual 6, FTR'ın kayıpları hedge etmediğini açıkça söyler. Bu nedenle bir FTR hesabını LMP sütunuyla doğrulamak 50 dolar yanılır. ERCOT'ta CRR (orada FTR'ın adı) tam Settlement Point Price farkıyla öder, bu ikincil kaynaktan gelir."
-  - q: "MISO'da bir saatin ilk altı aralığı 30, son beş aralığı 90 $/MWh. Yedinci aralık eksik ve ağırlığı son başarılı aralığa gidiyor. Saatlik fiyat kaç olur?"
-    choices: ["55.00", "57.27", "60.00", "62.73"]
-    answer: 0
-    why: "BPM-002 §9.1.5.1 eksik aralığın ağırlığını son ya da sonraki başarılı aralığa verir. Son başarılı aralık 30 olduğu için (7 × 30 + 5 × 90) / 12 = 55.00 olur. Eksik aralığı atıp 11 değerin ortalamasını almak 57.27 verir ve yanlıştır. 60.00, ağırlık sonraki aralığa gitseydi çıkardı."
+    why: "FTR yalnız day-ahead congestion farkını öder: 10 × (30 - 5) = 250. LMP farkı 20'dir, çünkü kayıp farkı -5 de LMP farkının içindedir: 25 - 5 = 20. PJM Manual 6, FTR'ın kayıpları hedge etmediğini açıkça söyler. Bu nedenle bir FTR hesabını LMP sütunuyla doğrulamak 50 dolar yanılır. ERCOT'ta CRR (orada FTR'ın adı), piyasa izleyicisine göre iki nokta arasındaki tam day-ahead fiyat farkını öder."
+  - q: "MISO'da bir saatin ilk altı aralığı 30, son beş aralığı 90 $/MWh. Yedinci aralık eksik. MISO kuralına göre saatlik fiyat kaç olur?"
+    choices: ["55.00", "57.27", "57.50", "60.00"]
+    answer: 2
+    why: "BPM-002 §9.1.5.1 eksik aralığı iki komşusuna böler, yani altıncı ve sekizinci aralık 7.5'er dakika sayılır. Fiyat (32.5 × 30 + 27.5 × 90) / 60 = 57.50 olur. Eksik aralığı atıp 11 değerin ortalamasını almak 57.27 verir ve yanlıştır. Bütün ağırlığı tek komşuya vermek 55.00 ya da 60.00 verir. Bu yalnız saatin kenarında olur."
   - q: "PJM'de bir ünite saatin on aralığında 0 MW, son iki aralığında 120 MW üretiyor. Fiyat on aralıkta 40, iki aralıkta 400 $/MWh. Saatlik dosyadan hesap 20 MWh × 100 = 2,000 dolar veriyor. Beş dakikalık gerçek ödeme kaçtır ve aradaki fark nedir?"
     choices: ["2,000 dolar, fark yok", "8,000 dolar, fark 6,000 dolar ve MW ile fiyatın kovaryansına eşit", "24,000 dolar, fark 22,000 dolar", "4,000 dolar, fark 2,000 dolar"]
     answer: 1
@@ -130,7 +153,7 @@ quiz:
     why: "MISO bütün yıl EST yazar: HE 2 = 01:00-02:00 EST = 06:00-07:00 UTC. ISO-NE yerel saati yazar. 02 etiketi 01:00-02:00 EDT'dir, yani 05:00-06:00 UTC. Tekrar eden saat 02X olur ve 01:00-02:00 EST'ye denk gelir. Sütunu int(hour) ile çevirirsen 02X satırı hata verir ya da 02 ile karışır."
 ---
 
-Bir LMP (locational marginal price, düğümsel marjinal fiyat) dosyası, ABD elektrik piyasasında neredeyse her hesabın başladığı yerdir. Fatura kontrolü, FTR (financial transmission right, tıkanıklık farkına yazılan finansal hak) değerlemesi ve DART (day-ahead minus real-time) analizi bu satırlara dayanır. Ama aynı aralık için birden çok sayı vardır: ex-ante, ex-post, preliminary, final ve corrected. Her ISO (bağımsız sistem işletmecisi) saati, işareti ve sütunları kendi biçiminde yazar. ISO'nun optimizasyonunu yeniden çözemezsin, çünkü shift factor değerleri bu dosyalarda yok. Yine de dosya kendini ele verir. İçinde özdeşlikler taşır: bileşenler toplama eşit olmalı, enerji bileşeni düğümler arasında aynı çıkmalı, 12 beş dakikanın ortalaması saatlik fiyatı vermeli. Bu ders sekiz testi sırayla kurar ve 2026-11-01 tarihli gerçek dosyalarda sayıyla çalıştırır.
+Bir LMP (locational marginal price, düğümsel marjinal fiyat) dosyası, ABD elektrik piyasasında neredeyse her hesabın başladığı yerdir. Fatura kontrolü, FTR (financial transmission right, tıkanıklık farkına yazılan finansal hak) değerlemesi ve DART (day-ahead minus real-time) analizi bu satırlara dayanır. Ama aynı aralık için birden çok sayı vardır: ex-ante, ex-post, preliminary, final ve corrected. Her ISO (bağımsız sistem işletmecisi) saati, işareti ve sütunları kendi biçiminde yazar. ISO'nun optimizasyonunu yeniden çözemezsin, çünkü shift factor değerleri bu dosyalarda yok. Yine de dosya kendini ele verir. İçinde özdeşlikler taşır: bileşenler toplama eşit olmalı, enerji bileşeni düğümler arasında aynı çıkmalı, 12 beş dakikanın ortalaması saatlik fiyatı vermeli. Bu ders sekiz testi sırayla kurar ve gerçek dosyalarda sayıyla çalıştırır.
 
 ## Nasıl çalışır
 
@@ -179,7 +202,7 @@ $0.02$ sınırı kural değildir, yuvarlamanın üst sınırıdır. Dört sayın
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
 | $L$, $H$ | Lokasyon sayısı, gündeki saat sayısı (23, 24 ya da 25) | adet | Canlı dosya sayımı |
-| $d$, $h$ | Tarih ve MISO hour ending değeri | tarih, saat | MISO dosya başlığı "Eastern Standard Time (EST)", BPM-002 PDF s. 25 |
+| $d$, $h$ | Tarih ve MISO hour ending değeri | tarih, saat | MISO dosya başlığı "Eastern Standard Time (EST)", BPM-002 PDF s. 37 |
 | $LMP_{i,t}$ | Düğüm $i$, aralık $t$ fiyatı | \$/MWh | BPM-002 denklem 5-1; ISO-NE III.2.5(a); NYISO MST §17.1.1 |
 | $E_t$, $\lambda$ | Enerji bileşeni. MISO ve SPP'de MEC, PJM'de System Energy Price, NYISO'da $\lambda_R$ | \$/MWh | BPM-002 denklem 5-1, 5-2, 5-9 |
 | $MCC_{i,t}$ | Tıkanıklık bileşeni (marginal congestion component) | \$/MWh | BPM-002 denklem 5-7; SPP Protocols §4.5.3.1 |
@@ -198,19 +221,19 @@ $0.02$ sınırı kural değildir, yuvarlamanın üst sınırıdır. Dört sayın
 | $q_i$, $\lambda_i$ | Aralık $i$'deki MW ve fiyat. $\bar q$, $\bar\lambda$ bunların ortalamasıdır | MW, \$/MWh | Order 825'in uzlaştırma mantığı, türetme |
 | $\text{Amount}_v$ | Statement sürümü $v$'deki tutar | \$ | MISO BPM-005 §2 |
 
-Testler piyasaya göre değişir. PJM ve NYISO satırları canlı denenmedi, çünkü PJM API'si anahtarsız 403 döndü ve NYISO sunucusuna 2026-11-01'de erişilemedi.
+Testler piyasaya göre değişir. PJM, NYISO ve CAISO sunucuları 2026-12-28'de test ağından okunamadı. Bu üçünde testler, EIA'in beş dakikalık fiyat kopyalarında çalıştırıldı: Ocak-Mart 2025.
 
 | Piyasa | Test 2 ve 3 | Test 7 | Saat |
 |---|---|---|---|
 | ISO-NE | Dört sütun da dosyada. 1,207 lokasyonda her saat tek enerji bileşeni | "integrated", III.2.5(b). 5 dakikalık etiket aralık başıdır: 17:00 ile 17:55 | Yerel saat, tekrar eden saat `02X` |
-| MISO | MEC satırı yok, $\widehat{E}$ ile türetilir | Zaman ağırlıklı. Eksik aralığın ağırlığı son ya da sonraki başarılı aralığa gider. 5 dakikalık etiket aralık sonudur: 00:05 ile 01:00 | Bütün yıl EST, kapılar ise EPT |
-| PJM | `total_lmp` = system energy + congestion + marginal loss. Referans yük ağırlıklıdır, sabit bir yer değildir (ikincil kaynak) | Üretici 5 dakika. Yük saatlik MWh'i beş dakikalara düz yayar | UTC alanı `datetime_beginning_utc` |
-| SPP | Dört sütun da dosyada. MEC, Balancing Authority Area (dengeleme alanı) bazındadır, test 3'ü alan içinde yap | Üretici ve yük 5 dakika | `GMTInterval` |
+| MISO | MEC satırı yok, $\widehat{E}$ ile türetilir | Zaman ağırlıklı. Eksik aralığın ağırlığı aynı saatteki komşularına bölünür. 5 dakikalık etiket aralık sonudur: 00:05 ile 01:00 | Bütün yıl EST, kapılar ise EPT |
+| PJM | `total_lmp` = system energy + congestion + marginal loss. 12 hub'da ve 25,908 aralıkta tutar, her aralıkta tek enerji değeri vardır. Referans yük ağırlıklıdır, sabit bir yer değildir (piyasa izleyicisi) | Üretici 5 dakika. Yük saatlik MWh'i beş dakikalara düz yayar | UTC alanı `datetime_beginning_utc` |
+| SPP | Dört sütun da dosyada. MEC, Balancing Authority Area (dengeleme alanı) bazındadır, test 3'ü alan içinde yap | Üretici ve yük 5 dakika | `GMTIntervalEnd` |
 | NYISO | Yayımlanan congestion ters işaretlidir: LBMP = energy + loss - posted congestion | RTD (Real-Time Dispatch) aralığı. Tutar $S_i/3600$ ile saniyeye göre hesaplanır, bu yüzden 12 ile bölme varsayımı tutmayabilir | `Time Zone` sütunu |
-| ERCOT | LMP raporunda bileşen alanı yok, test 2 ve 3 yapılamaz | 15 dakikalık uzlaştırma. Formül Nodal Protocols'tadır ve bu kaynak okunamadı, bu yüzden burada test yazılmadı | `DSTFlag`, 2026-09-01'den beri `RepeatedHourFlag` |
-| CAISO | LMP = MCE + MCC + MCL + MGHG, yani dört parça: enerji, tıkanıklık, kayıp ve sera gazı. Canlı satırda denenmedi | Kaynaklarda doğrulanmadı | `INTERVALSTARTTIME_GMT` |
+| ERCOT | LMP raporunda bileşen alanı yok, test 2 ve 3 yapılamaz | 15 dakikalık uzlaştırma: Nodal Protocols §6.6.1.1, SCED fiyatlarının çeyrek saatlik ortalamasını alır. Bkz. [Beş dakika, on beş dakika ve WEIM katmanları](#ders-uzlasma-araligi); burada test yazılmadı | Rapora göre `DSTFlag`, `repeatHourFlag` ya da `repeatedHourFlag` |
+| CAISO | LMP = MCE + MCC + MCL + MGHG, yani dört parça: enerji, tıkanıklık, kayıp ve sera gazı. EIA kopyasında üç trading hub için ilk üçü vardır ve 25,853 aralığın hepsinde toplam tutar | Burada ele alınmadı | `INTERVALSTARTTIME_GMT` |
 
-NYISO'nun ters işareti tarifede değil, yayımlanan sütundadır. Tarife $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ yazar. İşaret bilgisi ikincil kaynaklardan gelir: bir eğitim sunumu ve gridstatus kodu. Canlı satır denenmedi, o yüzden örnekteki testi kendi dosyanda çalıştır.
+NYISO'nun ters işareti tarifede değil, yayımlanan sütundadır. Tarife $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ yazar. EIA'in yayımlanan fiyat kopyası bu işareti korur ve Adım 6 onu sınar.
 
 **Aggregator hesapları.** Grid Status gibi bir aggregator (veriyi toplayıp tek biçime çeviren servis) bazı sütunları kendi hesaplar. Bu sütunlar operatör sayısı değildir.
 
@@ -220,7 +243,7 @@ NYISO'nun ters işareti tarifede değil, yayımlanan sütundadır. Tarife $\gamm
 | MISO `Energy` | LMP - Loss - Congestion | Türetilmiş, ama operatörün MEC'iyle aynı tanım |
 | PJM doğrulanmamış 5 dakika `system_energy_price_rt` | `total_lmp_rt` - `congestion_price_rt` - `marginal_loss_price_rt` | Feed'de enerji sütunu yok, test 3 bu feed'de türetilmiş sayıyı sınar |
 | ERCOT congestion | Lokasyon fiyatı - hub fiyatı, kayıp yok sayılır | Vekildir. Düğüm 35, hub 30 ise +5 görünür, operatör bileşeni değildir |
-| ERCOT `CappedLMP` | 2026-08-27'den beri capped ve uncapped değer birlikte gelir (NPRR1290, NPRR1323) | İkisi yalnız fiyat Value of Lost Load'u aşacaksa ayrılır |
+| ERCOT `CappedLMP` | 2026-08-28'den beri bara LMP raporu capped ve uncapped değeri birlikte taşır (NPRR1290, NPRR1323) | İkisi yalnız fiyat Value of Lost Load'u aşacaksa ayrılır |
 | Block pricing | Blok için zaman ağırlıklı ortalama, `MTD` ve DART veri seti kimlikleri | Test 7 mantığının gün ve ay ölçeği |
 | Shift factor | `linear_estimated_shift_factors` tablosundan ortalama, en büyük, en küçük ya da medyan | Grid Status tahminidir, test 6'da operatör değeri gibi kullanma |
 
@@ -229,7 +252,7 @@ Veri çekmenin de sayısı vardır. CAISO'da bir yıl 31 günlük pencerelerle 1
 ## Örnek
 
 ::: ornek
-**Fiyat satırları gerçektir ve 2026-11-01'de indirilen dosyalardan gelir. ISO-NE ve MISO CSV dosyaları 2026-11-02'de yeniden indirildi ve aynı sayıları verdi. SIGE satırları canlı bir aralıktır, SPP sayıları test ortamındandır, ikisi yeniden sınanmadı. "Temsilî" ya da "varsayımsal" yazan miktarlar ve satırlar örnektir.**
+**Fiyat satırları gerçektir. ISO-NE ve MISO dosyaları ilk kez 2026-11-01'de indirildi, bütün sayılar 2026-12-28'de yeniden hesaplandı. Canlı MISO satırları 2026-12-28 tarihlidir, NYISO satırları EIA'in 2025 dosyasındandır. SPP sayıları test verisi taşıyan bir örnek dosyadan gelir. "Temsilî" ya da "varsayımsal" yazan miktarlar ve satırlar örnektir.**
 
 **Adım 1, kapsam (test 1).** ISO-NE day-ahead dosyasında 1,207 lokasyon var:
 
@@ -249,7 +272,7 @@ Veri çekmenin de sayısı vardır. CAISO'da bir yıl 31 günlük pencerelerle 1
 | DA 2026-11-02 | 67.85 | 0.01 | 0.62 | 68.48 | 68.48 | 0.00 |
 | DA 2026-10-30 | 39.97 | 0.01 | 0.37 | 40.35 | 40.35 | 0.00 |
 
-28,968 satırın tamamında en büyük kalan $1.3\times10^{-14}$ çıktı. Bu kayan nokta gürültüsüdür, bu yüzden `==` kullanma, eşikle karşılaştır. SPP'nin yayımladığı örnek dosya da aynı testi geçer, ama 2026-01-30 tarihli bu dosya test ortamından gelir: $26.9317+0.2877+22.5090=49.7284$. 215,928 bara satırında kalan hiçbir yerde 0.0001'e ulaşmaz.
+28,968 satırın tamamında en büyük kalan $1.3\times10^{-14}$ çıktı. Bu kayan nokta gürültüsüdür, bu yüzden `==` kullanma, eşikle karşılaştır. SPP'nin yayımladığı örnek dosya da aynı testi geçer, ama 2026-01-30 tarihli bu dosya test verisi taşır: $26.9317+0.2877+22.5090=49.7284$. 215,928 bara satırında kalan hiçbir yerde 0.0001'e ulaşmaz.
 
 **Adım 4, tek enerji (test 3).** MISO dosyasında MEC satırı yok, türetiyoruz:
 
@@ -258,11 +281,11 @@ Veri çekmenin de sayısı vardır. CAISO'da bir yıl 31 günlük pencerelerle 1
 | DA ex-post 10-30, HE18 | `INDIANA.HUB` | 77.34 | 6.47 | 1.14 | 69.73 |
 | DA ex-post 10-30, HE18 | `EAI.WSTMMP.ARR` | 109.48 | 42.40 | -2.65 | 69.73 |
 | DA ex-post 11-01, HE18 | `INDIANA.HUB` | 68.36 | 5.72 | 1.90 | 60.74 |
-| RT 11-01, 13:20 EST | `SIGE.CIN` | 27.50 | 0.00 | 0.61 | 26.89 |
-| RT 11-01, 13:20 EST | `SIGE.DUFF` | 27.37 | 0.00 | 0.48 | 26.89 |
-| RT 11-01, 13:20 EST | `SIGE.FOWLR` | 26.89 | 0.00 | 0.00 | 26.89 |
+| RT 12-28, 07:00 EST | `INDIANA.HUB` | 19.32 | 0.10 | 1.23 | 17.99 |
+| RT 12-28, 07:00 EST | `ARKANSAS.HUB` | 17.61 | 0.06 | -0.44 | 17.99 |
+| RT 12-28, 07:00 EST | `MINN.HUB` | 16.00 | -0.33 | -1.66 | 17.99 |
 
-İki düğüm \$32.14 ayrı olsa da enerji bileşeni aynıdır. 11-01 dosyasının 2,628 düğümü HE18 için tek değer verir: 60.74. 10-30 dosyası da tek değer verir: 69.73. SPP'de aynı test iki küme verir. Örnek dosyada doğu 26.9317 ya da 26.9318, batı 23.4504 ya da 23.4505'tir, aradaki fark yaklaşık 3.48 \$/MWh'dir. Dördüncü ondalıktaki oynama yuvarlamadır.
+10-30'un iki düğümü \$32.14 ayrı olsa da enerji bileşeni aynıdır. 11-01 dosyasının 2,628 düğümü HE18 için tek değer verir: 60.74. 10-30 dosyası da tek değer verir, 69.73. Canlı aralığın 2,660 düğümü de öyle, 17.99. SPP'de aynı test iki küme verir. Örnek dosyada doğu 26.9317 ya da 26.9318, batı 23.4504 ya da 23.4505'tir, aradaki fark yaklaşık 3.48 \$/MWh'dir. Dördüncü ondalıktaki oynama yuvarlamadır.
 
 **Adım 5, fark ve FTR (test 4).** 10-30 HE18, source `INDIANA.HUB`, sink `EAI.WSTMMP.ARR`:
 
@@ -273,14 +296,14 @@ Veri çekmenin de sayısı vardır. CAISO'da bir yıl 31 günlük pencerelerle 1
 
 Temsilî 100 MW'lık bir FTR o saat $100\times35.93=$ \$3,593 öder. Aynı pozisyonu LMP sütunuyla hesaplarsan \$3,214 bulursun. Aradaki \$379 kayıp parçasıdır ve FTR kaybı hedge etmez. Bu kural PJM M06 §6.1'de yazılıdır. MISO da DA MCC farkıyla öder.
 
-**Adım 6, işaret (test 5, temsilî satırlar).** NYISO biçiminde iki bölge:
+**Adım 6, işaret (test 5).** İki NYISO bölgesi, 2025-02-27, Eastern 10:25 ile 10:30 arası, EIA kopyasından:
 
 | Bölge | LBMP | Losses | Posted congestion | Doğru: LBMP - loss + posted | Yanlış: LBMP - loss - posted |
 |---|---:|---:|---:|---:|---:|
-| A | 48.80 | -1.20 | -10.00 | 40.00 | 60.00 |
-| B | 33.50 | 0.50 | 7.00 | 40.00 | 26.00 |
+| New York City | 57.57 | 2.29 | -9.37 | 45.91 | 64.65 |
+| Long Island | 37.78 | 1.79 | 9.92 | 45.91 | 26.07 |
 
-Doğru işaret iki bölgede 40.00 verir. Yanlış işaret 60.00 ve 26.00 verir. Tek satır işareti kanıtlamaz, iki satır kanıtlar. Ham satır LBMP 40.00, Loss 1.00, Congestion -5.00 ise Grid Status bunu Congestion +5.00, Energy 34.00 olarak gösterir.
+Doğru işaret iki bölgede 45.91 verir. Yanlış işaret 64.65 ve 26.07 verir. Tek satır işareti kanıtlamaz, iki satır kanıtlar. Aynı test 11 bölgenin hepsinde, 2025-01-01 ile 2025-06-23 arasında, tıkanıklığın bölgeler arasında en az 5 cent ayrıldığı 37,327 aralığı kapsar. Doğru işaret hepsinde 2 cent içinde tutar, yanlış işaret hiçbirinde tutmaz. Grid Status ilk satırı Congestion +9.37, Energy 45.91 olarak gösterir.
 
 **Adım 7, dual (test 6, temsilî model).** Eşit reaktanslı üçgen. A ünitesi bara 1'de \$20, 500 MW. B ünitesi bara 2'de \$40, 300 MW. Yük bara 2'de 100 MW, bara 3'te 300 MW. 1-3 hattının limiti 200 MW. Referans bara 3 iken shift factor değerleri 2/3, 1/3, 0'dır. Kod iki ayrı problem çözer, bara dengesi dualleri ile ISO biçimi, ve aynı sonucu verir: $g=(300,100)$, $\mu=60$, $\lambda=60$.
 
@@ -304,17 +327,17 @@ Son kontrolün FTR yüzü şudur. 900 MW yüklü bir üçgende (bara 1 \$20, bar
 
 74.84, 64.17, 62.56, 64.44, 90.14, 96.24, 96.24, 95.40, 101.92, 104.73, 99.57, 83.78
 
-Toplam 1,034.03. Her aralık 5 dakika olduğu için zaman ağırlıklı ortalama basit ortalamaya iner: $1{,}034.03/12=86.1692$. Yayımlanan saatlik final 86.17. Fark 0.0008, yani yuvarlama. 1,207 lokasyonun ortalama farkı 0.004'tür ve %99.9'u bir cent içindedir. En büyük fark 0.74'tür. Beş dakikalık dosya prelim, saatlik dosya final olduğu için bu birkaç fark düzeltme olabilir. Tek tek izlenmedi.
+Toplam 1,034.03. Her aralık 5 dakika olduğu için zaman ağırlıklı ortalama basit ortalamaya iner: $1{,}034.03/12=86.1692$. Yayımlanan saatlik final 86.17. Fark 0.0008, yani yuvarlama. 1,207 lokasyonun ortalama farkı 0.004'tür ve 1,206'sı bir cent içindedir. Tek istisna New York ile Roseton arayüzüdür (`.I.ROSETON 345 1`), farkı 0.74'tür. Nedeni sürümdür: bu beş dakikalık dosya prelim, saatlik dosya finaldir. Final beş dakikalık dosyada Roseton'ın tıkanıklığı üç aralıkta 2.96 daha düşüktür ve $3\times2.96/12=0.74$ eder. O dosyayla 1,207 lokasyonun hepsi bir cent içinde tutar. Kalan cent yuvarlamadır: ISO-NE enerji, tıkanıklık ve kaybın ortalamasını ayrı ayrı alıp yuvarlar, sonra toplar. Böyle yapınca 1,207 fiyatın hepsi birebir çıkar.
 
 **Adım 9, eksik aralık (test 7, varsayımsal).** Aynı saatte dokuzuncu aralık (101.92) eksik olsaydı:
 
 | Yöntem | Hesap | Sonuç | Tam saate göre fark |
 |---|---|---:|---:|
-| MISO, ağırlık son başarılı aralığa (95.40) | Dokuzuncu yerine 95.40 yaz, 12'ye böl | 85.6258 | -0.5433 |
-| MISO, ağırlık sonraki aralığa (104.73) | Dokuzuncu yerine 104.73 yaz, 12'ye böl | 86.4033 | +0.2342 |
+| MISO: 95.40 ve 104.73 7.5'er dakika sayılır | Dokuzuncu yerine ortalamalarını, 100.065'i yaz, 12'ye böl | 86.0146 | -0.1546 |
+| Yanlış: bütün ağırlık önceki aralığa (95.40) | Dokuzuncu yerine 95.40 yaz, 12'ye böl | 85.6258 | -0.5433 |
 | Yanlış: kalan 11 değerin ortalaması | Eksik satırı at | 84.7373 | -1.4319 |
 
-BPM-002 §9.1.5.1 iki seçeneği de yazar. Hangisinin seçileceğini bu metinden çıkaramazsın. Pandas'ın `mean()` çağrısı üçüncü satırı sessizce üretir.
+BPM-002 §9.1.5.1 kuralı bir örnekle verir: 12:25 eksikse 12:20 ve 12:30 7.5'er dakika sayılır. Ağırlığın tamamı yalnız saatin kenarında tek komşuya gider. 13:00 eksikse 12:55 on dakika sayılır. Pandas'ın `mean()` çağrısı üçüncü satırı sessizce üretir.
 
 **Adım 10, kim hangi fiyatı öder (test 7).** Aynı 12 fiyat. Temsilî üretici ilk altı aralıkta 0 MW, son altı aralıkta 100 MW verir, toplam 50 MWh.
 
@@ -374,11 +397,11 @@ hub 86.1692 86.17 12
 :::
 
 ::: dikkat
-**HTTP 200 veri demek değildir.** ISO-NE `lmp_rt_final_20261030.csv` için 200 döndü, gövdesi "No data exists for this period." idi. CAISO OASIS veri yoksa CSV yerine XML ZIP döndürür. MISO'da henüz yayımlanmamış final dosyası 404 `BlobNotFound` verir. 2026-11-01'de 10-30 final dosyası yoktu, prelim vardı. MISO'nun prelim dosyası final gelince kaybolabilir, 10-27 prelim dosyası böyle gitti.
+**HTTP 200 veri demek değildir.** ISO-NE 2026-12-28'de `lmp_rt_final_20261227.csv` için 200 döndü, gövdesi "No data exists for this period." idi. CAISO OASIS veri yoksa CSV yerine XML ZIP döndürür. MISO'da henüz yayımlanmamış final dosyası 404 `BlobNotFound` verir. 2026-12-28'de 12-27 final dosyası yoktu, prelim vardı. MISO'nun prelim dosyası final gelince kaybolabilir, 12-20 için yalnız final kalmıştı.
 
 **Şema dosyaya göre değişir.** ISO-NE `lmp_5min` dosyasında sütunlar `Location ID, Local Time, Energy Component, Congestion Component, Loss Component, LMP` sırasındadır. `lmp_rt_final` dosyası day-ahead sırasını izler, `lmp_rt_prelim` ise `Date, Hour Ending, Location, LMP, Energy, Congestion, Loss` yazar. `r[6]` her dosyada aynı alan değildir. Her dosyanın ilk `H` satırını oku.
 
-**5 dakikalık etiket yönü piyasaya bağlıdır.** MISO'da etiket aralık sonudur. 00:05 ile 01:00 etiketlerinin ortalaması 2,628 düğümde HE1'i 0.005 içinde verdi. 00:00 ile 00:55 etiketleri \$17.58'e kadar kaçırdı. ISO-NE'de 17:00 ile 17:55 etiketleri HE18'dir. Test 7 kayık saati tek başına yakalar.
+**5 dakikalık etiket yönü piyasaya bağlıdır.** MISO'da etiket aralık sonudur. 2026-12-28'de 06:05 ile 07:00 etiketlerinin ortalaması, MISO'nun canlı tablosundaki 316 düğümün hepsinde kendi HE 7 fiyatını 0.005 içinde verdi. 06:00 ile 06:55 etiketleri \$1.19'a kadar kaçırdı. ISO-NE'de 17:00 ile 17:55 etiketleri HE18'dir. Test 7 kayık saati tek başına yakalar.
 
 **Negatif fiyat hata değildir.** MISO 2026-11-01 ex-post dosyasında 193 negatif düğüm-saat var, en düşüğü -22.09. Filtreleme.
 
@@ -396,16 +419,16 @@ Hangi test hangi dosyada çalışır:
 |---|---|---|---|
 | ISO-NE | `WW_DALMP_ISO_YYYYMMDD.csv`, `lmp_rt_final_YYYYMMDD.csv`, `lmp_rt_prelim_YYYYMMDD.csv`, `lmp_5min_YYYYMMDD_HH-HH.csv` | `Locational Marginal Price`, `Energy Component`, `Congestion Component`, `Marginal Loss Component`, `Hour Ending`, `Location ID`. `Report generated` satırı üretim zamanını verir | 1, 2, 3, 4, 7 |
 | MISO Market Reports | `YYYYMMDD_da_expost_lmp.csv`, `YYYYMMDD_da_exante_lmp.csv`, `YYYYMMDD_rt_lmp_prelim.csv`, `YYYYMMDD_rt_lmp_final.csv` | `Node`, `Type`, `Value` (`LMP`, `MCC`, `MLC`), `HE 1` ile `HE 24` | 1, 3, 4, 8 |
-| MISO public API | `GetRealTimeFiveMinExPost` | `CPNODE`, LMP, `MLC`, `MCC`, aralık etiketi EST | 3, 7 |
+| MISO public API | `GetRealTimeFiveMinExPost/Current`, günün o ana kadarı için `/Rolling` | `CPNODE`, LMP, `MLC`, `MCC`, aralık etiketi EST | 3, 7 |
 | MISO, kısıtlar | `YYYYMMDD_da_bc.xls` | Bağlı kısıtlar | 6 |
 | PJM Data Miner 2 (API anahtarı gerekir) | `da_hrl_lmps`, `rt_hrl_lmps`, `rt_fivemin_hrl_lmps`, `rt_unverified_fivemin_lmps` | `total_lmp_da`, `system_energy_price_da`, `congestion_price_da`, `marginal_loss_price_da`, `row_is_current`, `datetime_beginning_utc`; real-time için `_rt` | 2, 3, 4, 7, 8 |
-| SPP portalı | `DA-LMP-SL-*.csv`, `RTBM-LMP-SL-*.csv`, bara bazında `RTBM-LMP-B-*` | `LMP`, `MLC`, `MCC`, `MEC`, `GMTInterval` | 2, 3 (alan içinde), 4 |
+| SPP portalı | `DA-LMP-SL-*.csv`, `RTBM-LMP-SL-*.csv`, bara bazında `RTBM-LMP-B-*` | `LMP`, `MLC`, `MCC`, `MEC`, `BAA`, `GMTIntervalEnd` | 2, 3 (alan içinde), 4 |
 | NYISO MIS | `damlbmp`, `realtime` CSV | `LBMP ($/MWHr)`, `Marginal Cost Losses ($/MWHr)`, `Marginal Cost Congestion ($/MWHr)`, `Time Zone`. Fiyat yalnız referans, bölge, dış arayüz ve üretici noktalarında | 2, 3, 5 |
-| ERCOT Public API (anahtar gerekir) | `NP6-788-CD`, `NP6-787-CD`, `NP6-905-CD`, kısıtlar `NP6-86-CD`, düzeltmeler NP4-197-M | `SCEDTimestamp`, `LMP`, `settlementPoint`, `settlementPointPrice`, `shadowPrice`, `SPP Original`, `SPP Corrected` | 1, 6 (yarım), 8 |
+| ERCOT Public API (anahtar gerekir) | `NP6-788-CD`, `NP6-787-CD`, `NP6-905-CD`, kısıtlar `NP6-86-CD`, düzeltmeler NP4-197-M | `SCEDTimestamp`, `LMP`, `settlementPoint`, `settlementPointPrice`, `shadowPrice`, `SPPOriginal`, `SPPCorrected` | 1, 6 (yarım), 8 |
 | CAISO OASIS | `PRC_LMP`, `PRC_RTPD_LMP`, `PRC_INTVL_LMP`, düzeltmeler `PRC_CORR_GRP` | `LMP_TYPE`: `LMP`, `MCE`, `MCC`, `MCL`, `MGHG`; `INTERVALSTARTTIME_GMT` | 1, 8 |
 | Grid Status | `/datasets/{id}/audit`, `isone_lmp_real_time_5_min_prelim`, `_final`, `miso_lmp_real_time_5_min_ex_ante`, `_ex_post_prelim`, `_ex_post_final` | `number_of_datapoints`, benzersiz zaman, alt seri ve yayım sayıları | 1, 8 |
 
-PJM, NYISO ve CAISO alan adları gridstatus kodundan gelir. Bu üç sistemin canlı satırı açılmadı. PJM satırları yerinde sürümlenir, `row_is_current=true` kullanmazsan çift sayarsın. Doğrulanmamış feed bu filtreyi desteklemez.
+PJM, NYISO ve CAISO alan adları gridstatus kodundan gelir. Bu sistemlerin kendi dosyaları açılmadı, yalnız EIA kopyaları açıldı. EIA dosyaları 2025-06-23'te biter. PJM satırları yerinde sürümlenir, `row_is_current=true` kullanmazsan çift sayarsın. Doğrulanmamış feed bu filtreyi desteklemez.
 
 Bir tek sayı istiyorsan önce `.H.INTERNAL_HUB` ya da `INDIANA.HUB` satırını elle bul ve bu dersteki satırlarla karşılaştır. Elindeki kod bu satırları üretemiyorsa geri kalan çıktıya güvenme.
 :::

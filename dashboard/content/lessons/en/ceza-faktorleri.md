@@ -3,45 +3,63 @@ id: ceza-faktorleri
 track: rezerv
 title: "PJM and ISO-NE: penalty factors and scarcity LMP"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [rezerv-kitlik]
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 137 (2026-07-28)"
+  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "2.8, 2.9, 4.3, 4.3.3, 4.4.5"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104 (2026-03-01)"
+    section: "2.3.3.2, 2.8, 2.9, 2.9.1, 4.3, 4.3.3, 4.4.1, 4.4.5"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "6.2.1, 6.2.2, 6.3.1, 7, 19"
-  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 3"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "Section 3, kıtlık aralıkları ve ORDC görüşü"
-  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 10"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf"
-    section: "Section 10, gereksinim %130 ve %120"
-  - title: "Monitoring Analytics, PJM State of the Market 2025, Volume 1"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol1.pdf"
-    section: "s. 28, 3,700 dolarlık idari LMP tavanı"
+    section: "6.2.1, 6.2.2, 6.2.3, 6.3.1, 6.3.3"
+  - title: "PJM Operating Agreement, Schedule 1 (3.2.3A yürürlük 2026-12-01, ER26-3759-000)"
+    url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
+    section: "2.5.1(a), 3.2.3A(d), 3.2.3A.001(c), 3.2.3A.01(d)"
+  - title: "PJM, Formation of Locational Marginal Pricing and its System Energy Component During Reserve Shortage Events (2023-03-07)"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/energy/real-time/reserve-shortage-pricing-paper.pdf"
+    section: "s. 4-6, ceza faktörlerinin toplamı ve 3,700 dolarlık tavan"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf"
+    section: "Shortage, s. 252-256, Table 3-84, SMP tavanı"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 10"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec10.pdf"
+    section: "Synchronized Reserve, gereksinim %130 ve %120"
   - title: "ISO-NE Market Rule 1, Sections 1 to 12 (sayfa tarihi 2026-11-01, ER26-105-000)"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.1.8.2, III.1.8.4, III.1.9.1.2, III.2.4, III.2.6.2, III.2.7A, III.3.2.1(q)"
   - title: "ISO-NE Market Rule 1, Sections 13 and 14 (sayfa tarihi 2026-10-01, ER26-3379-000)"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf"
     section: "III.13.7.2 ile III.13.7.4"
+  - title: "ISO-NE Market Rule 1, Appendix A"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_a.pdf"
+    section: "III.A.8.1.1, III.A.8.1.2, III.A.8.2.1"
+  - title: "FERC, 196 FERC ¶ 61,172, Docket ER26-3047-000 (2026-08-31), performans oranı"
+    url: "https://www.iso-ne.com/static-assets/documents/100038/er26-3047-000.pdf"
+    section: "Yürürlük 2026-09-01"
+  - title: "FERC, 196 FERC ¶ 61,198, Docket ER26-3176-000 (2026-09-14), DASI reformu"
+    url: "https://www.iso-ne.com/static-assets/documents/100039/er26-3176-000.pdf"
+    section: "Yürürlük 2026-10-22"
+  - title: "ISO-NE IMM, An Overview of New England's Wholesale Electricity Markets (2025-05-23)"
+    url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
+    section: "6.4.1, 6.4.2, 9, s. 54-55, 70-71"
+  - title: "ISO-NE IMM, Assessment of the Day-Ahead Ancillary Services Market"
+    url: "https://www.iso-ne.com/static-assets/documents/100036/imm_assessment_of_da_ancillary_services_market.pdf"
+    section: "İlk yıl maliyeti ve artışın kaynakları"
   - title: "EMM Comments on DAAS Reforms (2026-08-06)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/08/EMM-Comments-on-DAAS-Reforms_8-06-2026.pdf"
-    section: "s. 1-2, DASI başlangıcı, reform başvurusu, teklif azaltımı"
+    section: "s. 1-6, DASI başlangıcı, reform başvurusu, teklif azaltımı"
   - title: "ISO-NE daasstrikeprices dosyası, teslim 2026-11-02"
     url: "https://www.iso-ne.com/transform/csv/daasstrikeprices?start=20261102&end=20261102"
-    section: "Strike ve Floor kolonları, 2026-11-01 canlı test"
+    section: "Strike ve Floor kolonları, 2026-11-01'de okundu"
   - title: "ISO-NE daasreservedata dosyası, teslim 2026-11-02"
     url: "https://www.iso-ne.com/transform/csv/daasreservedata?start=20261102&end=20261102"
-    section: "Takas fiyatları, atanan MW, FER Demand Quantity, 2026-11-01 canlı test"
+    section: "Takas fiyatları, atanan MW, FER Demand Quantity, 2026-11-01'de okundu"
   - title: "ISO-NE 2025 EMM Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
-    section: "s. 9, 12, 52"
+    section: "PDF s. 9, 12"
   - title: "18 CFR 35.28(g)(1)(iv)(A), kıtlık fiyatı tetikleyicisi"
     url: "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28"
     section: "(g)(1)(iv)(A)"
@@ -50,18 +68,30 @@ sources:
     section: "1,000 ve 2,000 dolarlık teklif tavanları"
   - title: "NYISO Market Services Tariff, Rate Schedule 4 (2026-09-16, ER25-2382-002)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "15.4.6, Attachment F"
+    section: "15.4.7, Attachment F"
   - title: "NYISO Markets Monitor, 2025 State of the Market (2026-05)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "s. 193, kıtlık fiyatı karşılaştırması"
-  - title: "Hogan (2013), ORDC makalesi"
+    section: "PDF s. 23, kıtlık fiyatı karşılaştırması"
+  - title: "Hogan (2013), Electricity Scarcity Pricing Through Operating Reserves"
     url: "https://doi.org/10.5547/2160-5890.2.2.4"
-    section: "ORDC mantığı"
+    section: "Özet"
+  - title: "MISO BPM-002-r27, Energy and Operating Reserve Markets (yürürlük 2026-09-30)"
+    url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
+    section: "5.2.1, PDF s. 208-209 (Pricing ve System VOLL); revizyon geçmişi, PDF s. 3 (r26, 2025-09-30: VOLL güncellemesi)"
+  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    section: "RTC, sanal AS, Table A3"
+  - title: "SPP Integrated Marketplace Protocols, Version 121 (2026-11-03)"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "Sürüm geçmişi"
+  - title: "FERC, ER26-105-000 (2025-12-15), Distributed Energy Resource Aggregation değişiklikleri"
+    url: "https://www.iso-ne.com/static-assets/documents/100030/er26-105-000.pdf"
+    section: "Yürürlük 2026-11-01"
 quiz:
   - q: "In PJM all three requirements are short on the first step: $\\pi_{SR}=\\pi_{PR}=\\pi_{30}=850$. The marginal energy offer is 60 dollars. What is the energy LMP in dollars once the caps apply? There is no congestion and no loss."
     choices: ["910", "1,760", "2,610", "3,700"]
-    answer: 1
-    why: "The raw SRMCP is $2,550, and the cap brings it down to $1,700. LMP = 60 + 1,700 = 1,760. The raw LMP of 2,610 is only what the model produces. 3,700 is the ceiling, reached only when the marginal offer sits at the $2,000 energy offer cap."
+    answer: 2
+    why: "LMP carries the full sum of the penalty factors: 60 + 850 + 850 + 850 = 2,610. The $1,700 cap applies to the reserve price paid (SRMCP), not to LMP, so 1,760 is wrong. The energy component has its own ceiling of $3,700, and 2,610 is below it. 910 counts only one of the three requirements."
   - q: "In PJM the LSC is 1,500 MW and the multiplier is 1.20. The largest gas contingency is below 3,000 MW. What is the 30-minute reliability requirement in MW?"
     choices: ["1,800", "2,700", "3,000", "3,190"]
     answer: 2
@@ -80,7 +110,7 @@ quiz:
     why: "The close-out is max(120 − 272.93, 0) = 0, so only the credit is left: 100 × 10.09 = 1,009. −3,385 is the calculation without the floor: 1,009 − 100 × (120 − 76.06). In this range the floor turned the product from a near-the-money option into a tail option. −11,698 is the result if the Hub had been $400."
 ---
 
-A penalty factor is the price the dispatch model puts on 1 MW of reserve it cannot find. In PJM and ISO-NE the reserve requirement is not a hard limit. The model may fall below it, but it books this cost for every missing MW. The cost reaches LMP (the nodal price) through the shadow price. That is why, when the system gets tight, LMP can reach \$1,735 while the marginal unit offers \$35. Scarcity pricing drives the revenue of fast units, and load pays the same price through the energy price. This lesson works PJM's two-step curve and ISO-NE's fixed RCPF values through to the numbers. It then calculates the two money flows ISO-NE ties to those prices: the Capacity Performance Payment and DASI.
+A penalty factor is the price the dispatch model puts on 1 MW of reserve it cannot find. In PJM and ISO-NE the reserve requirement is not a hard limit. The model may fall below it, but it books this cost for every missing MW. The cost reaches LMP (the nodal price) through the shadow price. That is why, when the system gets tight, LMP can reach \$2,585 while the marginal unit offers \$35. Scarcity pricing drives the revenue of fast units, and load pays the same price through the energy price. This lesson works PJM's two-step curve and ISO-NE's fixed RCPF values through to the numbers. It then calculates the two money flows ISO-NE ties to those prices: the Capacity Performance Payment and DASI.
 
 ## How it works
 
@@ -90,7 +120,7 @@ A penalty factor is the price the dispatch model puts on 1 MW of reserve it cann
 
 **Stacking.** Reserves are nested. One MW of synchronized (spinning) reserve also counts toward the longer-duration requirements. When that MW disappears, all three requirements fall short at once and the penalties add up. That is why a small shortage is expensive.
 
-**PJM.** There are three requirements: synchronized, primary (10-minute) and 30-minute. Each has a two-step ORDC (Operating Reserve Demand Curve). An ORDC is a curve that raises the value of reserve as reserve gets scarcer. Hogan's 2013 paper argues for building that value from first principles. PJM's steps, by contrast, do not change with system risk. The independent market monitor (IMM) calls these values "administrative" and opposes raising them. PJM is pursuing changes in the Reserve Certainty Senior Task Force. That work is not yet a rule.
+**PJM.** There are three requirements: synchronized, primary (10-minute) and 30-minute. Each has a two-step ORDC (Operating Reserve Demand Curve). An ORDC is a curve that raises the value of reserve as reserve gets scarcer. Hogan's 2013 paper argues for building that value from first principles. PJM's steps, by contrast, do not change with system risk. The independent market monitor (IMM) calls these values "administrative" and opposes raising them. PJM proposes higher ORDC prices in the Reserve Certainty Senior Task Force (IMM Q3 2026, Section 3). That is not yet a rule: the tariff text in force since 2026-12-01 still has 850 and 300.
 
 **ISO-NE.** Instead of a curve, ISO-NE uses constants: the RCPF (Reserve Constraint Penalty Factor). The products are TMSR (10-minute spinning), TMNSR (10-minute non-spinning) and TMOR (30-minute operating reserve). Without scarcity, the reserve price is zero or the highest opportunity cost among the re-dispatched resources (LMP minus offer). Capability cascades down and price cascades up: from TMOR to TMNSR, and from there to TMSR. Day-ahead RCPF values are the same as the real-time ones (III.2.6.2(c)).
 
@@ -98,7 +128,7 @@ ISO-NE adds two more pieces. When the reserve price is set by certain RCPFs, a *
 
 **Who pays.** Load pays the scarcity price through the energy price. Generators and reserve providers receive it. In PJM the total of synchronized reserve credits, by RTO zone or sub-zone, is billed to LSEs (load-serving entities) by load ratio share. In ISO-NE the DASI credit is billed to load by Real-Time Load Obligation share, and close-out amounts flow back to load the same way.
 
-**The trigger is pricing, not dispatch.** The FERC rule, 18 CFR 35.28(g)(1)(iv)(A), requires shortage pricing in any interval where a shortage is "indicated during the pricing of resources for that interval". In PJM a shortage counts only inside the pricing run (LPC, Locational Pricing Calculator). From January through June 2026, at least one RT SCED solution was short in 2,330 intervals. Shortage pricing occurred in only 102 five-minute intervals on 23 days, or 4.38%. Of those, 40 were in cold weather periods, including Winter Storm Fern.
+**The trigger is pricing, not dispatch.** The FERC rule, 18 CFR 35.28(g)(1)(iv)(A), requires shortage pricing in any interval where a shortage is "indicated during the pricing of resources for that interval". In PJM a shortage counts only inside the pricing run (LPC, Locational Pricing Calculator). From January through September 2026, at least one RT SCED solution was short in 3,342 five-minute intervals. Shortage pricing occurred in only 345 of them, on 36 days, or 10.3%. Of those, 40 were in cold weather, including Winter Storm Fern, and 153 in the heat of June 29 to July 15.
 
 ## Calculation
 
@@ -111,28 +141,30 @@ $$D_s(q)=\begin{cases}850 & q\le s^{rel}\\ 300 & s^{rel}<q\le s^{rel}+190+a\\ 0 
 
 $$\mathrm{SecRMCP}=\pi_{30},\quad \mathrm{NSRMCP}=\min(\pi_{30}+\pi_{PR},\ 1275),\quad \mathrm{SRMCP}=\min(\pi_{30}+\pi_{PR}+\pi_{SR},\ 1700)$$
 
-$$\mathrm{LMP}^{energy}_{\max}=2000+1700=3700\ \$/\text{MWh},\ \text{excluding congestion and losses}$$
+$$\mathrm{LMP}^{energy}=\min(c+\pi_{30}+\pi_{PR}+\pi_{SR},\ 3700),\qquad 3700=2000+2\times 850,\ \text{excluding congestion and losses}$$
 :::
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $LSC$ | Largest Single Contingency. Dynamic in real time. The IMM calls the same thing MSSC | MW | M11 §4.3 |
-| $k_t$ | LSC multiplier. 1.30 from 2023-05-19 to 2026-01-08, 1.20 from 2026-01-09. Only the IMM states it. M11 says only that PJM may schedule additional reserves on a temporary basis | none | IMM Q2 2026, Sec. 10 |
+| $k_t$ | LSC multiplier. 1.30 from 2023-05-19 to 2026-01-08, 1.20 from 2026-01-09. Only the IMM states it. M11 says only that PJM may schedule additional reserves on a temporary basis | none | IMM Q3 2026, Sec. 10 |
 | $\mathrm{SR}^{rel}$ | Synchronized Reserve reliability requirement | MW | M11 §4.3 |
 | $\mathrm{PR}^{rel}$ | Primary Reserve reliability requirement. With $k=1.2$ it is 180% of LSC | MW | M11 §4.3 |
 | $\mathrm{M30}^{rel}$ | 30-minute requirement, with a 3,000 MW floor | MW | M11 §4.3 |
 | $q$ | Reserve quantity supplied on the curve | MW | M11 §4.3.3 |
 | $a$ | Additional reserves for heavy load | MW | M11 §4.3.3 |
 | 190 | Length of the second step | MW | M11 §4.3.3 |
-| $\pi_{SR},\pi_{PR},\pi_{30}$ | Shadow price of each requirement in the pricing run (the value of relaxing the constraint by 1 MW) | \$/MWh | M11 §4.4.5 |
+| $\pi_{SR},\pi_{PR},\pi_{30}$ | Shadow price of each requirement in the pricing run (the value of relaxing the constraint by 1 MW) | \$/MWh | M11 §4.4.1 |
+| $c$ | Offer of the marginal unit, when that unit gives up reserve to produce the next MW | \$/MWh | PJM paper, p. 4-6 |
 | SRMCP, NSRMCP, SecRMCP | Synchronized, non-synchronized and secondary (30-minute) reserve clearing prices, every five minutes | \$/MWh | M11 §4.4.5 |
-| 1700, 1275 | Sync cap ($2\times 850$) and non-sync cap ($1.5\times 850$). The secondary cap is 850 | \$/MWh | M11 §2.9, §4.4.5 |
+| 1700, 1275 | Sync cap ($2\times 850$) and non-sync cap ($1.5\times 850$). The secondary cap is 850 | \$/MWh | M11 §4.4.5, OA Sch. 1 §3.2.3A(d), .001(c), .01(d) |
 | 2000 | Energy offer cap, reached with verified cost | \$/MWh | M11 §2.9 |
+| 3700 | Ceiling on the energy component of LMP. Congestion and losses come on top | \$/MWh | M11 §2.9, §2.9.1 |
 
-M11 §2.8 states the additive form outright, but for voltage reduction events: the sync price is the sum of the three penalty factors, capped at 2 × the penalty factor.
+M11 §4.4.1 gives the additive form. §2.8 repeats it for voltage reduction events: the sync price is the sum of the three penalty factors, capped at 2 × the penalty factor. The lesson covers the RTO zone only. The Mid-Atlantic Dominion subzone has its own requirements, and its shadow prices add to these.
 
 ::: dikkat
-M11 §4.4.5.1 has a sentence that does not fit the caps: a product's price will not exceed the greater of its cap and "the sum of the penalty factor and the prices for the lower quality reserve products". If that sentence applied to the simple RTO case, the caps would do nothing. The notes read it as a carve-out for stacked locational prices and apply the caps. That reading is an interpretation, not the manual's text. The examples in this lesson rest on it.
+The reserve caps do not cap LMP. They limit what reserve is paid. The energy component of LMP takes the full sum of the shadow prices, and only its own \$3,700 ceiling stops it. PJM's 2023 paper shows it with numbers: five penalty factor terms add up to \$2,600 in the energy component, above the \$1,700 reserve cap, and the result is cut only at \$3,700. The IMM notes that this ceiling is applied to the result of the pricing run, outside the optimization (Q3 2026, Section 3): 18 five-minute intervals were cut by it from January through September 2026.
 :::
 
 ### PJM: paying for sync reserve
@@ -157,7 +189,7 @@ $$\text{Charge}_{p,h}=\Big(\sum C^{DA}+\sum C^{Bal}-\text{Shortfall}\Big)\times\
 | $LRS_p$ | The participant's load ratio share | ratio | M28 §6.3.1 |
 | $Q^{tot}$ | Total real-time assigned. Day-ahead if that is zero | MW | M28 §6.3.1 |
 | $Q^{buy},Q^{sell}$ | The participant's bilateral purchases and sales | MW | M28 §6.3.1 |
-| Shortfall | Amount deducted from the credits. The notes do not define it | \$ | M28 §6.3.1 |
+| Shortfall | Charge on a resource that delivered less than its assignment in a synchronized reserve event: RT SRMCP times the MW short, applied to every interval it was assigned that day | \$ | M28 §6.2.2 |
 
 The lost opportunity cost credit (M28 §6.2.3) and the Retroactive Penalty Charge (§6.3.3) are not covered here.
 
@@ -180,7 +212,7 @@ $$P_{TMOR}=\pi_{MinTot},\qquad P_{TMNSR}=\pi_{10}+P_{TMOR},\qquad P_{TMSR}=\pi_{
 | $\pi_{MinTot},\pi_{10},\pi_{Spin}$ | Shadow price of the Minimum Total, Ten-Minute and Spinning requirements. Equal to the RCPF when the constraint is short | \$/MWh | III.2.7A(c) |
 | $P_{TMOR},P_{TMNSR},P_{TMSR}$ | Real-time reserve clearing prices of the products, by zone, integrated hourly | \$/MWh | III.2.7A |
 
-Source: Market Rule 1 III.2.7A, pages dated 2026-11-01. Without scarcity, the price is the highest unit-specific Real-Time Reserve Opportunity Cost: the RT LMP at the Location minus the offer price associated with the re-dispatch (III.2.7A(b)). The notes treat Minimum Total and Total as alternatives rather than additive, going by the wording of III.2.6.2(a)(i). That is a reading. A zonal shortage adds another \$250, and that is also a reading.
+Source: Market Rule 1 III.2.7A, pages dated 2026-11-01. Without scarcity, the price is the highest unit-specific Real-Time Reserve Opportunity Cost: the RT LMP at the Location minus the offer price associated with the re-dispatch (III.2.7A(b)). Minimum Total and Total are alternatives, not additive: the internal monitor's market overview (2025-05-23, Section 6.4) puts the highest system reserve price at \$2,550. A ramp-limited shortage that does not bind the dispatch sets a reserve price but does not feed LMP. That a zonal shortage adds another \$250 on top follows from the cascading rule, but no source states the \$2,800 total, so treat it as our reading.
 
 ### ISO-NE: Capacity Performance Payment
 
@@ -193,7 +225,7 @@ $$Score_{r,t}=\left(ACP_{r,t}-BR_t\cdot\max(CSO_r,0)\right)\cdot\frac{5}{60},\qq
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $BR_t$ | Capacity Balancing Ratio, which cannot exceed 1.0. It has variants for zonal conditions | none | III.13.7.2.3 |
-| $Load_t$ | Not system load. The sum of Actual Capacity Provided, excluding reserve designations | MW | III.13.7.2.3 |
+| $Load_t$ | Not system load. The sum of Actual Capacity Provided, excluding reserve designations, minus net System-Backed Exports (since 2026-10-01) | MW | III.13.7.2.3 |
 | $ReserveReq_t$ | Reserve requirement, which depends on the requirement violated | MW | III.13.7.2.3 |
 | $CSO_r$ | Capacity Supply Obligation | MW | III.13.7.2 |
 | $ACP_{r,t}$ | Actual Capacity Provided: output plus Reserve Quantity for Settlement, never below zero | MW | III.13.7.2 |
@@ -213,7 +245,7 @@ $$Score_{r,t}=\left(ACP_{r,t}-BR_t\cdot\max(CSO_r,0)\right)\cdot\frac{5}{60},\qq
 The monthly limit, the stop-loss and how under- and over-performance are shared are in the lesson "Scarcity performance: PAI and Pay-for-Performance".
 
 ::: dikkat
-Watch for stale figures. On 2026-11-01, ISO-NE's FCM parameters page still showed 9,337 for 2026-27. The 2025 EMM report cites the same rate. The tariff text in III.13.7.2.5 is clear: \$3,500 after 2026-08-31. The tariff outranks the web table, but the filing that changed the rate was not read. Confirm with ISO-NE before settling real money. Any model built on \$9,337 is overstated by a factor of 2.67.
+Watch for stale figures. On 2026-11-01, ISO-NE's FCM parameters page still showed 9,337 for 2026-27, and the 2025 EMM report cites the same rate. The rate in force is \$3,500: FERC accepted the cut on 2026-08-31 (196 FERC ¶ 61,172, ER26-3047-000), effective 2026-09-01, and III.13.7.2.5 carries it. Any model built on \$9,337 is overstated by a factor of 2.67.
 :::
 
 ### ISO-NE: DASI
@@ -236,17 +268,17 @@ $$FER=\text{load forecast}-\max(\text{RT wind and solar forecast}-\text{wind and
 | $P^{hub,RT}_h$ | Hourly RT Hub price | \$/MWh | III.3.2.1(q) |
 | $FER$ | Forecast Energy Requirement | MW | III.1.8.4 |
 
-For offer mitigation, the conduct threshold has the form $\max(2\times\text{expected close-out},\ 2)+1.5\times\text{avoidable input cost}$, in \$/MWh (the EMM's account). ISO-NE proposed a \$3 floor for the impact threshold.
+For offer mitigation, the conduct threshold has the form $\max(2\times\text{expected close-out},\ 2)+1.5\times\text{avoidable input cost}$, in \$/MWh (Appendix A, III.A.8.1.1). The impact threshold has a \$3 floor since 2026-10-22 (III.A.8.1.2).
 
 The cost debate: ISO-NE's internal monitor estimated first-year DA ancillary services at \$974 million, 9% more than under the old market. About 75% of the increase came from underlying conditions and 25% from participation and offers. The external monitor (EMM) says the consumer impact is overstated, because this revenue is netted from net CONE and lowers capacity prices. The external monitor also supports the reform.
 
 ::: dikkat
-The notes do not settle when the floor took effect. The strike file shows a floor value for delivery on 2026-10-23. The rule pages carry 2026-11-01 and ER26-105-000. The reform filing is ER26-3176-000, and the notes know that FERC approved the changes only from an RTO Insider headline (2026-09-15). Which docket brought in the floor is unclear. The FERC order was not read.
+The floor has applied since 2026-10-22. FERC accepted it on 2026-09-14 (196 FERC ¶ 61,198, ER26-3176-000), together with the current FER definition and the \$3 impact floor. In the strike file the floor column first appears for delivery on 2026-10-22, at zero, and first binds on 2026-10-23. Strikes before and after that date are not comparable. The 2026-11-01 date on the rule pages belongs to a later filing on distributed energy resource aggregations (ER26-105-000).
 :::
 
 ### How the markets differ
 
-| 2026-11-01 | PJM | ISO-NE | NYISO |
+| 2026-12-28 | PJM | ISO-NE | NYISO |
 |---|---|---|---|
 | Shape | 2 steps per service | 5 fixed RCPFs | Steps by location |
 | Top value for a single requirement | \$850 | \$1,500 (ten-minute) | \$750 and \$775 (spin) |
@@ -254,7 +286,7 @@ The notes do not settle when the floor took effect. The strike file shows a floo
 | Value placed on spinning reserve | \$850 | \$50 | \$775 |
 | Energy offer cap | \$1,000, \$2,000 if verified | \$1,000, \$2,000 if verified | \$1,000, \$2,000 if verified |
 
-The notes draw this conclusion: the difference lies less in the curve's shape than in the level at which you stop buying reserve. At \$50, ISO-NE tolerates a spinning shortfall cheaply. At \$775, NYISO does not. That gap moves a fast unit's revenue more than the curve's shape does.
+Our own conclusion: the difference lies less in the curve's shape than in the level at which you stop buying reserve. At \$50, ISO-NE tolerates a spinning shortfall cheaply. At \$775, NYISO does not. That gap moves a fast unit's revenue more than the curve's shape does.
 
 The offer cap comes from FERC Order 831: the higher of \$1,000 and verified cost. Verified cost is capped at \$2,000 when calculating prices.
 
@@ -269,14 +301,14 @@ The offer cap comes from FERC Order 831: the higher of \$1,000 and verified cost
 | 2025-12-05 | ERCOT | RTC+B went live, ORDC adder ended |
 | 2025-12-06 | ERCOT | Virtual ancillary service offers in the DAM |
 | 2026-01-09 | PJM | Sync requirement cut from 130% to 120% of MSSC |
-| 2026-01-21 to 27 | ERCOT | Winter Storm Fern, 45% of NSRS shortage volume |
-| 2026-07-16 | ISO-NE | DASI reform filing, ER26-3176-000 |
+| 2026-01-21 to 27 | ERCOT | Winter Storm Fern, about 45% of the NSRS shortage volume of December 2025 to February 2026 |
 | 2026-07-28 | PJM | M11 Rev. 137 |
-| 2026-09-01 | ISO-NE | Performance rate back to \$3,500 |
+| 2026-09-01 | ISO-NE | Performance rate back to \$3,500, ER26-3047-000 |
 | 2026-09-16 | NYISO | Rate Schedule 3 and 4 pages carry this date, ER25-2382-002 |
 | 2026-10-16 | SPP | Protocols version 120 |
-| 2026-10-23 | ISO-NE | First positive floor in the strike rows in the notes, \$270.17 |
-| 2026-11-01 | ISO-NE | Market Rule 1 pages carry this date, ER26-105-000. What the docket changed was not determined |
+| 2026-10-22 | ISO-NE | DASI reform in force: strike floor, new FER definition, ER26-3176-000. The floor first bound for delivery on 2026-10-23, at \$270.17 |
+| 2026-11-01 | ISO-NE | Market Rule 1 pages carry this date: distributed energy resource aggregations, ER26-105-000 |
+| 2026-11-03 | SPP | Protocols version 121 (RR772): how cleared reserves count against a storage resource's state of charge limits |
 | 2026-12-01 | PJM | Regulation Phase 2 in effect: separate RegUp and RegDn products (M11 Rev. 138) |
 
 ## Example
@@ -290,12 +322,12 @@ The PJM and ISO-NE performance examples are **illustrative**, not market data. O
 
 Online units: U1, 40,000 MW, offer \$35, up to 1,000 MW of sync. U2, 2,000 MW, offer \$60, up to 800 MW of sync. Offline: 800 MW non-sync and 1,000 MW secondary, offered at zero.
 
-| Load | Sync | PR total | 30-min total | $\pi_{SR}$ | $\pi_{PR}$ | $\pi_{30}$ | Raw SRMCP | SRMCP | NSRMCP | SecRMCP | Raw LMP | LMP |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 40,000 | 1,642 | 2,442 | 3,442 | 25 | 0 | 0 | 25 | 25 | 0 | 0 | 60 | 60 |
-| 40,500 | 1,500 | 2,300 | 3,300 | 300 | 300 | 0 | 600 | 600 | 300 | 0 | 635 | 635 |
-| 40,750 | 1,250 | 2,050 | 3,050 | 850 | 850 | 300 | 2,000 | 1,700 | 1,150 | 300 | 2,035 | **1,735** |
-| 41,100 | 900 | 1,700 | 2,700 | 850 | 850 | 850 | 2,550 | 1,700 | 1,275 | 850 | 2,585 | **1,735** |
+| Load | Sync | PR total | 30-min total | $\pi_{SR}$ | $\pi_{PR}$ | $\pi_{30}$ | Raw SRMCP | SRMCP | NSRMCP | SecRMCP | LMP |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 40,000 | 1,642 | 2,442 | 3,442 | 25 | 0 | 0 | 25 | 25 | 0 | 0 | 60 |
+| 40,500 | 1,500 | 2,300 | 3,300 | 300 | 300 | 0 | 600 | 600 | 300 | 0 | 635 |
+| 40,750 | 1,250 | 2,050 | 3,050 | 850 | 850 | 300 | 2,000 | 1,700 | 1,150 | 300 | **2,035** |
+| 41,100 | 900 | 1,700 | 2,700 | 850 | 850 | 850 | 2,550 | 1,700 | 1,275 | 850 | **2,585** |
 
 **Row 1.** No scarcity. With 1,642 MW of sync the curve is fully met. The \$25 is the cost of U1 giving up its energy margin: 60 − 35. The marginal unit is U2.
 
@@ -308,10 +340,10 @@ Online units: U1, 40,000 MW, offer \$35, up to 1,000 MW of sync. U2, 2,000 MW, o
 3. PR: 2,050 < 2,178, first step, $\pi_{PR}=850$.
 4. M30: 3,050, above the 3,000 reliability level and below 3,190, second step, $\pi_{30}=300$.
 5. Raw SRMCP: $850 + 850 + 300 = 2{,}000$. The cap brings it down to 1,700.
-6. Raw LMP: $35 + 2{,}000 = 2{,}035$. The check: when load rises 1 MW, U1 produces 1 MW more, sync falls 1 MW, and all three requirements fall 1 MW further short. The model's cost rises by \$2,035. The finite difference also gives 2,035.00.
-7. Subtract the 300 above the cap: $2{,}035 - 300 = 1{,}735$. This step is the note's method: the excess over the cap is subtracted from the LP shadow price.
+6. LMP: $35 + 2{,}000 = 2{,}035$. The check: when load rises 1 MW, U1 produces 1 MW more, sync falls 1 MW, and all three requirements fall 1 MW further short. The model's cost rises by \$2,035. The finite difference also gives 2,035.00.
+7. The energy ceiling: 2,035 is below 3,700, so nothing is cut. The 300 above the sync cap stays in LMP, even though the reserve itself is paid only 1,700.
 
-Once sync is at the cap, LMP rises no further. In row 4 all three requirements are on the first step and the raw LMP is 2,585, but LMP is still 1,735. NSRMCP is also cut from 1,700 to 1,275.
+Once sync is at its cap, LMP keeps rising. In row 4 all three requirements are on the first step: SRMCP is still 1,700, while LMP reaches 2,585. NSRMCP is also cut from 1,700 to 1,275. In this RTO-only case the reserve part of LMP can reach at most 2,550.
 
 **Revenue.** A resource assigned 100 MW of sync earns $100 \times 1{,}700 / 12 =$ **\$14,166.67** at the cap in one five-minute interval.
 
@@ -380,13 +412,13 @@ The price was set by the Minimum Total and Ten-Minute RCPFs. A Capacity Scarcity
 | A | 8.423 | **+29,479.17** | +78,641.99 |
 | B | −19.911 | **−69,687.50** | −185,906.34 |
 
-**1 MWh from the resource's side.** If LMP is \$2,580, as in the cascade example, an extra 1 MWh of energy produced during scarcity earns the energy price and the performance rate together: $2{,}580 + 3{,}500 = 6{,}080$ dollars. At the old rate it was \$11,917. Before the rate cut, NYISO's monitor reported \$4,000 to \$12,000 for ISO-NE and PJM "during relatively small shortages". The sum is our own calculation.
+**1 MWh from the resource's side.** If LMP is \$2,580, as in the cascade example, an extra 1 MWh of energy produced during scarcity earns the energy price and the performance rate together: $2{,}580 + 3{,}500 = 6{,}080$ dollars. At the old rate it was \$11,917. Before the rate cut, NYISO's monitor reported \$4,000 to \$12,000 for ISO-NE and PJM "during relatively small shortages" (2025 report, PDF p. 23). The sum is our own calculation.
 :::
 
 ### ISO-NE: the DASI option
 
 ::: ornek
-**Real inputs, delivery 2026-11-02, HE19.** Strike 272.93, GMM strike 76.06, TMSR price 10.09, designated 343.2 MW. The floor binds: $\max(76.06,\ 272.93)=272.93$.
+**Real inputs, delivery 2026-11-02, HE19, read from ISO Express on 2026-11-01.** Strike 272.93, GMM strike 76.06, TMSR price 10.09, designated 343.2 MW. The floor binds: $\max(76.06,\ 272.93)=272.93$.
 
 Total hourly credit: $343.2 \times 10.09 =$ \$3,462.89.
 
@@ -404,7 +436,7 @@ The close-out is a net cost for a unit that does not run. For a unit that runs, 
 
 **What the floor does.** If the RT Hub is \$120, the close-out is 0. Without the floor the rate would be $120 - 76.06 = 43.94$ dollars, or \$15,080.21 on 343.2 MW.
 
-While the expected Hub in the notes stayed between \$49 and \$73, the post-floor strike rose to between \$266 and \$281. In the HE18 rows in the notes, the expected close-out was \$5.30 on 2026-10-20 and fell to between \$0.00 and \$0.06 after the floor. What is sold went from a near-the-money option to a tail option. The conduct threshold changes too. Assuming zero input cost, it falls from $\max(2\times 5.30,\ 2)=10.60$ dollars to $\max(2\times 0.06,\ 2)=2$ dollars.
+In the HE18 rows read on 2026-11-01, the expected Hub stayed between \$49 and \$73, while the post-floor strike rose to between \$266 and \$281. The expected close-out was \$5.30 on 2026-10-20 and fell to between \$0.00 and \$0.06 after the floor. What is sold went from a near-the-money option to a tail option. The conduct threshold changes too. Assuming zero input cost, it falls from $\max(2\times 5.30,\ 2)=10.60$ dollars to $\max(2\times 0.06,\ 2)=2$ dollars.
 :::
 
 ## Lab
@@ -431,9 +463,11 @@ ISO Express paths sit under `www.iso-ne.com`. No user account is needed, but the
 
 Live test, 2026-11-01: `cscr` returned no events for 2026-10-29. `performancescore` returned no rows for 2026-09. So an empty result need not be an error; it may be a period with no scarcity.
 
-In the file, the gap between Expected RT Hub LMP and the GMM strike is not exactly 10. On the five days where the GMM column is filled, it stays between 9.85 and 10.17. The notes do not explain why.
+In the file, the gap between Expected RT Hub LMP and the GMM strike is not exactly 10. On the five days read where the GMM column is filled, it stays between 9.85 and 10.17. We found no published reason.
+
+PJM added four feeds on 2026-12-01 (Data Miner release 26.12). One of them, Real-Time Ancillary Service Market Results, carries requirements, procured MW and clearing prices for reserves and for RegUp and RegDn.
 :::
 
 ::: dikkat
-In ISO-NE, `fiveminrcp` is not a reserve price. RCP there means Regulation Clearing Price. For the reserve price use `finalhourlyreserveprice`. In PJM, likewise, "2,330 short solutions" and "102 scarcity intervals" are not the same thing. The pricing run, not the metered state, decides scarcity pricing.
+In ISO-NE, `fiveminrcp` is not a reserve price. RCP there means Regulation Clearing Price. For the reserve price use `finalhourlyreserveprice`. In PJM, likewise, "3,342 intervals with a short solution" and "345 scarcity intervals" are not the same thing. The pricing run, not the metered state, decides scarcity pricing.
 :::

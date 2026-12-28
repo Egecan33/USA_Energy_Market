@@ -3,21 +3,21 @@ id: gaz-gunu
 track: gaz
 title: "The gas day and nominations: overlap with the power day"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
   - title: "FERC Order 809, Coordination of the Scheduling Processes of Interstate Natural Gas Pipelines and Public Utilities, 80 FR 23198 (2015-04-24)"
     url: "https://www.govinfo.gov/content/pkg/FR-2015-04-24/pdf/2015-09275.pdf"
-    section: "¶5; Tablo 7 ve 8, s. 23213 ve devamı"
+    section: "¶5, ¶28, ¶87; Tablo 7 ve 8, s. 23213-23215"
   - title: "Tennessee Gas Pipeline FERC tarifesi (sayfalar 2016-04-01'den geçerli)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "GT&C Art. IV §2(d), NAESB WGQ 1.3.2 ve 0.3.17 aktarımı; Art. X; LMS-MA §7(a)(ii)"
+    section: "GT&C Art. I (3), (30); Art. IV §2(d)-(i), Sheet 312-315, NAESB WGQ 1.3.2 aktarımı; Art. X §4.4; LMS-MA §7(a)(ii)"
   - title: "El Paso Natural Gas FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf"
-    section: "GT&C §14.1(b)"
+    section: "GT&C §1.12; §14.1(b)(ii)"
   - title: "FERC Order 587-AB, 91 FR 31651 (2026-05-28)"
     url: "https://www.govinfo.gov/content/pkg/FR-2026-05-28/pdf/2026-10600.pdf"
     section: "¶20-22"
@@ -27,30 +27,42 @@ sources:
   - title: "Colorado Interstate Gas, Order 587-AB uyum dosyası (2026-08-31)"
     url: "https://pipeline2.kindermorgan.com/Documents/CIG/RP26-1158-000_Order_No._587-AB_Compliance_Filing-20260831161755.pdf"
     section: "RP26-1158-000"
+  - title: "18 CFR 284.12, Standards for pipeline business operations and communications (2025 baskısı)"
+    url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/pdf/CFR-2025-title18-vol1-sec284-12.pdf"
+    section: "§284.12(a)(1); (b)(1)(i)(A), (B)"
   - title: "18 CFR 284.13, boru hattı bilgi yayını yükümlülükleri"
     url: "https://www.law.cornell.edu/cfr/text/18/284.13"
     section: "§284.13"
-  - title: "PJM Manual 11, Rev. 137 (2026-07-28'den geçerli)"
+  - title: "PJM Manual 11, Rev. 138 (2026-12-01'den geçerli)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "s. 12; §2.3.1; §2.5.4"
-  - title: "MISO BPM-002 r26 (2025-09-30'dan geçerli)"
+  - title: "MISO BPM-002 r27 (2026-09-30'dan geçerli)"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
     section: "Exhibit 2-1"
-  - title: "SPP Marketplace Protocols 120a (2026-10-16)"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
-    section: "§4.3.1, §4.3.2, §4.4.1"
+  - title: "SPP Integrated Marketplace Protocols 121 (2026-11-03)"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.3.1, §4.3.2"
   - title: "NYISO Market Services Tariff (2026-10-29'da yayımlanan)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§4.2.1.1, §4.4.2"
+    section: "§4.2.1.1, §4.2.5"
   - title: "ISO-NE Market Rule 1 (2026-11-01'den geçerli)"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.1.10.1A, III.1.10.8(b)"
+  - title: "ERCOT Nodal Protocols, Section 4 (2026-12-01)"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "§4.5.1(1), s. 4-85; §4.5.2(1), (2), s. 4-90"
+  - title: "CAISO tarifesi, Appendix A (2026-05-29)"
+    url: "https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf"
+    section: "Market Close, PDF s. 128"
+  - title: "CAISO BPM for Market Instruments, v96 (2026-12-07)"
+    url: "https://bpmcm.caiso.com/BPM%20Document%20Library/Market%20Instruments/BPM_for_Market%20Instruments_V96_Clean.doc"
+    section: "PDF s. 37-38, 133"
   - title: "NYISO 2025 State of the Market Report, Potomac Economics (2026-05-19)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
     section: "s. 219, gaz günü başlangıcı"
   - title: "ISO-NE IMM 2025 Annual Markets Report"
     url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
-    section: "Gaz günü tanımı, HE11 başlangıcı"
+    section: "s. 33, gaz günü tanımı, HE11 başlangıcı"
 quiz:
   - q: "A shipper wants to add 12,000 MMBtu to a gas day that began at 09:00 CCT. Under Intraday 2, flow starts at 18:00 CCT. Spread evenly, what is the extra hourly rate?"
     choices: ["500.0 MMBtu/h", "631.6 MMBtu/h", "800.0 MMBtu/h", "1,090.9 MMBtu/h"]
@@ -78,43 +90,43 @@ The Gas Day is the 24-hour day on which US interstate pipelines account for gas.
 
 ## How it works
 
-**Gas Day.** The day starts at 09:00 CCT and ends at 09:00 CCT the next day. For interstate pipelines the clock is national. The federal regulator, FERC, took up this start time in Order 809 (2015) and left it alone: "we will not revise the nationwide Gas Day in this proceeding". The same order moved the Timely deadline from 11:30 to 13:00 CCT and added a third intraday cycle.
+**Gas Day.** The day starts at 09:00 CCT and ends at 09:00 CCT the next day. For interstate pipelines the clock is national: 18 CFR 284.12(b)(1)(i)(B) sets it. The federal regulator, FERC, took up this start time in Order 809 (2015) and left it alone: "we will not revise the nationwide Gas Day in this proceeding". The same order moved the Timely deadline from 11:30 to 13:00 CCT and added a third intraday cycle.
 
 **Units.** US bills are written in Dth (dekatherms). Prices are quoted per MMBtu. The industry treats 1 Dth as 1 MMBtu. In this lesson quantities are in MMBtu and rates in MMBtu/h.
 
 **Nomination.** The party holding the transportation rights, the shipper, gives the pipeline a daily quantity. The pipeline confirms both ends (confirmation). The result is the scheduled quantity. No one pays for this quantity as such. But it sets how much the shipper may flow, who gets cut, and the baseline for the later imbalance calculation. Imbalance charges are covered in a separate lesson.
 
-**Five standard cycles.** The times come from FERC Order 809. The NAESB (the standards body) text enters tariffs in this form. The table below follows TGP's tariff, which reproduces it. All times are CCT. D is the gas day.
+**Five standard cycles.** The times are a standard of NAESB, the industry standards body. 18 CFR 284.12(a) makes that standard binding on interstate pipelines, and Order 809 brought in the current times. The NAESB text itself is paid, so the table follows TGP's tariff, which reproduces it. The deadlines, posting times and flow starts match Tables 7 and 8 of Order 809. All times are CCT. D is the gas day.
 
 | Cycle | Nomination sent | Received by pipeline | Quick response | Confirmations | Scheduled quantities | Flow starts | Bumping |
 |---|---|---|---|---|---|---|---|
 | Timely (D-1) | 13:00 | 13:15 | 13:30 | 16:30 | 17:00 | 09:00 D | No prior flow |
 | Evening (D-1) | 18:00 | 18:15 | 18:30 | 20:30 | 21:00 | 09:00 D | Interruptible only |
-| Intraday 1 (D) | 10:00 | 10:15 | 10:30 | 12:30 | 13:00 | 14:00 | Yes |
-| Intraday 2 (D) | 14:30 | 14:45 | 15:00 | 17:00 | 17:30 | 18:00 | Yes |
+| Intraday 1 (D) | 10:00 | 10:15 | 10:30 | 12:30 | 13:00 | 14:00 | Interruptible only |
+| Intraday 2 (D) | 14:30 | 14:45 | 15:00 | 17:00 | 17:30 | 18:00 | Interruptible only |
 | Intraday 3 (D) | 19:00 | 19:15 | 19:30 | 21:30 | 22:00 | 22:00 | No |
 
-**Bumping.** A higher-priority nomination cuts lower-priority scheduled flow. Firm service is reserved, uninterruptible transportation. Secondary firm is a firm shipper's use of its rights away from the primary points in its contract. Interruptible service flows if capacity is left over, and it is the first to be cut. In the Evening cycle, scheduled secondary firm service cannot be cut: "already scheduled secondary firm service cannot be bumped". Intraday 3 allows no bumping. TGP's tariff puts it as "Bumping is not allowed". A pipeline may add cycles. TGP also promises hourly scheduling after 19:00 CCT.
+**Bumping.** A higher-priority nomination cuts lower-priority scheduled flow. Firm service is reserved, uninterruptible transportation. Secondary firm is a firm shipper's use of its rights away from the primary points in its contract. Interruptible service flows if capacity is left over, and it is the first to be cut. In the Evening cycle, scheduled secondary firm service cannot be cut: "already scheduled secondary firm service cannot be bumped". Intraday 3 allows no bumping. TGP's tariff puts it as "Bumping is not allowed". The table shows the standard; a tariff can go further. On TGP, a firm storage customer may bump secondary firm service in Intraday 1 and 2 (Art. IV §2(f)). A pipeline may add cycles. TGP also takes hourly nominations between 23:00 and 08:00 CCT, if the pipeline and both connected parties agree (§2(e)).
 
 **The flat-flow assumption.** Order 809 ¶5 says: "pipeline services are generally based on the assumption of uniform hourly flows over the Gas Day". In other words, service assumes the daily quantity is spread evenly over 24 hours. This is called ratable flow. A gas plant, though, ramps. The pipeline tolerates the gap only as far as its tariff allows. When TGP declares a Critical Day, it can require "uniform hourly quantities". EPNG penalizes hourly scheduling above a safe harbor. The band is the greater of 13% of hourly entitlement and 200 Dth/h.
 
 **Overlap with the power day.** Four problems stack up.
 
-1. The gas day cuts the morning ramp in half. In Order 809's words, the 09:00 start "splits the morning electric load ramp into two Gas Days". The plant nominates gas for "two different electric days".
+1. The gas day cuts the morning ramp in half. Commenters from the electric industry told FERC that the 09:00 start "splits the morning electric load ramp into two Gas Days" (Order 809 ¶28). One nomination covers parts of two power days.
 2. The first hours of power day D are in gas day D-1. That gas day's Timely deadline closes on D-2. Day-ahead results come out on the afternoon of D-1. So you choose the gas for those hours without seeing the results.
-3. In some markets, the gap between the results and the next gas day's Timely deadline is measured in minutes.
-4. Reliability commitment often comes after Timely. PJM's RAC run is at 14:15 EPT, 15 minutes after the deadline. SPP's Day-Ahead RUC run starts by 13:45 CPT at the latest. That limit is 45 minutes after the deadline. MISO posts Post-DA RAC decisions by 18:00 EPT. That limit is 17:00 CCT, 60 minutes before the Evening deadline.
+3. In some markets, the gap between the results and the next gas day's Timely deadline is measured in minutes. In ERCOT and CAISO the results come after it.
+4. Reliability commitment often comes after Timely. PJM's RAC run is at 14:15 EPT, 15 minutes after the deadline. SPP's Day-Ahead RUC run starts by 13:45 CPT, or 45 minutes after the results if that is later. 13:45 CPT is 45 minutes after the deadline. MISO runs its Post-DA RAC by 18:00 EPT and sends start-up notices from then until midnight. 18:00 EPT is 17:00 CCT, so the first notices come 60 minutes before the Evening deadline and later ones can miss it.
 
 If the plant buys gas without waiting for the results, it takes on the opposite risk. Order 809 describes it: the plant may have to sell surplus gas and capacity in the "less liquid Evening or intraday Nomination Cycles". Some markets act on their own side. NYISO lets bids update fuel type and fuel price until 04:45 on the day before the dispatch day. PJM schedules its intraday reliability runs (reliability recommitment) at 09:00, 14:15 and 18:00 EPT, lined up with the gas cycles.
 
-**Recent changes.** The rules below change visibility, not timing. The review in the notes found no 2025 or 2026 order that moves a nomination deadline or the gas day start. That review was limited, so it is not proof.
+**Recent changes.** The rules below change visibility, not timing. Order 587-AB changes three standards, and none of them sets a nomination deadline or the start of the gas day.
 
 | Date | Event |
 |---|---|
 | 2025-08-01 | Compliance date for NAESB WGQ Version 4.0 (Order 587-AA) |
 | 2026-05-28 | Order 587-AB published: new WGQ 0.3.30, new 5.3.74, revised 4.3.23 |
 | 2026-07-27 | Order 587-AB took effect |
-| 2026-08-31 | Kinder Morgan pipelines filed compliance tariffs (for example CIG, RP26-1158) |
+| 2026-08-31 | CIG, a Kinder Morgan pipeline, filed its compliance tariff (RP26-1158). Filings were due by 2026-09-01 |
 | 2027-01-01 | Compliance with Order 587-AB required |
 
 ## Calculation
@@ -161,7 +173,7 @@ $$S_{slack} = T_{Timely} - T_{DA}$$
 |---|---|---|---|
 | $D$ | Power day | day | ISO calendar |
 | $h$ | Power hour, hour ending | 1 to 24 | ISO calendar |
-| $H_0$ | Local start of the gas day | hour | Order 809; NYISO SOM p. 219 |
+| $H_0$ | Local start of the gas day | hour | 18 CFR 284.12(b)(1)(i)(B); NYISO SOM p. 219 |
 | $GD$ | Gas day the hour falls in | day | Definition |
 | $k$ | Gas-day hour, 1 to 24 | hour | Order 809, Gas Day |
 | $MW_k$ | Plant output in hour $k$ | MW | Plant schedule |
@@ -174,7 +186,7 @@ $$S_{slack} = T_{Timely} - T_{DA}$$
 | $\Delta Q$ | Quantity to add | MMBtu | Definition |
 | $T_{flow}$ | Flow start of the cycle | hour, CCT | Order 809 Tables 7-8 |
 | $h_e$ | Hour the change takes effect, counted from 09:00 CCT | hour | Order 809 Tables 7-8 |
-| $q_{extra}$ | Rate added to the remaining hours | MMBtu/h | TGP GT&C Art. IV |
+| $q_{extra}$ | Rate added to the remaining hours | MMBtu/h | Definition, even spread |
 | $\bar q_{plan}$ | Scheduled flat rate before the change | MMBtu/h | Definition |
 | $p_k$ | Scheduled rate in hour $k$ | MMBtu/h | Definition |
 | $G_k$ | Cumulative gap from the new schedule | MMBtu | Definition |
@@ -182,7 +194,7 @@ $$S_{slack} = T_{Timely} - T_{DA}$$
 | $T_{DA}$ | Day-ahead results time, converted to CCT | hour | Table below |
 | $S_{slack}$ | Gap between the results and the deadline | minutes | Definition |
 
-$q_{extra}$ is an even spread and a simplification. TGP's tariff says it adjusts the quantity to the hour the change takes effect. Subsection (h) of the tariff was not read in full. The formulas assume a 24-hour day. The notes do not cover the gas day on clock-change days.
+$q_{extra}$ is an even spread and a simplification. TGP's tariff sets the limits. A nomination is always a daily quantity, and the last valid one replaces the earlier ones. The pipeline may refuse a change that needs an excessive swing in hourly flow, or one that falls below what has already been scheduled to flow that day (Art. IV §2(h)). When TGP agrees to move flow early, the hourly step is capped at 1/24 of the contract's daily maximum (§2(d)). The formulas assume a 24-hour day. On clock-change days the gas day still runs from 09:00 to 09:00 clock time, so it has 23 or 25 hours, and 24 has to be replaced. EPNG's tariff says this openly (GT&C §1.12).
 
 Remaining hours by cycle. The last column is the first power hour affected in an Eastern market.
 
@@ -198,7 +210,7 @@ Remaining hours by cycle. The last column is the first power hour affected in an
 | Time zone | Local gas day start ($H_0$) | Power hours in the previous gas day | First hour of the new gas day |
 |---|---|---|---|
 | Eastern (EPT): PJM, NYISO, ISO-NE | 10:00 | 10 | HE11 |
-| Central (CPT): SPP | 09:00 | 9 | HE10 |
+| Central (CPT): SPP, ERCOT | 09:00 | 9 | HE10 |
 | Pacific (PPT): CAISO | 07:00 | 7 | HE8 |
 
 The second difference is $S_{slack}$. Eastern time is one hour ahead of CCT.
@@ -209,18 +221,20 @@ The second difference is $S_{slack}$. Eastern time is one hour ahead of CCT.
 | MISO | 10:30 EPT | 13:30 EPT, preliminary (ex-ante) | 12:30 | 30 min |
 | ISO-NE | 10:30 EPT | By 13:30 EPT at the latest. Usually posted around 13:00 | 12:30, typically 12:00 | 30 min limit, about 60 min typical |
 | NYISO | 05:00 EPT | 11:00 EPT | 10:00 | 180 min |
-| SPP | 09:30 CPT | By 13:00 CPT | 13:00 | 0 min at the limit |
+| SPP | 09:30 CPT | Schedules by 13:00 CPT, prices after that | 13:00 | 0 min at the limit |
+| ERCOT | 10:00 CPT | By 13:30 CPT at the latest | 13:30 | −30 min at the limit |
+| CAISO | 10:00 PPT | 13:00 PPT, "approximately" in one passage of its manual | 15:00 | −120 min |
 
-The gaps are computed from the limit times. If results come early, the gap grows. The notes did not confirm ERCOT's and CAISO's day-ahead times from a primary source, so they are not in the table.
+The gaps are computed from the limit times. If results come early, the gap grows. A minus sign means that Timely closes before the results.
 
 ::: dikkat
 **Same number, different meaning.** In the example, $\Delta_{12}$ and the surprise $\Delta Q$ both come out at 10,720 MMBtu. That is a coincidence of the 16-hour and 8-hour schedule. $\Delta_k$ is the shape of the day and is zero at the end of the day. If the pipeline allows it, no extra gas is needed. $\Delta Q$ is gas that was never bought or nominated.
 
 **The Timely deadline is not the last word.** Submitting at 13:00 does not guarantee flow. Confirmations run to 16:30, and scheduled quantities to 17:00. In PJM, even if you nominate within 30 minutes of the results, you can still lose part of the quantity later.
 
-**Do not mix clocks.** Convert to CCT before every comparison. MISO price files are in EST all year, but its deadlines are in EPT. One market, two clocks. In winter, 09:00 CST is 10:00 EST, so the new gas day starts at HE11 in the file. In summer, 09:00 CDT is 09:00 EST, so it starts at HE10 in the file. This arithmetic assumes CCT follows daylight saving time.
+**Do not mix clocks.** Convert to CCT before every comparison. MISO price files are in EST all year, but its deadlines are in EPT. One market, two clocks. In winter, 09:00 CST is 10:00 EST, so the new gas day starts at HE11 in the file. In summer, 09:00 CDT is 09:00 EST, so it starts at HE10 in the file. CCT follows daylight saving time (TGP GT&C Art. I, definition 30).
 
-**Not every pipeline is interstate.** This schedule is FERC's interstate rule. Intrastate pipelines, especially in Texas, are outside the Part 284 nomination rule. The notes did not check their schedules. TGP is also an example, not the national rule. Each pipeline's own tariff governs.
+**Not every pipeline is interstate.** This schedule is FERC's interstate rule. 18 CFR 284.12 binds interstate pipelines only. An intrastate pipeline, as in much of Texas, can keep its own schedule, which this lesson does not cover. TGP is also an example, not the national rule. Each pipeline's own tariff governs.
 :::
 
 ## Example
@@ -282,7 +296,7 @@ Why does $G_{12}$ grow? Under Intraday 2 the new rate starts at hour $k = 10$, s
 
 **After 2027-01-01.** Order 587-AB adds a new posting category called "Gas Electric Coordination". For power plants connected directly to the pipeline, the example fields are Cycle Indicator (Cycle), Effective Gas Day, Effective Time, plant location, measurement basis, posting date and time, and scheduled quantity. The standard lists them as "examples of the data that could be posted". Pipelines may not post the same fields. The rule is new and not yet in force.
 
-**Plant burn.** Not published daily. Hourly generation by fuel is in EIA-930 (federal hourly grid data) and in ISO fuel mix feeds. You estimate burn from those.
+**Plant burn.** None of the sources used here publishes it daily. Hourly generation by fuel is in EIA-930 (federal hourly grid data) and in ISO fuel mix feeds. You estimate burn from those.
 
-**Day-ahead results.** You read $T_{DA}$ from the price postings. PJM Data Miner `da_hrl_lmps`, MISO `YYYYMMDD_da_exante_lmp.csv`, NYISO `damlbmp_zone`, ISO-NE `WW_DALMP_ISO_YYYYMMDD.csv`. ISO-NE file timestamps sampled on 2026-11-01 run from 12:42 to 13:24 EST. One arrived at 14:42 (2026-09-14).
+**Day-ahead results.** You read $T_{DA}$ from the price postings. PJM Data Miner `da_hrl_lmps`, MISO `YYYYMMDD_da_exante_lmp.csv`, NYISO `damlbmp_zone`, ISO-NE `WW_DALMP_ISO_YYYYMMDD.csv`. The stamp in the ISO-NE file shows when it was made. In ten files for days between 2026-09-14 and 2026-12-28, nine stamps run from 12:42 to 13:24 Eastern. One is 14:42, on 2026-09-14.
 :::

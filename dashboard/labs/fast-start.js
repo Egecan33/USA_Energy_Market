@@ -21,11 +21,14 @@
   const ceilToTwelfth = (hours) => Math.ceil(hours * 12 - 1e-9) / 12;
 
   // G8: PJM and ISO-NE spread no-load over EcoMax, SPP over EcoMax × run time.
-  // The three agree at one hour. Rounding and the cap are each rule's own.
+  // The three agree at one hour. Rounding is each rule's own.
+  // All three stop the adjusted offer at $2,000/MWh: PJM Operating Agreement Schedule 1 §2.4(e),
+  // ISO-NE Market Rule 1 III.2.4, SPP Protocols 121 §3.1.1 with §8.2.2.3(12). The lab takes the
+  // costs behind an offer above $1,000/MWh as verified.
   const RULES = {
-    pjm: { name: 'PJM', hours: ceilToTwelfth, noLoadOverRun: false, cap: Infinity },
+    pjm: { name: 'PJM', hours: ceilToTwelfth, noLoadOverRun: false, cap: 2000 },
     isone: { name: 'ISO-NE', hours: (mrt) => Math.max(mrt, 0.25), noLoadOverRun: false, cap: 2000 },
-    spp: { name: 'SPP', hours: ceilToTwelfth, noLoadOverRun: true, cap: Infinity },
+    spp: { name: 'SPP', hours: ceilToTwelfth, noLoadOverRun: true, cap: 2000 },
   };
 
   function check(inputs) {
@@ -219,8 +222,8 @@
         "c26": "When running, it cannot fall below this output in the dispatch run.",
         "c27": "All dollar amounts cover this period. PJM rounds the run time up to five minutes; SPP rounds it to one interval (five minutes here); ISO-NE uses at least 15 minutes.",
         "c28": "Composite offer rule",
-        "c29": "ISO-NE, $2,000/MWh cap",
-        "c30": "All three rules agree for a one-hour run time. SPP also divides no-load cost by the run time.",
+        "c29": "ISO-NE",
+        "c30": "All three rules agree for a one-hour run time. SPP also divides no-load cost by the run time. Each rule caps the composite at $2,000/MWh; costs above $1,000/MWh are taken as verified.",
         "c31": "Make-whole, dispatch price",
         "c32": "Make-whole, pricing price",
         "c33": "Load payment",
@@ -245,14 +248,14 @@
         "c52": "Energy plus uplift is unchanged: the additional load payment equals the reduction in uplift.",
         "c53": "The pricing run moves LMP from {p0} $/MWh to {p1} $/MWh. ",
         "c54": "Dispatch is unchanged, {p0}, and the load energy payment rises by {p1} $. {p2}",
-        "c55": "The composite offer is {p0} $/MWh, capped at $2,000/MWh under the ISO-NE rule. The remaining cost is covered by make-whole payments.",
+        "c55": "The composite offer is {p0} $/MWh, capped at $2,000/MWh under the {p1} rule. The remaining cost is covered by make-whole payments.",
         "c56": "Eligibility changes across markets when minimum run time exceeds one hour: MISO and NYISO exclude this unit from fast-start pricing; PJM includes it only if its minimum down time is at most one hour.",
         "c57": "LMP by load, $/MWh",
         "c58": "Load, MW",
         "c59": "Total uplift by load, $",
         "c60": "The model follows PJM logic: a unit that does not start in the dispatch run also stays out of the pricing run. MISO and NYISO sometimes include offline units in price formation.",
         "c61": "PJM calls the payment to A Dispatch Differential LOC. The total row assigns all uplift to load. PJM actually allocates it to real-time load and exports; allocation differs by market.",
-        "c62": "Sources: PJM Manual 11 Rev. 137 §§2.1 and 2.7.1 (effective 2026-07-28), PJM Manual 28 §5.2.9, ISO-NE Market Rule 1 III.2.4 (effective 2026-11-01), SPP Marketplace Protocols §3.1.1.",
+        "c62": "Sources: PJM Manual 11 Rev. 138 §§2.1, 2.7.1 and 2.7.5 (effective 2026-12-01), PJM Operating Agreement Schedule 1 §2.4(e), PJM Manual 28 §5.2.9, ISO-NE Market Rule 1 III.2.4 (effective 2026-11-01), SPP Marketplace Protocols 121 §§3.1.1 and 8.2.2.3(12).",
         "c63": "c^{comp}"
       },
       "tr": {
@@ -285,8 +288,8 @@
         "c26": "Çalışırsa dispatch run'da bu MW altına inemez.",
         "c27": "Bütün dolar kalemleri bu süre için hesaplanır. PJM süreyi 5 dakikaya yukarı yuvarlar, SPP bir aralığa yuvarlar (burada 5 dakika), ISO-NE en az 15 dakika alır.",
         "c28": "Bileşik teklif kuralı",
-        "c29": "ISO-NE, tavan 2.000 $/MWh",
-        "c30": "Süre 1 saat iken üçü aynı sonucu verir. SPP no-load'u da süreye böler.",
+        "c29": "ISO-NE",
+        "c30": "Süre 1 saat iken üçü aynı sonucu verir. SPP no-load'u da süreye böler. Üç kural da bileşik teklifi 2.000 $/MWh ile sınırlar; 1.000 $/MWh üstü maliyet doğrulanmış sayılır.",
         "c31": "Make-whole, dispatch fiyatı",
         "c32": "Make-whole, pricing fiyatı",
         "c33": "Yük öder",
@@ -311,14 +314,14 @@
         "c52": "Enerji ve uplift toplamı değişmiyor, yükün fazladan ödediği para uplift'teki düşüşe eşit.",
         "c53": "Pricing run LMP'yi {p0} $/MWh değerinden {p1} $/MWh değerine taşıyor. ",
         "c54": "Dağıtım aynı kalıyor, {p0}, yükün enerji ödemesi {p1} $ artıyor. {p2}",
-        "c55": "Bileşik teklif {p0} $/MWh çıkıyor, ISO-NE kuralı bunu 2.000 $/MWh ile sınırlıyor. Kalan maliyet make-whole'a kalır.",
+        "c55": "Bileşik teklif {p0} $/MWh çıkıyor, {p1} kuralı bunu 2.000 $/MWh ile sınırlıyor. Kalan maliyet make-whole'a kalır.",
         "c56": "Minimum çalışma 1 saati geçince uygunluk markete göre değişir: MISO ve NYISO bu üniteyi fast-start saymaz, PJM ancak minimum duruş süresi en çok 1 saatse sayar.",
         "c57": "Yüke göre LMP, $/MWh",
         "c58": "Yük, MW",
         "c59": "Yüke göre toplam uplift, $",
         "c60": "Model PJM mantığını izler: dispatch run'da başlatılmayan ünite pricing run'a da girmez. MISO ve NYISO bazı durumlarda çevrimdışı üniteleri de fiyata katar.",
         "c61": "A'ya ödenen kalem PJM'de Dispatch Differential LOC adını taşır. Toplam satırı uplift'in tamamını yüke yazar. Gerçekte PJM bunu real-time yüke ve ihracata yansıtır, dağıtım markete göre değişir.",
-        "c62": "Kaynak: PJM Manual 11 Rev. 137 §2.1 ve §2.7.1 (yürürlük 2026-07-28), PJM Manual 28 §5.2.9, ISO-NE Market Rule 1 III.2.4 (yürürlük 2026-11-01), SPP Marketplace Protocols §3.1.1.",
+        "c62": "Kaynak: PJM Manual 11 Rev. 138 §2.1, §2.7.1 ve §2.7.5 (yürürlük 2026-12-01), PJM Operating Agreement Schedule 1 §2.4(e), PJM Manual 28 §5.2.9, ISO-NE Market Rule 1 III.2.4 (yürürlük 2026-11-01), SPP Marketplace Protocols 121 §3.1.1 ve §8.2.2.3(12).",
         "c63": "c^{komp}"
       }
     },
@@ -443,7 +446,7 @@
       });
 
       api.text((v, r) => (r.capped
-        ? api.t('c55', { p0: price(r.uncapped) })
+        ? api.t('c55', { p0: price(r.uncapped), p1: r.ruleName })
         : ''));
 
       api.text((v) => (v.mrt > 1

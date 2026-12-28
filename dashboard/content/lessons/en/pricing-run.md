@@ -3,69 +3,81 @@ id: pricing-run
 track: fiyat
 title: "Dispatch runs, pricing runs and fast-start pricing"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [fast-start]
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137, yürürlük 2026-07-28"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.1 (iki çalıştırma, integer relaxation), §2.1.1-2.1.3 (uygunluk), §2.3.6.3 (1,000 dolar üstü tarama), §2.7, §2.7.1 (real-time composite), §5.2.7.1-5.2.7.2 (day-ahead composite)"
+    section: "§2.1 (iki çalıştırma, integer relaxation), §2.1.1-2.1.3 (uygunluk), §2.3.6.3 (1,000 dolar üstü tarama), §2.7, §2.7.1 (real-time composite), §2.17 (iki çalıştırmada penalty factor), §5.2.7.1-5.2.7.2 (day-ahead composite)"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "§2.2 (Integer Relaxation, yürürlük 2022-05-01), §2.2A (fast-start testi), §2.5(d) (fiyat temeli)"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, yürürlük 2026-03-01"
+    section: "§2.2 (Integer Relaxation, yürürlük 2022-05-01), §2.2A (fast-start testi, yürürlük 2021-09-01, ER19-2722-005), §2.4(b)-(d) (composite offer, 2,000 dolar sınırı), §2.5(d) (fiyat temeli)"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
     section: "§5.2.6.1 (LOC), §5.2.9 (Dispatch Differential LOC), §5.3.6 (DDLOC'u kim öder)"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, yürürlük 2025-09-30"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§4.3, §5, §5.1, Exhibit 2-1; Attachment B §7, §7.1.2, §7.1.2.1, §7.1.2.2, §7.2.1.1, §7.2.1.2, §7.2.1.4"
-  - title: "MISO MS-OP-029 r59, Market Settlements 5 Minute Calculation Guide, BPM-005 r29 paketi"
+    section: "§4.3, §5, §5.1, §9.1.3, §9.1.5, Exhibit 2-1; Attachment B §7, §7.1.2, §7.1.2.1, §7.1.2.2, §7.2.1.1, §7.2.1.2, §7.2.1.4 (PDF s. 254-262); Attachment D §6.1.2 (real-time, PDF s. 167-169)"
+  - title: "MISO MS-OP-029 r61, Market Settlements 5 Minute Calculation Guide, BPM-005 r29 paketi"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
     section: "Real-time düzeltmeleri Ex-Post LMP'ye bağlar"
   - title: "NYISO Market Services Tariff, yayım 2026-10-29, §17.1 yürürlük 2026-09-16"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§2.6, §17.1.1, §17.1.1.2 (Adjusted Dispatch Costs), §17.1.2.1.2.2"
+    section: "§2.6 (Fast-Start Resource, Fixed Block Unit), §17.1.1.2 (Adjusted Dispatch Costs), §17.1.2.1.1, §17.1.2.1.2.2 (ikinci geçiş), PDF s. 29, 569-577"
   - title: "ISO-NE Market Rule 1, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.2.4 (Rapid Response Pricing Assets), III.2.5(a)"
-  - title: "SPP Integrated Marketplace Protocols 120a, 2026-10-16"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
-    section: "§3.1.1, PDF s. 44-46. Composite örneğinde bekleyen değişiklik işareti yok"
-  - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 1"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "s. 29, 38 (PLMP, DLMP, başlangıç tarihi, Fern)"
-  - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 3"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "s. 2 (2.2 milyar dolar tahmini), PDF s. 76 (virtual kârları)"
-  - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 4"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
-    section: "PDF s. 1 (uplift'e bağımlılık), Table 4-13 PDF s. 16"
+    section: "III.2.3 (State Estimator), III.2.4 (Rapid Response Pricing Assets), III.2.5(a), PDF s. 104-107"
+  - title: "ISO-NE Tariff, Section I (tanımlar), yürürlük 2026-11-01"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_1/sect_i.pdf"
+    section: "I.2.2, Fast Start Generator, Rapid Response Pricing Asset"
+  - title: "SPP Integrated Marketplace Protocols 121, 2026-11-03, yürürlükteki metin"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§3.1.1, PDF s. 42-45"
+  - title: "SPP Market Monitoring Unit, State of the Market 2025"
+    url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
+    section: "Fast start resources, PDF s. 92 (uygunluk ölçütü)"
+  - title: "Monitoring Analytics, 2026 Quarterly State of the Market Report for PJM, January through September, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf"
+    section: "PDF s. 2 (5.6 milyar dolar tahmini), s. 13-14 (Fern, sıcak günler), s. 56-59 ve Table 3-32 (PLMP, DLMP, day-ahead farkı), s. 77-78 (virtual kârları)"
+  - title: "Monitoring Analytics, 2026 Quarterly State of the Market Report for PJM, January through September, Section 4"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf"
+    section: "PDF s. 1 (uplift'e bağımlılık), Table 4-1 PDF s. 8, Table 4-2 PDF s. 9 (kim öder), Table 4-15 PDF s. 18, PDF s. 23 (Table 4-25, ünite adları), PDF s. 29 (3 ve 4 Temmuz)"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec4.pdf"
     section: "PDF s. 2 (2025 uplift kalemleri)"
   - title: "Potomac Economics, 2025 State of the Market Report for the MISO Electricity Markets"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
-    section: "s. 13 (ELMP etkisi 1.58 dolar/MWh)"
+    section: "PDF s. 13 ve 64-65 (ELMP etkisi 1.58 dolar/MWh, acil durum fiyatlaması dahil)"
   - title: "Potomac Economics, 2025 NYISO State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "PDF s. 23, 24, 87, 88, s. 192 (offline fast-start tavsiyesi)"
+    section: "PDF s. 23, 24, 87, 192 (offline fast-start tavsiyesi)"
   - title: "Potomac Economics, ISO-NE 2025 External Market Monitor Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
-    section: "s. 14"
+    section: "PDF s. 14 (fiyat mantığı), s. 18 (CAISO'da fast-start fiyatlaması yok)"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "PDF s. 168 (RDPA ve karşı senaryo çalıştırması)"
   - title: "BPA, Day-Ahead Market final policy, 2025-05-09"
     url: "https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/20250509-dam-final-policy.pdf"
     section: "Markets+ ile CAISO karşılaştırması, fast-start satırı"
-  - title: "Schiro, Zheng, Zhao ve Litvinov, IEEE Transactions on Power Systems 31, 2016"
-    url: "https://doi.org/10.1109/TPWRS.2015.2486380"
-    section: "Convex hull pricing arka planı. Yalnız künye okundu"
+  - title: "FERC, Fast-Start Pricing NOPR, RM17-3-000, 81 FR 96391, 2016-12-30 (2017-12-29'da geri çekildi)"
+    url: "https://www.govinfo.gov/content/pkg/FR-2016-12-30/pdf/2016-30971.pdf"
+    section: "s. 96393-96394 (ISO'ların yöntemleri, dipnot 49: convex hull pricing)"
+  - title: "PJM Data Miner 2 API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "LMP feed ve alan adları, gen_specific_uplift_credit"
+  - title: "ERCOT EWS, RT 15-Minute Price Adders"
+    url: "https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%2015-Minute%20Price%20Adders/"
+    section: "RTRDPA alanı"
+  - title: "gridstatus, açık kaynak istemci kodu (nyiso.py, ikincil kaynak)"
+    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
+    section: "NYISO alan adları"
   - title: "MISO Market Reports, day-ahead ex-ante ve ex-post LMP dosyaları, 2026-11-01"
     url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
-    section: "2,628 düğüm, 24 saat, canlı okuma"
+    section: "2,628 düğüm, 24 saat; ex-ante dosyası 20261101_da_exante_lmp.csv, 2026-12-28'de yeniden okundu"
 quiz:
   - q: "A fast-start unit offers $40/MWh, with an EcoMax of 60 MW, no-load cost of $600/h, start-up cost of $1,800 and a minimum run time of 30 minutes. What is its real-time composite offer?"
     choices: ["PJM 80, SPP 80", "PJM 110, SPP 110", "PJM 110, SPP 120", "PJM 50, SPP 50"]
@@ -89,7 +101,7 @@ quiz:
     why: "BPM-002 §4.3 settles day-ahead cleared demand at the Ex Post LMP. Ex-ante is not a draft of ex-post. They come from two separate optimizations, and in normal operation the ex-ante price is never the settlement price. The $9 difference is not a separate charge; it is built into the price."
 ---
 
-Most US ISOs solve two optimizations for the same interval. The **dispatch run** tells units what to do. The **pricing run** sets the price the market settles at. The split exists because of quick units that cost money to start when they are off and cannot go below a certain output once they are on. These are **fast-start** units. In the dispatch run they cannot set the price; in the pricing run they can. The effect is not small. PJM's market monitor (the IMM, Independent Market Monitor) measured a pricing-run average of \$72.54/MWh and a dispatch average of \$67.22/MWh in the first half of 2026. The gap is \$5.32, or 7.9%. The IMM estimates the cost to real-time load at \$2.2 billion. That estimate rests on a single source, and the IMM is a critic of the rule. The same figure shows that you cannot read a price without knowing which run an LMP came from.
+Most US ISOs solve two optimizations for the same interval. The **dispatch run** tells units what to do. The **pricing run** sets the price the market settles at. The split exists because of quick units that cost money to start when they are off and cannot go below a certain output once they are on. These are **fast-start** units. In the dispatch run they cannot set the price; in the pricing run they can. The effect is not small. PJM's market monitor (the IMM, Independent Market Monitor) measured a real-time pricing-run average of \$74.98/MWh and a dispatch average of \$66.07/MWh for January to September 2026. The gap is \$8.90, or 13.5%. Multiplied by real-time load, the IMM puts it at \$5.6 billion. That is one source's estimate, and the IMM is a critic of the rule. Either way, you cannot read a price without knowing which run an LMP came from.
 
 ## How it works
 
@@ -104,7 +116,7 @@ The result: the turbine has to come on, it sits at EcoMin, and it does not move 
 
 ### Two runs
 
-PJM's rule says it plainly. The day-ahead and real-time markets first run a dispatch run, then a separate pricing run. Both consider the same transmission constraints and reserve requirements (M11 §2.1). In real time, the LPC (Locational Pricing Calculator) performs the pricing run every 5 minutes (M11 §2.7).
+PJM's rule says it plainly. The day-ahead and real-time markets first run a dispatch run, then a separate pricing run. Both consider the same transmission constraints and reserve requirements (M11 §2.1). In real time, the LPC (Locational Pricing Calculator) performs the pricing run every 5 minutes (M11 §2.7). Same constraints does not mean same penalty price. In the day-ahead market a violated transmission constraint is priced at \$30,000/MWh by default in the dispatch run and at \$2,000/MWh in the pricing run. In real time both runs use the same value, \$2,000/MWh by default (M11 §2.17).
 
 | | Dispatch run | Pricing run |
 |---|---|---|
@@ -114,7 +126,7 @@ PJM's rule says it plainly. The day-ahead and real-time markets first run a disp
 | Output | MW set points | LMP |
 | Used in settlement | MW | Price |
 
-The last row is the heart of it. SPP puts it in one sentence: the MW in settlement come from the dispatch solution, and the price comes from the pricing solution (Protocols 120a §3.1.1).
+The last row is the heart of it. SPP puts it in one sentence: the MW in settlement come from the dispatch solution, and the price comes from the pricing solution (Protocols 121 §3.1.1).
 
 ### Integer relaxation and the composite offer
 
@@ -126,32 +138,32 @@ Three rules shape this in PJM:
 
 - The pricing run cannot start new units. A unit that is off in the dispatch run is off there too (M11 §2.1).
 - The start-up term applies only during the minimum run time, rounded up to the nearest 1/12 hour. Once that time has passed, the term drops out. The no-load term stays as long as the unit is pool-scheduled, that is, as long as PJM schedules it (M11 §2.7.1).
-- To qualify as fast-start, notification plus start-up time must be 1 hour or less, and the minimum run time or minimum down time 1 hour or less (OA Sch. 1 §2.2A). CTs, diesels, hydro, batteries, solar and wind are in this group by default. A unit its owner puts on its own schedule (self-scheduled) is excluded (M11 §2.1.1, §2.1.3).
+- To set the price this way, a generating unit must be committed on an offer with notification plus start-up time of 1 hour or less and a minimum run time of 1 hour or less. Load response uses minimum down time instead (OA Sch. 1 §2.2A(d)). CTs, diesels, hydro, batteries, solar and wind are treated as capable of this by default. A unit its owner puts on its own schedule (self-scheduled) is excluded, and so are dynamically scheduled units (M11 §2.1.1, §2.1.3).
 
 ### The cost: price comes apart from dispatch
 
-The MW in the pricing run are not physical. The model runs the cheap unit to full output, while in reality that unit stays lower. So at the new price the cheap unit wants to produce more, but dispatch holds it back. It needs a credit to follow the instruction. PJM calls this the **Dispatch Differential Lost Opportunity Cost** (DDLOC) and defines it as a consequence of fast-start flexibility (M28 §5.2.9).
+The MW in the pricing run are not physical. The model runs the cheap unit to full output, while in reality that unit stays lower. So at the new price the cheap unit wants to produce more, but dispatch holds it back. It needs a credit to follow the instruction. PJM calls this the **Dispatch Differential Lost Opportunity Cost** (DDLOC) and explains it by the inflexibility of fast-start units (M28 §5.2.9).
 
 The pricing run therefore splits uplift into two items. The fast-start unit's make-whole falls. The cheap unit's DDLOC appears.
 
 ### Ex-ante and ex-post
 
-MISO applies the same idea under the name ELMP (Extended LMP) and publishes both prices. The **ex-ante LMP** comes from SCED (security-constrained economic dispatch) and respects physical limits. The **ex-post LMP** comes from SCED-Pricing and does not have to respect fast-start limits (BPM-002 §5.1). Settlement uses ex-post (BPM-002 §4.3). PJM and NYISO compute the price looking forward; ISO-NE computes it from the actual State Estimator solution. So the words ex-ante and ex-post do not mean the same thing in every ISO.
+MISO applies the same idea under the name ELMP (Extended LMP) and publishes both prices. The **ex-ante LMP** comes from SCED (security-constrained economic dispatch) and respects physical limits. The **ex-post LMP** comes from SCED-Pricing and does not have to respect fast-start limits (BPM-002 §5.1). Settlement uses ex-post (BPM-002 §4.3). PJM and NYISO compute the price looking forward (M11 §2.7, MST §17.1.2.1.1); ISO-NE computes it from the State Estimator solution for the pricing interval (MR1 III.2.3). So the words ex-ante and ex-post do not mean the same thing in every ISO.
 
 ::: dikkat
-**Ex-ante is not a draft and ex-post is not the final price.** They are two different optimizations, and they diverge in normal operation too. Reading ex-post as a corrected ex-ante is a mistake. The opposite mistake exists as well: MISO's real-time ex-post price is preliminary at first and does not enter settlement until it is verified.
+**Ex-ante is not a draft and ex-post is not the final price.** They are two different optimizations, and they diverge in normal operation too. Reading ex-post as a corrected ex-ante is a mistake. The opposite mistake exists as well: MISO's real-time ex-post price is preliminary at first and goes to settlement after verification (BPM-002 §9.1.3).
 :::
 
 ### The debate
 
 As of 2026 the rule is contested, and the monitors do not agree. The views below come from each monitor's 2025 or 2026 reports.
 
-- **PJM IMM (against).** Fast-start pricing detaches price from dispatch and increases reliance on uplift instead of the price signal. During Winter Storm Fern (January 2026), fuel in fast-start CT no-load offers drove most of the gap. In PJM the rule took effect on 2021-09-01 (Docket ER19-2722-005).
-- **MISO IMM (for).** ELMP plays a "key role" in efficient price formation. Its 2025 effect was \$1.58/MWh. The same report also acknowledges that prices can be overstated during large deployments of LMRs (Load Modifying Resources, which MISO calls on in emergencies).
+- **PJM IMM (against).** Fast-start pricing detaches price from dispatch and increases reliance on uplift instead of the price signal. The monitor names two causes for the wide gap of 2026: fuel in fast-start CT no-load offers during Winter Storm Fern (January), and hot days in July and September, when the pricing run showed constraint violations and reserve shortages that the dispatch run did not have. In July the real-time gap was \$29.21/MWh, or 40.1%. In PJM the rule took effect on 2021-09-01 (Docket ER19-2722-005).
+- **MISO IMM (for).** ELMP plays a "key role" in efficient price formation. Its 2025 effect on real-time prices was \$1.58/MWh, emergency pricing included. The same report also acknowledges that prices can be overstated during large deployments of LMRs (Load Modifying Resources, which MISO calls on in emergencies).
 - **NYISO MMU (partly).** It says NYISO was the first market to adopt the rule and that the rule is essential. Still, it wants offline fast-start pricing removed, because units receive schedules they cannot follow. The monitor calculates that the fix would have raised the average LBMP (NYISO's name for LMP) on Long Island by up to \$3.7/MWh in 2025.
-- **ISO-NE EMM.** It says the logic can overstate the price.
+- **ISO-NE EMM (partly).** It says the logic tends to overstate reserve and energy prices under certain conditions, because the pricing model leaves out unscheduled capacity below EcoMin. It recommends a fix, not removal.
 
-The rule also moves money for virtual bids (financial bids made without a physical asset). According to the PJM IMM, from 2021-09-01 through 2026-06-30 it moved cumulative profits by -\$504.3 million for INCs (virtual supply), +\$615.7 million for DECs (virtual demand) and +\$22.1 million for UTCs (up-to-congestion). The signs suggest the effect is stronger in real time than in the day-ahead market. That is an inference; the source does not say so.
+The rule also moves money for virtual bids (financial bids made without a physical asset). According to the PJM IMM, from 2021-09-01 through 2026-09-30 it moved cumulative profits by -\$586.8 million for INCs (virtual supply), +\$742.9 million for DECs (virtual demand) and +\$21.5 million for UTCs (up-to-congestion). The reason the monitor gives is that the rule raises real-time prices more than day-ahead prices. A DEC buys day-ahead and sells in real time, so it gains; an INC does the reverse.
 
 ## Calculation
 
@@ -197,19 +209,19 @@ This formula is not universal. How no-load is spread, how run time is rounded an
 
 | ISO | Eligibility | Cost treatment | Run time and cap | Offline units in pricing | Source |
 |---|---|---|---|---|---|
-| PJM | Notification + start-up 1 hour or less, minimum run or minimum down time 1 hour or less | The formula above. Day-ahead and real-time | Composites above \$1,000 are screened. Above \$2,000, amortized start-up and then no-load can be capped | No | M11 §2.1, §2.3.6.3, §2.7.1, §5.2.7.2 |
-| MISO | Starts and delivers energy within 10 minutes, minimum run 1 hour or less, not fuel limited | $On\times(SU/N+NL)$ in the objective function, day-ahead and real-time | $SU/N$ only in the $N$ hours after commitment | Yes, under conditions | BPM-002 Att. B §7, §7.1.2 |
-| NYISO | Responds within 30 minutes, minimum run 1 hour or less, flexible offer | Adjusted Dispatch Costs: the minimum average offer cost. The offer curve above it. Day-ahead and real-time | Flat up to the cost-minimizing output | Yes; 10-minute Fixed Block Units are treated as flexible in the second pass | MST §2.6, §17.1.1.2, §17.1.2.1.2.2 |
-| ISO-NE | Rapid Response Pricing Asset, committed by the ISO, dispatchable, not self-scheduled | $c+SU/(P^{\max}MRT)+NL/P^{\max}$, real-time only | Run-time floor of 15 minutes, result at most \$2,000/MWh | The text speaks only of committed units | MR1 III.2.4 |
-| SPP | FSR (Fast-Start Resource) committed by SPP, not self-committed | $c+SU/(P^{\max}MRT)+NL/(P^{\max}MRT)$, day-ahead and RTBM (the real-time market) | Run time rounded up to the interval; 1 hour in day-ahead | The text speaks only of committed units | Protocols 120a §3.1.1 |
-| CAISO | No rule as of 2025-05. Markets+ includes one | | | | BPA 2025, secondary. Not checked against the tariff |
-| ERCOT | Rule text could not be read. The RDPA (reliability deployment price adder), which comes from a counterfactual run, is the closest structure to a pricing run | | | | Potomac ERCOT 2025, secondary |
+| PJM | Notification + start-up 1 hour or less, minimum run time 1 hour or less (load response: minimum down time) | The formula above. Day-ahead and real-time | Composites above \$1,000 are screened. Above \$2,000, amortized start-up and then no-load can be capped | No | M11 §2.1, §2.3.6.3, §2.7.1, §5.2.7.2 |
+| MISO | Starts and delivers energy within 10 minutes, minimum run 1 hour or less, not fuel limited | $On\times(SU/N+NL)$ in the objective function, day-ahead and real-time | $SU/N$ only in the $N$ hours after commitment; in real time $N$ is rounded up to 5 minutes. A verified offer can set the price up to \$2,000/MWh | Yes, under conditions | BPM-002 §4.3, Att. B §7, §7.1.2, Att. D §6.1.2 |
+| NYISO | Responds within 30 minutes, minimum run 1 hour or less, flexible offer | Adjusted Dispatch Costs: the minimum average offer cost. The offer curve above it. Day-ahead and real-time | Flat up to the cost-minimizing output. Start-up counts in the start hour day-ahead and in about the first 15 minutes in real time | Yes; 10-minute Fixed Block Units are treated as flexible in the second pass | MST §2.6, §17.1.1.2, §17.1.2.1.2.2 |
+| ISO-NE | Rapid Response Pricing Asset (for a generator: notification + start-up 30 minutes or less, minimum run and down time 1 hour or less), committed by the ISO, dispatchable, not self-scheduled | $c+SU/(P^{\max}MRT)+NL/P^{\max}$, real-time only | Run-time floor of 15 minutes, result at most \$2,000/MWh | The text speaks only of committed units | MR1 III.2.4, Section I.2.2 |
+| SPP | FSR (Fast-Start Resource): at minimum output within 10 minutes of notice, minimum run 1 hour or less; committed by SPP, not self-committed | $c+SU/(P^{\max}MRT)+NL/(P^{\max}MRT)$, day-ahead and RTBM (the real-time market) | Run time rounded up to the interval; 1 hour in day-ahead. The energy offer cap applies to the composite | The text speaks only of committed units | Protocols 121 §3.1.1; SPP MMU 2025 |
+| CAISO | No fast-start pricing as of 2026-06. Markets+ includes it | | | | Potomac ISO-NE EMM 2025 and BPA 2025, two secondary sources |
+| ERCOT | Not taught here: the ERCOT protocols do not open from this network. The closest structure we could read about is the RDPA (reliability deployment price adder), which comes from a second, counterfactual run | | | | Potomac ERCOT 2025, secondary |
 
-In MISO, an offline fast-start unit enters pricing under two conditions: SCED cannot meet the energy or reserve requirement, or a transmission violation exists and the unit's shift factor is at least 6% in absolute value (Att. B §7.1.2).
+In MISO, an offline fast-start unit enters pricing if either condition holds: SCED cannot meet the energy or reserve requirement, or a constraint that MISO monitors is violated and the unit's shift factor is at least 6% in absolute value (Att. B §7.1.2). In real time the commitment cost of such a unit is spread over the shorter of its minimum run time and 1/3 hour (Att. D §6.1.2.2).
 
 ### The ELMP form
 
-MISO does not write a composite. It puts the commitment variable straight into the objective function.
+MISO does not write a composite. It puts the commitment variable straight into the objective function. The hourly day-ahead form is below; in real time the cost terms are also divided by 12, because the interval is 5 minutes (Att. D §6.1.2.1).
 
 ::: formul
 $$\min\ \sum_r\sum_s c_{r,s}\,p_{r,s}+\sum_{r\in FSR}On_r\Big(\frac{SU_r}{N_r}+NL_r\Big)+\dots$$
@@ -220,14 +232,14 @@ $$0\le On_r\le 1,\qquad On_r\,Min_r\le p_r\le On_r\,Max_r$$
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $On_r$ | Continuous commitment share | Between 0 and 1 | BPM-002 Att. B §7.2.1.1 |
-| $N_r$ | Minimum run time. For an offline unit, rounded up to the hour | h | Att. B §7.1.2.1, §7.1.2.2 |
+| $N_r$ | Minimum run time. Day-ahead, an offline unit's time is rounded up to the hour; in real time it is rounded up to 5 minutes | h | Att. B §7.1.2.1, §7.1.2.2, Att. D §6.1.2 |
 | $Min_r$, $Max_r$ | Unit limits, scaled by $On_r$ | MW | Att. B §7.2.1.2, §7.2.1.4 |
 
 With a flat offer, one MW costs $c+(SU/N+NL)/Max$. With $N=1$ this is identical to PJM's composite.
 
 ### Convex hull price and the duality gap
 
-ELMP approximates the convex hull price. That price maximizes the Lagrangian function built from the units' actual, non-convex cost structure.
+There is a theoretical benchmark for this kind of price, the **convex hull price**. FERC's 2016 proposal, which it later withdrew, mentions it as a mathematical technique that lets start-up and no-load costs affect prices (81 FR 96394). The price maximizes the Lagrangian function built from the units' actual, non-convex cost structure.
 
 ::: formul
 $$L(\lambda)=\lambda D+\sum_g\min_{(u,p)\in X_g}\big[C_g(u,p)-\lambda p\big],\qquad \lambda^{CH}=\arg\max_\lambda L(\lambda)$$
@@ -245,6 +257,8 @@ $$\text{Uplift}(\lambda)=\sum_g\big[\pi^{*}_g(\lambda)-\pi_g(\lambda)\big]=C^{*}
 | $C^{*}-L(\lambda^{CH})$ | Duality gap | \$ |
 
 The second line shows why this matters. If load pays $\lambda D$ and that money goes to generators, the total "lost profit" the price leaves behind is exactly $C^{*}-L(\lambda)$. The hull price is the price that makes this gap smallest. Uplift does not reach zero, because the real system is not convex. The identity is an algebraic result and was checked in code for the example. It has not been tested on real ISO data.
+
+In one period with flat offers, letting $On$ vary between 0 and 1 is the same as replacing the unit's feasible set with its convex hull. The relaxed price and the hull price then coincide, as in parts A to C below. Real rules relax only fast-start units and spread start-up over hours, so they need not coincide there. This paragraph is this lesson's derivation, not a tariff rule.
 
 ### Uplift items
 
@@ -275,12 +289,12 @@ $$LOC=\max\Big(\frac{LOC\ Dev\times LMP-\text{Total LOC Offer}}{12},\ 0\Big)$$
 | $\text{Offer}(Q)$, $\text{Cost}(Q)$ | Integral up to $Q$ under the Final Offer | \$ | Same |
 | $RAC$ | Revenue above cost | \$ | Same |
 | $LOC\ Dev$ | Desired MW minus actual output | MW | M28 §5.2.6.1 |
-| Total LOC Offer | Integral of the offer curve over LOC Dev | \$/h, divided by 12 | Same |
+| Total LOC Offer | Integral over LOC Dev of the higher of the Committed Offer and the Final Offer | \$/h, divided by 12 | Same |
 
-DDLOC is calculated only in the balancing market. Only a pool-scheduled or dispatchable self-scheduled unit dispatched for energy alone receives it. A unit dispatched for regulation or ancillary services, or manually directed for transmission, cannot (M28 §5.2.9). It is charged RTO-wide in proportion to real-time load plus exports, excluding losses and Direct Charging Energy (M28 §5.3.6). General LOC is charged to the deviation side.
+DDLOC is calculated only in the balancing market. Only a pool-scheduled or dispatchable self-scheduled unit dispatched for energy alone receives it. A unit dispatched for regulation or ancillary services, or manually directed for transmission, cannot (M28 §5.2.9). It is charged RTO-wide in proportion to real-time load plus exports, excluding losses and Direct Charging Energy (M28 §5.3.6). General LOC is charged to deviations, virtual bids included (IMM 2026 Q3 Section 4, Table 4-2).
 
 ::: dikkat
-**LOC and DDLOC are two separate items.** LOC is paid when PJM reduces a unit for transmission or reliability. DDLOC is paid when a unit is held back only because the pricing run and the dispatch run diverge. In 2025, PJM's LOC was \$43.0 million and its DDLOC \$2.1 million. Do not add the two together and attribute the sum to fast-start pricing.
+**LOC and DDLOC are two separate items.** LOC is paid when PJM reduces a unit for transmission or reliability. DDLOC is paid when a unit is held back only because the pricing run and the dispatch run diverge. In 2025, PJM's LOC was \$43.0 million and its DDLOC \$2.1 million. In January to September 2026 they were \$208.9 million and \$6.9 million. Do not add the two together and attribute the sum to fast-start pricing.
 :::
 
 ## Example
@@ -354,17 +368,17 @@ In every row the two right-hand columns add up to $C^{*}-L$. Up to \$65, F's col
 
 In ISO-NE a 6-minute MRT is also raised to 15 minutes, so the result is again \$95. SPP's own example shows the difference too: offer \$15, start-up \$100, no-load \$50, EcoMax 10 MW, MRT 26 minutes. Day-ahead \$30, RTBM \$45. The PJM form would give the same unit \$40 in real time. This is not a typo; the SPP rule divides no-load by run time as well, on purpose.
 
-NYISO looks at the curve. Say F offers its first 80 MW at \$50 and its last 20 MW at \$58. The minimum average cost is **\$66.60** at 100 MW and \$68.75 at 80 MW. The curve becomes a flat \$66.60. The PJM form gives the same segments \$65 and \$73.
+NYISO looks at the curve. Take the start hour in the day-ahead market, and say F offers its first 80 MW at \$50 and its last 20 MW at \$58. The minimum average cost is **\$66.60** at 100 MW and \$68.75 at 80 MW. The curve becomes a flat \$66.60. The PJM form gives the same segments \$65 and \$73.
 
 **G. Real numbers.**
 
-1. PJM, first half of 2026: PLMP (pricing-run LMP) \$72.54, DLMP (dispatch LMP) \$67.22. The gap is **\$5.32**.
+1. PJM real time, January to September 2026, load-weighted: PLMP (pricing-run LMP) \$74.98, DLMP (dispatch LMP) \$66.07. The gap is **\$8.90** in the monitor's own rounding. Day-ahead the sign flips: PLMP \$72.73, DLMP \$74.39, a gap of **-\$1.66**. That is not fast-start at work. It is the penalty factor, \$30,000 in the dispatch run against \$2,000 in the pricing run. In the hour from 7:00 on 2026-01-27 the day-ahead dispatch price was \$5,060 above the pricing price.
 2. MISO day-ahead, 2026-11-01: 2,628 nodes × 24 hours = 63,072 node-hours. Ex-ante and ex-post differ by at least half a cent in 39,963 rows (63.4%). The average difference is \$0.071 across those rows and \$0.045 across all rows. The largest difference is \$2.53, `CLEC.HOLCRKSOL` HE16. `INDIANA.HUB` HE18: ex-ante \$68.27, ex-post \$68.36, a difference of \$0.09. This is a single mild day. Do not generalize the narrow gap to tight days.
-3. PJM uplift, 2025: \$764.8 million in total, of which \$2.1 million was DDLOC, or 0.27%. In the first half of 2026 the DDLOC rate averaged \$0.002/MWh, with a maximum of \$0.064/MWh. In the toy example DDLOC is 58.3% of uplift. That share does not represent reality. It shows the mechanism, not the scale.
+3. PJM uplift, 2025: \$764.8 million in total, of which \$2.1 million was DDLOC, or 0.27%. January to September 2026: \$1,405.8 million and \$6.9 million, or 0.49%, and \$5.1 million of that DDLOC came from two days, July 3 and 4. The DDLOC rate averaged \$0.010/MWh in those nine months, with a daily maximum of \$0.851/MWh. In the toy example DDLOC is 58.3% of uplift. That share does not represent reality. It shows the mechanism, not the scale.
 :::
 
 ::: dikkat
-**"Fast-start pricing lowers uplift" is an incomplete sentence.** In the example uplift falls by \$700 while the load's bill rises by \$7,700. In PJM, 2025 DDLOC was \$2.1 million, and the estimated price effect in the first half of 2026 is \$2.2 billion. The periods differ, but the difference in size is plain. The main item is the price. This is also where the MISO IMM's defense rests: price formation becomes more efficient. This lesson does not settle that debate.
+**"Fast-start pricing lowers uplift" is an incomplete sentence.** In the example uplift falls by \$700 while the load's bill rises by \$7,700. In PJM, for January to September 2026, DDLOC was \$6.9 million and the monitor's estimate of the price effect is \$5.6 billion. The main item is the price. This is also where the MISO IMM's defense rests: price formation becomes more efficient. This lesson does not settle that debate.
 
 **F does not produce 20 MW just because the price points to 20 MW.** The MW in the pricing run go to no one as an instruction. The MW in settlement come from dispatch. That is why F's make-whole does not fall to zero: the composite is the average cost at EcoMax, and F runs at EcoMin.
 :::
@@ -380,15 +394,15 @@ Set load to 190, 220 and 270 MW, then use the ISO-NE and SPP presets ("ISO-NE, 1
 ::: veri
 | System | Dispatch-side price | Settled price | Fields |
 |---|---|---|---|
-| MISO day-ahead | `YYYYMMDD_da_exante_lmp.csv` | `YYYYMMDD_da_expost_lmp.csv`, between 13:30 and 16:30 EPT | Rows `Node`, `Value` = `LMP`, `MCC`, `MLC`, columns `HE1` - `HE24`, hours always in EST |
+| MISO day-ahead | `YYYYMMDD_da_exante_lmp.csv` | `YYYYMMDD_da_expost_lmp.csv`, between 13:30 and 16:30 EPT | Rows `Node`, `Value` = `LMP`, `MCC`, `MLC`, columns `HE 1` - `HE 24`, hours always in EST |
 | MISO real-time | `YYYYMMDD_5min_exante_lmp.xlsx`, API `GetExAnteLmp` | API `GetRealTimeFiveMinExPost`, `YYYYMMDD_rt_lmp_prelim.csv`, `YYYYMMDD_rt_lmp_final.csv` | The hourly value is the time-weighted average of the 5-minute ex-post prices |
-| MISO live summary | `GetLmpConsolidatedTable` block `DayAheadExAnteLMP` | Same API, `DayAheadExPostLMP` | 318 nodes |
-| PJM | DLMP not found in the open feeds. The period average is in the IMM report | Data Miner 2 `da_hrl_lmps`, `rt_unverified_fivemin_lmps`, `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | `total_lmp_da` and its real-time counterpart |
+| MISO live summary | `GetLmpConsolidatedTable` block `DayAheadExAnteLMP` | Same API, `DayAheadExPostLMP` | 316 nodes on 2026-12-28 |
+| PJM | The Data Miner 2 API guide lists no DLMP feed. Monthly averages are in the IMM 2026 Q3 report, Section 3, Table 3-32 | Data Miner 2 `da_hrl_lmps`, `rt_unverified_fivemin_lmps`, `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | `total_lmp_da` and its real-time counterpart |
 | SPP | DLMP is defined in the protocols; no published file was found | `DA-LMP-SL`, `RTBM-LMP-SL` | `LMP`, `MEC`, `MCC`, `MLC` |
 | NYISO | Not found | `damlbmp`, `realtime` | `LBMP ($/MWHr)` |
 | ISO-NE | Not found | `lmp_5min_YYYYMMDD_HH-HH.csv`, `lmp_rt_final_YYYYMMDD.csv` | `LMP` |
-| ERCOT | Fast-start rule could not be read | `NP6-788-CD`, EWS `RT15MinPriceAdders` | `RTRDPA` is the counterfactual adder |
-| PJM uplift | | IMM Q2 2026 Section 4, Table 4-13 | `Lost opportunity cost` and `Dispatch differential LOC` rates, \$/MWh |
+| ERCOT | Not covered in this lesson | `NP6-788-CD`, EWS `RT15MinPriceAdders` | `RTRDPA` is the counterfactual adder |
+| PJM uplift | | IMM 2026 Q3 Section 4, Table 4-15 | `Lost opportunity cost` and `Dispatch differential LOC` rates, \$/MWh |
 
-The published LMP is the settled price, that is, the pricing-run value. Only MISO was seen publishing both prices side by side. Make-whole and DDLOC by unit are private; only totals reach the monitor reports. The PJM, NYISO and ERCOT field names come from API documentation or gridstatus code and were not tested live from this network. The MISO files were read on 2026-11-01.
+The published LMP is the settled price, that is, the pricing-run value. In the feeds checked for this lesson, only MISO publishes both prices side by side. Uplift by unit is not secret in PJM: Data Miner 2 has a `gen_specific_uplift_credit` feed (generator, zone, credit category, amount), and the monitor names the ten units that received the most DDLOC (Table 4-25). PJM's field names come from its Data Miner 2 API guide and ERCOT's from its developer pages. NYISO's come from the code of the `gridstatus` client, a secondary source. No live row from these three was opened. The MISO files were read again on 2026-12-28.
 :::

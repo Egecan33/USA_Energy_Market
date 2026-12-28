@@ -3,9 +3,9 @@ id: ofo-cezalari
 track: gaz
 title: "OFOs, critical days and penalty allocation"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
@@ -15,28 +15,31 @@ sources:
   - title: "FERC Order 637, 65 FR 10156 (2000)"
     url: "https://www.govinfo.gov/link/fr/65/10156?link-type=pdf"
     section: "Dipnot 189, ceza kredisi gerekçesi"
-  - title: "Tennessee Gas Pipeline FERC tarifesi (Art. X sayfaları 2016-04-01'den, Art. XXXV 2025-05-01'den, LMS-MA sayfa 253 2025-10-01'den geçerli)"
+  - title: "Tennessee Gas Pipeline FERC tarifesi (Art. X sayfaları 357, 359-361 2016-04-01'den, sayfa 358 2011-11-10'dan, Art. XXXV 2025-05-01'den, LMS-MA sayfa 253 2025-10-01'den geçerli)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "GT&C Art. X §2 ile §5; Art. XXXV; LMS-MA §7(a), §7(g); Rate Schedule FS §3.4(b)"
-  - title: "Southern Natural Gas FERC tarifesi (Section 41 sürümü 2018-12-01'den geçerli)"
+    section: "GT&C Art. X §2 ile §5; Art. XXXV; LMS-MA §7(a), §7(g), §8; Rate Schedule FS §3.4(b)"
+  - title: "Southern Natural Gas FERC tarifesi (Section 41 ve 17 sürümleri 2018-12-01'den, Section 14 2019-09-01'den geçerli)"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=SNG&fname=SNG_EntireTariff.pdf"
-    section: "GT&C §41.2, §41.3"
+    section: "GT&C §41.2, §41.3; §17.1; §14.2(b), (c)"
   - title: "Colorado Interstate Gas FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=CIG&fname=CIG_EntireTariff.pdf"
-    section: "Statement of Rates, TF-1 Daily Unauthorized Overrun Rate"
+    section: "Statement of Rates §1.1, TF-1 Daily Unauthorized Overrun Rate (2022-04-01'den geçerli); GT&C §15.1 (2026-02-25)"
   - title: "El Paso Natural Gas FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf"
-    section: "Statement of Rates; GT&C §1.10A, §11.1, §14.1, §14.2"
+    section: "Statement of Rates; GT&C §1.10A, §11.1 (2023-08-01'den geçerli), §14.1, §14.2 (2012-09-18)"
   - title: "FERC Order 587-AB, 91 FR 31651 (2026-05-28)"
     url: "https://www.govinfo.gov/content/pkg/FR-2026-05-28/pdf/2026-10600.pdf"
-    section: "¶20-22; WGQ 5.3.74"
-  - title: "PJM Manual 11, Rev. 137 (2026-07-28'den geçerli)"
+    section: "¶17, ¶22; WGQ 5.3.74"
+  - title: "FERC, Combined Notice of Filings, 2026-24645 (2026-12-04)"
+    url: "https://www.federalregister.gov/documents/2026/12/04/2026-24645/combined-notice-of-filings"
+    section: "RP27-212-000, TGP Cashout Report 2025-2026"
+  - title: "PJM Manual 11, Rev. 138 (2026-12-01'den geçerli)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "§2.3.4"
   - title: "PJM IMM, Winter Storm Fern Analysis (2026-04-08)"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf"
     section: "Gaz fiyatı ve DA LMP özeti"
-  - title: "EIA Henry Hub günlük spot fiyatı (2026-11-01'de okundu)"
+  - title: "EIA Henry Hub günlük spot fiyatı (2026-12-28'de okundu)"
     url: "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
     section: "2026-01-23 satırı"
 quiz:
@@ -83,7 +86,7 @@ On a Critical Day the last moment for notice is 22:00 CCT, and the order takes e
 
 **SNG's steps.** By 13:00 CCT each gas day, SNG posts its status: Normal, Level 1, Level 2 or Level 3. It also posts a four-day outlook. Level 1 signals a threat, Level 2 an imminent threat and Level 3 an event that has happened. Notice comes at least 24, 20 and 4 hours before the start of the gas day. The order lasts until it is lifted (§41.2).
 
-**Compliance is mandatory, with exceptions.** On TGP a shipper is exempt if it shows that compliance was outside its physical control, or that a third-party system or force majeure prevented it. No penalty arises in three cases: if the penalty arose only because the shipper followed the order, if its non-compliance helped the system, or if the volume was netted against an offsetting imbalance and that was shown to help the system (Art. X §4.6). The netting rule is not in the Balancing Alert paragraph (§5.4).
+**Compliance is mandatory, with exceptions.** On TGP a shipper is exempt if it shows that compliance was outside its physical control, or that a third-party system, a contract with someone else or force majeure prevented it (Art. X §3.3, §4.5, §5.3). No penalty arises in three cases: if the penalty arose only because the shipper followed the order, if its non-compliance helped the system, or if the volume was netted against an offsetting imbalance and that was shown to help the system (Art. X §4.6). The netting rule is not in the Balancing Alert paragraph. That paragraph has its own relief: at a point without electronic flow monitoring, the 15 dollars is not charged on the first day (§5.4).
 
 **Paying the penalty is not permission.** SNG says so plainly: payment "shall not, under any circumstances, be considered as giving SHIPPER the right to take Unauthorized Overrun Gas" (§41.2(d)). TGP can also act unilaterally if an order is not followed, including curtailing firm service (Art. X §3.6, §5.6).
 
@@ -158,10 +161,12 @@ $$NCB = \sum_{n=1}^{6} Item_n$$
 | Pipeline | Stress step | Charge | Tolerance | Credit |
 |---|---|---|---|---|
 | TGP | Action Alert; Critical Day 1, 2; Balancing Alert | 0.2198; 5 + S; 10 + S; 15 + S | Critical Day: floor of 2% or 500 Dth. Balancing Alert: can be zero | Adder to the pool, spot to cash-out |
-| SNG | OFO Level 1, 2, 3 (§41.2) | 10; 15 + S; 25 + 2S. 5 without electronic measurement | 105% and 500 Dth; 102% and 200 Dth | Not read for this lesson |
-| SNG | Scheduling penalty (§41.3) | 15 dollars/Dth if the point is also restricted | 4%, in the noticed direction | Not read for this lesson |
-| CIG | Critical Condition, daily unauthorized overrun | 5 times the monthly Spot Index Price | The greater of 2,500 Dth or 5% of MDQ (maximum daily quantity, the daily contract maximum) | Not read for this lesson |
+| SNG | OFO Level 1, 2, 3 (§41.2) | 10; 15 + S; 25 + 2S. 5 without electronic measurement | 105% and 500 Dth; 102% and 200 Dth | Net of costs to the Storage Cost Reconciliation account (§14.2(b)) |
+| SNG | Scheduling penalty (§41.3) | 15 dollars/Dth if the point is also restricted | 4%, in the noticed direction | Same account |
+| CIG | Critical Condition, daily unauthorized overrun | 5 times the monthly Spot Index Price | The greater of 2,500 Dth or 5% of MDQ (maximum daily quantity, the daily contract maximum) | Firm overrun revenue above costs to all firm shippers, by reservation revenue (§15.1) |
 | EPNG | SOC and COC Daily Imbalance Charge | 1.5, 2 or 2.5 times the Critical Condition Rate | SOC threshold 4% to 10% or 2,000 Dth. Non-Emergency COC: the whole imbalance | To non-offending shippers, pro rata. In some cases an amount stays with the pipeline first |
+
+SNG's account also collects the gains and losses on its storage gas. If the balance is above 500,000 dollars at the end of October, SNG turns it into a lower or higher rate per Dth for the next calendar year (§14.2(c)). So on SNG the credit reaches every transportation customer through the rate, including those who paid a penalty. SNG also charges only the largest of its §41.2, §41.3 and §41.4 totals for a month (§17.1). CIG pays its credit by the January statement after its September year end.
 
 On EPNG the Critical Condition Rate is the higher of the Daily Mid-Point Spot Price and the Monthly System Cash Out Index Price (§1.10A). The multiple is chosen by the lower of the quantity tier and the percentage tier (Statement of Rates). A shipper pays one penalty, the highest (§14.1). Amounts under 200 dollars are not billed. In an Emergency COC, only the part above the greater of 3% or 2,000 Dth is charged on the first day; on later days the whole imbalance is charged (§11.1(b)(viii)). EPNG distributes the credit by reservation and usage revenue, and a shipper penalized in a month gets no credit for that month (§14.2(a)). The credit for a calendar year arrives on the March invoice at the latest.
 
@@ -182,7 +187,7 @@ The CIG column assumes the monthly index equals this spot. In fact CIG uses a mo
 
 **Cheap alert, expensive storage.** An Action Alert looks like 0.2198 dollars/Dth. But under the same alert, an FS storage customer pays 25 dollars/Dth for an unauthorized withdrawal below the minimum balance (Rate Schedule FS §3.4(b)).
 
-**The penalty may not clear the imbalance.** SNG writes the penalty as "in addition to the charges applicable under the respective rate schedules". TGP's LMS-MA §7(b) does not exempt the balancing party from the Critical Day penalty either. The provisions read do not clearly settle whether the same Dth also goes through the monthly cash-out. Check the pipeline's invoice rather than guessing.
+**The penalty may not clear the imbalance.** SNG writes the penalty as "in addition to the charges applicable under the respective rate schedules". TGP says that a balancing party on the Storage Swing Option is not exempt from a Critical Day notice or its penalty either (LMS-MA §8). The provisions read do not clearly settle whether the same Dth also goes through the monthly cash-out. Check the pipeline's invoice rather than guessing.
 :::
 
 ## Example
@@ -277,7 +282,7 @@ The difference in the first row can also be traded, within 17 business days afte
 
 **Spot.** $S$ comes from NGI's Daily Gas Price Index, which is paid. For a free comparison there is EIA's daily Henry Hub series, but it is not the same price. The real penalty needs NGI's regional row.
 
-**Reports.** TGP gives a quarterly OFO report to the affected party and to FERC (Art. X §2.1, §4.3). The Cashout Report is filed with FERC by the end of November each year (LMS-MA §7(g)(iv)). The 2025-09-01 to 2026-08-31 period includes Fern, so its report is expected by the end of November 2026. This report shows the period balance, not individual shipper penalties. No public feed was found for a single shipper's penalty amount.
+**Reports.** TGP gives a quarterly OFO report to the affected party and to FERC (Art. X §2.1, §4.3). The Cashout Report is filed with FERC by the end of November each year (LMS-MA §7(g)(iv)). The report for 2025-09-01 to 2026-08-31, which includes Fern, was filed on 2026-11-30 (RP27-212-000). Its figures were not read here. This report shows the period balance, not individual shipper penalties. No public feed was found for a single shipper's penalty amount.
 
-**Access limits.** On 2026-11-01 the SoCalGas Rule 30 and PG&E rule pages and the Transco and Transwestern portals returned 403. This lesson does not cover the California rules, even though they are among the most visible OFO systems in the US.
+**Not covered.** California's utility OFO rules (SoCalGas and PG&E) are not in this lesson.
 :::

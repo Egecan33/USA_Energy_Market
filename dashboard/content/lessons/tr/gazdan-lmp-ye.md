@@ -3,25 +3,25 @@ id: gazdan-lmp-ye
 track: gaz
 title: "Gaz fiyatı LMP'ye nasıl geçer"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: []
 sources:
-  - title: "PJM Manual 15: Cost Development Guidelines, Rev. 48"
+  - title: "PJM Manual 15: Cost Development Guidelines, Rev. 50"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf"
-    section: "§1.7.4, §2.1, §2.2, §2.2.3, §2.3.2, §2.9, Attachment B.2"
-    date: "2026-07-15"
+    section: "§1.7.4, §2.1, §2.2, §2.2.3, §2.2.4, §2.3.2, §2.9, Attachment B.2"
+    date: "2026-12-01"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
     section: "§6.4.1 (three pivotal supplier), §6.4.2(a)(ii) (maliyet artı yüzde 10 tavanı)"
     date: "2026-05-26"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.7.4 (LMP için 2,000 USD/MWh sınırı)"
-    date: "2026-07-28"
+    section: "§2.3.6.2 (1,000 üstü teklif doğrulaması), §2.7.4 (LMP için 2,000 USD/MWh sınırı)"
+    date: "2026-12-01"
   - title: "FERC Order 831, Offer Caps in Markets Operated by RTOs and ISOs, 81 FR 87770"
     url: "https://www.govinfo.gov/content/pkg/FR-2016-12-05/pdf/2016-28320.pdf"
-    section: "1,000 ve 2,000 USD/MWh kuralı"
+    section: "18 CFR 35.28(g)(9): 1,000 ve 2,000 USD/MWh kuralı"
     date: "2016-12-05"
   - title: "PJM IMM, Winter Storm Fern analizi, MIC sunumu"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf"
@@ -32,15 +32,22 @@ sources:
     section: "Tablo 4-2, dipnot 131 ve 132, s. 106-107"
   - title: "EIA, Today in Energy günlük fiyatlar"
     url: "https://www.eia.gov/todayinenergy/prices.php"
-    section: "Spot tablo, spark spread notu; 2026-11-01'de okundu, tabloda teslim tarihi yok"
+    section: "Spot tablo, spark spread notu; 2026-11-01'de okundu, 2026-10-30 teslimi. Sayfa arşiv tutmaz"
     date: "2026-11-01"
   - title: "EIA, Electric Power Annual, Tablo 8.2"
     url: "https://www.eia.gov/electricity/annual/html/epa_08_02.html"
     section: "2025 test edilmiş ısı oranları"
   - title: "EIA, Henry Hub günlük spot fiyat serisi"
     url: "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
-    section: "2026-01-20 ile 2026-01-30 arası; yayım 2026-10-28"
-    date: "2026-10-28"
+    section: "2026-01-27 ve 2026-10-29"
+    date: "2026-12-23"
+  - title: "EIA, New York Harbor No. 2 Heating Oil günlük spot fiyat serisi"
+    url: "https://www.eia.gov/dnav/pet/hist/EER_EPD2F_PF4_Y35NY_DPGD.htm"
+    section: "2026-01-27 ve 2026-10-29"
+    date: "2026-12-23"
+  - title: "EIA, Carbon Dioxide Emissions Coefficients"
+    url: "https://www.eia.gov/environment/emissions/co2_vol_mass.php"
+    section: "Heating oil ve natural gas satırları"
   - title: "EIA, ICE toptan elektrik fiyat dosyası, 2026"
     url: "https://www.eia.gov/electricity/wholesale/xls/ice_electric-2026.xlsx"
     section: "PJM Western Hub RT peak, teslim 2026-01-27"
@@ -48,35 +55,59 @@ sources:
   - title: "EIA, Today in Energy, New England kış karması"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67104"
     section: "2026 Ocak 24-26 petrol payı"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "Attachment B §4.1 (amaç fonksiyonu), §4.5 (teklif tavanı), s. 107"
-    date: "2025-09-30"
+    section: "Attachment B §4.1 (amaç fonksiyonu); ana metin §4.5 (teklif aralığı), s. 187 (soft ve hard cap)"
+    date: "2026-09-30"
   - title: "MISO BPM-009 Market Monitoring and Mitigation, r25"
     url: "https://cdn.misoenergy.org/BPM-009%20Market%20Monitoring%20and%20Mitigation49600.zip"
-    section: "§6.9, Reference Levels"
+    section: "§6.9.1, Reference Levels"
+    date: "2026-07-09"
   - title: "NYISO Market Services Tariff, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§4.2.1.1 (04:45 yakıt güncellemesi), §21 Attachment F, §23.3.1"
+    section: "§4.2.1.1 (04:45 yakıt güncellemesi), §21.4.1, §23.3.1.4.6 (yakıt maliyeti)"
     date: "2026-10-29"
-  - title: "SPP Integrated Marketplace Protocols 120a"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
+  - title: "SPP Integrated Marketplace Protocols 121"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "§3.1.1, §8.2.2.3, §8.2.2.10, §8.2.5"
-    date: "2026-10-16"
+    date: "2026-11-03"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.1.9.1.2, III.2.4"
+    section: "III.1.9.1.1, III.1.9.1.2"
     date: "2026-11-01"
-  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT (ikincil kaynak)"
-    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "PDF s. 125, s. 141"
-    date: "2026-06"
+  - title: "ISO-NE Market Rule 1, Appendix A"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_a.pdf"
+    section: "III.A.3.4 (yakıt fiyatı), III.A.7.5.1 (maliyet formülü)"
+    date: "2026-10-22"
+  - title: "ERCOT Nodal Protocols, Section 4"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "§4.4.9.4.1(1), s. 4-50 ile 4-53 (mitigated offer cap); §4.4.11, §4.4.11.1, s. 4-78, 4-79 (teklif tavanları, peaker net margin)"
+    date: "2026-12-01"
+  - title: "ERCOT Nodal Protocols, Section 2"
+    url: "https://www.ercot.com/files/docs/2024/06/28/02-120126_Nodal.docx"
+    section: "s. 2-38, Fuel Index Price (FIP)"
+    date: "2026-12-01"
+  - title: "ERCOT Verifiable Cost Manual"
+    url: "https://www.ercot.com/files/docs/2026/11/18/ERCOT-Verifiable-Cost-Manual-120126.docx"
+    section: "§3.4(1), s. 26 (yakıt eki)"
+    date: "2026-12-01"
+  - title: "ERCOT NPRR1172 durum sayfası"
+    url: "https://www.ercot.com/mktrules/issues/NPRR1172"
+    section: "Çarpanların kaldırılması, 2024-03-01'den geçerli"
+  - title: "CAISO tarifesi, Section 39"
+    url: "https://www.caiso.com/documents/section-39-market-power-mitigation-procedures-as-of-may-1-2026.pdf"
+    section: "§39.7.1.1.1.3, PDF s. 11-13 (gaz endeksi)"
+    date: "2026-05-01"
+  - title: "CAISO tarifesi, Appendix A"
+    url: "https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf"
+    section: "Soft Energy Bid Cap, PDF s. 206; Hard Energy Bid Cap, PDF s. 102"
+    date: "2026-05-29"
   - title: "16 TAC §25.509"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509"
     section: "Peaking Operating Cost, 10 × gaz endeksi"
   - title: "Monitoring Analytics, PJM marjinal yakıt verisi"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026.shtml"
-    section: "data/marginal_fuel.shtml; 2025-2026 payları bu ders için okunmadı"
+    url: "https://www.monitoringanalytics.com/data/marginal_fuel.shtml"
+    section: "Aylık dosyaların tanımı"
   - title: "PJM Data Directory"
     url: "https://www.pjm.com/markets-and-operations/data-dictionary"
     section: "Marjinal yakıt payları, feed tanımları"
@@ -121,7 +152,7 @@ Gaz fiyatı LMP'ye tek bir kapıdan girer: marjinal ünitenin teklifinden. Bir g
 
 **Yakıt, ısı oranıyla USD/MWh olur.** Gazın MMBtu fiyatı tek başına bir teklif değildir. Ek 1 MWh için ek ne kadar yakıt yandığı gerekir. Bu sayı artımlı ısı oranıdır (incremental heat rate). Toplam yakıt bölü toplam MW olan ortalama ısı oranı değildir. Ortalama, no-load yakıtını da içerir, yani üniteyi çalışır tutmak için yanan sabit yakıtı. Artımlı oran içermez.
 
-**Teklifin iki yüzü vardır.** Satıcı market-based teklifi serbestçe yazar. Cost-based teklif ise Manual 15 kuralıyla kurulur. PJM'de three pivotal supplier testi bir kısıtta tedarikçilerin birlikte vazgeçilmez olup olmadığını sorar. Test başarısız olursa o kısıt için dispatch edilen ünite cost-based teklife düşer. Bu işleme mitigation denir. Gaz endeksi teklife resmi olarak bu yoldan girer. Satıcının Fuel Cost Policy sunması zorunludur. Endeks yeterince likit değilse belge alternatifi yazmak zorundadır, örneğin belgelenmiş satın alma teklifleri.
+**Teklifin iki yüzü vardır.** Satıcı market-based teklifi serbestçe yazar. Cost-based teklif ise Manual 15 kuralıyla kurulur. PJM'de three pivotal supplier testi bir kısıtta tedarikçilerin birlikte vazgeçilmez olup olmadığını sorar. Test başarısız olursa o kısıt için devreye alınan ünite, iki teklifinden sisteme daha ucuza gelenle çalışır. Yani maliyetin üstündeki market-based teklif artık fiyatı belirlemez. Bu işleme mitigation denir. Gaz endeksi teklife resmi olarak bu yoldan girer. Satıcının Fuel Cost Policy sunması zorunludur. Endeks yeterince likit değilse belge alternatifi yazmak zorundadır, örneğin belgelenmiş satın alma teklifleri.
 
 **Teklif fiyata dual ile geçer.** ISO, yükü merit order ile, yani ucuzdan pahalıya sıralayarak karşılar. Enerji dengesi kısıtının dual değeri fiyattır, yani 1 MW daha yük eklemenin maliyetidir. Bu sayıyı kısmi yükte çalışan ünite belirler. Yığının altındaki gaz ünitesinin teklifi 1 dolar artarsa fiyat kımıldamaz. O ünite yalnız marj kaybeder.
 
@@ -183,30 +214,30 @@ PJM'in iki metni aynı fikri farklı yazar. §2.3.2 formülünde $PF$ görünmez
 
 0.13735 MMBtu/galon sayısı EIA'nın heating oil CO₂ katsayılarından çıkar: 22.45 / 163.45.
 
-Yüzde 10 kuralı yukarıdaki biçimiyle Rev. 48'de (yürürlük 2026-07-15) ve Operating Agreement'ın 2026-05-26 metnindedir. Order 831 kuralı 2016 tarihlidir. 2,000 üstündeki üniteler merit order'da dispatch edilir, ama LMP hesabında 2,000 ile sınırlanır (M11 §2.7.4). Aradaki fark make-whole ödemesiyle kapanır, yani uplift olur (uplift, piyasa fiyatının karşılamadığı maliyet için yapılan yan ödemedir).
+Yüzde 10 kuralı yukarıdaki biçimiyle Rev. 50'de (yürürlük 2026-12-01) ve Operating Agreement'ın 2026-05-26 metnindedir. Order 831 kuralı 2016 tarihlidir. 2,000 üstündeki üniteler merit order'da dispatch edilir, ama LMP hesabında 2,000 ile sınırlanır (M11 §2.7.4). Aradaki fark make-whole ödemesiyle kapanır, yani uplift olur (uplift, piyasa fiyatının karşılamadığı maliyet için yapılan yan ödemedir).
 
 Piyasalar teklifin gaza bağlanma biçiminde ayrılır.
 
 | Piyasa | Gaz teklife nasıl girer | Teklif ve fiyat sınırı | Tarih |
 |---|---|---|---|
-| PJM | Cost-based teklif, Fuel Cost Policy. Intraday Offers seçen satıcı günde bir kez doğrular | 1,000, doğrulanmışsa 2,000 USD/MWh | M15 Rev. 48, 2026-07-15 |
-| MISO | Reference Levels, "five methods" (BPM-009 §6.9) | 1,000 yumuşak, 2,000 sert. Teklif 9,999.99'a kadar kabul edilir, fiyat belirlemesi için IMM doğrular | BPM-002 r26, 2025-09-30 |
+| PJM | Cost-based teklif, Fuel Cost Policy. Intraday Offers seçen satıcı günde bir kez doğrular | 1,000, doğrulanmışsa 2,000 USD/MWh | M15 Rev. 50, 2026-12-01 |
+| MISO | Reference Levels, "five methods" (BPM-009 §6.9.1). IMM bunları spot yakıt fiyatına göre düzeltir | 1,000 yumuşak, 2,000 sert. Teklif 9,999.99'a kadar kabul edilir, fiyat belirlemesi için IMM doğrular | BPM-002 r27, 2026-09-30 |
 | NYISO | Reference level. Teklifte yakıt fiyatı güncellemesi D-1 04:45'e kadar (§4.2.1.1) | 1,000, doğrulanmışsa 2,000 | MST, 2026-10-29 |
-| SPP | Mitigated Energy Offer Curves (§8.2.2.3, §8.2.2.10) | Safety-net 1,000, LMP için 2,000 | Protocols 120a, 2026-10-16 |
-| ISO-NE | Bu ders için okunmadı | 1,000, doğrulanmışsa 2,000 (III.1.9.1.2) | Market Rule 1, 2026-11-01 |
-| ERCOT | Mitigated offer cap (IMM, ikincil kaynak). Yakıt endeksi kuralı okunmadı. Peaking Operating Cost = 10 × gaz endeksi (§25.509) | Sistem tavanı 5,000. Peaker net margin eşiği aşılırsa 2,000 | IMM raporu, 2026-06 |
-| CAISO | Yakıt bölgesi gaz fiyatını `PRC_FUEL` ile yayımlar. Teklif kuralı okunmadı | Okunmadı | |
+| SPP | Mitigated Energy Offer Curves (§8.2.2.3, §8.2.2.10) | Safety-net 1,000, LMP için 2,000 | Protocols 121, 2026-11-03 |
+| ISO-NE | Reference Level: artımlı ısı oranı × yakıt maliyeti + emisyon + değişken maliyet + fırsat maliyeti (III.A.7.5.1). Satıcı kendi yakıt fiyatını bildirebilir (III.A.3.4) | 1,000, doğrulanmışsa 2,000 (III.1.9.1.2) | Market Rule 1, 2026-11-01 |
+| ERCOT | Mitigated offer cap = max[GIHR × max(FIP, WAFP), IHR × FPRC + OM] (§4.4.9.4.1). FIP, yani yakıt endeksi fiyatı, Katy bölgesinin günlük midpoint ya da ortalama gaz fiyatıdır. WAFP ünitenin kendi ağırlıklı ortalama yakıt fiyatıdır; ancak FIP + 1 USD/MMBtu + yakıt ekinin üstündeyse sayılır. GIHR, yani genel ısı oranı, 2004-01-01'e kadar işletmeye giren ünitede 10.5, ötekilerde 14.5'tir. IHR ünitenin doğrulanmış artımlı ısı oranı, FPRC yakıt karışımıyla ağırlıklı yakıt fiyatı (içinde yakıt eki var, varsayılanı 0.50 USD/MMBtu), OM ise low sustained limit üstündeki onaylı değişken O&M maliyetidir; emisyon maliyeti düzeltmesini de içerir. 2024-03-01'den beri tavanda çarpan yoktur (NPRR1172). Peaking Operating Cost = 10 × FIP (§4.4.11.1, 16 TAC §25.509) | Teklif: day-ahead 5,000, gerçek zaman 2,000. Peaker net margin eşiği aşılınca day-ahead tavanı 2,000'e iner (§4.4.11) | Protocols, 2026-12-01 |
+| CAISO | Maliyet bazlı referansı olan default energy bid gaz endeksi kullanır (§39.7.1.1.1.3). Day-ahead: ertesi gün gazının ICE hacim ağırlıklı ortalaması, işlem gününden bir gün önce 08:00-09:00 PPT arasında bildirilen. Gerçek zaman: NGI, SNL Energy/BTU ve Platts Gas Daily'den en az biri, 19:00-22:00 PPT arasında güncellenir. Yakıt bölgesi gaz fiyatını `PRC_FUEL` yayımlar | 1,000 yumuşak, 2,000 sert. 1,000 üstü teklifte maliyet doğrulaması gerekir | Section 39, 2026-05-01 |
 
 ::: dikkat
-**Manual 15 metninde bir çift sayım tuzağı var.** §2.2.3 Total Fuel Related Cost tanımına bakım ve işletme eklerini koyar. §2.3.2 aynı ekleri sonuna bir kez daha yazar. İki metni harfi harfine birleştirirsen örnek ünitenin teklifi 13.708 yerine 30.793 USD/MWh çıkar, üstelik USD/MWh ile USD/MMBtu toplanmış olur. Burada ekleri bir kez sayıyoruz. Bu okuma notlardaki yorumdur, PJM uygulamasıyla karşılaştırılmadı.
+**Manual 15 metninde bir çift sayım tuzağı var.** §2.2.3 Total Fuel Related Cost tanımına bakım ve işletme eklerini koyar. §2.3.2 aynı ekleri sonuna bir kez daha yazar. İki metni harfi harfine birleştirirsen örnek ünitenin teklifi 13.708 yerine 30.793 USD/MWh çıkar, üstelik USD/MWh ile USD/MMBtu toplanmış olur. Ekleri bir kez say. Aynı manual'ın §2.2.4 bölümü bunu sözle yazar: artımlı ısı çarpı performance factor çarpı yakıt maliyeti, artı bakım ve işletme maliyeti.
 
-Aynı bölümde "may be increased but must be decreased" ifadesi geçer. Metin böyle yazılmıştır, biz düzeltmiyoruz. Maliyet değişince gün içi güncelleme zorunludur.
+§2.2 teklifin gün içinde nasıl değiştiğini de söyler. Intraday Offers'ı seçen satıcı maliyetini günde bir kez kontrol eder. Maliyet arttıysa teklifi yükseltebilir. Düştüyse indirmek zorundadır.
 :::
 
 ## Örnek
 
 ::: ornek
-**Örnek. Ünite yığınları ve ünite parametreleri temsilîdir.** Gerçek girdiler: EIA spot tablosundaki Tetco M3 1.34, Henry Hub 2.68, PJM Western Hub 46.99 (2026-11-01'de okundu, tabloda teslim tarihi yok), ISO-NE 2025 ortalama gazı 6.27, EIA 2025 ısı oranları. Bütün sayılar kodda çalıştırıldı.
+**Örnek. Ünite yığınları ve ünite parametreleri temsilîdir.** Gerçek girdiler: EIA spot tablosundaki Tetco M3 1.34, Henry Hub 2.68, PJM Western Hub 46.99 (2026-11-01'de okundu, 2026-10-29'da işlem gördü), ISO-NE 2025 ortalama gazı 6.27, EIA 2025 ısı oranları. Bütün sayılar kodda çalıştırıldı.
 
 **Adım 1, teslim yakıt.** Basis: $B=1.34-2.68=-1.34$ USD/MMBtu. Teslim maliyeti temsilî olarak 0.30.
 
@@ -262,11 +293,13 @@ $$c_W=7.0\times1.34+2=11.38,\qquad c_E=7.0\times6.27+2=45.89$$
 
 Çözüm: Batı 3,500 MW, Doğu 2,500 MW, hat 500 MW ile dolu. LMP'ler **11.38** ve **45.89**. Fark 34.51 USD/MWh'tir ve $7.0\times(6.27-1.34)$ ile aynıdır. Yük 171,810 USD öder, üreticiler 154,555 USD alır. Kalan 17,255 USD tıkanıklık gelirine eşittir: $34.51\times500$. Oranlar 8.49 ve 7.32 çıkar. İkisi de 7.0 değildir, çünkü LMP $A$'yı da içerir ve gaz ucuzken $A$'nın ağırlığı büyür.
 
-**Adım 9, petrol gazın altına geçer.** Petrol için gerçek bir Ocak fiyatımız yok. 2026-10-29 NY Harbor heating oil fiyatı 4.66 USD/galon'u gösterim için kullanıyoruz.
+**Adım 9, petrol gazın altına geçer.** Petrol fiyatı gerçektir: NY Harbor heating oil 2026-01-27'de 2.221 USD/galon idi (EIA). Santralin ödediği fiyatın yerine kullanıyoruz. Teslim maliyeti dışarıdadır, ayrıca birçok petrol buhar ünitesi residual oil yakar.
 
-$$P_{oil}=\frac{4.66}{0.13735}=33.93\ \text{USD/MMBtu}$$
+$$P_{oil}=\frac{2.221}{0.13735}=16.17\ \text{USD/MMBtu}$$
 
-$$P_g^{*}=\frac{10.319}{7.0}\times33.93=50.01\quad(\text{petrol buhar}),\qquad P_g^{*}=\frac{13.145}{7.0}\times33.93=63.71\quad(\text{petrol CT})$$
+$$P_g^{*}=\frac{10.319}{7.0}\times16.17=23.84\quad(\text{petrol buhar}),\qquad P_g^{*}=\frac{13.145}{7.0}\times16.17=30.36\quad(\text{petrol CT})$$
+
+Kuzeydoğu hub'larında gaz o gün 100'ü geçti, yani ikisinin de çok üstündeydi.
 
 Gaz 100 iken yığın ters döner. Bu senaryoda $E=0$, $A=2$.
 
@@ -274,36 +307,36 @@ Gaz 100 iken yığın ters döner. Bu senaryoda $E=0$, $A=2$.
 |---|---:|---:|
 | Nuclear | 3,300 | 8.00 |
 | Hydro ve ithalat | 2,500 | 25.00 |
-| Petrol buhar | 1,500 | 352.10 |
-| Petrol CT (combustion turbine) | 800 | 447.98 |
+| Petrol buhar | 1,500 | 168.86 |
+| Petrol CT (combustion turbine) | 800 | 214.55 |
 | Yeni CC | 2,000 | 647.10 |
 | Ortalama CC | 5,000 | 782.00 |
 | Gaz buhar | 1,000 | 1,031.30 |
 
 | Yük MW | Marjinal ünite | $\lambda$ | $\lambda/P_g$ | Gaz + 1 ile $\lambda$ farkı |
 |---:|---|---:|---:|---:|
-| 7,000 | Petrol buhar | 352.10 | 3.52 | 0.000 |
-| 8,000 | Petrol CT | 447.98 | 4.48 | 0.000 |
+| 7,000 | Petrol buhar | 168.86 | 1.69 | 0.000 |
+| 8,000 | Petrol CT | 214.55 | 2.15 | 0.000 |
 | 9,000 | Yeni CC | 647.10 | 6.47 | 6.451 |
 | 12,000 | Ortalama CC | 782.00 | 7.82 | 7.800 |
 
-8,000 MW'ta oran 4.48'dir. Hiçbir gaz ünitesi bu verimle çalışamaz. Bu sayı bir ısı oranı değil, marjinal yakıtın değiştiğinin işaretidir.
+8,000 MW'ta oran 2.15'tir. Hiçbir gaz ünitesi bu verimle çalışamaz. Bu sayı bir ısı oranı değil, marjinal yakıtın değiştiğinin işaretidir.
 
 **Adım 10, aynı gaz gününde PJM teklifi.** Adım 3'teki ünite teslim gaz 100'de 685.90 USD/MWh teklif eder, yüzde 10 ekiyle 754.49. Teklif 145.96 USD/MMBtu'da 1,000'e, 292.29'da 2,000'e ulaşır. İlk sınırı geçmek doğrulanmış maliyet ister. İkincisinden sonra ek sıfırdır ve fiyat hesabındaki teklif 2,000'de durur.
 
 **Adım 11, Fern'in gerçek sayıları.** PJM RTO day-ahead LMP ortalaması 362, real-time 290 USD/MWh oldu. Uplift on günde 805 milyon USD'ye ulaştı. ICE'ta 2026-01-27 teslimli PJM Western Hub real-time peak işlemi 1,014.40 USD/MWh idi. Bu bir LMP değil, ICE'ta işlem gören ürünün fiyatıdır. Western Hub'un o saatteki gaz noktası bilinmiyor. Gazın IMM'in kuzeydoğu hub'ları için verdiği gibi 100'ün üstünde olduğunu varsayarsak oran $1014.40/100=10.14$'ün altındadır. Bir gaz ünitesi için sıradan bir sayıdır. Bu varsayımla piyasa çok pahalı gaz çarpı normal bir ısı oranı ödedi. Henry Hub aynı gün 17.19'du. Oranı Henry Hub ile kurarsan 59.01 çıkar, bu sayı hiçbir santrali anlatmaz. Kuzeydoğu hub'ı ile Henry Hub arasındaki fark o gün en az 82.81 USD/MMBtu idi.
 :::
 
-Zincir bu sayılarda sonuna kadar görünüyor, ama gerçekte petrol sınırsız değildir. PJM IMM'e göre operatör petrol ve dual-fuel üniteleri "to conserve oil for the forecasted peaks" yönetti. EIA'ya göre petrol, 24-26 Ocak'ın bazı saatlerinde New England karmasında ilk sıraya çıktı. Stok sınırlı bir ünite formülün söylediği her saatte çalışmaz. Sabit ısı oranlı bir model bu günleri yakalayamaz. Model marjinal yakıtı değiştirebilmeli ve stok sınırını hesaba katmalıdır.
+Zincir bu sayılarda sonuna kadar görünüyor, ama gerçekte petrol sınırsız değildir. PJM IMM'e göre operatör petrol ve dual-fuel üniteleri "to conserve oil for the forecasted peaks" yönetti. EIA'ya göre petrol, 24 Ocak öğle saatlerinden 26 Ocak sabahının erken saatlerine kadar New England'da en büyük kaynaktı. Stok sınırlı bir ünite formülün söylediği her saatte çalışmaz. Sabit ısı oranlı bir model bu günleri yakalayamaz. Model marjinal yakıtı değiştirebilmeli ve stok sınırını hesaba katmalıdır.
 
 ::: dikkat
 **$LMP/P_g$ bir ısı oranı değildir.** Yalnız iki fiyatın bölümüdür. EIA'nın 2026-11-01'de okunan tablosunda Western Hub 46.99 ile Tetco M3 1.34 oran olarak 35.07, Henry Hub 2.68 ile 17.53 verir. Hub seçimi sonucu iki kat değiştirir. Oran 7 ile 11 arasındaysa gaz marjinal olabilir. Çok üstündeyse kıtlık, başka yakıt ya da yanlış hub eşleşmesi düşün. Çok altındaysa fiyatı yenilenebilir üretim ya da gazın altına geçen başka bir yakıt belirliyor olabilir.
 
-**Gaz petrolü geçti demek petrol ucuz demek değildir.** Bu örnekte gaz 40 USD/MMBtu, petrol 33.93 iken gaz MMBtu başına daha pahalıdır. Ama 7.0'lık gaz ünitesi 280.00, 10.319'luk petrol ünitesi 350.10 USD/MWh yakıt maliyeti taşır. Karşılaştırma MWh üzerinden yapılır. Geçiş bu örnekte 33.93'te değil 50.01'dedir.
+**Gaz petrolü geçti demek petrol ucuz demek değildir.** Gaz 20 USD/MMBtu, petrol 16.17 iken gaz MMBtu başına daha pahalıdır. Ama 7.0'lık gaz ünitesi 140.00, 10.319'luk petrol ünitesi 166.86 USD/MWh yakıt maliyeti taşır. Karşılaştırma MWh üzerinden yapılır. Geçiş bu örnekte 16.17'de değil 23.84'tedir.
 
-**Geçiş fiyatı tek sayı değildir.** 33.93 USD/MMBtu petrolde, petrol buhar ünitesi 10.293'lük gaz buhara karşı 34.01'de, 6.451'lik yeni CC'ye karşı 54.27'de geçer. Hangi çifti seçtiğini söyle.
+**Geçiş fiyatı tek sayı değildir.** 16.17 USD/MMBtu petrolde, petrol buhar ünitesi 10.293'lük gaz buhara karşı 16.21'de, 6.451'lik yeni CC'ye karşı 25.87'de geçer. Hangi çifti seçtiğini söyle.
 
-**Petrol fiyatı burada Ekim fiyatıdır.** 33.93 ve ondan türeyen geçiş fiyatları mekanizmayı gösterir, Ocak 2026'nın gerçek eşiği değildir.
+**Geçiş fiyatı petrolle birlikte oynar.** 2026-10-29'da aynı heating oil 4.657 USD/galon, yani 33.91 USD/MMBtu idi. 7.0'lık üniteye karşı petrol buharın geçiş fiyatı o gün 49.99'du. Bu, Ocak rakamının yaklaşık iki katıdır.
 :::
 
 ## Veride nerede görürsün
@@ -316,7 +349,7 @@ Yığın ve teklifler gerçek zamanda açık değildir. Fiyat, gaz ve marjinal y
 | PJM Data Miner 2 | `da_hrl_lmps`, `rt_hrl_lmps`, `rt_fivemin_hrl_lmps` | `total_lmp_da`, `system_energy_price_da`, `congestion_price_da`, `marginal_loss_price_da`, real-time için `_rt` |
 | PJM Data Miner 2 | `energy_market_offers` | Teklifler dört ay sonra, maskeli yayımlanır |
 | Monitoring Analytics (PJM IMM) | `data/marginal_fuel.shtml` | Saatlik marjinal yakıt payı, beş dakikalık sayımdan |
-| MISO Market Reports | `_rt_mf.xlsx`; API'de "fuel on the margin" | Marjinal yakıt |
+| MISO Market Reports | `_rt_mf.xlsx`, Real-Time Fuel on the Margin | Marjinal yakıt |
 | SPP portalı | `FUEL-ON-MARGIN`; maskeli teklifler D+90: `DA-ENERGY-OFFERS`, `RTBM-ENERGY-OFFERS` | Günlük dosya |
 | ISO-NE | `/transform/csv/genfuelmix` | `Marginal Flag`; yıllık kontrol için AMR Tablo 4-2 |
 | NYISO | IMM SOM raporu, Şekil A-3 ve A-5 | 8 ve 11 MMBtu/MWh üstündeki saatler |
@@ -327,7 +360,7 @@ Yığın ve teklifler gerçek zamanda açık değildir. Fiyat, gaz ve marjinal y
 
 Fuel Cost Policy belgeleri ve cost-based teklifler yayımlanmaz. Hub bazında günlük gaz fiyatı ücretli feed'lerdedir. Fern sırasında PJM IMM bunu tablo olarak değil grafik olarak verdi.
 
-PJM alan adları `gridstatus` istemcisinin kodundan gelir. PJM satırları sürümlüdür, `row_is_current=true` kullanmazsan çift sayarsın.
+PJM alan adları `gridstatus` istemcisinin kodundan gelir. PJM satırları sürümlüdür, `row_is_current=true` kullanmazsan çift sayarsın. SPP ve ISO-NE dosya adlarına son kez 2026-11-01'de bakıldı.
 
 Pratik okuma: ilgili bara için LMP'yi al, aynı boru hattındaki endeksi eşleştir, $(LMP-A)/(P_g+E)$ hesapla ve marjinal yakıt dosyasıyla karşılaştır. Dosya gaz diyorsa ve oran 7 ile 11 arasındaysa zincir o saat çalışıyordur. Dosya gaz demiyorsa oranı ısı oranı gibi okuma.
 :::

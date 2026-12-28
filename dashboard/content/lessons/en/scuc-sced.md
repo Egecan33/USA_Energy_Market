@@ -3,72 +3,92 @@ id: scuc-sced
 track: fiyat
 title: "SCUC and SCED: commitment and dispatch"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, Attachment B"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, Attachment B"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§2 (süreç sırası); §4.1, §4.1.5 (SCUC amaç fonksiyonu, basamaklı teklif); §4.2.1.23, §4.2.1.38, §4.2.1.39 (minimum çalışma ve limit kısıtları); §4.2.5.1 (güç dengesi); §6.1, §6.2.1.7, §6.2.1.9 (SCED); §7.2.1.2, §7.2.1.4 (SCED-Pricing limitleri)"
-    date: "2025-09-30"
-  - title: "MISO BPM-002 r26, ana metin"
+    section: "§2 (süreç sırası); §4.1, §4.1.5 (SCUC amaç fonksiyonu, basamaklı teklif); §4.2.1.12, §4.2.1.13, §4.2.1.23, §4.2.1.38, §4.2.1.39 (start-up bayrağı, minimum çalışma ve limit kısıtları); §4.2.5.1 (güç dengesi); §6.1, §6.2.1.7, §6.2.1.9 (SCED), PDF s. 8, 42-51, 64, 70, 79-80, 125, 157, 177-179"
+    date: "2026-09-30"
+  - title: "MISO BPM-002 r27, ana metin"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "Exhibit 2-1 (takvim); §5 (gerçek zaman motorları); Revision History"
-    date: "2025-09-30"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+    section: "Exhibit 2-1 (takvim, PDF s. 37); §5.1.1 ile §5.1.1.5 (denklem 5-1 ile 5-11, PDF s. 199-203); §5.2.1 (VOLL); Revision History"
+    date: "2026-09-30"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.3.1 (takvim); §2.5.1 ile §2.5.3.3 (ASO, IT SCED, RT SCED, ATM, PDF s. 60-61); §2.5.4 (gün içi RAC); §2.7 (LPC); §5.2.6 (RSC, SPD, SFT, PDF s. 151)"
-    date: "2026-07-28"
+    section: "§2.5.1 ile §2.5.3.3 (ASO, IT SCED, RT SCED, ATM, PDF s. 59-62); §2.5.4 (gün içi RAC, PDF s. 66); §2.7 (LPC); §5.2.6 (RSC, SPD, SFT, RAC, PDF s. 154-155)"
+    date: "2026-12-01"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "§2.6(a) (day-ahead aşamaları)"
-    date: "2023-06-01"
-  - title: "PJM Manual 03: Transmission Operations"
+    section: "Schedule 1 §2.6(a) (day-ahead aşamaları, yürürlük 2023-06-01); §18.17.1(e) (tekliflerin ve uplift'in yayımı, yürürlük 2024-07-26)"
+    date: "2026-12-28'de okundu"
+  - title: "PJM Manual 03: Transmission Operations, Rev. 72"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m03.pdf"
-    section: "Tek arıza sonrası yüklenme kuralı ve termik limit kademeleri"
-    date: "Bölüm tarihi okunmadı"
-  - title: "SPP Integrated Marketplace Protocols v120 (yürürlükteki metin)"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
-    section: "§3.1.1 (dispatch ve pricing çözümü); §4.3.1 (09:30 CPT); §4.3.2, §4.3.2.3 (Day-Ahead RUC); §4.4.1 (Intra-Day RUC)"
-    date: "Dosya 2026-10-16"
+    section: "§2.1 (termik işletme ölçütü, PDF s. 31)"
+    date: "2026-11-18"
+  - title: "SPP Integrated Marketplace Protocols 121 (yürürlükteki metin)"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§3.1.1 (dispatch ve pricing çözümü); §4.3.1, §4.3.1.2 (09:30 CPT, SCUC ve SCED); §4.3.2, §4.3.2.1, §4.3.2.3 (Day-Ahead RUC); §4.4.1 (Intra-Day RUC); §4.5.2 (LMP)"
+    date: "2026-11-03"
   - title: "NYISO Market Services Tariff"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§4.2.5 (programların gizliliği); §17.1.2, §17.1.2.1 (RTC, RTD, geçişler); §21 Attachment F"
+    section: "§2 (RTC tanımı); §4.2.5 (programların gizliliği, PDF s. 123); §4.4.2.1 (RTD); §6.3 (tekliflerin üç ay sonra yayımı, PDF s. 360); §17.1.2.1 (RTD geçişleri, PDF s. 571-574); §17.1.3 (day-ahead geçişleri, PDF s. 581-584)"
     date: "Yayım 2026-10-29"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.1.10.9, III.2.5, III.2.6, III.2.7A(e)"
+    section: "III.1.10.8(a) (birlikte optimizasyon), III.1.10.9 (Re-Offer Period, Reserve Adequacy Analysis), III.2.3, III.2.5, III.2.6.1, III.2.7A(e)"
     date: "2026-11-01"
+  - title: "ISO-NE Tariff, Attachment D, Information Policy"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/attach_d/attachment_d.pdf"
+    section: "Teklif verisi dördüncü ayın ilk günü, isimsiz"
+    date: "2024-07-26"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT (ikincil kaynak)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "PDF s. 8-9, 30, 34, 74, 160-168"
+    section: "PDF s. 12 (depolamada tek model), 25, 29-30 (ORDC adder), 100 (DAM, DRUC, HRUC), 160 (birlikte optimizasyon)"
     date: "2026-06"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
-    section: "NP6-322-CD, NP4-523-CD, /np3-965-er/60_sced_smne_gen_res"
-    date: "2026-11-01'de okundu"
+    section: "NP6-322-CD, NP4-523-CD, /np3-965-er/60_sced_gen_res_data, /np3-966-er/60_dam_gen_res_data, /np3-991-ex/60_cop_all_updates"
+    date: "2026-12-28'de okundu"
   - title: "16 Texas Administrative Code §25.506"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-506"
     section: "(c) (60 gün sonra kaynak bazlı veri)"
-    date: "2026-11-01'de okundu"
+    date: "2026-12-28'de okundu"
+  - title: "16 Texas Administrative Code §25.501"
+    url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-501"
+    section: "(c) (gönüllü day-ahead piyasası), (f) (düğüm fiyatı), (k) (birlikte optimizasyon)"
+    date: "2026-12-28'de okundu"
   - title: "SPP, RTO Expansion"
     url: "https://www.spp.org/western-services/rto-expansion/"
     section: "Batı Enterkoneksiyonu genişlemesi"
     date: "2026-04-01"
   - title: "PJM Data Miner 2 API Guide"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
-    section: "da_hrl_lmps, rt_fivemin_hrl_lmps, five_min_itsced_lmps, ops_init_commit, energy_market_offers, gen_specific_uplift_credit"
-    date: "2026-11-01'de okundu"
+    section: "da_hrl_lmps, rt_fivemin_hrl_lmps, five_min_itsced_lmps, ops_init_commit, energy_market_offers, gen_specific_uplift_credit, rt_unverified_fivemin_lmps"
+    date: "2026-12-28'de okundu"
   - title: "MISO, Day-Ahead Cleared Offers Readers Guide"
     url: "https://docs.misoenergy.org/marketreports/Day-Ahead%20Cleared%20Offers_Day-Ahead%20Cleared%20Offers%20Readers%20Guide.pdf"
-    section: "Maskeleme ve yayım gecikmesi"
-    date: "2026-11-01'de okundu"
-  - title: "PJM MRC ve MIC materyalleri (arama özeti, ikincil kaynak)"
-    url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20261007/20261007-item-04-3---wind--solar-resource-dispatch-in-real-time-market-clearing-engines---manual-11-revisions---executive-summary.pdf"
-    section: "ER26-852-000, M11 Rev. 138 taslağı"
-    date: "2026-10-07"
+    section: "§4.1, §4.5 (üç ay gecikme, Unit Code). 2026-09-28 dosyalarının sütunları ayrıca okundu"
+    date: "2017-09-19, v3.4"
+  - title: "PJM, Manual 11 Wind and Solar Dispatch, Summary of Changes (MRC)"
+    url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-consent-agenda-b---1-wind-and-solar-dispatch-manual-11-revisions---presentation.pdf"
+    section: "Effective EcoMax, ER26-852-000, geçiş takvimi"
+    date: "2026-12-16"
+  - title: "PacifiCorp sunumu, BPA Day-Ahead Market Workshop"
+    url: "https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/2026/11192026-day-ahead-market-workshop-panelist-presentations.pdf"
+    section: "PDF s. 86 (EDAM'a giriş tarihi)"
+    date: "2026-11-19"
+  - title: "RTO Insider, PGE Says EDAM Entry Brings Huge Expansion of Opportunities (basın, açık kısım)"
+    url: "https://www.rtoinsider.com/147173-pge-edam-entry-smooth-huge-opportunities"
+    section: "Portland General Electric'in giriş tarihi"
+    date: "2026-10-01"
+  - title: "gridstatus, CAISO kaynak kodu (ikincil kaynak)"
+    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py"
+    section: "Koşu adları"
+    date: "2026-12-28'de okundu"
 quiz:
   - q: "In the main example, G2's no-load offer is $400/h instead of $300/h. Nothing else changes. What happens to the commitment, the prices and G2's make-whole payment?"
     choices:
@@ -101,7 +121,7 @@ quiz:
       - "100 to 270 MW"
       - "120 to 270 MW"
     answer: 3
-    why: "Upward products use room below Pmax: p + 30 ≤ 300, so p ≤ 270. The downward product uses room above Pmin: p - 20 ≥ 100, so p ≥ 120. MISO's limit constraints work in this direction (BPM-002 Attachment B §7.2.1.2, §7.2.1.4). The second choice is the common mistake: add reserve to the lower limit and energy drops below minimum load, which the unit cannot physically do."
+    why: "Upward products use room below Pmax: p + 30 ≤ 300, so p ≤ 270. The downward product uses room above Pmin: p - 20 ≥ 100, so p ≥ 120. MISO's limit constraints work in this direction (BPM-002 Attachment B §6.2.1.7, §6.2.1.9). The second choice is the common mistake: add reserve to the lower limit and energy drops below minimum load, which the unit cannot physically do."
   - q: "In hour 3 of the main example, G2 runs at 60 MW with a $35 offer, but the price is $20. Why?"
     choices:
       - "G2 is fixed at Pmin. If load rises by 1 MW, G1 serves it, so G1 sets the price. G2 loses $900 in that hour"
@@ -116,50 +136,50 @@ In US organized electricity markets, the price comes out of two optimizations, n
 
 ## How it works
 
-**Two questions, two kinds of math.** "Should it run?" needs a yes or a no, which is an integer variable. That makes SCUC a MILP (mixed-integer linear program). "How many MW?" is continuous, so SCED is an LP (linear program). The price comes from the second problem, because a dual variable only has a clean meaning in an LP. MISO writes its own process sequence as Pre-SCUC, SCUC, Pre-SCED, SCED, SCED-Pricing, transmission contingency analysis, Post-SCED.
+**Two questions, two kinds of math.** "Should it run?" needs a yes or a no, which is an integer variable. That makes SCUC a MILP (mixed-integer linear program). "How many MW?" is continuous, so SCED is an LP (linear program). The price comes from the second problem, because a dual variable only has a clean meaning in an LP. MISO writes its own process sequence as Pre-SCUC, SCUC, Pre-SCED, SCED, SCED-Pricing, transmission contingency analysis, Post-SCED (BPM-002 Attachment B §2).
 
 **What commitment is.** Commitment is the decision to have a unit online. A unit offers three things: a start-up cost (\$ per start), a no-load cost (a fixed hourly cost that does not depend on output) and an energy curve (\$/MWh). SCUC sees all three at once. It also sees the physical limits that bind the unit: Pmin (the minimum load it cannot go below while online), Pmax, minimum run time, ramp rate and the maximum number of starts.
 
-**What "security-constrained" means.** The model limits post-contingency flows as well as normal flows. PJM keeps lines within their normal limits. Before anything fails, it also makes sure that after the loss of any single element the remaining lines would stay within their emergency limits. In practice that means moving generation before the contingency happens. In PJM's day-ahead engine, SFT (Simultaneous Feasibility Test) runs an AC contingency analysis, turns violations into constraint equations and sends them back to the dispatch engine.
+**What "security-constrained" means.** The model limits post-contingency flows as well as normal flows. PJM keeps lines within their normal ratings. Before anything fails, it also makes sure that after the loss of any single element the remaining lines would stay within their emergency ratings (M03 §2.1). In practice that means moving generation before the contingency happens. In PJM's day-ahead engine, SFT (Simultaneous Feasibility Test) runs an AC contingency analysis, turns violations into constraint equations and sends them back to the dispatch engine (M11 §5.2.6).
 
-**The order of runs through a day.** The structure is the same in five ISOs (PJM, MISO, SPP, NYISO, ISO-NE):
+**The order of runs through a day.** Five ISOs (PJM, MISO, SPP, NYISO, ISO-NE) go through the same three steps:
 
 1. Day-ahead: SCUC chooses the commitment from offers and bids. Virtual bids enter here as well. SCED and pricing run next and produce the day-ahead LMPs.
-2. Reliability commitment: the ISO replaces bid-in demand with its own load forecast. If capacity is short, it commits additional units.
+2. Reliability commitment: the ISO replaces bid-in demand with its own load forecast. If capacity is short, it commits additional units. In PJM, MISO and SPP this is a separate run after the day-ahead results. In NYISO it is Pass 2 of the day-ahead run itself (MST §17.1.3). ISO-NE already puts a Forecast Energy Requirement into the day-ahead optimization, then runs a Reserve Adequacy Analysis (MR1 III.1.10.8(a), III.1.10.9).
 3. Real time: the commitment is largely fixed. Every 5 minutes, SCED produces MW and prices for a target time a few minutes ahead.
 
 The hour-by-hour schedule is in the `piyasa-takvimi` lesson.
 
-**Dispatch run and pricing run.** In most markets the published price is not the raw dual of the dispatch LP. In PJM, RT SCED solves the dispatch only: "RT SCED does not perform a pricing run solution". LPC (Locational Pricing Calculator) computes the price afterwards. In MISO, SCED-Pricing runs after SCED. The details are in the `pricing-run` lesson. In this lesson, the price is the dual of the dispatch LP.
+**Dispatch run and pricing run.** In most markets the published price is not the raw dual of the dispatch LP. In PJM, RT SCED solves the dispatch only: "RT SCED does not perform a pricing run solution" (M11 §2.5.3). LPC (Locational Pricing Calculator) computes the price afterwards. In MISO, SCED-Pricing runs after SCED. The details are in the `pricing-run` lesson. In this lesson, the price is the dual of the dispatch LP.
 
-**How the markets differ (2026-11-01).**
+**How the markets differ (2026-12-28).**
 
 | Market | Day-ahead engine | Reliability commitment | Real time | Dispatch and price |
 |---|---|---|---|---|
 | PJM | RSC (MILP, 48 hours), SPD (LP), SFT | RAC, plus intraday runs targeted at 09:00, 14:15 and 18:00 | ASO 30 minutes, IT SCED 2-hour multi-interval, RT SCED 5 minutes | RT SCED dispatches, LPC prices |
-| MISO | SCUC, SCED, SCED-Pricing (Attachment B) | Post-DA RAC until 18:00, then Intra-Day RAC (Attachment C) | UDS 5-minute targets, setpoints about every 4 seconds (Attachment D) | SCED, then SCED-Pricing |
-| SPP | DA Market, closes 09:30 CPT | Day-Ahead RUC 13:45 CPT, Intra-Day RUC at least every 4 hours | RTBM SCED 5 minutes | "dispatch solution and pricing solution are executed independent of each other" |
-| NYISO | Day-ahead | RTC evaluates in 15-minute steps | RTD 5 minutes, 5 time points spread over 50-60 minutes, only the first binds | Passes 1 and 2. Pass 3 is "reserved for future use" |
-| ISO-NE | Day-ahead | Re-Offer Period, then reserve adequacy runs | Unit Dispatch System 5 minutes, then the LMP program | Prices use the State Estimator actuals for the interval |
-| ERCOT | DAM. The protocol text could not be read for this lesson | DRUC and HRUC exist (secondary source) | Since 2025-12-05, SCED co-optimizes energy and ancillary services | Not verified |
-| CAISO | The tariff and BPMs could not be read for this lesson | A `RUC` run appears in the data | Market names: HASP, RTPD, RTM | Not verified |
+| MISO | SCUC, SCED, SCED-Pricing (Attachment B) | Post-DA RAC until 18:00 EPT, then Intra-Day RAC (Attachment C) | UDS 5-minute targets, setpoints about every 4 seconds (Attachment D) | SCED, then SCED-Pricing |
+| SPP | DA Market with SCUC and SCED, closes 09:30 CPT | Day-Ahead RUC from 13:45 CPT, or 45 minutes after the day-ahead results if that is later. Intra-Day RUC at least every 4 hours | RTBM SCED 5 minutes | "dispatch solution and pricing solution are executed independent of each other" |
+| NYISO | SCUC in passes: Pass 1 for bid load, Pass 2 for forecast load, Pass 5 for the settlement price | Pass 2 day-ahead, then RTC every 15 minutes | RTD 5 minutes, 5 time points spread over 50-60 minutes, only the first binds | RTD Pass 1 dispatches, Pass 2 prices. Pass 3 is "reserved for future use" |
+| ISO-NE | One commitment and dispatch that jointly optimizes energy, ancillary services and the Forecast Energy Requirement | Re-Offer Period until 14:00, then the Reserve Adequacy Analysis | Unit Dispatch System and the LMP program, 5 minutes | Prices use the State Estimator solution for the interval |
+| ERCOT | DAM, voluntary (16 TAC §25.501(c)). It co-optimizes energy and ancillary services by the hour and is financially binding, so a cleared unit does not have to run (market monitor) | DRUC day-ahead, HRUC closer to real time (market monitor) | Since 2025-12-05, SCED co-optimizes energy and ancillary services every 5 minutes (market monitor) | Nodal prices come from security-constrained dispatch (16 TAC §25.501(f)). The protocols did not open, so the pricing step is not taught here |
+| CAISO | Not taught here: the tariff and BPMs did not open on 2026-12-28 | Run names in open-source code (secondary): `RUC` | `HASP`, `RTPD`, `RTM` | Not taught here |
 
 ### What changed in 2025 and 2026
 
 | Date | Market | Change | Status |
 |---|---|---|---|
-| 2025-09-30 | MISO | BPM-002 r26: VOLL (value of lost load) update. The text shows a \$10,000 Pricing VOLL | In effect |
-| 2025-12-05 | ERCOT | RTC+B: SCED solves energy and ancillary services together, ASDC (ancillary service demand curve) replaces the ORDC adder, and ESR state of charge enters SCED | In effect (secondary source) |
+| 2025-09-30 | MISO | BPM-002 r26: VOLL (value of lost load) update. Pricing VOLL is \$10,000/MWh, and a separate \$35,000/MWh System VOLL shapes the reserve demand curve | In effect. r27 (2026-09-30) keeps both |
+| 2025-12-05 | ERCOT | RTC+B: SCED solves energy and ancillary services together, ASDC (ancillary service demand curve) replaces the ORDC adder, and storage is modelled as a single resource | In effect (market monitor) |
 | 2026-04-01 | SPP | Expansion into the Western Interconnection. Pricing uses $MEC_b$ by Balancing Authority Area | In effect |
-| 2026-05-01 | CAISO | EDAM started with PacifiCorp, and Portland General Electric joined on 2026-10-01. The effect on the LMP formula could not be read | Press source |
+| 2026-05-01 | CAISO | EDAM started with PacifiCorp, and Portland General Electric joined on 2026-10-01. This lesson does not cover how EDAM prices | In effect (PacifiCorp's own slides; press for Portland) |
 | 2026-07-28 | PJM | M11 Rev. 137 | Replaced by Rev. 138 on 2026-12-01 |
-| 2026-10-16 | SPP | Protocols v120a: pending changes | Awaiting FERC approval. This lesson uses v120, the text in effect |
-| 2026 | PJM | Dispatch of wind and solar in the real-time engines (ER26-852-000) | In progress (search summary) |
-| 2026-12-01 | PJM | M11 Rev. 138: Regulation Redesign Phase 2 splits Regulation-Up and Regulation-Down | In effect |
+| 2026-11-03 | SPP | Protocols 121 | In effect. This lesson uses it |
+| 2026-12-01 | PJM | M11 Rev. 138: Regulation Redesign Phase 2 splits Regulation-Up and Regulation-Down | In effect. This lesson uses it |
+| 2027-02-01 | PJM | Wind and solar in RT SCED: the upper limit becomes an Effective EcoMax, which is the State Estimator output when the unit was not curtailed in the previous case (ER26-852-000, accepted by FERC on 2026-02-20) | Planned date in the 2026-12-16 committee paper |
 
 ## Calculation
 
-The form below is written from the objective function and constraint list MISO publishes. MISO publishes the whole formulation: Attachment B for day-ahead, Attachment C for reliability commitment, Attachment D for real time.
+The form below is written from the objective function and constraint list MISO publishes. MISO publishes the whole formulation: Attachment B for day-ahead, Attachment C for reliability commitment, Attachment D for real time. The section numbers are those of r27, effective 2026-09-30.
 
 ::: formul
 **SCUC objective function**
@@ -180,7 +200,7 @@ $$\sum_{s}p_{g,s,t}+\sum_{a\in up}r^{a}_{g,t}\le P^{\max}_{g}\,u_{g,t},\qquad \s
 
 **Time coupling**
 
-$$v_{g,t}\ge u_{g,t}-u_{g,t-1},\qquad \sum_{\tau=t}^{t+UT_g-1}u_{g,\tau}\ge UT_g\,v_{g,t}$$
+$$v_{g,t}\ge u_{g,t}-u_{g,t-1},\qquad \sum_{\tau=t}^{\min(t+UT_g-1,\,T)}u_{g,\tau}\ge \min(UT_g,\,T-t+1)\,v_{g,t}$$
 
 **Reserve requirement**
 
@@ -205,7 +225,7 @@ $$ATM=\min\big(\max(\text{previous dispatch},\ SE-RR^{dn}\times 5),\ SE+RR^{up}\
 $$ATM-RR^{dn}\,\Delta t\le p_g\le ATM+RR^{up}\,\Delta t$$
 :::
 
-The last line is the equation form of a step that M11 describes in words. M11 does not give it as a formula.
+M11 §2.5.3.3 gives the ATM formula itself. The last line is the equation form of the next step, which M11 describes in words. $T$ is the last hour of the window: near the end of it, the run time rule covers only the hours that are left (Attachment B §4.2.1.23).
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
@@ -222,18 +242,18 @@ The last line is the equation form of a step that M11 describes in words. M11 do
 | $B_{d,s}$ | Demand bid value | \$/MWh | Attachment B §4.1.6 |
 | $\Pi$ | Penalty cost of relaxed constraints | \$ | Attachment B §4.1.20. PJM: M11 §5.2.6 |
 | $\ell$ | Loss rate, applied to fixed demand | ratio | Attachment B §4.2.5.1 |
-| $\lambda_t$ | Dual of the power balance, the value of energy | \$/MWh | BPM-002 equations 5-1 to 5-9 |
-| $S_{i,k}$ | Shift factor of bus $i$ on constraint $k$ | MW/MW | Same |
-| $F_k$ | Constraint limit | MW | Same |
-| $\mu_{k,t}$ | Shadow price of the constraint | \$/MWh | Same |
+| $\lambda_t$ | Dual of the power balance, the value of energy | \$/MWh | BPM-002 §5.1.1.3 to §5.1.1.5, equations 5-1 and 5-9 to 5-11 |
+| $S_{i,k}$ | Shift factor of bus $i$ on constraint $k$ | MW/MW | BPM-002 equation 5-8 |
+| $F_k$ | Constraint limit | MW | BPM-002 §5.1.1.2 |
+| $\mu_{k,t}$ | Shadow price of the constraint, written here as a positive number | \$/MWh | BPM-002 equation 5-7 |
 | $P^{\min}_g$, $P^{\max}_g$ | Lower and upper limit | MW | Attachment B §4.2.1.38, §4.2.1.39, §6.2.1.7, §6.2.1.9 |
-| $r^{down}_{g,t}$ | Downward regulation | MW | Attachment B §7.2.1.4 |
+| $r^{down}_{g,t}$ | Downward regulation | MW | Attachment B §6.2.1.9 |
 | $UT_g$ | Minimum run time | hours | Attachment B §4.2.1.23 |
 | $R^{a}_t$ | Reserve requirement | MW | Attachment B §3.29 to §3.32 |
 | $V^{a}_{m}$, $x^{a}_{m}$ | Value of a step on the reserve demand curve, and the quantity cleared on that step | \$/MWh, MW | Attachment B §5.4, §6.1 |
 | $ATM$ | Achievable Target MW | MW | PJM M11 §2.5.3.3 |
 | $SE$ | State Estimator output | MW | Same |
-| $RR^{up}$, $RR^{dn}$ | Current ramp rate | MW/min | Same |
+| $RR^{up}$, $RR^{dn}$ | Current ramp rate, as bid | MW/min | Same |
 | $\Delta t$ | Ramp window. In PJM, the second 5-minute segment | min | Same |
 
 **Reading the structure.** The SCUC objective contains start-up and no-load costs. The SCED objective does not. That is the difference you see when you read BPM-002 §4.1 and §6.1 side by side. MISO's SCUC list also includes DRR Type I shut-down and curtailment costs, dispatchable imports and exports, virtuals, ramp capability and emergency penalties. The energy curve is converted to steps first: "The energy offer curve must be converted to an approximated stepped curve in order to linearize the SCUC optimization problem" (§4.1.5).
@@ -244,12 +264,12 @@ The last line is the equation form of a step that M11 describes in words. M11 do
 - PJM's RSC solves over a 48-hour window. MISO's day-ahead SCED solves a single hour (§6.1).
 - PJM's RT SCED targets a time 8-10 minutes after the run, rounded up to a 5-minute segment. The first segment uses ATM and the second uses ramp.
 - NYISO's RTD solves over several time points, and only the first one binds.
-- Virtual bids enter day-ahead clearing in PJM, MISO, SPP, NYISO and ISO-NE. The ERCOT and CAISO text could not be read.
+- Virtual bids enter day-ahead clearing in PJM, MISO, SPP, NYISO and ISO-NE. ERCOT's day-ahead market takes them too (its public data labels virtual offers, 16 TAC §25.506(c)). CAISO's text did not open.
 
 ## Example
 
 ::: ornek
-**This is an example. The inputs are made up; only the rules come from the sources.** Three units, three hours, 30 MW of spinning reserve each hour. The code solves the MILP with HiGHS, then checks all 512 commitments one by one with an LP. Both routes give the same answer.
+**This is an example. The inputs are made up; only the rules come from the sources.** Three units, three hours, 30 MW of spinning reserve each hour. The code solves the MILP with HiGHS, then checks all 512 commitments one by one with an LP. Both routes give the same answer. The window ends after hour 3, so a unit that starts in hour 3 only has to run that hour.
 
 | Unit | Pmin MW | Pmax MW | Energy \$/MWh | No-load \$/h | Start-up \$ | Initial state | Min. run time |
 |---|---|---|---|---|---|---|---|
@@ -322,10 +342,10 @@ G2's \$2,700 shortfall has three parts: \$1,200 of start-up, \$600 of no-load, a
 |---|---|---|---|---|
 | 2 hours | 30 | 25,600 | Base case | 2,700 |
 | 1 hour | 30 | 25,500 | Hour 3: G2 shuts down, G1 280 MW, G3 20 MW | 2,600 |
-| 2 hours | 0 | 25,600 | No change | 2,700 |
+| 2 hours | 0 | 25,600 | Same cost, two ways: the base case, or G2 in hours 1 and 2 with G1 alone at 300 MW in hour 3 | 2,700 |
 | 1 hour | 0 | 24,400 | Hour 3: G1 alone at 300 MW | 1,500 |
 
-Relaxed one at a time, the two rules save \$100 and \$0. Relaxed together, they save \$1,200. In hour 3, each rule on its own is enough to keep G1 from running alone. Remove one and the other still blocks it. In the last row G1 is exactly at Pmax, so the hour 3 dual is not unique, and we do not report a price.
+Relaxed one at a time, the two rules save \$100 and \$0. Relaxed together, they save \$1,200. With the reserve rule in place, G1 cannot serve hour 3 alone, because at 300 MW it has no spare capacity. With only the run time rule in place it can, but G2 then has to start an hour early, and that costs \$1,200, exactly what it saves. Without either rule, G2 runs in hour 2 only. In the last row G1 is exactly at Pmax, so the hour 3 dual is not unique, and we do not report a price.
 
 **Step 8. Add a security constraint.** Put G1 at bus A, and G2, G3 and the load at bus B. Two lines run from A to B. If one trips, the remaining line can carry $F$ MW, so $p_{G1}\le F$ and $S_{A}=1$. B is the reference bus.
 
@@ -372,7 +392,7 @@ G1 has 50 MW of unused capacity, but ramp will not let it use it, so the \$35 G2
 :::
 
 ::: dikkat
-**Reserve is not added to the lower limit.** Writing $P^{\min}u\le p+r\le P^{\max}u$ is wrong, because energy then drops below minimum load. Upward reserve goes into the upper limit, and downward regulation goes into the lower limit. MISO's text: `ClearedEnergy(r,h) − ClearedRegRes1(r,h) ≥ On(r,h)*MinLimit(r,h) − MinLimitViolation(r,h)`.
+**Reserve is not added to the lower limit.** Writing $P^{\min}u\le p+r\le P^{\max}u$ is wrong, because energy then drops below minimum load. Upward reserve goes into the upper limit, and downward regulation goes into the lower limit. MISO's text: `ClearedEnergy(r,h) - ClearedRegRes1(r,h) ≥ CF(r,h) * MinLimit(r,h) * MinLimitScaleFactor(h) - MinLimitViolation(r,h)` (Attachment B §6.2.1.9). MISO clears one regulation product for both directions, so it counts in the upper limit as well.
 :::
 
 ## Where to find it in the data
@@ -382,28 +402,28 @@ G1 has 50 MW of unused capacity, but ramp will not let it use it, so the \$35 G2
 
 | System | Report | Field | Note |
 |---|---|---|---|
-| PJM Data Miner 2 | `da_hrl_lmps` | `total_lmp_da`, `system_energy_price_da` (field names via gridstatus, secondary) | Hourly, by `pnode_id` |
-| PJM Data Miner 2 | `rt_fivemin_hrl_lmps` | Energy, congestion and loss columns | 5 minutes. The unverified live version is `rt_unverified_fivemin_lmps` |
-| PJM Data Miner 2 | `five_min_itsced_lmps` | IT SCED forward-looking LMP | A forecast, not a settlement price |
-| ERCOT | NP6-322-CD | `sced_system_lambda` | Every SCED run |
-| ERCOT | NP4-523-CD | `/dam_system_lambda` | Day-ahead |
+| PJM Data Miner 2 | `da_hrl_lmps` | `total_lmp_da`, `system_energy_price_da` | Hourly, by `pnode_id` |
+| PJM Data Miner 2 | `rt_fivemin_hrl_lmps` | `total_lmp_rt`, `system_energy_price_rt`, `congestion_price_rt`, `marginal_loss_price_rt` | 5 minutes. The unverified live version is `rt_unverified_fivemin_lmps`, which has no energy column |
+| PJM Data Miner 2 | `five_min_itsced_lmps` | `itsced_lmp`, the IT SCED forward-looking LMP | A forecast, not a settlement price |
+| ERCOT | NP6-322-CD, `/sced_system_lambda` | `cappedSystemLambda`, `uncappedSystemLambda` | Every SCED run |
+| ERCOT | NP4-523-CD, `/dam_system_lambda` | `systemLambda` | Day-ahead, hourly |
 | SPP | RTBM-MC | `SMP` | 5 minutes |
 | MISO | Ex-post LMP files | MEC is not published; you find it by subtraction | The component arithmetic is in the `lmp-bilesenleri` lesson |
 
-**Unit-level commitment and base points.** No US market publishes unit-level generation schedules before delivery. This is a negative finding: it rests on the documents read, and the CAISO side rests on a secondary source. NYISO: "All schedules shall be considered proprietary" (MST §4.2.5). What you can see:
+**Unit-level commitment and base points.** In the rules read for this lesson (PJM, MISO, NYISO, ISO-NE and ERCOT), unit-level offers and schedules become public only after delivery, and only ERCOT names the unit. SPP and CAISO were not checked. NYISO: "All schedules shall be considered proprietary" (MST §4.2.5). What you can see:
 
 | System | Report | Field | Delay |
 |---|---|---|---|
 | ERCOT | NP3-965-ER, Generation Resource Data | Base Point, HSL, LSL, Telemetered Net Output, Output Schedule, SCED curves, start-up and minimum generation offers | 60 days, named |
 | ERCOT | NP3-966-ER | Awarded Quantity, Resource Status, HSL, LSL | 60 days, named |
 | ERCOT | NP3-991-EX | All COP revisions: status, HSL, LSL | 60 days, named |
-| MISO | `_da_co.zip`, `_rt_co.zip` | Unit Code (masked), limits, cleared MW, 10 price and MW pairs. The RT file has 12 cleared-MW columns per hour | 90 days |
-| PJM | `energy_market_offers` | `unit_code`, MW and price pairs, no-load, cold, intermediate and hot start, min run time | 4 months, masked |
-| PJM | `ops_init_commit` | Zone, eco max, reason | Zone level, not unit level |
-| MISO | `RealTimeRSGCommitments` | Constraint text, total eco max, `NUM_RESOURCES` | Group, not unit |
-| NYISO, ISO-NE | Masked offer files | Anonymous offers | 3 to 4 months |
+| MISO | `_da_co.zip`, `_rt_co.zip` | Unit Code (masked), limits, cleared MW, 10 price and MW pairs. The RT file has 12 cleared-MW columns per hour | About three months. On 2026-12-28 the newest file was 2026-09-29 |
+| PJM | `energy_market_offers` | `unit_code`, MW and price pairs, no-load, cold, intermediate and hot start, min run time | About 4 months, masked (OA §18.17.1(e)) |
+| PJM | `ops_init_commit` | `zone`, `economic_max_mw`, `reason` | Zone level, not unit level |
+| MISO | `RealTimeRSGCommitments` | `COMMIT_REASON`, `TOTAL_ECON_MAX`, `NUM_RESOURCES` | Group, not unit |
+| NYISO, ISO-NE | Masked offer files | Anonymous offers | NYISO 3 months (MST §6.3). ISO-NE on the first day of the fourth month |
 
-**Make-whole.** PJM's `gen_specific_uplift_credit` is resource-level and monthly, published one month later. MISO publishes `_Total_Uplift_by_Resource.xlsx` by CPNode name. Even when the commitment itself is not visible, an uplift row shows that a unit ran in an hour the price did not support.
+**Make-whole.** PJM's `gen_specific_uplift_credit` is resource-level and monthly. The Operating Agreement allows up to 90 days after the month ends (§18.17.1(e)(iii)). MISO publishes `_Total_Uplift_by_Resource.xlsx` by resource name. Even when the commitment itself is not visible, an uplift row shows that a unit ran in an hour the price did not support.
 
-**SPP.** Day-Ahead RUC results go to market participants (§4.3.2.3). The public price files this lesson read carry no unit-level commitment.
+**SPP.** Day-Ahead RUC results go to market participants (Protocols §4.3.2.3). The public price files this lesson read carry no unit-level commitment.
 :::

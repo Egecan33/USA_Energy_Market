@@ -3,7 +3,7 @@ id: performans-cezalari
 track: kapasite
 title: "Scarcity performance: PAI and Pay-for-Performance"
 minutes: 25
-status: taslak
+status: dogrulandi
 as_of: 2026-12-28
 updated: 2026-12-28
 labs: [pai-ceza]
@@ -15,6 +15,21 @@ sources:
   - title: "PJM Manual 18: The Capacity Market, Rev. 63 (2026-09-24)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
     section: "§8.4A, §9.1.10"
+  - title: "FERC, 190 FERC ¶ 61,088, ER25-682 (2025-02-14)"
+    url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/8045/20250214-er25-682-000.pdf"
+    section: "s. 34-37: RTO geneli tek Non-Performance Charge Rate kabulü; s. 47: yürürlük 2025-02-18"
+  - title: "PJM, ER25-682 başvurusu (2024-12-09)"
+    url: "https://www.pjm.com/pjmfiles/directory/etariff/FercDockets/8538/20241209-er25-682-000.pdf"
+    section: "PDF s. 74-78 gerekçe; s. 186 ve 282, §10A(e) metni: 2026/27'den itibaren for the RTO"
+  - title: "PJM, ER26-284 Order No. 2222 düzeltme başvurusu (2025-10-28)"
+    url: "https://www.pjm.com/pjmfiles/directory/etariff/FercDockets/9235/20251028-er26-284-000.pdf"
+    section: "PDF s. 9-11 ara eTariff kayıtları; s. 273, §10A(e) metni yeniden for the LDA"
+  - title: "FERC, ER26-3734 kabul mektubu (2026-12-01)"
+    url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9355/20261201-er26-3734-000.pdf"
+    section: "§10A sayfasını taşıyan clerical and ministerial başvuru, yürürlük 2026-11-08"
+  - title: "Monitoring Analytics, ER25-2002 cevabı (2025-06-09)"
+    url: "https://www.monitoringanalytics.com/filings/2025/IMM_Answer_to_Answer_Docket_No_ER25-2002_20250609.pdf"
+    section: "s. 6, dipnot 9 ve 10: 2026/27 oranı RTO Net CONE ile"
   - title: "PJM, Winter Storm Elliott Event Analysis and Recommendation Report (2023-07-17)"
     url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf"
     section: "PAI sayısı, aralık oranı, ceza toplamı, RPM kredileri"
@@ -29,7 +44,7 @@ sources:
     section: "Net CONE, $/MW-Day, ICAP Price: RTO, COMED, DOM"
   - title: "Monitoring Analytics, PJM State of the Market 2025, Section 5"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec5.pdf"
-    section: "BR × UCAP örneği, PAI eleştirisi"
+    section: "BR × UCAP örneği, PAI eleştirisi; PDF s. 65: Elliott cezalarının uzlaşmadan sonraki tutarı"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 6"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec6.pdf"
     section: "Winter Storm Fern, DR teslimi"
@@ -45,6 +60,12 @@ sources:
   - title: "FERC, 196 FERC ¶ 61,252, ER26-3379 (2026-09-30)"
     url: "https://www.iso-ne.com/static-assets/documents/100040/er26-3379-000.pdf"
     section: "System-Backed Export Charge kabulü, yürürlük 2026-10-01"
+  - title: "FERC, 194 FERC ¶ 61,052, EL25-106 (2026-01-22)"
+    url: "https://www.iso-ne.com/static-assets/documents/100031/el25-106-000_order_nepga_complaint_grant_in_part.pdf"
+    section: "s. 8, 24-25: BR tavanı emri, stop-loss itirazının reddi"
+  - title: "FERC, 196 FERC ¶ 61,240, ER26-3213 (2026-09-28)"
+    url: "https://www.iso-ne.com/static-assets/documents/100039/er26-3213-000.pdf"
+    section: "BR tavanının kabulü, yürürlük 2026-10-01"
   - title: "ISO-NE, PfP ve CAR-SA etkileşimi sunumu (2026-06)"
     url: "https://www.iso-ne.com/static-assets/documents/100036/a04j_2026_06_09-11_mc_rc_carsa_interactions_pfp_presentation.pdf"
     section: "2025-06-24 olayı, stop-loss, oran tavanı"
@@ -60,11 +81,17 @@ sources:
   - title: "ISO-NE Forward Capacity Market sayfası"
     url: "https://www.iso-ne.com/markets-operations/markets/forward-capacity-market"
     section: "FCA 18 parametreleri, ISO Express özetleri"
+  - title: "MISO Tariff, Module E-1 (dosya tarihi 2026-12-21)"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_E-1_-_Resource_Adequacy.pdf"
+    section: "§69A.3.1.h (2026-10-18) yerine koyma bedeli; §69A.5 (2026-06-01) teklif zorunluluğu"
+  - title: "NYISO Market Services Tariff"
+    url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
+    section: "§5.12.6.2, sayfa tarihi 2026-07-21"
   - title: "ISO-NE 2025 EMM Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
     section: "PfP değerlendirmesi"
 quiz:
-  - q: "PJM, 2028/29 rate, RTO reading. A unit has 200 MW of UCAP, BR is 0.80, and the unit produces 100 MW. What is its Non-Performance Charge for one PAI, in dollars?"
+  - q: "PJM, 2028/29 rate. A unit has 200 MW of UCAP, BR is 0.80, and the unit produces 100 MW. What is its Non-Performance Charge for one PAI, in dollars?"
     choices: ["15,652.20", "26,087.00", "187,827.00", "0"]
     answer: 0
     why: "Expected = 200 × 0.80 = 160 MW, so the shortfall is 60 MW. The interval rate is 260.87 dollars, and 60 × 260.87 = 15,652.20. The 26,087 answer forgets BR and measures the unit against its full UCAP. The 187,827 answer forgets to divide the hourly 3,130.45 dollars by 12."
@@ -86,7 +113,7 @@ quiz:
     why: "The cap pushes the sum of scores to +1,680 MW, so credits exceed charges. III.13.7.4(a) takes the missing money out of positive scores on a monthly basis. The effective rate is 3,500 × 1,500 / 3,180 = 1,651 dollars. The 3,500 answer calculates as if there were no cap."
 ---
 
-A capacity payment is money paid in advance. A resource takes it for a promise: "I will be here when the system is tight." In PJM, the interval where that promise is tested is called a Performance Assessment Interval (PAI). In ISO-NE, the Pay-for-Performance (PfP) rule does the same job. In both markets, every five-minute emergency interval compares each resource with the MW the system expects from it. The difference changes hands between resources at a very high rate. PJM's rate for 2028/29 is 3,130.45 dollars/MWh on the RTO reading (the warning below explains it). ISO-NE's has been 3,500 dollars/MWh since 2026-09-01. During Winter Storm Elliott, PJM charged 1.80 billion dollars over 277 intervals, equal to 45 percent of that year's RPM credits. A capacity model has to price this exposure along with the clearing price.
+A capacity payment is money paid in advance. A resource takes it for a promise: "I will be here when the system is tight." In PJM, the interval where that promise is tested is called a Performance Assessment Interval (PAI). In ISO-NE, the Pay-for-Performance (PfP) rule does the same job. In both markets, every five-minute emergency interval compares each resource with the MW the system expects from it. The difference changes hands between resources at a very high rate. PJM's rate for 2028/29 is 3,130.45 dollars/MWh. ISO-NE's has been 3,500 dollars/MWh since 2026-09-01. During Winter Storm Elliott, PJM charged 1.80 billion dollars over 277 intervals, equal to 45 percent of that year's RPM credits. A settlement later cut the total to about 1.23 billion dollars. A capacity model has to price this exposure along with the clearing price.
 
 ## How it works
 
@@ -135,7 +162,7 @@ $$Bonus_{r,i}=\max\left(\min(Act_{r,i},\,Sched_{r,i})-Exp_{r,i},\,0\right),\qqua
 | $Committed_r$ | The MW a DR resource committed | MW | §10A |
 | $Act_{r,i}$ | Metered output plus any real-time reserve or regulation assignment | MW | §10A, M18 §8.4A |
 | $Short_{r,i}$ | Performance Shortfall. Excused MW are deducted | MW | §10A |
-| $NetCONE^{ICAP}$ | Net Cost of New Entry, per MW of ICAP. The annual cost of a new plant left after its energy and ancillary service revenue, stated per day | \$/MW-day | §10A(e), M18 §9.1.10 |
+| $NetCONE^{ICAP}$ | Net Cost of New Entry for the whole RTO, per MW of ICAP. The annual cost of a new plant left after its energy and ancillary service revenue, stated per day. Through 2025/26 it was the value of the resource's own LDA | \$/MW-day | ER25-682, M18 §8.4A and §9.1.10 |
 | $D$ | Days in the Delivery Year | days | §10A(e) |
 | $N$ | Settlement intervals in an hour, 12 | intervals/hour | §10A(e) |
 | $Rate$ | Non-Performance Charge Rate. \$/MWh before dividing by $N$, \$/MW-interval after | \$/MW-interval | §10A(e) |
@@ -149,15 +176,19 @@ The arithmetic shows what the 30 in the divisor means. 30 hours of full shortfal
 
 A resource with no capacity commitment has an Expected level of zero, so every MW it delivers counts as bonus. There is no monthly limit; subsection §10A(f) is reserved.
 
-| Delivery Year and reading | Net CONE, \$/MW-day ICAP | Rate, \$/MWh | Rate, \$/MW-interval |
+| Delivery Year and Net CONE used | Net CONE, \$/MW-day ICAP | Rate, \$/MWh | Rate, \$/MW-interval |
 |---|---:|---:|---:|
 | 2028/29, RTO | 257.297 | 3,130.45 | 260.87 |
 | 2029/30, RTO | 261.786 | 3,185.06 | 265.42 |
-| 2028/29, ComEd LDA | 455.732 | 5,544.74 | 462.06 |
-| 2028/29, DOM LDA | 135.151 | 1,644.34 | 137.03 |
+| 2028/29, ComEd LDA, for comparison | 455.732 | 5,544.74 | 462.06 |
+| 2028/29, DOM LDA, for comparison | 135.151 | 1,644.34 | 137.03 |
 
 ::: dikkat
-Which Net CONE sets the rate is an open question. Tariff §10A(e) says "for the LDA and Delivery Year". Manual 18 §8.4A and §9.1.10 say RTO Net CONE after 2025/26. The manual's revision note explains the change as made "to reflect RTO instead of LDA net CONE from previous tariff change". The tariff outranks the manual. PJM reissued the §10A page on 2026-11-08, after that manual revision, and the page still says LDA. We found no filing or PJM document that settles the conflict, checked again on 2026-12-28, and this is why the lesson is still a draft. The numbers here use RTO, the reading in PJM's own settlement manual. The difference is large: the ComEd rate is 1.77 times the RTO rate, and DOM's is 0.53 times. Confirm with PJM before calculating real money. An LDA, Locational Deliverability Area, is a capacity zone.
+The posted tariff page can mislead you here. On 2025-02-14 FERC accepted one rate for the whole region, based on RTO Net CONE (190 FERC ¶ 61,088, ER25-682). The accepted text of §10A(e) uses "the LDA" through 2025/26 and "the RTO" from 2026/27 on. Manual 18 §8.4A and §9.1.10 apply that rule, and the market monitor worked out the 2026/27 rate the same way. PJM's posted tariff does not match: its §10A(e) page, stamped 2026-11-08, says "for the LDA" and has no RTO sentence.
+
+The filings explain most of the gap. The LDA wording came back in October 2025 in a clean-up filing about distributed resources (ER26-284), and two later filings carried it along (ER26-2319, ER26-3734). None of the three cover letters proposes to change the rate. We therefore read the page as an old text that was filed again by mistake. That is our reading; we found no PJM statement on it. A tariff page on file still has legal weight, so ask PJM before you settle real money on it.
+
+The two LDA rows show what is at stake. The ComEd rate would be 1.77 times the RTO rate, and DOM's 0.53 times. An LDA, Locational Deliverability Area, is a capacity zone.
 :::
 
 ::: dikkat
@@ -268,7 +299,7 @@ Watch for the old rate. On 2026-12-28, ISO-NE's FCM parameter page still showed 
 
 The PJM rate is 0.894 times the ISO-NE rate. The two numbers are now close.
 
-For other markets the notes say this. MISO has no equivalent mechanism: cleared capacity must offer into the energy market, and pays a replacement charge for long outages. NYISO relies on outage-based derates. ERCOT has no capacity market. California's RAAIM rule could not be confirmed in the notes.
+Three other markets work differently. In MISO, cleared capacity must offer into the energy market, and it pays a replacement charge when a long outage is not covered (Module E-1 §69A.3.1.h and §69A.5). NYISO lowers the capacity a unit may sell according to its past outages (MST §5.12.6.2). ERCOT has no capacity market. This lesson does not cover California's rule.
 
 ### What changed, and what is coming
 
@@ -276,11 +307,12 @@ For other markets the notes say this. MISO has no equivalent mechanism: cleared 
 |---|---|---|
 | 2022-12 | During Elliott the annual limit was 1.5 × Net CONE. Today it is 1.5 × the BRA price | Changed |
 | 2025-06-24 | ISO-NE had a Capacity Scarcity Condition. Some resources hit the monthly stop-loss. Per the June 2026 presentation, none has hit the annual limit | Historical |
-| 2026-01 | FERC granted a generator complaint in part (EL25-106) and ordered ISO-NE to cap BR at 1.0. This comes from ISO-NE's June 2026 presentation; the order itself was not read | Order |
+| 2025-02-14 | FERC accepted PJM's single RTO-wide charge rate, from 2026/27 (ER25-682, 190 FERC ¶ 61,088) | In effect |
+| 2026-01-22 | FERC granted a generator complaint in part (EL25-106, 194 FERC ¶ 61,052) and ordered ISO-NE to cap BR at 1.0. It rejected the complaint about who pays for the stop-loss | Order |
 | 2026-03-31 | CAR-PD took effect. The auction moves to about one month before delivery. PfP rules did not change. The first Annual Capacity Auction is in May 2028, for 2028/29 | In effect |
 | 2026-06-27 | PJM §10B arrived, applying from 2028/29 | New |
 | 2026-09-01 | ISO-NE rate fell from 9,337 to 3,500 dollars | In effect |
-| 2026-10-01 | ISO-NE's System-Backed Export Charge took effect (ER26-3379, 196 FERC ¶ 61,252). The tariff pages with this date also carry the BR cap | In effect |
+| 2026-10-01 | ISO-NE's System-Backed Export Charge took effect (ER26-3379, 196 FERC ¶ 61,252). So did the BR cap (ER26-3213, 196 FERC ¶ 61,240) | In effect |
 | 2027 Q2 target | CAR-SA proposal: the BR cap stays at 1, a seasonal stop-loss of "two times its maximum monthly net loss" replaces the annual stop-loss, and the monthly limit stays the same | Proposal; on 2026-12-28 ISO-NE's project page still said the filing is expected in Q4 2026 |
 
 ## Example
@@ -290,7 +322,7 @@ The events are illustrative. The PJM rates, the 2028/29 BRA price, the FCA 18 pr
 ### PJM: one unit, 2028/29
 
 ::: ornek
-**Inputs (illustrative event).** Generation and storage 118,500 MW, net imports 3,000 MW, DR bonus 500 MW, total UCAP 137,000 MW. The unit has 500 MW of UCAP and delivers 120 MW. Net CONE 257.297 dollars (RTO reading), RCP 325 dollars, $D=365$.
+**Inputs (illustrative event).** Generation and storage 118,500 MW, net imports 3,000 MW, DR bonus 500 MW, total UCAP 137,000 MW. The unit has 500 MW of UCAP and delivers 120 MW. RTO Net CONE 257.297 dollars, RCP 325 dollars, $D=365$.
 
 1. Rate: $257.297\times 365/30 = 3{,}130.45$ dollars/MWh. Divide by 12: $260.87$ dollars/MW-interval.
 2. BR: $(118{,}500+3{,}000+500)/137{,}000 = 122{,}000/137{,}000 = 0.890511$.
@@ -308,9 +340,9 @@ That day costs 41.2 percent of annual revenue and 27.5 percent of the limit.
 | This unit, shortfall 325.26 MW | 84,849.58 | 699.0 intervals, 58.3 hours | 1,048.5 intervals, 87.4 hours |
 | Full outage, shortfall 445.26 MW | 116,154.05 | 510.6 intervals, 42.6 hours | 766.0 intervals, 63.8 hours |
 
-The same shortfall under each Net CONE reading:
+The same shortfall with the two LDA values, for comparison:
 
-| Reading | One interval, \$ | 288 intervals, \$ |
+| Net CONE used | One interval, \$ | 288 intervals, \$ |
 |---|---:|---:|
 | RTO | 84,849.58 | 24,436,679 |
 | ComEd LDA | 150,288.07 | 43,282,964 |
@@ -343,7 +375,7 @@ The same logic at the scale of an event. Suppose the system total is 2,000 MW of
 ### PJM: a real event, Winter Storm Elliott
 
 ::: ornek
-**Inputs (real, PJM report of 2023-07-17).** 2022-12-23 and 24. 277 intervals. RTO rate 250.69 dollars/MW-interval. A total of 1,799,604,549 dollars charged to about 750 resources. Mean shortfall before excusals 38,068 MW. RPM credits for that year were 3.97 billion dollars, of which the resources that fell short received 2.17 billion dollars.
+**Inputs (real, PJM report of 2023-07-17).** 2022-12-23 and 24. 277 intervals. The rate was set by LDA in that year, from 215.22 to 258.34 dollars/MW-interval; the RTO value was 250.69. A total of 1,799,604,549 dollars charged to about 750 resources. Mean shortfall before excusals 38,068 MW. RPM credits for that year were 3.97 billion dollars, of which the resources that fell short received 2.17 billion dollars.
 
 The steps below are our own calculation.
 
@@ -351,16 +383,16 @@ The steps below are our own calculation.
 2. Hourly rate: $250.69\times 12 = 3{,}008.28$ dollars/MWh.
 3. Implied Net CONE: $3{,}008.28\times 30/365 = 247.26$ dollars/MW-day ICAP.
 4. Charge per interval: $1{,}799{,}604{,}549/277 = 6{,}496{,}767$ dollars.
-5. Mean final shortfall: $6{,}496{,}767/250.69 = 25{,}916$ MW. That is 68.1 percent of the shortfall before excusals.
+5. Mean final shortfall at the RTO rate: $6{,}496{,}767/250.69 = 25{,}916$ MW. That is 68.1 percent of the shortfall before excusals. It is an estimate: with the highest and lowest LDA rates the result runs from 25,148 to 30,187 MW.
 6. Share: $1.80/3.97$ is 45 percent; for the resources that were charged, $1.80/2.17$ is 83 percent.
 
-The figures are from May and June 2023 billing. Later complaint resolutions are not in the notes.
+The figures are from May and June 2023 billing. The market monitor's 2025 report puts the charges at about 1.796 billion dollars and says a settlement (ER23-2975) reduced them to 1.226 billion, a cut of about 32 percent.
 :::
 
 ### PJM: DR Non-Curtailment
 
 ::: ornek
-**Inputs (illustrative).** Rate 260.87 dollars/MW-interval, 2028/29 RTO reading. Positive shortfalls total 100 MW, negative shortfalls 40 MW.
+**Inputs (illustrative).** Rate 260.87 dollars/MW-interval, 2028/29. Positive shortfalls total 100 MW, negative shortfalls 40 MW.
 
 1. Half rate: $0.5\times 260.87 = 130.44$ dollars/MW-interval.
 2. Pool: $100\times 0.5\times 260.87 = 13{,}043.50$ dollars.
@@ -415,7 +447,7 @@ With BR above 1, the cap stops asking resources for MW they could not produce. I
 
 ## Lab
 
-Change the balancing ratio, the unit's actual output and the Net CONE reading, and see what one scarcity interval costs against a year of revenue.
+Change the balancing ratio, the unit's actual output and the Net CONE value, and see what one scarcity interval costs against a year of revenue.
 
 {{lab:pai-ceza}}
 
@@ -433,7 +465,7 @@ Change the balancing ratio, the unit's actual output and the Net CONE reading, a
 | ISO-NE event summary | ISO Express | Historical capacity scarcity condition summaries in the FCM section | Text and tables |
 | ISO-NE rate | Tariff | Market Rule 1, III.13.7.2.5 | Period and rate text. Use the tariff until the FCM page matches it |
 
-The ISO Express paths sit under `www.iso-ne.com`. Live test, 2026-11-01: `cscr` returned no events for 2026-10-29, and `performancescore` returned no rows for 2026-09. An empty result need not be an error; a period without scarcity also comes back empty.
+The ISO Express paths sit under `www.iso-ne.com`. Live test, 2026-11-01: `cscr` returned no events for 2026-10-29, and `performancescore` returned no rows for 2026-09. On 2026-12-28 both paths answered 403 to our tool, so the test could not be repeated. An empty result need not be an error; a period without scarcity also comes back empty.
 :::
 
 ::: dikkat

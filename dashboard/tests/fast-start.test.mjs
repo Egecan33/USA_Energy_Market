@@ -218,17 +218,28 @@ test('binding limit: both units at capacity', () => {
   assert.equal(r.fCost, 6500);
 });
 
-test('cap: ISO-NE stops the adjusted offer at $2,000, and make-whole takes the rest', () => {
-  const r = lab.compute({ ...E07, su: 250000, rule: 'isone' });
-  close(r.uncapped, 2555, 1e-9, 'uncapped');
-  assert.equal(r.composite, 2000);
-  assert.equal(r.capped, true);
-  assert.equal(r.pricing.lmp, 2000);
-  assert.equal(r.atPricing.makeWhole, 250000 + 500 + 2500 - 50 * 2000);
-  const exact = lab.compute({ ...E07, cF: 1995, nl: 0, su: 500, rule: 'isone' });
-  assert.equal(exact.composite, 2000);
-  assert.equal(exact.capped, false, 'exactly at the cap is not capped');
-  assert.equal(lab.compute({ ...E07, su: 250000 }).capped, false, 'PJM has no such cap');
+// PJM Operating Agreement Schedule 1 §2.4(e), ISO-NE Market Rule 1 III.2.4, SPP Protocols 121 §3.1.1.
+test('cap: every rule stops the adjusted offer at $2,000, and make-whole takes the rest', () => {
+  for (const rule of ['pjm', 'isone', 'spp']) {
+    const r = lab.compute({ ...E07, su: 250000, rule });
+    close(r.uncapped, 2555, 1e-9, `${rule} uncapped`);
+    assert.equal(r.composite, 2000, rule);
+    assert.equal(r.capped, true, rule);
+    assert.equal(r.pricing.lmp, 2000, rule);
+    assert.equal(r.atPricing.makeWhole, 250000 + 500 + 2500 - 50 * 2000, rule);
+    const exact = lab.compute({ ...E07, cF: 1995, nl: 0, su: 500, rule });
+    assert.equal(exact.composite, 2000, rule);
+    assert.equal(exact.capped, false, `${rule}: exactly at the cap is not capped`);
+  }
+});
+
+test('the cap sentence names the rule in use', () => {
+  const { outputs } = fakeApi();
+  for (const [rule, name] of [['pjm', 'PJM'], ['isone', 'ISO-NE'], ['spp', 'SPP']]) {
+    const values = { ...E07, su: 250000, rule };
+    const said = outputs.text.map((fn) => fn(values, lab.compute(values))).join(' ');
+    assert.ok(said.includes(`${name} kuralı bunu 2.000 $/MWh ile sınırlıyor`), said);
+  }
 });
 
 test('F cheaper than A: merit order flips in both runs', () => {
@@ -265,6 +276,8 @@ test('money balances: load total equals production cost plus both profits', () =
     { ...E07, D: 190 },
     { ...E07, mrt: 0.5, rule: 'spp' },
     { ...E07, su: 250000, rule: 'isone' },
+    { ...E07, su: 250000 },
+    { ...E07, su: 250000, mrt: 0.5, rule: 'spp' },
     { ...E07, cA: 60, cF: 20, D: 220 },
   ];
   for (const inputs of cases) {

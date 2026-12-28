@@ -3,66 +3,87 @@ id: marjinal-kayip
 track: fiyat
 title: "Marginal losses and the loss component"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, yürürlük 2025-09-30"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§5.1.1 denklem 5-1 ile 5-9, §5.1.1.1 denklem 5-5 ve 5-6, §5.1.1.2"
+    section: "§5.1.1 denklem 5-1 ile 5-9, §5.1.1.1 denklem 5-5 ve 5-6, §5.1.1.2, PDF s. 198-202"
   - title: "NYISO Market Services Tariff, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§2.18 (Reference Bus), §17.1.1 (yürürlük 2026-09-16), §17.2.1.2"
+    section: "§2.18 (Reference Bus), §17.1.1 (yürürlük 2026-09-16), §17.2.1.2 (yürürlük 2024-04-16)"
   - title: "NYISO OATT, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
     section: "§16.2.1.2 (Residual Loss Payment)"
-  - title: "SPP Integrated Marketplace Protocols 120a, 2026-10-16"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
+  - title: "SPP Integrated Marketplace Protocols 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "§4.5.3.1, §4.5.3.1.1"
-  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-17"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.7.20"
-  - title: "PJM Manual 28 Rev. 104, yürürlük 2026-03-01"
+    section: "§2.7.20, PDF s. 524-526"
+  - title: "PJM Manual 28 Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§9.4, s. 106"
-  - title: "PJM Manual 11 Rev. 137, yürürlük 2026-07-28"
+    section: "§9.4, PDF s. 110"
+  - title: "PJM Manual 29 Rev. 32, yürürlük 2025-05-21"
+    url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
+    section: "Transmission Losses fatura kalemleri"
+  - title: "PJM Manual 11 Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.5.3.5, §2.7 (Loss Penalty Factors)"
+    section: "§2.5.3.5 (Loss Penalty Factors), §2.7"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "§2.5(c) (Loss Price tanımı)"
+    section: "§2.5(c) (Loss Price tanımı), §5.2.1(c) (yük ağırlıklı referans), §5.5 (kayıp bedellerinin dağıtımı)"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 11"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
-    section: "Yük ağırlıklı referans (ikincil kaynak)"
-  - title: "PJM Manual 06"
+    section: "PDF s. 1-2 (yük ağırlıklı referans), PDF s. 42-43, Tablo 11-44 (kayıp fazlası)"
+  - title: "Monitoring Analytics, Technical Reference for PJM Markets, 2011-03-10"
+    url: "https://www.monitoringanalytics.com/reports/Technical_References/docs/2010-som-pjm-technical-reference.pdf"
+    section: "Denklem 0-1, 0-4, 0-5, 0-9, 0-10, 0-11; PDF s. 22-26"
+  - title: "PJM Manual 06 Rev. 35, yürürlük 2026-09-24"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
-    section: "§6.1 (FTR kayba karşı korumaz)"
-  - title: "MISO MS-OP-029 Market Settlements, r59, yürürlük 2026-07-01"
+    section: "§6.1 (FTR kayba karşı korumaz), PDF s. 45"
+  - title: "MISO MS-OP-029 Market Settlements 5 Minute Calculation Guide, r61, yürürlük 2026-11-11"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "D.2, PDF s. 194-202 (RT_LOSS_DIST); D.13, PDF s. 253-261"
+    section: "D.2, PDF s. 194-202 (RT_LOSS_DIST); D.13, PDF s. 261-262"
   - title: "ISO-NE Market Rule 1, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.2.5(a), III.3.2.1(j)-(m)"
+    section: "III.2.5(a), III.3.2.1(j)-(m), III.5.2.4"
+  - title: "ISO-NE Tariff, Section I (tanımlar), yürürlük 2026-11-01"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_1/sect_i.pdf"
+    section: "I.2.2, Energy Component ve Loss Component"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
     section: "LMPs by Resource Nodes alanları"
   - title: "BPA EIM 101 Workshop, 2018-09-13"
     url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
     section: "s. 77 (ikincil kaynak, CAISO kuralı değil)"
-  - title: "gridstatus, pjm.py, nyiso.py, caiso.py (alan adları için ikincil kaynak)"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM, NYISO ve CAISO sütun adları"
+  - title: "PJM Data Miner 2 API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "marginal_loss_price_da, marginal_loss_price_rt"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
+  - title: "gridstatus, nyiso.py (alan adları için ikincil kaynak)"
+    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
+    section: "NYISO sütun adları"
+  - title: "gridstatus, caiso.py (alan adları için ikincil kaynak)"
+    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py"
+    section: "CAISO sütun adları"
+  - title: "SPP Markets Public Data Guide and Samples v36"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "DA-LMP-SL ve DA-LMP-B örnek dosyaları, MLC sütunu"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-11-01"
     url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
     section: "HE1, INDIANA.HUB, ILLINOIS.HUB, MINN.HUB, ARKANSAS.HUB"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-10-30"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261030.csv"
     section: "HE18, .H.INTERNAL_HUB, UN.ALTRESCO13.8ALTR"
-  - title: "Litvinov et al., Marginal Loss Modeling in LMP Calculation, IEEE TPWRS 19, 2004"
-    url: "https://doi.org/10.1109/TPWRS.2004.825894"
-    section: "Yalnız künye. Metin okunmadı, iki kat sonucu burada türetilip kodla sınandı"
 quiz:
   - q: "A line has a loss coefficient r = 5e-5 1/MW and carries 600 MW. What are the average and marginal loss rates?"
     choices:
@@ -101,7 +122,7 @@ quiz:
       - "The MLC is measured against a reference. MISO uses a distributed load reference and NYISO uses the fixed Marcy bus. Loss values from different ISOs cannot be compared"
       - "NYISO publishes its loss column with the opposite sign, so one of them should be negated"
     answer: 1
-    why: "The level of the MLC depends on the reference. When the reference changes, every node shifts by the same amount and the LMP does not change. The difference between two nodes in the same ISO and the same interval is what carries meaning. The third choice confuses losses with congestion: according to the sources, the column NYISO publishes with the opposite sign is congestion, not losses."
+    why: "The level of the MLC depends on the reference. When the reference changes, every node shifts by the same amount and the LMP does not change. The difference between two nodes in the same ISO and the same interval is what carries meaning. The third choice confuses losses with congestion: the column NYISO publishes with the opposite sign is congestion, not losses."
 ---
 
 When electricity moves over the grid, part of it turns into heat in the lines, and that loss grows with the square of the flow. So the next megawatt injected at a bus changes losses by more than the average loss rate. PJM, MISO, SPP, NYISO and ISO-NE put this effect into the price. The marginal loss component (MLC) of the LMP (locational marginal price) shows, in \$/MWh, how much one MW at that bus changes system losses. This has two consequences for money. First, prices at two nodes separate even with no congestion at all, and an FTR (financial transmission right) does not cover that spread. In MISO's 2026-11-01 HE1 day-ahead hour, \$3.34 of the \$13.76 spread between `INDIANA.HUB` and `MINN.HUB` came from losses. Second, marginal pricing collects roughly twice the actual cost of losses. The ISO does not keep the leftover money; it returns it under its rules.
@@ -122,7 +143,7 @@ When electricity moves over the grid, part of it turns into heat in the lines, a
 
 **Loss pricing leaves money over.** Every MW is priced at the marginal rate, while actual losses occur at the average rate. Because the marginal rate is twice the average, the excess load pays is about twice the actual cost of losses. Generators receive one times that cost, as the extra MW they inject. One times the cost is left over. NYISO's tariff calls this "residual loss payments" outright.
 
-**Losses enter the model.** A loss term is added to the energy balance. PJM Manual 11 (Rev. 137, 2026-07-28) lists "Loss Penalty Factors" as inputs to real-time SCED (security-constrained economic dispatch). Losses depend on dispatch, and dispatch depends on losses through the flows, so the problem is nonlinear. This lesson's example linearizes losses around the last solution and re-solves until the dispatch stops changing.
+**Losses enter the model.** A loss term is added to the energy balance. PJM Manual 11 (Rev. 138, 2026-12-01) lists "Loss Penalty Factors" as inputs to real-time SCED (security-constrained economic dispatch). Losses depend on dispatch, and dispatch depends on losses through the flows, so the problem is nonlinear. This lesson's example linearizes losses around the last solution and re-solves until the dispatch stops changing.
 
 ## Calculation
 
@@ -161,17 +182,19 @@ $$\text{MISO:}\quad MLC_i=-MLSF_i\times MEC_r,\qquad MLSF_i=\frac{\partial\,\tex
 $$\text{SPP:}\quad MLC_i=-MLSF_i\times MEC_b$$
 
 $$\text{NYISO:}\quad \gamma_{Li}=(DF_i-1)\,\lambda_R,\qquad DF_i=1-\frac{\partial L}{\partial P_i}$$
+
+$$\text{PJM:}\quad Pf_i=\frac{1}{1-\partial P_{loss}/\partial P_i},\qquad \lambda=\frac{dC_i}{dP_i}\times Pf_i$$
 :::
 
-All three say the same thing: the energy price times minus the loss sensitivity. They differ in the reference. In MISO the reference price is a demand-weighted average: $MEC_r=\sum_i Demand_i\,LMP_i/\sum_i Demand_i$ (equation 5-9).
+MISO, SPP and NYISO say the same thing: the energy price times minus the loss sensitivity. PJM's manuals name "Loss Penalty Factors" and give no equation. The one above is from PJM's market monitor (Technical Reference, 2011). It scales a marginal unit's offer $dC_i/dP_i$ up to the reference by the penalty factor $Pf_i$. Rearranged, with no congestion, it gives $LMP_i=\lambda(1-\partial P_{loss}/\partial P_i)$, the same form. The markets differ in the reference. In MISO the reference price is a demand-weighted average: $MEC_r=\sum_i Demand_i\,LMP_i/\sum_i Demand_i$ (equation 5-9).
 
 | ISO | Loss field | Reference | Evidence |
 |---|---|---|---|
-| MISO | MLC, equations 5-5 and 5-6 | "fixed market Load distributed Reference Bus". Day-ahead weights are fixed demand bids; real-time weights are the short-term forecast | BPM-002 r26 (effective 2025-09-30) §5.1.1 |
-| SPP | MLC, with MEC by Balancing Authority area | "the applicable network Distributed Load Bus" | Protocols 120a (2026-10-16) §4.5.3.1, §4.5.3.1.1 |
+| MISO | MLC, equations 5-5 and 5-6 | "fixed market Load distributed Reference Bus". Day-ahead weights are fixed demand bids; real-time weights are the short-term forecast | BPM-002 r27 (effective 2026-09-30) §5.1.1 |
+| SPP | MLC, with MEC by Balancing Authority area | "the applicable network Distributed Load Bus" | Protocols 121 (2026-11-03) §4.5.3.1, §4.5.3.1.1 |
 | NYISO | $\gamma_{Li}$ | Fixed bus, NYPA Marcy 345 kV | MST (published 2026-10-29) §2.18, §17.1.1 |
-| PJM | Loss Price | Load-weighted reference, not a fixed location. The sensitivity equation was not found in M11 or the Operating Agreement | OA Sch. 1 §2.5(c), M11 Rev. 137 §2.5.3.5, Monitoring Analytics 2025 SOM Sec. 11 for the reference |
-| ISO-NE | Marginal Loss Component | A single Energy Component, identical across 1,207 locations in the live file. The reference definition could not be read | MR1 III.2.5(a), live file |
+| PJM | Loss Price | Load-weighted reference, not a fixed location. M11 and the Operating Agreement describe the loss price in words; the penalty factor equation is the market monitor's | OA Sch. 1 §2.5(c), §5.2.1(c); M11 Rev. 138 §2.5.3.5; Monitoring Analytics Technical Reference, eq. 0-9 and 0-10; 2025 SOM Sec. 11 |
+| ISO-NE | Marginal Loss Component | A single Energy Component, identical across 1,207 locations in the live file. The tariff measures losses against "the reference point" and does not say where it is | Section I, I.2.2; MR1 III.2.5(a); live file |
 | CAISO | MCL | The rule could not be read. The column name comes from a secondary source | gridstatus `caiso.py` |
 | ERCOT | No loss field in the published LMP report | The rule could not be read; it was not confirmed that losses stay out of the price | ERCOT API spec |
 
@@ -213,9 +236,10 @@ $$\text{MLC\_ASSET}=(\text{SCLD\_GEN}-\text{WDR\_MTR})\times\text{RT\_LMP\_LS}$$
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $Load_{p,h}$ | The participant's real-time load, de-rated for transmission losses | MWh | M28 §9.4 |
+| $TotalLossCharges_h$ | Day-ahead and balancing loss charges, plus the spot market value of losses and an inadvertent interchange adjustment | \$ | M28 §9.4 |
 | $Exports_{p,h}$ | Real-time exports that pay for transmission service. Non-firm exports count at the ratio of the non-firm to the firm rate | MWh | M28 §9.4 |
 | `RT_OCL` | Real-time over-collected losses | \$ | MS-OP-029 D.2 |
-| `MISO_GFAOB_LS_RBT`, `MISO_GFACO_LS_RBT` | The two rebate items in the surplus formula. The notes read for this lesson do not explain what they contain | \$ | MS-OP-029 D.2 |
+| `MISO_GFAOB_LS_RBT`, `MISO_GFACO_LS_RBT` | Loss rebates already paid on grandfathered agreements: day-ahead Option B schedules, and carved-out transactions in both markets | \$ | MS-OP-029 D.2 |
 | `LP_FCT` | The pool's share, weighted by its estimated marginal loss cost | Dimensionless | MS-OP-029 D.2 |
 | `LP_LRS_FCT` | The asset's load ratio within the pool | Dimensionless | MS-OP-029 D.2 |
 | `WDR_MTR` | Asset withdrawal meter | MWh | MS-OP-029 D.2 |
@@ -225,22 +249,22 @@ The `min(..., 0)` does this: a pool that paid no net loss component gets zero an
 
 | ISO | Who receives it | Source |
 |---|---|---|
-| PJM | A single pool: real-time load plus exports that pay for transmission | M28 §9.4, Rev. 104 |
-| MISO | Loss pools first, then load ratio within each pool | MS-OP-029 r59, D.2 |
+| PJM | A single pool: real-time load plus exports that pay for transmission | M28 §9.4, Rev. 105 |
+| MISO | Loss pools first, then load ratio within each pool | MS-OP-029 r61, D.2 |
 | SPP | Settlement Area loss pools, plus a Balancing Authority pool for Hubs and External Interfaces. Shares follow "net RTBM Energy withdrawal" | Settlements Guide 3.1 §2.7.20 |
-| NYISO | "Residual Loss Payment". The Marginal Losses Component also enters the payments in Rate Schedule 1 | OATT §16.2.1.2, MST §17.2.1.2 |
+| NYISO | "Residual loss payments", calculated hourly and credited against the Residual Adjustment in Rate Schedule 1 of the OATT | OATT §16.2.1.2, MST §17.2.1.2 |
 | ISO-NE | Marginal Loss Revenue Load Obligation. Participants may elect bilateral transactions into it. Loss Revenue is the sum of the Energy and Loss Charge/Credits | MR1 III.3.2.1(j)-(m) |
 | CAISO | Only a 2018 BPA presentation: "marginal losses offset" is an EIM uplift item. No formula | BPA p. 77, secondary |
 | ERCOT | Not confirmed | The rule could not be read |
 
 ::: dikkat
-**The loss line is not the surplus.** At a fixed reference, the loss line is $2\lambda L$ and the energy line is $-\lambda L$. The surplus is their sum. With a distributed reference the lines shift, but the total stays the same. In Example A the lines are \$181.64 and -\$90.74, which sum to \$90.90. ISO-NE's text defines Loss Revenue as the sum of the energy and loss lines, which fits this logic. PJM M28 §9.4, however, speaks of allocating the total of "transmission losses charges". The text read here does not show how PJM treats the negative energy line. Example C uses the total surplus as the allocated amount. Read the relevant parts of M28 in full before modeling the actual PJM line item.
+**The loss line is not the surplus.** At a fixed reference, the loss line is $2\lambda L$ and the energy line is $-\lambda L$. The surplus is their sum. With a distributed reference the lines shift, but the total stays the same. In Example A the lines are \$181.64 and -\$90.74, which sum to \$90.90. ISO-NE's text defines Loss Revenue as the sum of the energy and loss lines, which fits this logic. PJM does the same: M28 §9.4 adds the spot market value of losses, which is negative, to the loss charges before it allocates the total. The market monitor's 2025 figures show it: loss costs of \$1,503.3 million, system energy costs of -\$937.2 million and about -\$1.0 million of other adjustments leave a surplus of \$565.2 million (Table 11-44).
 :::
 
 ## Example
 
 ::: ornek
-**What kind of numbers these are.** A, B and C are illustrative, with constructed inputs. The prices in D are real, read from public files on 2026-11-01. All calculations were run in Python.
+**What kind of numbers these are.** A, B and C are illustrative, with constructed inputs. The prices in D are real, read again from public files on 2026-12-28. All calculations were run in Python.
 
 **A. Three buses, no congestion (illustrative).** A triangle network with equal reactances. Each line has $r=5\times10^{-5}$ 1/MW. Generator A is at bus 1, \$20, 500 MW. Generator B is at bus 2, \$40, 300 MW. Load is 100 MW at bus 2 and 300 MW at bus 3. The reference is bus 3.
 
@@ -256,7 +280,7 @@ The `min(..., 0)` does this: a pool that paid no net loss component gets zero an
 4. Losses: 1.4137 + 2.7917 + 0.2322 MW, for a total of **4.4375 MW** (the total is taken from unrounded values).
 5. $LF_1=0.005605+0.015753+0.002272=0.02363$. $LF_2=-0.005605+0.007876+0.004543=0.00681$. $LF_3=0$.
 6. $DF=(0.97637,\ 0.99319,\ 1)$.
-7. A is marginal: $\lambda\times0.97637=20$, so $\lambda=$ **\$20.484**.
+7. A is marginal: $\lambda\times0.97637=20$, so $\lambda=$ **\$20.484**. PJM's form gives the same number: $Pf_1=1/0.97637=1.0242$ and $20\times1.0242=20.484$.
 8. LMPs: bus 1 **\$20.00**, bus 2 **\$20.3444**, bus 3 **\$20.484**. There is no congestion at all, yet the three prices differ.
 9. Check against the exact solution, without linearization: the derivative with respect to load is 20.484 at bus 3 and 20.3444 at bus 2. Raising load by a full 1 MW increases cost by \$20.4847 and \$20.3451. The difference comes from the quadratic term.
 10. Quadratic identity: $\sum LF_iP_i=8.8751$ and $2L=8.8751$.
@@ -287,7 +311,7 @@ The same prices under two references:
 | 2 | 59.4177 | -19.4177 | 40.0000 |
 | 3 | 60.0360 | 0.0000 | 60.0360 |
 
-3. Total surplus is \$11,830.76. Of that, \$180.16 is $\lambda L$ and \$11,650.59 is $\mu F=58.253\times200$. The code shows this split. The check in the notes was done only for the case with no binding constraint.
+3. Total surplus is \$11,830.76. Of that, \$180.16 is $\lambda L$ and \$11,650.59 is $\mu F=58.253\times200$. The code shows this split.
 4. Losses fell from 4.44 MW to 3.00 MW, but $\lambda L$ rose from \$90.90 to \$180.16. The reason is that $\lambda$ nearly tripled. The loss component carries both the physics and the energy price.
 
 **C. Two buses and the rebate (illustrative).** $G_A$ costs $20a+0.01a^2$ and $G_B$ costs $30b+0.01b^2$. Load is 1,000 MW at bus B. Losses are $5\times10^{-5}a^2$.
@@ -348,7 +372,7 @@ ISO-NE day-ahead, 2026-10-30 HE18:
 :::
 
 ::: dikkat
-**Comparing MLCs across ISOs.** NYISO measures against Marcy; MISO and SPP measure against distributed load. The only clean comparison is the spread between two nodes in the same ISO and the same interval. NYISO's published congestion column has the opposite sign: LBMP = energy + losses - published congestion. This comes from a secondary source and was not tested on a live row. The sources show no such sign flip in the loss column.
+**Comparing MLCs across ISOs.** NYISO measures against Marcy; MISO and SPP measure against distributed load. The only clean comparison is the spread between two nodes in the same ISO and the same interval. NYISO's published congestion column has the opposite sign: its LBMP training deck writes LBMP = Energy + Loss - Congestion (pp. 8, 32). EIA's copy of the zone prices confirms it. Day-ahead, congestion differed between zones by at least 5 cents in 9,312 hours from January 2024 to June 2025, and in all of them only the reversed sign gave every zone the same energy price. The same holds in 37,327 five-minute real-time intervals of 2025. The loss column is not reversed: in the same files the zones agree only when losses are added as printed.
 :::
 
 ## Where to find it in the data
@@ -358,13 +382,13 @@ ISO-NE day-ahead, 2026-10-30 HE18:
 |---|---|---|---|
 | ISO-NE | `WW_DALMP_ISO_YYYYMMDD.csv`, `lmp_rt_final_YYYYMMDD.csv`, `lmp_5min_YYYYMMDD_HH-HH.csv` | `Marginal Loss Component`. `Loss` in the prelim file | Read live |
 | MISO | `YYYYMMDD_da_expost_lmp.csv`, `YYYYMMDD_da_exante_lmp.csv`, `..._rt_lmp_final.csv` | Row `Node, Type, Value`, `Value = MLC`, columns `HE 1` through `HE 24` | Read live |
-| PJM | Data Miner 2 `da_hrl_lmps`, `rt_hrl_lmps`, `rt_fivemin_hrl_lmps` | `marginal_loss_price_da`, `marginal_loss_price_rt` | Requires a key; not called. Field name from a secondary source |
-| SPP | `DA-LMP-SL-*.csv`, `RTBM-LMP-SL-*.csv`, `RTBM-LMP-B-*` for buses | `MLC` | Portal timed out. Field name from a secondary source |
-| NYISO | `damlbmp`, `realtime` CSV | `Marginal Cost Losses ($/MWHr)` | Host did not resolve. Field name from a secondary source |
-| CAISO | OASIS `PRC_LMP`, `PRC_INTVL_LMP` | `LMP_TYPE = MCL` | Host did not resolve. Field name from a secondary source |
+| PJM | Data Miner 2 `da_hrl_lmps`, `rt_hrl_lmps`, `rt_fivemin_hrl_lmps` | `marginal_loss_price_da`, `marginal_loss_price_rt` | Requires a key; not called. Field name from PJM's API guide |
+| SPP | `DA-LMP-SL-*.csv`, `RTBM-LMP-SL-*.csv`, `RTBM-LMP-B-*` for buses | `MLC` | Published sample file read |
+| NYISO | `damlbmp`, `realtime` CSV | `Marginal Cost Losses ($/MWHr)` | Not opened. Field name from a secondary source |
+| CAISO | OASIS `PRC_LMP`, `PRC_INTVL_LMP` | `LMP_TYPE = MCL` | Not opened. Field name from a secondary source |
 | ERCOT | `NP6-788-CD`, `NP6-787-CD` | No loss field: `SCEDTimestamp`, `settlementPoint`, `LMP` | API spec read |
 
-**Rebate line items.** On the PJM bill: "Transmission Losses (Day-ahead)", "Transmission Losses (Balancing)" and "Transmission Losses credits". In MISO: `RT_LOSS_DIST`, with determinant `LP_FCT`. These items are participant settlement data. The notes read for this lesson show no public series for them.
+**Rebate line items.** On the PJM bill: "Transmission Losses (Day-ahead)", "Transmission Losses (Balancing)" and "Transmission Losses credits" (Manual 29, Rev. 32). In MISO: `RT_LOSS_DIST`, with determinant `LP_FCT`. These items are participant settlement data. For PJM, the market monitor publishes annual totals (2025 SOM, Table 11-44).
 
 **Implied MLSF.** In any file where the energy price is available, back it out with $MLSF_i=-MLC_i/MEC$. In MISO, derive the MEC first. If you find more than one MEC in an hour, the join is wrong; the 2026-11-01 HE1 file has a single value.
 :::

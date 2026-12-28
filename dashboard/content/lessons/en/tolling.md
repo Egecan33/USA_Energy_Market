@@ -3,9 +3,9 @@ id: tolling
 track: gaz
 title: "Valuing a plant: tolling and spread options"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [spark-spread]
 source_metadata_lang: tr
 sources:
@@ -17,40 +17,67 @@ sources:
     section: "Table 8.2"
   - title: "EIA Wholesale Electricity and Natural Gas Market Data"
     url: "https://www.eia.gov/electricity/wholesale/"
-    section: "ice_electric-2026.xlsx, next-day ICE fiyatları"
+    section: "ice_electric-2026.xlsx, next-day ICE fiyatları; hub listesi (2026-12-28'de okundu)"
   - title: "MISO day-ahead ex-post LMP dosyası, market date 2026-10-30"
     url: "https://docs.misoenergy.org/marketreports/20261030_da_expost_lmp.csv"
     section: "INDIANA.HUB ve EAI.WSTMMP.ARR, LMP satırları, HE 1-24 (EST)"
   - title: "PJM Open Access Transmission Tariff"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
-    section: "Definitions, no-load cost tanımı"
-  - title: "PJM Manual 28: Operating Agreement Accounting (2026-03-01'den geçerli)"
+    section: "Definitions L-M-N, No-load Cost, PDF s. 102 (2026-06-27'den geçerli, ER26-2319-000)"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105 (2026-12-01'den geçerli)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§5.1, §5.2.1"
-  - title: "ICE PMI, PJM Western Hub Real-Time Peak (2026-11-01'de okundu)"
+    section: "§5.2.1, PDF s. 47-49"
+  - title: "ICE PMI, PJM Western Hub Real-Time Peak (2026-12-28'de okundu)"
     url: "https://www.ice.com/products/6590369"
     section: "Reference Price, peak saatleri HE0800-2300 EPT, NERC tatilleri hariç"
-  - title: "ICE ERN, ERCOT North 345kV Real-Time Peak"
+  - title: "ICE ERN, ERCOT North 345kV Real-Time Peak (2026-12-28'de okundu)"
     url: "https://www.ice.com/products/6590337"
     section: "Peak saatleri HE07-22 CPT"
-  - title: "MISO BPM-004: FTR and ARR"
+  - title: "MISO BPM-004: FTR and ARR, r29 (2026-07-31'den geçerli)"
     url: "https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip"
-    section: "§4.10.8.1(c), NERC tatil listesi"
-  - title: "PJM IMM, Q2 2026 State of the Market, Section 7"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec7.pdf"
-    section: "Table 7-6, PDF s. 9; PDF s. 1-2"
-  - title: "Modo Energy, BESS offtake and tolling agreements explainer, part one"
+    section: "§4.10.8.1(c), PDF s. 146: peak saatleri ve tatil listesi"
+  - title: "PJM 2026 Business Calendar"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/2026-business-calendar.pdf"
+    section: "NERC 2026 Off-Peak Days"
+  - title: "PJM IMM, Q3 2026 State of the Market, Section 7"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec7.pdf"
+    section: "Table 7-6, PDF s. 9; teorik net gelir tanımı, PDF s. 5"
+  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    section: "Resource Adequacy, energy-only piyasa, PDF s. 120-121"
+  - title: "Abudurexiti, He, Hu ve Sayit, A note on closed-form spread option valuation under log-normal models (arXiv 2109.05431v3, 2024-02-01)"
+    url: "https://arxiv.org/pdf/2109.05431"
+    section: "Appendix A, denklem 67-68, PDF s. 22-23"
+  - title: "Alòs ve León, On the closed-form approximation of short-time random strike options (UPF Working Paper 1347)"
+    url: "https://econ-papers.upf.edu/papers/1347.pdf"
+    section: "§1 ve §6.1.1, PDF s. 2 ve 24"
+  - title: "ISO-NE Day-Ahead Energy Market Historical Offer Report, 2026-08-31"
+    url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-energy-offer/hbdayaheadenergyoffer_20260831.csv"
+    section: "Başlık satırı: No Load Price, Cold/Intermediate/Hot Startup Price"
+  - title: "PJM Operating Agreement, Schedule 1"
+    url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
+    section: "§1.10.8(f), PDF s. 304: teklif verisi yaklaşık dört ay sonra yayımlanır"
+  - title: "EIA Form EIA-860 Instructions"
+    url: "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
+    section: "Disclosure of Information: Tested Heat Rate gizlidir"
+  - title: "Nodal Exchange, Market Data (2026-12-28'de okundu)"
+    url: "https://www.nodalexchange.com/market-data/"
+    section: "End-of-Day Futures Report"
+  - title: "ICE Report Center (2026-12-28'de okundu)"
+    url: "https://www.ice.com/report-center"
+    section: "End of day, ICE Futures U.S. energy division: Futures (142), Options (143)"
+  - title: "Modo Energy, The state of battery offtake and tolling agreements in ERCOT, part one (2025-09-04)"
     url: "https://modoenergy.com/research/en/battery-bess-offtake-tolling-agreements-route-market-contracts-ercot-explainer-part-one"
     section: "Physical toll, virtual toll, floor, revenue share"
-  - title: "Modo Energy, pricing tolling agreements, part two (Eylül 2025 durumu)"
+  - title: "Modo Energy, How to price a BESS tolling agreement, part two (2025-09-05)"
     url: "https://modoenergy.com/research/en/pricing-tolling-agreements-guide-ercot-part-two-futures-revenue-forecast-irr"
     section: "ERCOT'ta açıklanan 10 toll, 1.6 GW"
-  - title: "Modo Energy, CAISO offtake, resource adequacy, swaps and tolls (2026-10-12)"
+  - title: "Modo Energy, Swaps, Tolls, and Resource Adequacy: battery offtakes in California (2026-09-23)"
     url: "https://modoenergy.com/research/en/caiso-offtake-resource-adequacy-swaps-tolls"
     section: "Kapasite sözleşmelerinin BESS geliri içindeki payı, Eylül 2026"
   - title: "Norton Rose Fulbright, Battery gold rush (2026-08-26)"
     url: "https://www.projectfinance.law/publications/battery-gold-rush"
-    section: "Energy storage toll, süre ve hyperscaler toll"
+    section: "Haziran 2026 ortasındaki panel, Brian Hayes (Key Capture Energy): toll süresi ve hyperscaler'lar"
   - title: "Utility Dive, NRG nears 1.2 GW hyperscaler deal (2026-08-06)"
     url: "https://www.utilitydive.com/news/nrg-nears-12-gw-hyperscaler-deal-amid-texas-data-center-pause/827212/"
     section: "Kapasite ödemesine dayalı anlaşma yapısı"
@@ -77,7 +104,7 @@ quiz:
     why: "The option is written on the difference between two prices. If the two prices move together, the difference moves little. The −2ρσ₁σ₂a term in the formula does exactly that. At ρ 0.3, σ is 63.3% and C is 7.58 dollars; at ρ 0.9, σ is 27.6% and C is 4.68 dollars."
 ---
 
-Tolling means renting a plant's right to generate. The **toller** (the party taking the contract) pays the plant owner a fixed **capacity fee** ($/kW-month) every month, brings its own fuel and takes the power. In return it buys the right to turn gas into electricity, not the obligation to do so. That right is an option written on the spark spread. In the US, the price of a gas plant, a battery's revenue contract and the financing of a project all rest on this calculation. By September 2025, ten battery tolls totaling 1.6 GW had been announced in ERCOT, and their terms were largely unknown. At a law firm panel in August 2026, speakers said battery tolls usually run 15 years or longer, and that hyperscaler tolls had become common in the six months before June 2026. Because prices are not published, you have to work out the value yourself.
+Tolling means renting a plant's right to generate. The **toller** (the party taking the contract) pays the plant owner a fixed **capacity fee** ($/kW-month) every month, brings its own fuel and takes the power. In return it buys the right to turn gas into electricity, not the obligation to do so. That right is an option written on the spark spread. In the US, the price of a gas plant, a battery's revenue contract and the financing of a project all rest on this calculation. By September 2025, ten battery tolls totaling 1.6 GW had been announced in ERCOT, and their terms were largely unknown. At an energy finance conference in June 2026, the CEO of a battery developer said tolls usually run 15 years or longer, and that hyperscalers had become more open to tolls in the previous six months. Because toll prices are rarely public, you have to work out the value yourself.
 
 ## How it works
 
@@ -97,7 +124,7 @@ Contract forms differ by who holds control. This breakdown was written for the b
 - **Floor plus share.** The owner gets a minimum payment and a share of the upside.
 - **Revenue share.** There is no floor; revenue is split.
 
-Data center deals show a similar structure. In NRG's 1.2 GW Texas combined-cycle deal, the term is at least 15 years and more than 95 percent of the cash flow is a capacity payment (Utility Dive, 2026-08-06). The source does not call it a toll; it calls it a capacity-backed energy services deal. The fixed-fee idea is the same.
+Data center deals show a similar structure. NRG announced a 1.2 GW combined-cycle deal in Texas in August 2026 that was not yet final. Its term would be at least 15 years, and more than 95 percent of its cash flow would come from capacity payments (Utility Dive, 2026-08-06). The article does not call it a toll, but the fixed-fee idea is the same.
 
 A toll's value is calculated in three layers. Each layer adds what the previous one misses.
 
@@ -109,7 +136,7 @@ This lesson calculates the value to the party taking the contract. The highest f
 
 ## Calculation
 
-No tariff or manual defines tolling value. These formulas are market practice and live in private contracts. The spread definition comes from EIA. The no-load definition comes from the PJM OATT and the make-whole formula from PJM M28. Read the rest as method, not rule.
+No tariff or manual defines tolling value. These formulas are market practice and live in private contracts. The spread definition comes from EIA. The no-load definition comes from the PJM OATT and the make-whole formula from PJM M28. The option formula comes from published papers. Read the rest as method, not rule.
 
 ### 1. Monthly block intrinsic
 
@@ -138,9 +165,9 @@ $$H^{on}_m=16\times N^{wd}_m,\qquad H^{off}_m=H^{tot}_m-H^{on}_m,\qquad H^{tot}_
 
 The factor of 1000 converts MW to kW. A fee of 9 dollars/kW-month comes to 295.89 dollars/MW-day over 12 months and 365 days. Use this conversion when comparing with capacity prices.
 
-$\max(\cdot,0)$ is the term that carries the option. If the spread is negative, the toller does not run and does not lose. EIA's spark spread definition leaves out pipeline costs and other variable costs. So $F^g$ must be a delivered price, and $V$ must be subtracted separately. In RGGI states or California a carbon cost is added too: $HR\times e_g\times A$. RGGI is priced in short tons, so use 0.0583 short tons/MMBtu, not 0.053 tons/MMBtu. Otherwise the added cost comes out 10 percent low.
+$\max(\cdot,0)$ is the term that carries the option. If the spread is negative, the toller does not run and does not lose. EIA's spark spread definition leaves out pipeline costs and other variable costs. So $F^g$ must be a delivered price, and $V$ must be subtracted separately. In RGGI states or California a carbon cost is added too: $HR\times e_g\times A$. RGGI is priced in short tons, so use 0.0583 short tons/MMBtu, not 0.053 metric tons/MMBtu. Otherwise the added cost comes out 9 percent low.
 
-Block hours depend on the hub. The NERC holidays are New Year's, Memorial Day, Fourth of July, Labor Day, Thanksgiving and Christmas. A holiday that falls on a Sunday moves to Monday (MISO BPM-004 §4.10.8.1(c)).
+Block hours depend on the hub. The NERC holidays are New Year's, Memorial Day, Fourth of July, Labor Day, Thanksgiving and Christmas. A holiday that falls on a Sunday moves to Monday (MISO BPM-004 §4.10.8.1(c)). One that falls on a Saturday does not move: NERC's 2026 list keeps July 4 on Saturday.
 
 | Hub | Peak window | Source |
 |---|---|---|
@@ -178,11 +205,11 @@ This value assumes the plant picks its own schedule. In an ISO market the plant 
 $$\text{DA OR Credit}_{u,d}=\max\Bigl(\sum_{h}\text{Offer}^{DA}_{u,h}-\sum_{h}q^{DA}_{u,h}\lambda^{DA}_{u,h},\ 0\Bigr)$$
 :::
 
-$\text{Offer}$ is the sum of the start, no-load and energy offers, $q$ is MWh and $\lambda$ is the LMP. Details are in the [Why uplift exists: make-whole and PJM operating reserves lesson](#ders-uplift-mantigi).
+$\text{Offer}$ is the sum of the start, no-load and energy offers, $q$ is MWh and $\lambda$ is the LMP. M28 then subtracts an offset, the larger of zero and the day-ahead target minus the balancing target. A unit whose shortfall shrinks in real time therefore gets less. The formula above leaves that step out. Details are in the [Why uplift exists: make-whole and PJM operating reserves lesson](#ders-uplift-mantigi).
 
 ### 3. Spread option: the Kirk approximation
 
-The Kirk approximation prices the payoff $\max(F_1-F_2-V,0)$. The difference of two prices is not lognormal, so there is no closed-form solution. Kirk treats $F_2+V$ as a single lognormal price. In the notes the transaction cost is written $K$. Here $K$ is capacity, so the same term is called $V$.
+The Kirk approximation prices the payoff $\max(F_1-F_2-V,0)$. When $V$ is not zero, $F_2+V$ is not lognormal and there is no exact closed-form solution. Kirk treats $F_2+V$ as a single lognormal price. Papers write this strike as $K$. Here $K$ is capacity, so the same term is called $V$.
 
 ::: formul
 $$C=e^{-rT}\left[F_1N(d_1)-(F_2+V)N(d_2)\right]$$
@@ -207,7 +234,7 @@ $$V^{E}=C-e^{-rT}\max(F_1-F_2-V,\ 0)$$
 | $r$ | Discount rate | annual |
 | $N$ | Standard normal distribution function | |
 
-With $V=0$ the formula reduces to Margrabe's exchange option. The sources are the papers by Kirk (1995) and Margrabe (1978). The original texts were not read; the formula was tested with Monte Carlo.
+With $V=0$ the formula reduces to Margrabe's exchange option, which is exact. The formula was checked against two open papers: Abudurexiti et al. (2024), Appendix A, and Alòs and León, §6.1.1. The first prints a plus sign before the second term of the price. That is a misprint, because the payoff subtracts that term. The original papers by Kirk (1995) and Margrabe (1978) were not read. Kirk is expected to be less accurate as $\rho$ approaches 1 (Alòs and León, PDF p. 24).
 
 ### Where markets differ
 
@@ -229,7 +256,7 @@ The Kirk method does not depend on the market. The inputs change.
 
 **Do not mix discounted and undiscounted values.** 6.37 dollars is discounted; 3.70 dollars is not. Subtracting them directly gives 2.67 dollars, which is wrong. In present value you get 2.74 dollars; undiscounted, 2.80 dollars.
 
-**The Kirk example treats the month as one decision.** A real toller decides daily, but also pays for every start. The notes did not price these two effects together. Do not read $C$ as a definitive plant value.
+**The Kirk example treats the month as one decision.** A real toller decides daily, but also pays for every start. This lesson does not price these two effects together. Do not read $C$ as a definitive plant value.
 :::
 
 ## Example
@@ -299,7 +326,7 @@ Why the decisions come out this way:
 
 Friction takes 57.19 percent of the naive value. The morning loses money on its own, but if the start is already being paid for the evening, adding it pays. The optimum beats the evening schedule by only **788 dollars**: $13,890-9,052-9\times450$. Both schedules use one start, so this gap does not depend on the start cost. With a 40,000-dollar start the schedule stays the same and the value becomes 3,303 dollars.
 
-The gap is very sensitive to gas. HE7-HE15 produces 2,400 MWh, and each dollar of gas is worth $2,400\times7=16,800$ dollars. The breakeven increase is $788/16,800=$ 0.047 dollars/MMBtu. Re-solving the MILP, at gas of 5.14 dollars the schedule stays the same and the value is 23,791 dollars. At 5.15 dollars the morning drops out, the start moves to HE17 and the value is 23,575 dollars. HE16 drops too, because its margin becomes 0.68 and $500\times0.68=340$ dollars does not cover the 450-dollar no-load.
+The gap is very sensitive to gas. HE7-HE15 produces 2,400 MWh, and each dollar of gas is worth $2,400\times7=16,800$ dollars. Against a fixed HE16-HE21 evening run, the breakeven increase is $788/16,800=$ 0.047 dollars/MMBtu. The real switch comes sooner, because the evening run changes too. As gas rises, HE16 stops covering its 450-dollar no-load, so the rival schedule becomes HE17-HE21, worth 24,450 dollars at gas of 5.10. The gap to it is 853 dollars and 2,900 MWh, so the breakeven is $853/(2,900\times7)=$ 0.042 dollars/MMBtu. Re-solving the MILP confirms it. At gas of 5.14 dollars the schedule stays the same and the value is 23,791 dollars. At 5.15 dollars the start moves to HE17 and the value is 23,575 dollars. HE16's margin is then 0.68, and $500\times0.68=340$ dollars does not cover the no-load.
 
 The bridge calculation: the minimum run keeps the morning run on through HE10. The HE11-HE15 bridge costs 5,736 dollars of minimum-load loss plus 2,250 dollars of no-load, 7,986 dollars in total. A second start costs 18,000 dollars. The bridge is 10,014 dollars cheaper.
 
@@ -314,7 +341,7 @@ Check: every one-run and two-run schedule was counted one by one, without the MI
 3. $\sigma^2=0.36-2(0.6)(0.6)(0.4505)+0.4505^2=0.2386$, $\sigma=0.4885$, $\sigma\sqrt T=0.3454$.
 4. $\ln(34/30.30)=0.1152$. $d_1=0.5063$, $d_2=0.1609$. $N(d_1)=0.6937$, $N(d_2)=0.5639$.
 5. Bracket: $23.5846-17.0863=6.4983$. Discount $e^{-0.02}=0.9802$.
-6. $C=$ **6.37 dollars/MWh**. A 2-million-draw Monte Carlo gives 6.3738 dollars, with a standard error of 0.0067.
+6. $C=$ **6.37 dollars/MWh**. Numerical integration over the two lognormal prices, without Kirk's shortcut, gives 6.3710 dollars. Kirk gives 6.3696.
 7. Block intrinsic is $34-27.30-3=3.70$ dollars; its present value is 3.63 dollars.
 8. $V^{E}=6.3696-3.6267=$ **2.74 dollars/MWh**. On an undiscounted basis, $6.4983-3.70=2.80$ dollars. 43 percent of the value is extrinsic.
 9. For 500 MW and 352 hours: $6.3696\times500\times352=$ 1,121,056 dollars, or 2.24 dollars/kW-month. Of this, 638,305 dollars is intrinsic and 482,751 dollars extrinsic.
@@ -331,7 +358,7 @@ Extrinsic is largest when the spread is near zero. Only $F_1$ changes:
 | 42 | 12.57 | 11.47 | 1.11 |
 | 68 | 37.00 | 36.95 | 0.05 |
 
-In Part A's peak block, gas at 3.55 dollars gives $F_2=24.85$. With the same volatilities, $C=$ 39.38 dollars, present-value intrinsic 39.36 dollars, and extrinsic 0.02 dollars/MWh. So summer and winter blocks carry the intrinsic, and shoulder months carry the extrinsic.
+In Part A's peak block, gas at 3.55 dollars gives $F_2=24.85$. With the same volatilities, $C=$ 39.38 dollars, present-value intrinsic 39.35 dollars, and extrinsic 0.02 dollars/MWh. So summer and winter blocks carry the intrinsic, and shoulder months carry the extrinsic.
 
 Input sensitivity, for $F_1=34$:
 
@@ -344,7 +371,7 @@ Input sensitivity, for $F_1=34$:
 | $T=0.25$ | 0.4885 | 5.26 |
 | $T=1$ | 0.4885 | 7.90 |
 
-**Part D, a real benchmark.** For a new combined cycle, the PJM IMM gives a theoretical January-June 2026 energy net revenue of 101,831 dollars/MW in AEP and 166,823 dollars/MW in APS (Table 7-6). Divided by six months and converted to kW, that is 16.97 and 27.80 dollars/kW-month. For 500 MW, the AEP figure comes to 50.92 million dollars. The IMM labels these as theoretical. They cover a six-month period and exclude capacity revenue. The 9-dollar fee, by contrast, is an assumption, because no toll price is published.
+**Part D, a real benchmark.** For a new combined cycle, the PJM IMM gives a theoretical January-September 2026 energy net revenue of 170,882 dollars/MW in AEP and 253,853 dollars/MW in APS (Q3 report, Table 7-6). Divided by nine months and converted to kW, that is 18.99 and 28.21 dollars/kW-month. For 500 MW, the AEP figure comes to 85.44 million dollars. The IMM labels these as theoretical. They include start costs and a four-hour minimum run, and exclude capacity revenue. The 9-dollar fee, by contrast, is an assumption, because there is no public price series for tolls.
 
 **Part E, illustrative: a toll can also lose money.** A 100 MW battery at an assumed 9 dollars/kW-month. The owner receives 10.8 million dollars a year. If merchant revenue is 70 dollars/kW-year, the toller collects 7 million dollars, pays 10.8 million dollars and loses 3.8 million dollars. The owner's revenue does not change.
 :::
@@ -358,17 +385,17 @@ Set the price first to 68, then to 42, leave G at 3.10, Bg at 0.45, HR at 7, V a
 ## Where you see it in the data
 
 ::: veri
-**Toll prices.** Not published anywhere. Terms are private. Modo describes ERCOT toll terms as "largely unknown". You calculate the value from the inputs.
+**Toll prices.** No ISO or exchange source for them was found. Terms are private, and Modo describes ERCOT toll terms as "largely unknown". Some prices can be read from company filings, which is how Modo priced its California contracts. Otherwise you calculate the value from the inputs.
 
 **Real hourly prices.** In MISO, `YYYYMMDD_da_expost_lmp.csv`. Rows are `Node, Type, Value`, followed by `HE 1` through `HE 24`. The `Value` column reads `LMP`, `MCC` or `MLC`. The row in the example is `INDIANA.HUB`, `Hub`, `LMP`. Hours are EST. PJM hourly prices are in Data Miner 2.
 
-**Power forwards.** Monthly settlement curves are commercial data from ICE and Nodal. No free route was tried. The closest free data is EIA's `ice_electric-2026.xlsx` file. Its fields are `Price hub`, `Trade date`, `Delivery start date`, `Delivery end date`, `Wtd avg price $/MWh`, `Daily volume MWh`. This file holds next-day trades, not monthly forwards. Its hubs include PJM WH Real Time Peak and Indiana Hub RT Peak; there is no ERCOT hub.
+**Power forwards.** ICE's Report Center lists end-of-day futures reports for its US energy contracts (report 142) and sells CSV packages by subscription. Nodal Exchange posts an End-of-Day Futures Report with settlement prices behind a CAPTCHA. Neither report was opened for this lesson. For next-day prices, EIA posts `ice_electric-2026.xlsx`. Its fields include `Price hub`, `Trade date`, `Delivery start date`, `Delivery end date`, `Wtd avg price $/MWh`, `Daily volume MWh`. This file holds next-day trades, not monthly forwards. Its hubs include PJM WH Real Time Peak and Indiana Hub RT Peak. EIA's page lists ERCOT North, but the 2026 file has no rows for it (read 2026-12-28).
 
 **Gas forwards.** No real gas forward price was used in this lesson. The gas inputs are illustrative.
 
-**Heat rates and plant parameters.** Fleet average: EIA Electric Power Annual Table 8.2. The 2025 values are 7,535 Btu/kWh for combined cycle and 10,975 for gas turbines. Plant-level data are in EIA-923 and EIA-860, not pulled here. Start and no-load offers are confidential. Monitors publish only averages.
+**Heat rates and plant parameters.** Fleet average: EIA Electric Power Annual Table 8.2. The 2025 values are 7,535 Btu/kWh for combined cycle and 10,975 for gas turbines. By plant, EIA-923 gives fuel burned and generation, so you can compute an operating heat rate. EIA withholds the tested heat rates reported on Form EIA-860. Start and no-load offers are public with a delay and without the plant's name. ISO-NE's `hbdayaheadenergyoffer` file has `No Load Price` and cold, intermediate and hot startup prices. PJM posts offer data about four months later (`energy_market_offers`).
 
-**Volatility.** Implied volatility is not fully public. ICE and Nodal settlement data are commercial.
+**Volatility.** No free source of implied volatility was found. It can be derived from option settlement prices. ICE (report 143) and Nodal list end-of-day options reports; they were not opened here.
 
-**Realized margins.** PJM IMM State of the Market, Section 7, Table 7-6: theoretical net revenue of a new plant, by zone.
+**Realized margins.** PJM IMM State of the Market, Section 7, Table 7-6: theoretical net revenue of a new combined cycle, by zone.
 :::

@@ -3,64 +3,85 @@ id: marjinal-kayip
 track: fiyat
 title: "Marjinal kayıp ve kayıp bileşeni"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: []
 sources:
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, yürürlük 2025-09-30"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§5.1.1 denklem 5-1 ile 5-9, §5.1.1.1 denklem 5-5 ve 5-6, §5.1.1.2"
+    section: "§5.1.1 denklem 5-1 ile 5-9, §5.1.1.1 denklem 5-5 ve 5-6, §5.1.1.2, PDF s. 198-202"
   - title: "NYISO Market Services Tariff, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§2.18 (Reference Bus), §17.1.1 (yürürlük 2026-09-16), §17.2.1.2"
+    section: "§2.18 (Reference Bus), §17.1.1 (yürürlük 2026-09-16), §17.2.1.2 (yürürlük 2024-04-16)"
   - title: "NYISO OATT, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
     section: "§16.2.1.2 (Residual Loss Payment)"
-  - title: "SPP Integrated Marketplace Protocols 120a, 2026-10-16"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
+  - title: "SPP Integrated Marketplace Protocols 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "§4.5.3.1, §4.5.3.1.1"
-  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-17"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.7.20"
-  - title: "PJM Manual 28 Rev. 104, yürürlük 2026-03-01"
+    section: "§2.7.20, PDF s. 524-526"
+  - title: "PJM Manual 28 Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§9.4, s. 106"
-  - title: "PJM Manual 11 Rev. 137, yürürlük 2026-07-28"
+    section: "§9.4, PDF s. 110"
+  - title: "PJM Manual 29 Rev. 32, yürürlük 2025-05-21"
+    url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
+    section: "Transmission Losses fatura kalemleri"
+  - title: "PJM Manual 11 Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.5.3.5, §2.7 (Loss Penalty Factors)"
+    section: "§2.5.3.5 (Loss Penalty Factors), §2.7"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "§2.5(c) (Loss Price tanımı)"
+    section: "§2.5(c) (Loss Price tanımı), §5.2.1(c) (yük ağırlıklı referans), §5.5 (kayıp bedellerinin dağıtımı)"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 11"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
-    section: "Yük ağırlıklı referans (ikincil kaynak)"
-  - title: "PJM Manual 06"
+    section: "PDF s. 1-2 (yük ağırlıklı referans), PDF s. 42-43, Tablo 11-44 (kayıp fazlası)"
+  - title: "Monitoring Analytics, Technical Reference for PJM Markets, 2011-03-10"
+    url: "https://www.monitoringanalytics.com/reports/Technical_References/docs/2010-som-pjm-technical-reference.pdf"
+    section: "Denklem 0-1, 0-4, 0-5, 0-9, 0-10, 0-11; PDF s. 22-26"
+  - title: "PJM Manual 06 Rev. 35, yürürlük 2026-09-24"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
-    section: "§6.1 (FTR kayba karşı korumaz)"
-  - title: "MISO MS-OP-029 Market Settlements, r59, yürürlük 2026-07-01"
+    section: "§6.1 (FTR kayba karşı korumaz), PDF s. 45"
+  - title: "MISO MS-OP-029 Market Settlements 5 Minute Calculation Guide, r61, yürürlük 2026-11-11"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "D.2, PDF s. 194-202 (RT_LOSS_DIST); D.13, PDF s. 253-261"
+    section: "D.2, PDF s. 194-202 (RT_LOSS_DIST); D.13, PDF s. 261-262"
   - title: "ISO-NE Market Rule 1, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.2.5(a), III.3.2.1(j)-(m)"
+    section: "III.2.5(a), III.3.2.1(j)-(m), III.5.2.4"
+  - title: "ISO-NE Tariff, Section I (tanımlar), yürürlük 2026-11-01"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_1/sect_i.pdf"
+    section: "I.2.2, Energy Component ve Loss Component"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
     section: "LMPs by Resource Nodes alanları"
   - title: "BPA EIM 101 Workshop, 2018-09-13"
     url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
     section: "s. 77 (ikincil kaynak, CAISO kuralı değil)"
-  - title: "gridstatus, pjm.py, nyiso.py, caiso.py (alan adları için ikincil kaynak)"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM, NYISO ve CAISO sütun adları"
+  - title: "PJM Data Miner 2 API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "marginal_loss_price_da, marginal_loss_price_rt"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
+  - title: "gridstatus, nyiso.py (alan adları için ikincil kaynak)"
+    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
+    section: "NYISO sütun adları"
+  - title: "gridstatus, caiso.py (alan adları için ikincil kaynak)"
+    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py"
+    section: "CAISO sütun adları"
+  - title: "SPP Markets Public Data Guide and Samples v36"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "DA-LMP-SL ve DA-LMP-B örnek dosyaları, MLC sütunu"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-11-01"
     url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
     section: "HE1, INDIANA.HUB, ILLINOIS.HUB, MINN.HUB, ARKANSAS.HUB"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-10-30"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261030.csv"
     section: "HE18, .H.INTERNAL_HUB, UN.ALTRESCO13.8ALTR"
-  - title: "Litvinov et al., Marginal Loss Modeling in LMP Calculation, IEEE TPWRS 19, 2004"
-    url: "https://doi.org/10.1109/TPWRS.2004.825894"
-    section: "Yalnız künye. Metin okunmadı, iki kat sonucu burada türetilip kodla sınandı"
 quiz:
   - q: "Bir hattın kayıp katsayısı r = 5e-5 1/MW, akışı 600 MW. Ortalama ve marjinal kayıp oranı kaçtır?"
     choices: ["Ortalama yüzde 3, marjinal yüzde 3", "Ortalama yüzde 3, marjinal yüzde 6", "Ortalama yüzde 6, marjinal yüzde 3", "Ortalama yüzde 1.5, marjinal yüzde 3"]
@@ -81,7 +102,7 @@ quiz:
   - q: "Bir analist MISO'daki bir hub'ın MLC değerini (+1.51) NYISO'daki bir zone'un kayıp sütunuyla (+1.51) karşılaştırıp iki yerde kayıp maliyeti aynı diyor. Sorun nedir?"
     choices: ["Sorun yok, ikisi de $/MWh", "MLC referansa göre ölçülür. MISO dağıtılmış yük referansı, NYISO sabit Marcy barası kullanır. Ayrı ISO'larda kayıp değerleri karşılaştırılamaz", "NYISO kayıp sütununu ters işaretle yayımlar, bu yüzden biri eksi yazılmalıdır"]
     answer: 1
-    why: "MLC'nin seviyesi referansa bağlıdır. Referans değişince tüm düğümler aynı miktarda kayar, LMP değişmez. Aynı ISO'da aynı aralıktaki iki düğümün farkı anlamlıdır. Üçüncü şık congestion ile karışır: kaynaklara göre NYISO'nun ters işaretle yayımladığı sütun congestion'dır, kayıp değil."
+    why: "MLC'nin seviyesi referansa bağlıdır. Referans değişince tüm düğümler aynı miktarda kayar, LMP değişmez. Aynı ISO'da aynı aralıktaki iki düğümün farkı anlamlıdır. Üçüncü şık congestion ile karışır: NYISO'nun ters işaretle yayımladığı sütun congestion'dır, kayıp değil."
 ---
 
 Elektrik iletilirken bir kısmı hatlarda ısıya dönüşür ve bu kayıp akışın karesiyle büyür. Bu yüzden bir baraya (bus) verilen bir sonraki megavatın kayba etkisi, ortalama kayıptan büyüktür. PJM, MISO, SPP, NYISO ve ISO-NE bu etkiyi fiyata koyar. LMP'nin (Locational Marginal Price, düğümsel marjinal fiyat) kayıp bileşeni MLC (Marginal Loss Component), o baradaki bir MW'ın sistem kaybını ne kadar değiştirdiğini \$/MWh olarak gösterir. Bunun para sonucu iki tanedir. Tıkanıklık hiç yokken bile iki düğümün fiyatı ayrışır, ve FTR (Financial Transmission Right) bu farkı karşılamaz. MISO'nun 2026-11-01 HE1 day-ahead saatinde `INDIANA.HUB` ile `MINN.HUB` arasındaki \$13.76'lık farkın \$3.34'ü kayıptan geldi. İkincisi, marjinal fiyatlama gerçek kayıp maliyetinin yaklaşık iki katını toplar. ISO kalan parayı tutmaz, kurala göre geri dağıtır.
@@ -102,7 +123,7 @@ Elektrik iletilirken bir kısmı hatlarda ısıya dönüşür ve bu kayıp akı�
 
 **Kayıp fiyatlandırması para bırakır.** Her MW marjinal oranla fiyatlanır, oysa gerçek kayıp ortalama orandadır. Marjinal oran ortalamanın iki katı olduğu için yükün ödediği fazlalık gerçek kayıp maliyetinin yaklaşık iki katıdır. Üreticiler bu maliyetin bir katını enjekte ettikleri fazla MW olarak alır. Geriye bir kat kalır. NYISO tarifesi buna açıkça "residual loss payments" der.
 
-**Kayıp modele girer.** Enerji dengesine kayıp terimi eklenir. PJM Manual 11 (Rev. 137, 2026-07-28) "Loss Penalty Factors" değerlerini real-time SCED (Security-Constrained Economic Dispatch) girdisi olarak sayar. Kayıp dispatch'e, dispatch de akış üzerinden kayba bağlı olduğu için problem doğrusal değildir. Bu dersin örneği kaybı son çözüm etrafında doğrusallaştırır ve dispatch durana kadar tekrar çözer.
+**Kayıp modele girer.** Enerji dengesine kayıp terimi eklenir. PJM Manual 11 (Rev. 138, 2026-12-01) "Loss Penalty Factors" değerlerini real-time SCED (Security-Constrained Economic Dispatch) girdisi olarak sayar. Kayıp dispatch'e, dispatch de akış üzerinden kayba bağlı olduğu için problem doğrusal değildir. Bu dersin örneği kaybı son çözüm etrafında doğrusallaştırır ve dispatch durana kadar tekrar çözer.
 
 ## Hesap
 
@@ -141,17 +162,19 @@ $$\text{MISO:}\quad MLC_i=-MLSF_i\times MEC_r,\qquad MLSF_i=\frac{\partial\,\tex
 $$\text{SPP:}\quad MLC_i=-MLSF_i\times MEC_b$$
 
 $$\text{NYISO:}\quad \gamma_{Li}=(DF_i-1)\,\lambda_R,\qquad DF_i=1-\frac{\partial L}{\partial P_i}$$
+
+$$\text{PJM:}\quad Pf_i=\frac{1}{1-\partial P_{loss}/\partial P_i},\qquad \lambda=\frac{dC_i}{dP_i}\times Pf_i$$
 :::
 
-Üç yazım aynı şeydir: enerji fiyatı çarpı eksi kayıp duyarlılığı. Fark referanstadır. MISO'da referans fiyatı talep ağırlıklı ortalamadır: $MEC_r=\sum_i Demand_i\,LMP_i/\sum_i Demand_i$ (denklem 5-9).
+MISO, SPP ve NYISO aynı şeyi yazar: enerji fiyatı çarpı eksi kayıp duyarlılığı. PJM manual'ları "Loss Penalty Factors" adını verir, denklem vermez. Yukarıdaki denklem PJM'in piyasa izleyicisinindir (Technical Reference, 2011). Marjinal ünitenin teklifini $dC_i/dP_i$, $Pf_i$ ceza faktörüyle referansa taşır. Tıkanıklık yokken düzenlenince $LMP_i=\lambda(1-\partial P_{loss}/\partial P_i)$ çıkar, yani aynı biçim. Piyasalar arasındaki fark referanstadır. MISO'da referans fiyatı talep ağırlıklı ortalamadır: $MEC_r=\sum_i Demand_i\,LMP_i/\sum_i Demand_i$ (denklem 5-9).
 
 | ISO | Kayıp alanı | Referans | Kanıt |
 |---|---|---|---|
-| MISO | MLC, denklem 5-5 ve 5-6 | "fixed market Load distributed Reference Bus". Day-ahead ağırlığı fixed demand bid, real-time ağırlığı kısa vadeli tahmin | BPM-002 r26 (yürürlük 2025-09-30) §5.1.1 |
-| SPP | MLC, MEC Balancing Authority alanına göre | "the applicable network Distributed Load Bus" | Protocols 120a (2026-10-16) §4.5.3.1, §4.5.3.1.1 |
+| MISO | MLC, denklem 5-5 ve 5-6 | "fixed market Load distributed Reference Bus". Day-ahead ağırlığı fixed demand bid, real-time ağırlığı kısa vadeli tahmin | BPM-002 r27 (yürürlük 2026-09-30) §5.1.1 |
+| SPP | MLC, MEC Balancing Authority alanına göre | "the applicable network Distributed Load Bus" | Protocols 121 (2026-11-03) §4.5.3.1, §4.5.3.1.1 |
 | NYISO | $\gamma_{Li}$ | Sabit bara, NYPA Marcy 345 kV | MST (yayım 2026-10-29) §2.18, §17.1.1 |
-| PJM | Loss Price | Yük ağırlıklı referans, sabit bir yer değil. Duyarlılık denklemi M11 ve Operating Agreement'ta bulunamadı | OA Sch. 1 §2.5(c), M11 Rev. 137 §2.5.3.5, referans için Monitoring Analytics 2025 SOM Sec. 11 |
-| ISO-NE | Marginal Loss Component | Tek Energy Component, canlı dosyada 1,207 lokasyonda aynı. Referans tanımı okunamadı | MR1 III.2.5(a), canlı dosya |
+| PJM | Loss Price | Yük ağırlıklı referans, sabit bir yer değil. M11 ve Operating Agreement kayıp fiyatını sözle anlatır, ceza faktörü denklemi piyasa izleyicisinindir | OA Sch. 1 §2.5(c), §5.2.1(c); M11 Rev. 138 §2.5.3.5; Monitoring Analytics Technical Reference, denklem 0-9 ve 0-10; 2025 SOM Sec. 11 |
+| ISO-NE | Marginal Loss Component | Tek Energy Component, canlı dosyada 1,207 lokasyonda aynı. Tarife kaybı "the reference point" noktasına göre ölçer, noktanın yerini yazmaz | Section I, I.2.2; MR1 III.2.5(a); canlı dosya |
 | CAISO | MCL | Kural okunamadı. Sütun adı ikincil kaynaktan | gridstatus `caiso.py` |
 | ERCOT | Yayımlanan LMP raporunda kayıp alanı yok | Kural okunamadı, kaybın fiyata girmediği doğrulanmadı | ERCOT API spec |
 
@@ -193,9 +216,10 @@ $$\text{MLC\_ASSET}=(\text{SCLD\_GEN}-\text{WDR\_MTR})\times\text{RT\_LMP\_LS}$$
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
 | $Load_{p,h}$ | Katılımcının real-time yükü, iletim kaybı kadar düşürülmüş | MWh | M28 §9.4 |
+| $TotalLossCharges_h$ | Day-ahead ve balancing kayıp bedelleri, artı kaybın spot market değeri ve inadvertent interchange düzeltmesi | \$ | M28 §9.4 |
 | $Exports_{p,h}$ | İletim hizmeti ödeyen real-time ihracat. Non-firm ihracat, non-firm ve firm tarife oranıyla sayılır | MWh | M28 §9.4 |
 | `RT_OCL` | Real-time over-collected losses | \$ | MS-OP-029 D.2 |
-| `MISO_GFAOB_LS_RBT`, `MISO_GFACO_LS_RBT` | Surplus formülündeki iki rebate kalemi. Okunan notlar içeriklerini açıklamıyor | \$ | MS-OP-029 D.2 |
+| `MISO_GFAOB_LS_RBT`, `MISO_GFACO_LS_RBT` | Grandfathered agreement'lara önceden ödenen kayıp iadeleri: day-ahead Option B programları ve iki piyasadaki carved-out işlemler | \$ | MS-OP-029 D.2 |
 | `LP_FCT` | Havuzun payı, tahmini marjinal kayıp maliyetiyle ağırlıklı | Boyutsuz | MS-OP-029 D.2 |
 | `LP_LRS_FCT` | Havuz içinde asset'in yük oranı | Boyutsuz | MS-OP-029 D.2 |
 | `WDR_MTR` | Asset çekiş sayacı | MWh | MS-OP-029 D.2 |
@@ -205,22 +229,22 @@ $$\text{MLC\_ASSET}=(\text{SCLD\_GEN}-\text{WDR\_MTR})\times\text{RT\_LMP\_LS}$$
 
 | ISO | Kim alır | Kaynak |
 |---|---|---|
-| PJM | Tek havuz: real-time yük artı iletim ödeyen ihracat | M28 §9.4, Rev. 104 |
-| MISO | Önce loss pool, sonra havuz içinde yük oranı | MS-OP-029 r59, D.2 |
+| PJM | Tek havuz: real-time yük artı iletim ödeyen ihracat | M28 §9.4, Rev. 105 |
+| MISO | Önce loss pool, sonra havuz içinde yük oranı | MS-OP-029 r61, D.2 |
 | SPP | Settlement Area loss pool'ları, Hub ve External Interface için Balancing Authority havuzu. Pay "net RTBM Energy withdrawal" ile | Settlements Guide 3.1 §2.7.20 |
-| NYISO | "Residual Loss Payment". Marginal Losses Component ayrıca Rate Schedule 1'deki ödemelere girer | OATT §16.2.1.2, MST §17.2.1.2 |
+| NYISO | "Residual loss payments", saatlik hesaplanır ve OATT Rate Schedule 1'deki Residual Adjustment'tan düşülür | OATT §16.2.1.2, MST §17.2.1.2 |
 | ISO-NE | Marginal Loss Revenue Load Obligation. Katılımcılar bilateral işlemleri buna seçebilir. Loss Revenue, Energy ve Loss Charge/Credit toplamıdır | MR1 III.3.2.1(j)-(m) |
 | CAISO | Yalnız 2018 BPA sunumu: "marginal losses offset" bir EIM uplift kalemidir. Formül yok | BPA s. 77, ikincil |
 | ERCOT | Doğrulanmadı | Kural okunamadı |
 
 ::: dikkat
-**Kayıp satırı, surplus değildir.** Sabit referansta kayıp satırı $2\lambda L$, enerji satırı $-\lambda L$ olur. Fazla ikisinin toplamıdır. Dağıtılmış referansta satırlar kayar, toplam aynı kalır. Örnek A'da satırlar \$181.64 ve -\$90.74, toplam \$90.90 eder. ISO-NE metni Loss Revenue'yu enerji ve kayıp satırlarının toplamı olarak yazar, bu mantıkla uyuşur. PJM M28 §9.4 ise "transmission losses charges" toplamını dağıtmaktan söz eder. Burada okunan metin, negatif enerji satırının PJM'de nasıl işlendiğini göstermez. Örnek C dağıtılan tutar olarak toplam fazlayı kullanır. Gerçek PJM kalemini modellemeden önce M28'in ilgili bölümlerini tam oku.
+**Kayıp satırı, surplus değildir.** Sabit referansta kayıp satırı $2\lambda L$, enerji satırı $-\lambda L$ olur. Fazla ikisinin toplamıdır. Dağıtılmış referansta satırlar kayar, toplam aynı kalır. Örnek A'da satırlar \$181.64 ve -\$90.74, toplam \$90.90 eder. ISO-NE metni Loss Revenue'yu enerji ve kayıp satırlarının toplamı olarak yazar, bu mantıkla uyuşur. PJM de aynısını yapar: M28 §9.4, toplamı dağıtmadan önce kayıp bedellerine kaybın negatif olan spot market değerini ekler. Piyasa izleyicisinin 2025 rakamları bunu gösterir: \$1,503.3 milyon kayıp maliyeti, -\$937.2 milyon sistem enerji maliyeti ve yaklaşık -\$1.0 milyon öteki düzeltme, \$565.2 milyon fazla bırakır (Tablo 11-44).
 :::
 
 ## Örnek
 
 ::: ornek
-**Sayıların türü.** A, B ve C örnektir, girdiler kurgu. D'deki fiyatlar gerçektir, 2026-11-01'de açık dosyalardan okundu. Tüm hesaplar Python ile çalıştırıldı.
+**Sayıların türü.** A, B ve C örnektir, girdiler kurgu. D'deki fiyatlar gerçektir, 2026-12-28'de açık dosyalardan yeniden okundu. Tüm hesaplar Python ile çalıştırıldı.
 
 **A. Üç bara, tıkanıklık yok (örnek).** Eşit reaktanslı üçgen ağ. Her hatta $r=5\times10^{-5}$ 1/MW. Üretici A bara 1'de, \$20, 500 MW. Üretici B bara 2'de, \$40, 300 MW. Yük bara 2'de 100 MW, bara 3'te 300 MW. Referans bara 3.
 
@@ -236,7 +260,7 @@ $$\text{MLC\_ASSET}=(\text{SCLD\_GEN}-\text{WDR\_MTR})\times\text{RT\_LMP\_LS}$$
 4. Kayıp: 1.4137 + 2.7917 + 0.2322 MW, toplam **4.4375 MW** (toplam yuvarlanmamış değerden).
 5. $LF_1=0.005605+0.015753+0.002272=0.02363$. $LF_2=-0.005605+0.007876+0.004543=0.00681$. $LF_3=0$.
 6. $DF=(0.97637,\ 0.99319,\ 1)$.
-7. A marjinaldir: $\lambda\times0.97637=20$, yani $\lambda=$ **\$20.484**.
+7. A marjinaldir: $\lambda\times0.97637=20$, yani $\lambda=$ **\$20.484**. PJM biçimi aynı sayıyı verir: $Pf_1=1/0.97637=1.0242$ ve $20\times1.0242=20.484$.
 8. LMP: bara 1 **\$20.00**, bara 2 **\$20.3444**, bara 3 **\$20.484**. Hiç tıkanıklık yok, ama üç fiyat farklı.
 9. Sağlama, doğrusallaştırma olmadan tam çözüm: bara 3'te yükün türevi 20.484, bara 2'de 20.3444. Yükü tam 1 MW artırınca maliyet \$20.4847 ve \$20.3451 artar. Fark karesel terimden gelir.
 10. Karesel özdeşlik: $\sum LF_iP_i=8.8751$ ve $2L=8.8751$.
@@ -267,7 +291,7 @@ Aynı fiyatlar iki referansla:
 | 2 | 59.4177 | -19.4177 | 40.0000 |
 | 3 | 60.0360 | 0.0000 | 60.0360 |
 
-3. Toplam fazla \$11,830.76. Bunun \$180.16'sı $\lambda L$, \$11,650.59'u $\mu F=58.253\times200$. Bu ayrımı kod gösterir. Notlardaki doğrulama yalnız kısıt bağlı değilken yapıldı.
+3. Toplam fazla \$11,830.76. Bunun \$180.16'sı $\lambda L$, \$11,650.59'u $\mu F=58.253\times200$. Bu ayrımı kod gösterir.
 4. Kayıp 4.44 MW'tan 3.00 MW'a düştü, ama $\lambda L$ \$90.90'dan \$180.16'ya çıktı. Sebep $\lambda$'nın üç katına yakın artmasıdır. Kayıp bileşeni hem fiziği hem enerji fiyatını taşır.
 
 **C. İki bara ve geri dağıtım (örnek).** $G_A$ maliyeti $20a+0.01a^2$, $G_B$ maliyeti $30b+0.01b^2$. Yük 1,000 MW, B barasında. Kayıp $5\times10^{-5}a^2$.
@@ -328,7 +352,7 @@ ISO-NE day-ahead, 2026-10-30 HE18:
 :::
 
 ::: dikkat
-**ISO'lar arası MLC karşılaştırma.** NYISO Marcy'ye, MISO ve SPP dağıtılmış yüke göre ölçer. Yalnız aynı ISO'da, aynı aralıkta iki düğümün farkı temiz karşılaştırmadır. NYISO'nun yayımlanan congestion sütunu ters işaretlidir: LBMP = enerji + kayıp - yayımlanan congestion. Bu bilgi ikincil kaynaktandır, canlı satırda sınanmadı. Kayıp sütununda böyle bir ters işaret kaynaklarda yoktur.
+**ISO'lar arası MLC karşılaştırma.** NYISO Marcy'ye, MISO ve SPP dağıtılmış yüke göre ölçer. Yalnız aynı ISO'da, aynı aralıkta iki düğümün farkı temiz karşılaştırmadır. NYISO'nun yayımlanan congestion sütunu ters işaretlidir: LBMP eğitim sunumu LBMP = Energy + Loss - Congestion yazar (s. 8, 32). EIA'in bölge fiyatı kopyası bunu doğrular. Day-ahead'de congestion, Ocak 2024 ile Haziran 2025 arasında 9,312 saatte bölgeler arasında en az 5 cent ayrıldı ve hepsinde yalnız ters işaret her bölgeye aynı enerji fiyatını verdi. 2025'in 37,327 beş dakikalık gerçek zaman aralığında da sonuç aynıdır. Kayıp sütunu ters değildir: aynı dosyalarda bölgeler yalnız kayıp yazıldığı gibi eklenince aynı enerji fiyatını verir.
 :::
 
 ## Veride nerede görürsün
@@ -338,13 +362,13 @@ ISO-NE day-ahead, 2026-10-30 HE18:
 |---|---|---|---|
 | ISO-NE | `WW_DALMP_ISO_YYYYMMDD.csv`, `lmp_rt_final_YYYYMMDD.csv`, `lmp_5min_YYYYMMDD_HH-HH.csv` | `Marginal Loss Component`. Prelim dosyada `Loss` | Canlı okundu |
 | MISO | `YYYYMMDD_da_expost_lmp.csv`, `YYYYMMDD_da_exante_lmp.csv`, `..._rt_lmp_final.csv` | Satır `Node, Type, Value`, `Value = MLC`, sütunlar `HE 1` ile `HE 24` | Canlı okundu |
-| PJM | Data Miner 2 `da_hrl_lmps`, `rt_hrl_lmps`, `rt_fivemin_hrl_lmps` | `marginal_loss_price_da`, `marginal_loss_price_rt` | Anahtar gerekir, çağrılmadı. Alan adı ikincil kaynaktan |
-| SPP | `DA-LMP-SL-*.csv`, `RTBM-LMP-SL-*.csv`, bara için `RTBM-LMP-B-*` | `MLC` | Portal zaman aşımına uğradı. Alan adı ikincil kaynaktan |
-| NYISO | `damlbmp`, `realtime` CSV | `Marginal Cost Losses ($/MWHr)` | Host çözülmedi. Alan adı ikincil kaynaktan |
-| CAISO | OASIS `PRC_LMP`, `PRC_INTVL_LMP` | `LMP_TYPE = MCL` | Host çözülmedi. Alan adı ikincil kaynaktan |
+| PJM | Data Miner 2 `da_hrl_lmps`, `rt_hrl_lmps`, `rt_fivemin_hrl_lmps` | `marginal_loss_price_da`, `marginal_loss_price_rt` | Anahtar gerekir, çağrılmadı. Alan adı PJM'in API kılavuzundan |
+| SPP | `DA-LMP-SL-*.csv`, `RTBM-LMP-SL-*.csv`, bara için `RTBM-LMP-B-*` | `MLC` | Yayımlanan örnek dosya okundu |
+| NYISO | `damlbmp`, `realtime` CSV | `Marginal Cost Losses ($/MWHr)` | Açılmadı. Alan adı ikincil kaynaktan |
+| CAISO | OASIS `PRC_LMP`, `PRC_INTVL_LMP` | `LMP_TYPE = MCL` | Açılmadı. Alan adı ikincil kaynaktan |
 | ERCOT | `NP6-788-CD`, `NP6-787-CD` | Kayıp alanı yok: `SCEDTimestamp`, `settlementPoint`, `LMP` | API spec okundu |
 
-**Geri dağıtım kalemleri.** PJM faturasında "Transmission Losses (Day-ahead)", "Transmission Losses (Balancing)" ve "Transmission Losses credits". MISO'da `RT_LOSS_DIST`, belirleyici `LP_FCT`. Bu kalemler katılımcı uzlaştırma verisidir. Okunan notlar bunlar için kamuya açık bir seri göstermiyor.
+**Geri dağıtım kalemleri.** PJM faturasında "Transmission Losses (Day-ahead)", "Transmission Losses (Balancing)" ve "Transmission Losses credits" (Manual 29, Rev. 32). MISO'da `RT_LOSS_DIST`, belirleyici `LP_FCT`. Bu kalemler katılımcı uzlaştırma verisidir. PJM için piyasa izleyicisi yıllık toplamları yayımlar (2025 SOM, Tablo 11-44).
 
 **Örtük MLSF.** Enerji fiyatı açık olan her dosyada $MLSF_i=-MLC_i/MEC$ ile geri hesaplanır. MISO'da önce MEC'i türet. Bir saatte birden fazla MEC bulursan birleştirme hatalıdır, 2026-11-01 HE1 dosyasında tek değer vardır.
 :::

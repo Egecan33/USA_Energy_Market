@@ -3,68 +3,71 @@ id: artik-paralar
 track: uzlasma
 title: "Artan para nereye gider: rant, kayıp fazlası, nötrlük"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104 (yürürlük 2026-03-01)"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105 (yürürlük 2026-12-01)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§8.1, §8.2.1, §8.4.2 ile §8.4.6, s. 89-97 (tıkanıklık); §9.4, s. 106 (kayıp)"
+    section: "§8.2.1, §8.4.1 ile §8.4.6, s. 92-100 (tıkanıklık); §9.4, s. 109 (kayıp); §15, s. 131"
   - title: "PJM Manual 6: Financial Transmission Rights, Rev. 35 (yürürlük 2026-09-24)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
     section: "§8.3 (Target Allocation), §8.4, §8.5"
-  - title: "PJM Manual 29: Billing"
+  - title: "PJM Manual 29: Billing, Rev. 32 (yürürlük 2025-05-21)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
-    section: "Fatura satırları"
-  - title: "MISO MS-OP-029 Market Settlements r59 (2026-07-01), BPM-005 r29 paketi içinde"
+    section: "§2.2, §2.3, s. 12-19 (fatura satırları)"
+  - title: "MISO MS-OP-029 Market Settlements 5 Minute Calculation Guide r61 (2026-11-11) ve BPM-005 r29 (2026-07-12), aynı paket"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "C.1, C.7, C.8, D.2 (s. 194-202), D.13 (s. 253-261), D.13.1.5"
-  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1 (2026-09-18)"
+    section: "MS-OP-029: C.1 (s. 140-147), C.7, C.8 (s. 168-172), D.2 (s. 194-202), D.13 (s. 253-262); BPM-005: §2.9.3, s. 76-78"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, aktif sürüm (2026-09-17)"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.6.14 ile §2.6.18, §2.7.20, §2.10 (s. 784)"
-  - title: "NYISO OATT (PDF tarihi 2026-10-29)"
+    section: "§2.1 (işaretler), §2.6.14 ile §2.6.18, §2.7.20 (s. 524), §2.10 (s. 784)"
+  - title: "NYISO OATT (yayım tarihi 2026-12-07)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
-    section: "§6.1.8 Rate Schedule 1, §16.2.1.2, Att. N §20.2.1, §20.2.4.1, §20.2.5"
+    section: "§6.1.8.1 (2026-07-01), §16.2.1.2, Att. N §20.2.1, §20.2.4.1, §20.2.5 (2018-09-19)"
   - title: "ISO-NE Tariff Section III, Market Rule 1 (yürürlük 2026-11-01)"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.3.2.1(j)-(m), III.5.2.5, III.5.2.6"
+    section: "III.3.2.1(b)(v), (i)-(m); III.5.2.4 ile III.5.2.6 (2018-06-01)"
   - title: "Hogan, Financial Transmission Right Formulations (2002-03-31)"
     url: "https://belfercenter.org/sites/default/files/pantheon_files/files/publication/Financial%20Transmission%20Right%20Forumulations.pdf"
-    section: "s. 28, revenue adequacy"
+    section: "s. 26-31, revenue adequacy"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
-    section: "Tablo 13-47, 13-48; s. 961, 1015"
+    section: "Tablo 13-47, 13-48; PDF s. 3, 8, 11, 64-65"
   - title: "Monitoring Analytics, PJM State of the Market 2025, Section 11"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
-    section: "Tıkanıklığın tanımı (izleme birimi görüşü)"
+    section: "s. 663, tıkanıklığın tanımı (izleme birimi görüşü)"
   - title: "D.C. Circuit, Case 17-1101, memorandum (2018-06-12)"
     url: "https://media.cadc.uscourts.gov/judgments/docs/2018/06/17-1101-1735492.pdf"
-    section: "Balancing congestion'ın FTR fonundan çıkarılması"
+    section: "s. 4, balancing congestion'ın FTR fonundan çıkarılması"
   - title: "MISO IMM, 2025 State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
-    section: "s. 53, FTR fonlaması"
+    section: "s. 53-55, FTR fonlaması ve balancing congestion"
   - title: "NYISO IMM, 2025 State of the Market Report (2026-05)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "TCC fazla ve açıkları"
+    section: "s. xvii, 75-76, TCC fazla ve açıkları"
   - title: "ERCOT IMM, 2025 State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "s. 67-69, CRR fonlaması (kural metni değil, izleme birimi özeti)"
   - title: "SPP MMU, 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
-    section: "TCR ve ARR fonlaması; s. 15, 19 (RNU)"
-  - title: "BPA EIM 101 Workshop (2018-09-13)"
-    url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
-    section: "s. 77, offset kalemleri (ikincil kaynak)"
-  - title: "CAISO, CRR Auction Efficiency Track 1B sunumu (yalnız arama özeti)"
-    url: "https://www.caiso.com/Documents/Presentation-CongestionRevenueRightsAuctionEfficiencyTrack1B.pdf"
-    section: "Kısıt bazında açık dağıtımı (ikincil kaynak)"
-  - title: "gridstatus, pjm.py"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM alan adları (istemci kodu, ikincil kaynak)"
-  - title: "gridstatus, nyiso.py"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
-    section: "NYISO congestion işareti (istemci kodu, ikincil kaynak)"
+    section: "PDF s. 156-157 (RNU), 165, 193 (TCR ve ARR fonlaması)"
+  - title: "BPA 2026 Transmission, Ancillary, and Control Area Service Rate Schedules (BP-26, Appendix E)"
+    url: "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26/Final-Proposal/Appendix-EFinal-Proposal-Transmission-Rate-Schedules-and-GRSPsBP26A01AP02.pdf"
+    section: "Section IV.D, PDF s. 75 (WEIM neutrality kalemleri ve dağıtım tabanı)"
+  - title: "BPA BP-26E Workshop (2025-11-06)"
+    url: "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26e/BP-26E-Workshop---Nov-6.pdf"
+    section: "PDF s. 8, 11 (CAISO tarifesi 29.11(e)'deki değişiklik)"
+  - title: "PJM, Data Miner API Guide, Version 15 (2026-02-10)"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "da_hrl_lmps (s. 17), da_transconstraints (s. 18), da_marginal_value"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
 quiz:
   - q: "Kayıpsız bir saatte tek kısıt bağlı: gölge fiyat 40 dolar/MWh, limit 250 MW. Yük 30,000 dolar ödüyor. Üreticilere toplam ne ödenir?"
     choices: ["10,000 dolar", "20,000 dolar", "30,000 dolar", "Bilmek için tüm düğüm fiyatları gerekir"]
@@ -92,22 +95,22 @@ Düğümsel fiyatlı bir ABD piyasasında ISO her megavatı kendi düğümünün
 
 ## Nasıl çalışır
 
-**Para neden artar.** Ucuz üretim kısıtın arkasında kalır. Yük, kısıtın öbür yanındaki pahalı marjinal fiyatı öder. Üretici ise kendi düğümündeki düşük fiyatı alır. PJM'in izleme birimi (IMM, Independent Market Monitor) bunu şöyle özetler: "load pays more for energy than generation is paid to produce that energy. The difference is congestion". Kayıpta da benzer bir fark doğar: her MW marjinal kayıp oranıyla fiyatlanır, oysa gerçek kayıp ortalama orandadır ve ortalama marjinalin yarısıdır.
+**Para neden artar.** Ucuz üretim kısıtın arkasında kalır. Yük, kısıtın öbür yanındaki pahalı marjinal fiyatı öder. Üretici ise kendi düğümündeki düşük fiyatı alır. PJM'in izleme birimi (IMM, Independent Market Monitor) tıkanıklığı tam olarak böyle tanımlar: yükün enerjiye ödediği ile üretimin aldığı arasındaki fark. Kayıpta da benzer bir fark doğar: her MW marjinal kayıp oranıyla fiyatlanır, oysa gerçek kayıp ortalama orandadır ve ortalama marjinalin yarısıdır.
 
 **Her kalemin bir sahibi vardır.**
 
 | Kalem | Ne zaman doğar | İlk sahibi | Açık çıkarsa |
 |---|---|---|---|
 | DA congestion rent | DA'da bağlı kısıtlar | FTR, TCC, TCR, CRR sahipleri | ISO'ya göre değişir, aşağıda tablo |
-| Balancing congestion | RT akışı DA'dan sapınca | PJM'de RT yük ve ihracat. ISO-NE'de FTR havuzu | Aynı yer |
-| Marginal loss surplus | Her saat, kısıt olmasa da | Yük ve ihracat, ISO'ya göre havuzlarla | Karesel kayıpta pozitiftir, açık doğmaz |
+| Balancing congestion | RT akışı DA'dan sapınca | PJM ve MISO'da RT yük ve ihracat. ISO-NE'de FTR havuzu. NYISO'da çekişler | Aynı yer |
+| Marginal loss surplus | Her saat, kısıt olmasa da | Yük ve ihracat, ISO'ya göre havuzlarla | Karesel kayıpta toplamı pozitiftir. Yalnız RT sapmalarından gelen kısım negatif olabilir |
 | Residual, revenue neutrality | Geri kalan her şey | Dönemin faaliyetine yayılır | Aynı taban öder |
 
 **FTR rantın talebidir.** FTR (Financial Transmission Right), bir kaynak ve bir hedef düğüm arasında MW cinsinden finansal bir haktır. NYISO aynı ürüne TCC (Transmission Congestion Contract), SPP TCR (Transmission Congestion Right), ERCOT ve CAISO CRR (Congestion Revenue Right) der. Sahibin hakkı target allocation'dır (hedef tahsis): MW çarpı iki düğümün DA congestion bileşeni farkı. Rant bu hakları ödeyen fondur. ARR (Auction Revenue Right) ise FTR açık artırma gelirine ve kalan fazlaya hak veren ayrı bir üründür.
 
-**Hak ağdan fazla satılırsa fon yetmez.** ISO, FTR'leri simultaneous feasibility test (SFT) ile satar: hakların hepsi birlikte akış olarak kullanılsa ağ taşımalıdır. DA ağı SFT'deki ağla aynıysa rant hakları karşılar. Bu sonuç Hogan'ın revenue adequacy özelliğidir, kanıtı DC model içindir. DA'da bir hat kesintide veya limiti düşükse ağ küçülür, haklar küçülmez ve açık doğar. Bu açığa underfunding denir.
+**Hak ağdan fazla satılırsa fon yetmez.** ISO, FTR'leri simultaneous feasibility test (SFT) ile satar: hakların hepsi birlikte akış olarak kullanılsa ağ taşımalıdır. DA ağı SFT'deki ağla aynıysa rant hakları karşılar. Bu sonuç Hogan'ın revenue adequacy özelliğidir. Hakların dispatch edilen ağda birlikte fizibl olduğunu ve dispatch'in bir piyasa dengesi olduğunu varsayar. DA'da bir hat kesintide veya limiti düşükse ağ küçülür, haklar küçülmez ve açık doğar. Bu açığa underfunding denir.
 
-**RT ikinci bir fark üretir.** RT'de akış DA'dan saparsa, sapan MW'lar RT congestion bileşeniyle fiyatlanır. Bir hattın limiti RT'de düşürülürse (derate) ISO pahalı üreticiyi yukarı, ucuz üreticiyi aşağı alır ve aradaki farkı öder. Bu tutar balancing congestion'dır. PJM bu farkı FTR fonundan ayırır ve yüke yazar. ISO-NE aynı havuza koyar.
+**RT ikinci bir fark üretir.** RT'de akış DA'dan saparsa, sapan MW'lar RT congestion bileşeniyle fiyatlanır. Bir hattın limiti RT'de düşürülürse (derate) ISO pahalı üreticiyi yukarı, ucuz üreticiyi aşağı alır ve aradaki farkı öder. Bu tutar balancing congestion'dır. PJM bu farkı FTR fonundan ayırır, yüke ve ihracata yazar. ISO-NE aynı havuza koyar.
 
 **Residual kapanış kalemidir.** Diğer satırlar kapandıktan sonra bir fark kalır. ISO sıfırda bitmek için bunu dönemin katılımcılarına yayar.
 
@@ -120,11 +123,11 @@ Düğümsel fiyatlı bir ABD piyasasında ISO her megavatı kendi düğümünün
 | PJM, aylık | Düzeltme öncesi ilk ödeme oranı Mart 2025'te %73.2, Mart 2026'da %86.2 | Aynı, Tablo 13-48 |
 | MISO, 2025 | Tam fonlandı. Ocak ve Aralık açıkları diğer ayların fazlasıyla kapandı | MISO IMM s. 53 |
 | NYISO, 2025 | \$62 milyon fazla ve \$31 milyon açık, TCC açık artırma gelirine göre dağıtıldı | NYISO IMM |
-| ERCOT, 2025 | Yaklaşık \$293 milyon fazla, fonlama yaklaşık %99. Son eksik ödeme Kasım 2020 | ERCOT IMM s. 67-69 |
+| ERCOT, 2025 | Yaklaşık \$293 milyon fazla, yüke ödendi. Rant her ay CRR'leri karşıladı. Zorunlu derate yine de CRR ödemelerini \$33 milyon azalttı, bu yüzden fonlama yaklaşık %99 oldu. Son eksik ödeme Kasım 2020 | ERCOT IMM s. 67-69 |
 | SPP, 2025 | TCR fonlaması %85, hedef %90-100 aralığı. Açık \$358 milyon. ARR fonlaması %128 | SPP MMU 2025 |
-| SPP, 2025 | Revenue neutrality uplift \$290 milyon, önceki yıl \$163 milyon. Aynı raporun 157. sayfası \$360 milyon, önceki yıl \$257 milyon verir; başka bileşenleri de katıyor olabilir | SPP MMU s. 15, 19, 156, 157 |
+| SPP, 2025 | Revenue neutrality uplift \$290 milyon, önceki yıl \$163 milyon. RT congestion'ı içeren revenue inadequacy kısmı \$360 milyon oldu; \$86 milyonluk Joint Operating Agreement geliri bunun bir kısmını dengeledi | SPP MMU, PDF s. 156-157 |
 
-**Tartışma açık.** PJM'in izleme birimi "revenue inadequacy" çerçevesini reddeder: "Based on market logic, there is no such thing as surplus FTR auction revenue and there is no such thing as revenue inadequacy". Ayrıca "Target allocations are not congestion" der. Öteki görüş FTR'yi bir hedge sayar. D.C. Circuit 2018-06-12 kararında balancing congestion'ın fondan çıkarılmasını onayladı: "FERC reasonably determined that including balancing congestion 'reduces the efficacy of FTRs as a hedge'". Bu ders iki görüş arasında seçim yapmaz, kuralı anlatır.
+**Tartışma açık.** PJM'in izleme birimi "revenue inadequacy" çerçevesini reddeder. Ona göre tıkanıklığın tamamı yüke aittir, target allocation tıkanıklık değildir ve FTR açık artırma geliri hiçbir zaman "fazla" sayılmaz. Öteki görüş FTR'yi bir hedge sayar. D.C. Circuit 2018-06-12'de FERC'in balancing congestion'ı fondan çıkarma kararını onayladı, çünkü fonda kalması "reduces the efficacy of FTRs as a hedge" (FTR'nin hedge değerini azaltır). Bu ders iki görüş arasında seçim yapmaz, kuralı anlatır.
 
 ## Hesap
 
@@ -177,24 +180,25 @@ $$\sum_p TA_p=\sum_k \mu_k\,f^{FTR}_k,\qquad \sum_p TA_p-CR=\sum_k \mu_k\bigl(f^
 | $f^{FTR}_k$ | Hakların $k$ kısıtında oluşturduğu toplam akış | MW | SFT, Hogan 2002 s. 28 |
 | $F^{DA}_k$ | DA piyasasının kullandığı limit | MW | NYISO Formül N-5 aynı mantıkla yazılır |
 
-Negatif target'lı sahip öder. Bu para $A_h$'ya girer, ve M28'e göre net negatif sahipler "will always receive 100% of their FTR Target Allocations as negative Day-Ahead Transmission Congestion Credits". Saat bittikten sonra PJM'de ay ve yıl aşamaları çalışır. Diğer saatlerin fazlası ve ARR target'ını aşan FTR açık artırma geliri önce o ayın açıklarını, sonra planlama yılının önceki açıklarını kapatır, sonra devreder. Yıl sonunda ARR açıkları ödenir, kalan ARR sahiplerine gider. Yıl sonunda hâlâ kalan açık, net pozitif target oranında FTR sahiplerine uplift yazılır. Uplift, piyasa fiyatı dışında katılımcılara yayılan ücrettir. Aylık toplam fazla negatifse M28 bunu "allocated as a positive charge to Day-Ahead Operating Reserve" diye yazar. Rev. 80, 2018-06-01, fazlayı FTR sahiplerinden ARR sahiplerine kaydırdı. Aşamaların sayısal örneği "ARR ve eksik fonlama" dersindedir.
+Negatif target'lı sahip öder. Bu para $A_h$'ya girer, ve M28 §8.4.3'e göre saatte net negatif olan sahipten target'ının her zaman %100'ü alınır. Saat bittikten sonra PJM'de ay ve yıl aşamaları çalışır. Diğer saatlerin fazlası ve ARR target'ını aşan FTR açık artırma geliri önce o ayın açıklarını, sonra planlama yılının önceki açıklarını kapatır, sonra devreder. Yıl sonunda ARR açıkları ödenir, kalan ARR sahiplerine gider. Yıl sonunda hâlâ kalan açık, net pozitif target oranında FTR sahiplerine uplift yazılır. Uplift, piyasa fiyatı dışında katılımcılara yayılan ücrettir. Aylık toplam fazla negatifse M28 bunu "allocated as a positive charge to Day-Ahead Operating Reserve" diye yazar. Rev. 80, 2018-06-01, fazlayı FTR sahiplerinden ARR sahiplerine kaydırdı. Aşamaların sayısal örneği "ARR ve eksik fonlama" dersindedir.
 
 | ISO | Rantı kim alır | Açık | Fazla | Kaynak |
 |---|---|---|---|---|
-| PJM | FTR sahipleri, saatlik ve oransal | Saatte oransal kesinti, açık devreder, yıl sonu kalanı FTR uplift'i | Beş aşama, sonunda ARR sahipleri | M28 §8.1, §8.4.2-4 |
-| MISO | `FTR_HR_ALC` ile FTR sahipleri, sonra aylık ve yıllık dağıtım | `FTR_FFG` tam fonlama garantisi, `FTR_GUL` uplift'i | Excess congestion fund, JOA ve FTR için | MS-OP-029 C.1, C.7, C.8, D.13.1.5 |
-| SPP | TCR sahipleri: "TCR instruments will be fully funded in each hour" | "TCR holders are charged a pro-rata uplift amount", günlük | Ay sonu dağıtımına devreder, ARR yolu izler | Guide §2.6.14-18 |
+| PJM | FTR sahipleri, saatlik ve oransal | Saatte oransal kesinti, açık devreder, yıl sonu kalanı FTR uplift'i | Beş aşama, sonunda ARR sahipleri | M28 §8.4.2-4 |
+| MISO | `FTR_HR_ALC` ile FTR sahipleri, sonra aylık ve yıllık dağıtım | `FTR_FFG` tam fonlama garantisi, `FTR_GUL` uplift'i | Kullanılmayan DA congestion parası önce aya, sonra takvim yılına devreder; kalan transmission service müşterilerine gider | MS-OP-029 C.1, C.7, C.8; BPM-005 §2.9.3 |
+| SPP | TCR sahipleri, her saat tam kredi alır | TCR sahiplerinin kendisine oransal uplift, günlük | Ay sonu dağıtımına devreder, ARR yolu izler | Guide §2.6.14-18 |
 | NYISO | TCC sahipleri tam ödenir | Net Congestion Rents negatife döner, Transmission Owner'lar (iletim hattı sahipleri) taşır | Net Congestion Rents, Transmission Owner'lara aylık | OATT Att. N §20.2.1, §20.2.5 |
 | ISO-NE | FTR sahipleri, **aylık**, DA artı RT Congestion Revenue | Ay içinde oransal, ödenmeyen yıl sonunu faizle bekler | Yıl sonuna devreder, ödenmemişleri kapatır, sonra "the entities who paid Congestion Costs" | MR1 III.5.2.5-6 |
-| ERCOT | CRR sahipleri | Önce etkilenen tesiste üretici düğümüne sink olan CRR'ler, sonra pozitif CRR'lere oransal | Eksik ödemeleri geri verir, fon \$10 milyonla sınırlı, kalan LSE'lere (load-serving entity, yüke enerji sağlayan şirket) | Yalnız IMM özeti, s. 67-69. Protokol okunamadı |
-| CAISO | Eski tasarımda balancing account, sonra pozitif CRR'lere oransal. Track 1B kısıt bazında dağıtım önerdi | CRR'nin kısıttaki akışı | Measured demand | Yalnız arama özeti, kural doğrulanmadı |
+| ERCOT | CRR sahipleri | Önce etkilenen tesiste üretici düğümüne sink olan CRR'ler, sonra pozitif CRR'lere oransal | Eksik ödemeleri geri verir, fon \$10 milyonla sınırlı, kalan LSE'lere (load-serving entity, yüke enerji sağlayan şirket) | İzleme biriminin özeti, s. 67-69. Protokolle karşılaştırılmadı |
+
+CAISO tabloda yok: tarifesi açılamadı, bu yüzden bu ders CAISO için kural vermez.
 
 NYISO metni açığı doğrudan DA limit değişimine bağlar: Formül N-5, gölge fiyat çarpı DAM akışı ile TCC açık artırma akışının farkıdır, artı rating ve satılmamış kapasite terimleri. Tesis durumu değişikliğinden gelen kısım sorumlu Transmission Owner'a yazılır, kalan kısım tahsis faktörüyle tüm sahiplere yayılır.
 
 ::: dikkat
 **FTR, LMP farkını değil, congestion bileşeni farkını öder.** M06 formülündeki DA LMP'ler "The Day-ahead Congestion LMP" olarak tanımlıdır. İki düğümün LMP farkının kayıp kısmı hedge edilmez. Bu derste ağ kayıpsız olduğu için ikisi aynı çıkar, gerçek veride aynı çıkmaz.
 
-**İşareti ISO'ya göre kontrol et.** $C_{sink}-C_{source}$ PJM, MISO ve ISO-NE'de doğrudan çalışır. NYISO'nun yayımladığı congestion bileşeninde işaret terstir: gridstatus koduna göre "a negative congestion number means a higher LMP". Bu bilgi istemci kodundan ve eğitim sunumundan gelir, canlı satırla test edilmedi.
+**İşareti ISO'ya göre kontrol et.** $C_{sink}-C_{source}$ PJM, MISO ve ISO-NE'de doğrudan çalışır. NYISO'nun yayımladığı congestion bileşeninde işaret terstir: LBMP eğitim sunumu LBMP = Energy + Loss - Congestion yazar (s. 8, 32). EIA'in bölge fiyatı kopyası bunu doğrular. Day-ahead'de congestion, Ocak 2024 ile Haziran 2025 arasında 9,312 saatte bölgeler arasında en az 5 cent ayrıldı ve hepsinde yalnız ters işaret her bölgeye aynı enerji fiyatını verdi. 2025'in 37,327 beş dakikalık gerçek zaman aralığında da sonuç aynıdır. Tarifenin kendisi, Formül N-2, olağan işareti kullanır.
 :::
 
 ### 3. Balancing congestion
@@ -222,8 +226,9 @@ ISO'lar burada ayrılır:
 
 - **PJM:** FTR sahiplerini RT açığından korur. Yük ve ihracat öder.
 - **ISO-NE:** Real-Time Congestion Revenue aylık FTR havuzuna girer, III.5.2.5(a)(ii). RT açığı FTR ödemesini düşürür.
-- **MISO:** Real-time congestion fonu `MISO_RT_HR_CG_FND` FTR fonlamasını besler.
-- **SPP:** Revenue Neutrality Uplift'in dayandığı revenue inadequacy toplamı RT tutarlarını içerir, Guide §2.10. RT congestion terimi burada tek tek izlenmedi.
+- **MISO:** FTR'ler yalnız day-ahead congestion ile fonlanır, C.1. Real-time congestion fonu `MISO_RT_HR_CG_FND` Revenue Inadequacy Uplift'e girer, D.13.1.5, oradan `RT_RNU` ile yüke ve ihracata yazılır.
+- **SPP:** RT congestion, real-time revenue inadequacy toplamının içindedir, Guide §2.10. Revision Request 596 onu 2024-10-16'da bu toplama kattı. Tüm piyasa faaliyeti öder.
+- **NYISO:** DA congestion residual'ın dışında kalır, real-time sapmaların congestion kısmı ise içindedir, OATT §6.1.8.1. Çekişler öder.
 
 ### 4. Marjinal kayıp fazlası
 
@@ -261,9 +266,10 @@ $$\text{LP\_LOSS\_MLC}=\min\Bigl(\sum_{LP}\text{MLC\_ASSET}+\text{IMPORT\_LOSS\_
 | PJM | Tek havuz: RT yük artı iletim hizmeti ödeyen ihracat. Non-firm ihracat, non-firm ve firm tarife oranıyla sayılır | M28 §9.4 |
 | MISO | Loss pool'lar, havuz içinde çekiş oranı. Hiçbir havuza pay düşmezse tutar Asset Owner'lara uplift edilir | MS-OP-029 D.2 |
 | SPP | Settlement Area loss pool'ları, Hub ve External Interface için Balancing Authority Area havuzu. Pay "net RTBM Energy withdrawal" ile | Guide §2.7.20 |
-| NYISO | "Residual Loss Payment". Marginal Losses Component ayrıca Rate Schedule 1 ödemelerine girer | OATT §16.2.1.2 |
-| ISO-NE | Marginal Loss Revenue Load Obligation. Katılımcılar bilateral işlemleri buna seçebilir | MR1 III.3.2.1(j)-(m) |
-| ERCOT, CAISO | Doğrulanmadı. BPA'nın 2018 sunumu "marginal losses offset" adlı bir EIM uplift kalemi sayar, formül vermez | BPA s. 77, ikincil |
+| NYISO | "Residual Loss Payment", Rate Schedule 1 residual'ına mahsup edilir, yani çekişlere gider | OATT §16.2.1.2 |
+| ISO-NE | Marginal Loss Revenue Load Obligation ile oransal. Katılımcılar bilateral işlemleri buna seçebilir | MR1 III.3.2.1(b)(v), (j)-(m) |
+| CAISO (WEIM) | Yalnız BPA tarafından görülür; CAISO tarifesi açılamadı. CAISO her EIM Entity'ye gerçek zaman imbalance energy, congestion ve marginal loss için ayrı offset'ler yazar ya da öder. EDAM ile (2026-05-01) iki kalem daha ayrıldı: greenhouse gas maliyeti ve EIM transfer revenue. BPA kayıp offset'ini sayaçtaki yük artı ihracata göre aktarır | BPA tarife cetveli IV.D; BPA workshop, 2025-11-06 |
+| ERCOT | Burada anlatılmıyor; kural metni açılamadı | |
 
 ### 5. Revenue neutrality ve residual
 
@@ -283,8 +289,8 @@ $$\text{MISO\_RT\_RI}=\text{MISO\_RT\_EC}+\text{RT\_FIN\_LS\_HR}-\text{RT\_OCL}-
 
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
-| $\text{Residual}_{c,h}$ | NYISO müşterisinin payı. Pozitif değer müşteriye ödemedir | \$ | OATT §6.1.8 |
-| WithdrawalUnits | Withdrawal Billing Units | MWh | OATT §6.1.8 |
+| $\text{Residual}_{c,h}$ | NYISO müşterisinin residual costs ödemesi ya da ücreti. Pozitif değer müşteriye ödemedir | \$ | OATT §6.1.8.1 |
+| WithdrawalUnits | Withdrawal Billing Units; üçüncü taraf station power ve ISO-NE ile CTS arayüzünden ihracat hariç | MWh | OATT §6.1.8.1 |
 | `RtRnuSppDlyAmt` | SPP'nin günlük revenue neutrality tutarı | \$ | Guide §2.10 |
 | `RtSppDlyQty` | Günlük toplam faaliyet | MWh | Guide §2.10 |
 | `RtSlHrlyQty` | Asset Owner'ın üretim, yük, interchange, virtual offer ve virtual bid MWh'ı, hepsi pozitif | MWh | Guide §2.10 |
@@ -297,17 +303,16 @@ $$\text{MISO\_RT\_RI}=\text{MISO\_RT\_EC}+\text{RT\_FIN\_LS\_HR}-\text{RT\_OCL}-
 Taban farkı sonucu değiştirir:
 
 - **SPP:** Tüm piyasa faaliyeti. Virtual ve üretim de öder.
-- **MISO:** Load ratio share. `RT_RNU` ayrıca revenue inadequacy, JOA, GFA rebate, RSG second pass, reserve failure charge, price volatility make-whole, demand response ve mileage uplift kalemlerini toplar, D.13.
-- **NYISO:** Withdrawal Billing Units. Tarife cümlesi şöyle der: "Part of the difference consists of Day-Ahead Congestion Rent. The remainder comprises a residual adjustment".
+- **MISO:** Load ratio share. `RT_RNU` ayrıca revenue inadequacy, JOA, GFA rebate, RSG second pass, reserve failure charge, price volatility make-whole, demand response, mileage ve ramp capability kalemlerini toplar, D.13. Pay, yük artı ihracat üzerinden hesaplanır.
+- **NYISO:** Withdrawal Billing Units. Tarife önce DA Congestion Rent'i farktan ayırır; yalnız kalanı residual adjustment'tır.
 - **PJM:** Genel bir residual satırı bulunamadı. M28 §15'in Market Revenue Neutrality Offset kalemi daha dardır. İşin çoğunu balancing congestion ve kayıp dağıtımları görür.
-- **ISO-NE:** Loss Revenue enerji ve kayıp satırlarının toplamıdır. Notlarda genel bir residual kuralı yok.
-- **ERCOT:** Real-Time Revenue Neutrality Allocation (RENA) izleme biriminin raporunda adıyla geçer. Formülü doğrulanmadı.
-- **CAISO:** Doğrulanmadı.
+- **ISO-NE:** Loss Revenue enerji ve kayıp satırlarının toplamıdır, yani enerji residual'ı zaten içindedir, III.3.2.1(j) ve (l).
+- **ERCOT, CAISO:** Burada anlatılmıyor. ERCOT'un kaleminin adı Real-Time Revenue Neutrality Allocation (RENA), ama iki piyasanın da kural metni açılamadı.
 
 ::: dikkat
-**MISO'nun OCL işareti.** RI formülü `RT_OCL`'ı çıkarır, surplus formülü ise $-1$ ile çarpar. Notlar işaretli bir örnek çalıştırmadı. Bu ders de çalıştırmaz, çünkü bir işaret kuralı uydurmak gerekir. Tutarları MISO ekstresinden yeniden kuracaksan önce bir gerçek saatin kalemleriyle işareti test et.
+**MISO'nun OCL işareti.** RI formülü `RT_OCL`'ı çıkarır, surplus formülü ise $-1$ ile çarpar. BPM-005 ücretleri pozitif, kredileri negatif gösterir, ama kılavuz işaretli bir örnek vermez, bu yüzden bu ders de kurmaz. Tutarları MISO ekstresinden yeniden kuracaksan önce bir gerçek saatin kalemleriyle işareti test et.
 
-**Kayıp satırı surplus değildir.** Referans yük barasındaysa kayıp satırı $2\lambda L$, enerji satırı $-\lambda L$ olur, fazla ikisinin toplamıdır. PJM M28 §9.4 "transmission losses charges" toplamından söz eder. Okunan metin negatif enerji satırının PJM'de nasıl işlendiğini göstermez. Örnek E dağıtılan tutar olarak toplam fazlayı kullanır.
+**Kayıp satırı surplus değildir.** Referans yük barasındaysa kayıp satırı $2\lambda L$, enerji satırı $-\lambda L$ olur, fazla ikisinin toplamıdır. PJM ikisini toplar: M28 §9.4 toplamı, day-ahead artı balancing kayıp ücretleri **artı kayıpların spot piyasa değeri** diye tanımlar, inadvertent interchange için düzeltir. Örnek E bu yüzden toplam fazlayı dağıtır.
 :::
 
 ## Örnek
@@ -391,12 +396,12 @@ ISO'da kalan: **\$0.00**.
 | ISO | Saat sonucu | \$1,500 nereye gider |
 |---|---|---|
 | PJM | Krediler \$6,428.57 ve \$2,571.43 | Deficiency ay ve yıl aşamalarına devreder |
-| MISO | `FTR_HR_ALC` aynı. `FTR_FFG` +\$1,071.43 ve +\$428.57. `FTR_GUL` tersi | Saat içinde sıfırlanır. Aylık ve yıllık uplift dönem target'ına göre yeniden dağıtılır |
+| MISO | `FTR_HR_ALC` aynı. `FTR_FFG` \$1,071.43 ve \$428.57 öder. `FTR_GUL` aynı tutarları geri alır | Saat içinde sıfırlanır. Aylık ve yıllık uplift dönem target'ına göre yeniden dağıtılır |
 | SPP | Saatlik kredi tam: \$7,500 ve \$3,000 | Günlük TCR uplift'i, toplam \$1,500 |
 | NYISO | TCC tam ödenir | Net Congestion Rents −\$1,500, Transmission Owner'lara |
 | ISO-NE biçimi | Krediler PJM ile aynı oranda | Yıl sonunu faizle bekler |
 
-MISO metni uyarır: dönem dağıtımı "may result in an AO bearing a larger portion of the cost than it received". SPP'de saatlik kredinin tam görünmesi net fonlamanın tam olduğu anlamına gelmez, 2025'te izleme birimi %85 raporladı.
+MISO metni uyarır: dönem sonunda bir Asset Owner uplift olarak, garantiden aldığından fazlasını ödeyebilir, C.8. SPP'de saatlik kredinin tam görünmesi net fonlamanın tam olduğu anlamına gelmez, 2025'te izleme birimi %85 raporladı.
 :::
 
 ### E. Kayıp fazlası
@@ -419,7 +424,7 @@ Aynı tutar. PJM'de herkese tek oran, MISO'da havuza göre farklı oran.
 ### F. Residual
 
 ::: ornek
-**NYISO saati.** Müşteriler \$4,250,000 ödedi, Supplier'lar \$4,180,000 aldı. Tarifeye göre farkın bir kısmı DA Congestion Rent'tir, bu yüzden bu rakamlar rant ayrıldıktan sonraki tutarlar sayılır. Residual \$70,000. Withdrawal payı $120{,}000/600{,}000=0.20$ olan müşteri **\$14,000** alır.
+**NYISO saati.** `CustomerPayments` \$4,250,000, `ISOPayments` \$4,180,000. Tarifenin iki tanımı da DA congestion'ı baştan dışarıda bırakır. Residual \$70,000. Withdrawal payı $120{,}000/600{,}000=0.20$ olan müşteri **\$14,000** alır.
 
 **SPP günü.** Günlük tutar −\$800,000, SPP açıkta. Faaliyet 40,000,000 MWh. Oran $-800{,}000/40{,}000{,}000=-$\$0.0200/MWh. 250,000 MWh faaliyeti olan Asset Owner **\$5,000** ücret öder. Yalnız 5,000 MWh virtual yapan bir katılımcı \$100 öder. Fiziksel varlığı olmasa da bu kalemi görür.
 
@@ -434,8 +439,8 @@ Gerçek ölçek: SPP'nin 2025 RNU tutarı \$290 milyon, önceki yılın 1.78 kat
 | PJM tıkanıklık | Katılımcı ekstresi, M29 | Fatura satırları | "Transmission Congestion (Day-ahead) charges", "(Balancing) charges", "(Day-ahead) credits" |
 | PJM kayıp | Katılımcı ekstresi, M29 | Fatura satırları | "Transmission Losses (Day-ahead)", "(Balancing)", "Transmission Losses credits" |
 | PJM fonlama, toplam | IMM | State of the Market, Section 13 | Tablo 13-47 ve 13-48: congestion revenue, target allocations, payout |
-| PJM congestion bileşeni | Data Miner 2 | DA LMP feed'i | `congestion_price_da`, `marginal_loss_price_da`, `system_energy_price_da` |
-| PJM bağlı kısıtlar | Data Miner 2 | `da_transconstraints` | Bağlı DA kısıtları. Ad ikincil kaynaktan, alanlar okunmadı |
+| PJM congestion bileşeni | Data Miner 2 | `da_hrl_lmps` | `congestion_price_da`, `marginal_loss_price_da`, `system_energy_price_da` |
+| PJM bağlı kısıtlar | Data Miner 2 | `da_transconstraints` | `monitored_facility`, `contingency_facility`, `duration`. Gölge fiyat burada yok, `da_marginal_value` feed'indedir |
 | PJM FTR sonuçları | pjm.com/markets-and-operations/ftr | `2026-2027-annual-auction-round-{1..4}-results.xlsx` | Sonuç, binding constraint, nodal price sayfaları |
 | MISO FTR | Settlement ekstresi | MS-OP-029 kalemleri | `FTR_HR_ALC`, `FTR_FFG`, `FTR_GUL` |
 | MISO kayıp ve residual | Settlement ekstresi | MS-OP-029 kalemleri | `RT_LOSS_DIST`, `LP_FCT`, `RT_RNU` |
@@ -447,5 +452,5 @@ Gerçek ölçek: SPP'nin 2025 RNU tutarı \$290 milyon, önceki yılın 1.78 kat
 
 Kalem kalem pozisyon verisi gizlidir, ekstreler katılımcıya özeldir. Kamuya açık olan fiyatlar, bileşenler, bağlı kısıtlar ve izleme birimi toplamlarıdır. Okunan kural metinlerinde residual için günlük kamuya açık bir seri bulunmadı.
 
-Canlı test, 2026-11-01: MISO `20261030_da_expost_lmp.csv` ve `20261030_da_bc.xls` 200 döndü. ISO-NE `WW_DALMP_ISO_20261030.csv` 200 döndü, 1,207 lokasyon. PJM alan adları gridstatus istemci kodundan gelir, PJM belgesinden değil. PJM API'si `api.pjm.com` anahtarsız 403 döndü. ERCOT ve CAISO settlement satırları doğrulanmadı.
+Canlı test, 2026-12-28: MISO `20261220_da_expost_lmp.csv` ve `20261220_da_bc.xls` 200 döndü. ISO-NE dosyası 2026-11-01'de 200 döndü, 1,207 lokasyon; 2026-12-28'de tarayıcı oturumu olmayan istek yönlendirildi. PJM alan adları PJM'in Data Miner API Guide belgesinden gelir. API'nin kendisi, `api.pjm.com`, anahtarsız 403 döner.
 :::

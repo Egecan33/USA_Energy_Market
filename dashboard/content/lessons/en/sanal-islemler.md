@@ -3,68 +3,86 @@ id: sanal-islemler
 track: ftr
 title: "Virtual bids: INC, DEC and UTC"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [sanal-teklif]
 source_metadata_lang: tr
 sources:
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 3"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "s. 245-246 (INC, DEC, UTC kârı ve uplift), Tablolar 3-31, 3-46, 3-47, 3-49, PDF s. 44, 47-51, 70, 75-76"
+    section: "s. 245-246 (INC, DEC, UTC kârı ve uplift), Tablolar 3-31, 3-46, 3-47, 3-49, PDF s. 44, 47-51, 70, 73, 75-76"
     date: "2026"
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
-    section: "s. 369, Tablo 4-13 (PDF s. 16), Tablo 4-14"
+    section: "Tablo 4-13 (PDF s. 16), Tablo 4-14 (PDF s. 17)"
+    date: "2026"
+  - title: "Monitoring Analytics, PJM Q3 2026 State of the Market Report, Section 4"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf"
+    section: "s. 340, Tablo 4-15 (ocak-eylül oranları), Tablo 4-16"
     date: "2026"
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "s. 36 (UTC, INC ve DEC kısıtlama önerileri)"
+    section: "PDF s. 36 (UTC, INC ve DEC kısıtlama önerileri), PDF s. 37-38 (2026-05-26 UTC kârı)"
     date: "2026"
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
     section: "PDF s. 79 (false arbitrage)"
     date: "2026"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§3.8, §5.3.1, §5.3.2.2-§5.3.2.5, §8.2.1, §8.2.2, §9.2.2"
-    date: "2026-03-01"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+    section: "§3.8, §5.3.1, §5.3.2.1-§5.3.2.5, §5.3.6, §8.2.1, §8.2.2, §9.2.2; Rev. 84 notu (EL14-37)"
+    date: "2026-12-01"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "§2.3.2.2 (3,000 segment), §2.3.2.3 (UTC toplam LMP farkıyla temizlenir)"
-    date: "2026-07-28"
+    date: "2026-12-01"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
-    section: "§1.10.1A(c-1), (c-2), (c-3), damga tarihi 2026-10-01"
-    date: "2026-10-01"
-  - title: "PJM Manual 29: Billing"
+    section: "§1.10.1A(c-1), (c-2), (c-3), damga 2026-12-01, dosya ER26-3759-000"
+    date: "2026-12-01"
+  - title: "PJM Manual 29: Billing, Rev. 32"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
     section: "Operating Reserve (Day-ahead) ve (Balancing) fatura kalemleri"
-  - title: "MISO BPM-005 Market Settlements, MS-OP-029 r59"
+    date: "2025-05-21"
+  - title: "PJM Data Miner 2 API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "da_hrl_lmps, rt_hrl_lmps, rt_fivemin_hrl_lmps, hrl_da_incs_decs, day_inc_dec_utc, prelim_or_rates alanları; arşiv süreleri"
+  - title: "MISO BPM-005 Market Settlements r29 ve MS-OP-029 r61"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "B.11, B.13, D.14, D.17, §2.8.3"
-    date: "2026-07-01"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+    section: "MS-OP-029 B.11, B.13, D.14, D.17 (s. 128-129, 287-307, 323); BPM-005 §2.8.3"
+    date: "2026-11-11"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "Attachment B §4.1 (day-ahead denge denklemi)"
-    date: "2025-09-30"
+    section: "Attachment B §4.1 (amaç fonksiyonu), §4.2.5.1 (day-ahead denge denklemi), s. 124-125"
+    date: "2026-09-30"
   - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
     section: "§2.6.3, §2.7.3"
+    date: "2026-09-18"
+  - title: "SPP Integrated Marketplace Protocols 121"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.2.2.6, s. 142 (Virtual Energy Offer verilebilen Settlement Location'lar)"
+    date: "2026-11-03"
+  - title: "SPP Markets Public Data Guide and Samples v36"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "Virtual Clearing by MOA, DA-VC örnek dosyası"
+    date: "2026-09-17"
   - title: "NYISO Market Services Tariff"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "Tanımlar, §4.5.1, §6.3"
-    date: "2026-10-29"
+    section: "Tanımlar, §4.5.1, §4.5.4, §6.3"
+    date: "2025-10-31"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "Scheduling kuralları madde (k) Virtuals, III.3.2.1(a)"
+    section: "Scheduling kuralları madde (k) Virtuals, III.3.2.1(a), (d), (f), (g), PDF s. 80, 120-126"
+    date: "2026-11-01"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
     section: "Tablo 2, Tablo 3, s. 36-37, PDF s. 14, 62-63, öneri 2012-5"
     date: "2026-07"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 54-55 (PTP Obligation), PDF s. 160-162 (virtual AS), öneri 2020-4"
+    section: "s. 54-55 (PTP Obligation, PDF s. 76-77), PDF s. 74, 160-162 (virtual AS), öneri 2020-4"
     date: "2026-06"
   - title: "Potomac Economics, ISO-NE 2025 External Market Monitor Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
@@ -76,11 +94,11 @@ sources:
     date: "2026"
   - title: "Jha ve Wolak, Can Forward Commodity Markets Improve Spot Market Performance?, AEJ: Policy, 2023"
     url: "https://doi.org/10.1257/pol.20200234"
-    section: "California'da finansal işlemlerin etkisi"
-    date: "2023"
-  - title: "gridstatus istemci kodu"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM ve ERCOT feed ve alan adları, ikincil kaynak"
+    section: "Özet, 15(2), s. 292-330 (yayıncı sayfasından)"
+    date: "2023-05"
+  - title: "ERCOT api-specs, pubapi-apim-api.json"
+    url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
+    section: "NP3-909-ER, NP3-966-ER, NP4-194-CD (PTP Obligation teklif ve ödülleri)"
 quiz:
   - q: "A 20 MW INC in the PJM East region. DA LMP is 40.00 dollars/MWh and the RT average over the 12 intervals is 36.50 dollars/MWh. The uplift rate is 3.121 dollars/MWh. There are no administrative fees. What is the net profit, in dollars?"
     choices: ["7.58", "70.00", "132.42"]
@@ -112,15 +130,15 @@ A virtual bid is a day-ahead (DA) position with no generator or load behind it. 
 
 US markets settle in two stages. MW cleared day-ahead are paid at the DA LMP. In real time, the difference between actual MW and DA MW is paid at the RT LMP. A virtual trade has zero actual MW, so the whole DA position shows up in real time as a deviation and closes out in the opposite direction. The trader delivers nothing and sends no closing order.
 
-MISO puts it plainly: "The Real-Time virtual schedule volume is equal to the Day-Ahead volume multiplied by minus one." SPP says the same: cleared virtuals create deviations in the RTBM (Real-Time Balancing Market) equal to the negative of the DA amounts.
+MISO puts it plainly: the real-time virtual volume is the day-ahead volume "multiplied by minus one". SPP's settlement formula does the same: the RT amount is the cleared DA quantity at the RT LMP, times −1.
 
 The counterparty is not a person but the market itself. The hurdle a trade has to clear to make money is uplift plus administrative fees.
 
 ### How it clears day-ahead
 
-Virtual bids enter the DA energy balance alongside physical bids. MISO's balance equation carries explicit virtual supply and virtual demand terms. An INC behaves like a supply offer, a DEC like a demand bid. ISO-NE likewise counts a Decrement Bid as Day-Ahead Load Obligation and an Increment Offer as Day-Ahead Generation Obligation.
+Virtual bids enter the DA energy balance alongside physical bids. MISO's balance constraint carries explicit virtual supply and virtual demand terms. An INC behaves like a supply offer, a DEC like a demand bid. ISO-NE likewise counts a Decrement Bid as Day-Ahead Load Obligation and an Increment Offer as Day-Ahead Generation Obligation.
 
-PJM's limits are these (Operating Agreement stamped 2026-10-01):
+PJM's limits are these (Operating Agreement stamped 2026-12-01):
 
 - INCs and DECs can be placed at hubs, at nodes where physical generation or load settles, at residual metered load (RML) points and at interfaces.
 - The price limit is 2,000 dollars/MWh.
@@ -132,13 +150,13 @@ Bids also pass a credit screen. That calculation is in the lesson "Collateral an
 
 A trader who expects RT to settle below DA submits an INC. The extra supply pushes the DA price down. A trader who expects RT to settle above DA submits a DEC. The extra demand pushes the DA price up. Either way the spread narrows. This is why the MISO IMM (Independent Market Monitor) says profit understates the benefit of virtual trading: as prices converge, profit falls.
 
-The evidence on that benefit is mixed. Jha and Wolak found that after financial trading began in California, DA prices tracked RT more closely. The MISO IMM classed 57% of 2025 transactions as efficiency-enhancing. The same table counts 103.1 million dollars of profit as "rent seeking", meaning profit from unmodeled constraints or loss factors. Summing the table's rows gives a net convergent profit of 22.5 million dollars; that total is our sum, not a figure the monitor reports.
+The evidence on that benefit is mixed. Jha and Wolak found that after financial trading began in California, DA prices tracked RT more closely. The MISO IMM classed 57% of 2025 transactions as efficiency-enhancing and reports a net convergent profit of 22.5 million dollars. The totals in the same table add up to 103.1 million dollars of "rent seeking" profit, meaning profit from unmodeled constraints or loss factors.
 
 ### UTC: a two-point position
 
 A UTC combines a sale at the source and a purchase of the same MW at the sink in a single bid. Its price is not an LMP but the highest DA spread the trader will accept. The tariff limits it to "+/- \$50/MWh". Because the same MW is matched at both ends, there is no energy price risk. What remains is the congestion and loss spread.
 
-UTCs have less room than they used to. A February 2018 FERC order limited them to hubs, RML points and interfaces, leaving 46 aggregates. UTCs have paid uplift since 2020-11-01, a compliance change under docket EL14-37. In the first half of 2026, cleared UTC volume was 33.6 million MWh, 23.5% below the same period a year earlier.
+UTCs have less room than they used to. A February 2018 FERC order limited them to hubs, RML points and interfaces, leaving 46 aggregates. UTCs have paid uplift since 2020-11-01, a compliance change under docket EL14-37 (M28 Rev. 84). In the first half of 2026, cleared UTC volume was 33.6 million MWh, 23.5% below the same period a year earlier.
 
 ### Why uplift lands on virtuals
 
@@ -152,7 +170,7 @@ The rate is calculated daily, after the fact. The trader does not know the cost 
 - In the first half of 2026, UTC bid MW fell 18.0% and cleared MW fell 23.5%.
 - 2026-05-26: 24.5 million dollars of UTC profit in a single day. Details are in the warning below.
 - In ERCOT, virtual ancillary service trading began with RTC+B.
-- PJM OA Schedule 1 §1.10 is stamped 2026-10-01. The filing behind that stamp was not read, so which provision changed is unknown.
+- PJM OA Schedule 1 §1.10 is stamped 2026-12-01 (docket ER26-3759-000). The limits above are read from that text. The filing itself was not read.
 
 ## Calculation
 
@@ -174,9 +192,11 @@ $$\overline{LMP}^{RT}_{n,h}=\frac{1}{12}\sum_{i=1}^{12}LMP^{RT}_{n,i}$$
 | $LMP^{RT}_{n,i}$ | RT LMP in five-minute interval $i$ | \$/MWh | M28 §8.2.1 |
 | $\overline{LMP}^{RT}_{n,h}$ | RT settlement price. PJM flat-profiles the hourly DA MW across the 12 intervals, so this is a simple mean | \$/MWh | M28 §3.8, §8.2.1 |
 | $u_h$ | Uplift rate, below | \$/MWh | M28 §5.3, IMM Table 4-14 |
-| $f$ | Administrative fees | \$ | Rate not in the notes |
+| $f$ | Administrative fees | \$ | Not covered here; the monitor's profit tables leave them out too |
 
 All three LMP components (energy, congestion, losses) settle. An INC clears if its offer price is at or below the DA LMP. A DEC clears if its bid price is at or above the DA LMP. A cleared trade settles at the DA LMP, not at its bid or offer price.
+
+PJM adds one twist. Since fast-start pricing began on 2021-09-01, virtuals clear on day-ahead **dispatch-run** prices but settle at **pricing-run** prices. The two are usually close. When they differ, a DEC can clear below the published DA LMP, or an INC above it.
 
 ### How MISO and SPP write it
 
@@ -188,7 +208,7 @@ $$\text{DA\_VIRT\_EN\_HR}=\sum\left(\text{DA\_VSCHD}\times\text{DA\_LMP\_EN}\rig
 $$\text{RtVEnergy5minAmt}=\left(\text{RtLmp5minPrc}\times\sum_t\frac{\text{DaClrdVHrlyQty}}{12}\right)(-1)$$
 :::
 
-NYISO's text is written for the Load Zone: "The Actual Energy Injection in a Load Zone by a Customer scheduled Day-Ahead to sell Energy in a Virtual Transaction is zero". The customer pays the zone's Real-Time LBMP on the DA quantity (MST §4.5.1).
+NYISO's text is written for the Load Zone. It sets the actual injection of a virtual sale to zero, and the customer pays the zone's Real-Time LBMP on the DA quantity (MST §4.5.1). A virtual purchase is paid the same way in reverse (§4.5.4).
 
 ### UTC
 
@@ -209,7 +229,7 @@ $$S_h=\left(C_{k,h}-C_{s,h}\right)+\left(L_{k,h}-L_{s,h}\right)$$
 | $S^{DA}_h$, $S^{RT}_h$ | Total LMP spread, sink minus source | \$/MWh | M11 §2.3.2.3: "cleared based on the total LMP price difference" |
 | $C$, $L$ | Congestion and loss price | \$/MWh | M28 §8.2.2, §9.2.2 |
 
-The third line says a UTC is an INC at the source plus a DEC at the sink. The IMM also defines its profit as the net of the two legs. The last line shows why energy drops out: the system energy price is the same at both ends. The clearing inequality is the notes' reading of "the maximum difference" in the OA text; the tariff does not write it as a formula.
+The third line says a UTC is an INC at the source plus a DEC at the sink. The IMM also defines its profit as the net of the two legs. The last line shows why energy drops out: the system energy price is the same at both ends. The clearing inequality is the OA rule in symbols: PJM schedules a UTC only to the extent the spread is "within the maximum amount" the participant specified. A UTC can also clear in part.
 
 ### PJM uplift rate
 
@@ -256,12 +276,12 @@ A balancing credit is not always charged to deviations. PJM's Balancing Operatin
 | Market | Product | Where | Settlement price | Source |
 |---|---|---|---|---|
 | PJM | INC, DEC, UTC | Hub, settled node, RML, interface. UTC only at hub, RML, interface | Mean of 12 five-minute LMPs | M28 §3.8, OA Sch. 1 §1.10.1A |
-| MISO | Virtual Bid, Virtual Offer | CPNode. Netted by Asset Owner | Hourly RT Ex-Post LMP | MS-OP-029 r59 D.17, BPM-005 §2.8.3 |
-| SPP | Cleared virtuals | The notes do not give locations in detail | 5-minute LMP, DA quantity divided by 12 | Settlements Guide 3.1 §2.6.3, §2.7.3 |
+| MISO | Virtual Bid, Virtual Offer | CPNode. Netted by Asset Owner | Hourly RT Ex-Post LMP | MS-OP-029 r61 D.17, BPM-005 §2.8.3 |
+| SPP | Virtual Energy Bid, Virtual Energy Offer | Any Settlement Location that takes bids; storage-as-transmission sites and the AC ends of the West DC Ties do not | 5-minute LMP, DA quantity divided by 12 | Protocols 121 §4.2.2.6, Settlements Guide 3.1 §2.6.3, §2.7.3 |
 | NYISO | Virtual Load, Virtual Supply | "a load bus specified for Virtual Transactions". The settlement text is written for the Load Zone | Zone Real-Time LBMP | MST definitions, §4.5.1 |
-| ISO-NE | Increment Offer, Decrement Bid | DA market only; a bid must state amount, location and price | Detail not read | Market Rule 1, item (k) |
+| ISO-NE | Increment Offer, Decrement Bid | DA market only; a bid states amount, location and, if any, price | 5-minute RT LMP on the deviation from the DA position | Market Rule 1, item (k), III.3.2.1(a), (d), (g) |
 | ERCOT | DAM PTP Obligation and "an energy-only, or virtual, bid or offer" | Settlement point | Bought at the DA spread, liquidated at the RT spread | ERCOT IMM, pp. 54-55 |
-| CAISO | Convergence bid | Rules could not be read | Could not be read | Host unreachable |
+| CAISO | Convergence bid | Not verified: caiso.com refused this network | Not verified | None |
 
 Spread products also vary by market. MISO has none. The MISO IMM still lists "Introduce a virtual spread product" as recommendation 2012-5. Traders instead submit paired supply and demand, which the IMM calls "matched". These trades avoid the RSG deviation charge, carry no energy price risk, and averaged 1,694 MW in 2025. In ERCOT the closest product is the PTP Obligation. According to the ERCOT IMM, it paid 10.9% more in real time than its DA cost in 2025. The IMM's open recommendation 2020-4 is to put a fee on PTP bids.
 
@@ -392,7 +412,7 @@ The netting effect, with the same illustrative logic:
 :::
 
 ::: dikkat
-**3.121 dollars is not a threshold; it is a historical average.** The figure is a simple average of daily rates. In the first half of 2026 the LOC rate alone reached 31.756 \$/MWh on one day, against an average of 0.875. On that day the LOC charge alone on a 50 MW INC comes to \$1,587.80, 4.35 times the gross profit in Example 1. A typical day is probably well below the average. Do not use the average as a bidding threshold without seeing the distribution. The Dispatch Differential LOC rate is also left out of the total. It averages 0.002 \$/MWh, and Table 4-14 does not list who pays it.
+**3.121 dollars is not a threshold; it is a historical average.** The figure is an average of rates that are set day by day, after the fact. It moves with the window: for January to September 2026 the same sum is 3.092 \$/MWh for an East INC and 2.152 for a West INC. Do not use an average as a bidding threshold without seeing the daily distribution; the Data Miner feed `prelim_or_rates` lists part of it by day. This lesson does not quote the table's minimum and maximum columns, because the RTO Deviation maximum printed there is lower than its own average. The Dispatch Differential LOC rate (average 0.002 \$/MWh) is left out on purpose: M28 §5.3.6 charges it to real-time load and exports, not to virtual trades.
 :::
 
 ::: dikkat
@@ -414,16 +434,17 @@ Set the DA LMP to 56.60 dollars and see both sides lose once the spread falls in
 ::: veri
 | System | Report or feed | Field | Check |
 |---|---|---|---|
-| PJM, prices | Data Miner 2 `da_hrl_lmps`, `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | `total_lmp_da`, `congestion_price_da`, `marginal_loss_price_da` and their `_rt` versions, `pnode_id` | Needs an API key; not called. Field names come from a secondary source. `rt_fivemin_hrl_lmps` moves to the archive after 186 days |
+| PJM, prices | Data Miner 2 `da_hrl_lmps`, `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | `total_lmp_da`, `congestion_price_da`, `marginal_loss_price_da` and their `_rt` versions, `pnode_id` | Needs an API key; not called. Field names are from PJM's API guide. Five-minute LMPs move to the archive after 186 days, the hourly feeds after 731 |
 | PJM, bids | `hrl_da_incs_decs`, `day_inc_dec_utc` | Totals by price point, no identity. The second is daily virtual MWh | No open feed of cleared virtuals by node was found |
-| PJM, uplift | Bill line items "Operating Reserve (Day-ahead) charges", "Operating Reserve (Balancing) charges" | Participant-specific | The name of the daily rate feed could not be confirmed |
-| PJM, statistics | IMM Tables 3-31, 3-46, 3-47, 3-49, 4-13, 4-14 | Volume, share of profitable trades, rates | Report read. In Table 4-13 the RTO Deviation Max cell is a print error; use the averages |
-| MISO | `YYYYMMDD_bids_cb.zip`, after 90 days | `Market Participant Code` (masked), `MW`, `LMP`, type D decrement, I increment | Read live |
-| MISO | `_da_ex_rg.xlsx` | Day-Ahead Cleared Demand, Cleared Generation Physical and Virtual, hourly by region | File name from the notes |
+| PJM, uplift rates | Data Miner 2 `prelim_or_rates` | `operating_reserve_date`, `da_operating_reserve_rate`, `rto_bal_op_res_dev_rate`, `east_bal_op_res_dev_rate`, `west_bal_op_res_dev_rate` | Daily and preliminary. The field list has no LOC or canceled resources rate |
+| PJM, uplift bill | Line items "Operating Reserve (Day-ahead) charges", "Operating Reserve (Balancing) charges" | Participant-specific | M29 Rev. 32 |
+| PJM, statistics | IMM Tables 3-31, 3-46, 3-47, 3-49, 4-13, 4-14 | Volume, share of profitable trades, rates | Report read. In Table 4-13 the RTO Deviation maximum is below the average, so use only the averages |
+| MISO | `YYYYMMDD_bids_cb.zip`, after 90 days | `Market Participant Code` (masked), `MW`, `LMP`, type D decrement, I increment | The 2026-09-01 file was opened. The letters fit the data: D rows clear when the bid is at or above the LMP, I rows when it is at or below |
+| MISO | `YYYYMMDD_da_ex_rg.xlsx` | Cleared demand and supply, physical and virtual, hourly | The 2026-11-01 file was opened. The virtual columns repeat the system total in every region row |
 | MISO | Settlement charge types | `DA_VIRT_EN`, `RT_VIRT_EN` | Participant data |
-| SPP | `Markets/DA/Market_Clearing/`, `VirtualClearingByMOA/`, `DA-VC` | Virtual clearing by MOA and zone | Field names from the notes. Settlement charge types `DaVEnergyHrlyAmt`, `RtVEnergy5minAmt` |
+| SPP | `Markets/DA/VirtualClearingByMOA/`, `DA-VC-YYYYMMDDHHMM.csv` | `Cleared Virtual Bid` and `Cleared Virtual Offer` by hour and MOA (Member Operating Area) | From SPP's data guide and its sample file; the live portal did not answer. Settlement charge types: `DaVEnergyHrlyAmt`, `RtVEnergy5minAmt` |
 | NYISO | Bid data, anonymous, three months late | Virtual Transaction bids | MST §6.3 |
-| ERCOT | DAM PTP Obligation bids and awards reports | Bids and awards | Report names from a secondary source |
+| ERCOT | NP3-966-ER (60-day PTP Obligation bids and awards), NP3-909-ER (2-day bids), NP4-194-CD (results by settlement point) | Bids and awards | Report numbers from ERCOT's api-specs file |
 
 **Build the PJM settlement price yourself.** Take `total_lmp_rt` from `rt_fivemin_hrl_lmps` for the 12 intervals, compute the simple mean, and subtract it from the same node's `total_lmp_da`. The result is gross INC profit per MWh.
 
@@ -437,7 +458,7 @@ Set the DA LMP to 56.60 dollars and see both sides lose once the spread falls in
 | SPP | 11.6 | 1.80 | 16.7 | 3.60 |
 | PJM | 5.9 | 1.01 | 6.0 | 1.24 |
 
-PJM, first half of 2026, per the IMM: 55.1% of 2,768,804 cleared INCs, 31.2% of 2,379,925 DECs and 42.1% of 3,344,926 UTCs were profitable, before administrative fees. Of the UTCs, 64.2% were profitable at the source, 33.3% at the sink and 9.4% at both ends. Profit was 58.1 million dollars on INCs, 26.7 million on DECs and 77.2 million on UTCs. Uplift paid was 29.8, 39.9 and 49.1 million dollars respectively. The notes do not say whether that profit is after uplift, so do not subtract one from the other. In SPP, 2025 virtual profit was 261 million dollars gross and 123.3 million net. 52.8% of gross profit went to fees and uplift.
+PJM, first half of 2026, per the IMM: 55.1% of 2,768,804 cleared INCs, 31.2% of 2,379,925 DECs and 42.1% of 3,344,926 UTCs were profitable, before administrative fees. Of the UTCs, 64.2% were profitable at the source, 33.3% at the sink and 9.4% at both ends. Profit was 58.1 million dollars on INCs, 26.7 million on DECs and 77.2 million on UTCs. Uplift paid was 29.8, 39.9 and 49.1 million dollars respectively. The profit figures are already after uplift, so do not subtract it again. The UTC line shows it: source leg 76.0 plus sink leg 50.2 minus uplift 49.1 gives 77.2 (rounded). In SPP, 2025 virtual profit was 261 million dollars gross and 123.3 million net. 52.8% of gross profit went to fees and uplift.
 
 Financial participants account for 96.6% of cleared INC and DEC MWh in PJM (first half of 2026).
 :::

@@ -3,15 +3,19 @@ id: teminat-kurallari
 track: ftr
 title: "Teminat ve müsadere kuralları"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "PJM Open Access Transmission Tariff, Attachment Q"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
-    section: "§VI.C (FTR credit requirement), §VI.A.2 (virtual credit exposure), Definitions N ve U (Nodal Reference Price, Up-to Congestion Reference Price), tanım: FTR Historical Value; damga ER26-980-000"
+    section: "§VI.C (FTR credit requirement), §VI.A.2 (virtual credit exposure), damga ER27-34-000; tanımlar: FTR Historical Value, FTR Monthly Credit Requirement Contribution, Nodal Reference Price, Up-to Congestion Reference Price"
     date: "2026-03-10"
+  - title: "PJM Settlement, Credit Overview and Supplement to the PJM Credit Risk Management Policy, v3.80"
+    url: "https://www.pjm.com/-/media/DotCom/documents/agreements/pjm-credit-overview.pdf"
+    section: "s. 22-23 (NRP, UTC referans fiyatı), s. 31-33 (FTR hesabının adımları), s. 39 (UTC örneği)"
+    date: "2025-07"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
     section: "§5.2.1(b), (c) (FTR forfeiture)"
@@ -22,8 +26,12 @@ sources:
     date: "2026-09-24"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
-    section: "s. 959 (temerrütler), s. 1030-1031 ve Table 13-56 (forfeiture, kural tarihçesi)"
+    section: "s. 959 ve PDF s. 77 (temerrütler), PDF s. 78-80 ve Table 13-56 (forfeiture, kural tarihçesi)"
     date: "2026 Q2"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 13"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec13.pdf"
+    section: "PDF s. 7 (dokuz aylık temerrüt sayısı, 2026/27'nin ilk dört ayında forfeiture)"
+    date: "2026 Q3"
   - title: "Monitoring Analytics, 2018 State of the Market Report for PJM, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2018/2018-som-pjm-sec13.pdf"
     section: "PDF s. 4, 40 (GreenHat temerrüdü)"
@@ -38,12 +46,12 @@ sources:
     date: "2026 Q2"
   - title: "FERC Order 741, Credit Reforms in Organized Wholesale Electric Markets, 75 FR 65942"
     url: "https://www.govinfo.gov/content/pkg/FR-2010-10-27/html/2010-27129.htm"
-    section: "FTR piyasalarında teminatsız kredinin kaldırılması, RTO'nun taraf statüsü"
+    section: "P 70 (FTR piyasalarında teminatsız kredinin kaldırılması), P 116-117 (netleştirme için dört seçenek)"
     date: "2010-10-27"
-  - title: "gridstatus, pjm.py"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "da_hrl_lmps, rt_hrl_lmps veri setleri"
-    date: "2026-11-01"
+  - title: "PJM Data Miner 2 API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "nodal_refe_prices_incdec, utc_bid_screening, da_hrl_lmps, rt_hrl_lmps veri setleri ve alanları"
+    date: "2026"
   - title: "NYISO Market Services Tariff, Attachment K"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§26.4.2.4 (TCC credit), §26.4.2.6 (virtual credit); damga ER26-3586-000"
@@ -52,10 +60,10 @@ sources:
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "PDF s. 76 (TPE, TPEA, TPES, teminat toplamı)"
     date: "2026-06"
-  - title: "MISO FTR Auction Workshop (yalnız arama özeti görüldü)"
-    url: "https://cdn.misoenergy.org/20260401%20FTR%20Auction%20Workshop%20Presentation747785.pdf"
-    section: "Teklif penceresinden 5 iş günü önce teminat"
-    date: "2026-04-01"
+  - title: "MISO Tariff, Attachment L, Credit Policy, 58.0.0"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Attachment_L_-_Credit_Policy.pdf"
+    section: "PDF s. 56-59 (Virtual MWh Limit), s. 60-61 (FTR müzayede teminatı), s. 74-75 (virtual maruziyet formülü)"
+    date: "2026-05-28"
 quiz:
   - q: "PJM. IM $900,000, ARR kredisi $100,000, MTA −$200,000, portföy 1,500,000 MWh, gerçekleşmiş kazanç 0. FTR credit requirement kaç dolardır?"
     choices: ["$600,000", "$800,000", "$1,000,000", "$150,000"]
@@ -79,7 +87,7 @@ quiz:
     why: "HV = 0.5 × 10,000 + 0.3 × 20,000 + 0.2 × 15,000 = $14,000. Prevailing flow için %10 indirilir: $12,600. Katkı 15,000 − 12,600 = $2,400. $1,000 indirimi atlar. $1,500 ağırlık yerine düz ortalama alır. −$400 yönü ters çevirip %10 artırır. Yakın yıla yarı ağırlık veren yapı, son yılın zayıf değerini gereksinime taşır."
 ---
 
-ABD'de FERC Order 741, RTO'nun (bölgesel iletim ve piyasa işletmecisi) netleştirme yapabilmesi için her işlemin tarafı olduğunu açıklığa kavuşturmasını ister. Pozisyon sahibi batarsa zarar öteki üyelere yayılır. Bu yüzden her FTR (Financial Transmission Right, iki nokta arasındaki day-ahead congestion farkını ödeyen hak) ve her virtual (fiziksel varlık olmadan verilen finansal teklif) için önceden teminat veya kredi ister. FERC Order 741 (yürürlük 2010-11-26) FTR piyasalarında teminatsız krediyi kaldırdı. Teminat bir maliyet değildir, ama onu taşımanın maliyeti vardır ve pozisyonun boyutunu belirler. Bu ders PJM'in iki teminat formülünü ve üçüncü bir kuralı işler. O kural FTR forfeiture'dır: bir katılımcının kendi virtual'ları kendi FTR'ının değerini şişirirse PJM o kazancı geri alır. Neden önemli olduğunu GreenHat gösterir. Firma 2018-06-21'de \$1.2 milyonluk fatura ve \$2.8 milyonluk teminat çağrısında temerrüde düştü. FTR pozisyonu Mayıs 2021'e uzanıyordu. Birikmiş temerrüt tutarı 2020 sonunda \$179.3 milyona ulaştı ve zarar üyelere yayıldı. Olay yeni FTR kredi kurallarını getirdi.
+ABD'de RTO (bölgesel iletim ve piyasa işletmecisi), katılımcının borcunu alacağından düşer, yani netleştirir. Pozisyon sahibi batarsa zarar öteki üyelere yayılır. Bu yüzden her FTR (Financial Transmission Right, iki nokta arasındaki day-ahead congestion farkını ödeyen hak) ve her virtual (fiziksel varlık olmadan verilen finansal teklif) için önceden teminat veya kredi ister. FERC Order 741 (yürürlük 2010-11-26) FTR piyasalarında teminatsız krediyi kaldırdı. Order, her RTO'dan netleştirmesini iflas itirazına karşı korumasını da istedi ve dört seçenek verdi: merkezi karşı taraf olmak, güvence hakkı almak, eşdeğer bir yol önermek ya da krediyi brüt yükümlülüğe göre belirlemek. Teminat bir maliyet değildir, ama onu taşımanın maliyeti vardır ve pozisyonun boyutunu belirler. Bu ders PJM'in iki teminat formülünü ve üçüncü bir kuralı işler. O kural FTR forfeiture'dır: bir katılımcının kendi virtual'ları kendi FTR'ının değerini şişirirse PJM o kazancı geri alır. Neden önemli olduğunu GreenHat gösterir. Firma 2018-06-21'de \$1.2 milyonluk fatura ve \$2.8 milyonluk teminat çağrısında temerrüde düştü. FTR pozisyonu Mayıs 2021'e uzanıyordu. Birikmiş temerrüt tutarı 2020 sonunda \$179.3 milyona ulaştı ve zarar üyelere yayıldı. Olay yeni FTR kredi kurallarını getirdi.
 
 ## Nasıl çalışır
 
@@ -93,9 +101,9 @@ ABD'de FERC Order 741, RTO'nun (bölgesel iletim ve piyasa işletmecisi) netleş
 
 **FTR credit requirement** üç şeyi birleştirir. İlki risk modelidir: geçmiş veriyle hesaplanan bir zarar kuyruğu. İkincisi mark-to-auction'dır: pozisyon son müzayede fiyatlarına göre değer kaybettiyse teminat artar. Üçüncüsü mahsuptur: elindeki ARR (Auction Revenue Right, müzayede gelirinden pay alma hakkı) kredileri ve henüz ödenmemiş kazançlar teminatı azaltır. En altta megavatsaat başına 10 sentlik bir taban durur.
 
-**Virtual credit exposure** kuyruk fiyatıyla çalışır. PJM her düğüm için geçmişteki DA eksi RT farkının 97. yüzdeliğini saklar. Teklif ettiğin MWh bu rakamla çarpılır ve kredi sınırına karşı tartılır. Bu bir ücret değil, bir sınırdır. Ödeme çıkmaz. Yalnız kredin yetmezse teklifin reddedilir.
+**Virtual credit exposure** kuyruk fiyatıyla çalışır. PJM her düğüm için geçmişteki DA eksi RT farkının büyüklüğünün 97. yüzdeliğini saklar. Teklif ettiğin MWh bu rakamla çarpılır ve kredi sınırına karşı tartılır. Bu bir ücret değil, bir sınırdır. Ödeme çıkmaz. Yalnız kredin yetmezse teklifin reddedilir.
 
-**Forfeiture** mekanik bir testtir. Aynı katılımcının virtual'ları bağlayıcı bir kısıta belirgin akış yüklediyse ve FTR'ın yolu day-ahead'de real-time'dan daha geniş kapandıysa, o kısıttan gelen kazanç silinir. Amaç, kendi virtual'ınla şişen FTR değerinin cebine girmesini önlemektir.
+**Forfeiture** mekanik bir testtir. Aynı katılımcının virtual'ları bağlayıcı bir kısıta, FTR'ının değerini artıran yönde belirgin akış yüklediyse ve FTR'ın yolu day-ahead'de real-time'dan daha geniş kapandıysa, o kısıttan gelen kazanç silinir. Amaç, kendi virtual'ınla şişen FTR değerinin cebine girmesini önlemektir.
 
 ## Hesap
 
@@ -114,25 +122,27 @@ $$HV=(0.5\,V_1+0.3\,V_2+0.2\,V_3)\times(1\pm0.10)$$
 | $CR^{FTR}$ | RTO'ya yatırılacak teminat | \$ | OATT Att. Q §VI.C |
 | $IM$ | Initial margin, başlangıç teminatı | \$ | §VI.C |
 | $IM^{\text{Obl}}$ | Obligation'lar için %99 historical simulation VaR. Uzun vadeli pozisyonlarda düz toplam. Planlama yılının kalanındaki (balance of planning period) pozisyonlarda %20 düz toplam ve %80 ağırlıklı karekök toplamı | \$ | §VI.C |
-| $IM^{\text{Opt}}$ | Option'lar için maliyet eksi tarihsel değer toplamı | \$ | §VI.C |
+| $IM^{\text{Opt}}$ | Option'lar için maliyet eksi tarihsel değer. Bir ayın option'ları toplanır, negatif çıkan aylar atılır | \$ | §VI.C, Credit Overview s. 32 |
 | $ARR$ | Elde tutulan, oranlanmış ARR kredileri | \$ | §VI.C |
-| $MTA$ | Mark-to-auction: (son temizlenen fiyat − ilk fiyat) × miktar toplamı | \$ | §VI.C |
-| $MWh$ | Portföy hacmi, temizlenmiş satışlar düşülmüş | MWh | §VI.C |
+| $MTA$ | Mark-to-auction: kalan aylar üzerinden (son temizlenen fiyat − ilk fiyat) × miktar toplamı | \$ | §VI.C |
+| $MWh$ | Portföy hacmi, temizlenmiş satışlar düşülmüş. Temizlenmemiş satış teklifleri sayılmaz | MWh | §VI.C |
 | $0.10$ | Taban oranı, 10 sent | \$/MWh | §VI.C |
 | $RG$ | Henüz ödenmemiş gerçekleşmiş kazanç veya zarar | \$ | §VI.C |
 | $HV$ | FTR Historical Value. Karşı akışta (counterflow) %10 artırılır, prevailing flow'da %10 indirilir | \$ | OATT tanımları |
 | $V_1,V_2,V_3$ | Yolun son üç yıldaki değeri, en yeni yıl önce | \$ | OATT tanımları |
 
-Güven düzeyinin tarihi var. PJM %97 önerdi, IMM %99 ve üstünü istedi, FERC 2023-09-21'de %99'a karar verdi. $IM^{\text{Obl}}$ burada sayıya dökülmedi. Dersin dayandığı not VaR modelinin senaryo uzunluğunu ve karekök ağırlıklarını vermiyor. Örnekte bu terim hazır girdi olarak alınır.
+Güven düzeyinin tarihi var. PJM %97 önerdi, IMM %99 ve üstünü istedi, FERC 2023-09-21'de %99'a karar verdi. $IM^{\text{Obl}}$ burada sayıya dökülmedi. Attachment Q, VaR modelinin senaryo uzunluğunu ve karekök ağırlıklarını basmaz. Örnekte bu terim hazır girdi olarak alınır.
 
-Bu metin Attachment Q'nun 2026-03-10 damgalı halidir (ER26-980-000). Bu damganın hangi maddeyi değiştirdiği kaynaklarda yok, filing okunmadı.
+ARR kredileri ay ay düşülür ve bir ay sıfırın altına inmez. Artan kredi yalnız negatif MTA'yı kapatabilir (Credit Overview, s. 32-33). Yukarıdaki formül tarifenin toplamıdır, örnekler de toplamlarla çalışır.
+
+Bu metin Attachment Q'nun 2026-03-10 damgalı halidir (ER27-34-000). Damganın arkasındaki filing okunmadı.
 
 ### 2. Virtual credit exposure
 
 ::: formul
 $$VCE=\sum_{n,h}\max(MWh^{bid}_{n,h},MWh^{off}_{n,h})\,NRP_n+\sum_{n,h}\left\lvert MWh^{bid,clr}_{n,h}-MWh^{off,clr}_{n,h}\right\rvert NRP_n+E^{UTC}$$
 
-$$E^{UTC}=\sum_{u,h}MWh^{bid}_{u,h}\,(b_{u,h}-RP_u)+\sum_{u,h}\max\left(0,\ MWh^{clr}_{u,h}\,(c_{u,h}-RP_u)\right)$$
+$$E^{UTC}=\sum_{u,h}\max\left(0,\ MWh^{bid}_{u,h}\,(b_{u,h}-RP_u)\right)+\sum_{u,h}\max\left(0,\ MWh^{clr}_{u,h}\,(c_{u,h}-RP_u)\right)$$
 :::
 
 | Terim | Anlamı | Birim | Kaynak |
@@ -140,19 +150,21 @@ $$E^{UTC}=\sum_{u,h}MWh^{bid}_{u,h}\,(b_{u,h}-RP_u)+\sum_{u,h}\max\left(0,\ MWh^
 | $VCE$ | Virtual credit exposure | \$ | OATT Att. Q §VI.A.2 |
 | $MWh^{bid}$, $MWh^{off}$ | Teklif edilen DEC (decrement bid, sanal alış) ve INC (increment offer, sanal satış) | MWh | §VI.A.2 |
 | $MWh^{bid,clr}$, $MWh^{off,clr}$ | Temizlenmiş DEC ve INC | MWh | §VI.A.2 |
-| $NRP_n$ | Nodal Reference Price: düğümde önceki yılın aynı iki aylık penceresinde DA eksi RT farkının 97. yüzdeliği | \$/MWh | Tanım N |
+| $NRP_n$ | Nodal Reference Price: düğümde önceki yılın aynı iki aylık penceresinde saatlik DA eksi RT farkının mutlak değerinin 97. yüzdeliği | \$/MWh | Tanım N, Credit Overview s. 22 |
 | $E^{UTC}$ | Up-to Congestion (UTC, kaynak ve varış arası fark üzerine sanal işlem) maruziyeti | \$ | §VI.A.2 |
 | $b_{u,h}$ | UTC teklifi, en yüksek fark | \$/MWh | §VI.A.2 |
 | $c_{u,h}$ | Temizlenen DA farkı | \$/MWh | §VI.A.2 |
 | $RP_u$ | Up-to Congestion Reference Price: son iki tarihsel ay üzerinden ortalanan RT varış eksi kaynak farkının yüzdeliği. Prevailing flow 30., teklifte counterflow 20., temizlenmişte counterflow 5. yüzdelik | \$/MWh | Tanım U |
 
-Tarife, negatif çıkan UTC saatlerinin sıfır katkı sayılacağını yazar. Formül bu şartı ikinci terime koyar, çünkü cümlede orada durur. Ama ifade birinci terime de uzanabilir. Bu belirsizdir.
+İlk toplam henüz temizlenmemiş bir sonraki piyasa günü içindir. İkincisi en son temizlenen gün içindir. Tarifede negatif saatin sıfır sayılacağı hükmü temizlenmiş terimin arkasında durur. PJM'in kendi çözümlü örneği (Credit Overview, s. 39) negatif teklif satırlarını da atar, bu yüzden formül tabanı iki terime de koyar. Tarife temizlenmiş INC ve DEC için "difference" der. Mutlak değer bizim okumamızdır.
 
-NRP'nin kuyruk mantığı için kaba bir ölçek: 61 günlük pencerede saatlik seri 1,464 gözlem verir. Saatlik seri varsayımıyla 97. yüzdelik, en büyük 44 kadar saatin eşiğidir.
+Bir UTC teklifte şu iki değerin küçüğü negatifse counterflow sayılır: teklif fiyatı ve yolun önceki aydaki ortalama değeri. Tarife bu ortalamayı real-time diye yazar, PJM'in özet belgesi ve veri seti day-ahead kullanır. Temizlendikten sonra yalnız temizlenen day-ahead fiyatına bakılır.
+
+NRP'nin kuyruk mantığı için ölçek: Temmuz-Ağustos penceresi 62 gündür ve 1,488 saatlik değer verir. 97. yüzdelik bunların kabaca 44. en büyüğüdür (Credit Overview, s. 22).
 
 ### 3. FTR forfeiture
 
-Tetik, her bağlayıcı kısıt $l$ ve her saat için iki testin birlikte tutmasıdır:
+Tetik, her bağlayıcı kısıt $l$ ve her saat için iki testin birlikte tutmasıdır. Virtual'ların FTR'ın değerini düşürmüş değil artırmış olması da gerekir:
 
 ::: formul
 $$\left\lvert\sum_{v}q_v\,D_{l,v}\right\rvert>\max(0.1,\ 0.10\,F_l),\qquad S^{DA}_{k,h}>S^{RT}_{k,h}$$
@@ -173,27 +185,29 @@ $$\text{Forfeit}_{k,h}=\max\left(0,\ \min\left(\sum_{l\in\text{trig}}\left\lvert
 | $P_k$ | FTR için ödenen fiyat | \$/MW | §5.2.1(b) |
 | $H_k$ | FTR döneminin saat sayısı | saat | §5.2.1(b) |
 
-Tarife formül basmaz, cümle yazar. Yukarıdaki biçim OA §5.2.1(b), (c) ve Manual 06 §8.6 metinlerinin okunmasıdır. "En az \$0" hükmü M06 §8.6'dadır. Monitör "greater of" ifadesini hattın limitinin %10'u olarak okur.
+Tarife formül basmaz, cümle yazar. Yukarıdaki biçim OA §5.2.1(b), (c) ve Manual 06 §8.6 metinlerinin okunmasıdır. "En az \$0" hükmü M06 §8.6'dadır. Tarife sözcüğü sözcüğüne okunursa limitin üstüne "the greater of 0.1 MW or ten percent" kadar çıkan bir akış ister. Monitör bunu hattın limitinin %10'unu aşan akış olarak uygular, formül de monitörü izler.
 
 Kuralın tarihi hareketlidir:
 
 | Tarih | Olay |
 |---|---|
 | 2017-01-19 | FERC kuralı onadı (158 FERC ¶ 61,038) |
-| 2021 | FERC \$0.01 testini kaldırdı |
+| 2021-05-20 | FERC \$0.01 testini kaldırdı (175 FERC ¶ 61,137) |
 | 2021-05-21 ile 2022-02-01 arası | Yürürlükte kural yoktu |
 | 2022-02-01 | Kısıt temelli sürüm yürürlüğe girdi (178 FERC ¶ 61,079) |
-| 2023 | D.C. Circuit, XO Energy v. FERC ile onadı |
+| 2023-01-24 | D.C. Circuit, XO Energy v. FERC'te (No. 22-1096) FERC'i onadı |
 
 ### Piyasalar nasıl ayrışır
 
 | Piyasa | FTR veya CRR teminatı | Virtual teminatı | Forfeiture |
 |---|---|---|---|
 | PJM | Attachment Q §VI.C, yukarıdaki formül | §VI.A.2, NRP ve UTC referans fiyatları | OA Sch. 1 §5.2.1 |
-| NYISO | TCC için vadeye bağlı formüller, Att. K §26.4.2.4 | Grup bazlı, $VLCR$ ve $VSCR$, §26.4.2.6 | Bilgi yok |
-| MISO | Teklif penceresinden 5 iş günü önce güvence (yalnız arama özeti) | Okunmadı | Okunan metinlerde otomatik kural bulunmadı |
-| ERCOT | TPES ile konumsal CRR riski | TPE ölçüleri içinde | Forfeiture bulunmadı. PTP Obligation'lar CRR'a bağlanabilir, bu tasarlanmış bir bağdır |
-| CAISO | Okunamadı | Okunamadı | Convergence bid için bir CRR uzlaştırma kuralı var (arama özeti, metin okunmadı) |
+| NYISO | TCC için vadeye bağlı formüller, Att. K §26.4.2.4 | Grup bazlı, $VLCR$ ve $VSCR$, §26.4.2.6 | İki tarifede metin aramasıyla bulunmadı |
+| MISO | Teklif penceresinden 5 iş günü önce güvence, Att. L | Günlük Virtual MWh Limit × MPD × 2 gün, artı ödenmemiş virtual tutarları, Att. L | Okunan metinlerde otomatik kural bulunmadı |
+| ERCOT | TPES ile konumsal CRR riski | TPE ölçüleri içinde | Monitör raporunda bulunmadı. Protokoller okunmadı |
+| CAISO | Doğrulanmadı | Doğrulanmadı | Doğrulanmadı |
+
+MISO'nun MPD'si son 12 ayda day-ahead ile real-time fiyat arasındaki farkın 50. yüzdeliğidir ve en az \$12/MWh'dir. Yani MISO gönderdiğin teklifi değil, istediğin limiti teminatlandırır.
 
 NYISO'nun formülü:
 
@@ -209,7 +223,7 @@ $$VLCR=\sum VLG_{MWh}\times VLG_{CS},\qquad VSCR=\sum VSG_{MWh}\times VSG_{CS}$$
 
 Yüzdeliklerin ağırlığı son yıl için 1/3, son beş yıl için 2/3'tür. Mevsim, gün tipi ve gün saatine göre 33 supply ve 28 load grubu vardır. Yani NYISO düğüm değil grup kullanır ve çok yıllı veriyi harmanlar, PJM ise önceki yılın aynı iki aylık penceresine bakar.
 
-ERCOT'ta teminat Total Potential Exposure (TPE) ile ölçülür. TPEA toptan fiyat oynaklığına, TPES CRR konumsal riskine bağlıdır. Tutulan toplam teminat 2025'te \$6.86 milyar oldu. Monitöre göre son iki yılda bu teminatın çoğunu CRR konumsal riski belirledi.
+ERCOT'ta teminat Total Potential Exposure (TPE) ile ölçülür. TPEA toptan fiyat oynaklığına, TPES CRR konumsal riskine bağlıdır. Tutulan toplam teminat 2025'te \$6.86 milyar oldu. Monitöre göre son iki yılda TPE'nin açık farkla büyük parçası TPES'ti.
 
 ::: dikkat
 **MTA'nın işareti.** Formülde eksi ile girer. Pozisyon değer kaybettiyse MTA negatiftir ve teminat artar. Aynı \$150,000 büyüklükte bir hareket, yönüne göre gereksinimi \$300,000 oynatır.
@@ -249,11 +263,11 @@ MTA +\$150,000 olsaydı iç terim \$950,000, gereksinim **\$900,000** olurdu. Fa
 2. Prevailing flow indirimi: $20{,}800\times0.90=$ \$18,720.
 3. Katkı: $20{,}000-18{,}720=$ **\$1,280**.
 
-İndirim olmasaydı terim −\$800 olurdu. Yani %10'luk ayar katkının işaretini değiştirir. Negatif terimin toplamda mahsup edilip edilmediğini dersin dayandığı not söylemiyor.
+İndirim olmasaydı terim −\$800 olurdu. Yani %10'luk ayar katkının işaretini değiştirir. Negatif terim FTR temizlenene kadar sıfır sayılır. Temizlendikten sonra aynı ayın öteki option'larını mahsup edebilir (OATT, aylık katkı tanımı).
 :::
 
 ::: ornek
-**3. Virtual credit exposure. Örnek.** PJM, tek düğüm, 24 saat. 50 MW INC ve 30 MW DEC teklifi. Önceki gün aynısı temizlenmiş. NRP \$38. UTC 100 MW, teklif \$20, temizlenen fark \$13.50. Referans fiyat teklif için −\$3, temizlenen için +\$1.50.
+**3. Virtual credit exposure. Örnek.** PJM, tek düğüm, 24 saat. 50 MW INC ve 30 MW DEC teklifi. Önceki gün aynısı temizlenmiş. NRP \$38. UTC 100 MW, teklif \$20, temizlenen fark \$13.50. Yolun geçen ayki ortalaması sıfırın altında, bu yüzden teklif counterflow sayılır ve referans fiyatı (20. yüzdelik) −\$3'tür. Yol pozitif fiyatla temizlendi, bu yüzden temizlenen işlem prevailing flow'dur ve referans fiyatı (30. yüzdelik) +\$1.50'dir.
 
 1. INC ve DEC, teklif: $\max(50,30)\times24\times38=$ \$45,600.
 2. INC ve DEC, önceki temizlenen: $\lvert30-50\rvert\times24\times38=$ \$18,240.
@@ -269,7 +283,7 @@ MTA +\$150,000 olsaydı iç terim \$950,000, gereksinim **\$900,000** olurdu. Fa
 :::
 
 ::: ornek
-**4. FTR forfeiture. Örnek.** 50 MW FTR. Dönem 720 saat, ödenen \$3,600/MW, yani $3{,}600/720=$ \$5/MWh. Kısıt limiti 100 MW. Tutucunun iki virtual'ı var. INC ve DEC işaretleri artı ve eksi alındı, notta işaret kuralı açık değil: 40 MW faktör 0.50, −30 MW faktör 0.20.
+**4. FTR forfeiture. Örnek.** 50 MW FTR. Dönem 720 saat, ödenen \$3,600/MW, yani $3{,}600/720=$ \$5/MWh. Kısıt limiti 100 MW. Tutucunun iki virtual'ı var. INC'i enjeksiyon (artı), DEC'i çekiş (eksi) saydık, tarife bir işaret kuralı basmaz: 40 MW faktör 0.50, −30 MW faktör 0.20. Net akışın FTR'ın değerini artırdığı varsayılır.
 
 1. Net akış: $40(0.50)+(-30)(0.20)=$ 14 MW.
 2. Eşik: $\max(0.1,\ 10)=$ 10 MW. 14 > 10, ilk test geçer.
@@ -298,11 +312,12 @@ Monitörün kendi örneği: \$5.00 ödenmiş, congestion \$7.00, forfeiture \$2.
 
 | Sistem | Rapor | Alan |
 |---|---|---|
-| PJM IMM | Q2 2026 State of the Market §13, s. 959 | 2026'nın ilk altı ayında iki teminat ve dört ödeme temerrüdü. Ödeme temerrütleri hızla giderildi |
+| PJM IMM | Q2 2026 State of the Market §13, s. 959 | 2026'nın ilk altı ayında iki teminat ve dört ödeme temerrüdü. Q3 raporu dokuz ay için aynı sayıları verir |
 | PJM IMM | Aynı rapor, Table 13-56 | 2025/26 forfeiture toplamı \$6,687,074, %67.2 artış, finansal katılımcı payı %86.4 |
+| PJM IMM | Q3 2026 State of the Market §13, PDF s. 7 | 2026/27'nin ilk dört ayında forfeiture \$2,548,468, %94.2 artış |
 | ERCOT IMM | 2025 State of the Market, PDF s. 76 | Tutulan teminat \$6.86 milyar |
 
-**Girdiler.** MTA için temizlenen fiyatlar PJM FTR sayfasındaki `2026-2027-annual-auction-round-{1..4}-results.xlsx` dosyalarındadır. Sayfalar sonuçlar, bağlayıcı kısıtlar, obligation nodal fiyatları ve option path fiyatlarıdır. PJM'in örnek FTR sonuç dosyası `Participant` sütunu taşır. NRP'nin ham maddesi PJM'in `da_hrl_lmps` ve `rt_hrl_lmps` serileridir.
+**Girdiler.** MTA için temizlenen fiyatlar PJM FTR sayfasındaki `2026-2027-annual-auction-round-{1..4}-results.xlsx` dosyalarındadır. Sayfalar sonuçlar, bağlayıcı kısıtlar, obligation nodal fiyatları ve option path fiyatlarıdır. Sonuç sayfası `Participant` sütunu taşır. Yani hangi yolu kimin tuttuğunu görürsün, teminatını göremezsin.
 
-**Yayımlanmış NRP ve UTC referans fiyatı dosyası** dersin dayandığı notlarda yoktur. Fiyat serilerinden kendin yaklaşık üretebilirsin, ama bu PJM'in resmi rakamı olmaz.
+**Referans fiyatlar yayımlanır.** NRP, Data Miner 2'nin `nodal_refe_prices_incdec` setindedir (`pnode_name`, `pnode_price`, yürürlük tarihleri). UTC referans fiyatları `utc_bid_screening` setindedir (`percentile_30th_rt_path_value`, `percentile_20th_rt_path_value`, `percentile_5th_rt_path_value`, `avg_da_path_value`). Kendin üretmek istersen `da_hrl_lmps` ve `rt_hrl_lmps` ile başla.
 :::

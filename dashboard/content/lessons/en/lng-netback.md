@@ -3,18 +3,33 @@ id: lng-netback
 track: gaz
 title: "LNG: FOB prices and netbacks"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "Cheniere, uzun vadeli SPA basın bülteni (Ekim 2026)"
+  - title: "Cheniere Energy Partners, 2025 Form 10-K (şirketin kendi sitesindeki kopya)"
+    url: "https://cqpir.cheniere.com/_assets/_3ad5ef491dbe28b1be7de1623f6db899/chenierepartners/db/899/7870/annual_report/CQP+2025+Form+10K+(AR+-+no+hyperlinks).pdf"
+    section: "PDF s. 3 Henry Hub tanımı; s. 45 ve 77: sabit ücret artı genellikle %115 Henry Hub, iptalde sabit ücret ödenir"
+  - title: "EIA, Today in Energy: Sabine Pass'in ilk kargosundan on yıl sonra"
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=67224"
+    section: "Feedgas maliyeti için yaygın tahmin: Henry Hub futures'ın %115'i; ücretin kapsamı"
+  - title: "DOE, Understanding Natural Gas and LNG Options (2017)"
+    url: "https://www.energy.gov/sites/prod/files/2017/09/f36/Understanding%20Natural%20Gas%20and%20Lng%20Options_general%20no%20appendix.pdf"
+    section: "Netback Pricing, s. 124-125 (PDF s. 131-132)"
+  - title: "OIES, NG 195, What Drives International Gas Prices in Competitive Markets (Ekim 2024)"
+    url: "https://www.oxfordenergy.org/wpcms/wp-content/uploads/2024/10/NG-195-What-Drives-International-Gas-Prices-in-Competitive-Markets.pdf"
+    section: "Kısa ve uzun vadeli netback, batık maliyetler, 2020 iptalleri: PDF s. 46 ve 48"
+  - title: "Cheniere, uzun vadeli SPA basın bülteni (2026-10-22)"
     url: "https://lngir.cheniere.com/news-events/press-releases/detail/348/cheniere-signs-long-term-sale-and-purchase-agreements-to"
     section: "Fiyat yapısı: Henry Hub endeksi artı sabit ücret, FOB"
-  - title: "DOE, Natural Gas Imports and Exports Monthly, Ağustos 2026 (22 Ekim 2026'da yayımlandı)"
-    url: "https://www.energy.gov/sites/default/files/2026-10/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20August%202026.pdf"
-    section: "Terminal bazında FOB ihraç fiyatları ve FOB tanımı"
+  - title: "DOE, Natural Gas Imports and Exports Monthly, Ekim 2026 (Aralık 2026'da yayımlandı)"
+    url: "https://www.energy.gov/sites/default/files/2026-12/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20October%202026.pdf"
+    section: "Table 2a hacim ve spot payı, PDF s. 7; Table 13a FOB fiyatları ve FOB tanımı, PDF s. 32; spot kargo tanımı, PDF s. 56"
+  - title: "Venture Global, 3. çeyrek 2026 sonuçları (2026-11-10)"
+    url: "https://ventureglobal.com/2026/11/10/venture-global-reports-third-quarter-2026-results/"
+    section: "Plaquemines Phase 1 ticari işletme tarihi; satılmamış kargolar için ücret varsayımı"
   - title: "EIA, Today in Energy (2026-03-03): 2025 LNG SPA'ları"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67264"
     section: "SPA yapısı: FOB payı, süre, Henry Hub endeksi; 40 mtpa = 5,2 Bcf/d"
@@ -26,22 +41,28 @@ sources:
     section: "1H26 TTF 14,74, JKM 15,56 USD/MMBtu; LNG ihracatı 17,4 Bcf/d"
   - title: "EIA, Henry Hub Natural Gas Spot Price, aylık seri"
     url: "https://www.eia.gov/dnav/ng/hist/rngwhhdM.htm"
-    section: "Ocak-Haziran ve Ağustos 2026 aylık ortalamaları"
+    section: "Ocak-Haziran ve Ekim 2026 aylık ortalamaları, 2026-12-23 yayını"
   - title: "NETL, Life Cycle GHG Perspective on Exporting LNG From the United States: 2019 Update"
     url: "https://www.energy.gov/sites/prod/files/2019/09/f66/2019%20NETL%20LCA-GHG%20Report.pdf"
-    section: "Exhibit 5-9 ve 5-10: gemi parametreleri ve rotalar"
+    section: "Exhibit 5-9 ve 5-10: gemi parametreleri ve rotalar, PDF s. 25-26"
   - title: "ICE, Gulf Coast LNG (Platts) 1st Line Financial Future, sözleşme şartnamesi"
     url: "https://www.ice.com/api/productguide/spec/72270573/pdf"
     section: "Settlement: Platts FOB Gulf Coast Marker"
   - title: "ICE, TTF USD/MMBtu 1st Line, sözleşme şartnamesi"
     url: "https://www.ice.com/api/productguide/spec/68361290/pdf"
     section: "Settlement: günlük TTF settlement ortalaması, WM/Refinitiv kuru"
+  - title: "ICE Endex, Dutch TTF Natural Gas Futures, sözleşme şartnamesi"
+    url: "https://www.ice.com/api/productguide/spec/27996665/pdf"
+    section: "Virtual Trading Point; fiyat EUR/MWh"
   - title: "ICE, JKM LNG, sözleşme şartnamesi"
     url: "https://www.ice.com/api/productguide/spec/6753280/pdf"
     section: "Settlement: Platts günlük değerlendirmesinin ortalaması"
   - title: "15 USC 717b, Natural Gas Act section 3"
     url: "https://www.law.cornell.edu/uscode/text/15/717b"
     section: "§717b(a) ve §717b(e)"
+  - title: "15 USC 717a, tanımlar"
+    url: "https://www.law.cornell.edu/uscode/text/15/717a"
+    section: "LNG terminal: kıyıda veya eyalet sularında"
   - title: "DOE HGEO, doğal gaz ve LNG ihracat izni"
     url: "https://www.energy.gov/hgeo/how-obtain-authorization-import-andor-export-natural-gas-and-lng"
     section: "NGA section 3 izni"
@@ -56,7 +77,10 @@ sources:
     section: "İnşa halindeki kapasite, terminal durumu"
   - title: "EIA, Natural Gas Weekly Update (son sayı 2026-01-22)"
     url: "https://www.eia.gov/naturalgas/weekly/"
-    section: "Ocak 2026 feedgas boru hattı alımları; rapordan çıkış duyurusu"
+    section: "Ocak 2026 feedgas boru hattı alımları; son sayı duyurusu"
+  - title: "EIA, Weekly Natural Gas Storage Report Supplement"
+    url: "https://www.eia.gov/naturalgas/weekly/supplement/"
+    section: "16 Aralık 2026'da biten hafta: TTF ve JKM ortalaması, gemi çıkışları, feedgas'ın haftalık değişimi"
   - title: "EIA, Today in Energy (2026-04-23): Golden Pass"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67564"
     section: "Nominal ve peak kapasite"
@@ -76,14 +100,14 @@ quiz:
     choices: ["Asia stays ahead by 0.043, because the charter hits both routes equally", "Asia pulls ahead by 0.120, because its price is higher", "The two routes tie", "Europe pulls ahead by 0.120, because the long route pays the charter for more days"]
     answer: 3
     why: "Charter is paid per day. The Rotterdam round trip takes 24.05 days and the Shanghai one 45.36. Freight becomes 0.552 and 1.296. The netbacks come out at 13.281 and 13.161, a gap of 0.120 in Europe's favor. High ship rates push cargoes toward the short route. Asia's 0.043 edge was already very thin."
-  - q: "In August 2026, DOE's average FOB price was 7.63 and Henry Hub was 2.78. With α = 1.15, the implied β is 4.433. What do you conclude?"
-    choices: ["The typical liquefaction fee is 4.43 dollars per MMBtu", "Terminals raised their fees in August", "The average may include spot-priced sales and commissioning cargoes, so this number is not a pure contract fee", "DOE's price includes shipping"]
+  - q: "In October 2026, DOE's average FOB price was 9.30 and Henry Hub was 2.99. With α = 1.15, the implied β is 5.86. What do you conclude?"
+    choices: ["The typical liquefaction fee is 5.86 dollars per MMBtu", "Terminals raised their fees in October", "The average includes spot sales, so this number is not a pure contract fee", "DOE's price includes shipping"]
     answer: 2
-    why: "The average mixes contract and market sales. In the same month Calcasieu Pass showed 4.84 and Plaquemines 10.64. EIA still lists Plaquemines as Commissioning. DOE does not explain the gap, so this is an inference, not proof. DOE's price is FOB, so it excludes shipping. And α = 1.15 is an assumption."
-  - q: "After Hormuz closed in 2026, TTF and JKM rose while Henry Hub fell 9%. How does the netback explain this?"
-    choices: ["Terminals were already running full, so a higher netback could not create extra feedgas demand", "US LNG exports were halted", "A high netback lowers Henry Hub by formula", "FERC limited export authorizations"]
+    why: "The average mixes contract and spot sales. DOE marks 14% of October volume as spot, and 64% at Plaquemines. Plaquemines averaged 16.84. Calcasieu Pass, with no spot sales, averaged 5.32. Without Plaquemines the average would be about 7.39. DOE's price is FOB, so it excludes shipping. And α = 1.15 is the usual value, not the value in every contract."
+  - q: "After Hormuz closed in 2026, TTF and JKM rose, while Henry Hub had fallen 9% by late April. How does the netback explain this?"
+    choices: ["Terminals were already running almost full, so a higher netback could create little extra feedgas demand", "US LNG exports were halted", "A high netback lowers Henry Hub by formula", "FERC limited export authorizations"]
     answer: 0
-    why: "Whatever the margin, a netback cannot pull more gas than terminal capacity allows. With a margin around 9 dollars per MMBtu, terminals were already full. The extra margin stayed with the cargo owner and did not reach Henry Hub as demand. EIA gives limited room to raise exports and ample storage and supply as the reasons. This holds in the short run. As new capacity arrives, the link can change."
+    why: "Whatever the margin, a netback cannot pull more gas than terminal capacity allows. With a margin around 9 dollars per MMBtu, terminals were already running at 94% of DOE-approved levels in March. The extra margin stayed with the cargo owner and did not reach Henry Hub as demand. EIA gives limited room to raise exports and ample storage and supply as the reasons. This holds in the short run. As new capacity arrives, the link can change."
 ---
 
 The FOB (free on board) price is what an LNG buyer pays when the cargo is loaded onto the ship at a US terminal. LNG is liquefied natural gas. The netback is what the same cargo would be worth back at the loading port if it were sold in a destination market. Both are quoted in USD/MMBtu. The gap between them tells you where a flexible cargo will go and whether it gets lifted at all. This matters for the power market too. US LNG exports averaged 17.4 Bcf/d in the first half of 2026, up 23% (EIA, 2026-09-01). That gas is demand drawn from inside the US. Henry Hub, in turn, is the main reference for a gas plant's fuel cost. The netback is the tool for seeing whether global prices reach that reference.
@@ -92,17 +116,17 @@ The FOB (free on board) price is what an LNG buyer pays when the cargo is loaded
 
 **The chain.** The terminal takes gas from a pipeline, liquefies it and loads it onto a ship. The ship sails to the destination market, and part of the cargo boils off on the way. At the destination the cargo is unloaded and turned back into gas (regasification, or regas). Then the empty ship sails back.
 
-**The contract.** This trade rests on the SPA (sale and purchase agreement, a long-term sales contract). The SPA sets the volume, the term, the price and the liquefaction fee. It is also a condition for the project's final investment decision (FID). According to EIA, more than 90% of the volumes signed in 2025 were FOB, and about 95% had 20-year terms. 56% of the volume was confirmed as Henry Hub indexed, against 67% in 2024 (EIA, 2026-03-03). A recent example appears in Cheniere's October 2026 release: "A purchase price indexed to the Henry Hub price plus a fixed fee".
+**The contract.** This trade rests on the SPA (sale and purchase agreement, a long-term sales contract). The SPA sets the volume, the term, the price and the liquefaction fee. It is also a condition for the project's final investment decision (FID). According to EIA, more than 90% of the volumes signed in 2025 were FOB, and about 95% had 20-year terms. 56% of the volume was confirmed as Henry Hub indexed, against 67% in 2024 (EIA, 2026-03-03). A recent example is Cheniere's October 2026 deal with QatarEnergy: 4 mtpa, FOB, priced at a Henry Hub index plus a fixed fee.
 
-**Who earns what.** Under FOB, the ship and freight are the buyer's cost. The terminal developer earns a fixed liquefaction fee. Henry Hub risk passes to the buyer through the formula. The gap between the destination price and the FOB cost also stays with the buyer. So when the netback rises, the terminal's fee does not change.
+**Who earns what.** Under FOB, the ship and freight are the buyer's cost. The terminal developer earns a fixed liquefaction fee. Henry Hub risk passes to the buyer through the formula. The gap between the destination price and the FOB cost also stays with the buyer. So when the netback rises, the fee on contracted volume does not change. A terminal that sells spot cargoes does earn the market margin. In November 2026 Venture Global assumed fees of 21 to 22 dollars per MMBtu for its unsold 2026 cargoes.
 
 **What the netback asks.** The question is this: if I take this cargo to Rotterdam or to Shanghai, what do I have left at the loading port after regas, losses and freight? The route with the highest netback wins. At a very low destination price a second question comes up: is the cargo worth lifting at all?
 
-**The lifting decision.** In the usual structure the fixed fee is paid even if the cargo is cancelled. The notes rest on a secondary source for this; it was not read from a contract text. Under this structure the fixed fee is a sunk cost and does not enter the cargo decision. The decision compares only the netback with the variable cost tied to Henry Hub.
+**The lifting decision.** In the usual structure the fixed fee is paid even if the cargo is cancelled. Cheniere Partners' 2025 annual report says so for its contracts; some customers may cancel with advance notice. Under this structure the fixed fee is a sunk cost and does not enter the cargo decision. The decision compares only the netback with the variable cost tied to Henry Hub. Charter and regas can be sunk too. If the ship is on long-term hire, its daily rate is paid either way and the threshold is lower. Very low prices in Europe and Asia did lead to cancelled US cargoes in 2020 (OIES, 2024).
 
-**Why it does not show up in Henry Hub.** The Strait of Hormuz closed on 2026-02-28. That affected more than 10 Bcf/d of LNG, about 20% of global LNG. TTF, the European reference, and JKM, the Asian reference, rose. Henry Hub fell 9%. EIA gives the reason: "due to limited opportunities for increasing LNG exports in the near term and ample domestic seasonal natural gas storage and supply". The mechanism is simple. If terminals are full, a higher netback cannot pull in more feedgas (the gas entering the terminal). The extra value stays with the cargo owner. This holds in the short run. About 15 Bcf/d of nominal capacity is under construction (EIA Liquefaction File, 2026-10-01). How much LNG raises Henry Hub in the long run is an open debate, and the notes do not settle it.
+**Why it does not show up in Henry Hub.** The Strait of Hormuz closed on 2026-02-28. That affected more than 10 Bcf/d of LNG, about 20% of global LNG. TTF, the European reference, and JKM, the Asian reference, rose. Henry Hub had fallen 9% by late April. EIA gives two reasons: exports had little room to grow in the near term, and US storage and supply were ample. Terminals ran at 94% of DOE-approved export levels in March. The mechanism is simple. If terminals are full, a higher netback cannot pull in more feedgas (the gas entering the terminal). The extra value stays with the cargo owner. This holds in the short run. About 15 Bcf/d of nominal capacity is under construction (EIA Liquefaction File, 2026-10-01). How much LNG raises Henry Hub in the long run is an open debate, and this lesson does not settle it.
 
-**Two federal gates.** DOE authorizes gas exports (Natural Gas Act section 3). FERC decides on the siting and construction of the terminal (15 USC 717b(e)). About 86% of August 2026 LNG went to countries without a free trade agreement (FTA). So the authorization that matters commercially is the non-FTA one.
+**Two federal gates.** DOE authorizes gas exports (Natural Gas Act section 3). FERC decides on the siting and construction of a terminal onshore or in state waters (15 USC 717b(e) and 717a). About 88% of October 2026 LNG went to countries without a free trade agreement (FTA). So the authorization that matters commercially is the non-FTA one.
 
 **Recent changes.**
 
@@ -112,8 +136,10 @@ The FOB (free on board) price is what an LNG buyer pays when the cargo is loaded
 | 2026-02-28 | The Strait of Hormuz closed | EIA, 2026-04-28 |
 | Week ending 2026-04-24 | TTF 14.80, JKM 16.02 USD/MMBtu | EIA, 2026-04-28 |
 | First half of 2026 | LNG exports averaged 17.4 Bcf/d, up 23% | EIA, 2026-09-01 |
-| 2026-10-20 | FERC proposed a blanket program for LNG facilities (RM26-2-001). Comments due by December 21 | Proposal, not in effect |
-| 2026-10-26 and 27 | Freeport feedgas nearly stopped, then stayed sharply curtailed. Henry Hub spot printed 2.52 on October 26 | NGI lead and EIA; cause and effect not proven in the notes |
+| 2026-10-20 | FERC proposed a blanket program for LNG facilities (RM26-2-001). Comments were due by December 21 | Proposal, not in effect |
+| 2026-10-26 and 27 | Freeport feedgas nearly stopped, then stayed sharply curtailed. Henry Hub spot printed 2.52 on October 26 | NGI lead and EIA; cause and effect not shown |
+| 2026-10-31 | Plaquemines Phase 1 started commercial operation and deliveries to long-term customers | Venture Global, 2026-11-10 |
+| Week ending 2026-12-16 | TTF 22.81, JKM 25.18 USD/MMBtu | EIA Supplement, 2026-12-17 |
 
 ## Calculation
 
@@ -127,12 +153,12 @@ $$P_{FOB} = \alpha \cdot HH + \beta$$
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $P_{FOB}$ | Free-on-board price | USD/MMBtu | DOE definition: "free on board (FOB) and include all costs of the LNG up to the point of export, including commodity costs and liquefaction fees" |
-| $HH$ | Henry Hub reference | USD/MMBtu | Cheniere release; monthly series from EIA |
-| $\alpha$ | Index coefficient | ratio | Contract-specific. The value 1.15 is not verified; see below |
-| $\beta$ | Fixed fee | USD/MMBtu | Contract-specific. In the usual structure it is paid even on cancellation; not read from a contract text |
+| $P_{FOB}$ | Free-on-board price | USD/MMBtu | DOE: covers all costs up to the point of export, including the gas and the liquefaction fee |
+| $HH$ | Henry Hub reference | USD/MMBtu | Cheniere contracts use the NYMEX final settlement for the delivery month. The example uses EIA's monthly spot average instead |
+| $\alpha$ | Index coefficient | ratio | Contract-specific, generally 1.15 (Cheniere Partners 10-K; EIA calls 115% a common estimate) |
+| $\beta$ | Fixed fee | USD/MMBtu | Contract-specific. Paid even on cancellation (Cheniere Partners 10-K) |
 
-**2. Netback.** First compute the voyage, then the energy left, then the freight.
+**2. Netback.** DOE's LNG handbook defines a netback as sales revenue in the destination market less the costs of getting the gas there, and says there is no single formula. This is our version, back to the loading port. First compute the voyage, then the energy left, then the freight.
 
 ::: formul
 $$d_L = \frac{km}{v_L \cdot 44{,}448}, \qquad d_B = \frac{km}{v_B \cdot 44{,}448}, \qquad T_{RT} = d_L + d_B + d_{port}$$
@@ -184,22 +210,22 @@ $$P^{*}_{B} = \frac{N_A + f_B}{y_B} + g$$
 
 | Topic | Difference | Source |
 |---|---|---|
-| Terminal | The August 2026 average FOB ranged from 4.84 to 10.64 USD/MMBtu | DOE |
+| Terminal | The October 2026 average FOB ranged from 5.00 to 16.84 USD/MMBtu | DOE |
 | Route | A longer route loses more cargo: yield is 0.9646 to Rotterdam and 0.9536 to Shanghai | Calculation |
 | TTF | A virtual point, traded in EUR/MWh. The USD/MMBtu 1st-line contract converts the average of daily settlements at the WM/Refinitiv rate | ICE |
 | JKM | A Platts daily assessment; final settlement takes the average | ICE |
 | US Gulf FOB | The ICE contract settles on "the Platts FOB Gulf Coast Marker (GCM)" | ICE |
 
-To convert TTF, the units work like this: $P_{USD/MMBtu} = P_{EUR/MWh} \cdot k / 3{,}41214$. Here $k$ is the USD/EUR exchange rate and 3.41214 is MMBtu per MWh.
+To convert TTF, the units work like this: $P_{USD/MMBtu} = P_{EUR/MWh} \cdot k / 3{,}41214$. Here $k$ is dollars per euro and 3.41214 is MMBtu per MWh.
 
 ::: dikkat
-**115% is not a verified number.** The value α = 1.15 in the notes is from memory. SEC filings and CME could not be accessed, and the Cheniere release does not state the coefficient. The β = 2.50 in the example is also an assumption. Do not use either one as a real contract value.
+**115% is the usual value, not a rule.** Cheniere Partners says its variable fee is generally 115% of Henry Hub. The extra 15% is meant to cover gas transport and the gas burned in liquefaction. Other contracts can differ, and some are priced off Brent. The β = 2.50 in the example is illustrative. For a real cargo, take both numbers from the contract.
 :::
 
 ## Example
 
 ::: ornek
-**This is an example.** The prices are real: first-half 2026 TTF 14.74 and JKM 15.56 (EIA, 2026-09-01), and Henry Hub 3.87, the mean of the January-June 2026 monthly averages (EIA). Ship speed, boil-off, heel and distances come from NETL 2019. Charter, regas, canal cost, ship size, energy density and port time are illustrative. α = 1.15 and β = 2.50 are assumptions. The numbers were run in Python.
+**This is an example.** The prices are real: first-half 2026 TTF 14.74 and JKM 15.56 (EIA, 2026-09-01), and Henry Hub 3.87, the mean of the January-June 2026 monthly averages (EIA). Ship speed, boil-off, heel and distances come from NETL 2019. Charter, regas, canal cost, ship size, energy density and port time are illustrative. α = 1.15 is the usual contract value and β = 2.50 is illustrative. The numbers were run in Python.
 
 **Step 1, loaded energy.** $V_L$ = 174,000 × 0.98 × 23.0 = 3,921,960 MMBtu.
 
@@ -233,29 +259,29 @@ To Rotterdam, the yield loss is larger than freight. To Shanghai, the long trip 
 
 **Step 7, margin.** Rotterdam: 13.465 − 4.4505 = 9.014 USD/MMBtu. Per cargo that is 9.014 × 3,921,960 = 35.35 million USD. Shanghai: 9.057 USD/MMBtu, or 35.52 million USD per cargo. After subtracting β = 2.50, the margins are 6.514 and 6.557.
 
-**Step 8, where the Asian premium went.** JKM is 0.82 above TTF. The extra yield loss is 0.196 and the extra freight 0.581. That leaves 0.82 − 0.196 − 0.581 = 0.043. The cargo is close to indifferent. The indifference price is $P^{*}_{B}$ = (13.465 + 0.949) / 0.9536 + 0.40 = 15.515. So JKM has to beat TTF by 0.775. At a charter of 90,000 USD/day, Rotterdam comes to 13.281 and Shanghai to 13.161, and the ranking flips. Each 10,000 USD/day is worth 0.061 USD/MMBtu to Rotterdam and 0.116 to Shanghai.
+**Step 8, where the Asian premium went.** JKM is 0.82 above TTF. The extra yield loss is 0.196 and the extra freight 0.581. That leaves 0.82 − 0.196 − 0.581 = 0.043. The cargo is close to indifferent. The indifference price is $P^{*}_{B}$ = (13.465 + 0.949) / 0.9536 + 0.40 = 15.515. So JKM has to beat TTF by 0.775. At a charter of 90,000 USD/day, Rotterdam comes to 13.281 and Shanghai to 13.161, and the ranking flips. Each 10,000 USD/day is worth 0.061 USD/MMBtu to Rotterdam and 0.116 to Shanghai. The gap moves with the market. At the average prices of the week ending 2026-12-16 (TTF 22.81, JKM 25.18) the same ship gives 21.249 and 22.681, so Asia leads by 1.432.
 
-**Step 9, the cancellation threshold.** At the August 2026 Henry Hub of 2.78, $\alpha HH$ = 3.197. On the Rotterdam route $P^{*}_{DES}$ = (3.197 + 0.368) / 0.9646 + 0.40 = 4.096 USD/MMBtu. With Henry Hub at 3.87 the threshold is 5.395. Now take a hypothetical cargo: TTF 3.50 and Henry Hub 2.78. The netback is (3.50 − 0.40) × 0.9646 − 0.368 = 2.622. Lifting gives 2.622 − 3.197 − 2.50 = −3.075. Cancelling gives −2.50. Cancelling is better by 0.575. If you also want to cover β, the threshold is 6.687, but the cargo decision does not look at that threshold.
+**Step 9, the cancellation threshold.** At the October 2026 Henry Hub of 2.99, $\alpha HH$ = 3.4385. On the Rotterdam route $P^{*}_{DES}$ = (3.4385 + 0.368) / 0.9646 + 0.40 = 4.346 USD/MMBtu. If the ship is already on long-term hire, drop the 0.368 and the threshold is 3.965. With Henry Hub at 3.87 the threshold is 5.395. Now take a hypothetical cargo: TTF 3.50 and Henry Hub 2.99. The netback is (3.50 − 0.40) × 0.9646 − 0.368 = 2.622. Lifting gives 2.622 − 3.4385 − 2.50 = −3.316. Cancelling gives −2.50. Cancelling is better by 0.816. If you also want to cover β, the threshold is 6.938, but the cargo decision does not look at that threshold.
 
-**Step 10, unpacking the DOE price.** In August 2026 the actual average FOB was 7.63 and Henry Hub 2.78. With $\alpha$ = 1.15, the implied $\beta$ = 7.63 − 3.197 = 4.433. With $\alpha$ = 1.00 it is 4.85. The hypothetical 1.15 × 2.78 + 2.50 gives 5.70. The table below goes terminal by terminal. The FOB column is real; the last column rests on the α = 1.15 assumption.
+**Step 10, unpacking the DOE price.** In October 2026 the actual average FOB was 9.30 and Henry Hub 2.99. With $\alpha$ = 1.15, the implied $\beta$ = 9.30 − 3.4385 = 5.86. With $\alpha$ = 1.00 it is 6.31. The hypothetical 1.15 × 2.99 + 2.50 gives 5.94. The table below goes terminal by terminal. The FOB and spot columns are DOE's; the last column assumes α = 1.15 everywhere.
 
-| Terminal | FOB, USD/MMBtu | Implied β |
-|---|---:|---:|
-| Plaquemines | 10.64 | 7.443 |
-| Corpus Christi | 8.05 | 4.853 |
-| Cameron | 7.70 | 4.503 |
-| Cove Point | 6.87 | 3.673 |
-| Freeport | 6.50 | 3.303 |
-| Sabine Pass | 6.44 | 3.243 |
-| Elba | 6.35 | 3.153 |
-| Golden Pass | 5.30 | 2.103 |
-| Calcasieu Pass | 4.84 | 1.643 |
+| Terminal | FOB, USD/MMBtu | Spot share of volume | Implied β |
+|---|---:|---:|---:|
+| Plaquemines | 16.84 | 64% | 13.40 |
+| Corpus Christi | 8.85 | 0% | 5.41 |
+| Cameron | 8.14 | 0% | 4.70 |
+| Freeport | 7.83 | 6% | 4.39 |
+| Cove Point | 7.26 | 0% | 3.82 |
+| Sabine Pass | 6.76 | 0% | 3.32 |
+| Elba | 6.75 | 0% | 3.31 |
+| Calcasieu Pass | 5.32 | 0% | 1.88 |
+| Golden Pass | 5.00 | 0% | 1.56 |
 
-These gaps are not contract fees. The average also includes spot-priced sales and commissioning cargoes. EIA lists Plaquemines as Commissioning. DOE does not say why the prices differ, so this explanation is an inference.
+The last column is not a list of contract fees. DOE marks 14% of October volume as spot, almost all of it at Plaquemines, where the price was more than twice the average of the others. Weighted by volume, the terminals other than Plaquemines average 7.39. Plaquemines Phase 1 moved to long-term contracts only on 2026-10-31, and Phase 2 is still commissioning. DOE does not explain the smaller gaps between the other terminals.
 :::
 
 ::: dikkat
-**Keep the sunk fee out of the decision.** You cannot compare a 5.70 FOB cost with a 5.00 netback and conclude that the cargo gets cancelled. β is paid either way. The threshold is $\alpha HH$.
+**Keep the sunk fee out of the decision.** You cannot compare a 5.94 FOB cost with a 5.00 netback and conclude that the cargo gets cancelled. β is paid either way. The threshold is $\alpha HH$.
 
 **A netback is not a Henry Hub forecast.** A margin of 9 dollars per MMBtu does not pull Henry Hub up. While capacity is full, that margin is the cargo owner's profit.
 
@@ -265,17 +291,17 @@ These gaps are not contract fees. The average also includes spot-priced sales an
 ## Where to find it in the data
 
 ::: veri
-**DOE, Natural Gas Imports and Exports Monthly.** Gives FOB export prices by terminal and destination countries. August 2026 data came out on October 22: an average of 7.63 USD/MMBtu and exports of 514.6 Bcf, or 16.6 Bcf/d.
+**DOE, Natural Gas Imports and Exports Monthly.** Gives FOB export prices, volumes and spot shares by terminal, and destination countries. October 2026 data came out in December: an average of 9.30 USD/MMBtu and exports of 538.6 Bcf, or 17.4 Bcf/d.
 
 **EIA, Henry Hub Natural Gas Spot Price (`RNGWHHD`).** Monthly and daily series for $HH$.
 
 **EIA, Today in Energy.** Weekly front-month values for TTF and JKM appear in its articles.
 
-**EIA, Natural Gas Weekly Update (discontinued).** The last issue is January 22, 2026. It used pipeline receipts for mid-January feedgas: 16.3 Bcf/d. Since January 29 the Weekly Storage Report Supplement has replaced it. The notes did not read the new supplement, so whether it carries a feedgas field is unknown.
+**EIA, Natural Gas Weekly Update (discontinued).** The last issue is January 22, 2026. It used pipeline receipts for mid-January feedgas: 16.3 Bcf/d. Since January 29 the [Weekly Storage Report Supplement](https://www.eia.gov/naturalgas/weekly/supplement/) has replaced it. The issue for the week ending December 16 gives average TTF and JKM prices and LNG vessel departures. For feedgas its text gives only the weekly change, not the level.
 
-**EIA, U.S. Liquefaction Capacity File.** Published quarterly. Terminal status and nominal and peak capacity are here. EIA's rule: 40 mtpa = 5.2 Bcf/d, so 1 mtpa is about 0.13 Bcf/d. Nominal and peak differ: Golden Pass is 2.0 nominal and 2.4 peak.
+**EIA, U.S. Liquefaction Capacity File.** Published quarterly; the newest file is dated 2026-10-01. Terminal status and nominal and peak capacity are here. EIA's rule: 40 mtpa = 5.2 Bcf/d, so 1 mtpa is about 0.13 Bcf/d. Nominal and peak differ: Golden Pass is 2.0 nominal and 2.4 peak.
 
 **ICE and Platts.** The JKM, TTF and Gulf Coast Marker contracts are on ICE. The assessments are paid.
 
-**The netback itself.** There is no public series. It is usually the analyst's own calculation, as in this lesson. The published exception is the marker Platts assesses.
+**The netback itself.** We found no free US series. It is usually the analyst's own calculation, as in this lesson. The nearest published number is the FOB Gulf Coast Marker that Platts assesses.
 :::

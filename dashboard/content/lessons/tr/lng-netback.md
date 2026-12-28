@@ -3,16 +3,32 @@ id: lng-netback
 track: gaz
 title: "LNG: FOB fiyatı ve netback"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
-  - title: "Cheniere, uzun vadeli SPA basın bülteni (Ekim 2026)"
+  - title: "Cheniere Energy Partners, 2025 Form 10-K (şirketin kendi sitesindeki kopya)"
+    url: "https://cqpir.cheniere.com/_assets/_3ad5ef491dbe28b1be7de1623f6db899/chenierepartners/db/899/7870/annual_report/CQP+2025+Form+10K+(AR+-+no+hyperlinks).pdf"
+    section: "PDF s. 3 Henry Hub tanımı; s. 45 ve 77: sabit ücret artı genellikle %115 Henry Hub, iptalde sabit ücret ödenir"
+  - title: "EIA, Today in Energy: Sabine Pass'in ilk kargosundan on yıl sonra"
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=67224"
+    section: "Feedgas maliyeti için yaygın tahmin: Henry Hub futures'ın %115'i; ücretin kapsamı"
+  - title: "DOE, Understanding Natural Gas and LNG Options (2017)"
+    url: "https://www.energy.gov/sites/prod/files/2017/09/f36/Understanding%20Natural%20Gas%20and%20Lng%20Options_general%20no%20appendix.pdf"
+    section: "Netback Pricing, s. 124-125 (PDF s. 131-132)"
+  - title: "OIES, NG 195, What Drives International Gas Prices in Competitive Markets (Ekim 2024)"
+    url: "https://www.oxfordenergy.org/wpcms/wp-content/uploads/2024/10/NG-195-What-Drives-International-Gas-Prices-in-Competitive-Markets.pdf"
+    section: "Kısa ve uzun vadeli netback, batık maliyetler, 2020 iptalleri: PDF s. 46 ve 48"
+  - title: "Cheniere, uzun vadeli SPA basın bülteni (2026-10-22)"
     url: "https://lngir.cheniere.com/news-events/press-releases/detail/348/cheniere-signs-long-term-sale-and-purchase-agreements-to"
     section: "Fiyat yapısı: Henry Hub endeksi artı sabit ücret, FOB"
-  - title: "DOE, Natural Gas Imports and Exports Monthly, Ağustos 2026 (22 Ekim 2026'da yayımlandı)"
-    url: "https://www.energy.gov/sites/default/files/2026-10/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20August%202026.pdf"
-    section: "Terminal bazında FOB ihraç fiyatları ve FOB tanımı"
+  - title: "DOE, Natural Gas Imports and Exports Monthly, Ekim 2026 (Aralık 2026'da yayımlandı)"
+    url: "https://www.energy.gov/sites/default/files/2026-12/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20October%202026.pdf"
+    section: "Table 2a hacim ve spot payı, PDF s. 7; Table 13a FOB fiyatları ve FOB tanımı, PDF s. 32; spot kargo tanımı, PDF s. 56"
+  - title: "Venture Global, 3. çeyrek 2026 sonuçları (2026-11-10)"
+    url: "https://ventureglobal.com/2026/11/10/venture-global-reports-third-quarter-2026-results/"
+    section: "Plaquemines Phase 1 ticari işletme tarihi; satılmamış kargolar için ücret varsayımı"
   - title: "EIA, Today in Energy (2026-03-03): 2025 LNG SPA'ları"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67264"
     section: "SPA yapısı: FOB payı, süre, Henry Hub endeksi; 40 mtpa = 5,2 Bcf/d"
@@ -24,22 +40,28 @@ sources:
     section: "1H26 TTF 14,74, JKM 15,56 USD/MMBtu; LNG ihracatı 17,4 Bcf/d"
   - title: "EIA, Henry Hub Natural Gas Spot Price, aylık seri"
     url: "https://www.eia.gov/dnav/ng/hist/rngwhhdM.htm"
-    section: "Ocak-Haziran ve Ağustos 2026 aylık ortalamaları"
+    section: "Ocak-Haziran ve Ekim 2026 aylık ortalamaları, 2026-12-23 yayını"
   - title: "NETL, Life Cycle GHG Perspective on Exporting LNG From the United States: 2019 Update"
     url: "https://www.energy.gov/sites/prod/files/2019/09/f66/2019%20NETL%20LCA-GHG%20Report.pdf"
-    section: "Exhibit 5-9 ve 5-10: gemi parametreleri ve rotalar"
+    section: "Exhibit 5-9 ve 5-10: gemi parametreleri ve rotalar, PDF s. 25-26"
   - title: "ICE, Gulf Coast LNG (Platts) 1st Line Financial Future, sözleşme şartnamesi"
     url: "https://www.ice.com/api/productguide/spec/72270573/pdf"
     section: "Settlement: Platts FOB Gulf Coast Marker"
   - title: "ICE, TTF USD/MMBtu 1st Line, sözleşme şartnamesi"
     url: "https://www.ice.com/api/productguide/spec/68361290/pdf"
     section: "Settlement: günlük TTF settlement ortalaması, WM/Refinitiv kuru"
+  - title: "ICE Endex, Dutch TTF Natural Gas Futures, sözleşme şartnamesi"
+    url: "https://www.ice.com/api/productguide/spec/27996665/pdf"
+    section: "Virtual Trading Point; fiyat EUR/MWh"
   - title: "ICE, JKM LNG, sözleşme şartnamesi"
     url: "https://www.ice.com/api/productguide/spec/6753280/pdf"
     section: "Settlement: Platts günlük değerlendirmesinin ortalaması"
   - title: "15 USC 717b, Natural Gas Act section 3"
     url: "https://www.law.cornell.edu/uscode/text/15/717b"
     section: "§717b(a) ve §717b(e)"
+  - title: "15 USC 717a, tanımlar"
+    url: "https://www.law.cornell.edu/uscode/text/15/717a"
+    section: "LNG terminal: kıyıda veya eyalet sularında"
   - title: "DOE HGEO, doğal gaz ve LNG ihracat izni"
     url: "https://www.energy.gov/hgeo/how-obtain-authorization-import-andor-export-natural-gas-and-lng"
     section: "NGA section 3 izni"
@@ -54,7 +76,10 @@ sources:
     section: "İnşa halindeki kapasite, terminal durumu"
   - title: "EIA, Natural Gas Weekly Update (son sayı 2026-01-22)"
     url: "https://www.eia.gov/naturalgas/weekly/"
-    section: "Ocak 2026 feedgas boru hattı alımları; rapordan çıkış duyurusu"
+    section: "Ocak 2026 feedgas boru hattı alımları; son sayı duyurusu"
+  - title: "EIA, Weekly Natural Gas Storage Report Supplement"
+    url: "https://www.eia.gov/naturalgas/weekly/supplement/"
+    section: "16 Aralık 2026'da biten hafta: TTF ve JKM ortalaması, gemi çıkışları, feedgas'ın haftalık değişimi"
   - title: "EIA, Today in Energy (2026-04-23): Golden Pass"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67564"
     section: "Nominal ve peak kapasite"
@@ -74,14 +99,14 @@ quiz:
     choices: ["Asya 0,043 önde kalır, çünkü charter iki rotayı da eşit vurur", "Asya 0,120 öne geçer, çünkü fiyatı yüksektir", "İki rota eşitlenir", "Avrupa 0,120 öne geçer, çünkü uzun rota charter'ı daha çok gün öder"]
     answer: 3
     why: "Charter gün başına ödenir. Rotterdam turu 24,05, Şanghay turu 45,36 gündür. Freight 0,552 ve 1,296 olur. Netback 13,281 ve 13,161 çıkar, fark Avrupa lehine 0,120. Yüksek gemi kiraları kargoyu kısa rotaya iter. Asya'nın 0,043'lük üstünlüğü zaten çok inceydi."
-  - q: "Ağustos 2026'da DOE'nin ortalama FOB fiyatı 7,63, Henry Hub 2,78 idi. α = 1,15 ile örtük β 4,433 çıkıyor. Bundan ne çıkarırsın?"
-    choices: ["Tipik sıvılaştırma ücreti 4,43 USD/MMBtu'dur", "Terminaller Ağustos'ta ücretlerini artırdı", "Ortalamada spot fiyatlı satışlar ve devreye alma kargoları olabilir, bu sayı saf sözleşme ücreti değildir", "DOE fiyatı navlunu içeriyor"]
+  - q: "Ekim 2026'da DOE'nin ortalama FOB fiyatı 9,30, Henry Hub 2,99 idi. α = 1,15 ile örtük β 5,86 çıkıyor. Bundan ne çıkarırsın?"
+    choices: ["Tipik sıvılaştırma ücreti 5,86 USD/MMBtu'dur", "Terminaller Ekim'de ücretlerini artırdı", "Ortalamada spot satışlar var, bu sayı saf sözleşme ücreti değildir", "DOE fiyatı navlunu içeriyor"]
     answer: 2
-    why: "Ortalama, sözleşme ve piyasa satışlarının karışımıdır. Aynı ay Calcasieu Pass 4,84, Plaquemines 10,64 yazdı. EIA Plaquemines'i hâlâ Commissioning olarak listeliyor. DOE farkın nedenini açıklamıyor, bu yüzden bu bir çıkarımdır, kanıt değildir. DOE fiyatı FOB'dur, yani navlun içermez. Ayrıca α = 1,15 varsayımdır."
-  - q: "2026'da Hormuz kapandıktan sonra TTF ve JKM yükseldi, Henry Hub %9 düştü. Netback bunu nasıl açıklar?"
-    choices: ["Terminaller zaten dolu çalışıyordu, yüksek netback ek feedgas talebi yaratamadı", "ABD LNG ihracatı durduruldu", "Yüksek netback Henry Hub'ı formül gereği düşürür", "FERC ihracat izinlerini sınırladı"]
+    why: "Ortalama, sözleşme ve spot satışların karışımıdır. DOE, Ekim hacminin %14'ünü, Plaquemines'te %64'ünü spot olarak işaretliyor. Plaquemines ortalaması 16,84'tü. Hiç spot satışı olmayan Calcasieu Pass 5,32 yazdı. Plaquemines olmasa ortalama yaklaşık 7,39 olurdu. DOE fiyatı FOB'dur, yani navlun içermez. Ayrıca α = 1,15 yaygın değerdir, her sözleşmenin değeri değildir."
+  - q: "2026'da Hormuz kapandıktan sonra TTF ve JKM yükseldi, Henry Hub ise Nisan sonuna kadar %9 düştü. Netback bunu nasıl açıklar?"
+    choices: ["Terminaller zaten neredeyse dolu çalışıyordu, yüksek netback çok az ek feedgas talebi yaratabildi", "ABD LNG ihracatı durduruldu", "Yüksek netback Henry Hub'ı formül gereği düşürür", "FERC ihracat izinlerini sınırladı"]
     answer: 0
-    why: "Netback, marjı ne olursa olsun terminal kapasitesini aşan gaz çekemez. 9 USD/MMBtu civarı marjla terminaller zaten doluydu. Ek marj kargo sahibinde kaldı, Henry Hub'a talep olarak geçmedi. EIA, sınırlı ihracat artışı imkânını ve bol stok ile arzı neden olarak yazıyor. Bu kısa vade içindir. Yeni kapasite geldikçe bağ değişebilir."
+    why: "Netback, marjı ne olursa olsun terminal kapasitesini aşan gaz çekemez. 9 USD/MMBtu civarı marjla terminaller Mart'ta zaten DOE'nin onayladığı düzeyin %94'ünde çalışıyordu. Ek marj kargo sahibinde kaldı, Henry Hub'a talep olarak geçmedi. EIA, sınırlı ihracat artışı imkânını ve bol stok ile arzı neden olarak yazıyor. Bu kısa vade içindir. Yeni kapasite geldikçe bağ değişebilir."
 ---
 
 FOB (free on board) fiyatı, LNG alıcısının ABD terminalinde gemiye teslimde ödediği fiyattır. LNG, sıvılaştırılmış doğal gazdır. Netback ise aynı kargo bir varış pazarında satılsaydı yükleme limanına geri kalacak değerdir. İki sayı da USD/MMBtu ile yazılır. Aralarındaki fark, esnek bir kargonun nereye gideceğini ve kaldırılıp kaldırılmayacağını söyler. Konu güç piyasası için de önemlidir. ABD LNG ihracatı 2026'nın ilk yarısında ortalama 17,4 Bcf/d oldu ve %23 arttı (EIA, 2026-09-01). Bu gaz ABD içinden çekilen bir talep kalemidir. Henry Hub ise gaz santrali yakıt maliyetinin temel referansıdır. Netback, küresel fiyatın bu referansa ulaşıp ulaşmadığını anlamanın aracıdır.
@@ -90,17 +115,17 @@ FOB (free on board) fiyatı, LNG alıcısının ABD terminalinde gemiye teslimde
 
 **Zincir.** Terminal gazı boru hattından alır, sıvılaştırır ve gemiye yükler. Gemi varış pazarına gider, yolda kargonun bir kısmı buharlaşır. Varışta kargo boşaltılır ve yeniden gaza çevrilir (regasification, kısaca regas). Sonra boş gemi geri döner.
 
-**Sözleşme.** Bu ticaretin temeli SPA'dır (sale and purchase agreement, uzun vadeli satış sözleşmesi). SPA hacmi, süreyi, fiyatı ve sıvılaştırma ücretini belirler. Proje için nihai yatırım kararının (FID) da şartıdır. EIA'ya göre 2025'te imzalanan hacimlerin %90'ından fazlası FOB'du, yaklaşık %95'i 20 yıllıktı. Hacmin %56'sı Henry Hub endeksli olarak teyit edildi, 2024'te bu oran %67 idi (EIA, 2026-03-03). Güncel bir örnek Cheniere'in Ekim 2026 bülteninde geçer: "A purchase price indexed to the Henry Hub price plus a fixed fee".
+**Sözleşme.** Bu ticaretin temeli SPA'dır (sale and purchase agreement, uzun vadeli satış sözleşmesi). SPA hacmi, süreyi, fiyatı ve sıvılaştırma ücretini belirler. Proje için nihai yatırım kararının (FID) da şartıdır. EIA'ya göre 2025'te imzalanan hacimlerin %90'ından fazlası FOB'du, yaklaşık %95'i 20 yıllıktı. Hacmin %56'sı Henry Hub endeksli olarak teyit edildi, 2024'te bu oran %67 idi (EIA, 2026-03-03). Güncel bir örnek Cheniere'in Ekim 2026'da QatarEnergy ile yaptığı anlaşmadır: 4 mtpa, FOB, fiyatı Henry Hub endeksi artı sabit ücret.
 
-**Kim ne kazanır.** FOB'da gemi ve navlun alıcının maliyetidir. Terminal geliştiricisi sabit sıvılaştırma ücreti kazanır. Henry Hub riski formül üzerinden alıcıya geçer. Varış fiyatı ile FOB maliyeti arasındaki fark da alıcıda kalır. Bu yüzden netback yükselince terminalin ücreti değişmez.
+**Kim ne kazanır.** FOB'da gemi ve navlun alıcının maliyetidir. Terminal geliştiricisi sabit sıvılaştırma ücreti kazanır. Henry Hub riski formül üzerinden alıcıya geçer. Varış fiyatı ile FOB maliyeti arasındaki fark da alıcıda kalır. Bu yüzden netback yükselince sözleşmeli hacmin ücreti değişmez. Spot kargo satan terminal ise piyasa marjını kendisi kazanır. Venture Global, Kasım 2026'da satılmamış 2026 kargoları için 21-22 USD/MMBtu ücret varsaydı.
 
 **Netback ne sorar.** Soru şudur: bu kargoyu Rotterdam'a ya da Şanghay'a götürürsem, regas, kayıp ve navlun sonrası yükleme limanında elimde ne kalır? En yüksek netback'li rota kazanır. Çok düşük varış fiyatında bir soru daha doğar: kargoyu kaldırmaya değer mi?
 
-**Kaldırma kararı.** Yaygın yapıda sabit ücret, kargo iptal edilse de ödenir. Bu bilgi notlarda ikincil kaynağa dayanır, sözleşme metninden okunmadı. Bu yapıda sabit ücret batık maliyettir ve kargo kararına girmez. Karar yalnızca netback ile Henry Hub'a bağlı değişken maliyeti karşılaştırır.
+**Kaldırma kararı.** Yaygın yapıda sabit ücret, kargo iptal edilse de ödenir. Cheniere Partners'ın 2025 yıllık raporu kendi sözleşmeleri için bunu yazar; bazı müşteriler önceden haber vererek iptal edebilir. Bu yapıda sabit ücret batık maliyettir ve kargo kararına girmez. Karar yalnızca netback ile Henry Hub'a bağlı değişken maliyeti karşılaştırır. Charter ve regas da batık olabilir. Gemi uzun vadeli kiralıksa günlük kirası iki yolda da ödenir ve eşik düşer. Avrupa ve Asya'daki çok düşük fiyatlar 2020'de ABD kargolarının iptaline gerçekten yol açtı (OIES, 2024).
 
-**Henry Hub'a neden yansımaz.** 2026-02-28'de Hormuz Boğazı kapandı. Bu, 10 Bcf/d'den fazla LNG'yi, yani küresel LNG'nin yaklaşık %20'sini etkiledi. Avrupa referansı TTF ve Asya referansı JKM yükseldi. Henry Hub ise %9 düştü. EIA nedeni şöyle yazar: "due to limited opportunities for increasing LNG exports in the near term and ample domestic seasonal natural gas storage and supply". Mekanizma basittir. Terminaller doluysa daha yüksek netback daha fazla feedgas (terminale giren gaz) çekemez. Ek değer kargo sahibinde kalır. Bu sonuç kısa vade içindir. Yaklaşık 15 Bcf/d nominal kapasite inşa halindedir (EIA Liquefaction File, 2026-10-01). LNG'nin uzun vadede Henry Hub'ı ne kadar yükselttiği açık bir tartışmadır ve notlar bunu çözmez.
+**Henry Hub'a neden yansımaz.** 2026-02-28'de Hormuz Boğazı kapandı. Bu, 10 Bcf/d'den fazla LNG'yi, yani küresel LNG'nin yaklaşık %20'sini etkiledi. Avrupa referansı TTF ve Asya referansı JKM yükseldi. Henry Hub ise Nisan sonuna kadar %9 düştü. EIA iki neden verir: kısa vadede ihracatın artacak yeri azdı, ABD'de stok ve arz boldu. Terminaller Mart'ta DOE'nin onayladığı ihracat düzeyinin %94'ünde çalıştı. Mekanizma basittir. Terminaller doluysa daha yüksek netback daha fazla feedgas (terminale giren gaz) çekemez. Ek değer kargo sahibinde kalır. Bu sonuç kısa vade içindir. Yaklaşık 15 Bcf/d nominal kapasite inşa halindedir (EIA Liquefaction File, 2026-10-01). LNG'nin uzun vadede Henry Hub'ı ne kadar yükselttiği açık bir tartışmadır ve bu ders onu çözmez.
 
-**İki federal kapı.** Gazın ihracatına DOE izin verir (Natural Gas Act section 3). Terminalin yerine ve inşasına FERC karar verir (15 USC 717b(e)). Ağustos 2026 LNG'sinin yaklaşık %86'sı serbest ticaret anlaşması (FTA) olmayan ülkelere gitti. Bu yüzden ticari açıdan belirleyici izin non-FTA iznidir.
+**İki federal kapı.** Gazın ihracatına DOE izin verir (Natural Gas Act section 3). Kıyıdaki veya eyalet sularındaki terminalin yerine ve inşasına FERC karar verir (15 USC 717b(e) ve 717a). Ekim 2026 LNG'sinin yaklaşık %88'i serbest ticaret anlaşması (FTA) olmayan ülkelere gitti. Bu yüzden ticari açıdan belirleyici izin non-FTA iznidir.
 
 **Son değişiklikler.**
 
@@ -110,8 +135,10 @@ FOB (free on board) fiyatı, LNG alıcısının ABD terminalinde gemiye teslimde
 | 2026-02-28 | Hormuz Boğazı kapandı | EIA, 2026-04-28 |
 | 2026-04-24'te biten hafta | TTF 14,80, JKM 16,02 USD/MMBtu | EIA, 2026-04-28 |
 | 2026 ilk yarısı | LNG ihracatı ortalama 17,4 Bcf/d, %23 artış | EIA, 2026-09-01 |
-| 2026-10-20 | FERC, LNG tesisleri için blanket programı önerdi (RM26-2-001). Görüşler 21 Aralık'a kadar | Öneri, yürürlükte değil |
-| 2026-10-26 ve 27 | Freeport feedgas'ı neredeyse durdu, sonra sert kısıtlı kaldı. Henry Hub spot 26 Ekim'de 2,52 yazdı | NGI girişi ve EIA; neden-sonuç notlarda kanıtlanmadı |
+| 2026-10-20 | FERC, LNG tesisleri için blanket programı önerdi (RM26-2-001). Görüş süresi 21 Aralık'ta doldu | Öneri, yürürlükte değil |
+| 2026-10-26 ve 27 | Freeport feedgas'ı neredeyse durdu, sonra sert kısıtlı kaldı. Henry Hub spot 26 Ekim'de 2,52 yazdı | NGI girişi ve EIA; neden-sonuç gösterilmedi |
+| 2026-10-31 | Plaquemines Phase 1 ticari işletmeye ve uzun vadeli müşterilere teslimata başladı | Venture Global, 2026-11-10 |
+| 2026-12-16'da biten hafta | TTF 22,81, JKM 25,18 USD/MMBtu | EIA Supplement, 2026-12-17 |
 
 ## Hesap
 
@@ -125,12 +152,12 @@ $$P_{FOB} = \alpha \cdot HH + \beta$$
 
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
-| $P_{FOB}$ | Gemiye teslim fiyatı | USD/MMBtu | DOE tanımı: "free on board (FOB) and include all costs of the LNG up to the point of export, including commodity costs and liquefaction fees" |
-| $HH$ | Henry Hub referansı | USD/MMBtu | Cheniere bülteni; aylık seri EIA |
-| $\alpha$ | Endeks katsayısı | oran | Sözleşmeye özel. 1,15 değeri doğrulanmadı, aşağıya bak |
-| $\beta$ | Sabit ücret | USD/MMBtu | Sözleşmeye özel. Yaygın yapıda iptalde de ödenir, sözleşme metninden okunmadı |
+| $P_{FOB}$ | Gemiye teslim fiyatı | USD/MMBtu | DOE: gaz ve sıvılaştırma ücreti dahil, ihraç noktasına kadarki bütün maliyetleri kapsar |
+| $HH$ | Henry Hub referansı | USD/MMBtu | Cheniere sözleşmeleri teslim ayının NYMEX final settlement'ını kullanır. Örnek onun yerine EIA'nın aylık spot ortalamasını kullanır |
+| $\alpha$ | Endeks katsayısı | oran | Sözleşmeye özel, genellikle 1,15 (Cheniere Partners 10-K; EIA %115'e yaygın tahmin der) |
+| $\beta$ | Sabit ücret | USD/MMBtu | Sözleşmeye özel. İptalde de ödenir (Cheniere Partners 10-K) |
 
-**2. Netback.** Önce gemi yolculuğu hesaplanır, sonra kalan enerji, sonra navlun.
+**2. Netback.** DOE'nin LNG el kitabı netback'i, varış pazarındaki satış gelirinden gazı oraya götürme maliyetlerinin düşülmüş hali olarak tanımlar ve tek bir formül olmadığını söyler. Bu bizim biçimimizdir ve yükleme limanına kadar geri gider. Önce gemi yolculuğu hesaplanır, sonra kalan enerji, sonra navlun.
 
 ::: formul
 $$d_L = \frac{km}{v_L \cdot 44{,}448}, \qquad d_B = \frac{km}{v_B \cdot 44{,}448}, \qquad T_{RT} = d_L + d_B + d_{port}$$
@@ -182,22 +209,22 @@ $$P^{*}_{B} = \frac{N_A + f_B}{y_B} + g$$
 
 | Konu | Fark | Kaynak |
 |---|---|---|
-| Terminal | Ağustos 2026 FOB ortalaması 4,84 ile 10,64 USD/MMBtu arasında değişti | DOE |
+| Terminal | Ekim 2026 FOB ortalaması 5,00 ile 16,84 USD/MMBtu arasında değişti | DOE |
 | Rota | Uzun rota daha çok kargo kaybeder: yield Rotterdam'a 0,9646, Şanghay'a 0,9536 | Hesap |
 | TTF | Sanal bir noktadır, EUR/MWh ile işlem görür. USD/MMBtu 1st-line sözleşmesi, günlük settlement ortalamasını WM/Refinitiv kuruyla çevirir | ICE |
 | JKM | Platts'ın günlük değerlendirmesidir, final settlement ortalama alır | ICE |
 | ABD Körfezi FOB | ICE sözleşmesi "the Platts FOB Gulf Coast Marker (GCM)" üzerinden settle olur | ICE |
 
-TTF'yi çevirirken birim şudur: $P_{USD/MMBtu} = P_{EUR/MWh} \cdot k / 3{,}41214$. Burada $k$ USD/EUR kurudur, 3,41214 ise MWh başına MMBtu'dur.
+TTF'yi çevirirken birim şudur: $P_{USD/MMBtu} = P_{EUR/MWh} \cdot k / 3{,}41214$. Burada $k$ bir euronun dolar karşılığıdır, 3,41214 ise MWh başına MMBtu'dur.
 
 ::: dikkat
-**%115 doğrulanmış bir sayı değildir.** Notlardaki α = 1,15 değeri bellektendir. SEC dosyalarına ve CME'ye erişilemedi, Cheniere bülteni katsayıyı yazmıyor. Örnekteki β = 2,50 de varsayımdır. Her ikisini gerçek sözleşme değeri gibi kullanma.
+**%115 yaygın değerdir, kural değildir.** Cheniere Partners, değişken ücretinin genellikle Henry Hub'ın %115'i olduğunu yazar. Fazladan %15, gaz taşımasını ve sıvılaştırmada yakılan gazı karşılamak içindir. Başka sözleşmeler farklı olabilir, bazıları Brent'e bağlıdır. Örnekteki β = 2,50 temsilidir. Gerçek bir kargo için iki sayıyı da sözleşmeden al.
 :::
 
 ## Örnek
 
 ::: ornek
-**Bu bir örnektir.** Fiyatlar gerçektir: 2026 ilk yarısı TTF 14,74 ve JKM 15,56 (EIA, 2026-09-01), Henry Hub Ocak-Haziran 2026 aylık ortalamalarının ortalaması 3,87 (EIA). Gemi hızı, boil-off, heel ve mesafeler NETL 2019'dandır. Charter, regas, kanal, gemi boyu, enerji yoğunluğu ve liman süresi temsilidir. α = 1,15 ve β = 2,50 varsayımdır. Sayılar Python ile çalıştırıldı.
+**Bu bir örnektir.** Fiyatlar gerçektir: 2026 ilk yarısı TTF 14,74 ve JKM 15,56 (EIA, 2026-09-01), Henry Hub Ocak-Haziran 2026 aylık ortalamalarının ortalaması 3,87 (EIA). Gemi hızı, boil-off, heel ve mesafeler NETL 2019'dandır. Charter, regas, kanal, gemi boyu, enerji yoğunluğu ve liman süresi temsilidir. α = 1,15 yaygın sözleşme değeridir, β = 2,50 temsilidir. Sayılar Python ile çalıştırıldı.
 
 **Adım 1, yüklenen enerji.** $V_L$ = 174.000 × 0,98 × 23,0 = 3.921.960 MMBtu.
 
@@ -231,29 +258,29 @@ Rotterdam'da yield kaybı freight'ten büyüktür. Şanghay'da uzun tur ve kanal
 
 **Adım 7, marj.** Rotterdam: 13,465 − 4,4505 = 9,014 USD/MMBtu. Bir kargoda 9,014 × 3.921.960 = 35,35 milyon USD. Şanghay: 9,057 USD/MMBtu, kargoda 35,52 milyon USD. β = 2,50 düşünce marj 6,514 ve 6,557 olur.
 
-**Adım 8, Asya primi nereye gitti.** JKM, TTF'nin 0,82 üstündedir. Ek yield kaybı 0,196, ek freight 0,581 tutar. Geriye 0,82 − 0,196 − 0,581 = 0,043 kalır. Kargo neredeyse kayıtsızdır. Kayıtsızlık fiyatı $P^{*}_{B}$ = (13,465 + 0,949) / 0,9536 + 0,40 = 15,515 çıkar. Yani JKM'nin TTF'yi 0,775 geçmesi gerekir. Charter 90.000 USD/gün olursa Rotterdam 13,281, Şanghay 13,161 olur ve sıralama döner. Her 10.000 USD/gün, Rotterdam'da 0,061, Şanghay'da 0,116 USD/MMBtu tutar.
+**Adım 8, Asya primi nereye gitti.** JKM, TTF'nin 0,82 üstündedir. Ek yield kaybı 0,196, ek freight 0,581 tutar. Geriye 0,82 − 0,196 − 0,581 = 0,043 kalır. Kargo neredeyse kayıtsızdır. Kayıtsızlık fiyatı $P^{*}_{B}$ = (13,465 + 0,949) / 0,9536 + 0,40 = 15,515 çıkar. Yani JKM'nin TTF'yi 0,775 geçmesi gerekir. Charter 90.000 USD/gün olursa Rotterdam 13,281, Şanghay 13,161 olur ve sıralama döner. Her 10.000 USD/gün, Rotterdam'da 0,061, Şanghay'da 0,116 USD/MMBtu tutar. Fark piyasayla değişir. 2026-12-16'da biten haftanın ortalama fiyatlarıyla (TTF 22,81, JKM 25,18) aynı gemi 21,249 ve 22,681 verir, yani Asya 1,432 öndedir.
 
-**Adım 9, iptal eşiği.** Ağustos 2026 Henry Hub'ı 2,78 ile $\alpha HH$ = 3,197 olur. Rotterdam rotasında $P^{*}_{DES}$ = (3,197 + 0,368) / 0,9646 + 0,40 = 4,096 USD/MMBtu. Henry Hub 3,87 iken eşik 5,395'tir. Şimdi varsayımsal bir kargo düşün: TTF 3,50 ve Henry Hub 2,78. Netback (3,50 − 0,40) × 0,9646 − 0,368 = 2,622. Kaldırırsan 2,622 − 3,197 − 2,50 = −3,075 olur. İptal edersen −2,50 olur. İptal 0,575 daha iyidir. β'yı da karşılamak istersen eşik 6,687'dir, ama kargo kararı bu eşiğe bakmaz.
+**Adım 9, iptal eşiği.** Ekim 2026 Henry Hub'ı 2,99 ile $\alpha HH$ = 3,4385 olur. Rotterdam rotasında $P^{*}_{DES}$ = (3,4385 + 0,368) / 0,9646 + 0,40 = 4,346 USD/MMBtu. Gemi zaten uzun vadeli kiralıksa 0,368'i çıkar, eşik 3,965 olur. Henry Hub 3,87 iken eşik 5,395'tir. Şimdi varsayımsal bir kargo düşün: TTF 3,50 ve Henry Hub 2,99. Netback (3,50 − 0,40) × 0,9646 − 0,368 = 2,622. Kaldırırsan 2,622 − 3,4385 − 2,50 = −3,316 olur. İptal edersen −2,50 olur. İptal 0,816 daha iyidir. β'yı da karşılamak istersen eşik 6,938'dir, ama kargo kararı bu eşiğe bakmaz.
 
-**Adım 10, DOE fiyatını geriye aç.** Ağustos 2026'da gerçek ortalama FOB 7,63, Henry Hub 2,78 idi. $\alpha$ = 1,15 ile örtük $\beta$ = 7,63 − 3,197 = 4,433 olur. $\alpha$ = 1,00 ile 4,85 olur. Varsayımsal 1,15 × 2,78 + 2,50 ise 5,70 verir. Terminal bazında tablo şöyledir. FOB sütunu gerçektir, son sütun α = 1,15 varsayımına dayanır.
+**Adım 10, DOE fiyatını geriye aç.** Ekim 2026'da gerçek ortalama FOB 9,30, Henry Hub 2,99 idi. $\alpha$ = 1,15 ile örtük $\beta$ = 9,30 − 3,4385 = 5,86 olur. $\alpha$ = 1,00 ile 6,31 olur. Varsayımsal 1,15 × 2,99 + 2,50 ise 5,94 verir. Terminal bazında tablo şöyledir. FOB ve spot sütunları DOE'nindir, son sütun her yerde α = 1,15 varsayar.
 
-| Terminal | FOB, USD/MMBtu | Örtük β |
-|---|---:|---:|
-| Plaquemines | 10,64 | 7,443 |
-| Corpus Christi | 8,05 | 4,853 |
-| Cameron | 7,70 | 4,503 |
-| Cove Point | 6,87 | 3,673 |
-| Freeport | 6,50 | 3,303 |
-| Sabine Pass | 6,44 | 3,243 |
-| Elba | 6,35 | 3,153 |
-| Golden Pass | 5,30 | 2,103 |
-| Calcasieu Pass | 4,84 | 1,643 |
+| Terminal | FOB, USD/MMBtu | Hacimde spot payı | Örtük β |
+|---|---:|---:|---:|
+| Plaquemines | 16,84 | %64 | 13,40 |
+| Corpus Christi | 8,85 | %0 | 5,41 |
+| Cameron | 8,14 | %0 | 4,70 |
+| Freeport | 7,83 | %6 | 4,39 |
+| Cove Point | 7,26 | %0 | 3,82 |
+| Sabine Pass | 6,76 | %0 | 3,32 |
+| Elba | 6,75 | %0 | 3,31 |
+| Calcasieu Pass | 5,32 | %0 | 1,88 |
+| Golden Pass | 5,00 | %0 | 1,56 |
 
-Bu farklar sözleşme ücreti değildir. Ortalama, spot fiyatlı satışları ve devreye alma kargolarını da içerir. EIA Plaquemines'i Commissioning olarak listeliyor. DOE farkın nedenini yazmıyor, yani bu açıklama çıkarımdır.
+Son sütun bir sözleşme ücreti listesi değildir. DOE, Ekim hacminin %14'ünü spot olarak işaretliyor. Bunun neredeyse tamamı Plaquemines'tedir ve oradaki fiyat ötekilerin ortalamasının iki katından fazladır. Hacimle ağırlıklandırınca Plaquemines dışındaki terminallerin ortalaması 7,39'dur. Plaquemines Phase 1 uzun vadeli sözleşmelere ancak 2026-10-31'de geçti, Phase 2 hâlâ devreye alınıyor. DOE öteki terminaller arasındaki küçük farkları açıklamıyor.
 :::
 
 ::: dikkat
-**Batık ücreti karara katma.** 5,70 FOB maliyeti, 5,00 netback ile karşılaştırılıp "kargo iptal edilir" denemez. β iki yolda da ödenir. Eşik $\alpha HH$'dir.
+**Batık ücreti karara katma.** 5,94 FOB maliyeti, 5,00 netback ile karşılaştırılıp "kargo iptal edilir" denemez. β iki yolda da ödenir. Eşik $\alpha HH$'dir.
 
 **Netback, Henry Hub tahmini değildir.** 9 USD/MMBtu marj Henry Hub'ı yukarı çekmez. Kapasite doluyken bu marj kargo sahibinin kârıdır.
 
@@ -263,17 +290,17 @@ Bu farklar sözleşme ücreti değildir. Ortalama, spot fiyatlı satışları ve
 ## Veride nerede görürsün
 
 ::: veri
-**DOE, Natural Gas Imports and Exports Monthly.** Terminal bazında FOB ihraç fiyatını ve varış ülkelerini verir. Ağustos 2026 verisi 22 Ekim'de yayımlandı: ortalama 7,63 USD/MMBtu, ihracat 514,6 Bcf, yani 16,6 Bcf/d.
+**DOE, Natural Gas Imports and Exports Monthly.** Terminal bazında FOB ihraç fiyatını, hacmi ve spot payını, ayrıca varış ülkelerini verir. Ekim 2026 verisi Aralık'ta yayımlandı: ortalama 9,30 USD/MMBtu, ihracat 538,6 Bcf, yani 17,4 Bcf/d.
 
 **EIA, Henry Hub Natural Gas Spot Price (`RNGWHHD`).** $HH$ için aylık ve günlük seri.
 
 **EIA, Today in Energy.** TTF ve JKM'nin haftalık ön ay değerleri makalelerde geçer.
 
-**EIA, Natural Gas Weekly Update (sona erdi).** Son sayısı 22 Ocak 2026'dır. Ocak ortası feedgas'ı için boru hattı alımlarını kullandı: 16,3 Bcf/d. Yerine 29 Ocak'tan beri Weekly Storage Report Supplement geliyor. Notlar bu yeni ekin içeriğini okumadı, yani feedgas alanı taşıyıp taşımadığı bilinmiyor.
+**EIA, Natural Gas Weekly Update (sona erdi).** Son sayısı 22 Ocak 2026'dır. Ocak ortası feedgas'ı için boru hattı alımlarını kullandı: 16,3 Bcf/d. Yerine 29 Ocak'tan beri [Weekly Storage Report Supplement](https://www.eia.gov/naturalgas/weekly/supplement/) geliyor. 16 Aralık'ta biten haftanın sayısı ortalama TTF ve JKM fiyatını ve LNG gemi çıkışlarını verir. Metni feedgas için düzeyi değil, yalnızca haftalık değişimi yazar.
 
-**EIA, U.S. Liquefaction Capacity File.** Üç ayda bir yayımlanır. Terminal durumu, nominal ve peak kapasite buradadır. EIA'nın kuralı: 40 mtpa = 5,2 Bcf/d, yani 1 mtpa yaklaşık 0,13 Bcf/d'dir. Nominal ile peak farklıdır: Golden Pass 2,0 nominal, 2,4 peak.
+**EIA, U.S. Liquefaction Capacity File.** Üç ayda bir yayımlanır; en yeni dosya 2026-10-01 tarihlidir. Terminal durumu, nominal ve peak kapasite buradadır. EIA'nın kuralı: 40 mtpa = 5,2 Bcf/d, yani 1 mtpa yaklaşık 0,13 Bcf/d'dir. Nominal ile peak farklıdır: Golden Pass 2,0 nominal, 2,4 peak.
 
 **ICE ve Platts.** JKM, TTF ve Gulf Coast Marker sözleşmeleri ICE'tadır. Değerlendirmeler ücretlidir.
 
-**Netback'in kendisi.** Kamuya açık bir serisi yoktur. Çoğunlukla analistin bu derste yaptığı hesaptır. Yayımlanan istisna Platts'ın değerlendirdiği marker'dır.
+**Netback'in kendisi.** ABD için ücretsiz bir seri bulamadık. Çoğunlukla analistin bu derste yaptığı hesaptır. Yayımlanan en yakın sayı Platts'ın değerlendirdiği FOB Gulf Coast Marker'dır.
 :::

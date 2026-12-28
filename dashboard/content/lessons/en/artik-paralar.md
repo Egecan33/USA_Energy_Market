@@ -3,69 +3,72 @@ id: artik-paralar
 track: uzlasma
 title: "Where the surplus goes: congestion, losses and neutrality"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104 (yürürlük 2026-03-01)"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105 (yürürlük 2026-12-01)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§8.1, §8.2.1, §8.4.2 ile §8.4.6, s. 89-97 (tıkanıklık); §9.4, s. 106 (kayıp)"
+    section: "§8.2.1, §8.4.1 ile §8.4.6, s. 92-100 (tıkanıklık); §9.4, s. 109 (kayıp); §15, s. 131"
   - title: "PJM Manual 6: Financial Transmission Rights, Rev. 35 (yürürlük 2026-09-24)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
     section: "§8.3 (Target Allocation), §8.4, §8.5"
-  - title: "PJM Manual 29: Billing"
+  - title: "PJM Manual 29: Billing, Rev. 32 (yürürlük 2025-05-21)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
-    section: "Fatura satırları"
-  - title: "MISO MS-OP-029 Market Settlements r59 (2026-07-01), BPM-005 r29 paketi içinde"
+    section: "§2.2, §2.3, s. 12-19 (fatura satırları)"
+  - title: "MISO MS-OP-029 Market Settlements 5 Minute Calculation Guide r61 (2026-11-11) ve BPM-005 r29 (2026-07-12), aynı paket"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "C.1, C.7, C.8, D.2 (s. 194-202), D.13 (s. 253-261), D.13.1.5"
-  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1 (2026-09-18)"
+    section: "MS-OP-029: C.1 (s. 140-147), C.7, C.8 (s. 168-172), D.2 (s. 194-202), D.13 (s. 253-262); BPM-005: §2.9.3, s. 76-78"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, aktif sürüm (2026-09-17)"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.6.14 ile §2.6.18, §2.7.20, §2.10 (s. 784)"
-  - title: "NYISO OATT (PDF tarihi 2026-10-29)"
+    section: "§2.1 (işaretler), §2.6.14 ile §2.6.18, §2.7.20 (s. 524), §2.10 (s. 784)"
+  - title: "NYISO OATT (yayım tarihi 2026-12-07)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
-    section: "§6.1.8 Rate Schedule 1, §16.2.1.2, Att. N §20.2.1, §20.2.4.1, §20.2.5"
+    section: "§6.1.8.1 (2026-07-01), §16.2.1.2, Att. N §20.2.1, §20.2.4.1, §20.2.5 (2018-09-19)"
   - title: "ISO-NE Tariff Section III, Market Rule 1 (yürürlük 2026-11-01)"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.3.2.1(j)-(m), III.5.2.5, III.5.2.6"
+    section: "III.3.2.1(b)(v), (i)-(m); III.5.2.4 ile III.5.2.6 (2018-06-01)"
   - title: "Hogan, Financial Transmission Right Formulations (2002-03-31)"
     url: "https://belfercenter.org/sites/default/files/pantheon_files/files/publication/Financial%20Transmission%20Right%20Forumulations.pdf"
-    section: "s. 28, revenue adequacy"
+    section: "s. 26-31, revenue adequacy"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
-    section: "Tablo 13-47, 13-48; s. 961, 1015"
+    section: "Tablo 13-47, 13-48; PDF s. 3, 8, 11, 64-65"
   - title: "Monitoring Analytics, PJM State of the Market 2025, Section 11"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
-    section: "Tıkanıklığın tanımı (izleme birimi görüşü)"
+    section: "s. 663, tıkanıklığın tanımı (izleme birimi görüşü)"
   - title: "D.C. Circuit, Case 17-1101, memorandum (2018-06-12)"
     url: "https://media.cadc.uscourts.gov/judgments/docs/2018/06/17-1101-1735492.pdf"
-    section: "Balancing congestion'ın FTR fonundan çıkarılması"
+    section: "s. 4, balancing congestion'ın FTR fonundan çıkarılması"
   - title: "MISO IMM, 2025 State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
-    section: "s. 53, FTR fonlaması"
+    section: "s. 53-55, FTR fonlaması ve balancing congestion"
   - title: "NYISO IMM, 2025 State of the Market Report (2026-05)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "TCC fazla ve açıkları"
+    section: "s. xvii, 75-76, TCC fazla ve açıkları"
   - title: "ERCOT IMM, 2025 State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "s. 67-69, CRR fonlaması (kural metni değil, izleme birimi özeti)"
   - title: "SPP MMU, 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
-    section: "TCR ve ARR fonlaması; s. 15, 19 (RNU)"
-  - title: "BPA EIM 101 Workshop (2018-09-13)"
-    url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
-    section: "s. 77, offset kalemleri (ikincil kaynak)"
-  - title: "CAISO, CRR Auction Efficiency Track 1B sunumu (yalnız arama özeti)"
-    url: "https://www.caiso.com/Documents/Presentation-CongestionRevenueRightsAuctionEfficiencyTrack1B.pdf"
-    section: "Kısıt bazında açık dağıtımı (ikincil kaynak)"
-  - title: "gridstatus, pjm.py"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM alan adları (istemci kodu, ikincil kaynak)"
-  - title: "gridstatus, nyiso.py"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
-    section: "NYISO congestion işareti (istemci kodu, ikincil kaynak)"
+    section: "PDF s. 156-157 (RNU), 165, 193 (TCR ve ARR fonlaması)"
+  - title: "BPA 2026 Transmission, Ancillary, and Control Area Service Rate Schedules (BP-26, Appendix E)"
+    url: "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26/Final-Proposal/Appendix-EFinal-Proposal-Transmission-Rate-Schedules-and-GRSPsBP26A01AP02.pdf"
+    section: "Section IV.D, PDF s. 75 (WEIM neutrality kalemleri ve dağıtım tabanı)"
+  - title: "BPA BP-26E Workshop (2025-11-06)"
+    url: "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26e/BP-26E-Workshop---Nov-6.pdf"
+    section: "PDF s. 8, 11 (CAISO tarifesi 29.11(e)'deki değişiklik)"
+  - title: "PJM, Data Miner API Guide, Version 15 (2026-02-10)"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "da_hrl_lmps (s. 17), da_transconstraints (s. 18), da_marginal_value"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
 quiz:
   - q: "A lossless hour has one binding constraint: shadow price $40/MWh, limit 250 MW. Load pays $30,000. How much do generators receive in total?"
     choices: ["$10,000", "$20,000", "$30,000", "You need every nodal price to know"]
@@ -93,22 +96,22 @@ In a US market with nodal prices, the ISO settles every megawatt at the LMP (Loc
 
 ## How it works
 
-**Why there is money left over.** Cheap generation sits behind the constraint. Load pays the expensive marginal price on the far side of the constraint. The generator receives the low price at its own node. PJM's Independent Market Monitor (IMM) puts it this way: "load pays more for energy than generation is paid to produce that energy. The difference is congestion". Losses create a similar gap: every MW is priced at the marginal loss rate, while actual losses run at the average rate, and the average is half the marginal.
+**Why there is money left over.** Cheap generation sits behind the constraint. Load pays the expensive marginal price on the far side of the constraint. The generator receives the low price at its own node. PJM's Independent Market Monitor (IMM) defines congestion as exactly this gap between what load pays for energy and what generation is paid for it. Losses create a similar gap: every MW is priced at the marginal loss rate, while actual losses run at the average rate, and the average is half the marginal.
 
 **Every item has an owner.**
 
 | Item | When it arises | First owner | If it comes up short |
 |---|---|---|---|
 | DA congestion rent | Binding constraints in DA | FTR, TCC, TCR and CRR holders | Depends on the ISO, table below |
-| Balancing congestion | When RT flow departs from DA | In PJM, RT load and exports. In ISO-NE, the FTR pot | Same place |
-| Marginal loss surplus | Every hour, even with no constraint | Load and exports, through pools in some ISOs | Positive with quadratic losses, so no shortfall arises |
+| Balancing congestion | When RT flow departs from DA | In PJM and MISO, RT load and exports. In ISO-NE, the FTR pot. In NYISO, withdrawals | Same place |
+| Marginal loss surplus | Every hour, even with no constraint | Load and exports, through pools in some ISOs | Positive in total with quadratic losses. The part from RT deviations alone can be negative |
 | Residual, revenue neutrality | Everything else | Spread over the period's activity | The same base pays |
 
 **An FTR is a claim on the rent.** An FTR (Financial Transmission Right) is a financial right, in MW, between a source node and a sink node. NYISO calls the same product a TCC (Transmission Congestion Contract), SPP a TCR (Transmission Congestion Right), and ERCOT and CAISO a CRR (Congestion Revenue Right). The holder is entitled to its target allocation: MW times the difference between the two nodes' DA congestion components. The rent is the fund that pays these rights. An ARR (Auction Revenue Right) is a separate product that gives a claim on FTR auction revenue and the remaining surplus.
 
-**Sell more rights than the network holds, and the fund falls short.** The ISO sells FTRs subject to a simultaneous feasibility test (SFT): if all the rights were used together as flows, the network would have to carry them. When the DA network is the same as the network in the SFT, the rent covers the rights. This is Hogan's revenue adequacy result, and the proof is for the DC model. When a line is out or has a lower limit in DA, the network shrinks, the rights do not, and a shortfall appears. This shortfall is called underfunding.
+**Sell more rights than the network holds, and the fund falls short.** The ISO sells FTRs subject to a simultaneous feasibility test (SFT): if all the rights were used together as flows, the network would have to carry them. When the DA network is the same as the network in the SFT, the rent covers the rights. This is Hogan's revenue adequacy result. It assumes that the rights are jointly feasible on the dispatched network and that the dispatch is a market equilibrium. When a line is out or has a lower limit in DA, the network shrinks, the rights do not, and a shortfall appears. This shortfall is called underfunding.
 
-**RT produces a second difference.** When RT flow departs from DA, the deviating MW are priced at the RT congestion component. When a line's limit is cut in RT (a derate), the ISO moves the expensive generator up and the cheap one down and pays the difference. That amount is balancing congestion. PJM keeps it separate from the FTR fund and charges it to load. ISO-NE puts it into the same pot.
+**RT produces a second difference.** When RT flow departs from DA, the deviating MW are priced at the RT congestion component. When a line's limit is cut in RT (a derate), the ISO moves the expensive generator up and the cheap one down and pays the difference. That amount is balancing congestion. PJM keeps it separate from the FTR fund and charges it to load and exports. ISO-NE puts it into the same pot.
 
 **The residual closes the books.** After every other line has settled, a difference remains. To end at zero, the ISO spreads it over the period's participants.
 
@@ -121,11 +124,11 @@ In a US market with nodal prices, the ISO settles every megawatt at the LMP (Loc
 | PJM, monthly | Original payout ratio before adjustments 73.2% in March 2025, 86.2% in March 2026 | Same, Table 13-48 |
 | MISO, 2025 | Fully funded. January and December shortfalls were covered by other months' surpluses | MISO IMM p. 53 |
 | NYISO, 2025 | \$62 million surplus and \$31 million shortfall, allocated by TCC auction revenue | NYISO IMM |
-| ERCOT, 2025 | About \$293 million surplus, funding about 99%. Last short payment in November 2020 | ERCOT IMM pp. 67-69 |
+| ERCOT, 2025 | About \$293 million surplus, paid to load. Rent covered the CRRs in every month. Mandatory derating still cut CRR payments by \$33 million, so funding was about 99%. Last short payment in November 2020 | ERCOT IMM pp. 67-69 |
 | SPP, 2025 | TCR funding 85% against a 90-100% target range. Shortfall \$358 million. ARR funding 128% | SPP MMU 2025 |
-| SPP, 2025 | Revenue neutrality uplift \$290 million, up from \$163 million the year before. The same report's p. 157 gives \$360 million, up from \$257 million; it may combine other components | SPP MMU pp. 15, 19, 156, 157 |
+| SPP, 2025 | Revenue neutrality uplift \$290 million, up from \$163 million the year before. The revenue inadequacy part, which holds RT congestion, was \$360 million; \$86 million of Joint Operating Agreement revenue offset part of it | SPP MMU, PDF pp. 156-157 |
 
-**The debate is open.** PJM's market monitor rejects the "revenue inadequacy" framing: "Based on market logic, there is no such thing as surplus FTR auction revenue and there is no such thing as revenue inadequacy". It also says "Target allocations are not congestion". The other view treats the FTR as a hedge. In its 2018-06-12 decision, the D.C. Circuit upheld removing balancing congestion from the fund: "FERC reasonably determined that including balancing congestion 'reduces the efficacy of FTRs as a hedge'". This lesson does not pick a side. It explains the rule.
+**The debate is open.** PJM's market monitor rejects the "revenue inadequacy" framing. In its view, all congestion belongs to load, a target allocation is not congestion, and FTR auction revenue is never a "surplus". The other view treats the FTR as a hedge. On 2018-06-12 the D.C. Circuit upheld FERC's decision to take balancing congestion out of the fund, because leaving it in "reduces the efficacy of FTRs as a hedge". This lesson does not pick a side. It explains the rule.
 
 ## Calculation
 
@@ -178,24 +181,25 @@ $$\sum_p TA_p=\sum_k \mu_k\,f^{FTR}_k,\qquad \sum_p TA_p-CR=\sum_k \mu_k\bigl(f^
 | $f^{FTR}_k$ | Total flow the rights create on constraint $k$ | MW | SFT, Hogan 2002 p. 28 |
 | $F^{DA}_k$ | Limit used in the DA market | MW | NYISO Formula N-5 follows the same logic |
 
-A holder with a negative target pays. That money goes into $A_h$, and under M28 net negative holders "will always receive 100% of their FTR Target Allocations as negative Day-Ahead Transmission Congestion Credits". Once the hour is done, PJM's monthly and annual stages run. Surpluses from other hours, and FTR auction revenue above the ARR target, first cover that month's shortfalls, then earlier shortfalls in the planning year, and then carry forward. At year-end ARR shortfalls are paid and whatever remains goes to ARR holders. Any shortfall still left at year-end is charged to FTR holders as uplift, in proportion to their net positive targets. Uplift is a charge spread over participants outside the market price. If the month's total surplus is negative, M28 says it is "allocated as a positive charge to Day-Ahead Operating Reserve". Rev. 80, 2018-06-01, shifted the surplus from FTR holders to ARR holders. A numeric example of the stages is in the lesson "ARRs and underfunding: who bears the shortfall?".
+A holder with a negative target pays. That money goes into $A_h$, and under M28 §8.4.3 a holder that is net negative in the hour is always charged 100% of its target. Once the hour is done, PJM's monthly and annual stages run. Surpluses from other hours, and FTR auction revenue above the ARR target, first cover that month's shortfalls, then earlier shortfalls in the planning year, and then carry forward. At year-end ARR shortfalls are paid and whatever remains goes to ARR holders. Any shortfall still left at year-end is charged to FTR holders as uplift, in proportion to their net positive targets. Uplift is a charge spread over participants outside the market price. If the month's total surplus is negative, M28 says it is "allocated as a positive charge to Day-Ahead Operating Reserve". Rev. 80, 2018-06-01, shifted the surplus from FTR holders to ARR holders. A numeric example of the stages is in the lesson "ARRs and underfunding: who bears the shortfall?".
 
 | ISO | Who gets the rent | Shortfall | Surplus | Source |
 |---|---|---|---|---|
-| PJM | FTR holders, hourly and pro rata | Pro rata cut in the hour, shortfall carries forward, year-end remainder becomes FTR uplift | Five stages, ending with ARR holders | M28 §8.1, §8.4.2-4 |
-| MISO | FTR holders through `FTR_HR_ALC`, then monthly and annual allocation | `FTR_FFG` full funding guarantee, `FTR_GUL` uplift | Excess congestion fund, for JOA and FTRs | MS-OP-029 C.1, C.7, C.8, D.13.1.5 |
-| SPP | TCR holders: "TCR instruments will be fully funded in each hour" | "TCR holders are charged a pro-rata uplift amount", daily | Carried to month-end allocation, then the ARR path | Guide §2.6.14-18 |
+| PJM | FTR holders, hourly and pro rata | Pro rata cut in the hour, shortfall carries forward, year-end remainder becomes FTR uplift | Five stages, ending with ARR holders | M28 §8.4.2-4 |
+| MISO | FTR holders through `FTR_HR_ALC`, then monthly and annual allocation | `FTR_FFG` full funding guarantee, `FTR_GUL` uplift | Unused DA congestion dollars roll to the month, then the calendar year; what is left goes to transmission service customers | MS-OP-029 C.1, C.7, C.8; BPM-005 §2.9.3 |
+| SPP | TCR holders, credited in full every hour | A pro rata uplift on the TCR holders themselves, daily | Carried to month-end allocation, then the ARR path | Guide §2.6.14-18 |
 | NYISO | TCC holders are paid in full | Net Congestion Rents turn negative and Transmission Owners bear it | Net Congestion Rents to Transmission Owners, monthly | OATT Att. N §20.2.1, §20.2.5 |
 | ISO-NE | FTR holders, **monthly**, from DA plus RT Congestion Revenue | Pro rata within the month; unpaid amounts wait for year-end with interest | Carried to year-end, pays unpaid amounts, then "the entities who paid Congestion Costs" | MR1 III.5.2.5-6 |
-| ERCOT | CRR holders | First the CRRs that sink at generator nodes on the affected facility, then pro rata on positive CRRs | Refunds short payments, fund capped at \$10 million, the rest to LSEs (load-serving entities) | IMM summary only, pp. 67-69. Protocols not read |
-| CAISO | In the old design a balancing account, then pro rata on positive CRRs. Track 1B proposed allocation by constraint | The CRR's flow on the constraint | Measured demand | Search summary only, rule not confirmed |
+| ERCOT | CRR holders | First the CRRs that sink at generator nodes on the affected facility, then pro rata on positive CRRs | Refunds short payments, fund capped at \$10 million, the rest to LSEs (load-serving entities) | Market monitor's summary, pp. 67-69. Not checked against the Protocols |
+
+CAISO is not in the table: its tariff could not be opened, so this lesson states no CAISO rule.
 
 The NYISO text ties the shortfall directly to changes in DA limits: Formula N-5 is the shadow price times the difference between DAM flow and TCC auction flow, plus rating and unsold-capacity terms. The part caused by a change in facility status is charged to the responsible Transmission Owner, and the rest is spread over all owners by allocation factor.
 
 ::: dikkat
 **An FTR pays the difference in congestion components, not in LMPs.** The DA LMPs in the M06 formula are defined as "The Day-ahead Congestion LMP". The loss part of the LMP difference between two nodes is not hedged. Because the network in this lesson is lossless, the two come out the same. In real data they do not.
 
-**Check the sign for each ISO.** $C_{sink}-C_{source}$ works as written in PJM, MISO and ISO-NE. NYISO's published congestion component has the opposite sign: according to the gridstatus code, "a negative congestion number means a higher LMP". This comes from client code and a training deck and has not been tested against a live row.
+**Check the sign for each ISO.** $C_{sink}-C_{source}$ works as written in PJM, MISO and ISO-NE. NYISO's published congestion component has the opposite sign: its LBMP training deck writes LBMP = Energy + Loss - Congestion (pp. 8, 32). EIA's copy of the zone prices confirms it. Day-ahead, congestion differed between zones by at least 5 cents in 9,312 hours from January 2024 to June 2025, and in all of them only the reversed sign gave every zone the same energy price. The same holds in 37,327 five-minute real-time intervals of 2025. The tariff itself, Formula N-2, uses the ordinary sign.
 :::
 
 ### 3. Balancing congestion
@@ -223,8 +227,9 @@ This is where the ISOs part ways:
 
 - **PJM:** Shields FTR holders from RT shortfalls. Load and exports pay.
 - **ISO-NE:** Real-Time Congestion Revenue goes into the monthly FTR pot, III.5.2.5(a)(ii). An RT shortfall lowers FTR payments.
-- **MISO:** The real-time congestion fund `MISO_RT_HR_CG_FND` feeds FTR funding.
-- **SPP:** The revenue inadequacy total behind Revenue Neutrality Uplift includes RT amounts, Guide §2.10. The RT congestion term was not traced item by item here.
+- **MISO:** FTRs are funded from day-ahead congestion only, C.1. The real-time congestion fund `MISO_RT_HR_CG_FND` goes into Revenue Inadequacy Uplift, D.13.1.5, and from there to load and exports through `RT_RNU`.
+- **SPP:** RT congestion sits inside the real-time revenue inadequacy total, Guide §2.10, since Revision Request 596 folded it in on 2024-10-16. All market activity pays.
+- **NYISO:** DA congestion stays out of the residual, but the congestion part of real-time deviations goes in, OATT §6.1.8.1. Withdrawals pay.
 
 ### 4. Marginal loss surplus
 
@@ -262,9 +267,10 @@ The first line holds for two buses, quadratic losses and no congestion. The deri
 | PJM | One pool: RT load plus exports that pay for transmission service. Non-firm exports count at the ratio of the non-firm to firm rate | M28 §9.4 |
 | MISO | Loss pools, then withdrawal share within the pool. If no pool is allocated a share, the amount is uplifted to Asset Owners | MS-OP-029 D.2 |
 | SPP | Settlement Area loss pools, plus a Balancing Authority Area pool for Hubs and External Interfaces. Shares by "net RTBM Energy withdrawal" | Guide §2.7.20 |
-| NYISO | "Residual Loss Payment". The Marginal Losses Component also enters Rate Schedule 1 payments | OATT §16.2.1.2 |
-| ISO-NE | Marginal Loss Revenue Load Obligation. Participants may elect bilateral transactions into it | MR1 III.3.2.1(j)-(m) |
-| ERCOT, CAISO | Not confirmed. BPA's 2018 workshop lists an EIM uplift item called "marginal losses offset" but gives no formula | BPA p. 77, secondary |
+| NYISO | "Residual Loss Payment", credited against the Rate Schedule 1 residual, so withdrawals receive it | OATT §16.2.1.2 |
+| ISO-NE | Pro rata to Marginal Loss Revenue Load Obligation. Participants may elect bilateral transactions into it | MR1 III.3.2.1(b)(v), (j)-(m) |
+| CAISO (WEIM) | Seen from BPA's side only; the CAISO tariff could not be opened. CAISO charges or pays each EIM Entity separate offsets for real-time imbalance energy, congestion and marginal losses. With EDAM (2026-05-01) it split out two more: greenhouse gas cost and EIM transfer revenue. BPA passes the losses offset on by metered load plus exports | BPA rate schedule IV.D; BPA workshop, 2025-11-06 |
+| ERCOT | Not covered; the rule text could not be opened | |
 
 ### 5. Revenue neutrality and residuals
 
@@ -284,8 +290,8 @@ $$\text{MISO\_RT\_RI}=\text{MISO\_RT\_EC}+\text{RT\_FIN\_LS\_HR}-\text{RT\_OCL}-
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $\text{Residual}_{c,h}$ | The NYISO customer's share. A positive value is a payment to the customer | \$ | OATT §6.1.8 |
-| WithdrawalUnits | Withdrawal Billing Units | MWh | OATT §6.1.8 |
+| $\text{Residual}_{c,h}$ | The NYISO customer's residual costs payment or charge. A positive value is a payment to the customer | \$ | OATT §6.1.8.1 |
+| WithdrawalUnits | Withdrawal Billing Units, without third-party station power and without exports over the CTS interface to ISO-NE | MWh | OATT §6.1.8.1 |
 | `RtRnuSppDlyAmt` | SPP's daily revenue neutrality amount | \$ | Guide §2.10 |
 | `RtSppDlyQty` | Total activity for the day | MWh | Guide §2.10 |
 | `RtSlHrlyQty` | The Asset Owner's generation, load, interchange, virtual offer and virtual bid MWh, all counted positive | MWh | Guide §2.10 |
@@ -298,17 +304,16 @@ $$\text{MISO\_RT\_RI}=\text{MISO\_RT\_EC}+\text{RT\_FIN\_LS\_HR}-\text{RT\_OCL}-
 The base changes the result:
 
 - **SPP:** All market activity. Virtuals and generation pay too.
-- **MISO:** Load ratio share. `RT_RNU` also bundles revenue inadequacy, JOA, GFA rebates, RSG second pass, reserve failure charges, price volatility make-whole, demand response and mileage uplift, D.13.
-- **NYISO:** Withdrawal Billing Units. The tariff says: "Part of the difference consists of Day-Ahead Congestion Rent. The remainder comprises a residual adjustment".
+- **MISO:** Load ratio share. `RT_RNU` also bundles revenue inadequacy, JOA, GFA rebates, RSG second pass, reserve failure charges, price volatility make-whole, demand response, mileage and ramp capability, D.13. The share counts load plus exports.
+- **NYISO:** Withdrawal Billing Units. The tariff takes DA Congestion Rent out of the difference first; only the rest is the residual adjustment.
 - **PJM:** No general residual line was found. The Market Revenue Neutrality Offset in M28 §15 is narrower. The balancing congestion and loss allocations do most of the work.
-- **ISO-NE:** Loss Revenue is the sum of the energy and loss lines. The notes have no general residual rule.
-- **ERCOT:** Real-Time Revenue Neutrality Allocation (RENA) is named in the market monitor's report. Its formula is not confirmed.
-- **CAISO:** Not confirmed.
+- **ISO-NE:** Loss Revenue is the sum of the energy and loss lines, so the energy residual is already in it, III.3.2.1(j) and (l).
+- **ERCOT, CAISO:** Not covered here. ERCOT's item is called Real-Time Revenue Neutrality Allocation (RENA), but neither market's rule text could be opened.
 
 ::: dikkat
-**MISO's OCL sign.** The RI formula subtracts `RT_OCL`, while the surplus formula multiplies it by $-1$. The notes did not run a signed example. Neither does this lesson, because that would mean inventing a sign convention. If you rebuild the amounts from a MISO statement, test the sign first against the line items of a real hour.
+**MISO's OCL sign.** The RI formula subtracts `RT_OCL`, while the surplus formula multiplies it by $-1$. BPM-005 shows charges as positive and credits as negative, but the guide gives no worked example with signs, so this lesson does not build one. If you rebuild the amounts from a MISO statement, test the sign first against the line items of a real hour.
 
-**The loss line is not the surplus.** With the reference at the load bus, the loss line is $2\lambda L$ and the energy line is $-\lambda L$; the surplus is their sum. PJM M28 §9.4 refers to total "transmission losses charges". The text read does not show how PJM handles the negative energy line. Example E uses the total surplus as the amount allocated.
+**The loss line is not the surplus.** With the reference at the load bus, the loss line is $2\lambda L$ and the energy line is $-\lambda L$; the surplus is their sum. PJM does add them: M28 §9.4 defines the total as day-ahead plus balancing loss charges **plus the spot market value of losses**, with an adjustment for inadvertent interchange. Example E therefore allocates the total surplus.
 :::
 
 ## Example
@@ -392,12 +397,12 @@ Left with the ISO: **\$0.00**.
 | ISO | Result for the hour | Where the \$1,500 goes |
 |---|---|---|
 | PJM | Credits \$6,428.57 and \$2,571.43 | The deficiency carries to the monthly and annual stages |
-| MISO | `FTR_HR_ALC` the same. `FTR_FFG` +\$1,071.43 and +\$428.57. `FTR_GUL` the reverse | Netted to zero within the hour. Monthly and annual uplift is reallocated by period target |
+| MISO | `FTR_HR_ALC` the same. `FTR_FFG` pays \$1,071.43 and \$428.57. `FTR_GUL` charges the same amounts | Netted to zero within the hour. Monthly and annual uplift is reallocated by period target |
 | SPP | Hourly credit in full: \$7,500 and \$3,000 | Daily TCR uplift, \$1,500 in total |
 | NYISO | TCCs paid in full | Net Congestion Rents −\$1,500, to Transmission Owners |
 | ISO-NE form | Credits at the same ratio as PJM | Waits for year-end with interest |
 
-The MISO text warns that the period allocation "may result in an AO bearing a larger portion of the cost than it received". In SPP, an hourly credit that looks full does not mean net funding is full: the market monitor reported 85% for 2025.
+The MISO text warns that, over the period, an Asset Owner can end up paying more in uplift than it received in guarantee, C.8. In SPP, an hourly credit that looks full does not mean net funding is full: the market monitor reported 85% for 2025.
 :::
 
 ### E. Loss surplus
@@ -420,7 +425,7 @@ The same amount. In PJM everyone gets one rate; in MISO the rate differs by pool
 ### F. Residuals
 
 ::: ornek
-**An NYISO hour.** Customers paid \$4,250,000 and Suppliers received \$4,180,000. Under the tariff, part of the difference is DA Congestion Rent, so these figures are taken as the amounts after the rent is separated out. The residual is \$70,000. A customer with a withdrawal share of $120{,}000/600{,}000=0.20$ receives **\$14,000**.
+**An NYISO hour.** `CustomerPayments` is \$4,250,000 and `ISOPayments` is \$4,180,000. The tariff's definitions of both already leave out DA congestion. The residual is \$70,000. A customer with a withdrawal share of $120{,}000/600{,}000=0.20$ receives **\$14,000**.
 
 **An SPP day.** The daily amount is −\$800,000, so SPP is short. Activity is 40,000,000 MWh. The rate is $-800{,}000/40{,}000{,}000=-$\$0.0200/MWh. An Asset Owner with 250,000 MWh of activity is charged **\$5,000**. A participant that only trades 5,000 MWh of virtuals pays \$100. It sees this charge even with no physical assets.
 
@@ -435,8 +440,8 @@ Real scale: SPP's 2025 RNU amount was \$290 million, 1.78 times the previous yea
 | PJM congestion | Participant statement, M29 | Billing line items | "Transmission Congestion (Day-ahead) charges", "(Balancing) charges", "(Day-ahead) credits" |
 | PJM losses | Participant statement, M29 | Billing line items | "Transmission Losses (Day-ahead)", "(Balancing)", "Transmission Losses credits" |
 | PJM funding, totals | IMM | State of the Market, Section 13 | Tables 13-47 and 13-48: congestion revenue, target allocations, payout |
-| PJM congestion component | Data Miner 2 | DA LMP feed | `congestion_price_da`, `marginal_loss_price_da`, `system_energy_price_da` |
-| PJM binding constraints | Data Miner 2 | `da_transconstraints` | Binding DA constraints. Name from a secondary source; fields not read |
+| PJM congestion component | Data Miner 2 | `da_hrl_lmps` | `congestion_price_da`, `marginal_loss_price_da`, `system_energy_price_da` |
+| PJM binding constraints | Data Miner 2 | `da_transconstraints` | `monitored_facility`, `contingency_facility`, `duration`. No shadow price here; `da_marginal_value` has it |
 | PJM FTR results | pjm.com/markets-and-operations/ftr | `2026-2027-annual-auction-round-{1..4}-results.xlsx` | Results, binding constraint and nodal price sheets |
 | MISO FTR | Settlement statement | MS-OP-029 charge types | `FTR_HR_ALC`, `FTR_FFG`, `FTR_GUL` |
 | MISO losses and residual | Settlement statement | MS-OP-029 charge types | `RT_LOSS_DIST`, `LP_FCT`, `RT_RNU` |
@@ -448,5 +453,5 @@ Real scale: SPP's 2025 RNU amount was \$290 million, 1.78 times the previous yea
 
 Position-level data is confidential, and statements are private to each participant. What is public is prices, components, binding constraints and the market monitors' totals. The rule text read shows no public daily series for the residual.
 
-Live test, 2026-11-01: MISO `20261030_da_expost_lmp.csv` and `20261030_da_bc.xls` returned 200. ISO-NE `WW_DALMP_ISO_20261030.csv` returned 200, with 1,207 locations. The PJM field names come from gridstatus client code, not from a PJM document. PJM's API at `api.pjm.com` returned 403 without a key. ERCOT and CAISO settlement line items were not confirmed.
+Live test, 2026-12-28: MISO `20261220_da_expost_lmp.csv` and `20261220_da_bc.xls` returned 200. The ISO-NE file returned 200 on 2026-11-01, with 1,207 locations; on 2026-12-28 a request without a browser session was redirected. The PJM field names come from PJM's Data Miner API Guide. The API itself, `api.pjm.com`, returns 403 without a key.
 :::

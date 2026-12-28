@@ -3,57 +3,81 @@ id: kurumlar
 track: gecis
 title: "Who does what: FERC, NERC, RTOs and states"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-02
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
   - title: "Federal Power Act Section 201, 16 U.S.C. § 824"
     url: "https://www.law.cornell.edu/uscode/text/16/824"
-    section: "(b)(1) yetki çizgisi, (f) muafiyetler; metin araştırma notlarından, 2026-11-01"
+    section: "(b)(1) yetki çizgisi, (c) eyaletler arası ticaret, (f) muafiyetler; 2026-12-28'de okundu"
   - title: "Federal Power Act Section 205, 16 U.S.C. § 824d"
     url: "https://www.law.cornell.edu/uscode/text/16/824d"
-    section: "60 gün bildirim, 5 ay askı; metin araştırma notlarından, 2026-11-01"
+    section: "(d) 60 gün bildirim, (e) 5 ay askı ve ispat yükü; 2026-12-28'de okundu"
   - title: "Federal Power Act Section 206, 16 U.S.C. § 824e"
     url: "https://www.law.cornell.edu/uscode/text/16/824e"
-    section: "(b) refund effective date, 15 ay sınırı, ispat yükü; metin araştırma notlarından, 2026-11-01"
+    section: "(b) refund effective date, 15 ay sınırı, ispat yükü; 2026-12-28'de okundu"
   - title: "Federal Power Act Section 215, 16 U.S.C. § 824o"
     url: "https://www.law.cornell.edu/uscode/text/16/824o"
-    section: "(b)(1) kapsam, (i) yeterlilik sınırı; metin araştırma notlarından, 2026-11-01"
+    section: "(b)(1) kapsam, (d) FERC onayı, (i) yeterlilik sınırı; 2026-12-28'de okundu"
   - title: "Federal Power Act Section 203, 16 U.S.C. § 824b"
     url: "https://www.law.cornell.edu/uscode/text/16/824b"
-    section: "$10 milyon eşiği, 180 gün"
+    section: "(a)(1) $10 milyon eşiği, (a)(5) 180 gün"
+  - title: "Bipartisan American Affordability and Jobs Act of 2026, Public Law 119-155, H.R. 2347 (enrolled)"
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    section: "§2101 iletim izni (FPA §216), §2107 veri merkezi iletim ücreti, §2116 RTO yönetişimi, §2118(b) saklı tutma; 2026-12-03'te imzalandı"
   - title: "16 U.S.C. § 824p, iletim hattı izni"
     url: "https://www.law.cornell.edu/uscode/text/16/824p"
-    section: "FERC backstop siting"
+    section: "(b)(1) eyalet koşulları; Cornell metni Public Law 119-155 öncesidir"
   - title: "16 U.S.C. § 825o-1, FPA para cezaları"
     url: "https://www.law.cornell.edu/uscode/text/16/825o-1"
-    section: "Günlük azami ceza, enflasyon ayarı öncesi"
-  - title: "FERC Order 906, Federal Register, Ocak 2025"
+    section: "(b) günlük azami ceza, enflasyon ayarı öncesi"
+  - title: "FERC Order 906, Federal Register, 2025-01-14"
     url: "https://www.federalregister.gov/d/2025-00516"
-    section: "Enflasyona göre ayarlı azami ceza; Ocak 2025 tutarı"
+    section: "Enflasyona göre ayarlı azami ceza"
+  - title: "18 CFR 385.1602, FERC azami cezaları"
+    url: "https://www.law.cornell.edu/cfr/text/18/385.1602"
+    section: "(d) FPA tutarı; 2026-12-28'de hâlâ Order 906 tutarı"
+  - title: "Federal Register, 2026-06-02, OMB M-26-11'e atıf"
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-06-02/html/2026-10996.htm"
+    section: "OMB, 2026 ceza ayarını 2026-04-17'de iptal etti; başka bir kurumun bildirimi"
   - title: "18 CFR 35.19a, FERC faiz oranı"
     url: "https://www.law.cornell.edu/cfr/text/18/35.19a"
     section: "(a)(2)(iii)(A), (B)"
   - title: "FRED MPRIME, aylık prime rate"
     url: "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MPRIME&cosd=2025-01-01"
-    section: "Haziran-Ağustos 2026: 6.75; Eylül 2026: 6.87; 2026-11-01'de okundu"
+    section: "Haziran-Ağustos 2026: 6.75; Eylül: 6.87; Ekim ve Kasım: 7.00; 2026-12-28'de okundu"
   - title: "FERC, PJM Reliability Backstop Procurement emri, 196 FERC ¶ 61,245, 2026-09-29"
     url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf"
-    section: "ER26-3380-000, EL26-108-000; ordering para. E"
-  - title: "PJM, Amended Reliability Backstop Proposal, 2026-10-29"
-    url: "https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/"
-    section: "Değişiklik başvurusu; 2026-11-01 itibarıyla FERC kararı yok"
+    section: "ER26-3380-000, EL26-108-000; PDF s. 1, 9-10, 83-85; ordering para. A-E"
+  - title: "PJM, backstop değişiklik dosyasında yanıt, ER27-454-000, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf"
+    section: "PDF s. 1-3: başvuru 2026-11-09, istenen karar tarihi 2027-01-29"
   - title: "FERC, PJM large load emri, 197 FERC ¶ 61,019, 2026-10-09"
     url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf"
-    section: "ER26-3515-000"
+    section: "ER26-3515-000; P 2, PP 78-83"
+  - title: "FERC, PJM show-cause emri, 195 FERC ¶ 61,211, 2026-06-18"
+    url: "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260618-el26-67-000.pdf"
+    section: "EL26-67-000; ordering para. A-G; Başkan Swett'in ek görüşü (yükün üçte ikisi)"
   - title: "FERC, PJM show-cause abeyance emri, 196 FERC ¶ 61,129, 2026-08-14"
     url: "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260814-el26-67-000.pdf"
     section: "EL26-67-000, PP 5, 9-10"
   - title: "FERC, PJM show-cause rehearing emri, 196 FERC ¶ 61,214, 2026-09-21"
     url: "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260921-el26-67-001.pdf"
-    section: "EL26-67-001; rehearing talepleri reddedildi, yanıt tarihi 16 Kasım"
+    section: "EL26-67-001; PDF s. 10-11: karar nihai olmadığı için talepler dismiss edildi"
+  - title: "PJM, show-cause başvuru bildirimi, 2026-11-18"
+    url: "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261118-el26-67-000-el25-49-000-et-al-ad24-11-000-el25-20-000-er26-1479-000-er26-3537-000.pdf"
+    section: "PJM'in 2026-11-16 tarihli Section 205 başvuruları: ER27-522 ve ER27-531"
+  - title: "ISO-NE, Large Loads Integration Key Project"
+    url: "https://www.iso-ne.com/committees/key-projects/large-loads-integration-key-project"
+    section: "Section 205 başvurusu 2026-11-13; 2026-12-28'de okundu"
+  - title: "Holland & Knight, RTO'ların large-load yanıtları, 2026-11-24"
+    url: "https://www.hklaw.com/en/insights/publications/2026/11/rtos-isos-answer-fercs-large-load-orders"
+    section: "İkincil kaynak: altı operatörün başvuruları"
+  - title: "PJM eyaletlerinin yönetişim şikâyeti, EL27-27-000, 2026-12-16"
+    url: "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261216-el27-27-000.pdf"
+    section: "Kapak, §II.C ve §II.F: eyaletlerin rolü ve Public Law 119-155"
   - title: "PJM ve iletim sahipleri ortak başvurusu, RM21-17, 2026-09-25"
     url: "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260925-rm21-17-000.pdf"
     section: "Cost allocation üzerinde Section 205 hakları"
@@ -68,7 +92,10 @@ sources:
     section: "Mobile-Sierra karinesi"
   - title: "Michigan v. DOE, No. 25-1159, D.C. Circuit, 2026-09-11"
     url: "https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf"
-    section: "Yeterlilikte federal ve eyalet rolleri"
+    section: "s. 9, 16-19, 39-40: yeterlilikte federal ve eyalet rolleri"
+  - title: "DOE Order No. 202-26-51, Campbell santrali, 2026-11-13"
+    url: "https://www.energy.gov/documents/doe-order-no-202-26-51"
+    section: "Ordering para. H: 2026-11-15 ile 2027-02-12 arası; önceki emirlerin listesi"
   - title: "Trump v. Slaughter, 2026-06-29"
     url: "https://www.law.cornell.edu/supremecourt/text/25-332"
     section: "FTC görevden alma koruması"
@@ -77,34 +104,76 @@ sources:
     section: "İkincil kaynak: FERC üyeleri için sonuç"
   - title: "FERC Order 719, Federal Register, 2008-10-28"
     url: "https://www.govinfo.gov/content/pkg/FR-2008-10-28/html/E8-25246.htm"
-    section: "Market monitor düzenlemeleri"
+    section: "18 CFR 35.28(g)(3): market monitor kuralları, 73 FR 64168-64169"
+  - title: "FERC Order 2000, Federal Register, 2000-01-06"
+    url: "https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-2.htm"
+    section: "RTO kurmada gönüllü yaklaşım"
   - title: "ISO-NE 2025 Annual Markets Report"
     url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
-    section: "s. 3: monitor raporunun FERC'e eşzamanlı dosyalanması"
+    section: "s. iii: monitor raporunun FERC'e eşzamanlı dosyalanması, 96 FERC ¶ 61,061'e atıf"
   - title: "42 U.S.C. § 7171, FERC'in yapısı"
     url: "https://www.law.cornell.edu/uscode/text/42/7171"
-    section: "Üye sayısı, görev süresi, nisap, görevden alma"
+    section: "(b), (e): üye sayısı, görev süresi, nisap, görevden alma"
   - title: "42 U.S.C. § 7173, DOE Organization Act Section 403"
     url: "https://www.law.cornell.edu/uscode/text/42/7173"
-    section: "DOE'nin kural önerme yetkisi"
+    section: "(a), (b): DOE'nin kural önerme yetkisi ve süre koyması"
+  - title: "Congressional Research Service, R47862, Electricity Transmission"
+    url: "https://www.congress.gov/crs_external_products/R/PDF/R47862/R47862.4.pdf"
+    section: "Dipnot 5: ERCOT'un FERC yetkisinin büyük kısmının dışında kalması"
+  - title: "NERC, 2025 Long-Term Reliability Assessment"
+    url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf"
+    section: "Önsöz: altı Regional Entity"
+  - title: "Davis Wright Tremaine, NERC computational load standartları, Aralık 2026"
+    url: "https://www.dwt.com/blogs/energy--environmental-law-blog/2026/12/nerc-data-center-reliability-standards-ferc"
+    section: "İkincil kaynak: 2026-11-16 tarihli onay başvurusu"
   - title: "16 TAC §25.506, PUCT Substantive Rule"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-506"
-    section: "(a) yayım görevi, (d) arıza bildirimi; 2025-05-28 değişikliği"
+    section: "(a) yayım görevi; 2025-05-28 değişikliği"
   - title: "16 TAC §25.509, PUCT Substantive Rule"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509"
     section: "Teklif tavanları"
+  - title: "16 TAC §25.192, PUCT Substantive Rule"
+    url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-192"
+    section: "ERCOT'ta iletim ücretleri ve transmission service provider'lar"
+  - title: "Texas SB 6 (2025), enrolled"
+    url: "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm"
+    section: "Utilities Code §39.170, Large Load Demand Management Service"
+  - title: "Foley, Batch Zero güncellemesi, 2026-12-16"
+    url: "https://www.foley.com/insights/publications/2026/12/texas-large-loads-batch-zero-now-governs-transmission-planning-for-new-large-loads/"
+    section: "İkincil kaynak: ERCOT'un 2026-12-10 doğrulama sonucu"
   - title: "NERC, Level 3 Computational Load Alert, 2026-05-04"
     url: "https://www.nerc.com/globalassets/programs/bpsa/alerts/level-3-computational-load-alert.pdf"
     section: "'does not create a mandatory obligation'"
+  - title: "NYISO OATT §2.10, Tariff Modifications"
+    url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
+    section: "§2.10: Management Committee ve Board birlikte onaylamalı"
+  - title: "SPP, Governance"
+    url: "https://www.spp.org/governance/"
+    section: "Regional State Committee; 2026-12-28'de okundu"
+  - title: "FERC, ISO-NE capacity emri, 194 FERC ¶ 61,249, 2026-03-30"
+    url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
+    section: "NEPOOL Participants Committee ile ortak başvuru ve oylama"
+  - title: "WRI, Regional Organization for Western Energy, 2026"
+    url: "https://www.wri.org/technical-perspectives/regional-organization-for-western-energy-explained"
+    section: "İkincil kaynak: WEIM ve EDAM'in bugünkü ortak yönetişimi"
+  - title: "EDF, ROWE board seçimi, 2026-09-25"
+    url: "https://www.edf.org/media/western-electricity-market-appoints-independent-board-momentum-grows"
+    section: "İkincil kaynak: ilk beş üyeli board"
   - title: "RAP, Electricity Regulation in the US, Haziran 2016"
     url: "https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-electricity-regulation-US-june-2016.pdf"
-    section: "s. 10, 20, 22, 27, 98"
+    section: "§4.2-4.4: komisyonlar, consumer advocate, belediye ve kooperatifler"
+  - title: "Ballotpedia, eyalet komisyonu seçimleri, 2026-05-11"
+    url: "https://news.ballotpedia.org/2026/05/11/nine-states-are-holding-public-utility-commission-elections-this-year-2/"
+    section: "İkincil kaynak: 10 eyalette seçilen komisyon üyeleri"
   - title: "Foley, FERC'in altı show-cause emri, Haziran 2026"
     url: "https://www.foley.com/insights/publications/2026/06/ferc-issues-six-tailored-show-cause-orders-to-accelerate-large-load-interconnection/"
     section: "İkincil kaynak: kapsam ve 205/206 asimetrisi"
   - title: "Utility Dive, FERC ve PJM yönetişim konferansı, 2026-07-24"
     url: "https://www.utilitydive.com/news/ferc-pjm-governance-reforms-data-centers-capacity-market/826140/"
     section: "İkincil kaynak: üçte iki oy, eyaletlerin başvuru hakkı"
+  - title: "Utility Dive, Texas large load denetimi, 2026-08-05"
+    url: "https://www.utilitydive.com/news/texas-hits-pause-data-center-interconnections/827046/"
+    section: "İkincil kaynak: vali mektubu ve Batch Zero'nun ertelenmesi"
   - title: "Utility Dive, MISO demand response cezaları, Ekim 2026"
     url: "https://www.utilitydive.com/news/ferc-miso-penalties-demand-side-resource-lmr/873006/"
     section: "İkincil kaynak: uzlaşma tutarları"
@@ -137,13 +206,13 @@ US power markets have no single regulator. FERC, the Federal Energy Regulatory C
 
 ### Who does what
 
-Six operators fall under FERC's jurisdiction: PJM, MISO, SPP, CAISO, ISO-NE and NYISO. They cover nearly two-thirds of FERC-jurisdictional load. According to FERC, they serve 200 million people in more than 30 states (June 2026). Some use the name ISO, or Independent System Operator. This lesson treats the two as the same operating role. Order 888 (1996) required open-access transmission tariffs. Order 2000 (1999) encouraged RTO formation without requiring it. The seventh market, ERCOT, follows a separate path.
+Six operators fall under FERC's jurisdiction: PJM, MISO, SPP, CAISO, ISO-NE and NYISO. FERC says that they cover nearly two-thirds of the load under its rates and reach 200 million people in more than 30 states (June 2026). Some use the name ISO, or Independent System Operator. This lesson treats the two as the same operating role. Order 888 (1996) required open-access transmission tariffs. Order 2000 (1999) encouraged RTO formation without requiring it. The seventh market, ERCOT, follows a separate path.
 
 | Function | FERC-jurisdictional RTO region | ERCOT |
 |---|---|---|
 | Dispatch and ancillary services | RTO | ERCOT |
 | Organized market and settlement | RTO | ERCOT |
-| Transmission ownership | Multiple transmission owners | Not examined for this lesson |
+| Transmission ownership | Multiple transmission owners | Multiple transmission service providers, with rates approved by PUCT (16 TAC §25.192) |
 | Wholesale sales and transmission rules | FERC | PUCT |
 | Retail sales and distribution | State commission | PUCT |
 | Reliability standards | NERC, with FERC approval | Texas RE within the NERC structure |
@@ -162,14 +231,16 @@ The Federal Power Act (FPA) gives FERC authority over interstate transmission an
 | Retail sales | State | § 824(b)(1) |
 | Federal, state and municipal entities; cooperatives with RUS financing or sales below 4,000,000 MWh | Exempt from most of Part II | § 824(f) |
 | Bulk-power system reliability standards | NERC, subject to FERC, including exempt entities | § 824o(b)(1) |
-| Transmission siting | State. FERC steps in only if the state has withheld approval for at least one year and DOE has designated a corridor | § 824p |
+| Transmission siting | State. FERC issues a permit only if the state cannot approve the line, has not decided within one year of the application, has denied it, or has attached conditions that defeat it. The line must also be in the national interest: 230 kV or more as a rule | § 824p, as amended on December 3, 2026 |
 | Mergers | FERC, for transactions above $10 million. An application is deemed granted if FERC does not act within 180 days, although FERC can extend the period for good cause. States conduct their own reviews | § 824b |
 
 RUS is the federal agency that finances rural electrification. DOE is the US Department of Energy.
 
+The siting row is new law. The Bipartisan American Affordability and Jobs Act of 2026 (Public Law 119-155), signed on December 3, 2026, removed the old requirement that DOE first designate a corridor. FERC still has no siting authority where the state can and does approve the line, and the section does not apply inside ERCOT. The act also says that nothing in its transmission title gives FERC authority over retail sales or local distribution.
+
 Resource adequacy brings the boundary into sharp focus. On September 11, 2026, the D.C. Circuit described states as largely responsible for adequacy, FERC's oversight as "peripheral—and limited," and FERC as lacking authority to regulate generation facilities directly. DOE has no role in adequacy planning.
 
-FERC also applies this boundary to its own authority. On October 9, 2026, it rejected much of PJM's large-load package. The Large Load definition and registry survived; IRAS (Interim Resource Adequacy Service) and Bring Your Own New Capacity did not. FERC's concern was that the provisions imposed obligations directly on loads that were mostly retail customers, selected which retail customers would be curtailed, and appeared to establish a retail rate. A useful test is to identify the customer under the federal tariff. A rule directed at the utility or LSE taking transmission service for a load may survive. A rule binding the retail customer directly faces a jurisdictional problem.
+FERC also applies this boundary to its own authority. On October 9, 2026, it rejected much of PJM's large-load package. The Large Load definition and registry survived, effective October 12; IRAS (Interim Resource Adequacy Service) and Bring Your Own New Capacity did not. FERC's concern was that the provisions imposed obligations directly on loads that were mostly retail customers, selected which retail customers would be curtailed, and appeared to establish a retail rate. A useful test is to identify the customer under the federal tariff. A rule directed at the utility or LSE taking transmission service for a load may survive. A rule binding the retail customer directly faces a jurisdictional problem. The boundary has two sides. In *FERC v. EPSA* (2016) the Supreme Court let FERC regulate practices that "directly affect" wholesale rates, there the pay for demand response, as long as it does not set retail rates.
 
 ### Two routes to changing a federal tariff
 
@@ -179,13 +250,15 @@ A rate or rule at FERC changes through one of two routes.
 |---|---|---|
 | Who initiates | Seller, transmission owner or RTO | FERC on its own motion, or a complainant |
 | Target | Proposed new tariff | Existing tariff |
-| Burden of proof | The filer bears it. Foley describes this standard as more deferential, allowing the proposal more latitude | FERC or the complainant must show that the existing tariff is unjust, unreasonable or unduly discriminatory |
+| Burden of proof | The filer bears it for an increase. Foley calls this path more flexible for the filer | FERC or the complainant must show that the existing tariff is unjust, unreasonable or unduly discriminatory |
 | Timing | 60 days' notice and up to 5 months' suspension | Refund window: RED and 15 months |
 | Who bears the financial risk | Seller: collections may be subject to refund | Customer: overpayments outside the window cannot be recovered |
 
-This asymmetry explains FERC's approach in 2026. On June 18, 2026, it issued Section 206 show-cause orders to six RTOs and ISOs. The orders changed no tariff. They made preliminary findings and pushed each RTO toward filing its own solution under Section 205. There is no final rule; docket RM26-4 remains open. The PJM, NYISO and ISO-NE proceedings are held in abeyance until November 16, 2026. A Section 205 filing by that date suspends the obligation to respond.
+This asymmetry explains FERC's approach in 2026. On June 18, 2026, it issued Section 206 show-cause orders to six RTOs and ISOs. The orders changed no tariff. They made preliminary findings and pushed each RTO toward filing its own solution under Section 205. There was no final rule in docket RM26-4. FERC held the PJM, NYISO and ISO-NE proceedings in abeyance until November 16, 2026, and said that a Section 205 filing by that date would suspend the obligation to respond. The approach worked: all six operators filed proposals in November. ISO-NE filed on November 13. PJM filed on November 16, in dockets ER27-522 and ER27-531, and asked for effective dates of January 16 and March 16, 2027. No FERC decision on them had been found on 2026-12-28.
 
-Filing rights matter just as much. As of July 2026, states had no filing rights at PJM. The Organization of PJM States asked FERC to require PJM and its transmission owners to make Section 205 filings at the states' request. The dispute remains open. Former FERC chair Kelliher considers that inconsistent with the statute; Harvard's Peskoe argues that FERC can change the allocation of those rights. Transmission owners also asserted "exclusive and unilateral rights" over regional rates in PJM's show-cause proceeding. At PJM, Section 205 rights over cost allocation belong to transmission owners rather than the RTO.
+Congress has since acted too. Public Law 119-155 tells FERC to propose, within 90 days of December 3, 2026, a rule under which data centers pay the embedded and incremental cost of their transmission service.
+
+Filing rights matter just as much. States have no Section 205 filing rights at PJM. On December 16, 2026, the PJM states filed a complaint with FERC (EL27-27) that asks for changes to PJM's board, stakeholder process and state role. Public Law 119-155 helps them on one point: it adds a sentence to Sections 205 and 206 that gives FERC jurisdiction over an RTO's corporate governance. Whether states can hold filing rights is still disputed. Transmission owners asserted "exclusive and unilateral rights" over regional rates in PJM's show-cause proceeding. At PJM, Section 205 rights over cost allocation belong to transmission owners rather than the RTO.
 
 Freely negotiated wholesale contracts receive greater protection. Under the *Mobile-Sierra* presumption, FERC must presume such a rate is just and reasonable. The presumption can be overcome only if the contract seriously harms the public interest.
 
@@ -195,59 +268,61 @@ FERC's procedural terms have specific meanings that headlines often blur:
 |---|---|---|
 | Accepted, suspended, subject to refund | The tariff takes effect after suspension; collections remain at risk until the proceeding ends | PJM backstop, through February 28, 2027 |
 | Accepted in part, rejected in part | Separable provisions survive; the rest do not | PJM's Large Load definition survived; IRAS did not |
-| "Appears" or "may be" unjust | Preliminary finding. The tariff does not change, and rehearing is not yet available | PJM show-cause order. FERC denied rehearing requests on September 21, 2026 |
-| Held in abeyance | The Section 206 proceeding waits while parties prepare Section 205 filings | PJM, until November 16, 2026 |
+| "Appears" or "may be" unjust | Preliminary finding. The tariff does not change, and rehearing is not yet available | PJM show-cause order. FERC dismissed the rehearing requests on September 21, 2026, because the order was not final |
+| Held in abeyance | The Section 206 proceeding waits while parties prepare Section 205 filings | PJM, until November 16, 2026, and longer for those who filed |
 | Paper hearing | Written submissions instead of an oral hearing | Backstop cost allocation, transmission-owner exit and LSE collateral |
 
 ### How regional rules are adopted
 
-Each region has its own process. This table describes the position on 2026-11-01.
+Each region has its own process. This table describes the position on 2026-12-28.
 
 | Region | Rulemaking process |
 |---|---|
 | PJM | A two-thirds sector-weighted vote. Members can effectively remove board members. The board can file regardless of the vote: its backstop proposal received 30 percent support and a competing proposal 75 percent, yet the board filed its own proposal with FERC |
-| MISO | Organization of MISO States and the stakeholder Advisory Committee |
-| SPP | A nonprofit RTO under FERC, with a Members Forum and State Commission Forum |
-| CAISO and EDAM | CAISO Board of Governors and WEM Governing Body. ROWE is expected to take over around 2028 |
-| NYISO | State law sets a 2040 zero-emission target; the PSC implements it |
-| ISO-NE | NEPOOL stakeholders vote on proposals before FERC filing |
+| MISO | Industry sectors vote in stakeholder committees such as the Advisory Committee. The Organization of MISO States represents the state regulators |
+| SPP | The Regional State Committee, with one commissioner from each state regulator, gives direction on SPP matters |
+| CAISO and EDAM | The CAISO Board of Governors and the WEM Governing Body hold joint authority. ROWE, the regional body meant to replace them, elected its first board on September 25, 2026 |
+| NYISO | A tariff change under Section 205 needs both the Management Committee and the board (OATT §2.10). If they disagree, only Section 206 is left |
+| ISO-NE | NEPOOL's Participants Committee votes on proposals before the FERC filing |
 | ERCOT | PUCT rules, the Texas legislature and the NPRR process |
 | Non-RTO Southeast | Transmission owners file their own tariffs with FERC. The June show-cause orders do not reach them |
 | Bonneville (BPA) | A federal power marketer. The Administrator chooses a market through a record of decision |
 
+WEM is the Western Energy Markets, and ROWE is the Regional Organization for Western Energy.
+
 ### States: retail sales, distribution and adequacy
 
-A state commission, or PUC, sets retail rates through a rate case. The Revenue requirement lesson covers the calculation. Voters elect commissioners in ten states (AL, AZ, GA, LA, MS, MT, NE, ND, OK, SD); most other states appoint them. Most states also have a consumer advocate.
+A state commission, or PUC, sets retail rates through a rate case. The Revenue requirement lesson covers the calculation. Commissioners are elected in ten states and appointed in the other 40 (Ballotpedia, May 2026). Most states also have a consumer advocate.
 
 Restructuring is a state decision too. In restructured states, generation and retail supply changed; distribution remained a regulated monopoly. Municipal utilities and cooperatives are also generally outside PUC rate regulation.
 
 ### NERC's reliability authority and its adequacy limit
 
-NERC is the certified Electric Reliability Organization. It writes standards, FERC approves them, and they become binding on system users, owners and operators. The 2003 Northeast blackout led to this framework. EPAct 2005 granted the authority, and FERC designated NERC in 2006, replacing voluntary guidelines. NERC works with six Regional Entities: MRO, NPCC, ReliabilityFirst, SERC, Texas RE and WECC.
+NERC is the certified Electric Reliability Organization. It writes standards, FERC approves them, and they become binding on system users, owners and operators. The Energy Policy Act of 2005 created this authority, two years after the 2003 Northeast blackout. NERC works with six Regional Entities: MRO, NPCC, ReliabilityFirst, SERC, Texas RE and WECC.
 
 The statutory limit is in § 824o(i). Section 215 authorizes neither NERC nor FERC to order construction of new generation or transmission capacity or to set adequacy standards. Adequacy remains with the states.
 
-A NERC Level 3 alert is also distinct from a standard. The computational-load alert of May 4, 2026, says it "does not create a mandatory obligation." Standards follow a different process: NERC's board adopted computational-load standards on October 26, 2026. They are going to FERC for approval and are not yet in effect.
+A NERC Level 3 alert is also distinct from a standard. The computational-load alert of May 4, 2026, says it "does not create a mandatory obligation." Standards follow a different process: NERC asked FERC on November 16, 2026, to approve three computational-load standards (CLO-001-1, CLO-002-1 and CLO-003-1). They bind nobody until FERC approves them, and no approval had been found on 2026-12-28.
 
 ### Market monitors and the board
 
-FERC Order 719 (2008) requires an RTO to give its monitor access to data, resources and personnel. The monitor reports directly to the board, identifies ineffective rules and reports on market performance. It files reports with FERC at the same time as it submits them to the RTO. Order 719 also changed the monitor's role in tariff administration and mitigation.
+FERC Order 719 (2008) requires an RTO to give its monitor access to data, resources and personnel. The monitor reports to the board, without its management members. It evaluates rules, recommends changes, and reports on market performance at least every quarter. The RTO may not edit its reports. FERC also expects to receive the reports at the same time as the RTO. Order 719 took the monitor out of tariff administration. It may supply inputs for prospective mitigation, but only the internal monitor of an RTO that has two monitors may carry it out.
 
 The structures differ. Monitoring Analytics monitors PJM. Potomac Economics monitors MISO, NYISO and ERCOT; at ISO-NE, it is the external monitor alongside an internal monitor. ERCOT's monitor reports to PUCT.
 
 ### FERC's own structure
 
-FERC has five commissioners serving five-year terms, with no more than three from one party and a quorum of three. The US President designates the chair. As of 2026-11-01, Republicans hold a 3-2 majority: Chair Laura Swett, Lindsay See and David LaCerte; Judy Chang and David Rosner hold the other seats.
+FERC has five commissioners serving five-year terms, with no more than three from one party and a quorum of three. The US President designates the chair. The latest order read for this lesson (October 9, 2026) lists Chair Laura Swett, David Rosner, Lindsay See, Judy Chang and David LaCerte.
 
-The commission's independence is disputed. *Trump v. Slaughter* (June 29, 2026) held the FTC's removal protection unconstitutional. According to Vinson & Elkins, FERC commissioners are now "very likely" removable at will too. The Court did not directly decide FERC's position, and the statutory text in § 7171 remains. As of 2026-11-01, no report of a FERC commissioner being removed had been found.
+The commission's independence is disputed. *Trump v. Slaughter* (June 29, 2026) held the FTC's removal protection unconstitutional. According to Vinson & Elkins, FERC commissioners are now "very likely" removable at will too. The Court did not directly decide FERC's position, and the statutory text in § 7171 remains. As of 2026-12-28, no report of a FERC commissioner being removed had been found.
 
-DOE has two tools. Under Section 403 it proposes rules, and FERC must decide within a reasonable period, while retaining jurisdiction. Under Section 202(c), DOE issues emergency orders. In *Michigan v. DOE*, the D.C. Circuit vacated the initial Campbell order, but that order had already expired and the plant continued operating under later orders (October 2026).
+DOE has two tools. Under Section 403 it proposes rules and may set reasonable time limits for FERC's final action, while FERC keeps exclusive jurisdiction over the proposal. Under Section 202(c), DOE issues emergency orders. In *Michigan v. DOE*, the D.C. Circuit vacated the initial Campbell order, but that order had already expired. DOE has kept the plant open with a chain of further orders; the one of November 13, 2026, runs through February 12, 2027.
 
 ### Why ERCOT is different
 
-ERCOT is outside FERC's rate jurisdiction. This statement rests on a law-firm note and an RFF explainer. FERC's own text could not be read.
+ERCOT is outside FERC's rate jurisdiction. FERC regulates interstate sales and transmission, and the statute calls energy interstate only if it leaves the state where it was generated (§ 824(c)). ERCOT's grid is not synchronized with its neighbors, so its sales and transmission fall outside much of FERC's authority, as the Congressional Research Service explains. Some sections, such as § 824o on reliability, still reach it.
 
-The consequences are specific. ERCOT's data obligations come from state rules rather than a FERC tariff: 16 TAC §25.506 says, "ERCOT must post the information required in this section." An amendment effective May 28, 2025, added resource-specific outage reporting. Offer caps are state rules too (§25.509). The rulebook changes through NPRRs. The legislature can act directly: SB 6 created the Large Load Demand Management Service for large loads. A governor's letter halted the Batch Zero study in August 2026.
+The consequences are specific. ERCOT's data obligations come from state rules rather than a FERC tariff: 16 TAC §25.506 says, "ERCOT must post the information required in this section." The rule was last amended with effect from May 28, 2025. Offer caps are state rules too (§25.509). The rulebook changes through NPRRs (Nodal Protocol Revision Requests). The legislature can act directly: SB 6 created the Large Load Demand Management Service. So can the governor: a letter of August 3, 2026, asking for an audit of data centers in the queue led ERCOT to delay Batch Zero, its first joint study of large loads. ERCOT published the audit result on December 10, and the study is due to start in January 2027.
 
 ::: dikkat
 **FERC approval does not mean FERC chose the rate.** Under Section 205, the seller proposes and FERC responds. To impose a replacement tariff itself, FERC must use Section 206 and show that the existing tariff is unlawful.
@@ -309,7 +384,7 @@ The statutory clock is the same across all six FERC-jurisdictional RTOs. Filing 
 
 | Region | Clock | Difference |
 |---|---|---|
-| Six RTOs | § 824d and § 824e | Filing rights differ. At PJM, transmission owners file on cost allocation; at ISO-NE, a NEPOOL vote precedes filing |
+| Six RTOs | § 824d and § 824e | Filing rights differ. At PJM, transmission owners file on cost allocation; at ISO-NE, a NEPOOL vote precedes filing; at NYISO, the Management Committee must agree |
 | Non-RTO Southeast | § 824d and § 824e | The transmission owner files for its own tariff |
 | ERCOT | This clock does not apply | Changes come through PUCT rules, legislation and NPRRs |
 | § 824(f) entities | Exempt from most of Part II | Reliability standards still bind them |
@@ -362,24 +437,24 @@ $$F_{\max} = p \cdot n \cdot d$$
 
 | Term | Meaning | Unit | Definition |
 |---|---|---:|---|
-| $p$ | Maximum daily penalty per violation. The statutory $1,000,000 is adjusted for inflation: $1,584,648 in January 2025 | USD/violation/day | 16 U.S.C. § 825o-1; Order 906 |
+| $p$ | Maximum daily penalty per violation. The statutory $1,000,000 is adjusted for inflation: $1,584,648 since January 2025 | USD/violation/day | 16 U.S.C. § 825o-1; 18 CFR 385.1602(d) |
 | $n$ | Number of violations | violations | |
 | $d$ | Days the violation continues | days | § 825o-1 |
 | $F_{\max}$ | Statutory ceiling | USD | |
 
-This is a ceiling, rather than the actual penalty. Enforcement often ends in settlement. In the MISO demand-response case, for example, Voltus paid a $10.9 million penalty and $7.1 million in disgorgement (October 2026 reporting). This lesson has not checked inflation adjustments after 2025.
+This is a ceiling, rather than the actual penalty. Enforcement often ends in settlement. In the MISO demand-response case, for example, Voltus paid a $10.9 million penalty and $7.1 million in disgorgement (October 2026 reporting). The January 2025 amount still applies: the White House budget office canceled the 2026 inflation adjustments in April 2026, and 18 CFR 385.1602 still showed this figure on 2026-12-28.
 
 ## Worked example
 
 ::: ornek
 **A. Actual calendar: PJM backstop (ER26-3380).** These are sourced, actual dates.
 
-1. PJM filed on July 31, 2026.
+1. PJM filed on July 31, 2026, and supplemented the filing on August 14.
 2. Adding 60 days gives September 29, 2026. FERC also issued its order on September 29, 2026.
 3. Adding five months gives February 28, 2027. February has no 29th day that year, so the date falls on the month's last day.
 4. FERC's published suspension end date is also February 28, 2027.
 
-The sources do not give PJM's requested effective date. The match comes from calculation, rather than from reading that date in the order. FERC also opened a separate Section 206 proceeding in the same order (EL26-108). Its RED is the notice publication date (ordering para. E). PJM filed an amendment on October 29, 2026. As of 2026-11-01, FERC had not ruled on that filing.
+The order does not state PJM's requested effective date. It says only that PJM planned to open the procurement on September 30 if FERC accepted the filing by September 29. The match therefore comes from calculation. FERC also opened a separate Section 206 proceeding in the same order (EL26-108). Its RED is the notice publication date (ordering para. E). PJM filed amendments on November 9, 2026 (ER27-454), and asked FERC to act by January 29, 2027. No decision had been found on 2026-12-28.
 
 **B. Constructed example: Section 206 complaint.** The amounts are illustrative and do not describe an actual proceeding. A load-side party files a complaint on November 2, 2026. Annual overcollections are $120 million, or $10 million a month.
 
@@ -398,7 +473,7 @@ A five-month delay shifts the window without shortening it. When $T$ is below 20
 
 **C. Interest.** This step makes two simplifying assumptions. It treats each quarter's $30 million as a single amount collected at quarter-end and holds the rate constant. An actual refund calculation would use a different method.
 
-For Q4 2026, the June, July and August 2026 prime rates are 6.75. The average is 6.75, giving a quarterly rate of 0.016875. This value is calculated from the formula, rather than read from FERC's page. Q1 2027 uses September, October and November. September's rate is 6.87, so the result may differ.
+For Q4 2026, the June, July and August 2026 prime rates are 6.75. The average is 6.75, giving a quarterly rate of 0.016875. This value is calculated from the formula, rather than read from FERC's page. Q1 2027 uses September, October and November: 6.87, 7.00 and 7.00. The average is 6.9567, which rounds to 6.96. The example keeps 6.75 for every quarter.
 
 Take $s = 0$, $T = 24$. The window covers the first five quarters, with payment at the end of quarter eight:
 
@@ -423,7 +498,7 @@ Interest is $13.136 million. The window caps principal; in this example, interes
 
 For 500 MW over a year, the transfer at a $50/MW-day clearing price is $12,775,000; at $150/MW-day, the plant pays back $5,475,000. Effective revenue is the same in all three rows. With a flat $20/MW-day subsidy independent of the auction instead, revenue would be $70/MW-day and $170/MW-day. Revenue still moves with the price, and the plant receives $20/MW-day even if it does not clear the auction. The flat subsidy is therefore not tethered in the same way.
 
-**E. Constructed example: the penalty ceiling.** Three violations continue for 10 days. Using the January 2025 amount, the ceiling is 1,584,648 × 3 × 10 = $47,539,440.
+**E. Constructed example: the penalty ceiling.** Three violations continue for 10 days. Using the current amount, the ceiling is 1,584,648 × 3 × 10 = $47,539,440.
 :::
 
 ## Where to find it in the data
@@ -439,5 +514,5 @@ For 500 MW over a year, the transfer at a $50/MW-day clearing price is $12,775,0
 | ERCOT data obligations | Texas Administrative Code | 16 TAC §25.506, Nodal Protocols, NPRR numbers |
 | RTO data obligations | RTO tariff | SPP Tariff Attachment AE, Market Protocols |
 
-Identify which institution has jurisdiction over the question, then use its system. During preparation of the source lesson, `ferc.gov` and `elibrary.ferc.gov` returned 403 responses. FERC orders were therefore read through PJM copies and secondary sources.
+Identify which institution has jurisdiction over the question, then use its system. `ferc.gov` and `elibrary.ferc.gov` did not open for this lesson. FERC orders were therefore read from the copies that PJM and ISO-NE post.
 :::

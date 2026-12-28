@@ -3,67 +3,79 @@ id: vergi-kredileri
 track: tarife
 title: "Vergi kredileri: 45Y, 48E, 45X ve yabancı varlık testi"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: []
 sources:
   - title: "Public Law 119-21 (2025-07-04)"
     url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
-    section: "70509, 70512, 70513, 70514"
+    section: "70509, 70512 to 70514, with their effective dates"
   - title: "91 FR 56942, 2026 Section 45Y amounts (2026-09-04)"
     url: "https://www.govinfo.gov/content/pkg/FR-2026-09-04/pdf/2026-18105.pdf"
     section: "Inflation factor, base and alternative amounts"
   - title: "26 USC 45Y"
     url: "https://www.law.cornell.edu/uscode/text/26/45Y"
-    section: "45Y(d) phase-out"
+    section: "45Y(a) to (d), (g)(7), (g)(11), (g)(13)"
   - title: "26 USC 48E"
     url: "https://www.law.cornell.edu/uscode/text/26/48E"
-    section: "48E(a)(3)(B), 48E(e)(4)(C)"
+    section: "48E(a), (b)(3)(C), (d)(6), (e), (h)(1)"
+  - title: "26 USC 48"
+    url: "https://www.law.cornell.edu/uscode/text/26/48"
+    section: "48(a)(12)(C), size of the domestic content increase"
+  - title: "26 USC 50"
+    url: "https://www.law.cornell.edu/uscode/text/26/50"
+    section: "50(a)(4) recapture, 50(c)(1) and (3) basis reduction"
   - title: "26 USC 168"
     url: "https://www.law.cornell.edu/uscode/text/26/168"
-    section: "168(e)(3)(B)(viii), 168(k)(10)"
+    section: "168(e)(3)(B)(viii), 168(k)(1)(A), 168(k)(10)"
+  - title: "IRS Publication 946"
+    url: "https://www.irs.gov/pub/irs-pdf/p946.pdf"
+    section: "Table A-1, 5-year property, half-year convention"
+  - title: "IRS Notice 2026-11, bonus depreciation"
+    url: "https://www.irs.gov/pub/irs-drop/n-26-11.pdf"
+    section: "100% for property acquired after 2025-01-19"
   - title: "26 USC 45X"
     url: "https://www.law.cornell.edu/uscode/text/26/45X"
-    section: "45X(b)"
+    section: "45X(b), (c)(1)(C), (d)(4)"
   - title: "26 USC 7701"
     url: "https://www.law.cornell.edu/uscode/text/26/7701"
-    section: "7701(a)(51)(A), (D), (E), (J); 7701(a)(52)(B)-(D)"
+    section: "7701(a)(51)(A), (C) to (E), (J); 7701(a)(52)(A) to (D), (F)"
   - title: "26 USC 6418"
     url: "https://www.law.cornell.edu/uscode/text/26/6418"
-    section: "Transfer of credits, 6418(g)(5)"
+    section: "6418(b), (e)(2), (g)(2), (g)(5)"
   - title: "IRS Notice 2025-42 (2025-08)"
     url: "https://www.irs.gov/pub/irs-drop/n-25-42.pdf"
     section: "3.01 to 3.04, 4.04, 6, 7"
   - title: "IRS Notice 2026-15 (2026-02-12), interim"
     url: "https://www.irs.gov/pub/irs-drop/n-26-15.pdf"
-    section: "2.03, 3.01, 4, 4.04(4), 8.01, fn. 14"
-  - title: "IRS Notice 2026-39, energy community lists"
+    section: "2.03, 3, 3.01, 4, 4.04(4), 8.01, fn. 14"
+  - title: "IRS Notice 2026-39, energy community lists (2026-06)"
     url: "https://www.irs.gov/pub/irs-drop/n-26-39.pdf"
-    section: "Lists"
-  - title: "NLR ATB 2024, equations and variables"
-    url: "https://atb.nlr.gov/electricity/2024/equations_&_variables"
-    section: "ProFinFactor, PVD"
+    section: "Section 3, Appendices 1 to 3"
+  - title: "Public Law 119-155, permitting, H.R. 2347 (enrolled text, signed 2026-12-03)"
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    section: "Full text; in the tax code it amends only Section 104"
+  - title: "NLR ATB 2025, equations and variables"
+    url: "https://atb.nlr.gov/electricity/2025/equations_&_variables"
+    section: "ProFinFactor, PVD, TR; same equations as in the 2024 edition"
   - title: "Lazard LCOE+ 2026, LCOE version 19.0"
     url: "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
-    section: "Page 25, assumptions"
+    section: "Page 8 notes, page 25"
+  - title: "PJM market monitor, 2025 State of the Market, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec3.pdf"
+    section: "Marginal resources, PDF p. 80"
+  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    section: "Aggregated offer curves, PDF p. 31"
   - title: "Crux, 2026 mid-year market intelligence report (secondary, 2026-08-20)"
     url: "https://www.cruxclimate.com/blog/2026-mid-year-market-intelligence-report-5-takeaways-for-clean-energy-developers"
     section: "H1 2026 average prices, insurance"
-  - title: "Crux, tax credit investors in H2 2026 (secondary, 2026-08)"
+  - title: "Crux, tax credit investors in H2 2026 (secondary, 2026-08-21)"
     url: "https://www.cruxclimate.com/blog/tax-credit-investors-need-to-know-in-h2-2026"
-    section: "PFE premiums, volumes"
+    section: "PFE premiums, volumes, indemnities"
   - title: "Crux, 45X tax credit (secondary)"
     url: "https://www.cruxclimate.com/blog/45x-tax-credit"
     section: "Quarterly 45X prices"
-  - title: "Crux, tech-neutral tax credits (secondary)"
-    url: "https://www.cruxclimate.com/blog/tech-neutral-tax-credits"
-    section: "PTC or ITC election"
-  - title: "Crux, understanding basis risk (secondary)"
-    url: "https://www.cruxclimate.com/blog/understanding-basis-risk-what-tax-credit-buyers-and-investors-need-to-know"
-    section: "Rate with adders, clawback from the buyer"
-  - title: "JD Supra, IRS guidance on foreign entity rules (secondary)"
-    url: "https://www.jdsupra.com/legalnews/irs-issues-new-guidance-on-foreign-4607541/"
-    section: "No partial eligibility, headquarters"
 quiz:
   - q: "$130M yatırımlı bir proje %30 ITC alıyor ve energy community bonusunu da hak ediyor. Kredi ne kadar?"
     choices: ["$39.00M", "$42.90M", "$52.00M", "$65.00M"]
@@ -106,17 +118,17 @@ Bir proje için sırayla beş kapıdan geçilir: teknoloji, inşaata başlama ta
 
 - İnşaata **2026-07-04'ten sonra** başlayan tesis, 2027-12-31'e kadar devreye girmezse kredi alamaz.
 - 2026-07-04'e kadar başlayan tesis, continuity safe harbor kullanabilir. Safe harbor, kurala uyduğunu varsaydıran güvenli yoldur. Tesis, başlama yılından sonraki dört takvim yılının sonuna kadar devreye girerse süreklilik sağlanmış sayılır. 2026 başlangıcı 2030 sonuna, 2025 başlangıcı 2029 sonuna kadar süre alır. Mücbir sebep benzeri kurallar bu süreyi uzatmaz.
-- Başlangıç testi fiziksel iştir: Notice 2025-42 bunu "the sole method" diye tanımlar. Test işin türüne bakar, tutarına değil. Yüzde 5 harcama yolu yalnız 1.5 MW AC altındaki güneşte kaldı. Bu kural 2025-09-02'den önce eski rehbere göre başlamış tesislere uygulanmaz.
+- Başlangıç testi fiziksel iştir: Notice 2025-42 bunu "the sole method" diye tanımlar. Test işin türüne bakar, tutarına değil. Yüzde 5 harcama yolu yalnız 1.5 MW AC'yi aşmayan güneşte kaldı. Tebliğ, 2025-09-02'den önce eski rehbere göre başlamış tesislere uygulanmaz.
 
 **Öteki teknolojiler.** Depolama, nükleer ve jeotermal bu sınıra takılmaz. 48E(e)(4)(C) depolamayı açıkça dışarıda tutar, rüzgar veya güneş sahasında olsa bile. Başlangıç yılına göre oran şöyledir: 2033 sonuna kadar %100, 2034 %75, 2035 %50, sonrası %0.
 
 **Yabancı varlık testi üç parçadır.**
 
-1. **Sahiplik.** PFE ya specified foreign entity (SFE) ya da foreign-influenced entity (FIE) olur. Bir varlık şu durumlarda FIE sayılır: bir SFE doğrudan üst yönetici atayabiliyorsa, tek SFE en az %25 sahipse, SFE'ler toplam en az %40 sahipse veya borcun en az %15'i SFE'lere verilmişse. Statü vergi yılının son günü ölçülür. Nitelikli borsalarda işlem gören şirketler bu sahiplik testlerinin dışındadır.
-2. **Effective control.** Bir önceki yıl SFE'ye, ona fiili kontrol veren bir düzenleme için ödeme yapılmışsa kredi gider. Rehber çıkana kadar bu, üretim miktarını veya zamanını belirleme, alıcı seçme, veri veya saha erişimini kısıtlama ya da tek başına işletme hakkı demektir.
+1. **Sahiplik.** PFE ya specified foreign entity (SFE) ya da foreign-influenced entity (FIE) olur. Bir varlık şu durumlarda FIE sayılır: bir SFE doğrudan yönetim kurulu üyesi veya üst yönetici atayabiliyorsa, tek SFE en az %25 sahipse, SFE'ler toplam en az %40 sahipse veya borcun en az %15'i SFE'lere verilmişse. Statü vergi yılının son günü ölçülür. Nitelikli borsalarda işlem gören şirketlere daha dar bir test uygulanır: %25 ve %40 sınırları yalnız payını SEC kurallarına göre bildirmek zorunda olan SFE'leri sayar, %15 sınırı da yalnız borsada işlem gören borca bakar.
+2. **Effective control.** Bir önceki yıl SFE'ye, ona fiili kontrol veren bir düzenleme için ödeme yapılmışsa kredi gider. Rehber çıkana kadar bu, üretim miktarını veya zamanını belirleme, alıcı seçme, veri veya saha erişimini kısıtlama ya da santralin bakımını, onarımını veya işletmesini tek başına yapma hakkı demektir. Lisans sözleşmeleri için ayrı ve daha uzun bir liste var.
 3. **Material assistance.** Proje veya ürün maliyetinin ne kadarının PFE'den geldiğini ölçer. Formülü aşağıdadır.
 
-**Krediyi paraya çevirme.** Üç yol var: doğrudan satış, tax equity ve preferred equity. Tax equity, krediyi kullanabilecek yatırımcıyı projeye ortak etmektir. Section 6418 ile kredi nakit karşılığı üçüncü kişiye satılır. Buna transferability denir ve 2025 yasasından sonra da yaşıyor. Satış bedeli satıcı için vergiye tabi değildir. Alıcı ödediğini gider yazamaz. Kredi bir kez satılır, ikinci kez satılamaz ve SFE'ye satılamaz. Eligible basis şişirilmişse IRS krediyi alıcıdan geri alabilir. Bu yüzden 2026'da işlemlerin %94'ünde no-fault indemnity, yani kusursuz tazmin taahhüdü var (Crux). 2026 ilk yarısında ortalama fiyat 2026 ITC için 91.3¢, PTC için 93.0¢ oldu (Crux, ikincil kaynak).
+**Krediyi paraya çevirme.** Üç yol var: doğrudan satış, tax equity ve preferred equity. Tax equity, krediyi kullanabilecek yatırımcıyı projeye ortak etmektir. Section 6418 ile kredi nakit karşılığı üçüncü kişiye satılır. Buna transferability denir ve 2025 yasasından sonra da yaşıyor. Satış bedeli satıcı için vergiye tabi değildir. Alıcı ödediğini gider yazamaz. Kredi bir kez satılır, ikinci kez satılamaz ve SFE'ye satılamaz. Satıcının kredisi fazla hesaplanmışsa bedeli alıcı öder: vergisi fazlalık kadar, makul neden gösteremezse ayrıca %20 artar (6418(g)(2)). Bu yüzden işlemlerin %94'ünde no-fault indemnity, yani kusursuz tazmin taahhüdü var (Crux, Ağustos 2026). 2026 ilk yarısında ortalama fiyat 2026 ITC için 91.3¢, PTC için 93.0¢ oldu (Crux, ikincil kaynak).
 
 **Tarihler:**
 
@@ -128,7 +140,8 @@ Bir proje için sırayla beş kapıdan geçilir: teknoloji, inşaata başlama ta
 | 2026-02-12 | Notice 2026-15: MACR için ara güvenli yollar | Geçici |
 | 2026-07-04 | Rüzgar ve güneşte inşaat başlangıcı sınırı | Geçti |
 | 2026-09-04 | 2026 Section 45Y tutarları yayımlandı | Yürürlükte |
-| 2026-12-31 | Effective control rehberi ve yeni MACR tabloları için yasal son tarih | 2026-10-21'e kadarki IRS önerilerinde yok |
+| 2026-12-03 | İzin yasası P.L. 119-155 imzalandı | Bu kredileri değiştirmez |
+| 2026-12-31 | Effective control rehberi ve yeni MACR tabloları için yasal son tarih | 2026-12-28 itibarıyla yayımlanmadı |
 | 2027-12-31 | Geç başlayan rüzgar ve güneş için devreye girme sınırı | Gelecek |
 
 ::: dikkat
@@ -160,7 +173,7 @@ $$f_y = \frac{GDPD_{y-1}}{GDPD_{1992}}, \qquad A^{base}_y = \text{round}_{0.05}(
 | $f_y$ | Enflasyon faktörü, 2026 için 2.0570 | oran | 91 FR 56942 |
 | $GDPD$ | GDP implicit price deflator | endeks | 91 FR 56942 |
 
-Yüksek tutar olan alternative amount üç durumda geçerlidir: tesis 1 MW AC altındaysa, prevailing wage and apprenticeship kurallarını karşılıyorsa (emsal ücret ve çıraklık şartı) veya inşaata yasadaki 60 günlük tarihten önce başladıysa. Aksi halde base amount geçerlidir.
+Yüksek tutar olan alternative amount üç durumda geçerlidir: tesis 1 MW AC altındaysa, prevailing wage and apprenticeship kurallarını karşılıyorsa (emsal ücret ve çıraklık şartı) veya inşaata yasadaki 60 günlük tarih olan 2023-01-29'dan önce başladıysa. Aksi halde base amount geçerlidir.
 
 İki bonus birbirinin üstüne bindirilmez. Domestic content bonusu energy community bonusu hesaba katılmadan hesaplanır. Bu yüzden ikisi toplanır: 1 + 0.10 + 0.10.
 
@@ -177,19 +190,19 @@ $$DepBasis = B \times \left(1 - \frac{r+b}{2}\right)$$
 | $B$ | Qualified investment, krediye esas yatırım | dolar | 26 USC 48E |
 | $r$ | Temel oran: 6% veya ücret şartı ile 30% | oran | 26 USC 48E |
 | $b_{EC}$, $b_{DC}$ | Energy community ve domestic content artışı: 2 veya 10 puan | puan | 26 USC 48E |
-| $b_{LI}$ | Low-income artışı. Bu ders hesaplamaz, 0 alır | puan | 26 USC 48E |
+| $b_{LI}$ | Low-income artışı: tahsis alan, 5 MW AC altındaki tesiste 10 veya 20 puan. Bu ders 0 alır | puan | 26 USC 48E(h) |
 | $b$ | Bonusların toplamı | puan | |
-| $DepBasis$ | Amortismana esas tutar. Kredinin yarısı kadar düşer | dolar | ATB faktörü |
+| $DepBasis$ | Amortismana esas tutar. Kredinin yarısı kadar düşer | dolar | 26 USC 50(c)(3) |
 
-Oran bonuslarla %70'e kadar çıkabilir (Crux, ikincil kaynak). Domestic content eşiği inşaat tarihine göre artar. İlk basamak, 2025-06-16'dan önceki başlangıçlar için %40, offshore wind için %20'dir: 48E(a)(3)(B). Ayrıca 2025 yasası bir geri alma kuralı ekledi. Yasanın yürürlüğünden iki yıldan fazla sonra başlayan vergi yıllarındaki kredilerde, devreye girişten sonraki 10 yıl içinde SFE'ye belirli bir ödeme yapılırsa kredinin %100'ü geri alınır (Section 70513).
+Üç bonus birden alınırsa oran %70'e çıkabilir: 30 + 10 + 10 + 20. Domestic content eşiği inşaat tarihine göre artar: 2025-06-16'dan önceki başlangıçlarda %40, 2025'in kalanında %45, 2026'da %50, sonrasında %55. Offshore wind basamakları daha düşüktür, başta %20, 2026'da %35: 48E(a)(3)(B). 2025 yasası bir geri alma kuralı da ekledi, bugün 50(a)(4). Kural, 2027-07-04'ten sonra başlayan bir vergi yılında 48E kredisi almış sahipleri kapsar. Böyle bir sahip, devreye girişten sonraki 10 yıl içinde bir SFE'ye effective control ödemesi yaparsa kredinin %100'ü geri alınır.
 
-Amortisman takvimi MACRS'tir, yani ABD'nin hızlandırılmış vergi amortismanı. 45Y ve 48E varlıkları 5 yıllık varlıktır: 168(e)(3)(B)(viii). Bu, Section 70509'un eski Section 48 yolunu kaldırmasından sonraki metnin okumasıdır, vergi görüşü değildir. Lazard'ın 2026 modeli de 5 yıllık MACRS kullanır. Altı yılda dağılır, çünkü yarım yıl kuralı son yılı uzatır:
+Amortisman takvimi MACRS'tir, yani ABD'nin hızlandırılmış vergi amortismanı. 45Y ve 48E varlıkları 5 yıllık varlıktır: 168(e)(3)(B)(viii). Section 70509 yalnız eski Section 48 yolunu kaldırdı, o da inşaatı 2024-12-31'den sonra başlayanlar için. Lazard'ın 2026 modeli de 5 yıllık MACRS kullanır. Altı yılda dağılır, çünkü yarım yıl kuralı son yılı uzatır (IRS Publication 946, Table A-1):
 
 | Yıl | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---:|---:|---:|---:|---:|---:|
 | Pay | 20.00% | 32.00% | 19.20% | 11.52% | 11.52% | 5.76% |
 
-Section 168(k)(10), 2025-01-19 sonrası biten ilk vergi yılı için %40 veya %60 seçimine izin verir. Bu metin bonus depreciation temel oranının artık %100 olduğunu gösterir. Örneğimiz bonus depreciation kullanmaz.
+Bonus depreciation, 2025-01-19'dan sonra edinilen varlıkta %100'dür: 168(k)(1)(A) ve Notice 2026-11. 168(k)(10), o tarihten sonra biten ilk vergi yılı için %40, üretim süresi uzun varlıkta %60 seçimine izin verir. Örneğimiz bonus depreciation kullanmaz. Bunların hiçbiri vergi görüşü değildir.
 
 Yatırım tarafının gerçek değeri, kaybedilen vergi kalkanını da saymalıdır. ATB'nin ProFinFactor terimi bunu içerir. Aşağıdaki sadeleştirme ondan türetilmiştir:
 
@@ -207,13 +220,13 @@ $$V_{ITC} = B \times \left(r - TR \times PVD \times \frac{r}{2}\right), \qquad P
 
 ### PTC mi, ITC mi
 
-Bir tesis ikisinden birini seçer ve bu seçim sonradan değişmez (Crux). Bu yüzden iki tarafı aynı anda modellemek gerekir:
+Bir tesis ikisinden yalnız birini alır. Bir maddeden kredi tanındıktan sonra tesis, sonraki yıllarda da öteki maddenin dışında kalır: 45Y(b)(1)(E) ve 48E(b)(3)(C). Bu yüzden iki tarafı aynı anda modellemek gerekir:
 
 ::: formul
 $$PV_{PTC} = \sum_{y=1}^{10}\frac{MWh_y \times A_y}{(1+k)^y} \qquad\text{karşısında}\qquad V_{ITC}$$
 :::
 
-PTC üretim riski taşır ve enflasyonla büyür. ITC bir kerede gelir ve basis keser. PTC'de basis kesintisi yoktur: ATB, PTC vakasında formülünde ITC'yi sıfır alır. Yüksek kapasite faktörü PTC'yi, yüksek yatırım maliyeti ITC'yi öne çıkarır.
+PTC üretim riski taşır ve enflasyonla büyür. ITC bir kerede gelir ve basis keser. PTC'de basis kesintisi yoktur, çünkü Section 50(c) yalnız yatırım kredilerini kapsar. Yüksek kapasite faktörü PTC'yi, yüksek yatırım maliyeti ITC'yi öne çıkarır.
 
 ### Section 45X: imalat kredisi
 
@@ -238,7 +251,7 @@ $$Credit_{45X} = Q \times u \times \phi_y$$
 | Yapısal bağlantı | $2.28/kg | Backsheet | 40¢/m² |
 | Kritik mineraller | Maliyetin 10%'u | Metalurjik kömür | Maliyetin 2.5%'i |
 
-P.L. 119-21 Section 70514 üç satırı farklı kapatır. Rüzgar bileşenleri 2027 sonrası biter. Kritik mineraller 2031'den itibaren azalır: 2031 %75, 2032 %50, 2033 %25, sonrası %0. Metalurjik kömür eklendi ve 2029 sonrası biter. Entegre bileşenler 2026 sonrası vergi yıllarında %65 ABD doğrudan malzeme maliyeti ister. Yabancı varlık testleri 45X'te 2025-07-04 sonrası başlayan vergi yıllarına uygulanır.
+P.L. 119-21 Section 70514 üç satırı farklı kapatır. Rüzgar bileşenleri 2027 sonrası biter. Kritik mineraller 2031'den itibaren azalır: 2031 %75, 2032 %50, 2033 %25, sonrası %0. Metalurjik kömür eklendi ve 2029 sonrası biter. Aynı fabrikada başka bir bileşenin içine giren bileşen de kendi kredisini alabilir. 2026'dan sonra başlayan vergi yıllarındaki satışlarda bunun için, son bileşenin doğrudan malzeme maliyetinin en az %65'i ABD yapımı bileşenlerden gelmelidir: 45X(d)(4). Yabancı varlık testleri 45X'te 2025-07-04 sonrası başlayan vergi yıllarına uygulanır.
 
 ### Yabancı varlık testi ve kredi satışı
 
@@ -256,7 +269,7 @@ $$Cash = Credit \times \pi, \qquad \rho = \frac{1-\pi}{\pi}$$
 | $\pi$ | Kredinin dolarına ödenen fiyat | dolar / kredi doları | Crux, ikincil |
 | $\rho$ | Alıcının ödediği para üzerinden kazancı | oran | Türetilmiş |
 
-MACR **her tesis veya her depolama teknolojisi için ayrı** hesaplanır. Eşik, projelerde inşaat başlangıç yılına, bileşenlerde satış yılına bakar:
+MACR **her tesis veya her depolama teknolojisi için ayrı** hesaplanır. Eşik, projelerde inşaat başlangıç yılına, bileşenlerde satış yılına bakar. 45X bileşeninde oran aynı biçimdedir, ama toplam doğrudan maliyet yerine doğrudan malzeme maliyetini kullanır:
 
 | Asgari MACR | 2026 | 2027 | 2028 | 2029 | Sonrası | Ölçüt |
 |---|---:|---:|---:|---:|---:|---|
@@ -265,6 +278,9 @@ MACR **her tesis veya her depolama teknolojisi için ayrı** hesaplanır. Eşik,
 | Güneş bileşenleri | 50% | 60% | 70% | 80% | 85% | Satış yılı |
 | Rüzgar bileşenleri | 85% | 90% | yok | yok | yok | Satış yılı |
 | İnverter | 50% | 55% | 60% | 65% | 70% | Satış yılı |
+| Batarya bileşenleri | 60% | 65% | 70% | 80% | 85% | Satış yılı |
+
+Kritik minerallerde eşik 2029 sonuna kadar %0, 2030'da %25'tir ve 2032'den sonra %50'ye çıkar.
 
 45Y ve 48E'de MACR, 2025-12-31 sonrası inşaata başlayan tesise uygulanır. Kredinin üretildiği yıla değil, başlangıç tarihine bakılır. Bu testin başlangıç saati de farklıdır: Notice 2025-42 değil, 2025-01-01 itibarıyla geçerli Notice 2013-29 ve 2018-59 kullanılır. Bu yüzden iki test aynı projede farklı sonuç verebilir.
 
@@ -274,7 +290,7 @@ MACR için üç ara güvenli yol var. Notice 2026-15 ile geldiler ve geçicidirl
 - **Cost Percentage.** Atanmış yüzdeler kullanılır. Liste kapalıdır.
 - **Certification.** Maliyet verisi yerine tedarikçi beyanı kullanılır. Beyan yalan yere yemin cezası altında imzalanır ve en az 6 yıl saklanır.
 
-Bölüm 4'teki bu yollara, yeni tablolar yayımlandıktan 60 gün sonrasına kadar inşaata başlayan projeler güvenebilir. MACR hatalarında tarh süresi 6 yıl, ceza eşiği %1'dir.
+Bölüm 4'teki bu yollara, yeni tablolar yayımlandıktan 60 gün sonrasına kadar inşaata başlayan projeler güvenebilir. MACR hatalarında IRS'in vergiyi tarh etmek için 6 yılı vardır. Eksik beyan cezası da ödenecek verginin %10'u yerine %1'inden başlar.
 
 ### PTC ve negatif teklif
 
@@ -293,11 +309,11 @@ $$(P - VOM + REC)(1-t) + PTC = 0 \quad\Rightarrow\quad P_{taban} = VOM - REC - \
 | $t$ | Vergi oranı | oran | Varsayım |
 
 ::: dikkat
-**MACR bir uçurumdur, kaydırmalı ölçek değildir.** Eşiğin altında kalan proje krediyi orantılı almaz, tamamen kaybeder (JD Supra özeti, ikincil kaynak). Test geçilmezse kredinin değeri sıfırdır. Bu risk sigortayla da kapanmaz, çünkü sigortalar PFE riskini genelde dışarıda bırakır (Crux). ABD'de merkezli olmak da yetmez: bir varlığın PFE sayılması için yurt dışında olması gerekmez.
+**MACR bir uçurumdur, kaydırmalı ölçek değildir.** Eşiğin altında kalan proje krediyi orantılı almaz, tamamen kaybeder, çünkü yasa onu artık qualified facility saymaz: 45Y(b)(1)(E) ve Notice 2026-15, Section 3. Test geçilmezse kredinin değeri sıfırdır. Bu risk sigortayla da kapanmaz, çünkü sigortalar PFE riskini genelde dışarıda bırakır (Crux). ABD'de merkezli olmak da yetmez: bir SFE'nin kontrol ettiği ABD şirketi de 7701(a)(51)(C)(v) gereği PFE'dir.
 
 **Kredi satışı basis'i kurtarmaz.** Basis kesintisi kredinin tamamına uygulanır. %30 ITC 92¢'ten satılınca nakit %27.6'ya iner, ama basis yine %15 kesilir. Modelde ITC oranını 0.276 yapmak bu yüzden yanlıştır.
 
-**Negatif teklif formülü kanıt değildir.** PJM veya ERCOT tekliflerinde PTC kaynaklı doğrudan kanıt bu derste yok. Formül teklifin alt sınırını verir, gözlenen teklifi değil.
+**Negatif teklif formülü bir sınır verir, gözlenen teklifi değil.** Gözlenen teklifler formülün işaretine uyar. PJM'de 2025'te marjinal rüzgar ünitelerinin %71.9'u negatif teklif vermişti (piyasa gözlemcisi). ERCOT'ta 2025'te gerçek zamanlı kapasitenin %35'i $0 veya altında teklif edildi. Piyasa gözlemcisi bu teklifleri başlıca, birçoğu production tax credit alan rüzgar ve güneşe bağlıyor. İki rapor da tek bir santralin teklifini kredisiyle karşılaştırmaz.
 :::
 
 ## Örnek
@@ -387,7 +403,7 @@ Modül hattı: 1,000,000,000 W × $0.07 = $70M. Batarya satırı $35 + $10 = $45
 2. Alıcı $3.12M kazanır: para üzerinden %8.70. Bu, vergi riskini almanın karşılığıdır.
 3. Basis $110.50M'da kalır. Satış onu düzeltmez.
 4. H1 2026 ortalaması 91.3¢ ile: $35.61M nakit, alıcıya %9.53.
-5. PFE'den temiz ITC için 1.5¢ prim: $39.00M üzerinde $585,000.
+5. PFE kurallarının dışındaki ITC için 1.5¢ prim: $39.00M üzerinde $585,000.
 6. Yıllık $32.59M PTC, 93.0¢ ile: $30.31M nakit.
 7. Etki: ATB güneş örneğinde 92¢ satış LCOE'yi $37.28'den $38.58/MWh'a çıkarır, $1.30/MWh. Ayrıntı LCOE dersinde.
 
@@ -419,9 +435,9 @@ Aynı kredi, varsayılan vergi oranına göre $11.78/MWh fark yaratır. Kredili 
 ::: veri
 **Kredi tutarı.** IRS her yıl Federal Register'da yayımlar. 2026 için 91 FR 56942 (2026-09-04): enflasyon faktörü 2.0570, base 0.6¢, alternative 3.1¢. Tebliğin bir cümlesi "calendar year 2025" der, ama sayılar ve devamı 2026 içindir.
 
-**Energy community.** IRS Notice 2026-39 listeleri.
+**Energy community.** IRS Notice 2026-39 listeleri. Appendix 1'deki ilçe (county) listesi 2026-06-10'dan bir sonraki yıllık güncellemeye kadar geçerlidir. Kömür kapanışı bölgeleri önceki tebliğlerin listelerine eklenir.
 
-**Rüzgar ve güneş kuralları.** Notice 2025-42. MACR için Notice 2026-15, geçici. Effective control ve yeni tablolar 2026-11-01 itibarıyla bulunamadı.
+**Rüzgar ve güneş kuralları.** Notice 2025-42. MACR için Notice 2026-15, geçici. Effective control rehberi ve yeni MACR tabloları 2026-12-28'de çıkmamıştı: 2026-72'ye kadar yayımlanan IRS tebliğlerinde ve 2026-52'ye (2026-12-21) kadarki Internal Revenue Bulletin sayılarında yok.
 
 **Satış fiyatı.** Crux piyasa raporları, ortalama ITC ve PTC fiyatı. İkincil kaynaktır. Herkese açık işlem kaydı yok. H1 2026'da ITC 91.3¢, PTC 93.0¢, 45X Q2 2026'da 92.5¢ oldu. PFE'ye açık krediler yaklaşık $4bn ile piyasanın %20'siydi. Q2 2026 satış hacmi $14.9B ile rekordu.
 

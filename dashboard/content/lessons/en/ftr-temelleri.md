@@ -3,9 +3,9 @@ id: ftr-temelleri
 track: ftr
 title: "FTRs: contracts on congestion price differences"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [ftr-getirisi]
 source_metadata_lang: tr
 sources:
@@ -13,52 +13,63 @@ sources:
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
     section: "§1.1 (teslim yok), §1.2.2 (option), §6.1 (zaman blokları, kayıp), §8.3 (Target Allocation), §8.4, §8.5"
     date: "2026-09-24"
-  - title: "PJM Manual 28: Operating Agreement Accounting"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§8.4.2 ile §8.4.6 (hedef, ödeme oranı, day-ahead ve balancing ayrımı)"
-    date: "2026-11-01"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+    section: "§8.4.1 ile §8.4.6, s. 96-100 (hedef, ödeme oranı, day-ahead ve balancing ayrımı)"
+    date: "2026-12-01"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "LMP'nin üç bileşeni: System Energy Price, Congestion Price, Loss Price"
-    date: "2026-07-28"
+    section: "§2 (LMP'nin üç bileşeni: System Energy Price, Congestion Price, Loss Price)"
+    date: "2026-12-01"
   - title: "PJM 2026/27 Annual FTR Auction, Round 4 sonuçları"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/ftr/annual-ftr-auction/2026-2027/2026-2027-annual-auction-round-4-results.xlsx"
-    section: "Annual 2026-27 Results RD 4, Obligation Nodal Prices RD 4, Option Path Prices RD 4"
-    date: "2026-11-01"
+    section: "Annual 2026-27 Results RD 4, Obligation Nodal Prices RD 4, Option Path Prices RD 4; Round 1-3 dosyaları aynı klasörde"
+    date: "2026-12-28"
   - title: "PJM Market Operations Report, komite sunumu"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-05a---1-pjm-market-operations-report---presentation.pdf"
     section: "Slayt 48 (Eylül 2026 ödeme oranı)"
     date: "2026-10-28"
   - title: "Monitoring Analytics, PJM State of the Market, Q2 2026, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
-    section: "s. 960-961 (müzayede geliri, FTR kârı, sahiplik), s. 961 ve 1015 (hedef ve tıkanıklık ayrımı), Tablo 13-47 ve 13-48 (fonlama), aylık müzayede ortalama fiyatı"
+    section: "s. 960-961 (müzayede geliri, FTR kârı, sahiplik), s. 961 ve 1015 (hedef ve tıkanıklık ayrımı), Tablo 13-47 ve 13-48 (gelir ve fonlama), aylık müzayede ortalama fiyatı"
+    date: "2026"
+  - title: "Monitoring Analytics, PJM State of the Market, Q3 2026, Section 13"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec13.pdf"
+    section: "Tablo 13-47 ve 13-48 (2025/26 müzayede geliri, Eylül 2026 fonlaması)"
     date: "2026"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec13.pdf"
     section: "s. 2 (FTR'ın tasarım amacı)"
+  - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 11"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
+    section: "s. 1-2 (yük ağırlıklı referans bara)"
   - title: "MISO BPM-004 FTR and ARR, r29"
     url: "https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip"
     section: "§4.3(e) (real-time koruması yok), §4.10.7 (fiyat), §4.10.8.1 (dönem ve tatiller)"
     date: "2026-07-31"
-  - title: "MISO BPM-005 Market Settlements, MS-OP-029 r59"
+  - title: "MISO BPM-005 Market Settlements, MS-OP-029 r61"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "C.1 (yalnız obligation), C.7, C.8 (FTR_FFG, FTR_GUL)"
-    date: "2026-07-01"
+    section: "C.1, s. 140 (yalnız obligation), C.7 ve C.8, s. 168-170 (FTR_FFG, FTR_GUL)"
+    date: "2026-11-11"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.5.2.4 ile III.5.2.6, III.7.3.4, III.7.3.12"
     date: "2026-11-01"
+  - title: "ISO-NE Internal Market Monitor, 2025 Annual Markets Report"
+    url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
+    section: "§9.2.2, s. 193-194 (FTR fonlaması)"
+    date: "2026"
   - title: "NYISO OATT"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
-    section: "20.2.1, 20.2.3 (Formula N-4), 20.2.4.1, 20.2.5"
-    date: "2026-11-01"
-  - title: "ERCOT CRR settlement eğitimi, 2026 (arama özeti üzerinden, ikincil kaynak)"
-    url: "https://www.ercot.com/files/docs/2026/02/23/2026_09_Settlement_CRR.pdf"
-    section: "Target Payment formülü"
-    date: "2026-02-23"
+    section: "19.8.4, 19.8.5 (TCC süreleri, 2026-03-16), 20.2.1, 20.2.3 (Formula N-4), 20.2.4.1, 20.2.5 (2018-09-19)"
+    date: "2026-03-16"
+  - title: "NYISO Market Services Tariff (MST)"
+    url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
+    section: "2.18 (Reference Bus: Marcy), 17.1.1 (LBMP bileşenleri ve işaret)"
+    date: "2026-09-16"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 12, s. 65 (CRR süresi, NPRR 1288), s. 67-69 (fonlama)"
+    section: "s. 59-60 (CRR ödemesi, obligation ve option), s. 65 (CRR süresi, NPRR 1288), s. 67-69 (fonlama)"
     date: "2026-06"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
@@ -66,11 +77,19 @@ sources:
     date: "2026-07"
   - title: "Potomac Economics, NYISO 2025 State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "Tıkanıklık geliri fazlası ve açığı"
+    section: "s. 70, s. 162 (tıkanıklık geliri fazlası ve açığı)"
     date: "2026-05-19"
   - title: "SPP Market Monitoring Unit, 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
-    section: "TCR ve ARR fonlama"
+    section: "s. 153, s. 181-183 (TCR fonlaması)"
+  - title: "SPP Integrated Marketplace Protocols, Rev. 121"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§5, s. 257-260 (TCR tanımı, dönemler, müzayede takvimi)"
+    date: "2026-11-03"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide, 3.1"
+    url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
+    section: "§2.6.14 ile §2.6.18, s. 155-172 (TCR ödemesi, günlük uplift, geri ödeme)"
+    date: "2026-09-18"
   - title: "Hogan, Financial Transmission Right Formulations"
     url: "https://belfercenter.org/sites/default/files/pantheon_files/files/publication/Financial%20Transmission%20Right%20Forumulations.pdf"
     section: "s. 28 (hub ayrıştırması), s. 30 (piyasa dengesi biçimi)"
@@ -78,20 +97,27 @@ sources:
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-10-30"
     url: "https://docs.misoenergy.org/marketreports/20261030_da_expost_lmp.csv"
     section: "INDIANA.HUB ve EAI.WSTMMP.ARR, HE 18"
-    date: "2026-11-01"
+    date: "2026-10-30"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-10-30"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261030.csv"
     section: ".H.INTERNAL_HUB ve UN.ALTRESCO13.8ALTR, HE08 ile HE23"
-    date: "2026-11-01"
-  - title: "gridstatus, açık kaynak istemci kodu (pjm.py, ikincil kaynak)"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
-    section: "PJM alan adları"
-  - title: "gridstatus, açık kaynak istemci kodu (nyiso.py, ikincil kaynak)"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
-    section: "NYISO congestion işareti"
-  - title: "gridstatus, açık kaynak istemci kodu (ercot.py, ikincil kaynak)"
-    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/ercot.py"
+    date: "2026-10-30"
+  - title: "PJM Data Miner API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "s. 17 (congestion_price_da ve öteki LMP alanları)"
+    date: "2026"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+    date: "2026-10-06"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
+    date: "2025-06-24"
+  - title: "ERCOT, Public API tanım dosyası (ercot/api-specs)"
+    url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
     section: "NP4-190-CD, NP4-183-CD, NP4-191-CD"
+    date: "2026-12-28"
 quiz:
   - q: "In PJM you buy a 30 MW on-peak obligation for December 2026. The price is 3.00 dollars/MWh, the realized average congestion spread is 5.00 dollars/MWh, and the payout ratio is 1. What is the profit?"
     choices:
@@ -116,7 +142,7 @@ quiz:
       - "2,000 dollars, because negative hours are subtracted twice"
     answer: 1
     why: "An option takes max(spread, 0) hour by hour: 10 × 60 × 10 = 6,000 dollars. An obligation pays the negative hours: 6,000 − 10 × 40 × 5 = 4,000 dollars. If you work from the average, the two come out the same. The option's value is exactly the 2,000 dollars that averaging wipes out, which is why an option is not priced from a single average spread."
-  - q: "A PJM holder owns a single FTR. Its positive hours produce +10,000 dollars of target allocation in total, and its negative hours -2,000 dollars. In every positive hour ρ = 0.90. What is the total credit, in dollars?"
+  - q: "A PJM holder owns a single FTR. Its positive hours produce +10,000 dollars of target allocation in total, and its negative hours -2,000 dollars. In every positive hour ρ = 0.90. What is the total hourly credit, in dollars, before any month-end or year-end top-up?"
     choices:
       - "7,200 dollars"
       - "7,000 dollars"
@@ -134,7 +160,7 @@ quiz:
     why: "A negative price means the RTO pays you in the auction: you receive 10 × 100 × 2 = 2,000 dollars. With a spread of -3, the target allocation is -3,000 dollars, and it is paid in full. Net -1,000 dollars. -3,000 forgets the amount you received. An obligation does not stop at zero, so the loss is not capped at the auction price."
 ---
 
-An FTR (financial transmission right) is a financial contract written on the day-ahead congestion difference between two points. The holder picks a point where the path starts (the source) and a point where it ends (the sink), and buys the right for a set number of MW and hours in an auction. If the sink's congestion component comes out higher than the source's, the RTO pays the holder the difference. No electricity is delivered: under PJM Manual 6 §1.1 the holder "is not required to deliver energy". The product exists because of nodal pricing. When every bus has its own price, anyone who generates at one bus and sells at another carries locational risk. PJM built FTRs into its design to offset the congestion that load pays. Today the market is far bigger than that purpose: PJM's 2026/27 annual auction booked \$3,755.8 million of net revenue, about twice the \$1,875.3 million of the year before. FTR profits in 2025/26 were \$2.2 billion, the highest since at least 2010/11, and financial entities (accounts with no physical assets) held 89.2% of FTRs. The same product goes by different names: TCC in NYISO, CRR in ERCOT and CAISO, TCR in SPP. This lesson teaches how the payment is calculated. Which rights can be sold is covered in the lesson "Simultaneous feasibility, FTR auctions and revenue adequacy", and who bears a shortfall in "ARRs and underfunding: who bears the shortfall?".
+An FTR (financial transmission right) is a financial contract written on the day-ahead congestion difference between two points. The holder picks a point where the path starts (the source) and a point where it ends (the sink), and buys the right for a set number of MW and hours in an auction. If the sink's congestion component comes out higher than the source's, the RTO pays the holder the difference. No electricity is delivered: under PJM Manual 6 §1.1 the holder "is not required to deliver energy". The product exists because of nodal pricing. When every bus has its own price, anyone who generates at one bus and sells at another carries locational risk. PJM built FTRs into its design to offset the congestion that load pays. Today the market is far bigger than that purpose: PJM's 2026/27 annual auction booked \$3,755.8 million of net revenue, about twice the \$1,895.3 million of the year before. FTR profits in 2025/26 were \$2.2 billion, the highest since at least 2010/11, and accounts that the market monitor classifies as financial held 89.2% of FTRs. The same product goes by different names: TCC in NYISO, CRR in ERCOT and CAISO, TCR in SPP. This lesson teaches how the payment is calculated. Which rights can be sold is covered in the lesson "Simultaneous feasibility, FTR auctions and revenue adequacy", and who bears a shortfall in "ARRs and underfunding: who bears the shortfall?".
 
 ## How it works
 
@@ -142,11 +168,11 @@ An FTR (financial transmission right) is a financial contract written on the day
 
 **What the contract defines.** Four things: the path (source and sink), the size (MW), the term (month, season or year) and the time block (on-peak, for example). The ends of a path can be buses, hubs or load zones.
 
-**Obligation and option.** An obligation cuts both ways. If the spread is positive you receive it, and if it is negative you pay it. An option pays only in positive hours and is zero in negative ones. In PJM an option never clears below the obligation price for the same path. PJM sells options only on some paths, and not at all in long-term auctions. MISO offers only obligations.
+**Obligation and option.** An obligation cuts both ways. If the spread is positive you receive it, and if it is negative you pay it. An option pays only in positive hours and is zero in negative ones. In PJM an option never clears below the obligation price for the same path. PJM sells options only on some paths, and not at all in long-term auctions. MISO and SPP offer only obligations.
 
 **What it is written on.** Not the LMP difference, but the difference in the congestion component. That has three consequences. The energy component drops out, because it is the same at every bus. The loss difference stays outside: Manual 6 §6.1 says "FTRs do not hedge the FTR owner against payment for losses". The real-time difference stays outside too, because the right settles only on the day-ahead price.
 
-**The reference does not matter.** The congestion component of a single bus depends on the reference. The difference between two buses does not. That is why writing the FTR on the difference makes it robust. NYISO uses a fixed reference and PJM a load-weighted one, and neither choice changes what the contract pays.
+**The reference does not matter.** The congestion component of a single bus depends on the reference. The difference between two buses does not. That is why writing the FTR on the difference makes it robust. NYISO uses a fixed reference (the Marcy 345 kV substation) and PJM a load-weighted one, and neither choice changes what the contract pays.
 
 **How the price forms.** The RTO sells the rights in an auction. Each bus gets an auction price, and a path's price is sink minus source. In PJM's 2026/27 Round 4 file, all 134,067 obligation rows satisfy this identity to the cent. The price of A→B is the negative of the price of B→A, so a price can be negative. Whoever buys a negatively priced path holds a counterflow position: the RTO pays them in the auction, and they then pay the RTO for as long as the spread stays negative. Auction revenue goes to ARR (auction revenue right) holders.
 
@@ -172,7 +198,7 @@ $$TA_h=q\sum_i s_i\,(C^{DA}_{i,h}-C^{DA}_{r,h})\quad\text{(aggregate sink)}$$
 
 The first line is the lossless DC form of LMP. The second takes the difference: $\lambda$ drops out and the loss difference remains. The equality on the right substitutes the definition of $C_n$. The path's loading on line $l$ is $H_{l,r}-H_{l,d}$, so the congestion difference is the sum of "the path's share of the line times the line's shadow price". If no line binds, the difference is zero. The third line is the contract. The fourth turns the target into money. The fifth is PJM's hourly payout ratio. Targets build up hour by hour, while the auction cost $q\,P$ is a single number for the whole term.
 
-$\rho_h$ applies only to positive targets. Under M28 §8.4 a negative target is always paid in full, so the shortcut $\sum\rho_h TA_h$ gives the wrong answer whenever there are negative hours.
+$\rho_h$ applies only to positive targets. Under M28 §8.4.3 a net negative target is always paid in full, so the shortcut $\sum\rho_h TA_h$ gives the wrong answer whenever there are negative hours.
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
@@ -189,12 +215,12 @@ $\rho_h$ applies only to positive targets. Under M28 §8.4 a negative target is 
 | $T$, $H$ | The set of hours in the term and their number | hours | M06 §6.1 |
 | $P$ | Auction price of the path, for the term | \$/MW | M06 §6; BPM-004 §4.10.7 |
 | $p$ | The same price per MWh | \$/MWh | Definition |
-| $\rho_h$ | Payout ratio, 1 when fully funded | dimensionless | M28 §8.4.2 |
+| $\rho_h$ | Payout ratio, 1 when fully funded | dimensionless | M28 §8.4.3 |
 | $\Pi$ | Profit for the term | \$ | Definition |
 | $CR^{DA}_h$ | Day-ahead implicit and explicit congestion charges | \$ | M28 §8.4.2 |
 | $JOA^{DA}_h$ | Only the day-ahead part of the market-to-market value with MISO and NYISO under the joint operating agreements. The real-time part goes to balancing congestion | \$ | M28 §8.4.2, §8.4.5 |
-| $TA_{k,h}$ | Holder $k$'s net hourly target | \$ | M28 §8.4.2 |
-| $s_i$ | Bus $i$'s share of load at annual peak within the aggregate sink, summing to 1 | dimensionless | M06 |
+| $TA_{k,h}$ | Holder $k$'s net hourly target | \$ | M28 §8.4.1 |
+| $s_i$ | Bus $i$'s share of load at annual peak within the aggregate sink, summing to 1 | dimensionless | M06 §8.3 |
 
 The markets write similar contracts, but they differ in what the payment is based on and in the products they offer.
 
@@ -204,9 +230,9 @@ The markets write similar contracts, but they differ in what the payment is base
 | MISO | FTR | Day-ahead MCC difference | "Only obligation type FTRs are currently available" | MS-OP-029 C.1 |
 | ISO-NE | FTR | Day-ahead Congestion Component difference | Options depend in the rule text on "When the ISO has the necessary software and hardware" | MR1 III.5.2.4, III.7.3.12 |
 | NYISO | TCC | $(CCPOW-CCPOI)\times TCCMW$, Formula N-4. POW is the point of withdrawal, POI the point of injection | Obligation: the ISO "shall charge or pay" | OATT 20.2.3 |
-| ERCOT | CRR | "Target Payment = (Sink DASPP – Source DASPP) * Quantity". The whole day-ahead Settlement Point Price difference, not a congestion component | PTP Obligation, PTP Option | Secondary source; Protocols §7 could not be read |
-| SPP | TCR | Protocols not read | Protocols not read | SPP MMU |
-| CAISO | CRR | Tariff could not be read | Tariff could not be read | None |
+| ERCOT | CRR | The day-ahead price difference between sink and source, as the market monitor describes it | Obligation and option | Potomac ERCOT 2025 pp. 59-60. Protocols §7 did not open |
+| SPP | TCR | Day-ahead MCC difference | Obligation. Only the DC part of a path over a West DC Tie is an option | Protocols §5; Settlements Guide §2.6.14 |
+| CAISO | CRR | Not read; the tariff site did not open | Not read | None |
 
 The term and the shortfall rule also differ. The details of the shortfall are in the lesson "ARRs and underfunding: who bears the shortfall?".
 
@@ -214,13 +240,13 @@ The term and the shortfall rule also differ. The details of the shortfall are in
 |---|---|---|---|
 | PJM | On-peak HE08-HE23 weekdays, Weekend on-peak the same hours on weekends and holidays, Daily off-peak HE24-HE07 every day, 24-hour. The old off-peak product, per M06 §6.1, "will expire by June 2026" | FTR holders, pro rata. Whatever is left at year end becomes uplift | 2025/26 100%, September 2026 88% |
 | MISO | Peak HE07-HE22 EST, no daylight saving. Four seasons in the annual auction | FTR holders, in proportion to their term targets | 2025 fully funded |
-| ISO-NE | On-peak HE08-HE23 weekdays, holidays excluded. Off-peak is the rest | FTR holders, pro rata. Real-time revenue also enters the pool, and unpaid amounts wait until year end with interest | Not read |
-| NYISO | Not read | Rights holders are paid in full; transmission owners bear the shortfall | 2025: \$62 million surplus, \$31 million shortfall |
+| ISO-NE | On-peak HE08-HE23 weekdays, holidays excluded. Off-peak is the rest | FTR holders, pro rata. Real-time revenue also enters the pool, and unpaid amounts wait until year end with interest | 2025 fully funded, \$8 million surplus |
+| NYISO | Six months and one year in every Centralized TCC Auction, up to five years at the ISO's discretion. One or more months in the monthly Reconfiguration Auctions. On-peak, when sold separately, is 7 a.m. to 11 p.m. Monday to Friday | Rights holders are paid in full; transmission owners bear the shortfall | 2025: \$31 million net surplus to transmission owners (\$62 million surplus, \$31 million shortfall) |
 | ERCOT | Each CRR is valid for one month. Long-term auctions up to 36 months out. NPRR 1288 (November 2025) ended multi-month block purchases | First CRRs that sink at generator points on the affected facility, then positive CRRs. The fund is capped at \$10 million | 2025: about \$293 million surplus, last short payment November 2020. Funding about 99% after derations |
-| SPP | Not read | Not read | 2025: TCR funding 85%, target 90-100%, shortfall \$358 million |
+| SPP | On-peak and off-peak. Monthly for June to September, then fall, winter and spring in the annual auction; July to May in the monthly auctions | TCR holders, daily, in proportion to the absolute value of their hourly TCR amounts. Monthly and then annual excess pays them back | 2025: TCR funding 85%, target 90-100%, shortfall \$358 million |
 
 ::: dikkat
-**NYISO's sign.** NYISO's published congestion column has the opposite sign: "a negative congestion number means a higher LMP" (secondary source, gridstatus). In the other ISOs the sign of $C_d-C_r$ is consistent; here it is not. Example: if the posted sink is -10 and the source -2, the raw difference is -8 and the economic difference is +8. This sign was not tested on a live row or against Formula N-4. In a new file, confirm the sign against the LBMP column first.
+**NYISO's sign.** The tariff adds the congestion component to the price like every other ISO (MST §17.1.1), so Formula N-4 is the usual sink minus source. The published price files are a different matter. They carry the opposite sign: NYISO's LBMP training deck writes LBMP = Energy + Loss - Congestion (pp. 8, 32). EIA's copy of the day-ahead zone prices, the ones a TCC settles on, confirms it. Congestion differed between zones by at least 5 cents in 9,312 hours from January 2024 to June 2025, and in all of them only the reversed sign gave every zone the same energy price. Example: if the posted sink is -10 and the source -2, the raw difference is -8 and the economic difference is +8. In a new file, confirm the sign against the LBMP column first.
 :::
 
 ## Example
@@ -324,9 +350,9 @@ In Round 4 the 24H path comes to $101{,}775.77/8{,}760=$ \$11.62/MWh. The on-pea
 Python and the `ftr-getirisi` lab's own calculation produced the same numbers for Parts 3, 4 and 5. Hour counts were generated separately from the calendar.
 
 ::: dikkat
-**An FTR does not pay the LMP difference.** It pays the congestion difference. ISO-NE day-ahead, 2026-10-30, HE18: `.H.INTERNAL_HUB` 40.35, `UN.ALTRESCO13.8ALTR` 38.45. The whole -\$1.90 difference is losses, the congestion difference is 0.00, and the FTR pays nothing. Over that day's on-peak hours the congestion difference averages 0.000 and the loss difference -1.028. In ERCOT the payment is written on the full Settlement Point Price difference, so no separate loss residual is left (secondary source).
+**An FTR does not pay the LMP difference.** It pays the congestion difference. ISO-NE day-ahead, 2026-10-30, HE18: `.H.INTERNAL_HUB` 40.35, `UN.ALTRESCO13.8ALTR` 38.45. The whole -\$1.90 difference is losses, the congestion difference is 0.00, and the FTR pays nothing. Over that day's on-peak hours the congestion difference averages 0.000 and the loss difference -1.028. In ERCOT the market monitor describes the payment as the day-ahead price difference itself, so no separate loss residual is left.
 
-**It does not hedge real time.** MISO BPM-004 §4.3(e): "FTRs will not protect Market Participants from congestion charges related to Hourly Real-Time Ex Post LMPs". A party that buys all its load in real time is exposed to the gap between the day-ahead spread and the real-time spread. In PJM, balancing congestion does not enter the FTR pool. Under M28 §8.4.6 it is charged to real-time load and exports.
+**It does not hedge real time.** MISO BPM-004 §4.3(e): "FTRs will not protect Market Participants from congestion charges related to Hourly Real-Time Ex Post LMPs". A party that buys all its load in real time is exposed to the gap between the day-ahead spread and the real-time spread. In PJM, balancing congestion does not enter the FTR pool. Under M28 §8.4.6 it is charged to real-time load and exports. The one exception is a day-ahead market suspension: targets are then computed on real-time congestion prices, and balancing congestion pays them first.
 
 **Don't forget the holiday.** If you count all 23 weekdays of December 2026 and use 368 hours, you overstate the cost by \$3,360. Christmas is a NERC holiday and falls on a Friday. MISO's block is HE07-HE22 EST, which is not the same hours as PJM's.
 
@@ -352,18 +378,18 @@ The calculation has three inputs: the auction price, the day-ahead congestion co
 |---|---|---|
 | PJM, auction | `2026-2027-annual-auction-round-4-results.xlsx`, sheet `Annual 2026-27 Results RD 4` | `FTRID`, `Class Type`, `Period Type`, `Participant`, `Source Node`, `Source PNODEID`, `Sink Node`, `Sink PNODEID`, `Trade Type`, `Hedge Type`, `Cleared MW`, `Obligation MCP`, `Option MCP` |
 | PJM, auction | Sheets `Obligation Nodal Prices RD 4`, `Option Path Prices RD 4` | `Node`, `PNODEID`, `Period Type`, `LMP`; 24H, On Peak, Wknd On Peak, Daily Off Peak |
-| PJM, spread | Data Miner 2 `da_hrl_lmps` (API key required) | `congestion_price_da` (secondary source, gridstatus) |
-| PJM, funding | IMM Q2 2026 §13, Tables 13-47, 13-48; PJM Market Operations Report | Target, revenue, payout ratio |
+| PJM, spread | Data Miner 2 `da_hrl_lmps` (API key required) | `congestion_price_da` |
+| PJM, funding | IMM Q2 and Q3 2026 §13, Tables 13-47, 13-48; PJM Market Operations Report | Target, revenue, payout ratio |
 | MISO, spread | `YYYYMMDD_da_expost_lmp.csv`; binding constraints `YYYYMMDD_da_bc.xls` | `Node`, `Type`, `Value`, `HE 1` to `HE 24`. The numbers on rows where `Value` is `MCC` |
 | MISO, settlement | MS-OP-029 charge types | `FTR_HR_ALC`, `FTR_MN_ALC`, `FTR_YR_ALC`, `FTR_TXN`, `FTR_FFG`, `FTR_GUL` |
 | ISO-NE, spread | `WW_DALMP_ISO_YYYYMMDD.csv` | `Congestion Component` |
 | ISO-NE, auction and revenue | `/isoexpress/web/reports/auctions/-/tree/auction-results-ftr`, `/isoexpress/web/reports/billing/-/tree/cong-rev-summary` | Auction results and congestion revenue summary |
-| NYISO, spread | LBMP files | `Marginal Cost Congestion ($/MWHr)`, opposite sign |
+| NYISO, spread | LBMP files | `Marginal Cost Congestion ($/MWHr)`, opposite sign (NYISO deck, pp. 8, 32) |
 | ERCOT | NP4-190-CD (DAM Settlement Point Prices), NP4-183-CD (DAM LMP), NP4-191-CD (DAM Shadow Prices) | Day-ahead price by point, shadow price by constraint |
 
 When reading the PJM file: the `Participant` column is public, with short names, so you can see who holds positions on which path. Run three checks. The sink nodal price minus the source nodal price should equal `Obligation MCP`: all 134,067 rows do. `Option MCP` should never fall below `Obligation MCP`: none of the 5,296 rows does. The 24H nodal price should equal the sum of the three blocks: it does, within one cent, at 15,538 nodes. The sum of Cleared MW × MCP, buys minus sells, over the four rounds is \$3,755.8 million, the same as the monitor's figure.
 
 Monthly funding figures: in PJM the original payout ratio was 73.2% in March 2025 and 86.2% in March 2026. In January 2026, the month of Winter Storm Fern, revenue was \$1,359.7 million against a target of \$996.0 million. The September 2026 ratio was 88%, and the 2026/27 period shows 100% (+\$279.1 million) so far. The period is still open, so this last figure can change.
 
-Access log, 2026-11-01, tried without an account: the PJM FTR page and Round files, MISO `da_expost` and `da_bc`, and ISO-NE `WW_DALMP` files opened. `dataminer2.pjm.com/list` returned an app shell with no data, and `api.pjm.com` returned 403. MISO `20261030_rt_bc_HIST.csv` returned 404. ERCOT Protocols returned 403, and `www.nyiso.com`, `www.caiso.com` and `oasis.caiso.com` did not resolve. NYISO's tariff viewer did open, so the NYISO rules are primary, while the ERCOT and CAISO rules are secondary or unread.
+Access log, 2026-12-28, tried without an account: the PJM Round files, MISO `da_expost` and `da_bc`, and ISO-NE `WW_DALMP` files opened. `dataminer2.pjm.com/list` returned an app shell with no data, and `api.pjm.com` returned 403. The ERCOT, NYISO and CAISO sites did not open. NYISO's tariff viewer did, so the NYISO rules come from the tariff. The ERCOT rules come from its market monitor, and CAISO's were not read.
 :::

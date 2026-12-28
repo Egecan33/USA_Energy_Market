@@ -3,9 +3,9 @@ id: gelir-gereksinimi
 track: tarife
 title: "Revenue requirements: from rate base to the price per kWh"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [gelir-hesabi]
 source_metadata_lang: en
 sources:
@@ -14,22 +14,25 @@ sources:
     section: "Page 1 lines 1-26, line 25 CWIP, page 3 lines 34-35 and notes; 12 months ended 2027-12-31"
   - title: "RAP, Electricity Regulation in the US: A Guide (2016)"
     url: "https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-electricity-regulation-US-june-2016.pdf"
-    section: "Figure 8-1; chapter 8; pp.27, 50-56, 68, 76, 88, 100-105"
+    section: "Figure 8-1; chapters 8 and 9; printed pp.27, 41-45, 49-56, 60-64, 100-105"
   - title: "18 CFR Part 101, Uniform System of Accounts"
     url: "https://www.law.cornell.edu/cfr/text/18/part-101"
-    section: "Electric Plant Instruction 3(17), AFUDC"
+    section: "Electric Plant Instruction 3(17), AFUDC; accounts 107, 419.1, 432"
   - title: "AMP Transmission, 2026 PTRR narrative"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/trans-service/jan-to-dec/2026/amp/2026-ptrr-narrative.pdf"
     section: "Section 1(b) protocol, populated worksheets"
-  - title: "S&P Global RRA, average authorized ROE, H1 2026 (2026-09-03)"
-    url: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/average-gas-roe-edges-down-as-electric-holds-firm-in-h1-2026"
-    section: "Secondary, summary only"
+  - title: "LBNL, Retail Electricity Price Trends and Drivers, 2026 edition (July 2026 update)"
+    url: "https://eta-publications.lbl.gov/sites/default/files/2026-07/retail_price_trends_2026_edition_julyupdate.pdf"
+    section: "Slide 64, authorized ROE by region 2021-2025, from S&P Global data"
   - title: "MISO Transmission Owners v. FERC, No. 25-1045 (D.C. Cir. 2026-06-05)"
     url: "https://media.cadc.uscourts.gov/opinions/docs/2026/06/25-1045-2176977.pdf"
     section: "Opinion"
-  - title: "Utility Dive, FERC cuts ISO-NE base ROE (2026-03-20)"
-    url: "https://www.utilitydive.com/news/ferc-rwe-pjm-interconnection-iso-ne-roe-eversource/815296/"
-    section: "Secondary, order of 2026-03-18"
+  - title: "NEPOOL counsel memo on FERC Opinion No. 594-A, 196 FERC ¶ 61,232 (2026-09-25)"
+    url: "https://www.iso-ne.com/static-assets/documents/100039/nepool_counsel_memo_ferc_opinion_594-a.pdf"
+    section: "Pp.1-3, Opinion No. 594 of 2026-03-19 and the refund periods"
+  - title: "NEPOOL Participants Committee litigation report (2026-10-01)"
+    url: "https://nepool.com/wp-content/uploads/2026/10/Lit_Report_20261001.pdf"
+    section: "P.20, ER26-2389, order of 2026-06-29, 195 FERC ¶ 61,258"
   - title: "Utility Dive, California ROE decision (2025-12-19)"
     url: "https://www.utilitydive.com/news/california-public-utilities-commission-return-equity-wildfires/808346/"
     section: "Secondary"
@@ -48,12 +51,12 @@ sources:
   - title: "PJM OATT Attachment H-9C, SMECO"
     url: "https://agreements.pjm.com/eTariff/transformedTariffs/oatt/Sections/30388.html"
     section: "Stated rate since 2018-05-01"
-  - title: "Texas Register, proposed 16 TAC 25.192 (2026-07-24)"
-    url: "https://www.sos.texas.gov/texreg/archive/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html"
-    section: "Proposal text"
+  - title: "16 TAC 25.192, transmission service rates in ERCOT"
+    url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-192"
+    section: "(b)(1), (c), (h)(1); text in effect since 2022-12-20"
   - title: "FPL Electric Tariff, Section 8"
     url: "https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/electric-tariff-section8.pdf"
-    section: "Sheet 8.201, Rate Schedule RS-1"
+    section: "Sheet 8.201, Rate Schedule RS-1, effective 2026-01-01, read 2026-11-01"
   - title: "18 CFR 141.1, FERC Form 1"
     url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/xml/CFR-2025-title18-vol1-sec141-1.xml"
     section: "Filing duty and due date"
@@ -65,7 +68,7 @@ sources:
     section: "Final 2025 data, released 2026-10-07"
   - title: "EIA, Electric Power Monthly, Table 5.3"
     url: "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3"
-    section: "Released 2026-10-23, preliminary"
+    section: "Released 2026-12-22, data through October 2026, preliminary"
   - title: "EIA, Electricity prices and factors affecting prices"
     url: "https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php"
     section: "2025 US averages"
@@ -77,7 +80,7 @@ sources:
     section: "Secondary, approval share"
   - title: "Utility Dive, CWIP and ratepayers (2025-12-05)"
     url: "https://www.utilitydive.com/news/cwip-construction-work-progress-ratepayers-supercycle/807132/"
-    section: "Secondary, critics' view"
+    section: "Secondary, two critics and the proponents' view"
   - title: "AEP, Q3 2026 earnings presentation"
     url: "https://docs.aep.com/docs/newsroom/resources/earnings/2026-10/3Q26EarningsReleasePresentation.pdf"
     section: "p.26, utility view of rider and CWIP recovery"
@@ -104,7 +107,7 @@ quiz:
     why: "Fixed collections rise to 315.0 million dollars, and the per-kWh price becomes (1,273.5 - 315.0) / 9,120 GWh = 10.510 ¢. The bill is 25.00 + 52.55 = 77.55 dollars. Under the same change, a customer using 1,000 kWh goes down from 134.87 dollars to 130.10 dollars. The class total does not change. A customer using the class average of 723.8 kWh a month stays at 101.07 dollars. Those below it pay more, and those above it pay less. 86.18 forgets to lower the per-kWh price."
 ---
 
-A revenue requirement is the number of dollars a regulated electric utility may collect through its rates in a year. In the US, all transmission and distribution, and in vertically integrated states generation too, is priced this way. The unit price does not come out of a marginal match of offers and bids. The regulator first sets the annual total, and the per-kWh and per-kW prices are derived from that total. So the wires side of a residential bill is shaped not by the LMP but by the rate base (the investment that earns a return), the ROE (return on equity) and the tax gross-up. The mechanism is very busy right now. According to PowerLines data reported by Utility Dive, utilities in 28 states asked for \$23.1 billion of electric and gas increases in the first three quarters of 2026. A request is not an outcome: according to the same PowerLines figures, 58% of the dollars requested over the past two years were approved.
+A revenue requirement is the number of dollars a regulated electric utility may collect through its rates in a year. In the US, all transmission and distribution, and in vertically integrated states generation too, is priced this way. The unit price does not come out of a marginal match of offers and bids. The regulator first sets the annual total, and the per-kWh and per-kW prices are derived from that total. So the wires side of a residential bill is shaped not by the LMP but by the rate base (the investment that earns a return), the ROE (return on equity) and the tax gross-up. The mechanism is very busy right now. According to PowerLines data reported by Utility Dive, investor-owned utilities asked for \$23.1 billion of electric and gas increases in the first three quarters of 2026. A request is not an outcome: PowerLines also counts 58% of the dollars requested over the past two years as approved (T&D World).
 
 ## How it works
 
@@ -189,13 +192,13 @@ The same total passes through different gates depending on the market. The ROE a
 
 | Where | Method | Dated status |
 |---|---|---|
-| State rate case | Base rates set in a case | Average electric ROE 9.84% in H1 2026, 9.84% in 2025, 9.74% in 2024. Median in general rate cases 9.75% (S&P RRA, secondary) |
+| State rate case | Base rates set in a case | Average authorized ROE, 2021 to 2025: 10.2% in CAISO, 10.0% in the non-ISO Southeast, 9.5% in PJM, 9.3% in NYISO and ISO-NE (LBNL slide 64, S&P data) |
 | California | State commission, separate cost-of-capital decision | The December 2025 decision cut 0.30 points: PG&E 9.98%, SCE 10.03%, SDG&E 9.93% (secondary) |
 | PJM formula rate | One attachment per owner: H-26 Transource, H-14A AEP, H-32B AMP, H-11A FirstEnergy South | Transource 2027: ROE 10.50% |
 | PJM stated rate | Fixed amount, only the divisor changes | SMECO H-9C: \$17,086,212, since 2018-05-01 |
 | MISO transmission | FERC ROE | FERC set a 9.98% base in place of 12.38%. On 2026-06-05 the D.C. Circuit denied the owners' petitions in part and dismissed them in part, and denied Louisiana's |
-| New England transmission | FERC ROE | Base cut from 10.57% to 9.57% on 2026-03-18, with a 12.09% cap including incentives. Owners filed on 2026-04-30 for 11.39%; the outcome is open (secondary) |
-| ERCOT transmission | Commission-approved cost of service with interim updates, no formula rate | 16 TAC 25.192 proposal text, 2026-07-24 |
+| New England transmission | FERC ROE | Opinion No. 594 (2026-03-19) set a 9.57% base, with refunds, and Opinion No. 594-A (2026-09-24) sustained it. The owners' new 11.39% base was accepted on 2026-06-29, suspended until 2026-11-30 and sent to a paper hearing; it was still pending on 2026-10-01 |
+| ERCOT transmission | Commission-approved cost of service with interim updates, no formula rate | Up to two interim updates a year, reconciled in the next full review (16 TAC 25.192(c), (h)) |
 
 ### AFUDC
 
@@ -213,7 +216,7 @@ $$A_e = \left[1-\frac{S}{W}\right]\left[p\frac{P}{D+P+C} + c\frac{C}{D+P+C}\righ
 | $D$, $d$ | Long-term debt, its interest rate | \$, fraction/yr |
 | $P$, $p$ | Preferred stock, its rate | \$, fraction/yr |
 | $C$, $c$ | Common equity, its rate | \$, fraction/yr |
-| $W$ | Average construction work in progress | \$ |
+| $W$ | Average construction work in progress. The rule adds nuclear fuel being processed and leaves out asset retirement costs | \$ |
 
 Source: 18 CFR Part 101, Electric Plant Instruction 3(17). Here $p$ is the preferred stock rate, not the $p$ in the tax formula. The formula reads simply. Short-term debt funds the $S/W$ share of construction, and the long-term capital mix funds the rest. In FERC formula rates, CWIP can also enter rate base, as at H-26 line 25. In that case the same balance earns a current return instead of AFUDC.
 
@@ -237,9 +240,9 @@ $$CC_c = \frac{RR_{C}\,a_{C,c}}{12\,N_c}, \qquad p_c = \frac{RR_c - 12\,N_c\,CC_
 | $CC_c$ | Monthly customer charge (fixed charge) | \$/month |
 | $p_c$ | Price per kWh | \$/kWh |
 
-This structure is common practice, not the text of any one tariff. RAP (chapter 8) writes that approaches "vary widely" from state to state, and that theory gives "little guidance" on joint and common costs. NARUC's cost allocation manual was not read for the notes. So allocation methods such as 4CP, 12CP and average-and-excess are not detailed here. This formula also loads demand costs onto the per-kWh price.
+This structure is common practice, not the text of any one tariff. RAP (chapter 9, pp.61-64) sorts costs by customer count, peak demand and energy, and says that no method is correct for every utility. Studies also measure peak demand differently: some use a few hours of the year, others the peak of several months. That choice moves cost between classes. This formula also loads demand costs onto the per-kWh price.
 
-Rate design varies by state. FPL charges a \$10.52 monthly fixed charge with an inclining second block (Sheet 8.201). In California, PG&E's income-graduated Base Services Charge began on 2026-03-01 at \$24.15 a month for most customers (secondary source).
+Rate design varies by state. FPL charges a \$10.52 monthly fixed charge with an inclining second block (Sheet 8.201, effective 2026-01-01). The lesson [Retail bills](#ders-perakende-fatura) builds full bills.
 
 ## Example
 
@@ -315,7 +318,7 @@ Put the two routes side by side. Assume $W$ stays at 1,000 for three years. Igno
 | Plant cost at in-service | 1,211.1 | 1,000.0 |
 | First full-year cost of the added amount | 25.1 (19.8 return and tax, 5.3 depreciation) | 0 |
 
-AFUDC shifts the burden to customers after the plant enters service. CWIP makes today's customers pay for construction. Critics say that while Vogtle's cost rose from \$14 billion to about \$37 billion, CWIP let Georgia Power earn over 10% on the growing sum and made customers de facto lenders (Utility Dive, 2025-12-05). Utilities present CWIP and pre-approved riders as tools that reduce risk. AEP lists concurrent rider and CWIP recovery among its strengths (Q3 2026 presentation, p.26). Both are the views of interested parties.
+AFUDC shifts the burden to customers after the plant enters service. CWIP makes today's customers pay for construction. A Manhattan Institute brief says that while Vogtle's cost rose from \$14 billion to about \$37 billion, CWIP let Georgia Power earn over 10% on the growing sum. FERC's then-chair Mark Christie made the wider point about transmission: CWIP turns the customer into the utility's "de facto lender" (both in Utility Dive, 2025-12-05). Utilities present CWIP and pre-approved riders as tools that reduce risk. AEP lists concurrent rider and CWIP recovery among its strengths (Q3 2026 presentation, p.26). These are views, not findings.
 :::
 
 ### D. From 2,735.0 million dollars to a residential bill
@@ -344,7 +347,7 @@ The fixed charge raises the unit price for small users. The class total stays th
 ### E. Sensitivities of the same calculation
 
 ::: ornek
-**This is an example.** A separate illustrative company: rate base \$10,000 million, 52% equity, ROE 9.75%, debt 5.00%, composite tax 25%, O&M 900, depreciation 420, other taxes 160, sales 30,000 GWh. The ROE is set to the H1 2026 median. Fuel is not included.
+**This is an example.** A separate illustrative company: rate base \$10,000 million, 52% equity, ROE 9.75%, debt 5.00%, composite tax 25%, O&M 900, depreciation 420, other taxes 160, sales 30,000 GWh. Fuel is not included.
 
 1. $R$ = 0.52 × 9.75% + 0.48 × 5.00% = 5.07% + 2.40% = 7.47%.
 2. Return 747: 507 equity, 240 interest.
@@ -379,10 +382,10 @@ Raise ROE from 9.80% to 10.30% and watch the revenue requirement rise by \$27.1 
 |---|---|---|
 | Input line items | FERC Form 1. Major electric utilities file it every year by April 18 (18 CFR 141.1). Municipal utilities and federal agencies do not file. XBRL since 2021, DBF before that. PUDL covers 1994 to 2025 | H-26's references, in page.line.column form: transmission O&M 321.112.b, depreciation 336.7.b&d, property tax 263.10.i, preferred stock 112.3.c |
 | Populated formula rate | PJM formula rates page (`pjm.com/markets-and-operations/billing-settlements-and-credit/formula-rates`) | Each owner's workbook. AMP's filing says they are "fully populated Microsoft Excel files with formulas intact" |
-| AFUDC balances | FERC Form 1 construction schedules | No line number here, because the notes did not read a filed example |
+| AFUDC and CWIP | FERC accounts in 18 CFR Part 101, reported in Form 1 | Account 107 for the CWIP balance, 419.1 for the equity part of AFUDC, 432 for the borrowed part |
 | Sales, revenue and customers by utility | EIA-861. Final 2025 data came out on 2026-10-07 | Detailed data files, annual |
 | Average price by state and sector | EIA API `electricity/retail-sales` | Revenue, sales, customer counts, average price |
-| US average price | EIA Electric Power Monthly Table 5.3, 2026-10-23 release, preliminary | January to August 2026: residential 18.19 ¢, commercial 14.04 ¢, industrial 9.09 ¢/kWh |
+| US average price | EIA Electric Power Monthly Table 5.3, 2026-12-22 release, preliminary | January to October 2026: residential 18.22 ¢, commercial 14.07 ¢, industrial 9.14 ¢/kWh |
 
 EIA's 2025 averages are residential 17.30 ¢, commercial 13.41 ¢, industrial 8.62 ¢, and about 13.63 ¢/kWh for all sectors. EIA's EPM table gives 17.23 ¢ for 2025 residential, so the products differ slightly.
 :::

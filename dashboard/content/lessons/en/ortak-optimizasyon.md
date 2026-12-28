@@ -3,60 +3,75 @@ id: ortak-optimizasyon
 track: rezerv
 title: "Co-optimization: how reserves enter LMP"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [rezerv-kitlik]
 source_metadata_lang: tr
 sources:
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26 (yürürlük 2025-09-30)"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27 (yürürlük 2026-09-30)"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "4.3, 5.2, 5.2.1 ile 5.2.3, 5.2.5.1, 5.2.5.2 (PDF s. 213, 219-225)"
-  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 137 (2026-07-28)"
+    section: "4.3, 5.2, 5.2.1 ile 5.2.3, 5.2.5.1, 5.2.5.2"
+  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "2.2, 2.8, 2.9, 3.6, 4.3.3, 4.4.5"
+    section: "2.2, 2.8, 2.9, 2.9.1, 3.6, 3.7.6, 4.3.3, 4.4.1, 4.4.5"
   - title: "PJM Operating Agreement, Schedule 1"
-    url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "2.5(a)"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104 (2026-03-01)"
+    url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
+    section: "2.5(a), 2.5.1(a)"
+  - title: "PJM, Formation of Locational Marginal Pricing and its System Energy Component During Reserve Shortage Events (2023-03-07)"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/energy/real-time/reserve-shortage-pricing-paper.pdf"
+    section: "s. 4-6, 3,700 dolarlık tavan"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "6, 7, 19"
-  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 3"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "Kıtlık aralığı sayıları, Ocak-Haziran 2026"
-  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 10"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf"
-    section: "s. 7"
+    section: "4.2, 6, 7, 19"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf"
+    section: "Kıtlık aralığı sayıları, Ocak-Eylül 2026, 3,700 dolarlık tavan"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 10"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec10.pdf"
+    section: "Regulation Market, birlikte optimizasyon ve iki faz"
   - title: "ISO-NE Market Rule 1, Sections 1 to 12 (sayfa tarihi 2026-11-01)"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.2.7A(b), III.2.7A(c)"
   - title: "ISO-NE IMM Markets Primer (2025)"
     url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
-    section: "s. 54, participation payment principle"
+    section: "6.4.2, s. 54, participation payment principle"
   - title: "ISO-NE 2025 EMM Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
     section: "s. 52"
-  - title: "NYISO Market Services Tariff (yayım 2026-10-29)"
+  - title: "NYISO Market Services Tariff, Rate Schedule 3 ve 4 (15.4 yürürlük 2026-09-16, ER25-2382-002)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "15.3.5.3, 15.4.4.3"
-  - title: "SPP Integrated Marketplace Protocols v120 (2026-10-16)"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
+    section: "15.3.5.3, 15.4.4.3, 15.4.5.1, 15.4.6.1"
+  - title: "SPP Integrated Marketplace Protocols v121 (2026-11-03)"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "4.1.5(2)(a)"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 8, 125, 160"
+    section: "PDF s. 147, 160-162"
+  - title: "ERCOT Nodal Protocols, Section 4 (2026-12-01)"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "4.4.12, s. 4-80 ile 4-84, ASDC ve AORDC"
+  - title: "ERCOT Nodal Protocols, Section 6 (2026-12-01)"
+    url: "https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx"
+    section: "6.5.7.3(14)(d), fiyat tavanı"
+  - title: "ERCOT 2026 Biennial Report on ORDC and ASDC (2026-11-04)"
+    url: "https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf"
+    section: "PDF s. 11, PUCT kararı 2026-08-20"
   - title: "FERC Order 825, 81 FR 42882 (2016-06-30)"
     url: "https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf"
     section: "Kıtlık fiyatı kuralı"
   - title: "18 CFR 35.28(g)(1)(iv)(A)"
     url: "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28"
     section: "(g)(1)(iv)(A)"
-  - title: "MISO Market Reports, ASM MCP dosyaları (canlı test 2026-11-01)"
+  - title: "MISO Market Reports, ASM MCP dosyaları (okuma 2026-12-28)"
     url: "https://docs.misoenergy.org/marketreports/20261030_asm_expost_damcp.csv"
     section: "MCP Type, HE 1 ile HE 24"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
-    section: "/np4-188-cd/dam_clear_price_for_cap"
+    section: "/np4-188-cd/dam_clear_price_for_cap, /np6-332-cd, /np6-331-cd, /np4-212-cd"
+  - title: "SPP Markets Public Data Guide and Samples v36 (2026-09-17)"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "DA-MCP ve RTBM-MCP dosyaları"
   - title: "gridstatus istemci kodu, pjm.py (ikincil kaynak, alan adları)"
     url: "https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/pjm.py"
     section: "reserve_market_results, da_reserve_market_results"
@@ -102,17 +117,18 @@ As load rises, the system passes through three states.
 
 The result of the third state matters: a shortage is an energy event. Someone who never enters the reserve market still pays or earns the cost of the shortage through the LMP if they hold an energy position. The text of PJM Manual 11 §2.2 says where the shortage lands: the System Energy Price may include a portion of the penalty factors when reserves are short.
 
-The price itself leaves the generator indifferent. A MW sold as energy and a MW held as reserve earn the same margin. MISO says so directly: in the co-optimized solution, offered cost and opportunity cost are recovered through clearing prices, so a separate opportunity cost calculation is unnecessary for marginal units (BPM-002 §5.2). PJM Operating Agreement Schedule 1 §2.5(a) states the same link from the energy side: when the marginal MW comes from converting reserve into energy, the LMP takes into account the opportunity cost of that exchange.
+The price itself leaves the generator indifferent. A MW sold as energy and a MW held as reserve earn the same margin. MISO says so directly: in the co-optimized solution, offered cost and opportunity cost are recovered through clearing prices, so a separate opportunity cost calculation is unnecessary (BPM-002 §5.2). PJM Operating Agreement Schedule 1 §2.5(a) states the same link from the energy side: when the marginal MW comes from converting reserve into energy, the LMP takes into account the opportunity cost of that exchange.
 
 With several reserve products, the products are nested. Regulation, the product that follows the operator's control signal within seconds, can stand in for Spinning Reserve. Spinning, the reserve that waits synchronized to the grid, can in turn stand in for Supplemental Reserve. ISO-NE's market monitor calls the rule the participation payment principle: a product is paid for every reserve constraint it helps fill.
 
-**Effective dates, as of 2026-11-01:**
+**Effective dates, as of 2026-12-28:**
 
 | Date | Market | Change |
 |---|---|---|
 | 2025-03-01 | ISO-NE | Day-Ahead Ancillary Services began. Four products are optimized together with energy, and the schedules settle like a call option on the real-time price |
-| 2025-10-01 | PJM | Regulation began to be optimized together with synchronized reserve and energy |
-| 2025-12-05 | ERCOT | RTC+B (Real-Time Co-optimization plus Batteries) went live; the ORDC adder ended and ASDC replaced it. The ASDC review heads ERCOT's priority list for 2026 |
+| 2025-10-01 | PJM | Regulation redesign, phase 1: one signal and one product. Regulation was already optimized together with synchronized reserve and energy |
+| 2025-12-05 | ERCOT | RTC+B (Real-Time Co-optimization plus Batteries) went live; the ORDC adder ended and ASDC replaced it. On 2026-08-20 the PUCT decided that the ASDCs need not stay tied to the old aggregate ORDC; ERCOT expects to propose changes in 2027 |
+| 2026-12-01 | PJM | Regulation redesign, phase 2: two products, RegUp and RegDn, each with its own requirement and price |
 
 ## Calculation
 
@@ -188,16 +204,16 @@ $OR$ is the shadow price of the total Operating Reserve constraint, $RS$ of the 
 
 | Market | Price rule | Where opportunity cost sits | Rule |
 |---|---|---|---|
-| MISO | The shadow price sum above | Inside the MCP. A separate calculation for marginal units is "unnecessary" | BPM-002 r26 §5.2 |
-| PJM | $\mathrm{SecRMCP}=\pi_{30}$, $\mathrm{NSRMCP}=\min(\pi_{30}+\pi_{PR},1{,}275)$, $\mathrm{SRMCP}=\min(\pi_{30}+\pi_{PR}+\pi_{SR},1{,}700)$. Steps of $850 and $300 | The price includes product substitution. The Regulation price accounts for the forgone profit. LOC (lost opportunity cost) credits also exist | M11 §3.6, §4.3.3, §4.4.5. M28 §6, §7, §19 |
-| NYISO | $P_{Spin}^{West}=SP_1+SP_2+SP_3$ | The shadow price includes the forgone energy margin. Margin assurance and bid guarantees also exist | MST 15.4.4.3, 15.3.5.3 |
+| MISO | The shadow price sum above | Inside the MCP. A separate calculation is "unnecessary" | BPM-002 r27 §5.2, §5.2.3 |
+| PJM | $\mathrm{SecRMCP}=\pi_{30}$, $\mathrm{NSRMCP}=\min(\pi_{30}+\pi_{PR},1{,}275)$, $\mathrm{SRMCP}=\min(\pi_{30}+\pi_{PR}+\pi_{SR},1{,}700)$. Steps of $850 and $300 | The price includes product substitution. The RegUp and RegDn prices account for the forgone profit. LOC (lost opportunity cost) credits also exist | M11 §3.6, §4.3.3, §4.4.5. M28 §4.2, §6, §7, §19 |
+| NYISO | $P_{Spin}^{West}=SP_1+SP_2+SP_3$ | $SP$ is the shadow price of the 30-minute, 10-minute and spinning constraint, so it carries the forgone energy margin. Regulation suppliers may also get margin assurance and a bid cost guarantee | MST 15.4.5.1, 15.4.6.1, 15.3.5.3 |
 | ISO-NE | $P_{TMNSR}=\pi_{10}+P_{TMOR}$, $P_{TMSR}=\pi_{Spin}+P_{TMNSR}$ | Outside shortage the price is the highest unit-specific opportunity cost: LMP minus the offer of the re-dispatched resource | Market Rule 1 III.2.7A(b) and (c) |
-| SPP | The price of the short product carries into the higher products and the LMP. The text's example: a 50 MW Supplemental shortage at $1,100/MW shows up in the Spin and Regulation-Up MCPs and in the energy LMP | Inside the co-optimized solution | Protocols v120 §4.1.5(2)(a) |
-| ERCOT | Since 2025-12-05, an MCPC per product in every SCED interval and sloped ASDCs. For a partly loaded unit, $\lambda=c_i+\mathrm{MCPC}_p-\rho_{ip}$ | Inside SCED | The protocol text could not be read. The form is the standard one implied by the monitor's description, not ERCOT's own wording |
+| SPP | The price of the short product carries into the higher products and the LMP. The text's example: a 50 MW Supplemental shortage at $1,100/MW shows up in the Spin and Regulation-Up MCPs and in the energy LMP | Inside the co-optimized solution | Protocols v121 §4.1.5(2)(a) |
+| ERCOT | Since 2025-12-05, an MCPC per product in every SCED interval and sloped ASDCs. For a partly loaded unit, $\lambda=c_i+\mathrm{MCPC}_p-\rho_{ip}$ | Inside SCED | The curves and the cap are in Nodal Protocols 4.4.12 and 6.5.7.3(14)(d): system lambda and MCPC stop at VOLL. The formula is the standard form, not ERCOT's own wording, and holds before that cap |
 
-CAISO's tariff and manuals were not in the source notes for this work, so CAISO is not in the table.
+CAISO's site does not open from our network, so CAISO is not in the table.
 
-In PJM this sum also has a ceiling. M11 §2.9 says that during a reserve shortage the energy component can reach at most the $2,000 energy offer cap plus $1,700. The $1,700 is twice the first step:
+In PJM the energy component has its own ceiling. The caps of $1,275 and $1,700 in the table limit the price paid for reserve, not the LMP: the LMP takes the full sum of the shadow prices. M11 §2.9 says that during a reserve shortage the energy component can reach at most the $2,000 energy offer cap plus $1,700. The $1,700 is twice the first step:
 
 ::: formul
 $$
@@ -205,7 +221,7 @@ $$
 $$
 :::
 
-The ceiling does not include the congestion and loss components. The manual gives the ceiling but does not say exactly how it is applied inside the pricing run.
+The ceiling does not include the congestion and loss components. PJM's 2023 paper calls it an administrative cap on the system energy price, and the IMM notes that it is applied to the result of the pricing run, outside the optimization. The lesson `ceza-faktorleri` works through the numbers.
 
 ::: dikkat
 **The identity is for a unit inside its limits.** Use it only on a unit with $g_i>0$ and $r_i>0$, and do not drop the $\kappa_i$ term. If $r_i=0$, there is an inequality instead of an equality: $\mu\le\rho_i+\nu_i$. Nor does the $\lambda$ link hold for a unit producing no energy.
@@ -216,7 +232,7 @@ The ceiling does not include the congestion and loss components. The manual give
 :::
 
 ::: dikkat
-**What triggers shortage pricing is the pricing run, not conditions on the ground.** 18 CFR 35.28(g)(1)(iv)(A) requires shortage pricing for intervals in which a shortage of energy or reserves "is indicated during the pricing of resources for that interval". From January to June 2026, PJM had 2,330 five-minute intervals in which at least one real-time SCED solution was short. Only 102 intervals, on 23 days, received shortage pricing. That is 4.4% of the intervals with a short solution.
+**What triggers shortage pricing is the pricing run, not conditions on the ground.** 18 CFR 35.28(g)(1)(iv)(A) requires shortage pricing for intervals in which a shortage of energy or reserves "is indicated during the pricing of resources for that interval". From January to September 2026, PJM had 3,342 five-minute intervals in which at least one real-time SCED solution was short. Only 345 intervals, on 36 days, received shortage pricing. That is 10.3% of the intervals with a short solution.
 :::
 
 ## Example
@@ -316,7 +332,7 @@ The 950 row is the heart of the lesson. There is no shortage and no unit offered
 :::
 
 ::: ornek
-**Example 3: MISO's two published examples.** The inputs and the "published" results come from BPM-002 r26 §5.2.5.1 and §5.2.5.2. These are manual examples, not market data. We solved the same inputs with our own LP, and every value matched.
+**Example 3: MISO's two published examples.** The inputs and the "published" results come from BPM-002 r27 §5.2.5.1 and §5.2.5.2. These are manual examples, not market data. We solved the same inputs with our own LP, and every price matched. In the second example G1 offers Spin and Supplemental at the same $3, so the split between the two is a tie; the table shows MISO's split, which costs the same.
 
 *§5.2.5.1, no shortage.* G1 800 MW: energy $20, Regulation $4, Spin $5, Supplemental $6. G2 800 MW: $25, $11, $10, $9. G3 offline, 200 MW, Supplemental $8. Load 1,300 MW. Requirements: Regulation 50 MW, Regulation plus Spin 100 MW, Operating Reserve 150 MW.
 
@@ -362,11 +378,11 @@ Raise load from 150 MW to 178 MW and watch the LMP jump at the 165 and 175 MW th
 ## Where to find it in the data
 
 ::: veri
-**MISO.** CSV files with no login: `docs.misoenergy.org/marketreports/YYYYMMDD_asm_expost_damcp.csv` for day-ahead, `_asm_rtmcp_prelim.csv` and `_asm_rtmcp_final.csv` for real time. Each row has the node or zone, `MCP Type`, then `HE 1` through `HE 24` (hours in EST). Types: `GENREGMCP`, `GENSPINMCP`, `GENSUPPMCP`, `DEMREGMCP`, `DEMSPINMCP`, `DEMSUPPMCP`, `REGMILEAGEMCP`. The prelim file is not "settlement quality". The LMPs are in the same place: `_da_expost_lmp.csv`, `_rt_lmp_final.csv`.
+**MISO.** CSV files with no login: `docs.misoenergy.org/marketreports/YYYYMMDD_asm_expost_damcp.csv` for day-ahead, `_asm_rtmcp_prelim.csv` and `_asm_rtmcp_final.csv` for real time. Each row has the node or zone, `MCP Type`, then `HE 1` through `HE 24` (hours in EST). Types: `GENREGMCP`, `GENSPINMCP`, `GENSUPPMCP`, `DEMREGMCP`, `DEMSPINMCP`, `DEMSUPPMCP`, `REGMILEAGEMCP` (real time only). Both real-time files carry the note "Not settlement quality data". The prelim file is removed after some weeks. The LMPs are in the same place: `_da_expost_lmp.csv`, `_rt_lmp_final.csv`.
 
 Real data, 2026-10-30, MISO-wide, \$/MW-hour:
 
-| Type | Day-ahead mean, min, max | Real-time prelim mean, min, max |
+| Type | Day-ahead mean, min, max | Real-time final mean, min, max |
 |---|---:|---:|
 | `GENREGMCP` | 20.08, 17.16, 28.03 | 17.07, 12.57, 24.86 |
 | `GENSPINMCP` | 2.82, 0.50, 7.00 | 1.16, 0.18, 3.85 |
@@ -374,15 +390,15 @@ Real data, 2026-10-30, MISO-wide, \$/MW-hour:
 
 The order of Regulation, Spin and Supplemental shows the nesting: a higher product never prices below a lower one.
 
-**PJM.** Data Miner 2 feeds `reserve_market_results` and `da_reserve_market_results`. Fields `service`, `mcp`, `mcp_capped`, `as_req_mw`, `total_mw`, `as_mw`. The field names come from the gridstatus code, so they are a secondary source. M11 also names the `ancillary_services_fivemin_hrl` feed. `api.pjm.com` requires an API key. On the LMP side, `rt_fivemin_hrl_lmps` and `da_hrl_lmps`, with energy, congestion and loss columns.
+**PJM.** Data Miner 2 feeds `reserve_market_results` and `da_reserve_market_results`. Fields `service`, `mcp`, `mcp_capped`, `as_req_mw`, `total_mw`, `as_mw`. The field names come from the gridstatus code, so they are a secondary source. For regulation, M11 §3.7.6 names the `ancillary_services_fivemin_hrl` feed. `api.pjm.com` requires an API key. On the LMP side, `rt_fivemin_hrl_lmps` and `da_hrl_lmps`, with energy, congestion and loss columns.
 
-**ERCOT.** Day-ahead: NP4-188-CD, `/np4-188-cd/dam_clear_price_for_cap`, with the `ancillaryType` and `MCPC` fields. Real time: report 24891 gives MCPC per SCED interval, 24898 the fifteen-minute version. Curves: report 24893, columns `ASType`, `DemandCurvePoint`, `Quantity`, `Price`. LMP: NP6-788-CD. The report numbers come from the gridstatus code, and the published API spec lags RTC+B.
+**ERCOT.** Day-ahead: NP4-188-CD, `/np4-188-cd/dam_clear_price_for_cap`, with the `ancillaryType` and `MCPC` fields. Real time: NP6-332-CD (report 24891) gives MCPC per SCED interval, NP6-331-CD (24898) the fifteen-minute version. Curves: NP4-212-CD (24893), columns `ASType`, `DemandCurvePoint`, `Quantity`, `Price`. LMP: NP6-788-CD. The five-digit report numbers and the curve columns come from the gridstatus code, a secondary source.
 
-**ISO-NE.** `iso-ne.com/transform/csv/daasreservedata` for day-ahead clearing prices, `finalhourlyreserveprice` for the final real-time hourly price. No login is needed, but the path requires a session cookie taken from any public page.
+**ISO-NE.** `iso-ne.com/transform/csv/daasreservedata` for day-ahead clearing prices, `finalhourlyreserveprice` for the final real-time hourly price. No login is needed in a browser. A plain scripted download is refused (403 on 2026-12-28).
 
-**NYISO.** The `damasp` and `rtasp` datasets, folder names `DAM_ASP` and `RT_ASP`.
+**NYISO.** The `damasp` and `rtasp` datasets (names from the gridstatus code, a secondary source; NYISO's site does not open from our network).
 
-**SPP.** Portal folders `da-mcp` and `rtbm-mcp`, hourly and five-minute by reserve zone. The portal timed out from this work's network, and the files did not open.
+**SPP.** Portal pages `da-mcp` and `rtbm-mcp`, hourly and five-minute by reserve zone, columns `RegUP`, `RegDN`, `Spin`, `Supp`, `RampUP`, `RampDN`, `UncUP`. The columns come from the sample files in SPP's Public Data Guide; the portal itself does not open from our network.
 
 **Shortage has no separate column in the LMP.** It lands in the energy component; in PJM it sits inside the System Energy Price. To see where it comes from, put the LMP next to the MCP for the same interval. No market publishes the capacity rent $\nu_i$. It can be recovered as $\lambda-c_i$ from unit offers, which are published with a lag.
 :::

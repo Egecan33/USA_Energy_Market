@@ -401,7 +401,8 @@ test('preset values match the notes they quote', () => {
   close(lab.compute(named('Karbon yok')).clean, 37.04, 0.005, 'no carbon');
   close(lab.compute(named('Auction 73')).carbon, 15.37, 0.005, 'RGGI');
   close(lab.compute(named('ISO-NE')).clean, 21.6, 0.01, 'ISO-NE with the EIA factor');
-  close(lab.compute(named('Western Hub')).spreadHub, 37.61, 0.005, 'Mid-Atlantic row');
+  // Newer than note 16: EIA Daily Prices, page dated 2026-12-23, which prints this spread.
+  close(lab.compute(named('Western Hub')).spreadHub, 19.63, 0.005, 'EIA Mid-Atlantic row');
   close(lab.compute(named('Fern')).ihr, 10.144, 1e-9, 'Fern');
   assert.equal(lab.compute(named('sırayı')).leader, 'gas', 'carbon has flipped the pair');
 });

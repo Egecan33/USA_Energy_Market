@@ -3,8 +3,8 @@ id: ofo-cezalari
 track: gaz
 title: "OFO, kritik gün ve cezanın gittiği yer"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: []
 sources:
   - title: "18 CFR 284.12, Standards for pipeline business operations and communications (2025 baskısı)"
@@ -13,28 +13,31 @@ sources:
   - title: "FERC Order 637, 65 FR 10156 (2000)"
     url: "https://www.govinfo.gov/link/fr/65/10156?link-type=pdf"
     section: "Dipnot 189, ceza kredisi gerekçesi"
-  - title: "Tennessee Gas Pipeline FERC tarifesi (Art. X sayfaları 2016-04-01'den, Art. XXXV 2025-05-01'den, LMS-MA sayfa 253 2025-10-01'den geçerli)"
+  - title: "Tennessee Gas Pipeline FERC tarifesi (Art. X sayfaları 357, 359-361 2016-04-01'den, sayfa 358 2011-11-10'dan, Art. XXXV 2025-05-01'den, LMS-MA sayfa 253 2025-10-01'den geçerli)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "GT&C Art. X §2 ile §5; Art. XXXV; LMS-MA §7(a), §7(g); Rate Schedule FS §3.4(b)"
-  - title: "Southern Natural Gas FERC tarifesi (Section 41 sürümü 2018-12-01'den geçerli)"
+    section: "GT&C Art. X §2 ile §5; Art. XXXV; LMS-MA §7(a), §7(g), §8; Rate Schedule FS §3.4(b)"
+  - title: "Southern Natural Gas FERC tarifesi (Section 41 ve 17 sürümleri 2018-12-01'den, Section 14 2019-09-01'den geçerli)"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=SNG&fname=SNG_EntireTariff.pdf"
-    section: "GT&C §41.2, §41.3"
+    section: "GT&C §41.2, §41.3; §17.1; §14.2(b), (c)"
   - title: "Colorado Interstate Gas FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=CIG&fname=CIG_EntireTariff.pdf"
-    section: "Statement of Rates, TF-1 Daily Unauthorized Overrun Rate"
+    section: "Statement of Rates §1.1, TF-1 Daily Unauthorized Overrun Rate (2022-04-01'den geçerli); GT&C §15.1 (2026-02-25)"
   - title: "El Paso Natural Gas FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf"
-    section: "Statement of Rates; GT&C §1.10A, §11.1, §14.1, §14.2"
+    section: "Statement of Rates; GT&C §1.10A, §11.1 (2023-08-01'den geçerli), §14.1, §14.2 (2012-09-18)"
   - title: "FERC Order 587-AB, 91 FR 31651 (2026-05-28)"
     url: "https://www.govinfo.gov/content/pkg/FR-2026-05-28/pdf/2026-10600.pdf"
-    section: "¶20-22; WGQ 5.3.74"
-  - title: "PJM Manual 11, Rev. 137 (2026-07-28'den geçerli)"
+    section: "¶17, ¶22; WGQ 5.3.74"
+  - title: "FERC, Combined Notice of Filings, 2026-24645 (2026-12-04)"
+    url: "https://www.federalregister.gov/documents/2026/12/04/2026-24645/combined-notice-of-filings"
+    section: "RP27-212-000, TGP Cashout Report 2025-2026"
+  - title: "PJM Manual 11, Rev. 138 (2026-12-01'den geçerli)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "§2.3.4"
   - title: "PJM IMM, Winter Storm Fern Analysis (2026-04-08)"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf"
     section: "Gaz fiyatı ve DA LMP özeti"
-  - title: "EIA Henry Hub günlük spot fiyatı (2026-11-01'de okundu)"
+  - title: "EIA Henry Hub günlük spot fiyatı (2026-12-28'de okundu)"
     url: "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
     section: "2026-01-23 satırı"
 quiz:
@@ -81,7 +84,7 @@ Critical Day'de bildirim için son an 22:00 CCT'dir, etki 09:00 CCT'de başlar. 
 
 **SNG basamakları.** SNG her gaz günü 13:00 CCT'ye kadar durumu yayımlar: Normal, Level 1, Level 2, Level 3. Dört günlük görünümü de yazar. Level 1 tehdidi, Level 2 yakın tehdidi, Level 3 gerçekleşmiş olayı ifade eder. Bildirim gaz günü başlangıcından en az 24, 20 ve 4 saat öncedir. Emir kaldırılana kadar sürer (§41.2).
 
-**Uymak zorunlu, ama istisnalar var.** TGP'de shipper, uymanın fiziksel kontrolü dışında olduğunu, üçüncü taraf sistemin ya da mücbir sebebin engellediğini gösterirse muaf olur. Ceza üç durumda da doğmaz: ceza yalnızca emre uyduğu için oluşmuşsa, uymaması sisteme yarar sağladıysa ya da hacim karşıt dengesizlikle takas edilmiş ve bunun sisteme yararı gösterilmişse (Art. X §4.6). Takas kuralı Balancing Alert maddesinde yoktur (§5.4).
+**Uymak zorunlu, ama istisnalar var.** TGP'de shipper, uymanın fiziksel kontrolü dışında olduğunu, üçüncü taraf sistemin, başkasıyla yaptığı bir sözleşmenin ya da mücbir sebebin engellediğini gösterirse muaf olur (Art. X §3.3, §4.5, §5.3). Ceza üç durumda da doğmaz: ceza yalnızca emre uyduğu için oluşmuşsa, uymaması sisteme yarar sağladıysa ya da hacim karşıt dengesizlikle takas edilmiş ve bunun sisteme yararı gösterilmişse (Art. X §4.6). Takas kuralı Balancing Alert maddesinde yoktur. O maddenin kendi kolaylığı vardır: elektronik akış ölçümü olmayan noktada 15 USD ilk gün alınmaz (§5.4).
 
 **Ceza ödemek izin almak değildir.** SNG açıkça yazar: ödeme "shall not, under any circumstances, be considered as giving SHIPPER the right to take Unauthorized Overrun Gas" (§41.2(d)). TGP de uyulmazsa tek taraflı adım atabilir, buna firm hizmetin kesilmesi dahildir (Art. X §3.6, §5.6).
 
@@ -156,10 +159,12 @@ $$NCB = \sum_{n=1}^{6} Item_n$$
 | Boru hattı | Stres adımı | Bedel | Tolerans | Kredi |
 |---|---|---|---|---|
 | TGP | Action Alert; Critical Day 1, 2; Balancing Alert | 0,2198; 5 + S; 10 + S; 15 + S | Critical Day: %2 veya 500 Dth tabanı. Balancing Alert: sıfır olabilir | Ek bedel havuza, spot cash-out'a |
-| SNG | OFO Level 1, 2, 3 (§41.2) | 10; 15 + S; 25 + 2S. Elektronik ölçüm yoksa 5 | %105 ve 500 Dth; %102 ve 200 Dth | Bu derste okunmadı |
-| SNG | Scheduling penalty (§41.3) | Noktada kısıt da varsa 15 USD/Dth | %4, bildirilen yönde | Bu derste okunmadı |
-| CIG | Critical Condition, daily unauthorized overrun | 5 kat aylık Spot Index Price | 2.500 Dth veya MDQ'nun (maximum daily quantity, günlük azami sözleşme miktarı) %5'inin büyüğü | Bu derste okunmadı |
+| SNG | OFO Level 1, 2, 3 (§41.2) | 10; 15 + S; 25 + 2S. Elektronik ölçüm yoksa 5 | %105 ve 500 Dth; %102 ve 200 Dth | Maliyet düşülünce Storage Cost Reconciliation hesabına (§14.2(b)) |
+| SNG | Scheduling penalty (§41.3) | Noktada kısıt da varsa 15 USD/Dth | %4, bildirilen yönde | Aynı hesaba |
+| CIG | Critical Condition, daily unauthorized overrun | 5 kat aylık Spot Index Price | 2.500 Dth veya MDQ'nun (maximum daily quantity, günlük azami sözleşme miktarı) %5'inin büyüğü | Maliyeti aşan firm overrun geliri bütün firm shipper'lara, rezervasyon gelirine göre (§15.1) |
 | EPNG | SOC ve COC Daily Imbalance Charge | Critical Condition Rate'in 1,5, 2 veya 2,5 katı | SOC eşiği %4 ile %10 veya 2.000 Dth. Non-Emergency COC: tüm dengesizlik | Suçsuz shipper'lara, pro rata. Bazı durumlarda önce bir tutar boru hattında kalır |
+
+SNG'nin hesabı, depo gazının kazanç ve kaybını da toplar. Bakiye Ekim sonunda 500.000 USD'yi aşarsa SNG bunu sonraki takvim yılı için Dth başına daha düşük ya da daha yüksek bir orana çevirir (§14.2(c)). Yani SNG'de kredi, ceza ödeyenler dahil her taşıma müşterisine oran üzerinden ulaşır. SNG ayrıca bir ay için §41.2, §41.3 ve §41.4 toplamlarından yalnız en büyüğünü alır (§17.1). CIG krediyi, Eylül'de biten yılın ardından gelen Ocak faturasına kadar öder.
 
 EPNG'de Critical Condition Rate, Daily Mid-Point Spot Price ile Monthly System Cash Out Index Price'ın yüksek olanıdır (§1.10A). Kat, miktar kademesi ile yüzde kademesinin düşüğüne göre seçilir (Statement of Rates). Shipper tek ceza öder, en yükseğini (§14.1). 200 USD altı tutar faturalanmaz. Emergency COC'de ilk gün yalnız %3 veya 2.000 Dth'nin büyüğünü aşan kısım ücretlenir, sonraki günler tüm dengesizlik ücretlenir (§11.1(b)(viii)). EPNG krediyi rezervasyon ve kullanım gelirine göre dağıtır, o ay ceza alan shipper o ayın kredisini alamaz (§14.2(a)). Kredi takvim yılı için en geç Mart faturasında gelir.
 
@@ -180,7 +185,7 @@ CIG sütunu, aylık indeksin bu spota eşit olduğunu varsayar. Oysa CIG aylık 
 
 **Ucuz alert, pahalı depo.** Action Alert 0,2198 USD/Dth görünür. Ama aynı alert altında FS depo müşterisi, asgari bakiyenin altına izinsiz çekişte 25 USD/Dth öder (Rate Schedule FS §3.4(b)).
 
-**Ceza dengesizliği silmeyebilir.** SNG cezayı "in addition to the charges applicable under the respective rate schedules" diye yazar. TGP'nin LMS-MA §7(b) maddesi de balancing party'yi Critical Day cezasından muaf saymaz. Aynı Dth'nin ayrıca aylık cash-out görüp görmediğini okunan maddeler açıkça çözmüyor. Tahmin yerine boru hattının faturasına bak.
+**Ceza dengesizliği silmeyebilir.** SNG cezayı "in addition to the charges applicable under the respective rate schedules" diye yazar. TGP de Storage Swing Option kullanan balancing party'yi Critical Day bildiriminden ve cezasından muaf saymaz (LMS-MA §8). Aynı Dth'nin ayrıca aylık cash-out görüp görmediğini okunan maddeler açıkça çözmüyor. Tahmin yerine boru hattının faturasına bak.
 :::
 
 ## Örnek
@@ -275,7 +280,7 @@ Bakiye 4 milyon USD'yi aştı, faiz hariç 4.200.000 USD iade edilir. Non-Offend
 
 **Spot.** $S$, NGI Daily Gas Price Index'ten gelir ve ücretlidir. Ücretsiz karşılaştırma için EIA'nın Henry Hub günlük serisi vardır, ama bu aynı fiyat değildir. Gerçek ceza için NGI'nin bölgesel satırı gerekir.
 
-**Rapor.** TGP etkilenen tarafa ve FERC'e üç aylık OFO raporu verir (Art. X §2.1, §4.3). Cashout Report ise FERC'e her yıl Kasım sonuna kadar dosyalanır (LMS-MA §7(g)(iv)). 2025-09-01 ile 2026-08-31 dönemi Fern'i içerir, raporu 2026 Kasım sonuna kadar beklenir. Bu rapor dönem bakiyesini gösterir, tek shipper cezasını değil. Tek bir shipper'ın ceza tutarı için kamuya açık bir akış bulunmadı.
+**Rapor.** TGP etkilenen tarafa ve FERC'e üç aylık OFO raporu verir (Art. X §2.1, §4.3). Cashout Report ise FERC'e her yıl Kasım sonuna kadar dosyalanır (LMS-MA §7(g)(iv)). Fern'i içeren 2025-09-01 ile 2026-08-31 döneminin raporu 2026-11-30'da dosyalandı (RP27-212-000). Rakamları burada okunmadı. Bu rapor dönem bakiyesini gösterir, tek shipper cezasını değil. Tek bir shipper'ın ceza tutarı için kamuya açık bir akış bulunmadı.
 
-**Erişim sınırı.** 2026-11-01'de SoCalGas Rule 30 ve PG&E kural sayfaları, Transco ve Transwestern portalları 403 döndü. Bu ders California kurallarını kapsamaz. Oysa bunlar ABD'nin en görünür OFO sistemleri arasındadır.
+**Kapsam dışı.** California'daki dağıtım şirketi OFO kuralları (SoCalGas ve PG&E) bu derste yoktur.
 :::

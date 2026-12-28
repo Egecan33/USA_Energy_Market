@@ -3,21 +3,21 @@ id: cash-out
 track: gaz
 title: "Gas imbalances and tiered cash-out"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-MA (sayfalar 248-253, 2025-10-01'den geçerli, RP25-1117)"
+  - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-MA (sayfalar 248-253, 2025-10-01'den geçerli, RP25-1117; sayfalar 254-256, 2018-10-01, RP18-1122)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
     section: "§7, §7(a), §7(b)(ii), §7(c), §7(d), §7(e), §7(g)"
-  - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-PA (2025-10-01'den geçerli, RP25-1117)"
+  - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-PA (sayfalar 266-268, 2025-10-01'den geçerli, RP25-1117)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
     section: "§7(c), §7(c)(iii), §7(d)"
   - title: "Tennessee Gas Pipeline FERC tarifesi, oran sayfaları"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "Sayfa 14-16 (2026-01-01, RP24-333-004); Sayfa 32 (2026-04-01, RP26-589-000); Sayfa 59 (2022-11-01, RP19-351-006)"
+    section: "Sayfa 14-16 (2026-11-01, RP26-1329-000); Sayfa 32 (2026-04-01, RP26-589-000); Sayfa 59 (2022-11-01, RP19-351-006)"
   - title: "Tennessee Gas Pipeline FERC tarifesi, GT&C"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
     section: "Art. VII §1, NAESB 3.3.14 aktarımı"
@@ -26,7 +26,7 @@ sources:
     section: "§14.1 (2019-09-01'den geçerli); §41.4 (2018-12-01'den geçerli)"
   - title: "El Paso Natural Gas FERC tarifesi, GT&C"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf"
-    section: "§10.2, §10.3 (2017-04-01'den geçerli); §14.1, §14.2"
+    section: "§10.2, §10.3 (2017-04-01'den geçerli); §11.1 (2023-08-01'den geçerli)"
   - title: "18 CFR 284.12, boru hattı ceza kuralı"
     url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/pdf/CFR-2025-title18-vol1-sec284-12.pdf"
     section: "§284.12(b)(2)(v)"
@@ -36,9 +36,9 @@ quiz:
     answer: 1
     why: "Each multiplier applies only to its own slice. Four slices of 75,000 Dth are priced at 100%, 115%, 130% and 140%, and the remaining 30,000 Dth at 150%. The total is 1,216,440.00 dollars, and dividing by 330,000 gives 3.6862. 4.4640 is the mistake of spreading 150% over the whole volume. That mistake writes a bill of 1,473,120.00 dollars."
   - q: "In TGP's Market Area, a party took 180,000 Dth less than Scheduled (12%). Delivery is in Zone 6, and the prices and rates from the example apply. What do the cash-out and the Transportation Component come to together?"
-    choices: ["The party pays 661,455.85 dollars", "The pipeline pays 420,188.14 dollars, and there is no Transportation Component", "The pipeline pays 354,676.29 dollars, because the party is charged for transportation", "The pipeline pays 485,700.00 dollars"]
+    choices: ["The party pays 661,419.85 dollars", "The pipeline pays 420,188.14 dollars, and there is no Transportation Component", "The pipeline pays 354,712.29 dollars, because the party is charged for transportation", "The pipeline pays 485,664.00 dollars"]
     answer: 3
-    why: "A party that took too little carries a positive imbalance. The pipeline buys the gas on the LP tiers: 420,188.14 dollars. The Transportation Component also runs both ways. LMS-MA §7(c)(iii) says the pipeline pays it when deliveries fell short: 65,511.85 dollars. The total is 485,700.00 dollars."
+    why: "A party that took too little carries a positive imbalance. The pipeline buys the gas on the LP tiers: 420,188.14 dollars. The Transportation Component also runs both ways. LMS-MA §7(c)(iii) says the pipeline pays it when deliveries fell short: 65,475.85 dollars. The total is 485,664.00 dollars."
   - q: "On TGP, a delivery point has daily Scheduled of 8,000 Dth and a daily imbalance of 1,800 Dth. The regional position is 6% and the imbalance is in the same direction. The PAL maximum rate is 0.3361 dollars/Dth. What is the Daily Imbalance Charge?"
     choices: ["0 dollars, because 1,800 Dth is a small amount", "268.88 dollars", "672.20 dollars", "1,075.52 dollars"]
     answer: 2
@@ -48,9 +48,9 @@ quiz:
     answer: 2
     why: "N > P means the system is short. A long shipper helps the system, so it is in the minority and the whole volume is priced at Index: 60,000 × 2.80 = 168,000.00 dollars. 149,175.00 is the majority price that applies when P > N. Here the direction test is worth 18,825.00 dollars."
   - q: "On EPNG, Scheduled is 1,000,000 Dth, the Month 1 imbalance is 80,000 Dth and the pipeline owes the shipper. The index for the month incurred is 2.50 and for the cash-out month 2.90 dollars/Dth. What happens after the Month 1 threshold?"
-    choices: ["30,000 Dth at 2.90: 87,000.00 dollars, 50,000 Dth carried", "30,000 Dth at 2.50: 75,000.00 dollars, 50,000 Dth carried", "80,000 Dth at 2.50: 200,000.00 dollars", "30,000 Dth at 2.70: 81,000.00 dollars, 50,000 Dth carried"]
+    choices: ["30,000 Dth at 2.90: 87,000.00 dollars, 50,000 Dth carried", "30,000 Dth at 90% of 2.50: 67,500.00 dollars, 50,000 Dth carried", "80,000 Dth at 2.50: 200,000.00 dollars", "30,000 Dth at 2.50: 75,000.00 dollars, 50,000 Dth carried"]
     answer: 1
-    why: "Only the 30,000 Dth above the 5% threshold is cashed out. The imbalance is above 2% and the shipper is owed, so the lower of the two monthly indices applies: 2.50. 2.90 is the higher one, which would be used if the debt were owed to the pipeline. 2.70 is the average, which applies only at 2% and below."
+    why: "Only the 30,000 Dth above the 5% threshold is cashed out. The imbalance is above 2% and the shipper is owed, so the lower of the two monthly indices applies: 2.50. The part between 5% and 10% is then bought at 90% of that price: 30,000 × 2.25 = 67,500.00 dollars. 75,000.00 forgets the tier. 2.90 is the higher index, which would be used, at 110%, if the debt were owed to the pipeline."
 ---
 
 Cash-out is how a US pipeline turns a shipper's imbalance into money. The imbalance is the difference between the shipper's scheduled quantity and the gas it actually took or delivered. The pipeline does not own the gas; it only carries it. So at month end it sells or buys the leftover difference at an index-linked price. On TGP the price gets worse in tiers as the deviation grows: a short party pays up to 150% of the high price, and a long party receives as little as 50% of the low price. This matters for a gas plant. If its burn misses the plan, the difference lands straight on this bill. There is no national rule. Each interstate pipeline files its own tariff with FERC. This lesson works through three tariffs, TGP, SNG and EPNG, down to the calculation. Every pipeline's rule is different; these three are only examples.
@@ -77,7 +77,7 @@ There is no single national formula. TGP is worked through in full; SNG and EPNG
 
 ### Reference price
 
-TGP takes the daily NGI price for each Receipt Region. The window is the imbalance month plus the first seven days of the following month. The tariff lists 12 regions. NGI is Natural Gas Intelligence's "Daily Gas Price Index" publication.
+TGP takes the daily NGI price for each Receipt Region. The window is the imbalance month plus the first seven days of the following month. The tariff lists 12 regions. Four of them have no price of their own here and borrow another NGI price; Zone 6 300L, for example, uses Transco Zone 6 NY. NGI is Natural Gas Intelligence's "Daily Gas Price Index" publication.
 
 ::: formul
 $$Index_k = \frac{1}{|W_k|}\sum_{d \in W_k} p_{k,d}$$
@@ -119,7 +119,7 @@ $(x)^{+}$ is the greater of $x$ and zero. An empty slice contributes zero.
 | $m_j$ | Tier multiplier, table below | ratio | Same |
 | $P$ | HP for a negative imbalance, LP for a positive one | dollars/Dth | Same |
 | $TC$ | Transportation Component: added on top of the cash-out | dollars | LMS-MA §7(c)(iii) |
-| $c$ | Rate Schedule FT-A commodity rate, from Zone 1 to the delivery zone. Zone 1 → Zone 6: 0.2075, including the PS/GHG surcharge | dollars/Dth | Sheets 14-16, 2026-01-01 |
+| $c$ | Rate Schedule FT-A commodity rate, from Zone 1 to the delivery zone. Zone 1 → Zone 6: 0.2073, including the PS/GHG surcharge | dollars/Dth | Sheets 14-16, 2026-11-01 |
 | $e$ | EPCR, electric power cost rate. Zone 1 → Zone 6: 0.0422 | dollars/Dth | Sheet 32, 2026-04-01 |
 | $f$ | F&LR, fuel and loss retention rate. Zone 1 → Zone 6: 3.95% | ratio | Sheet 32, 2026-04-01 |
 
@@ -198,10 +198,12 @@ SNG writes its daily penalty separately. If the pipeline issued a notice restric
 
 ### EPNG: carried thresholds
 
-EPNG (GT&C §10.3, effective 2017-04-01) does not use tiers. It cashes out the part above a threshold and carries the rest into the next month.
+EPNG (GT&C §10.3, effective 2017-04-01) cashes out only the part above a threshold and carries the rest into the next month. The part above the threshold is priced in tiers (§10.3(d)).
 
 ::: formul
 $$Q_{cash} = \big(\lvert I\rvert - \theta\,Sch\big)^{+}$$
+
+$$CashOut = \text{Price} \sum_{j=1}^{5} m_j \Big(\min(\lvert I\rvert,\ \tau_j\,Sch) - \max(\tau_{j-1},\ \theta)\,Sch\Big)^{+}$$
 
 $$\text{Price} = \begin{cases} \tfrac{1}{2}(p_1 + p_2) & \lvert I\rvert \le 0.02\,Sch \\ \max(p_1, p_2) & \lvert I\rvert > 0.02\,Sch,\ \text{owed to the pipeline} \\ \min(p_1, p_2) & \lvert I\rvert > 0.02\,Sch,\ \text{owed to the shipper} \end{cases}$$
 :::
@@ -212,18 +214,29 @@ $$\text{Price} = \begin{cases} \tfrac{1}{2}(p_1 + p_2) & \lvert I\rvert \le 0.02
 | $\theta$ | Threshold: Month 1 5%, Month 2 3%, Month 3 0% | ratio | §10.3(a)(ii) |
 | $Sch$ | Total scheduled quantity in the relevant month | Dth | §10.3(a)(ii) |
 | $Q_{cash}$ | Quantity cashed out. The rest is carried | Dth | §10.3(a)(i) |
+| $\tau_j$, $m_j$ | Tier bounds as on TGP, and the multipliers in the table below | ratio | §10.3(d) |
 | $p_1$ | Monthly Cash Out Index Price for the month the imbalance was incurred | dollars/Dth | §10.3(b) |
 | $p_2$ | The same index for the month it is cashed out | dollars/Dth | §10.3(b) |
 
-The index is basin-based: Monthly San Juan, Monthly Permian or Monthly System (§10.3(c)). A shipper with one basin uses that basin's price; a shipper with more than one uses the System price. The basin indices are monthly averages of NGI daily prices. System is a weighted average of those two indices and the California Border index, with weights updated quarterly. TSA (transportation service agreement) imbalances under 2,000 Dth are not subject to the threshold. They are cleared each January at 100% of the previous December's System price (§10.3(a)(iii)). On Strained and Critical Operating Condition days, separate charges apply (§11.1, §14.1).
+| Tier | Owed to the pipeline | Owed to the shipper |
+|---|---:|---:|
+| 0 to 5% | 100% | 100% |
+| Over 5%, up to 10% | 110% | 90% |
+| Over 10%, up to 15% | 120% | 80% |
+| Over 15%, up to 20% | 130% | 70% |
+| Over 20% | 140% | 60% |
+
+The tariff splits the first row at 2%, with the same multiplier on both sides. After Month 1 at most 5% is left, so the Month 2 and Month 3 steps normally pass at 100%. A quantity that came from a prior-period measurement adjustment also passes at 100% (§10.2(h)).
+
+The index is basin-based: Monthly San Juan, Monthly Permian or Monthly System (§10.3(c)). A shipper with one basin uses that basin's price; a shipper with more than one uses the System price. The basin indices are monthly averages of NGI daily prices. System is a weighted average of those two indices and the California Border index, with weights updated quarterly. TSA (transportation service agreement) imbalances under 2,000 Dth are not subject to the threshold. They are cleared each January at 100% of the previous December's System price (§10.3(a)(iii)). On Strained and Critical Operating Condition days, separate charges apply (§11.1).
 
 ### Three tariffs side by side
 
 | Topic | TGP | SNG | EPNG |
 |---|---|---|---|
 | Small imbalance | AP up to 2,000 Dth | Index up to 5,000 Dth | Under 2,000 Dth cleared in January |
-| Monthly tiers | Five tiers | Five price tiers | None; threshold and carry instead |
-| Third tier | HP 130%, LP 70% | High 125%, Low 75% | None |
+| Monthly tiers | Five tiers | Five price tiers | Five tiers, only on the part above the threshold; the rest is carried |
+| Third tier | HP 130%, LP 70% | High 125%, Low 75% | 120% or 80% of the index |
 | System direction, monthly | Ignored | Used | Ignored |
 | Percentage base | Scheduled | Lower of receipts and deliveries | Scheduled |
 | Price | Average of 7 extremes in a 37-day window | Extreme of several published prices | Worse of two monthly indices |
@@ -274,10 +287,10 @@ The prices and volumes in this example are illustrative. The tier tables and TGP
 **Transportation Component, Zone 6.**
 
 1. Fuel: $2.7783 \times 0.0395 / 0.9605 = 0.1143$.
-2. Total rate: $0.2075 + 0.0422 + 0.1143 = 0.3640$ dollars/Dth.
-3. Amount: $0.3640 \times 180{,}000 =$ **65,511.85** dollars. This amount was computed with the unrounded rate.
+2. Total rate: $0.2073 + 0.0422 + 0.1143 = 0.3638$ dollars/Dth.
+3. Amount: $0.3638 \times 180{,}000 =$ **65,475.85** dollars. This amount was computed with the unrounded rate.
 
-**Final cash.** The short party pays 661,455.85 dollars, 3.6748 per Dth. The long party receives 485,700.00 dollars, 2.6983 per Dth.
+**Final cash.** The short party pays 661,419.85 dollars, 3.6746 per Dth. The long party receives 485,664.00 dollars, 2.6981 per Dth.
 
 **Small imbalance.** 1,900 Dth is below the 2,000 Dth threshold. The whole quantity passes at AP: **5,278.71** dollars.
 :::
@@ -328,12 +341,12 @@ The direction test is worth 16,500.00 dollars to the short party and 18,825.00 d
 
 | Step | Threshold | Threshold quantity | Cashed out (Dth) | Price | Amount (dollars) | Carried (Dth) |
 |---|---:|---:|---:|---:|---:|---:|
-| Month 1 | 5% | 50,000 | 30,000 | 2.90 | **87,000.00** | 50,000 |
+| Month 1 | 5% | 50,000 | 30,000 | 2.90 × 1.10 = 3.19 | **95,700.00** | 50,000 |
 | Month 2 | 3% | 30,000 | 20,000 | 3.10 | 62,000.00 | 30,000 |
 | Month 3 | 0% | 0 | 30,000 | 2.70 | 81,000.00 | 0 |
-| Total | | | 80,000 | 2.875 | 230,000.00 | |
+| Total | | | 80,000 | 2.984 | 238,700.00 | |
 
-Because the imbalance is above 2%, the higher of the two indices applies at each step. If it had all cleared at $p_1$, it would have cost 200,000.00 dollars. The difference is 30,000.00 dollars. The shipper can reduce this burden with payback. If the pipeline owed the shipper, the first step would come to 30,000 × 2.50 = 75,000.00 dollars.
+Because the imbalance is above 2%, the higher of the two indices applies at each step. In Month 1 the imbalance is 8%, so the 30,000 Dth above 5% falls in the 110% tier. If it had all cleared at $p_1$, it would have cost 200,000.00 dollars. The difference is 38,700.00 dollars. The shipper can reduce this burden with payback. If the pipeline owed the shipper, the first step would come to 30,000 × 2.50 × 0.90 = 67,500.00 dollars.
 :::
 
 ### 6. Same position, three tariffs
@@ -346,7 +359,7 @@ Because the imbalance is above 2%, the higher of the two indices applies at each
 | TGP | First 50,000 at HP, remaining 10,000 at 115% | 184,500.00 | 0 |
 | SNG, majority | Same slices | 184,500.00 | 0 |
 | SNG, minority or inside the band | All at Index | 168,000.00 | 0 |
-| EPNG | Only the 10,000 Dth above the threshold, at 3.00 | 30,000.00 | 50,000 |
+| EPNG | Only the 10,000 Dth above the threshold, at 110% of 3.00 | 33,000.00 | 50,000 |
 
 The same short position produces very different month-end cash depending on the tariff.
 :::
@@ -362,7 +375,7 @@ The same short position produces very different month-end cash depending on the 
 
 **The price is not known when the month ends.** TGP's window runs to the seventh day of the following month. The last trading deadline is the seventeenth business day. So by the trading deadline, the prices needed to compute HP and LP have been published. This is an inference.
 
-**The Transportation Component runs both ways.** The party that took too much pays it, but the pipeline pays it to the party that took too little (§7(c)(iii)). A rough calculation that treats it as a penalty understates the long party's cash by 65,511.85 dollars.
+**The Transportation Component runs both ways.** The party that took too much pays it, but the pipeline pays it to the party that took too little (§7(c)(iii)). A rough calculation that treats it as a penalty understates the long party's cash by 65,475.85 dollars.
 
 **Pipeline fault and force majeure.** An imbalance caused by Article XII events or by the transporter's own action does not enter the percentage calculation (§7(e)). If, in the last seven days of the month, the part caused solely by TGP's failure to deliver exceeds 40% of the monthly imbalance, the imbalance rolls over to the next month (§7(c)(i)).
 :::

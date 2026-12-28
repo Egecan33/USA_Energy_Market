@@ -3,19 +3,19 @@ id: gaz-gunu
 track: gaz
 title: "Gaz günü ve nominasyon: elektrik günüyle çakışma"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: []
 sources:
   - title: "FERC Order 809, Coordination of the Scheduling Processes of Interstate Natural Gas Pipelines and Public Utilities, 80 FR 23198 (2015-04-24)"
     url: "https://www.govinfo.gov/content/pkg/FR-2015-04-24/pdf/2015-09275.pdf"
-    section: "¶5; Tablo 7 ve 8, s. 23213 ve devamı"
+    section: "¶5, ¶28, ¶87; Tablo 7 ve 8, s. 23213-23215"
   - title: "Tennessee Gas Pipeline FERC tarifesi (sayfalar 2016-04-01'den geçerli)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "GT&C Art. IV §2(d), NAESB WGQ 1.3.2 ve 0.3.17 aktarımı; Art. X; LMS-MA §7(a)(ii)"
+    section: "GT&C Art. I (3), (30); Art. IV §2(d)-(i), Sheet 312-315, NAESB WGQ 1.3.2 aktarımı; Art. X §4.4; LMS-MA §7(a)(ii)"
   - title: "El Paso Natural Gas FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf"
-    section: "GT&C §14.1(b)"
+    section: "GT&C §1.12; §14.1(b)(ii)"
   - title: "FERC Order 587-AB, 91 FR 31651 (2026-05-28)"
     url: "https://www.govinfo.gov/content/pkg/FR-2026-05-28/pdf/2026-10600.pdf"
     section: "¶20-22"
@@ -25,30 +25,42 @@ sources:
   - title: "Colorado Interstate Gas, Order 587-AB uyum dosyası (2026-08-31)"
     url: "https://pipeline2.kindermorgan.com/Documents/CIG/RP26-1158-000_Order_No._587-AB_Compliance_Filing-20260831161755.pdf"
     section: "RP26-1158-000"
+  - title: "18 CFR 284.12, Standards for pipeline business operations and communications (2025 baskısı)"
+    url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/pdf/CFR-2025-title18-vol1-sec284-12.pdf"
+    section: "§284.12(a)(1); (b)(1)(i)(A), (B)"
   - title: "18 CFR 284.13, boru hattı bilgi yayını yükümlülükleri"
     url: "https://www.law.cornell.edu/cfr/text/18/284.13"
     section: "§284.13"
-  - title: "PJM Manual 11, Rev. 137 (2026-07-28'den geçerli)"
+  - title: "PJM Manual 11, Rev. 138 (2026-12-01'den geçerli)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "s. 12; §2.3.1; §2.5.4"
-  - title: "MISO BPM-002 r26 (2025-09-30'dan geçerli)"
+  - title: "MISO BPM-002 r27 (2026-09-30'dan geçerli)"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
     section: "Exhibit 2-1"
-  - title: "SPP Marketplace Protocols 120a (2026-10-16)"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
-    section: "§4.3.1, §4.3.2, §4.4.1"
+  - title: "SPP Integrated Marketplace Protocols 121 (2026-11-03)"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.3.1, §4.3.2"
   - title: "NYISO Market Services Tariff (2026-10-29'da yayımlanan)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§4.2.1.1, §4.4.2"
+    section: "§4.2.1.1, §4.2.5"
   - title: "ISO-NE Market Rule 1 (2026-11-01'den geçerli)"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.1.10.1A, III.1.10.8(b)"
+  - title: "ERCOT Nodal Protocols, Section 4 (2026-12-01)"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "§4.5.1(1), s. 4-85; §4.5.2(1), (2), s. 4-90"
+  - title: "CAISO tarifesi, Appendix A (2026-05-29)"
+    url: "https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf"
+    section: "Market Close, PDF s. 128"
+  - title: "CAISO BPM for Market Instruments, v96 (2026-12-07)"
+    url: "https://bpmcm.caiso.com/BPM%20Document%20Library/Market%20Instruments/BPM_for_Market%20Instruments_V96_Clean.doc"
+    section: "PDF s. 37-38, 133"
   - title: "NYISO 2025 State of the Market Report, Potomac Economics (2026-05-19)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
     section: "s. 219, gaz günü başlangıcı"
   - title: "ISO-NE IMM 2025 Annual Markets Report"
     url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
-    section: "Gaz günü tanımı, HE11 başlangıcı"
+    section: "s. 33, gaz günü tanımı, HE11 başlangıcı"
 quiz:
   - q: "Bir shipper, 09:00 CCT'de başlayan gaz gününe sonradan 12.000 MMBtu eklemek istiyor. Intraday 2 ile akış 18:00 CCT'de başlıyor. Düz dağıtımla ek saatlik hız kaçtır?"
     choices: ["500,0 MMBtu/h", "631,6 MMBtu/h", "800,0 MMBtu/h", "1.090,9 MMBtu/h"]
@@ -76,43 +88,43 @@ Gas Day (gaz günü), ABD'deki eyaletler arası (interstate) boru hatlarının g
 
 ## Nasıl çalışır
 
-**Gas Day.** Gün 09:00 CCT'de başlar, ertesi gün 09:00 CCT'de biter. Saat interstate boru hatları için ulusaldır. Federal düzenleyici FERC, bu saati Order 809 ile (2015) ele aldı ve değiştirmedi: "we will not revise the nationwide Gas Day in this proceeding". Aynı karar Timely kapısını 11:30'dan 13:00 CCT'ye aldı ve üçüncü intraday (gün içi) döngüyü ekledi.
+**Gas Day.** Gün 09:00 CCT'de başlar, ertesi gün 09:00 CCT'de biter. Saat interstate boru hatları için ulusaldır: 18 CFR 284.12(b)(1)(i)(B) belirler. Federal düzenleyici FERC, bu saati Order 809 ile (2015) ele aldı ve değiştirmedi: "we will not revise the nationwide Gas Day in this proceeding". Aynı karar Timely kapısını 11:30'dan 13:00 CCT'ye aldı ve üçüncü intraday (gün içi) döngüyü ekledi.
 
 **Birim.** ABD faturası Dth (dekatherm) ile yazılır. Fiyat MMBtu ile verilir. Sektörde 1 Dth = 1 MMBtu kabul edilir. Bu derste miktarlar MMBtu, hızlar MMBtu/h'dir.
 
 **Nomination.** Taşıma hakkı olan taraf, yani shipper, boru hattına bir günlük miktar bildirir. Boru hattı iki ucu teyit eder (confirmation). Sonra scheduled quantity (planlanan miktar) çıkar. Bu miktarın kendisi için kimse ödeme yapmaz. Ama shipper'ın ne kadar akıtabileceğini, kimin kesileceğini ve sonraki dengesizlik hesabının tabanını bu miktar belirler. Dengesizlik faturası ayrı derste anlatılır.
 
-**Beş standart döngü.** Saatler FERC Order 809'dan gelir. NAESB (standart kuruluşu) metni tarifelere böyle girer. Aşağıdaki tablo TGP tarifesinin aktarımına dayanır. Hepsi CCT'dir. D gaz günüdür.
+**Beş standart döngü.** Saatler, sektörün standart kuruluşu NAESB'nin bir standardıdır. 18 CFR 284.12(a) bu standardı interstate boru hatları için bağlayıcı yapar, bugünkü saatleri Order 809 getirdi. NAESB metninin kendisi ücretlidir, bu yüzden tablo onu aktaran TGP tarifesine dayanır. Kapılar, yayın saatleri ve akış başlangıçları Order 809'un Tablo 7 ve 8'iyle aynıdır. Hepsi CCT'dir. D gaz günüdür.
 
 | Döngü | Gönderim | Boru hattına ulaşma | Hızlı yanıt (quick response) | Teyit | Planlanan miktar | Akış başlar | Bumping |
 |---|---|---|---|---|---|---|---|
 | Timely (D-1) | 13:00 | 13:15 | 13:30 | 16:30 | 17:00 | 09:00 D | Önceki akış yok |
 | Evening (D-1) | 18:00 | 18:15 | 18:30 | 20:30 | 21:00 | 09:00 D | Yalnız interruptible |
-| Intraday 1 (D) | 10:00 | 10:15 | 10:30 | 12:30 | 13:00 | 14:00 | Var |
-| Intraday 2 (D) | 14:30 | 14:45 | 15:00 | 17:00 | 17:30 | 18:00 | Var |
+| Intraday 1 (D) | 10:00 | 10:15 | 10:30 | 12:30 | 13:00 | 14:00 | Yalnız interruptible |
+| Intraday 2 (D) | 14:30 | 14:45 | 15:00 | 17:00 | 17:30 | 18:00 | Yalnız interruptible |
 | Intraday 3 (D) | 19:00 | 19:15 | 19:30 | 21:30 | 22:00 | 22:00 | Yok |
 
-**Bumping.** Yüksek öncelikli bir nomination, düşük öncelikli planlı akışı keser. Firm, rezerve edilmiş kesintisiz taşıma hakkıdır. Secondary firm, firm shipper'ın sözleşmedeki birincil noktası dışında kullandığı haktır. Interruptible hizmet, kapasite kalırsa akan hizmettir, ilk o kesilir. Evening'de planlanmış secondary firm hizmet kesilemez: "already scheduled secondary firm service cannot be bumped". Intraday 3'te bumping yoktur. TGP tarifesi bunu "Bumping is not allowed" diye yazar. Boru hattı döngü ekleyebilir. TGP, 19:00 CCT'den sonra saatlik planlama da vaat eder.
+**Bumping.** Yüksek öncelikli bir nomination, düşük öncelikli planlı akışı keser. Firm, rezerve edilmiş kesintisiz taşıma hakkıdır. Secondary firm, firm shipper'ın sözleşmedeki birincil noktası dışında kullandığı haktır. Interruptible hizmet, kapasite kalırsa akan hizmettir, ilk o kesilir. Evening'de planlanmış secondary firm hizmet kesilemez: "already scheduled secondary firm service cannot be bumped". Intraday 3'te bumping yoktur. TGP tarifesi bunu "Bumping is not allowed" diye yazar. Tablo standardı gösterir, tarife daha ileri gidebilir. TGP'de firm depolama müşterisi Intraday 1 ve 2'de secondary firm hizmeti kesebilir (Art. IV §2(f)). Boru hattı döngü ekleyebilir. TGP ayrıca boru hattı ve iki uçtaki bağlı taraflar kabul ederse 23:00 ile 08:00 CCT arasında saatlik nomination alır (§2(e)).
 
 **Düz akış varsayımı.** Order 809 ¶5 şöyle der: "pipeline services are generally based on the assumption of uniform hourly flows over the Gas Day". Yani hizmet, günlük miktarın 24 saate eşit yayıldığını varsayar. Buna ratable flow (eşit oranlı akış) denir. Gaz santrali ise rampayla çalışır. Boru hattı bu sapmaya tarifesi izin verdiği kadar göz yumar. TGP, Critical Day (kritik gün) ilan edince "uniform hourly quantities" isteyebilir. EPNG, saatlik planlamada bir güvenli bandın üstünü cezalandırır. Bant, saatlik hakkın %13'ü ile 200 Dth/h'den büyük olanıdır.
 
 **Elektrik günüyle çakışma.** Dört sorun üst üste biner.
 
-1. Gaz günü sabah rampasını ortadan böler. Order 809'un sözleriyle 09:00 başlangıcı "splits the morning electric load ramp into two Gas Days". Santral gazı "two different electric days" için aday gösterir.
+1. Gaz günü sabah rampasını ortadan böler. Elektrik tarafından görüş verenler FERC'e 09:00 başlangıcının şunu yaptığını söyledi: "splits the morning electric load ramp into two Gas Days" (Order 809 ¶28). Tek bir nomination iki power day'in parçalarını kapsar.
 2. Power day D'nin ilk saatleri gaz günü D-1'dedir. O gaz gününün Timely kapısı D-2'de kapanır. Day-ahead sonucu D-1 öğleden sonra çıkar. Yani bu saatlerin gazını sonucu görmeden seçersin.
-3. Sonuç ile bir sonraki gaz gününün Timely kapısı arasındaki boşluk bazı pazarlarda dakikalarla ölçülür.
-4. Güvenilirlik amaçlı devreye alma (reliability commitment) çoğu zaman Timely'den sonra gelir. PJM'in RAC çalışması 14:15 EPT'dedir, yani kapıdan 15 dakika sonra. SPP'nin Day-Ahead RUC çalışması en geç 13:45 CPT'de başlar. Bu sınır kapıdan 45 dakika sonradır. MISO, Post-DA RAC kararlarını 18:00 EPT'ye kadar bildirir. Bu sınır 17:00 CCT eder ve Evening kapısına 60 dakika kalır.
+3. Sonuç ile bir sonraki gaz gününün Timely kapısı arasındaki boşluk bazı pazarlarda dakikalarla ölçülür. ERCOT ve CAISO'da sonuç kapıdan sonra gelir.
+4. Güvenilirlik amaçlı devreye alma (reliability commitment) çoğu zaman Timely'den sonra gelir. PJM'in RAC çalışması 14:15 EPT'dedir, yani kapıdan 15 dakika sonra. SPP'nin Day-Ahead RUC çalışması 13:45 CPT'ye kadar başlar, sonuçlar gecikirse sonuçtan 45 dakika sonraya kayar. 13:45 CPT kapıdan 45 dakika sonradır. MISO, Post-DA RAC çalışmasını 18:00 EPT'ye kadar yapar ve devreye girme bildirimlerini o saatten gece yarısına kadar gönderir. 18:00 EPT, 17:00 CCT eder. Yani ilk bildirimler Evening kapısından 60 dakika önce gelir, sonrakiler kapıyı kaçırabilir.
 
 Santral sonucu beklemeden gaz alırsa ters risk doğar. Order 809 bunu şöyle anlatır: fazla gazı ve kapasiteyi "less liquid Evening or intraday Nomination Cycles" içinde satmak zorunda kalabilir. Bazı pazarlar kendi tarafından önlem alır. NYISO, teklifteki yakıt türünü ve fiyatını dispatch gününden önceki gün 04:45'e kadar güncelletir. PJM, gün içi güvenilirlik çalışmalarını (reliability recommitment) 09:00, 14:15 ve 18:00 EPT'ye koyar ve bunları gaz döngüleriyle hizalar.
 
-**Son değişiklikler.** Aşağıdaki kurallar görünürlüğü değiştirir, saatleri değiştirmez. Notlardaki taramada 2025 veya 2026'da bir nomination kapısını ya da gaz günü başlangıcını taşıyan karar bulunmadı. Tarama sınırlıydı, yani bu kesin kanıt değildir.
+**Son değişiklikler.** Aşağıdaki kurallar görünürlüğü değiştirir, saatleri değiştirmez. Order 587-AB üç standardı değiştirir. Hiçbiri bir nomination kapısını ya da gaz günü başlangıcını belirlemez.
 
 | Tarih | Olay |
 |---|---|
 | 2025-08-01 | NAESB WGQ Version 4.0 için uyum tarihi (Order 587-AA) |
 | 2026-05-28 | Order 587-AB yayımlandı: yeni WGQ 0.3.30, yeni 5.3.74, revize 4.3.23 |
 | 2026-07-27 | Order 587-AB yürürlüğe girdi |
-| 2026-08-31 | Kinder Morgan boru hatları uyum tarifelerini dosyaladı (örnek: CIG, RP26-1158) |
+| 2026-08-31 | Bir Kinder Morgan boru hattı olan CIG uyum tarifesini dosyaladı (RP26-1158). Son tarih 2026-09-01 idi |
 | 2027-01-01 | Order 587-AB'ye uyum zorunlu |
 
 ## Hesap
@@ -159,7 +171,7 @@ $$S_{slack} = T_{Timely} - T_{DA}$$
 |---|---|---|---|
 | $D$ | Power day | gün | ISO takvimi |
 | $h$ | Power saati, hour ending | 1 ile 24 arası | ISO takvimi |
-| $H_0$ | Gaz gününün yerel başlangıcı | saat | Order 809; NYISO SOM s. 219 |
+| $H_0$ | Gaz gününün yerel başlangıcı | saat | 18 CFR 284.12(b)(1)(i)(B); NYISO SOM s. 219 |
 | $GD$ | Saatin düştüğü gaz günü | gün | Tanım |
 | $k$ | Gaz günü saati, 1 ile 24 arası | saat | Order 809, Gas Day |
 | $MW_k$ | Santralin $k$ saatindeki çıkışı | MW | Santral programı |
@@ -172,7 +184,7 @@ $$S_{slack} = T_{Timely} - T_{DA}$$
 | $\Delta Q$ | Eklenecek miktar | MMBtu | Tanım |
 | $T_{flow}$ | Döngünün akış başlangıcı | saat, CCT | Order 809 Tablo 7-8 |
 | $h_e$ | Değişikliğin yürürlük saati, 09:00 CCT'den sayılır | saat | Order 809 Tablo 7-8 |
-| $q_{extra}$ | Kalan saatlere eklenen hız | MMBtu/h | TGP GT&C Art. IV |
+| $q_{extra}$ | Kalan saatlere eklenen hız | MMBtu/h | Tanım, düz dağıtım |
 | $\bar q_{plan}$ | Değişiklikten önceki planlı düz hız | MMBtu/h | Tanım |
 | $p_k$ | $k$ saatindeki planlı hız | MMBtu/h | Tanım |
 | $G_k$ | Yeni plandan birikimli sapma | MMBtu | Tanım |
@@ -180,7 +192,7 @@ $$S_{slack} = T_{Timely} - T_{DA}$$
 | $T_{DA}$ | Day-ahead sonuç saati, CCT'ye çevrilmiş | saat | Aşağıdaki tablo |
 | $S_{slack}$ | Sonuç ile kapı arasındaki boşluk | dakika | Tanım |
 
-$q_{extra}$ düz dağıtımdır ve bir basitleştirmedir. TGP tarifesi, değişikliğin yürürlük saatine göre miktarı ayarladığını söyler. Tarifenin (h) alt bölümü tam okunmadı. Formüller 24 saatlik günü varsayar. Saat değişen günlerdeki gaz günü notlarda ele alınmadı.
+$q_{extra}$ düz dağıtımdır ve bir basitleştirmedir. Sınırları TGP tarifesi koyar. Nomination her zaman günlük miktardır ve son geçerli olan öncekilerin yerine geçer. Boru hattı, saatlik akışta aşırı değişim isteyen ya da o gün akması çoktan planlanmış miktarın altına inen bir değişikliği reddedebilir (Art. IV §2(h)). TGP akışı erken değiştirmeyi kabul ederse saatlik adım, sözleşmedeki günlük azaminin 1/24'üyle sınırlıdır (§2(d)). Formüller 24 saatlik günü varsayar. Saat değişen günlerde gaz günü yine saat 09:00'dan 09:00'a gider, yani 23 ya da 25 saattir ve 24'ün yerine o sayı konur. EPNG tarifesi bunu açıkça yazar (GT&C §1.12).
 
 Döngülere göre kalan saat. Son sütun Doğu pazarındaki ilk etkilenen power saatidir.
 
@@ -196,7 +208,7 @@ Döngülere göre kalan saat. Son sütun Doğu pazarındaki ilk etkilenen power 
 | Saat dilimi | Yerel gaz günü başlangıcı ($H_0$) | Önceki gaz gününe düşen power saati | Yeni gaz gününün ilk saati |
 |---|---|---|---|
 | Doğu (EPT): PJM, NYISO, ISO-NE | 10:00 | 10 | HE11 |
-| Merkez (CPT): SPP | 09:00 | 9 | HE10 |
+| Merkez (CPT): SPP, ERCOT | 09:00 | 9 | HE10 |
 | Pasifik (PPT): CAISO | 07:00 | 7 | HE8 |
 
 İkinci fark $S_{slack}$'tir. Doğu saati CCT'nin bir saat ilerisindedir.
@@ -207,18 +219,20 @@ Döngülere göre kalan saat. Son sütun Doğu pazarındaki ilk etkilenen power 
 | MISO | 10:30 EPT | 13:30 EPT, ön sonuç (ex-ante) | 12:30 | 30 dk |
 | ISO-NE | 10:30 EPT | En geç 13:30 EPT. Yayınlar çoğunlukla 13:00 civarı | 12:30, tipik 12:00 | 30 dk sınır, yaklaşık 60 dk tipik |
 | NYISO | 05:00 EPT | 11:00 EPT | 10:00 | 180 dk |
-| SPP | 09:30 CPT | 13:00 CPT'ye kadar | 13:00 | Sınırda 0 dk |
+| SPP | 09:30 CPT | Programlar 13:00 CPT'ye kadar, fiyatlar ondan sonra | 13:00 | Sınırda 0 dk |
+| ERCOT | 10:00 CPT | En geç 13:30 CPT | 13:30 | Sınırda −30 dk |
+| CAISO | 10:00 PPT | 13:00 PPT, kılavuzunun bir yerinde "approximately" | 15:00 | −120 dk |
 
-Süreler sınır saatlerden hesaplanmıştır. Sonuç erken gelirse boşluk büyür. ERCOT ve CAISO'nun day-ahead saatleri notlarda birincil kaynaktan doğrulanmadı, bu yüzden tabloda yoklar.
+Süreler sınır saatlerden hesaplanmıştır. Sonuç erken gelirse boşluk büyür. Eksi işaret, Timely kapısının sonuçtan önce kapandığını gösterir.
 
 ::: dikkat
 **Sayılar aynı, anlamları farklı.** Örnekte $\Delta_{12}$ de sürpriz $\Delta Q$ de 10.720 MMBtu çıkar. Bu rastlantıdır, 16 ve 8 saatlik programdan doğar. $\Delta_k$ gün içi şekildir ve gün sonunda sıfırdır. Boru hattı izin veriyorsa ek gaz gerekmez. $\Delta Q$ ise satın alınmamış, aday gösterilmemiş gazdır.
 
 **Timely kapısı son söz değildir.** 13:00'te göndermek akış garantisi vermez. Teyit 16:30'a, planlanan miktar 17:00'ye kadar sürer. PJM'de sonuçtan sonra 30 dakikada nomination girsen bile miktarını sonradan kaybedebilirsin.
 
-**Saatleri karıştırma.** Her karşılaştırmadan önce CCT'ye çevir. MISO fiyat dosyalarının saatleri yıl boyu EST'dir, ama kapı saatleri EPT'dir. Aynı pazarda iki saat vardır. Örneğin kışın 09:00 CST, 10:00 EST eder ve yeni gaz günü dosyadaki HE11 ile başlar. Yazın 09:00 CDT, 09:00 EST eder ve başlangıç dosyadaki HE10 olur. Bu saat hesabı CCT'nin yaz saatini izlediğini varsayar.
+**Saatleri karıştırma.** Her karşılaştırmadan önce CCT'ye çevir. MISO fiyat dosyalarının saatleri yıl boyu EST'dir, ama kapı saatleri EPT'dir. Aynı pazarda iki saat vardır. Örneğin kışın 09:00 CST, 10:00 EST eder ve yeni gaz günü dosyadaki HE11 ile başlar. Yazın 09:00 CDT, 09:00 EST eder ve başlangıç dosyadaki HE10 olur. CCT yaz saatini izler (TGP GT&C Art. I, tanım 30).
 
-**Her boru hattı interstate değildir.** Bu takvim FERC'in interstate kuralıdır. Eyalet içi (intrastate) hatlar, özellikle Teksas'takiler, Part 284'ün nomination kuralının dışındadır. Onların takvimi notlarda kontrol edilmedi. TGP de ulusal kural değil, örnektir. Her hattın kendi tarifesi geçerlidir.
+**Her boru hattı interstate değildir.** Bu takvim FERC'in interstate kuralıdır. 18 CFR 284.12 yalnız interstate boru hatlarını bağlar. Teksas'ın büyük bölümündeki gibi eyalet içi (intrastate) bir hat kendi takvimini kullanabilir, bu ders onu kapsamaz. TGP de ulusal kural değil, örnektir. Her hattın kendi tarifesi geçerlidir.
 :::
 
 ## Örnek
@@ -280,7 +294,7 @@ $G_{12}$ neden büyüyor? Intraday 2'de yeni hız $k = 10$ saatinde başlar, yan
 
 **2027-01-01'den sonra.** Order 587-AB, "Gas Electric Coordination" adlı yeni bir yayın kategorisi getirir. Doğrudan boru hattına bağlı santraller için örnek alanlar şunlardır: Cycle Indicator (Cycle), Effective Gas Day, Effective Time, santral konumu, ölçüm esası, yayın tarihi ve saati, scheduled quantity. Standart bunları "examples of the data that could be posted" diye listeler. Boru hatları aynı alanları yayımlamayabilir. Kural yenidir, henüz uygulanmıyor.
 
-**Santral yakışı.** Günlük olarak yayımlanmaz. Yakıta göre saatlik üretimi EIA-930 (federal saatlik şebeke verisi) ve ISO'ların fuel mix (yakıt karışımı) akışlarında görürsün. Yakışı bunlardan tahmin edersin.
+**Santral yakışı.** Buradaki kaynakların hiçbiri bunu günlük yayımlamaz. Yakıta göre saatlik üretimi EIA-930 (federal saatlik şebeke verisi) ve ISO'ların fuel mix (yakıt karışımı) akışlarında görürsün. Yakışı bunlardan tahmin edersin.
 
-**Day-ahead sonucu.** $T_{DA}$'yı fiyat yayınlarından okursun. PJM Data Miner'da `da_hrl_lmps`, MISO'da `YYYYMMDD_da_exante_lmp.csv`, NYISO'da `damlbmp_zone`, ISO-NE'de `WW_DALMP_ISO_YYYYMMDD.csv`. ISO-NE'nin 2026-11-01'de örneklenen dosya damgaları 12:42 ile 13:24 EST arasındadır. Biri 14:42'de gelmiştir (2026-09-14).
+**Day-ahead sonucu.** $T_{DA}$'yı fiyat yayınlarından okursun. PJM Data Miner'da `da_hrl_lmps`, MISO'da `YYYYMMDD_da_exante_lmp.csv`, NYISO'da `damlbmp_zone`, ISO-NE'de `WW_DALMP_ISO_YYYYMMDD.csv`. ISO-NE dosyasındaki damga, dosyanın ne zaman üretildiğini gösterir. 2026-09-14 ile 2026-12-28 arasındaki günlere ait on dosyanın dokuzunda damga 12:42 ile 13:24 Doğu saati arasındadır. Biri 14:42'dir, 2026-09-14'te.
 :::

@@ -3,69 +3,81 @@ id: vergi-kredileri
 track: tarife
 title: "Tax credits: 45Y, 48E, 45X and the foreign-entity test"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: en
 sources:
   - title: "Public Law 119-21 (2025-07-04)"
     url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
-    section: "70509, 70512, 70513, 70514"
+    section: "70509, 70512 to 70514, with their effective dates"
   - title: "91 FR 56942, 2026 Section 45Y amounts (2026-09-04)"
     url: "https://www.govinfo.gov/content/pkg/FR-2026-09-04/pdf/2026-18105.pdf"
     section: "Inflation factor, base and alternative amounts"
   - title: "26 USC 45Y"
     url: "https://www.law.cornell.edu/uscode/text/26/45Y"
-    section: "45Y(d) phase-out"
+    section: "45Y(a) to (d), (g)(7), (g)(11), (g)(13)"
   - title: "26 USC 48E"
     url: "https://www.law.cornell.edu/uscode/text/26/48E"
-    section: "48E(a)(3)(B), 48E(e)(4)(C)"
+    section: "48E(a), (b)(3)(C), (d)(6), (e), (h)(1)"
+  - title: "26 USC 48"
+    url: "https://www.law.cornell.edu/uscode/text/26/48"
+    section: "48(a)(12)(C), size of the domestic content increase"
+  - title: "26 USC 50"
+    url: "https://www.law.cornell.edu/uscode/text/26/50"
+    section: "50(a)(4) recapture, 50(c)(1) and (3) basis reduction"
   - title: "26 USC 168"
     url: "https://www.law.cornell.edu/uscode/text/26/168"
-    section: "168(e)(3)(B)(viii), 168(k)(10)"
+    section: "168(e)(3)(B)(viii), 168(k)(1)(A), 168(k)(10)"
+  - title: "IRS Publication 946"
+    url: "https://www.irs.gov/pub/irs-pdf/p946.pdf"
+    section: "Table A-1, 5-year property, half-year convention"
+  - title: "IRS Notice 2026-11, bonus depreciation"
+    url: "https://www.irs.gov/pub/irs-drop/n-26-11.pdf"
+    section: "100% for property acquired after 2025-01-19"
   - title: "26 USC 45X"
     url: "https://www.law.cornell.edu/uscode/text/26/45X"
-    section: "45X(b)"
+    section: "45X(b), (c)(1)(C), (d)(4)"
   - title: "26 USC 7701"
     url: "https://www.law.cornell.edu/uscode/text/26/7701"
-    section: "7701(a)(51)(A), (D), (E), (J); 7701(a)(52)(B)-(D)"
+    section: "7701(a)(51)(A), (C) to (E), (J); 7701(a)(52)(A) to (D), (F)"
   - title: "26 USC 6418"
     url: "https://www.law.cornell.edu/uscode/text/26/6418"
-    section: "Transfer of credits, 6418(g)(5)"
+    section: "6418(b), (e)(2), (g)(2), (g)(5)"
   - title: "IRS Notice 2025-42 (2025-08)"
     url: "https://www.irs.gov/pub/irs-drop/n-25-42.pdf"
     section: "3.01 to 3.04, 4.04, 6, 7"
   - title: "IRS Notice 2026-15 (2026-02-12), interim"
     url: "https://www.irs.gov/pub/irs-drop/n-26-15.pdf"
-    section: "2.03, 3.01, 4, 4.04(4), 8.01, fn. 14"
-  - title: "IRS Notice 2026-39, energy community lists"
+    section: "2.03, 3, 3.01, 4, 4.04(4), 8.01, fn. 14"
+  - title: "IRS Notice 2026-39, energy community lists (2026-06)"
     url: "https://www.irs.gov/pub/irs-drop/n-26-39.pdf"
-    section: "Lists"
-  - title: "NLR ATB 2024, equations and variables"
-    url: "https://atb.nlr.gov/electricity/2024/equations_&_variables"
-    section: "ProFinFactor, PVD"
+    section: "Section 3, Appendices 1 to 3"
+  - title: "Public Law 119-155, permitting, H.R. 2347 (enrolled text, signed 2026-12-03)"
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    section: "Full text; in the tax code it amends only Section 104"
+  - title: "NLR ATB 2025, equations and variables"
+    url: "https://atb.nlr.gov/electricity/2025/equations_&_variables"
+    section: "ProFinFactor, PVD, TR; same equations as in the 2024 edition"
   - title: "Lazard LCOE+ 2026, LCOE version 19.0"
     url: "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
-    section: "Page 25, assumptions"
+    section: "Page 8 notes, page 25"
+  - title: "PJM market monitor, 2025 State of the Market, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec3.pdf"
+    section: "Marginal resources, PDF p. 80"
+  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    section: "Aggregated offer curves, PDF p. 31"
   - title: "Crux, 2026 mid-year market intelligence report (secondary, 2026-08-20)"
     url: "https://www.cruxclimate.com/blog/2026-mid-year-market-intelligence-report-5-takeaways-for-clean-energy-developers"
     section: "H1 2026 average prices, insurance"
-  - title: "Crux, tax credit investors in H2 2026 (secondary, 2026-08)"
+  - title: "Crux, tax credit investors in H2 2026 (secondary, 2026-08-21)"
     url: "https://www.cruxclimate.com/blog/tax-credit-investors-need-to-know-in-h2-2026"
-    section: "PFE premiums, volumes"
+    section: "PFE premiums, volumes, indemnities"
   - title: "Crux, 45X tax credit (secondary)"
     url: "https://www.cruxclimate.com/blog/45x-tax-credit"
     section: "Quarterly 45X prices"
-  - title: "Crux, tech-neutral tax credits (secondary)"
-    url: "https://www.cruxclimate.com/blog/tech-neutral-tax-credits"
-    section: "PTC or ITC election"
-  - title: "Crux, understanding basis risk (secondary)"
-    url: "https://www.cruxclimate.com/blog/understanding-basis-risk-what-tax-credit-buyers-and-investors-need-to-know"
-    section: "Rate with adders, clawback from the buyer"
-  - title: "JD Supra, IRS guidance on foreign entity rules (secondary)"
-    url: "https://www.jdsupra.com/legalnews/irs-issues-new-guidance-on-foreign-4607541/"
-    section: "No partial eligibility, headquarters"
 quiz:
   - q: "A project with a 130M dollar investment takes the 30% ITC and also qualifies for the energy community bonus. How large is the credit?"
     choices: ["39.00M dollars", "42.90M dollars", "52.00M dollars", "65.00M dollars"]
@@ -108,17 +120,17 @@ A project passes through five gates in order: technology, beginning of construct
 
 - A facility that begins construction **after 2026-07-04** gets no credit unless it is placed in service by 2027-12-31.
 - A facility that began by 2026-07-04 can use the continuity safe harbor. A safe harbor is a route that is treated as meeting the rule. Continuity is deemed met if the facility is placed in service by the end of the fourth calendar year after the year construction began. A 2026 start has until the end of 2030; a 2025 start, until the end of 2029. Force-majeure-type rules do not extend this window.
-- The beginning-of-construction test is physical work: Notice 2025-42 calls it "the sole method". The test looks at the nature of the work, not its amount. The 5% spending route survives only for solar under 1.5 MW AC. This rule does not apply to facilities that began under the old guidance before 2025-09-02.
+- The beginning-of-construction test is physical work: Notice 2025-42 calls it "the sole method". The test looks at the nature of the work, not its amount. The 5% spending route survives only for solar no larger than 1.5 MW AC. The notice does not apply to facilities that began under the old guidance before 2025-09-02.
 
 **Other technologies.** Storage, nuclear and geothermal are not caught by this deadline. 48E(e)(4)(C) expressly excludes storage, even on a wind or solar site. The applicable percentage by construction start year is 100% through the end of 2033, 75% in 2034, 50% in 2035 and 0% after that.
 
 **The foreign-entity test has three parts.**
 
-1. **Ownership.** A PFE is either a specified foreign entity (SFE) or a foreign-influenced entity (FIE). An entity is an FIE if an SFE can directly appoint a senior officer, if a single SFE owns at least 25%, if SFEs together own at least 40%, or if at least 15% of its debt was issued to SFEs. Status is measured on the last day of the tax year. Companies traded on qualified exchanges are outside these ownership tests.
-2. **Effective control.** The credit is lost if, in the previous year, a payment was made to an SFE under an arrangement that gives it effective control. Until guidance is issued, that means the right to determine the quantity or timing of production, to choose buyers, to restrict access to data or the site, or to operate the facility on its own.
+1. **Ownership.** A PFE is either a specified foreign entity (SFE) or a foreign-influenced entity (FIE). An entity is an FIE if an SFE can directly appoint a board member or senior officer, if a single SFE owns at least 25%, if SFEs together own at least 40%, or if at least 15% of its debt was issued to SFEs. Status is measured on the last day of the tax year. Companies traded on qualified exchanges get a narrower test: the 25% and 40% limits count only SFEs that must report their holding under SEC rules, and the 15% limit looks only at publicly traded debt.
+2. **Effective control.** The credit is lost if, in the previous year, a payment was made to an SFE under an arrangement that gives it effective control. Until guidance is issued, that means the right to determine the quantity or timing of production, to choose buyers, to restrict access to data or the site, or to maintain, repair or operate the plant exclusively. Licensing agreements have a longer list of their own.
 3. **Material assistance.** This measures how much of a project's or product's cost comes from a PFE. The formula is below.
 
-**Turning the credit into cash.** There are three routes: direct sale, tax equity and preferred equity. Tax equity brings in an investor who can use the credit as a partner in the project. Under Section 6418 the credit is sold to a third party for cash. This is called transferability, and it survived the 2025 law. The sale price is not taxable to the seller. The buyer cannot deduct what it paid. A credit can be sold once, never a second time, and never to an SFE. If the eligible basis was inflated, the IRS can recapture the credit from the buyer. That is why 94% of deals in 2026 carry a no-fault indemnity (Crux). In the first half of 2026 the average price was 91.3¢ for a 2026 ITC and 93.0¢ for a PTC (Crux, secondary source).
+**Turning the credit into cash.** There are three routes: direct sale, tax equity and preferred equity. Tax equity brings in an investor who can use the credit as a partner in the project. Under Section 6418 the credit is sold to a third party for cash. This is called transferability, and it survived the 2025 law. The sale price is not taxable to the seller. The buyer cannot deduct what it paid. A credit can be sold once, never a second time, and never to an SFE. If the seller's credit was overstated, the buyer pays: its tax goes up by the excess, plus 20% unless it shows reasonable cause (6418(g)(2)). That is why 94% of deals carry a no-fault indemnity (Crux, August 2026). In the first half of 2026 the average price was 91.3¢ for a 2026 ITC and 93.0¢ for a PTC (Crux, secondary source).
 
 **Dates:**
 
@@ -130,7 +142,8 @@ A project passes through five gates in order: technology, beginning of construct
 | 2026-02-12 | Notice 2026-15: interim safe harbors for MACR | Interim |
 | 2026-07-04 | Beginning-of-construction cutoff for wind and solar | Passed |
 | 2026-09-04 | 2026 Section 45Y amounts published | In effect |
-| 2026-12-31 | Statutory deadline for effective control guidance and new MACR tables | Not in IRS proposals through 2026-10-21 |
+| 2026-12-03 | P.L. 119-155, the permitting law, signed | Does not change these credits |
+| 2026-12-31 | Statutory deadline for effective control guidance and new MACR tables | Not published as of 2026-12-28 |
 | 2027-12-31 | Placed-in-service deadline for late-starting wind and solar | Upcoming |
 
 ::: dikkat
@@ -162,7 +175,7 @@ $$f_y = \frac{GDPD_{y-1}}{GDPD_{1992}}, \qquad A^{base}_y = \text{round}_{0.05}(
 | $f_y$ | Inflation adjustment factor, 2.0570 for 2026 | ratio | 91 FR 56942 |
 | $GDPD$ | GDP implicit price deflator | index | 91 FR 56942 |
 
-The higher alternative amount applies in three cases: the facility is under 1 MW AC, it meets the prevailing wage and apprenticeship requirements, or it began construction before the law's 60-day date. Otherwise the base amount applies.
+The higher alternative amount applies in three cases: the facility is under 1 MW AC, it meets the prevailing wage and apprenticeship requirements, or it began construction before 2023-01-29, the law's 60-day date. Otherwise the base amount applies.
 
 The two bonuses do not compound. The domestic content bonus is computed without counting the energy community bonus, so the two add: 1 + 0.10 + 0.10.
 
@@ -179,19 +192,19 @@ $$DepBasis = B \times \left(1 - \frac{r+b}{2}\right)$$
 | $B$ | Qualified investment, the basis for the credit | dollars | 26 USC 48E |
 | $r$ | Base rate: 6%, or 30% with the wage requirements | ratio | 26 USC 48E |
 | $b_{EC}$, $b_{DC}$ | Energy community and domestic content increase: 2 or 10 points | points | 26 USC 48E |
-| $b_{LI}$ | Low-income increase. Not computed in this lesson; taken as 0 | points | 26 USC 48E |
+| $b_{LI}$ | Low-income increase: 10 or 20 points, for facilities under 5 MW AC that receive an allocation. Taken as 0 in this lesson | points | 26 USC 48E(h) |
 | $b$ | Sum of the bonuses | points | |
-| $DepBasis$ | Depreciable basis. Reduced by half the credit | dollars | ATB factor |
+| $DepBasis$ | Depreciable basis. Reduced by half the credit | dollars | 26 USC 50(c)(3) |
 
-With bonuses the rate can reach 70% (Crux, secondary source). The domestic content threshold rises with the construction date. The first step is 40% for starts before 2025-06-16, and 20% for offshore wind: 48E(a)(3)(B). The 2025 law also added a recapture rule. For credits in tax years beginning more than two years after enactment, 100% of the credit is recaptured if a specified payment is made to an SFE within 10 years after the facility is placed in service (Section 70513).
+With all three bonuses the rate can reach 70%: 30 + 10 + 10 + 20. The domestic content threshold rises with the construction date: 40% for starts before 2025-06-16, 45% for the rest of 2025, 50% in 2026 and 55% after that. Offshore wind has lower steps, 20% at first and 35% in 2026: 48E(a)(3)(B). The 2025 law also added a recapture rule, now 50(a)(4). It covers owners allowed a 48E credit in a tax year that begins after 2027-07-04. If such an owner makes an effective control payment to an SFE within 10 years after the facility is placed in service, 100% of the credit is recaptured.
 
-The depreciation schedule is MACRS, the US accelerated tax depreciation system. 45Y and 48E assets are 5-year property: 168(e)(3)(B)(viii). That is a reading of the text after Section 70509 removed the old Section 48 route, not a tax opinion. Lazard's 2026 model also uses 5-year MACRS. It spreads over six years, because the half-year convention stretches the last year:
+The depreciation schedule is MACRS, the US accelerated tax depreciation system. 45Y and 48E assets are 5-year property: 168(e)(3)(B)(viii). Section 70509 removed only the older Section 48 route, for construction that begins after 2024-12-31. Lazard's 2026 model also uses 5-year MACRS. It spreads over six years, because the half-year convention stretches the last year (IRS Publication 946, Table A-1):
 
 | Year | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---:|---:|---:|---:|---:|---:|
 | Share | 20.00% | 32.00% | 19.20% | 11.52% | 11.52% | 5.76% |
 
-Section 168(k)(10) allows an election of 40% or 60% for the first tax year ending after 2025-01-19. That text shows the base bonus depreciation rate is now 100%. Our example uses no bonus depreciation.
+Bonus depreciation is 100% for property acquired after 2025-01-19: 168(k)(1)(A) and Notice 2026-11. For the first tax year ending after that date, 168(k)(10) allows an election of 40%, or 60% for property with a long production period. Our example uses no bonus depreciation. None of this is tax advice.
 
 The true value of the investment credit has to count the tax shield it gives up. ATB's ProFinFactor term includes it. The simplification below is derived from it:
 
@@ -209,13 +222,13 @@ $$V_{ITC} = B \times \left(r - TR \times PVD \times \frac{r}{2}\right), \qquad P
 
 ### PTC or ITC
 
-A facility elects one or the other, and the election cannot be changed later (Crux). So both sides have to be modeled together:
+A facility gets one or the other. Once a credit is allowed under one section, the facility is shut out of the other in later years too: 45Y(b)(1)(E) and 48E(b)(3)(C). So both sides have to be modeled together:
 
 ::: formul
 $$PV_{PTC} = \sum_{y=1}^{10}\frac{MWh_y \times A_y}{(1+k)^y} \qquad\text{versus}\qquad V_{ITC}$$
 :::
 
-The PTC carries production risk and grows with inflation. The ITC arrives at once and cuts the basis. The PTC has no basis reduction: in its PTC case, ATB sets the ITC to zero in the formula. A high capacity factor favors the PTC; a high capital cost favors the ITC.
+The PTC carries production risk and grows with inflation. The ITC arrives at once and cuts the basis. The PTC has no basis reduction, because Section 50(c) covers only investment credits. A high capacity factor favors the PTC; a high capital cost favors the ITC.
 
 ### Section 45X: the manufacturing credit
 
@@ -240,7 +253,7 @@ $$Credit_{45X} = Q \times u \times \phi_y$$
 | Structural fastener | \$2.28/kg | Backsheet | 40¢/m² |
 | Critical minerals | 10% of cost | Metallurgical coal | 2.5% of cost |
 
-P.L. 119-21 Section 70514 closes three lines differently. Wind components end after 2027. Critical minerals phase down from 2031: 75% in 2031, 50% in 2032, 25% in 2033 and 0% after that. Metallurgical coal was added and ends after 2029. Integrated components require 65% US direct material cost in tax years after 2026. In 45X the foreign-entity tests apply to tax years beginning after 2025-07-04.
+P.L. 119-21 Section 70514 closes three lines differently. Wind components end after 2027. Critical minerals phase down from 2031: 75% in 2031, 50% in 2032, 25% in 2033 and 0% after that. Metallurgical coal was added and ends after 2029. A component built into another one at the same factory can still earn its own credit. For sales in tax years beginning after 2026, at least 65% of the finished component's direct material cost then has to come from US-made components: 45X(d)(4). In 45X the foreign-entity tests apply to tax years beginning after 2025-07-04.
 
 ### The foreign-entity test and credit sales
 
@@ -258,7 +271,7 @@ $$Cash = Credit \times \pi, \qquad \rho = \frac{1-\pi}{\pi}$$
 | $\pi$ | Price paid per dollar of credit | dollars / credit dollar | Crux, secondary |
 | $\rho$ | Buyer's gain on the cash it pays | ratio | Derived |
 
-MACR is computed **separately for each facility or each energy storage technology**. The threshold looks at the construction start year for projects and at the sale year for components:
+MACR is computed **separately for each facility or each energy storage technology**. The threshold looks at the construction start year for projects and at the sale year for components. For a 45X component the ratio has the same form, but it uses direct material costs in place of total direct costs:
 
 | Minimum MACR | 2026 | 2027 | 2028 | 2029 | After | Measured by |
 |---|---:|---:|---:|---:|---:|---|
@@ -267,6 +280,9 @@ MACR is computed **separately for each facility or each energy storage technolog
 | Solar components | 50% | 60% | 70% | 80% | 85% | Sale year |
 | Wind components | 85% | 90% | none | none | none | Sale year |
 | Inverters | 50% | 55% | 60% | 65% | 70% | Sale year |
+| Battery components | 60% | 65% | 70% | 80% | 85% | Sale year |
+
+For critical minerals the threshold is 0% through 2029, 25% in 2030, and rises to 50% after 2032.
 
 For 45Y and 48E, MACR applies to facilities that begin construction after 2025-12-31. It looks at the start date, not the year the credit is generated. This test also uses a different start clock: not Notice 2025-42, but Notices 2013-29 and 2018-59 as in effect on 2025-01-01. So the two tests can give different answers for the same project.
 
@@ -276,7 +292,7 @@ There are three interim safe harbors for MACR. They came with Notice 2026-15 and
 - **Cost Percentage.** Assigned percentages are used. The list is closed.
 - **Certification.** A supplier statement replaces cost data. It is signed under penalties of perjury and kept for at least 6 years.
 
-Projects that begin construction up to 60 days after the new tables are published can rely on these Section 4 safe harbors. For MACR errors the assessment period is 6 years and the penalty threshold is 1%.
+Projects that begin construction up to 60 days after the new tables are published can rely on these Section 4 safe harbors. For MACR errors the IRS has 6 years to assess the tax, and the understatement penalty starts at 1% of the tax due instead of 10%.
 
 ### The PTC and negative offers
 
@@ -295,11 +311,11 @@ $$(P - VOM + REC)(1-t) + PTC = 0 \quad\Rightarrow\quad P_{taban} = VOM - REC - \
 | $t$ | Tax rate | ratio | Assumption |
 
 ::: dikkat
-**MACR is a cliff, not a sliding scale.** A project below the threshold does not get a proportional credit; it loses all of it (JD Supra summary, secondary source). If the test fails, the credit is worth zero. Insurance does not cover this risk either, because policies generally exclude PFE risk (Crux). Being headquartered in the US is not enough: an entity does not have to be abroad to count as a PFE.
+**MACR is a cliff, not a sliding scale.** A project below the threshold does not get a proportional credit; it loses all of it, because the law no longer treats it as a qualified facility: 45Y(b)(1)(E) and Notice 2026-15, Section 3. If the test fails, the credit is worth zero. Insurance does not cover this risk either, because policies generally exclude PFE risk (Crux). Being headquartered in the US is not enough: a US company that an SFE controls is itself a PFE, under 7701(a)(51)(C)(v).
 
 **Selling the credit does not rescue the basis.** The basis reduction applies to the full credit. When a 30% ITC is sold at 92¢, the cash falls to 27.6%, but the basis is still cut by 15%. That is why setting the ITC rate to 0.276 in a model is wrong.
 
-**The negative offer formula is not evidence.** This lesson has no direct evidence of PTC-driven offers in PJM or ERCOT. The formula gives the lower bound of an offer, not an observed offer.
+**The negative offer formula gives a bound, not an observed offer.** Observed offers do fit its sign. In PJM, 71.9% of marginal wind units had negative offers in 2025 (market monitor). In ERCOT, 35% of real-time capacity was offered at \$0 or less in 2025. The market monitor ties those offers mainly to wind and solar, many of which receive production tax credits. Neither report compares one plant's offer with its credit.
 :::
 
 ## Example
@@ -389,7 +405,7 @@ The second row is the IRS example in Notice 2026-15, 4.04(4): a \$2,400 module p
 2. The buyer gains \$3.12M: 8.70% on the cash it pays. That is its reward for taking on the tax risk.
 3. The basis stays at \$110.50M. The sale does not restore it.
 4. At the H1 2026 average of 91.3¢: \$35.61M in cash, 9.53% to the buyer.
-5. A 1.5¢ premium for a PFE-clean ITC: \$585,000 on \$39.00M.
+5. The 1.5¢ premium for an ITC outside the PFE rules: \$585,000 on \$39.00M.
 6. A \$32.59M annual PTC at 93.0¢: \$30.31M in cash.
 7. Effect: in the ATB solar example, a 92¢ sale raises LCOE from \$37.28 to \$38.58/MWh, or \$1.30/MWh. The details are in the LCOE lesson.
 
@@ -421,9 +437,9 @@ The same credit moves the result by \$11.78/MWh depending on the assumed tax rat
 ::: veri
 **Credit amounts.** The IRS publishes them each year in the Federal Register. For 2026, 91 FR 56942 (2026-09-04): inflation adjustment factor 2.0570, base 0.6¢, alternative 3.1¢. One sentence of the notice says "calendar year 2025", but the numbers and the rest of the notice are for 2026.
 
-**Energy community.** The IRS Notice 2026-39 lists.
+**Energy community.** The lists in IRS Notice 2026-39. The county list in Appendix 1 applies from 2026-06-10 until the next annual update. The coal closure tracts add to the lists in earlier notices.
 
-**Wind and solar rules.** Notice 2025-42. For MACR, Notice 2026-15, interim. Effective control guidance and the new tables could not be found as of 2026-11-01.
+**Wind and solar rules.** Notice 2025-42. For MACR, Notice 2026-15, interim. Effective control guidance and the new MACR tables were not out on 2026-12-28: none of the IRS notices posted through 2026-72 has them, and neither does any Internal Revenue Bulletin through 2026-52 (2026-12-21).
 
 **Sale prices.** Crux market reports, average ITC and PTC prices. A secondary source; there is no public record of trades. In H1 2026 the ITC averaged 91.3¢ and the PTC 93.0¢, and 45X reached 92.5¢ in Q2 2026. Credits exposed to PFE risk were about \$4bn, 20% of the market. Q2 2026 sale volume was a record \$14.9B.
 

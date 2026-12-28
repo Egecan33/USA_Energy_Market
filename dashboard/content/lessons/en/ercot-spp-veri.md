@@ -3,18 +3,21 @@ id: ercot-spp-veri
 track: veriye-dokunma
 title: "Getting data from ERCOT and SPP"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
   - title: "16 TAC §25.506, Publication of Resource and Load Information, Cornell LII kopyası, değişiklik yürürlüğü 2025-05-28"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-506"
-    section: "(a), (c), (c)(2), (c)(5), (d)"
+    section: "(a), (b), (c), (c)(1), (c)(2), (c)(5), (d)(3)"
   - title: "Federal Power Act, 16 USC §824"
     url: "https://www.law.cornell.edu/uscode/text/16/824"
-    section: "(b)"
+    section: "(b)(1), (c)"
+  - title: "Congressional Research Service, R47862, Electricity Transmission: What Is the Role of the Federal Government?, 2023-12-04"
+    url: "https://www.congress.gov/crs_external_products/R/PDF/R47862/R47862.4.pdf"
+    section: "PDF s. 5, ERCOT ve FERC yetkisi"
   - title: "ERCOT Public API, Known Limitations"
     url: "https://developer.ercot.com/applications/pubapi/known-limits/"
     section: "Geographic Rate Limiting, 30 istek ve 1,000 dosya sınırı"
@@ -30,18 +33,18 @@ sources:
   - title: "ERCOT Public API, Deprecation Notices"
     url: "https://developer.ercot.com/applications/pubapi/deprecation-notices/"
     section: "RTC+B ile emekli edilen uç noktalar"
-  - title: "ERCOT OpenAPI spec, son commit 2024-02-21"
+  - title: "ERCOT OpenAPI spec, commit b19bdb8, 2026-12-04"
     url: "https://github.com/ercot/api-specs/blob/main/pubapi/pubapi-apim-api.json"
-    section: "`/np6-905-cd/spp_node_zone_hub`, `/np3-965-er/60_sced_smne_gen_res`, `/np3-991-ex/60_cop_all_updates`"
-  - title: "ERCOT EMIL NP6-905-CD, arşiv kopyası 2026-10-22"
-    url: "http://web.archive.org/web/20261022044340/https://www.ercot.com/mp/data-products/data-product-details?id=NP6-905-CD"
-    section: "Ürün kartı alanları, Display Duration"
+    section: "250 yol. `/np6-905-cd/spp_node_zone_hub`, `/np6-322-cd/sced_system_lambda`, `/np3-965-er/60_sced_smne_gen_res`, `/np3-991-ex/60_cop_all_updates`, `/archive/{emilId}/download`"
+  - title: "ERCOT EMIL, NP6-905-CD ürün kartı"
+    url: "https://www.ercot.com/mp/data-products/data-product-details?id=NP6-905-CD"
+    section: "Ürün kartı alanları, Display Duration. Kartın 2026-10-22 tarihli kopyası 2026-11-01'de okundu, sayfa 2026-12-28'de bu ağa 403 verdi"
   - title: "ERCOT EWS, LMP ve SPP mesajları"
     url: "https://developer.ercot.com/applications/ews/Market%20Information%20Messages/Market%20LMPs%2C%20SPPs%2C%20Price%20Corrected%20LMPs%20and%20Price%20Corrected%20SPPs/"
     section: "`LMPsPC`, `SPPsPC`, `value1` ve `value2`"
   - title: "ERCOT EWS Document Revisions"
     url: "https://developer.ercot.com/applications/ews/Document%20Revisions/"
-    section: "2026-R7, NPRR1188"
+    section: "2026-R7, 2026-07-30 ve NPRR1188, 2027-01-28"
   - title: "ERCOT api-specs issue 146, satır deposu boşlukları"
     url: "https://github.com/ercot/api-specs/issues/146"
     section: "2026-10-15 kapanış yorumu"
@@ -50,7 +53,7 @@ sources:
     section: "RTC+B sonrası batarya şarjı"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "Appendix, RTC+B ve RDPA"
+    section: "Review of Real-Time Market Outcomes, ORDC adder'ının Aralık 2025'te bitişi"
   - title: "SPP Markets Public Data Guide and Samples v36, 2026-09-17"
     url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
     section: "Rapor listesi, FTP yolları, örnek dosyalar"
@@ -66,12 +69,15 @@ sources:
   - title: "SPP Terms & Conditions"
     url: "https://www.spp.org/terms-conditions/"
     section: "Ticari kullanım için yazılı izin"
-  - title: "SPP Integrated Marketplace Protocols 119, 2026-07-17"
-    url: "https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip"
-    section: "3.1.1, 4.5.3.1, 4.5.4.1, 4.5.11, 6.7, 7.2"
-  - title: "SPP Integrated Marketplace Protocols 120, 2026-10-16"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
-    section: "Yürürlükteki sürüm. Ders 119'dan okunan bölümleri kullanır, 4.5.11 ve 7.2 burada yeniden okunmadı"
+  - title: "ERCOT Nodal Protocols, Section 4, 2026-12-01"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "§4.5.2(6), s. 4-93: day-ahead fiyatın kesinleşmesi. Başka bir ağdan 2026-12-28'de okundu"
+  - title: "ERCOT Nodal Protocols, Section 6, 2026-12-01"
+    url: "https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx"
+    section: "§6.3(7): real-time fiyatın kesinleşmesi. Başka bir ağdan 2026-12-28'de okundu"
+  - title: "SPP Integrated Marketplace Protocols 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "3.1.1, 4.3.1, 4.3.2, 4.5.3.1, 4.5.4.1, 4.5.11, 7.2.1.1"
   - title: "SPP MMU Quarterly State of the Market, Summer 2026"
     url: "https://www.spp.org/Documents/78052/SPP%20MMU%20QSOM%20Summer%202026.pdf"
     section: "East ve West yük ve fiyatları"
@@ -84,6 +90,9 @@ sources:
   - title: "gridstatus CHANGELOG, ikincil kaynak"
     url: "https://github.com/gridstatus/gridstatus/blob/main/CHANGELOG.md"
     section: "2026-08-27 `Capped*` sütunları, 2026-09-01 düzeltme dosyaları"
+  - title: "usgrid, bu deponun istemcisi, canlı test 2026-11-02"
+    url: "https://github.com/Egecan33/USA_Energy_Market/blob/main/docs/usgrid.md"
+    section: "Live test: `spp-da-lmp`, `ercot-spp`"
 quiz:
   - q: "`Hub_Definitions.csv` gives 48 nodes for WAUW.NTWK. The raw weights sum to 142.773, and the weights times LMP sum to 3,372.4136. What is the hub price in dollars/MWh?"
     choices: ["3,372.4136", "23.6208", "70.2586"]
@@ -107,10 +116,10 @@ quiz:
     why: "Between June and August 2026 three row stores stopped. The API returned 200 with zero records while MIS kept publishing (issue 146). A 200 only says the request succeeded, not that the data is complete. A 429 is a separate case and means the rate limit. Compute the expected row count and close the gap from the archive."
 ---
 
-ERCOT and SPP are two of the centrally run US electricity markets. They publish data in very different ways. ERCOT (Electric Reliability Council of Texas, the operator of the Texas grid) is API first: one report catalog, fixed report IDs and a free keyed REST API. It releases resource names, offer curves and meter data by name after 60 days. SPP (Southwest Power Pool, a FERC-jurisdictional RTO, or Regional Transmission Organization) is file first: anonymous CSV, FTP and no documented public REST API. It releases offers masked after 90 days and publishes no resource-level output. This lesson shows how to pull data from both systems, work out which data you will have on which day, and check the numbers you pull. Status as of 2026-11-01.
+ERCOT and SPP are two of the centrally run US electricity markets. They publish data in very different ways. ERCOT (Electric Reliability Council of Texas, the operator of the Texas grid) is API first: one report catalog, fixed report IDs and a free keyed REST API. It releases resource names, offer curves and meter data by name after 60 days. SPP (Southwest Power Pool, a FERC-jurisdictional RTO, or Regional Transmission Organization) is file first: anonymous CSV, FTP and no documented public REST API. It releases offers masked after 90 days and publishes no resource-level output. This lesson shows how to pull data from both systems, work out which data you will have on which day, and check the numbers you pull. Status as of 2026-12-28.
 
 ::: dikkat
-**This lesson has no live-pulled prices.** The notes were written from a network outside the US. The `*.ercot.com` hosts returned 403, and SPP's data hosts timed out. ERCOT gives the reason itself: "Currently, regions outside the United States of America are restricted." No such statement was found for SPP. The numbers come from documents and from SPP's sample files. The ERCOT Nodal Protocols could not be read, so the ERCOT price equation is not given here as a rule. No method of getting around the block was used to pull data.
+**What was tested and what was not.** This lesson was written and checked on a network outside the US. On 2026-12-28 the ERCOT data hosts (`www`, `api`, `data`) returned 403 there, and `portal.spp.org`, `pubftp.spp.org` and `transoutage.spp.org` did not connect. ERCOT gives the reason itself: "Currently, regions outside the United States of America are restricted." No such statement was found for SPP. The numbers here come from the official documents, from ERCOT's published API spec and from SPP's sample files. One live test exists: on 2026-11-02 this repository's client ran on a US network and pulled operating day 2026-11-01. SPP day-ahead returned 40,500 rows (1,620 locations × 25 hours), and every row met the sum in formula 4. ERCOT DAM returned 28,250 rows (1,130 points × 25 hours). The ERCOT Nodal Protocols do not open on that network. Only the two price finality rules were read, from another network on 2026-12-28, so the ERCOT price equation is not given here as a rule. No method of getting around the block was used.
 :::
 
 ## How it works
@@ -131,11 +140,11 @@ On MIS the programmatic path has two steps. First get the document list with `Ic
 
 On the API every call needs two headers: `Ocp-Apim-Subscription-Key` and `Authorization: Bearer <id token>`. You get the key by opening an account in API Explorer and subscribing to the "Public API" product. You get the token by POSTing your username and password to `ercotb2c.b2clogin.com`. The token lives for one hour and is not refreshed. When it expires, you POST again.
 
-The call format is `/{emilId}/{artifact}`. `/{emilId}` lists that product's artifacts, `/archive/{emilId}` lists past files, and `/` lists every product. Bulk download is a POST to `/archive/{emilId}/download` with a `{"docIds":[...]}` body (this detail comes from client code). A row pull looks like this; the parameter names are from the spec, and the point name is an example:
+The call format is `/{emilId}/{artifact}`. `/{emilId}` lists that product's artifacts, `/archive/{emilId}` lists past files, and `/` lists every product. Bulk download is a POST to `/archive/{emilId}/download` with a `{"docIds":[...]}` body. `/bundle/{emilId}/download` takes the same body and returns a bundle. A row pull looks like this; the parameter names are from the spec, and the point name is an example:
 
 `GET /np6-905-cd/spp_node_zone_hub?deliveryDateFrom=2026-10-30&deliveryDateTo=2026-10-30&settlementPoint=HB_NORTH&size=100000`
 
-Member-only channels are separate. EWS is a SOAP service that requires a digital certificate and is not public. Its message pages are public, though, and they help with field definitions. On the Python side the broadest client is `gridstatus` (0.37.0 on 2026-11-01). It switches to the archive for dates older than 90 days, and its code notes that this cutoff can vary by product.
+Member-only channels are separate. EWS is a SOAP service that requires a digital certificate and is not public. Its message pages are public, though, and they help with field definitions. On the Python side the broadest client is `gridstatus` (0.37.0, still the latest release on 2026-12-28). It switches to the archive for dates older than 90 days, and its code notes that this cutoff can vary by product.
 
 | Process | Report | Frequency |
 |---|---|---|
@@ -148,7 +157,7 @@ A QSE (Qualified Scheduling Entity) is the scheduling party that transacts with 
 
 ### SPP: a file tree
 
-SPP's main system is the Portal: `portal.spp.org`. Guide version 36 (2026-09-17) counts 63 reports and 21 charts in its production list. No account is needed. The programmatic path, in SPP's own words, is FTP: "Programmatic (API) access to public data is via FTP". The address is `ftp://pubftp.spp.org` and the user is `anonymous`. The documents disagree on the password: the Data Guide says blank, while the Settlements guide asks for an email address. Use a role address, not a personal one. The July 2026 interface guide calls the same channel "UI, sFTP" while its text says "FTP". Test on the host which one is accepted.
+SPP's main system is the Portal: `portal.spp.org`. Guide version 36 (2026-09-17) counts 63 reports and 21 charts in its production list. No account is needed. The programmatic path, in SPP's own words, is FTP: "Programmatic (API) access to public data is via FTP". The address is `ftp://pubftp.spp.org` and the user is `anonymous`. The password depends on the document: the Data Guide says to leave it blank, while the Settlements guide says blank in a web browser and an email address for programmatic access. If you must give an address, use a role address, not a personal one. The July 2026 interface guide calls the same channel "UI, sFTP" while its text says "FTP". Test on the host which one is accepted.
 
 The Portal has a `file-browser-api` path, and `gridstatus` uses it. This path is undocumented. SPP describes access outside the official interface as "neither supported nor encouraged". For settlement reports it also says "there are no API methods".
 
@@ -165,7 +174,7 @@ CPT stands for Central Prevailing Time. SPP's SCED produces two solutions. The M
 
 ### Why there are two data regimes
 
-The Federal Power Act covers interstate transmission and wholesale sales. The statement that ERCOT sits largely outside FERC comes from a law firm note; FERC's own text could not be read. The upshot is clear: ERCOT's duty to publish comes from a Texas rule, while SPP's sits inside its FERC tariff. A FERC-wide data reform does not reach ERCOT on its own.
+The Federal Power Act covers transmission and wholesale sales in interstate commerce, and it leaves out facilities used only for transmission inside one state (§824(b)(1)). ERCOT runs its own grid, not synchronized with its neighbors, so its sales and transmission stay outside much of FERC's authority (Congressional Research Service, R47862). The upshot is clear: ERCOT's duty to publish comes from a Texas rule, while SPP's sits inside its FERC tariff. A FERC-wide data reform does not reach ERCOT on its own.
 
 | Topic | ERCOT | SPP |
 |---|---|---|
@@ -175,11 +184,11 @@ The Federal Power Act covers interstate transmission and wholesale sales. The st
 | Offers | Aggregate D+2, named D+60 | Masked D+90 |
 | Resource-level meter data | D+60, 15 minutes | Not published |
 | Resource-level plan | COP, D+60, status and limits | Not published |
-| Late price correction | Separate correction products | FERC approval after 5 business days |
+| Late price correction | Prices are final on the 2nd business day, day-ahead at 10:00 and real-time at 16:00 (Protocols §4.5.2(6), §6.3(7)). After that only the ERCOT Board can change them, if the market was notified within 30 days. Corrections come as separate products | FERC approval after 5 business days |
 
-Before delivery the public sees only aggregate data. At ERCOT these are the `NP3-763-CD` Short-Term System Adequacy Report and the `NP3-233-CD` Hourly Resource Outage Capacity reports. None of the US markets the notes read publishes a unit-level generation schedule before delivery.
+Before delivery the public sees only aggregate data. At ERCOT these are the `NP3-763-CD` Short-Term System Adequacy Report and the `NP3-233-CD` Hourly Resource Outage Capacity reports. No ERCOT or SPP report read for this lesson gives a unit-level generation schedule before delivery.
 
-ERCOT's COP file carries status and limits, not a schedule. In the 2024 spec the `NP3-991-EX` fields are QSE, resource, date, hour, status, HSL, LSL, emergency limits and ancillary service fields. There is no MW schedule field. This spec predates RTC+B, and the 2026 fields were not verified. HSL (High Sustained Limit) and LSL (Low Sustained Limit) are the resource's upper and lower operating limits.
+ERCOT's COP file carries status and limits, not a schedule. In the spec of 2026-12-04 the `NP3-991-EX` fields are QSE, resource, date, hour, status, HSL, LSL, emergency limits, ancillary service fields and, for storage, minimum, maximum and hour-beginning planned state of charge (SOC). There is no MW schedule field. HSL (High Sustained Limit) and LSL (Low Sustained Limit) are the resource's upper and lower operating limits.
 
 Aggregate data carries no names, even at D+2. The resource-level meter data is the Settlement Metered Net Energy (SMNE) file, which comes in 15-minute intervals inside `NP3-965-ER`. The closest derivation to an MW schedule is DAM Awarded Quantity (`NP3-966-ER`) plus SCED output (`NP3-965-ER`). That also arrives after 60 days.
 
@@ -192,8 +201,8 @@ A multi-year pipeline sees schema breaks on these dates.
 | 2025-05-28 | §25.506(d) amendment takes effect | Resource-level forced outage and derate (capacity reduction) data |
 | 2025-12-05 | ERCOT RTC+B goes live (Real-Time Co-optimization Plus Batteries) | 28 products added to the API, 5 products historical only. The ORDC (Operating Reserve Demand Curve) adder ended. Storage is a single `ESR` (Energy Storage Resource) row in the new files. Battery charging moved out of demand |
 | 2026-04-01 | SPP RTO West goes live, WEIS (Western Energy Imbalance Service) ends | `BAA` values `SPP` and `SWPW`. Two separate energy prices, East and West |
-| 2026-07-30 | EWS 2026-R7 | The `RTORPA` columns were dropped from the correction report, and `RepeatedHourFlag` replaced `DSTFlag` in the `SOGLMPsPC` message. The client changelog reports the same change on the API side from 2026-09-01 |
-| 2026-08-27 | NPRR1290 and NPRR1323 | Price columns became `Capped*`, and an uncapped value was added. The values differ only above the Value of Lost Load. Source is the client changelog, supported by the ERCOT commit name |
+| 2026-07-30 | EWS 2026-R7 | The `RTORPA` columns were dropped from the correction report, and `RepeatedHourFlag` replaced `DSTFlag` in the `SOGLMPsPC` message. The client changelog reports the same rename in the bus LMP correction report from 2026-09-01 |
+| 2026-08-28 | NPRR1290 and NPRR1323 | In SCED system lambda (`NP6-322-CD`), bus LMP (`NP6-787-CD`) and SCED reserve prices (`NP6-332-CD`) the price column became `Capped*`, and an uncapped value was added. The field names are in the 2026-12-04 spec. The date is ERCOT's effective date ([NPRR1290 Phase 2](https://www.ercot.com/mktrules/issues/NPRR1290), [NPRR1323](https://www.ercot.com/mktrules/issues/NPRR1323)); the client changelog says 2026-08-27. That the two differ only above the Value of Lost Load comes from the changelog. Settlement point price reports kept their names |
 | 2027-01-28, planned | NPRR1188 | `EnergyBidCurve` replaces `RTMEnergyBid` |
 | 2027-10, target | SPP Markets+ | Separate Western market, no public data yet |
 
@@ -226,9 +235,9 @@ $$t_{now} - t_{pub} \le R$$
 | 60 | Offer curves, resource output, dynamic schedules, State Estimator flows, named (`NP3-965-ER`, `NP3-966-ER`, `NP3-991-EX`) | None |
 | 90 | None | Offers, masked |
 
-The §25.506 reports were matched by name and timing. ERCOT's own mapping document was not found. D+60 was confirmed to be calendar days. The day type for D+2, D+3 and D+7 was not separately confirmed in the notes.
+All four lags are calendar days in the rule: D+2 in (b), D+3 in (c)(1), D+7 in (c)(2) and D+60 in (c). D+7 counts from the day the offer was for. The §25.506 reports were matched by name and timing. ERCOT's own mapping document was not found.
 
-§25.506(d) runs on its own clock. No later than the third business day after a forced outage or derate ends, ERCOT posts the resource name, seasonal rating, available MW during the outage, effective MW reduction, start, anticipated and actual end, and reason. In practice `NP1-346-ER` also shows an ongoing outage at D+3 for each day. This cadence comes from the search snippet of an ERCOT page and from client code.
+§25.506(d) runs on its own clock. No later than the third business day after a forced outage or derate ends, ERCOT posts the resource name, seasonal rating, available MW during the outage, effective MW reduction, start, anticipated and actual end, and reason. In practice `NP1-346-ER` also shows an ongoing outage at D+3 for each day. This cadence comes from client code; ERCOT's page could not be opened.
 
 | EMIL product | MIS Display Duration $R$ |
 |---|---|
@@ -237,18 +246,18 @@ The §25.506 reports were matched by name and timing. ERCOT's own mapping docume
 | `np4-190-cd` | 31 days |
 | 60-day disclosure products | 1,462 days |
 
-In the API archive the sample product shows `archiveDuration: 2555` days. The release notes say "at least seven years".
+These four values come from product cards read on 2026-11-01. The same number is the `misDisplayDuration` field in the API's product list, so read it there. In ERCOT's API guide the sample product (`NP3-233-CD`) shows `misDisplayDuration: 31` and `archiveDuration: 2555` days. The release notes say "at least seven years".
 
 SPP has one more release clock. Statements (settlement statements) are private, but their timing shows how long a price can still change.
 
-| Event | Day | Rule, Protocols 119 |
+| Event | Day | Rule, Protocols 121 |
 |---|---|---|
-| Meter data deadline, noon | 4, 48, 110 | 4.5.11 |
+| Meter data deadline, noon | 4, 48, 110. If day 4 is a Saturday or Sunday, the Friday before | 4.5.11 |
 | Statements S7, S53, S120 | 7, 53, 120 or the next business day | 4.5.11 |
 | Resettlement limit | 330. Tariff ceiling 365 | 4.5.11 |
 | FERC approval for a late price correction | Notice after 17:00 on the fifth business day | 7.2.1.1 |
 
-The effective version is Protocols 120 (2026-10-16). These rows were read from 119, and §4.5.11 was not compared against the new version.
+These rows were read in Protocols 121 (2026-11-03), the version in force on 2026-12-28.
 
 ### 2. Expected row count
 
@@ -291,7 +300,7 @@ $C_{indir}$ is the number of download requests and $C_{liste}$ the number of lis
 
 ### 4. Checking an SPP price
 
-This check cannot be built for ERCOT. The ERCOT price reports the notes saw have no component columns, and the Protocols could not be read. SPP gives the components on every row, so you can build two identities.
+This check cannot be built for ERCOT. The ERCOT price reports in the API spec have no component columns, and the price equation in the Protocols was not read for this lesson. SPP gives the components on every row, so you can build two identities.
 
 ::: formul
 $$LMP_i = MEC_b + MLC_i + MCC_i$$
@@ -365,7 +374,7 @@ This formula cannot be applied at SPP. Corrected prices are described as "flagge
 | 2. Difference from the published LMP | 49.7284 - 49.7284 | 0.0000 |
 | 3. Implied loss factor | -0.2877 / 26.9317 | -0.01068 |
 
-What the third row means: here 1 MW of injection lowers losses by about 0.011 MW. The notes ran the same test on 215,928 bus rows, and no row was off by 0.0001 or more. In that hour MEC is 26.9317 or 26.9318 in the East and 23.4504 or 23.4505 in the West. The gap between the two areas is \$3.4813.
+What the third row means: here 1 MW of injection lowers losses by about 0.011 MW. The same test on all 215,928 bus rows in the file gave no difference at four decimals. In that hour MEC is 26.9317 or 26.9318 in the East and 23.4504 or 23.4505 in the West. The gap between the two areas is \$3.4813.
 
 **B. Rebuild the hub price.** Same hour, `DA-LMP-B` and `Hub_Definitions.csv`. Difference = recomputed minus published.
 
@@ -392,7 +401,7 @@ See what skipping normalization does with a small example (illustrative). Three 
 | ERCOT named offers and SMNE | D+60 | 2026-11-01, Sunday |
 | SPP masked offers | D+90 | 2026-12-01, Tuesday |
 
-Now look at it the other way. On 2026-11-01 ERCOT's newest named day is 2026-09-02, and SPP's newest offer day is 2026-08-03. The verification report also shows that the file posted on 2026-11-01 covers 2026-09-02.
+Now look at it the other way. On 2026-11-01 ERCOT's newest named day is 2026-09-02, and SPP's newest offer day is 2026-08-03.
 
 Outage clock: if a forced outage ends on Friday 2026-10-30, the last posting day is the third business day, Wednesday 2026-11-04 (assuming no public holiday in between).
 
@@ -451,7 +460,9 @@ Had gas been \$2.00, the threshold would have been \$100/MWh, and the same \$140
 
 **HTTP 200 does not mean there is data.** Between June and August 2026 the `NP6-331-CD`, `NP5-525-CD` and `NP3-914-EX` row stores stopped. The API returned 200 with `totalRecords: 0` while MIS kept publishing. ERCOT wrote on 2026-10-15 that the problem was fixed. Compare against $E(d)$ and close the gap from the archive.
 
-**The published spec is old.** `pubapi-apim-api.json` was last committed on 2024-02-21. It has no RTC+B products. Use `GET /` for the live catalog.
+**The spec can go stale.** ERCOT replaced `pubapi-apim-api.json` on 2026-12-04, for the first time since 2024-02-21. The file grew from 106 to 250 paths, and the RTC+B products came in with it. A client generated from the older file does not know them. Use `GET /` for the live catalog.
+
+**The repeated-hour flag has three names.** In the 2026-12-04 spec it is `DSTFlag` in `np6-905-cd` and `np4-190-cd`, `repeatHourFlag` in `np6-788-cd` and `np6-331-cd`, and `repeatedHourFlag` in `np6-322-cd`, `np6-787-cd` and `np6-332-cd`. The SMNE table has no such filter. Map the flag for each report.
 
 **SPP is no longer one area.** `BAA` is part of every key. In summer 2026 the day-ahead average was \$42.32/MWh in the West and \$37.26/MWh in the East, a gap of \$5.06. In real time it was \$43.98 against \$35.82, a gap of \$8.16. If you add the two areas together, you add two separate interconnections and two separate energy prices. The rolling East and West files can be one interval apart, so take the time intersection.
 
@@ -459,32 +470,32 @@ Had gas been \$2.00, the threshold would have been \$100/MWh, and the same \$140
 
 **SPP files do not share one format.** Some headers start with a space (` NSI`, ` GMTOperatingHourEnd`). The date format varies by file. `Interval` is the interval end. Contrary to the guide, `TCR_REF_PRICES_*` and `VIRTUAL_REF_PRICES_*` are pipe-delimited, and `TCR_REF_PRICES_*` has no header row. Sibling files spell it `Interval` and `INTERVAL`.
 
-**The fall-back day breaks file names.** At SPP the 5-minute files for the second 1 AM hour end in `d`: `0100d`-`0155d`. You cannot derive the file name from the hour. At ERCOT it varies by file: `RepeatedHourFlag`, 25 hours in `HourEnding`, and an `xhr` suffix have all been seen. One report lists hour 1 four times for 2026-11-01. The source is comments in client code.
+**The fall-back day breaks file names.** At SPP the 5-minute files of the repeated hour carry a `d`: the guide's own example is `RTBM-LMP-B-201411020105.csv` and then `RTBM-LMP-B-201411020105d.csv`. In spring the names jump from `0155` to `0300`. You cannot derive the file name from the hour. At ERCOT it varies by file: `RepeatedHourFlag`, 25 hours in `HourEnding`, and an `xhr` suffix have all been seen. One report lists hour 1 four times for 2026-11-01. The source for ERCOT is comments in client code.
 
 **A mask is not an identity.** In the SPP offer file, `1_` means an offer and `0_` a bid. An RCode may mask a settlement location rather than a unit, and it can repeat. The 2025-10-31 sample had 1,177 day-ahead codes, and all 1,098 real-time codes were among them. So the mask holds between DA and RT within a day. Whether it holds across days was not established here.
 
-**License.** The SPP site says "Any commercial use of these materials requires prior, express written authorization". That text was written for the website and does not say whether it covers Portal data feeds. A search snippet showed that ERCOT's general terms allow redistribution without changing the content; the API and Data Portal terms are separate and could not be read. Get a legal opinion before redistributing.
+**License.** The SPP site says "Any commercial use of these materials requires prior, express written authorization". That text was written for the website and does not say whether it covers Portal data feeds. ERCOT's terms of use sit on `ercot.com` and could not be read. Get a legal opinion before redistributing.
 :::
 
 ## Where to find it in the data
 
 ::: veri
-**ERCOT.** Root: `api.ercot.com/api/public-reports`. Field names are from the 2024 spec. According to the client changelog, price columns have come as `Capped*` since 2026-08-27, and `RepeatedHourFlag` has replaced `DSTFlag` since 2026-09-01. Compare with the live response.
+**ERCOT.** Root: `api.ercot.com/api/public-reports`. Field names are from the spec of 2026-12-04, read on 2026-12-28. The response itself was not tested here.
 
 | Data | Report, path | Fields | Posted |
 |---|---|---|---|
 | DAM price | `/np4-190-cd/dam_stlmnt_pnt_prices` | `hourEnding`, `settlementPoint`, `settlementPointPrice` | Every DAM |
 | 15-minute price | `/np6-905-cd/spp_node_zone_hub` | `deliveryDate`, `deliveryHour`, `deliveryInterval`, `settlementPoint`, `settlementPointType`, `settlementPointPrice`, `DSTFlag` | 15 minutes |
-| SCED LMP | `/np6-788-cd/lmp_node_zone_hub` | `SCEDTimestamp`, `settlementPoint`, `LMP` | Every SCED |
+| SCED LMP | `/np6-788-cd/lmp_node_zone_hub` | `SCEDTimestamp`, `repeatHourFlag`, `settlementPoint`, `LMP` | Every SCED |
 | Resource behavior | `NP3-965-ER`, Generation Resource Data in SCED | Base Point, Telemetered Net Output, HSL, LSL, SCED1 and SCED2 curves (up to 35 points) | D+60 |
-| Storage | `NP3-965-ER`, ESR Data in SCED | SOC, Min SOC, Max SOC, ancillary service (AS) awards | D+60 |
+| Storage | `/np3-965-er/60d_sced_esr_data` | Base Point, Telemetered Net Output, SOC, Min SOC, Max SOC, ancillary service (AS) awards | D+60 |
 | Meter | `/np3-965-er/60_sced_smne_gen_res` | Interval Time, Interval Number, Resource Name, Interval Value. Filter `resourceCode`. Unit not verified | D+60, 15 min |
 | DAM resource data | `NP3-966-ER` | Awarded Quantity, Energy Settlement Point Price, AS awards | D+60 |
-| Plan | `/np3-991-ex/60_cop_all_updates` | Status, HSL, LSL, emergency limits | D+60, every update |
+| Plan | `/np3-991-ex/60_cop_all_updates` | Status, HSL, LSL, emergency limits, SOC fields | D+60, every update |
 | Outage | `NP1-346-ER` | `Available MW During Outage` | D+3 |
 | Price correction | `NP4-196-M`, `NP4-197-M`, `rtm_price_corrections_spp` | `SPPOriginal`, `SPPCorrected`, `PriceCorrectionTime` | Per event |
 | Map | `NP4-160-SG` | Settlement Point to Electrical Bus mapping | When it changes |
-| Offer caps | `NP4-791-CD` | Day-Ahead and Real-Time System Wide-Offer Caps | Cadence not in the notes |
+| Offer caps | `NP4-791-CD` | Day-Ahead and Real-Time System Wide-Offer Caps | Cadence not checked |
 
 **SPP.** FTP root `ftp://pubftp.spp.org/`.
 
@@ -502,5 +513,5 @@ Had gas been \$2.00, the threshold would have been \$100/MWh, and the same \$140
 | Side payments | `Settlements/reports/` | Make Whole Payment (daily total, 36-month rolling), Zonal and Resource Uplift, Revenue Neutrality Uplift | XLSX |
 | Transmission outages | `transoutage.spp.org/report.aspx?download=true` | Active and historical outages, CSV | Throughout the day |
 
-At SPP, resource-level output, meter data, plans and dispatch are not public. Generation is published only by fuel type. Even in the Regulation Performance file the participant names are masked.
+At SPP, resource-level output, meter data, plans and dispatch are not public. Generation is published only by fuel type. Even in the Regulation Performance file the participant names are masked. The State Estimator snapshots do hold generator MW, but viewing them needs an NDA.
 :::

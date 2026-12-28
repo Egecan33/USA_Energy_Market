@@ -3,13 +3,13 @@ id: rpm-talep-egrisi
 track: kapasite
 title: "The RPM demand curve: requirements, Net CONE and VRR"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 updated: 2026-12-28
 labs: [vrr-egrisi]
 source_metadata_lang: tr
 sources:
-  - title: "PJM OATT Attachment DD, sayfa damgası Effective Date 4/29/2026, Docket ER26-1556-000"
+  - title: "PJM OATT Attachment DD, §5.10 sayfa damgası Effective Date 10/31/2026, Docket ER26-3661-000"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
     section: "§5.10(a), §5.10(a)(i) eğri, (ii) LDA, (iv) CONE, (v) ve (v-1) E&AS; tanımlar: Reference Resource, Variable Resource Requirement Curve, Updated VRR Curve"
   - title: "PJM Manual 18 Rev. 63, yürürlük 2026-09-24"
@@ -45,13 +45,16 @@ sources:
   - title: "PJM RPM Auction Schedule"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx"
     section: "Sayfa 29-30 BRA Post"
+  - title: "FERC, 194 FERC ¶ 61,049, ER26-455, 2026-01-21"
+    url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/8578/20260121-er26-455-000.pdf"
+    section: "VRR eğrisi (1.15 × CONE − 0.75 × EAS), CONE değerleri, 67. yüzdelik; yürürlük 2026-01-23"
   - title: "FERC, 197 FERC ¶ 61,019, ER26-3515, 2026-10-09"
     url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf"
     section: "IRAS ve New Large Load kararı"
   - title: "MISO BPM-011 Resource Adequacy r35, yürürlük 2026-10-01"
     url: "https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip"
     section: "Appendix G"
-  - title: "NYISO Market Services Tariff, sayfa damgası 8/25/2026, ER26-2959-000"
+  - title: "NYISO Market Services Tariff, sayfa damgası 11/30/2026, ER26-3893-000"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§5.14.1.2, §5.14.1.2.1"
   - title: "Potomac Economics, 2025 NYISO State of the Market Report, 2026-05-19"
@@ -60,6 +63,9 @@ sources:
   - title: "ISO-NE CAR-SA Seasonal Payment Rate memo, 2026-05-08"
     url: "https://www.iso-ne.com/static-assets/documents/100035/a07g_2026_05_12-14_mc-rc_carsa_seasonal_payment_rate_calculation_memo.pdf"
     section: "Denklem 1 ila 4"
+  - title: "ISO-NE Capacity Auction Reforms proje sayfası, okuma 2026-12-28"
+    url: "https://www.iso-ne.com/committees/key-projects/capacity-auction-reforms-key-project"
+    section: "Background: CAR-SA başvurusu 2026 4. çeyrek bekleniyor"
   - title: "SPP Resource Adequacy Workbook Instruction Manual v11, 2025-12-05"
     url: "https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx"
     section: "RAR ve Deficient tanımları"
@@ -98,7 +104,7 @@ The chain has seven links. Each link produces the input to the next.
 1. **Reliability target.** PJM's criterion is **1-in-10**: **LOLE** (Loss of Load Expectation) must not exceed 0.1 days per year. A probabilistic study solves for the 50/50 peak that a given fleet can carry under this criterion. A 50/50 peak is one with a 50% chance of being exceeded. The result is the **IRM** (Installed Reserve Margin).
 2. **Change of units.** **ICAP** is installed MW. **UCAP** (Unforced Capacity) is a resource's accredited MW, and the auction runs in UCAP. The IRM is the reserve in installed terms. The **FPR** (Forecast Pool Requirement) is the same reserve in UCAP terms.
 3. **Requirement.** Forecast peak × FPR gives the **Reliability Requirement**. Nobody pays this number directly; it sets where the curve sits. Load-serving entities that choose **FRR** (Fixed Resource Requirement) meet their capacity outside the auction, so they are subtracted from what RPM procures.
-4. **Local requirement.** An **LDA** (Locational Deliverability Area) is a sub-region that transmission limits may cut off. **CETO** (Capacity Emergency Transfer Objective) is the MW the LDA needs to import. **CETL** (Capacity Emergency Transfer Limit) is the MW it can import. An LDA gets its own curve if CETL < 1.15 × CETO, or if it received a Locational Price Adder in one of the last three BRAs. MAAC, EMAAC and SWMAAC always get their own curve.
+4. **Local requirement.** An **LDA** (Locational Deliverability Area) is a sub-region that transmission limits may cut off. **CETO** (Capacity Emergency Transfer Objective) is the MW the LDA needs to import. **CETL** (Capacity Emergency Transfer Limit) is the MW it can import. An LDA gets its own curve if CETL < 1.15 × CETO, or if it received a Locational Price Adder in one of the last three BRAs, or if PJM's preliminary analysis finds an adder likely. MAAC, EMAAC and SWMAAC always get their own curve. PJM may also add an LDA when reliability requires it.
 5. **Cost anchor.** The **Reference Resource** is a dual-fuel **CT** (combustion turbine) with a single GE 7HA turbine. **CONE** (Cost of New Entry) is that plant's levelized annual revenue requirement. The **Net E&AS Revenue Offset** (Energy and Ancillary Services) is a simulation of the net revenue the plant would earn from energy and ancillary services. **Net CONE** is the difference between the two: the money that has to come from capacity.
 6. **The curve.** The tariff defines three points. Price stays high until just below the requirement. The decline starts just short of it and reaches zero above it along two sloped lines. The OATT's definitions section (Part I, §1) defines the curve as "a series of maximum prices that can be cleared in a Base Residual Auction": the highest price that can be paid for each quantity. Attachment DD §5.10(a) states plainly that the cleared quantity may exceed the requirement.
 7. **The collar.** From 2026/27 through 2029/30 the tariff cuts the curve with a flat cap and floor. Both are fixed in ICAP terms: \$256.75 and \$138.25/MW-day. The UCAP price comes from dividing by the reference resource's rating. From 2030/31 on, the tariff has no collar. That year's BRA window opens on 2027-05-12. PJM's report of 2026-12-22 calls 2029/30 the final year for the cap and floor under the existing rules (p.8).
@@ -154,7 +160,7 @@ $$NetCONE^{ICAP}=\frac{CONE_{RTO}-EAS_{RTO}}{365},\qquad NetCONE^{UCAP}=\frac{Ne
 | $PPI_{mat}$, $PPI_{turb}$ | BLS producer price indexes for construction materials and turbines | index | Manual 18 §3.3.1 |
 | $GDPdefl$ | BEA GDP deflator, 2017=100 | index | Manual 18 §3.3.1 |
 | $ALF_y$ | Asset life factor for ComEd: 1.025, 1.054, 1.088 for 2029/30 to 2031/32 | multiplier | Manual 18 §3.3.1 |
-| $EAS_z$ | Net energy and ancillary services revenue of zone $z$. Three simulations on forward prices, shaped by each of the previous three calendar years, then averaged | \$/MW-yr ICAP | Manual 18 §3.3.2, OATT §5.10(a)(v), (v-1) |
+| $EAS_z$ | Net energy and ancillary services revenue of zone $z$. Three simulations on forward prices, shaped by each of the previous three calendar years. The workbook posts one value per zone | \$/MW-yr ICAP | Manual 18 §3.3.2, OATT §5.10(a)(v), (v-1) |
 | $P_{67}$ | 67th percentile across 21 zones, linear interpolation | \$/MW-yr ICAP | Manual 18 §3.3.3 |
 | $R_{ref}$ | ELCC (Effective Load Carrying Capability) Class Rating of the Reference Resource, 0.76 for 2029/30 | ratio | ELCC Class Ratings |
 
@@ -206,7 +212,7 @@ The shape of the rule has changed every few years. You cannot reproduce an old f
 | 2028/29, 2029/30 | max(1.15 CONE − 0.75 EAS, 0.2 CONE) / R, 99% | 0.5 × P1, 101.5% | 0, 106% | \$256.75 and \$138.25 ICAP, cap no higher than P1 |
 | 2030/31 onward | Same | Same | Same | Not in the tariff |
 
-Source: OATT §5.10(a)(i), Docket ER26-1556-000. The new CONE values, the 1.15/0.75 shape and the 67th-percentile rule come from the ER26-455 filing, which FERC approved on 2026-01-21. The text extending the collar to 2028/29 and 2029/30 is ER26-1556, page stamp 2026-04-29.
+Source: OATT §5.10(a)(i), pages stamped 2026-10-31. The new CONE values, the 1.15/0.75 shape and the 67th-percentile rule come from the ER26-455 filing, which FERC approved on 2026-01-21 (194 FERC ¶ 61,049). The text extending the collar to 2028/29 and 2029/30 came with ER26-1556, effective 2026-04-29.
 
 ### Demand curves in other US markets
 
@@ -215,8 +221,8 @@ Each market answers the same question differently. PJM's curve is an administere
 | Market | Demand side | Anchor | Source |
 |---|---|---|---|
 | MISO | RBDC (Reliability-Based Demand Curve): a convex curve for each season, $P_s(q)=SF\times MRI_s(q)/days_s$. MRI is the Marginal Reliability Impact | $SF=NetCONE/MRI@0.1\,LOLE$. Cap of 1 × CONE in a season, 4 × CONE across the four seasons. First used in the 2025 Planning Resource Auction | BPM-011 r35 Appendix G |
-| NYISO | One straight line per zone per month: $P=\min[P_{max},\max(0,P_{100}(Z-s)/(Z-1))]$. $s$ is the ratio to the requirement, $Z$ the zero crossing | $P_{max}=1.5\times$ monthly peaker cost. Since May 2025 the reference unit is a 2-hour battery | MST §5.14.1.2.1, NYISO SOM Appendix VI |
-| ISO-NE | Today an MRI curve scaled to Net CONE. The CAR-SA reform proposes seasonal curves. A FERC filing is planned for late 2026; it is not yet a rule | Forward Capacity Auction 18 Net CONE \$9.078/kW-month | CAR-SA memo, 2026-05-08 |
+| NYISO | One straight line per zone per month: $P=\min[P_{max},\max(0,P_{100}(Z-s)/(Z-1))]$. $s$ is the ratio to the requirement, $Z$ the zero crossing | $P_{max}=1.5\times$ monthly peaker cost. Since May 2025 the reference unit is a 2-hour battery | MST §5.14.1.2 and §5.14.1.2.1, NYISO SOM Appendix VI |
+| ISO-NE | Today an MRI curve scaled to Net CONE. The CAR-SA reform proposes seasonal curves. On 2026-12-28 ISO-NE's project page still said the FERC filing was expected in Q4 2026; it is not yet a rule | Forward Capacity Auction 18 Net CONE \$9.078/kW-month | CAR-SA memo, 2026-05-08 |
 | SPP | No auction. A seasonal test for each Load Responsible Entity: $RAR=NPD\times(1+PRM)$. NPD is net peak demand, PRM the planning reserve margin | Deficiency payment for the MW short | Workbook manual v11 |
 | ERCOT | No capacity product. The investment signal is scarcity pricing | None | 2025 State of the Market |
 
@@ -294,7 +300,7 @@ The same code reproduced all 35 published curves for 2028/29 and 2029/30. The la
 
 **The tariff text divides twice.** OATT Attachment DD §5.10(a)(i) gives point 2 as "[0.5 times the price calculated for point 1] divided by (the applicable ELCC Class Rating of the Reference Resource)". Manual 18 §3.4 says "The price is equal to 50% of point 1 divided by (the applicable ELCC Class Rating of the Reference Resource)". Point 1 has already been divided. Read literally, the 2029/30 $P_2$ would be \$391.10. PJM's published value is \$297.24, and every curve is produced with a single division. The same wording remains in the 2030/31 text. Calculate against the published curve, and know that the text contradicts it.
 
-**Old copies of the 2029/30 file show the RTO row without the FRR subtraction.** The copy this lesson first read, labelled 2026-10-26, showed an FRR obligation of 10,932.904 MW while `Reliability Requirement adjusted for FRR` still read 158,712.4, with (a) at 160,551.3. The file dated 2026-10-27, read on 2026-11-04, shows 147,779.5 MW, with (a) at 149,491.7, (b) 149,996.2, (c) 152,576.5 and (d) 156,646.3. In 2028/29 the same row was 145,149.085, and the curve sat on it. Prices did not change; quantities moved by about 11,060 MW. If you saved the file before the repost, download it again.
+**Old copies of the 2029/30 file show the RTO row without the FRR subtraction.** The copy this lesson first read, labelled 2026-10-26, showed an FRR obligation of 10,932.904 MW while `Reliability Requirement adjusted for FRR` still read 158,712.4, with (a) at 160,551.3. The file dated 2026-10-27, read on 2026-11-04, shows 147,779.5 MW, with (a) at 149,491.7, (b) 149,996.2, (c) 152,576.5 and (d) 156,646.3. In 2028/29 the same row was 145,149.085, and the curve sat on it. Prices did not change; quantities moved by about 11,060 MW. The older copy is no longer posted, so its figures come from our reading notes; the file's own change log confirms the 2026-10-27 FRR update. If you saved the file before the repost, download it again.
 :::
 
 ## Lab
@@ -323,7 +329,7 @@ Pull the reference rating down from 0.76 and watch how the curve changes as the 
 
 **Parsing trap.** Posted (b) is not always the kink. In 2029/30, in six LDAs, (b) is the floor crossing, (c) is $Q_3$ and (d) is blank. The same labels appear again further down, in the PRD block. A parser that reads by label writes blanks over the values. Build a curve model, not a row reader.
 
-**Local bottleneck.** In 2029/30 the CETL/CETO ratio is 0.718 for ComEd (500 / 696) and 0.707 for DOM (5,717 / 8,087). PJM WEST is modeled for the first time, at 1.050. The LDA requirement identity in ComEd: 22,663 = 21,967 + 696.
+**Local bottleneck.** In 2029/30 the CETL/CETO ratio is 0.718 for ComEd (500 / 696) and 0.707 for DOM (5,717 / 8,087). PJM WEST is modeled for the first time, at 1.050. The workbook does not post internal capacity, but the LDA formula gives it back. In ComEd, which has no FRR load: 22,663 − 696 = 21,967 MW.
 
 **Watch this.** A footnote in the workbook says the curve points depend on FERC accepting IRAS (Interim Resource Adequacy Service) in ER26-3515, and that updated curves will be posted 30 days before the BRA, around 2026-11-09. On 2026-10-09 FERC rejected IRAS and the removal of New Large Load from the VRR curve (197 FERC ¶ 61,019). The footnote is still there in the 2026-10-27 revision, which was still the posted file on 2026-12-28. No new curve came: the results workbook uses the same 147,779.5 MW requirement.
 :::

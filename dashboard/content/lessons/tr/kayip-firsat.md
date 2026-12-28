@@ -3,53 +3,56 @@ id: kayip-firsat
 track: uzlasma
 title: "Kayıp fırsat maliyeti kredisi"
 minutes: 15
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [fast-start]
 sources:
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, yürürlük 2026-03-01"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§5.2.6 (LOC), §5.2.9, PDF s. 60-61 (Dispatch Differential LOC), §5.3.2.3, PDF s. 64-65 (üretici sapması), §4.2 (regülasyon LOC), §6 (Synchronized Reserve LOC)"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137, yürürlük 2026-07-28"
+    section: "§5.2.6, PDF s. 56-59 (LOC), §5.2.9, PDF s. 64-65 (Dispatch Differential LOC), §5.3.2.3, PDF s. 68-69 (üretici sapması), §5.3.6, PDF s. 71 (ödeyen), §4.2.2, PDF s. 34-40 (regülasyon LOC), §6.2.3, PDF s. 76-77 (Synchronized Reserve LOC)"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.1 (pricing run), §2.7.1 (composite offer)"
+    section: "§2.7.1, PDF s. 69-70 (pricing run, composite offer), §3.6, PDF s. 99-100 (regülasyon fırsat maliyeti)"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "§2.2 (Integer Relaxation, yürürlük 2022-05-01), §2.2A (fast-start, ER19-2722-005)"
+    section: "§2.2 (Integer Relaxation), §2.2A (fast-start, yürürlük 2021-09-01, ER19-2722-005)"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec4.pdf"
-    section: "PDF s. 2 (2025 uplift kalemleri)"
+    section: "PDF s. 2 (LOC'un kaynağı), Table 4-1, PDF s. 7 (2025 uplift kalemleri)"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
-    section: "Table 4-13, PDF s. 16 (oranlar); Table 4-14, s. 369 (kim hangi oranı öder)"
-  - title: "PJM Manual 29: Billing"
+    section: "Table 4-6, PDF s. 13 (aylık LOC kredileri); Table 4-13, PDF s. 16 (ortalama oranlar); Table 4-14, PDF s. 17 (kim hangi oranı öder)"
+  - title: "PJM Manual 29: Billing, Rev. 32, yürürlük 2025-05-21"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
-    section: "Operating Reserve fatura satırları"
+    section: "§2.2, PDF s. 13 (Operating Reserve fatura satırları)"
   - title: "NYISO Market Services Tariff, Attachment J, yürürlük 2025-10-31, ER26-1265-000"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§25.1-25.3 (DAMAP), §4.1.3.3 (Resource-Specific Uplift Report). §25.4-25.5 okunmadı"
+    section: "§25.1-25.5, PDF s. 913-926 (DAMAP), §4.1.3.3 (Resource-Specific Uplift Report)"
+  - title: "NYISO OATT, Rate Schedule 1, yürürlük 2025-10-31"
+    url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
+    section: "§6.1.10 (DAMAP maliyetini kim öder)"
   - title: "Potomac Economics, 2025 NYISO State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "Figure A-93 (uplift kategorileri)"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+    section: "PDF s. 94-95; Figure A-93, PDF s. 343 (uplift kategorileri)"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
     section: "§5.2"
-  - title: "MISO MS-OP-029 r59, yürürlük 2026-07-01, BPM-005 r29 paketi"
+  - title: "MISO MS-OP-029 r61, yürürlük 2026-11-11, BPM-005 r29 paketi"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
     section: "D.16.3, PDF s. 322 (RT_PV_MWP)"
   - title: "ISO-NE Market Rule 1, Appendix F, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf"
-    section: "§III.F.3.1.2, §III.F.4"
+    section: "§III.F.2.2.5, PDF s. 25-27; §III.F.2.3.10, PDF s. 40-41; §III.F.3.1.2, PDF s. 45-46; §III.F.4"
   - title: "ISO-NE Market Rule 1, Section III, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.2.7A(b) (reserve opportunity cost)"
-  - title: "SPP Integrated Marketplace Protocols 120a, 2026-10-16"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
-    section: "§8.2.2.9"
-  - title: "PJM Data Miner API Guide"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-17"
+    url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
+    section: "§2.7.9, PDF s. 429-436 (Real-Time Out-Of-Merit Amount); §2.7.46, PDF s. 730"
+  - title: "PJM Data Miner API Guide, Version 15, 2026-02-10"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
-    section: "prelim_or_rates, uplift_credits_by_zone, uplift_charges_by_zone, gen_specific_uplift_credit"
+    section: "prelim_or_rates (s. 39), uplift_by_zone, uplift_charges_by_zone (s. 48), gen_specific_uplift_credit (s. 23)"
 quiz:
   - q: "Ünite teklifi düz 28 dolar/MWh, EcoMax 150 MW. Set point 120 MW, metre de 120 MW. LMP 58 dolar. Bir 5 dakikalık aralıkta DDLOC kaç dolar olur?"
     choices: ["75", "900", "3,600", "4,500"]
@@ -73,18 +76,19 @@ quiz:
     why: "NYISO önce saat içinde toplar, sıfır tabanını sonra uygular: max(0, 6 × 30 - 6 × 10) = 120. Negatif aralıklar pozitifleri yer. Aralık başına taban negatifleri siler: 6 × 30 = 180. Fark 60 dolar, yalnız netleme penceresinden gelir."
 ---
 
-Lost opportunity cost (LOC, kayıp fırsat maliyeti), bir ünitenin LMP'de üretmek isteyeceği MW ile operatörün ona verdiği MW arasında kaçan marjdır. LOC kredisi bu marjı üniteye öder. Make-whole zararı kapatır, LOC kazanılmamış kârı kapatır. Bu yüzden ünite o saat kârda olsa bile kredi alabilir. Kredi olmasa LMP "daha çok üret" derken set point "dur" der ve ünitenin talimata uymak için parasal sebebi kalmaz. Bu ders hesabı PJM üzerinden kurar, çünkü formülü tam yazılı okunan piyasa odur. PJM'de 2025'te LOC \$43.0 milyon, Dispatch Differential LOC (DDLOC) \$2.1 milyon tuttu. Toplam energy uplift \$764.8 milyondu. Pay küçüktür, ama fatura sapma yapana yazılır: LOC oranı 2026 ilk yarısında ortalama \$0.875/MWh, en çok \$31.756/MWh oldu. Virtual trader için bu doğrudan maliyettir.
+Lost opportunity cost (LOC, kayıp fırsat maliyeti), bir ünitenin LMP'de üretmek isteyeceği MW ile operatörün ona verdiği MW arasında kaçan marjdır. LOC kredisi bu marjı üniteye öder. Make-whole zararı kapatır, LOC kazanılmamış kârı kapatır. Bu yüzden ünite o saat kârda olsa bile kredi alabilir. Kredi olmasa LMP "daha çok üret" derken set point "dur" der ve ünitenin talimata uymak için parasal sebebi kalmaz. Bu ders hesabı PJM üzerinden kurar, çünkü PJM iki kredi türünü de tam formülüyle yazar. PJM'de 2025'te LOC \$43.0 milyon, Dispatch Differential LOC (DDLOC) \$2.1 milyon tuttu. Toplam energy uplift \$764.8 milyondu. Pay küçüktür, ama fatura sapma yapana yazılır: LOC oranı 2026 ilk yarısında ortalama \$0.875/MWh oldu, bir yıl önce \$0.114/MWh idi. Virtual trader için bu doğrudan maliyettir.
 
 ## Nasıl çalışır
 
 ### İki sinyal çatışır
 
-Bir ünitenin kârlı çıkışı teklif eğrisinden okunur: LMP'nin teklifin üstünde kaldığı son MW. PJM buna Desired MW der. Set point ise SCED'den (security-constrained economic dispatch) gelir. Fiyat ve MW aynı çözümden çıkarsa ikisi örtüşür. İki durumda ayrışırlar.
+Bir ünitenin kârlı çıkışı teklif eğrisinden okunur: LMP'nin teklifin üstünde kaldığı son MW. PJM buna Desired MW der. Set point ise SCED'den (security-constrained economic dispatch) gelir. Fiyat ve MW aynı çözümden çıkarsa ikisi örtüşür. Üç durumda ayrışırlar.
 
-- **Operatör üniteyi aşağı çeker.** PJM'in talimatıyla kısılan ünite LMP'de daha çok üretmek ister ama üretemez. Bunun kredisi genel LOC'tur (M28 §5.2.6).
+- **Operatör üniteyi aşağı çeker.** PJM'in bir iletim kısıtı ya da başka bir güvenilirlik nedeniyle kıstığı ünite LMP'de daha çok üretmek ister ama üretemez. Bunun kredisi genel LOC'tur (M28 §5.2.6.1).
+- **Day-ahead ünitesi çağrılmaz.** Bir combustion turbine ya da diesel day-ahead'de temizlenmiştir, ama PJM onu başlatmaz. Ünite pozisyonunu RT LMP'den geri almak zorundadır. Flexible Resource sayılıyorsa (start-up artı notification süresi ve minimum run time iki saat ya da daha kısa), PJM her aralıkta, pozitif olduğunda, en az $(LMP^{RT}-LMP^{DA})\times MW^{DA}/12$ kredi yazar (M28 §5.2.6.3). Rev. 105 uygunluk kurallarını 2026-12-01'de yeniden yazdı. 2025'te LOC dolarlarının yüzde 62.8'i bu durumdan geldi.
 - **Fiyat ile MW farklı çalıştırmadan gelir.** Fast-start pricing'de MW dispatch run'dan, fiyat pricing run'dan gelir. Mekanizma [pricing run dersinde](#ders-pricing-run) anlatılır. PJM kuralı 2021-09-01'de başladı (ER19-2722-005). Pricing run fiyatı yükseltir ama set point'i değiştirmez. Ucuz ünite yeni fiyatta daha çok ister, dispatch onu tutar. Bunun kredisi DDLOC'tur (M28 §5.2.9).
 
-PJM ikinci kredinin sebebini şöyle yazar: kredi, aşağı dağıtılan kaynakların "continue to follow PJM's dispatch instructions" için vardır. Yani kredi fiyat kuralının yan ürünüdür.
+PJM DDLOC'un sebebini şöyle yazar: kredi, aşağı dağıtılan kaynakların "continue to follow PJM's dispatch instructions" için vardır. Yani kredi fiyat kuralının yan ürünüdür.
 
 ### Kredinin işi: kayıtsız bırakmak
 
@@ -101,13 +105,13 @@ Aynı saatte ikisi birlikte doğabilir. Fast-start pricing make-whole'u küçül
 
 ### Kim alır, kim öder
 
-- **DDLOC alan.** "Only pool-scheduled or dispatchable self-scheduled resources that are dispatched for energy only by PJM" (M28 §5.2.9). Pool-scheduled, programını PJM'in yaptığı ünitedir.
-- **DDLOC ödeyen.** Real-time yük artı export. Piyasa izleyicisinin (IMM, Independent Market Monitor) Table 4-14'ü bu oranın ödeyenlerini listelemez, bilgi Manual 28 okumasından gelir.
-- **LOC ödeyen.** Balancing sapması (deviation) yapanlar. Virtual satış teklifi olan INC'ler LOC oranını öder: "The INCs are responsible for paying the RTO deviation rate, the regional deviation rate, the LOC rate, and the canceled resources rate". UTC'ler (up-to congestion) LOC ve canceled resources oranlarını ödemez (Table 4-14).
+- **DDLOC alan.** Pool-scheduled üniteler ve dispatch edilebilir self-scheduled üniteler, ama yalnız PJM onları sadece enerji için dispatch ederken. Regülasyon ya da yedek veren, ya da PJM'in bir kısıt için elle yönettiği ünite alamaz (M28 §5.2.9). Pool-scheduled, programını PJM'in yaptığı ünitedir.
+- **DDLOC ödeyen.** Real-time yük artı export, RTO'nun tamamında (M28 §5.3.6).
+- **LOC ödeyen.** Balancing sapması (deviation) yapanlar. Piyasa izleyicisinin (IMM, Independent Market Monitor) Table 4-14'ünde yük, üretim, import, export, INC ve DEC (virtual satış ve alış teklifleri) LOC oranını öder. UTC'ler (up-to congestion) RTO ve bölge deviation oranlarını öder, LOC ve canceled resources oranlarını ödemez.
 
 ### Yedek ve regülasyon
 
-Aynı kayıp yan hizmette de doğar. Ünite yedek ya da regülasyon tutmak için enerjiden kısılınca marj kaçar. Co-optimization bu marjı fiyata koyar. MISO bunu açıkça söyler: maliyet fiyattan geri alındığı için "the separate calculation of Opportunity Costs is unnecessary" (BPM-002 §5.2). Bu cümle marjinal ünite içindir. ISO-NE reserve opportunity cost'u LMP eksi yeniden dağıtılan kaynağın teklifi olarak tanımlar (III.2.7A(b)). PJM fiyatın üstüne ayrıca LOC kredisi de öder. Detay [regülasyon dersinde](#ders-regulasyon-pjm).
+Aynı kayıp yan hizmette de doğar. Ünite yedek ya da regülasyon tutmak için enerjiden kısılınca marj kaçar. Co-optimization bu marjı fiyata koyar. MISO bunu açıkça söyler: clearing fiyatı her kaynağın teklif ve fırsat maliyetini zaten karşıladığı için fırsat maliyetini ayrıca hesaplamaz (BPM-002 §5.2). ISO-NE reserve opportunity cost'u LMP eksi yeniden dağıtılan kaynağın teklifi olarak tanımlar (III.2.7A(b)). PJM fiyatın üstüne ayrıca LOC kredisi de öder. Detay [regülasyon dersinde](#ders-regulasyon-pjm).
 
 ## Hesap
 
@@ -129,9 +133,9 @@ $$DDLOC=\max\big(RAC^{price}-RAC^{disp},\ 0\big),\qquad DDLOC^{aralık}=\frac{DD
 
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
-| $\text{LOC Dev}$ | Final offer'a göre Desired MW eksi gerçek MW | MW | M28 §5.2.6 |
+| $\text{LOC Dev}$ | Final offer'a göre Desired MW eksi gerçek MW. Desired MW, EcoMax ve stability limit ile sınırlıdır, yedek ve regülasyon görevleri kadar azaltılır | MW | M28 §5.2.6.1 |
 | $LMP_{u,i}$ | Ünitenin barasındaki real-time LMP | \$/MWh | Aynı |
-| $\text{Total LOC Offer}$ | LOC Dev MW'ının teklif maliyeti | \$/saat | Aynı |
+| $\text{Total LOC Offer}$ | LOC Dev MW'ının teklif maliyeti, committed offer ile final offer'ın yüksek olanından | \$/saat | Aynı |
 | 12 | Saatteki 5 dakikalık aralık sayısı | | Aynı |
 | $Q^{exp}$ | Expected MW: LMP'de final offer'a göre Desired MW | MW | M28 §5.2.9 |
 | $Q^{disp}$ | SCED set point | MW | Aynı |
@@ -163,7 +167,7 @@ $$\text{Rate}^{dev}_{r,d}=\frac{\text{Credits}^{dev}_{r,d}}{\sum_{p}\text{Dev}_{
 
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
-| $r$, $d$, $p$ | Bölge, gün, katılımcı | | M28 §5.3.1-5.3.2.5 |
+| $r$, $d$, $p$ | Bölge, gün, katılımcı | | M28 §5.3.2.2-5.3.2.5 |
 | $\text{Credits}^{dev}$ | Sapmaya yazılan krediler | \$ | Aynı |
 | $\text{Dev}$ | Katılımcının sapması, konuma göre netlenir | MWh | Aynı |
 
@@ -172,11 +176,11 @@ $$\text{Rate}^{dev}_{r,d}=\frac{\text{Credits}^{dev}_{r,d}}{\sum_{p}\text{Dev}_{
 ### Aynı kalıp, yan hizmet
 
 ::: formul
-Synchronized reserve (M28 §6):
+Synchronized reserve (M28 §6.2.3):
 
 $$\text{SR LOC Credit}=\max(\text{SR Cost}-\text{SR Credit},\ 0)$$
 
-Regülasyon, aralık $t$ (M28 §4.2):
+Regülasyon, aralık $t$ (M28 §4.2.2):
 
 $$C^{LOC}_{r,t}=\max\Big(\frac{Offer+OC^{intra}+OC^{shoulder}}{12}-\big(C^{cap}_{r,t}+C^{mile}_{r,t}\big),\ 0\Big)$$
 :::
@@ -184,10 +188,10 @@ $$C^{LOC}_{r,t}=\max\Big(\frac{Offer+OC^{intra}+OC^{shoulder}}{12}-\big(C^{cap}_
 | Terim | Anlamı | Birim |
 |---|---|---|
 | $Offer$ | Regülasyon teklif maliyeti | \$/saat |
-| $OC^{intra}$, $OC^{shoulder}$ | M28'in iki fırsat maliyeti terimi, burada ayrıştırılmadı | \$/saat |
+| $OC^{intra}$, $OC^{shoulder}$ | Regülasyon sırasındaki fırsat maliyeti, performance score ile çarpılmış, ve görevin öncesindeki ve sonrasındaki ikişer aralığın fırsat maliyeti | \$/saat |
 | $C^{cap}$, $C^{mile}$ | Capability ve mileage kredileri | \$, 5 dakika |
 
-Regülasyon tarafında kural yenidir. 2025-10-01'de başlayan Phase 1'den beri LOC, Tracking Ramp-Limited Desired MW'ı izler. Phase 2 2026-12-01'de yürürlüğe girdi (M11 Rev. 138, M28 Rev. 105) ve regülasyonu RegUp ile RegDn'e böldü: LOC her ürün için ayrı fiyatlanır, uzlaştırma ise ikisi için tek LOC credit hesaplar. Kaynak tek ürün taşıyorsa ve interval performance score yüzde 25'in altındaysa kredi de LOC de sıfırdır. İki üründe LOC testi MW ağırlıklı ortalama skora bakar.
+Regülasyon tarafında kural yenidir. 2025-10-01'de başlayan Phase 1'den beri LOC, Tracking Ramp-Limited Desired MW'ı izler. Phase 2 2026-12-01'de yürürlüğe girdi (M11 Rev. 138, M28 Rev. 105) ve regülasyonu RegUp ile RegDn'e böldü: LOC her ürün için ayrı fiyatlanır, uzlaştırma ise ikisi için tek LOC credit hesaplar. Kaynak tek ürün taşıyorsa ve interval performance score yüzde 25'in altındaysa kredi de LOC de sıfırdır. İki üründe LOC testi MW ağırlıklı ortalama skora bakar. Self-scheduled regülasyon LOC kredisi almaz.
 
 ### ABD piyasaları nasıl ayrışır
 
@@ -195,14 +199,15 @@ Regülasyon tarafında kural yenidir. 2025-10-01'de başlayan Phase 1'den beri L
 |---|---|---|---|---|---|
 | PJM | LOC | Yukarıdaki formül | 5 dakika | Sapma | M28 §5.2.6 |
 | PJM | DDLOC | RAC farkı | 5 dakika | Real-time yük + export | M28 §5.2.9 |
-| NYISO | DAMAP | Day-ahead marjına göre, aşağıda | Saat | Okunmadı | MST Att. J §25.1-25.3 |
-| MISO | Marjinal ünitede kalem yok, fırsat maliyeti fiyatın içinde | | | Fiyat | BPM-002 §5.2 |
-| MISO | Price Volatility Make-Whole (`RT_PV_MWP`) içindeki DA_MAP | Performans çarpanıyla ölçeklenir | Saat | `MISO_PV_MWP_UPLIFT`, Revenue Neutrality Uplift içinde | MS-OP-029 D.16.3 |
-| ISO-NE | Real-Time Dispatch LOC, rapid response pricing opportunity cost | Formül okunmadı | | Real-Time Load Obligation | App. F §III.F.3.1.2 |
-| SPP | Make-whole payments | Formül türetilmedi | | | Protocols 120a §8.2.2.9 |
-| ERCOT, CAISO | Okunmadı | | | | |
+| NYISO | DAMAP | Day-ahead marjına göre, aşağıda | Saat | Çekişler: yerel güvenilirlikte ilgili subzone, kalanında bütün eyalet | MST Att. J §25.1-25.5; OATT §6.1.10 |
+| MISO | Yedek için ayrı kalem yok, fırsat maliyeti fiyatın içinde | | | Fiyat | BPM-002 §5.2 |
+| MISO | Price Volatility Make-Whole (`RT_PV_MWP`) içindeki DA_MAP | Performans çarpanı ve ramp rate çarpanıyla ölçeklenir | Saat | `MISO_PV_MWP_UPLIFT`, Revenue Neutrality Uplift içinde | MS-OP-029 D.16.3 |
+| ISO-NE | Real-Time Dispatch LOC | Economic Dispatch Point'teki net gelir eksi, metre MW'ı ile dispatch MW'ındaki net gelirin yüksek olanı; enerji artı yedek | Aralık | Real-Time Load Obligation | App. F §III.F.2.2.5, §III.F.3.1.2(h) |
+| ISO-NE | Rapid Response Pricing Opportunity Cost | Aynı karşılaştırma, bir fast-start (Rapid Response Pricing) varlık devredeyken. Üstteki kalemi azaltır | 5 dakika | Real-Time Load Obligation | App. F §III.F.2.3.10, §III.F.3.1.2(e) |
+| SPP | Real-Time Out-of-Merit, `RtOom5minAmt` | Aşağı talimatta: max(0, RT LMP - DA LMP) × talimatın elinden aldığı DA MW | Aralık | Ölçülen üretim ve yük, import, export ve virtual'lar, MWh ile | Settlements Guide 3.1 §2.7.9, §2.7.46 |
+| ERCOT, CAISO | Burada anlatılmıyor; kural metinleri açılamadı | | | | |
 
-NYISO'nun kalemi farklı bir soruyu sorar. PJM genel LOC'u LMP'deki kârlı çıkışa bakar. NYISO'nun Day-Ahead Margin Assurance Payment'ı (DAMAP) day-ahead'de satılmış pozisyonun marjını korur. Ünite real-time'da aşağı çekilince bu marj kaybolmasın diye vardır.
+NYISO'nun kalemi farklı bir soruyu sorar. PJM genel LOC'u LMP'deki kârlı çıkışa bakar. NYISO'nun Day-Ahead Margin Assurance Payment'ı (DAMAP) day-ahead'de satılmış pozisyonun marjını korur. Ünite real-time'da aşağı çekilince bu marj kaybolmasın diye vardır. SPP'nin Out-of-Merit ödemesi aynı soruyu sorar; ISO-NE'nin iki kalemi ise PJM'in sorusunu.
 
 ::: formul
 Enjeksiyon programlı ünite, saat $h$:
@@ -224,14 +229,14 @@ $$CDMAP^{en}_i=\min\Big\{\Big[(DAS-UL_i)\,RTP_i+\int_{DAS}^{UL_i}RTB\,dq\Big]\fr
 | $RTP_i$ | Real-time fiyat | \$/MWh |
 | $DAB$, $RTB$ | Day-ahead ve real-time teklif eğrisi | \$/MWh |
 | $S_i$ | Aralık süresi | saniye |
-| $UL_i$ | $\min(RTS_i,\max(AE_i,EOP_i))$ | MW |
+| $UL_i$ | $RTS_i\ge EOP_i\ge DAS$ iken $\min(RTS_i,\max(AE_i,EOP_i))$, değilse $\max(RTS_i,\min(AE_i,EOP_i))$ | MW |
 | $LL_i$ | $RTS_i<EOP_i$ iken $\max(\min(\max(RTS_i,\min(AE_i,EOP_i)),DAS),0)$, değilse $\max(\min(RTS_i,\max(AE_i,EOP_i),DAS),0)$ | MW |
 | $EOP_i$, $AE_i$ | Economic Operating Point, gerçek enerji terimi | MW |
 
-Kaynak MST Att. J §25.1-25.3'tür. Tarifenin metin katmanı integral işaretlerini bozuk verir, integral biçimi bu okumaya dayanır. $CDMAP$ negatif olabilir ve saat içinde pozitifleri yer. PJM'in aralık tabanından fark budur. §25.4 ve §25.5 ödemeyi sınırlar ve okunmadı.
+Kaynak MST Att. J §25.3'tür, sayfa görüntüsünden okundu. $CDMAP$ negatif olabilir ve saat içinde pozitifleri yer. PJM'in aralık tabanından fark budur. Ödemeyi iki kural sınırlar. Base Point'inin, persistent under-generation toleransından fazla gerisinde kalan ünite o aralık için hiçbir şey almaz (§25.4). Derate'i supplier istediyse $DAS$ hesaptan önce azaltılır (§25.5).
 
 ::: dikkat
-**LOC ile DDLOC iki ayrı kalemdir.** Biri operatörün kısmasını, öteki pricing run ile dispatch run ayrışmasını öder. 2025'te PJM'de LOC, DDLOC'un 20.5 katıydı. LOC toplamını fast-start'a yazma.
+**LOC ile DDLOC iki ayrı kalemdir.** Biri operatörün kısmasını ve çağrılmayan day-ahead türbinlerini, öteki pricing run ile dispatch run ayrışmasını öder. 2025'te PJM'de LOC, DDLOC'un 20.5 katıydı. LOC toplamını fast-start'a yazma.
 
 **Pricing run MW'ı ile Desired MW aynı şey değildir.** $Q^{exp}$ final offer ve LMP'den okunur. A ve C örneklerinde iki sayı çakışır, çünkü teklifler düzdür.
 
@@ -311,7 +316,7 @@ Son sütun formülün tasarımını gösterir. Talimata uymak \$7,000 verir. Kı
 1. Saatlik oran 40 × 62 - 40 × 45 = \$680.
 2. Aralık başına 680 / 12 = **\$56.67**. Bir saatte **\$680.00**.
 3. LMP \$45'e inerse kredi sıfırdır. Kaçan marj kalmaz.
-4. Bu kredi günün 30 MWh sapmasına yazılsın: iki load-serving entity 14 ve 6, bir INC 6, talimat dışı üretici 4. Oran 680 / 30 = **\$22.67/MWh**. Ödemeler \$317.33, \$136.00, \$136.00, \$90.67.
+4. Bu kredi günün 30 MWh sapmasına yazılsın: iki load-serving entity 14 ve 5, bir INC 6, talimat dışı üretici 5. Oran 680 / 30 = **\$22.67/MWh**. Ödemeler \$317.33, \$113.33, \$136.00, \$113.33. Üreticinin sapması saatte 4 MWh olsaydı 5 MWh kapısının altında kalır, hiç ödemezdi.
 5. A bölümündeki \$1,050 DDLOC ise 220 MWh yüke yazılır: **\$4.77/MWh**.
 
 Bu oranlar oyuncak hacimden gelir. Gerçek oranlar H bölümündedir.
@@ -322,7 +327,7 @@ Saat toplamı 450 - 37.50 = **\$412.50**. Aralık başına taban uygulansaydı \
 
 MISO'da aynı iş performans çarpanından geçer. DA_MAP -\$400, MISO işaretinde ödemedir. İki çarpan da 1 ise ödeme \$400, `PERF_FCT` 0.75 ise \$300.
 
-PJM regülasyon örneği: 109.125 MW buhar ünitesi, teklif \$1,663.06/saat, fırsat maliyeti \$3,830.29/saat. Aralık başına (1,663.06 + 3,830.29) / 12 = \$457.78. Clearing kredisi \$535.46. LOC kredisi **\$0**, çünkü uniform fiyat bu maliyeti zaten karşılar.
+PJM regülasyon örneği, sayılar [regülasyon dersinden](#ders-regulasyon-pjm): 109.125 MW buhar ünitesi, teklif \$1,663.06/saat, fırsat maliyeti \$3,830.29/saat. Aralık başına (1,663.06 + 3,830.29) / 12 = \$457.78. Clearing kredisi \$535.46. LOC kredisi **\$0**, çünkü uniform fiyat bu maliyeti zaten karşılar.
 
 **H. Gerçek sayılar, PJM.**
 
@@ -332,14 +337,14 @@ PJM regülasyon örneği: 109.125 MW buhar ünitesi, teklif \$1,663.06/saat, fı
 | DDLOC, 2025 | \$2.1 milyon, uplift'in %0.27'si | Aynı |
 | LOC oranı, 2025 ilk yarı ortalama | \$0.114/MWh | IMM Q2 2026 Table 4-13 |
 | LOC oranı, 2026 ilk yarı ortalama | \$0.875/MWh, 7.68 kat | Aynı |
-| LOC oranı, 2026 ilk yarı en çok | \$31.756/MWh | Aynı |
-| DDLOC oranı, 2026 ilk yarı | ortalama \$0.002, en çok \$0.064/MWh | Aynı |
+| DDLOC oranı, 2026 ilk yarı ortalama | \$0.002/MWh | Aynı |
+| Real-time'da çağrılmayan CT ve diesel, 2025 | LOC'un %62.8'i | IMM 2025 §4, PDF s. 2 |
 
-Doğu bölgesinde 50 MWh INC, 2026 ilk yarı ortalamalarıyla: oran 1.288 + 0.958 + 0.875 = **\$3.121/MWh**, tutar **\$156.05**. LOC payı \$43.75, yani yüzde 28.0. LOC oranının en yüksek gününde yalnız bu kalem 50 × 31.756 = **\$1,587.80** eder. Aynı yerde biten UTC LOC ödemez, oranı \$2.246/MWh'dir.
+Doğu bölgesinde 50 MWh INC, 2026 ilk yarı ortalamalarıyla: oran 1.288 + 0.958 + 0.875 = **\$3.121/MWh**, tutar **\$156.05**. LOC payı \$43.75, yani yüzde 28.0. Aynı yerde biten UTC LOC ödemez, oranı \$2.246/MWh'dir.
 :::
 
 ::: dikkat
-**Ortalama oran bir eşik değildir.** \$0.875 günlük oranların basit ortalamasıdır ve \$31.756'lık bir tepeyi içerir. Tipik gün büyük olasılıkla bunun epey altındadır. Oran önceden bilinmez, çünkü o günün kredilerine ve sapma hacmine bağlıdır.
+**Ortalama oran bir eşik değildir.** \$0.875 günlük oranların basit ortalamasıdır ve para tek bir ayda toplanmıştır: ilk yarının \$144.5 milyonluk LOC kredisinin \$91.0 milyonu yalnız Ocak 2026'dadır (IMM Table 4-6). Tipik gün büyük olasılıkla ortalamanın epey altındadır. Oran önceden bilinmez, çünkü o günün kredilerine ve sapma hacmine bağlıdır.
 
 **Oyuncak örnekte DDLOC uplift'in yüzde 58.3'üdür, PJM'de 2025'te yüzde 0.27'dir.** Örnek mekanizmayı gösterir, ölçeği göstermez.
 :::
@@ -355,16 +360,16 @@ Doğu bölgesinde 50 MWh INC, 2026 ilk yarı ortalamalarıyla: oran 1.288 + 0.95
 ::: veri
 | Sistem | Rapor ya da feed | Alan | Not |
 |---|---|---|---|
-| PJM | IMM Q2 2026 Section 4, Table 4-13 | `Lost opportunity cost`, `Dispatch differential LOC` | \$/MWh, ortalama ve en çok |
+| PJM | IMM Q2 2026 Section 4, Table 4-13 | `Lost opportunity cost`, `Dispatch differential LOC` | \$/MWh, ortalama |
 | PJM | IMM 2025 Section 4, PDF s. 2 | Uplift kalemleri, \$ | Yıllık toplam |
-| PJM | Data Miner `prelim_or_rates` | Balancing deviation oranları | Günlük oran. Sonraki ayın beşinci iş gününe kadar değişebilir. LOC oranını ayrı taşıdığı doğrulanmadı |
-| PJM | Data Miner `uplift_credits_by_zone`, `uplift_charges_by_zone` | Bölgesel kredi ve charge | |
-| PJM | Data Miner `gen_specific_uplift_credit` | `generator`, zone, `pnode_id`, category, credit | Aylık, bir ay gecikmeli, FERC Order 844 |
+| PJM | Data Miner `prelim_or_rates` | Balancing deviation oranları | Günlük oran. Sonraki ayın beşinci iş gününe kadar değişebilir. Yalnız reliability ve deviation oranları vardır, LOC oranı yoktur |
+| PJM | Data Miner `uplift_by_zone`, `uplift_charges_by_zone` | `lost_opportunity_cost_credit`, `operating_reserve_credit_bal`; `charge_category`, `uplift_charges` | Bölgeye göre günlük değer. Kredi feed'i LOC'u ayrı gösterir |
+| PJM | Data Miner `gen_specific_uplift_credit` | `generator`, `zone`, `pnode_id`, `credit_category`, `uplift_credit` | Ünite bazında, FERC Order 844 gereği |
 | PJM | Manual 29 fatura satırı | "Operating Reserve (Balancing) charges" | Katılımcıya özel |
 | NYISO | Potomac 2025 SOM, Figure A-93 | DAMAP kategorisi | Üreticiye göre aylık toplam için Resource-Specific Uplift Report, ay sonundan en geç 90 gün sonra (MST 4.1.3.3) |
-| ISO-NE | `monthlyassetncpc?month=YYYYMM` | Varlık adı, Day-Ahead ve Real-Time Credit | Günlük. Yaklaşık 4 ay gecikmeli. LOC kalemi ayrı değil |
-| MISO | `YYYYMMDD_Total_Uplift_by_Resource.xlsx` | CPNode adı | `RT_PV_MWP` katılımcıya özel, toplamı `MISO_PV_MWP_UPLIFT` içinde |
+| ISO-NE | Resource-Specific NCPC Report, `monthlyassetncpc?month=YYYYMM` | Varlık adı, kredi | Varlık bazında aylık toplam, ay sonundan sonra 90 gün içinde (App. F §III.F.4.2). LOC kalemi ayrı değil |
+| MISO | `YYYYMMDD_Total_Uplift_by_Resource.xlsx` | CPNode adı | Ayda bir dosya, ayın ilk günü tarihli. `RT_PV_MWP` katılımcıya özel, toplamı `MISO_PV_MWP_UPLIFT` içinde |
 | SPP | Settlements public reports | Make Whole Payment, Zonal and Resource Uplift | |
 
-5 dakikalık ünite hesabı dışarıdan yeniden kurulamaz. Set point, metre ve final offer kamuya aynı anda açılmaz. Dışarıdan görülen, oran ve toplamdır. PJM alanları API belgesinden okundu, API anahtarsız 403 verdi, bu yüzden `category` değerlerinin LOC'u ayrı yazıp yazmadığı test edilmedi. Table 4-13'ün en çok sütununda RTO deviation satırı baskı hatasıdır, değer canceled resources satırını tekrarlar. \$31.756 değerini de bu kayıtla oku.
+5 dakikalık ünite hesabı dışarıdan yeniden kurulamaz. Set point, metre ve final offer kamuya aynı anda açılmaz. Dışarıdan görülen, oran ve toplamdır. PJM alanları API belgesinden okundu, API anahtarsız 403 verdi, bu yüzden `credit_category` değerlerinin LOC'u ayrı yazıp yazmadığı test edilmedi. Bu ders Table 4-13'ün en çok sütununu kullanmaz: orada basılı RTO deviation değeri oranın kendi ortalamasının altındadır ve canceled resources satırını tekrarlar.
 :::

@@ -3,9 +3,9 @@ id: baz-riski
 track: ftr
 title: "Hub'dan düğüme baz riski"
 minutes: 15
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "PJM Manual 6: Financial Transmission Rights, Rev. 35, yürürlük 2026-09-24"
@@ -17,60 +17,78 @@ sources:
   - title: "MISO BPM-004 FTR and ARR, r29, yürürlük 2026-07-31"
     url: "https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip"
     section: "§4.3(e) (gerçek zaman tıkanıklığına karşı koruma yok)"
-  - title: "MISO MS-OP-029 Market Settlements, r59, yürürlük 2026-07-01"
+  - title: "MISO MS-OP-029 Market Settlements, r61, yürürlük 2026-11-11"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "C.1 (yalnız obligation FTR)"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, yürürlük 2025-09-30"
+    section: "C.1, s. 140 (yalnız obligation FTR)"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§5.1.2 denklem 5-12 (hub ağırlığı)"
+    section: "§5.1.2 denklem 5-12, s. 203 (hub ağırlığı), s. 40 (ARR zone'u olan Hub CPNode)"
   - title: "ISO-NE Market Rule 1, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.2.8 (hub), III.5.2.4, III.7.3.4, III.7.3.12 (FTR)"
+    section: "III.2.8 (hub, aritmetik ortalama), III.5.2.4 (FTR hedefi), III.7.3.4 (on-peak saatleri)"
   - title: "NYISO OATT, Attachment N"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
     section: "20.2.3, Formula N-4 (TCC ödemesi)"
-  - title: "NYISO Market Services Tariff, yayım 2026-10-29"
+  - title: "NYISO Market Services Tariff, damga 2026-09-16"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§17.1.5 (11 iç zone, tarife metninde hub yok)"
-  - title: "ERCOT Settlement CRR eğitim sunumu, 2026"
-    url: "https://www.ercot.com/files/docs/2026/02/23/2026_09_Settlement_CRR.pdf"
-    section: "Target Payment, arama özeti üzerinden ikincil kaynak"
-  - title: "SPP Integrated Marketplace Protocols 119"
-    url: "https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip"
-    section: "4.5.3.1 (BAA başına MEC), 4.5.4.1 (hub ağırlığı)"
-  - title: "PJM LMP Hub Definitions, güncelleme 2026-09-16"
+    section: "§17.1.1, §17.1.5 (11 zone, yük ağırlıklı ortalama), tanımlar (Trading Hub), §4.5.5"
+  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    section: "s. 59-60 (CRR obligation ve option, day-ahead fiyat farkı)"
+  - title: "SPP Integrated Marketplace Protocols 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "4.5.3.1 (BAA başına MEC), 4.5.4.1 (hub ağırlığı önceden belirli ve sabit)"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-18"
+    url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
+    section: "§2.6.14 (TCR, day-ahead MCC farkı)"
+  - title: "SPP Markets Public Data Guide and Samples v36, 2026-09-17"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "DA-LMP-SL-202601300100.csv (BAA başına MEC)"
+  - title: "PJM LMP Hub Definitions, güncelleme 2026-12-16"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-hub-definitions.xlsx"
     section: "12 hub, sabit bara faktörleri"
   - title: "PJM 2026/27 yıllık FTR müzayedesi, Round 4 sonuçları"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/ftr/annual-ftr-auction/2026-2027/2026-2027-annual-auction-round-4-results.xlsx"
-    section: "Obligation Nodal Prices RD 4, 24H ve On Peak, 2026-11-01'de okundu"
+    section: "Obligation Nodal Prices RD 4, 24H ve On Peak"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-10-30"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261030.csv"
-    section: "HE18, .H.INTERNAL_HUB, UN.ALTRESCO13.8ALTR, 2026-11-01'de okundu"
+    section: "HE18, .H.INTERNAL_HUB, UN.ALTRESCO13.8ALTR"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-10-30"
     url: "https://docs.misoenergy.org/marketreports/20261030_da_expost_lmp.csv"
-    section: "HE18, INDIANA.HUB, EAI.WSTMMP.ARR, 2026-11-01'de okundu"
+    section: "HE18, INDIANA.HUB, EAI.WSTMMP.ARR"
   - title: "ICE ürün listesi"
     url: "https://www.ice.com/api/productguide/info/codes/all/csv"
-    section: "Elektrik grubu, 2026-11-01'de okundu"
+    section: "Elektrik grubu, 2026-12-28'de okundu"
   - title: "ICE AEP Dayton DA Energy + Congestion (ADR)"
     url: "https://www.ice.com/products/81935217"
-    section: "Ürün tanımı, 2026-11-01'de okundu"
+    section: "Ürün tanımı ve Reference Price A, 2026-12-28'de okundu"
   - title: "EIA Wholesale Electricity and Natural Gas Market Data"
     url: "https://www.eia.gov/electricity/wholesale/"
     section: "ICE elektrik dosyası, Mid C ve Palo Verde"
   - title: "Nodal Exchange power sayfası"
     url: "https://www.nodalexchange.com/products/power/"
-    section: "Hub, zone ve düğüm listesi"
+    section: "Hub, zone ve düğüm kontratları; LMP, Energy + Congestion ya da Energy uzlaşması"
   - title: "Norton Rose Fulbright, Corporate VPPAs: Risks and Sensitivities, 2020-06"
     url: "https://www.projectfinance.law/publications/2020/june/corporate-vppas-risks-and-sensitivities"
     section: "Hub ve düğüm fiyatı, Ağustos 2019 ERCOT örneği, ikincil kaynak"
   - title: "Bartlett, RFF WP 19-06"
     url: "https://www.rff.org/documents/2008/WP_19-06_Bartlett.pdf"
     section: "PDF s. 11-13 (bank hedge)"
+  - title: "PJM Data Miner 2 API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "da_hrl_lmps alanları"
+  - title: "ERCOT api-specs, pubapi-apim-api.json"
+    url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
+    section: "NP4-190-CD (DAM Settlement Point Prices)"
   - title: "gridstatus istemci kodu"
-    url: "https://github.com/gridstatus/gridstatus"
-    section: "pjm.py ve nyiso.py alan adları ve NYISO işareti, ikincil kaynak"
+    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
+    section: "NYISO dosya adları, ikincil kaynak"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
 quiz:
   - q: "Örnek. Bir üretici hub'da 50 $/MWh sabit fiyatla sattı. Day-ahead saatte düğüm LMP 44.00, congestion -1.50, kayıp -0.40. Hub LMP 47.00, congestion 0.50, kayıp 0.60. Elinde üretimine eşit düğümden hub'a FTR var. FTR maliyetini yok say. MWh başına geliri kaç dolar olur?"
     choices: ["47.00", "49.00", "50.00"]
@@ -85,13 +103,13 @@ quiz:
     answer: 0
     why: "Yol fiyatı sink eksi source'tur: 221,222.89 - 119,447.12 = 101,775.77 dolar/MW-yıl. 24 saatlik ürün 8,760 saate yayılır: 11.62. 24.85, 24 saatlik fiyatı on-peak saatine (4,096) böler. 25.25 ise source'u çıkarmayı unutur."
   - q: "Bir analist ERCOT'ta bir CRR'ın da PJM FTR'ı gibi yalnız congestion farkı ödediğini varsayıyor. Kaynaklar neyi destekliyor?"
-    choices: ["Doğru, bütün ISO'larda hak yalnız congestion bileşenini öder", "Yanlış. ERCOT hedefi (Sink DASPP - Source DASPP) çarpı miktardır, yani bütün fiyat farkı. Kaynak ikincildir", "Yanlış. ERCOT'ta CRR yalnız kayıp farkını öder"]
+    choices: ["Doğru, bütün ISO'larda hak yalnız congestion bileşenini öder", "Yanlış. ERCOT CRR'ı sink ile source arasındaki day-ahead fiyat farkını, yani farkın tamamını öder", "Yanlış. ERCOT'ta CRR yalnız kayıp farkını öder"]
     answer: 1
-    why: "PJM, MISO ve ISO-NE congestion bileşeni farkını öder. ERCOT eğitim özetine göre CRR, day-ahead Settlement Point Price farkını öder. Bu yüzden ayrı bir kayıp terimi açıkta kalmaz. Yazılan formül ikincil kaynaktandır, çünkü Protocols §7 okunamadı."
-  - q: "NYISO'nun yayımlanan dosyasında Marginal Cost Congestion sütunu düğümde -9.00, zone'da -2.00. Düğüm eksi zone basis'inin congestion parçası kaç dolardır?"
+    why: "PJM, MISO, ISO-NE, NYISO ve SPP congestion bileşeni farkını öder. ERCOT'un piyasa monitörü CRR'ı sink ile source arasındaki day-ahead fiyat farkı olarak tanımlar. Bu yüzden ayrı bir kayıp terimi açıkta kalmaz."
+  - q: "Bir fiyat dosyası congestion'ı ters işaretle yayımlıyor, yani LMP = enerji + kayıp - yayımlanan congestion. Sütun düğümde -9.00, zone'da -2.00. Düğüm eksi zone basis'inin congestion parçası kaç dolardır?"
     choices: ["-7.00", "+7.00", "-11.00"]
     answer: 1
-    why: "NYISO sütununda negatif congestion, fiyatı yükseltir: LBMP = enerji + kayıp - yayımlanan congestion. Parça -(-9.00 - (-2.00)) = +7.00 olur. Sütunları diğer ISO'lardaki gibi çıkaran kod işareti ters bulur. Bu kural eğitim materyalinden ve gridstatus kodundan gelir, canlı satırla test edilmedi."
+    why: "Böyle bir sütunda negatif congestion fiyatı yükseltir. Parça -(-9.00 - (-2.00)) = +7.00 olur. Sütunları doğrudan çıkaran kod işareti ters bulur. NYISO'nun yayımladığı dosyalar böyledir. Yeni bir dosyada aynı aralıkta iki lokasyonun enerjisini hesapla: yalnız doğru işaret ikisinde aynı değeri verir."
 ---
 
 Basis, bir düğümün fiyatı ile bir hub'ın fiyatı arasındaki farktır. Hub, seçilmiş düğümlerin ağırlıklı ortalamasıdır. ABD'de forward kontrat çoğunlukla hub'da yazılır, ama üretici kendi düğümünde para alır, yük kendi düğümünde öder. Hub'da fiyatını sabitleyen taraf mutlak fiyat (outright) riskini devreder, yerine basis riskini alır. Bu fark gerçek saatlerde küçük de olur, büyük de. ISO-NE'de 2026-10-30 HE18 (hour ending, saat bitişi) saatinde bir düğümün farkı -\$1.90/MWh idi. MISO'da aynı gün aynı etikette bir konumun farkı +\$32.14/MWh idi. Uç örnek daha serttir: Ağustos 2019'da ERCOT North hub'ı \$9,000/MWh'a kadar çıkarken düğüm fiyatları yalnız \$1,000 idi (ikincil kaynak, Norton Rose). Bu ders basis'i iki parçaya ayırır ve FTR'ın hangi parçayı kapattığını dolarına kadar hesaplar.
@@ -112,11 +130,11 @@ Hub bir ortalama olduğu için kısıtları yumuşatır. Tek bir düğüm ise k�
 2. **Hub forward'ı.** Sabit fiyat $F$ üzerinden hub fiyatına karşı uzlaşır. Mutlak fiyatı kapatır, basis'i kapatmaz.
 3. **FTR (financial transmission right).** Bir noktadan diğerine, day-ahead congestion farkını MW başına öden finansal haktır. Enerji teslimi gerektirmez. Hub ile düğüm arasında alınırsa basis'in congestion parçasını kapatır.
 
-PJM kuralı nettir: "FTRs do not hedge the FTR owner against payment for losses" (M06 §6.1). Yani FTR'lı pozisyonda kayıp farkı açık kalır. MISO da ayrı bir sınır koyar: "FTRs will not protect Market Participants from congestion charges related to Hourly Real-Time Ex Post LMPs" (BPM-004 §4.3(e)). FTR day-ahead farkını öder. Gerçek zamanda uzlaşan miktar bu korumanın dışındadır.
+PJM kuralı nettir: FTR sahibini kayıp ödemesine karşı ("against payment for losses") korumaz (M06 §6.1). Yani FTR'lı pozisyonda kayıp farkı açık kalır. MISO da ayrı bir sınır koyar: FTR, saatlik real-time fiyatlara bağlı congestion ödemesinden korumaz (BPM-004 §4.3(e)). FTR day-ahead farkını öder. Gerçek zamanda uzlaşan miktar bu korumanın dışındadır.
 
 ### Hub neden işe yarar
 
-FTR'lar hub üzerinden bölünebilir. Hogan bunu şöyle yazar: $(p_2-p_{HUB})+(p_{HUB}-p_1)=(p_2-p_1)$. Sonra ekler: "This provides support for trading at market hubs". Düğümden hub'a bir hak ile hub'dan başka düğüme bir hak, doğrudan düğümden düğüme hakla aynı parayı öder. Bu yüzden herkes tek düğümde ticaret yapmak zorunda kalmaz. Likidite hub'da toplanır, düğüme kalan mesafe ayrı bir hakla kapatılır.
+FTR'lar hub üzerinden bölünebilir. Hogan bunu şöyle yazar: $(p_2-p_{HUB})+(p_{HUB}-p_1)=(p_2-p_1)$. Bunun hub'da ticareti desteklediğini söyler. Düğümden hub'a bir hak ile hub'dan başka düğüme bir hak, doğrudan düğümden düğüme hakla aynı parayı öder. Bu yüzden herkes tek düğümde ticaret yapmak zorunda kalmaz. Likidite hub'da toplanır, düğüme kalan mesafe ayrı bir hakla kapatılır.
 
 ### Üreticide durum daha zor
 
@@ -124,7 +142,7 @@ Bank hedge, ERCOT'ta yaygın bir rüzgâr yapısıdır. Proje düğümde para al
 
 ### Forward tarafında ne var
 
-2026-11-01'de ICE elektrik grubunda hub ve zone bazında future vardı, ama adında "Basis" geçen ürün yoktu. Yine de ayrı bir konum ürünü var: ICE ADR, AEP Dayton DA Energy + Congestion. Bu kontrat Western Hub day-ahead enerjisini AEP Dayton day-ahead congestion'ı ile toplar, yani kayıp içermez. ICE'ta bu tipten 12 kontrat listeleniyordu. Nodal Exchange "commercially significant hubs, zones, and nodes" listelediğini yazar. Kontrat şartları okunmadı.
+2026-12-28'de ICE elektrik grubunda hub ve zone bazında future vardı, ama adında "Basis" geçen ürün yoktu. Yine de ayrı bir konum ürünü var: ICE ADR, AEP Dayton DA Energy + Congestion. Bu kontrat Western Hub day-ahead enerjisini AEP Dayton day-ahead congestion'ı ile toplar, yani kayıp içermez. ICE'ta bu tipten 12 kontrat listeleniyordu. Nodal Exchange "commercially significant hubs, zones, and nodes" listelediğini, kontratların tam LMP, enerji artı congestion ya da yalnız enerji üzerinden uzlaşabildiğini yazar. Düğümde tam LMP üzerinden uzlaşan bir kontrat kaybı da kapsar. Tek tek kontrat şartları okunmadı.
 
 ## Hesap
 
@@ -157,7 +175,7 @@ $$\text{Maliyet}_h=F+\left(L^{RT}_{n,h}-L^{RT}_{H,h}\right)+\Bigl[\left(C^{RT}_{
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
 | $B_{n,h}$ | Düğüm eksi hub farkı, basis | \$/MWh | Tanım |
-| $LMP_{n,h}$, $LMP_{H,h}$ | Düğüm ve hub fiyatı | \$/MWh | MISO BPM-002 r26 §5.1.2, denklem 5-12 |
+| $LMP_{n,h}$, $LMP_{H,h}$ | Düğüm ve hub fiyatı | \$/MWh | MISO BPM-002 r27 §5.1.2, denklem 5-12 |
 | $C$ | Congestion bileşeni. MISO'da MCC | \$/MWh | M06 §8.3 |
 | $L$ | Marjinal kayıp bileşeni. MISO'da MLC | \$/MWh | M06 §6.1: FTR bunu kapatmaz |
 | $w_i$ | Düğümün hub'daki ağırlığı | Boyutsuz | BPM-002 §5.1.2 |
@@ -172,33 +190,33 @@ $$\text{Maliyet}_h=F+\left(L^{RT}_{n,h}-L^{RT}_{H,h}\right)+\Bigl[\left(C^{RT}_{
 
 Yük denklemi, yükün hub ve düğümde day-ahead uzlaştığını varsayar. Üretici, $\text{Tutar}_h$ ve RT satırları aynı tanımlardan türetilmiştir, bir tarifede bu biçimde yazmaz.
 
-Piyasalar hakkı farklı tanımlar (2026-11-01 itibarıyla):
+Piyasalar hakkı farklı tanımlar (2026-12-28 itibarıyla):
 
 | Piyasa | Hak | Öder | Kayıp | Kaynak |
 |---|---|---|---|---|
 | PJM | FTR, obligation ve option | DA congestion farkı | Açık | M06 §6.1, §8.3 |
-| MISO | FTR, yalnız obligation | DA MCC farkı | Ödeme formülünde yok | MS-OP-029 r59 C.1 |
-| ISO-NE | FTR | DA Congestion Component farkı | Açık | MR1 III.5.2.4, III.7.3.4 |
+| MISO | FTR, yalnız obligation | DA MCC farkı | Ödeme formülünde yok | MS-OP-029 r61 C.1 |
+| ISO-NE | FTR | DA Congestion Component farkı | Açık | MR1 III.5.2.4 |
 | NYISO | TCC | $(CCPOW-CCPOI)\times TCCMW$ | Formül yalnız congestion terimi içerir | OATT 20.2.3, Formula N-4 |
-| ERCOT | CRR | (Sink DASPP - Source DASPP) çarpı miktar | Ayrı kayıp terimi açıkta kalmaz | Eğitim sunumu, arama özeti, ikincil kaynak |
-| SPP | TCR | Protocols'ta okunmadı | Okunmadı | Boşluk |
-| CAISO | CRR | Okunmadı, sunucuya erişilemedi | Okunmadı | Boşluk |
+| ERCOT | CRR | Piyasa monitörünün anlatımıyla DA fiyat farkı, sink eksi source | Ayrı kayıp terimi açıkta kalmaz | Potomac ERCOT 2025, s. 59-60. Protocols açılmadı |
+| SPP | TCR | DA MCC farkı | Ödeme formülünde yok | Settlements Guide 3.1 §2.6.14 |
+| CAISO | CRR | Doğrulanmadı: caiso.com bu ağı reddetti | Doğrulanmadı | Yok |
 
 Hub tarafı da aynı değildir:
 
 | Piyasa | Hub ağırlığı | Basis için sonucu |
 |---|---|---|
 | MISO | Çoğu hub'da önceden belirli ve sabit | Sabit sepete göre fark |
-| ISO-NE | Eşit ağırlık | Basit ortalamaya göre fark |
-| PJM | Sabit bara faktörleri. 2026-09-16 dosyasında 12 hub, `AEP GEN HUB` 25 bara | Tanım dosyası sürümlü izlenmeli |
-| NYISO | Tarife metninde hub yok, 11 iç zone var | Fark zone'a göre kurulur |
-| SPP | Ağırlık SPP tarafından belirlenir. MEC BAA (balancing authority area) başına ayrıdır | İki BAA arasında enerji terimi sıfırlanmaz |
-| ERCOT | Trading Hub var, ağırlık okunmadı | Yalnız yayımlanan fiyatlar kullanılır |
-| CAISO | `TH_SP15_GEN-APND` gibi trading hub'lar var. OASIS verisinde dördüncü bileşen `MGHG` var | Beklenen basis'te dördüncü terim olur, veride test edilmedi |
+| ISO-NE | Hub düğümlerinin aritmetik ortalaması | Basit ortalamaya göre fark |
+| PJM | Sabit bara faktörleri. 2026-12-16 dosyasında 12 hub, `AEP GEN HUB` 25 bara | Tanım dosyası sürümlü izlenmeli |
+| NYISO | "Trading Hub" bir yük zone'u içindeki sanal bir konumdur ve o zone'un LBMP'siyle fiyatlanır. 11 zone var, zone fiyatı yük ağırlıklı ortalamadır | Fark zone'a göre kurulur |
+| SPP | Önceden belirli ve sabit. MEC BAA (balancing authority area) başına ayrıdır | İki BAA arasında enerji terimi sıfırlanmaz |
+| ERCOT | Trading hub var, ağırlıklar doğrulanmadı | Yalnız yayımlanan fiyatlar kullanılır |
+| CAISO | Doğrulanmadı | Çıkarmadan önce dosyada dördüncü bir bileşen (sera gazı) olup olmadığına bak |
 
-SPP'nin 2026-01-30 örnek dosyasında aynı saatte MEC Doğu'da yaklaşık 26.93, Batı'da 23.45 idi. Bu yüzden "enerji sadeleşir" cümlesi SPP'de aynı BAA içinde geçerlidir.
+SPP'nin 2026-01-30 day-ahead örnek dosyasında ilk saatin MEC'i `SPP` BAA'sında (Doğu) 26.93, `SWPW` BAA'sında (Batı) 23.45 idi. Saat bitişi 08:00'de 201.86'ya karşı 18.61 idi. Bu yüzden "enerji sadeleşir" cümlesi SPP'de aynı BAA içinde geçerlidir.
 
-Bilateral hub'lar ayrı bir konudur. Mid C ve Palo Verde ICE verisinde görünür, ama LMP ayrımı yayımlanmaz. Oradaki basis burada araştırılmadı.
+Bilateral hub'lar ayrı bir konudur. Mid C ve Palo Verde, EIA'nın yeniden yayımladığı ICE verisinde hacim ve fiyat olarak görünür, LMP ayrımı yoktur. Oradaki basis bu dersin dışındadır.
 
 ::: dikkat
 **"FTR'ım var" demek "basis'im kapalı" demek değildir.** FTR yalnız congestion parçasını öder. ISO-NE örneğinde basis -\$1.90 iken FTR 0 öder. Kayıp farkı için ayrı bir görüş gerekir.
@@ -211,7 +229,7 @@ Bilateral hub'lar ayrı bir konudur. Mid C ve Palo Verde ICE verisinde görünü
 ## Örnek
 
 ::: ornek
-**Sayıların türü.** B ve C'deki fiyatlar gerçektir, E'deki müzayede fiyatları da gerçektir, hepsi 2026-11-01'de okundu. A örnektir. $F$, $P/T$, MW miktarları ve gerçek zaman farkları da örnektir. Hesaplar Python ile çalıştırıldı.
+**Sayıların türü.** B ve C'deki fiyatlar gerçektir, E'deki müzayede fiyatları da gerçektir, hepsi 2026-12-28'de yeniden okundu. A örnektir. $F$, $P/T$, MW miktarları ve gerçek zaman farkları da örnektir. Hesaplar Python ile çalıştırıldı.
 
 **A. Hub'ın içi (örnek).** Hub iki düğümlü, ağırlıklar 0.6 ve 0.4. Enerji \$35.00.
 
@@ -238,7 +256,7 @@ Bilateral hub'lar ayrı bir konudur. Mid C ve Palo Verde ICE verisinde görünü
 3. Ayrışma: enerji 0.00, congestion 0.00, kayıp -1.53 - 0.37 = -1.90.
 4. Düğümde 100 MW üreten ve hub'da \$42.00 sabitleyen üretici (F ve MW örnek): MWh başına 38.45 + 42.00 - 40.35 = \$40.10. Bu $F+B$'ye eşittir. Saatte \$4,010.00 alır, sabit fiyat \$4,200.00 ederdi. Fark -\$190.00.
 5. Düğümden hub'a FTR o saat 0 öder. Fark tamamen kayıptır, hedge çalışmaz.
-6. O günün on-peak ortalaması (HE08-HE23, 16 saat): hub \$38.13, düğüm \$37.10. Ortalama congestion farkı 0.000, ortalama kayıp farkı -1.028. Aynı 100 MW için 16 saatte 100 × 16 × (-1.028) = **-\$1,644.80**.
+6. O günün on-peak ortalaması (HE08-HE23, 16 saat): hub \$38.13, düğüm \$37.10. Ortalama congestion farkı 0.000, ortalama kayıp farkı -1.0281. Aynı 100 MW için 16 saatte 100 × 16 × (-1.028125) = **-\$1,645.00**.
 
 **C. MISO, gerçek saat, day-ahead, 2026-10-30 HE18.**
 
@@ -247,7 +265,7 @@ Bilateral hub'lar ayrı bir konudur. Mid C ve Palo Verde ICE verisinde görünü
 | `INDIANA.HUB` | 77.34 | 6.47 | 1.14 | 69.73 |
 | `EAI.WSTMMP.ARR` | 109.48 | 42.40 | -2.65 | 69.73 |
 
-1. MEC iki satırda da 69.73. Enerji sadeleşir.
+1. MEC iki satırda da 69.73. Enerji sadeleşir. Dosya `EAI.WSTMMP.ARR` satırını da hub olarak işaretler: ARR için kullanılan bir toplam noktadır, tek bir üretici düğümü değildir. Aritmetik her iki satır için aynıdır.
 2. Basis: 109.48 - 77.34 = **+\$32.14**.
 3. Ayrışma: congestion 42.40 - 6.47 = +35.93, kayıp -2.65 - 1.14 = -3.79. Toplam +32.14.
 4. O konumda 100 MW yük, hub'dan \$60.00 alıyor (F ve MW örnek). Hedge'siz maliyet 60.00 + 32.14 = **\$92.14**, saatte \$9,214.00.
@@ -282,18 +300,19 @@ Basis diye yayımlanmış bir alan yok. Aynı saatin iki satırını çekip çı
 | Sistem | Rapor | Alan |
 |---|---|---|
 | ISO-NE | `WW_DALMP_ISO_YYYYMMDD.csv`, `.H.INTERNAL_HUB` ve düğüm satırı | `Locational Marginal Price`, `Energy Component`, `Congestion Component`, `Marginal Loss Component` |
-| MISO | `YYYYMMDD_da_expost_lmp.csv`, `Type = Hub` ve düğüm satırı | `Node`, `Type`, `Value` (`LMP`, `MCC`, `MLC`), `HE 1` - `HE 24`. MEC satır olarak yok |
-| PJM | Her `pnode_id` için day-ahead saatlik LMP | `congestion_price_da`, `marginal_loss_price_da`, `total_lmp_da` |
+| MISO | `YYYYMMDD_da_expost_lmp.csv`, hub satırı ve düğüm satırı | `Node`, `Type`, `Value` (`LMP`, `MCC`, `MLC`), `HE 1` - `HE 24`. MEC satır olarak yok |
+| PJM | Data Miner 2 `da_hrl_lmps`, `pnode_id` bazında | `congestion_price_da`, `marginal_loss_price_da`, `total_lmp_da` |
+| SPP | `DA-LMP-SL-YYYYMMDDHHMM.csv` | `BAA`, `Settlement Location`, `LMP`, `MLC`, `MCC`, `MEC` |
 | PJM FTR | `2026-2027-annual-auction-round-4-results.xlsx`, sayfa `Obligation Nodal Prices RD 4` | `Node`, `PNODEID`, `Period Type`, 24H, On Peak, Wknd On Peak, Daily Off Peak |
 | NYISO | `damlbmp`, `realtime` | `LBMP ($/MWHr)`, `Marginal Cost Losses ($/MWHr)`, `Marginal Cost Congestion ($/MWHr)` |
-| ERCOT | NP4-190-CD, DAM Settlement Point Prices | `settlementPoint`, `settlementPointPrice` |
+| ERCOT | NP4-190-CD, DAM Settlement Point Prices | Settlement point başına tek fiyat, bileşen ayrımı yok |
 | Forward | ICE ürün listesi, EIA'nın ICE dosyası, Nodal Exchange | Hub ve zone adları |
 
-**Erişim, 2026-11-01.** ISO-NE, MISO ve PJM müzayede dosyaları açıldı. PJM `api.pjm.com` 403 döndü, NYISO sunucusu çözülmedi. PJM ve NYISO fiyat alanları gridstatus kodundan, ERCOT alanları API belgesinden gelir. Bunlar canlı satırla test edilmedi.
+**Erişim, 2026-12-28.** ISO-NE, MISO ve PJM müzayede dosyaları ile SPP'nin örnek dosyaları açıldı. PJM `api.pjm.com` 403 döndü, alan adları PJM'in API kılavuzundan gelir. ERCOT rapor numarası ERCOT'un api-specs dosyasındandır. NYISO sitesi açılmadı, bu yüzden dosya ve sütun adları gridstatus kodundan gelir (ikincil kaynak).
 :::
 
 ::: dikkat
-**NYISO işareti ters.** Yayımlanan congestion sütununda negatif sayı fiyatı yükseltir: LBMP = Energy + Loss - Congestion. Congestion farkını sütunlardan çıkarırken işareti çevir. Bilgi eğitim materyali ve gridstatus kodundan gelir, canlı satırla test edilmedi.
+**NYISO işaretini kontrol et.** Tarife congestion'ı fiyata diğer ISO'lar gibi ekler (MST §17.1.1). Yayımlanan dosyalar ise ters işaret taşır: NYISO'nun LBMP eğitim sunumu LBMP = Energy + Loss - Congestion yazar (s. 8, 32). EIA'in bölge fiyatı kopyası bunu doğrular. Day-ahead'de congestion, Ocak 2024 ile Haziran 2025 arasında 9,312 saatte bölgeler arasında en az 5 cent ayrıldı ve hepsinde yalnız eksi işaret her bölgeye aynı enerji fiyatını verdi. 2025'in 37,327 beş dakikalık gerçek zaman aralığında da sonuç aynıdır. Yani congestion farkının işaretini çevir. Yeni bir dosyada önce aynı aralıkta iki lokasyonun enerjisini hesapla, doğru işaret ikisinde aynı değeri verir.
 
 **Tek saate bakıp karar verme.** B ve C iki saattir, istatistik değildir. Basis'in dağılımı için kendi düğümünün saatlik serisi gerekir.
 :::

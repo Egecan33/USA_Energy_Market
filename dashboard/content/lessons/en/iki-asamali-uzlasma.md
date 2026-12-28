@@ -3,72 +3,82 @@ id: iki-asamali-uzlasma
 track: uzlasma
 title: "Two-settlement accounting for generators and load"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [iki-uzlastirma]
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§1A.1 (beş dakikalık uzlaştırma, PDF s. 16-18), §3.4 (kayıp düzeltmesi), §3.8 (enerji, PDF s. 28-29), §5.2.6 (LOC), §5.3.2.3-5 (sapma, PDF s. 64-66), §8.2.1 (tıkanıklık, PDF s. 90-91)"
-    date: "2026-03-01"
-  - title: "PJM Manual 29: Billing"
+    section: "§1A.1 (beş dakikalık uzlaştırma, PDF s. 15-18), §3.4 (kayıp düzeltmesi, PDF s. 24), §3.8 (enerji, PDF s. 27-29), §5.2.6 (LOC), §5.3.2.2-5 (sapma, PDF s. 67-71), §5.3.6, §8.2.1 (tıkanıklık, PDF s. 92-95)"
+    date: "2026-12-01"
+  - title: "PJM Manual 29: Billing, Rev. 32"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
-    section: "§2 (fatura kalemleri)"
-    date: "2026-10-27"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+    section: "§2.2 (fatura kalemleri)"
+    date: "2025-05-21"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.1.5 (RT sapmaları LPC fiyatıyla uzlaşır)"
-    date: "2026-07-28"
+    section: "§2.1.5 (RT sapmaları LPC fiyatıyla uzlaşır, PDF s. 21)"
+    date: "2026-12-01"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
-    section: "Table 4-13 (PDF s. 16, Ocak-Haziran 2026 ortalama oranlar), Table 4-14 (kim hangi oranı öder)"
+    section: "Table 4-6 (PDF s. 13, aylık LOC kredileri), Table 4-13 (PDF s. 16, Ocak-Haziran 2026 ortalama oranlar), Table 4-14 (PDF s. 17, kim hangi oranı öder), s. 6 (following-dispatch kuralı)"
     date: "2026 Q2"
-  - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 1"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "s. 29, 38 (dispatch ve pricing LMP farkı)"
-    date: "2026 Q2"
-  - title: "MISO MS-OP-029 r59, BPM-005 r29 paketi"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 4"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf"
+    section: "PDF s. 18 (Ocak-Eylül 2026 oranları)"
+    date: "2026 Q3"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 1"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec1.pdf"
+    section: "PDF s. 27 (dispatch ve pricing LMP farkı, Ocak-Eylül 2026)"
+    date: "2026 Q3"
+  - title: "MISO MS-OP-029 r61, BPM-005 r29 paketi"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "B.1.4, D.1, D.25 (DA_ASSET_EN, RT_ASSET_EN, RT_ASM_NXE, RT_ASM_EXE), PDF s. 190, 193"
-    date: "2026-07-01"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+    section: "B.1.4, D.1, D.25 (DA_ASSET_EN, RT_ASSET_EN, RT_ASM_NXE, RT_ASM_EXE), PDF s. 185, 190, 193, 349-354"
+    date: "2026-11-11"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
     section: "§9.1.5.1 (RT_LMP_EN, zaman ağırlıklı ortalama)"
-    date: "2025-09-30"
+    date: "2026-09-30"
   - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.6, §2.7.1 (RtEnergy5minAmt)"
-    date: "2026-09-18"
-  - title: "NYISO Market Services Tariff, yayım 2026-10-29"
+    section: "§2.7.1 (RtEnergy5minAmt, PDF s. 295), s. 292 (sayaç profili)"
+    date: "2026-09-17"
+  - title: "NYISO Market Services Tariff, §4.5 (yürürlük 2025-10-31)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§4.5.2.1.1-2 (üretici ödemesi), §4.5.3.1 (müşteri ücreti)"
-    date: "2026-10-29"
+    date: "2025-10-31"
   - title: "ISO-NE Market Rule 1, Section III"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.3.2.1(d), (g)"
+    section: "III.3.2.1, (d), (g); III.3.2.1.1 (sayaç değeri)"
     date: "2026-11-01"
   - title: "ISO-NE Internal Market Monitor, Market Primer"
     url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
-    section: "s. 35-36 (100 MWh ve 125 MWh örneği)"
+    section: "PDF s. 35-36 (100 MWh ve 125 MWh örneği)"
   - title: "FERC Order 825, 81 FR 42882"
     url: "https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf"
     section: "Uzlaştırma ve dispatch aralığını eşitleme kuralı"
     date: "2016-06-30"
-  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT (ikincil kaynak, kural metni değil)"
-    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "PDF s. 27 (15 dakikalık uzlaştırma)"
+  - title: "ERCOT Nodal Protocols, Section 4: Day-Ahead Operations"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "§4.6.2.1-2, s. 4-96 ile 4-98 (saatlik day-ahead enerji)"
+    date: "2026-12-01"
+  - title: "ERCOT Nodal Protocols, Section 6: Adjustment Period and Real-Time Operations"
+    url: "https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx"
+    section: "§6.6.3.1, bölüm s. 6-167'den başlar (üretici); §6.6.3.2, s. 6-182 (yük). Sayfalar dosyanın içindekiler listesindendir"
+    date: "2026-12-01"
   - title: "BPA EIM 101 Workshop (ikincil kaynak, CAISO tarifesi değil)"
     url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
     section: "PDF s. 95-96 (FMM, RTD ve uninstructed katmanları)"
     date: "2018-09-13"
-  - title: "PJM Data Miner 2 API Guide"
+  - title: "PJM Data Miner API Guide, Version 15"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
-    section: "LMP sürümleri, row_is_current"
-  - title: "gridstatus istemci kaynak kodu (PJM ve SPP alan adları, ikincil kaynak)"
+    section: "da_hrl_lmps (s. 17), prelim_or_rates (s. 39), rt_fivemin_hrl_lmps, rt_hrl_lmps (s. 41-42), row_is_current"
+    date: "2026-02-10"
+  - title: "gridstatus istemci kaynak kodu (SPP alan adları, ikincil kaynak)"
     url: "https://github.com/gridstatus/gridstatus"
-    section: "PJM ve SPP LMP sorguları"
+    section: "SPP LMP sorguları"
 quiz:
   - q: "A plant sold 200 MW day-ahead at 40 $/MWh. It ran at a steady 190 MW for the whole hour, and the RT LMP was 70 $/MWh in all twelve intervals. Leaving out the deviation charge, what is its net energy revenue for the hour?"
     choices: ["$7,600", "$7,300", "$8,000", "$13,300"]
@@ -106,7 +116,7 @@ In the organized US electricity markets, every hour is priced twice. The day-ahe
 
 **"Deviation" means two different things.** In the balancing line, the deviation is the gap between actual output and the DA position, and every ISO has it. In the uplift line, deviation is a different measure. PJM covers the losses of units it commits through make-whole payments. These payments are part of uplift and go by the name Balancing Operating Reserve (BOR). PJM collects part of this money from participants who deviate. For a generator, the measure is how far a unit that is not following dispatch strays from its reference MW. There is no separate penalty line; the deviating MWh enter the allocation of this pool.
 
-**Hourly and five-minute quantities meet.** DA is hourly. FERC Order 825 (2016) required the ISOs under FERC jurisdiction to settle RT energy on the same interval they dispatch it. PJM wrote this rule into Manual 28 with Revision 79 on 2018-04-01. That is why PJM spreads the DA quantity flat across the twelve intervals of the hour. A generator settles each interval at that interval's price. PJM load enters as an hourly MWh value, spread evenly across every interval, so in the end load pays the simple average price of the hour.
+**Hourly and five-minute quantities meet.** DA is hourly. FERC Order 825 (2016) required the ISOs under FERC jurisdiction to settle RT energy on the same interval they dispatch it. PJM wrote this rule into Manual 28 with Revisions 78 and 79, both effective 2018-04-01. That is why PJM spreads the DA quantity flat across the twelve intervals of the hour. A generator settles each interval at that interval's price. PJM load enters as an hourly MWh value, spread evenly across every interval, so in the end load pays the simple average price of the hour.
 
 **Losses come out before load is priced.** The LMP has a loss component. Multiplying loss-inclusive load by that price would count losses twice. So PJM de-rates the InSchedule value (the load responsibility system) by a loss factor and settles on the de-rated MWh. Manual 28 §3.4 gives the reason in plain terms.
 
@@ -148,26 +158,26 @@ The first two lines give the generator and the third gives load. The fourth spli
 | $Q^{InSchedule}_{h}$ | Load responsibility from the InSchedule system, including losses | MWh | PJM M28 §3.4 |
 | $\lambda_{z}$ | Load aggregate or zone LMP | \$/MWh | PJM M28 §3.8 |
 | $W, I$ | Withdrawals and injections | MW | PJM M28 §3.8 |
-| $MW^{ref}_i$ | Reference. Ramp-limited desired MW if the unit strays from dispatch by more than 10%, dispatch LMP desired MW if it strays by more than 20%. The DA schedule if the unit tripped, did not run or cannot be dispatched | MW | PJM M28 §5.3.2.3 |
+| $MW^{ref}_i$ | Reference. Ramp-limited desired MW if the unit strays from dispatch by more than 10%, dispatch LMP desired MW if it strays by more than 20%. The DA schedule if the unit tripped, did not run or could not be dispatched in either market. Dispatch LMP desired MW if it was dispatchable day-ahead but Fixed Gen in real time | MW | PJM M28 §5.3.2.3 |
 | $\text{Dev}_h$ | Assessed deviation for the hour | MWh | PJM M28 §5.3.2.3 |
-| $r^{RTO}_{dev}, r^{reg}_{dev}$ | RTO and regional (East or West) deviation rates. Rate = the day's credits / the day's total deviations | \$/MWh | PJM M28 §5.3.2, Table 4-13 |
+| $r^{RTO}_{dev}, r^{reg}_{dev}$ | RTO and regional (East or West) deviation rates. Rate = the day's credits / the day's total deviations | \$/MWh | PJM M28 §5.3.2.2, Table 4-13 |
 | $r_{LOC}$ | Lost opportunity cost rate | \$/MWh | Table 4-13, Table 4-14 |
 
-The rules come from the text of PJM Manual 28 Rev. 104 (effective 2026-03-01). FERC approved PJM's following-dispatch screen for uplift eligibility on 2025-12-05. Implementation is expected in the first half of 2027, so the uplift rules in this section may change.
+The rules come from the text of PJM Manual 28 Rev. 105 (effective 2026-12-01). FERC approved PJM's following-dispatch screen for uplift eligibility on 2025-12-05. Implementation is expected in the first half of 2027, so the uplift rules in this section may change.
 
-A note on the rates. The January-June 2026 averages were 1.288 for RTO deviation, 0.958 for East deviation, 0.034 for West deviation and 0.875 \$/MWh for LOC. The canceled resources rate stayed at 0.000. That makes $\rho=$ 3.121 in the East and 2.197 \$/MWh in the West. The same East basket was 0.817 \$/MWh in the first half of 2025, so it rose 3.8 times. These figures are simple averages of daily rates. The LOC rate reached 31.756 \$/MWh on a single day, so an ordinary day is most likely below the average. The rate is known only after the day is over, so a plant cannot know the charge in advance.
+A note on the rates. The January-June 2026 averages were 1.288 for RTO deviation, 0.958 for East deviation, 0.034 for West deviation and 0.875 \$/MWh for LOC. The canceled resources rate stayed at 0.000. That makes $\rho=$ 3.121 in the East and 2.197 \$/MWh in the West. The same East basket was 0.817 \$/MWh in the first half of 2025, so it became 3.8 times as large. Over January-September 2026 the same three averages were 1.290, 0.971 and 0.831, or 3.092 in the East. These figures are averages of daily rates. January 2026 alone holds \$91.0 million of the \$144.5 million in first-half LOC credits (Table 4-6), so an ordinary day is most likely below the average. The rate is known only after the day is over, so a plant cannot know the charge in advance. One warning about the source: the monitor's table prints a daily maximum of 0.017 for the RTO deviation rate, below its own average. The figure equals the canceled resources maximum, so it looks like a copying error in that column; this lesson uses only the averages.
 
 The markets write the same money on different lines and with different signs:
 
-| ISO | Generator RT line | Sign | Load RT line | Differences |
+| ISO | Generator RT line | Sign of the generator line | Load RT line | Differences |
 |---|---|---|---|---|
-| PJM | Three separate lines for energy, congestion and losses | Charge positive | Hourly MWh, flat across five-minute prices | A generator may submit hourly or five-minute meter data. Hourly meters are shaped by telemetry; if the two values differ by more than 20% and more than 10 MWh, the hour is flat-profiled |
+| PJM | Three separate lines for energy, congestion and losses | Charge positive | Hourly MWh, flat across five-minute prices | A generator may submit hourly or five-minute meter data. Hourly meters are shaped by telemetry; if the two values differ by more than 20% and more than 10 MWh, the hour is flat-profiled. ISO-NE has the same test |
 | MISO | `RT_ASM_NXE` and `RT_ASM_EXE`, so not inside `RT_ASSET_EN` | Charge positive, supply negative | `RT_ASSET_EN_HR`: hourly volume × hourly RT LMP | `RT_LMP_EN` is the time-weighted average of the ex-post five-minute LMPs. In each Local Balancing Authority, one Residual Load owner absorbs unaccounted energy. Overgeneration goes to the Excessive Energy line |
 | SPP | `#RtEnergy5minAmt` $=$ `RtLmp5minPrc` $\times[(\text{RtBillMtr}-\text{DaClrd})+(\text{RtToaBillMtr}-\text{DaToaClrd})-\sum_t\text{RtEnFin}]/12$ | Charge positive, payment negative | The same line, with a five-minute or profiled meter | A single LMP line. Bilateral schedules net inside the amount |
-| NYISO | $\bigl(\min(AE_{iu},RTS_{iu})-DAS_{hu}\bigr)\times LBMP^{RT}_{iu}\times S_i/3600$ | Credit positive | $(AEW_{icz}-DAS_{hcz})\,LBMP^{RT}_{iz}\,S_i/3600$, RTD interval, by zone | At positive prices, payment is capped at the RT schedule plus Compensable Overgeneration. If the price is negative or a reserve pickup is in effect, $AE_{iu}$ is used. $S_i$ is the interval length in seconds, 300 for five minutes |
-| ISO-NE | Location-specific Real-Time Locational Adjusted Net Interchange Deviation × each LMP component | Generation positive, load negative | Real-Time Load Obligation Deviation on the same line | The settlement interval is defined as five minutes, in three parts |
-| ERCOT | Not confirmed | | | Settles on 15-minute intervals (secondary source). Order 825 does not mention ERCOT. The protocol text could not be read for this work, so no formula is given |
-| CAISO | Not confirmed | | | For the Western EIM, the FMM, RTD and uninstructed layers are known from BPA documents; the CAISO tariff could not be read. These layers are covered in "Five minutes, fifteen minutes and WEIM settlement layers" |
+| NYISO | $\bigl(\min(AE_{iu},RTS_{iu})-DAS_{hu}\bigr)\times LBMP^{RT}_{iu}\times S_i/3600$ | Credit positive | A customer charge: $(AEW_{icz}-DAS_{hcz})\,LBMP^{RT}_{iz}\,S_i/3600$, RTD interval, by zone | At positive prices, payment is capped at the RT schedule plus Compensable Overgeneration. If the price is negative, or during a large event reserve pickup or a maximum generation pickup, $AE_{iu}$ is used. $S_i$ is the interval length in seconds, 300 for five minutes |
+| ISO-NE | Location-specific Real-Time Locational Adjusted Net Interchange Deviation × each LMP component | Generation positive, load negative | Real-Time Load Obligation Deviation on the same line | The settlement interval is defined as five minutes. Energy, congestion and losses are three separate charges |
+| ERCOT | `RTEIAMT` $=-[E\,\lambda^{meter}+RTSPP\,Q]$ | Charge positive, payment negative | `RTEIAMT` $=-[RTSPP\,Q-RTSPPEW\,L]$ | The day-ahead line is hourly, the interval is 15 minutes. $Q$ is purchases minus sales, day-ahead and trades, in MW divided by 4. $E$ and $L$ are metered generation and load in MWh. The meter price $\lambda^{meter}$ weights each SCED interval's LMP by $\max(0.001,\ \sum\max(0,BP))\times s$, base point in MW times seconds, so metered generation is not paid at `RTSPP`. Self-schedules, settlement-only generation and storage charging are left out. Worked in "Five minutes, fifteen minutes and WEIM settlement layers" |
+| CAISO | Not covered here | | | The tariff could not be opened. The FMM, RTD and uninstructed layers of the Western EIM, as BPA documents show them, are in "Five minutes, fifteen minutes and WEIM settlement layers" |
 
 ## Example
 
@@ -240,7 +250,7 @@ Base case: it produced 70 MW and the RT LMP was \$68.31. The deviation is -30 MW
 | 130 MW, RT low | 50.23 | +1,506.90 | 30 | -93.63 | 7,440.27 | 7,835.10 | -394.83 |
 | 97 MW, RT high | 68.31 | -204.93 | 0 | 0.00 | 5,822.07 | 5,846.19 | -24.12 |
 
-The last column matters. When the price moved against the direction of the deviation, the plant beat the DA price even after paying the deviation charge. The short plant sold at \$60.27 and bought back at \$50.23. The RT price carries no penalty margin. The only extra cost of deviating is $\rho$, which here is 4.57% of the RT price. On a quiet day it can be zero. The East's highest daily rate, 5.804, plus the RTO and LOC averages comes to 7.967 \$/MWh, or 11.66%. In the West the same 30 MWh would pay \$65.91, and at the first-half 2025 East average, \$24.51.
+The last column matters. When the price moved against the direction of the deviation, the plant beat the DA price even after paying the deviation charge. The short plant sold at \$60.27 and bought back at \$50.23. The RT price carries no penalty margin. The only extra cost of deviating is $\rho$, which here is 4.57% of the RT price. On a quiet day it can be zero. In the West the same 30 MWh would pay \$65.91, and at the first-half 2025 East average, \$24.51.
 
 **Step 10, the thresholds are cliffs.** A non-dispatchable unit with a 100 MW DA schedule.
 
@@ -260,13 +270,13 @@ Go back to the plant in Step 2 and assume it cannot be dispatched either. The 5 
 ::: dikkat
 **Do not settle a generator on hourly averages.** In Step 2, average deviation times average price gives $-5.417\times58.25=$ -\$315.52. The correct amount is -\$372.92. The -\$57.40 gap is the covariance of output and price. Because the plant fell short in the expensive intervals, the five-minute calculation takes more.
 
-**Do not settle PJM load on five-minute MW.** In Step 8, multiplying twelve different load values by twelve prices gives \$697.92, which is \$56.58 too much. The PJM rule is explicit: load's value in each interval equals the hourly MWh value. The load-weighted price of 74.18 is arithmetically correct, but it is not what PJM load pays; that price is the simple average, 74.00. MISO load also settles on the hourly price. SPP and NYISO load settle by interval. In ISO-NE, Load Assets with five-minute meters settle the same way. In PJM and MISO the hourly RT price is a reference for generators but the price load actually pays.
+**Do not settle PJM load on five-minute MW.** In Step 8, multiplying twelve different load values by twelve prices gives \$697.92, which is \$56.58 too much. The PJM rule is explicit: load's value in each interval equals the hourly MWh value. The load-weighted price of 74.18 is arithmetically correct, but it is not what PJM load pays; that price is the simple average, 74.00. MISO load also settles on the hourly price. SPP and NYISO load settle by interval. In ISO-NE, a Load Asset with five-minute meters settles on its five-minute values. In PJM and MISO the hourly RT price is a reference for generators but the price load actually pays.
 
-**Deviating from DA is not deviating from dispatch.** If PJM dispatches a plant 30 MW down, the plant still pays balancing, because it moved away from its DA position. But it followed instructions, so no deviation charge arises. A resource that PJM backs down can also receive a lost opportunity cost credit (M28 §5.2.6). A dispatchable unit faces an extra gate first: it counts as not following dispatch only if it strays by more than 10%. Such a unit missing 6 MW on a 100 MW schedule is not assessed at all. The 5% test above mostly hits units measured against their schedule.
+**Deviating from DA is not deviating from dispatch.** If PJM dispatches a plant 30 MW down, the plant still pays balancing, because it moved away from its DA position. But it followed instructions, so no deviation charge arises. A resource that PJM backs down for a transmission constraint or another reliability reason can also receive a lost opportunity cost credit (M28 §5.2.6). A dispatchable unit faces an extra gate first: it counts as not following dispatch only if it strays by more than 10%. Such a unit missing 6 MW on a 100 MW schedule is not assessed at all. The 5% test above mostly hits units measured against their schedule.
 
-**Load deviations cost money too.** The 38.80 MWh in Step 7 enters the same pool as a withdrawal deviation. This calculation runs separately for each zone, hub and interface, and long and short positions in the same zone net out. The formula has none of the generator's 5% and 5 MWh thresholds. If the same $\rho$ is assumed for load, the charge is \$121.09. This is an assumption. The monitor's text spells out the $\rho$ basket for an INC (a virtual supply offer). The research note applies the same basket to generators, but the generator and load rows of Table 4-14 were not read for this lesson. The Dispatch Differential LOC rate (average 0.002 \$/MWh) is also outside the basket.
+**Load deviations cost money too.** The 38.80 MWh in Step 7 enters the same pool as a withdrawal deviation. This calculation runs separately for each zone, hub and interface, and long and short positions in the same zone net out. The formula has none of the generator's 5% and 5 MWh thresholds. Table 4-14 applies the same rates to load and generation: RTO deviation, regional deviation, LOC and canceled resources. At the East average the charge is \$121.09. The Dispatch Differential LOC rate (average 0.002 \$/MWh) is outside the basket, because PJM allocates it to real-time load plus exports, not to deviations (M28 §5.3.6).
 
-**Which run sets the RT LMP?** In PJM, RT SCED (five-minute dispatch) sets the output targets and LPC (Locational Price Calculator) calculates the price. Deviations settle at the LPC price. The PJM monitor's figures for the first half of 2026 are \$72.54 for the pricing LMP and \$67.22 for the dispatch LMP, a gap of \$5.32. In MISO, settlement uses the Real-Time Ex-Post LMP; the ex-ante file is a different number.
+**Which run sets the RT LMP?** In PJM, RT SCED (five-minute dispatch) sets the output targets and LPC (Locational Price Calculator) calculates the price. Deviations settle at the LPC price. The PJM monitor's load-weighted averages for January to September 2026 are \$74.98 for the pricing LMP and \$66.07 for the dispatch LMP, a gap of \$8.90 in the monitor's own rounding. In MISO, settlement uses the Real-Time Ex-Post LMP; the ex-ante file is a different number.
 :::
 
 ## Lab
@@ -284,11 +294,12 @@ Prices are public in every ISO. A participant's settlement amounts are private. 
 |---|---|---|
 | PJM Data Miner 2 (API key required) | `da_hrl_lmps`, `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | `total_lmp_da`, `system_energy_price_da`, `congestion_price_da`, `marginal_loss_price_da`, and `_rt` for RT |
 | PJM Market Settlements Reporting System (MSRS, private to each participant) | Billing line items (M29 §2) | "Spot Market Energy (Day-ahead) charges", "Spot Market Energy (Balancing) charges", "Transmission Congestion (Day-ahead)" and "(Balancing)", "Transmission Losses (Day-ahead)" and "(Balancing)", "Operating Reserve (Balancing) charges" |
-| PJM market monitor | State of the Market, Table 4-13 and 4-14 | Deviation and LOC rates, \$/MWh. The name of a daily rate feed was not confirmed |
-| MISO Market Reports | `YYYYMMDD_da_expost_lmp.csv`, `YYYYMMDD_rt_lmp_final.csv` (about D+4), weekly `YYYYMMDD_5MIN_LMP.zip` for five-minute ex-post | `Node`, `Type`, `Value`, `HE 1` through `HE 24`. `Value` is one of `LMP`, `MCC`, `MLC` |
+| PJM market monitor | State of the Market, Table 4-13 and 4-14 | Average of the daily rates, \$/MWh |
+| PJM Data Miner 2 | `prelim_or_rates` | Preliminary daily rates: `rto_bal_op_res_dev_rate`, `east_bal_op_res_dev_rate`, `west_bal_op_res_dev_rate`. The feed has no LOC rate |
+| MISO Market Reports | `YYYYMMDD_da_expost_lmp.csv`, `YYYYMMDD_rt_lmp_final.csv` (some days later: on 2026-12-28 the newest was 2026-12-22), weekly `YYYYMMDD_5MIN_LMP.zip` for five-minute ex-post | `Node`, `Type`, `Value`, `HE 1` through `HE 24`. `Value` is one of `LMP`, `MCC`, `MLC` |
 | MISO settlement statement (private to each participant) | Charge type | `DA_ASSET_EN`, `RT_ASSET_EN`, `RT_ASM_NXE`, `RT_ASM_EXE` |
-| SPP portal | `DA-LMP-SL`, `RTBM-LMP-SL` | `LMP`, `MLC`, `MCC`, `MEC`. The portal timed out during this work |
+| SPP portal | `DA-LMP-SL`, `RTBM-LMP-SL` | `LMP`, `MLC`, `MCC`, `MEC`. Names from client code; the portal did not answer |
 | ISO-NE | `WW_DALMP_ISO_YYYYMMDD.csv`, `lmp_rt_final_YYYYMMDD.csv`, `lmp_5min_YYYYMMDD_00-04.csv` | `Locational Marginal Price`, `Energy Component`, `Congestion Component`, `Marginal Loss Component` |
 
-The PJM field names and SPP report families come from the `gridstatus` client. The PJM API returned 403 to a call without a key, so no live rows were opened. PJM LMP rows are versioned; if you do not filter on `row_is_current=true`, you will double count. ERCOT and CAISO price fields are in the lesson "The three components of LMP". The settlement lines of those two systems were not confirmed.
+The PJM field names come from PJM's API Guide, the SPP names from the `gridstatus` client. The PJM API returns 403 to a call without a key, so no live rows were opened. PJM LMP rows are versioned; if you do not filter on `row_is_current=true`, you will double count. ERCOT and CAISO price fields are in the lesson "The three components of LMP". CAISO's settlement lines are not covered here.
 :::

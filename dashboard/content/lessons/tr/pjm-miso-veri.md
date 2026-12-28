@@ -3,16 +3,17 @@ id: pjm-miso-veri
 track: veriye-dokunma
 title: "PJM ve MISO'dan veri çekmek"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "PJM Data Miner 2 API Guide, v15, 2026-02-10"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
-    section: "Anahtar başlığı, rowCount ve startRow, 50,000 satır sınırı, row_is_current ve version_nbr, _ept ve _beginning_ alanları, download=true, 2025-11-01 güvenlik notu"
+    section: "Anahtar başlığı, rowCount ve startRow, 50,000 satır ve 366 gün sınırı, row_is_current ve version_nbr, _ept ve _beginning_ alanları, feed alan listeleri, 2025-11-01 güvenlik notu"
   - title: "PJM Data Miner 2 Historic Data Guide"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-historic-data-guide.pdf"
-    section: "Arşiv eşikleri 731 ve 186 gün, arşiv sorgusu kuralları"
+    section: "§III arşiv eşikleri 731 ve 186 gün, §IV arşiv sorgusu kuralları; type süzgeci beş dakikalık feed'de yok"
   - title: "PJM Data Miner sayfası"
     url: "https://www.pjm.com/markets-and-operations/etools/data-miner-2"
     section: "Dakikada 600 ve 6 bağlantı, iç kullanım ve üyelik metni"
@@ -24,32 +25,38 @@ sources:
     section: "§1 yeniden yayım, §3 erişimin askıya alınması"
   - title: "PJM Data Miner Release Notes"
     url: "https://www.pjm.com/markets-and-operations/etools/data-miner-2/data-miner-2-release-notes.aspx"
-    section: "18.05, 25.09, 25.11, 26.12 sürümleri"
-  - title: "PJM Manual 11, Rev. 137, yürürlük 2026-07-28"
+    section: "18.05, 25.09, 25.11, 26.12 ve 26.12.1 sürümleri; 2026-12-28'de okundu"
+  - title: "PJM Manual 11, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.10 ve §2.11 fiyat doğrulama ve yeniden hesap, §2.3.1 günlük takvim"
+    section: "§2.10 ve §2.11 fiyat doğrulama ve yeniden hesap, §2.3 günlük takvim"
+  - title: "PJM Operating Agreement, Schedule 1, ER26-3759-000, yürürlük 2026-12-01"
+    url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
+    section: "§1.10.8(e) fiyat düzeltme süreleri, PDF s. 303-304"
   - title: "PJM Manual 33, Rev. 21, yürürlük 2026-04-22"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m33.pdf"
     section: "§2 üyelik ücretleri, §6.1 toplulaştırma testi"
   - title: "PJM LMP Model sayfası ve Bus Model dosyası"
     url: "https://www.pjm.com/markets-and-operations/energy/lmp-model-info.aspx"
-    section: "Üç aylık model güncellemeleri. Bus Model, Eylül 2026, 14,099 satır"
+    section: "Üç aylık model güncellemeleri. Bus Model, 2026-09-16, 14,098 bus; hub dosyası, 2026-12-16, 12 hub"
   - title: "MISO Market Reports sayfası"
     url: "https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/"
     section: "Rapor listesi, kaldırma planının durdurulması, düzeltme paketleri"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-11-01"
     url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
-    section: "2026-11-01'de okundu, HE1 hub satırları, 2,628 düğüm, başlıkta EST notu"
+    section: "2026-12-28'de yeniden okundu, HE1 hub satırları, 2,628 düğüm, başlıkta EST notu"
   - title: "MISO real-time data API duyurusu"
     url: "https://www.misoenergy.org/markets-and-operations/rtdataapis/"
     section: "2025-12-12'den beri yalnız JSON, dakikada bir erişim ricası"
+  - title: "MISO Public API, GetRealTimeFiveMinExPost"
+    url: "https://public-api.misoenergy.org/"
+    section: "Rolling ve Previous çağrıları, 2026-12-28; 20261227_rt_lmp_prelim.csv ile karşılaştırma"
   - title: "MISO Data Exchange FAQ, KA-01489"
     url: "https://help.misoenergy.org/knowledgebase/article/KA-01489/en-us"
     section: "Kotalar, günlük yenileme, ABD dışı erişim, bakım, raporla API farkı"
   - title: "MISO Data Exchange User Guide"
     url: "https://cdn.misoenergy.org/MISO%20Data%20Exchange%20User%20Guide674561.pdf"
     section: "Hesap, abonelik, Open API dosyaları"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, yürürlük 2025-09-30"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
     section: "§5.1 (LMP bileşenleri, ex-ante ve ex-post), §9.1 (fiyat doğrulama, eksik aralık), §9.1.5.1 (saatlik ortalama)"
   - title: "MISO BPM-010 Network and Commercial Models, r22, yürürlük 2026-03-31"
@@ -57,18 +64,18 @@ sources:
     section: "EPNode ve CPNode tanımları, üç aylık model takvimi"
   - title: "MISO Day-Ahead Cleared Offers Readers Guide"
     url: "https://docs.misoenergy.org/marketreports/Day-Ahead%20Cleared%20Offers_Day-Ahead%20Cleared%20Offers%20Readers%20Guide.pdf"
-    section: "Maskeli birim kodu, sürüm harfi, üç ay"
+    section: "Sürüm 3.4, 2017-09-19: maskeli birim kodu, sürüm harfi, üç ay"
   - title: "MISO Legal and Privacy"
     url: "https://www.misoenergy.org/meet-miso/legal-and-privacy/"
     section: "Site içeriğinin yeniden yayımı"
   - title: "gridstatus istemci kodu ve CHANGELOG"
-    url: "https://github.com/gridstatus/gridstatus"
-    section: "pjm.py, miso.py, miso_api.py, 0.37.0 sonrası sertifika düzeltmesi, ikincil kaynak"
+    url: "https://github.com/gridstatus/gridstatus/blob/fc02dee6f6d1ea5b3caa5ad3530610c225077513/CHANGELOG.md"
+    section: "pjm.py, miso.py, miso_api.py, 0.37.0 sonrası sertifika düzeltmesi; main, commit fc02dee; ikincil kaynak"
 quiz:
-  - q: "Üye olmayan bir kullanıcı PJM'in 14,099 barasının bir haftalık saatlik fiyatını çekecek. Her satır bir bara-saat. Çağrı başına üst sınır 50,000 satır, dakikada 6 bağlantı. Bu çekim en az kaç çağrı ve kaç dakika sürer?"
+  - q: "Üye olmayan bir kullanıcı PJM'in 14,098 barasının bir haftalık saatlik fiyatını çekecek. Her satır bir bara-saat. Çağrı başına üst sınır 50,000 satır, dakikada 6 bağlantı. Bu çekim en az kaç çağrı ve kaç dakika sürer?"
     choices: ["47 çağrı, 7.83 dakika", "48 çağrı, 8.00 dakika", "8 çağrı, 48 dakika"]
     answer: 1
-    why: "Satır sayısı 14,099 × 168 = 2,368,632. 50,000'e bölünce 47.37 çıkar ve yukarı yuvarlanır, çünkü son sayfa da bir çağrıdır: 48 çağrı. 48 / 6 = 8.00 dakika. Yuvarlamayı atlayan 47 sayfa son satırları kaçırır. Bu tahmin Bus Model satır sayısına dayanır, ölçülmüş bir besleme boyutu değildir."
+    why: "Satır sayısı 14,098 × 168 = 2,368,464. 50,000'e bölünce 47.37 çıkar ve yukarı yuvarlanır, çünkü son sayfa da bir çağrıdır: 48 çağrı. 48 / 6 = 8.00 dakika. Yuvarlamayı atlayan 47 sayfa son satırları kaçırır. Bu tahmin Bus Model satır sayısına dayanır, ölçülmüş bir besleme boyutu değildir."
   - q: "MISO `GetRealTimeFiveMinExPost` bir aralığı 13:00 EST etiketiyle veriyor. Bu aralık saatlik MISO dosyasında hangi sütuna girer ve kaç UTC'de başlar?"
     choices: ["HE13, 17:55 UTC", "HE14, 18:00 UTC", "HE13, 18:00 UTC"]
     answer: 0
@@ -80,7 +87,7 @@ quiz:
   - q: "MISO ex-ante dosyasında 2026-10-30 HE18 için ILLINOIS.HUB satırları LMP 71.18, MCC 4.61, MLC -3.11 veriyor. Enerji bileşeni kaçtır?"
     choices: ["63.46", "71.18", "69.68"]
     answer: 2
-    why: "MISO enerji bileşenini yayımlamaz. MEC = LMP - MCC - MLC = 71.18 - 4.61 + 3.11 = 69.68. MLC negatif olduğu için çıkarınca artı olur. 63.46 işaret hatasıdır. INDIANA.HUB ve MICHIGAN.HUB aynı saatte aynı 69.68'i verir, doğru hesabın sınaması da budur."
+    why: "Dosyada enerji satırı yoktur. MEC = LMP - MCC - MLC = 71.18 - 4.61 + 3.11 = 69.68. MLC negatif olduğu için çıkarınca artı olur. 63.46 işaret hatasıdır. INDIANA.HUB ve MICHIGAN.HUB aynı saatte aynı 69.68'i verir, doğru hesabın sınaması da budur."
   - q: "2026-11-01 sabahı bir analist MISO'da bir rakibin bugünkü üretim planını görmek istiyor. Elindeki kamusal veri hakkında hangisi doğru?"
     choices: ["`_da_co.zip` ertesi gün maskesiz yayımlanır", "Data Exchange anahtarıyla birim bazında çıkış alınır", "Birim planı yayımlanmaz, en yeni teklif dosyası 2026-08-03 piyasa gününe aittir ve maskelidir"]
     answer: 2
@@ -95,7 +102,7 @@ Bu derste birkaç kısaltma sürekli geçer. DA day-ahead, RT real-time demektir
 
 ### PJM: tek depo, anahtarlı API
 
-Data Miner 112 belgeli besleme (feed) sunar: LMP, yan hizmet fiyatları, yük, tahmin, yakıta göre üretim, toplu kesintiler, kısıtlar, uplift, maskeli teklifler, FTR teklifleri. Tarayıcı arayüzü açıktır. API için ücretsiz anahtar ve PJM araç hesabı gerekir. Üye olmayan kullanıcı `accountmanager@pjm.com` adresine iç kullanımı teyit eden bir e-posta yazar. "Data Miner 2" adı 2020'de "Data Miner" oldu, ama arayüz adresi hâlâ `dataminer2.pjm.com`'dur.
+2026-02-10 tarihli API Guide 112 Data Miner beslemesini (feed) belgeler, 26.12 ve 26.12.1 sürümleri Aralık 2026'da altı besleme daha ekledi: LMP, yan hizmet fiyatları, yük, tahmin, yakıta göre üretim, toplu kesintiler, kısıtlar, uplift, maskeli teklifler, FTR teklifleri. Tarayıcı arayüzü açıktır. API için ücretsiz anahtar ve PJM araç hesabı gerekir. Üye olmayan kullanıcı `accountmanager@pjm.com` adresine iç kullanımı teyit eden bir e-posta yazar. "Data Miner 2" adı 2020'de "Data Miner" oldu, ama arayüz adresi hâlâ `dataminer2.pjm.com`'dur.
 
 Her besleme `/<feed>` ve `/<feed>/metadata` yollarıyla açılır. Çıktı JSON, XML ya da `format=csv` olur. Anahtar başlıkta gider:
 
@@ -106,34 +113,34 @@ Ocp-Apim-Subscription-Key: <anahtarın>
 
 Bu istek biçimi API Guide'dan ve gridstatus kodundan gelir. Tarih filtresini ve besleme başına en eski tarihi metadata yolundan oku. Geçerli bir anahtarla burada test edilmedi.
 
-Data Miner dışında üç açık kaynak daha var. Data Viewer misafir görünümüyle son 4 ile 72 saati gösterir, IT SCED tahmin fiyatı da dahildir, ama resmi fatura değeri için kullanılmaz. RPM (kapasite müzayedesi), FTR (finansal iletim hakkı) ve LMP Model sayfaları açık XLSX dosyaları verir. Bağımsız piyasa izleyicisi Monitoring Analytics, gizli veriden toplu sonuçlar yayımlar. Toplam tıkanıklık ve uplift gibi sayıları başka kimse hesaplayamaz.
+Data Miner dışında üç açık kaynak daha var. Data Viewer (2026-11-01'de okundu) misafir görünümüyle son 4 ile 72 saati gösterir, IT SCED tahmin fiyatı da dahildir, ama resmi fatura değeri için kullanılmaz. RPM (kapasite müzayedesi), FTR (finansal iletim hakkı) ve LMP Model sayfaları açık XLSX dosyaları verir. Bağımsız piyasa izleyicisi Monitoring Analytics, gizli veriden toplu sonuçlar yayımlar. Toplam tıkanıklık maliyeti gibi katılımcı verisi isteyen toplamlar onun raporlarından okunur.
 
 ### MISO: üç kanal
 
-**Market Reports**, `docs.misoenergy.org/marketreports/<ad>` altındaki statik dosyalardır. 235 rapor adı vardır, hesap gerekmez, dizin listesi yoktur. Dosya adını sen kurarsın:
+**Market Reports**, `docs.misoenergy.org/marketreports/<ad>` altındaki statik dosyalardır. 2026-11-01'deki katalog sorgusu 235 rapor adı verdi. Hesap gerekmez, dizin listesi yoktur. Dosya adını sen kurarsın:
 
 ```text
 https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv
 ```
 
-Günlük dosyalar 2023-01-01'de başlar. Daha eskisi aylık ZIP'lerdedir: `YYYYMM_da_lmp_csv.zip` 2005-04'ten 2015-02'ye, `YYYYMM_da_expost_lmp_csv.zip` 2015-02'den 2022-12'ye, `YYYYMM_rt_lmp_final_csv.zip` 2005-04'ten 2022-12'ye gider. Tek bir günlük DA dosyası 1.2 MB, haftalık 5 dakikalık `_5MIN_LMP.zip` 46 MB'tır.
+Günlük dosyalar 2023-01-01'de başlar. Daha eskisi aylık ZIP'lerdedir: `YYYYMM_da_lmp_csv.zip` 2005-04'ten 2015-02'ye, `YYYYMM_da_expost_lmp_csv.zip` 2015-02'den 2022-12'ye, `YYYYMM_rt_lmp_final_csv.zip` 2005-04'ten 2022-12'ye gider. Tek bir günlük DA dosyası 1.2 MB, haftalık 5 dakikalık `_5MIN_LMP.zip` yaklaşık 45 MB'tır.
 
 **Public API**, `public-api.misoenergy.org` adresinde 38 uçlu anahtarsız JSON'dur. Eski "real-time data broker" 2025-12-12'de bitti, adresi artık `no data` döner. Fiyat tarafında yalnız bugün ve en fazla dünü tutar, yani tarih aracı değildir. MISO dakikada birden sık erişmemeni ister. Sayılar metin olarak gelir, sütun sırası uca göre değişir.
 
 **Data Exchange**, Pricing ve Load, Generation and Interchange API'lerini sunar. Ücretsizdir, MISO site hesabı ve API başına abonelik ister. Kota dakikada 100, günde 24,000 çağrıdır. Dakika sınırını aşınca 429, günlük kotayı aşınca `Retry-After` ile 403 döner. Veri günde bir yenilenir: DA yaklaşık 18:45 GMT, RT yaklaşık 08:45 GMT. Yani canlı kanal değildir. İki haftada bir çarşamba 15:30 EDT'de yaklaşık 30 dakika bakım vardır ve 500 hatası verir. MISO'nun FAQ'ı ABD dışından erişimi yalnız IP beyaz listesiyle tanır.
 
-| Sistem | Erişim | Maliyet | Durum, 2026-11-01 testi |
+| Sistem | Erişim | Maliyet | Durum, 2026-12-28 testi |
 |---|---|---|---|
 | PJM Data Miner arayüzü | Açık | Ücretsiz | Kabuk sayfa yanıt verdi |
-| PJM Data Miner API | Anahtar ve hesap | Ücretsiz | ABD dışı ağdan anahtarsız 403. Yanıt güvenlik cihazından geldi, neden belirsiz |
-| PJM Data Viewer | Misafir | Ücretsiz | Açıldı |
+| PJM Data Miner API | Anahtar ve hesap | Ücretsiz | Anahtarsız 403, yanıt güvenlik cihazından. 2026-11-02'de ABD'deki bir ağdan 401 geldi, yani yalnız anahtar eksikti |
+| PJM Data Viewer | Misafir | Ücretsiz | Zaman aşımı; 2026-11-01'de açılmıştı |
 | PJM RPM, FTR, LMP Model dosyaları | Açık | Ücretsiz | Açıldı |
 | PJM Markets Gateway, FTR Center, Capacity Exchange | Katılımcı | Üyelik | Test edilmedi |
 | MISO Market Reports | Açık | Ücretsiz | Açıldı |
 | MISO Public API | Açık | Ücretsiz | Açıldı |
-| MISO Data Exchange | Hesap, abonelik, ABD ya da beyaz liste IP | Ücretsiz | ABD dışı ağdan 403 |
+| MISO Data Exchange | Hesap, abonelik, ABD ya da beyaz liste IP | Ücretsiz | 403. MISO'nun FAQ'ı bunu onaylı bölgenin dışındaki IP ile açıklar |
 
-Testler tek bir ABD dışı ağdan, anahtarsız yapıldı. Bir ABD adresinden davranış farklı olabilir.
+Testler çıkış ülkesi kontrol edilmemiş tek bir ağdan, anahtarsız yapıldı. Başka bir adresten davranış farklı olabilir.
 
 ### Bir fiyatın yaşam döngüsü
 
@@ -144,14 +151,14 @@ Gerçek zaman fiyatı tek bir sayı değildir. Birkaç aşamadan geçer ve her a
 | Teslime yakın sinyal, uzlaşmaya girmez | `five_min_itsced_lmps`, iki saatlik IT SCED bakışı | Ex-ante: `GetExAnteLmp`, `_5min_exante_lmp.xlsx` |
 | İlk ödeme fiyatı | `rt_unverified_fivemin_lmps`, 5 dakikada bir | Ex-post: `GetRealTimeFiveMinExPost`. Günlük doğrulamaya kadar geçicidir |
 | Doğrulanmış | `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` | Prelim: `_rt_lmp_prelim.csv`. BPM D+1 12:00 EST der, canlıda D+1 11:19 UTC'de geldi |
-| Nihai | `rt_fivemin_mnt_lmps`, `rt_da_monthly_lmps`. M+1, 4. iş günü 10:00, son teyit 2018 | Final: `_rt_lmp_final.csv`. Beşinci iş günü 17:00 EST'ye kadar, canlıda iki örnekte D+4 |
+| Nihai | `rt_fivemin_mnt_lmps`, `rt_da_monthly_lmps`. M+1, 4. iş günü 10:00, son teyit 2018 | Final: `_rt_lmp_final.csv`. Beşinci iş günü 17:00 EST'ye kadar, canlıda beş örnekte D+2 ile D+4 arası |
 | Sonradan düzeltme | Satır sürümü, `version_nbr` | Adlı paketler, örneğin `July 15 2026 Pricing Correction` |
 
 MISO'da ex-ante ile ex-post yalnız zaman farkı değildir, iki ayrı fiyatlama yöntemidir. Ex-ante SCED'den gelir, ex-post SCED-Pricing'den (ELMP) gelir. Uzlaşma yalnız ex-post'u kullanır. 2026-11-01 DA dosyalarında 63,072 düğüm-saatin 39,963'ü yarım sentten fazla ayrıştı, en büyük fark \$2.53 oldu.
 
 Day-ahead tarafında iki operatör de sonucu 13:30 EPT'ye yayımlar. PJM kapısı 11:00, MISO kapısı 10:30 EPT'dir. MISO ex-post dosyası 13:30 ile 16:30 EPT arasında gelir, canlı damga 14:04 EDT oldu.
 
-Bir PJM fiyatı neden sonradan değişir? Manual 11 §2.10-2.11 yeniden hesap sebeplerini sayar: veri girişi hatası, program hatası, kayıt hatası. LPC, PJM'in 5 dakikalık fiyat hesabıdır. Gecikmeli girilen bir iletim kısıtı dört LPC aralığının altındaysa fiyat değişmez, dört ve üzeriyse yeniden hesaplanır. MISO'da bir saatte en fazla 11 aralık başarısız olursa ağırlıkları komşulara geçer. Bütün saat başarısızsa ve saat kısıtsız, kıtlık fiyatsızsa ex-post yerine ex-ante gelir. Kısıtlıysa fiyat en iyi kaynaklardan yeniden kurulur.
+Bir PJM fiyatı neden sonradan değişir? Manual 11 §2.10-2.11 yeniden hesap sebeplerini sayar: veri girişi hatası, program hatası, kayıt hatası. LPC, PJM'in 5 dakikalık fiyat hesabıdır. Bir iletim kısıtı dört LPC aralığından kısa gecikmeyle girildiyse fiyat değişmez, dört ve üzeriyse yeniden hesaplanır. PJM'in bir süresi de vardır: düzeltilmiş sonuç D'den sonraki 10. takvim günü 17:00'ye kadar yayımlanmazsa ilk sonuç kesinleşir (OA Schedule 1 §1.10.8(e)). MISO'da bir saatte en fazla 11 aralık başarısız olursa ağırlıkları komşulara geçer. Bütün saat başarısızsa ve saat kısıtsız, kıtlık fiyatsızsa ex-post yerine ex-ante gelir. Kısıtlıysa fiyat en iyi kaynaklardan yeniden kurulur.
 
 ### Kimlikler
 
@@ -159,9 +166,9 @@ Bir PJM fiyatı neden sonradan değişir? Manual 11 §2.10-2.11 yeniden hesap se
 |---|---|---|
 | En alt seviye | Bara, tam sayı `pnode_id` | EPNode, örneğin `L CIN 08OBRIEN LD` |
 | Uzlaşma seviyesi | Aynı pnode ve aggregate'ler | CPNode, örneğin `ALTE.1ROCKGEN`, en çok 14 karakter |
-| Sayı | 14,099 satır Bus Model, 12 hub (Eylül 2026) | 2,628 CPNode: 1,718 Gennode, 440 Loadzone, 424 Hub, 46 Interface |
+| Sayı | 2026-09-16 tarihli Bus Model'de 14,098 bara, 12 hub | 2026-12-28'de 2,660 CPNode: 1,745 Gennode, 443 Loadzone, 426 Hub, 46 Interface. 1 Aralık modelinden önce 2,628 idi |
 | Tip alanı | `pnode_type`, `pnode_subtype` | `Type` sütunu. `.AZ` ARR (auction revenue right) zone'ları içindir |
-| Model güncellemesi | Üç ayda bir. 2026: Mar 11, Haz 10, Eyl 16 | Üç ayda bir: Mar 1, Haz 1, Eyl 1, Ara 1 |
+| Model güncellemesi | Üç ayda bir. 2026: Mar 11, Haz 10, Eyl 16, Ara 16 | Üç ayda bir: Mar 1, Haz 1, Eyl 1, Ara 1 |
 | Değişim kaydı | `pnode`: `effective_date`, `termination_date` (aktifse 9999-12-31) | `aggregated-pnode?date=`, `Dead_Node_Report` |
 
 PJM düğüm koordinatı vermez. Konum verisini Critical Energy Infrastructure Information sayar, şebeke şekil dosyası da yayımlamaz. İki piyasada da düğümden santrale haritayı isimleri EIA verileriyle eşleyerek kurarsın.
@@ -172,14 +179,14 @@ PJM düğüm koordinatı vermez. Konum verisini Critical Energy Infrastructure I
 |---|---|---|
 | Enerji teklifleri | `energy_market_offers`, dört ay, maskeli | `_da_co.zip`, `_rt_co.zip`, 90 gün, yalnız temizlenen teklifler, rastgele birim kodu |
 | Talep ve sanal teklifler | `hrl_da_demand_bids`, `hrl_da_incs_decs`, fiyat noktasına toplu, kimliksiz | `_bids_cb.zip`, 90 gün, teklif seviyesinde, maskeli katılımcı kodu |
-| FTR sonuçları | **İsimli**. 2026/27 yıllık 1. tur: 117,990 satır, 244 katılımcı | **İsimli**. Kasım 2026 aylık: 121,159 satır, 147 katılımcı |
-| Uplift | `gen_specific_uplift_credit`, aylık, bir ay gecikmeli, `generator` alanlı | `_Total_Uplift_by_Resource.xlsx`, isimli CPNode |
+| FTR sonuçları | **İsimli**. 2026/27 yıllık 1. tur: 117,990 satır, 244 katılımcı | **İsimli**. Kasım 2026 müzayedesi, kasım dönemi: 121,159 satır, 147 katılımcı |
+| Uplift | `gen_specific_uplift_credit`, aylık, bir ay gecikmeli, `generator` alanlı | `_Total_Uplift_by_Resource.xlsx`, isimli CPNode. 2026-12-01 dosyası Eylül 2026'yı kapsar |
 | Kapasite | Taahhütler gizli, toplu arz eğrileri açık | ZRC (MISO kapasite kredisi) teklifleri bir ay sonra, isimsiz |
 | Birim çıkışı, nodal yük | Kapalı | Hiçbir raporda görünmedi |
 | Birim kesintisi | Yalnız toplu | Yalnız toplu |
 | Teslimden önce birim planı | Yok | Yok |
 
-Uplift, piyasa gelirinin karşılamadığı maliyeti telafi eden ödemedir. Bu tabloda iki sürpriz var. Rakibin bugünkü planını göremezsin, ama FTR pozisyonunu isimle görürsün. Üretimi kapalı bir santralin uplift kaydı isimle açık olabilir. MISO'nun maskesi sabittir: `A3153` kodu 2026-07-31 ve 2026-08-01'de aynı birimdir. Baştaki harf rastgeleleştirme sürümünü gösterir, yani maske bir gün sıfırlanabilir. PJM'in maskesinin zamanda sabit olup olmadığı belirsizdir.
+Uplift, piyasa gelirinin karşılamadığı maliyeti telafi eden ödemedir. Bu tabloda iki sürpriz var. Rakibin bugünkü planını göremezsin, ama FTR pozisyonunu isimle görürsün. Üretimi kapalı bir santralin uplift kaydı isimle açık olabilir. MISO'nun maskesi sabittir: kılavuz birim kodunu her birime özgü, tutarlı bir numara diye tanımlar ve 2026-09-28 dosyasındaki 1,515 kodun hepsi 2026-09-29 dosyasında da vardır. Baştaki harf rastgeleleştirme sürümünü gösterir, yani maske bir gün sıfırlanabilir. PJM'in maskesinin zamanda sabit olup olmadığı belirsizdir.
 
 PJM'in toplu yayımı M33 §6.1'deki testten geçer: üçten fazla katılımcının verisi ve en az iletim zonu kadar bir alan gerekir. Yakıt karışımı için her yakıtta en az üç kaynak ister.
 
@@ -202,7 +209,7 @@ $$C=\left\lceil\frac{R}{r_{max}}\right\rceil,\qquad T=\frac{C}{c}$$
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
 | $R$ | Çekilecek satır sayısı | Satır | Tanım |
-| $L$ | Konum sayısı. PJM baraları için 14,099 | Konum | PJM Bus Model, Eylül 2026 |
+| $L$ | Konum sayısı. PJM baraları için 14,098 | Konum | PJM Bus Model, Eylül 2026 |
 | $I$ | Gündeki aralık. 5 dakikada 288, saatlikte 24. Geri alınan günde 300 ve 25 | Aralık/gün | Tanım |
 | $D$ | Gün sayısı | Gün | Tanım |
 | $r_{max}$ | Çağrı başına üst sınır, 50,000 | Satır/çağrı | PJM API Guide |
@@ -210,7 +217,7 @@ $$C=\left\lceil\frac{R}{r_{max}}\right\rceil,\qquad T=\frac{C}{c}$$
 | $c$ | Hız sınırı. Üye 600, üye olmayan 6 | Bağlantı/dk | PJM Data Miner sayfası |
 | $T$ | Yanıt süresi hariç alt sınır | Dakika | Tanım |
 
-$L$ bir tahmindir. 14,099 Bus Model satır sayısıdır, besleme satırı değil. Beslemede hub ve zone gibi aggregate'ler de vardır. `gridstatus` notlarına göre geçmiş bir saat 13,018 düğüm döndürür. Gerçek sayıyı `totalRows` ile doğrula.
+$L$ bir tahmindir. 14,098 Bus Model satır sayısıdır, besleme satırı değil. Beslemede hub ve zone gibi aggregate'ler de vardır. `gridstatus` notlarına göre geçmiş bir saat 13,018 düğüm döndürür. Gerçek sayıyı `totalRows` ile doğrula.
 
 MISO'da bütçe başka bir şekle girer. Market Reports için çağrı sayısı dosya sayısıdır, yani gün başına bir istek. Data Exchange'te iki sınır birlikte işler: dakikada 100 çağrıyla 24,000'lik günlük kota $24{,}000/100=240$ dakikada biter. Sayfa boyutu MISO tarafından sabittir, değeri kaynaklarda yoktur.
 
@@ -233,7 +240,7 @@ $$h=\left\lceil\frac{\ell}{60}\right\rceil,\qquad t^{EST}_{bas}=\ell-5\,\text{da
 | 5 saat | EST ile UTC farkı. Yaz saatinde değişmez | Saat | MISO dosya başlığı, canlı test |
 | $\ell$ | Gece yarısından beri dakika olarak aralık sonu. Aralık 5 ile 1440 arasıdır, 00:00 etiketi önceki günün 1440'ıdır | Dakika | Canlı test, BPM-002 §9.1.5.1 |
 
-Etiketin aralık sonu olduğunu iki kanıt gösterir. Birincisi canlı testtir: 00:05-01:00 etiketlerinin ortalaması 2,628 düğümün hepsinde `20261031_rt_lmp_prelim.csv` HE1 değerini 0.005 içinde verdi. 00:00-00:55 etiketleri \$17.58'e kadar ıskaladı. İkincisi BPM-002 §9.1.5.1'dir: bir saatin aralıklarını 1205'ten 1300'e kadar sayar.
+Etiketin aralık sonu olduğunu iki kanıt gösterir. Birincisi 2026-12-28'de yinelenen canlı testtir: 17:05-18:00 etiketlerinin ortalaması 2,660 düğümün hepsinde `20261227_rt_lmp_prelim.csv` HE18 değerini 0.005 içinde verdi. 17:00-17:55 etiketleri \$15.87'ye kadar ıskaladı. İkincisi BPM-002 §9.1.5.1'dir: bir saatin aralıklarını 1205'ten 1300'e kadar sayar.
 
 | Konu | PJM | MISO dosyaları | MISO Public API |
 |---|---|---|---|
@@ -242,7 +249,7 @@ Etiketin aralık sonu olduğunu iki kanıt gösterir. Birincisi canlı testtir: 
 | Geri alınan gün | 25 saat | 24 sütun | EST'de 24 saat |
 | Birleştirme anahtarı | `datetime_beginning_utc` | Yukarıdaki formül | Yukarıdaki formül |
 
-MISO'da piyasa kapıları EPT'dir, dosya saatleri EST'dir. Aynı piyasada iki saat dili yan yana durur.
+MISO'da day-ahead kapıları EPT'dir, dosya saatleri EST'dir. Aynı piyasada iki saat dili yan yana durur.
 
 ### 5 dakikadan saate
 
@@ -252,7 +259,7 @@ $$LMP^{RT}_{h}=\frac{\sum_{y}\tau_y\,LMP_y}{\sum_{y}\tau_y},\qquad \sum_{y}\tau_
 
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
-| $LMP_y$ | $y$ aralığının 5 dakikalık ex-post LMP'si | \$/MWh | MISO BPM-002 r26 §9.1.5.1 |
+| $LMP_y$ | $y$ aralığının 5 dakikalık ex-post LMP'si | \$/MWh | MISO BPM-002 r27 §9.1.5.1 |
 | $\tau_y$ | Aralığın ağırlığı, normalde 5 | Dakika | Aynı |
 | $LMP^{RT}_{h}$ | Saatlik gerçek zaman fiyatı | \$/MWh | Aynı. Dosyada saat sütunu |
 
@@ -263,7 +270,7 @@ Eksik aralık kuralı BPM-002 §9.1.5.1'dedir:
 - **Saatin başı eksikse** ağırlık sonrakine geçer. 1205 eksikse 1210 on dakika sayılır.
 - **Saatin sonu eksikse** ağırlık öncekine geçer. 1300 eksikse 1255 on dakika sayılır.
 
-Ağırlık saatin dışına çıkmaz ve toplam 60 dakika kalır. Bu kural MISO'nundur. PJM'de 12 temiz aralıkta hesap aynı basit ortalamaya iner, eksik aralık kuralı bu notlarda yoktur.
+Ağırlık saatin dışına çıkmaz ve toplam 60 dakika kalır. Bu kural MISO'nundur. PJM'de 12 temiz aralıkta hesap aynı basit ortalamaya iner. Başarısız aralıkta M11 §2.10 fiyatı başka veriden ya da komşu aralıktan yeniden hesaplar, bir ağırlık kuralı vermez.
 
 ### Enerji bileşeni
 
@@ -279,11 +286,11 @@ $$MEC_i = LMP_i - MCC_i - MLC_i$$
 
 | Konu | PJM | MISO |
 |---|---|---|
-| Enerji bileşeni | Yayımlanır: `system_energy_price_da`, `system_energy_price_rt` | Yayımlanmaz, çıkarmayla bulunur |
+| Enerji bileşeni | Yayımlanır: `system_energy_price_da`, `system_energy_price_rt` | Dosyalarda ve açık JSON'da yok, çıkarmayla bulunur. Anahtarlı Data Exchange `mec` alanı taşır (istemci kodu) |
 | Tıkanıklık | `congestion_price_da`, `_rt` | `Value = MCC` satırı |
 | Kayıp | `marginal_loss_price_da`, `_rt` | `Value = MLC` satırı |
 | Toplam | `total_lmp_da`, `_rt` | `Value = LMP` satırı |
-| İstisna | `rt_unverified_fivemin_lmps` enerji sütunu taşımaz, çıkarmayla bulunur | Yok |
+| İstisna | `rt_unverified_fivemin_lmps` ve `five_min_itsced_lmps` enerji sütunu taşımaz, çıkarmayla bulunur | Yok |
 
 MISO'da bir saatte $MEC$ her düğümde aynıdır. Bu, çekilen dosya için ucuz bir doğruluk testidir.
 
@@ -298,11 +305,11 @@ $$D^{arsiv}=D^{bugun}-N$$
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
 | $D$ | Teklifin piyasa günü | Tarih | MISO dosya adı |
-| $D^{yayim}_{MISO}$ | Teklif dosyasının çıkış günü. 06:19-07:19 UTC arası | Tarih | Canlı `Last-Modified`, beş ölçüm |
+| $D^{yayim}_{MISO}$ | Teklif dosyasının çıkış günü. 06:19-07:19 UTC arası | Tarih | Canlı `Last-Modified`, sekiz ölçüm |
 | $D^{yayim}_{PJM}$ | PJM teklif yayımı. Kaynak "four month delay" der, gün sayısı vermez | Tarih | PJM Data Availability |
 | $N$ | Arşiv eşiği. `da_hrl_lmps`, `rt_hrl_lmps` 731, `rt_fivemin_hrl_lmps` 186 | Gün | PJM Historic Data Guide |
 
-Arşiv sadece eski veri değildir, başka bir sorgu türüdür. Arşiv sorgusu tek bir UTC takvim yılında kalır, sıralama yapamaz, yalnız tarih, tip, `row_is_current` ve `version_nbr` ile süzer. Yani tek bir pnode'un eski geçmişini doğrudan alamazsın. Sınırı aşan sorgu hata verir. Tarih aralığı da 366 günün altında olmalıdır.
+Arşiv sadece eski veri değildir, başka bir sorgu türüdür. Arşiv sorgusu tek bir UTC takvim yılında kalır, sıralama yapamaz, yalnız tarih, tip, `row_is_current` ve `version_nbr` ile süzer. Beş dakikalık besleme tip filtresini hiç kabul etmez. Yani tek bir pnode'un eski geçmişini doğrudan alamazsın. Sınırı aşan sorgu hata verir. Tarih aralığı da 366 günü aşamaz (API Guide).
 
 ## Örnek
 
@@ -318,7 +325,7 @@ Arşiv sadece eski veri değildir, başka bir sorgu türüdür. Arşiv sorgusu t
 | MINN.HUB | 19.65 | -5.70 | -1.83 | 27.18 |
 | ARKANSAS.HUB | 14.85 | -11.53 | -0.80 | 27.18 |
 
-$MEC$ dört hubda da 27.18'dir, canlı dosyada 2,628 düğümün hepsinde de öyleydi. Indiana ile Arkansas arasındaki baz $33.41-14.85=18.56$ dolardır. Bunun $4.72-(-11.53)=16.25$ doları tıkanıklık, $1.51-(-0.80)=2.31$ doları kayıptır.
+$MEC$ dört hubda da 27.18'dir, dosyada her saat 2,628 düğümün hepsinde aynıydı. Indiana ile Arkansas arasındaki baz $33.41-14.85=18.56$ dolardır. Bunun $4.72-(-11.53)=16.25$ doları tıkanıklık, $1.51-(-0.80)=2.31$ doları kayıptır.
 
 **Adım 2. Saati hizala.** Aynı saatin üç etiketi, EST'de 12:00-13:00:
 
@@ -356,22 +363,22 @@ Toplam 470.45, temiz saatlik fiyat $470.45/12=39.2042$ dolardır.
 
 Etiket hatası en büyük hatadır, çünkü saatin sonundaki sıçramayı başka saate atar. Fark tam $(30.10-64.90)/12=-2.90$ dolardır.
 
-**Adım 4. Çekim bütçesini çıkar.** PJM, $L=14{,}099$, $r_{max}=50{,}000$.
+**Adım 4. Çekim bütçesini çıkar.** PJM, $L=14{,}098$, $r_{max}=50{,}000$.
 
 | Çekim | $R$ | $C$ | Üye olmayan, 6/dk | Üye, 600/dk |
 |---|---:|---:|---:|---:|
 | Tek bara, 1 gün, 5 dakika | 288 | 1 | 0.17 dk | 0.1 sn |
-| Tüm baralar, 1 gün, saatlik | 338,376 | 7 | 1.17 dk | 0.7 sn |
-| Tüm baralar, 1 gün, 5 dakika | 4,060,512 | 82 | 13.67 dk | 8.2 sn |
-| Geri alınan gün, 5 dakika | 4,229,700 | 85 | 14.17 dk | 8.5 sn |
-| Tüm baralar, 1 yıl, saatlik | 123,507,240 | 2,471 | 6.86 saat | 4.12 dk |
-| Arşivde 31 gün, 5 dakika | 125,875,872 | 2,518 | 6.99 saat | 4.20 dk |
+| Tüm baralar, 1 gün, saatlik | 338,352 | 7 | 1.17 dk | 0.7 sn |
+| Tüm baralar, 1 gün, 5 dakika | 4,060,224 | 82 | 13.67 dk | 8.2 sn |
+| Geri alınan gün, 5 dakika | 4,229,400 | 85 | 14.17 dk | 8.5 sn |
+| Tüm baralar, 1 yıl, saatlik | 123,498,480 | 2,470 | 6.86 saat | 4.12 dk |
+| Arşivde 31 gün, 5 dakika | 125,866,944 | 2,518 | 6.99 saat | 4.20 dk |
 
-Üçüncü satırda yuvarlamasız hesap $4{,}060{,}512/300{,}000=13.54$ dakikadır. Sayfalar tam sayı olduğu için 13.67 dakika olur.
+Üçüncü satırda yuvarlamasız hesap $4{,}060{,}224/300{,}000=13.53$ dakikadır. Sayfalar tam sayı olduğu için 13.67 dakika olur.
 
-Son satır arşiv kuralının bedelidir. 186 günden eski 5 dakikalık veride bir pnode'u süzemezsin. 31 günün tek pnode'u için de bütün tarihi çeker, sonra kendi tarafında süzersin. Tip filtresinin bunu ne kadar azalttığı kaynaklarda ölçülmedi. Arşiv dışında aynı pnode günde 1 çağrıdır.
+Son satır arşiv kuralının bedelidir. 186 günden eski 5 dakikalık veride bir pnode'u süzemezsin. 31 günün tek pnode'u için de bütün tarihi çeker, sonra kendi tarafında süzersin. Tip filtresi burada işe yaramaz, çünkü bu besleme onu kabul etmez. Arşiv dışında aynı pnode'un 31 günü 8,928 satırdır, yani tek çağrı.
 
-MISO'da aynı işler dosya sayısıdır. 2023-01-01 ile 2026-10-31 arasındaki günlük DA dosyaları 1,400 adettir. Dosya başına 1.2 MB ile yaklaşık 1.68 GB eder. Beklenen satır sayısı da kontroldür: 2,628 düğüm ve 3 değer `Value` satırı olarak 7,884 satır verir. `Rolling` çağrısındaki 404,712 satır, 154 aralığa bölününce tam 2,628 çıkar.
+MISO'da aynı işler dosya sayısıdır. 2023-01-01 ile 2026-10-31 arasındaki günlük DA dosyaları 1,400 adettir. Dosya başına 1.2 MB ile yaklaşık 1.68 GB eder. Beklenen satır sayısı da kontroldür. 2026-11-01 dosyasında 2,628 düğüm ve 3 değer `Value` satırı olarak 7,884 satır verir; o günkü `Rolling` çağrısının 404,712 satırı 154 aralığa bölününce tam 2,628 çıkar. 2026-12-28'de aynı kontrol 239,400 / 90 = 2,660 verdi, yani yeni düğüm sayısını.
 
 **Adım 5. Sürüm filtresi.** Örnek bir PJM saatinde 12 aralık 40.00 dolardır. Bir aralık ilk sürümde 100.00 yazılmış, sonra 40.00'a düzeltilmiştir. `row_is_current` süzülmezse 13 satır gelir.
 
@@ -392,7 +399,7 @@ Satır sayısı kontrolü bu hatayı yakalar. Bir saatte 12'den fazla satır gö
 | PJM saatlik arşiv sınırı | 2026-11-01 eksi 731 gün | Yaklaşık 2024-10-31 |
 | PJM 5 dakikalık arşiv sınırı | 2026-11-01 eksi 186 gün | Yaklaşık 2026-04-29 |
 
-Arşiv sınırları yaklaşıktır, çünkü eşiğin hangi saatte uygulandığı metinde yok. Sınırı aşan sorgu hata verdiği için sorguyu sınırın iki yanında böl.
+Arşiv sınırları yaklaşıktır, çünkü eşiğin hangi saatte uygulandığı metinde yok. Sınırı aşan sorgu hata verdiği için sorguyu sınırın iki yanında böl. MISO kuralı 2026-12-28'de yeniden sınandı ve tuttu: `20260929_da_co.zip` 200, `20260930_da_co.zip` 404 döndü.
 :::
 
 ## Veride nerede görürsün
@@ -412,13 +419,13 @@ Arşiv sınırları yaklaşıktır, çünkü eşiğin hangi saatte uygulandığ�
 | Sanal teklif | `hrl_da_incs_decs`, `day_inc_dec_utc` | `_bids_cb.zip`: `Market Participant Code`, `MW`, `LMP`, tip F, P, D, I |
 | Uplift | `gen_specific_uplift_credit`: `generator`, `pnode_id` | `_Total_Uplift_by_Resource.xlsx` |
 
-PJM alan adları API Guide'dan ve gridstatus kodundan gelir. PJM API burada anahtarla çalıştırılmadı, canlı satır görülmedi. MISO dosyaları 2026-11-01'de açılıp okundu.
+PJM alan adları API Guide'dan ve gridstatus kodundan gelir. PJM API burada anahtarla çalıştırılmadı, canlı satır görülmedi. MISO dosyaları 2026-11-01'de ve yeniden 2026-12-28'de açılıp okundu.
 :::
 
 ::: dikkat
 **Dosya adındaki tarih aynı şeyi demez.** `20261030_da_expost_lmp.csv` piyasa günü 10/30'dur. `20261030_da_bc.xls` piyasa günü 10/31'i, `20261030_rt_pbc.csv` piyasa günü 10/29'u yazar. Yük, yakıt ve kısıt dosyalarında ad yayım tarihidir. Tarihi dosyanın içinden oku.
 
-**MISO prelim dosyası kaybolur.** Katalogda 2026-11-01'de yalnız 5 `rt_lmp_prelim` dosyası vardı. 10/27 prelim dosyası final gelince gitti. Revizyon ölçeceksen günlük kaydet. Fark raporla API arasında da çıkabilir: MISO raporları tek seferlik görüntü sayar, API değerini "correct" olarak tanımlar.
+**MISO prelim dosyası kaybolur.** 2026-12-28'de yalnız beş `rt_lmp_prelim` dosyası vardı: 12/23 ile 12/27 arası. 12/22 prelim dosyası final gelince gitti. Revizyon ölçeceksen günlük kaydet. Fark raporla API arasında da çıkabilir: MISO raporları tek seferlik görüntü sayar, API değerini "correct" olarak tanımlar.
 
 **PJM eski sorguyu eski sonuçla yanıtlayabilir.** gridstatus'a göre Data Miner daha önce gördüğü sorguyu o anki sonuç kümesiyle yanıtlayabilir. Sorun Eylül 2026 model güncellemesinden sonra görüldü. İstemci bu yüzden açık `startRow` kullanır ve her sayfada `totalRows` kontrol eder. Sayfalarda `totalRows` değişirse çekimi baştan yap. Bu bilgi ikincildir.
 
@@ -432,9 +439,9 @@ PJM alan adları API Guide'dan ve gridstatus kodundan gelir. PJM API burada anah
 :::
 
 ::: dikkat
-**Yakın değişiklikler, 2026-11-01 itibarıyla.**
+**Son ve beklenen değişiklikler, 2026-12-28 itibarıyla.**
 
-- **PJM, 2026-12-01.** Regulation Redesign Phase 2 yürürlüğe girdi. RegUp ve RegDn artık ayrı üründür. Aynı gün canlıya geçen Data Miner 26.12 dört yeni besleme ekledi, yan hizmet LMP beslemelerinde birleşik etiketleri kaldırdı. Eski adı okuyan kod kırılır. Sürüm 25.09 zaten `reg_prices` sütunlarını yeniden adlandırdı.
+- **PJM, 2026-12-01.** Regulation Redesign Phase 2 yürürlüğe girdi. RegUp ve RegDn artık ayrı üründür. Aynı gün canlıya geçen Data Miner 26.12 dört yeni besleme ekledi, yan hizmet LMP beslemelerinde birleşik etiketleri kaldırdı. Eski adı okuyan kod kırılır. Sürüm 25.09 zaten `reg_prices` sütunlarını yeniden adlandırdı. Sürüm 26.12.1 (2026-12-21) saatlik net yükü ve tahminini ekledi.
 - **MISO rapor planı, belirsiz.** MISO fiyat ve yük raporlarını kaldırma planını durdurdu, ama FAQ hâlâ "will eventually discontinue" der. İki metin de tarihsizdir. Yalnız `docs.misoenergy.org` üstüne kurulan bir boru hattı bir gün kaynağını kaybedebilir.
 - **gridstatus 0.37.0 (2026-10-23).** PyPI sürümü MISO'nun anahtarlı ağ geçidine bağlanamaz, çünkü sertifika demeti eskidir. Düzeltme yalnız `main` dalındadır. PJM için `PJM_API_KEY` ister. Kodda PJM sitesinden alınmış gömülü bir anahtar vardır, onu kullanma.
 - **Sürümsüz değişim.** PJM 2025-11-19'da `day_gen_capacity` verisini 2012'den yeniden yükledi, bu beslemede `version_nbr` yok. Yani geçmiş sürüm izi bırakmadan değişebilir. Çektiğin dosyayı çekim tarihi, `Last-Modified` ve varsa `version_nbr` ile sakla.

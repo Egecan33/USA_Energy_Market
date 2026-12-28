@@ -3,33 +3,42 @@ id: nodal-tek-fiyat
 track: gecis
 title: "Neden düğümsel fiyat: iki baralı ilk örnek"
 minutes: 15
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-02
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137, yürürlük 2026-07-28"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "s. 22 (LMP bileşenleri); s. 23 (day-ahead amacı); §2.2 (ceza faktörü fiyatı belirler); §2.5.3.2 (N+1 marjinal kaynak); §2.17, s. 80-81 (ceza faktörleri)"
+    section: "PDF s. 22 (LMP bileşenleri); PDF s. 23 (day-ahead amacı); §2.5.3.2, PDF s. 60 (N+1 marjinal kaynak); §2.17, PDF s. 81-82 (ceza faktörleri); §4.3.2, PDF s. 126 (reactive transfer interface)"
   - title: "PJM Manual 03: Transmission Operations"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m03.pdf"
-    section: "Normal ve emergency rating kademeleri, kontenjans sonrası yüklenmenin kontrolü"
+    section: "PDF s. 28, 31 (normal ve emergency rating, kontenjans sonrası yüklenmenin kontrolü)"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "§2.5(c) (Congestion Price ve Loss Price tanımı)"
+    section: "§2.5(c), PDF s. 334-335 (System Energy Price, Congestion Price ve Loss Price tanımı)"
   - title: "ISO-NE Internal Market Monitor, Markets Primer"
     url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
-    section: "s. 23 (LMP bileşenleri, tıkanıklıkta fiyat ayrışması)"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, yürürlük 2025-09-30"
+    section: "PDF s. 22-23 (LMP bileşenleri; dipnot 15: referans, yük ağırlıklı ortalama)"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§5.1.1, denklem 5-1 ile 5-11; §8.2.6.1 (Transmission Constraint Demand Curve)"
-  - title: "NYISO Market Services Tariff, yayım 2026-10-29, yürürlük 2026-09-16"
+    section: "§5.1.1, denklem 5-1 ile 5-11, PDF s. 197-203; §8.2.6.1 (Transmission Constraint Demand Curve); ana metnin r27 redline dosyası okundu"
+  - title: "NYISO Market Services Tariff, yayım 2026-12-07, Attachment B yürürlük 2026-09-16"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§2.18 (Reference Bus), §17.1.1 (LBMP), §17.1.4 (Transmission Shortage Cost)"
-  - title: "SPP Integrated Marketplace Protocols 120a, 2026-10-16 (onay bekleyen sürüm; LMP kimliğinde izlenen değişiklik yok)"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
-    section: "§4.5.3.1"
+  - title: "SPP Integrated Marketplace Protocols 121 (Active Version), 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.5.3.1, PDF s. 225-226"
+  - title: "PJM, LMP Bus Model, 2026-09-16"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/lmp-bus-model.xlsx"
+    section: "Düğüm listesi; 2026-12-28'de okundu"
+  - title: "MISO, day-ahead ExPost LMP, 2026-11-01"
+    url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
+    section: "HE1; hub ve düğüm değerleri"
+  - title: "ISO-NE, day-ahead LMP dosyası, 2026-11-01"
+    url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261101.csv"
+    section: "Alan adları ve lokasyon sayısı"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 11"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
     section: "Section 11 (tıkanıklık tanımı, yük ağırlıklı referans)"
@@ -39,27 +48,36 @@ sources:
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec13.pdf"
     section: "s. 2 (FTR'nin amacı), s. 5 (FTR sahipliği)"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 1"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec1.pdf"
+    section: "PDF s. 36 (control limit ve ceza faktörü), s. 82-83 (ilk dokuz ay tıkanıklık, 2026/27 dengelemesi)"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "s. 38 (control limit ve ceza faktörü), s. 83-84 (H1 2026 tıkanıklık, ARR ve FTR dengelemesi)"
-  - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 3"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "s. 58 ($30,000 ile $2,000 ayrımının yarattığı tutarsızlık)"
+    section: "PDF s. 84 (2025/26 ARR ve FTR dengelemesi)"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf"
+    section: "PDF s. 57-58 ($30,000 ile $2,000 ayrımının sonuçları)"
   - title: "NERC, State of Reliability 2026 Technical Assessment"
     url: "https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf"
-    section: "IROL tanımı, 30 dakika sınırı"
+    section: "PDF s. 60 (IROL tanımı, 30 dakika sınırı)"
   - title: "gridstatus, pjm.py (ikincil kaynak: PJM alan adları)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
     section: "da_hrl_lmps alanları"
-  - title: "gridstatus, nyiso.py (ikincil kaynak: NYISO alan adları ve yayımlanan işaret)"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
+  - title: "gridstatus, nyiso.py (ikincil kaynak: NYISO alan adları)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
-    section: "damlbmp alanları, congestion işareti"
+    section: "damlbmp alanları"
   - title: "gridstatus, caiso.py (ikincil kaynak: CAISO bileşen adları)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py"
     section: "PRC_LMP bileşenleri"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 12 (CRR)"
+    section: "PDF s. 81 (LMP, congestion rent ve CRR); s. 84 (2025 shadow price cap'leri)"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
     section: "NP4-183-CD, NP6-86-CD, LMPs by Resource Nodes"
@@ -106,7 +124,7 @@ quiz:
     why: "Akış 450 MW, limit 500 MW. Hat bağlamaz, gölge fiyat 0'dır ve iki bara aynı fiyatı görür. G1 tam kapasitede, yani marjinal değildir. Bir sonraki MW her iki barada da G2'den gelir, fiyat $60 olur. G1 teklifinin üstünde 450 × 35 = $15,750 marj kazanır, ama bu rant değildir. Üreticilerin aldığı $48,000, yükün ödediğine eşittir. Fiyat ayrışması için ucuz ünitenin sınırı değil, hattın sınırı gerekir."
 ---
 
-LMP (locational marginal price), şebekedeki belirli bir noktada 1 MW daha yük karşılamanın maliyetidir. ABD'nin organize piyasaları (PJM, MISO, SPP, NYISO, ISO-NE, ERCOT, CAISO) elektriği tek bir fiyatla değil, her düğüm için ayrı fiyatla temizler. Sebep fiziktir. Hat dolunca ucuz üretim yükün olduğu yere ulaşamaz, aynı saatte aynı elektrik iki farklı yerde iki farklı değer taşır. PJM'in piyasa izleyicisine göre PJM'de tıkanıklık maliyeti 2025'te \$3.17 milyardı, 2026'nın yalnız ilk yarısında \$3.54 milyar oldu. Bu derste düğümsel fiyatı en küçük şebekede, iki bara ve tek hatla, elle ve solver ile kuruyoruz.
+LMP (locational marginal price), şebekedeki belirli bir noktada 1 MW daha yük karşılamanın maliyetidir. ABD'nin organize piyasaları (PJM, MISO, SPP, NYISO, ISO-NE, ERCOT, CAISO) elektriği tek bir fiyatla değil, her düğüm için ayrı fiyatla temizler. Sebep fiziktir. Hat dolunca ucuz üretim yükün olduğu yere ulaşamaz, aynı saatte aynı elektrik iki farklı yerde iki farklı değer taşır. PJM'in piyasa izleyicisine göre PJM'de tıkanıklık maliyeti 2025'te \$3.17 milyardı, 2026'nın yalnız ilk dokuz ayında \$4.91 milyar oldu. Bu derste düğümsel fiyatı en küçük şebekede, iki bara ve tek hatla, elle ve solver ile kuruyoruz.
 
 ## Nasıl çalışır
 
@@ -114,7 +132,7 @@ Organize piyasayı bir RTO ya da ISO işletir (regional transmission organizatio
 
 Temizleme dört adımdır:
 
-1. Model bütün teklifleri (offer), her düğümün yükünü ve hat limitlerini birlikte alır. Toplam üretim maliyetini en aza indirir. PJM day-ahead piyasasını böyle kurar (Manual 11, s. 23).
+1. Model bütün teklifleri (offer), her düğümün yükünü ve hat limitlerini birlikte alır. Toplam üretim maliyetini en aza indirir. PJM day-ahead piyasasını böyle kurar, enerji ile rezervi birlikte temizler (Manual 11, PDF s. 23).
 2. En ucuz üretim hat limitine kadar akar.
 3. Hat dolunca hattın arkasındaki düğüm ucuz üretime ulaşamaz. Bu duruma binding constraint, yani bağlayan kısıt denir. Bir sonraki MW orada yerel üniteden gelir. Artık iki marjinal ünite, dolayısıyla iki fiyat vardır.
 4. İki fiyatın farkı kısıtın gölge fiyatıdır (shadow price). Limit 1 MW artsa toplam maliyetin ne kadar düşeceğini söyler.
@@ -123,7 +141,7 @@ Fiyat ayrışınca para da ayrışır. Yük pahalı düğümde öder, üretici u
 
 Peki limit nereden gelir? Örnekteki sabit sayı gerçek hayatta katmanlıdır. PJM hatları normal rating içinde tutar. Tek bir arızadan sonra kalan tesislerin de emergency rating içinde kalmasını sağlar. Bunu arıza olmadan önce, redispatch dahil araçlarla yapar (Manual 03). Yani bağlayan kısıt çoğu zaman bir hattın bugünkü akışı değil, başka bir hat düşerse oluşacak akıştır. AP South gibi reaktif transfer arayüzleri de ayrı bir kısıt sınıfıdır (Manual 11). IROL (Interconnection Reliability Operating Limit) ise aşılırsa kararsızlık, kontrolsüz ayrılma ya da kaskad riski doğuran limittir ve en çok 30 dakika aşılabilir (NERC, 2026).
 
-Düğüm sayısı büyüktür. PJM'in Bus Model dosyasında Eylül 2026 itibarıyla 14,099 satır var. MISO 2,628 CPNode için saatlik fiyat yayımlar. ISO-NE day-ahead dosyasında 1,207 lokasyon vardır (ikisi de 2026-11-01'de okundu).
+Düğüm sayısı büyüktür. PJM'in Bus Model dosyası 16 Eylül 2026 itibarıyla 14,098 düğüm listeler. MISO 2026-11-01 için 2,628 CPNode'un saatlik fiyatını yayımladı. ISO-NE'nin aynı güne ait day-ahead dosyasında 1,207 lokasyon vardır.
 
 ## Hesap
 
@@ -161,8 +179,8 @@ $$R=\sum_{i}LMP_i\,(d_i-g_i)=\sum_{k}\mu_k\,F_k$$
 
 | Terim | Anlamı | Birim | Tanımlandığı yer |
 |---|---|---|---|
-| $LMP_{n,t}$ | $n$ düğümünde $t$ aralığının fiyatı | \$/MWh | PJM M11 s. 22; MISO BPM-002 §5.1.1 denklem 5-1; NYISO MST §17.1.1; SPP §4.5.3.1 |
-| $\lambda_t$ | Enerji bileşeni. Her düğümde aynı, referansta ölçülür | \$/MWh | MISO'da $MEC_r$, denklem 5-2 ve 5-9. PJM'de system energy price. Rezerv kıtlığında ceza faktörünün bir bölümünü taşıyabilir (M11 s. 22) |
+| $LMP_{n,t}$ | $n$ düğümünde $t$ aralığının fiyatı | \$/MWh | PJM M11 PDF s. 22; MISO BPM-002 §5.1.1 denklem 5-1; NYISO MST §17.1.1; SPP §4.5.3.1 |
+| $\lambda_t$ | Enerji bileşeni. Her düğümde aynı, referansta ölçülür | \$/MWh | MISO'da $MEC_r$, denklem 5-2 ve 5-9. PJM'de system energy price. Rezerv kıtlığında ceza faktörünün bir bölümünü taşıyabilir (M11 PDF s. 22) |
 | $MCC_{n,t}$ | Tıkanıklık bileşeni (marginal congestion component) | \$/MWh | MISO denklem 5-7, 5-10; SPP §4.5.3.1. MISO'da rezerv tedarik terimleri de içerir |
 | $MLC_{n,t}$ | Marjinal kayıp bileşeni. Bu derste 0 kabul edildi | \$/MWh | Aynı bölümler, ayrıntısı `marjinal-kayip` dersinde |
 | $S_{n,k}$ | Shift factor. $n$'ye 1 MW basıp referanstan çekince $k$ kısıtından geçen MW | MW/MW | NYISO'da $GF_{ik}$, MISO ve SPP'de $Sens_{ik}$ |
@@ -184,15 +202,16 @@ $S$ değerini iki bara için açıkça yazalım. Hat A'dan B'ye. Referans B ise 
 
 İkinci durum genel kuralın en küçük hâlidir. $N$ bağlayan kısıt için $N+1$ marjinal kaynak gerekir, PJM de çözücüsü için aynı sayımı kullanır (M11 §2.5.3.2). Bir kısıt, iki marjinal ünite: bu iki denklem $\lambda$ ve $\mu$ değerini verir. Üç baralı şebekede $S$ kesirli olur. O durum `lmp-bilesenleri` dersindedir.
 
-$\mu$ sınırsız değildir. Akış kontrol edilemezse kısıt ihlal edilir ve ceza faktörü (penalty factor) $\mu$'nün değeri olur. Piyasalar burada ayrılır. Tablo 2026-11-01 durumunu verir:
+$\mu$ sınırsız değildir. Akış kontrol edilemezse kısıt ihlal edilir ve ceza faktörü (penalty factor) $\mu$'nün değeri olur. Piyasalar burada ayrılır. Tablo 2026-12-28 durumunu verir:
 
 | Piyasa | Kural | Kaynak |
 |---|---|---|
-| PJM | Varsayılan day-ahead dispatch run'da \$30,000/MWh, day-ahead pricing run'da ve gerçek zamanda \$2,000/MWh | M11 Rev. 137, §2.17, s. 80-81 |
-| NYISO | Altı basamaklı Transmission Shortage Cost: \$200, \$350, \$600, \$1,500, \$2,500, \$4,000 | MST §17.1.4 |
+| PJM | Varsayılan day-ahead dispatch run'da \$30,000/MWh, day-ahead pricing run'da ve gerçek zamanda \$2,000/MWh | M11 Rev. 138, §2.17, PDF s. 81 |
+| NYISO | Çoğu kısıt için altı basamaklı Transmission Shortage Cost: \$200, \$350, \$600, \$1,500, \$2,500, \$4,000. Belirlenmiş, çıkışı kısıtlı tesislerde iki basamak var: \$100 ve \$250 | MST §17.1.4 |
 | MISO | Marginal Value Limit taşıyan Transmission Constraint Demand Curve | BPM-002 §8.2.6.1 |
+| ERCOT | 2025'te kısıt türüne göre shadow price cap: base-case kısıtta \$5,251/MW, 345 kV'ta \$4,500, 138 kV'ta \$3,500, 69 kV'ta \$2,800 | ERCOT 2025 State of the Market, PDF s. 84 |
 
-Bu parametre tartışmalıdır. PJM'in piyasa izleyicisi \$30,000 ile \$2,000 ayrımının fiyat ile temizlenen MW arasında tutarsızlık yarattığını söylüyor (Q2 2026, §3, s. 58). Aynı izleyici, control limit'lerin takdirle düşürülmesinin ceza faktörlerini gereksiz yere tetiklediğini ve H1 2026'da \$6.0 milyar eklediğini söylüyor (Q2 2026, §1, s. 38). Bu tek bir tarafın tahminidir. PJM'in karşı savunması bu dersin kaynaklarında yok.
+Bu parametre tartışmalıdır. PJM'in piyasa izleyicisi \$30,000 ile \$2,000 ayrımının dispatch run ile pricing run arasında tutarsızlık yarattığını söylüyor (Q3 2026, §3, PDF s. 57). Aynı izleyiciye göre düşürülen control limit'ler ceza faktörlerini gereksiz yere tetikliyor. Ceza faktörlerinin 2026'nın ilk dokuz ayındaki katkısını \$9.0 milyar olarak veriyor (Q3 2026, §1, PDF s. 36). Bu tek bir tarafın tahminidir. PJM'in karşı savunması bu dersin kaynaklarında yok.
 
 **Piyasalar LMP'yi nasıl ayırıyor:**
 
@@ -201,12 +220,12 @@ Bu parametre tartışmalıdır. PJM'in piyasa izleyicisi \$30,000 ile \$2,000 ay
 | PJM | `total_lmp = system_energy_price + congestion_price + marginal_loss_price` | Yük ağırlıklı, sabit bir yer değil | Bileşen eklenir |
 | MISO | LMP = MEC + MCC + MLC | Sabit piyasa yükü dağılımı. Day-ahead ağırlığı fixed demand bid, gerçek zaman ağırlığı kısa vadeli tahmin | Bileşen eklenir |
 | SPP | LMP = MEC + MLC + MCC | Dağıtılmış yük barası, MEC Balancing Authority alanına göre | Bileşen eklenir |
-| NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | Sabit bara: Marcy 345 kV | **Yayımlanan işaret ters:** LBMP = enerji + kayıp − yayımlanan tıkanıklık (ikincil kaynak) |
-| ISO-NE | LMP = Energy + Congestion + Marginal Loss | Tanım okunamadı. Enerji bileşeni saat başına tek sayıdır | Bileşen eklenir |
-| ERCOT | `LMPs by Resource Nodes` yalnız LMP verir | Okunamadı | Bu raporda bileşen yok |
-| CAISO | LMP = MCE + MCC + MCL + MGHG (ikincil kaynak) | Okunamadı | Okunamadı |
+| NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | Sabit bara: Marcy 345 kV | **Yayımlanan işaret ters:** LBMP = enerji + kayıp − yayımlanan tıkanıklık (NYISO LBMP sunumu, s. 8, 32) |
+| ISO-NE | LMP = Energy + Congestion + Marginal Loss | Bütün düğüm fiyatlarının yük ağırlıklı ortalaması, sabit bir yer değil. Enerji bileşeni saat başına tek sayıdır | Bileşen eklenir |
+| ERCOT | `LMPs by Resource Nodes` yalnız LMP verir | Doğrulanmadı: ERCOT protokolleri açılmadı | Bu raporda bileşen yok |
+| CAISO | LMP = MCE + MCC + MCL + MGHG (ikincil kaynak) | Doğrulanmadı: CAISO tarifesi açılmadı | Doğrulanmadı |
 
-PJM'in shift factor'lü denklemi ne Manual 11'de ne Operating Agreement'ta açıkça yazılıdır. PJM bileşenleri sözle tanımlar (OA Sch. 1 §2.5(c)). Denklem biçimi MISO, NYISO ve SPP metinlerinde açıktır. MISO kimliği iki piyasada farklı sırayla hesaplar. Day-ahead'de LMP gölge fiyattır ve MCC artıktır (denklem 5-10). Gerçek zamanda MEC gölge fiyattır ve LMP toplamdır (denklem 5-11). Yayımlanan sayılar aynı kimliği sağlar.
+PJM'in shift factor'lü denklemi ne Manual 11'de ne Operating Agreement'ta açıkça yazılıdır. PJM bileşenleri sözle tanımlar (OA Schedule 1, §2.5(c)). Denklem biçimi MISO, NYISO ve SPP metinlerinde açıktır. MISO kimliği iki piyasada farklı sırayla hesaplar. Day-ahead'de LMP gölge fiyattır ve MCC artıktır (denklem 5-10). Gerçek zamanda MEC gölge fiyattır ve LMP toplamdır (denklem 5-11). Yayımlanan sayılar aynı kimliği sağlar.
 
 "Neden düğümsel" sorusunu sınamak için bir karşı kurgu gerekiyor. Şebekeyi fiyatın dışında bırakan bir tasarım düşün. Önce tek fiyat bulunur, sonra operatör aşımı kaydırarak (redispatch) temizler. $a$ barasından $b$ barasına kaydırılan $x$ MW, $\Delta F$ kadarlık aşımı siler:
 
@@ -316,7 +335,7 @@ Yük 2 MW artınca fiyat \$35 sıçrar. Tam 500 MW'ta dual tek değildir. Maliye
 ::: dikkat
 **Rant, tıkanıklığın maliyeti değildir.** Örnekte iki farklı sayı var. Limit yüzünden artan üretim maliyeti 30,500 − 20,000 = \$10,500, yani 35 × 300. Rant ise \$17,500, yani 35 × 500. Limit 600 MW'a çıksa maliyet farkı \$7,000'e iner, rant \$21,000'e çıkar. Yayımlanan "congestion" dolar rakamlarını okurken hangisinin kastedildiğine bak.
 
-**FTR yükün parasını kendiliğinden geri getirmez.** Adım 5 ve 7'deki \$30,500 eşitliği, FTR'lerin tamamı yükteyse geçerlidir. PJM'de ARR ve self-scheduled FTR'ler 2025/26 planlama döneminde tıkanıklığın %55.7'sini dengeledi. ARR (auction revenue right), FTR ihalesinin gelirini yük tarafına taşıyan haktır. İzleyicinin 2025 raporuna göre PJM FTR'lerinin %89.1'i finansal katılımcıların elindedir (PJM IMM, Q2 2026 §1 s. 84; 2025 §13 s. 5). PJM'in izleyicisi bu oranı yetersiz buluyor.
+**FTR yükün parasını kendiliğinden geri getirmez.** Adım 5 ve 7'deki \$30,500 eşitliği, FTR'lerin tamamı yükteyse geçerlidir. PJM'de ARR ve self-scheduled FTR'ler tıkanıklığın 2025/26 planlama döneminde %55.7'sini, 2026/27'nin ilk dört ayında %72.8'ini dengeledi. ARR (auction revenue right), FTR ihalesinin gelirini yük tarafına taşıyan haktır. İzleyicinin 2025 raporuna göre PJM FTR'lerinin %89.1'i finansal katılımcıların elindedir (PJM IMM, Q2 2026 §1 PDF s. 84; Q3 2026 §1 PDF s. 83; 2025 §13 PDF s. 5). PJM'in izleyicisi bu oranı yetersiz buluyor.
 
 **Aşağı teklif, üretim maliyeti değildir.** Adım 7'de G1'in aşağı teklifini \$25 aldık. \$20 olsaydı redispatch maliyeti 300 × (60 − 20) = \$12,000 olurdu. Fiziksel maliyet \$30,500'de kalır. Aradaki \$1,500 G1'in cebine girer, yükün neti \$32,000 olur. Fiyatın dışındaki düzeltme, üreticiye fiyatın içinde olmayan bir marj açar.
 
@@ -340,7 +359,7 @@ Yük 2 MW artınca fiyat \$35 sıçrar. Tam 500 MW'ta dual tek değildir. Maliye
 | ERCOT | `NP4-183-CD` DAM saatlik LMP, `NP6-86-CD` SCED gölge fiyatı | `LMP`, `shadowPrice`, `constraintName` |
 | CAISO | OASIS `PRC_LMP` | `MCE`, `MCC`, `MCL`, `MGHG` |
 
-**Kaynak notu:** PJM, SPP, NYISO ve CAISO alan adları gridstatus kodundan geliyor, ikincildir. PJM API'si anahtar istediği için çağrılmadı. ISO-NE ve MISO dosyaları 2026-11-01'de okundu. ERCOT alanları kendi API şemasından.
+**Kaynak notu:** PJM, SPP, NYISO ve CAISO alan adları gridstatus kodundan geliyor, ikincildir. NYISO'nun ters congestion işareti, EIA'in bölge fiyatı kopyasında sınandı. Day-ahead'de congestion, Ocak 2024 ile Haziran 2025 arasında 9,312 saatte bölgeler arasında en az 5 cent ayrıldı ve hepsinde yalnız ters işaret her bölgeye aynı enerji fiyatını verdi. 2025'in 37,327 beş dakikalık gerçek zaman aralığında da sonuç aynıdır. PJM API'si anahtar istediği için çağrılmadı. 2026-11-01 tarihli ISO-NE ve MISO dosyaları 2026-12-28'de yeniden okundu. ERCOT alanları kendi API şemasından.
 
 **Gerçek bir okuma, MISO day-ahead, 2026-11-01, HE1 (saat sonu 1):**
 

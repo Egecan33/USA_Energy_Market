@@ -3,13 +3,13 @@ id: gaz-bazi
 track: gaz
 title: "Gas basis, swing supply and actual 2026 spreads"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "ICE Waha Basis Future, sözleşme özellikleri (2026-11-01'de okundu)"
+  - title: "ICE Waha Basis Future, sözleşme özellikleri (2026-12-28'de okundu)"
     url: "https://www.ice.com/api/productguide/spec/6590171/pdf"
     section: "Contract Description, Contract Size, Last Trading Day, Final Payment Dates"
   - title: "ICE TETCO M3 Basis Future, sözleşme özellikleri"
@@ -20,25 +20,43 @@ sources:
     section: "Final settlement price tanımı"
   - title: "ICE Waha Index Future, sözleşme özellikleri"
     url: "https://www.ice.com/api/productguide/spec/6590216/pdf"
-    section: "Reference Price A ve B, Daily Price Survey başlığı"
+    section: "Last Trading Day; Reference Price A ve B, Daily Price Survey başlığı"
   - title: "ICE Algonquin Citygates Swing, sözleşme özellikleri"
     url: "https://www.ice.com/api/productguide/spec/6590217/pdf"
-    section: "Contract Description, Last Trading Day, Listed Contracts"
+    section: "Contract Size, Last Trading Day, Listing Cycle"
   - title: "ICE Waha Physical Gas Daily Monthly, sözleşme özellikleri"
     url: "https://www.ice.com/api/productguide/spec/34598275/pdf"
     section: "Settlement tanımı"
+  - title: "ICE Henry LD1 Fixed Price Future, sözleşme özellikleri"
+    url: "https://www.ice.com/api/productguide/spec/6590258/pdf"
+    section: "Contract Size, Last Trading Day, Reference Price A"
   - title: "ICE ürün listesi"
     url: "https://www.ice.com/api/productguide/info/codes/all/csv"
     section: "Northeast Index ve Northeast Swing grupları"
   - title: "EIA, Daily Prices: Select Spot Prices for Delivery Today (SNL verisi, 2026-11-01'de okundu)"
     url: "https://www.eia.gov/todayinenergy/prices.php"
-    section: "Tablo tarih etiketi taşımaz; komşu tablolar 10/29/26"
-  - title: "EIA, Henry Hub günlük spot fiyat serisi (yayın 2026-10-28)"
+    section: "On nokta; komşu tablolar 10/29/26. Sayfa 2026-12-28'de yeniden açıldı"
+  - title: "EIA, Henry Hub günlük spot fiyat serisi (yayın 2026-12-23)"
     url: "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
-    section: "2026-01-27 ve 2026-10-27 satırları"
+    section: "2026-01-27 ve 2026-10-29 satırları"
+  - title: "EIA, Natural Gas Futures Prices: tanımlar ve veri notu"
+    url: "https://www.eia.gov/dnav/ng/TblDefs/ng_pri_fut_tbldef2.asp"
+    section: "Contract 1 tanımı: teslimat ayından üç iş günü önce"
+  - title: "CFTC basın duyurusu 5359-07 (2007-07-25), Amaranth davası"
+    url: "https://www.cftc.gov/PressRoom/PressReleases/5359-07"
+    section: "NYMEX son uzlaşma fiyatının tarifi"
+  - title: "Platts'in CFTC'ye mektubu (2009-10-26), CFTC sitesinde"
+    url: "https://www.cftc.gov/sites/default/files/idc/groups/public/@lrfederalregister/documents/frcomment/09-013c003.pdf"
+    section: "Aylık bidweek index'inin hesabı, s. 2-3"
+  - title: "Platts, Methodology and Specifications Guide, North American Natural Gas (Temmuz 2013), CME'nin CFTC'ye 13-503 sayılı dosyalamasının eki"
+    url: "https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/swapsubmissioncmegas11-6-13.pdf"
+    section: "Part III, PDF s. 14-15"
+  - title: "CFTC, Henry Financial Basis, Index ve Swing kararları, 75 FR 23718 (2010-05-04)"
+    url: "https://www.cftc.gov/sites/default/files/idc/groups/public/@lrfederalregister/documents/file/2010-10313a.pdf"
+    section: "Inside FERC ve Gas Daily fiyatlarının tarifi"
   - title: "FERC Revised Policy Statement on Natural Gas and Electric Price Indices, 87 FR 25237 (2022)"
     url: "https://www.govinfo.gov/link/fr/87/25237?link-type=pdf"
-    section: "¶11, ¶92; dipnot 3, 4, 5, 42, 98"
+    section: "¶4, ¶11, ¶39, ¶92; dipnot 4, 5, 42, 98"
   - title: "FERC geri çekme duyurusu, 90 FR 53250 (2025-11-25)"
     url: "https://www.govinfo.gov/content/pkg/FR-2025-11-25/pdf/2025-20897.pdf"
     section: "dipnot 10 ve ilgili metin"
@@ -65,13 +83,13 @@ sources:
     section: "Haber metni"
   - title: "Southern Natural Gas FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=SNG&fname=SNG_EntireTariff.pdf"
-    section: "GT&C §14.1(d)"
+    section: "GT&C §14.1(d); §41.2, AVG sütunu"
   - title: "FERC Order 704, Form No. 552, 73 FR 1014"
     url: "https://www.govinfo.gov/link/fr/73/1014?link-type=pdf"
     section: "Yıllık raporlama"
   - title: "Tennessee Gas Pipeline FERC tarifesi"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "Sheet 32, Fuel and EPCR, 2026-04-01'den geçerli; Docket RP26-589-000"
+    section: "Sheet 14-16, RP26-1329-000, 2026-11-01'den geçerli; Sheet 32, 2026-04-01'den geçerli; LMS-PA §7(c)(iii)"
 quiz:
   - q: "You go long 24 lots of the Tetco M3 basis contract at −0.80. Inside FERC prints 2.10 and the NYMEX final is 3.20. What is the result?"
     choices: ["+18,000 USD", "−18,000 USD", "−72,000 USD", "−114,000 USD"]
@@ -104,7 +122,7 @@ Basis is the difference between a local gas price and the Henry Hub price. The U
 **Three price layers.** US gas prices are read in three layers.
 
 - **NYMEX final ($S_{final}$).** The final settlement price of the Henry Hub futures contract. The contract expires three business days before the delivery month.
-- **Inside FERC ($I^{IF}_m$).** S&P's monthly index. It gives one price for one point and one month. It comes from bidweek trades. Bidweek is the last five business days of the month, and most next-month deals trade in that window.
+- **Inside FERC ($I^{IF}_m$).** S&P's monthly index. It gives one price for one point and one month. It comes from bidweek trades. Bidweek is the last five business days of the month, and most next-month deals trade in that window. Since autumn 2021 several index developers use only three of those days, a window that usually ends when the NYMEX contract expires (87 FR 25237 ¶39).
 - **Gas Daily ($I^{GD}_d$).** One price for one point and one day. It comes from fixed-price trades for next-day delivery.
 
 These three prices leave three gaps. Each gap has its own contract.
@@ -114,8 +132,8 @@ These three prices leave three gaps. Each gap has its own contract.
 | NYMEX Henry Hub | Physical delivery at Henry Hub | 10,000 MMBtu | Three business days before the first day of the delivery month |
 | ICE Henry LD1 | NYMEX last-trading-day price, cash | 2,500 MMBtu | Same |
 | ICE basis future | $I^{IF}_m - S_{final}$, cash | 2,500 MMBtu | Last business day before the first day of the month |
-| ICE index future | Gas Daily average minus Inside FERC, cash | 2,500 MMBtu | Not in the notes |
-| ICE swing future | One day's Gas Daily price, cash | Not in the notes | Business day before the contract period |
+| ICE index future | Gas Daily average minus Inside FERC, cash | 2,500 MMBtu | Last business day before the first day of the month |
+| ICE swing future | One day's Gas Daily price, cash | 2,500 MMBtu | Business day before the contract period |
 
 The settlement chain runs one way. Basis looks to NYMEX and Inside FERC. Swing looks to Gas Daily. Pipeline cash-out calculations look to NGI or Inside FERC.
 
@@ -123,16 +141,17 @@ The settlement chain runs one way. Basis looks to NYMEX and Inside FERC. Swing l
 
 **Cash and physical versions.** The ICE basis future settles in cash. ICE's Physical Basis LD1 product delivers physical gas instead. Its price is the NYMEX final plus the contract price. The Physical Gas Daily Monthly product works the same way. Its price is the average Gas Daily midpoint over every calendar day of the month, plus the contract price.
 
-**The two legs do not close together.** NYMEX expires three business days early. The basis contract trades until the last business day of the month. Inside FERC is published at the start of the month. For December 2026 the calendar runs as follows. We assumed 11-26 is the only holiday and counted 11-27 as a business day, because the notes could not read the exchange calendar.
+**The two legs do not close together.** NYMEX expires three business days early. The basis contract trades until the last business day of the month. Inside FERC is published at the start of the month. For December 2026 the calendar runs as follows. The dates are counted from the rules above. The exchange holiday calendar could not be opened, so the count assumes 11-26 is the only holiday and 11-27 is a business day.
 
 | Date | Event |
 |---|---|
 | 2026-11-23, 24, 25, 27, 30 | Bidweek, the last five business days under FERC's definition |
+| 2026-11-23, 24, 25 | The three-day window, if the index developer uses it |
 | 2026-11-25 | NYMEX December last trading day |
 | 2026-11-30 | ICE basis December last trading day |
 | 2026-12-03 | ICE basis final payment, the third clearing business day after the last trading day |
 
-The consequence, and this is the lesson's own inference: on 11-27 and 11-30, $S_{final}$ is already known. On those two days the basis contract behaves like a fixed-price position on $I^{IF}_m$ alone.
+The consequence, and this is the lesson's own inference: on 11-27 and 11-30, $S_{final}$ is already known. On those two days the basis contract behaves like a fixed-price position on $I^{IF}_m$ alone. If the index uses the three-day window, its trades are done as well, and only the published number is still open.
 
 **Every hub has its own contract.** Waha, Algonquin Citygates, TETCO M3 and Transco Zone 6 are on ICE's product list. In CFTC data for 2026-10-27, the largest ICE basis open interest among US hubs is at Houston Ship Channel (896,663 lots, 2.24 billion MMBtu), Waha (741,417 lots, 1.85 billion MMBtu) and Eastern Gas South (736,824 lots, 1.84 billion MMBtu). Tetco M3 is 169,905 lots. The list roughly shows where supply outruns takeaway capacity or where LNG demand gathers.
 
@@ -172,7 +191,7 @@ $D$ is the total number of calendar days. Weekends are included. The results of 
 $$PnL_{index} = (X_{index} - X_{trade}) \cdot Q, \qquad PnL_{swing,d} = (I^{GD}_{d} - K) \cdot q_d$$
 :::
 
-**5. The full chain for a daily buyer.** This line is algebra that combines the formulas in the notes. The plant buys from Gas Daily every day, in equal volumes across the month. It adds an index future to its monthly NYMEX and basis hedge. $\bar I^{GD}$ is the average over calendar days.
+**5. The full chain for a daily buyer.** This line is algebra that combines the formulas above. The plant buys from Gas Daily every day, in equal volumes across the month. It adds an index future to its monthly NYMEX and basis hedge. $\bar I^{GD}$ is the average over calendar days.
 
 ::: formul
 $$P_{net} = \bar I^{GD} - (S_{final} - F) - \big((I^{IF}_m - S_{final}) - B\big) - \big((\bar I^{GD} - I^{IF}_m) - X_{trade}\big) = F + B + X_{trade}$$
@@ -221,14 +240,14 @@ Bills show Dth (dekatherm) and exchanges show MMBtu. The industry treats 1 Dth =
 | Physical basis | ICE Waha Physical Basis LD1 | NYMEX final plus the contract price |
 | Index future | ICE Waha Index Future | Average of Reference Price A minus Reference Price B; Gas Daily taken for every calendar day |
 | Swing | ICE Algonquin Citygates Swing | Gas Daily's daily price; daily periods up to 65 consecutive days |
-| Bidweek | 87 FR 25237, footnote 42 | The last five business days of the month |
+| Bidweek | 87 FR 25237, footnote 42 and ¶39 | The last five business days of the month; several developers use three |
 | Index requirements | 87 FR 25237, ¶92 | Minimum liquidity for an index used in a tariff |
 
 **Differences between markets.** The difference comes more from the publisher than from the hub.
 
 ICE settles on the Gas Daily "Midpoint". The TGP tariff takes its cash-out input from NGI's daily "average". SNG uses NGI's "AVG" column for OFO penalties. SNG's monthly average, though, combines NGI weekly postings with the Inside FERC "Index" value. So one point can carry two different daily prices. A hedge built on Gas Daily may not fully cover a cash-out bill tied to NGI.
 
-The tests FERC adopted in 2022 for an index used in a tariff differ for monthly and daily indices. Meeting one of the three conditions in a row is enough. For the monthly test, the condition must hold over 180 consecutive days of the last 365.
+The tests FERC adopted in 2022 for an index used in a tariff differ for monthly and daily indices. Meeting one of the three conditions in a row is enough. In both tests the average is taken over at least 180 consecutive days of the last 365. The daily test counts non-holiday weekdays only.
 
 | Index | Volume | Trades | Counterparties |
 |---|---:|---:|---:|
@@ -242,11 +261,11 @@ Reporting is voluntary. On 2025-11-25 FERC withdrew its proposal to codify the s
 
 **Henry Hub times heat rate is not the local fuel cost.** A plant's marginal fuel cost is computed at the local price. In the Example section, the same heat rate gives a gap of 9.38 USD/MWh.
 
-**A spread between hubs is gross.** Hub prices are at a point. The spread between two hubs is read before the variable transport cost is taken off. On TGP from Zone 1 to Zone 6, a 2.68 purchase price and the filed rates give $V$ = 0.3614 USD/Dth. The ACA charge in this calculation is illustrative. If the spread is below this value, extra flow earns nothing. The full calculation is in the lesson on pipeline bills.
+**A spread between hubs is gross.** Hub prices are at a point. The spread between two hubs is read before the variable transport cost is taken off. On TGP from Zone 1 to Zone 6, a 2.68 purchase price and the rates in force since 2026-11-01 give $V$ = 0.3612 USD/Dth. The ACA charge in this calculation is illustrative. If the spread is below this value, extra flow earns nothing. The full calculation is in the lesson on pipeline bills.
 
 **A hedge does not remove reporting risk.** Inside FERC and Gas Daily are private surveys. A hedge fixes the price but does not change how the index is formed. The FERC text says that when trades are thin the developer may use a market assessment (valuation from market information other than trades), and that an index can be published even with zero reported volume.
 
-**Three points in this lesson are not verified.** The notes could not read the exchange method for $S_{final}$, because the CME text was not accessible. S&P's index method could not be read either. So the midpoint definition and the conversion of basis trades are not verified. The formulas come from the ICE contract text, not from the indices' internal calculation.
+**How the three inputs are made.** The formulas use $S_{final}$, Inside FERC and Gas Daily as published numbers. $S_{final}$ is the volume-weighted average of trades from 14:00 to 14:30 on the last trading day (CFTC, 2007). Inside FERC starts from the volume-weighted average of bidweek deals (Platts' letter to CFTC, 2009). Gas Daily is a survey of fixed-price deals for the next day (CFTC, 2010). Its midpoint is their volume-weighted average, not the middle of the high and the low (Platts guide, 2013). These descriptions are old. The current CME rule and S&P's current guide were not open to read. No formula or example here depends on them.
 :::
 
 ## Example
@@ -254,7 +273,7 @@ Reporting is voluntary. On 2025-11-25 FERC withdrew its proposal to codify the s
 ::: ornek
 **Part A is real data. Parts B through E are illustrations, not real trades.** Prices in B through E are illustrative. The numbers were run in Python.
 
-**A. Real daily basis.** The source is EIA's Select Spot Prices for Delivery Today table, read on 2026-11-01. The table has no date label of its own. Adjacent tables are stamped 10/29/26 and the page updates on weekdays. So this is most likely delivery on 2026-10-30.
+**A. Real daily basis.** The source is EIA's Select Spot Prices for Delivery Today table, read on 2026-11-01. The table itself carries no date. Adjacent tables were stamped 10/29/26. EIA's daily Henry Hub series also shows 2.68 for 2026-10-29, so these are prices traded on 10-29 for delivery on 10-30. The page keeps no archive, so the other nine prices stand as read that day.
 
 | Region | Point | USD/MMBtu | Basis | Versus Henry Hub |
 |---|---|---:|---:|---:|
@@ -284,7 +303,7 @@ Winter reverses this. The PJM IMM writes that Northeast hubs went above 100 USD/
 
 Basis weakened from −1.75 to −1.90. The NYMEX level does not change this result. What matters is the spread.
 
-**C. Fixed price.** A plant buying 100,000 MMBtu at Tetco M3 hedges with 10 NYMEX contracts at $F$ = 2.90 and 40 basis lots at $B$ = −0.50. The fixed price is 2.90 − 0.50 = 2.40 USD/MMBtu. The first row is the scenario in the notes. The other three are tests.
+**C. Fixed price.** A plant buying 100,000 MMBtu at Tetco M3 hedges with 10 NYMEX contracts at $F$ = 2.90 and 40 basis lots at $B$ = −0.50. The fixed price is 2.90 − 0.50 = 2.40 USD/MMBtu. The four rows are four possible month ends.
 
 | $S_{final}$ | $I^{IF}_m$ | Basis | Physical | NYMEX gain | Basis gain | Net USD | Net USD/MMBtu | NYMEX only |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -334,14 +353,14 @@ The index future does not close this gap, because it pays the calendar average. 
 ::: veri
 | Result | System | Report or field | Note |
 |---|---|---|---|
-| Daily basis | EIA | Select Spot Prices for Delivery Today, ten points | Free, published with permission from SNL. A single snapshot, not a series, with no date label. You calculate the spread yourself |
-| Henry Hub spot | EIA | `rngwhhdD` series | Free. Published weekly. As of 2026-11-01 the latest release is 10-28 and the next is 11-04 |
+| Daily basis | EIA | Select Spot Prices for Delivery Today, ten points | Free, published with permission from SNL. A single snapshot, not a series. The date is at the top of the page, not in the table. You calculate the spread yourself |
+| Henry Hub spot | EIA | `rngwhhdD` series | Free. Published weekly. As of 2026-12-28 the latest release is 12-23 and the next is 12-30 |
 | $I^{IF}_m$ | S&P Inside FERC's Gas Market Report | `Monthly Bidweek Spot Gas Prices ($/MMBtu): Southwest: Waha : Index` | Paid. Comes out on the month's first publication date |
 | $I^{GD}_d$ | S&P Gas Daily | `Daily Price Survey ($/MMBtu): Southwest: Waha: Midpoint` | Paid |
 | NGI daily price | NGI Daily Gas Price Index | "average" or "AVG" column | Paid. The TGP and SNG tariffs refer to it |
-| $S_{final}$ | CME settlement pages | Final settlement price | The notes could not read this page. EIA stopped its NYMEX series on 2024-04-05 |
+| $S_{final}$ | CME settlement pages | Final settlement price | This page could not be opened. EIA has no NYMEX prices after 2024-04-05 |
 | $B_{final}$, $X_{index}$ | ICE | Settlement files | Paid |
-| Open interest | CFTC | Commitments of Traders, `kh3c-gbw2` dataset | Free, by hub. On 2026-10-27 the CFTC announced the report will go to twice a week through the end of 2026 |
+| Open interest | CFTC | Commitments of Traders, `kh3c-gbw2` dataset | Free, by hub. On 2026-10-27 the CFTC announced two reports a week by the end of 2026. The data has Monday and Wednesday positions since 2026-12-14 |
 | Contract definitions | ICE | Product guide, contract page and code list | Free |
 :::
 

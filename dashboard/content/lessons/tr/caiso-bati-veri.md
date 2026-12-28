@@ -3,9 +3,9 @@ id: caiso-bati-veri
 track: veriye-dokunma
 title: "CAISO, WEIM ve Batı'dan veri çekmek"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "gridstatus, caiso.py, commit e464ba1 (2026-11-01, CAISO'nun kendi metni değil, istemci kodu)"
@@ -20,15 +20,27 @@ sources:
   - title: "gridstatus, CAISO Oasis örnek defteri"
     url: "https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/docs/Examples/caiso/CAISO%20Oasis.ipynb"
     section: "OPR_DT ve OPR_HR satırı, 2023-04-21"
-  - title: "CAISO, Curtailed and Non-Operational Generators (yalnız arama özetiyle okundu)"
-    url: "https://www.caiso.com/market-operations/outages/curtailed-and-non-operational-generators"
-    section: "Current trade date snapshot ve prior trade date report"
+  - title: "gridstatus, caiso.py, main dalı, commit fc02dee (2026-12-26, v0.37.0 sonrası, henüz sürüm değil)"
+    url: "https://github.com/gridstatus/gridstatus/blob/fc02dee6f6d1ea5b3caa5ad3530610c225077513/gridstatus/caiso/caiso.py"
+    section: "OASIS_ERROR (1000 ve 1015 kodları), get_price_corrections, _handle_lmp_hasp_15_min"
+  - title: "gridstatus PR 867, CAISO DA LMP'ye GHG sütunu (2026-05-04'te birleşti)"
+    url: "https://github.com/gridstatus/gridstatus/pull/867"
+    section: "Özet: sütun önceden hep 0,0'dı, artık değer taşıyor"
+  - title: "Bu deponun usgrid canlı testi (2026-11-02, ABD ağından)"
+    url: "https://github.com/Egecan33/USA_Energy_Market/blob/main/docs/usgrid.md"
+    section: "Live test, 2026-11-02: caiso-da-lmp, 241.400 satır"
   - title: "BPA Transmission Operations, Wind sayfası"
     url: "https://transmission.bpa.gov/Business/Operations/Wind/default.aspx"
-    section: "Dosya listesi, WindGenTotalLoadYTD, 2022 format notu (2026-11-01'de okundu)"
+    section: "Dosya listesi, WindGenTotalLoadYTD, 2022 format notu (2026-12-28'de okundu)"
   - title: "BPA baltwg.txt"
     url: "https://transmission.bpa.gov/Business/Operations/Wind/baltwg.txt"
-    section: "Başlık notu ve 2026-11-01 10:15 PST satırı"
+    section: "Başlık notu; 2026-11-01 10:15 PST satırı 2026-11-01'de okundu, dosya yalnız 7 gün tutar"
+  - title: "BPA WindGenTotalLoadYTD_2026.xlsx (2026-12-28 sürümü)"
+    url: "https://transmission.bpa.gov/Business/Operations/Wind/OPITabularReports/WindGenTotalLoadYTD_2026.xlsx"
+    section: "2026-11-01 satırları, UTC sütunu, NET INTERCHANGE (SCADA 45581)"
+  - title: "BPA twndbspt.txt"
+    url: "https://transmission.bpa.gov/Business/Operations/Wind/twndbspt.txt"
+    section: "Başlık notu: Basepoint tanımı, yalnız rüzgâr"
   - title: "BPA Transmission Operations, Misc sayfası"
     url: "https://transmission.bpa.gov/Business/Operations/Misc/default.aspx"
     section: "AreaLoad_1year, SpillFlag, eia dosyaları"
@@ -37,16 +49,16 @@ sources:
     section: "Resource ID ve PNode ID eşlemesi, değişiklik kaydı"
   - title: "BPA Day-Ahead Market Policy and Record of Decision (2025-05-09)"
     url: "https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/20250509-dam-final-policy.pdf"
-    section: "LMP bileşenleri, RUC, EDAM ve Markets+ karşılaştırması"
+    section: "WEIM'de 21 BAA, RUC adları, EDAM ve Markets+ karşılaştırması"
   - title: "BPA EIM 101 workshop (2018-09-13, kuralları eski olabilir)"
     url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
-    section: "FMM ve RTD advisory aralıkları"
+    section: "s. 20 advisory aralıkları, s. 87-88 LMP bileşenleri ve GHG"
   - title: "BPA'nın Markets+ önerisi mektubu (2026-03-16)"
     url: "https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/2026/bpa-proposed-decision-to-join-Markets-plus-letter-031626.pdf"
     section: "Wave 1, Wave 2, WEIM çıkış tarihi"
-  - title: "RTO Insider, BPA taslak kararı (2026-10-30)"
-    url: "https://www.rtoinsider.com/150279-bpa-to-issue-draft-day-ahead-market-decision-in-early-december/"
-    section: "Taslak Aralık 2026 başı, nihai karar Şubat 2027"
+  - title: "BPA Day-Ahead Market sayfası (2026-12-28'de okundu)"
+    url: "https://www.bpa.gov/learn-and-participate/projects/day-ahead-market"
+    section: "Taslak karar yeni yılın başında, dört seçenek"
   - title: "SPP Markets+"
     url: "https://www.spp.org/western-services/marketsplus/"
     section: "Phase Two durumu"
@@ -55,7 +67,16 @@ sources:
     section: "2026-04-01'de sona erme notu"
   - title: "REglobal, EDAM incelemesi (2026-08-03)"
     url: "https://reglobal.org/new-us-western-grid-edam-markets-redefining-wholesale-power-across-the-west/"
-    section: "Fiyat düzeltme pencereleri, sonuç saatleri, katılım sırası"
+    section: "Sonuç saatleri, katılım sırası"
+  - title: "CAISO Tariff, Section 35, Market Validation and Price Correction, 2026-05-01"
+    url: "https://www.caiso.com/documents/section-35-market-validation-and-price-correction-as-of-may-1-2026.pdf"
+    section: "§35.2, s. 2 düzeltme pencereleri; §35.3, s. 2-4 istisnalar. Başka bir ağdan 2026-12-28'de okundu"
+  - title: "CAISO Tariff, Section 33, Extended Day-Ahead Market, 2026-09-11"
+    url: "https://www.caiso.com/documents/section-33-extended-day-ahead-market-as-of-sep-11-2026.pdf"
+    section: "§33.35, s. 96: 10 iş günü, en çok 180 gün. Başka bir ağdan 2026-12-28'de okundu"
+  - title: "CAISO Tariff, Section 29, Energy Imbalance Market, 2026-09-11"
+    url: "https://www.caiso.com/documents/section-29-energy-imbalance-market-as-of-sep-11-2026.pdf"
+    section: "§29.35, s. 96: 10 iş günü, en çok 90 gün. Başka bir ağdan 2026-12-28'de okundu"
   - title: "Utility Dive, EDAM ilk günler (Mayıs 2026)"
     url: "https://www.utilitydive.com/news/edam-is-solid-and-stable-so-far-says-caiso/819579/"
     section: "2026-05-01 başlangıcı"
@@ -65,27 +86,36 @@ sources:
   - title: "Utility Dive görüş yazısı, EDAM day-ahead analizi (2026-06-25)"
     url: "https://www.utilitydive.com/news/caiso-edam-day-ahead-pacificorp-analysis/823240/"
     section: "Mayıs 2026 GHG bileşeni"
-  - title: "EIA Hourly Grid Monitor, EIA930_BALANCE_2026_Jul_Dec.csv (2026-11-01 15:42 UTC sürümü)"
+  - title: "EIA Hourly Grid Monitor, EIA930_BALANCE_2026_Jul_Dec.csv (2026-12-28 sürümü)"
     url: "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv"
     section: "CISO ve BPAT sütunları"
   - title: "EIA-930 Reference Tables"
     url: "https://www.eia.gov/electricity/930-content/EIA930_Reference_Tables.xlsx"
-    section: "CISO notu, SWPW, BHBA, WACM, WAUW kodları"
+    section: "CISO notu, SWPW, BHBA, WACM, WAUW kodları (2026-12-27 güncellemesi)"
   - title: "EIA Open Data API belgesi"
     url: "https://www.eia.gov/opendata/documentation.php"
     section: "5.000 satır JSON sınırı, anahtar kuralı"
   - title: "EIA Wholesale Electricity and Natural Gas Market Data"
     url: "https://www.eia.gov/electricity/wholesale/"
-    section: "ICE verisinin kapsamı, iki haftalık güncelleme"
-  - title: "EIA ice_electric-2026.xlsx (2026-10-28 sürümü)"
+    section: "ICE verisinin kapsamı, iki haftalık güncelleme, endeks formülü I = Σ(P × V)/T"
+  - title: "EIA ice_electric-2026.xlsx (2026-12-28'de indirildi, son trade date 2026-12-22)"
     url: "https://www.eia.gov/electricity/wholesale/xls/ice_electric-2026.xlsx"
     section: "Mid C, Palo Verde, SP15, NP15 satırları"
+  - title: "SPP Markets Public Data Guide and Samples v36, 2026-09-17"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "GMTIntervalEnd sütunu"
+  - title: "ERCOT public API spec"
+    url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
+    section: "NP4-190-CD, NP6-788-CD, NP6-905-CD alanları, DSTFlag, repeatHourFlag"
   - title: "EIA Copyrights and Reuse"
     url: "https://www.eia.gov/about/copyrights_reuse.php"
     section: "Kamu malı ve lisanslı içerik ayrımı"
-  - title: "18 CFR 35.10b, Electric Quarterly Reports"
-    url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/xml/CFR-2025-title18-vol1-sec35-10b.xml"
-    section: "§35.10b, çeyrek son tarihleri"
+  - title: "18 CFR 35.10b, Electric Quarterly Reports (eCFR, 2026-12-28'de okundu)"
+    url: "https://www.ecfr.gov/current/title-18/section-35.10b"
+    section: "§35.10b, Order 917 ile değişen dört aylık son tarihler"
+  - title: "FERC Order 917, 91 FR 14306 (2026-03-24)"
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-03-24/pdf/2026-05709.pdf"
+    section: "¶64, s. 14316: yeni süre XBRL-CSV sistemi çalışana kadar uygulanmaz"
   - title: "18 CFR Part 37, FERC OASIS"
     url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/xml/CFR-2025-title18-vol1-part37.xml"
     section: "Part 37"
@@ -115,9 +145,9 @@ quiz:
 Batı'nın verisi tek yerde durmaz. CAISO (California Independent System Operator) California'nın ISO'sudur. WEIM'i (Western Energy Imbalance Market, 15 ve 5 dakikalık çok bölgeli dengeleme piyasası) ve 2026-05-01'den beri EDAM'ı (Extended Day-Ahead Market) da işletir. Üçünün fiyatı aynı depodan, OASIS'ten gelir. Batı'nın önemli bir kısmında ise RTO yoktur. Orada BPA (Bonneville Power Administration) fiziksel veri yayımlar, EIA saatlik bölge verisi derler, Mid-C ve Palo Verde gibi bilateral hub'ların saatlik kamu fiyatı bulunmaz. Bu ders dosyayı indirmeyi değil, indirdiğin dosyaya güvenmeyi öğretir. Batı'nın en kötü hataları sessizdir: boş tablo 200 ile gelir, 25 saatlik gün 24 saate sığdırılır, bir bölgenin talep sütunu batarya şarjını içerir. Hepsini birkaç küçük hesapla yakalarsın.
 
 ::: dikkat
-**Bu dersin kanıt sınırı.** 2026-11-01 testinde, ölçüm yapılan ağdan `caiso.com` altındaki hiçbir adres çözülmedi. Altı name server'ın altısı da yanıt vermedi. `www.westerneim.com` da aynı şekilde düştü. Yani OASIS hiç canlı denenmedi. CAISO uç noktası, sütun ve limit ayrıntıları `gridstatus` adlı açık kaynak istemcinin kodundan gelir (commit `e464ba1`, 2026-11-01). Bu kod API'nin davranışına iyi kanıttır, ama CAISO'nun metni değildir. OASIS Interface Specification, CAISO tarifesi ve BPM'ler okunamadı. BPA, EIA ve ICE sayıları ise o gün indirilen gerçek dosyalardan gelir. Bu dosyalar kayar, yeniden çekersen başka sayı görürsün.
+**Bu dersin kanıt sınırı.** Ölçüm yapılan ağdan `caiso.com` altındaki hiçbir adres çözülmüyor, 2026-11-01'de de 2026-12-28'de de. Tek bir OASIS raporu canlı denendi: 2026-11-02'de bu deponun `usgrid` istemcisi, ABD'deki bir ağdan, trade date 2026-11-01 için tüm düğümlerin `PRC_LMP` verisini çekti. Öteki CAISO uç noktaları, sütunları ve limitleri `gridstatus` adlı açık kaynak istemcinin kodundan gelir. Kod `e464ba1` commit'inde (2026-11-01) okundu, `fc02dee` commit'inde (2026-12-26) yeniden kontrol edildi. Bu kod API'nin davranışına iyi kanıttır, ama CAISO'nun metni değildir. OASIS Interface Specification ve BPM'ler okunamadı. CAISO tarifesinden yalnız fiyat düzeltme kuralları okundu, 2026-12-28'de başka bir ağdan. BPA, EIA ve ICE sayıları gerçek dosyalardan gelir ve 2026-12-28'de yeniden kontrol edildi. Bu dosyalar kayar, yeniden çekersen başka sayı görebilirsin.
 
-Düşmenin nedeni bilinmiyor. Arıza da olabilir, ağ filtresi de. OASIS ve Today's Outlook kullanım koşulları da okunamadı. İlk canlı testin nereden yapılacağı bu yüzden bilinçli verilecek bir karardır, filtre ihtimalini dolanacak bir yol aranmaz. CAISO erişimi yokken kalan üç yol şunlardır: yük ve üretim için EIA-930, SP15 için EIA hub dosyası (NP15 burada zayıftır), anahtarla çalışan barındırılan Grid Status API'si. Bu API'nin koşulları okunmadı. Düğüm LMP'sinin yerini ancak o tutabilir.
+Düşmenin nedeni bilinmiyor. Sekiz hafta arayla iki test aynı sonucu verdiği için ağ filtresi olasıdır. OASIS ve Today's Outlook kullanım koşulları da okunamadı. Canlı çekimin nereden yapılacağı bu yüzden bilinçli verilecek bir karardır, filtre ihtimalini dolanacak bir yol aranmaz. CAISO erişimi yokken kalan üç yol şunlardır: yük ve üretim için EIA-930, SP15 için EIA hub dosyası (NP15 burada zayıftır), anahtarla çalışan barındırılan Grid Status API'si. Bu API'nin koşulları okunmadı. Düğüm LMP'sinin yerini ancak o tutabilir.
 :::
 
 ## Nasıl çalışır
@@ -129,11 +159,11 @@ Düşmenin nedeni bilinmiyor. Arıza da olabilir, ağ filtresi de. OASIS ve Toda
 | CAISO piyasası | OASIS | Fiyat, ancillary service, tahmin, program, transfer, shadow price | Anahtarsız görünür, istemci hiçbir kimlik göndermez |
 | CAISO operasyon | Today's Outlook, günlük raporlar | 5 dakikalık sistem talebi, yakıt karışımı, depolama, kesinti | CSV, HTML, XLSX |
 | RTO dışı fiziksel | BPA dosyaları, EIA-930 | Yük, üretim, interchange, akış | BPA açık. EIA toplu CSV anahtarsız, API ücretsiz anahtarlı |
-| Bilateral fiyat | EIA hub dosyası, FERC EQR | Günlük peak blok endeksi, çeyreklik işlem kaydı | EIA Excel. EQR test edilemedi |
+| Bilateral fiyat | EIA hub dosyası, FERC EQR | Günlük peak blok endeksi, çeyreklik işlem kaydı | EIA Excel. EQR PUDL üzerinden, anahtarsız |
 
 SPP'nin RTO West'i 2026-04-01'de açıldı. Verisi SPP sistemlerindedir, bu dersin konusu değildir.
 
-İsim çakışmasına dikkat et. CAISO OASIS bir piyasa veri deposudur. FERC OASIS ise 18 CFR Part 37'nin zorunlu kıldığı iletim rezervasyon sistemidir. BPA'nınki OATI ürünü webSmartOASIS'tir ve 5.0 sürümü 2026-01-28'de canlıya geçti. İkisi başka şeylerdir.
+İsim çakışmasına dikkat et. CAISO OASIS bir piyasa veri deposudur. FERC OASIS ise 18 CFR Part 37'nin zorunlu kıldığı iletim rezervasyon sistemidir. BPA'nınki OATI ürünü webSmartOASIS'tir. İkisi başka şeylerdir.
 
 ### OASIS: tek kapı, çok rapor
 
@@ -154,7 +184,7 @@ Aynı market run farklı raporlarda farklı adla geçer. Fiyat sütununun adı d
 | Day-ahead, IFM (Integrated Forward Market) | Saatlik | `PRC_LMP` | 12 | `DAM` | `MW` | 31 gün, 1 gün |
 | FMM (Fifteen-Minute Market) | 15 dk | `PRC_RTPD_LMP` | 3 | `RTPD`. `SLD_FCST`'te `RTM` ile `execution_type=RTPD` | `PRC` | 31 gün, 1 saat |
 | RTD (Real-Time Dispatch) | 5 dk | `PRC_INTVL_LMP` | 3 | `RTM`. Transfer ve `PRC_SPTIE_LMP`'de `RTD` | `VALUE` | 31 gün, 1 saat |
-| HASP (Hour-Ahead Scheduling Process) | 15 dk | `PRC_HASP_LMP` | 3 | Rapor adı belirler | Okunmadı | 1 saat |
+| HASP (Hour-Ahead Scheduling Process) | 15 dk | `PRC_HASP_LMP` | 3 | Rapor adı belirler | `MW` | 1 saat |
 | RUC (Residual Unit Commitment) | Saatlik | Fiyat raporu yok, program `ENE_SLRS` | 1 | `RUC` | Yok | 31 gün |
 
 Veri uzun formattadır. `LMP_TYPE` sütunu her fiyat için ayrı satır verir: `LMP`, `MCE`, `MCC`, `MCL`, `MGHG`. Satırlar zamana göre sıralı gelmez. Aralık başlangıcının dört yazımı vardır: `INTERVALSTARTTIME_GMT`, `INTERVAL_START_GMT`, `STARTTIME_GMT`, `START_DATE_GMT`. `OPR_HR` ise hour ending'dir, yani saatin bitişiyle numaralanır. 2023-04-21 13:00 GMT başlangıcı Pacific'te 06:00'dır ve `OPR_HR` 7 olur.
@@ -162,7 +192,7 @@ Veri uzun formattadır. `LMP_TYPE` sütunu her fiyat için ayrı satır verir: `
 Konum kimlikleri önekle okunur. `TH_NP15_GEN-APND`, `TH_SP15_GEN-APND` ve `TH_ZP26_GEN-APND` üç trading hub'dır. `-APND` eki aggregated node, `DLAP_` öneki default load aggregation point anlamına gelir. WEIM düğümleri aynı raporlardadır, örneğin BPA yükü için `ELAP_BPAT-APND`. Resource ID ile PNode ID ise çoğu zaman benzemez: `ARW_2_RTLSNKRD_Z1` kaynağının düğümü `RTLSNKRD_2_Z1GNODE`'dur. Birleştirmeyi metin benzerliğiyle yapma. APNode ile PNode eşlemesi `ATL_PNODE_MAP`'tedir, ama ağırlıklar gridstatus'un okuduğu alanlarda yoktur. Kimlikler de değişir, BPA'nın dosyası kendi değişiklik kaydını taşır.
 
 ::: dikkat
-**Boş yanıt, veri yok demek değildir.** Veri yoksa OASIS HTTP 200 döner ve ZIP içinde XML hata dosyası verir. gridstatus bunu üç işaretten anlar: `Content-Disposition` başlığı yok, başlıkta `.xml.zip;` var ya da gövdede `.xml` var. Limit aşılırsa HTTP 429 gelir. İstemci üç kez yeniden dener, sonra yalnız uyarı yazar ve boş tablo döner. Üretilmemiş rapor ile limit aynı görünebilir. Her boş sonucu hata say. Yeniden dene, XML gövdesini logla, depoya "veri yok" yazma.
+**Boş yanıt, veri yok demek değildir.** Veri yoksa OASIS HTTP 200 döner ve ZIP içinde XML hata dosyası verir. gridstatus bunu üç işaretten anlar: `Content-Disposition` başlığı yok, başlıkta `.xml.zip;` var ya da gövdede `.xml` var. Limit aşılırsa HTTP 429 gelir. İstemci üç kez yeniden dener, sonra yalnız uyarı yazar ve boş tablo döner. Yani limit, hazır olmayan rapor ve gerçek boşluk aynı boş tabloyla biter. Bunları XML gövdesi ayırır: gövdede hata kodu ve açıklaması vardır, istemci koduna göre 1000 veri yok, 1015 ise OASIS'in grup dosyasını hâlâ ürettiği anlamına gelir. Her boş sonucu hata say. Yeniden dene, XML gövdesini logla, depoya "veri yok" yazma.
 :::
 
 Limitin resmi metni okunamadı. Elimizde yalnız bir kod yorumu var: "OASIS rate-limits ~1 request per 5s". gridstatus bu yüzden OASIS çağrılarında 5, bazı çağrılarda 4 saniye bekler. Taşıma da değişiyor. gridstatus OASIS'i v0.37.0'da (2026-10-22) HTTPS'e aldı. Önceki v0.35.0'da (2026-03-13) sertifika doğrulamasını kapatmak zorunda kalmıştı. Bir kod yorumuna göre macOS üzerinde `urllib` bu sertifika zincirinde hata verir, `requests` çalışır.
@@ -175,43 +205,43 @@ Tuzakları şunlardır. CloudFront aynı URL'de önbelleği verir, gridstatus ad
 
 **Daily renewable report** HTML'dir, veri JavaScript dizilerinde durur. Önceki günü saat 10:00 PT'de verir. 5 dakikalık solar ve rüzgârı CAISO ve WEIM için ayrı gösterir. Curtailment'ı Economic, SelfSchCut ve OperatorInstruction olarak böler, her biri Local ya da System'dir. Dosya adı `-corrected` ile değişebilir. Eski curtailment PDF'leri 2025-05-31'de bitti. **Daily Energy Storage Report**'taki dizilerde zaman damgası yoktur, zamanı dizinden kurarsın. 23 ve 25 saatlik günlerde bu hata üretir. Nitekim `get_curtailment` 2026-10-01 sonrası raporlarda `AmbiguousTimeError` verdi, ta ki düzeltilene dek.
 
-**Kesintiler isimle yayımlanır.** İki rapor vardır. Biri o trade date için sabah 08:30 PT civarında çekilen anlık görüntüdür ve CAISO, BANC, TIDC, LADWP ile IID'yi kapsar. Öteki önceki trade date raporudur (`prior trade date report`), Haziran 2021'den başlar ve XLSX'tir, sayfa adı `PREV_DAY_OUTAGES`. Aynı kesinti günler boyu tekrar eder, `OUTAGE MRID` ile `CURTAILMENT START DATE TIME` üzerinden tekilleştir. Dosya adındaki tarih biçimi 2024-05-31'de ve 2025-01-12'den sonra değişti. Toplu görünüm için `AGGR_OUTAGE_SCH_GRP` trading hub ve yakıt bazında saatlik MW verir. Bu ayrıntıların tümü istemci kodu ve arama özetiyle desteklenir, CAISO sayfası doğrudan okunmadı.
+**Kesintiler isimle yayımlanır.** İstemcinin okuduğu rapor önceki trade date raporudur (`prior trade date report`), 2021-06-17'den başlar ve XLSX'tir, sayfa adı `PREV_DAY_OUTAGES`. Aynı kesinti günler boyu tekrar eder, `OUTAGE MRID` ile `CURTAILMENT START DATE TIME` üzerinden tekilleştir. Dosya adındaki tarih biçimi 2024-05-31'de ve 2025-01-12'den sonra değişti. Toplu görünüm için `AGGR_OUTAGE_SCH_GRP` trading hub ve yakıt bazında saatlik MW verir. Bu ayrıntıların tümü istemci koduna dayanır, CAISO sayfası açılamadı.
 
-**Public bids** `PUB_DAM_GRP` ve `PUB_RTM_GRP` gruplarında durur, 90 gün gecikmeyle yayımlanır, istek başına bir gündür. 90 gün de bir istemci sabitidir, tarife metni okunmadı. Birim bazında teslimat öncesi üretim programı CAISO'da görünmez. Bu da yalnız ikincil kaynağa dayanan bir olumsuz bulgudur. Toplu program için `ENE_SLRS` vardır.
+**Public bids** `PUB_DAM_GRP` ve `PUB_RTM_GRP` gruplarında durur, 90 gün gecikmeyle yayımlanır, istek başına bir gündür. 90 gün de bir istemci sabitidir, tarife metni okunmadı. İstemcinin raporları arasında birim bazında teslimat öncesi üretim programı bulunamadı. Toplu program için `ENE_SLRS` vardır.
 
 **CMRI** katılımcı sistemidir, kamuya açık değildir. Ayrıntıları doğrulanamadı.
 
 ### Fiyat bir kez yayımlanır, sonra düzeltilir
 
-CAISO'da "ön fiyat, sonra kesin fiyat" diye iki etiket görünmez. Sonuç yayımlanır, düzeltme ayrı rapordan gelir: `PRC_CORR_GRP`. Bir trade date için bir istek atarsın. Sütunlar arasında `TRADE_DATE`, `MARKET`, `AFFECTED_AREA`, `CORRECTION_REASON`, `REPORT_GENERATED` vardır. Düzeltme genellikle birkaç gün ile iki hafta sonra üretilir. Çok nedenli bir düzeltme CSV'ye tırnaksız satır sonu koyar ve ayrıştırıcıyı kırar. Trade date 2026-10-13 için bu oldu.
+CAISO'da "ön fiyat, sonra kesin fiyat" diye iki etiket görünmez. Sonuç yayımlanır, düzeltme ayrı rapordan gelir: `PRC_CORR_GRP`. Bir trade date için bir istek atarsın. Sütunlar arasında `TRADE_DATE`, `MARKET`, `AFFECTED_AREA`, `CORRECTION_REASON`, `REPORT_GENERATED` vardır. `REPORT_GENERATED` UTC'dir, `TRADE_DATE` ise Pacific günüdür. 2026-12-28'deki son sürüm gridstatus 0.37.0 ikisini de Pacific okur, bu yüzden düzeltme saatleri 7 ya da 8 saat geç görünür. Düzeltme main dalındadır. `HOUR_ENDING` 25, sonbahar saat değişimi gününde tekrar eden 01:00 saatidir. Düzeltme haftalar sonra gelebilir: 2026-10-20'nin day-ahead fiyatları 2026-11-03'te düzeltildi. Çok nedenli bir düzeltme CSV'ye tırnaksız satır sonu koyar ve ayrıştırıcıyı kırar. Trade date 2026-10-13 için bu oldu.
 
-Normal düzeltme penceresi DAM için 3, RTM için 5 iş günüdür. CAISO EDAM'ı oturtmak için ikisini 180 günlüğüne 10 iş gününe çıkardı. Bu bilgi basından gelir. Sayaç 2026-05-01'de başladıysa süre 2026-10-28'de bitmiştir. Başlangıç tarihi doğrulanmadı, yenilenip yenilenmediği de bilinmiyor.
+Tarife düzeltme süresini sınırlar: day-ahead fiyatta işlem gününden sonraki üçüncü, real-time fiyatta beşinci iş gününün sonu (§35.2). Yeni katılımcılar pencereyi 10 iş gününe uzatır. Day-ahead'de bu, bir EDAM katılımcısının ilk işlem gününden sonra en çok 180 gün (§33.35), real-time'da bir EIM katılımcısının ilk gününden sonra en çok 90 gün sürer (§29.35). PacifiCorp'un 2026-05-01'den sayılan 180 günü en geç 2026-10-28'de bitti. Portland General Electric 2026-10-01'de başladı, sınırı 2027-03-30'dur. Yukarıdaki 2026-10-20 düzeltmesi tam onuncu iş gününde geldi. Tarife uzun pencerenin her bölgeyi kapsayıp kapsamadığını yazmaz. Pencereden sonra fiyat yalnız FERC kararıyla ya da CAISO zamanında kaydettiği bir işleme hatasını onarırsa değişir: 20 iş günü içinde, bir EDAM ya da EIM bölgesi piyasadan ayrıldıysa 30 iş günü içinde (§35.3).
 
 Düzeltilen değerin `PRC_LMP`'nin üstüne yazılıp yazılmadığı okunamadı. Güvenli varsayım üstüne yazıldığıdır. Backtest yapıyorsan ilk gördüğün kopyayı indirme saatiyle sakla. Tahminlerde de yayın zamanı çoğunlukla verinin içinde yoktur.
 
 Real-time run'lar binding aralığın ötesinde advisory aralıklar da yayımlar. BPA'nın 2018 anlatımına göre her FMM 4 ile 7, her RTD 9 ile 13 advisory aralık verir. Bir forward aralık değeri kesin fiyat değildir.
 
-### WEIM, EDAM ve Markets+: 2026-11-01 durumu
+### WEIM, EDAM ve Markets+: 2026-12-28 durumu
 
 | Yapı | Durum | Veri |
 |---|---|---|
 | WEIM | 2014'ten beri canlı, Mayıs 2025 itibarıyla 21 BAA. BPA 2022-05-03'te katıldı | OASIS ve CAISO raporları |
-| EDAM | 2026-05-01'de PacifiCorp (PACW, PACE) ile açıldı. PGE 2026-10-01'de girdi. 2027 için BANC, LADWP, PNM, TID planlı. Tarihler basından ve arama özetlerinden | OASIS, yeni gruplarla |
+| EDAM | 2026-05-01'de PacifiCorp (PACW, PACE) ile açıldı. PGE 2026-10-01'de girdi. 2027 için BANC, LADWP, PNM, TID planlı. Tarihler basından | OASIS, yeni gruplarla |
 | Markets+ | Canlı değil. Wave 1 2027-10-01 hedefli, Wave 2 2028-10-01 | Henüz yok, geçmişi sıfır. Operatör SPP olacak |
-| BPA | 2026-03-16 önerisi Wave 2'ye girmek ve WEIM'den 2027-10-01 civarında çıkmaktı. Yeni yönetim önerisini gözden geçiriyor. Taslak Aralık 2026 başı, nihai karar Şubat 2027 bekleniyor | Karar bekliyor |
+| BPA | 2026-03-16 önerisi Wave 2'ye girmek ve WEIM'den 2027-10-01 civarında çıkmaktı. Yeni yönetim önerisini gözden geçiriyor. BPA artık taslak kararı 2027 başında planlıyor. Dört seçenek açık: Markets+, EDAM, mevcut durum ya da başka bir yol | Karar bekliyor |
 | WEIS | 2026-04-01'de sona erdi | Artık yok |
 
 Bu tablo veri mühendisliği içindir. Bir BA piyasa değiştirince raporları da değişir. 2027-10-01 ve 2028-10-01 tarihlerini şema göçü takvimine yaz.
 
-EDAM'ın başlıca yeni verileri şunlardır: Imbalance Reserve ve Reliability Capacity fiyatları (`DAM_CAP_PRC_GRP`, 2026-05-01'den başlar) ve BA bazında rüzgâr ve solar tahmini (`EDAM_WND_SLR_FORECAST_GRP`, yalnız XML). Transfer verisi `ENE_EIM_TRANSFER_TIE` sürüm 4'tür. Day-ahead sonuçların hedefi 13:00 PT'dir, ama Mayıs 2026'da birkaç gün bu hedef kaçtı.
+EDAM'ın başlıca yeni verileri şunlardır: Imbalance Reserve ve Reliability Capacity fiyatları (`DAM_CAP_PRC_GRP`, 2026-05-01'den başlar) ve BA bazında rüzgâr ve solar tahmini (`EDAM_WND_SLR_FORECAST_GRP`, yalnız XML). Transfer verisi `ENE_EIM_TRANSFER_TIE` sürüm 4'tür. Day-ahead sonuçların hedefi 13:00 PT'dir, ama basına göre Mayıs 2026'da birkaç gün bu hedef kaçtı.
 
 ### RTO dışı Batı
 
-**BPA** en iyi fiziksel kaynaktır. Dosyalar düz metin ya da Excel'dir, anahtar gerekmez. `baltwg.txt` 7 günlük 5 dakikalık yük ve üretimi verir. `WindGenTotalLoadYTD_2026.xlsx` geçmiş içindir, sayfa 2007'ye kadar gittiğini söyler. Fiyat yoktur. Kapsam yalnız BPA balancing authority'sidir. Transfer ile servis edilen yükler ve Seattle, Tacoma gibi kendi BA'sı olan müşteriler dışarıda kalır. `twndbspt.txt` içindeki `Basepoint` ise BPA'nın notuna göre WEIM'in 5 dakikalık dispatch toplamıdır. Kamuya açık nadir WEIM dispatch toplamlarından biridir.
+**BPA** en iyi fiziksel kaynaktır. Dosyalar düz metin ya da Excel'dir, anahtar gerekmez. `baltwg.txt` 7 günlük 5 dakikalık yük ve üretimi verir. `WindGenTotalLoadYTD_2026.xlsx` geçmiş içindir, sayfa 2007'ye kadar gittiğini söyler. Fiyat yoktur. Kapsam yalnız BPA balancing authority'sidir. Transfer ile servis edilen yükler ve Seattle, Tacoma gibi kendi BA'sı olan müşteriler dışarıda kalır. `twndbspt.txt` içindeki `WindBasepoint` ise BPA'nın notuna göre WEIM'in BPA rüzgâr santralleri için verdiği 5 dakikalık dispatch'lerin toplamıdır, tüm bölgenin değil. Kamuya açık nadir WEIM dispatch toplamlarından biridir.
 
-**EIA-930** Lower 48'in BA'larını saatlik verir, 2026 dosyasında 60 BA vardı. Fiyat yoktur. Toplu CSV anahtarsızdır. API ücretsiz anahtar ister ve JSON yanıtta 5.000 satır verir. Test edilen dosya yerel gece yarısında bitiyordu, yani tamamlanmış günleri tutuyordu. CISO bir gün daha geride kalıyordu. Kodlar da değişir: `SWPW` ve `BHBA` 2026-04-01'de açıldı, `WACM` ve `WAUW` kapandı.
+**EIA-930** Lower 48'in BA'larını saatlik verir, 2026 dosyasında 60 BA vardı. Fiyat yoktur. Toplu CSV anahtarsızdır. API ücretsiz anahtar ister ve JSON yanıtta 5.000 satır verir. Dosya yalnız tamamlanmış günleri tutar ve yerel gece yarısında biter. 2026-12-28'de CISO ve BPAT için 26 Aralık'a kadar geliyordu. Kodlar da değişir: `SWPW` ve `BHBA` 2026-04-01'de açıldı, `WACM` ve `WAUW` kapandı.
 
-**Bilateral hub'lar.** Mid-C ve Palo Verde'nin saatlik kamu fiyatı bulunamadı. Kamuya açık kayıt iki parçadır. Birincisi EIA'nın iki haftada bir izinle yeniden yayımladığı ICE günlük endeksidir. 2026 dosyasında peak bloktan başka ürün yoktur. İkincisi FERC EQR'dır (Electric Quarterly Reports). İşlem düzeyinde fiyat taşır, ama çeyrek bitiminden yaklaşık bir ay sonra gelir (son tarihler 30 Nisan, 31 Temmuz, 31 Ekim, 31 Ocak). EQR'ın dosya biçimi test edilemedi.
+**Bilateral hub'lar.** Mid-C ve Palo Verde'nin saatlik kamu fiyatı bulunamadı. Kamuya açık kayıt iki parçadır. Birincisi EIA'nın iki haftada bir izinle yeniden yayımladığı ICE günlük endeksidir. 2026 dosyasında peak bloktan başka ürün yoktur. İkincisi FERC EQR'dır (Electric Quarterly Reports). İşlem düzeyinde fiyat taşır, ama dosyalama penceresi çeyrek bitiminden bir ay sonra kapanır (30 Nisan, 31 Temmuz, 31 Ekim, 31 Ocak). Order 917, 18 CFR 35.10b'yi 2026-05-26'dan geçerli olarak dört aya çıkardı, ama FERC uzun pencereyi ancak yeni XBRL-CSV dosyalama sistemi çalışınca uygulayacak ve bunun tarihi belli değil. EQR, PUDL'ın yayımladığı Parquet kopyasından teslim noktası ya da satıcı bazında anahtarsız okunabilir, `federal-veri` dersi bunu anlatır.
 
 ICE dosyasının 2026 istatistikleri, trade date 2025-12-26 ile 2026-10-27 arası:
 
@@ -250,16 +280,17 @@ $$H_d=\frac{t^{UTC}_{end}-t^{UTC}_{start}}{1\text{ saat}},\qquad N_{DA}=5\times 
 | $5$ | `LMP_TYPE` sayısı: `LMP`, `MCE`, `MCC`, `MCL`, `MGHG` | satır/saat |
 | $N_{DA}$ | Tek düğüm, `PRC_LMP`, `DAM` için beklenen satır | satır |
 
-Dayanak: gridstatus `caiso.py`, istek biçimi ve satır testi. Canlı test edilmedi. Bu test day-ahead içindir. Real-time raporda aralık sayısını ve tip sayısını önce ilk dosyadan oku.
+Dayanak: gridstatus `caiso.py`, istek biçimi ve satır testi. 2026-11-02'de canlı test edildi: trade date 2026-11-01 için 9.656 düğümün her birinde 25 saat vardı. İstemci beş tipi zaten sütunlara çevirdiği için 5 çarpanı istemci koduna dayanır. Bu test day-ahead içindir. Real-time raporda aralık sayısını ve tip sayısını önce ilk dosyadan oku.
 
 Saat alanı piyasaya göre değişir. Aynı birleştirme kodu hepsinde çalışmaz:
 
 | Piyasa | DST bitiş günü | Anahtar | Kanıt |
 |---|---|---|---|
-| CAISO, SPP | GMT alanı: `INTERVALSTARTTIME_GMT`, `GMTInterval` | UTC | İstemci kodu |
+| CAISO | GMT alanı `INTERVALSTARTTIME_GMT`, aralığın başı | UTC | İstemci kodu |
+| SPP | Fiyat dosyalarında GMT alanı `GMTIntervalEnd`, aralığın sonu | UTC | SPP veri rehberi v36 |
 | PJM | `datetime_beginning_utc` | UTC | İstemci kodu |
 | NYISO | `Time Zone` sütununda `EDT` gibi değer | Sütun | İstemci kodu |
-| ERCOT | `DSTFlag`, `RepeatedHourFlag` | Bayrak | Araştırma notu |
+| ERCOT | `DSTFlag` (NP4-190-CD, NP6-905-CD), `repeatHourFlag` (NP6-788-CD) | Bayrak, adı rapora göre değişir | API tanımı |
 | ISO-NE | 25 saat, tekrar eden saat `02X` | Yerel etiket | Dosya okundu |
 | MISO | Yıl boyu EST, gün 24 saat | Sabit fark | Dosya okundu |
 
@@ -298,7 +329,7 @@ $$LMP_{i,t}=MCE_{i,t}+MCC_{i,t}+MCL_{i,t}+MGHG_{i,t}$$
 | $MCL$ | `MCL` | Marginal cost of losses | USD/MWh |
 | $MGHG$ | `MGHG` | Greenhouse gas bileşeni | USD/MWh |
 
-Dayanak: `LMP_TYPE` değerleri gridstatus'ta, bileşen tanımı BPA 2025 politikasında. Toplam gerçek satırda sınanmadı, çünkü hiçbir OASIS satırına ulaşılamadı. İlk canlı çekimin görevi budur. gridstatus v0.37.0 notu "day-ahead LMP artık GHG bileşenini içeriyor, önceden hep 0'dı" der. Bunun OASIS'teki bir değişiklik mi, istemci açığı mı olduğu belirsizdir. Seride kırılma görürsen önce ham `MGHG` satırına bak, piyasa değişti deme.
+Dayanak: `LMP_TYPE` değerleri gridstatus'ta, toplam ise canlı veride sınandı. 2026-11-02'de trade date 2026-11-01'in 241.400 düğüm-saatinin tümünde 0,01 USD/MWh içinde tuttu. BPA'nın EIM çalıştayı aynı parçaları sayar: enerji, congestion, kayıp ve California yükünü beslemenin GHG uyum maliyeti. Ayrıca WEIM'de CAISO dışındaki düğümlerin negatif GHG değeri taşıyabileceğini söyler. CAISO'nun kendi tanımı, tarife Appendix C, okunamadı. GHG satırı seride bir kırılmadır: gridstatus day-ahead değerin hep 0,0 olduğunu, EDAM'dan beri sayı taşıdığını yazar. İstemci bu sütunu 2026-05-04'e kadar atıyordu, yani eski bir depoda hiç olmayabilir.
 
 ### 4. WEIM transfer netleme
 
@@ -311,10 +342,10 @@ $$T^{net}_{b,i}=\sum_{k\in b}s_k\,VALUE_{k,i},\qquad s_k=\begin{cases}-1 & DIREC
 | $b$ | BAA, `FROM_BAA` ya da `TO_BAA` | kod |
 | $i$ | Aralık, tek `MARKET_TYPE` içinde: `RTD` ya da `RTPD` | zaman |
 | $k$ | Satır, `TIE_NAME` bazında | satır |
-| $VALUE$ | Transfer miktarı. Birim notta yazmıyor, MW varsayıldı | MW |
+| $VALUE$ | Transfer miktarı. İstemci MW diye etiketler | MW |
 | $DIRECTION$ | `I` import demektir, işareti çevrilir | kod |
 
-Dayanak: gridstatus `ENE_EIM_TRANSFER_TIE` işleyişi. `RTD` ile `RTPD` satırlarını toplama, aynı transferi iki kez sayarsın.
+Dayanak: gridstatus `ENE_EIM_TRANSFER_TIE` işleyişi, canlı test edilmedi. `RTD` ile `RTPD` satırlarını toplama, aynı transferi iki kez sayarsın.
 
 ### 5. Kaynak bazında kullanılabilir kapasite
 
@@ -328,7 +359,7 @@ $$A_{r,t}=P^{max}_{r}-C_{r,t}$$
 | $C_{r,t}$ | `Curtailment MW` | MW |
 | $A_{r,t}$ | Kullanılabilir kapasite, yayımlanmaz, türetilir | MW |
 
-Bu formül bir doğrulama notunun türetmesidir, CAISO alanı değildir. Sütun adları istemci kodundan gelir, güncel dosyada sınanmadı. İsimle veri ERCOT'ta D+3'te gelir. PJM, MISO, NYISO, ISO-NE ve SPP yalnız toplu değer verir.
+Bu formül bu dersin kendi çıkarma işlemidir, CAISO alanı değildir. Sütun adları istemci kodundan gelir, güncel dosyada sınanmadı.
 
 ### 6. EIA-930 dengesi ve CISO'nun şarj farkı
 
@@ -349,15 +380,15 @@ $$ND_{h}=F_{h}-Solar_{h}-Wind_{h}$$
 | $ND$ | Net demand, bu derste forecast yükle hesaplanır | MWh |
 | $O$ | Other Fuel Sources | MWh |
 
-Dayanak: EIA-930 dosyası, 2026-11-01'de okundu. Fark BPAT, PACE, PACW ve AZPS'te neredeyse sıfırdır: medyan 0, p99 en çok 2 MW. CISO'da medyan mutlak fark 1.441 MW, p99 11.484 MW'tır.
+Dayanak: EIA-930 dosyası, Temmuz-Ekim 2026, 2026-12-28 kopyasından yeniden hesaplandı. Fark BPAT, PACE, PACW ve AZPS'te neredeyse sıfırdır: medyan 0, p99 en çok 2 MW. CISO'da medyan mutlak fark 1.441 MW, p99 11.479 MW'tır.
 
-CISO'da `Battery Storage` sütunu boştur. EIA'nın tablosu CISO için "Not yet able to report new sources" der. Bataryalar `Other` içinde görünür: $O$ −7.795 ile +7.566 MW arasında salınır. Aşağıdaki model bu bulgunun çıkarımdır, EIA böyle yazmaz. $C$ şarj, $L$ şarj dışı yük, $G$ brüt üretim olsun. Fiziksel denge $G-C-TI=L$ ise:
+CISO'da `Battery Storage` sütunu boştur. EIA'nın tablosu CISO için "Not yet able to report new sources" der. Bataryalar `Other` içinde görünür: Ekim 2026'da $O$'nun saatlik ortalaması −7.795 ile +7.566 MW arasında salınır. Aşağıdaki model bu bulgunun çıkarımdır, EIA böyle yazmaz. $C$ şarj, $L$ şarj dışı yük, $G$ brüt üretim olsun. Fiziksel denge $G-C-TI=L$ ise:
 
 ::: formul
 $$NG=G-C,\quad D=L+C\quad\Rightarrow\quad \text{Fark}=(G-C-TI)-(L+C)=-C$$
 :::
 
-Yani şarj iki kez sayılır: bir üretimden düşer, bir talebe eklenir. Bu okumanın üç bağımsız ölçüsü vardır: $D-F$, $-\text{Fark}$ ve $-O$. Temmuz-Ekim verisinde $O<0$ olan 1.539 saatte $D-F$'nin $O$ üzerine regresyonu eğim −0,969, R² 0,912 verir. $O>1{,}500$ olan 884 saatte medyan $D-F$ −6 MW'tır. Deşarj saatinde talep ile tahmin örtüşür.
+Yani şarj iki kez sayılır: bir üretimden düşer, bir talebe eklenir. Bu okumanın üç bağımsız ölçüsü vardır: $D-F$, $-\text{Fark}$ ve $-O$. Temmuz-Ekim verisinde $O<0$ olan 1.539 saatte $D-F$'nin $O$ üzerine regresyonu eğim −0,969, R² 0,912 verir. $O>1{,}500$ olan 884 saatte medyan $D-F$ −6 MW'tır. Deşarj saatinde talep ile tahmin örtüşür. Desen Kasım ve Aralık'ta da sürdü: eğimler −0,898 ve −0,878.
 
 ### 7. BPA örtük net interchange
 
@@ -373,7 +404,7 @@ $$NI_t=(VER_t+Hydro_t+Fossil_t+Nuclear_t)-Load_t$$
 | $Nuclear$ | Nuclear | MW |
 | $Load$ | Load, BA yükü | MW |
 
-Dayanak: BPA dosyası. Pozitif sonuç net ihracat demektir. BPA'nın `baltwg3.txt` görünümü net interchange noktasını da ekler, oradan karşılaştır.
+Dayanak: BPA dosyası. Pozitif sonuç net ihracat demektir. BPA'nın `baltwg3.txt` görünümü ölçülen net interchange'i de verir ve ikisi arasında sabit bir fark vardır: 2026-12-28'de yayımlanan değer 1.768 satırda bu formülün ortalama 41 MW üstündeydi (26 ile 61 MW arası), 2026 yıllık dosyası da aynı medyanı verir. BPA bunu açıklamaz. Yayımlanan sütun varsa onu kullan.
 
 ### 8. Hub endeksi ve blok hacmi
 
@@ -386,19 +417,19 @@ $$\bar p=\frac{\sum_j p_j\,q_j}{\sum_j q_j},\qquad \text{Notional}=Q\,\bar p,\qq
 | $p_j, q_j$ | Tek işlemin fiyatı ve miktarı, yayımlanmaz | Yok | USD/MWh, MWh |
 | $\bar p$ | Ağırlıklı ortalama | `Wtd avg price` | USD/MWh |
 | $Q$ | Günlük hacim | `Daily volume MWh` | MWh |
-| $n$ | Teslim günü sayısı | Teslim başlangıç ve bitiş tarihinden | gün |
-| $16$ | Peak blok saati. Veriden okuma: hacim hep 400 MWh'nin katıdır, 400 = 25 MW × 16 saat | Yok | saat/gün |
+| $n$ | Peak teslim günü sayısı. Batı'da pazar sayılmaz | Teslim başlangıç ve bitiş tarihinden | gün |
+| $16$ | Peak blok saati. Veriden okuma: bir günlük hacim hep 400 MWh'nin, iki günlük hacim 800'ün katıdır, 400 = 25 MW × 16 saat | Yok | saat/gün |
 
-Dayanak: EIA toptan veri sayfası. Blok büyüklüğü ICE sözleşmesinden değil, veriden çıkarıldı. Sözleşme şartnamesi okunamadı.
+Dayanak: EIA toptan veri sayfası. Sayfa endeksi $I=\sum(P\times V)/T$ diye verir ve hacmin yalnız satış tarafını saydığını söyler. Blok büyüklüğü ICE sözleşmesinden değil, veriden çıkarıldı. Sözleşme okunmadı.
 
 ::: dikkat
-**ICE satırları göründüğü gibi değildir.** Mid C'nin 43 satırı 2 günlük, 1 satırı 3 günlük pakettir. Yani bir satır her zaman bir teslim günü değildir. `Change` sütunu önceki satırla farkı 188 Mid C durumunun yalnız 167'sinde verir, onu gün farkı sanma. Satırı olmayan gün çoğunlukla ICE işlemi olmayan gündür, sürekli seri gibi kullanma.
+**ICE satırları göründüğü gibi değildir.** Mid C'nin 43 satırı 2 günlük, 1 satırı 3 günlük pakettir. 3 günlük olan 2026-01-03 Cumartesi ile 2026-01-05 Pazartesi arasıdır ve iki peak gün içerir, çünkü 20.800 MWh'si 800'ün katıdır, 1.200'ün değil. Yani bir satır her zaman bir teslim günü değildir. `Change` sütunu önceki satırla farkı 188 Mid C durumunun yalnız 167'sinde verir, onu gün farkı sanma. Satırı olmayan gün çoğunlukla ICE işlemi olmayan gündür, sürekli seri gibi kullanma.
 :::
 
 ## Örnek
 
 ::: ornek
-**Bu bir örnektir.** Adım 1 ile 4 kurgudur, çünkü OASIS satırına ulaşılamadı. Bileşen sayıları temsilidir. Adım 5 ile 9 gerçektir: 2026-11-01'de indirilen EIA, BPA ve ICE dosyalarından gelir, bu dosyalar sonradan değişir. Tüm aritmetik Python ile çalıştırıldı.
+**Bu bir örnektir.** Adım 1 ile 4 kurgudur, çünkü burada gösterilebilecek bir OASIS satırı yok. Bileşen sayıları temsilidir. Adım 5 ile 9 gerçektir: 2026-11-01'de okunan EIA, BPA ve ICE dosyalarından gelir ve 2026-12-28 kopyalarından yeniden hesaplandı. Tüm aritmetik Python ile çalıştırıldı.
 
 Görev: SP15 için trade date 2026-11-01 day-ahead fiyatını çek, doğrula, sonra CAISO erişimi olmayan katmanlarla Batı'nın o haftaki resmini kur.
 
@@ -462,9 +493,9 @@ Düzeltme denemesi: $D+\min(O,0)$. HE12'de 31.193 − 7.795 = 23.398 MW, tahmind
 
 **Adım 8, BPA.** 2026-11-01 10:15 PST satırı, MW: VER 638, Hydro 4.938, Fossil/Biomass 1.189, Nuclear 1.152, Load 7.699.
 
-(638 + 4.938 + 1.189 + 1.152) − 7.699 = 7.917 − 7.699 = **+218 MW**, net ihracat. 7 günlük dosyada ortalama +373 MW, aralık −1.086 ile +2.174 MW.
+(638 + 4.938 + 1.189 + 1.152) − 7.699 = 7.917 − 7.699 = **+218 MW**, net ihracat. 7 günlük dosyada ortalama +373 MW, aralık −1.086 ile +2.174 MW. `baltwg.txt` yalnız 7 gün tutar, bu satır bugün dosyada yok. Yıllık dosya aynı aralığı az farklı, enterpole değerlerle saklar: orada formül +226 MW verir, BPA'nın kendi net interchange sütunu ise +268 MW yazar.
 
-Saat tuzağı aynı gündedir. 7 gün × 288 aralık = 2.016 satır beklersin, dosya 2.028 satır verir. 01:00 ile 01:55 arası 12 etiket `PDT` ve `PST` ile iki kez geçer. Son eki atarsan satırlar çakışır. Dosya 10:24:33'te indirildi, son dolu satır 10:15'ti, yani 9,55 dakika geride. Gelecek satırlar boş olarak önceden ayrılmıştır. Dosya adlarında da gün sırası kullanılır: `BPATdaily3052026.csv`, 2026'nın 305. günü, yani 2026-11-01.
+Saat tuzağı aynı gündedir. 7 gün × 288 aralık = 2.016 satır beklersin, dosya 2.028 satır verir. 01:00 ile 01:55 arası 12 etiket `PDT` ve `PST` ile iki kez geçer. Son eki atarsan satırlar çakışır. Yıllık dosyada son ek yoktur, yalnız UTC'li ikinci bir sütun vardır: onu kullan. Dosya 10:24:33'te indirildi, son dolu satır 10:15'ti, yani 9,55 dakika geride. Gelecek satırlar boş olarak önceden ayrılmıştır. Dosya adlarında da gün sırası kullanılır: `BPATdaily3052026.csv`, 2026'nın 305. günü, yani 2026-11-01.
 
 **Adım 9, hub.** Trade date 2026-10-27, teslim 2026-10-28:
 
@@ -475,11 +506,11 @@ Saat tuzağı aynı gündedir. 7 gün × 288 aralık = 2.016 satır beklersin, d
 | NP15 | 47,53 | 1.600 | 4 | 100 | Hesaplanmadı |
 | Palo Verde | 27,83 | 2.400 | 6 | 150 | Hesaplanmadı |
 
-O gün Mid C − Palo Verde = **27,37 USD/MWh**, Mid C − SP15 = 18,01, NP15 − SP15 = 10,34. Tek gün yanıltır: 187 ortak teslim gününde Mid C − Palo Verde ortalaması yalnız +0,30, SP15 − Palo Verde −7,32 USD/MWh idi. Mid C satırı 57 işlem, Palo Verde satırı 6 işlem taşır. Spreadi ağırlıklandırmadan önce hangi bacağın ince olduğuna bak.
+O gün Mid C − Palo Verde = **27,37 USD/MWh**, Mid C − SP15 = 18,01, NP15 − SP15 = 10,34. Tek gün yanıltır: o güne kadar üç hub'ın da işlem gördüğü 187 teslim gününde Mid C − Palo Verde ortalaması yalnız +0,30, SP15 − Palo Verde −7,32 USD/MWh idi. Ortalama da oynar. 2026-12-22'ye kadarki işlemlerle böyle 220 gün var ve iki sayı +3,77 ve −5,53 oluyor. Mid C satırı 57 işlem, Palo Verde satırı 6 işlem taşır. Spreadi ağırlıklandırmadan önce hangi bacağın ince olduğuna bak.
 :::
 
 ::: dikkat
-**CISO'nun Demand sütununu yük diye kullanma.** Bu sütunla eğitilen tahmin modeli öğlen yaklaşık 7.500 MW'lık sahte bir hata öğrenir. Aynı nedenle CISO için ağırlıklı mutlak hata, $\sum\lvert F-A\rvert/\sum A$, %8,17 çıkar ve anlamsızdır. Aynı hesap Ekim 2026'da BPAT için %1,33, PACE için %8,57, NEVP için %9,47, AZPS için %11,04 verir. BPAT'in sayısı o kadar düşüktür ki tahmin sütununun hangi anda üretildiğine bakmak gerekir. Bu dosyadan çıkarılan yakıt karışımı da bataryayı sıfır, Other'ı negatif gösterir. Yük için tahminle tutarlı seriyi ya da CAISO'nun kendi serisini kullan.
+**CISO'nun Demand sütununu yük diye kullanma.** Bu sütunla eğitilen tahmin modeli öğlen yaklaşık 7.500 MW'lık sahte bir hata öğrenir. Aynı nedenle CISO için ağırlıklı mutlak hata, $\sum\lvert F-A\rvert/\sum A$, %8,17 çıkar ve anlamsızdır. Aynı hesap Ekim 2026'da BPAT için %1,33, PACE için %8,55, NEVP için %9,37, AZPS için %11,04 verir. BPAT'in sayısı o kadar düşüktür ki tahmin sütununun hangi anda üretildiğine bakmak gerekir. Bu dosyadan çıkarılan yakıt karışımı da bataryayı sıfır, Other'ı negatif gösterir. Yük için tahminle tutarlı seriyi ya da CAISO'nun kendi serisini kullan.
 :::
 
 ## Veride nerede görürsün
@@ -499,8 +530,8 @@ O gün Mid C − Palo Verde = **27,37 USD/MWh**, Mid C − SP15 = 18,01, NP15 �
 | 5 dakikalık talep ve batarya | Today's Outlook | `demand.csv`, `storage.csv` | `Current demand`, `Total batteries` |
 | Adlı kesinti | CAISO kesinti raporları | `PREV_DAY_OUTAGES` sayfası | `OUTAGE MRID`, `CURTAILMENT START DATE TIME`, `Resource PMAX MW`, `Curtailment MW` |
 | BA dengesi | EIA-930 | `EIA930_BALANCE_2026_Jul_Dec.csv` | Demand, Net Generation, Total Interchange, Forecast, yakıt sütunları |
-| BPA yükü ve üretimi | BPA | `Wind/baltwg.txt`, yıllık `WindGenTotalLoadYTD_2026.xlsx` | Load, VER, Hydro, Fossil/Biomass, Nuclear |
+| BPA yükü ve üretimi | BPA | `Wind/baltwg.txt`, yıllık `Wind/OPITabularReports/WindGenTotalLoadYTD_2026.xlsx` | Load, VER, Hydro, Fossil/Biomass, Nuclear |
 | BPA akış yolu ve TTC | BPA | `Paths/icf_data_summary.csv` | 15 dakikalık geniş format |
 | Hub endeksi | EIA, ICE | `ice_electric-2026.xlsx` | `Wtd avg price`, `Daily volume MWh`, `Number of trades` |
-| İşlem düzeyi satış | FERC EQR | Çeyreklik dosya | Biçim test edilemedi |
+| İşlem düzeyi satış | FERC EQR | Çeyreklik dosya; PUDL Parquet kopyası | Bkz. `federal-veri` |
 :::

@@ -3,8 +3,9 @@ id: lole-elcc
 track: kapasite
 title: "LOLE, EUE ve ELCC: bir MW kaç MW sayılır"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "PJM Manual 20A: Resource Adequacy Analysis, Rev. 3 (2026-06-24)"
@@ -12,7 +13,7 @@ sources:
     section: "1.2, 1.3, 2.4, 2.5, 2.6, 2.7"
   - title: "PJM, 2026 ELCC and Reserve Requirement Study (2026-10-30)"
     url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf"
-    section: "Tablo 3, 21 ile 26; LOLP Model and ELCC Class Ratings; ELCC Resource Performance Adjustment; Accredited UCAP, Tablo 23 ve dipnot 6"
+    section: "Tablo 2, 3, 21 ile 26, 33, 34, 36; LOLP Model and ELCC Class Ratings; ELCC Resource Performance Adjustment; Accredited UCAP, Tablo 23, dipnot 5 ve 6; ileri yıl tablosu (havuz faktörü)"
   - title: "PJM, 2029/2030 BRA ELCC Class Ratings"
     url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/29-30-bra-elcc-class-ratings.pdf"
     section: "Sınıf tablosu"
@@ -40,7 +41,7 @@ sources:
   - title: "PJM Manual 18: The Capacity Market, Rev. 63"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
     section: "5.7.2"
-  - title: "PJM OATT, Attachment DD (2026-04-29, ER26-1556-000)"
+  - title: "PJM OATT, Attachment DD, §5.10 sayfa damgası 2026-10-31, ER26-3661-000"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
     section: "5.10(a)(i), collar ve bittiği yıl"
   - title: "PJM RPM auction schedule"
@@ -60,7 +61,10 @@ sources:
     section: "DLOL planı, mevcut güneş akreditasyonu"
   - title: "ISO-NE, CAR-SA design update (2026-09-08)"
     url: "https://www.iso-ne.com/static-assets/documents/100039/a04a_mc-rc-tc_2026_09_08-10_overview_summary_design_updates.pdf"
-    section: "Mevsimsel LOLE bölüşümü, rMRI, MRIC, geçiş"
+    section: "Mevsimsel LOLE bölüşümü, rMRI, MRIC"
+  - title: "ISO-NE, CAR-SA updated proposal, NEPOOL Markets Committee, 2026-11-04"
+    url: "https://www.iso-ne.com/static-assets/documents/100040/a03a_2026_11_4-5_car-sa_iso_updated_proposal_presentation.pdf"
+    section: "Slayt 8: üç yıllık geçiş (öneri)"
   - title: "Potomac Economics, NYISO 2025 State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
     section: "Appendix VI, CAF değerleri"
@@ -70,9 +74,15 @@ sources:
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "V.E, System-Wide Offer Cap"
-  - title: "SPP Resource Adequacy Workbook Instruction Manual v11 (2025-12-05)"
-    url: "https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx"
-    section: "PBA, ELCC, Fuel Assurance, ACAP PRM"
+  - title: "SPP OATT Attachment AA, Section 4 (2026-04-01, ER26-1144-000)"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17047.pdf"
+    section: "Base PRM ve LOLE ölçütü. Yükümlülük §5 (17048.pdf), akreditasyon §15 (27476.pdf) aynı klasörde"
+  - title: "SPP, 2026 Winter Resource Adequacy Report (2026-12-15)"
+    url: "https://www.spp.org/Documents/78603/2026%20SPP%20Winter%20Resource%20Adequacy%20Report.pdf"
+    section: "2026/27 kışı base PRM ve ACAP PRM; PBA ve ELCC"
+  - title: "SPP, 2026 Summer Resource Adequacy Report"
+    url: "https://www.spp.org/Documents/76932/2026%20SPP%20Summer%20Resource%20Adequacy%20Report.pdf"
+    section: "2026 yazı base PRM ve ACAP PRM"
 quiz:
   - q: "Bir model 1,000 eşit olasılıklı yıl simüle ediyor. 40 yılda açık çıkıyor. Bu yılların her birinde 2 açık günü, her günde 5 saat, her saatte 300 MW açık var. LOLE, LOLH ve EUE nedir?"
     choices:
@@ -113,7 +123,7 @@ quiz:
       - "Yaklaşık 6 puan artar."
       - "Yaklaşık 41 puan düşer."
     answer: 1
-    why: "Ortalama, riskin düştüğü saatlere göre ağırlıklıdır. %80 kışta 0.2 × 97.2 + 0.8 × 56.6 = %64.7. %95 kışta 0.05 × 97.2 + 0.95 × 56.6 = %58.6. Fark 6.1 puan. PJM'de EUE'nin kış payı %90.2'den %96.3'e çıkarken Gas CT puanı %67'den %59'a indi. Santral değişmeden gelir düştü."
+    why: "Ortalama, riskin düştüğü saatlere göre ağırlıklıdır. %80 kışta 0.2 × 97.2 + 0.8 × 56.6 = %64.7. %95 kışta 0.05 × 97.2 + 0.95 × 56.6 = %58.6. Fark 6.1 puan. PJM'de EUE'nin kış payı %90.2'den %96.3'e çıkarken Gas CT puanı %67'den %59'a indi. PJM ikinci bir neden de sayar: sınıftaki üniteler değişti."
 ---
 
 Kapasite piyasası satıcıya MW başına para öder. Oysa 100 MW güneş ile 100 MW nükleer, soğuk bir kış sabahında aynı işi görmez. ABD piyasaları bu farkı olasılık modeliyle ölçer. LOLE (loss of load expectation) yılda kaç gün arz açığı beklendiğini söyler. LOLH (loss of load hours) kaç saat, EUE (expected unserved energy) kaç MWh karşılanamayacağını söyler. ELCC (Effective Load Carrying Capability) ise bir kaynağın bu riski, kusursuz bir kaynağa göre ne kadar azalttığını yüzde olarak verir. PJM'de bu yüzde kurulu kapasiteyi (ICAP, Installed Capacity) satılabilir kapasiteye (UCAP, Unforced Capacity) çevirir. 2029/30 için nükleer %96, gaz türbini %59, tracking solar %7 alır. Aynı kapasite fiyatı böylece kurulu MW başına çok farklı gelire dönüşür. Kimse LOLE için ödeme yapmaz. Ama bu sayılar hem kapasite ihtiyacını hem de her kaynağın gelirini belirler.
@@ -224,10 +234,10 @@ Birim bazlı ayrıntı Manual 21B'dedir. Bu ders o manuele dayanmaz.
 |---|---|---|---|
 | PJM | Yıllık 0.1 gün/yıl. Kış ağırlığı kuraldan değil sonuçtan gelir | Marjinal ELCC sınıf puanı × performans düzeltmesi | 2025/26'dan beri yürürlükte |
 | MISO | 0.1 gün/yıl. Yaz dışı mevsimlerde taban 0.01: "1-day-in-10 for Summer and 1-day-in-100 for other seasons" | Termik için kademeli kullanılabilirlik. Rüzgâr için mevsimsel ELCC. Güneş ELCC'si yalnız gereksinimde kullanılır, akreditasyonda değil | Marjinal DLOL (Direct Loss of Load) akreditasyonu 2028/29 için planlanıyor |
-| ISO-NE | CAR-SA (mevsimsel kapasite ve akreditasyon reformu) önerisinde .10 LOLE idari olarak bölünür: yaz .05, kış .05 | Bugün Qualified Capacity (QC). Öneride $MRIC=rMRI\times MCap$. $rMRI$, kusursuz kaynağa göre EUE azalmasıdır | Öneri. FERC başvurusu 2026 sonuna bekleniyor. Geçiş 2028/29'da 2/3 QC, 2029/30'da 1/3 QC, 2030/31'de tam MRIC |
+| ISO-NE | CAR-SA (mevsimsel kapasite ve akreditasyon reformu) önerisinde .10 LOLE idari olarak bölünür: yaz .05, kış .05 | Bugün Qualified Capacity (QC). Öneride $MRIC=rMRI\times MCap$. $rMRI$, kusursuz kaynağa göre EUE azalmasıdır | Öneri, 2026-12-28'de FERC onayı yok. Kasım 2026 halinde geçiş: 2028/29'da 3/4 QC, 2029/30'da 1/2, 2030/31'de 1/4, 2031/32'de tam MRIC |
 | NYISO | Gereksinim IRM (Installed Reserve Margin) olarak verilir. 2025'te %24.4 | EFORd (zorunlu çıkış oranı) türü düşüm × Capacity Accreditation Factor (CAF). 2026/27 non-firm gaz ve petrol CAF'leri: Rest of State ve GHI %55, NYC %59, Long Island %95 | CAF değerleri piyasa gözlemcisi raporundan |
 | ERCOT | 0.1 olay/yıl. Gün değil, olay. Ayrıca süre 12 saatin altında, büyüklük rotatable load'un altında. Her biri için %1.00 aşım toleransı | Kapasite piyasası yok | 16 TAC §25.508 |
-| SPP | Yük tarafına yükümlülük, müzayede yok | Aralık 2025 kılavuzu PBA, ELCC ve Fuel Assurance ekler | Kılavuz v11, 2025-12-05 |
+| SPP | 0.1 gün/yıl, yaz ve kış birlikte. Çalışmanın sonucu base Planning Reserve Margin (PRM): 2026 yazı için %16, 2026/27 kışı için %36 | Rüzgâr, güneş ve depolama için ELCC. Konvansiyonel üniteler için Performance-Based Accreditation (PBA). Base PRM akredite terime çevrilir (ACAP PRM): aynı iki mevsim için %7.06 ve %15.28 | Yük tarafına yükümlülük, müzayede yok. Attachment AA §4, §5, §15, 2026-04-01 |
 
 MISO'nun termik formülü PJM'inkinden farklıdır:
 
@@ -235,7 +245,7 @@ MISO'nun termik formülü PJM'inkinden farklıdır:
 $$ISAC=0.20\times ISAC_{T1}+0.80\times ISAC_{T2},\qquad SAC=ISAC\times Ratio_{UCAP/ISAC}$$
 :::
 
-$ISAC_{T1}$ RA dışı saatlerde üç yıllık ortalama arz edilen kullanılabilirliktir. $ISAC_{T2}$ sıkı RA saatlerindeki ortalamadır, mevsim başına 65 saat. Ağırlıklar 2025/26'dan beri 20/80'dir. Bu formül model saatlerine değil, ünitenin arz ettiği geçmiş saatlere bakar. Örnek, $T1$ ve $T2$ uydurma: $T1$ 68 MW, $T2$ 72 MW, gerçek yaz oranı 0.99 ile ISAC 71.2 MW, SAC 70.49 MW olur.
+$ISAC_{T1}$ RA dışı saatlerde üç yıllık ortalama arz edilen kullanılabilirliktir. $ISAC_{T2}$ sıkı RA saatlerindeki ortalamadır, mevsim başına 65 saat. Ağırlıklar 2025/26'dan beri 20/80'dir. Bu formül model saatlerine değil, ünitenin arz ettiği geçmiş saatlere bakar. Girdileri uydurma bir örnek: $T1$ 68 MW, $T2$ 72 MW ve oran 0.99 ile ISAC 71.2 MW, SAC 70.49 MW olur.
 
 ## Örnek
 
@@ -384,9 +394,11 @@ $w$ satır ağırlığı, $a_{c,h}$ sınıfın o saatteki kullanılabilirliği, 
 | Onshore wind | %36.3 | %37 | %9.3 | %39.2 |
 | Tracking solar | %4.0 | %7 | %19.2 | %2.2 |
 
-Gas CT'nin puanı yaz ile kış arasındaki bu 40 puanlık uçurumdan gelir. PJM'in raporu da aynı şeyi söyler: 2028/29'da kış riski azaldı ve Gas CT en çok yükselen sınıf oldu, 2029/30'da kış payı artınca bu yükseliş büyük ölçüde geri döndü. EUE'nin kış payı %90.2'den %96.3'e çıkarken Gas CT %67'den %59'a indi. Rüzgâr ters yöne gitti: %34'ten %37'ye.
+Gas CT'nin puanı yaz ile kış arasındaki bu 40 puanlık uçurumdan gelir. PJM'in raporu yön için aynı şeyi söyler: 2028/29'da kış riski azaldı ve Gas CT en çok yükselen sınıf oldu, 2029/30'da kış payı arttı ve yükselişler büyük ölçüde geri döndü. EUE'nin kış payı %90.2'den %96.3'e çıkarken Gas CT %67'den %59'a indi. Rapor bu sınıf için ikinci bir neden verir: sınıftaki üniteler değişti (Tablo 33). Yani 8 puanın tamamı kışa yazılamaz. Rüzgâr ters yöne gitti: %34'ten %37'ye.
 
-**Perfect MW'ın değeri.** Küçük sistemde perfect 1 MW, LOLH kadar EUE azaltıyordu. PJM'de LOLH 0.377, ama perfect 1 MW 0.4529 MWh azaltır. Saatlik açığa göre üstten kesilmiş doğrudan etki 100 MW için 38.50 MWh'tir, PJM 45.29 raporlar. Aradaki yaklaşık %18'in, olayın erken saatlerindeki firm kapasitenin depolama ve DR enerjisini sonraki saatlere bırakmasından geldiği çıkarılabilir. Bu bir çıkarımdır, PJM bunu söylemez. Solar ve wind tahminlerinin PJM'in altında kalması da buna uyar.
+**Perfect MW'ın değeri.** Küçük sistemde perfect 1 MW, LOLH kadar EUE azaltıyordu. PJM'de LOLH 0.377, ama perfect 1 MW 0.4529 MWh azaltır. Saatlik açığa göre üstten kesilmiş doğrudan etki, dosyada 100 MW için 37.37 MWh'tir. Bu, PJM'in raporladığı 45.29 MWh'in %82.5'idir. PJM'in kendi ayrımı da bunu verir: Tablo 34'e göre EUE azalmasının %82.51'i kayıp saatlerinde, %17.49'u enerjinin kısıtlı olduğu günlerin diğer saatlerinde oluşur. O diğer saatlerde firm kapasite depolamayı şarj eder ya da kullanımını geciktirir, depolama da açık sırasında daha çok verir.
+
+Solar tahmininin PJM'in altında kalması da bununla açıklanır. Tablo 36 iki saat kümesindeki ortalama performansı verir. Tracking solar için bunlar %3.99 ve %23.61'dir: 0.8251 × 3.99 + 0.1749 × 23.61 = %7.4. 4 saatlik depolamada %69.49 ve −%4.32'dir, çünkü depolama o diğer saatlerde şarj olur: sonuç %56.6'dır.
 :::
 
 ::: dikkat
@@ -436,7 +448,7 @@ Aynı model tam PJM ölçeğinde de çalıştırıldı ve PJM'i tekrarlamadı. �
 
 ### Kurulu MW'tan gelire
 
-Ünite ve performans düzeltmesi örnektir. Sınıf puanı ve fiyat gerçektir. \$337.83/MW-day UCAP, 2029/30 BRA'nın (Base Residual Auction, ana müzayede) 2026-12-22'de yayımlanan takas fiyatıdır. Aynı zamanda o müzayedenin tavanıdır. Müzayede 1-in-10 hedefine ulaşmadı: toplam yedek marjı %8.0 çıktı, bu çalışmanın istediği %20.4'tür. Tavan ve taban geçicidir: OATT Att. DD §5.10(a)(i) metnine göre (2026-04-29) 2030/31'den itibaren collar yoktur.
+Ünite ve performans düzeltmesi örnektir. Sınıf puanı ve fiyat gerçektir. \$337.83/MW-day UCAP, 2029/30 BRA'nın (Base Residual Auction, ana müzayede) 2026-12-22'de yayımlanan takas fiyatıdır. Aynı zamanda o müzayedenin tavanıdır. Müzayede 1-in-10 hedefine ulaşmadı: toplam yedek marjı %8.0 çıktı, bu çalışmanın istediği %20.4'tür. Tavan ve taban geçicidir: OATT Att. DD §5.10(a)(i) metnine göre (sayfa damgası 2026-10-31) 2030/31'den itibaren collar yoktur.
 
 ::: ornek
 **Adım 1: performans düzeltmesi.** 600 MW ICAP'lik bir Gas CC'nin riskli saatlerdeki kullanılabilirliği sınıfından biraz iyi olsun.

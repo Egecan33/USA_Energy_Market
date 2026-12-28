@@ -3,8 +3,8 @@ id: regulasyon-diger
 track: rezerv
 title: "NYISO, MISO ve SPP'de regülasyon"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: []
 sources:
   - title: "18 CFR 35.28, compensation for frequency regulation service"
@@ -16,30 +16,36 @@ sources:
   - title: "NYISO Market Services Tariff (MST), Rate Schedule 3, sayfalar yürürlük 2026-09-16"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "2.18 (Regulation Movement, Regulation Movement Multiplier), 15.3.4.1, 15.3.5.1, 15.3.5.2, 15.3.5.4.1, 15.3.5.4.2, 15.3.6.1, 15.3.7"
-  - title: "MISO MS-OP-029 r59, Market Settlements 5 Minute Calculation Guide, yürürlük 2026-07-01"
+  - title: "MISO MS-OP-029 r61, Market Settlements 5 Minute Calculation Guide, yürürlük 2026-11-11"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "D.13.9, D.18, RT_ASM_EXE_DFE_DEP_MIL_HR"
-  - title: "MISO MS-OP-031 r48, Post Operating Processor 5 Minute Calculation Guide, yürürlük 2026-06-01"
+    section: "D.13, D.13.9, D.13.12, D.18, D.21, D.24"
+  - title: "MISO MS-OP-031 r51, Post Operating Processor 5 Minute Calculation Guide, yürürlük 2026-12-01"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
     section: "D.9.4 ile D.9.17 arası"
-  - title: "MISO BPM-002 r26, Energy and Operating Reserve Markets, yürürlük 2025-09-30"
+  - title: "MISO BPM-002 r27, Energy and Operating Reserve Markets, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "4.2.3.2.2, 5.2.2, 5.2.3"
+    section: "4.2.3.2.2, 5.2.3"
+  - title: "MISO Tariff Schedule 28, Demand Curves, 46.0.0, yürürlük 2026-08-04"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf"
+    section: "IV, V"
   - title: "MISO Market Reports, ASM day-ahead ex post MCP, 2026-10-30"
     url: "https://docs.misoenergy.org/marketreports/20261030_asm_expost_damcp.csv"
     section: "MISO Wide, GENREGMCP, HE 1"
-  - title: "MISO Market Reports, ASM real-time MCP preliminary, 2026-10-30"
-    url: "https://docs.misoenergy.org/marketreports/20261030_asm_rtmcp_prelim.csv"
+  - title: "MISO Market Reports, ASM real-time MCP final, 2026-10-30"
+    url: "https://docs.misoenergy.org/marketreports/20261030_asm_rtmcp_final.csv"
     section: "Miso-Wide, GENREGMCP ve REGMILEAGEMCP, HE 1"
-  - title: "SPP Integrated Marketplace Protocols, Revision 120, 2026-10-16"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
+  - title: "SPP Integrated Marketplace Protocols, Revision 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "4.1.5, 4.2.2.1.2, 4.2.2.1.4, 4.5.3.2, 4.5.5, 8.2.5"
   - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-17"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "2.6.4, 2.7.4"
+    section: "2.6.4, 2.7.4, 2.7.27, 2.7.28"
+  - title: "SPP Tariff, Attachment AE 1.1 R, sayfa yürürlüğü 2026-12-15, ER26-1405-001"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/11933.pdf"
+    section: "Regulation Mileage Operating Tolerance tanımı, s. 4"
   - title: "SPP Markets Public Data Guide and Samples v36, 2026-09-17"
     url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
-    section: "DA-MCP, RTBM-MCP, Regulation Clearing, MILEAGE_FACTOR"
+    section: "DA-MCP, RTBM-MCP, Regulation Clearing, Mileage Factor, Regulation Performance by MP ve örnek dosyalar"
   - title: "gridstatus nyiso.py (ikincil kaynak, veri seti adları)"
     url: "https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py"
     section: "damasp, rtasp"
@@ -68,14 +74,14 @@ quiz:
       - "Geçer, çünkü test yalnız saatlik yapılır"
     answer: 1
     why: "Test iki şarttan birini ister. Yüzde 70 şartı 7'yi ister ve sağlanmaz. Tolerans şartı: MIL_TOL = min(1.5 × 5, max(4, 3)) = 4, eşik 6, 6.5 > 6 sağlanır. Küçük hareketlerde sabit 4 MW tolerans belirleyici olur. Test aralık bazındadır, saatlik bayrak art arda dört aralıktan doğar."
-  - q: "SPP'de bir aralıkta RT Reg-Up 18 MW, mileage factor 0.6, mileage MCP $1.20. Instructed mileage 14, actual mileage 12.7, tolerans yüzde 10. Excess mileage ödemesi kaç dolar?"
+  - q: "SPP'de bir aralıkta RT Reg-Up 18 MW, mileage factor 0.6, mileage MCP $1.20. Instructed mileage 14, actual mileage 13.4, tolerans yüzde 5. Excess mileage ödemesi kaç dolar?"
     choices:
-      - "$0.19"
+      - "$0.26"
       - "$0.32"
       - "$1.40"
       - "$3.84"
     answer: 1
-    why: "Eşik 0.90 × 14 = 12.6. 12.7 eşiğin üstünde, bu yüzden settled mileage actual değil instructed olur: 14. Expected 18 × 0.6 = 10.8. Fazlalık 3.2. Ödeme 3.2 × 1.20 / 12 = $0.32. $0.19 actual değeri kullanır. $3.84 ise 12'ye bölmeyi unutur."
+    why: "Eşik 0.95 × 14 = 13.3. 13.4 eşiğin üstünde, bu yüzden settled mileage actual değil instructed olur: 14. Expected 18 × 0.6 = 10.8. Fazlalık 3.2. Ödeme 3.2 × 1.20 / 12 = $0.32. $0.26 actual değeri kullanır. $3.84 ise 12'ye bölmeyi unutur."
   - q: "SPP'de takas olan Reg-Up kuyruğu: A 40 MW $0.80, B 30 MW $1.20, C 30 MW $2.00. Deployment önceliği eşit. Mileage factor 0.6. RTBM mileage MCP kaç?"
     choices:
       - "$0.80"
@@ -116,7 +122,7 @@ Regulation (frekans regülasyonu), kaynağın operatörden gelen AGC sinyalini s
 4. **Kapasite uzlaştırması.** Gün öncesi MW gün öncesi MCP ile ödenir. Gerçek zamanda yalnız fark, beş dakikalık aralıklarla ödenir ya da tahsil edilir.
 5. **Taban hareket.** Her aralıkta RT regülasyon MW'ı aylık deploy ratio ile çarpılır. Bu taban zaten kapasite fiyatı içinde sayılır, ayrı ödeme almaz.
 6. **Fark.** Target Regulating Mileage tabanı aşarsa fazlası mileage MCP ile ödenir. Tabanın altında kalırsa eksik kısım (undeployed mileage) aynı fiyattan tahsil edilir. Bu tahsilat kaynağı teklif maliyetinin altına düşürürse make-whole ödemesi devreye girer.
-7. **Test.** Failure Mileage Performance Test fiili hareketi istenen hareketle karşılaştırır. Art arda dört aralık kalırsa saatlik bayrak yanar ve o saatin ek mileage ödemesinin tamamı geri alınır.
+7. **Test.** Failure Mileage Performance Test fiili hareketi istenen hareketle karşılaştırır. Art arda dört aralık kalırsa saatlik bayrak yanar. MISO o zaman saatin ek mileage ödemesinin tamamını ve saatin net regülasyon kapasite kredisini geri alır, üstüne ölçülen üretim üzerinden bir charge ekler.
 
 ### SPP: iki yön, iki ürün, fiili telemetri
 
@@ -129,7 +135,7 @@ Regulation (frekans regülasyonu), kaynağın operatörden gelen AGC sinyalini s
 
 ### Tarih ve kapsam
 
-Kural metinleri 2026-11-01 itibarıyla okunan sürümlerdir: NYISO sayfaları yürürlük 2026-09-16, MISO MS-OP-029 r59 yürürlük 2026-07-01, MS-OP-031 r48 yürürlük 2026-06-01, BPM-002 r26 yürürlük 2025-09-30, SPP Protocols v120 2026-10-16, SPP Kılavuz 3.1 2026-09-17. ISO-NE ve CAISO regülasyon kuralları okunamadı. ERCOT için birincil metin yok. Bu üçü burada yok. 2026-11-04'te SPP Kılavuz 2.6.4, 2.7.4, 2.7.27 ve 2.7.28, Protocols 4.5.3.2(3), MS-OP-031 r48 D.9.4 ile D.9.17 arası, MS-OP-029 r59 D.24.2 ve MST 15.3.6.1 ile 15.3.7 metinden yeniden okundu; dersteki formüller ve terimler onlarla örtüşür. Regulation Mileage Operating Tolerance'ın değeri SPP tarifesinin Attachment AE ekindedir ve okunmadı, bu yüzden örnekteki yüzde 10 bir varsayımdır.
+Kural metinleri 2026-12-28'de okunan sürümlerdir: NYISO sayfaları yürürlük 2026-09-16, MISO MS-OP-029 r61 yürürlük 2026-11-11, MS-OP-031 r51 yürürlük 2026-12-01, BPM-002 r27 yürürlük 2026-09-30, SPP Protocols v121 2026-11-03, SPP Kılavuz 3.1 2026-09-17. ISO-NE, CAISO ve ERCOT'un kendi regülasyon kuralları vardır, bu ders onları işlemez. Regulation Mileage Operating Tolerance, SPP tarifesinin Attachment AE 1.1 bölümünde %5 olarak belirlenmiştir (sayfa yürürlüğü 2026-12-15).
 
 ## Hesap
 
@@ -194,9 +200,13 @@ $$\text{Geçer}\iff \mathrm{ACT\_MIL}_i>0.7\cdot\mathrm{DESIRED\_MIL}_i\ \ \text
 
 $$\mathrm{MIL\_TOL}=\min\big(1.5\cdot\mathrm{RT\_BI\_RR},\ \max(4\text{ MW},\ 0.01\cdot\mathrm{AVG\_BP})\big)$$
 
-$$\mathrm{FOLLOW\_PER}_i=\max\Big(\min\big(\tfrac{\mathrm{ACT\_MIL}_i}{\mathrm{DESIRED\_MIL}_i},1\big),0\Big),\qquad \mathrm{MIL\_CHARGE\_AMT}_i=\mathrm{RT\_REG\_MIL\_MCP}_i\cdot\mathrm{ADD\_REG\_MIL\_VOL}_i\cdot(1-\mathrm{FOLLOW\_PER}_i)$$
+$$\mathrm{FOLLOW\_PER}_i=\begin{cases}1 & \mathrm{FMPTF}_i=0\\ \max\Big(\min\big(\tfrac{\mathrm{ACT\_MIL}_i}{\mathrm{DESIRED\_MIL}_i},1\big),0\Big) & \mathrm{FMPTF}_i=1\end{cases}$$
+
+$$\mathrm{MIL\_CHARGE\_AMT}_i=\mathrm{RT\_REG\_MIL\_MCP}_i\cdot\mathrm{ADD\_REG\_MIL\_VOL}_i\cdot(1-\mathrm{FOLLOW\_PER}_i)$$
 
 $$\mathrm{RT\_ASM\_EXE\_DFE\_DEP\_MIL\_HR}=\sum\mathrm{RT\_ADD\_REG\_MIL\_AMT}\cdot\mathrm{FMPTF\_HRLY}+\sum\mathrm{MIL\_CHARGE\_AMT}\cdot(1-\mathrm{FMPTF\_HRLY})$$
+
+$$\mathrm{RT\_ASM\_EXE\_DFE\_DEP\_REG\_HR}=\big[\max(\mathrm{DA\_SET\_REG\_VOL}\cdot\mathrm{DA\_REG\_MCP}+\mathrm{RT\_REG\_AMT}+STR,\ 0)+G\cdot\max(CR,0)\big]\cdot\mathrm{FMPTF\_HRLY}$$
 :::
 
 | Terim | Anlamı | Birim | Kaynak |
@@ -216,10 +226,17 @@ $$\mathrm{RT\_ASM\_EXE\_DFE\_DEP\_MIL\_HR}=\sum\mathrm{RT\_ADD\_REG\_MIL\_AMT}\c
 | `ACT_MIL` | Setpoint'e doğru hareket pozitif, aksi negatif. 4 saniyelik telemetri, ICCP gecikmesi düzeltilmiş | MW | MS-OP-031 D.9.7 |
 | `RT_BI_RR` | Kaynağın ramp hızı | MW/dk | MS-OP-031 D.9.4 |
 | `AVG_BP` | Ortalama base point | MW | MS-OP-031 D.9.8 |
+| `FMPTF` | Aralık test bayrağı. Aralık kalırsa 1. Kalan aralıkta `DESIRED_MIL` 0.01'in altındaysa ya da `ACT_MIL` pozitif değilse `FOLLOW_PER` 0 olur | 0 ya da 1 | MS-OP-031 D.9.8 |
 | `FMPTF_HRLY` | Saatlik test bayrağı. Art arda 4 aralık kalırsa 1 | 0 ya da 1 | MS-OP-031 D.9.9 |
+| `DA_REG_MCP` | Gün öncesi Regulating Reserve MCP | $/MWh | MS-OP-029 D.24.1 |
+| $STR$ | Saatin net short-term reserve kredisi. Kaynak bu üründe takas olmadıysa sıfır | $ | MS-OP-029 D.24.2 |
+| $G$ | Kaynağın o saatte ölçülen üretimi, burada pozitif yazılır | MWh | MS-OP-029 D.24.1 |
+| $CR$ | `MISO_ASM_EXE_DFE_DEP_RT`: piyasanın o saatteki net regülasyon ve short-term reserve maliyeti bölü bu maliyeti taşıyan çekiş hacmi | $/MWh | MS-OP-029 D.24.2 |
 | `RT_MIL_TOT_MWP` | Undeployed mileage için make-whole. Potansiyel ödemenin kullanılmamış net pozitif marjı aşan kısmı | $ | MS-OP-029 D.18.2 |
 
-Ek mileage ödemesi bir uplift havuzundan gelir: Real-Time Total Mileage Uplift (MS-OP-029 D.13.9). Test cezası aynı havuza girer. Havuzun kimlere dağıtıldığını okumadık.
+Ek mileage ödemesi bir uplift havuzundan gelir: Real-Time Total Mileage Uplift (MS-OP-029 D.13.9). Test cezası aynı havuza girer. Havuz, Real-Time Revenue Neutrality Uplift'in parçasıdır ve ihracat dahil load ratio share ile dağıtılır (D.13, D.13.12). Undeployed tahsilatı ile mileage make-whole ödemesi başka yoldan gider: regülasyon maliyet dağıtımına girer, onu Reserve Zone bazında yük öder (D.21).
+
+Kapasite kredisinin geri alınmasını yalnız saatlik bayrak tetiklemez. Failure to Follow Dispatch bayrağı yandığında ve excessive energy muafiyeti yoksa aynı formül işler (D.24.2).
 
 ### SPP
 
@@ -243,13 +260,13 @@ $$\mathrm{RtRegUp5minAmt}_i=-\Big(\frac{P^{up}_i\,(Q^{RT}_i-Q^{DA})}{12}-A^{un}_
 
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
-| $F_h$, $F_i$ | Regulation-Up Mileage Factor. Toplam actual mileage bölü sistem Reg-Up takası, aralıktan saate, saatten aya ortalanır. 24 değer | oran | Protocols 4.2.2.1.4, Kılavuz 2.7.4 |
+| $F_h$, $F_i$ | Regulation-Up Mileage Factor. Ramped setpoint'ten hesaplanan toplam mileage bölü sistem Reg-Up takası, aralıktan saate, saatten aya ortalanır. 24 değer | oran | Protocols 4.2.2.1.4, Kılavuz 2.7.4 |
 | $O^{tele}_t$, $O_0$ | Telemetri çıkışı ve başlangıç çıkışı | MW | Protocols 4.5.5 |
 | $\Delta E$ | Energy Dispatch Instruction değişimi. 75, beş dakikadaki 4 saniyelik örnek sayısı | MW | Protocols 4.5.5(1)(a)(i) |
 | $\Delta CR$ | Contingency reserve deployment. 150, on dakikadaki örnek sayısı | MW | Protocols 4.5.5(1)(a)(ii) |
 | $d_t$ | O örnekte talimatın yönü. Ters hareket negatif mileage olur | +1 ya da −1 | Protocols 4.5.5(3)(a) |
 | $M^{act}_i$, $M^{inst}_i$ | Actual ve Instructed Regulation-Up Mileage | MW | Kılavuz 2.7.4 |
-| $\tau$ | Regulation Mileage Operating Tolerance. Attachment AE tanımlar | yüzde | Kılavuz 2.7.4 |
+| $\tau$ | Regulation Mileage Operating Tolerance, %5 | yüzde | Attachment AE 1.1, Kılavuz 2.7.4 |
 | $Q^{RT}_i$, $Q^{DA}$ | RT ve gün öncesi takas Reg-Up | MW | Kılavuz 2.7.4 |
 | $P^{up}_i$ | Reg-Up MCP, zonal | $/MW | Protocols 4.5.3.2 |
 | $P^{mile}_i$ | RTBM Expected Regulation-Up Mileage MCP | $/MW | Protocols 4.5.3.2(3) |
@@ -266,7 +283,7 @@ Kapasite fiyatı arz kısaysa talep eğrisinden gelir.
 | Piyasa | Eğri | Kaynak |
 |---|---|---|
 | NYISO | Saatlik hedefe göre kısalık $d$ MW: 0 ≤ d < 25 için 25 dolar, 25 ≤ d < 80 için 525 dolar, d ≥ 80 için 775 dolar. Hedefin üstü alınmaz | MST 15.3.7 |
-| MISO | Regulating Reserve eğrisi: max(100 dolar, aylık ortalama Peaker Proxy Price). Regulating artı Spinning: yüzde 90 ile 100 arası 65 dolar, altı 98 dolar. MCP bu basamakların toplamıdır | BPM-002 5.2.2 |
+| MISO | Regulating Reserve eğrisi: max(100 dolar, aylık peaker fiyatı). Regulating artı Spinning: 2026-08-04'ten beri her eksikte 98 dolar. İlk yüzde 10 için geçerli olan eski 65 dolarlık basamak kalktı. MCP bu fiyatların toplamıdır | Tariff Schedule 28 IV, V; BPM-002 5.2.3 |
 | SPP | $P^{RegUp}=\min\big(600,\ \max[MC\cdot I_{cap},\ F^{Reg}\cdot B]\big)$. $MC\cdot I_{cap}$ marjinal kaynağın takas maliyetidir ve yalnız kapasite kıtlığında işler. $F^{Reg}$ kısalığa göre 1 ile 5 arasıdır, yüzde 90 üstünde fiyat 600 dolardır. $B$ son üç ayın tekliflerinden aylık hesaplanan Regulation Base Demand Price'tır | Protocols 4.1.5 |
 
 ### Üç piyasa ve PJM yan yana
@@ -278,7 +295,7 @@ Kapasite fiyatı arz kısaysa talep eğrisinden gelir.
 | Ödenen hareket | Talimatın tamamı | Tabanın üstü | Expected'dan sapma | Tamamı, oran üzerinden |
 | Hareket ölçüsü | Talimat | Target (talimat ile yapılabilirin küçüğü) | Tolerans içinde talimat, dışında fiili | Talimat |
 | Kapasiteye skor | Doğrudan yok, charge ile | Yok | Yok | Var, skorla çarpılır |
-| Kusur bedeli | $(1-K)$ çarpı 1.1 çarpı fiyat | Eksik hareket, test cezası, geri alma | Eksik hareket, tolerans uçurumu | Daha az kredi, yüzde 25 altı sıfır |
+| Kusur bedeli | $(1-K)$ çarpı 1.1 çarpı fiyat | Eksik hareket, test cezası, mileage ve kapasite kredisinin geri alınması | Eksik hareket, tolerans uçurumu | Daha az kredi, yüzde 25 altı sıfır |
 
 ::: dikkat
 **MISO işareti tersine.** MISO'da pozitif tutar charge, negatif tutar kredidir. Formüldeki eksi işaretleri bu yüzdendir. `RT_ASM_REG` pozitif görünüyorsa kaynak o saat ödemiş demektir. SPP de aynı işareti kullanır. NYISO'nun performance charge'ı ise doğrudan negatif yazılır.
@@ -289,7 +306,7 @@ Kapasite fiyatı arz kısaysa talep eğrisinden gelir.
 
 **NYISO'da fiyat serisi hareketi söylemez.** Yayımlanan kapasite fiyatı marjinal movement maliyeti çıkarılmış fiyattır. Kapasite ve movement fiyatını toplayıp "regülasyon fiyatı" demek yanlış olur, çünkü birimleri farklıdır.
 
-**MISO gerçek zamanlı dosyası nihai değildir.** `asm_rtmcp_prelim` başlığı "Not settlement quality data" yazar. Saatler EST'dir, yaz saatine geçmez.
+**MISO'nun kamuya açık fiyat dosyaları uzlaştırma verisi değildir.** `asm_rtmcp_prelim` ve `asm_rtmcp_final` başlıklarının ikisi de "Not settlement quality data" yazar. Saatler EST'dir, yaz saatine geçmez.
 :::
 
 ## Örnek
@@ -327,7 +344,7 @@ Son satıra bak. Hiç izlemeyen kaynak net öder, çünkü charge kapasite değe
 
 ### MISO: bir saat, gerçek fiyatlar
 
-Fiyatlar: gün öncesi `GENREGMCP` $18.98, gerçek zamanlı prelim $15.47, `REGMILEAGEMCP` $0.99. Uzlaştırma aralık fiyatıyla yapılır. Burada 12 aralıkta aynı saatlik fiyatı kullanıyoruz. $R=0.25$ varsayımdır, yani $f=12\times 0.25=3$.
+Fiyatlar: gün öncesi `GENREGMCP` $18.98, gerçek zamanlı final $15.47, `REGMILEAGEMCP` $0.99. Uzlaştırma aralık fiyatıyla yapılır. Burada 12 aralıkta aynı saatlik fiyatı kullanıyoruz. $R=0.25$ varsayımdır, yani $f=12\times 0.25=3$.
 
 **Adım 1. Takas teklifi.**
 
@@ -365,7 +382,7 @@ C'nin kapasite teklifi en ucuzudur ama mileage teklifi onu dışarıda bırakır
 - `FOLLOW_PER` $=6/11=0.5455$.
 - O aralıkta ek hacim 1 ise ceza $0.99\times 1\times 0.4545=0.45$ dolar.
 
-Art arda dört aralık kalırsa aralık cezası düşer, saatin tüm ek mileage'ı geri alınır. Durum A'da bu 9.90 dolardır, net 794.30 dolara iner. Saatlik bayrak enerji tarafındaki deployment charge'ını da tetikleyebilir, burada saymadık.
+Art arda dört aralık kalırsa aralık cezası düşer, saatin tüm ek mileage'ı geri alınır. Durum A'da bu 9.90 dolardır, net 794.30 dolara iner. Saatlik bayrak kapasite kredisini de geri alır: $\max(949.00-154.70,\ 0)=794.30$ dolar. Birime o saat için 0.00 dolar kalır. Ölçülen üretim üzerinden gelen $G\cdot CR$ charge'ı bunun üstüne eklenir, burada hesaplamıyoruz.
 
 ### SPP: ölçüm, fiyat, uzlaştırma
 
@@ -394,25 +411,25 @@ Dört örnekte 0.8 MW mileage birikir. Santral hiç oynamadı.
 - Factor 0.6: beklenen 60 MW, takas 100 MW'ın içinde. 60. MW B'dedir, MCP 1.20.
 - Factor 1.5: beklenen 150 MW, takası aşar. En yüksek teklif çalışır, MCP 2.00.
 
-**Adım 5. Uzlaştırma, tek aralık.** Gün öncesi 20 MW, RTBM 18 MW, Reg-Up MCP $12, mileage MCP $1.20, factor 0.6, instructed 14, tolerans yüzde 10 (varsayım). Expected $18\times 0.6=10.8$. Tolerans eşiği $0.90\times 14=12.6$. Kapasite farkı $12\times(18-20)/12=-2.00$ dolar.
+**Adım 5. Uzlaştırma, tek aralık.** Gün öncesi 20 MW, RTBM 18 MW, Reg-Up MCP $12, mileage MCP $1.20, factor 0.6, instructed 14, tolerans yüzde 5. Expected $18\times 0.6=10.8$. Tolerans eşiği $0.95\times 14=13.3$. Kapasite farkı $12\times(18-20)/12=-2.00$ dolar.
 
 | Actual | Settled | Excess | Unused | Mileage tutarı | Formül sonucu | Kaynağa etkisi |
 |---:|---:|---:|---:|---:|---:|---:|
-| 13.00 | 14.00 | −3.20 | 0.00 | 0.32 ödeme | +1.68 | −1.68 |
-| 12.60 | 14.00 | −3.20 | 0.00 | 0.32 ödeme | +1.68 | −1.68 |
-| 12.59 | 12.59 | −1.79 | 0.00 | 0.18 ödeme | +1.82 | −1.82 |
+| 13.50 | 14.00 | −3.20 | 0.00 | 0.32 ödeme | +1.68 | −1.68 |
+| 13.30 | 14.00 | −3.20 | 0.00 | 0.32 ödeme | +1.68 | −1.68 |
+| 13.29 | 13.29 | −2.49 | 0.00 | 0.25 ödeme | +1.75 | −1.75 |
 | 11.00 | 11.00 | −0.20 | 0.00 | 0.02 ödeme | +1.98 | −1.98 |
 | 9.00 | 9.00 | 0.00 | 1.80 | 0.18 tahsil | +2.18 | −2.18 |
 
-12.60 ile 12.59 arasındaki sıçramaya bak. 0.01 MW'lık fark settled mileage'ı 1.41 MW düşürür. Tolerans bir uçurumdur.
+13.30 ile 13.29 arasındaki sıçramaya bak. 0.01 MW'lık fark settled mileage'ı 0.71 MW düşürür. Tolerans bir uçurumdur.
 :::
 
 ## Veride nerede görürsün
 
 ::: veri
-**MISO.** Marketreports dosyaları giriş istemez. Gün öncesi `YYYYMMDD_asm_expost_damcp.csv`, gerçek zamanlı `YYYYMMDD_asm_rtmcp_prelim.csv`. Sütunlar: düğüm ya da zone, `MCP Type`, sonra `HE 1` ile `HE 24`, EST. Regülasyon satırları `GENREGMCP`, `DEMREGMCP`, `SERREGMCP`. `REGMILEAGEMCP` yalnız gerçek zamanlı dosyadadır. 2026-10-30 için `asm_rtmcp_final` 404 döndü, nihai dosya sonra gelir. Örnekteki 18.98, 15.47 ve 0.99 bu dosyalardan okundu, 2026-11-01'de yeniden kontrol edildi. Offer dosyaları `_asm_da_co.zip` ve `_asm_rt_co.zip` 90 gün gecikmelidir. Kaynak bazındaki `RT_ASM_REG` ve `RT_ASM_EXE_DFE_DEP` settlement statement kalemleridir, yani kamu dosyası değildir. Aylık `REG_MIL_DPL_RATIO` MISO sitesinde yayımlanır, sayfasını bulamadık.
+**MISO.** Marketreports dosyaları giriş istemez. Gün öncesi `YYYYMMDD_asm_expost_damcp.csv`. Gerçek zamanlı önce `YYYYMMDD_asm_rtmcp_prelim.csv`, sonra `YYYYMMDD_asm_rtmcp_final.csv`. Sütunlar: düğüm ya da zone, `MCP Type`, sonra `HE 1` ile `HE 24`, EST. Regülasyon satırları `GENREGMCP`, `DEMREGMCP`, `SERREGMCP`. `REGMILEAGEMCP` yalnız gerçek zamanlı dosyadadır. Final dosya yayımlanınca o günün prelim adresi 404 döner: 2026-12-28'de 2026-10-30 ve 2026-12-20 için böyleydi, 2026-12-26 için ise yalnız prelim vardı. Örnekteki 18.98 gün öncesi dosyasından, 15.47 ile 0.99 final gerçek zamanlı dosyadan 2026-12-28'de okundu. Offer dosyaları `_asm_da_co.zip` ve `_asm_rt_co.zip` yaklaşık 90 gün geç gelir: 2026-12-28'de en yenisi 2026-09-29'du. Kaynak bazındaki `RT_ASM_REG` ve `RT_ASM_EXE_DFE_DEP` settlement statement kalemleridir, yani kamu dosyası değildir. Aylık `REG_MIL_DPL_RATIO` MISO sitesinde yayımlanır, sayfasını bulamadık.
 
-**SPP.** Marketplace portal'ında `DA-MCP` ve `RTBM-MCP`, Reserve Zone bazında, saatlik ve 5 dakikalık. `MILEAGE_FACTOR.csv` 24 saatlik factor'ü taşır ve yerinde üzerine yazılır, yani geçmişi kendin saklamalısın. Data Guide v36 (2026-09-17) gün öncesi ve RTBM için Regulation Clearing raporları ekledi. `Regulation Performance by MP` katılımcı adlarını maskeler. `RtRegUp5minAmt`, `RtRegUpExcessMile5minAmt` gibi kalemler settlement tarafındadır. Yazım sırasında `portal.spp.org` zaman aşımına uğradı, sütun adlarını okumadık.
+**SPP.** Marketplace portal'ında `DA-MCP` ve `RTBM-MCP`, Reserve Zone bazında, saatlik ve 5 dakikalık. Data Guide'ın örnek dosyalarında regülasyon sütunları `DA-MCP` içinde `RegUP` ve `RegDN`, `RTBM-MCP` içinde `RegUPService`, `RegDNService`, `RegUpMile` ve `RegDNMile`'dır. `RTBM-MCP` ayrıca dengeleme alanını veren bir `BAA` sütunu taşır, değeri `SPP` ya da `SWPW` olur. `MILEAGE_FACTOR.csv` saatlik factor'leri dengeleme alanı bazında taşır ve yerinde üzerine yazılır, yani geçmişi kendin saklamalısın. Data Guide v36 (2026-09-17) gün öncesi ve RTBM için Regulation Clearing raporlarını da listeler. `Regulation Performance by MP` katılımcı adlarını maskeler. `RtRegUp5minAmt`, `RtRegUpExcessMile5minAmt` gibi kalemler settlement tarafındadır. `portal.spp.org` 2026-12-28'de buradan açılmadı.
 
-**NYISO.** Veri setleri `damasp` (gün öncesi, saatlik) ve `rtasp` (gerçek zamanlı, 5 dakikalık). Ad bilgisi ikincil kaynaktandır. Yazım sırasında `mis.nyiso.com` erişilemedi, bu yüzden sütunları test etmedik. $MM$ ve kaynak bazında $PI$ için kamu serisi bulamadık.
+**NYISO.** Veri setleri `damasp` (gün öncesi, saatlik) ve `rtasp` (gerçek zamanlı, 5 dakikalık). Ad bilgisi ikincil kaynaktandır. `mis.nyiso.com` 2026-12-28'de buradan açılmadı, bu yüzden sütunlar doğrulanmadı. $MM$ ve kaynak bazında $PI$ için kamu serisi bulamadık.
 :::

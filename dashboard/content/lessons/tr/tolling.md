@@ -3,9 +3,9 @@ id: tolling
 track: gaz
 title: "Santrali değerlemek: tolling ve spread opsiyonu"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [spark-spread]
 sources:
   - title: "EIA, Today in Energy: spark spread tanımı (2013-02-08)"
@@ -16,40 +16,67 @@ sources:
     section: "Table 8.2"
   - title: "EIA Wholesale Electricity and Natural Gas Market Data"
     url: "https://www.eia.gov/electricity/wholesale/"
-    section: "ice_electric-2026.xlsx, next-day ICE fiyatları"
+    section: "ice_electric-2026.xlsx, next-day ICE fiyatları; hub listesi (2026-12-28'de okundu)"
   - title: "MISO day-ahead ex-post LMP dosyası, market date 2026-10-30"
     url: "https://docs.misoenergy.org/marketreports/20261030_da_expost_lmp.csv"
     section: "INDIANA.HUB ve EAI.WSTMMP.ARR, LMP satırları, HE 1-24 (EST)"
   - title: "PJM Open Access Transmission Tariff"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
-    section: "Definitions, no-load cost tanımı"
-  - title: "PJM Manual 28: Operating Agreement Accounting (2026-03-01'den geçerli)"
+    section: "Definitions L-M-N, No-load Cost, PDF s. 102 (2026-06-27'den geçerli, ER26-2319-000)"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105 (2026-12-01'den geçerli)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§5.1, §5.2.1"
-  - title: "ICE PMI, PJM Western Hub Real-Time Peak (2026-11-01'de okundu)"
+    section: "§5.2.1, PDF s. 47-49"
+  - title: "ICE PMI, PJM Western Hub Real-Time Peak (2026-12-28'de okundu)"
     url: "https://www.ice.com/products/6590369"
     section: "Reference Price, peak saatleri HE0800-2300 EPT, NERC tatilleri hariç"
-  - title: "ICE ERN, ERCOT North 345kV Real-Time Peak"
+  - title: "ICE ERN, ERCOT North 345kV Real-Time Peak (2026-12-28'de okundu)"
     url: "https://www.ice.com/products/6590337"
     section: "Peak saatleri HE07-22 CPT"
-  - title: "MISO BPM-004: FTR and ARR"
+  - title: "MISO BPM-004: FTR and ARR, r29 (2026-07-31'den geçerli)"
     url: "https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip"
-    section: "§4.10.8.1(c), NERC tatil listesi"
-  - title: "PJM IMM, Q2 2026 State of the Market, Section 7"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec7.pdf"
-    section: "Table 7-6, PDF s. 9; PDF s. 1-2"
-  - title: "Modo Energy, BESS offtake and tolling agreements explainer, part one"
+    section: "§4.10.8.1(c), PDF s. 146: peak saatleri ve tatil listesi"
+  - title: "PJM 2026 Business Calendar"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/2026-business-calendar.pdf"
+    section: "NERC 2026 Off-Peak Days"
+  - title: "PJM IMM, Q3 2026 State of the Market, Section 7"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec7.pdf"
+    section: "Table 7-6, PDF s. 9; teorik net gelir tanımı, PDF s. 5"
+  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    section: "Resource Adequacy, energy-only piyasa, PDF s. 120-121"
+  - title: "Abudurexiti, He, Hu ve Sayit, A note on closed-form spread option valuation under log-normal models (arXiv 2109.05431v3, 2024-02-01)"
+    url: "https://arxiv.org/pdf/2109.05431"
+    section: "Appendix A, denklem 67-68, PDF s. 22-23"
+  - title: "Alòs ve León, On the closed-form approximation of short-time random strike options (UPF Working Paper 1347)"
+    url: "https://econ-papers.upf.edu/papers/1347.pdf"
+    section: "§1 ve §6.1.1, PDF s. 2 ve 24"
+  - title: "ISO-NE Day-Ahead Energy Market Historical Offer Report, 2026-08-31"
+    url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-energy-offer/hbdayaheadenergyoffer_20260831.csv"
+    section: "Başlık satırı: No Load Price, Cold/Intermediate/Hot Startup Price"
+  - title: "PJM Operating Agreement, Schedule 1"
+    url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
+    section: "§1.10.8(f), PDF s. 304: teklif verisi yaklaşık dört ay sonra yayımlanır"
+  - title: "EIA Form EIA-860 Instructions"
+    url: "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
+    section: "Disclosure of Information: Tested Heat Rate gizlidir"
+  - title: "Nodal Exchange, Market Data (2026-12-28'de okundu)"
+    url: "https://www.nodalexchange.com/market-data/"
+    section: "End-of-Day Futures Report"
+  - title: "ICE Report Center (2026-12-28'de okundu)"
+    url: "https://www.ice.com/report-center"
+    section: "End of day, ICE Futures U.S. energy division: Futures (142), Options (143)"
+  - title: "Modo Energy, The state of battery offtake and tolling agreements in ERCOT, part one (2025-09-04)"
     url: "https://modoenergy.com/research/en/battery-bess-offtake-tolling-agreements-route-market-contracts-ercot-explainer-part-one"
     section: "Physical toll, virtual toll, floor, revenue share"
-  - title: "Modo Energy, pricing tolling agreements, part two (Eylül 2025 durumu)"
+  - title: "Modo Energy, How to price a BESS tolling agreement, part two (2025-09-05)"
     url: "https://modoenergy.com/research/en/pricing-tolling-agreements-guide-ercot-part-two-futures-revenue-forecast-irr"
     section: "ERCOT'ta açıklanan 10 toll, 1.6 GW"
-  - title: "Modo Energy, CAISO offtake, resource adequacy, swaps and tolls (2026-10-12)"
+  - title: "Modo Energy, Swaps, Tolls, and Resource Adequacy: battery offtakes in California (2026-09-23)"
     url: "https://modoenergy.com/research/en/caiso-offtake-resource-adequacy-swaps-tolls"
     section: "Kapasite sözleşmelerinin BESS geliri içindeki payı, Eylül 2026"
   - title: "Norton Rose Fulbright, Battery gold rush (2026-08-26)"
     url: "https://www.projectfinance.law/publications/battery-gold-rush"
-    section: "Energy storage toll, süre ve hyperscaler toll"
+    section: "Haziran 2026 ortasındaki panel, Brian Hayes (Key Capture Energy): toll süresi ve hyperscaler'lar"
   - title: "Utility Dive, NRG nears 1.2 GW hyperscaler deal (2026-08-06)"
     url: "https://www.utilitydive.com/news/nrg-nears-12-gw-hyperscaler-deal-amid-texas-data-center-pause/827212/"
     section: "Kapasite ödemesine dayalı anlaşma yapısı"
@@ -76,7 +103,7 @@ quiz:
     why: "Opsiyon iki fiyatın farkına yazılıdır. İki fiyat birlikte hareket ederse fark az oynar. Formüldeki −2ρσ₁σ₂a terimi tam bunu yapar. ρ 0.3'te σ 63.3% ve C $7.58 olur, ρ 0.9'da σ 27.6% ve C $4.68 olur."
 ---
 
-Tolling, bir santralin üretim hakkını kiralamaktır. **Toller** (sözleşmeyi alan taraf) santral sahibine her ay sabit bir **capacity fee** (kapasite bedeli, $/kW-month) öder, yakıtı kendisi getirir ve elektriği kendisi alır. Karşılığında gazı elektriğe çevirme hakkını satın alır, çevirme zorunluluğunu değil. Bu hak, spark spread üzerine yazılmış bir opsiyondur. ABD'de bir gaz santralinin fiyatı, bir bataryanın gelir sözleşmesi ve bir yatırımın finansmanı bu hesaba dayanır. ERCOT'ta Eylül 2025'e kadar 1.6 GW'lik 10 batarya toll'u açıklandı ve koşulları büyük ölçüde bilinmiyordu. Ağustos 2026 tarihli bir hukuk bürosu panelinde batarya toll'larının genellikle 15 yıl veya daha uzun sürdüğü, hyperscaler toll'larının ise Haziran 2026'dan önceki altı ayda yaygınlaştığı söylendi. Fiyat yayımlanmadığı için değeri kendin hesaplamak zorundasın.
+Tolling, bir santralin üretim hakkını kiralamaktır. **Toller** (sözleşmeyi alan taraf) santral sahibine her ay sabit bir **capacity fee** (kapasite bedeli, $/kW-month) öder, yakıtı kendisi getirir ve elektriği kendisi alır. Karşılığında gazı elektriğe çevirme hakkını satın alır, çevirme zorunluluğunu değil. Bu hak, spark spread üzerine yazılmış bir opsiyondur. ABD'de bir gaz santralinin fiyatı, bir bataryanın gelir sözleşmesi ve bir yatırımın finansmanı bu hesaba dayanır. ERCOT'ta Eylül 2025'e kadar 1.6 GW'lik 10 batarya toll'u açıklandı ve koşulları büyük ölçüde bilinmiyordu. Haziran 2026'daki bir enerji finansmanı konferansında bir batarya geliştiricisinin CEO'su, toll'ların genellikle 15 yıl veya daha uzun sürdüğünü ve hyperscaler'ların önceki altı ayda toll'a daha açık hale geldiğini söyledi. Toll fiyatları nadiren kamuya açıklandığı için değeri kendin hesaplamak zorundasın.
 
 ## Nasıl çalışır
 
@@ -96,7 +123,7 @@ Sözleşme biçimleri kontrolün kimde olduğuna göre değişir. Bu ayrım bata
 - **Floor plus share.** Sahip asgari bir ödeme ve üst getiriden pay alır.
 - **Revenue share.** Taban yoktur, gelir bölüşülür.
 
-Veri merkezi anlaşmalarında yakın bir yapı görülür. NRG'nin 1.2 GW'lik Teksas kombine çevrim anlaşmasında süre en az 15 yıldır ve nakit akışının yüzde 95'ten fazlası kapasite ödemesidir (Utility Dive, 2026-08-06). Kaynak buna toll demez, capacity-backed energy services deal der. Sabit bedel fikri aynıdır.
+Veri merkezi anlaşmalarında yakın bir yapı görülür. NRG, Ağustos 2026'da Teksas'ta 1.2 GW'lik bir kombine çevrim anlaşması duyurdu ve anlaşma henüz kesinleşmemişti. Süre en az 15 yıl olacak, nakit akışının yüzde 95'ten fazlası kapasite ödemelerinden gelecekti (Utility Dive, 2026-08-06). Haber buna toll demez, ama sabit bedel fikri aynıdır.
 
 Toll'un değeri üç katmanda hesaplanır. Her katman bir öncekinin görmediğini ekler.
 
@@ -108,7 +135,7 @@ Bu ders sözleşmeyi alan tarafın değerini hesaplar. Toller'ın ödemeye razı
 
 ## Hesap
 
-Tolling değerini tanımlayan bir tarife veya manuel yoktur. Bu formüller piyasa uygulamasıdır ve özel sözleşmelerde kalır. Spread tanımı EIA'dandır. No-load tanımı PJM OATT'tan, make-whole formülü PJM M28'dendir. Kalanını kural değil, yöntem olarak oku.
+Tolling değerini tanımlayan bir tarife veya manuel yoktur. Bu formüller piyasa uygulamasıdır ve özel sözleşmelerde kalır. Spread tanımı EIA'dandır. No-load tanımı PJM OATT'tan, make-whole formülü PJM M28'dendir. Opsiyon formülü yayımlanmış makalelerden gelir. Kalanını kural değil, yöntem olarak oku.
 
 ### 1. Aylık block intrinsic
 
@@ -137,9 +164,9 @@ $$H^{on}_m=16\times N^{wd}_m,\qquad H^{off}_m=H^{tot}_m-H^{on}_m,\qquad H^{tot}_
 
 1000 çarpanı MW'ı kW'a çevirir. $9/kW-month, 12 ay ve 365 gün üzerinden $295.89/MW-day eder. Kapasite fiyatlarıyla kıyaslarken bu çevrimi kullan.
 
-$\max(\cdot,0)$ opsiyonu taşıyan terimdir. Spread negatifse toller çalıştırmaz ve kaybetmez. EIA'nın spark spread tanımı boru hattı maliyetini ve diğer değişken maliyetleri dışarıda bırakır. Bu nedenle $F^g$ teslim fiyatı olmalı, $V$ de ayrıca düşülmelidir. RGGI eyaletlerinde veya California'da karbon maliyeti de eklenir: $HR\times e_g\times A$. RGGI short ton ile fiyatlanır, bu yüzden 0.053 ton/MMBtu değil, 0.0583 short ton/MMBtu kullan. Yoksa ek maliyet yüzde 10 düşük çıkar.
+$\max(\cdot,0)$ opsiyonu taşıyan terimdir. Spread negatifse toller çalıştırmaz ve kaybetmez. EIA'nın spark spread tanımı boru hattı maliyetini ve diğer değişken maliyetleri dışarıda bırakır. Bu nedenle $F^g$ teslim fiyatı olmalı, $V$ de ayrıca düşülmelidir. RGGI eyaletlerinde veya California'da karbon maliyeti de eklenir: $HR\times e_g\times A$. RGGI short ton ile fiyatlanır, bu yüzden 0.053 metrik ton/MMBtu değil, 0.0583 short ton/MMBtu kullan. Yoksa ek maliyet yüzde 9 düşük çıkar.
 
-Block saati hub'a göre değişir. NERC tatilleri New Year's, Memorial Day, Fourth of July, Labor Day, Thanksgiving ve Christmas'tır. Pazara denk gelen tatil pazartesiye kayar (MISO BPM-004 §4.10.8.1(c)).
+Block saati hub'a göre değişir. NERC tatilleri New Year's, Memorial Day, Fourth of July, Labor Day, Thanksgiving ve Christmas'tır. Pazara denk gelen tatil pazartesiye kayar (MISO BPM-004 §4.10.8.1(c)). Cumartesiye denk gelen kaymaz: NERC'in 2026 listesinde 4 Temmuz cumartesi günüdür.
 
 | Hub | Peak penceresi | Kaynak |
 |---|---|---|
@@ -177,11 +204,11 @@ Bu değer santralin kendi programını seçtiğini varsayar. ISO piyasasında sa
 $$\text{DA OR Credit}_{u,d}=\max\Bigl(\sum_{h}\text{Offer}^{DA}_{u,h}-\sum_{h}q^{DA}_{u,h}\lambda^{DA}_{u,h},\ 0\Bigr)$$
 :::
 
-$\text{Offer}$ start, no-load ve enerji teklifinin toplamıdır, $q$ MWh'tir, $\lambda$ LMP'dir. Ayrıntı [uplift dersinde](#ders-uplift-mantigi).
+$\text{Offer}$ start, no-load ve enerji teklifinin toplamıdır, $q$ MWh'tir, $\lambda$ LMP'dir. M28 ardından bir offset düşer: sıfır ile day-ahead target eksi balancing target'tan büyük olanı. Yani açığı real-time'da küçülen ünite daha az alır. Yukarıdaki formül bu adımı içermez. Ayrıntı [uplift dersinde](#ders-uplift-mantigi).
 
 ### 3. Spread opsiyonu: Kirk yaklaşımı
 
-Kirk yaklaşımı $\max(F_1-F_2-V,0)$ ödemesini fiyatlar. İki fiyatın farkı log-normal olmadığı için kapalı bir çözüm yoktur. Kirk, $F_2+V$'yi tek bir log-normal fiyat gibi ele alır. Notlardaki yazımda işlem maliyeti $K$'dır. Burada $K$ kapasite olduğu için aynı terime $V$ denir.
+Kirk yaklaşımı $\max(F_1-F_2-V,0)$ ödemesini fiyatlar. $V$ sıfır değilse $F_2+V$ log-normal değildir ve tam bir kapalı çözüm yoktur. Kirk, $F_2+V$'yi tek bir log-normal fiyat gibi ele alır. Makaleler bu strike'ı $K$ ile yazar. Burada $K$ kapasite olduğu için aynı terime $V$ denir.
 
 ::: formul
 $$C=e^{-rT}\left[F_1N(d_1)-(F_2+V)N(d_2)\right]$$
@@ -206,7 +233,7 @@ $$V^{E}=C-e^{-rT}\max(F_1-F_2-V,\ 0)$$
 | $r$ | İskonto oranı | yıllık |
 | $N$ | Standart normal dağılım fonksiyonu | |
 
-$V=0$ olursa formül Margrabe'in exchange option'ına (değişim opsiyonu) iner. Kaynaklar Kirk (1995) ve Margrabe (1978) makaleleridir. Özgün metinler okunmadı, formül Monte Carlo ile denendi.
+$V=0$ olursa formül Margrabe'in exchange option'ına (değişim opsiyonu) iner ve o çözüm tamdır. Formül iki açık makaleyle karşılaştırıldı: Abudurexiti ve diğerleri (2024), Appendix A, ile Alòs ve León, §6.1.1. İlki fiyatın ikinci teriminin önüne artı işareti basmıştır. Bu bir baskı hatasıdır, çünkü ödeme o terimi çıkarır. Kirk (1995) ve Margrabe (1978) makalelerinin özgün metinleri okunmadı. $\rho$ 1'e yaklaştıkça Kirk'ün daha az doğru olması beklenir (Alòs ve León, PDF s. 24).
 
 ### Piyasalar nerede ayrılır
 
@@ -228,7 +255,7 @@ Kirk yöntemi piyasadan bağımsızdır. Değişen girdilerdir.
 
 **İskontolu ile iskontosuzu karıştırma.** $6.37 iskontoludur, $3.70 değildir. Doğrudan çıkarmak $2.67 verir ve yanlıştır. Bugünkü değerle $2.74, iskontosuz $2.80 bulursun.
 
-**Kirk örneği ayı tek karar sayar.** Gerçek toller günlük karar verir, ama her start'ı da öder. Bu iki etki notlarda birlikte fiyatlanmadı. $C$'yi kesin santral değeri diye okuma.
+**Kirk örneği ayı tek karar sayar.** Gerçek toller günlük karar verir, ama her start'ı da öder. Bu ders iki etkiyi birlikte fiyatlamaz. $C$'yi kesin santral değeri diye okuma.
 :::
 
 ## Örnek
@@ -298,7 +325,7 @@ Kararların nedeni:
 
 Sürtünme naif değerin yüzde 57.19'unu alır. Sabah tek başına zarar eder, ama start akşam için zaten ödeniyorsa eklemek kârlıdır. Optimum, akşam programını yalnızca **$788** geçer: $13,890-9,052-9\times450$. İki program da tek start kullandığı için bu fark start cost'a bağlı değildir. Start $40,000 olsa program aynı kalır, değer $3,303 olur.
 
-Fark gaza karşı çok hassastır. HE7-HE15 arası 2,400 MWh üretir ve gazdaki her dolar $2,400\times7=16,800$ dolar eder. Başabaş artış $788/16,800=$ $0.047/MMBtu'dur. MILP'i yeniden çözünce gaz $5.14'te program aynı kalır ve değer $23,791 olur. Gaz $5.15'te sabah kalkar, start HE17'ye kayar ve değer $23,575 olur. HE16 da düşer, çünkü marj 0.68 olur ve $500\times0.68=340$ dolar, $450 no-load'u karşılamaz.
+Fark gaza karşı çok hassastır. HE7-HE15 arası 2,400 MWh üretir ve gazdaki her dolar $2,400\times7=16,800$ dolar eder. Sabit bir HE16-HE21 akşam run'ına karşı başabaş artış $788/16,800=$ $0.047/MMBtu'dur. Gerçek geçiş daha erken gelir, çünkü akşam run'ı da değişir. Gaz arttıkça HE16 $450'lık no-load'unu karşılayamaz olur. Rakip program böylece HE17-HE21'dir ve gaz $5.10'da $24,450 eder. Ona olan fark $853 ve 2,900 MWh'tir, yani başabaş $853/(2,900\times7)=$ $0.042/MMBtu'dur. MILP'i yeniden çözmek bunu doğrular. Gaz $5.14'te program aynı kalır ve değer $23,791 olur. Gaz $5.15'te start HE17'ye kayar ve değer $23,575 olur. HE16'nın marjı o zaman 0.68'dir ve $500\times0.68=340$ dolar no-load'u karşılamaz.
 
 Köprü hesabı: sabah run'ı minimum run gereği HE10'a kadar sürer. HE11-HE15 köprüsü $5,736 minimum yük kaybı ve $2,250 no-load, toplam $7,986 tutar. İkinci start $18,000'dır. Köprü $10,014 daha ucuzdur.
 
@@ -313,7 +340,7 @@ Doğrulama: bir ve iki run'lı tüm programlar MILP olmadan tek tek sayıldı. S
 3. $\sigma^2=0.36-2(0.6)(0.6)(0.4505)+0.4505^2=0.2386$, $\sigma=0.4885$, $\sigma\sqrt T=0.3454$.
 4. $\ln(34/30.30)=0.1152$. $d_1=0.5063$, $d_2=0.1609$. $N(d_1)=0.6937$, $N(d_2)=0.5639$.
 5. Köşeli parantez: $23.5846-17.0863=6.4983$. İskonto $e^{-0.02}=0.9802$.
-6. $C=$ **$6.37/MWh**. 2 milyon çekilişli Monte Carlo $6.3738 verir, standart hata 0.0067.
+6. $C=$ **$6.37/MWh**. Kirk'ün kısayolu olmadan, iki log-normal fiyat üzerinden sayısal integral $6.3710 verir. Kirk $6.3696 verir.
 7. Block intrinsic $34-27.30-3=3.70$ dolar, bugünkü değeri 3.63 dolar.
 8. $V^{E}=6.3696-3.6267=$ **$2.74/MWh**. İskontosuz temelde $6.4983-3.70=2.80$ dolar. Değerin yüzde 43'ü extrinsic'tir.
 9. 500 MW ve 352 saat için: $6.3696\times500\times352=$ $1,121,056, yani $2.24/kW-month. Bunun $638,305'i intrinsic, $482,751'i extrinsic'tir.
@@ -330,7 +357,7 @@ Extrinsic spread sıfıra yakınken en büyüktür. Yalnızca $F_1$ değişiyor:
 | 42 | 12.57 | 11.47 | 1.11 |
 | 68 | 37.00 | 36.95 | 0.05 |
 
-Bölüm A'nın peak block'unda gaz $3.55 ile $F_2=24.85$ olur. Aynı volatilitelerle $C=$ $39.38, bugünkü değerle intrinsic $39.36, extrinsic $0.02/MWh çıkar. Yani yaz ve kış block'ları intrinsic'i, geçiş ayları extrinsic'i taşır.
+Bölüm A'nın peak block'unda gaz $3.55 ile $F_2=24.85$ olur. Aynı volatilitelerle $C=$ $39.38, bugünkü değerle intrinsic $39.35, extrinsic $0.02/MWh çıkar. Yani yaz ve kış block'ları intrinsic'i, geçiş ayları extrinsic'i taşır.
 
 Girdi hassasiyeti, $F_1=34$ için:
 
@@ -343,7 +370,7 @@ Girdi hassasiyeti, $F_1=34$ için:
 | $T=0.25$ | 0.4885 | 5.26 |
 | $T=1$ | 0.4885 | 7.90 |
 
-**Bölüm D, gerçek kıyas noktası.** PJM IMM, yeni bir kombine çevrim için Ocak-Haziran 2026 teorik enerji net gelirini AEP'de $101,831/MW, APS'te $166,823/MW verir (Table 7-6). Altı aya ve kW'a bölünce $16.97 ve $27.80/kW-month eder. 500 MW için AEP rakamı $50.92 milyon eder. IMM bunları teorik diye etiketler. Altı aylık bir dönemdir ve kapasite geliri dahil değildir. $9 fee ise varsayımdır, çünkü yayımlanmış toll fiyatı yoktur.
+**Bölüm D, gerçek kıyas noktası.** PJM IMM, yeni bir kombine çevrim için Ocak-Eylül 2026 teorik enerji net gelirini AEP'de $170,882/MW, APS'te $253,853/MW verir (Q3 raporu, Table 7-6). Dokuz aya ve kW'a bölünce $18.99 ve $28.21/kW-month eder. 500 MW için AEP rakamı $85.44 milyon eder. IMM bunları teorik diye etiketler. Start maliyetini ve dört saatlik minimum run'ı içerir, kapasite gelirini içermez. $9 fee ise varsayımdır, çünkü toll'lar için kamuya açık bir fiyat serisi yoktur.
 
 **Bölüm E, temsilî: toll zarar da edebilir.** 100 MW batarya, varsayılan $9/kW-month. Sahip yılda $10.8 milyon alır. Merchant gelir $70/kW-year ise toller $7 milyon toplar, $10.8 milyon öder ve $3.8 milyon kaybeder. Sahibin geliri değişmez.
 :::
@@ -357,17 +384,17 @@ Fiyatı önce 68, sonra 42 yap, G 3.10, Bg 0.45, HR 7, V 3 ve karbonu 0 bırak, 
 ## Veride nerede görürsün
 
 ::: veri
-**Toll fiyatı.** Hiçbir yerde yayımlanmaz. Koşullar özeldir. Modo, ERCOT toll koşullarını "largely unknown" diye tanımlar. Değeri girdilerden hesaplarsın.
+**Toll fiyatı.** Bunu yayımlayan bir ISO veya borsa kaynağı bulunamadı. Koşullar özeldir ve Modo, ERCOT toll koşullarını "largely unknown" diye tanımlar. Bazı fiyatlar şirket bildirimlerinden okunabilir; Modo California sözleşmelerini böyle fiyatladı. Bunun dışında değeri girdilerden hesaplarsın.
 
 **Saatlik gerçek fiyat.** MISO'da `YYYYMMDD_da_expost_lmp.csv`. Satırlar `Node, Type, Value`, ardından `HE 1` ile `HE 24` gelir. `Value` sütununda `LMP`, `MCC` veya `MLC` yazar. Örnekteki satır `INDIANA.HUB`, `Hub`, `LMP`. Saatler EST'dir. PJM saatlik fiyatları Data Miner 2'dedir.
 
-**Forward elektrik.** Aylık settlement eğrileri ICE ve Nodal'ın ticari verisidir. Ücretsiz bir yol denenmedi. Ücretsiz en yakın veri, EIA'nın `ice_electric-2026.xlsx` dosyasıdır. Alanları `Price hub`, `Trade date`, `Delivery start date`, `Delivery end date`, `Wtd avg price $/MWh`, `Daily volume MWh`. Bu dosya next-day işlemlerdir, aylık forward değildir. Hub'lar arasında PJM WH Real Time Peak ve Indiana Hub RT Peak vardır, ERCOT hub'ı yoktur.
+**Forward elektrik.** ICE'ın Report Center sayfası ABD enerji sözleşmeleri için gün sonu futures raporlarını listeler (rapor 142) ve CSV paketlerini abonelikle satar. Nodal Exchange, settlement fiyatlarını içeren End-of-Day Futures Report'u bir CAPTCHA'nın arkasında yayımlar. İki rapor da bu ders için açılmadı. Next-day fiyatlar için EIA `ice_electric-2026.xlsx` dosyasını yayımlar. Alanları arasında `Price hub`, `Trade date`, `Delivery start date`, `Delivery end date`, `Wtd avg price $/MWh`, `Daily volume MWh` vardır. Bu dosya next-day işlemlerdir, aylık forward değildir. Hub'lar arasında PJM WH Real Time Peak ve Indiana Hub RT Peak vardır. EIA'nın sayfası ERCOT North'u listeler, ama 2026 dosyasında ona ait satır yoktur (2026-12-28'de okundu).
 
 **Gaz forward.** Bu derste gerçek gaz forward fiyatı kullanılmadı. Gaz girdileri temsilîdir.
 
-**Heat rate ve santral parametreleri.** Filo ortalaması: EIA Electric Power Annual Table 8.2. 2025 değerleri kombine çevrim 7,535, gas turbine 10,975 Btu/kWh. Santral bazında EIA-923 ve EIA-860 vardır, burada çekilmedi. Start ve no-load teklifleri gizlidir. Monitörler yalnızca ortalamaları yayımlar.
+**Heat rate ve santral parametreleri.** Filo ortalaması: EIA Electric Power Annual Table 8.2. 2025 değerleri kombine çevrim 7,535, gas turbine 10,975 Btu/kWh. Santral bazında EIA-923 yakılan yakıtı ve üretimi verir, yani işletme heat rate'ini hesaplayabilirsin. EIA, Form EIA-860'ta bildirilen tested heat rate'leri gizli tutar. Start ve no-load teklifleri gecikmeyle ve santral adı olmadan yayımlanır. ISO-NE'nin `hbdayaheadenergyoffer` dosyasında `No Load Price` ile cold, intermediate ve hot startup fiyatları vardır. PJM teklif verisini yaklaşık dört ay sonra yayımlar (`energy_market_offers`).
 
-**Volatilite.** Implied volatility bütünüyle kamuya açık değildir. ICE ve Nodal settlement verisi ticaridir.
+**Volatilite.** Ücretsiz bir implied volatility kaynağı bulunamadı. Opsiyon settlement fiyatlarından türetilebilir. ICE (rapor 143) ve Nodal gün sonu options raporlarını listeler; burada açılmadılar.
 
-**Gerçekleşmiş marj.** PJM IMM State of the Market, Section 7, Table 7-6: yeni santral teorik net geliri, bölge bazında.
+**Gerçekleşmiş marj.** PJM IMM State of the Market, Section 7, Table 7-6: yeni kombine çevrimin teorik net geliri, bölge bazında.
 :::

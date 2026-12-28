@@ -3,31 +3,47 @@ id: net-metering
 track: tarife
 title: "Net metering ve net billing"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "California Court of Appeal, First District, opinion on remand, Net Energy Metering, 2026-03-09 (CPUC Decision 22-12-056'yı anlatır; kopya davacının sitesinde)"
     url: "https://biologicaldiversity.org/programs/energy-justice/pdfs/Court-of-Appeal-Decision-on-Remand-Net-Energy-Metering.pdf"
-    section: "D.22-12-056 anlatımı: ayrı hesap, değer farkı, Avoided Cost Calculator'ın yedi kalemi, glide path. Notta sayfa numarası yok"
-  - title: "NRG Clean Power, NEM 3.0 is final (kurulumcu sayfası, ikincil kaynak)"
+    section: "s.1-2 sonuç, s.4 NEM 1.0 ve kayma, s.6-8 D.22-12-056 anlatımı: ayrı hesap, değer farkı, Avoided Cost Calculator'ın yedi kalemi, glide path"
+  - title: "Tucson Electric Power, Rider-14, Resource Comparison Proxy Export Rate, Sheet 714, yürürlük 2026-12-01, ACC Decision 82251"
+    url: "https://docs.tep.com/wp-content/uploads/714-Rider-14-RCP.pdf"
+    section: "Purchase Rate for Solar Exports, Excess Export Credit Balances"
+  - title: "Tucson Electric Power, Statement of Charges, Sheet 801, yürürlük 2026-12-01"
+    url: "https://docs.tep.com/wp-content/uploads/TEP-Statement-of-Charges.pdf"
+    section: "Sheet 801-2: Rider R-14, $0.0462/kWh, 2026-10-01'den itibaren, Decision 82172"
+  - title: "Tucson Electric Power, Residential Service Time-of-Use (TRREST), Sheet 102, yürürlük 2026-12-01"
+    url: "https://docs.tep.com/wp-content/uploads/102-TRREST.pdf"
+    section: "Sheet 102-0 ve 102-1: basic service charge, kademe ve saat fiyatları"
+  - title: "Tucson Electric Power, Rider-4, Net Metering, Sheet 704, yürürlük 2026-12-01"
+    url: "https://docs.tep.com/wp-content/uploads/704-Rider-4-NM-PRS.pdf"
+    section: "Availability (2018-09-20 sonrası başvurulara kapalı), Rate, Excess Generation"
+  - title: "52 Pa. Code § 75.13, 2026-10-03 itibarıyla"
+    url: "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/052/chapter75/s75.13.html"
+    section: "(a)(3), (d), (e), (f): tam perakende kredi, devir, yıl sonu ödemesi"
+  - title: "NRG Clean Power, NEM 3.0 is final (kurulumcu sayfası, ikincil kaynak; 2026-11-01'de okundu, 2026-12-28'de açılmadı)"
     url: "https://nrgcleanpower.com/learning-center/nem-3-0-is-final/"
-    section: "2025-26 başvuruları için ortalama ihracat kredileri, dokuz yıllık kilit, bundled ortalama fiyatlar, 2026-06-10 inceleme reddi"
+    section: "2025-26 başvuruları için ortalama export kredileri, dokuz yıllık kilit"
+  - title: "pv magazine USA, California Supreme Court declines to hear rooftop solar billing case, 2026-06-10"
+    url: "https://pv-magazine-usa.com/2026/06/10/california-supreme-court-declines-to-hear-rooftop-solar-billing-case/"
+    section: "Yüksek Mahkeme'nin inceleme reddi (haber)"
   - title: "LBNL ve Brattle, Retail Price Trends, 2026 Edition"
     url: "https://eta-publications.lbl.gov/sites/default/files/2026-07/retail_price_trends_2026_edition_julyupdate.pdf"
     section: "Slayt 37: maliyet kayması"
   - title: "Energy at Haas, dağıtım hatları ve yollar yazısı, 2026-09-14"
     url: "https://energyathaas.wordpress.com/2026/09/14/why-dont-we-pay-for-distribution-lines-like-roads/"
     section: "Dağıtım fiyatı ile ek kWh taşımanın maliyeti"
-  - title: "PG&E, 2026 SB 695 Report, Part II Response (yalnız arama özeti okundu)"
-    url: "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/electric-costs/sb-695-reports/pge-2026-sb-695-report-part-ii-response.pdf"
-    section: "Base Services Charge, 2026-03-01"
   - title: "Utility Dive, California DER yasası SB 913, 2026-10-28"
     url: "https://www.utilitydive.com/news/california-utilities-aggregators-and-customers-to-benefit-from-new-der-law/873048/"
     section: "Mükerrer ödeme yasağı"
-  - title: "Monitoring Analytics, 2026 Q2 State of the Market Report for PJM"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec6.pdf"
-    section: "Section 6: net-metered kaynaklar ve toptan yan hizmetler"
+  - title: "Monitoring Analytics, 2026 Q3 State of the Market Report for PJM"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec6.pdf"
+    section: "Section 6, Net Metering Resources ve dipnot 135: perakende kredi veren eyaletler, toptan yan hizmetler"
   - title: "NCCETC, The 50 States of Solar, Q3 2026, 2026-10-15"
     url: "https://nccleantech.ncsu.edu/2026/10/15/the-50-states-of-solar-states-expand-distributed-generation-opportunities-by-enabling-meter-socket-adapters-and-storage-integration-in-q3-2026/"
     section: "Q3 2026 eyalet işlemleri sayımı"
@@ -36,22 +52,22 @@ sources:
     section: "Rhode Island executive order, New Hampshire S.B. 538"
   - title: "P.L. 119-21 (2025 bütçe yasası)"
     url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf"
-    section: "25D kredisinin bitişi. Kardeş not üzerinden alındı"
+    section: "Sec. 70506: 25D, 2025-12-31 sonrası harcamalar için bitti"
   - title: "Mercom, SEIA ve Wood Mackenzie Q3 2026 özeti"
     url: "https://mercomindia.com/us-solar-installations-jump-45-yoy-to-11-4-gw-in-q2-2026"
     section: "Q2 2026 konut kurulumu"
   - title: "EIA Form EIA-861, 2025 detailed data"
     url: "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip"
-    section: "Net metering tabloları, 2025 sonu. Dosya ve sütun adı notta yok"
+    section: "Net_Metering_2025.xlsx, States- Utility Level: Photovoltaic, Installations ve Capacity MW, Residential. Sales_Ult_Cust_2025.xlsx, States: Residential Revenues ve Sales, Bundled"
   - title: "EIA Form EIA-861, 2024 detailed data"
     url: "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612024.zip"
-    section: "Net metering tabloları, 2024 sonu. Dosya ve sütun adı notta yok"
+    section: "Net_Metering_2024.xlsx, States: Photovoltaic, Installations ve Capacity MW, Residential"
   - title: "EIA, Form EIA-861 sayfası"
     url: "https://www.eia.gov/electricity/data/eia861/"
     section: "Yayın takvimi: kesin 2025 verisi 2026-10-07, sonraki erken yayın Ağustos 2027"
   - title: "POWER, Texas data center interconnection queue audit"
     url: "https://powermag.com/abbott-orders-full-audit-of-texas-data-center-interconnection-queue-threatens-to-deny-grid-access/"
-    section: "PUCT §25.205, Project 58479, Mart 2026"
+    section: "16 TAC §25.205, Mart 2026"
 quiz:
   - q: "Bir ayda import 800 kWh, export 500 kWh. p = 30¢/kWh, e = 5¢/kWh, F = $10. Fiyatlar saate göre değişmiyor. Net metering ve net billing faturaları kaçtır?"
     choices:
@@ -95,7 +111,7 @@ quiz:
     why: "Rakip saat 18'deki yük değildir, o yük zaten karşılanıyor. Fazladan satılan kWh, gecenin 34¢'lik yükünden alınır. Çözücü de bunu gösterir: export 33¢ iken satış 0, 35¢ olunca 3 kWh, yani boş gücün tamamı. Saatteki import fiyatı değil, kıt kWh'nin bir sonraki en iyi kullanımı karar verir."
 ---
 
-Net metering (NEM), çatı solarının şebekeye verdiği kWh'yi perakende fiyattan sayar. Net billing aynı kWh'ye ayrı ve çok daha düşük bir export değeri öder. Bu fark ABD perakende piyasasının en canlı kavgalarından biridir, çünkü utility, yani dağıtım ve perakende şirketi, maliyetlerinin çoğunu sabit olarak taşır ama kWh üzerinden tahsil eder. Export'a perakende fiyat ödemek bu sabit maliyetin bir kısmını diğer müşterilere kaydırır. Ölçek büyüktür: EIA kayıtlarında konut net metered PV 2025 sonunda 5.51 milyon kurulum ve 37.8 GW'dir. Kaliforniya'da aynı kWh için fark raporlanan rakamlarla 39.25¢ ile 3.9¢ arasındadır. Bu ders iki faturayı, aralarındaki farkı, maliyet kaymasını ve bataryalı müşterinin saatlik problemini sayılarla kurar.
+Net metering (NEM), çatı solarının şebekeye verdiği kWh'yi perakende fiyattan sayar. Net billing aynı kWh'ye ayrı ve çok daha düşük bir export değeri öder. Bu fark ABD perakende piyasasının en canlı kavgalarından biridir, çünkü utility, yani dağıtım ve perakende şirketi, maliyetlerinin çoğunu sabit olarak taşır ama kWh üzerinden tahsil eder. Export'a perakende fiyat ödemek bu sabit maliyetin bir kısmını diğer müşterilere kaydırır. Ölçek büyüktür: EIA kayıtlarında konut net metered PV 2025 sonunda 5.51 milyon kurulum ve 37.8 GW'dir. Arizona'da Tucson Electric Power (TEP), dosyalı tarifelerinde kış off-peak kWh'yi 13.91¢'ten satar, yeni solarlı evin aynı kWh'sini 4.62¢'ten alır. Bu ders iki faturayı, aralarındaki farkı, maliyet kaymasını ve bataryalı müşterinin saatlik problemini sayılarla kurar.
 
 ## Nasıl çalışır
 
@@ -108,28 +124,29 @@ Net metering (NEM), çatı solarının şebekeye verdiği kWh'yi perakende fiyat
 
 Toplam tüketim her zaman import + üretim − export eşitliğine uyar. Tarife bu akışların nasıl fiyatlandığını belirler.
 
-**Net metering.** Export edilen kWh, import edilen kWh'yi perakende fiyattan siler. Dönem sonunda yalnız net kWh faturalanır. Perakende fiyatın içinde sabit maliyetler de vardır, yani export onların payını da siler. Kaliforniya Temyiz Mahkemesi bunu diğer müşterilere maliyet kaydıran bir "substantial subsidy" olarak tarif eder (2026-03-09).
+**Net metering.** Export edilen kWh, import edilen kWh'yi perakende fiyattan siler. Dönem sonunda yalnız net kWh faturalanır. Perakende fiyatın içinde sabit maliyetler de vardır, yani export onların payını da siler. Kaliforniya'nın yasama analizi bunu diğer müşterilere maliyet kaydıran bir "substantial subsidy" olarak tarif etti, Temyiz Mahkemesi de o analize dayandı (2026-03-09, s.4). Kuralın yazılı bir örneği Pennsylvania'dadır: utility, "generation, transmission and distribution" dahil tam perakende kWh fiyatını, müşterinin fatura dönemindeki tüketimine kadar kredi yazar (52 Pa. Code § 75.13(d)).
 
-**Net billing (NBT, Net Billing Tariff).** Kaliforniya'nın ardıl tarifesidir, NEM 3.0 adıyla da geçer. CPUC, yani California Public Utilities Commission, bunu Decision 22-12-056 ile kabul etti. Import ve export ayrı hesaplanır: mahkemenin sözleriyle "no netting of consumption and production". Müşteri miktar farkını değil, değer farkını öder: "the difference between the value of the power imported and exported, rather than the difference in quantity".
+**Net billing (NBT, Net Billing Tariff).** Kaliforniya'nın ardıl tarifesidir, NEM 3.0 adıyla da geçer. CPUC, yani California Public Utilities Commission, bunu Decision 22-12-056 ile kabul etti. Import ve export ayrı hesaplanır: mahkemenin sözleriyle "no netting of consumption and production". Müşteri miktar farkını değil, değer farkını öder: "the difference between the value of the power imported and exported, rather than the difference in quantity" (s.6-7).
 
-Export değeri CPUC'nin Avoided Cost Calculator (ACC) modelinden gelir. Avoided cost, bir kWh sayesinde utility'nin katlanmadığı maliyet demektir. Model yedi kalem hesaplar: generation capacity, energy, transmission and distribution capacity, ancillary services, Renewables Portfolio Standard, greenhouse gas emissions, high global warming potential gases. Tarifeye ayrıca beş yıllık bir glide path eklendi. Bu, zamanla azalan bir ek ödemedir. CARE (düşük gelir programı), dezavantajlı bölge ve kabile müşterilerinde daha yüksektir.
+Kaliforniya'da export değeri CPUC'nin Avoided Cost Calculator (ACC) modelinden gelir. Avoided cost, bir kWh sayesinde utility'nin katlanmadığı maliyet demektir. Model yedi kalem hesaplar: generation capacity, energy, transmission and distribution capacity, ancillary services, Renewables Portfolio Standard, greenhouse gas emissions, high global warming potential gases. Tarifeye ayrıca beş yıllık bir glide path eklendi. Bu, yeni konut müşterilerine verilen ve zamanla azalan bir ek ödemedir. CARE (düşük gelir programı) müşterilerinde, dezavantajlı bölgedeki müstakil ev sahiplerinde ve California Indian country'de yaşayanlarda daha yüksektir (s.7-8).
 
-**Neden kavga var.** Raporlanan rakamlarla PG&E'de export 3.9¢ alırken bundled ortalama fiyat 39.25¢'tir (Mart 2026). Bundled, enerji ve şebekenin aynı utility'den alındığı fatura demektir. 3.9¢ doğruysa aradaki 35.35¢ sistem için gerçek bir tasarruf değildir, diğer müşterilere kalır. Bu bir çıkarımdır, kaynaktan alıntı değildir. Aynı mantık öz tüketim için de geçerlidir ve net billing bunu değiştirmez.
+Arizona da net billing kullanır, fiyatı daha basittir. TEP'in Rider-14 tarifesi export edilen her kWh'ye tek bir düz fiyat öder. Bu fiyat Resource Comparison Proxy'dir (RCP) ve solar enerjinin yakın dönem piyasa maliyetini izler. Müşterinin başvurduğu gün geçerli olan fiyat 10 yıl kilitlenir. Fiyat Eylül 2018'de 9.64¢ idi, 2026-10-01'den beri 4.62¢'tir. Müşteri time-of-use tarifesi almak zorundadır. TEP'in eski net metering tarifesi Rider-4, yeni ev sistemlerine 2018-09-20'den beri kapalıdır.
+
+**Neden kavga var.** Perakende fiyatı 39.25¢, export değerini 3.9¢ al. Aşağıdaki örnek de bu sayıları kullanır. kWh'nin sisteme gerçekten kazandırdığı 3.9¢ ise kalan 35.35¢ tasarruf değildir, diğer müşterilere kalır. Bu bizim çıkarımımızdır. CPUC kendi sayılarıyla aynı yönü buldu: eski tarife, alınan faydanın 3.8 ila 5.4 katını ödüyordu (karar, s.6). Aynı mantık öz tüketim için de geçerlidir ve net billing bunu değiştirmez.
 
 İki tarafın görüşü de kayda geçer:
 
-- **Kayma gerçek ama yoğunlaşmış.** LBNL ve Brattle'ın derlediği çalışmalara göre kayma yaklaşık 40 eyalette 0.5¢/kWh altında, Kaliforniya'da 2¢/kWh üstündedir.
-- **Asıl sorun fiyat yapısı.** Energy at Haas'a göre dağıtım fiyatı, çoğu saatte ek bir kWh taşımanın sıfıra yakın maliyetinin çok üstündedir. Notun çıkarımı: sabit maliyet kWh'den çekilirse kavganın büyük kısmı değişir.
+- **Kayma gerçek ama yoğunlaşmış.** LBNL ve Brattle'ın derlediği çalışmalara göre fiyata etkisi yaklaşık 40 eyalette 0.5¢/kWh altındadır, Kaliforniya'da 2¢/kWh üstüne çıkabilir.
+- **Asıl sorun fiyat yapısı.** Energy at Haas'a göre kWh fiyatı, bir kWh daha sağlamanın maliyetinin çok üstündedir. Başlıca neden, direk, hat ve yangın önleme gibi sabit maliyetlerin kWh üzerinden toplanmasıdır. Bizim çıkarımımız: bu maliyet kWh fiyatından çıkarsa kavganın büyük kısmı değişir.
 - **Karşı dava.** Davacılar tarifenin yasadaki büyüme şartlarını ihlal ettiğini ve dezavantajlı toplulukları ihmal ettiğini savundu. 2026-03-09 tarihli kararda kaybettiler.
 
 **Batarya neden önemli.** Net billing müşteriyi saatlik fiyat alan biri yapar. Fiyat idaridir, ama davranış arbitrajdır: ucuz export saatinde doldur, pahalı import saatinde boşalt.
 
-**Durum, 2026-11-01.**
+**Durum, 2026-12-28.**
 
-- Kural eyalete göre değişir. Notlar hesap düzeyinde yalnız Kaliforniya'yı okudu.
-- Temyiz mahkemesi Net Billing Tariff'i 2026-03-09'da yeniden onayladı.
-- Eyalet Yüksek Mahkemesi'nin 2026-06-10'da incelemeyi reddettiği bir kurulumcunun aktarımıdır, dosya görülmedi.
-- Kaliforniya'da 2026'da imzalanan SB 913, NEM ve net billing müşterileri toptan DER toplayıcılarına girdiğinde mükerrer ödemeyi yasaklar. DER, dağıtık enerji kaynağı demektir. PJM'in piyasa izleyicisi de perakendede ödeme alan net-metered kaynakların toptan yan hizmetlerden men edilmesini istiyor.
+- Kural eyalete göre değişir. PJM'in piyasa izleyicisi Delaware, Washington D.C., Maryland, Pennsylvania, West Virginia, Michigan ve Virginia'yı tam perakende fiyat ödeyenler, Indiana, Illinois ve North Carolina'yı bundan ayrılanlar olarak sayıyor.
+- Temyiz Mahkemesi Kaliforniya'nın Net Billing Tariff'ini 2026-03-09'da yeniden onayladı. Eyalet Yüksek Mahkemesi 2026-06-10'da bu kararı incelemeyi reddetti (pv magazine haberi).
+- Kaliforniya'da 2026-09-30'da imzalanan SB 913, NEM ve net billing müşterileri toptan DER toplayıcılarına girdiğinde mükerrer ödemeyi yasaklar. DER, dağıtık enerji kaynağı demektir. PJM'in piyasa izleyicisi de perakendede ödeme alan net-metered kaynakların toptan yan hizmetlerden men edilmesini istiyor.
 - Q3 2026'da 42 eyalet ve Porto Riko'da 221 dağıtık solar işlemi sayıldı, 47'si net metering, 45'i konut sabit bedeli ya da asgari fatura üzerine. Rhode Island'da bir executive order net metering'in gözden geçirilmesini istiyor. New Hampshire'ın S.B. 538'i (Temmuz 2026) bazı net metering müşterileri için uzun vadeli uygunluk kuruyor.
 - Federal 25D ev sahibi kredisi 2025-12-31 sonrası harcamalarda bitti. Konut kurulumu Q2 2026'da 995 MW ile son beş yılın en düşüğünde, yıllık %12 aşağıda. Bu rakam fatura hesabını değiştirmez, geri ödemeyi değiştirir.
 
@@ -157,10 +174,10 @@ $$0 \le soc_t \le Cap, \qquad 0 \le ch_t,\ dis_t \le Pow$$
 
 | Terim | Anlam | Birim | Kaynak |
 |---|---|---|---|
-| $imp_t$ | $t$ saatinde şebekeden çekilen enerji | kWh | D.22-12-056, ayrı hesap kuralı |
-| $exp_t$ | $t$ saatinde şebekeye verilen enerji | kWh | D.22-12-056, ayrı hesap kuralı |
+| $imp_t$ | $t$ saatinde şebekeden çekilen enerji | kWh | Mahkemenin anlattığı biçimiyle D.22-12-056; Rider-14 |
+| $exp_t$ | $t$ saatinde şebekeye verilen enerji | kWh | Mahkemenin anlattığı biçimiyle D.22-12-056; Rider-14 |
 | $p$, $p_t$ | Perakende import fiyatı, düz ya da saatlik | \$/kWh | Utility tarife kitabı |
-| $e_t$ | Saatlik export değeri | \$/kWh | CPUC ACC ve glide path |
+| $e_t$ | Export değeri, Kaliforniya'da saatlik, TEP'te düz | \$/kWh | CPUC ACC ve glide path; TEP RCP |
 | $F$ | Sabit bedeller. Netlenmez | \$/ay | Utility tarife kitabı |
 | $L_t$ | Ev yükü | kWh | Müşteri girdisi |
 | $PV_t$ | Solar üretim | kWh | Müşteri girdisi |
@@ -170,7 +187,9 @@ $$0 \le soc_t \le Cap, \qquad 0 \le ch_t,\ dis_t \le Pow$$
 | $Cap$ | Batarya enerji sınırı | kWh | Model |
 | $Pow$ | Batarya güç sınırı. Saatlik adımda kWh/saat olarak uygulanır | kW | Model |
 
-**Kaynak.** Kural CPUC Decision 22-12-056'dır. Notlar kararı ve Schedule NBT'yi açamadı. Kuralı Temyiz Mahkemesi'nin 2026-03-09 tarihli kararındaki anlatımdan aldı. Yukarıdaki denklemler bu kuralın not tarafından yazılmış matematik karşılığıdır, tarife metninden alıntı değildir.
+**Kaynak.** İlk denklem 52 Pa. Code § 75.13(d) ile TEP Rider-4'ü düz fiyat için yazar. Rider-4 on-peak'i on-peak'e, off-peak'i off-peak'e netler. İkinci denklem TEP Rider-14'ü ve Temyiz Mahkemesi'nin anlattığı biçimiyle Kaliforniya kuralını yazar. Denklemler bu metinlerin bizim yazdığımız karşılığıdır. CPUC Decision 22-12-056'nın ve Kaliforniya'nın Schedule NBT'sinin kendisini okumadık.
+
+**Fazla kredi.** $\max$ tek bir fatura döneminin tabanıdır, kalan devreder. Pennsylvania fazla kWh'yi tam perakende fiyattan sonraki aya taşır, yıl sonunda kalanı price to compare'den, yani utility'nin varsayılan tedarik fiyatından öder. TEP'in Rider-14'ü kWh değil dolar taşır: faturayı aşan kredi sonraki aya geçer, TEP yılda bir kez 10 doları aşan bakiyeyi öder.
 
 **Bu formüllerden çıkan sonuçlar.** Fiyatlar düz ve net tüketim pozitifse rejim farkı yalnız export'a bağlıdır, öz tüketim ise hâlâ tam perakende değer alır:
 
@@ -180,15 +199,15 @@ $$Bill_{NBT} - Bill_{NEM} = \sum_t exp_t \times (p - e)$$
 $$\text{Solar değeri}_{NBT} = p \times \text{öz tüketim} + e \times \sum_t exp_t$$
 :::
 
-Maliyet kayması da aynı varsayımlarla yazılır. $a$, utility'nin bir kWh sayesinde gerçekten kaçındığı maliyettir (\$/kWh). Müşterinin aldığı değer $a$'yı aştığı kadar maliyet başkasına kalır:
+Maliyet kayması da aynı varsayımlarla yazılır. $a$, utility'nin bir kWh sayesinde gerçekten kaçındığı maliyettir (\$/kWh). Müşterinin aldığı değer $a$'yı aştığı kadar maliyet başkasına kalır. $Shift$ maliyet kaymasıdır:
 
 ::: formul
-$$Kayma_{NEM} = (p - a) \sum_t PV_t$$
+$$Shift_{NEM} = (p - a) \sum_t PV_t$$
 
-$$Kayma_{NBT} = (p - a) \times \text{öz tüketim} + (e - a) \sum_t exp_t$$
+$$Shift_{NBT} = (p - a) \times \text{öz tüketim} + (e - a) \sum_t exp_t$$
 :::
 
-Bu iki denklem notun çıkarımının cebiridir, tarife ya da CPUC formülü değildir. $e = a$ ise ikinci terim sıfırlanır ve kayma öz tüketimde kalır.
+Bu iki denklem bizim çıkarımımızın cebiridir, tarife ya da CPUC formülü değildir. $e = a$ ise ikinci terim sıfırlanır ve kayma öz tüketimde kalır.
 
 Batarya için kârlılık testi de buradan gelir. $e_s$ fiyatlı bir saatte saklanan 1 kWh, $p_d$ fiyatlı bir saatte ancak şu koşulda değer kazandırır:
 
@@ -203,28 +222,37 @@ Programın iki iç mantığı var:
 
 **Rejimler nasıl ayrılır:**
 
-| Konu | Net metering | Net billing, Kaliforniya |
-|---|---|---|
-| Neteleme | kWh | Değer. kWh netlenmez |
-| Fazla enerjinin değeri | Perakende fiyat | ACC tabanlı takvim ve glide path |
-| Fiyat kaynağı | Tarife | İdari, yıllarca kilitli |
-| Farkı taşıyan | Diğer müşteriler | Diğer müşteriler, daha az |
-| Öz tüketimin değeri | Perakende fiyat | Perakende fiyat |
+| Konu | Net metering, Pennsylvania | Net billing, Kaliforniya | Net billing, Arizona'da TEP |
+|---|---|---|---|
+| Neteleme | kWh | Değer. kWh netlenmez | Değer. kWh netlenmez |
+| Fazla enerjinin değeri | Tam perakende fiyat | ACC tabanlı takvim ve glide path | Tek düz fiyat, 4.62¢ |
+| Fiyat kilidi | Yok | Kurulumcunun aktardığına göre dokuz yıl | 10 yıl |
+| Farkı taşıyan | Diğer müşteriler | Diğer müşteriler, daha az | Diğer müşteriler, daha az |
+| Öz tüketimin değeri | Perakende fiyat | Perakende fiyat | Perakende fiyat |
 
-Diğer eyaletlerin kuralları notlarda hesap düzeyinde okunmadı. Teksas ve Arizona gibi eyaletlerde EIA kurulum sayısı veriyor, ama tarife formülü vermiyor. Bu yüzden ders başka eyalet için tarife formülü yazmıyor.
+**Utility bazında Kaliforniya.** Perakende sütunu, bundled müşterilerin, yani enerji ve şebekeyi aynı utility'den alanların 2025'te ödediği ortalamadır: EIA-861'de gelir bölü satış. Export sütunu bir kurulumcunun 2025-26 başvuruları için verdiği rakamdır, 2026-11-01'de okundu. CPUC'den doğrulayamadık ve derste hiçbir sonuç buna dayanmıyor.
 
-**Kaliforniya'da raporlanan değerler.** Kurulumcunun aktardığı rakamlardır, CPUC'nin kendi rakamları okunmadı. 2025-26 başvuruları için dokuz yıl kilitli ortalama export kredisi:
-
-| Utility | Ortalama $e$, ¢/kWh | Bundled ortalama fiyat, ¢/kWh |
+| Utility | Ortalama $e$, ¢/kWh, kurulumcu | 2025 ortalama konut fiyatı, ¢/kWh, EIA |
 |---|---:|---:|
-| PG&E | 3.9 | 39.25 (Mart 2026) |
-| SCE | 4.6 | 35.3 (Ocak 2026) |
-| SDG&E | 3.7 | Notlarda yok |
+| PG&E | 3.9 | 37.5 |
+| SCE | 4.6 | 31.5 |
+| SDG&E | 3.7 | 45.8 |
 
 ## Örnek
 
 ::: ornek
-**Bir ay, örnektir.** Fiyatlar raporlanan PG&E düzeyine yakın, ay verisi varsayımdır. Fiyatlar saatlik değil, düz alındı. $F = 0$.
+**Gerçek tarife, TEP'te bir kış ayı.** Tarifeler 2026-12-01'den beri yürürlükte. Ev 500 kWh import, 300 kWh export ediyor, hepsi off-peak. Import ilk 500 kWh için 13.9122¢, export 4.62¢, basic service charge $14.50. Rider'lar ve vergiler hariç.
+
+| Tarife | Hesap | Fatura |
+|---|---|---:|
+| Net billing, Rider-14 | 14.50 + 500 × 0.139122 − 300 × 0.0462 | $70.20 |
+| Net metering, Rider-4, yeni evlere kapalı | 14.50 + 200 × 0.139122 | $42.32 |
+
+Fark 300 × (0.139122 − 0.0462) = $27.88. TEP'in 4.62¢'i solar piyasa maliyetinin bir göstergesidir, ölçülmüş avoided cost değildir. Bu yüzden $a$'yı vermez.
+:::
+
+::: ornek
+**Bir ay, örnektir.** Fiyatlar Kaliforniya düzeyine yakın, ay verisi varsayımdır. Fiyatlar saatlik değil, düz alındı. $F = 0$.
 
 Üretim 1,000 kWh, import 700 kWh, export 550 kWh. $p$ = 39.25¢, $e$ = 3.9¢.
 
@@ -256,7 +284,7 @@ Net billing'in iki kalemi: import 274.75, export kredisi 21.45.
 
 Azalma, 3. adımdaki fatura farkının aynısıdır. Net billing kaymayı bitirmez, %45 öz tüketimde 159.075 kalır. Bu tek bir müşterinin ayıdır. Sistem genelindeki ¢/kWh etkisi bundan çıkmaz.
 
-**7. Sabit bedel eklenince.** PG&E'nin 2026-03-01'de başlayan Base Services Charge'ı çoğu müşteri için $24.15/ay olarak aktarılıyor. Bu rakam yalnız arama özetinden geliyor. $F$ = 24.15 alıp $p$'yi solarsız fatura değişmeyecek biçimde 37.15¢'e indiriyorum. Bu indirim benim varsayımım, gerçek tarife değil.
+**7. Sabit bedel eklenince.** Şimdi ayda $24.15 sabit bedel ekle ve $p$'yi solarsız fatura değişmeyecek biçimde 37.15¢'e indir. İki sayı da örnektir.
 
 | Rejim | $F$ = 0, $p$ = 39.25¢ | $F$ = 24.15, $p$ = 37.15¢ |
 |---|---:|---:|
@@ -271,7 +299,11 @@ Sabit bedel iki yönden etkiler. $F$ netlenmez, ayrıca $p$ düştüğü için e
 :::
 
 ::: ornek
-**Güneşli bir gün, örnektir.** Bütün girdiler temsilidir. Yük 21.0 kWh, PV 28.4 kWh. Batarya 13.5 kWh ve 5 kW, tek yön verim %95, gün sonunda şarj başa döner. Import 34¢, 16 ile 20 arası saatlerde 52¢. Export 2¢ ile 30¢ arası, en yükseği saat 18. Batarya maliyeti dahil değil. Program `scipy.optimize.linprog` ile HiGHS çözücüsünde çözüldü.
+**Güneşli bir gün, örnektir.** Bütün girdiler temsilidir. Yük 21.0 kWh, PV 28.4 kWh. Batarya 13.5 kWh ve 5 kW, tek yön verim %95, gün sonunda şarj başa döner. Import 34¢, 16 ile 20 arası saatlerde 52¢. Export 2¢ ile 30¢ arası, en yükseği saat 18. Batarya maliyeti dahil değil. Program `scipy.optimize.linprog` ile HiGHS çözücüsünde çözüldü. Tekrarlayabilmen için 0 ile 23 arası saatlerin girdileri:
+
+- **Yük, kWh:** 0.5, 0.4, 0.4, 0.4, 0.4, 0.6, 0.9, 1.0, 0.7, 0.5, 0.5, 0.6, 0.6, 0.6, 0.7, 0.9, 1.3, 1.8, 2.0, 1.9, 1.6, 1.2, 0.9, 0.6
+- **PV, kWh:** saat 5'e kadar 0, saat 6 ile 17 arasında 0.2, 0.8, 1.8, 2.9, 3.7, 4.1, 4.2, 3.9, 3.2, 2.2, 1.1, 0.3, sonra 0
+- **Export, ¢:** 5, 5, 5, 5, 5, 5, 4, 3, 2, 2, 2, 2, 2, 2, 3, 5, 10, 20, 30, 25, 12, 7, 6, 5
 
 | Durum | Gün faturası | Import, kWh | Export, kWh |
 |---|---:|---:|---:|
@@ -295,7 +327,7 @@ Son satır bir günün değeridir, $\sum_t p_t (L_t - PV_t)$ hesabıdır. Fatura
 
 **Kazanç testi.** $\eta^2 = 0.9025$. 2¢'lik export yerine saklanan 1 kWh, 52¢'lik saatte 0.9025 × 52 = 46.93¢ değer yaratır. Net kazanç 44.93¢.
 
-**Batarya saat 18'de neden satmıyor.** Export o saatte 30¢. Saat 18'in 2.0 kWh yükü zaten bataryadan karşılanıyor ve 5 kW gücün 3 kW'ı boş. Karar bu boş güç için verilir. Satılan her kWh, gecenin 34¢'lik yükünden alınır ve o yük import'a döner. Bu yüzden eşik 52¢ değil 34¢'tir. Çözücüde yalnız saat 18'in export fiyatını değiştirdim:
+**Batarya saat 18'de neden satmıyor.** Export o saatte 30¢. Saat 18'in 2.0 kWh yükü zaten bataryadan karşılanıyor ve 5 kW gücün 3 kW'ı boş. Karar bu boş güç için verilir. Satılan her kWh, gecenin 34¢'lik yükünden alınır ve o yük import'a döner. Bu yüzden eşik 52¢ değil 34¢'tir. Çözücüde yalnız saat 18'in export fiyatı değişiyor:
 
 | Saat 18 export | Saat 18 satış, kWh | Gün faturası | Import, kWh |
 |---:|---:|---:|---:|
@@ -335,12 +367,12 @@ Son satır bir günün değeridir, $\sum_t p_t (L_t - PV_t)$ hesabıdır. Fatura
 **Sık yapılan hatalar:**
 
 - **"Net billing'de solar 3.9¢ eder" yanlıştır.** Export 3.9¢ alır. Öz tüketilen kWh hâlâ tam perakende fiyatı kazandırır. Örnekte ortalama değer 19.81¢'tir.
-- **Bundled ortalama fiyat, kaçınılan fiyat değildir.** 39.25¢ ortalamadır. Sabit bedel kWh fiyatını düşürdüğü için öz tüketimin gerçek değeri bunun altında kalır. Doğru sayı, tarifedeki saatlik kWh fiyatıdır.
-- **$e_t$ bugünün toptan fiyatı değildir.** Takvim yıllarca kilitli olduğu için bugünün LMP'si müşterinin kredisini değiştirmez. LMP, düğüm bazlı toptan fiyattır. Bu ders $e_t$ ile LMP arasındaki sayısal ilişkiyi kurmuyor.
-- **"Net metering" başka anlamda da geçer.** Teksas'ta SB 6'nın büyük yük kuralları içindeki PUCT §25.205 (Mart 2026, Project 58479), büyük yüklerin eş konumlu üretimle netlenmesiyle ilgilidir, çatı solarıyla değil. Toptan uzlaşmada ve interchange verisinde "net metered" sayaçtan okunan net akış demektir.
-- **Fazla kredinin akıbeti.** Formüldeki $\max$ dönem bazında tabanı gösterir. Kredinin sonraki aya nasıl taşındığı ya da nakde döndüğü notlarda okunmadı. Bir tarifeyi kullanmadan önce bu kuralı tarifenin kendisinden oku.
+- **Bundled ortalama fiyat, kaçınılan fiyat değildir.** EIA'nın PG&E için 37.5¢'i gelir bölü satıştır. Sabit bedel kWh fiyatını düşürdüğü için öz tüketimin gerçek değeri bunun altında kalır. Doğru sayı, tarifedeki saatlik kWh fiyatıdır.
+- **$e_t$ bugünün toptan fiyatı değildir.** TEP'in 10 yıllık RCP'si gibi kilitli bir fiyat, bugünün LMP'siyle, yani düğüm bazlı toptan fiyatla oynamaz.
+- **"Net metering" başka anlamda da geçer.** Teksas'ta SB 6'nın büyük yük kuralları içindeki 16 TAC §25.205 (Mart 2026), POWER'ın aktardığına göre yeni bir büyük yükün mevcut bir santralle net metering yapmasını PUCT onayına bağlar. Çatı solarıyla ilgisi yoktur. Toptan uzlaşmada ve interchange verisinde "net metered" sayaçtan okunan net akış demektir.
+- **Fazla kredi her yerde aynı işlemez.** Pennsylvania kWh taşır, TEP dolar taşır, yıl sonu fiyatı da farklıdır. Kullanmadan önce bu kuralı tarifeden oku.
 
-**Bu dersin sınırı.** Kaliforniya'nın gerçek saatlik export oranları, güncel ACC sürümü ve glide path tutarları okunmadı, çünkü CPUC ve PG&E sitelerine erişilemedi. Ay örneği temsilidir. 2¢ ile 30¢ arası saatlik eğri gerçek tarife değildir. Sayılar yöntemi gösterir, tarife vermez.
+**Bu dersin sınırı.** Kaliforniya'nın saatlik export fiyatları, güncel ACC sürümü ve glide path tutarları burada yok, CPUC ve PG&E siteleri açılmadı. 39.25¢'lik ay ve 2¢ ile 30¢ arası saatlik eğri tarife değil, yöntem gösterir. Dosyalı fiyat kullanan tek örnek TEP örneğidir.
 :::
 
 ## Veride nerede görürsün
@@ -348,9 +380,11 @@ Son satır bir günün değeridir, $\sum_t p_t (L_t - PV_t)$ hesabıdır. Fatura
 ::: veri
 | Sonuç | Sistem | Rapor ya da dosya | Alan |
 |---|---|---|---|
-| $p_t$, $F$ | Utility tariff book | PG&E gibi utility'lerin tarife kitabı, Schedule NBT. Açılamadı | Notlarda yok |
-| $e_t$ | CPUC | Avoided Cost Calculator. Açılamadı | Yedi avoided cost kalemi |
-| Solarlı müşteri sayısı ve MW | EIA | EIA-861 yıllık dosyası, net metering tabloları | Utility bazında kurulum ve kapasite. Sütun adı notlarda yok |
+| $p_t$, $F$ | Utility tariff book | TEP TRREST, Sheet 102 | Basic Service Charge; kademe ve saate göre toplam \$/kWh |
+| $e_t$, TEP | Utility tariff book | TEP Statement of Charges, Sheet 801-2 | Rider R-14, başvuru tarihine göre |
+| $e_t$, Kaliforniya | CPUC | Avoided Cost Calculator, burada açılmadı | Yedi avoided cost kalemi |
+| Solarlı müşteri sayısı ve MW | EIA | EIA-861 zip'inde `Net_Metering_2025.xlsx`, `States- Utility Level` sayfası | Photovoltaic: Installations, Capacity MW; Residential sütunu |
+| Ortalama konut fiyatı | EIA | `Sales_Ult_Cust_2025.xlsx`, `States` sayfası, Service Type `Bundled` | Residential Revenues / Sales |
 | Eyalet kural değişiklikleri | NCCETC | The 50 States of Solar, üç aylık | Eyalet ve işlem türü |
 
 **EIA-861.** Kesin 2025 verisi 2026-10-07'de çıktı. Bir sonraki erken yayın Ağustos 2027. Bu veri yıllıktır, saatlik import ve export içermez.

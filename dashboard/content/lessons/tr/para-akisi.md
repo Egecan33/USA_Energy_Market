@@ -3,27 +3,33 @@ id: para-akisi
 track: gecis
 title: "Kim kime öder: enerji, kapasite, iletim, uplift"
 minutes: 15
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-02
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "Table 1-9; s.5, 37-40, 83-84; Ocak-Haziran 2026"
+    section: "Table 1-9, PDF s.19-20; s.7; Ocak-Haziran 2026"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 1"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec1.pdf"
+    section: "PDF s.5, 17-18, 36; Ocak-Eylül 2026"
   - title: "Monitoring Analytics, PJM State of the Market 2025, Volume 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol1.pdf"
-    section: "s.10-12, 37, 39, 45, 85; 2025 takvim yılı"
+    section: "PDF s.12, 23, 37, 45, 85; 2025 takvim yılı"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
-    section: "Table 4-13, PDF s.16; operating reserve oranları"
+    section: "Table 4-13, PDF s.16; Winter Storm Fern, PDF s.25"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
-    section: "s.961, 2025/26 FTR kârı, sahiplik ve %55.7 denkleşme"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, effective 2026-03-01"
+    section: "PDF s.4-6, 8; 2025/26 FTR kârı, sahiplik ve %55.7 denkleşme"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, effective 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§3.4, §3.8, §5.1-5.3 (özellikle §5.2.1, s.48), §8.2, §8.4 (özellikle §8.4.1-8.4.4, s.92-95; beş aşamalı dağıtım), §9.4, §17.1"
+    section: "§3.4, §3.8, §5.1-5.3 (§5.2.1, PDF s.47), §8.2, §8.4 (§8.4.1-8.4.4, PDF s.97-100; §8.4.6), §9.2, §9.4 (PDF s.110), §17.1"
+  - title: "PJM Open Access Transmission Tariff"
+    url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
+    section: "Part III §34.1, PDF s.340; bölgenin yıllık zirvesi, oran/365"
   - title: "PJM Manual 27: Open Access Transmission Tariff Accounting, rev. 103, effective 2025-07-23"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m27.pdf"
     section: "§5.2.1-5.3"
@@ -33,21 +39,33 @@ sources:
   - title: "PJM Manual 19: Load Forecasting and Analysis, rev. 39, 2026-06-30"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m19.pdf"
     section: "§4.3, 5CP ve 1CP"
-  - title: "PJM Manual 29: Billing"
+  - title: "PJM Manual 29: Billing, rev. 32, effective 2025-05-21"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
     section: "§2, fatura satırı adları"
-  - title: "PJM Manual 06: Financial Transmission Rights"
+  - title: "PJM Manual 06: Financial Transmission Rights, rev. 35, effective 2026-09-24"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
     section: "§2.2 ARR Target Allocation, §6.1 self-scheduling"
   - title: "PJM 2026/2027 BRA report"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf"
-    section: "$329.17/MW-day, FPR 0.917"
+    section: "$329.17/MW-day, BRA FPR 0.917"
+  - title: "PJM 2026/2027 Third Incremental Auction results"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-3ia-results.xlsx"
+    section: "FZSF-FZCP sayfası: nihai FPR 0.9291; AEP ölçek katsayısı 0.961985 ve Final Zonal Capacity Price $329.08/MW-gün"
   - title: "PJM 2028/2029 BRA results report, 2026-07-14"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
-    section: "$16.4 milyar, $325.00/MW-day, FPR 0.9401, 'does not equate to a total cost to load'"
+    section: "PDF s.6-8; $16.4 milyar, $325.00/MW-day, FPR 0.9401, 'does not equate to a total cost to load'"
+  - title: "PJM 2029/2030 BRA results report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF s.7-9; $16.2 milyar, $337.83/MW-day"
+  - title: "PJM 2029/2030 BRA results workbook"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results.xlsx"
+    section: "BRA Load Pricing Results, BRA CTRs sayfaları"
+  - title: "PJM, Network Integration Transmission Service rates, 2026-01-01"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/settlements/network-integration-trans-service-january-2026.pdf"
+    section: "AEP bölgesi toplamı, $138,848.55/MW-yıl"
   - title: "AEP East 2026 projected transmission summary"
     url: "https://docs.aep.com/docs/requiredpostings/TariffFilings/2025/2026EastOpCoAnnualProjection/04%202026%20Projected%20AEP%20Summary%20v2.doc"
-    section: "AEP zone NITS $60,050.97/MW-yıl, Schedule 1A $0.0233/MWh"
+    section: "AEP Schedule 1A, $0.0233/MWh"
   - title: "PJM Members Committee, market operations report, 2026-10-28"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-05a---1-pjm-market-operations-report---presentation.pdf"
     section: "FTR funding: Eylül 2026 %88, 2026/27 yıl içi %100"
@@ -57,12 +75,18 @@ sources:
   - title: "FERC, PJM Reliability Backstop Procurement emri, 196 FERC ¶ 61,245, 2026-09-29"
     url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf"
     section: "ER26-3380-000; kabul ve 2027-02-28'e kadar askı"
-  - title: "PJM Inside Lines, amended reliability backstop proposal, 2026-10-29"
-    url: "https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/"
-    section: "Yeni kapasite maliyetinin Large Load'lara yüklenmesi"
+  - title: "PJM, ER27-454-000 cevabı, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf"
+    section: "2026-11-09 tarihli değiştirilmiş Reliability Backstop başvurusu"
   - title: "ISO-NE Internal Market Monitor, 2025 Annual Markets Report"
     url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
     section: "s.13, 2025 toptan maliyet kalemleri"
+  - title: "FERC, ISO-NE Capacity Auction Reforms emri, ER26-925-000, 2026-03-30"
+    url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
+    section: "Prompt auction kabulü, yürürlük 2026-03-31"
+  - title: "ISO-NE, Capacity Auction Reforms proje sayfası, okuma 2026-12-28"
+    url: "https://www.iso-ne.com/committees/key-projects/capacity-auction-reforms-key-project"
+    section: "2028-06-01 başlangıcı; mevsimlik CAR-SA başvurusu bekleniyor"
   - title: "Potomac Economics, ISO-NE 2025 External Market Monitor Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
     section: "s.33, toptan fiyat ve default service oranları, 2016-2025"
@@ -71,22 +95,34 @@ sources:
     section: "s.25, 99-101, 139"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
-    section: "s.13-14, 60, 62"
+    section: "PDF s.13, 66"
   - title: "Potomac Economics, 2025 State of the Market Report for NYISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "s.95; konut tedarik maliyeti 10.2¢/kWh"
+    section: "PDF s.11, konut tedarik maliyeti 10.2¢/kWh; PDF s.94-95, BPCG $81 milyon"
   - title: "SPP Market Monitoring Unit, 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
-    section: "s.15, 19, 79"
+    section: "PDF s.18-19, 79, 127, 156"
   - title: "NYISO OATT"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
-    section: "§6.1.8 Rate Schedule 1; Attachment N §20.2.1, §20.2.5"
-  - title: "MISO BPM-005, MS-OP-029 r59"
+    section: "§6.1.8 Rate Schedule 1; Attachment H §14.1, PDF s.989-992; Attachment N §20.2.5, PDF s.1488"
+  - title: "MISO BPM-005, MS-OP-029 r61, effective 2026-11-11"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "D.2, D.13"
+    section: "B.11, D.2, D.13, D.14"
+  - title: "MISO Tariff, Module B"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_B_-_Transmission_Service.pdf"
+    section: "§34.1, §34.2, PDF s.273-274"
+  - title: "SPP OATT §34.1"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/323.pdf"
+    section: "Yürürlük 2026-07-01; Load Ratio Share × Zonal ATRR / 12"
+  - title: "SPP OATT §34.4"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/326.pdf"
+    section: "Bölgenin aylık zirvesiyle eş zamanlı yük"
+  - title: "SPP OATT, Attachment AA Section 1, yürürlük 2026-04-08"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17044.pdf"
+    section: "Kaynak yeterliliği; SPP West için başlangıç 2027-01-01"
   - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.6.14-18, §2.7.20, §2.10"
+    section: "§2.6.13-18, §2.7.10, §2.7.20, §2.10"
   - title: "ISO-NE OATT Section II"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_2/oatt/sect_ii.pdf"
     section: "II.21.1, II.21.2"
@@ -96,21 +132,24 @@ sources:
   - title: "16 TAC 25.192"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-192"
     section: "4CP tanımı"
-  - title: "AEP Texas Tariff for Electric Delivery Service, effective 2026-09-29"
-    url: "https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Sept_29_2026_RAR_ITR.pdf"
-    section: "§6.1.1.1.1, §6.1.1.4"
+  - title: "T&D World, PUCT iletim maliyeti kuralı, 2026-12-18"
+    url: "https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-2028-demand-surge"
+    section: "İkincil kaynak: Project 58000'de 12CP'nin 2026-12-17'de kabul edildiği haberi; PUCT emri okunmadı"
+  - title: "BPA, EIM 101 Workshop, 2018-09-13"
+    url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
+    section: "PDF s.77; EIM uplift kalemleri ve dağıtımı"
+  - title: "AEP Texas Tariff for Electric Delivery Service, 2026-11-06 edition"
+    url: "https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Nov_6-2026-TC3.pdf"
+    section: "§6.1.1.1.1, §6.1.1.2.1.1, §6.1.1.4"
   - title: "FPL tariff, Section 8, effective 2026-01-01"
     url: "https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/electric-tariff-section8.pdf"
-    section: "Sheet 8.201, 8.030"
-  - title: "EIA Short-Term Energy Outlook, October 2026"
-    url: "https://www.eia.gov/outlooks/steo/archives/oct26.pdf"
-    section: "ABD perakende ortalamaları, 2026 öngörüsü"
-  - title: "Utility Dive, PJM 2025 wholesale cost, 2026-03-13"
-    url: "https://www.utilitydive.com/news/pjm-capacity-energy-market-reliability-monitoring-analytics/814647/"
-    section: "İkincil kaynak: 2025 toplam maliyet $67 milyar, 2024 $43.5 milyar"
-  - title: "Utility Dive, PJM data centers and capacity charges, 2026-07-20"
-    url: "https://www.utilitydive.com/news/pjm-data-centers-capacity-auction-imm-bowring/825626/"
-    section: "İkincil kaynak: $6.3 milyar, dört BRA'da $29.4 milyar"
+    section: "Sheet 8.201, 8.030; 2026-11-01'de okundu, 2026-12-28'de site açılmadı"
+  - title: "Pennsylvania PUC, AEPS 2025 annual report"
+    url: "https://pennaeps.com/wp-content/uploads/2026/04/aeps-2025-report_2-5-25_final_-1.pdf"
+    section: "PDF s.13, 52; $701.9 milyon, Tier II yükümlülüğü %10"
+  - title: "EIA Short-Term Energy Outlook, December 2026"
+    url: "https://www.eia.gov/outlooks/steo/archives/dec26.pdf"
+    section: "Konut fiyatı, 2026 yıl ortalaması 18.15¢/kWh"
   - title: "EIA Today in Energy, perakende fiyatlar, 2026"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67106"
     section: "Çoğu müşteri mevsimlik ortalama maliyet öder"
@@ -131,9 +170,9 @@ quiz:
     answer: 1
     why: "Credit = max(2,200 − 700, 0) = $1,500. Oran 1,500 / 30 = $50.00/MWh. Sapman 14 MWh olduğu için $700 ödersin. $326.67 piyasa gelirini, $1,026.67 teklif maliyetini dağıtır. Aynı credit reliability sınıfına girseydi 358 MWh yük ve ihracata $4.19/MWh ile yayılırdı. Yani sınıflama, tutarı değil ödeyeni değiştirir."
   - q: "PJM H1 2026'da toplam faturalama $59.71 milyar, maliyet tablosu $114.50/MWh. Kapasite satırı $7,938 milyon ve $19.61/MWh. Hangi okuma doğrudur?"
-    choices: ["Yükün maliyeti $147.51/MWh'dir, tablo eksiktir", "Faturalama ile maliyet aynı şeydir, fark yuvarlamadır", "Tablodan yaklaşık 404.8 TWh çıkar, maliyet yaklaşık $46.35 milyardır, faturalama bunun 1.288 katıdır ve yüke düşen maliyet değildir", "Faturalama yalnız enerjiyi kapsar"]
+    choices: ["Yükün maliyeti $147.54/MWh'dir, tablo eksiktir", "Faturalama ile maliyet aynı şeydir, fark yuvarlamadır", "Tablodaki maliyet yaklaşık 404.7 TWh için yaklaşık $46.34 milyardır, faturalama bunun 1.289 katıdır ve yüke düşen maliyet değildir", "Faturalama yalnız enerjiyi kapsar"]
     answer: 2
-    why: "7,938 / 19.61 yaklaşık 404.8 TWh verir. 114.50 × 404.8 TWh yaklaşık $46.35 milyardır. Faturalama settlement'tan geçen tüm tutardır, yüke düşen maliyetle aynı şey değildir. $147.51/MWh, faturalamayı yük MWh'sine bölmenin yanlış sonucudur."
+    why: "7,938 / 19.61 yaklaşık 404.8 TWh verir; yayımlanan yük 404.71 TWh'tir, fark yuvarlamadır. 114.50 × 404.71 TWh = $46.34 milyar, yani Table 1-9'un toplamı. Faturalama settlement'tan geçen tüm tutardır, yüke düşen maliyetle aynı şey değildir. $147.54/MWh, faturalamayı yük MWh'sine bölmenin yanlış sonucudur."
   - q: "Bir saatte PJM'de DA congestion kirası $9,000. JOA düzeltmesi ve net negatif target yok; her sahibin tek FTR'si var. Pozitif target allocation toplamı $10,500, senin target'ın $7,500. İlk saatlik dağıtımda ne kadar credit alırsın?"
     choices: ["$6,428.57", "$7,500.00", "$9,000.00", "$2,571.43"]
     answer: 0
@@ -148,7 +187,7 @@ RTO bir takas odası gibi çalışır. Yükten toplar, satıcılara dağıtır v
 
 1. **Perakende müşteri LSE'ye öder.** LSE bir elektrik şirketi, perakende tedarikçi ya da kooperatif olabilir. Çoğu müşteri mevsimlik ortalama fiyat öder, günlük fiyat hareketini görmez.
 2. **LSE enerji ve congestion için RTO'ya öder.** LSE, bölge (zone) LMP'si üzerinden iki aşamada öder: day-ahead (DA) pozisyonu DA fiyatından, sapma real-time (RT) fiyatından.
-3. **LSE kapasite ve iletim için MW üzerinden öder.** Bu iki kalem o saatin tüketimine bağlı değildir. Geçen yazın birkaç zirve saatinden çıkan MW payına bağlıdır.
+3. **LSE kapasite ve iletim için MW üzerinden öder.** Bu iki kalem o saatin tüketimine değil, atanan bir MW payına bağlıdır. PJM'de kapasite payını geçen yazın beş zirve saati, iletim payını önceki yılın tek bir bölge zirve saati belirler.
 4. **RTO satıcılara öder.** Üreticiler kendi baralarının (bus) LMP'sini alır. Kapasite satıcıları temizlenen fiyatı alır. Transmission owner'lar yıllık gelir gereksinimlerini alır.
 5. **Artan para geri döner.** Yük, bölgesinin yüksek fiyatını öder, üretici kendi düşük fiyatını alır. Aradaki congestion kirası FTR (financial transmission right, congestion'a karşı finansal hak) ve ARR (auction revenue right, FTR müzayede gelirinden pay hakkı) sahiplerine gider. Marjinal kayıp fazlası PJM'de yük ve ihracata döner.
 
@@ -156,12 +195,12 @@ Uplift ayrı bir kanaldır. Tek fiyat, start-up ve no-load maliyeti olan bir ün
 
 | Akış | Kim öder | Kim alır | Son tarihli rakam |
 |---|---|---|---|
-| Enerji, DA ve RT | LSE ve yük | RTO üzerinden üreticiler | PJM RT yük maliyeti $41.1 milyar (2025), $29.3 milyar (H1 2026) |
+| Enerji, DA ve RT | LSE ve yük | RTO üzerinden üreticiler | PJM RT yük maliyeti $41.1 milyar (2025), $47.6 milyar (Ocak-Eylül 2026) |
 | Congestion | Yük, üreticilerin aldığından fazla öder | FTR ve ARR sahipleri | PJM $3.17 milyar (2025), $3,539.7 milyon (H1 2026) |
 | Marjinal kayıp fazlası | Yük, marjinal fiyatla gerçek kayıptan fazla öder | PJM'de yük ve ihracat | PJM H1 2026'da $517 milyon iade |
 | Uplift | Kredi türüne göre katılımcı grupları | Teklifini karşılayamayan üniteler | PJM $764.8 milyon (2025), $1,132.5 milyon (H1 2026) |
 | Ancillary services | Yük | Rezerv ve regulation sağlayıcıları | ERCOT $0.39/MWh yük (2025) |
-| Kapasite | LSE'ler | Kapasite satıcıları | PJM RPM (Reliability Pricing Model) $14.9 milyar (2025/26). 2028/29 Base Residual Auction (BRA) temizlenen değeri $16.4 milyar |
+| Kapasite | LSE'ler | Kapasite satıcıları | PJM RPM (Reliability Pricing Model) $14.9 milyar (2025/26). Base Residual Auction (BRA) temizlenen değeri 2028/29 için $16.4 milyar, 2029/30 için $16.2 milyar (Aralık 2026) |
 | İletim | LSE'ler | Transmission owner'lar | PJM H1 2026'da $8,048 milyon |
 | Sanal işlem | Taraflar arasında DA-RT farkı | Doğru yön alan taraf, ücret ve uplift düşülür | SPP brüt $261 milyon, net $123.3 milyon (2025) |
 
@@ -173,7 +212,7 @@ Her oyuncu kendi kalemini kollar. Tablo 2025-26 kanıtlarına dayanır.
 | LSE ve eyaletler | Hedge edilebilir, düşük toplam maliyet | Mon Power, Winter Storm Fern (Ocak 2026) sırasında PJM kararlarının müşterilerine $145 milyona mal olduğunu FERC'e şikâyet etti (RTO Insider özeti, 2026-10-07) |
 | Finansal oyuncular | DA-RT ve congestion farkı | PJM FTR'lerinin %89.2'si 2025/26'da finansal kuruluşlarda. 2025/26 FTR kârı $2.2 milyar, $1.6 milyarı finansal taraf |
 | RTO | Önce güvenilirlik | Yük atma felakettir, fazla ünite çalıştırmak uplift olarak yayılır. Bu bir çıkarımdır, kurum beyanı değildir |
-| Data center | Hızlı bağlantı | PJM'in Reliability Backstop tasarımı yeni kapasite maliyetini Large Load'lara yükler. FERC 2026-09-29'da kabul etti, 2027-02-28'e kadar askıya aldı. PJM 2026-10-29'da değiştirilmiş başvuru yaptı |
+| Data center | Hızlı bağlantı | PJM'in Reliability Backstop tasarımı yeni kapasite maliyetini Large Load'lara yükler. FERC 2026-09-29'da kabul etti, 2027-02-28'e kadar askıya aldı. PJM 2026-11-09'da değiştirilmiş başvuru yaptı (ER27-454) |
 | Monitör | Maliyet disiplini | PJM monitörü, kapasite piyasasındaki data center yükünün H1 2026 toplamına $11.11/MWh eklediğini yazıyor. Enerji ve iletim etkisi buna dahil değil |
 
 ## Hesap
@@ -201,7 +240,7 @@ $$Ret_{L,d}=\sum_{f}Credit_{f,d}+Credit^{ARR}_{L,d}+Credit^{Loss}_{L,d}$$
 | Terim | Anlam | Birim | Kaynak |
 |---|---|---|---|
 | $B_{L,d}$ | LSE'nin net günlük defteri | $/gün | Bu dersin toplamı |
-| $E_{L,d}$ | Enerji bedeli. Congestion ve kayıp LMP'nin içindedir | $/gün | Manual 28 §3.8 |
+| $E_{L,d}$ | Enerji bedeli. Congestion ve kayıp LMP'nin içindedir | $/gün | Manual 28 §3.8 (enerji), §8.2 (congestion), §9.2 (kayıp) |
 | $D^{DA}_{h}$ | Temizlenen DA talep ve decrement teklifleri | MWh | Manual 28 §3.8 |
 | $\lambda^{DA}_{z,h}$, $\lambda^{RT}_{z,i}$ | Bölge DA LMP'si ve 5 dakikalık RT LMP'si | $/MWh | Manual 28 §3.8 |
 | $D^{RT}_{h}$ | Kayıp indirimi yapılmış RT yük. Saat içinde düz dağıtılır | MWh | Manual 28 §1A.1, §3.4 |
@@ -209,9 +248,9 @@ $$Ret_{L,d}=\sum_{f}Credit_{f,d}+Credit^{ARR}_{L,d}+Credit^{Loss}_{L,d}$$
 | $Q^{InSchedule}_{h}$ | InSchedule sisteminden gelen yük sorumluluğu, kayıplar dahil | MWh | Manual 28 §3.4 |
 | $OPL_{L,d}$ | Obligation peak load: müşterilerin 5CP capacity ticket toplamı | MW | Manual 18 §7.3, Manual 19 §4.3 |
 | $FinalSF_{z}$ | Bölge final scaling factor'ü | oran | Manual 18 §7.3 |
-| $FPR$ | Forecast Pool Requirement | oran | Manual 18 §7.3 |
+| $FPR$ | Forecast Pool Requirement; faturada final değer kullanılır | oran | Manual 18 §7.3 |
 | $FZCP_{z}$ | Final Zonal Capacity Price | $/MW-gün | Manual 18 §5.9, §7.3 |
-| $PLC^{N}_{L,d}$ | Network peak load contribution, 1CP tabanlı | MW | Manual 27 §5.2 |
+| $PLC^{N}_{L,d}$ | Network peak load contribution, 1CP tabanlı | MW | OATT Part III §34.1, Manual 27 §5.2 |
 | $r_{z}$ | Bölge NITS oranı (network integration transmission service) | $/MW-yıl | Manual 27 §5.2 |
 | $s_{1A}$ | Schedule 1A oranı | $/MWh | Dosyalanan bölge özeti |
 | $Q_{L,d}$ | Günlük yük | MWh | $\sum_h D^{RT}_{h}$ |
@@ -225,11 +264,11 @@ $$Ret_{L,d}=\sum_{f}Credit_{f,d}+Credit^{ARR}_{L,d}+Credit^{Loss}_{L,d}$$
 
 İndisler: $L$ LSE, $d$ gün, $h$ saat, $i$ 5 dakikalık aralık, $z$ bölge.
 
-Üç kalem üç farklı miktarla işler. Enerji MWh ile, kapasite 5CP ticket ile, iletim 1CP payı ile çarpılır. 5CP, RTO'nun Haziran-Eylül arasındaki beş en yüksek günlük zirvesidir (Manual 19 §4.3). Dağıtım şirketi müşteriye bu saatlerden bir pay atar, buna capacity ticket denir. 1CP, 31 Ekim'de biten 12 ayda bölgenin tek zirve saatidir. Ayrıca balancing congestion da yük ve ihracata paylaştırılır (Manual 28 §8.4). Bu satırın işareti değişebilir. Örnekte sadelik için yoktur.
+Üç kalem üç farklı miktarla işler. Enerji MWh ile, kapasite 5CP ticket ile, iletim 1CP payı ile çarpılır. 5CP, RTO'nun Haziran-Eylül arasında tatil olmayan hafta içi günlerdeki beş en yüksek günlük zirvesidir (Manual 19 §4.3). Dağıtım şirketi müşteriye bu saatlerden bir pay atar, buna capacity ticket denir. 1CP, bölgenin 31 Ekim'de biten 12 aydaki yıllık zirve saatidir. Ayrıca balancing congestion da yük ve ihracata paylaştırılır (Manual 28 §8.4.6). Bu satırın işareti değişebilir. Örnekte sadelik için yoktur.
 
 ### 2. RTO'nun dengesi
 
-RTO'nun defteri ödemeler ve iadelerle dengelenir. Aşağıdaki congestion eşitliği kayıpsız bir DA dispatch modeline aittir; bağlayıcı kısıtlar limitindedir. İlk üç ifade bir saat içindir: MW ile $/MWh çarpımlarında süre bir saattir. FTR credit formülü yalnız pozitif target'ı olan, her biri tek FTR tutan katılımcıların ilk saatlik dağıtımını gösterir. DA congestion kirası negatif değildir; MISO/NYISO Joint Operating Agreement (JOA) düzeltmesi ve net negatif target yoktur. Genel kural negatif target'ları tam borç yazar ve JOA düzeltmesini de havuza katar; aylık ve planlama yılı dağıtımları daha sonra gelir (Manual 28 Rev. 104, yürürlük 2026-03-01, §8.4.1-4).
+RTO'nun defteri ödemeler ve iadelerle dengelenir. Aşağıdaki congestion eşitliği kayıpsız bir DA dispatch modeline aittir; bağlayıcı kısıtlar limitindedir. İlk üç ifade bir saat içindir: MW ile $/MWh çarpımlarında süre bir saattir. FTR credit formülü yalnız pozitif target'ı olan, her biri tek FTR tutan katılımcıların ilk saatlik dağıtımını gösterir. DA congestion kirası negatif değildir; MISO/NYISO Joint Operating Agreement (JOA) düzeltmesi ve net negatif target yoktur. Genel kural negatif target'ları tam borç yazar ve JOA düzeltmesini de havuza katar; aylık ve planlama yılı dağıtımları daha sonra gelir (Manual 28 Rev. 105, yürürlük 2026-12-01, §8.4.1-4).
 
 ::: formul
 $$CR_{h}=\sum_{n}\bigl(W_{n,h}-I_{n,h}\bigr)\pi^{C}_{n,h}=\sum_{k}\mu_{k,h}F^{\max}_{k}$$
@@ -258,12 +297,12 @@ $$Rate^{dev}_{r,d}=\frac{Credits^{dev}_{r,d}}{\sum_{p}Dev_{p,r,d}}$$
 | $Credit^{OR}_{u,d}$ | Basitleştirilmiş operating reserve make-whole credit'i | $/gün | Manual 28 §5.1, §5.2.1 |
 | $Offer_{u,h}$ | Start-up, no-load ve enerji teklifi | $ | Manual 28 §5.2.1 |
 | $q_{u,h}$, $\lambda_{u,h}$ | Ünitenin miktarı ve LMP'si | MWh, $/MWh | Manual 28 §5.2.1 |
-| $Load_{p,h}$, $Exports_{p,h}$ | Kayıp indirimli RT yük ve iletim ödeyen RT ihracat | MWh | Manual 28 §9.4 |
+| $Load_{p,h}$, $Exports_{p,h}$ | Kayıp indirimli RT yük ve iletim ödeyen RT ihracat; non-firm ihracat, non-firm tarifenin firm tarifeye oranı kadar sayılır | MWh | Manual 28 §9.4 |
 | $TotalLossCharges_{h}$ | Saatin toplam kayıp bedeli | $ | Manual 28 §9.4 |
 | $Rate^{dev}_{r,d}$ | RTO, East ya da West için deviation uplift oranı | $/MWh | Manual 28 §5.3 |
 | $Credits^{dev}_{r,d}$, $Dev_{p,r,d}$ | Havuza giden credit'ler, katılımcının sapması | $, MWh | Manual 28 §5.3 |
 
-Make-whole ifadesi yalnız teklif maliyeti eksi enerji geliri modelidir. Gerçek PJM Balancing Operating Reserve hesabı işletim segmentlerine göre DA ve balancing değerlerini, önceki DA credit'ini, rezerv gelirlerini, Market Revenue Neutrality Offset (MRNO) ve reactive make-whole düzeltmelerini de içerir (Manual 28 §5.2.1, s.48). Burada miktar × LMP varsayılan enerji geliridir; önceki credit, rezerv geliri, MRNO ve reactive düzeltmeleri sıfırdır.
+Make-whole ifadesi yalnız teklif maliyeti eksi enerji geliri modelidir. Gerçek PJM Balancing Operating Reserve hesabı işletim segmentlerine göre DA ve balancing değerlerini, önceki DA credit'ini, rezerv gelirlerini, Market Revenue Neutrality Offset (MRNO) ve reactive make-whole düzeltmelerini de içerir (Manual 28 §5.2.1). Burada miktar × LMP varsayılan enerji geliridir; önceki credit, rezerv geliri, MRNO ve reactive düzeltmeleri sıfırdır.
 
 Balancing credit'in sapmalara mı yoksa yük ve ihracata mı gideceğini PJM'in Balancing Operating Reserve Cost Analysis (BORCA) sınıflaması belirler. Uplift'in iç detayı `uplift-mantigi` ve `uplift-isolar` derslerinde, FTR ve ARR'ın içi `ftr-temelleri` ve `arr-fonlama` derslerindedir. Burada yalnız paranın yönünü izliyoruz.
 
@@ -317,22 +356,22 @@ $Bill$ dağıtımı tedarikten ayrılmış eyaletlerin biçimidir. $Bill^{VI}$ d
 | Piyasa | Kapasite parası | İletim böleni |
 |---|---|---|
 | PJM | RPM müzayedesi, 5CP ticket, günlük ödeme. LSE, Fixed Resource Requirement (FRR) ile kendi kapasitesini de getirebilir | 1CP, oran/365 |
-| MISO | Module E: bilateral, self-supply ya da Planning Resource Auction | Birincil metin okunamadı |
-| NYISO | Aylık spot kapasite, talep eğrileriyle. Yerel fiyatlar ayrı | Birincil metin okunamadı |
-| ISO-NE | Yıllık ileri müzayede. 2028-06-01'de başlayan dönemden itibaren prompt seasonal piyasaya geçiyor. FERC ilk reformu 2026-03-30'da kabul etti | Aylık Regional Network Load × Regional Network Service rate |
-| SPP | İletim müşterisinden yeterli üretim ister. Batı alanında 2027-06-01'e kadar yürürlükte gereklilik yok | Birincil metin okunamadı |
-| ERCOT | Kapasite piyasası yok. Shortage pricing ana yatırım sinyali | Haziran-Eylül 4CP, postage stamp |
-| CAISO | Bilateral resource adequacy. Bu bilgi birincil kaynaktan doğrulanmadı | Birincil metin okunamadı |
+| MISO | Module E: bilateral, self-supply ya da Planning Resource Auction | Pricing zone'un aylık zirve saatindeki yük × bölge oranı (Module B §34.1-34.2) |
+| NYISO | Aylık spot kapasite, talep eğrileriyle. Yerel fiyatlar ayrı | Her transmission owner'ın kendi $/MWh Transmission Service Charge'ı, çekilen enerji üzerinden (OATT Attachment H §14.1) |
+| ISO-NE | Yıllık ileri müzayede; sonuncusu 2027/28'i kapsar. 2028-06-01'de başlayan dönemden itibaren müzayede dönemin hemen öncesine alınıyor. FERC bunu 2026-03-30'da kabul etti. Mevsimlik tasarım ayrı bir başvurudur; ISO-NE 2026-12-28'de onu hâlâ beklenen başvuru olarak listeliyordu | Aylık Regional Network Load × Regional Network Service rate |
+| SPP | Kapasite müzayedesi yok. Load Responsible Entity'ler zirve yükleri artı rezerv marjı kadar kapasite bulundurmak zorunda (Attachment AA). Kural Batı alanında 2027-01-01'den itibaren geçerli, ilk sezon 2027 yazı | Load ratio share × bölgenin yıllık gelir gereksiniminin on ikide biri; yük, bölgenin aylık zirvesinde ölçülür (OATT §34.1, §34.4) |
+| ERCOT | Kapasite piyasası yok. Shortage pricing ana yatırım sinyali | Haziran-Eylül 4CP, postage stamp (16 TAC §25.192). T&D World, PUCT'un 2026-12-17'de on iki aylık zirveyi (12CP) kabul ettiğini yazıyor; 2026-12-28'de ercot.com'da resmi bir metin bulunamadı, PUCT emri de okunmadı |
+| CAISO | Bilateral resource adequacy (birincil kaynaktan doğrulanmadı) | Doğrulanmadı: caiso.com bizden açılmıyor |
 
 | Piyasa | Uplift adı ve 2025 tutarı | Kim karşılar | Kalan para |
 |---|---|---|---|
 | PJM | Operating reserve, $764.8 milyon | DA credit'i DA talep, decrement bid, up-to congestion çıkışı ve ihracat. Balancing credit'i sapmalar ya da RT yük artı ihracat | Genel residual satırı bulunamadı. Pozitif net FTR target'ları ilk saatlik dağıtımda eksik ödenebilir. Aylık ve planlama yılı aşamaları mevcut fazlayı önce FTR açıklarına, sonra ARR açıklarına ayırır; en son kalan ise net pozitif ARR target'ı olan ARR sahiplerine gider (Manual 28 §8.4.2-4) |
-| MISO | Revenue Sufficiency Guarantee (RSG), DA $47.8 milyon | DA RSG DA çekişleri, RT RSG üç grup | Revenue Neutrality Uplift (RNU), load ratio share |
-| NYISO | Bid Production Cost Guarantee ve Day-Ahead Margin Assurance, $81 milyon | Ayrıntı `uplift-isolar` dersinde | Rate Schedule 1 residual, Withdrawal Billing Units. Net congestion rent TO'lara |
+| MISO | Revenue Sufficiency Guarantee (RSG), DA $47.8 milyon | DA RSG: DA çekişleri. RT RSG: constraint management, yerel gerilim ve güvenilirlik, sonra DA sapmaları ve headroom | Revenue Neutrality Uplift (RNU), load ratio share |
+| NYISO | Bid Production Cost Guarantee, $81 milyon. Day-Ahead Margin Assurance ayrı bir ödemedir | Ayrıntı `uplift-isolar` dersinde | Rate Schedule 1 residual, Withdrawal Billing Units. Net congestion rent TO'lara |
 | ISO-NE | Net Commitment Period Compensation (NCPC), yaklaşık $0.04 milyar | Kredi kategorisine göre | FTR kirası aylık havuz |
-| SPP | Make-whole, $257 milyon | DA ödemesi DA yük, Reliability Unit Commitment (RUC) ödemesi RT sapmaları | RNU tüm piyasa faaliyetine yayılır, $290 milyon |
-| ERCOT | RUC make-whole, $21 milyon üstü | Önce kapasitesi eksik Qualified Scheduling Entity'ler, sonra load ratio | RENA, formül doğrulanmadı |
-| CAISO | Bid cost recovery, tutar bulunamadı | WEIM'de entity kendi seçer | BPA bir market neutrality kalemi listeler |
+| SPP | Make-whole, $257 milyon | DA ödemesi DA talep, ihracat ve sanal bid'ler; Reliability Unit Commitment (RUC) ödemesi RT sapmaları | RNU tüm piyasa faaliyetine yayılır, $290 milyon |
+| ERCOT | RUC make-whole, $21 milyon üstü | Önce kapasitesi eksik Qualified Scheduling Entity'ler, sonra load ratio | Real-Time Revenue Neutrality Allocation (RENA); formülü doğrulanmadı |
+| CAISO | Bid cost recovery, tutar bulunamadı | Western Energy Imbalance Market'te entity uplift'i kendisi dağıtır, tipik olarak ölçülen talebe (BPA eğitim slaytları, 2018) | Aynı slaytlar market neutrality, congestion ve kayıp offset'lerini listeler |
 
 ## Örnek
 
@@ -374,7 +413,7 @@ Credit reliability sayılsaydı 358 MWh yük ve ihracat $4.19/MWh öderdi. Oyunc
 :::
 
 ::: ornek
-**Örnek 3: temsili LSE, gerçek tarife girdileriyle. Bir günün tam defteri.** AEP zone'da küçük bir LSE. Gerçek girdiler: 2026/27 FPR 0.917 ve $329.17/MW-gün, AEP 2026 NITS $60,050.97/MW-yıl, Schedule 1A $0.0233/MWh, H1 2026 ortalama uplift oranları, H1 2026 kayıp iadesi $1.28/MWh. Geri kalanı temsilidir: yük, LMP, $\phi$ = 0.02, capacity ticket 110 MW, network payı 115 MW, scaling factor 1.02, ancillary $2.00/MWh, 40 MW self-scheduled FTR ve onun on-peak $4.00, off-peak $0.50 congestion farkı.
+**Örnek 3: temsili LSE, gerçek tarife girdileriyle. Bir günün tam defteri.** AEP zone'da küçük bir LSE. Gerçek girdiler: 2026/27 final scaling factor 0.961985, final FPR 0.9291 ve Final Zonal Capacity Price $329.08/MW-gün, zone'un 2026 NITS oranı $138,848.55/MW-yıl, Schedule 1A $0.0233/MWh, H1 2026 ortalama uplift oranları, H1 2026 kayıp iadesi $1.28/MWh. Geri kalanı temsilidir: yük, LMP, $\phi$ = 0.02, capacity ticket 110 MW, network payı 115 MW, ancillary $2.00/MWh, 40 MW self-scheduled FTR ve onun on-peak $4.00, off-peak $0.50 congestion farkı.
 
 Adım 1, enerji:
 
@@ -385,9 +424,9 @@ Adım 1, enerji:
 
 Yük $Q$ = 16 × 101.92 + 8 × 67.62 = 2,171.68 MWh. Enerji bedeli 115,600.00 + 1,541.12 = **$117,141.12**. Tüm yük RT fiyatından alınsaydı $131,461.12 olurdu. DA pozisyonu bu örnekte $14,320.00 kurtarır.
 
-Adım 2, kapasite: UCAP (unforced capacity) = 110 × 1.02 × 0.917 = 102.8874 MW. Bedel 102.8874 × 329.17 = **$33,867.45**.
+Adım 2, kapasite: UCAP (unforced capacity) = 110 × 0.961985 × 0.9291 = 98.3158 MW. Bedel 98.3158 × 329.08 = **$32,353.77**. PJM bu final değerleri Third Incremental Auction'dan sonra ilan eder ve fatura bunları kullanır. Müzayede aşamasının FPR'si 0.917 ve fiyatı $329.17 ile bedel $31,941.15, yani $412.62 eksik çıkardı.
 
-Adım 3, iletim: 115 × 60,050.97 / 365 = **$18,920.17**. Schedule 1A: 0.0233 × 2,171.68 = $50.60.
+Adım 3, iletim: 115 × 138,848.55 / 365 = **$43,746.80**. Schedule 1A: 0.0233 × 2,171.68 = $50.60.
 
 Adım 4, ancillary: 2.00 × 2,171.68 = **$4,343.36**.
 
@@ -397,17 +436,17 @@ Adım 6, geri dönen: FTR, 40 × 16 × 4.00 + 40 × 8 × 0.50 = $2,720.00, %100 
 
 | Satır | $/gün | $/MWh | Pay | Kime gider |
 |---|---:|---:|---:|---|
-| Enerji | 117,141.12 | 53.94 | %68.1 | RTO üzerinden üreticiler |
-| Kapasite | 33,867.45 | 15.60 | %19.7 | Kapasite satıcıları |
-| NITS | 18,920.17 | 8.71 | %11.0 | Transmission owner'lar |
+| Enerji | 117,141.12 | 53.94 | %59.9 | RTO üzerinden üreticiler |
+| Kapasite | 32,353.77 | 14.90 | %16.6 | Kapasite satıcıları |
+| NITS | 43,746.80 | 20.14 | %22.4 | Transmission owner'lar |
 | Schedule 1A | 50.60 | 0.02 | %0.0 | Transmission owner'lar |
-| Ancillary | 4,343.36 | 2.00 | %2.5 | Rezerv ve regulation sağlayıcıları |
-| Uplift | 3,302.17 | 1.52 | %1.9 | Teklifini karşılayamayan üniteler |
-| FTR credit | −2,720.00 | −1.25 | −%1.6 | LSE'ye döner |
-| Kayıp iadesi | −2,779.75 | −1.28 | −%1.6 | LSE'ye döner |
-| **Net** | **172,125.12** | **79.26** | **%100.0** | |
+| Ancillary | 4,343.36 | 2.00 | %2.2 | Rezerv ve regulation sağlayıcıları |
+| Uplift | 3,302.17 | 1.52 | %1.7 | Teklifini karşılayamayan üniteler |
+| FTR credit | −2,720.00 | −1.25 | −%1.4 | LSE'ye döner |
+| Kayıp iadesi | −2,779.75 | −1.28 | −%1.4 | LSE'ye döner |
+| **Net** | **195,438.08** | **89.99** | **%100.0** | |
 
-$79.26/MWh, 7.93¢/kWh eder. Kapasite ve NITS toplamı $52,787.61, yani net defterin %30.7'si. Toplamlar yuvarlanmamış tutarlardan hesaplanır; gösterilen iki yuvarlanmış satırın toplamı bir cent farklıdır. Bu bölüm o günün tüketimiyle değişmez. Bir MW daha küçük capacity ticket yılda 1.02 × 0.917 × 329.17 × 365 = $112,378.34 kazandırır. Uplift satırı H1 2026 ortalamasını kullanır ve bu dönem Fern'i içerir.
+$89.99/MWh, 9.00¢/kWh eder. Kapasite ve NITS toplamı $76,100.58, yani net defterin %38.9'u. Toplamlar yuvarlanmamış tutarlardan hesaplanır; gösterilen iki yuvarlanmış satırın toplamı bir cent farklıdır. Bu bölüm o günün tüketimiyle değişmez. Bir MW daha küçük capacity ticket yılda 0.961985 × 0.9291 × 329.08 × 365 = $107,355.70 kazandırır. Uplift satırı H1 2026 ortalamasını kullanır ve bu dönem Fern'i içerir.
 :::
 
 ::: ornek
@@ -421,14 +460,14 @@ $79.26/MWh, 7.93¢/kWh eder. Kapasite ve NITS toplamı $52,787.61, yani net deft
 | Self-scheduled FTR | −1.26 | −2.85 | −1,153 | Yüke döner |
 | Enerji uplift'i | 1.44 | 2.80 | 1,133 | Teklifini karşılayamayan üniteler |
 | Marjinal kayıp iadesi | −0.70 | −1.28 | −517 | Döner |
-| Gösterilmeyen küçük satırlar, fark | 0.91 | 1.38 | | |
+| Altı küçük satır, fark | 0.91 | 1.38 | | |
 | **Enerji alt toplamı** | **49.21** | **72.68** | **29,415** | |
 | Kapasite | 6.39 | 19.61 | 7,938 | Kapasite satıcıları |
 | İletim | 18.82 | 19.88 | 8,048 | Transmission owner'lar |
 | Kalan, fark | 1.74 | 2.33 | | Öteki kalemler |
 | **Toplam** | **76.16** | **114.50** | | |
 
-Paylar: enerji %63.5, kapasite %17.1, iletim %17.4, kalan %2.0. Kalan satırın dökümü elimizde yok.
+Paylar: enerji %63.5, kapasite %17.1, iletim %17.4, kalan %2.0. H1 2026'da kalan satır, $1.63/MWh ancillary services ($660 milyon), $0.69 yönetim gideri ($280 milyon) ve $0.01 öteki kalemlerden oluşur. Altı küçük enerji satırının en büyükleri $0.96 ile balancing congestion ve $0.29 ile market-to-market ödemeleridir.
 
 | Kalem | Artış $/MWh | Toplam artışın payı |
 |---|---:|---:|
@@ -439,11 +478,13 @@ Paylar: enerji %63.5, kapasite %17.1, iletim %17.4, kalan %2.0. Kalan satırın 
 
 Kapasite artışı en dikkat çekici olandır, ama en büyük kalem enerjidir. Monitör kapasite farkını yuvarlama nedeniyle $13.23 yazar.
 
-Örtük yük: 7,938 / 19.61 = 404.8 TWh. Örtük maliyet: 114.50 × 404.8 TWh = $46.35 milyar. Faturalama $59.71 milyardır, yani bunun 1.288 katı. Faturalama settlement'tan geçen tüm tutardır, yüke düşen maliyetle aynı şey değildir. Aradaki $13.36 milyarın kalem dökümü elimizde yok.
+Yük 404.71 TWh, toplam maliyet $46.34 milyardır. Kontrol: 114.50 × 404.71 TWh = $46.34 milyar. Faturalama $59.71 milyardır, yani bunun 1.289 katı. Faturalama settlement'tan geçen tüm tutardır, yüke düşen maliyetle aynı şey değildir. Rapor aradaki $13.37 milyarın kalem dökümünü vermez.
 
 Yükten geri dönen para: ARR, FTR ve kayıp toplam $7.26/MWh, $2,938 milyon. Enerji alt toplamı bunların net halidir.
 
-Tam yıl 2025 için de aynı ayrım vardır: maliyet $82.67/MWh, enerji %59.6, iletim %22.4, kapasite %15.8. İkincil kaynağa göre toplam maliyet $67 milyar, faturalama ise $80.49 milyardır.
+Tam yıl 2025 için de aynı ayrım vardır: maliyet $82.67/MWh, enerji %59.6, iletim %22.4, kapasite %15.8. Toplam maliyet $67.04 milyar, faturalama ise $80.49 milyardır.
+
+Monitörün sonraki raporu dönemi uzatır. 2026'nın ilk dokuz ayında maliyet $111.61/MWh, bir yıl önce $79.19 idi; artış %40.9. Toplam maliyet $70.81 milyar, faturalama $90.18 milyardır.
 :::
 
 ::: ornek
@@ -451,37 +492,37 @@ Tam yıl 2025 için de aynı ayrım vardır: maliyet $82.67/MWh, enerji %59.6, i
 
 Toptandan perakendeye inince oran değişir. 2016-2025 arasında ISO-NE piyasa fiyatları New England konut oranının ortalama %30'u, yatırımcı sahipli şirketlerin default service tedariki %44'üdür. Default service oranları ileri enerji ve kapasite fiyatlarının 2016-2025'te %16, 2023-2025'te %26 üstündedir. Monitör bunun muhtemelen tedarikçi risk primi ve sıkı RFP kurallarından geldiğini yazar.
 
-Kablo tarafında tarife girdileriyle hesaplanan örnek: AEP Texas Central konut müşterisi, 1,000 kWh, yalnız teslimat. 3.24 + 1,000 × 0.056898 = $60.14. TC-3 Refund hâlâ işliyorsa $58.34. Temsili 9.5¢ enerjiyle fatura $155.14 olur, wires payı %38.8'dir. Dikey bütünleşik karşılığı FPL: 1,000 kWh'de vergiler öncesi $133.50, yakıt satırı $28.93 (2026-01-01 tarifesi).
+Kablo tarafında tarife girdileriyle hesaplanan örnek: AEP Texas Central konut müşterisi, 1,000 kWh, yalnız teslimat. 3.24 + 1,000 × 0.056898 = $60.14. 5.6898¢, 2026-11-06 tarihli tarife kitabındaki yedi kalemin toplamıdır. Önceki bir kredi olan TC-3 Refund 2026-04-30'dan beri sıfırdır. Temsili 9.5¢ enerjiyle fatura $155.14 olur, wires payı %38.8'dir. Dikey bütünleşik karşılığı FPL: 1,000 kWh'de vergiler öncesi $133.50, yakıt satırı $28.93 (2026-01-01 tarifesi).
 :::
 
 ::: ornek
-**Örnek 6: temsili. Bir hanenin toptan yığını.** 874 kWh, AEP zone. Enerji ve ancillary temsilidir, kapasite ve NITS oranları gerçektir. Capacity ticket 2.5 kW, network payı 2.0 kW, RPS Pennsylvania'nın $5.14/MWh değeridir. Bu örnek yöntemi göstermek için Pennsylvania RPS maliyetini AEP zone iletim oranıyla birleştirir; bir AEP zone hanesine uygulanacak uyum bedelini veya gerçek bir faturayı göstermez. Tutarlar ve toplamlar tam hassasiyetle hesaplanır, gösterimde en yakın değere ve eşit uzaklıkta çift haneye yuvarlanır (half-even). Bu yüzden tam 4.725¢/kWh olan enerji oranı 4.72 gösterilir.
+**Örnek 6: temsili. Bir hanenin toptan yığını.** 874 kWh, AEP zone. Enerji ve ancillary temsilidir, AEP zone'un 2026/27 final kapasite değerleri ve 2026 NITS oranı gerçektir. Capacity ticket 2.5 kW, network payı 2.0 kW, RPS Pennsylvania'nın $5.14/MWh değeridir. Bu örnek yöntemi göstermek için Pennsylvania RPS maliyetini AEP zone iletim oranıyla birleştirir; bir AEP zone hanesine uygulanacak uyum bedelini veya gerçek bir faturayı göstermez. Tutarlar ve toplamlar tam hassasiyetle hesaplanır, gösterimde en yakın değere ve eşit uzaklıkta çift haneye yuvarlanır (half-even). Bu yüzden tam 4.725¢/kWh olan enerji oranı 4.72 gösterilir.
 
 | Satır | Hesap | $/ay | ¢/kWh |
 |---|---:|---:|---:|
 | Enerji | 0.874 × 45 × 1.05 | 41.30 | 4.72 |
-| Kapasite | 2.5 kW × 1.02 × 0.917 × 329.17 × 365 / 12 / 1000 | 23.41 | 2.68 |
+| Kapasite | 2.5 kW × 0.961985 × 0.9291 × 329.08 × 365 / 12 / 1000 | 22.37 | 2.56 |
 | Ancillary | 0.874 × 2 | 1.75 | 0.20 |
 | Schedule 1A | 0.874 × 0.0233 | 0.02 | 0.00 |
 | RPS | 0.874 × 5.14 | 4.49 | 0.51 |
-| **Tedarik** | | **70.97** | **8.12** |
-| İletim, NITS | 2.0 kW × 60,050.97 / 12 / 1000 | 10.01 | 1.15 |
-| **İletim dahil** | | **80.98** | **9.27** |
+| **Tedarik** | | **69.92** | **8.00** |
+| İletim, NITS | 2.0 kW × 138,848.55 / 12 / 1000 | 23.14 | 2.65 |
+| **İletim dahil** | | **93.06** | **10.65** |
 
-Dağıtım, vergi, perakende marjı ve hedge maliyeti dışarıdadır. Kapasite burada 9.27¢'nin %28.9'udur.
+Dağıtım, vergi, perakende marjı ve hedge maliyeti dışarıdadır. İletim burada 10.65¢'nin %24.9'u, kapasite %24.0'ıdır.
 :::
 
 ::: dikkat
 **Beş tuzak.**
 
-- **Faturalama maliyet değildir.** $59.71 milyar RTO'dan geçen toplam tutardır. Yük MWh'sine bölersen $147.51/MWh gibi yanlış bir sayı bulursun.
+- **Faturalama maliyet değildir.** $59.71 milyar RTO'dan geçen toplam tutardır. Yük MWh'sine bölersen $147.54/MWh gibi yanlış bir sayı bulursun.
 - **BRA değeri yükün faturası değildir.** $16.4 milyar temizlenen MW × fiyattır. PJM'in kendi ifadesiyle bu tutar "does not equate to a total cost to load", çünkü self-supply ve bilateral hedge bu fiyata maruz değildir. Aynı sebeple Örnek 3 gibi bir defter, hedge'li bir LSE'nin gerçek ekonomisini vermez.
 - **Brüt congestion net yük maliyeti değildir, ama tamamı da geri dönmez.** PJM H1 2026'da ARR ve FTR credit'leri $2,421 milyon, congestion $3,539.7 milyondur. Bu oran %68.4 eder, ama iki farklı satırın kaba bölümüdür. Monitörün ölçüsü planlama yılı bazında 2025/26 için %55.7'dir ve monitör bunu yetersiz bulur.
 - **Sistem $/MWh ortalaması senin sayın değildir.** Kapasite MW ile işler. 2028/29 FPR 0.9401 ve scaling factor 1 varsayımıyla $325/MW-gün, %100 yük faktöründe $12.73/MWh, %60'ta $21.22/MWh eder.
-- **Küçük uplift satırı sakin demek değildir.** PJM'de Fern on günde $805 milyon uplift yazdı. Bu, H1 2026 toplamının %71.1'idir ve $247 milyonu 51 ComEd ünitesine gitti. Ortalama oran bu sıçramayı gizler.
+- **Küçük uplift satırı sakin demek değildir.** PJM'de Fern on günde $805 milyon uplift yazdı. Bu, H1 2026 toplamının %71.1'ine eşittir ve $247 milyonu 51 ComEd ünitesine gitti (monitörün Nisan 2026 analizi). Q2 raporu yalnız 22-30 Ocak'ı sayar ve $767.8 milyon, yani %67.8 verir. Ortalama oran bu sıçramayı gizler.
 :::
 
-Rakamları dönemle okumak gerekir. PJM H1 2026 sayısı data center etkili kapasite fiyatlarını ve Winter Storm Fern'i birlikte taşır. Kapasite fiyatı 2025/26'da $269.92/MW-gün, 2026/27'de $329.17/MW-gün'dür. EIA'nın 2026 ABD konut ortalaması öngörüsü 18.21¢/kWh'tir. Bu ulusal bir ortalamadır, PJM'in 11.45¢/kWh'lik toptan sayısından çıkarılmamalıdır. New York'ta konut müşterisine yansıyan toptan tedarik maliyeti 2025'te 1.4 cent artıp 10.2¢/kWh oldu.
+Rakamları dönemle okumak gerekir. PJM H1 2026 sayısı data center etkili kapasite fiyatlarını ve Winter Storm Fern'i birlikte taşır. Kapasite fiyatı 2025/26'da $269.92/MW-gün, 2026/27'de $329.17/MW-gün'dür. Sonraki üç müzayedenin hepsi fiyat tavanında temizlendi: $333.44, $325.00 ve $337.83. EIA'nın Aralık 2026 öngörüsü 2026 ABD konut ortalamasını 18.15¢/kWh gösterir. Bu ulusal bir ortalamadır, PJM'in 11.45¢/kWh'lik toptan sayısından çıkarılmamalıdır. New York'ta konut müşterisine yansıyan toptan tedarik maliyeti 2025'te 1.4 cent artıp 10.2¢/kWh oldu.
 
 ## Veride nerede görürsün
 
@@ -491,9 +532,9 @@ Rakamları dönemle okumak gerekir. PJM H1 2026 sayısı data center etkili kapa
 | Maliyet yığını | Monitoring Analytics, PJM State of the Market, üç aylık raporlar, Section 1 | Table 1-9: Day Ahead Energy, Balancing Energy, Energy Uplift, ARR ve self-scheduled FTR satırları, kapasite, iletim, toplam |
 | Toplam faturalama | Aynı rapor | Toplam PJM billing |
 | Bir LSE'nin defteri | PJM MSRS (Market Settlements Reporting System). Üyeye özeldir, kamuya açık değildir | Manual 29 satırları: `Spot Market Energy (Day-ahead) charges`, `Spot Market Energy (Balancing) charges`, `Transmission Congestion`, `Transmission Losses`, `Operating Reserve` |
-| LMP girdileri | PJM Data Miner | `da_hrl_lmps`, `rt_fivemin_hrl_lmps`; alanlar `total_lmp_da`, `congestion_price_da`, `marginal_loss_price_da` ve `_rt` sürümleri. Alan adları gridstatus kaynağından, API anonim çağrıya 403 döndü |
-| Kapasite fiyatı ve faktörler | PJM BRA results workbook | Sayfalar `BRA Load Pricing Results`, `BRA CTRs`. 5CP tarihleri Ekim ortasında. Müşteri PLC'leri kamuya açık değildir |
-| NITS oranı | PJM Billing, Settlements and Credit; AEP East yıllık özeti | Zonal $/MW-yıl, Schedule 1A $/MWh |
+| LMP girdileri | PJM Data Miner | `da_hrl_lmps`, `rt_fivemin_hrl_lmps`; alanlar `total_lmp_da`, `congestion_price_da`, `marginal_loss_price_da` ve `_rt` sürümleri. Alan adları PJM'in API kılavuzundan ve gridstatus kaynağından, API anonim çağrıya 403 döndü |
+| Kapasite fiyatı ve faktörler | PJM BRA results workbook; Third Incremental Auction results workbook | Müzayede değerleri: `BRA Load Pricing Results`, `BRA CTRs` sayfaları. Faturaya giren final değerler: `FZSF-FZCP` sayfası. 5CP tarihleri Ekim ortasında. Müşteri PLC'leri kamuya açık değildir |
+| NITS oranı | PJM Billing, Settlements and Credit, NITS tarife tablosu; AEP East yıllık özeti | Zonal $/MW-yıl, Schedule 1A $/MWh |
 | Uplift oranı | Monitör Section 4 | Table 4-13, oranlar $/MWh |
 | FTR funding | PJM Members Committee market operations report | Aylık ve planlama yılı funding yüzdesi |
 | MISO ayrıntısı | MISO settlement statement ve kamuya açık LMP dosyaları | `DA_ASSET_EN`, `RT_ASSET_EN`, `RT_LOSS_DIST`, `RT_RNU`. LMP: `YYYYMMDD_da_expost_lmp.csv`, `Type` satırları `LMP`, `MCC`, `MLC` |

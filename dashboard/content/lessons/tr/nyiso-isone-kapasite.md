@@ -3,14 +3,20 @@ id: nyiso-isone-kapasite
 track: kapasite
 title: "NYISO ICAP eğrisi ve ISO-NE'nin yeni müzayedesi"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
-  - title: "NYISO Market Administration and Control Area Services Tariff (MST), sayfa damgası Effective Date 8/25/2026, Docket ER26-2959-000"
+  - title: "NYISO Market Administration and Control Area Services Tariff (MST), §5.14 sayfa damgası 2026-11-30, ER26-3893-000"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§5.11.5, §5.14.1.1, §5.14.1.2, §5.14.1.2.1, §5.14.1.2.2 ve tanımlar"
+    section: "§5.10.1 ve §5.10.2 (2026-06-28, ER26-1431), §5.11.5 (2026-08-25, ER26-3619), §5.14.1.1, §5.14.1.2, §5.14.1.2.1, §5.14.1.2.2, §5.14.1.2.2.3 ve tanımlar"
+  - title: "NYISO, Demand Curve Model, Capability Year 2026-2027 (2026-06-22)"
+    url: "https://www.nyiso.com/documents/d/guest/demand-curve-model-cy-2026-2027-final-for-filing-affidavit"
+    section: "Tek sayfa: yaz 2026 ve kış 2026/27 eğri noktaları, CHPE düzeltmesiyle"
+  - title: "NYISO, Summer 2026 ICAP Market Auctions (2026-04-08)"
+    url: "https://www.nyiso.com/documents/20142/57614757/summer%202026%20icap%20market%20auctions%20040826%20icap.pdf/a6f59999-3f78-5dd1-2560-ad707616655e"
+    section: "s. 2-3: Mayıs 2026'dan itibaren CHPE'siz parametreler"
   - title: "Potomac Economics, 2025 State of the Market Report for the NYISO, 2026-05-19"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
     section: "Table 9, Appendix VI, s.130 ve 133"
@@ -23,22 +29,22 @@ sources:
   - title: "T&D World, NYISO yaz 2026 güvenilirlik marjı haberi (ikincil kaynak)"
     url: "https://www.tdworld.com/reliability-and-resiliency/news/55374030/nyiso-warns-of-declining-summer-reliability-margins-amid-rising-demand"
     section: "Yaz 2026 zirve tahmini 31,578 MW"
-  - title: "Modo Energy, NYISO capacity prices, record summer 2026, 2026-06-25 (ikincil kaynak)"
-    url: "https://modoenergy.com/research/en/nyiso-capacity-prices-record-summer-2026"
-    section: "NYC Mayıs ve Haziran 2026 spot"
-  - title: "Modo Energy, NYISO BESS July 2026, 2026-08-11 (ikincil kaynak)"
-    url: "https://modoenergy.com/research/en/nyiso-bess-july-2026-reference-price-"
-    section: "NYC ve eyaletin geri kalanı Temmuz 2026 spot"
+  - title: "Potomac Economics, NYISO Quarterly Report 2026 Q2, 2026-09-01"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/09/NYISO-Quarterly-Report_2026Q2_final_9-1-2026.pdf"
+    section: "s. 16, 17, 79: spot ortalamaları, CHPE-Out parametreleri, non-firm CAF"
+  - title: "Potomac Economics, NYISO Quarterly Report 2026 Q3, 2026-11-24"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/12/NYISO-Quarterly-Report_2026Q3__11-24-2026-final.pdf"
+    section: "s. 20, 21, 89: spot ortalamaları, CHPE-In parametreleri, non-firm CAF"
   - title: "FERC, 194 FERC ¶ 61,249, ER26-925-000, 2026-03-30"
     url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
     section: "CAR-PD kabulü, Annual Capacity Auction, yürürlük 2026-03-31"
   - title: "FERC, 196 FERC ¶ 61,172, ER26-3047-000, 2026-08-31"
     url: "https://www.iso-ne.com/static-assets/documents/100038/er26-3047-000.pdf"
     section: "Capacity Performance Payment Rate indirimi, yürürlük 2026-09-01"
-  - title: "ISO-NE Market Rule 1, Section III.13 ve III.14, sayfa damgaları 2026-03-31 ve 2026-10-01 (ER26-3379-000)"
+  - title: "ISO-NE Market Rule 1, Section III.13 ve III.14, III.13.7 sayfa damgası 2026-10-01 (ER26-3379-000), III.13.2 2024-08-12 (ER24-2009-000)"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf"
-    section: "III.13.7.1, III.13.7.2, III.13.7.2.3, III.13.7.2.5, III.13.7.3, III.13.7.5.1.1, III.13.7.5.1.1.1, III.13.7.5.2"
-  - title: "ISO-NE Forward Capacity Market sayfası, 2026-11-01'de okundu"
+    section: "III.13.2.2.1, III.13.2.2.4, III.13.2.4.1, III.13.7.1.1, III.13.7.2.3, III.13.7.2.5, III.13.7.2.6, III.13.7.3.1, III.13.7.5.1.1.1, III.13.7.5.2"
+  - title: "ISO-NE Forward Capacity Market sayfası, 2026-12-28'de okundu"
     url: "https://www.iso-ne.com/markets-operations/markets/forward-capacity-market"
     section: "FCA 18 parametreleri"
   - title: "ISO-NE Key Stats, Markets"
@@ -53,9 +59,12 @@ sources:
   - title: "ISO-NE Capacity Auction Reforms key project"
     url: "https://www.iso-ne.com/committees/key-projects/capacity-auction-reforms-key-project"
     section: "Takvim, CAR-SA başvurusu Q4 2026 bekleniyor"
-  - title: "RTO Insider, ISO-NE updates CAR-SA proposal, 2026-10-29 (ikincil kaynak)"
-    url: "https://www.rtoinsider.com/150033-iso-ne-updates-car-sa-proposal/"
-    section: "Üç yıllık geçişe uzatma"
+  - title: "ISO-NE, CAR-SA updated proposal, NEPOOL Markets Committee, 2026-11-04"
+    url: "https://www.iso-ne.com/static-assets/documents/100040/a03a_2026_11_4-5_car-sa_iso_updated_proposal_presentation.pdf"
+    section: "Slayt 4, 7, 8, 19: üç yıllık geçiş, MRIC bazlı Net CONE tahmini, komite takvimi (öneri)"
+  - title: "ISO-NE, Capacity Auction Reforms fact sheet, 2026-12-15"
+    url: "https://www.iso-ne.com/static-assets/documents/100042/car-fact-sheet-2026.pdf"
+    section: "Mevsimler, ilk müzayedeler, FERC onayı bekleniyor"
   - title: "Potomac Economics, 2025 Assessment of the ISO New England Electricity Markets"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
     section: "Kapasite fiyatları 2024/25, 2025/26, 2027/28"
@@ -64,7 +73,7 @@ sources:
     section: "Aylık kapasite raporu klasörleri"
   - title: "ISO Express, FCM ve performans CSV'leri"
     url: "https://www.iso-ne.com/transform/csv/hbfcmara?cp=2026&ara=ARA1"
-    section: "hbfcmara, hbfcmmra, performancescore, cscr; canlı denendi"
+    section: "hbfcmara, hbfcmmra, performancescore, cscr; 2026-11-01'de denendi, 2026-12-28'de istek reddedildi (403)"
 quiz:
   - q: "NYC Winter 2026/27 eğrisinde referans noktası $10.18, sıfır noktası yüzde 118, tavan $21.10/kW-month ICAP. Arz gereksinimin yüzde 109'u olsun. ICAP fiyatı kaçtır?"
     choices: ["$5.09", "$7.64", "$9.26", "$10.55"]
@@ -97,17 +106,17 @@ NYISO ve ISO-NE, ABD'nin kuzeydoğusundaki iki merkezî kapasite piyasasıdır. 
 1. **Takvim.** **Capability Year** Mayıs'ta başlar, Nisan'da biter. Yaz ve kış olmak üzere iki **Capability Period** vardır.
 2. **Dört fiyat bölgesi.** **NYCA** (New York Control Area, tüm eyalet), **G-J Locality**, **New York City** ve **Long Island**.
 3. **Üç müzayede.** Altı aylık **strip**, aylık ileri müzayede ve **ICAP Spot Market Auction**. Talep eğrisi yalnız spot müzayedede uygulanır. **LSE**'ler (Load Serving Entity, yük sağlayan kuruluş) spota katılmak zorundadır. NYISO spot müzayedede eğri boyunca alım yapar (MST §5.14.1.1).
-4. **Yıllık gereksinim.** New York State Reliability Council her yıl **IRM**'i (Installed Reserve Margin, kurulu rezerv marjı) belirler. 2026/27 için IRM yüzde 24.5'tir, baz vaka yüzde 25.6 idi. NYISO, Locality'ler için **LCR** (Locational Capacity Requirement) koyar. 2026/27 LCR'leri: NYC yüzde 86.4 (Champlain Hudson hattı dahil) veya yüzde 82.6 (hariç), Long Island yüzde 110.3, G-J yüzde 82.5. NYC 2025/26'da yüzde 78.5 idi.
+4. **Yıllık gereksinim.** New York State Reliability Council her yıl **IRM**'i (Installed Reserve Margin, kurulu rezerv marjı) belirler. 2026/27 için IRM yüzde 24.5'tir, baz vaka yüzde 25.6 idi. NYISO, Locality'ler için **LCR** (Locational Capacity Requirement) koyar. 2026/27 LCR'leri: NYC yüzde 86.4 (Champlain Hudson hattı dahil) veya yüzde 82.6 (hariç), Long Island yüzde 110.3, G-J yüzde 82.5. Yüzde 82.6 Mayıs ve Haziran 2026'da uygulandı, Temmuz'dan beri yüzde 86.4 geçerli. NYC 2025/26'da yüzde 78.5 idi.
 5. **Çizgi.** Tarife iki nokta verir: gereksinimin yüzde 100'ünde **reference point** fiyatı ve fiyatın sıfıra indiği **zero crossing**. İkisi "a line segment with a negative slope" tanımlar. Üstte bir tavan vardır: yeni peaker'ın aylık maliyetinin 1.5 katı.
 6. **Birim çevirisi.** Eğri ICAP cinsinden yazılır, satılan mal **UCAP**'tir (Unforced Capacity). UCAP, kaynağın kredilendirilmiş MW'ıdır. Çeviride peaker'ın derating katsayısı kullanılır.
-7. **Accreditation.** **CAF** (Capacity Accreditation Factor), bir kaynak sınıfının "the marginal reliability contribution" değeridir. 2025/26'da NYC'de 2 saatlik depolama yüzde 65, 4 saatlik yüzde 79 aldı. 2026/27'de F ila K bölgelerindeki gaz ve petrol üniteleri firm veya non-firm sınıf seçer. Non-firm CAF'ler: Rest of State ve GHI yüzde 55, NYC yüzde 59, Long Island yüzde 95.
+7. **Accreditation.** **CAF** (Capacity Accreditation Factor), bir kaynak sınıfının "marginal reliability contribution" değerini ölçer. 2025/26'da NYC'de 2 saatlik depolama yüzde 65, 4 saatlik yüzde 79 aldı. 2026/27'de F ila K bölgelerindeki gaz ve petrol üniteleri firm veya non-firm sınıf seçer. Temmuz 2026'dan beri kullanılan non-firm CAF'ler: Rest of State ve GHI yüzde 55, NYC yüzde 59, Long Island yüzde 95. Champlain Hudson parametreleri uygulanmadan önce, Mayıs ve Haziran'da, yaklaşık yüzde 85 ile 99 arasındaydılar.
 8. **İç içe bölgeler.** Bir Locality'nin fiyatı, onu içeren bölgenin altına inemez.
 
-İki güncel değişiklik önemli. Mayıs 2025 sıfırlamasıyla referans teknolojisi gaz türbininden **2 saatlik bataryaya** geçti. Dört yıllık gözden geçirme döngüsü böyle işler (§5.14.1.2.2). Monitör buna itiraz eder: bataryanın CAF'inin yayıldıkça "is expected to fall dramatically" olduğunu söyler. UCAP Net CONE'u NYC'de çift yakıtlı CT'ye yüzde 1 içinde yakındır, ama Rest of State'te yüzde 43, Long Island'da yüzde 30 düşüktür. Ağustos 2026'da ER26-2959, §5.14.1.2.1 ile 2026/27 kışına özel eğri koydu. 2027/28'den itibaren kış sıfır noktası ve prescribed level of excess her yıl güncellenecek. Ayrıca Winter Reliability Capacity Enhancements (ER26-1431) 2027/28'i hedefliyor.
+İki güncel değişiklik önemli. Mayıs 2025 sıfırlamasıyla referans teknolojisi gaz türbininden **2 saatlik bataryaya** geçti. Dört yıllık gözden geçirme döngüsü böyle işler (§5.14.1.2.2). Monitör buna itiraz eder: bataryanın CAF'inin yayıldıkça "is expected to fall dramatically" olduğunu söyler. UCAP Net CONE'u NYC'de çift yakıtlı CT'ye yüzde 1 içinde yakındır, ama Rest of State'te yüzde 43, Long Island'da yüzde 30 düşüktür. Tarifede ayrıca 2026/27 kışına özel bir eğri vardır (§5.14.1.2.1). 2027/28'den itibaren iki şey değişir. Kış sıfır noktası ve prescribed level of excess her yıl güncellenir. Yaz ve kışın gereksinimi de ayrılır: kış zirve tahminine ayrı bir kış IRM'i uygulanır (§5.10.2, ER26-1431, 2026-06-28'den beri tarifede).
 
 ### ISO-NE: ileri müzayededen prompt müzayedeye
 
-**Eski düzen, FCM.** On sekiz müzayede boyunca ISO-NE yılda bir, teslimden yaklaşık üç yıl dört ay önce descending-clock müzayede yaptı. Son müzayede FCA 18, Şubat 2024'te 2027/28 için yapıldı. FCA 19 olmayacak. Kazanan kaynak bir **CSO** (Capacity Supply Obligation) alır ve her ay CSO × **CCP** (Capacity Clearing Price) tahsil eder.
+**Eski düzen, FCM.** On sekiz müzayede boyunca ISO-NE yılda bir, teslimden üç yıldan uzun süre önce descending-clock müzayede yaptı. Son müzayede FCA 18, 2024'te 2027/28 için yapıldı. FCA 19 olmayacak. Kazanan kaynak bir **CSO** (Capacity Supply Obligation) alır ve her ay CSO × **CCP** (Capacity Clearing Price) tahsil eder.
 
 **Yeni düzen, CAR-PD.** CAR (Capacity Auction Reforms) iki aşamalıdır. Birinci aşama CAR-PD, 194 FERC ¶ 61,249 ile 2026-03-30'da kabul edildi, 2026-03-31'de yürürlüğe girdi.
 
@@ -121,7 +130,7 @@ NYISO ve ISO-NE, ABD'nin kuzeydoğusundaki iki merkezî kapasite piyasasıdır. 
 
 Değişmeyenler: **ICR** (Installed Capacity Requirement), **MRI** (Marginal Reliability Impact) temelli eğimli eğriler, CONE ve Net CONE, **Pay-for-Performance** kuralları. Yeterlilik süreci Şubat ila Nisan arasında işler, ACA Mayıs başında yapılır, teslim 1 Haziran'da başlar. İlk ACA Mayıs 2028'de, 2028/29 için.
 
-**Öneri aşaması, CAR-SA.** Bu kısım yürürlükte değildir. Yıl içinde iki mevsimsel müzayede ve marjinal güvenilirlik katkısına göre accreditation önerir. Kış için ayrı bir gas capacity demand curve, non-firm gaz alımını sınırlar. Firm yakıt, birincil firm taşıma veya 15 gün boyunca günde 16 saat, yani 240 saatlik LNG demektir. ISO-NE'nin 2026-09-08 sunumu Kasım 2026 komite oylarını, ardından FERC başvurusunu ve Q2 2027 yürürlüğünü öngörüyordu. ISO-NE teklifi 2026-10-29 itibarıyla hâlâ değiştiriyordu ve geçiş süresini uzatmayı kabul etti. Oyların sonucu 2026-11-01'de belli değil.
+**Öneri aşaması, CAR-SA.** Bu kısım yürürlükte değildir. Yıl içinde iki mevsimsel müzayede ve marjinal güvenilirlik katkısına göre accreditation önerir. Kış için ayrı bir gas capacity demand curve, non-firm gaz alımını sınırlar. Firm yakıt, birincil firm taşıma veya 15 gün boyunca günde 16 saat, yani 240 saatlik LNG demektir. İki mevsim Mayıs-Ekim ve Kasım-Nisan olur, ilk yaz müzayedesi Mayıs 2028'de, ilk kış müzayedesi Ekim 2028'de yapılır. ISO-NE yürürlük için Q2 2027'yi hedefliyor. Kasım 2026'da geçişi üç yıla uzattı. Son komite oyu 2026-12-03 için planlanmıştı. ISO-NE'nin 2026-12-15 tarihli bilgi notu tasarımı hâlâ FERC onayı bekleyen bir öneri olarak anlatır. 2026-12-28'de yayımlanmış bir oy sonucu ya da FERC dosya numarası bulamadık.
 
 **Performans tarafı.** CSO geliri garanti değildir. Kıtlık aralıklarında kaynak, Pay-for-Performance ile ödeme alır veya öder. Bu hesabın tamamı "Kıtlık anının hesabı" dersindedir. Burada yalnız oranı sabitleyelim: 2026-09-01'den beri \$3,500/MWh.
 
@@ -147,10 +156,10 @@ $$MW^{CAF}=MW\times CAF,\qquad Pay_{month}=UCAP^{sold}\times 1000\times P^{UCAP}
 
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
-| $REQ$ | ICAP gereksinimi | MW ICAP | Notun gösterimi; IRM için NYSRC |
+| $REQ$ | ICAP gereksinimi | MW ICAP | MST §5.10.1; IRM için NYSRC |
 | $IRM$ | Installed Reserve Margin, her yıl belirlenir | oran | NYSRC; SOM Appendix VI |
 | $L^{peak}$ | Zirve yük tahmini | MW | NYISO tahmini; ICAP Manual okunmadı |
-| $s$ | Arzın gereksinime oranı | oran | MST §5.14.1.2, notun gösterimi |
+| $s$ | Arzın gereksinime oranı | oran | MST §5.14.1.2, bizim gösterimimiz |
 | $P_{100}$ | Reference point, $s=1$'deki fiyat | \$/kW-month ICAP | MST §5.14.1.2, §5.14.1.2.1 |
 | $Z$ | Zero crossing point, fiyatın sıfır olduğu $s$ | oran | Aynı |
 | $P_{max}$ | Eğrinin tavanı | \$/kW-month ICAP | Aynı |
@@ -164,9 +173,9 @@ $$MW^{CAF}=MW\times CAF,\qquad Pay_{month}=UCAP^{sold}\times 1000\times P^{UCAP}
 | $CAF$ | Capacity Accreditation Factor | oran | MST tanımlar; SOM |
 | $UCAP^{sold}$ | Satılan UCAP. CAF'ten sonra arıza düzeltmesi de uygulanır | MW UCAP | MST §5.11.5; düzeltme formülü ICAP Manual'da, okunmadı |
 
-$P_{100}$ formülü tarifede yazılı değildir. Monitörün iki nokta tarifinden çıkan cebirdir: çizgi $s=1+LOE$'de Net CONE'a eşitse $P_{100}$ böyle olmak zorundadır. Bir Locality'nin UCAP gereksinimi, ICAP gereksinimi çarpı kaynaklarının nitelikli UCAP/ICAP oranıdır (§5.11.5).
+$P_{100}$ formülü tarifede yazılı değildir. Monitörün iki nokta tarifinden çıkan cebirdir: çizgi $s=1+LOE$'de Net CONE'a eşitse $P_{100}$ böyle olmak zorundadır. Tarifenin kendi noktalarında bir de mevsim adımı vardır. Peaker'ın yıllık gereksinimi yaz ile kış arasında güvenilirlik riskine göre bölünür, her mevsimin payı yüzde 35 ile 65 arasında tutulur ve kışın bulunan ek kapasite için düzeltilir (§5.14.1.2.2, §5.14.1.2.2.3). Kesin aritmetik, okuyamadığımız ISO Procedures'dadır. Bu yüzden formülü eğrinin şeklini anlamak için kullan, yayımlanmış bir noktayı üretmek için değil. Bir Locality'nin UCAP gereksinimi, ICAP gereksinimi çarpı kaynaklarının nitelikli UCAP/ICAP oranıdır (§5.11.5).
 
-Tarifedeki eğri noktaları aşağıdadır. Son iki sütun bu dersin hesabıdır. Yaz 2026 değerleri NYISO sitesinde 2025-11-30'a kadar yayımlandı, tarifede yoktur ve bu notlarda bulunmaz.
+Tarifedeki eğri noktaları aşağıdadır. Son iki sütun bu dersin hesabıdır. Tarife Yaz 2026'yı yazmaz, bu yüzden o değerler aşağıda ayrı bir tablodadır.
 
 | Eğri | Dönem | Tavan | %100 | Sıfır | $s^{*}$ | Eğim, \$ / puan |
 |---|---|---:|---:|---:|---:|---:|
@@ -183,7 +192,18 @@ Tarifedeki eğri noktaları aşağıdadır. Son iki sütun bu dersin hesabıdır
 | Long Island | Kış 2025/26 | 36.37 | 8.78 | %118 | %43.4 | 0.488 |
 | Long Island | Kış 2026/27 | 30.82 | 8.36 | %118 | %51.6 | 0.464 |
 
-2026/27 kışında referans noktası bir önceki kışa göre G-J'de yüzde 30.2, NYC'de yüzde 30.5, NYCA'da yüzde 4.6, Long Island'da yüzde 4.8 düştü. Notlar bu düşüşün nedenini vermiyor.
+2026/27 kışında referans noktası bir önceki kışa göre G-J'de yüzde 30.2, NYC'de yüzde 30.5, NYCA'da yüzde 4.6, Long Island'da yüzde 4.8 düştü. Tarife bu düşüşün nedenini vermez.
+
+**Yaz 2026.** Bu noktalar tarifeden değil, NYISO'nun 22 Haziran 2026 tarihli tek sayfalık Demand Curve Model belgesinden gelir. Belgenin kış değerleri yukarıdaki tabloyla aynıdır.
+
+| Eğri | Dönem | Tavan | %100 | Sıfır | $s^{*}$ | Eğim, \$ / puan |
+|---|---|---:|---:|---:|---:|---:|
+| NYCA | Yaz 2026 | 22.41 | 6.53 | %112 | %70.8 | 0.544 |
+| G-J | Yaz 2026 | 24.02 | 6.70 | %115 | %61.2 | 0.447 |
+| NYC | Yaz 2026 | 42.67 | 17.81 | %118 | %74.9 | 0.989 |
+| Long Island | Yaz 2026 | 29.09 | 7.89 | %118 | %51.6 | 0.438 |
+
+Kullanmadan önce iki uyarı. Birincisi, belgenin başlığı modelin Champlain Hudson hattı (CHPE) için kış-yaz düzeltmesi taşıdığını söyler ve belge, bir başvuru için hazırlanmış Haziran 2026 sürümüdür. İkincisi, NYISO'nun 8 Nisan 2026 tarihli müzayede sunumu Mayıs 2026'dan itibaren hattın olmadığı parametrelerin geçerli olduğunu söyler ve bulamadığımız ayrı bir parametre dosyasına gönderir. Piyasa monitörü, hattı içeren parametrelere geçişi Temmuz'a koyar. Bu yüzden bu değerler Mayıs ve Haziran müzayedeleri için doğrulanmış değildir.
 
 ### 2. ISO-NE: FCM'in talep eğrisi ve para akışı
 
@@ -206,7 +226,7 @@ $$ZCO_z=\left(\sum CSO+HQICC\right)\times\frac{\text{LSE coincident contribution
 | $ICR$ | Installed Capacity Requirement, on yılda bir gün hedefi | MW | FERC 194 ¶ 61,249; FCM sayfası |
 | $HQICC$ | Hydro-Québec Interconnection Capability Credits | MW | MR1 III.13.7.5 |
 | $NICR$ | Net Installed Capacity Requirement | MW | FCM sayfası |
-| $MRI(q)$ | $q$ MW'taki bir sonraki MW'ın güvenilirlik katkısı | Yalnız oran olarak girer | Notun özet yazımı |
+| $MRI(q)$ | $q$ MW'taki bir sonraki MW'ın güvenilirlik katkısı | Yalnız oran olarak girer | MR1 III.13.2.2.1 |
 | $CONE$ | Yeni giriş maliyeti | \$/kW-month | FCM sayfası |
 | $NetCONE$ | Enerji gelirleri düşülmüş CONE | \$/kW-month | FCM sayfası |
 | $CSO$ | Capacity Supply Obligation | kW | MR1 III.13.7.1 |
@@ -216,7 +236,7 @@ $$ZCO_z=\left(\sum CSO+HQICC\right)\times\frac{\text{LSE coincident contribution
 | $CLO_{LSE,z}$ | LSE'nin Capacity Load Obligation'ı | kW | MR1 III.13.7.5.2 |
 | $Charge_{LSE,z}$ | Aylık bedel. Günlük settlement için ayın gün sayısına bölünür | \$ / ay | MR1 III.13.7.5.2 |
 
-Tepe katkıları, 2022-06-01'den itibaren başlayan dönemlerde, dönemden bir yıl önceki takvim yılından gelir. $P(q)$ satırı tasarımın kısa yazımıdır. Notlar III.13'ün eğri bölümünü kelime kelime karşılaştırmadı, yalnız III.13.7'yi karşılaştırdı.
+Tepe katkıları, 2022-06-01'den itibaren başlayan dönemlerde, dönemden bir yıl önceki takvim yılından gelir. $P(q)$ satırı iki kuralı birleştirir. Fiyat, MRI çarpı bir ölçek katsayısıdır (III.13.2.2.1). Katsayı, LOLE'nin yılda 0.1 gün olduğu yerde eğri Net CONE'da olacak biçimde seçilir (III.13.2.2.4). Eğri Starting Price'ı aşmaz ve $NICR$'ın yüzde 110'unun üstünde sıfırdır. Starting Price, 1.6 × Net CONE ile CONE'un büyüğüdür (III.13.2.4.1).
 
 ### 3. ISO-NE: CAR-SA mevsimsel oranları (öneri)
 
@@ -243,18 +263,18 @@ $$MRIC_r=rMRI_r\times MCap_r$$
 
 Birinci denklem, referans kaynağın yıllık gelirini sabitler. İkinci denklem, iki mevsimin eğrisini aynı güvenilirlik birim değerine bağlar. İkisini birlikte çözersen $SPR$ formülleri çıkar. Her mevsimin eğrisi Net CONE yerine kendi $SPR$'ına çıpalanır.
 
-Geçiş, 2026-09-08 sunumunda şöyleydi: 2028/29 2/3 QC ve 1/3 MRIC, 2029/30 1/3 ve 2/3, 2030/31 tam MRIC. ISO-NE 2026-10-29'da daha uzun, üç yıllık bir geçişi kabul etti. Yeni paylar notlarda yok, bu yüzden bu oranları eski hal olarak oku.
+Kasım 2026 halinde geçiş üç yıl sürer: 2028/29 3/4 QC ve 1/4 MRIC, 2029/30 1/2 ve 1/2, 2030/31 1/4 ve 3/4, 2031/32 tam MRIC. Eylül hali iki yıldı ve payları 2/3 ile 1/3'tü. ISO-NE'nin MRIC kW'ı başına gösterge Net CONE tahmini \$12.72/kW-month'tur (2026-11-04 sunumu). FCA 18'de QC kW'ı başına \$9.078 idi.
 
 ### 4. İki piyasa nasıl ayrılır
 
-| Konu | NYISO, 2026-11-01 | ISO-NE, 2026-11-01 |
+| Konu | NYISO, 2026-12-28 | ISO-NE, 2026-12-28 |
 |---|---|---|
 | Fiyat sıklığı | Her ay, spot | Yılda bir. CAR-SA ile yılda iki mevsim (öneri) |
-| Müzayedeye uzaklık | Teslim ayı | FCA 18: yaklaşık üç yıl dört ay. ACA: yaklaşık bir ay |
+| Müzayedeye uzaklık | Teslim ayı | FCM: üç yıldan uzun. ACA: yaklaşık bir ay |
 | Eğri birimi | ICAP, sonra UCAP'a çevrilir | QC ve CSO. CAR-SA ile MRIC (öneri) |
 | Eğri şekli | Tek düz çizgi | MRI'dan türeyen eğimli eğri |
 | Çıpa | Net CONE, $P_{100}$ üzerinden | $MRI(NICR)$ noktasında Net CONE |
-| Referans teknoloji | 2 saatlik batarya, Mayıs 2025'ten beri | Notlarda yok |
+| Referans teknoloji | 2 saatlik batarya, Mayıs 2025'ten beri | Çift yakıtlı combustion turbine |
 | Tavan | 1.5 × aylık peaker maliyeti | FCA 18 Starting Price \$14.525 |
 | Firm yakıt | Firm ve non-firm CAF, 2026/27 | Kış gas capacity demand curve (öneri) |
 
@@ -291,6 +311,7 @@ Sağlama: bu derating'li 100 MW ICAP peaker 65 MW UCAP satar. 65,000 × 3.28282 
 
 **Adım 7, Net CONE'dan referans noktası.** Temsilî Net CONE \$3.90, LOE 0.015.
 3.90 × 0.12 / (0.12 − 0.015) = **\$4.457**. Sağlama: bu eğride $s$ = 1.015'te fiyat tam \$3.90 olur. Referans noktası Net CONE'dan yüksektir.
+Tarifenin 2025/26 girdileri aynı sıralamayı gösterir (§5.14.1.2.2.3). NYCA peaker'ının maliyeti \$127.71/kW-yıl, enerji ve yan hizmet geliri \$77.15'tir. Geriye \$50.56, yani \$4.21/kW-month kalır, referans noktaları 5.72 ve 4.33'tür. NYC: 222.73 − 82.25 = \$140.48, yani \$11.71/kW-month, referans noktaları 17.37 ve 14.64.
 
 **B. NYISO, NYC ve iç içe bölgeler**
 
@@ -324,7 +345,7 @@ Fiyat tarihi: FCA 8 \$15.000 yeni ve \$7.025 mevcut, FCA 10 \$7.030, FCA 16 \$2.
 **Adım 14, yükün bedeli (tek bölge).** $ZCO$ = 31,556 + 1,041 = 32,597 MW.
 112,970,480 / 32,597,000 = **\$3.466/kW-month**. 1,000 MW CLO ayda \$3.466 milyon öder. HQICC maliyete değil paydaya girdiği için bu rakam \$3.58'in altındadır. Reconfiguration ve diğer düzeltmeler hariçtir.
 
-**Adım 15, performans riski (temsilî).** 100 MW CSO, Balancing Ratio 0.80, üretim 60 MW. Skor 60 − 80 = −20 MW, 5 dakikada −1.667 MWh. \$3,500 ile −\$5,833. 5/60 çevirisi notların okumasıdır, kural metninde yazılı değildir. Aylık kayıp sınırı Starting Price × CSO: 100,000 × 14.525 = \$1,452,500. Bu, \$358,000'lik baz gelirin dört katından fazladır.
+**Adım 15, performans riski (temsilî).** 100 MW CSO, Balancing Ratio 0.80, üretim 60 MW. Skor 60 − 80 = −20 MW, 5 dakikada −1.667 MWh. \$3,500 ile −\$5,833. 5/60 çevirisi bizim okumamızdır; kural metni (III.13.7.2.6) skoru oranla çarpar, çeviriyi yazmaz. Aylık kayıp sınırı Starting Price × CSO: 100,000 × 14.525 = \$1,452,500. Bu, \$358,000'lik baz gelirin dört katından fazladır.
 
 **D. ISO-NE, CAR-SA önerisi (gerçek Net CONE, temsilî MRI)**
 
@@ -338,27 +359,28 @@ $SPR_w$ = 2 × 9.078 × 300 × 3.6e-4 / 0.1368 = **\$14.334/MRIC-kW-month**.
 **Adım 18, mevsimsel kaynak.** Temsilî bir güneş kaynağı: $MRIC$ yazın 60, kışın 10 MW.
 Yaz 9.556 × 6 × 60 = \$3.440 milyon, kış 14.334 × 6 × 10 = \$0.860 milyon, toplam **\$4.300 milyon**. Mevsim ayrımı olmasa, aynı bütçeyle düz oran 32,680.8 / (6 × 470) = \$11.589 olurdu ve kaynak \$4.867 milyon alırdı. Fark −\$0.567 milyon: kışın düşük katkının fiyatı.
 
-**Adım 19, geçiş (2026-09-08 hali).** Referans kaynağın MW'ı:
+**Adım 19, geçiş (Kasım 2026 hali).** Referans kaynağın MW'ı:
 
 | Dönem | Yaz | Kış |
 |---|---:|---:|
-| 2028/29, 2/3 QC + 1/3 MRIC | 290.0 | 266.7 |
-| 2029/30, 1/3 QC + 2/3 MRIC | 280.0 | 233.3 |
-| 2030/31, tam MRIC | 270.0 | 200.0 |
+| 2028/29, 3/4 QC + 1/4 MRIC | 292.5 | 275.0 |
+| 2029/30, 1/2 QC + 1/2 MRIC | 285.0 | 250.0 |
+| 2030/31, 1/4 QC + 3/4 MRIC | 277.5 | 225.0 |
+| 2031/32, tam MRIC | 270.0 | 200.0 |
 :::
 
 ::: dikkat
 **$P_{100}$ Net CONE değildir.** Çizgi Net CONE'a gereksinimin üstünde, $s=1+LOE$'de ulaşır. Bu yüzden referans noktası Net CONE'dan yüksektir. Örnekte \$3.90 Net CONE, \$4.457 referans noktası verir.
 
-**Yıllık ortalamadan eğri çıkaramazsın.** NYCA'nın \$4.28'ini ve yüzde 5.8 marjını çizgi formülüne ters koyarsan \$8.28, NYC için \$16.07 bulursun. Bu notların ilk hesabında yapılmış ve geri çekilmiş bir hatadır. Tarifenin gerçek noktaları NYCA'da 5.72 ve 4.33, NYC'de 17.37 ve 14.64'tür. Nedenleri: mevsimler farklı eğri kullanır, UCAP çevirisi $d_{peaker}$ içerir, nesting bazı bölgeleri kendi çizgisinden koparır.
+**Yıllık ortalamadan eğri çıkaramazsın.** NYCA'nın \$4.28'ini ve yüzde 5.8 marjını çizgi formülüne ters koyarsan \$8.28, NYC için \$16.07 bulursun. Tarifenin gerçek noktaları NYCA'da 5.72 ve 4.33, NYC'de 17.37 ve 14.64'tür. Nedenleri: mevsimler farklı eğri kullanır, UCAP çevirisi $d_{peaker}$ içerir, nesting bazı bölgeleri kendi çizgisinden koparır.
 
-**Aylık fiyat, mevsimsel değer sinyali değildir.** Bütün aylar tek yıllık gereksinimi kullanır. Monitör aylık fiyatları "more akin to installment payments towards meeting an annual (summer-driven) requirement" diye tarif eder. Yine de ay içi hareket büyük olabilir. İkincil kaynaklara göre NYC spot Mayıs 2026'da yaklaşık \$32.6, Haziran'da \$32.5 ile rekor kırdı, Temmuz'da yaklaşık \$12.4'e indi. O ay eyaletin geri kalanı yaklaşık \$4.14 idi. Champlain Hudson 13 Mayıs'ta ticari işletmeye girmişti ve Temmuz'da ilk kez kapasite sunabildi. Q1 2026 spot ortalaması NYC'de \$6.25, başka yerde \$3.37 idi. Bu rakamlar NYISO'nun kendi raporlarından değildir.
+**Aylık fiyat, mevsimsel değer sinyali değildir.** 2027/28'e kadar bütün aylar tek yıllık gereksinimi kullanır. Monitör aylık fiyatları "more akin to installment payments towards meeting an annual (summer-driven) requirement" diye tarif eder. Yine de ay içi hareket büyük olabilir. NYC spot ortalaması 2026'nın ilk çeyreğinde \$6.25, Mayıs ve Haziran'da \$32.56, üçüncü çeyrekte \$12.38 oldu. NYCA ortalaması aynı üç dönemde \$3.37, \$7.90 ve \$4.88 idi. Long Island üçüncü çeyrekte \$10.24 idi. NYC'deki Temmuz düşüşü 1,250 MW'lık Champlain Hudson hattının girişiyle geldi. Bunlar piyasa monitörünün çeyreklik raporlarındaki ortalamalardır.
 
 **\$/kW-month aynı malı ölçmez.** Her piyasa kendi kredilendirilmiş MW'ını satar. Bir NYISO kW'ı, bir FCA kW'ı ve bir CAR-SA MRIC-kW'ı farklı şeylerdir. CAF yüzde 59 ise 200 MW'lık santral 118 MW üzerinden ödeme alır.
 
 **$SPR$ garanti gelir değildir.** $SPR$ eğrinin çıpasıdır. Takas fiyatı arza bağlıdır. FCA 18, Net CONE'un yüzde 39.4'ünde temizledi. Üstelik CAR-SA henüz öneridir.
 
-**ISO-NE'nin performans oranı.** FCM parametre sayfası 2026-11-01'de CCP 2026-27 için hâlâ 9,337 gösteriyordu. Market Rule 1 III.13.7.2.5 "Thereafter ... \$3500/MWh" der, 196 FERC ¶ 61,172 de bu indirimi 2026-09-01'den geçerli kabul etti. Kural sayfayı yener. 2025-06-01 ile 2026-08-31 arasındaki olaylar \$9,337 ile ödenir.
+**ISO-NE'nin performans oranı.** FCM parametre sayfası 2026-12-28'de CCP 2026-27 için hâlâ 9,337 gösteriyordu. Market Rule 1 III.13.7.2.5 "Thereafter ... \$3500/MWh" der, 196 FERC ¶ 61,172 de bu indirimi 2026-09-01'den geçerli kabul etti. Kural sayfayı yener. 2025-06-01 ile 2026-08-31 arasındaki olaylar \$9,337 ile ödenir.
 
 **"FCA 19" diye bir şey yok.** 2028/29 için ilk müzayede ACA'dır. Annual reconfiguration da bitiyor, bu yüzden eski takvim şablonları yanıltır.
 
@@ -370,7 +392,7 @@ Yaz 9.556 × 6 × 60 = \$3.440 milyon, kış 14.334 × 6 × 10 = \$0.860 milyon,
 ::: veri
 **NYISO, aylık ICAP sonuçları.** Sistem: NYISO'nun ICAP sayfaları. gridstatus istemcisi aylık raporları `nyiso.com/documents/20142/{year_code}` klasörlerinden çeker, 2026 kodu 56195933'tür. `icap.nyiso.com` `icap.prod.nysdi.com`'a işaret eder, bu notlar yazılırken bağlantıyı reddetti. Sütun adları bu yüzden doğrulanmadı.
 
-**NYISO, eğri noktaları.** MST §5.14.1.2 ve §5.14.1.2.1 tablosu. Yaz 2026 değerleri yalnız NYISO'nun ICAP sayfalarındadır.
+**NYISO, eğri noktaları.** MST §5.14.1.2 ve §5.14.1.2.1 tablosu. Yaz 2026 değerleri NYISO'nun Installed Capacity sayfasındaki Demand Curve Model belgesindedir, "Demand Curve Parameters" adıyla.
 
 **NYISO, ortalama fiyat ve marj.** Potomac State of the Market Report, Table 9 ve Appendix VI. Çeyreklik raporlarda spot ortalaması.
 
@@ -378,9 +400,9 @@ Yaz 9.556 × 6 × 60 = \$3.440 milyon, kış 14.334 × 6 × 10 = \$0.860 milyon,
 
 **ISO-NE, FCA sonuçları.** [Key Stats, Markets](https://www.iso-ne.com/about/key-stats/markets): 18 müzayedenin tablosu, temizlenen MW ve \$/kW-month. Parametreler için [FCM sayfası](https://www.iso-ne.com/markets-operations/markets/forward-capacity-market).
 
-**ISO-NE, ISO Express.** `fca_obligations.xlsx` ve `fca_parameters_final_table.xlsx` CSO ve parametre tablolarıdır. Bu iki dosya adı notlarda geçer, ama sayfalardan doğrudan bağlantıyla doğrulanamadı.
+**ISO-NE, ISO Express.** `fca_obligations.xlsx` ve `fca_parameters_final_table.xlsx` CSO ve parametre tablolarıdır. İkisine de FCM sayfasından bağlantı vardır.
 
 **ISO-NE, maskeli teklifler.** `/transform/csv/hbfcmara?cp=2026&ara=ARA1` yıllık, `/transform/csv/hbfcmmra?month=202607` aylık reconfiguration içindir. Sütunlar: Masked Resource ID, Masked Lead Participant ID, Masked Capacity Zone ID, Bid Offer Type ve 5 MW-fiyat segmenti.
 
-**ISO-NE, performans.** `/transform/csv/performancescore?type=final&month=` skorları, `/transform/csv/cscr?start=` kıtlık olaylarını verir. 2026-10-29 için olay, 2026-09 için skor satırı dönmedi.
+**ISO-NE, performans.** `/transform/csv/performancescore?type=final&month=` skorları, `/transform/csv/cscr?start=` kıtlık olaylarını verir. 2026-11-01'de 2026-10-29 için olay, 2026-09 için skor satırı dönmedi. 2026-12-28'de bu adresler isteğimizi reddetti.
 :::

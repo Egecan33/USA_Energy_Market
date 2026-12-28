@@ -3,33 +3,42 @@ id: nodal-tek-fiyat
 track: gecis
 title: "Why nodal pricing: a first two-bus example"
 minutes: 15
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-02
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137, yürürlük 2026-07-28"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "s. 22 (LMP bileşenleri); s. 23 (day-ahead amacı); §2.2 (ceza faktörü fiyatı belirler); §2.5.3.2 (N+1 marjinal kaynak); §2.17, s. 80-81 (ceza faktörleri)"
+    section: "PDF s. 22 (LMP bileşenleri); PDF s. 23 (day-ahead amacı); §2.5.3.2, PDF s. 60 (N+1 marjinal kaynak); §2.17, PDF s. 81-82 (ceza faktörleri); §4.3.2, PDF s. 126 (reactive transfer interface)"
   - title: "PJM Manual 03: Transmission Operations"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m03.pdf"
-    section: "Normal ve emergency rating kademeleri, kontenjans sonrası yüklenmenin kontrolü"
+    section: "PDF s. 28, 31 (normal ve emergency rating, kontenjans sonrası yüklenmenin kontrolü)"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "§2.5(c) (Congestion Price ve Loss Price tanımı)"
+    section: "§2.5(c), PDF s. 334-335 (System Energy Price, Congestion Price ve Loss Price tanımı)"
   - title: "ISO-NE Internal Market Monitor, Markets Primer"
     url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
-    section: "s. 23 (LMP bileşenleri, tıkanıklıkta fiyat ayrışması)"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26, yürürlük 2025-09-30"
+    section: "PDF s. 22-23 (LMP bileşenleri; dipnot 15: referans, yük ağırlıklı ortalama)"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§5.1.1, denklem 5-1 ile 5-11; §8.2.6.1 (Transmission Constraint Demand Curve)"
-  - title: "NYISO Market Services Tariff, yayım 2026-10-29, yürürlük 2026-09-16"
+    section: "§5.1.1, denklem 5-1 ile 5-11, PDF s. 197-203; §8.2.6.1 (Transmission Constraint Demand Curve); ana metnin r27 redline dosyası okundu"
+  - title: "NYISO Market Services Tariff, yayım 2026-12-07, Attachment B yürürlük 2026-09-16"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§2.18 (Reference Bus), §17.1.1 (LBMP), §17.1.4 (Transmission Shortage Cost)"
-  - title: "SPP Integrated Marketplace Protocols 120a, 2026-10-16 (onay bekleyen sürüm; LMP kimliğinde izlenen değişiklik yok)"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
-    section: "§4.5.3.1"
+  - title: "SPP Integrated Marketplace Protocols 121 (Active Version), 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.5.3.1, PDF s. 225-226"
+  - title: "PJM, LMP Bus Model, 2026-09-16"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/lmp-bus-model.xlsx"
+    section: "Düğüm listesi; 2026-12-28'de okundu"
+  - title: "MISO, day-ahead ExPost LMP, 2026-11-01"
+    url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
+    section: "HE1; hub ve düğüm değerleri"
+  - title: "ISO-NE, day-ahead LMP dosyası, 2026-11-01"
+    url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261101.csv"
+    section: "Alan adları ve lokasyon sayısı"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 11"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf"
     section: "Section 11 (tıkanıklık tanımı, yük ağırlıklı referans)"
@@ -39,27 +48,36 @@ sources:
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec13.pdf"
     section: "s. 2 (FTR'nin amacı), s. 5 (FTR sahipliği)"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 1"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec1.pdf"
+    section: "PDF s. 36 (control limit ve ceza faktörü), s. 82-83 (ilk dokuz ay tıkanıklık, 2026/27 dengelemesi)"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "s. 38 (control limit ve ceza faktörü), s. 83-84 (H1 2026 tıkanıklık, ARR ve FTR dengelemesi)"
-  - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 3"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "s. 58 ($30,000 ile $2,000 ayrımının yarattığı tutarsızlık)"
+    section: "PDF s. 84 (2025/26 ARR ve FTR dengelemesi)"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf"
+    section: "PDF s. 57-58 ($30,000 ile $2,000 ayrımının sonuçları)"
   - title: "NERC, State of Reliability 2026 Technical Assessment"
     url: "https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf"
-    section: "IROL tanımı, 30 dakika sınırı"
+    section: "PDF s. 60 (IROL tanımı, 30 dakika sınırı)"
   - title: "gridstatus, pjm.py (ikincil kaynak: PJM alan adları)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py"
     section: "da_hrl_lmps alanları"
-  - title: "gridstatus, nyiso.py (ikincil kaynak: NYISO alan adları ve yayımlanan işaret)"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
+  - title: "gridstatus, nyiso.py (ikincil kaynak: NYISO alan adları)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
-    section: "damlbmp alanları, congestion işareti"
+    section: "damlbmp alanları"
   - title: "gridstatus, caiso.py (ikincil kaynak: CAISO bileşen adları)"
     url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py"
     section: "PRC_LMP bileşenleri"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 12 (CRR)"
+    section: "PDF s. 81 (LMP, congestion rent ve CRR); s. 84 (2025 shadow price cap'leri)"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
     section: "NP4-183-CD, NP6-86-CD, LMPs by Resource Nodes"
@@ -106,7 +124,7 @@ quiz:
     why: "Flow is 450 MW against a 500 MW limit. The line does not bind, its shadow price is 0, and both buses have the same price. G1 is at capacity and therefore is not marginal. The next MW at either bus comes from G2, setting a price of $60. G1 earns a margin above its offer of 450 × 35 = $15,750, but that is not congestion rent. Generators receive $48,000, equal to what load pays. Prices separate when the line binds, not simply when the cheap unit reaches its limit."
 ---
 
-LMP (locational marginal price) is the cost of serving 1 MW of additional load at a particular point on the grid. US organized markets (PJM, MISO, SPP, NYISO, ISO-NE, ERCOT, CAISO) clear electricity at a separate price for each node. The reason is physical: when a line is full, cheap generation cannot reach the load, so electricity has different values at different locations in the same hour. PJM's market monitor reported congestion costs of \$3.17 billion in 2025 and \$3.54 billion in the first half of 2026 alone. This lesson builds nodal prices by hand and with a solver in the smallest possible network: two buses and one line.
+LMP (locational marginal price) is the cost of serving 1 MW of additional load at a particular point on the grid. US organized markets (PJM, MISO, SPP, NYISO, ISO-NE, ERCOT, CAISO) clear electricity at a separate price for each node. The reason is physical: when a line is full, cheap generation cannot reach the load, so electricity has different values at different locations in the same hour. PJM's market monitor reported congestion costs of \$3.17 billion in 2025 and \$4.91 billion in the first nine months of 2026 alone. This lesson builds nodal prices by hand and with a solver in the smallest possible network: two buses and one line.
 
 ## How it works
 
@@ -114,7 +132,7 @@ An RTO or ISO (regional transmission organization, independent system operator) 
 
 Clearing has four steps:
 
-1. The model takes all offers, load at each node, and line limits together. It minimizes total production cost. This is how PJM sets up its day-ahead market (Manual 11, p. 23).
+1. The model takes all offers, load at each node, and line limits together. It minimizes total production cost. This is how PJM sets up its day-ahead market, where energy and reserves are cleared together (Manual 11, PDF p. 23).
 2. The cheapest generation flows up to the line limit.
 3. Once the line is full, the node on the importing side cannot receive more cheap generation. The constraint is binding. The next MW there must come from the local unit. There are now two marginal units and two prices.
 4. The difference between the prices is the constraint's shadow price. It measures how much total cost would fall if the limit rose by 1 MW.
@@ -123,7 +141,7 @@ When prices separate, payments do too. Load pays at the expensive node; generati
 
 The example treats the line limit as a fixed number. Actual operating limits have several layers. PJM keeps lines within normal ratings and ensures that the remaining facilities would stay within emergency ratings after a single failure. It controls that potential loading before the failure, using tools that include redispatch (Manual 03). A binding constraint therefore often concerns the flow that would follow another line's outage, rather than the flow on the intact system. Reactive transfer interfaces such as AP South are a separate constraint class (Manual 11). An IROL (Interconnection Reliability Operating Limit) is a limit whose exceedance could cause instability, uncontrolled separation, or cascading. It may be exceeded for no more than 30 minutes (NERC, 2026).
 
-Actual networks have many nodes. PJM's Bus Model file had 14,099 rows as of September 2026. MISO publishes hourly prices for 2,628 CPNodes. The ISO-NE day-ahead file contains 1,207 locations (both files were read on 2026-11-01).
+Actual networks have many nodes. PJM's Bus Model file lists 14,098 nodes as of September 16, 2026. MISO published hourly prices for 2,628 CPNodes on 2026-11-01. The ISO-NE day-ahead file for the same day contains 1,207 locations.
 
 ## Calculation
 
@@ -161,8 +179,8 @@ $$R=\sum_{i}LMP_i\,(d_i-g_i)=\sum_{k}\mu_k\,F_k$$
 
 | Term | Meaning | Unit | Definition source |
 |---|---|---|---|
-| $LMP_{n,t}$ | Price at node $n$ in interval $t$ | \$/MWh | PJM M11 p. 22; MISO BPM-002 §5.1.1 equation 5-1; NYISO MST §17.1.1; SPP §4.5.3.1 |
-| $\lambda_t$ | Energy component, common to every node and measured at the reference | \$/MWh | MISO calls it $MEC_r$, equations 5-2 and 5-9. PJM calls it the system energy price. It can include part of a reserve penalty factor during a reserve shortage (M11 p. 22) |
+| $LMP_{n,t}$ | Price at node $n$ in interval $t$ | \$/MWh | PJM M11 PDF p. 22; MISO BPM-002 §5.1.1 equation 5-1; NYISO MST §17.1.1; SPP §4.5.3.1 |
+| $\lambda_t$ | Energy component, common to every node and measured at the reference | \$/MWh | MISO calls it $MEC_r$, equations 5-2 and 5-9. PJM calls it the system energy price. It can include part of a reserve penalty factor during a reserve shortage (M11 PDF p. 22) |
 | $MCC_{n,t}$ | Marginal congestion component | \$/MWh | MISO equations 5-7, 5-10; SPP §4.5.3.1. In MISO it also includes reserve procurement terms |
 | $MLC_{n,t}$ | Marginal loss component, assumed to be 0 in this lesson | \$/MWh | Same sections; see the `marjinal-kayip` lesson for details |
 | $S_{n,k}$ | Shift factor: inject 1 MW at $n$ and withdraw it at the reference; the factor is the MW passing through constraint $k$ | MW/MW | NYISO uses $GF_{ik}$; MISO and SPP use $Sens_{ik}$ |
@@ -184,15 +202,16 @@ There are two cases:
 
 The second case is the smallest version of the general rule: $N$ binding constraints require $N+1$ marginal resources. PJM uses the same count for its solver (M11 §2.5.3.2). One constraint and two marginal units give two equations that determine $\lambda$ and $\mu$. In a three-bus network, $S$ takes fractional values; see `lmp-bilesenleri`.
 
-$\mu$ is not unlimited. If the solver cannot control the flow, it violates the constraint and the penalty factor sets $\mu$. Markets handle this differently. The table gives the position on 2026-11-01:
+$\mu$ is not unlimited. If the solver cannot control the flow, it violates the constraint and the penalty factor sets $\mu$. Markets handle this differently. The table gives the position on 2026-12-28:
 
 | Market | Rule | Source |
 |---|---|---|
-| PJM | Default \$30,000/MWh in the day-ahead dispatch run; \$2,000/MWh in the day-ahead pricing run and in real time | M11 Rev. 137, §2.17, pp. 80-81 |
-| NYISO | Six-step Transmission Shortage Cost curve: \$200, \$350, \$600, \$1,500, \$2,500, \$4,000 | MST §17.1.4 |
+| PJM | Default \$30,000/MWh in the day-ahead dispatch run; \$2,000/MWh in the day-ahead pricing run and in real time | M11 Rev. 138, §2.17, PDF p. 81 |
+| NYISO | Six-step Transmission Shortage Cost curve for most constraints: \$200, \$350, \$600, \$1,500, \$2,500, \$4,000. Identified export-constrained facilities have two steps, \$100 and \$250 | MST §17.1.4 |
 | MISO | Transmission Constraint Demand Curve with a Marginal Value Limit | BPM-002 §8.2.6.1 |
+| ERCOT | Shadow price cap by constraint type in 2025: \$5,251/MW for base-case constraints, \$4,500 at 345 kV, \$3,500 at 138 kV, \$2,800 at 69 kV | ERCOT 2025 State of the Market, PDF p. 84 |
 
-This parameter is disputed. PJM's market monitor argues that the \$30,000 versus \$2,000 split creates an inconsistency between prices and cleared MW (Q2 2026, §3, p. 58). The same monitor estimates that discretionary reductions in control limits unnecessarily triggered penalty factors and added \$6.0 billion in H1 2026 (Q2 2026, §1, p. 38). That is one party's estimate. This lesson's sources do not include PJM's response.
+This parameter is disputed. PJM's market monitor argues that the \$30,000 versus \$2,000 split creates an inconsistency between the dispatch run and the pricing run (Q3 2026, §3, PDF p. 57). The same monitor says that reduced control limits unnecessarily trigger penalty factors. It puts the contribution of penalty factors at \$9.0 billion in the first nine months of 2026 (Q3 2026, §1, PDF p. 36). That is one party's estimate. This lesson's sources do not include PJM's response.
 
 **How markets separate the LMP components:**
 
@@ -201,12 +220,12 @@ This parameter is disputed. PJM's market monitor argues that the \$30,000 versus
 | PJM | `total_lmp = system_energy_price + congestion_price + marginal_loss_price` | Load-weighted, rather than a fixed location | Add the component |
 | MISO | LMP = MEC + MCC + MLC | Fixed market load distribution. Day-ahead weights use fixed demand bids; real-time weights use the short-term forecast | Add the component |
 | SPP | LMP = MEC + MLC + MCC | Distributed load bus; MEC by Balancing Authority area | Add the component |
-| NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | Fixed bus: Marcy 345 kV | **Published sign is reversed:** LBMP = energy + losses − published congestion (secondary source) |
-| ISO-NE | LMP = Energy + Congestion + Marginal Loss | Reference definition was not read. The energy component is a single value per hour | Add the component |
-| ERCOT | `LMPs by Resource Nodes` reports only LMP | Not read | This report has no components |
-| CAISO | LMP = MCE + MCC + MCL + MGHG (secondary source) | Not read | Not read |
+| NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | Fixed bus: Marcy 345 kV | **Published sign is reversed:** LBMP = energy + losses − published congestion (NYISO LBMP deck, pp. 8, 32) |
+| ISO-NE | LMP = Energy + Congestion + Marginal Loss | Load-weighted average of all nodal prices, rather than a fixed location. The energy component is a single value per hour | Add the component |
+| ERCOT | `LMPs by Resource Nodes` reports only LMP | Not verified: ERCOT's protocols did not open | This report has no components |
+| CAISO | LMP = MCE + MCC + MCL + MGHG (secondary source) | Not verified: CAISO's tariff did not open | Not verified |
 
-Neither PJM Manual 11 nor the Operating Agreement explicitly writes out the shift-factor equation. PJM defines the components in words (OA Sch. 1 §2.5(c)). MISO, NYISO and SPP provide explicit equations. MISO calculates the identity in a different order in its two markets. In day-ahead, LMP is the shadow price and MCC is the residual (equation 5-10). In real time, MEC is the shadow price and LMP is the sum (equation 5-11). The published values satisfy the same identity.
+Neither PJM Manual 11 nor the Operating Agreement explicitly writes out the shift-factor equation. PJM defines the components in words (OA Schedule 1, §2.5(c)). MISO, NYISO and SPP provide explicit equations. MISO calculates the identity in a different order in its two markets. In day-ahead, LMP is the shadow price and MCC is the residual (equation 5-10). In real time, MEC is the shadow price and LMP is the sum (equation 5-11). The published values satisfy the same identity.
 
 To test why nodal pricing matters, consider a counterfactual design that leaves the network out of the price. It first finds a single price, then the operator removes any overload through redispatch. A transfer from bus $a$ to bus $b$ of $x$ MW removes an overload of $\Delta F$:
 
@@ -316,7 +335,7 @@ A 2 MW increase in load causes a \$35 price jump. At exactly 500 MW, the dual is
 ::: dikkat
 **Rent is not the cost of congestion.** The example contains two different amounts. The line limit increases production cost by 30,500 − 20,000 = \$10,500, or 35 × 300. Rent is \$17,500, or 35 × 500. Raising the limit to 600 MW reduces the cost difference to \$7,000 but raises rent to \$21,000. Check which amount a published dollar figure for "congestion" refers to.
 
-**FTRs do not automatically return load's money.** The \$30,500 equality in Steps 5 and 7 assumes that load holds all the FTRs. In PJM, ARRs and self-scheduled FTRs offset 55.7% of congestion in the 2025/26 planning period. An ARR (auction revenue right) passes FTR auction revenue to load. According to the monitor's 2025 report, financial participants hold 89.1% of PJM FTRs (PJM IMM, Q2 2026 §1 p. 84; 2025 §13 p. 5). PJM's monitor considers this level of offset inadequate.
+**FTRs do not automatically return load's money.** The \$30,500 equality in Steps 5 and 7 assumes that load holds all the FTRs. In PJM, ARRs and self-scheduled FTRs offset 55.7% of congestion in the 2025/26 planning period and 72.8% in the first four months of 2026/27. An ARR (auction revenue right) passes FTR auction revenue to load. According to the monitor's 2025 report, financial participants hold 89.1% of PJM FTRs (PJM IMM, Q2 2026 §1 PDF p. 84; Q3 2026 §1 PDF p. 83; 2025 §13 PDF p. 5). PJM's monitor considers this level of offset inadequate.
 
 **A down-offer is not production cost.** Step 7 assumes G1's down-offer is \$25. At \$20, redispatch would cost 300 × (60 − 20) = \$12,000. Physical production cost would remain \$30,500. G1 would pocket the \$1,500 difference, and load's net cost would be \$32,000. A correction outside the price gives the generator a margin absent from the price itself.
 
@@ -340,7 +359,7 @@ A 2 MW increase in load causes a \$35 price jump. At exactly 500 MW, the dual is
 | ERCOT | `NP4-183-CD` DAM hourly LMP, `NP6-86-CD` SCED shadow price | `LMP`, `shadowPrice`, `constraintName` |
 | CAISO | OASIS `PRC_LMP` | `MCE`, `MCC`, `MCL`, `MGHG` |
 
-**Source note:** PJM, SPP, NYISO and CAISO field names come from gridstatus code, a secondary source. The PJM API was not called because it requires a key. The ISO-NE and MISO files were read on 2026-11-01. ERCOT fields come from its own API schema.
+**Source note:** PJM, SPP, NYISO and CAISO field names come from gridstatus code, a secondary source. NYISO's reversed congestion sign was tested on EIA's copy of its zone prices. Day-ahead, congestion differed between zones by at least 5 cents in 9,312 hours from January 2024 to June 2025, and in all of them only the reversed sign gave every zone the same energy price. The same holds in 37,327 five-minute real-time intervals of 2025. The PJM API was not called because it requires a key. The ISO-NE and MISO files for 2026-11-01 were read again on 2026-12-28. ERCOT fields come from its own API schema.
 
 **An actual reading: MISO day-ahead, 2026-11-01, HE1 (hour ending 1):**
 

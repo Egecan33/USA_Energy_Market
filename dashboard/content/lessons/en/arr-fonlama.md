@@ -3,72 +3,81 @@ id: arr-fonlama
 track: ftr
 title: "ARRs and underfunding: who bears the shortfall?"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [ftr-getirisi]
 source_metadata_lang: tr
 sources:
   - title: "PJM Manual 06: Financial Transmission Rights, Rev. 35, effective 2026-09-24"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
     section: "§2.2 ARR Target Allocation; §4.2-4.5 tahsis aşamaları, oranlama, s.30; §6.1 self-scheduling; §8.2, §8.4, §8.5 fonlama"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, effective 2026-03-01"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, effective 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§8.1, §8.4.2-8.4.6, s.93-97 FTR kredileri; §16.4 ARR gelir testi; §17.1 ARR kredileri"
+    section: "§8.4.1-8.4.6, s.96-100 FTR kredileri; §16.4, s.137-138 ARR gelir testi; §17.1, s.139-140 ARR kredileri"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
-    section: "Table 13-47, 13-48; s.961, s.1015; 2024/25 ve 2025/26 planlama dönemleri"
+    section: "Table 13-10, s.975 (ARR hedefleri ve residual ARR); Table 13-46, 13-47, 13-48; s.961, s.1015; 2024/25 ve 2025/26 planlama dönemleri"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 13"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec13.pdf"
+    section: "Table 13-47; 2025/26 ve 2026/27'nin ilk dört ayı"
   - title: "PJM FTR sayfası ve 2026/27 Annual FTR Auction dosyaları"
     url: "https://www.pjm.com/markets-and-operations/ftr"
-    section: "Round 1-4 sonuçları, Obligation Nodal Prices; 2026-11-01'de okundu"
+    section: "Round 1-4 sonuçları, Obligation Nodal Prices; 2026-12-28'de okundu"
   - title: "PJM 2026/27 NSPL ve ARR kredileri, bölge bazında"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/ftr/annual-ftr-auction/2026-2027/2026-2027-nspl-arr-credits-zonal.xlsx"
-    section: "Zone Name, NSPL MW, ARR Credit $ alanları; 2026-11-01'de okundu"
+    section: "Zone Name, NSPL MW, ARR Credit $ alanları ve dipnotlar; 2026-12-28'de okundu"
   - title: "PJM Market Operations Report, 2026-10-28"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-05a---1-pjm-market-operations-report---presentation.pdf"
     section: "Slayt 48: Eylül 2026 FTR funding"
   - title: "MISO BPM-004: FTR and ARR, r29, effective 2026-07-31"
     url: "https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip"
     section: "§6.1, §6.2, Appendix B §8.1.3"
-  - title: "MISO BPM-005, MS-OP-029 r59"
+  - title: "MISO BPM-005, MS-OP-029 r61, effective 2026-11-11"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "C.1, C.7, C.8, D.13.1.5: FTR_HR_ALC, FTR_FFG, FTR_GUL"
+    section: "C.1, C.3, C.5, C.7, C.8, s.140-170: FTR_HR_ALC, FTR_MN_ALC, FTR_YR_ALC, FTR_FFG, FTR_GUL"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
     section: "s.53; Figure 28"
   - title: "NYISO OATT, Attachment N"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
-    section: "§20.2.1 Formula N-1; §20.2.4.1 Formula N-5; §20.2.5 Formula N-15; §20.3"
+    section: "§20.2.1 Formula N-1; §20.2.4.1 Formula N-5, N-6, N-7; §20.2.4.2.2; §20.2.5 Formula N-15; §20.3 (sayfa tarihi 2018-09-19)"
+  - title: "NYISO LBMP eğitim sunumu, dosya tarihi 2026-10-06"
+    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
+    section: "s. 8 ve 32: LBMP = Energy + Loss - Congestion. 2026-12-28'de ayrı bir oturumda okundu"
+  - title: "EIA: NYISO saatlik day-ahead bölge fiyatları, 2025"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv"
+    section: "Congestion işaretinin sınaması, 11 bölge, 2024 dosyasıyla birlikte 2024-01-01 ile 2025-06-24 arası. Gerçek zaman: nyiso_lmp_rt_5min_zones_2025Q1 ve 2025Q2"
   - title: "Potomac Economics, 2025 NYISO State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
-    section: "2025 congestion surplus ve shortfall dağıtımı"
+    section: "s.162: 2025 congestion surplus ve shortfall dağıtımı"
   - title: "ISO-NE Market Rule 1, Section III"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.5.2.5, III.5.2.6"
+  - title: "ISO-NE Market Rule 1, Appendix C: Auction Revenue Rights"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_c.pdf"
+    section: "III.C.1, III.C.2.2, III.C.3"
+  - title: "ISO-NE Internal Market Monitor, 2025 Annual Markets Report"
+    url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
+    section: "§9.2.2, s.193-194: FTR fonlaması"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "s.65-69; Figure 43"
   - title: "SPP MMU 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
-    section: "s.15, s.164-165: TCR ve ARR funding"
+    section: "s.152-153, s.181-183: TCR ve ARR funding"
+  - title: "SPP Integrated Marketplace Protocols, Rev. 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§5, §5.1, s.257-262: ARR ve TCR süreci"
   - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.6.14-18"
+    section: "§2.6.14-18, s.155-172"
   - title: "W. Hogan, Financial Transmission Right Formulations, 2002"
     url: "https://belfercenter.org/sites/default/files/pantheon_files/files/publication/Financial%20Transmission%20Right%20Forumulations.pdf"
     section: "s.28, denklem 13"
   - title: "D.C. Circuit, Case 17-1101 memorandum, 2018-06-12"
     url: "https://media.cadc.uscourts.gov/judgments/docs/2018/06/17-1101-1735492.pdf"
     section: "Balancing congestion'ın FTR fonlamasından çıkarılması"
-  - title: "London Economics International, ARR/FTR Market Evaluation for MISO, 2023-01-12"
-    url: "https://cdn.misoenergy.org/20230112_LEI%20ARR-FTR%20Market%20Evaluation%20Report627572.pdf"
-    section: "İkincil okuma: SPP ARR'larının OASIS rezervasyonlarıyla güncellenmesi"
-  - title: "ERCOT Settlement CRR eğitimi, 2026"
-    url: "https://www.ercot.com/files/docs/2026/02/23/2026_09_Settlement_CRR.pdf"
-    section: "İkincil okuma: arama özeti, Target Payment formülü"
-  - title: "CAISO, Congestion Revenue Rights Auction Efficiency Track 1B sunumu"
-    url: "https://www.caiso.com/Documents/Presentation-CongestionRevenueRightsAuctionEfficiencyTrack1B.pdf"
-    section: "İkincil okuma: yalnız arama özeti, güncelliği doğrulanmadı"
 quiz:
   - q: "In PJM a line's limit is 80 MW. There are two ARR requests of 300 MW each, with effects on the line of 0.40 and 0.20. How many MW does each request receive after proration?"
     choices: ["100 MW and 200 MW", "150 MW and 150 MW", "133.33 MW and 66.67 MW", "80 MW and 80 MW"]
@@ -87,12 +96,12 @@ quiz:
     answer: 0
     why: "When an ARR is self-scheduled, the ARR credit and the FTR cost cancel, and what remains is the FTR payment of 100 × 8,760 × 9.00 = 7,884,000 dollars. The first LSE received 10,082,454 dollars. The difference is 7,884,000 − 10,082,454 = −2,198,454 dollars. Self-scheduling does not zero out the price. It is a choice not to sell the realized congestion risk. At 14.00 dollars the same calculation would give +2,181,546 dollars."
   - q: "Because of a line outage, congestion revenue in one hour is 24,000 dollars while FTR/TCC targets are 30,000 dollars. Who bears the shortfall?"
-    choices: ["Rights holders receive 80% everywhere", "In PJM rights holders receive 80% and the rest enters the waterfall. In NYISO the TCC holder receives the full 30,000 dollars, Net Congestion Rents is −6,000 dollars, and it goes to the transmission owners", "Load pays the shortfall in both markets", "Transmission owners pay in PJM, TCC holders in NYISO"]
+    choices: ["Rights holders receive 80% everywhere", "In PJM rights holders receive 80% and the rest enters the waterfall. In NYISO the TCC holder receives the full 30,000 dollars, and the 6,000 dollar gap goes to the transmission owners", "Load pays the shortfall in both markets", "Transmission owners pay in PJM, TCC holders in NYISO"]
     answer: 1
-    why: "The shortfall is the same: 60 × (500 − 400) = 6,000 dollars. In PJM, rights holders are prorated hour by hour, and whatever is left becomes uplift on FTR holders at year end. In NYISO, TCCs are paid in full. Formula N-1 puts the shortfall into Net Congestion Rents, and Formula N-5 assigns the part caused by the outage to the responsible transmission owner. ISO-NE and ERCOT have other rules."
+    why: "The shortfall is the same: 60 × (500 − 400) = 6,000 dollars. In PJM, rights holders are prorated hour by hour, and whatever is left becomes uplift on FTR holders at year end. In NYISO, TCCs are paid in full. Formulas N-5 to N-7 charge the part caused by the outage to the responsible transmission owner, and Formula N-1 leaves the rest in Net Congestion Rents, which all transmission owners share. ISO-NE and ERCOT have other rules."
 ---
 
-An ARR (auction revenue right) entitles load that takes transmission service to a share of the revenue from the FTR auction. An FTR (financial transmission right) pays the day-ahead congestion difference between two points. An ARR pays the auction price of the same path. That distinction runs through the whole lesson. Load pays congestion, and that money flows back to rights holders, but money and rights do not match hour by hour. If the rights holders' targets exceed the money collected, the result is underfunding; if they fall short of it, a surplus. The amounts are large. In PJM in 2025/26, day-ahead congestion revenue was \$5,652.3 million, ARR targets were \$1,885.5 million, and the remaining surplus paid to ARR holders was \$762.0 million. The original monthly payout ratio fell as low as 73.2% in March 2025. This lesson works through, with numbers, how ARRs are allocated, how they are paid, and in each market who is charged the shortfall.
+An ARR (auction revenue right) entitles load that takes transmission service to a share of the revenue from the FTR auction. An FTR (financial transmission right) pays the day-ahead congestion difference between two points. An ARR pays the auction price of the same path. That distinction runs through the whole lesson. Load pays congestion, and that money flows back to rights holders, but money and rights do not match hour by hour. If the rights holders' targets exceed the money collected, the result is underfunding; if they fall short of it, a surplus. The amounts are large. In PJM in 2025/26, day-ahead congestion revenue was \$5,652.3 million, ARR targets were \$1,918.1 million, and the remaining surplus paid to ARR holders was \$762.0 million. The original monthly payout ratio fell as low as 73.2% in March 2025. This lesson works through, with numbers, how ARRs are allocated, how they are paid, and in each market who is charged the shortfall.
 
 ## How it works
 
@@ -137,15 +146,15 @@ The second equality is the duality of the linear program. It holds for a lossles
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
-| $CR_h$ | The hour's congestion rent, what load overpays | \$ | PJM M28 §8.4 |
-| $W_{n,h}$, $I_{n,h}$ | Withdrawal and injection at node $n$ | MWh | M28 §8.4 |
-| $\pi^{C}_{n,h}$ | Congestion component of LMP | \$/MWh | M28 §8.4 |
+| $CR_h$ | The hour's congestion rent, what load overpays | \$ | PJM M28 §8.4.2 |
+| $W_{n,h}$, $I_{n,h}$ | Withdrawal and injection at node $n$ | MWh | M28 §8.2.1 |
+| $\pi^{C}_{n,h}$ | Congestion component of LMP | \$/MWh | M28 §8.4.1 |
 | $\mu_{k,h}$ | Shadow price of constraint $k$ | \$/MWh | LP dual |
 | $F^{\max}_{k}$ | Limit of constraint $k$ | MW | Network model |
 | $Q_f$ | FTR quantity | MW | Auction result |
-| $TA_{f,h}$ | Target allocation | \$ | M28 §8.4 |
+| $TA_{f,h}$ | Target allocation | \$ | M28 §8.4.1 |
 
-The congestion component NYISO publishes has the opposite sign. In PJM, MISO and ISO-NE the formula runs the same way. In ERCOT a CRR pays the full Settlement Point Price difference: (Sink DASPP − Source DASPP) × Quantity. That formula comes from a search summary of an ERCOT training document; Protocols §7 could not be read.
+The formula runs the same way in PJM, MISO, SPP, ISO-NE and the NYISO tariff. NYISO's posted price files carry the opposite sign: its LBMP training deck writes LBMP = Energy + Loss - Congestion (pp. 8, 32), and EIA's copy of the day-ahead zone prices confirms it. See the lesson "FTRs: contracts on congestion price differences". In ERCOT the market monitor describes a CRR as paying the day-ahead price difference between sink and source. Protocols §7 did not open.
 
 ### 2. ARR allocation: stage limits and proration
 
@@ -165,7 +174,7 @@ MISO does the same job with a weighted least squares penalty. With $r_i$ the cut
 $$\min_{r}\ \sum_i\frac{r_i^{2}}{R_i}\quad\text{subject to}\quad\sum_i e_i\,r_i\ge\sum_i e_iR_i-F$$
 :::
 
-The $r^2/MW$ form was read from MISO's exhibit values, not taken from an explicit equation.
+MISO gives the penalty as the squared MW reduction divided by the original ARR MW (BPM-004 Exhibit 8-3). The constraint is the feasibility test for one line.
 
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
@@ -231,8 +240,8 @@ The last line is the cause of the shortfall. The shortfall equals the shadow pri
 |---|---|---|---|
 | $CR^{DA}_h$ | Implicit and explicit day-ahead congestion charges | \$ | M28 §8.4.2 |
 | $JOA^{DA}_h$ | Only the day-ahead part of the market-to-market value under the agreements with MISO and NYISO. The real-time part goes to balancing congestion | \$ | M28 §8.4.2, §8.4.5 |
-| $TA_{p,h}$ | Participant $p$'s net hourly target | \$ | M28 §8.4 |
-| $A_h$ | Money available for positive targets | \$ | M28 §8.4.3 |
+| $TA_{p,h}$ | Participant $p$'s net hourly target | \$ | M28 §8.4.1 |
+| $A_h$ | Money available for positive targets | \$ | M28 §8.4.2 |
 | $\rho_h$ | The hour's payout ratio | dimensionless | M28 §8.4.3 |
 | $\text{Deficiency}_{p,h}$ | Unpaid target | \$ | M28 §8.4.3 |
 | $H$ | Shift factor (PTDF) matrix | MW/MW | Hogan 2002, p. 28 |
@@ -255,13 +264,13 @@ Anything still unpaid at year end becomes a transmission rights uplift. It is ch
 |---|---|---|---|---|---|
 | PJM | Yes | DA congestion, negative targets, leftover auction revenue. Hour, month, year | FTR holders, through uplift | ARR holders | 2025/26: \$762.0 million to ARR holders |
 | MISO | Yes. Registered entitlement, Stage 1A long-term, Stage 1B, Stage 2. Infeasible Stage 1A rights are kept and paid through uplift | DA congestion, obligation charge, JOA. Hour, month, calendar year | FTR holders, in proportion to period targets | Carried forward, then at year end to unpaid holders | 2025 fully funded. Surpluses covered the January and December shortfalls |
-| SPP | Yes, updated from OASIS reservations (secondary source) | Under the name TCR. "TCR instruments will be fully funded in each hour" | TCR holders, daily pro rata uplift | Carried to month end, follows the ARR path | 2025: TCR funding 85%, target 90-100%, shortfall \$358 million, ARR funding 128% |
-| NYISO | No. Auction revenue goes to transmission owners through Net Auction Revenue | Congestion Rents, hourly, netted monthly | Transmission owners. TCCs are paid in full | Transmission owners | 2025: \$62 million surplus, \$31 million shortfall, allocated by TCC auction revenue |
-| ISO-NE | Not in the notes | DA and RT congestion revenue plus negative targets. Month, then calendar year | FTR holders, pro rata. Unpaid amounts wait for year end with interest | "the entities who paid Congestion Costs" | Not read |
+| SPP | Yes. Annual and monthly allocation to customers with verified firm transmission service | Under the name TCR. "TCR instruments will be fully funded in each hour" | TCR holders, through a daily uplift in proportion to the absolute value of their hourly TCR amounts | Repays the month's uplift, then the year's. What is left goes to holders of ARR nomination caps | 2025: TCR funding 85%, target 90-100%, shortfall \$358 million, ARR funding 128% |
+| NYISO | No. Auction revenue goes to transmission owners through Net Auction Revenue | Congestion Rents, hourly, netted monthly | Transmission owners. TCCs are paid in full | Transmission owners | 2025: \$31 million net surplus (\$62 million surplus, \$31 million shortfall), allocated by TCC auction revenue |
+| ISO-NE | Yes. Each month's net auction revenue goes to ARRs, held mainly by the load that pays congestion | DA and RT congestion revenue plus negative targets. Month, then calendar year | FTR holders, pro rata. Unpaid amounts wait for year end with interest | "the entities who paid Congestion Costs" | 2025 fully funded, \$8 million surplus |
 | ERCOT | No. CRR revenue goes to load through CARD. NOIEs receive PCRRs | DAM congestion rent, balancing account. Monthly | First CRRs that sink at generator locations on the affected facility, then a pro rata charge on positive CRRs | Earlier short payments, a fund capped at \$10 million, the rest to LSEs | 2025: about \$293 million surplus, last short payment November 2020, derations cut \$33 million, funding about 99% |
-| CAISO | Not verified | Track 1B proposal: by constraint, daily. Whether it is in force today is not verified | CRRs with flow on the constraint | Measured demand | Tariff could not be read |
+| CAISO | Not read | Not read | Not read | Not read | The tariff site did not open |
 
-In ERCOT, CARD allocates CRR auction revenue. The cross-zone part is allocated by system load ratio share, and the same-zone part by zonal share at the monthly coincident peak. A PCRR is a CRR granted to a Non-Opt-In Entity (NOIE) on the basis of generation ownership or contracts that predate retail competition. ERCOT Protocols §7 could not be read, so this row rests on the market monitor's report.
+In ERCOT, CARD allocates CRR auction revenue. The cross-zone part is allocated by system load ratio share, and the same-zone part by zonal share at the monthly coincident peak. A PCRR is a CRR granted to a Non-Opt-In Entity (NOIE) on the basis of generation ownership or contracts that predate retail competition. ERCOT Protocols §7 did not open, so this row rests on the market monitor's report.
 
 In MISO the same logic is written in settlement codes:
 
@@ -271,13 +280,13 @@ $$\text{FTR\_FFG\_HR}=\text{AO\_FTR\_TARG\_CR}+\text{FTR\_PTP\_OBL\_CHARGE}-\tex
 
 `FTR_GUL_HR` is its negative. FFG is the full funding guarantee, GUL the uplift.
 
-NYISO's explicit formula is the tariff version of the identity above. Formula N-5:
+NYISO's explicit formula is the tariff version of the identity above. Formula N-5 gives the residual of each binding constraint:
 
 ::: formul
-$$DCR_{a,h}=\text{ShadowPrice}_{a,h}\times\bigl(FLOW_{a,h,DAM}-FLOW_{a,h,TCC\,Auction}\bigr)+\ldots$$
+$$DCR_{a,h}=\text{ShadowPrice}_{a,h}\times\Bigl[\bigl(FLOW_{a,h,DAM}-FLOW_{a,h,TCC\,Auction}\bigr)+S_{a,h}\,\bigl(\text{UprateDerate}_{a,h}+\text{UnsoldCapacity}_{a,h}\bigr)\Bigr]$$
 :::
 
-The two further terms cover rating changes and unsold capacity. NYISO writes the shadow price as a negative number.
+Both flows belong to the TCCs that were sold, not to the day-ahead schedule. The first uses day-ahead shift factors, the second the shift factors of the auction's network. So a line that goes out appears in the first bracket, and a changed rating appears in $\text{UprateDerate}$. The shadow price is negative when relaxing the constraint would cut cost, and the sign factor $S_{a,h}$ is then −1. A negative $DCR$ is a shortfall charge to the responsible transmission owner; a positive one is a payment to it. Residuals below a set threshold count as zero and stay in Net Congestion Rents.
 
 ## Example
 
@@ -320,7 +329,7 @@ Same network, same requests, but the MW go to a different customer. The solver g
 :::
 
 ::: ornek
-**Example 3: real prices, PJM 2026/27.** A 100 MW ARR from WESTERN HUB to DOM, 24-hour obligation prices. The path was chosen for illustration and is not a real allocation. Prices are from PJM's four round files, read on 2026-11-01.
+**Example 3: real prices, PJM 2026/27.** A 100 MW ARR from WESTERN HUB to DOM, 24-hour obligation prices. The path was chosen for illustration and is not a real allocation. Prices are from PJM's four round files, read on 2026-12-28.
 
 | Round | DOM \$/MW | WESTERN HUB \$/MW | Spread \$/MW | \$ for 25 MW |
 |---:|---:|---:|---:|---:|
@@ -352,7 +361,7 @@ The value of the choice shows up at year end. The realized spreads below are ill
 
 MISO's example: 150 MW in total, round prices of \$1,000, \$2,000 and \$3,000, 20 MW converted in each round and 90 MW not converted. $P=(20,000+40,000+60,000+90\times2,000)/150=$ \$2,000/MW. If conversion is uneven, the result changes. If 60 MW are converted in Round 1 only, it becomes $(60\times1,000+90\times2,000)/150=$ \$1,600/MW.
 
-At real scale, PJM 2026/27. Net revenue from the Annual FTR Auction was \$3,755.8 million, or 3,755.8 / 365 = \$10.290 million a day. ARR credits in the zonal file total \$3,818.8 million, or \$10.462 million a day. If we treat that file total as the target, monthly and Long Term revenue has to cover about \$0.173 million a day. This is our reading; the source makes no such reconciliation. A similar margin turned into a shortfall in July 2025: residual ARR targets exceeded monthly auction revenue, and ARR funding fell short for the first time since ARRs were introduced. The shortfall was closed within the period.
+At real scale, PJM 2026/27. Net revenue from the Annual FTR Auction was \$3,755.8 million, or 3,755.8 / 365 = \$10.290 million a day. ARR credits in the zonal file total \$3,818.8 million, or \$10.462 million a day. If we treat that file total as the target, monthly and Long Term revenue has to cover about \$0.173 million a day. This is our reading; the source makes no such reconciliation. A similar margin turned into a shortfall in July 2025. PJM pays residual ARRs month by month, and their targets jumped to \$23.2 million. Total ARR targets of \$179,150,126 met auction revenue of \$178,920,600, so \$229,526 stayed unpaid. It was the first monthly ARR deficiency on record, and congestion surplus covered it at the end of the period.
 :::
 
 ::: ornek
@@ -382,24 +391,24 @@ On the thin-surplus path, \$2,500 becomes uplift. If the year's net positive tar
 :::
 
 ::: ornek
-**Example 6, illustrative: the same shortfall, other markets.** A line outage. A→C 600 MW and B→C 300 MW were sold against a 500 MW limit. The day-ahead limit fell to 400 MW, and LMPs stayed at 20, 40 and 60. Targets are \$30,000, and rent is 60 × 400 = \$24,000. The shortfall is \$6,000 and the ratio 80%. Formula check: 60 × (500 − 400) = \$6,000.
+**Example 6, illustrative: the same shortfall, other markets.** The line is derated. A→C 600 MW and B→C 300 MW were sold against a 500 MW limit. The day-ahead limit fell to 400 MW, and LMPs stayed at 20, 40 and 60. Targets are \$30,000, and rent is 60 × 400 = \$24,000. The shortfall is \$6,000 and the ratio 80%. Formula check: 60 × (500 − 400) = \$6,000.
 
 | Market | Calculation | Result |
 |---|---|---|
 | PJM | $\rho=0.80$, the rest to the waterfall | Rights holders receive 80%, and the shortfall moves to the later stages |
 | MISO, different numbers | Targets A \$12,000, B \$8,000, funds \$15,000 | `FTR_HR_ALC` \$9,000 and \$6,000. `FTR_FFG` +\$3,000 and +\$2,000. `FTR_GUL` −\$3,000 and −\$2,000 |
-| NYISO | Rents 24,000 − TCC 30,000 | TCCs are paid in full. Net Congestion Rents −\$6,000. N-5: −60 × (400 − 500) = \$6,000, the part traceable to the outage goes to the responsible owner |
+| NYISO | Rents 24,000 − TCC 30,000. N-5: the TCC flow is 500 MW on both networks, the derating is −100 MW and $S=-1$, so −60 × [0 + 100] = −\$6,000 | TCCs are paid in full. The responsible transmission owner is charged \$6,000, and Net Congestion Rents is zero. If no owner were responsible, the −\$6,000 would be shared by all owners |
 | ISO-NE, different numbers | 900,000 − 100,000 + 50,000 = \$850,000, positive targets \$1,000,000 | 85% for the month. The remaining 15% waits for year end with interest |
 
 In MISO, targets are first guaranteed within the hour, and uplift covers them in the same hour. The difference appears later, because the monthly and yearly uplift is reallocated in proportion to period targets. MISO notes that this can leave a participant bearing more of the cost than it received.
 :::
 
 ::: ornek
-**Example 7, real data: two years of PJM.** From the monitor's Tables 13-47 and 13-48, \$ million.
+**Example 7, real data: two years of PJM.** ARR targets are from the monitor's Table 13-10, the rest from Tables 13-47 and 13-48, \$ million.
 
 | Item | 2024/25 | 2025/26 |
 |---|---:|---:|
-| ARR targets | 1,448.1 | 1,885.5 |
+| ARR targets, annual and residual | 1,468.7 | 1,918.1 |
 | FTR auction revenue | 1,664.9 | 2,158.1 |
 | Hourly congestion revenue | 2,494.9 | 5,652.3 |
 | Net FTR targets | 2,731.0 | 5,130.3 |
@@ -410,10 +419,10 @@ In MISO, targets are first guaranteed within the hour, and uplift covers them in
 Let's rebuild 2025/26.
 
 1. Congestion surplus: 5,652.3 − 5,130.3 = 522.0. The monitor reports \$522.1 million.
-2. Auction surplus: 2,158.1 − 1,885.5 = 272.6. The monitor reports \$239.9 million. The notes do not explain the 32.7 gap.
-3. Total to ARR holders: 1,885.5 + 762.0 = 2,647.5, which is 40.41% above target.
+2. Auction surplus: 2,158.1 − 1,918.1 = 240.0. The monitor reports \$239.9 million; the difference is rounding. The two add up to the \$762.0 million.
+3. Total to ARR holders: 1,918.1 + 762.0 = 2,680.1, which is 39.7% above target.
 
-In 2024/25 the sign turns. Congestion −236.1, auction +216.8, total −19.3. The published remaining deficiency is 39.9. The notes do not explain this 20.6 gap either. Simple subtraction does not rebuild the table exactly, but it gets the direction and the size.
+In 2024/25 the sign turns. Congestion is 2,494.9 − 2,731.0 = −236.1 and auction 1,664.9 − 1,468.7 = +196.2. The total is −39.9, exactly the published remaining deficiency. That deficiency was charged to FTR holders as uplift.
 
 A yearly average hides the months. The original monthly payout ratio was 73.2% in March 2025 and 86.2% in March 2026. In January 2026, during Winter Storm Fern, revenue was \$1,359.7 million against a target of \$996.0 million. That is a surplus of \$363.7 million, a ratio of 1.365. According to PJM's 2026-10-28 report, the September 2026 payout was 88% (−\$57.4 million) and the 2026/27 period so far is at 100% (+\$279.1 million).
 :::
@@ -427,10 +436,10 @@ A yearly average hides the months. The original monthly payout ratio was 73.2% i
 :::
 
 ::: dikkat
-**Do not read the monitor's table raw.** In the 2024/25 column, the printed "Positive" and "FTR Target Allocations" rows appear to be swapped. 3,304.4 − 573.4 = 2,731.0, and Table 13-48 totals 2,731.0. The printed 75.5% congestion payout is 2,494.9 / 3,304.4; on a net basis it would be 91.35%. In 2025/26, 6,530.4 − 1,400.2 = 5,130.2 against a printed 5,130.3, which is rounding. This is our reading of the arithmetic; the monitor has not confirmed it.
+**Do not read the monitor's table raw.** Table 13-47 lists ARR targets of 1,448.1 and 1,885.5, lower than the 1,468.7 and 1,918.1 of Table 13-10. Subtract those from auction revenue and you get 216.8 and 272.6, not the real surplus of 196.2 and 239.9. Table 13-10 includes all residual ARR targets, and only its totals rebuild the result. There is a second trap in the 2024/25 column: the printed "Positive" and "FTR Target Allocations" rows appear to be swapped. 3,304.4 − 573.4 = 2,731.0, and Table 13-48 totals 2,731.0. The printed 75.5% congestion payout is 2,494.9 / 3,304.4; on a net basis it would be 91.35%. In 2025/26, 6,530.4 − 1,400.2 = 5,130.2 against a printed 5,130.3, which is rounding. This is our reading of the arithmetic; the monitor has not confirmed it.
 :::
 
-One debate stays open. The monitor rejects the framing: "Based on market logic, there is no such thing as surplus FTR auction revenue and there is no such thing as revenue inadequacy", and "Target allocations are not congestion". In its view a target is a promise, while congestion is money load actually paid. The monitor says load was underpaid by \$2.2 billion in 2025/26. 90.0% of congestion came from constraints outside the load zone, while only 21.4% of ARR MW source outside it. On the other side, the same monitor rates the market structure competitive, and profits swing: financial entities earned \$227 million in 2023/24 and \$1.58 billion in 2025/26. These figures come from a single organization's report.
+One debate stays open. The monitor rejects the framing. It argues that willing buyers set the auction revenue, so all of it belongs to ARR holders and none of it is "surplus". It adds that "Target allocations are not congestion". In its view a target is a promise, while congestion is money load actually paid. The monitor says load was underpaid by \$2.2 billion in 2025/26. 90.0% of congestion came from constraints outside the load zone, while only 21.4% of ARR MW source outside it. On the other side, the same monitor rates the market structure competitive, and profits swing: financial entities earned \$227 million in 2023/24 and \$1.58 billion in 2025/26. These figures come from a single organization's report.
 
 ### What changed in 2025 and 2026
 
@@ -439,9 +448,10 @@ One debate stays open. The monitor rejects the framing: "Based on market logic, 
 | July 2025 | ARR funding in PJM fell short for the first time | Closed within the planning period |
 | November 2025 | ERCOT NPRR 1288 ended multi-month block purchases | In effect |
 | June 2026 | Per M06, PJM's old off-peak FTRs expire by this date. Daily off-peak and weekend on-peak replace them | M06 §6.1 |
-| 2026/27 | Annual FTR Auction net revenue \$3,755.8 million, against \$1,875.3 million the year before | About twice as much |
+| 2026/27 | Annual FTR Auction net revenue \$3,755.8 million, against \$1,895.3 million the year before | About twice as much |
+| June to September 2026 | ARR targets \$3,809.3 million for the year, against auction revenue of \$4,042.8 million. \$280.2 million would go to ARR holders if the period ended now | IMM Q3 2026, still open |
 | 2026-07-31 | MISO BPM-004 r29 updated the base-loading description in §4.10.8.2 | In effect |
-| 2026-09-24 | PJM M06 Rev. 35, conforming changes for docket ER22-2110 only | In effect |
+| 2026-09-24 | PJM M06 Rev. 35, conforming language for docket ER22-2110 | In effect |
 | Proposal | MISO's monitor recommends cutting the annual auction's share from 90% to about one third | A recommendation, not a rule |
 
 ## Lab

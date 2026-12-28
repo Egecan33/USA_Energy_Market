@@ -3,9 +3,9 @@ id: gridstatus
 track: veriye-dokunma
 title: "gridstatus: one client for multiple operators"
 minutes: 20
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
@@ -17,6 +17,10 @@ sources:
     url: "https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md"
     section: "v0.37.0 (get_lmp, save_to), PJM 13,018 düğüm düzeltmesi, ERCOT Capped sütunları, MISO sertifikası"
     date: "2026-10-22"
+  - title: "gridstatus PyPI sayfası, sürüm listesi"
+    url: "https://pypi.org/project/gridstatus/"
+    section: "Son sürüm 0.37.0, 2026-12-28'de okundu"
+    date: "2026-10-23"
   - title: "gridstatus kaynak kodu: decorators.py"
     url: "https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus/decorators.py"
     section: "support_date_range, varsayılan error=\"ignore\", date_range_maker"
@@ -38,10 +42,14 @@ sources:
   - title: "Grid Status API OpenAPI spesifikasyonu, sürüm 1.3.0"
     url: "https://api.gridstatus.io/openapi.json"
     section: "/v1/datasets/{dataset_id}/query parametreleri, /datasets/{id}/audit, block-pricing, shift-factors"
-    date: "2026-11-01"
+    date: "2026-12-28"
+  - title: "Grid Status: MCP Server"
+    url: "https://docs.gridstatus.io/developers/ai-agents/mcp-server.md"
+    section: "Adres, oturum açma, araç listesi"
+    date: "2026-12-28"
   - title: "gridstatusio README ve gs_client.py"
     url: "https://github.com/gridstatus/gridstatusio/blob/409698c85c5726239532c350b66a8f868b4c5dde/gridstatusio/gs_client.py"
-    section: "get_dataset, üst veri alanları, 5 deneme, sayfalama"
+    section: "get_dataset, üst veri alanları, max_retries=5, sayfalama"
   - title: "Grid Status: LMP Dataset Overviews"
     url: "https://docs.gridstatus.io/data-guides/lmp-dataset-overviews.md"
     section: "NYISO işareti, ERCOT tıkanıklık vekili, veri kümesi adları"
@@ -59,7 +67,7 @@ sources:
     section: "Dışa aktarım sınırları: 50,000 ve 10M satır"
   - title: "Grid Status fiyat sayfası JavaScript parçası"
     url: "https://www.gridstatus.io/_mkt-assets/PricingPage-DVvwf1Gi.js"
-    section: "Free, Professional ve Enterprise sınırları, dolar fiyatı yok"
+    section: "Free, Professional ve Enterprise sınırları. 2026-11-01'de okundu, 2026-12-28'de 404"
     date: "2026-11-01"
   - title: "Grid Status Terms of Use"
     url: "https://www.gridstatus.io/legal/terms_of_use.pdf"
@@ -71,31 +79,39 @@ sources:
   - title: "PJM Data Miner 2 Historic Data Guide"
     url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-historic-data-guide.pdf"
     section: "Arşiv eşikleri 186 ve 731 gün, arşiv filtreleri, sınırı aşan sorgu hatası"
+  - title: "PJM Bus Model"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/lmp-bus-model.xlsx"
+    section: "14,098 bara: 11,793 LOAD, 2,153 GEN, 152 EHV"
+    date: "2026-09-16"
   - title: "PJM Data Miner 2 sayfası"
     url: "https://www.pjm.com/markets-and-operations/etools/data-miner-2"
     section: "Dakikada 600 bağlantı üye, 6 bağlantı üye olmayan"
-  - title: "NYISO Market Services Tariff"
+  - title: "NYISO Market Administration and Control Area Services Tariff (MST)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§2.18 (Marcy referans barası), §17.1.1 (LBMP bileşenleri)"
-    date: "2026-10-29"
-  - title: "NYISO LBMP eğitim sunumu (ikincil kaynak, arama özeti)"
-    url: "https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6"
-    section: "LBMP = Energy + Loss - Congestion"
+    date: "2026-12-07"
+  - title: "EIA: NYISO 5 dakikalık bölge fiyatları, 2025 1. çeyrek"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_rt_5min_zones_2025Q1.csv"
+    section: "11 bölge için LMP, Congestion ve Loss sütunları"
+    date: "2025-06-24"
+  - title: "EIA: NYISO 5 dakikalık bölge fiyatları, 2025 2. çeyrek"
+    url: "https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_rt_5min_zones_2025Q2.csv"
+    section: "Aynı sütunlar, 2025-06-23'e kadar"
   - title: "MISO Real-Time Five Minute Ex-Post LMP, açık API"
     url: "https://public-api.misoenergy.org/api/MarketPricing/GetRealTimeFiveMinExPost/Current"
-    section: "INTERVAL, CPNODE, LMP, MLC, MCC; aralık 2026-11-01 13:20 EST"
-    date: "2026-11-01"
+    section: "INTERVAL, CPNODE, LMP, MLC, MCC; aralık 2026-12-28 07:00 EST"
+    date: "2026-12-28"
   - title: "EIA Open Data API belgesi"
     url: "https://www.eia.gov/opendata/documentation.php"
     section: "Çağrı başına 5,000 satır, api_key"
   - title: "PUDL Data Access"
-    url: "https://catalystcoop-pudl.readthedocs.io/en/nightly/data_access.html"
+    url: "https://docs.catalyst.coop/pudl/en/nightly/data_access.html"
     section: "Kapsanan kaynaklar, Parquet, DuckDB, anonim S3"
 quiz:
   - q: "A raw NYISO row: LBMP 52.00, Marginal Cost Losses 1.50, Marginal Cost Congestion -4.00 dollars/MWh. What normalized Energy keeps the identity LMP = Energy + Congestion + Loss?"
     choices: ["46.50", "50.50", "54.50", "48.50"]
     answer: 0
-    why: "The published sign is reversed, so Congestion first becomes +4.00. Energy = 52.00 - 1.50 - 4.00 = 46.50. 54.50 is what you get by subtracting without flipping the sign: 4.00 dollars of congestion ends up added to energy. The sign convention rests on two secondary sources and was not checked on a raw row."
+    why: "The published sign is reversed, so Congestion first becomes +4.00. Energy = 52.00 - 1.50 - 4.00 = 46.50. 54.50 is what you get by subtracting without flipping the sign: 4.00 dollars of congestion ends up added to energy. The reversed sign holds in all 37,327 congested intervals of the EIA file used in this lesson."
   - q: "On the Free plan you pull the 5-minute series for 100 nodes. How many days of data does the 500,000-row monthly quota cover?"
     choices: ["5.8 days", "17.4 days", "30 days", "208 days"]
     answer: 1
@@ -107,11 +123,11 @@ quiz:
   - q: "In PJM you need 5-minute data for a single pnode from 200 days ago. What is the problem?"
     choices: ["Data older than 186 days is deleted", "The data is in the archive, and an archive query cannot filter by pnode, so every row of that type downloads", "A non-member account cannot reach the archive", "This data survives only as hourly"]
     answer: 1
-    why: "rt_fivemin_hrl_lmps moves to the archive after 186 days. An archive query filters only by date, type, row_is_current and version_nbr. The client filters after downloading. With the 14,099-row bus model one day is at most 4,060,512 rows: 82 calls and 13.7 minutes at the non-member rate. You only want 288 rows from that day."
+    why: "rt_fivemin_hrl_lmps moves to the archive after 186 days. An archive query filters only by date, type, row_is_current and version_nbr. The client filters after downloading. With the 14,098 buses of the bus model one day is 4,060,224 rows: 82 calls and 13.7 minutes at the non-member rate. You only want 288 rows from that day."
   - q: "You requested three days in Central time: October 31, November 1 and November 2, 2026. One hub, 5-minute. You saw no error, but 576 rows came back. What is the most likely explanation?"
     choices: ["The full result really is 576 rows", "The hub produced no price over those three days", "One chunk of the date range failed, and the default error=\"ignore\" printed the error and carried on: a whole day is missing", "300 rows were counted twice because the clocks fell back"]
     answer: 2
-    why: "The expected count is 288 + 300 + 288 = 876. The missing 300 rows match the 25-hour November 1 exactly. support_date_range splits the range into chunks, and the default error=\"ignore\" skips a failed chunk. So compare the result with the expected row count, and do not take the presence of rows as success."
+    why: "The expected count is 288 + 300 + 288 = 876. The missing 300 rows match the 25-hour November 1 exactly. support_date_range splits the range into chunks, and the default error=\"ignore\" skips a failed chunk. Staged with 0.37.0, exactly this gives 576 rows. So compare the result with the expected row count, and do not take the presence of rows as success."
 ---
 
 `gridstatus` is an open-source Python client that reads public data from US grid operators in a single package. The US has no single market data platform. The seven ISOs/RTOs (Independent System Operators and Regional Transmission Organizations, the independent bodies that run the wholesale market and the transmission grid) and the federal statistics agency EIA (Energy Information Administration) each use their own servers, authentication and clock rules. `gridstatus` hides these differences behind operator classes. The same company's hosted Grid Status API goes further and converts the data into one schema in its own archive. Knowing the pair matters, because in US market analysis the expensive mistakes often come from the data pull rather than the model: congestion with the wrong sign, a day that silently drops out, UTC mistaken for local time, a row quota that runs out mid-month. This lesson works each of these four out with numbers.
@@ -122,7 +138,7 @@ quiz:
 
 | | `gridstatus` | Grid Status API and `gridstatusio` |
 |---|---|---|
-| Status, 2026-11-01 | 0.37.0, PyPI upload 2026-10-23 | `gridstatusio` 0.16.1, 2026-10-15. API spec 1.3.0 |
+| Status, 2026-12-28 | 0.37.0, PyPI upload 2026-10-23 | `gridstatusio` 0.16.1, 2026-10-15. API spec 1.3.0 |
 | Data path | Straight from your machine to the operator. No storage in between | From the archive on Grid Status servers |
 | Access | No Grid Status account needed. Keys depend on the operator | Free or paid account, `x-api-key` header |
 | Output | pandas DataFrame, timezone-aware columns | JSON or CSV over REST. pandas, polars, plain Python. Bulk CSV, Snowflake |
@@ -143,19 +159,19 @@ There is no shared protocol across operators. Open JSON APIs, subscription-key g
 | ERCOT, API | `ErcotAPI` 35 | `api.ercot.com/api/public-reports` | Username, password, subscription key | US/Central | `0.2` seconds. Token 3,600 seconds, page 100,000 rows |
 | PJM | `PJM` 66 | `api.pjm.com/api/v1` (Data Miner 2) | Yes, `ValueError` without one | US/Eastern | Exponential backoff on 429 and timeouts |
 | MISO, open | `MISO` 33 | `public-api.misoenergy.org/api` | None | EST, fixed | No general rule |
-| MISO, API | `MISOAPI` 39 | `apim.misoenergy.org/pricing/v1` | Subscription key | EST | `1` second |
+| MISO, API | `MISOAPI` 39 | `apim.misoenergy.org/pricing/v1` | Subscription key | EST | `1` second, 3 retries |
 | NYISO | `NYISO` 28 | `oasis-postings.prod.nysdi.com`, `mis.nyiso.com` for fuel mix and older files | None | US/Eastern | No general rule |
 | ISO-NE, web | `ISONE` 15 | `www.iso-ne.com/transform/csv` | None, session cookie first | US/Eastern | No general rule |
-| ISO-NE, API | `ISONEAPI` 41 | `webservices.iso-ne.com/api/v1.1` | Username, password | US/Eastern | `5` seconds, at most 10 retries |
+| ISO-NE, API | `ISONEAPI` 41 | `webservices.iso-ne.com/api/v1.1` | Username, password | US/Eastern | `5` seconds, 3 retries. The setting is capped at 10 |
 | SPP | `SPP` 39 | `portal.spp.org/file-browser-api`, `marketplace.spp.org` | None | US/Central | No general rule |
-| EIA | `EIA` 7 | `api.eia.gov/v2/` | Yes | None | 5,000-row pages via `offset` |
+| EIA | `EIA` 7 | `api.eia.gov/v2/` | Yes | US/Central, for Henry Hub | 5,000-row pages via `offset` |
 
 HTTP 429 is the "too many requests" response. Credentials such as `ERCOT_API_USERNAME` are read from environment variables.
 
 ### What normalization does and does not do
 
 - **Dates.** A date without a time is converted to the operator's local time. The output usually has `Interval Start`, `Interval End` and, where it exists, `Publish Time`.
-- **Interval labels.** For NYISO the code has an explicit map: real-time LMP `("end", 5)`, day-ahead `("start", 60)`. Most errors start here. MISO's 5-minute intervals showed up 5 minutes late for a while, because MISO labels an interval by its end, and this was fixed in 2026.
+- **Interval labels.** For NYISO the code has an explicit map: real-time LMP `("end", 5)`, day-ahead `("start", 60)`. Most errors start here. MISO's 5-minute intervals showed up 5 minutes late until 0.37.0, because MISO labels an interval by its end. NYISO's real-time limiting constraints still have the same shift in 0.37.0. That fix is only on the `main` branch.
 - **Date ranges.** `support_date_range` splits a range into chunks, calls the method for each chunk and joins the results.
 - **Support checks.** `lmp_config` declares which of `latest`, `today` and `historical` works for each market. It raises `NotSupported` for the ones that do not.
 - **Market names.** A single enum carries 15 values, for example `REAL_TIME_5_MIN_EX_POST_FINAL` and `DAY_AHEAD_HOURLY_EX_POST`.
@@ -172,7 +188,7 @@ client.get_dataset_metadata("ercot_fuel_mix")
 client.get_dataset("ercot_fuel_mix", start="2024-06-01", end="2024-06-02", limit=1000)
 ```
 
-The REST equivalent of this call is a `GET /v1/datasets/{dataset_id}/query` request. Its parameters include `start_time`, `end_time`, `publish_time`, `filter_column`, `filter_value`, `columns`, `resample_frequency`, `timezone`, `limit`, `cursor` and `return_format`. Pagination moves through `meta.hasNextPage` and `meta.cursor`. The client retries on 429, 500, 502, 503, 504, connection errors and timeouts, with 5 attempts by default.
+The REST equivalent of this call is a `GET /v1/datasets/{dataset_id}/query` request. Its parameters include `start_time`, `end_time`, `publish_time`, `filter_column`, `filter_value`, `columns`, `resample_frequency`, `timezone`, `limit`, `cursor` and `return_format`. Pagination moves through `meta.hasNextPage` and `meta.cursor`. The client retries on 429, 500, 502, 503, 504, connection errors and timeouts, with 5 retries by default.
 
 `gridstatusio` wraps only part of the API. Constraints, outages, shift factors (the sensitivity of flow on a line to an injection at a node) and block prices come only through REST. The `publish_time` parameter returns the version of a forecast that was known at a given moment. The details are in the "Runs, versions and timestamp traps" lesson.
 
@@ -184,14 +200,14 @@ The REST equivalent of this call is a `GET /v1/datasets/{dataset_id}/query` requ
 | Professional | 50,000,000 | Unlimited | Page gives no number | 10M |
 | Enterprise | Custom | Custom | 550+ | 10M |
 
-This table was read from the pricing page code on 2026-11-01. No dollar price is published anywhere. Rate limits come in two tiers: Basic is 1 per second, 30 per minute and 600 per hour. Standard is 6 per second, 60 per minute and 1,200 per hour. The documentation does not say which plan falls into which tier. `/v1/api_usage` returns your own limits, and −1 means unlimited.
+The plan quotas were read from the pricing page code on 2026-11-01. By 2026-12-28 that file was gone and the page refused the test network. Two items could be checked again: the 500,000 rows in the client changelog, and the export limits in the documentation. The other quotas are not verified for December, so check your own before you plan a pull. The page showed no dollar price. Rate limits come in two tiers: Basic is 1 per second, 30 per minute and 600 per hour. Standard is 6 per second, 60 per minute and 1,200 per hour. The documentation does not say which plan falls into which tier. `/v1/api_usage` returns your own limits, and −1 means unlimited.
 
 ### The tools around it
 
-- **CLI and MCP.** Neither package installs a CLI. Grid Status has no MCP (Model Context Protocol, the standard AI agents use to connect to outside tools) server. Thin MCP wrappers from others appeared between August and October 2026, but no self-hosted open server covering the major ISOs with LMPs was found. On the commercial side, Yes Energy and GridTracker sell MCP access.
-- **PUDL (Public Utility Data Liberation).** A Catalyst Cooperative project. It provides EIA-860, EIA-923, EIA-930, EPA CEMS, FERC Form 1 and 714, and FERC EQR (Electric Quarterly Report, sellers' filings of contracts and transactions) data as Parquet with no key. It carries no ISO LMPs. `gridstatus` is market data, PUDL is filing data. They do not overlap.
-- **Others.** Open Grid Emissions publishes hourly emissions for 2005-2025. `pyiso` is effectively dead: its last release is 0.4.0 from 2017. Most EIA clients are stale. `gridstatus` is the only maintained open multi-ISO client. That is also single-vendor risk: the code can be forked under the BSD license, the maintenance effort cannot.
-- **What professionals pay for.** Paid providers sell five layers: their own sensor data (Yes Energy Live Power), versioned history and project lists (Yes Energy DataSignals, Velocity Suite), forecasts (Wood Mackenzie, Amperon), workflow (PowerCore) and reference prices (Argus, ICE, LevelTen, Modo). This split is the notes' interpretation. No provider's list price could be read.
+- **CLI and MCP.** Neither package installs a CLI. Grid Status runs a hosted MCP (Model Context Protocol, the standard AI agents use to connect to outside tools) server at `https://api.gridstatus.io/mcp`. You sign in with your account instead of a key. It lists 14 tools, including dataset queries and read-only SQL, and reaches only the data in your plan. Yes Energy and GridTracker also offer MCP access to their customers.
+- **PUDL (Public Utility Data Liberation).** A Catalyst Cooperative project. It provides EIA-860, EIA-923, EIA-930, EPA CEMS, FERC Form 1 and 714, and FERC EQR (Electric Quarterly Report, sellers' filings of contracts and transactions) data as Parquet with no key. It carries no ISO LMP files. `gridstatus` is mostly market data, PUDL is filing data. They overlap in EIA-930 and EIA-923. This repository's `usgrid` client reads both sources.
+- **Others.** Open Grid Emissions publishes hourly emissions for 2005-2025. `pyiso` is no longer maintained: its last release is 0.4.0 from 2017. The research for this lesson found no other maintained open client for several ISOs. That is single-vendor risk: the code can be forked under the BSD license, the maintenance effort cannot.
+- **What professionals pay for.** Paid providers sell what the free portals lack: their own sensor data (Yes Energy Live Power), versioned history (Yes Energy DataSignals), forecasts (Amperon), workflow from bid to bill (Yes Energy PowerCore) and reference prices (Argus, LevelTen, Modo). Their product pages showed no list price on 2026-12-28.
 
 ::: dikkat
 **Hosted data cannot be republished.** The Grid Status [Terms of Use](https://www.gridstatus.io/legal/terms_of_use.pdf) (2026-04-02) license internal use and derived output (§1.1.1). They prohibit building a competing product (§1.2), require derivative work to be different enough that it cannot be reverse engineered (§4.2), and require attribution (§4.4). This is an engineering reading, not legal advice. The open `gridstatus` client is not under these terms, but then each operator's own terms apply. PJM, for example, prohibits republication by non-members.
@@ -218,7 +234,7 @@ $$C^{vekil}_{i,t} = P_{i,t} - P_{hub,t} \quad \text{(ERCOT)}$$
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $LMP_{i,t}$ | Price at location $i$ in interval $t$ | \$/MWh | The operator's price file |
-| $E_{i,t}$ | Energy component, normalized `Energy` | \$/MWh | Published by PJM and ISO-NE. Derived by `gridstatus` for MISO and NYISO |
+| $E_{i,t}$ | Energy component, normalized `Energy` | \$/MWh | Published by PJM, ISO-NE, SPP and CAISO. Derived by `gridstatus` for MISO and NYISO |
 | $C_{i,t}$ | Congestion component, normalized `Congestion` | \$/MWh | `nyiso.py`, `miso.py`, `pjm.py` |
 | $L_{i,t}$ | Marginal loss component, normalized `Loss` | \$/MWh | Same |
 | $G_{i,t}$ | Greenhouse gas component. CAISO only, 0 elsewhere | \$/MWh | `caiso.py`, `MGHG` |
@@ -237,9 +253,9 @@ This is where the markets diverge:
 | CAISO | `MCE`, `MCC`, `MCL`, `MGHG` | The fourth term is not zero |
 | ERCOT | No components | Congestion is only a proxy. The guide says "ERCOT ignores losses" |
 
-The NYISO tariff (§17.1.1) adds the congestion term. In the published file, though, a negative value means a higher LMP. This sign convention rests on the `gridstatus` code, the Grid Status guide and a search summary of a NYISO training presentation. It was not tested on a live NYISO row, because the server did not resolve from the test network.
+The NYISO tariff (§17.1.1) adds the congestion term. In the published file, though, a negative value means a higher LMP. EIA's copy of NYISO's 5-minute zone prices proves it. Energy must be the same in all 11 zones, so only the right sign gives equal values. From 2025-01-01 to 2025-06-23, congestion differed between zones by at least 5 cents in 37,327 intervals. The reversed sign gives the same energy within 2 cents in all of them. The tariff's sign gives it in none.
 
-Since 2026-08-27 (NPRR1290, NPRR1323), ERCOT files carry `CappedLMP` alongside the uncapped value. The two diverge only when the price exceeds the Value of Lost Load (the value of unserved load). Two hosted fields are calculated values and do not belong to the operator: `/block-pricing/{iso}` gives the time-weighted average for a block, and `/constraints/.../shift-factors` reads a Grid Status estimate from the `linear_estimated_shift_factors` table.
+Since 2026-08-28 (NPRR1290, NPRR1323), three ERCOT real-time reports carry a `Capped` price column next to an uncapped one: system lambda, LMP by bus and reserve prices. Settlement point prices kept their names. According to the client changelog, the two values diverge only when the price exceeds the Value of Lost Load (the value of unserved load). Two hosted fields are calculated values and do not belong to the operator: `/block-pricing/{iso}` gives the time-weighted average for a block, and `/constraints/.../shift-factors` reads a Grid Status estimate from the `linear_estimated_shift_factors` table.
 
 ::: dikkat
 **Components are not comparable across operators.** The reference for PJM and MISO shifts with load in every interval. NYISO's reference is fixed: the Marcy 345 kV bus. The same number means different things in the two markets. The clean comparison is the LMP difference between two nodes in the same market and the same interval. If you join a raw NYISO file with hosted data, undo the sign flip.
@@ -256,7 +272,7 @@ $$T_Q = \frac{Q}{R_{gun}}$$
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $R$ | Rows returned | rows | Definition |
-| $N$ | Number of locations | locations | PJM: one day-ahead hour has 13,018 nodes, CHANGELOG |
+| $N$ | Number of locations | locations | PJM: one historical day-ahead hour has 13,018 nodes, CHANGELOG |
 | $D$ | Number of days | days | The query |
 | $H_d$ | Hours in the day: 24, 23 in spring, 25 in fall | hours | Calendar |
 | $\Delta t$ | Interval length | minutes | Dataset: 5, 15 or 60 |
@@ -305,20 +321,21 @@ Two different assumptions collide here. `gridstatus` treats a date without a tim
 ## Example
 
 ::: ornek
-**What kind of numbers these are.** The MISO rows in part A are live data from 2026-11-01 13:20 EST. The NYISO and ERCOT rows are illustrative. Parts B and C are illustrations built with real limits and real node counts. The calendar in D and E is real, and the 576-row result is illustrative. The calculations were run in Python.
+**What kind of numbers these are.** The MISO rows in part A are live data from 2026-12-28 07:00 EST. The NYISO rows are real prices for 2025-01-01, 00:05 to 00:10 Eastern, from EIA's file. The ERCOT row is illustrative. Parts B and C are illustrations built with real limits and real node counts. The calendar in D and E is real, and the 576-row result is illustrative. The calculations were run in Python.
 
 **A. Rebuild the components.**
 
 | Row | Raw LMP | Loss | Raw Congestion | Normalized Congestion | Energy |
 |---|---:|---:|---:|---:|---:|
-| MISO `SIGE.CIN` | 27.50 | 0.61 | 0.00 | 0.00 | **26.89** |
-| MISO `SIGE.DUFF` | 27.37 | 0.48 | 0.00 | 0.00 | **26.89** |
-| MISO `SIGE.FOWLR` | 26.89 | 0.00 | 0.00 | 0.00 | **26.89** |
-| NYISO, illustrative | 40.00 | 1.00 | −5.00 | +5.00 | **34.00** |
+| MISO `INDIANA.HUB` | 19.32 | 1.23 | 0.10 | 0.10 | **17.99** |
+| MISO `ARKANSAS.HUB` | 17.61 | −0.44 | 0.06 | 0.06 | **17.99** |
+| MISO `MINN.HUB` | 16.00 | −1.66 | −0.33 | −0.33 | **17.99** |
+| NYISO West zone | 36.65 | −3.10 | 0.00 | 0.00 | **39.75** |
+| NYISO New York City zone | 44.78 | 1.83 | −3.19 | +3.19 | **39.76** |
 
-1. All three MISO nodes give the same 26.89. With no congestion, that is what a single system energy price should produce. It is a quick data health check.
-2. In the NYISO row, 34.00 + 5.00 + 1.00 = 40.00, so the identity holds.
-3. If you do not flip the sign, you get 40.00 − 1.00 − (−5.00) = 44.00. Energy then looks larger than the LMP.
+1. All three MISO hubs give the same 17.99, and so do all 2,660 nodes in that file. A single system energy price should do exactly that. It is a quick data health check.
+2. In the New York City row, 39.76 + 3.19 + 1.83 = 44.78, so the identity holds. The one-cent gap to the West zone is rounding.
+3. If you do not flip the sign, you get 44.78 − 1.83 − (−3.19) = 46.14. Energy then looks larger than the LMP and 6.39 dollars above the West zone.
 4. ERCOT, illustrative: if the node is 35.00 dollars and the hub 30.00 dollars, proxy congestion is +5.00 dollars. This is not an operator figure.
 
 **B. Row budget.** For PJM day-ahead, $N$ = 13,018. That the node count stays the same in 5-minute data is an assumption.
@@ -334,12 +351,12 @@ Two different assumptions collide here. `gridstatus` treats a date without a tim
 3. 5-minute, all nodes, 365 days: 1,368,452,160 rows. That equals 27.4 months of Professional quota.
 4. The upshot: Free is for hub work. Node work needs at least Professional, or going to the source.
 
-**C. PJM direct, non-member account.** The Bus Model has 14,099 rows in September 2026. The rate is 6 × 50,000 = 300,000 rows a minute.
+**C. PJM direct, non-member account.** The Bus Model of 2026-09-16 lists 14,098 buses. The rate is 6 × 50,000 = 300,000 rows a minute.
 
-1. One 5-minute day: 14,099 × 288 = 4,060,512 rows.
-2. Calls: ⌈4,060,512 / 50,000⌉ = 82. Time is 82 / 6 = 13.7 minutes. Looking at rows alone gives 13.5 minutes, but calls come in whole numbers. At the member rate it is 0.14 minutes.
+1. One 5-minute day: 14,098 × 288 = 4,060,224 rows.
+2. Calls: ⌈4,060,224 / 50,000⌉ = 82. Time is 82 / 6 = 13.7 minutes. Looking at rows alone gives 13.5 minutes, but calls come in whole numbers. At the member rate it is 0.14 minutes.
 3. Now the last 365 days of a single pnode. The first 186 days are live: 186 × 288 = 53,568 rows, 2 calls.
-4. The remaining 179 days are in the archive and cannot be filtered by pnode: 179 × 4,060,512 = 726,831,648 rows, 14,537 calls, **40.4 hours**. The `type` filter cuts this somewhat, so it is an upper bound.
+4. The remaining 179 days are in the archive and cannot be filtered by pnode: 179 × 4,060,224 = 726,780,096 rows, 14,536 calls, **40.4 hours**. Zones, hubs and aggregates would add to this. The `type` filter cuts it: 6.2 hours for the 2,153 `GEN` buses, 33.8 hours for the 11,793 `LOAD` buses.
 5. The rows you actually want from those 179 days are 51,552. That is 0.007 percent of what you download. At the member rate the same job takes 0.4 hours.
 6. The same series on the hosted API is 105,120 rows, 21 percent of the Free quota. This holds only if the `pjm_lmp_real_time_5_min` dataset is in your plan and its history goes back that far. Neither was checked with a key.
 
@@ -358,18 +375,19 @@ Two small checks: in CAISO, one year with a 31-day window is ⌈365 / 31⌉ = 12
 2. The last 6 hours are missing, and 5 hours come from the day before.
 3. The right window runs from 05:00Z to 06:00Z. You should expect 300 intervals in 5-minute data and 100 in 15-minute data, not 288 and 96. The spring transition day (2026-03-08) is 276 intervals at 5 minutes.
 
-The MISO label is a separate trap. `13:20 EST` is a fixed offset and equals 18:20 UTC. In November that is 12:20 Central. In summer, 13:20 EST matches 13:20 CDT. Because the label marks the end, the interval starts at 13:15 EST.
+The MISO label is a separate trap. `07:00 EST` is a fixed offset and equals 12:00 UTC. In December that is 06:00 Central. In summer, 07:00 EST matches 07:00 CDT. Because the label marks the end, the interval starts at 06:55 EST.
 
 **E. Completeness.** One hub, 5-minute, Central. October 31, November 1 and November 2, 2026.
 
 1. Expected: 288 + 300 + 288 = **876** rows.
 2. The call returns 576 rows without an error. $K$ = 576 / 876 = 65.8 percent.
-3. The missing 300 rows match November 1 exactly. The default `error="ignore"` printed that chunk's error and carried on.
-4. The fix: do not leave the `error` parameter at its default, and compare every pull with $R_{beklenen}$. For hosted data, `/datasets/{id}/audit` gives `number_of_datapoints` per market day.
+3. The missing 300 rows match November 1 exactly. The default `error="ignore"` printed that chunk's error and carried on. A forced error on that day in the 0.37.0 decorator gives the same 576 rows.
+4. A real case: ISO-NE's preliminary hourly real-time file for 2026-10-15 holds 23 of 24 hours, because hour ending 14 is missing. Release 0.37.0 reads the preliminary file, so $K$ is 95.8 percent. The final file is complete.
+5. The fix: do not leave the `error` parameter at its default, and compare every pull with $R_{beklenen}$. For hosted data, `/datasets/{id}/audit` gives `number_of_datapoints` per market day.
 :::
 
 ::: dikkat
-**The code's own traps.** On date ranges the default `error="ignore"` prints the error and carries on. `.env.template` writes `ISONE_APIS_PASSWORD`, while the code reads `ISONE_API_PASSWORD`. `base.py` weakens TLS for the whole process for SPP (`ALL:@SECLEVEL=1`), so do not open other sensitive connections in the same process. A PJM key is hard-coded in the code. Do not use it; get your own key. Release 0.37.0 cannot reach MISO's keyed gateway: MISO changed its certificate chain on 2026-10-22, and as of 2026-11-01 the fix is only on the `main` branch. Wait for the next release or install from `main`.
+**The code's own traps.** On date ranges the default `error="ignore"` prints the error and carries on. `.env.template` writes `ISONE_APIS_PASSWORD`, while the code reads `ISONE_API_PASSWORD`. `base.py` weakens TLS for the whole process for SPP (`ALL:@SECLEVEL=1`), so do not open other sensitive connections in the same process. A PJM key is hard-coded in the code. Do not use it; get your own key. Release 0.37.0 cannot reach MISO's keyed gateway: MISO changed its certificate chain on 2026-10-22, and as of 2026-12-28 the fix is still only on the `main` branch. Wait for the next release or install from `main`.
 :::
 
 ::: dikkat
@@ -391,19 +409,20 @@ The MISO label is a separate trap. `13:20 EST` is a fixed offset and equals 18:2
 
 **Raw MISO row.** `https://public-api.misoenergy.org/api/MarketPricing/GetRealTimeFiveMinExPost/Current`: `INTERVAL`, `CPNODE`, `LMP`, `MLC`, `MCC`.
 
-**What this lesson tested.** The notes read the package code and probed the hosts without a key on 2026-11-01. The client calls above are taken from the documentation and were not run with a key. The results belong to a single test network, whose exit country was not confirmed:
+**What this lesson tested.** The method counts, defaults and date-range behavior were read or run in the 0.37.0 package. The hosted client calls are taken from the documentation and were not run with a key. The hosts were probed without a key on 2026-12-28. The results belong to a single test network, whose exit country was not confirmed:
 
 | Target | Result |
 |---|---|
 | `api.gridstatus.io/openapi.json` | 200 |
-| `api.gridstatus.io/v1/datasets` | 401, reachable, needs a key |
-| MISO open API | 200 |
+| `api.gridstatus.io/v1/datasets` and `/mcp` | 401, reachable, needs a key or a sign-in |
+| MISO open API | 200, 2,660 nodes |
 | EIA API | 403 `API_KEY_MISSING`, reachable |
-| ISO-NE `/transform/csv/` | 403 at first. Opens with a session cookie taken from any public page, no login needed |
+| ISO-NE `/transform/csv/` | 403 on a direct call. The client first opens a public page to get a session cookie |
 | `webservices.iso-ne.com` | 401, reachable |
 | PJM API, ERCOT web and API | 403 |
-| SPP portal | Timeout |
+| `oasis-postings.prod.nysdi.com` (NYISO) | 403 |
+| SPP portal | No connection |
 | `oasis.caiso.com`, `mis.nyiso.com` | Local DNS did not resolve |
 
-The `gridstatus` `.env.template` file says "The ERCOT API is geo-restricted." Whether the other refusals are geographic is unknown. Run the same test from your own exit point before designing a pipeline.
+The `gridstatus` `.env.template` file says "The ERCOT API is geo-restricted." Whether the other refusals are geographic is unknown. From a US network the picture was different: on 2026-11-02 `usgrid`, which calls `gridstatus` 0.37, pulled day-ahead prices from ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT ([test record](https://github.com/Egecan33/USA_Energy_Market/blob/main/docs/usgrid.md)). Run the same test from your own exit point before designing a pipeline.
 :::

@@ -3,18 +3,18 @@ id: gaz-depolama
 track: gaz
 title: "Storage value: intrinsic and extrinsic"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
   - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule FS (2026-04-01'den geçerli)"
     url: "https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf"
-    section: "Sheet 61, Market Area ve Production Area, Docket RP26-589-000, düzenleme tarihi 2026-02-27"
-  - title: "EIA Weekly Natural Gas Storage Report, 2026-10-29 yayını"
-    url: "https://ir.eia.gov/ngs/ngs.html"
-    section: "2026-10-23 ile biten hafta, bölge tablosu"
+    section: "Sheet 61 (Docket RP26-589-000, düzenleme tarihi 2026-02-27); Rate Schedule FS §3.4, §4.1, §4.3, §5.1"
+  - title: "EIA WNGSR geçmiş dosyası, beş yıllık istatistik ve standart hata dosyası (2026-12-23 yayını)"
+    url: "https://ir.eia.gov/ngs/ngshistory.xls"
+    section: "2026-10-16 ve 2026-10-23 haftaları; ngsstats.xls ve cvhistory.xls aynı klasördedir"
   - title: "EIA WNGSR metodolojisi (son güncelleme 2018-09-10)"
     url: "https://ir.eia.gov/ngs/methodology.html"
     section: "Örneklem, tahmin, beş yıllık ortalama"
@@ -25,8 +25,14 @@ sources:
     url: "https://ir.eia.gov/ngs/notes.html"
     section: "Implied flow ve yeniden sınıflandırma"
   - title: "EIA Short-Term Energy Outlook, Ekim 2026"
-    url: "https://www.eia.gov/outlooks/steo/report/natgas.php"
-    section: "Henry Hub tahmini: Nisan 2027 ve Aralık 2027"
+    url: "https://www.eia.gov/outlooks/steo/archives/oct26.pdf"
+    section: "Natural gas prices: Nisan 2027 ve Aralık 2027 tahmini"
+  - title: "EIA, The Basics of Underground Natural Gas Storage"
+    url: "https://www.eia.gov/naturalgas/storage/basics/"
+    section: "Depo tipleri, çevrim hızı"
+  - title: "18 CFR 284.501-284.503, depolama için market-based rate"
+    url: "https://www.law.cornell.edu/cfr/text/18/284.503"
+    section: "Başvuru koşulu"
   - title: "EIA Today in Energy, depolama kapasitesi (2026-06-03)"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67745"
     section: "Lower 48 tasarım kapasitesi"
@@ -36,6 +42,12 @@ sources:
   - title: "EIA Today in Energy (2026-04-28)"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67604"
     section: "Henry Hub ve bol depo stoku"
+  - title: "Löhndorf ve Wozabal 2017, Gas Storage Valuation in Incomplete Markets"
+    url: "https://optimization-online.org/wp-content/uploads/2017/02/5863.pdf"
+    section: "Giriş ve §2.3: intrinsic, rolling intrinsic"
+  - title: "Abudurexiti, He, Hu ve Sayit 2024, arXiv:2109.05431v3"
+    url: "https://arxiv.org/pdf/2109.05431"
+    section: "Appendix A, denklem 67-68: Kirk formülü ve Margrabe"
   - title: "Secomandi 2010, Management Science 56:449-467"
     url: "https://doi.org/10.1287/mnsc.1090.1049"
     section: "Intrinsic yöntem. Kayıt DOI ile doğrulandı, metin okunmadı"
@@ -60,7 +72,7 @@ quiz:
   - q: "The rolling intrinsic result is 1,159,038 dollars with a standard error of 8,106 dollars. Intrinsic is 1,076,868 dollars and is deterministic. Which statement about extrinsic value is correct?"
     choices: ["Extrinsic is exactly 82,169 dollars and is locked in by the hedge", "The band of about two standard errors runs from 65,958 to 98,381 dollars. Because the monthly step cannot see daily flexibility, it understates a high-cycling facility", "Extrinsic can be negative, because the band includes zero", "The standard error is doubled, because two numbers are subtracted"]
     answer: 1
-    why: "Intrinsic is deterministic, so the uncertainty in the difference comes only from the Monte Carlo. The band is 82,169 ± 2 × 8,106, which with unrounded inputs is 65,958 to 98,381 dollars. An independent check with 1,500 pairs found 1,154,933, meaning 78,065 of extrinsic value, inside the band. Extrinsic value is not locked in; it is earned by trading the spreads. Because the model steps monthly, it does not measure the main source of salt cavern value, daily flexibility."
+    why: "Intrinsic is deterministic, so the uncertainty in the difference comes only from the Monte Carlo. The band is 82,169 ± 2 × 8,106, which with unrounded inputs is 65,958 to 98,381 dollars. An independent check with 1,500 pairs found 1,154,933, meaning 78,065 of extrinsic value, inside the band. Extrinsic value is not locked in; it is earned by trading the spreads. Because the model steps monthly, it does not measure daily flexibility, which a salt cavern can use."
   - q: "The summer leg is 3.00 and the winter leg 4.00 dollars per Dth. The injection and withdrawal charges are each 0.0087, the fuel share 0.0104, the interest rate 5% and the term 0.5 years. The Kirk result is 1.0319. What is the time value?"
     choices: ["0.0566", "0.0805", "0.1040", "0.0486"]
     answer: 2
@@ -77,7 +89,7 @@ Gas storage means pushing gas underground in cheap months and pulling it back ou
 
 **The asset.** Working gas is gas that can be withdrawn from storage. Base gas stays inside to hold pressure. On 2026-10-23 working gas was 3,724 Bcf, about 79.5% of design capacity. The usable peak in practice, the demonstrated peak, usually sits below design.
 
-**Two kinds of storage.** Salt caverns cycle fast. Depleted reservoirs cycle slowly. This distinction is industry knowledge and was not confirmed against a primary source in the notes. The data gives a hint. In the week of 2026-10-23, South Central salt inventory rose from 251 to 274 Bcf, a 9.2% rise in one week. Nonsalt inventory rose 2.2%. One week is not proof, but the gap is large.
+**Two kinds of storage.** Salt caverns cycle fast. Depleted reservoirs cycle slowly. EIA describes caverns as able to inject and withdraw several times a year. The data shows the same thing. In the week of 2026-10-23, South Central salt inventory rose from 251 to 274 Bcf, a 9.2% rise in one week. Nonsalt inventory rose 2.2%.
 
 **Who earns what.** The storage owner collects a fixed rent. The party holding the capacity (the holder or lessee) earns the spread, the price difference between months. Rate Schedule FS (Firm Storage) is a pipeline's firm storage tariff, filed with FERC. On TGP (Tennessee Gas Pipeline) it has two fixed charges, two variable charges and a fuel share paid in gas.
 
@@ -88,7 +100,7 @@ Gas storage means pushing gas underground in cheap months and pulling it back ou
 
 **Intrinsic.** You look at today's forward curve. A linear program (LP) finds how much to inject and withdraw in each month. Then you buy the summer months and sell the winter months. If the plan is hedged, the profit is largely locked in. The structure resembles battery arbitrage: inventory is the state of charge, and $1-\phi$ is the injection efficiency. The differences are that the step is a month and the limits depend on inventory.
 
-**Ratchets.** A ratchet makes the rate change with inventory. As storage fills, injection slows. As it empties, withdrawal slows. So the plan is not "buy at the cheapest, sell at the dearest." Ratchets are contract-specific. The numbers in this lesson are illustrative.
+**Ratchets.** A ratchet makes the rate change with inventory. As storage fills, injection slows. As it empties, withdrawal slows. So the plan is not "buy at the cheapest, sell at the dearest." Ratchets are contract-specific, and the straight-line ones in this lesson are illustrative. TGP's FS tariff has its own form. Injection is capped at 1/150 of capacity a day, the same at any inventory. A shipper with Conditional Deliverability has three withdrawal levels that change in steps, at 30% and 20% of capacity.
 
 **Extrinsic.** Tomorrow the curve moves. The gap between summer and winter widens or narrows. The holder unwinds the old hedge and moves to a new plan. The rolling intrinsic method mimics this. Each month the curve is updated, the LP is solved again for the remaining months, and only that month's decision is carried out. The old plan is still feasible on the new curve, so re-solving cannot lower the plan's value. If forwards are martingales under the pricing measure, the old plan's expected value equals intrinsic. Together these two facts give $V_{RI} \ge V_I$.
 
@@ -103,10 +115,10 @@ Gas storage means pushing gas underground in cheap months and pulling it back ou
 | 2026-01-22 | EIA published its last Natural Gas Weekly Update. From 2026-01-29 it uses a WNGSR Supplement |
 | Week ended 2026-01-30 | Inventory fell a record 360 Bcf |
 | 2026-04-01 | The TGP FS rates in this lesson took effect (Docket RP26-589-000) |
-| 2026-04-28 | EIA attributed the 9% drop in Henry Hub to limited growth in LNG exports and ample storage inventory |
+| 2026-04-28 | EIA attributed the 9% drop in Henry Hub since February 28 to limited room for growth in LNG exports and ample storage inventory |
 | 2026-10-23 | South Central salt inventory 274 Bcf, 11.6% below the five-year average |
 
-The notes record no FERC rule in 2025 or 2026 that changed storage valuation. The search was limited, so this is not conclusive. There is one change on the data side: EIA no longer updates NYMEX futures prices.
+On the data side there is one more change: EIA has not updated NYMEX futures prices since April 2024.
 
 ## Calculation
 
@@ -176,22 +188,22 @@ $$NC_t = S_t - S_{t-1}, \qquad IF_t = NC_t - RC_t, \qquad D^{5y}_t = S_t - \bar 
 | $W_0$, $\beta$ | Withdrawal ceiling at empty and its slope | Dth/month, 1/month | Contract, illustrative here |
 | $DF_t$ | Discount factor, to month end | ratio | Definition |
 | $r$ | Continuously compounded interest rate | 1/year | Assumption |
-| $V_I$ | Intrinsic value | USD | Secomandi 2010 |
+| $V_I$ | Intrinsic value | USD | Löhndorf and Wozabal 2017 |
 | $r_s$ | Space charge | USD/Dth/month | TGP Sheet 61 |
 | $r_d$ | Deliverability charge | USD/Dth MDWQ/month | TGP Sheet 61 |
 | $MDWQ$ | Maximum daily withdrawal quantity | Dth/day | Contract |
 | $C_{fix}$ | Annual fixed charge | USD | Definition |
-| $V_{RI}$, $V_{ext}$ | Rolling value and extrinsic | USD | Lai, Margot, Secomandi 2010 |
+| $V_{RI}$, $V_{ext}$ | Rolling value and extrinsic | USD | Löhndorf and Wozabal 2017 |
 | $\sigma_s$, $\kappa$ | Short-term volatility and decay rate | 1/√year, 1/year | Model parameter |
 | $\sigma_l$ | Long-term volatility | 1/√year | Model parameter |
 | $\tau$, $\Delta$ | Time to delivery and step | year | $\tau = T - t$, $\Delta = 1/12$ |
-| $Z_1$, $Z_2$ | Independent standard normal shocks | none | Boogert and de Jong 2008 |
+| $Z_1$, $Z_2$ | Independent standard normal shocks | none | Model assumption |
 | $F_1$, $F_2$ | Near and far leg price | USD/Dth | Forward curve |
 | $K$ | Variable cost between the legs | USD/Dth | Definition |
 | $\sigma_1$, $\sigma_2$, $\rho$ | Leg volatilities and correlation | 1/√year, none | Model parameter |
 | $T$ | Option expiry | year | Definition |
 | $N(\cdot)$ | Standard normal distribution function | none | Definition |
-| $C$, $TV$ | Option value and time value | USD/Dth | Margrabe 1978 |
+| $C$, $TV$ | Option value and time value | USD/Dth | arXiv:2109.05431, eq. 68 |
 | $S_t$ | Weekly working gas inventory | Bcf | EIA WNGSR |
 | $NC_t$ | Net change, the difference in inventory | Bcf | EIA WNGSR |
 | $RC_t$ | Reportable reclassification between base and working gas | Bcf | EIA WNGSR notes |
@@ -211,12 +223,14 @@ The five-year average is not an average of raw report values. EIA first interpol
 | Withdrawal | USD/Dth | 0.0087 | 0.0073 |
 | F&LR | % | 1.04 | 1.04 |
 
+The fixed charges apply to the contract MDWQ and capacity, used or not. The electric power charge (EPCR) is zero on both.
+
 **How markets differ.**
 
 | Dimension | Difference |
 |---|---|
-| Price structure | TGP uses a cost-based filed tariff. Many independent storage facilities use market-based pricing. This second part is industry knowledge |
-| Storage type | Salt cycles fast, so its extrinsic share is higher. Depleted reservoirs cycle slowly. This is also industry knowledge |
+| Price structure | TGP uses a cost-based filed tariff. A storage operator that shows FERC it lacks market power may charge market-based rates (18 CFR 284.503) |
+| Storage type | Salt cycles fast, so there are more chances to re-plan and the extrinsic share is normally higher. Depleted reservoirs cycle slowly |
 | Region | EIA publishes five regions. It splits South Central into salt and nonsalt |
 | Ratchets | Separate in every contract. In this lesson's example they take 318,228 USD of the value |
 | Decision step | A finer step, higher volatility and higher deliverability enlarge the extrinsic share |
@@ -232,7 +246,7 @@ Spread option logic also fits hub-to-hub transport. Then $F_1$ and $F_2$ are the
 
 **Unhedged intrinsic is not locked in.** The plan turns into profit only if the forwards are traded. Otherwise you carry curve risk.
 
-**Kirk's single $T$ is a simplification.** The formula settles both legs at once. In reality you inject in July before you see January. So the Kirk result is a check, not a storage value. The notes did not measure the effect of this gap.
+**Kirk's single $T$ is a simplification.** The formula settles both legs at once. In reality you inject in July before you see January. So the Kirk result is a check, not a storage value. This lesson does not measure the effect of that gap.
 :::
 
 ## Example
@@ -289,7 +303,7 @@ For the opposite shock, $Z_1$ = −1, the old plan is worth 1,134,789 USD and th
 | $V_{ext}$ | 82,169 | 0.0822 |
 | Rolling value after fixed charges | 758,664 | 0.7587 |
 
-Extrinsic is 7.1% of the rolling value. The two-standard-error band runs from 65,958 to 98,381 USD. An independent check with 1,500 pairs and a different seed found 1,154,933 USD (standard error 11,345), meaning 78,065 USD of extrinsic value. The two results agree. The steps are monthly, so there is no daily flexibility. Treat this as an underestimate for a high-cycling facility.
+Extrinsic is 7.1% of the rolling value. The two-standard-error band runs from 65,958 to 98,381 USD. An independent check with 1,500 pairs and a different seed found 1,154,933 USD (standard error 11,345), meaning 78,065 USD of extrinsic value. A third run with 800 pairs gave 1,168,250 USD (standard error 16,726). The results agree. The steps are monthly, so there is no daily flexibility. Treat this as an underestimate for a high-cycling facility.
 
 **Step 11, spread option check.** Buy July 2027, sell January 2028, valued on 2027-04-01. $F_1$ = 2.90, $F_2$ = 4.20, $\sigma_1$ = 0.45, $\sigma_2$ = 0.60, $\rho$ = 0.70, $T$ = 0.75, $r$ = 5%.
 
@@ -300,7 +314,7 @@ Extrinsic is 7.1% of the rolling value. The two-standard-error band runs from 65
 - Kirk $C$ = **1.3198 USD/Dth**. Margrabe, with $K = 0$, gives 1.3561 ($\sigma$ = 0.4295).
 - Discounted intrinsic is 0.9632 × (4.20 − 2.90 − 0.0476) = 1.2063. Time value is **0.1134 USD/Dth**.
 
-A Monte Carlo with 2,000,000 draws gave 1.3188 (standard error 0.0011). Kirk's result is within one standard error of it. The Kirk formula was written into the notes from memory; the paper was not opened. This test confirms the number, not the paper.
+A Monte Carlo with 2,000,000 draws gave 1.3188 (standard error 0.0011). Kirk's result is within one standard error of it. The formula matches the published form (arXiv:2109.05431, equation 68), with the two legs named the other way round.
 
 0.1134 sits slightly above the rolling extrinsic of 0.0822. That is what you would expect. A single pair has no volume limit and no ratchet.
 
@@ -331,9 +345,9 @@ Nationally there is a surplus, and in fast-cycling storage a deficit. The total 
 ::: veri
 **Inventory.** EIA Weekly Natural Gas Storage Report (WNGSR). It comes out Thursday at 10:30 ET, with holiday exceptions. Inventory is the value at 09:00 CST on the previous Friday, so the data is published six days later. A sample of about 80-85 operators is drawn through Form EIA-912. The standard error of the total weekly change was 1.1 Bcf for 2026-10-23.
 
-**Files.** [Report](https://ir.eia.gov/ngs/ngs.html), [JSON](https://ir.eia.gov/ngs/wngsr.json), [CSV](https://ir.eia.gov/ngs/wngsr.csv), [history](https://ir.eia.gov/ngs/ngshistory.xls), [five-year statistics](https://ir.eia.gov/ngs/ngsstats.xls). The table columns are region, this week, last week, net change, implied flow, year ago and five-year average. Use the JSON. Series IDs look like `png.nw2_epg0_swo_r48_bcf.w`. Each series has `revision_flag_*` and `reclassification_flag_*` fields. The CSV comes with a BOM, CRLF, quoted thousands separators and empty columns. Do not store the signed `/secure/` URL; fetch again from the fixed `/ngs/` address.
+**Files.** [Report](https://ir.eia.gov/ngs/ngs.html), [JSON](https://ir.eia.gov/ngs/wngsr.json), [CSV](https://ir.eia.gov/ngs/wngsr.csv), [history](https://ir.eia.gov/ngs/ngshistory.xls), [five-year statistics](https://ir.eia.gov/ngs/ngsstats.xls), [standard errors](https://ir.eia.gov/ngs/cvhistory.xls). The table columns are region, this week, last week, net change, implied flow, year ago and five-year average. Use the JSON. Series IDs look like `png.nw2_epg0_swo_r48_bcf.w`. Each series has `revision_flag_*` and `reclassification_flag_*` fields. The CSV comes with a BOM, CRLF, quoted thousands separators and empty columns. Do not store the signed `/secure/` URL; fetch again from the fixed `/ngs/` address.
 
-**Revisions.** EIA publishes a revision when the net change is 4 Bcf or more. At 10 Bcf or more it makes an unscheduled release: notice 13:00-13:10 ET, release 14:00 ET. The monthly source is EIA-191 and arrives with a 60-day lag.
+**Revisions.** EIA publishes a revision when the corrections that operators report add up to 4 Bcf or more, in a region or in the Lower 48. At 10 Bcf or more it makes an unscheduled release: notice 13:00-13:10 ET, release 14:00 ET. A reclassification, whatever its size, waits for the regular report. The monthly source is EIA-191 and arrives with a 60-day lag.
 
 **Rates.** TGP tariff, Sheet 61. Each pipeline publishes its own tariff.
 

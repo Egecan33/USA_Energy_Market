@@ -3,27 +3,27 @@ id: gazdan-lmp-ye
 track: gaz
 title: "How gas prices flow through to LMP"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 15: Cost Development Guidelines, Rev. 48"
+  - title: "PJM Manual 15: Cost Development Guidelines, Rev. 50"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf"
-    section: "§1.7.4, §2.1, §2.2, §2.2.3, §2.3.2, §2.9, Attachment B.2"
-    date: "2026-07-15"
+    section: "§1.7.4, §2.1, §2.2, §2.2.3, §2.2.4, §2.3.2, §2.9, Attachment B.2"
+    date: "2026-12-01"
   - title: "PJM Operating Agreement, Schedule 1"
     url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
     section: "§6.4.1 (three pivotal supplier), §6.4.2(a)(ii) (maliyet artı yüzde 10 tavanı)"
     date: "2026-05-26"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.7.4 (LMP için 2,000 USD/MWh sınırı)"
-    date: "2026-07-28"
+    section: "§2.3.6.2 (1,000 üstü teklif doğrulaması), §2.7.4 (LMP için 2,000 USD/MWh sınırı)"
+    date: "2026-12-01"
   - title: "FERC Order 831, Offer Caps in Markets Operated by RTOs and ISOs, 81 FR 87770"
     url: "https://www.govinfo.gov/content/pkg/FR-2016-12-05/pdf/2016-28320.pdf"
-    section: "1,000 ve 2,000 USD/MWh kuralı"
+    section: "18 CFR 35.28(g)(9): 1,000 ve 2,000 USD/MWh kuralı"
     date: "2016-12-05"
   - title: "PJM IMM, Winter Storm Fern analizi, MIC sunumu"
     url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf"
@@ -34,15 +34,22 @@ sources:
     section: "Tablo 4-2, dipnot 131 ve 132, s. 106-107"
   - title: "EIA, Today in Energy günlük fiyatlar"
     url: "https://www.eia.gov/todayinenergy/prices.php"
-    section: "Spot tablo, spark spread notu; 2026-11-01'de okundu, tabloda teslim tarihi yok"
+    section: "Spot tablo, spark spread notu; 2026-11-01'de okundu, 2026-10-30 teslimi. Sayfa arşiv tutmaz"
     date: "2026-11-01"
   - title: "EIA, Electric Power Annual, Tablo 8.2"
     url: "https://www.eia.gov/electricity/annual/html/epa_08_02.html"
     section: "2025 test edilmiş ısı oranları"
   - title: "EIA, Henry Hub günlük spot fiyat serisi"
     url: "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
-    section: "2026-01-20 ile 2026-01-30 arası; yayım 2026-10-28"
-    date: "2026-10-28"
+    section: "2026-01-27 ve 2026-10-29"
+    date: "2026-12-23"
+  - title: "EIA, New York Harbor No. 2 Heating Oil günlük spot fiyat serisi"
+    url: "https://www.eia.gov/dnav/pet/hist/EER_EPD2F_PF4_Y35NY_DPGD.htm"
+    section: "2026-01-27 ve 2026-10-29"
+    date: "2026-12-23"
+  - title: "EIA, Carbon Dioxide Emissions Coefficients"
+    url: "https://www.eia.gov/environment/emissions/co2_vol_mass.php"
+    section: "Heating oil ve natural gas satırları"
   - title: "EIA, ICE toptan elektrik fiyat dosyası, 2026"
     url: "https://www.eia.gov/electricity/wholesale/xls/ice_electric-2026.xlsx"
     section: "PJM Western Hub RT peak, teslim 2026-01-27"
@@ -50,35 +57,59 @@ sources:
   - title: "EIA, Today in Energy, New England kış karması"
     url: "https://www.eia.gov/todayinenergy/detail.php?id=67104"
     section: "2026 Ocak 24-26 petrol payı"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "Attachment B §4.1 (amaç fonksiyonu), §4.5 (teklif tavanı), s. 107"
-    date: "2025-09-30"
+    section: "Attachment B §4.1 (amaç fonksiyonu); ana metin §4.5 (teklif aralığı), s. 187 (soft ve hard cap)"
+    date: "2026-09-30"
   - title: "MISO BPM-009 Market Monitoring and Mitigation, r25"
     url: "https://cdn.misoenergy.org/BPM-009%20Market%20Monitoring%20and%20Mitigation49600.zip"
-    section: "§6.9, Reference Levels"
+    section: "§6.9.1, Reference Levels"
+    date: "2026-07-09"
   - title: "NYISO Market Services Tariff, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§4.2.1.1 (04:45 yakıt güncellemesi), §21 Attachment F, §23.3.1"
+    section: "§4.2.1.1 (04:45 yakıt güncellemesi), §21.4.1, §23.3.1.4.6 (yakıt maliyeti)"
     date: "2026-10-29"
-  - title: "SPP Integrated Marketplace Protocols 120a"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
+  - title: "SPP Integrated Marketplace Protocols 121"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "§3.1.1, §8.2.2.3, §8.2.2.10, §8.2.5"
-    date: "2026-10-16"
+    date: "2026-11-03"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.1.9.1.2, III.2.4"
+    section: "III.1.9.1.1, III.1.9.1.2"
     date: "2026-11-01"
-  - title: "Potomac Economics, 2025 State of the Market Report for ERCOT (ikincil kaynak)"
-    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "PDF s. 125, s. 141"
-    date: "2026-06"
+  - title: "ISO-NE Market Rule 1, Appendix A"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_a.pdf"
+    section: "III.A.3.4 (yakıt fiyatı), III.A.7.5.1 (maliyet formülü)"
+    date: "2026-10-22"
+  - title: "ERCOT Nodal Protocols, Section 4"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "§4.4.9.4.1(1), s. 4-50 ile 4-53 (mitigated offer cap); §4.4.11, §4.4.11.1, s. 4-78, 4-79 (teklif tavanları, peaker net margin)"
+    date: "2026-12-01"
+  - title: "ERCOT Nodal Protocols, Section 2"
+    url: "https://www.ercot.com/files/docs/2024/06/28/02-120126_Nodal.docx"
+    section: "s. 2-38, Fuel Index Price (FIP)"
+    date: "2026-12-01"
+  - title: "ERCOT Verifiable Cost Manual"
+    url: "https://www.ercot.com/files/docs/2026/11/18/ERCOT-Verifiable-Cost-Manual-120126.docx"
+    section: "§3.4(1), s. 26 (yakıt eki)"
+    date: "2026-12-01"
+  - title: "ERCOT NPRR1172 durum sayfası"
+    url: "https://www.ercot.com/mktrules/issues/NPRR1172"
+    section: "Çarpanların kaldırılması, 2024-03-01'den geçerli"
+  - title: "CAISO tarifesi, Section 39"
+    url: "https://www.caiso.com/documents/section-39-market-power-mitigation-procedures-as-of-may-1-2026.pdf"
+    section: "§39.7.1.1.1.3, PDF s. 11-13 (gaz endeksi)"
+    date: "2026-05-01"
+  - title: "CAISO tarifesi, Appendix A"
+    url: "https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf"
+    section: "Soft Energy Bid Cap, PDF s. 206; Hard Energy Bid Cap, PDF s. 102"
+    date: "2026-05-29"
   - title: "16 TAC §25.509"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509"
     section: "Peaking Operating Cost, 10 × gaz endeksi"
   - title: "Monitoring Analytics, PJM marjinal yakıt verisi"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026.shtml"
-    section: "data/marginal_fuel.shtml; 2025-2026 payları bu ders için okunmadı"
+    url: "https://www.monitoringanalytics.com/data/marginal_fuel.shtml"
+    section: "Aylık dosyaların tanımı"
   - title: "PJM Data Directory"
     url: "https://www.pjm.com/markets-and-operations/data-dictionary"
     section: "Marjinal yakıt payları, feed tanımları"
@@ -123,7 +154,7 @@ Gas prices enter LMP through one door: the marginal unit's offer. When a gas uni
 
 **Fuel becomes USD/MWh through the heat rate.** A gas price per MMBtu is not an offer by itself. You also need how much extra fuel burns for 1 extra MWh. That number is the incremental heat rate. It is not the average heat rate, which is total fuel divided by total MW. The average includes no-load fuel, the fixed fuel burned just to keep the unit running. The incremental rate does not.
 
-**An offer has two faces.** The seller writes the market-based offer freely. The cost-based offer is built under the Manual 15 rules. In PJM, the three pivotal supplier test asks whether suppliers on a constraint are jointly indispensable. If the test fails, the unit dispatched for that constraint falls back to its cost-based offer. This is called mitigation. This is the formal path by which the gas index enters the offer. The seller must file a Fuel Cost Policy. If the index is not liquid enough, the policy has to spell out an alternative, such as documented purchase quotes.
+**An offer has two faces.** The seller writes the market-based offer freely. The cost-based offer is built under the Manual 15 rules. In PJM, the three pivotal supplier test asks whether suppliers on a constraint are jointly indispensable. If the test fails, the unit committed for that constraint runs on whichever of its two offers costs the system less, so a market-based offer above cost no longer sets the price. This is called mitigation. This is the formal path by which the gas index enters the offer. The seller must file a Fuel Cost Policy. If the index is not liquid enough, the policy has to spell out an alternative, such as documented purchase quotes.
 
 **The offer reaches the price through the dual.** The ISO meets load in merit order, from cheapest to most expensive. The dual value of the energy balance constraint is the price: the cost of adding 1 more MW of load. That number is set by the unit running at part load. If a gas unit lower in the stack raises its offer by 1 dollar, the price does not move. That unit only loses margin.
 
@@ -185,30 +216,30 @@ Two PJM texts write the same idea differently. The §2.3.2 formula does not show
 
 The 0.13735 MMBtu/gallon figure comes from EIA's CO₂ coefficients for heating oil: 22.45 / 163.45.
 
-The 10 percent rule, in the form above, is in Rev. 48 (effective 2026-07-15) and in the 2026-05-26 text of the Operating Agreement. The Order 831 rule dates from 2016. Units above 2,000 are dispatched in merit order but capped at 2,000 in the LMP calculation (M11 §2.7.4). The gap is closed with a make-whole payment, so it becomes uplift (uplift is a side payment for cost that the market price does not cover).
+The 10 percent rule, in the form above, is in Rev. 50 (effective 2026-12-01) and in the 2026-05-26 text of the Operating Agreement. The Order 831 rule dates from 2016. Units above 2,000 are dispatched in merit order but capped at 2,000 in the LMP calculation (M11 §2.7.4). The gap is closed with a make-whole payment, so it becomes uplift (uplift is a side payment for cost that the market price does not cover).
 
 Markets differ in how they tie the offer to gas.
 
 | Market | How gas enters the offer | Offer and price cap | Date |
 |---|---|---|---|
-| PJM | Cost-based offer, Fuel Cost Policy. A seller that elects Intraday Offers verifies once a day | 1,000, or 2,000 USD/MWh if verified | M15 Rev. 48, 2026-07-15 |
-| MISO | Reference Levels, "five methods" (BPM-009 §6.9) | 1,000 soft, 2,000 hard. Offers are accepted up to 9,999.99, and the IMM verifies them for price setting | BPM-002 r26, 2025-09-30 |
+| PJM | Cost-based offer, Fuel Cost Policy. A seller that elects Intraday Offers verifies once a day | 1,000, or 2,000 USD/MWh if verified | M15 Rev. 50, 2026-12-01 |
+| MISO | Reference Levels, "five methods" (BPM-009 §6.9.1). The IMM adjusts them for spot fuel prices | 1,000 soft, 2,000 hard. Offers are accepted up to 9,999.99, and the IMM verifies them for price setting | BPM-002 r27, 2026-09-30 |
 | NYISO | Reference level. Fuel price updates in the offer until 04:45 on D-1 (§4.2.1.1) | 1,000, or 2,000 if verified | MST, 2026-10-29 |
-| SPP | Mitigated Energy Offer Curves (§8.2.2.3, §8.2.2.10) | Safety-net 1,000, 2,000 for LMP | Protocols 120a, 2026-10-16 |
-| ISO-NE | Not read for this lesson | 1,000, or 2,000 if verified (III.1.9.1.2) | Market Rule 1, 2026-11-01 |
-| ERCOT | Mitigated offer cap (IMM, secondary source). Fuel index rule not read. Peaking Operating Cost = 10 × gas index (§25.509) | System cap 5,000. 2,000 if the peaker net margin threshold is exceeded | IMM report, 2026-06 |
-| CAISO | Publishes the gas price by fuel region in `PRC_FUEL`. Offer rule not read | Not read | |
+| SPP | Mitigated Energy Offer Curves (§8.2.2.3, §8.2.2.10) | Safety-net 1,000, 2,000 for LMP | Protocols 121, 2026-11-03 |
+| ISO-NE | Reference Level: incremental heat rate × fuel cost + emissions + variable cost + opportunity cost (III.A.7.5.1). A seller can submit its own fuel price (III.A.3.4) | 1,000, or 2,000 if verified (III.1.9.1.2) | Market Rule 1, 2026-11-01 |
+| ERCOT | Mitigated offer cap = max[GIHR × max(FIP, WAFP), IHR × FPRC + OM] (§4.4.9.4.1). FIP, the fuel index price, is the daily midpoint or average gas price for the Katy area. WAFP is the unit's own weighted average fuel price; it counts only above FIP + 1 USD/MMBtu + the fuel adder. GIHR, the generic heat rate, is 10.5 for units in operation by 2004-01-01 and 14.5 for the rest. IHR is the unit's own verified incremental heat rate, FPRC its fuel price weighted by fuel mix (with a fuel adder, 0.50 USD/MMBtu by default), and OM its approved variable O&M above the low sustained limit, including an emissions cost adjustment. The cap has had no multipliers since 2024-03-01 (NPRR1172). Peaking Operating Cost = 10 × FIP (§4.4.11.1, 16 TAC §25.509) | Offers: 5,000 day-ahead, 2,000 real-time. The day-ahead cap falls to 2,000 after the peaker net margin threshold (§4.4.11) | Protocols, 2026-12-01 |
+| CAISO | Default energy bids, its cost-based reference, use a gas index (§39.7.1.1.1.3). Day-ahead: ICE volume-weighted average for next-day gas, reported 08:00-09:00 PPT one day before the trading day. Real-time: at least one of NGI, SNL Energy/BTU or Platts Gas Daily, updated 19:00-22:00 PPT. `PRC_FUEL` publishes the gas price by fuel region | 1,000 soft, 2,000 hard. Bids above 1,000 need cost verification | Section 39, 2026-05-01 |
 
 ::: dikkat
-**The Manual 15 text has a double-counting trap.** §2.2.3 puts the maintenance and operating adders into the definition of Total Fuel Related Cost. §2.3.2 writes the same adders again at the end. If you combine the two texts literally, the example unit's offer comes out at 30.793 USD/MWh instead of 13.708, and USD/MWh gets added to USD/MMBtu along the way. Here we count the adders once. This reading is the interpretation in the notes and has not been checked against PJM practice.
+**The Manual 15 text has a double-counting trap.** §2.2.3 puts the maintenance and operating adders into the definition of Total Fuel Related Cost. §2.3.2 writes the same adders again at the end. If you combine the two texts literally, the example unit's offer comes out at 30.793 USD/MWh instead of 13.708, and USD/MWh gets added to USD/MMBtu along the way. Count the adders once. §2.2.4 of the same manual says so in words: incremental heat times performance factor times fuel cost, plus maintenance and operating cost.
 
-The same section contains the phrase "may be increased but must be decreased". That is how the text is written, and we do not correct it. When costs change, an intraday update is mandatory.
+§2.2 also says how offers move intraday. A seller that opted in to Intraday Offers checks its cost once a day. If the cost rose, it may raise the offer. If the cost fell, it must lower it.
 :::
 
 ## Example
 
 ::: ornek
-**Example. The unit stacks and unit parameters are representative.** Real inputs: Tetco M3 1.34, Henry Hub 2.68 and PJM Western Hub 46.99 from the EIA spot table (read 2026-11-01, the table shows no delivery date), the ISO-NE 2025 average gas price of 6.27, and EIA's 2025 heat rates. Every number was run in code.
+**Example. The unit stacks and unit parameters are representative.** Real inputs: Tetco M3 1.34, Henry Hub 2.68 and PJM Western Hub 46.99 from the EIA spot table (read 2026-11-01, traded on 2026-10-29), the ISO-NE 2025 average gas price of 6.27, and EIA's 2025 heat rates. Every number was run in code.
 
 **Step 1, delivered fuel.** Basis: $B=1.34-2.68=-1.34$ USD/MMBtu. Delivery cost is a representative 0.30.
 
@@ -264,11 +295,13 @@ $$c_W=7.0\times1.34+2=11.38,\qquad c_E=7.0\times6.27+2=45.89$$
 
 Solution: West 3,500 MW, East 2,500 MW, and the line is full at 500 MW. The LMPs are **11.38** and **45.89**. The difference is 34.51 USD/MWh, the same as $7.0\times(6.27-1.34)$. Load pays 171,810 USD and generators receive 154,555 USD. The remaining 17,255 USD equals the congestion revenue: $34.51\times500$. The ratios come out at 8.49 and 7.32. Neither is 7.0, because LMP also contains $A$, and $A$ weighs more when gas is cheap.
 
-**Step 9, oil moves below gas.** We have no real January oil price. For illustration we use the 2026-10-29 NY Harbor heating oil price of 4.66 USD/gallon.
+**Step 9, oil moves below gas.** The oil price is real: NY Harbor heating oil was 2.221 USD/gallon on 2026-01-27 (EIA). It stands in for what the plant pays. Delivery is left out, and many oil steam units burn residual oil instead.
 
-$$P_{oil}=\frac{4.66}{0.13735}=33.93\ \text{USD/MMBtu}$$
+$$P_{oil}=\frac{2.221}{0.13735}=16.17\ \text{USD/MMBtu}$$
 
-$$P_g^{*}=\frac{10.319}{7.0}\times33.93=50.01\quad(\text{oil steam}),\qquad P_g^{*}=\frac{13.145}{7.0}\times33.93=63.71\quad(\text{oil CT})$$
+$$P_g^{*}=\frac{10.319}{7.0}\times16.17=23.84\quad(\text{oil steam}),\qquad P_g^{*}=\frac{13.145}{7.0}\times16.17=30.36\quad(\text{oil CT})$$
+
+Gas at the northeastern hubs passed 100 that day, far above both.
 
 At gas of 100 the stack flips. In this scenario $E=0$ and $A=2$.
 
@@ -276,36 +309,36 @@ At gas of 100 the stack flips. In this scenario $E=0$ and $A=2$.
 |---|---:|---:|
 | Nuclear | 3,300 | 8.00 |
 | Hydro and imports | 2,500 | 25.00 |
-| Oil steam | 1,500 | 352.10 |
-| Oil CT (combustion turbine) | 800 | 447.98 |
+| Oil steam | 1,500 | 168.86 |
+| Oil CT (combustion turbine) | 800 | 214.55 |
 | New CC | 2,000 | 647.10 |
 | Average CC | 5,000 | 782.00 |
 | Gas steam | 1,000 | 1,031.30 |
 
 | Load MW | Marginal unit | $\lambda$ | $\lambda/P_g$ | Change in $\lambda$ with gas + 1 |
 |---:|---|---:|---:|---:|
-| 7,000 | Oil steam | 352.10 | 3.52 | 0.000 |
-| 8,000 | Oil CT | 447.98 | 4.48 | 0.000 |
+| 7,000 | Oil steam | 168.86 | 1.69 | 0.000 |
+| 8,000 | Oil CT | 214.55 | 2.15 | 0.000 |
 | 9,000 | New CC | 647.10 | 6.47 | 6.451 |
 | 12,000 | Average CC | 782.00 | 7.82 | 7.800 |
 
-At 8,000 MW the ratio is 4.48. No gas unit can run at that efficiency. This number is not a heat rate. It is a sign that the marginal fuel has changed.
+At 8,000 MW the ratio is 2.15. No gas unit can run at that efficiency. This number is not a heat rate. It is a sign that the marginal fuel has changed.
 
 **Step 10, the PJM offer on the same gas day.** The unit from Step 3 offers 685.90 USD/MWh at delivered gas of 100, or 754.49 with the 10 percent adder. The offer reaches 1,000 at 145.96 USD/MMBtu and 2,000 at 292.29. Crossing the first cap requires a verified cost. Past the second, the adder is zero and the offer used in the price calculation stops at 2,000.
 
 **Step 11, Fern's real numbers.** The PJM RTO day-ahead LMP averaged 362 USD/MWh and real-time 290. Uplift reached 805 million USD over ten days. On ICE, PJM Western Hub real-time peak for delivery on 2026-01-27 traded at 1,014.40 USD/MWh. That is not an LMP but the price of a product traded on ICE. The gas point for Western Hub at that hour is not known. If we assume gas was above 100, as the IMM reports for the northeastern hubs, the ratio is below $1014.40/100=10.14$. That is an ordinary number for a gas unit. Under that assumption, the market paid very expensive gas times a normal heat rate. Henry Hub was 17.19 the same day. If you build the ratio with Henry Hub, you get 59.01, a number that describes no plant. The spread between the northeastern hub and Henry Hub that day was at least 82.81 USD/MMBtu.
 :::
 
-In these numbers the chain stays visible all the way through, but in reality oil is not unlimited. According to the PJM IMM, the operator managed oil and dual-fuel units "to conserve oil for the forecasted peaks". According to EIA, oil rose to first place in the New England mix in some hours of January 24-26. A unit with limited inventory does not run in every hour the formula says it should. A model with fixed heat rates cannot capture these days. The model has to be able to switch the marginal fuel and account for the inventory limit.
+In these numbers the chain stays visible all the way through, but in reality oil is not unlimited. According to the PJM IMM, the operator managed oil and dual-fuel units "to conserve oil for the forecasted peaks". According to EIA, oil was the largest source in New England from around midday on January 24 until early on January 26. A unit with limited inventory does not run in every hour the formula says it should. A model with fixed heat rates cannot capture these days. The model has to be able to switch the marginal fuel and account for the inventory limit.
 
 ::: dikkat
 **$LMP/P_g$ is not a heat rate.** It is just the quotient of two prices. In EIA's table read on 2026-11-01, Western Hub at 46.99 gives a ratio of 35.07 against Tetco M3 at 1.34 and 17.53 against Henry Hub at 2.68. The choice of hub changes the result by a factor of two. If the ratio is between 7 and 11, gas may be marginal. If it is far above, think scarcity, another fuel or the wrong hub pairing. If it is far below, renewable output or another fuel that moved below gas may be setting the price.
 
-**Gas passing oil does not mean oil is cheap.** In this example, with gas at 40 USD/MMBtu and oil at 33.93, gas is more expensive per MMBtu. But the 7.0 gas unit carries 280.00 USD/MWh of fuel cost and the 10.319 oil unit 350.10. The comparison is made per MWh. In this example the switch is not at 33.93 but at 50.01.
+**Gas passing oil does not mean oil is cheap.** With gas at 20 USD/MMBtu and oil at 16.17, gas is more expensive per MMBtu. But the 7.0 gas unit carries 140.00 USD/MWh of fuel cost and the 10.319 oil unit 166.86. The comparison is made per MWh. In this example the switch is not at 16.17 but at 23.84.
 
-**The switch price is not a single number.** With oil at 33.93 USD/MMBtu, the oil steam unit switches at 34.01 against the 10.293 gas steam unit and at 54.27 against the 6.451 new CC. Say which pair you chose.
+**The switch price is not a single number.** With oil at 16.17 USD/MMBtu, the oil steam unit switches at 16.21 against the 10.293 gas steam unit and at 25.87 against the 6.451 new CC. Say which pair you chose.
 
-**The oil price here is an October price.** 33.93 and the switch prices derived from it illustrate the mechanism. They are not the real January 2026 threshold.
+**The switch price moves with oil.** On 2026-10-29 the same heating oil cost 4.657 USD/gallon, or 33.91 USD/MMBtu. The oil steam switch price against the 7.0 unit was then 49.99, about twice the January figure.
 :::
 
 ## Where you see it in the data
@@ -318,7 +351,7 @@ The stack and offers are not public in real time. Price, gas and marginal fuel a
 | PJM Data Miner 2 | `da_hrl_lmps`, `rt_hrl_lmps`, `rt_fivemin_hrl_lmps` | `total_lmp_da`, `system_energy_price_da`, `congestion_price_da`, `marginal_loss_price_da`, `_rt` for real-time |
 | PJM Data Miner 2 | `energy_market_offers` | Offers are published masked, four months later |
 | Monitoring Analytics (PJM IMM) | `data/marginal_fuel.shtml` | Hourly marginal fuel share, from five-minute counts |
-| MISO Market Reports | `_rt_mf.xlsx`; "fuel on the margin" in the API | Marginal fuel |
+| MISO Market Reports | `_rt_mf.xlsx`, Real-Time Fuel on the Margin | Marginal fuel |
 | SPP portal | `FUEL-ON-MARGIN`; masked offers at D+90: `DA-ENERGY-OFFERS`, `RTBM-ENERGY-OFFERS` | Daily file |
 | ISO-NE | `/transform/csv/genfuelmix` | `Marginal Flag`; AMR Table 4-2 for an annual check |
 | NYISO | IMM SOM report, Figures A-3 and A-5 | Hours above 8 and 11 MMBtu/MWh |
@@ -329,7 +362,7 @@ The stack and offers are not public in real time. Price, gas and marginal fuel a
 
 Fuel Cost Policy documents and cost-based offers are not published. Daily gas prices by hub sit in paid feeds. During Fern, the PJM IMM gave them as charts, not tables.
 
-The PJM field names come from the code of the `gridstatus` client. PJM rows are versioned, so if you do not use `row_is_current=true` you will double count.
+The PJM field names come from the code of the `gridstatus` client. PJM rows are versioned, so if you do not use `row_is_current=true` you will double count. The SPP and ISO-NE file names were last checked on 2026-11-01.
 
 A practical reading: take the LMP for the bus you care about, match it to the index on the same pipeline, compute $(LMP-A)/(P_g+E)$ and compare it with the marginal fuel file. If the file says gas and the ratio is between 7 and 11, the chain is working that hour. If the file does not say gas, do not read the ratio as a heat rate.
 :::

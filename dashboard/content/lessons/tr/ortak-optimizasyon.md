@@ -3,58 +3,73 @@ id: ortak-optimizasyon
 track: rezerv
 title: "Ortak optimizasyon: rezerv fiyatı LMP'ye nasıl girer"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 labs: [rezerv-kitlik]
 sources:
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26 (yürürlük 2025-09-30)"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27 (yürürlük 2026-09-30)"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "4.3, 5.2, 5.2.1 ile 5.2.3, 5.2.5.1, 5.2.5.2 (PDF s. 213, 219-225)"
-  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 137 (2026-07-28)"
+    section: "4.3, 5.2, 5.2.1 ile 5.2.3, 5.2.5.1, 5.2.5.2"
+  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "2.2, 2.8, 2.9, 3.6, 4.3.3, 4.4.5"
+    section: "2.2, 2.8, 2.9, 2.9.1, 3.6, 3.7.6, 4.3.3, 4.4.1, 4.4.5"
   - title: "PJM Operating Agreement, Schedule 1"
-    url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
-    section: "2.5(a)"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104 (2026-03-01)"
+    url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
+    section: "2.5(a), 2.5.1(a)"
+  - title: "PJM, Formation of Locational Marginal Pricing and its System Energy Component During Reserve Shortage Events (2023-03-07)"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/energy/real-time/reserve-shortage-pricing-paper.pdf"
+    section: "s. 4-6, 3,700 dolarlık tavan"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "6, 7, 19"
-  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 3"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "Kıtlık aralığı sayıları, Ocak-Haziran 2026"
-  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 10"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf"
-    section: "s. 7"
+    section: "4.2, 6, 7, 19"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf"
+    section: "Kıtlık aralığı sayıları, Ocak-Eylül 2026, 3,700 dolarlık tavan"
+  - title: "Monitoring Analytics, PJM State of the Market Q3 2026, Section 10"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec10.pdf"
+    section: "Regulation Market, birlikte optimizasyon ve iki faz"
   - title: "ISO-NE Market Rule 1, Sections 1 to 12 (sayfa tarihi 2026-11-01)"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.2.7A(b), III.2.7A(c)"
   - title: "ISO-NE IMM Markets Primer (2025)"
     url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
-    section: "s. 54, participation payment principle"
+    section: "6.4.2, s. 54, participation payment principle"
   - title: "ISO-NE 2025 EMM Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
     section: "s. 52"
-  - title: "NYISO Market Services Tariff (yayım 2026-10-29)"
+  - title: "NYISO Market Services Tariff, Rate Schedule 3 ve 4 (15.4 yürürlük 2026-09-16, ER25-2382-002)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "15.3.5.3, 15.4.4.3"
-  - title: "SPP Integrated Marketplace Protocols v120 (2026-10-16)"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
+    section: "15.3.5.3, 15.4.4.3, 15.4.5.1, 15.4.6.1"
+  - title: "SPP Integrated Marketplace Protocols v121 (2026-11-03)"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "4.1.5(2)(a)"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 8, 125, 160"
+    section: "PDF s. 147, 160-162"
+  - title: "ERCOT Nodal Protocols, Section 4 (2026-12-01)"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "4.4.12, s. 4-80 ile 4-84, ASDC ve AORDC"
+  - title: "ERCOT Nodal Protocols, Section 6 (2026-12-01)"
+    url: "https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx"
+    section: "6.5.7.3(14)(d), fiyat tavanı"
+  - title: "ERCOT 2026 Biennial Report on ORDC and ASDC (2026-11-04)"
+    url: "https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf"
+    section: "PDF s. 11, PUCT kararı 2026-08-20"
   - title: "FERC Order 825, 81 FR 42882 (2016-06-30)"
     url: "https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf"
     section: "Kıtlık fiyatı kuralı"
   - title: "18 CFR 35.28(g)(1)(iv)(A)"
     url: "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28"
     section: "(g)(1)(iv)(A)"
-  - title: "MISO Market Reports, ASM MCP dosyaları (canlı test 2026-11-01)"
+  - title: "MISO Market Reports, ASM MCP dosyaları (okuma 2026-12-28)"
     url: "https://docs.misoenergy.org/marketreports/20261030_asm_expost_damcp.csv"
     section: "MCP Type, HE 1 ile HE 24"
   - title: "ERCOT public API spec"
     url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
-    section: "/np4-188-cd/dam_clear_price_for_cap"
+    section: "/np4-188-cd/dam_clear_price_for_cap, /np6-332-cd, /np6-331-cd, /np4-212-cd"
+  - title: "SPP Markets Public Data Guide and Samples v36 (2026-09-17)"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "DA-MCP ve RTBM-MCP dosyaları"
   - title: "gridstatus istemci kodu, pjm.py (ikincil kaynak, alan adları)"
     url: "https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/pjm.py"
     section: "reserve_market_results, da_reserve_market_results"
@@ -100,17 +115,18 @@ Yük artarken sistem üç durumdan geçer.
 
 Üçüncü durumun sonucu önemlidir: kıtlık bir enerji olayıdır. Rezerv piyasasına hiç girmeyen biri bile, enerji pozisyonu varsa kıtlığın bedelini LMP üzerinden öder veya kazanır. PJM'in Manual 11 §2.2 metni kıtlığın nereye düştüğünü söyler: System Energy Price, rezerv eksikliğinde penalty factor'ün bir kısmını içerebilir.
 
-Fiyatın kendisi üreticiyi kayıtsız bırakır. MW'ını enerji olarak satan da rezerv olarak tutan da aynı marjı alır. MISO bunu açıkça yazar: ortak çözümde teklif maliyeti ve opportunity cost temizleme fiyatlarıyla geri kazanılır, bu yüzden marjinal birimler için ayrı opportunity cost hesabı gereksizdir (BPM-002 §5.2). PJM Operating Agreement Schedule 1 §2.5(a) aynı bağı enerji tarafından söyler: marjinal MW rezervi enerjiye çevirerek geliyorsa LMP bu takasın opportunity cost'unu içerir.
+Fiyatın kendisi üreticiyi kayıtsız bırakır. MW'ını enerji olarak satan da rezerv olarak tutan da aynı marjı alır. MISO bunu açıkça yazar: ortak çözümde teklif maliyeti ve opportunity cost temizleme fiyatlarıyla geri kazanılır, bu yüzden ayrı opportunity cost hesabı gereksizdir (BPM-002 §5.2). PJM Operating Agreement Schedule 1 §2.5(a) aynı bağı enerji tarafından söyler: marjinal MW rezervi enerjiye çevirerek geliyorsa LMP bu takasın opportunity cost'unu içerir.
 
 Birden çok rezerv ürünü varsa ürünler iç içedir. Regulation, operatörün kontrol sinyalini saniyeler içinde izleyen üründür ve Spinning Reserve yerine geçebilir. Spinning, yani senkron bekleyen rezerv de Supplemental Reserve yerine geçebilir. ISO-NE'nin izleyicisi kuralı participation payment principle diye adlandırır: bir ürün, doldurmaya yardım ettiği her rezerv kısıtı için ödeme alır.
 
-**Yürürlük tarihleri, 2026-11-01 itibarıyla:**
+**Yürürlük tarihleri, 2026-12-28 itibarıyla:**
 
 | Tarih | Piyasa | Değişiklik |
 |---|---|---|
 | 2025-03-01 | ISO-NE | Day-Ahead Ancillary Services başladı. Dört ürün enerjiyle birlikte optimize edilir, çizelgeler gerçek zaman fiyatına bağlı call opsiyonu gibi uzlaşır |
-| 2025-10-01 | PJM | Regulation, synchronized reserve ve enerjiyle birlikte optimize edilmeye başladı |
-| 2025-12-05 | ERCOT | RTC+B (Real-Time Co-optimization plus Batteries) devreye girdi, ORDC eklentisi bitti, yerine ASDC geldi. ASDC gözden geçirmesi 2026 için ERCOT'un öncelik listesinin başında |
+| 2025-10-01 | PJM | Regulation yeniden tasarımı, 1. faz: tek sinyal, tek ürün. Regulation zaten synchronized reserve ve enerjiyle birlikte optimize ediliyordu |
+| 2025-12-05 | ERCOT | RTC+B (Real-Time Co-optimization plus Batteries) devreye girdi, ORDC eklentisi bitti, yerine ASDC geldi. PUCT 2026-08-20'de ASDC'lerin eski toplam ORDC'ye bağlı kalmak zorunda olmadığına karar verdi; ERCOT 2027'de değişiklik önermeyi bekliyor |
+| 2026-12-01 | PJM | Regulation yeniden tasarımı, 2. faz: iki ürün, RegUp ve RegDn, her birinin kendi gereksinimi ve fiyatı |
 
 ## Hesap
 
@@ -186,16 +202,16 @@ $OR$ toplam Operating Reserve kısıtının, $RS$ Regulating artı Spinning kıs
 
 | Piyasa | Fiyat kuralı | Opportunity cost nerede | Kural |
 |---|---|---|---|
-| MISO | Yukarıdaki gölge fiyat toplamı | MCP içinde. Marjinal birimler için ayrı hesap "unnecessary" | BPM-002 r26 §5.2 |
-| PJM | $\mathrm{SecRMCP}=\pi_{30}$, $\mathrm{NSRMCP}=\min(\pi_{30}+\pi_{PR},1{,}275)$, $\mathrm{SRMCP}=\min(\pi_{30}+\pi_{PR}+\pi_{SR},1{,}700)$. Basamaklar $850 ve $300 | Fiyat ürün ikamesini içerir. Regulation fiyatı vazgeçilen kârı hesaba katar. Ayrıca LOC (lost opportunity cost) kredileri vardır | M11 §3.6, §4.3.3, §4.4.5. M28 §6, §7, §19 |
-| NYISO | $P_{Spin}^{West}=SP_1+SP_2+SP_3$ | Gölge fiyat vazgeçilen enerji marjını içerir. Margin assurance ve bid guarantee de vardır | MST 15.4.4.3, 15.3.5.3 |
+| MISO | Yukarıdaki gölge fiyat toplamı | MCP içinde. Ayrı hesap "unnecessary" | BPM-002 r27 §5.2, §5.2.3 |
+| PJM | $\mathrm{SecRMCP}=\pi_{30}$, $\mathrm{NSRMCP}=\min(\pi_{30}+\pi_{PR},1{,}275)$, $\mathrm{SRMCP}=\min(\pi_{30}+\pi_{PR}+\pi_{SR},1{,}700)$. Basamaklar $850 ve $300 | Fiyat ürün ikamesini içerir. RegUp ve RegDn fiyatları vazgeçilen kârı hesaba katar. Ayrıca LOC (lost opportunity cost) kredileri vardır | M11 §3.6, §4.3.3, §4.4.5. M28 §4.2, §6, §7, §19 |
+| NYISO | $P_{Spin}^{West}=SP_1+SP_2+SP_3$ | $SP$, 30 dakika, 10 dakika ve spinning kısıtlarının gölge fiyatıdır, bu yüzden vazgeçilen enerji marjını taşır. Regulation sağlayanlar ayrıca margin assurance ve bid cost guarantee alabilir | MST 15.4.5.1, 15.4.6.1, 15.3.5.3 |
 | ISO-NE | $P_{TMNSR}=\pi_{10}+P_{TMOR}$, $P_{TMSR}=\pi_{Spin}+P_{TMNSR}$ | Kıtlık dışında fiyat, en yüksek birime özgü opportunity cost'tur: LMP eksi yeniden dağıtılan kaynağın teklifi | Market Rule 1 III.2.7A(b) ve (c) |
-| SPP | Eksik ürünün fiyatı üst ürünlere ve LMP'ye yansır. Metnin örneği: 50 MW Supplemental eksikliğinde $1,100/MW, Spin ve Regulation-Up MCP'sinde ve enerji LMP'sinde görünür | Ortak çözümün içinde | Protocols v120 §4.1.5(2)(a) |
-| ERCOT | 2025-12-05'ten beri her SCED aralığında ürün başına MCPC ve eğimli ASDC. Kısmi yüklü ünite için $\lambda=c_i+\mathrm{MCPC}_p-\rho_{ip}$ | SCED içinde | Protocol metni okunamadı. Form, izleyicinin anlatımından çıkan standart formdur, ERCOT'un kendi yazımı değildir |
+| SPP | Eksik ürünün fiyatı üst ürünlere ve LMP'ye yansır. Metnin örneği: 50 MW Supplemental eksikliğinde $1,100/MW, Spin ve Regulation-Up MCP'sinde ve enerji LMP'sinde görünür | Ortak çözümün içinde | Protocols v121 §4.1.5(2)(a) |
+| ERCOT | 2025-12-05'ten beri her SCED aralığında ürün başına MCPC ve eğimli ASDC. Kısmi yüklü ünite için $\lambda=c_i+\mathrm{MCPC}_p-\rho_{ip}$ | SCED içinde | Eğriler ve tavan Nodal Protocols 4.4.12 ve 6.5.7.3(14)(d)'dedir: system lambda ve MCPC, VOLL'de durur. Formül standart formdur, ERCOT'un kendi yazımı değildir ve bu tavandan önce geçerlidir |
 
-CAISO'nun tarife ve kılavuzları bu çalışmanın kaynak notlarına girmedi, bu yüzden tabloda yok.
+CAISO'nun sitesi ağımızdan açılmıyor, bu yüzden CAISO tabloda yok.
 
-PJM'de bu toplamın bir de üst sınırı vardır. M11 §2.9, rezerv kıtlığında enerji bileşeninin en çok $2,000 enerji teklif tavanı artı $1,700 olabileceğini yazar. $1,700, birinci basamağın iki katıdır:
+PJM'de enerji bileşeninin kendi tavanı vardır. Tablodaki $1,275 ve $1,700 tavanları rezerve ödenen fiyatı sınırlar, LMP'yi değil: LMP gölge fiyatların tam toplamını alır. M11 §2.9, rezerv kıtlığında enerji bileşeninin en çok $2,000 enerji teklif tavanı artı $1,700 olabileceğini yazar. $1,700, birinci basamağın iki katıdır:
 
 ::: formul
 $$
@@ -203,7 +219,7 @@ $$
 $$
 :::
 
-Tavana tıkanıklık ve kayıp bileşenleri dahil değildir. Kılavuz tavanı söyler, ama pricing run içinde tam olarak nasıl uygulandığını söylemez.
+Tavana tıkanıklık ve kayıp bileşenleri dahil değildir. PJM'in 2023 makalesi bunu system energy price üzerindeki idari bir tavan olarak anlatır, IMM ise tavanın pricing run sonucuna, optimizasyonun dışında uygulandığını yazar. Rakamlar `ceza-faktorleri` dersinde çözülür.
 
 ::: dikkat
 **Özdeşlik sınır içindeki ünite içindir.** Yalnız $g_i>0$ ve $r_i>0$ olan ünitede kullan, $\kappa_i$ terimini de atma. $r_i=0$ ise eşitlik yerine eşitsizlik vardır: $\mu\le\rho_i+\nu_i$. Enerji üretmeyen ünitede de $\lambda$ bağı kurulmaz.
@@ -214,7 +230,7 @@ Tavana tıkanıklık ve kayıp bileşenleri dahil değildir. Kılavuz tavanı s�
 :::
 
 ::: dikkat
-**Kıtlık fiyatını tetikleyen fiyatlama çalışmasıdır, sahadaki durum değil.** 18 CFR 35.28(g)(1)(iv)(A), kıtlık fiyatını enerji veya rezerv eksikliğinin "is indicated during the pricing of resources for that interval" olduğu aralıklar için ister. Ocak-Haziran 2026'da PJM'de 2,330 beş dakikalık aralıkta en az bir gerçek zamanlı SCED çözümü eksik kaldı. Yalnız 102 aralık, 23 günde, kıtlık fiyatı aldı. Bu sayı, eksik çözüm görülen aralıkların yüzde 4.4'üne denk gelir.
+**Kıtlık fiyatını tetikleyen fiyatlama çalışmasıdır, sahadaki durum değil.** 18 CFR 35.28(g)(1)(iv)(A), kıtlık fiyatını enerji veya rezerv eksikliğinin "is indicated during the pricing of resources for that interval" olduğu aralıklar için ister. Ocak-Eylül 2026'da PJM'de 3,342 beş dakikalık aralıkta en az bir gerçek zamanlı SCED çözümü eksik kaldı. Yalnız 345 aralık, 36 günde, kıtlık fiyatı aldı. Bu sayı, eksik çözüm görülen aralıkların yüzde 10.3'üne denk gelir.
 :::
 
 ## Örnek
@@ -314,7 +330,7 @@ Her LMP ve MCP, problemi bir MW fazlayla yeniden çözüp farkı alarak da aynı
 :::
 
 ::: ornek
-**Örnek 3: MISO'nun yayımladığı iki örnek.** Girdiler ve "yayımlanan" sonuçlar BPM-002 r26 §5.2.5.1 ve §5.2.5.2'den gelir. Bunlar kılavuz örnekleridir, piyasa verisi değildir. Aynı girdileri kendi LP'mizle çözdük, her değer tuttu.
+**Örnek 3: MISO'nun yayımladığı iki örnek.** Girdiler ve "yayımlanan" sonuçlar BPM-002 r27 §5.2.5.1 ve §5.2.5.2'den gelir. Bunlar kılavuz örnekleridir, piyasa verisi değildir. Aynı girdileri kendi LP'mizle çözdük, her fiyat tuttu. İkinci örnekte G1, Spin ve Supplemental'ı aynı $3'ten teklif eder, bu yüzden ikisi arasındaki pay eşitliktir; tablo MISO'nun payını gösterir, maliyeti aynıdır.
 
 *§5.2.5.1, kıtlık yok.* G1 800 MW: enerji $20, Regulation $4, Spin $5, Supplemental $6. G2 800 MW: $25, $11, $10, $9. G3 çevrimdışı, 200 MW, Supplemental $8. Yük 1,300 MW. Gereksinimler: Regulation 50 MW, Regulation artı Spin 100 MW, Operating Reserve 150 MW.
 
@@ -360,11 +376,11 @@ Yükü 150 MW'tan 178 MW'a çıkar ve LMP'nin 165 ve 175 MW eşiklerinde nasıl 
 ## Veride nerede görürsün
 
 ::: veri
-**MISO.** Girişsiz CSV: `docs.misoenergy.org/marketreports/YYYYMMDD_asm_expost_damcp.csv` gün öncesi, `_asm_rtmcp_prelim.csv` ve `_asm_rtmcp_final.csv` gerçek zaman. Satırda düğüm veya bölge, `MCP Type`, sonra `HE 1` ile `HE 24` gelir (saatler EST). Tipler: `GENREGMCP`, `GENSPINMCP`, `GENSUPPMCP`, `DEMREGMCP`, `DEMSPINMCP`, `DEMSUPPMCP`, `REGMILEAGEMCP`. Prelim dosya "settlement quality" değildir. LMP aynı yerde: `_da_expost_lmp.csv`, `_rt_lmp_final.csv`.
+**MISO.** Girişsiz CSV: `docs.misoenergy.org/marketreports/YYYYMMDD_asm_expost_damcp.csv` gün öncesi, `_asm_rtmcp_prelim.csv` ve `_asm_rtmcp_final.csv` gerçek zaman. Satırda düğüm veya bölge, `MCP Type`, sonra `HE 1` ile `HE 24` gelir (saatler EST). Tipler: `GENREGMCP`, `GENSPINMCP`, `GENSUPPMCP`, `DEMREGMCP`, `DEMSPINMCP`, `DEMSUPPMCP`, `REGMILEAGEMCP` (yalnız gerçek zaman). İki gerçek zaman dosyası da "Not settlement quality data" notunu taşır. Prelim dosya birkaç hafta sonra kaldırılır. LMP aynı yerde: `_da_expost_lmp.csv`, `_rt_lmp_final.csv`.
 
 Gerçek veri, 2026-10-30, MISO geneli, \$/MW-saat:
 
-| Tip | Gün öncesi ort., en az, en çok | Gerçek zaman prelim ort., en az, en çok |
+| Tip | Gün öncesi ort., en az, en çok | Gerçek zaman final ort., en az, en çok |
 |---|---:|---:|
 | `GENREGMCP` | 20.08, 17.16, 28.03 | 17.07, 12.57, 24.86 |
 | `GENSPINMCP` | 2.82, 0.50, 7.00 | 1.16, 0.18, 3.85 |
@@ -372,15 +388,15 @@ Gerçek veri, 2026-10-30, MISO geneli, \$/MW-saat:
 
 Regulation, Spin ve Supplemental sırası iç içe yapıyı gösterir: üst ürün alt ürünün altında fiyatlanmaz.
 
-**PJM.** Data Miner 2 beslemeleri `reserve_market_results` ve `da_reserve_market_results`. Alanlar `service`, `mcp`, `mcp_capped`, `as_req_mw`, `total_mw`, `as_mw`. Alan adları gridstatus kodundan gelir, yani ikincil kaynaktır. M11 ayrıca `ancillary_services_fivemin_hrl` beslemesini adlandırır. `api.pjm.com` API anahtarı ister. LMP tarafı `rt_fivemin_hrl_lmps` ve `da_hrl_lmps`, enerji, tıkanıklık ve kayıp kolonlarıyla.
+**PJM.** Data Miner 2 beslemeleri `reserve_market_results` ve `da_reserve_market_results`. Alanlar `service`, `mcp`, `mcp_capped`, `as_req_mw`, `total_mw`, `as_mw`. Alan adları gridstatus kodundan gelir, yani ikincil kaynaktır. Regulation için M11 §3.7.6 `ancillary_services_fivemin_hrl` beslemesini adlandırır. `api.pjm.com` API anahtarı ister. LMP tarafı `rt_fivemin_hrl_lmps` ve `da_hrl_lmps`, enerji, tıkanıklık ve kayıp kolonlarıyla.
 
-**ERCOT.** Gün öncesi: NP4-188-CD, `/np4-188-cd/dam_clear_price_for_cap`, `ancillaryType` ve `MCPC` alanları. Gerçek zaman: rapor 24891 SCED aralığı başına MCPC, 24898 on beş dakikalık sürüm. Eğriler: rapor 24893, kolonlar `ASType`, `DemandCurvePoint`, `Quantity`, `Price`. LMP: NP6-788-CD. Rapor numaraları gridstatus kodundan gelir ve yayımlı API spec RTC+B'nin gerisindedir.
+**ERCOT.** Gün öncesi: NP4-188-CD, `/np4-188-cd/dam_clear_price_for_cap`, `ancillaryType` ve `MCPC` alanları. Gerçek zaman: NP6-332-CD (rapor 24891) SCED aralığı başına MCPC, NP6-331-CD (24898) on beş dakikalık sürüm. Eğriler: NP4-212-CD (24893), kolonlar `ASType`, `DemandCurvePoint`, `Quantity`, `Price`. LMP: NP6-788-CD. Beş haneli rapor numaraları ve eğri kolonları gridstatus kodundan gelir, yani ikincil kaynaktır.
 
-**ISO-NE.** `iso-ne.com/transform/csv/daasreservedata` gün öncesi temizleme fiyatları, `finalhourlyreserveprice` gerçek zaman nihai saatlik fiyat. Giriş gerekmez, ama bu yol herhangi bir açık sayfadan alınan oturum çerezi ister.
+**ISO-NE.** `iso-ne.com/transform/csv/daasreservedata` gün öncesi temizleme fiyatları, `finalhourlyreserveprice` gerçek zaman nihai saatlik fiyat. Tarayıcıda giriş gerekmez. Düz bir betik indirmesi reddedilir (2026-12-28'de 403).
 
-**NYISO.** `damasp` ve `rtasp` kümeleri, klasör adları `DAM_ASP` ve `RT_ASP`.
+**NYISO.** `damasp` ve `rtasp` kümeleri (adlar gridstatus kodundan gelir, ikincil kaynaktır; NYISO'nun sitesi ağımızdan açılmıyor).
 
-**SPP.** Portal klasörleri `da-mcp`, `rtbm-mcp`. Rezerv bölgesi başına saatlik ve beş dakikalık. Portal bu çalışmanın ağından zaman aşımına uğradı, dosyalar açılmadı.
+**SPP.** Portal sayfaları `da-mcp` ve `rtbm-mcp`, rezerv bölgesi başına saatlik ve beş dakikalık, kolonlar `RegUP`, `RegDN`, `Spin`, `Supp`, `RampUP`, `RampDN`, `UncUP`. Kolonlar SPP'nin Public Data Guide belgesindeki örnek dosyalardan gelir; portalın kendisi ağımızdan açılmıyor.
 
 **LMP içinde kıtlığın ayrı kolonu yoktur.** Kıtlık enerji bileşenine düşer, PJM'de System Energy Price içindedir. Kaynağı görmek için LMP'yi MCP ile aynı aralıkta yan yana koy. Kapasite kirası $\nu_i$ hiçbir piyasada yayımlanmaz. Gecikmeyle yayımlanan ünite tekliflerinden $\lambda-c_i$ olarak bulunur.
 :::

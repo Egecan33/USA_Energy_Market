@@ -163,8 +163,8 @@
         "c41": "RT settlement price, $/MWh",
         "c42": "INC, sell DA",
         "c43": "DEC, buy DA",
-        "c44": "Uplift averages are simple averages of daily rates. LOC peaked at 31.756 $/MWh in the first half of 2026; a typical day may be much lower. The rate is calculated after the trade and is unknown when bidding.",
-        "c45": "Deviations at the same location net out, so the actual charge can be lower. PJM administrative fees are excluded. Dispatch Differential LOC, averaging 0.002 $/MWh, is also excluded because IMM Table 4-14 does not identify who pays it."
+        "c44": "Uplift averages are simple averages of daily rates. January 2026 alone held 91.0 of the 144.5 million dollars of first-half LOC credits, so a typical day may be much lower. The rate is calculated after the trade and is unknown when bidding.",
+        "c45": "Deviations at the same location net out, so the actual charge can be lower. PJM administrative fees are excluded. Dispatch Differential LOC, averaging 0.002 $/MWh, is also excluded because real-time load and exports pay it (Manual 28 §5.3.6)."
       },
       "tr": {
         "c0": "Kalem",
@@ -211,8 +211,8 @@
         "c41": "RT kapanış, $/MWh",
         "c42": "INC, DA’da sat",
         "c43": "DEC, DA’da al",
-        "c44": "Uplift ortalaması günlük oranların basit ortalamasıdır. LOC oranı 2026 ilk yarıda 31,756 $/MWh ile zirve yaptı, tipik gün muhtemelen çok daha düşüktür. Oran işlemden sonra hesaplanır, teklif anında bilinmez.",
-        "c45": "Aynı lokasyondaki sapmalar netleşir, gerçek ödeme bu hesaptan düşük olabilir. PJM idari ücretleri dahil değildir. Ortalaması 0,002 $/MWh olan Dispatch Differential LOC oranı da dahil değildir, çünkü IMM Table 4-14 bu oranı kimin ödediğini listelemiyor."
+        "c44": "Uplift ortalaması günlük oranların basit ortalamasıdır. İlk yarının 144,5 milyon dolarlık LOC kredisinin 91,0 milyonu yalnız Ocak 2026'dadır, tipik gün muhtemelen çok daha düşüktür. Oran işlemden sonra hesaplanır, teklif anında bilinmez.",
+        "c45": "Aynı lokasyondaki sapmalar netleşir, gerçek ödeme bu hesaptan düşük olabilir. PJM idari ücretleri dahil değildir. Ortalaması 0,002 $/MWh olan Dispatch Differential LOC oranı da dahil değildir, çünkü onu gerçek zamanlı yük ve ihracat öder (Manual 28 §5.3.6)."
       }
     },
     // END LANGUAGE COPY

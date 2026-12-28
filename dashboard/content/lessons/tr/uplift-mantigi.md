@@ -3,61 +3,77 @@ id: uplift-mantigi
 track: uzlasma
 title: "Uplift neden var: make-whole ve PJM operating reserve"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [uplift-makewhole]
 sources:
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, yürürlük 2026-03-01"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§5.1, §5.2, §5.2.1 (PDF s. 43-49), §5.3, §5.3.1, §5.3.2, §5.3.2.1-5.3.2.5 (PDF s. 61-66), §1A.1 (yük için saatlik değer)"
-  - title: "PJM Manual 29: Billing"
+    section: "§5.1-5.2.1, PDF s. 45-53 (krediler); §5.3-5.3.2.5, PDF s. 65-71 (kim öder, sapmalar); §1A.1, PDF s. 18 (yük için saatlik değer)"
+  - title: "PJM Manual 29: Billing, Rev. 32, yürürlük 2025-05-21"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
-    section: "Operating Reserve (Day-ahead) ve (Balancing) fatura satırları. Bölüm numarası okunmadı"
+    section: "§2.2, PDF s. 13 (Operating Reserve fatura satırları)"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
     section: "PDF s. 1 (segmentler), s. 2 (Fern, yoğunlaşma), s. 6 (dispatch takibi kuralı), Table 4-1 PDF s. 7, Table 4-8 ve 4-9 PDF s. 14, Table 4-10 ve 4-11 PDF s. 15, Table 4-13 PDF s. 16, Table 4-14 PDF s. 17, Table 4-15 PDF s. 18"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 4"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf"
+    section: "PDF s. 3 (ilk dokuz ay toplamı), s. 7 (dispatch takibi kuralı, 2027'nin ilk yarısı)"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 3"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "s. 246 (virtual işlemler ve UTC'ler uplift öder, 2020-11-01'den beri)"
+    section: "PDF s. 51, 70 (virtual işlemler ve UTC'ler uplift öder, 2020-11-01'den beri)"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec4.pdf"
-    section: "PDF s. 2, Table 4-1 PDF s. 7, dipnot 7 (Order 844 ve üniteye özel yayın)"
-  - title: "FERC Order 844, Federal Register, 2018-04-25"
+    section: "PDF s. 2, Table 4-1 PDF s. 7, PDF s. 4-5 (Order 844 ve üniteye özel yayın)"
+  - title: "FERC Order 844, 83 FR 18134, 2018-04-25"
     url: "https://www.govinfo.gov/content/pkg/FR-2018-04-25/html/2018-08609.htm"
     section: "Bölge ve kaynak bazında aylık uplift raporu. Real-time uplift dağıtım önerisi geri çekildi"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
+    url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
+    section: "§2.14, PDF s. 78-79 (BORCA)"
   - title: "Potomac Economics, 2025 State of the Market Report for the MISO Electricity Markets"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
     section: "s. 13 (uplift neden izlenir), PDF s. 13, 14, 60 (RSG tutarları)"
-  - title: "MISO MS-OP-029 r59 ve MS-OP-031 r48, BPM-005 Market Settlements paketi"
+  - title: "MISO MS-OP-029 r61 (2026-11-11) ve MS-OP-031 r51 (2026-12-01), BPM-005 Market Settlements paketi"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "MS-OP-029 B.11-B.12, D.14-D.15. MS-OP-031 §D.7 (gün ve Commitment Period pencereleri)"
+    section: "MS-OP-029 B.11-B.12, PDF s. 105-121; D.13.5, PDF s. 271-272; D.14-D.15, PDF s. 279-317. MS-OP-031 §D.7, PDF s. 49 (gün ve Commitment Period pencereleri)"
   - title: "Potomac Economics, 2025 NYISO State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
     section: "PDF s. 95 (guarantee payment uplift)"
   - title: "NYISO Market Services Tariff, Attachment C"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§18.2.2, yürürlük 2025-10-31"
+    section: "§18.2.2, PDF s. 608, yürürlük 2025-10-31"
+  - title: "NYISO Open Access Transmission Tariff, Rate Schedule 1, yürürlük 2025-10-31"
+    url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
+    section: "§6.1.10, §6.1.12, PDF s. 254-259 (DAMAP ve BPCG'yi kim öder)"
   - title: "ISO New England Market Rule 1, Appendix F, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf"
-    section: "§III.F.2.2.2.5, §III.F.3.1.1(f), §III.F.3.2, §III.F.4"
+    section: "§III.F.2.1.2, PDF s. 10; §III.F.2.2.2.5, PDF s. 20; §III.F.3.1.1-2, PDF s. 44-46; §III.F.4, PDF s. 55"
   - title: "ISO-NE Internal Market Monitor, 2025 Annual Markets Report"
     url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
-    section: "s. 13 (NCPC 0.04 milyar dolar, ikincil kaynak üzerinden)"
+    section: "PDF s. 16 (NCPC 42 milyon dolar)"
   - title: "SPP Market Monitoring Unit, 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
     section: "PDF s. 15, 19"
-  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-18"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-17"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.6.12-13, §2.7.8, §2.7.10"
+    section: "§2.6.12-13, PDF s. 95, 145; §2.7.8, PDF s. 345; §2.7.10, PDF s. 452"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "PDF s. 99, 101, 102 (RUC make-whole, clawback, NPRR 1172)"
+    section: "PDF s. 99, 101, 102 (RUC make-whole, clawback, maliyeti kim öder)"
+  - title: "BPA 2026 Transmission, Ancillary, and Control Area Service Rate Schedules (BP-26, Appendix E)"
+    url: "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26/Final-Proposal/Appendix-EFinal-Proposal-Transmission-Rate-Schedules-and-GRSPsBP26A01AP02.pdf"
+    section: "Section IV.F, PDF s. 76; EIM Measured Demand tanımı, PDF s. 119"
   - title: "BPA, EIM 101 Workshop, 2018-09-13"
     url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
     section: "s. 77 (WEIM uplift dağıtımı)"
   - title: "PJM Data Dictionary"
     url: "https://www.pjm.com/markets-and-operations/data-dictionary"
-    section: "prelim_or_rates tanımı ve düzeltme süresi"
+    section: "Preliminary Operating Reserves Rates tanımı ve düzeltme süresi"
+  - title: "PJM Data Miner 2 API Guide, Version 15, 2026-02-10"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "s. 23 (gen_specific_uplift_credit), s. 35 (ops_init_commit), s. 39 (prelim_or_rates), s. 48 (uplift_by_zone, uplift_charges_by_zone)"
 quiz:
   - q: "Bir ünite PJM emriyle 2 saat 30 MW çalışıyor, day-ahead programı yok. Start-up 900 dolar, no-load 150 dolar/saat, enerji teklifi 60 dolar/MWh, LMP 45 dolar/MWh. Balancing kredisi kaç dolar olur?"
     choices: ["900", "1,200", "2,100", "4,800"]
@@ -106,7 +122,7 @@ PJM aynı mantığı iki kez çalıştırır (M28 §5.1, §5.2.1).
 - **Balancing kredi, deviations.** PJM'in ihtiyacı sapmalardan doğduysa, gün içinde day-ahead programından sapanlar öder. Taban MWh sapmadır. Yük, INC, DEC, UTC, ithalat, ihracat ve dispatch'i izlemeyen üretici buraya girer.
 - **Balancing kredi, reliability.** Ünite güvenilirlik için çalıştıysa real-time yük artı ihracat öder.
 
-Sınıfı **BORCA** (Balancing Operating Reserve Cost Analysis) belirler. PJM bu analizle kredinin neden doğduğunu saptar. Ayrıca her krediyi RTO, East ya da West bölgesine yazar. 345 kV ve altı bir iletim kısıtı için çalışan ünitenin maliyeti bölgede kalır (M28 §5.3.2). Bu ayrım sonucu değiştirir. Aynı kredi Örnek A'da \$50.00/MWh ya da \$4.19/MWh olur. Yöntem Manual 11'dedir ve bu derste işlenmedi.
+Sınıfı **BORCA** (Balancing Operating Reserve Cost Analysis) belirler. PJM bu analizle kredinin neden doğduğunu saptar. Ayrıca her krediyi RTO, East ya da West bölgesine yazar. 345 kV ve altı bir iletim kısıtı için çalışan ünitenin maliyeti bölgede kalır (M28 §5.3.2). Bu ayrım sonucu değiştirir. Aynı kredi Örnek A'da \$50.00/MWh ya da \$4.19/MWh olur. Ölçüt, PJM'in üniteyi ne zaman çağırdığına bağlıdır (Manual 11 §2.14). Operating day'den önce çağrılan ünitede sebep belirler: tahmin edilen yük artı rezerv ihtiyacı içinse sapmalar, ek güvenilirlik payı içinse yük ve ihracat öder. Gün içinde çağrılan ünitede fiyat belirler: LMP bir saatin en az dört beş dakikalık aralığında teklife ulaştıysa sapmalar, ulaşmadıysa yük ve ihracat öder.
 
 Black start, reactive services ve transfer interface kredileri ayrı dağıtılır. Yerel kısıt için transmission owner adına ya da özel ünite kısıtı için çalışan ünitenin maliyeti talep edene doğrudan yazılır (M28 §5.3).
 
@@ -118,13 +134,14 @@ Etiketler aynı şeyi ölçmez, bu yüzden tabloyu ISO'lar arasında toplamak ya
 |---|---|---|---:|
 | PJM | Enerji uplift kredileri | 2025 | \$764.8m, +%183.4 |
 | PJM | Aynı kalem | H1 2026 | \$1,132.5m, H1 2025'in \$569.2m'si üzerinden +%99.0 |
+| PJM | Aynı kalem | Ocak-Eylül 2026 | \$1,405.8m, bir yıl öncesine göre +%112.5 |
 | MISO | Day-ahead RSG | 2025 | \$47.8m, +%55 |
 | MISO | Real-time RSG | 2025 | +%58, yaklaşık \$0.16/MWh |
 | NYISO | Guarantee payment uplift | 2025 | \$81m, +%102 |
 | SPP | Make-whole payments | 2025 | \$257m, yüzde 54'ü RUC |
 | SPP | Revenue neutrality uplift | 2025 | \$290m, önceki yıl \$163m |
 | ERCOT | RUC make-whole | 2025 | \$21m üstü, clawback \$4.5m |
-| ISO-NE | NCPC | 2025 | Yaklaşık \$0.04 milyar, ikincil kaynaktan |
+| ISO-NE | NCPC | 2025 | \$42m, önceki yıl \$35m |
 | CAISO | Bid cost recovery | | Tutar bulunamadı |
 
 PJM'in kırılımı \$ milyon olarak şöyle (IMM Table 4-1):
@@ -142,7 +159,7 @@ Para Ocak 2026'da yığıldı. Day-ahead ve balancing charge'ları o ay \$859.4 
 
 ### Değişen kural
 
-Bugünkü rakam üzerinden konuşurken bir değişikliği bilmek gerekir. IMM'e göre mevcut uygulamada üniteler PJM'in dispatch talimatını izlemedikleri halde ürettikleri enerji için make-whole alabiliyor. Tarife uymayanı dışarıda sayar, uygulama böyle değildir. PJM dispatch takibini uplift için ön eleme yapan kuralları 2025-10-07'de FERC'e sundu. FERC 2025-12-05'te onayladı. PJM uygulamayı 2027'nin ilk yarısında bekliyor. Bu ders 2026-11-01 itibarıyla yürürlükteki Manual 28 Rev. 104'ü anlatır.
+Bugünkü rakam üzerinden konuşurken bir değişikliği bilmek gerekir. IMM'e göre mevcut uygulamada üniteler PJM'in dispatch talimatını izlemedikleri halde ürettikleri enerji için make-whole alabiliyor. Tarife uymayanı dışarıda sayar, uygulama böyle değildir. PJM dispatch takibini uplift için ön eleme yapan kuralları 2025-10-07'de FERC'e sundu. FERC 2025-12-05'te onayladı. PJM uygulamayı 2027'nin ilk yarısında bekliyor. Bu ders 2026-12-01'den beri yürürlükte olan Manual 28 Rev. 105'i anlatır.
 
 Bir tartışma da açık. IMM uplift'in saatlik segmentlerle değil günlük netleşmesini ve day-ahead operating reserve kredilerinin tamamen kalkmasını savunuyor. Bu, piyasa izleyicisinin önerisidir, kural değildir. IMM bu konuda taraf olarak okunmalı.
 
@@ -150,7 +167,7 @@ Real-time uplift'in dağıtımını FERC merkezden değiştirmedi. Order 844 (20
 
 ## Hesap
 
-Kaynak PJM Manual 28 Rev. 104, yürürlük 2026-03-01. Aşağıdaki hedef ve kredi denklemleri Manual metniyle terim terim karşılaştırıldı.
+Kaynak PJM Manual 28 Rev. 105, yürürlük 2026-12-01. Aşağıdaki hedef ve kredi denklemleri Manual metniyle terim terim karşılaştırıldı.
 
 ::: formul
 **Day-ahead kredi, bir ünite, bir gün:**
@@ -191,7 +208,7 @@ $$\text{Dev}^{I}_{p,loc,h}=\frac{1}{12}\sum_{i=1}^{12}\Bigl\lvert INC+M^{DA}-M^{
 | Terim | Anlamı | Birim | Kaynak |
 |---|---|---|---|
 | $u,d,h,i$ | Ünite, gün, saat, beş dakikalık aralık | | |
-| $seg$ | Operating segment. Day-ahead program ile minimum çalışma süresinin uzun olanı bir segmenttir. Bunu aşan, PJM emriyle işletilen aralık bloğu ayrı segmenttir | | M28 §5.2.1 |
+| $seg$ | Operating segment. Day-ahead program ile minimum çalışma süresinin uzun olanı bir segmenttir. Bunu aşan, PJM emriyle işletilen aralık bloğu ayrı segmenttir. Soak süreci olan ünitede commitment başlamadan önceki aralıklar ikisine de girmez | | M28 §5.2.1 |
 | $r$, $p$, $loc$ | Bölge (RTO, East, West), katılımcı, konum (zone, hub, interface) | | M28 §5.3.2 |
 | $\text{Offer}^{DA}$ | Committed Offer ile hesaplanan start-up, no-load ve enerji teklifi | \$ | M28 §5.2.1 |
 | $\text{Offer}^{RT}$ | Real-time teklif tutarı, no-load / 12 ve start-up dahil. Committed Offer ile Final Offer'dan küçük olanı kullanılır | \$ | M28 §5.2.1 |
@@ -199,13 +216,14 @@ $$\text{Dev}^{I}_{p,loc,h}=\frac{1}{12}\sum_{i=1}^{12}\Bigl\lvert INC+M^{DA}-M^{
 | $\lambda^{DA}$, $\lambda^{RT}$ | Ünite barasında LMP | \$/MWh | M28 §5.2.1 |
 | $V^{DA}$ | Segmentteki toplam day-ahead değer, $\sum q^{DA}\lambda^{DA}$ | \$ | M28 §5.2.1 |
 | $V^{Bal}$ | Segmentteki toplam balancing değer | \$ | M28 §5.2.1 |
-| $MW^{RT}$, $MW^{DA}$ | Real-time MW, saatlik programın düz profili | MW | M28 §5.2.1 |
+| $MW^{RT}$, $MW^{DA}$ | Real-time MW, saatlik programın düz profili. Ünite kendi teklifini yükselttiği için programının altına düştüyse, düşük üretimin yerine PJM'in hâlâ istediği MW kullanılır | MW | M28 §5.2.1 |
 | $C^{DA\,OR}$ | Zaten ödenen day-ahead kredi | \$ | M28 §5.2.1 |
 | $R^{SR},R^{NSR},R^{Sec}$ | Synchronized, Non-Synchronized ve Secondary Reserve'ün maliyet üstü geliri | \$ | M28 §5.2.1 |
 | $\text{MRNO}$ | Bu üç ürün için Market Revenue Neutrality Offset | \$ | M28 §5.2.1 |
 | $C^{React}$ | Reactive Services make-whole kredisi | \$ | M28 §5.2.1 |
 | Reserve Revenue | Rezerv maliyet üstü geliri, eksi MRNO, artı $C^{React}$ | \$ | M28 §5.2.1 |
 | RT Energy Revenue | Balancing değer artı DA Revenues | \$ | M28 §5.2.1 |
+| Resource Costs | Real-time start-up, no-load ve enerji teklif maliyeti, yalnız day-ahead programı olan aralıklarda | \$ | M28 §5.2.1 |
 | $C^{DA}$ | Günün toplam day-ahead kredisi, black start, reactive ve transfer interface hariç | \$ | M28 §5.3.1 |
 | $C^{dev}$, $C^{rel}$ | Bölgenin sapma ve reliability kredileri | \$ | M28 §5.3.2.1-2 |
 | $D,DEC,UTC,X,LR$ | Cleared day-ahead demand, DEC, UTC sink, ihracat, Load Response. LR yalnız yükü o MW kadar düşen LSE için çıkarılır | Payda MWh, sapmada MW | M28 §5.3.1, §5.3.2.4 |
@@ -229,11 +247,11 @@ Her ISO aynı şeyi hesaplar: $\max(0,\ \text{teklif maliyeti}-\text{piyasa geli
 |---|---|---|---|
 | PJM | Operating reserve | DA gün, balancing segment | DA hacmi. Balancing'de sapma ya da yük artı ihracat |
 | MISO | RSG | DA gün, RT Commitment Period | DA çekiş hacmi. RT'de CMC, DDC ve VLR kovaları, kalan Revenue Neutrality Uplift |
-| NYISO | BPCG, DAMAP | DA bütün gün | Artık fonlama Withdrawal Billing Units ile |
-| ISO-NE | NCPC | RT'de Minimum Run Time'a kadar dönem bölümü, sonrası en iyi durma noktasına göre | RT enerji NCPC sapma payıyla, kalan DA kısmı DEC dahil Load Obligation ile |
-| SPP | Make Whole Payment | RUC'ta her commitment, Operating Day içinde | DA load obligation. RUC, RTBM sapmaları |
+| NYISO | BPCG, DAMAP | DA bütün gün | Çekişler: yerel güvenilirlikte ilgili Subzone, kalanında herkes |
+| ISO-NE | NCPC | DA'da ardışık kabul edilen saatler. RT'de Minimum Run Time'a kadar dönem bölümü, sonrası en iyi durma noktasına göre | RT enerji NCPC sapma payıyla, kalan DA kısmı DEC dahil Load Obligation ile |
+| SPP | Make Whole Payment | DA'da ve RUC'ta her commitment, Operating Day içinde | DA: Demand Bid, ihracat ve Virtual Energy Bid. RUC: RTBM sapmaları |
 | ERCOT | RUC make-whole | Protokol formülü doğrulanmadı. Fazla gelir clawback ile geri alınır | Önce capacity-short QSE, sonra load ratio share |
-| CAISO | Bid cost recovery | Tarife formülü okunmadı | WEIM'de entity ölçülen talebe göre yüke dağıtır (BPA, 2018) |
+| CAISO | Bid cost recovery | Tarife formülü okunmadı | WEIM'de entity aktarır. BPA sayaçtaki yük artı ihracatı kullanır (tarife cetveli IV.F) |
 
 ::: dikkat
 **Rate tablosunu olduğu gibi okuma.** IMM Table 4-13 PJM'in on ayrı oranını verir. İki yeri bozuktur. RTO Deviation Max sütunu 0.017 yazar, ortalama 1.288 iken bu imkânsızdır ve değer Canceled Resources satırıyla aynıdır. Day-Ahead ortalaması 0.000 görünür, oysa aynı raporda day-ahead charge toplamı \$239.0 milyondur. Bu tutarı \$0.0005/MWh altında bir oranla toplamak için 478,000 TWh hacim gerekirdi. Bu yüzden day-ahead satırını hesapta kullanma. Ortalamalar gün sayısına göre basit ortalamadır, MWh ağırlıklı değildir.
@@ -280,7 +298,7 @@ Her ISO aynı şeyi hesaplar: $\max(0,\ \text{teklif maliyeti}-\text{piyasa geli
 | Üretici | 4 | \$200 | 0 | \$0 |
 | Toplam | 30 | \$1,500 | 358.0 | \$1,500 |
 
-BORCA aynı krediyi reliability yazarsa oran 1,500 / 358 = **\$4.19/MWh** olur. Oran 11.93 kat düşer, INC ve üretici çıkar, yük tüm faturayı alır. Kredi değişmedi, sadece ödeyen değişti.
+BORCA aynı krediyi reliability yazarsa oran 1,500 / 358 = **\$4.19/MWh** olur. Oran 11.93 kat düşer, INC ve üretici çıkar, yük tüm faturayı alır. Kredi değişmedi, sadece ödeyen değişti. Burada doğru sınıf hangisi? C'nin barasında LMP \$35'tir ve \$50'lik teklifine hiç ulaşmaz. PJM C'yi gün içinde çağırdıysa kredi reliability'ye yazılır. Bir gün önce yük tahminini karşılamak için çağırdıysa sapmalara yazılır.
 
 **B. Day-ahead offset (örnek).** Ünite day-ahead'de 100 MW × 4 saat temizlendi. Teklif \$45, no-load \$250/saat, start-up \$1,000, DA LMP \$47.50. Real-time'da PJM 120 MW istedi, RT LMP \$52.50.
 
@@ -328,7 +346,7 @@ East INC için 1.288 + 0.958 + 0.875 + 0.000 = **\$3.121/MWh**. 100 MWh'lik INC 
 :::
 
 ::: dikkat
-**\$3.12 bir maliyet tahmini değildir.** Bu sayı dönem ortalamasıdır. Tek bir günde LOC oranı \$31.756, RTO reliability \$55.837 oldu. Ocak dışındaki sıradan bir gün büyük olasılıkla çok daha düşüktür. Havuz gün bitince belli olur, sınıfı da BORCA sonradan belirler. Virtual işlem yapan oranı işlemden önce bilemez.
+**\$3.12 bir maliyet tahmini değildir.** Bu sayı dönem ortalamasıdır ve ilk yarının day-ahead ve balancing charge toplamının yüzde 75.9'u yalnız Ocak 2026'dadır. Ocak dışındaki sıradan bir gün büyük olasılıkla çok daha düşüktür. Havuz gün bitince belli olur, sınıfı da BORCA sonradan belirler. Virtual işlem yapan oranı işlemden önce bilemez.
 
 **Make-whole kâr garantisi değil, zarar tabanıdır.** Ünite marjını korumaz. Bir aralıkta yüksek kâr eden ünite o segment içinde başka aralığın kaybını kendisi karşılar, çünkü toplam segment üstünden alınır.
 :::
@@ -344,14 +362,14 @@ East INC için 1.288 + 0.958 + 0.875 + 0.000 = **\$3.121/MWh**. 100 MWh'lik INC 
 ::: veri
 | Sistem | Rapor ya da feed | Alan | Ne görürsün |
 |---|---|---|---|
-| PJM Data Miner | `prelim_or_rates` | Alan adları okunmadı | Günlük operating reserve oranı. Takip eden ayın beşinci iş gününe kadar değişebilir |
-| PJM Data Miner | `uplift_credits_by_zone`, `uplift_charges_by_zone` | Alan adları okunmadı | Zone bazında kredi ve charge |
-| PJM Data Miner | `gen_specific_uplift_credit` | `generator`, zone, `pnode_id`, category, credit | Kaynak bazında kredi. Aylık, bir ay gecikmeli, Order 844 gereği |
-| PJM Data Miner | `ops_init_commit` | Zone, eco max, reason | Operatör başlatan commitment |
+| PJM Data Miner | `prelim_or_rates` | `da_operating_reserve_rate`, `rto_bal_op_res_dev_rate`, `rto_bal_op_res_reliab_rate`, East ve West için aynı çift | Günlük operating reserve oranları. LOC oranı yok. Takip eden ayın beşinci iş gününe kadar değişebilir |
+| PJM Data Miner | `uplift_by_zone`, `uplift_charges_by_zone` | `operating_reserve_credit_da`, `operating_reserve_credit_bal`, `lost_opportunity_cost_credit`; `charge_category`, `charge_reason`, `region`, `uplift_charges` | Zone bazında günlük kredi ve charge |
+| PJM Data Miner | `gen_specific_uplift_credit` | `generator`, `zone`, `pnode_id`, `credit_category`, `uplift_credit` | Kaynak bazında kredi. Aylık, bir ay gecikmeli, Order 844 gereği |
+| PJM Data Miner | `ops_init_commit` | `zone`, `economic_max_mw`, `reason` | Operatör başlatan commitment |
 | PJM MSRS | Fatura satırları | "Operating Reserve (Day-ahead) charges", "Operating Reserve (Balancing) charges" ve aynı adlı krediler | Yalnız katılımcının kendi tutarı |
 | IMM raporu | Table 4-1, 4-8, 4-10, 4-11, 4-13, 4-14 | Kategori, oran, ödeyen | Dönem toplamı ve oranlar |
-| MISO | `_Total_Uplift_by_Resource.xlsx`, `_Daily_Uplift_by_Local_Resource_Zone.xlsx`, `_ms_rsg_srw.xlsx` | Resource adı, CPNode | Kaynak ve zone bazında uplift |
-| ISO-NE | `/transform/csv/loadzonencpc`, `/transform/csv/monthlyassetncpc` | Asset adı, kredi | Zone için yaklaşık D+6, named asset için yaklaşık dört ay gecikme |
+| MISO | `YYYYMMDD_Total_Uplift_by_Resource.xlsx` | Resource adı, toplam uplift tutarı | Kaynak bazında aylık toplam, ayın birinde ve yaklaşık üç ay gecikmeyle yayımlanır |
+| ISO-NE | `/transform/csv/loadzonencpc`, `/transform/csv/monthlyassetncpc` | Asset adı, kredi | Zone için yaklaşık D+6, named asset için yaklaşık dört ay gecikme. 2026-11-01'de okundu; site 2026-12-28'de doğrudan isteği geri çevirdi |
 
 Data Miner API ücretsiz bir PJM anahtarı ister. Örnek A'daki \$1,500 gerçek bir günde `gen_specific_uplift_credit` içinde C'nin satırına, \$50.00'lık oran da `prelim_or_rates` içinde deviation oranına düşerdi. Kaynak bazındaki satır aylık gelir, oran günlüktür.
 :::

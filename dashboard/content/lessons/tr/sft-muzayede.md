@@ -3,53 +3,59 @@ id: sft-muzayede
 track: ftr
 title: "Fizibilite testi, FTR müzayedesi, gelir yeterliliği"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-02
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "PJM Manual 6: Financial Transmission Rights, Rev. 35, yürürlük 2026-09-24"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
-    section: "§6, §6.1, §6.2, §8.3, §8.4, §8.5, §9.1"
+    section: "§6, §6.1, §6.2, §8.3, §8.4, §8.5, §9.1, §10.1"
   - title: "Hogan, Financial Transmission Right Formulations, 2002-03-31"
     url: "https://belfercenter.org/sites/default/files/pantheon_files/files/publication/Financial%20Transmission%20Right%20Forumulations.pdf"
-    section: "s. 28-30, denklem (13) ve (14)"
+    section: "Basılı s. 28-30, denklem (13) ve (14)"
   - title: "MISO BPM-004 FTR and ARR, r29, yürürlük 2026-07-31"
     url: "https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip"
-    section: "§4.10.7, §4.10.8, §4.10.8.1, §10.1.3, Appendix A"
-  - title: "PJM Manual 28: Operating Agreement Accounting"
+    section: "§4.3, §4.10.7, §4.10.8, §4.10.8.1, §4.10.8.2, Exhibit 4-3, §10.1.3"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
     section: "§8.4.2, §8.4.3, §8.4.4"
-  - title: "MISO BPM-005 Market Settlements, MS-OP-029 r59, yürürlük 2026-07-01"
+  - title: "MISO BPM-005 Market Settlements, MS-OP-029 r61, yürürlük 2026-11-11"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
     section: "C.1, C.7, C.8"
   - title: "SPP MMU, 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
-    section: "TCR fonlama tabloları"
+    section: "s. 153, 181-183: TCR fonlaması"
+  - title: "SPP Integrated Marketplace Protocols, Rev. 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§3 s. 48, §5.4, §5.7, Exhibit 5-2, s. 259, 275-281: TCR müzayedesi"
+  - title: "SPP Settlements Calculation Guide 3.1"
+    url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
+    section: "§2.6.14-18: TCR uplift"
   - title: "NYISO OATT, Att. M ve Att. N"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
-    section: "§19.8 (yürürlük 2026-03-16), §20.2.1, §20.2.3, §20.2.4.1, §20.2.5"
+    section: "§19.8.4, §19.8.5 (sayfa tarihi 2026-03-16), §20.2.1, §20.2.3, §20.2.4.1, §20.2.5 (sayfa tarihi 2018-09-19)"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.5.2.5, III.5.2.6, III.7.3, III.7.3.4, III.7.3.12"
+    section: "III.5.2.5, III.5.2.6, III.7.1.1, III.7.3, III.7.3.4, III.7.3.12"
   - title: "Potomac Economics, 2025 State of the Market Report for MISO"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
     section: "s. 53, Şekil 28, kapasite payı önerisi"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. 65, 67-69, Şekil 43"
+    section: "s. 60, 65, 67-69, Şekil 43"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 13"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
     section: "s. 960, 961, 1015, Tablo 13-47, Tablo 13-48"
-  - title: "PJM 2026/27 Annual FTR Auction, Round 4 sonuç dosyası"
+  - title: "PJM 2026/27 Annual FTR Auction, Round 1-4 sonuç dosyaları; bağlantı Round 4, 2026-12-28'de okundu"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/ftr/annual-ftr-auction/2026-2027/2026-2027-annual-auction-round-4-results.xlsx"
     section: "Annual 2026-27 Results RD 4, Obligation Nodal Prices RD 4, Option Path Prices RD 4, Binding Constraints RD 4"
   - title: "PJM FTR sayfası"
     url: "https://www.pjm.com/markets-and-operations/ftr"
     section: "Müzayede başına model girdi dosyaları"
-  - title: "Lesieutre ve Hiskens (yalnız arama özeti okundu, ikincil)"
+  - title: "Lesieutre ve Hiskens, Convexity of the Set of Feasible Injections and Revenue Adequacy in FTR Markets, IEEE Transactions on Power Systems 20(4), Kasım 2005"
     url: "https://web.eecs.umich.edu/~hiskens/publications/ps_nov05_1.pdf"
-    section: "Doğrusal olmayan modelde gelir yeterliliği"
+    section: "Özet, §V, §VI: AC modelde gelir yeterliliği"
   - title: "Joskow ve Tirole, Merchant Transmission Investment, NBER Working Paper 9534, Şubat 2003"
     url: "https://www.nber.org/papers/w9534"
     section: "Çıkarılmış PDF s. 16–17 (koşullu marjinal yatırım modeli), s. 23 (bölünemeyen genişleme); okunan sürüm 2003 çalışma makalesi, son 2005 dergi makalesi değil"
@@ -103,8 +109,8 @@ FTR (Financial Transmission Right), iki nokta arasındaki day-ahead tıkanıklı
 Zincir beş adımdır. Hepsi aynı şebeke modeline dayanır.
 
 1. **ISO bir model kurar.** Model DC power flow kullanır, yani kayıpsız ve doğrusal akış hesabı yapar. Her FTR, kaynakta (source) enjeksiyon ve hedefte (sink) çekiş sayılır. PJM modele yıllık müzayedede "expected to last for 2 months or more" kesintileri, aylık müzayedede "five days or more" kesintileri koyar. FTR'lerin kapsamadığı akış için "estimates of uncompensated power flow circulation" düşer.
-2. **SFT arzı sınırlar.** Tüm hakların akışı toplanır. Toplam, hiçbir hattı normal limitin üstüne çıkarmamalı. Tek eleman kaybında (contingency) da emergency limitin üstüne çıkarmamalı. PJM'in tanımında SFT "provides revenue adequacy by ensuring that the Transmission System can support the subscribed set of FTRs or ARRs during normal system conditions".
-3. **Müzayede arzı fiyatlar.** Katılımcılar yol (path) başına MW ve fiyat verir. Elindeki hakkı satmak isteyen offer verir. Optimizer teklif değerini en büyük yapar, SFT kısıt olarak durur. Önceki turların hakları sabit akış sayılır. Takas tek fiyatlıdır: aynı yoldaki her kazanan aynı fiyatı öder. Fiyat negatif olabilir. O zaman ISO hakkı alana öder, çünkü ters akış (counterflow) kapasite yaratır. Net gelir Auction Revenue Right (ARR) sahiplerine gider.
+2. **SFT arzı sınırlar.** Tüm hakların akışı toplanır. Toplam, hiçbir hattı normal limitin üstüne çıkarmamalı. Tek eleman kaybında (contingency) da emergency limitin üstüne çıkarmamalı. PJM'in manualine göre SFT "provides revenue adequacy": şebekenin normal koşullarda tüm FTR ve ARR'leri taşıyabildiğini sınar.
+3. **Müzayede arzı fiyatlar.** Katılımcılar yol (path) başına MW ve fiyat verir. Elindeki hakkı satmak isteyen offer verir. Optimizer teklif değerini en büyük yapar, SFT kısıt olarak durur. Önceki turların hakları sabit akış sayılır. Takas tek fiyatlıdır: aynı yoldaki her kazanan aynı fiyatı öder. Fiyat negatif olabilir. O zaman ISO hakkı alana öder, çünkü ters akış (counterflow) kapasite yaratır. PJM'de net gelir Auction Revenue Right (ARR) sahiplerine gider.
 4. **Day-ahead piyasası parayı üretir.** Yük pahalı barada öder, üretici ucuz barada alır. Aradaki fark congestion revenue (tıkanıklık geliri) olarak ISO'da kalır. Her hak target allocation (hedef ödeme) kazanır: MW çarpı sink ile source arasındaki tıkanıklık fiyatı farkı.
 5. **Gelir yeterliliği ikisini karşılaştırır.** Hedef ödemelerin toplamı tıkanıklık gelirini aşarsa hak sahipleri tam alamaz. Oran payout ratio (ödeme oranı) olarak yayımlanır. Açığı kimin taşıdığı piyasaya göre değişir. Ayrıntı ARR ve eksik fonlama dersindedir.
 
@@ -137,7 +143,7 @@ $$D^{(c)}_{l,k}=D_{l,k}+\Lambda_{l,c}\,D_{c,k},\qquad\Lambda_{l,c}=\frac{D_{l,c}
 | $k$ | Hak. Her hakkın kaynağı $r_k$, hedefi $d_k$ | | M06 §9.1 |
 | $q_k$ | Hakkın büyüklüğü | MW | M06 §9.1 |
 | $H_{l,n}$ | PTDF: $n$'ye enjekte edilip referans baradan çekilen 1 MW'ın $l$ hattına yazdığı akış | MW/MW | DC model, M06 §9.1 |
-| $D_{l,k}$ | Hak başına $l$ hattına düşen akış | MW/MW | Hogan 2002, s. 28 |
+| $D_{l,k}$ | Hakkın her MW'ı için $l$ hattına düşen akış (yolun PTDF'i) | MW/MW | BPM-004 §4.10.7 |
 | $F_l$ | Normal limit | MW | M06 §9.1 |
 | $F^{E}_l$ | Emergency limit | MW | M06 §9.1 |
 | $U_l$ | Varsayılan uncompensated parallel flow | MW | M06 §9.1 |
@@ -145,7 +151,7 @@ $$D^{(c)}_{l,k}=D_{l,k}+\Lambda_{l,c}\,D_{c,k},\qquad\Lambda_{l,c}=\frac{D_{l,c}
 | $\Lambda_{l,c}$ | Line outage distribution factor (LODF): $c$ düşünce akışının ne kadarı $l$'ye biner | oran | Standart DC cebri |
 | $D_{l,c}$, $D_{c,c}$ | Kayıp elemanın iki ucu arasındaki transferin $l$ ve $c$ üzerindeki faktörü | MW/MW | Standart DC cebri |
 
-PJM kuralı Manual 6'da sözle verir, cebirle vermez. Fizibilite tanımı Hogan'ın (13) denklemidir. LODF satırı standart DC formudur ve aşağıda kodla sınanmıştır, bir tarife metni değildir.
+PJM kuralı Manual 6'da sözle verir, cebirle vermez. Fizibilite tanımı Hogan'ın (13) denklemidir. LODF satırı standart DC formudur, bir tarife metni değildir. Onu, hattı örnek şebekeden çıkarıp akışları yeniden çözerek sınadık.
 
 ### Müzayede
 
@@ -170,7 +176,7 @@ Son satır doğrusal programın dualitesidir: gelir, satılan kapasitenin dual d
 | $P_k$ | Yolun takas fiyatı | \$/MW, dönem için | BPM-004 §4.10.7, M06 §6.2 |
 | $R$ | Müzayede geliri | \$ | Hogan 2002, s. 29-30 |
 
-MISO'nun metni: "Objective Function = Sum (Bid Price × LP Bid MW) – Sum (Offer Price × LP Offer MW)". Obligation fiyatı "the sum over all transmission constraints of the product of the Power Transfer Distribution Factor ... of the Obligation on the constraint times the shadow price" olarak tanımlanır. Option fiyatı aynı toplamın yalnız pozitif değerlerini alır.
+MISO'nun manuali aynı problemi yazar: amaç, bid değeri eksi offer maliyetidir. Obligation fiyatı, yolun distribution factor'ü çarpı kısıtın gölge fiyatının bütün kısıtlar üzerinden toplamıdır. Option fiyatı bu toplamın yalnız pozitif terimlerini alır. Kayıp sonrası faktöre outage transfer distribution factor (OTDF) denir.
 
 PJM üç kural daha koyar. A'dan B'ye obligation fiyatı, B'den A'ya obligation fiyatının negatifidir. Option fiyatı "cannot be computed directly from the nodal prices" ve aynı yolun obligation fiyatından düşük olamaz. "\$0 bids will not be awarded on paths with a clearing price of \$0", 1 doların altında temizlenen option'lar da verilmez.
 
@@ -178,11 +184,12 @@ PJM üç kural daha koyar. A'dan B'ye obligation fiyatı, B'den A'ya obligation 
 |---|---|---|---|---|
 | PJM | FTR | Uzun vadeli: 3 planlama yılı, 5 tur, yalnız obligation. Yıllık: 4 tur. Aylık: kalan kapasite için tek tur. Katılımcı başına dönem başına 20,000 quote | Obligation ve option. Option yalnız bir yol alt kümesinde | Uzun vadede tur başına %20, yıllıkta tur başına %25 |
 | MISO | FTR | Yıllık: 3 tur, sekiz bağımsız müzayede (dört sezon, peak ve off-peak). Multi-Period Monthly Auction. Fiyat sınırı ±\$150,000/MW, 2023-04-06'dan beri | "Only obligation type FTRs are currently available" | Yıllık ARR tahsisi ve satış için %90 |
-| ERCOT | CRR | Yılda iki uzun vadeli müzayede, 36 aya kadar, sonra aylık. NPRR 1288 (Kasım 2025) çok aylık blokları kaldırdı, teklifler tek aylık | PTP Obligation ve PTP Option (ikincil özet, Protocols §7 okunamadı) | "offering only 90% of forecasted transmission capability", sonraki müzayedelerde artan pay |
-| NYISO | TCC | Merkezi TCC Auction, sub-auction ve reconfiguration auction. Önceden var olan TCC'ler sabit enjeksiyon ve çekiştir. Table 1 ETCNL/TCC'ler teklif eğrisiyle girer, azaltılabilir | Obligation | Okunmadı |
-| ISO-NE | FTR | Ayrı on-peak ve off-peak müzayede, yıllık ve aylık | Option yalnız "When the ISO has the necessary software and hardware" | Okunmadı |
+| SPP | TCR | Yıllık, mayısta: tek tur. Haziran-eylül ayları için birer, sonbahar, kış ve ilkbahar için birer müzayede, on-peak ve off-peak ayrı. Sonra aylık | Obligation. Option yalnız West DC tie'lardan geçen yolların DC kısmında | Yıllık: haziran için %100, temmuz-eylül için %90, sezonlar için %60. Aylık: %100 |
+| ERCOT | CRR | Yılda iki uzun vadeli müzayede, 36 aya kadar, sonra aylık. NPRR 1288 (Kasım 2025) çok aylık blokları kaldırdı, teklifler tek aylık | Obligation ve option (piyasa izleyicisinden, Protocols §7 açılmadı) | "offering only 90% of forecasted transmission capability", sonraki müzayedelerde artan pay |
+| NYISO | TCC | Her Capability Period öncesi merkezi TCC Auction. Vadeye göre sub-auction'lara ayrılır, her biri normalde en az dört tur. Her ay tek turlu reconfiguration auction. Önceden var olan TCC'ler sabit enjeksiyon ve çekiştir. Table 1 ETCNL/TCC'ler teklif eğrisiyle girer, azaltılabilir | Obligation | Her turun payını ISO belirler ve sub-auction'lardan önce duyurur |
+| ISO-NE | FTR | Ayrı on-peak ve off-peak müzayede. Yıllık: takvim yılı için 2 tur. Aylık: yılın kalan her ayı için bir müzayede | Option yalnız "When the ISO has the necessary software and hardware" | Yıllık: 1. turda %25, 2. turda %50 eksi 1. turun sattığı. Bir ayın erken müzayedeleri: %50. Son müzayedesi: hâlâ fizibil olanın tamamı |
 
-MISO'nun monitörü, yıllık müzayededeki payın "a smaller share of transmission capacity (e.g., one third)" olmasını öneriyor, çünkü o tarihte birçok kesinti bilinmiyor. Bu öneridir, kural değildir (2025 raporu). PJM Manual 6 eski off-peak ürün için "Existing off-peak FTRs will expire by June 2026" der. Yerine daily off-peak ve weekend on-peak gelir. MISO ve PJM'in ikisi de SFT'yi contingency'li DC model üzerinde çalıştırır. CAISO ve SPP'nin müzayede kuralları kaynaklarımızda okunamadı, bu yüzden tabloda yoklar.
+MISO'nun monitörü, yıllık müzayededeki payın "a smaller share of transmission capacity (e.g., one third)" olmasını öneriyor, çünkü o tarihte birçok kesinti bilinmiyor. Bu öneridir, kural değildir (2025 raporu). PJM Manual 6 eski off-peak ürün için "Existing off-peak FTRs will expire by June 2026" der. Yerine daily off-peak ve weekend on-peak gelir. MISO ve PJM'in ikisi de SFT'yi contingency'li DC model üzerinde çalıştırır. CAISO tabloda yok, çünkü tarife sitesi açılmadı.
 
 ### Gelir yeterliliği
 
@@ -207,26 +214,26 @@ $$\sum_kTA_k-CR=\sum_l\mu_l\left(Hy^f-F^{DA}\right)_l$$
 | $\mu_l$ | Day-ahead kısıt gölge fiyatı, $\mu\ge0$ | \$/MWh, MW başına | Hogan 2002, s. 30 |
 | $F^{DA}$ | Day-ahead piyasasının kullandığı limit | MW | Bu dersin indirgemesi |
 
-Teorem Hogan'dan gelir: "at the market equilibrium prices the net payments collected by the system operator through the actual dispatch ... would be greater than or equal to the payments required under the PTP-FTR forward obligations". Hogan'ın şartı, hakların dispatch edilen ayarda değil, herhangi bir kontrol ayarında fizibil olmasıdır. Kanıt DC model içindir. Doğrusal olmayan modelde genel kanıt olmadığını yalnız ikincil bir özetten biliyoruz.
+Teorem Hogan'dan gelir: denge fiyatlarında sistem operatörünün topladığı para, obligation'lara borçlu olunandan az olmaz. Hogan'ın şartı, hakların dispatch edilen ayarda değil, herhangi bir kontrol ayarında fizibil olmasıdır. Yukarıdaki üç adımlı kanıt DC model içindir. Tam AC modelde fizibil enjeksiyonların kümesi konveks değildir. Lesieutre ve Hiskens (2005), haklar fizibil olsa bile gelir yeterliliğinin o zaman bozulabildiğini küçük örneklerle gösterir.
 
 NYISO üçüncü satırı neredeyse aynen tarifeye yazmıştır. Formula N-5:
 
 ::: formul
-$$DCR_{a,h}=\text{ShadowPrice}_{a,h}\times\left(FLOW_{a,h,DAM}-FLOW_{a,h,TCC\,Auction}\right)+\ldots$$
+$$DCR_{a,h}=\text{ShadowPrice}_{a,h}\times\Bigl[\bigl(FLOW_{a,h,DAM}-FLOW_{a,h,TCC\,Auction}\bigr)+S_{a,h}\,\bigl(\text{UprateDerate}_{a,h}+\text{UnsoldCapacity}_{a,h}\bigr)\Bigr]$$
 :::
 
-Üç noktanın yerinde rating değişikliği ve satılmamış kapasite için iki terim daha vardır (OATT §20.2.4.1). NYISO'nun gölge fiyatı negatiftir, çünkü limiti gevşetmek maliyeti düşürür.
+İki akış da satılmış TCC'lerin akışıdır: bir kez day-ahead şebekesinde, bir kez müzayede şebekesinde. Hattın rating değişikliği $\text{UprateDerate}$ terimiyle girer (OATT §20.2.4.1). Limiti gevşetmek maliyeti düşürüyorsa NYISO'nun gölge fiyatı negatiftir ve $S_{a,h}$ −1 olur. Negatif $DCR$ açık demektir.
 
 | Piyasa | Açığı kim taşır | Kaynak |
 |---|---|---|
 | PJM | FTR sahipleri. Net negatif sahipler hedefinin %100'ünü öder | M28 §8.4.2 - §8.4.4, M06 §8.4, §8.5 |
 | MISO | FTR sahipleri, dönem hedeflerine orantılı | MS-OP-029 C.7, C.8 |
 | ISO-NE | FTR sahipleri, orantılı | Market Rule 1 III.5.2.5, III.5.2.6 |
-| SPP | Protokoller okunmadı. 2025 TCR fonlaması %85, hedef %90 - 100 | SPP MMU 2025 |
+| SPP | TCR sahipleri, saatlik TCR tutarlarının mutlak değeri oranında günlük uplift ile. Sonraki fazla bunu önce ay içinde, sonra yıl içinde geri öder. 2025 fonlaması %85, hedef %90 - 100 | Settlements Guide §2.6.14 - §2.6.17, SPP MMU 2025 |
 | NYISO | TCC tam ödenir. Açık transmission owner'lara gider. Tesis durum değişikliğinden gelen kısım sorumlu sahibe, kalanı tahsis faktörüyle | OATT §20.2.1, §20.2.5 |
 | ERCOT | Önce etkilenen tesiste generator noktasında biten CRR'ler, sonra tüm pozitif CRR'ler orantılı. Fazla gelir önce eski eksik ödemelere, sonra \$10 milyon tavanlı fona, kalanı LSE'lere (load-serving entity) | ERCOT IMM s. 67-69 |
 
-PJM'in piyasa monitörü (IMM) bu çerçeveyi reddeder: "Based on market logic, there is no such thing as surplus FTR auction revenue and there is no such thing as revenue inadequacy" ve "Target allocations are not congestion" (Q2 2026, s. 961, 1015). MISO'nun monitörü ise standart çerçeveyi kullanır: haklar fiziksel olarak fizibilse MISO "will always collect enough congestion revenue in the day-ahead market to 'fully fund' the FTR entitlements" (2025, s. 53). Aritmetik iki okumada da aynıdır. Tartışma, farkın bir yetersizlik sayılıp sayılmayacağıdır.
+PJM'in piyasa monitörü (IMM) bu çerçeveyi reddeder. Piyasa mantığında revenue inadequacy diye bir şey olmadığını söyler, çünkü "Target allocations are not congestion" (Q2 2026, s. 961, 1015). MISO'nun monitörü ise standart çerçeveyi kullanır: haklar fiziksel olarak fizibilse MISO onları tam fonlamak için "will always collect enough congestion revenue" (2025, s. 53). Aritmetik iki okumada da aynıdır. Tartışma, farkın bir yetersizlik sayılıp sayılmayacağıdır.
 
 ## Örnek
 
@@ -342,7 +349,7 @@ Tam fonlanır. Adım 4'ün ödülleri de aynı parayı ister: $650\times40+200\t
 | Açık | \$6,000 |
 | Ödeme oranı | $24{,}000/30{,}000=$ %80 |
 
-Formül aynı sonucu verir: $60\times(500-400)=\$6{,}000$. NYISO'nun N-5 formülü de: $-60\times(400-500)=6{,}000$. Bu örnekte yük aynı parayı ödedi, LMP'ler değişmedi, hakların hedefi değişmedi. Para tarafında değişen tek kalem üreticiye gidendir. Fiyat ekranında kesintinin izi görünmez. Adım 4'ün ödülleri için toplamda hak sahipleri 24,000 alır ve 28,500 ödemiştir, yani \$4,500 kaybeder. Kaybı hak hak bölüştürme kuralı ARR ve eksik fonlama dersindedir.
+Formül aynı sonucu verir: $60\times(500-400)=\$6{,}000$. NYISO'nun N-5 formülü aynı tutarı eksi işaretle verir: $-60\times[0+100]=-6{,}000$, yani düşen rating'den sorumlu sahibe yazılan bir bedel. Bu örnekte yük aynı parayı ödedi, LMP'ler değişmedi, hakların hedefi değişmedi. Para tarafında değişen tek kalem üreticiye gidendir. Fiyat ekranında kesintinin izi görünmez. Adım 4'ün ödülleri için toplamda hak sahipleri 24,000 alır ve 28,500 ödemiştir, yani \$4,500 kaybeder. Kaybı hak hak bölüştürme kuralı ARR ve eksik fonlama dersindedir.
 
 **Adım 10, ters yön.** Yalnız A→C 450 MW hak satılmış olsun. Normal günde bu hat üzerinde $450\cdot\tfrac23=300$ MW yazar. Hedef ödeme $450\times40=18{,}000$, tıkanıklık geliri 30,000, fazla \$12,000. Formül: $60\times(300-500)=-12{,}000$. Açık da fazla da aynı denklemdendir.
 :::
@@ -377,7 +384,7 @@ Büyük ve bölünemeyen bir genişlemede yatırımcının genişleme sonrası f
 | Day-ahead gölge fiyatı | MISO `YYYYMMDD_da_bc.xls`, ERCOT DAM Shadow Prices NP4-191-CD | Bağlı kısıt ve gölge fiyat |
 | Fonlama | PJM IMM Tablo 13-47 ve 13-48, MISO IMM Şekil 28, ERCOT IMM Şekil 43, SPP MMU fonlama tabloları | Hedef ödeme, gelir, ödeme oranı |
 
-**Gerçek sınama, PJM 2026/27 yıllık müzayede dosyaları, 2026-11-01'de indirildi.**
+**Gerçek sınama, PJM 2026/27 yıllık müzayede dosyaları, 2026-12-28'de yeniden okundu.**
 
 | Tur | Alış, \$ milyon | Satış, \$ milyon | Net, \$ milyon |
 |---|---:|---:|---:|
@@ -392,9 +399,9 @@ Round 4'te 134,067 obligation satırının hepsi Obligation MCP = sink nodal fiy
 
 Bir yol okuma örneği: Western Hub nodal fiyatı \$119,447.12/MW-yıl, DOM \$221,222.89/MW-yıl. 24 saatlik Western Hub → DOM obligation \$101,775.77/MW-yıl temizlendi, 8,760 saate bölününce \$11.62/MWh eder.
 
-Round 4'te 987 kısıt bağladı. En büyük on-peak `Marginal Value` −250,000, kısıt `Pres - Tibbs 138 kV l/o Commodore - Jord 345_kV`, limit 46 MW. Addaki `l/o` genelde "loss of" diye okunur. Yani izlenen hat Pres - Tibbs, varsayılan kayıp Commodore - Jord olur. Adım 3 ve 6'nın gerçek karşılığı budur.
+Round 4 dosyasında en az bir zaman bloğunda bağlayan 987 kısıt satırı var. En büyük on-peak `Marginal Value` −250,000, kısıt `Pres - Tibbs 138 kV l/o Commodore - Jord 345_kV`, limit 46 MW. Addaki `l/o` genelde "loss of" diye okunur. Yani izlenen hat Pres - Tibbs, varsayılan kayıp Commodore - Jord olur. Adım 3 ve 6'nın gerçek karşılığı budur.
 :::
 
 ::: dikkat
-**PJM dosyasında `Marginal Value` işareti bu dersteki $\mu\ge0$ ile aynı olmayabilir.** Yukarıdaki en büyük değer negatiftir. NYISO'nun tarife gölge fiyatı da negatiftir. Karşılaştırmadan önce işareti kontrol et. Ayrıca $R=\mu F$ eşitliğini gerçek dosyaya doğrudan uygulama. Tur başına kapasite payı, sabit pozisyonlar ve dönem ölçeği işe girer, ve bu mutabakat burada yapılmadı.
+**PJM dosyalarında `Marginal Value` işareti bu dersteki $\mu\ge0$ ile terstir.** Dört round dosyasındaki bütün marginal value'lar negatiftir. NYISO'nun tarife gölge fiyatı da genelde negatiftir. Karşılaştırmadan önce işareti çevir. Ayrıca $R=\mu F$ eşitliğini gerçek dosyaya doğrudan uygulama. Tur başına kapasite payı, sabit pozisyonlar ve dönem ölçeği işe girer, ve bu mutabakat burada yapılmadı.
 :::

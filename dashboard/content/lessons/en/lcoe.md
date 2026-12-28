@@ -3,18 +3,18 @@ id: lcoe
 track: tarife
 title: "LCOE with and without tax credits"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "NLR Annual Technology Baseline 2024: Equations and Variables"
-    url: "https://atb.nlr.gov/electricity/2024/equations_&_variables"
+  - title: "NLR Annual Technology Baseline 2025: Equations and Variables"
+    url: "https://atb.nlr.gov/electricity/2025/equations_&_variables"
     section: "LCOE, FCR, CRF, ProFinFactor, PVD ve PTC denklemleri"
   - title: "Lazard LCOE+, sürüm 19.0, 2026-07-13"
     url: "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
-    section: "s.6 kapsam dışı kalemler, s.6-8 aralıklar, s.8 kredili aralıklar, s.10-11 WACC duyarlılığı, s.16 kullanım uyarısı, s.16-17 firming, s.25 yöntem ve varsayımlar"
+    section: "s.6 kapsam dışı kalemler, s.7 aralıklar, s.8 kredili aralıklar ve bonus adder, s.11 WACC duyarlılığı, s.16 kullanım uyarısı, s.17 firming, s.25-28 yöntem ve varsayımlar"
   - title: "91 FR 56942, 2026 enflasyon faktörü ve 45Y tutarları, 2026-09-04"
     url: "https://www.govinfo.gov/content/pkg/FR-2026-09-04/pdf/2026-18105.pdf"
     section: "128.986 / 62.707 faktörü, temel 0.6¢, alternatif 3.1¢"
@@ -26,28 +26,31 @@ sources:
     section: "48E(a) oranlar, 48E(e)(4)(C) depolama"
   - title: "26 USC 168, Accelerated cost recovery system"
     url: "https://www.law.cornell.edu/uscode/text/26/168"
-    section: "168(e)(3)(B)(viii) 5 yıllık mülk"
+    section: "168(e)(3)(B)(viii) 5 yıllık mülk; 168(k)(1) ve (2) ilk yıl yüzde 100 indirim"
+  - title: "26 USC 50, Other special rules"
+    url: "https://www.law.cornell.edu/uscode/text/26/50"
+    section: "50(c)(3): kredinin yarısı kadar basis kesintisi"
   - title: "26 USC 6418, Transfer of certain credits"
     url: "https://www.law.cornell.edu/uscode/text/26/6418"
-    section: "Nakit bedel, gelir dışı tutma"
+    section: "6418(b) nakit bedel, gelir dışı tutma; 6418(g)(3) basis kesintisi"
   - title: "Public Law 119-21, 2025-07-04"
     url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
-    section: "Sec. 70512, 70513: rüzgar ve güneş için bitiş tarihleri"
+    section: "Sec. 70512, 70513: rüzgar ve güneş için bitiş tarihleri; Sec. 70509: eski 5 yıllık satırın kalkması"
   - title: "IRS Notice 2025-42"
     url: "https://www.irs.gov/pub/irs-drop/n-25-42.pdf"
     section: "Sec. 3.01, 4.04: inşaata başlama ve süreklilik"
   - title: "PJM Market Monitor, 2025 State of the Market, Section 7"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec7.pdf"
-    section: "Table 7-7"
-  - title: "PJM Market Monitor, 2026 Q2 State of the Market, Section 7"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec7.pdf"
+    section: "Table 7-6, Table 7-7, dipnot 20-22"
+  - title: "PJM Market Monitor, 2026 Q3 State of the Market, Section 7"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec7.pdf"
     section: "Table 7-3: yeni CC ısı oranı ve değişken maliyet"
   - title: "LBNL Utility-Scale Solar, 2026 Edition, slaytlar"
     url: "https://emp.lbl.gov/sites/default/files/2026-10/Utility%20Scale%20Solar%202026%20Edition%20Slides.pdf"
     section: "2025 santralleri için ampirik LCOE, piyasa değeri, PPA fiyatları, kapasite faktörleri"
   - title: "LBNL Land-Based Wind Energy Technology Update, 2026 Edition"
     url: "https://emp.lbl.gov/sites/default/files/2026-08/FIGURE%20FILE_Land-Based%20Wind%20Energy%20Technology%20Update_2026%20Edition.pdf"
-    section: "s.63, s.68: bölgesel piyasa değeri ve LCOE"
+    section: "s.63 bölgesel LCOE, s.68 bölgesel piyasa değeri"
   - title: "Crux, 2026 Mid-Year Market Intelligence Report"
     url: "https://www.cruxclimate.com/blog/2026-mid-year-market-intelligence-report-5-takeaways-for-clean-energy-developers"
     section: "2026 ITC ve PTC ortalama satış fiyatları, ilk yarı. İkincil kaynak"
@@ -56,18 +59,18 @@ sources:
     section: "PDF s.31: sıfır ve altı teklifler"
   - title: "ISO-NE Tariff Section I"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_1/sect_i.pdf"
-    section: "PDF s.39, 42: Energy Offer Floor"
-  - title: "MISO BPM-002 r26, yürürlük 2025-09-30"
+    section: "I.2.2, PDF s.39: Energy Offer Floor"
+  - title: "MISO BPM-002 r27, yürürlük 2026-09-30"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§4.5, s.107: teklif sınırları"
-  - title: "SPP Marketplace Protocols 120a, 2026-10-16"
-    url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
+    section: "§4.2.3.2.1, s.96: teklif sınırları"
+  - title: "SPP Marketplace Protocols 121, 2026-11-03"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
     section: "§8.2.5: Energy Offer Floor"
-  - title: "NYISO Market Services Tariff, yayım 2026-10-29"
+  - title: "NYISO Market Services Tariff, yayım 2026-12-07"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§21 Attachment F: Bid Price alt sınırı"
-  - title: "PJM Manual 11 Rev. 137, yürürlük 2026-07-28"
-    url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.ashx?la=en"
+  - title: "PJM Manual 11 Rev. 138, yürürlük 2026-12-01"
+    url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "§2.7.4, §2.9: teklif sınırları"
 quiz:
   - q: "In the example solar plant, unsubsidized LCOE is 51.77 dollars per MWh at a 25% capacity factor. VOM and fuel are zero. If the capacity factor rises to 30% and everything else stays the same, what is the unsubsidized LCOE?"
@@ -85,11 +88,11 @@ quiz:
   - q: "The wind model gives an LCOE with credits of minus 2.28 dollars per MWh. What is the best reading?"
     choices: ["The plant has to sell at this price", "It is a comparison result. Under the chosen tax and financing assumptions, the credit covers the whole cost. If tax losses carry forward, the same model gives 22.19 dollars", "The PJM price will fall to this value", "This is Lazard's published subsidized wind value"]
     answer: 1
-    why: "Nobody pays an LCOE. The negative result comes from a model that turns losses into cash in the same year and assumes a 40% tax rate. Lazard's own subsidized low end is 11 dollars, because it adds tax equity to the capital structure. This model does not produce that figure."
+    why: "Nobody pays an LCOE. The negative result comes from a model that turns losses into cash in the same year and assumes a 40% tax rate. Lazard's own subsidized low end is 11 dollars. It assumes a bonus adder and puts tax equity in the capital structure. This model does not produce that figure."
   - q: "A plant with a 21% tax rate receives a 31 dollars per MWh PTC for 10 years. VOM is 4 dollars per MWh and the REC is 5 dollars per MWh. Under the offer floor formula, what is the lowest market price at which it will agree to generate?"
     choices: ["minus 31.00 dollars per MWh", "minus 32.00 dollars per MWh", "minus 39.24 dollars per MWh", "minus 40.24 dollars per MWh"]
     answer: 3
-    why: "The PTC is after tax, so its pre-tax value is 31 / 0.79 = 39.24. The floor is 4 − 5 − 39.24 = −40.24. That sits above ISO-NE's offer floor of minus 150 dollars and the minus 500 dollar floors in MISO and SPP, so the offer fits within the rules. The formula is derived in the notes and has not been tested against PJM or ERCOT offer data."
+    why: "The PTC is after tax, so its pre-tax value is 31 / 0.79 = 39.24. The floor is 4 − 5 − 39.24 = −40.24. That sits above ISO-NE's offer floor of minus 150 dollars and the minus 500 dollar floors in MISO and SPP, so the offer fits within the rules. The formula is our own cost logic, not a market rule."
 ---
 
 LCOE (levelized cost of energy) is the price per MWh that stays flat over a plant's life and recovers all of its costs at the required return. In the US it is the common language for comparing technologies in the same unit. Lazard publishes it every year, NLR publishes the ATB set, and PJM's market monitor builds its own table. It is also the shortest route to how many dollars the federal tax credits are worth to a project. In our example, removing the credit raises solar LCOE by 39%. But nobody pays an LCOE. It is not a price; it is a summary of assumptions. Change the tax rate, the capacity factor or the dollar basis and the same project gives a different number. This lesson teaches you to build that number by hand.
@@ -103,13 +106,13 @@ Four things set the result:
 1. **Investment and financing.** You turn the capital cost (capex) into an annual amount. WACC (weighted average cost of capital) is the rate for that conversion.
 2. **Output.** If the capacity factor falls, the same fixed cost is divided over fewer MWh.
 3. **Tax.** The company pays tax on its income, so the price has to be higher before tax. MACRS (Modified Accelerated Cost Recovery System, accelerated tax depreciation) gives part of that burden back.
-4. **Credits.** There are two kinds. The PTC (production tax credit, Section 45Y) is paid on each kWh produced for 10 years. The 2026 amount for a facility that meets the wage requirements is 3.1¢/kWh, or \$31/MWh. The ITC (investment tax credit, Section 48E) is taken once, at placed in service, as 30% of the investment. That rate is for 2026. Both credits can be sold for cash under Section 6418.
+4. **Credits.** There are two kinds. The PTC (production tax credit, Section 45Y) is paid on each kWh produced for 10 years. The 2026 amount for a facility that meets the wage requirements is 3.1¢/kWh, or \$31/MWh. The ITC (investment tax credit, Section 48E) is taken once, at placed in service, as 30% of the investment under the same wage requirements. Both credits can be sold for cash under Section 6418.
 
-The credit depends on dates. Public Law 119-21 (2025-07-04) ends the credit for wind and solar. A facility that begins construction after 2026-07-04 gets no credit unless it is placed in service by the end of 2027. That date has passed, so a wind or solar project starting today has a 14-month window left. A project that began by 2026-07-04 can use the four-calendar-year continuity safe harbor. For other technologies the credit is 100% for construction starts through 2033, 75% in 2034, 50% in 2035 and zero after that. Storage is outside the wind and solar cutoff. So an LCOE with credits for wind and solar now describes a shrinking pool of projects. The tax details and the foreign-entity test are in the lesson "Tax credits: 45Y, 48E, 45X and the foreign-entity test".
+The credit depends on dates. Public Law 119-21 (2025-07-04) ends the credit for wind and solar. A facility that begins construction after 2026-07-04 gets no credit unless it is placed in service by the end of 2027. That date has passed, so a wind or solar project starting at the end of December 2026 has about 12 months left. A project that began by 2026-07-04 can use the four-calendar-year continuity safe harbor. For other technologies the credit is 100% for construction starts through 2033, 75% in 2034, 50% in 2035 and zero after that. Storage, even at a wind or solar site, is outside the wind and solar cutoff. So an LCOE with credits for wind and solar now describes a shrinking pool of projects. The tax details and the foreign-entity test are in the lesson "Tax credits: 45Y, 48E, 45X and the foreign-entity test".
 
 There are two ways to compute it. ATB (Annual Technology Baseline, NLR's yearly technology set; NLR is the former NREL) uses a closed-form formula. The result is pre-tax and real. Lazard builds a year-by-year cash flow and searches for the price that hits the return on equity. The result is nominal and levered. That is why the figures cannot be compared directly.
 
-LCOE does not measure value. Lazard calls its own figure "a cost-focused benchmarking tool, and not a planning tool or total system-cost analysis" (p.16, July 2026). Tariffs, interconnection, integration and curtailment are not included (p.6). PJM's market monitor defines LCOE as "the standalone energy price needed for the unit type to be competitive". Capacity, ancillary service and subsidy revenue reduce what the plant needs from the energy market. According to the 2025 report, no theoretical new wind plant in any PJM zone recovered its levelized cost. And the effect of a credit on customer bills depends on the marginal price, not on LCOE.
+LCOE does not measure value. Lazard calls its own figure "a cost-focused benchmarking tool, and not a planning tool or total system-cost analysis" (p.16, July 2026). Tariffs, interconnection, integration and curtailment are not included (p.6). PJM's market monitor defines LCOE as "the standalone energy price needed for the unit type to be competitive". Capacity, ancillary service and subsidy revenue reduce what the plant needs from the energy market. According to the 2025 report, a theoretical new wind plant did not recover its levelized cost in any of the zones the monitor analyzed. And the effect of a credit on customer bills depends on the marginal price, not on LCOE.
 
 ## Calculation
 
@@ -145,7 +148,7 @@ $$PVD = \sum_y \frac{FD_y}{[(1+WACC)(1+i)]^{y}}, \qquad PTC = \frac{PTC_{full}}{
 Three mechanisms sit in the credit formula:
 
 - $1/(1-TR)$: The credit is after-tax cash, while the price is taxed. One dollar of credit equals $1/(1-TR)$ dollars of pre-tax revenue.
-- $(1 - ITC/2)$: Half the ITC comes off the depreciable basis. That is why the ITC shrinks the depreciation tax shield.
+- $(1 - ITC/2)$: Half the ITC comes off the depreciable basis (26 USC 50(c)(3)). That is why the ITC shrinks the depreciation tax shield.
 - $CRF/CRF_{10yrs}$: The PTC arrives for only 10 years. This ratio converts it to an equivalent spread over the whole life.
 
 If the credit is sold, only the cash term changes. $\pi$ is the sale price per dollar:
@@ -154,7 +157,7 @@ If the credit is sold, only the cash term changes. $\pi$ is the sale price per d
 $$ProFinFactor_{sold} = \frac{1 - TR \times PVD \times (1 - ITC/2) - \pi \times ITC}{1 - TR}$$
 :::
 
-The basis reduction stays on the full credit. 26 USC 6418 keeps the sale proceeds out of income, so $\pi \times ITC$ is not taxed separately. If a PTC is sold, you write $\pi \times PTC_{full}$ in place of $PTC_{full}$.
+The basis reduction stays on the full credit, as 26 USC 6418(g)(3) requires. The same section keeps the sale proceeds out of income, so $\pi \times ITC$ is not taxed separately. If a PTC is sold, you write $\pi \times PTC_{full}$ in place of $PTC_{full}$.
 
 ### Cash flow: Lazard
 
@@ -185,22 +188,22 @@ Lazard does not print this equation. It is the method sentence and the p.25 assu
 $$P = \frac{E_0 + PV(DS) + (1-\tau)\,PV(OM) - \tau\,PV(Dep) - \tau\,PV(Int) - PV(Cr)}{(1-\tau)\,PV(Gen)}$$
 :::
 
-Each $PV$ uses the same $k_e$ and half-year discounting. This rearrangement was derived from the equation in the notes. In this lesson's code it gave the same result as the root-finder: 36.6912 without credits, −2.2755 with them.
+Each $PV$ uses the same $k_e$ and half-year discounting. The rearrangement is ours. A root-finder on the first equation gives the same result: 36.6912 without credits, −2.2755 with them.
 
 ### How the methods differ
 
 | | ATB | Lazard v19 | PJM market monitor |
 |---|---|---|---|
 | Form | Closed formula | Annual cash flow | LCOE table, Table 7-7 |
-| Dollars | Real | Nominal | — |
-| Tax | Pre-tax, with a gross-up | After-tax equity | — |
-| Financing | A single WACC | 60% debt at 8%, 40% equity at 12% | Target IRR 12% |
+| Dollars | Real | Nominal | Nominal |
+| Tax depreciation | Chosen; 5-year MACRS in the example | 5-year MACRS | 100% in the first year |
+| Financing | A single WACC | 60% debt at 8%, 40% equity at 12% | 50% debt at 7%, 50% equity, target IRR 12% |
 | Life | Chosen; 30 years in the example | Wind 30 years, solar 35 years | 20 years |
-| Credits | In the formula | Subsidized case includes tax equity | Unsubsidized |
+| Credits | In the formula | Subsidized case includes tax equity | Wind and solar include a 30% ITC |
 
 Tax equity means an investor who uses the credits joins the capital structure as a partner. Lazard's subsidized cases rest on it. So you cannot get Lazard's subsidized figure by adding a credit to an unsubsidized model.
 
-The same technology looks very different across these methods. Both are unsubsidized, yet onshore wind is \$37-99/MWh in Lazard v19 and \$215/MWh at an 18% capacity factor in the PJM monitor's 2025 report. The monitor uses a 20-year life and a 12% IRR, while Lazard's low case assumes a 55% capacity factor. These differences explain part of the gap. This lesson has no published calculation that breaks the gap down item by item.
+The same technology looks very different across these methods. Onshore wind is \$37-99/MWh without credits in Lazard v19. In the PJM monitor's 2025 report it is \$215/MWh, and that figure already includes a 30% ITC. The monitor spreads \$337,888 per MW-year over an 18% capacity factor and a 20-year life. Lazard assumes 55% to 30% and 30 years. At 55%, the monitor's own annual cost would come to about \$70/MWh. The rest comes from the inputs, so compare those before the results.
 
 Financing alone is a big lever too. Lazard's average LCOEs change as follows when after-tax WACC rises from 4.2% to 10%:
 
@@ -219,9 +222,9 @@ The formula does not change by region; the inputs do. That is why a national LCO
 |---|---|---|
 | Solar capacity factor | 16% to 33% by region | LBNL 2026 |
 | Solar PPA price | Since 2022, typically \$25-35/MWh in CAISO and the non-ISO West, \$45-80/MWh elsewhere | LBNL 2026 |
-| Wind market value | \$15/MWh in SPP and \$69/MWh in ISO-NE in 2025 | LBNL Wind 2026, p.63 |
-| Wind LCOE | For 2024-25 plants, lowest in ERCOT and highest in PJM | LBNL Wind 2026, p.68 |
-| Firming adder | About \$8-33/MWh on the MISO, CAISO and SPP pages, read from chart labels | Lazard pp.16-17 |
+| Wind market value | \$15/MWh in SPP and \$69/MWh in ISO-NE in 2025 | LBNL Wind 2026, p.68 |
+| Wind LCOE | For 2024-25 plants, lowest in ERCOT and highest in PJM | LBNL Wind 2026, p.63 |
+| Firming adder | \$8-33/MWh for solar, wind and hybrids in MISO, CAISO and SPP | Lazard p.17 |
 
 A PPA (power purchase agreement) is a long-term sales contract between a generator and a buyer. Firming is the cost of turning variable output into dependable capacity.
 
@@ -230,20 +233,20 @@ A PPA (power purchase agreement) is a long-term sales contract between a generat
 A plant earning the PTC may want to run even when the price is negative, because if it does not generate, it loses the credit:
 
 ::: formul
-$$Teklif_{min} = VOM - REC - \frac{PTC}{1-\tau}$$
+$$Offer_{min} = VOM - REC - \frac{PTC}{1-\tau}$$
 :::
 
-Here $Teklif_{min}$ is the lowest offer, and $REC$ (renewable energy certificate) is certificate revenue in \$/MWh. The formula was derived in the notes. It has not been tested against PJM or ERCOT offer data. The behavior itself is reported: the ERCOT market monitor writes that in 2025, 35% of real-time capacity was offered at \$0 or below, mainly from wind and solar, many of them receiving the PTC.
+Here $Offer_{min}$ is the lowest offer, and $REC$ (renewable energy certificate) is certificate revenue in \$/MWh. The formula is our own cost logic, not a market rule. The behavior itself is reported: the ERCOT market monitor writes that in 2025, 35% of real-time capacity was offered at \$0 or below, mainly from wind and solar, many of them receiving the PTC.
 
 The lowest offer allowed differs by market:
 
 | Market | Energy offer floor | Source |
 |---|---:|---|
 | ISO-NE | −\$150/MWh | Tariff Section I |
-| MISO | −\$500/MWh | BPM-002 r26, §4.5 |
-| SPP | −\$500/MWh | Protocols 120a, §8.2.5 |
+| MISO | −\$500/MWh | BPM-002 r27, §4.2.3.2.1 |
+| SPP | −\$500/MWh | Protocols 121, §8.2.5 |
 | NYISO | −\$1,000/MWh | MST §21 Attachment F |
-| PJM | No numeric floor found in Manual 11 or the Operating Agreement | Manual 11 Rev. 137 |
+| PJM | Manual 11 states no numeric floor for generator offers | Manual 11 Rev. 138 |
 
 The floor limits offers, not the LMP. A constraint or a penalty factor can push a bus below the floor.
 
@@ -296,7 +299,7 @@ Inputs: \$1,300/kW investment, construction finance factor 1.03, 25% capacity fa
 | PTC \$31 | 30.71 |
 | ITC 30%, sold at 92¢ | 38.58 |
 
-The 15-year row shows what the depreciation period does without credits. The 5-year class rests on a reading of the statute. Lazard also uses 5 years in its 2026 model. This is not tax advice.
+The 15-year row shows what the depreciation period does without credits. 26 USC 168(e)(3)(B)(viii) puts 45Y and 48E facilities in the 5-year class, and Lazard also uses 5 years. Current law goes further: 168(k) allows 100% in the first year for most property acquired after 2025-01-19. With that, $PVD$ is 1 / 1.077 = 0.92851 and the unsubsidized LCOE is \$50.23. This is not tax advice.
 
 Capacity factor separates the PTC from the ITC. The PTC is per MWh; the ITC is per dollar invested:
 
@@ -308,13 +311,13 @@ Capacity factor separates the PTC from the ITC. The PTC is per MWh; the ITC is p
 | 35% | 36.98 | 26.63 | 15.92 |
 | 40% | 32.36 | 23.30 | 11.30 |
 
-In this example the PTC breaks even with a 30% ITC at a 17.2% capacity factor, and with a 40% ITC at 22.9%. Above that, the PTC gives the lower LCOE. The threshold depends on the assumptions: another project calculation, on a cash basis with sold credits, puts break-even with a 40% ITC at about 29%.
+In this example the PTC breaks even with a 30% ITC at a 17.2% capacity factor, and with a 40% ITC at 22.9%. Above that, the PTC gives the lower LCOE. The threshold depends on the assumptions. Sell both credits at the first-half 2026 average prices below, and break-even with a 40% ITC moves to 22.3%.
 
 Real data shows the same scaling. The PJM monitor's solar figure is \$124/MWh at 21%. Multiply by 21/30 and you get \$86.80; the monitor's value at 30% is \$88.
 :::
 
 ::: ornek
-**Example 2: Lazard cash flow, onshore wind low case.** The inputs are the low case Lazard v19 publishes. This lesson's code rebuilt the cash flows.
+**Example 2: Lazard cash flow, onshore wind low case.** The inputs are the low case Lazard v19 publishes. The cash flows below are our own rebuild.
 
 Inputs: 300 MW, 55% capacity factor, \$1,900/kW, \$24.5/kW-yr O&M rising 2.25% a year, 60% debt at 8% interest, 40% equity at a 12% return, 40% tax, 30 years, 5-year MACRS.
 
@@ -339,7 +342,7 @@ Inputs: 300 MW, 55% capacity factor, \$1,900/kW, \$24.5/kW-yr O&M rising 2.25% a
 
 The table shows selected years. The present values over 30 years sum to \$228.00M, equal to the equity. The flow formula, for Year 1: 45.68 − 30.38 + 38.27 = 53.58.
 
-Lazard's printed flows at \$36.7 are −228.0, 53.7, 81.0, 51.5, 33.7, 33.5 ... −6.2. At the same price the model gives −228.0, 53.6, 80.7, 51.4, 33.6, 33.4 ... −6.1, and an IRR of 12.01%. A small gap remains.
+Lazard's printed flows at \$36.7 are −228.0, 53.7, 81.0, 51.5, 33.7, 33.5 ... −6.2. At the same price the model gives −228.0, 53.6, 80.7, 51.4, 33.6, 33.4 ... −6.1, and an IRR of 12.01%. The small gap sits in the tax row: Lazard prints a first-year benefit of 38.5, while 40% of 95.7 is 38.3.
 
 **Step 4. Break the price into parts.** The denominator $(1-\tau)\,PV(Gen)$ = 0.60 × 12.322 = 7.393. Divide each PV, in millions of dollars, by it:
 
@@ -370,7 +373,7 @@ The same PTC moves the result by about \$12/MWh when only the tax assumption cha
 :::
 
 ::: ornek
-**Example 3: A fueled plant. Gas CC, representative.** The 6,369 Btu/kWh heat rate and the \$3.52/MWh variable plus major maintenance cost are the PJM monitor's new CC values (Q2 2026, Table 7-3). Gas at \$3.45/MMBtu is Lazard's assumption. The 10.5% FCR, \$2,200/kW investment and \$25/kW-yr FOM are this example's assumptions.
+**Example 3: A fueled plant. Gas CC, representative.** The 6,369 Btu/kWh heat rate and the \$3.52/MWh variable plus major maintenance cost are the PJM monitor's new CC values (Q3 2026, Table 7-3). Gas at \$3.45/MMBtu is Lazard's assumption. The 10.5% FCR, \$2,200/kW investment and \$25/kW-yr FOM are this example's assumptions.
 
 **Step 1. Fuel.** 6.369 MMBtu/MWh × \$3.45 = \$21.97/MWh. Fuel and VOM together are \$25.49/MWh, with no credit.
 
@@ -400,19 +403,19 @@ With 21% tax, \$4 VOM and a \$5 REC, the floor is 4 − 5 − 39.24 = −\$40.24
 :::
 
 ::: dikkat
-**The tax loss trap.** In the first six years of the Example 2 table, taxable income is negative and the tax column is positive. The model turns the loss into cash in the same year. That assumes the owner has other taxable income. Lazard's printed first-year flow of 53.7 fits this, so Lazard appears to make the same assumption. That is an inference, not a quote from the report.
+**The tax loss trap.** In the first six years of the Example 2 table, taxable income is negative and the tax column is positive. The model turns the loss into cash in the same year. That assumes the owner has other taxable income. Lazard states the same assumption in note 3 on p.25.
 
-This lesson also ran a simple variant in which losses carry forward indefinitely. The variant is not in the notes. Unsubsidized LCOE becomes \$47.03 at 40% tax and \$46.45 at 25.7%. The result with the PTC is \$22.19 at both tax rates, because at that price the project never pays tax. Most of the tax rate sensitivity comes from this single assumption.
+We also ran a simple variant in which losses carry forward indefinitely. Unsubsidized LCOE becomes \$47.03 at 40% tax and \$46.45 at 25.7%. The result with the PTC is \$22.19 at both tax rates, because at that price the project never pays tax. Most of the tax rate sensitivity comes from this single assumption.
 
 The assumption also sets the direction. In the cash-flow model, unsubsidized LCOE falls at a higher tax rate: from 40.97 to 36.69. In the ATB closed form it rises: from 51.77 to 54.12. Check first which model is talking.
 :::
 
 ::: dikkat
-**The real versus nominal trap.** ATB's \$51.77 is real; Lazard's figure is nominal. To turn the same example into a flat nominal price at a 7.7% nominal WACC, multiply by $CRF_{nom}/CRF_{reel}$ = 0.08633 / 0.0656 = 1.316. The result is \$68.13/MWh. The real number sits near Lazard's solar low end of \$40, while the nominal number lands next to its average of \$69. That is not a match, since the methods differ. But two LCOEs should never sit side by side without their dollar basis.
+**The real versus nominal trap.** ATB's \$51.77 is real; Lazard's figure is nominal. To turn the same example into a flat nominal price at a 7.7% nominal WACC, multiply by $CRF_{nom}/CRF_{real}$ = 0.08633 / 0.0656 = 1.316. The result is \$68.13/MWh. The real number sits in the lower half of Lazard's \$40-98 solar range, while the nominal number lands next to its average of \$69. That is not a match, since the methods differ. But two LCOEs should never sit side by side without their dollar basis.
 
-**The subsidized Lazard trap.** In this model the PTC takes wind from \$36.69 to −\$2.28. Lazard's p.8 chart takes the onshore wind low end from \$37 to \$11, and solar from \$40 to \$27 with the ITC and \$16 with the PTC. The pairing rests on a reading of the chart text. The difference comes from tax equity. This model does not produce the \$11.
+**The subsidized Lazard trap.** In this model the PTC takes wind from \$36.69 to −\$2.28. Lazard's p.8 chart takes the onshore wind low end from \$37 to \$11, and solar from \$40 to \$27 with the ITC and \$16 with the PTC. Those low ends include a bonus adder: 10 points for the ITC, \$3/MWh for the PTC. Without it, the chart puts the wind low end near \$16. The rest of the gap comes from tax equity. This model does not produce either figure.
 
-**The price trap.** Do not put LCOE next to LMP and say "the plant is profitable". LMP is the price paid; LCOE is an average and does not see which hours the plant generates in. LBNL gives an empirical LCOE of \$61 without credits and \$41 with credits for 2025 plants, and \$41/MWh for the 2025 market value of solar. Market value comes from the prices in the hours when those same MWh were produced, and it varies a lot by region. Decisions come from value, not from LCOE.
+**The price trap.** Do not put LCOE next to LMP and say "the plant is profitable". LMP is the price paid; LCOE is an average and does not see which hours the plant generates in. LBNL gives an empirical LCOE of \$61 without credits and \$41 with credits for 2025 plants, and \$41/MWh for the 2025 market value of solar, energy plus capacity. Market value comes from the prices in the hours when those same MWh were produced, and it varies a lot by region. Decisions come from value, not from LCOE.
 :::
 
 ## Where to find it in the data
@@ -422,10 +425,10 @@ The assumption also sets the direction. In the cash-flow model, unsubsidized LCO
 
 | Source | Where | Latest values |
 |---|---|---|
-| Lazard LCOE+ v19, 2026-07-13 | pp.6-8 ranges, p.25 method | Unsubsidized: solar \$40-98, onshore wind \$37-99, gas CC \$51-129, gas peaker \$144-276, nuclear \$175-255. Equity flows for the wind low case are printed |
-| Lazard LCOE+ v19, chart labels | p.8 | With credits: solar ITC \$27-83, PTC \$16-81; onshore wind PTC \$11-81 |
-| NLR ATB | Equations and Variables page, annual | Formula and inputs. This lesson read the 2024 edition |
-| PJM market monitor, 2025 report | Section 7, Table 7-7 | CC \$68, CT \$75, solar \$124 (21% CF), \$88 (30% CF), onshore wind \$215 (18% CF) |
+| Lazard LCOE+ v19, 2026-07-13 | p.7 ranges, p.25 method | Unsubsidized: solar \$40-98, onshore wind \$37-99, gas CC \$51-129, gas peaker \$144-276, nuclear \$175-255. Equity flows for the wind low case are printed |
+| Lazard LCOE+ v19 | p.8 | With credits, low ends with a bonus adder: solar ITC \$27-83, PTC \$16-81; onshore wind PTC \$11-81 |
+| NLR ATB | Equations and Variables page, annual | Formula and inputs. This lesson uses the 2025 edition |
+| PJM market monitor, 2025 report | Section 7, Table 7-7 | CC \$68, CT \$75. With a 30% ITC: solar \$124 (21% CF), \$88 (30% CF), onshore wind \$215 (18% CF) |
 | LBNL Utility-Scale Solar, 2026 | Slides | 2025 plants: \$61 without credits, \$41 with credits, solar market value \$41 |
 
 **Credit amounts.** The PTC amount appears each year in an IRS notice in the Federal Register. For 2026, 91 FR 56942: factor 128.986 / 62.707, base 0.6¢, alternative 3.1¢.

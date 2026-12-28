@@ -3,63 +3,78 @@ id: uplift-mantigi
 track: uzlasma
 title: "Why uplift exists: make-whole and PJM operating reserves"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [uplift-makewhole]
 source_metadata_lang: tr
 sources:
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, yürürlük 2026-03-01"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105, yürürlük 2026-12-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§5.1, §5.2, §5.2.1 (PDF s. 43-49), §5.3, §5.3.1, §5.3.2, §5.3.2.1-5.3.2.5 (PDF s. 61-66), §1A.1 (yük için saatlik değer)"
-  - title: "PJM Manual 29: Billing"
+    section: "§5.1-5.2.1, PDF s. 45-53 (krediler); §5.3-5.3.2.5, PDF s. 65-71 (kim öder, sapmalar); §1A.1, PDF s. 18 (yük için saatlik değer)"
+  - title: "PJM Manual 29: Billing, Rev. 32, yürürlük 2025-05-21"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
-    section: "Operating Reserve (Day-ahead) ve (Balancing) fatura satırları. Bölüm numarası okunmadı"
+    section: "§2.2, PDF s. 13 (Operating Reserve fatura satırları)"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
     section: "PDF s. 1 (segmentler), s. 2 (Fern, yoğunlaşma), s. 6 (dispatch takibi kuralı), Table 4-1 PDF s. 7, Table 4-8 ve 4-9 PDF s. 14, Table 4-10 ve 4-11 PDF s. 15, Table 4-13 PDF s. 16, Table 4-14 PDF s. 17, Table 4-15 PDF s. 18"
+  - title: "Monitoring Analytics, Q3 2026 State of the Market Report for PJM, Section 4"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf"
+    section: "PDF s. 3 (ilk dokuz ay toplamı), s. 7 (dispatch takibi kuralı, 2027'nin ilk yarısı)"
   - title: "Monitoring Analytics, Q2 2026 State of the Market Report for PJM, Section 3"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf"
-    section: "s. 246 (virtual işlemler ve UTC'ler uplift öder, 2020-11-01'den beri)"
+    section: "PDF s. 51, 70 (virtual işlemler ve UTC'ler uplift öder, 2020-11-01'den beri)"
   - title: "Monitoring Analytics, 2025 State of the Market Report for PJM, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec4.pdf"
-    section: "PDF s. 2, Table 4-1 PDF s. 7, dipnot 7 (Order 844 ve üniteye özel yayın)"
-  - title: "FERC Order 844, Federal Register, 2018-04-25"
+    section: "PDF s. 2, Table 4-1 PDF s. 7, PDF s. 4-5 (Order 844 ve üniteye özel yayın)"
+  - title: "FERC Order 844, 83 FR 18134, 2018-04-25"
     url: "https://www.govinfo.gov/content/pkg/FR-2018-04-25/html/2018-08609.htm"
     section: "Bölge ve kaynak bazında aylık uplift raporu. Real-time uplift dağıtım önerisi geri çekildi"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138, yürürlük 2026-12-01"
+    url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
+    section: "§2.14, PDF s. 78-79 (BORCA)"
   - title: "Potomac Economics, 2025 State of the Market Report for the MISO Electricity Markets"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
     section: "s. 13 (uplift neden izlenir), PDF s. 13, 14, 60 (RSG tutarları)"
-  - title: "MISO MS-OP-029 r59 ve MS-OP-031 r48, BPM-005 Market Settlements paketi"
+  - title: "MISO MS-OP-029 r61 (2026-11-11) ve MS-OP-031 r51 (2026-12-01), BPM-005 Market Settlements paketi"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "MS-OP-029 B.11-B.12, D.14-D.15. MS-OP-031 §D.7 (gün ve Commitment Period pencereleri)"
+    section: "MS-OP-029 B.11-B.12, PDF s. 105-121; D.13.5, PDF s. 271-272; D.14-D.15, PDF s. 279-317. MS-OP-031 §D.7, PDF s. 49 (gün ve Commitment Period pencereleri)"
   - title: "Potomac Economics, 2025 NYISO State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
     section: "PDF s. 95 (guarantee payment uplift)"
   - title: "NYISO Market Services Tariff, Attachment C"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§18.2.2, yürürlük 2025-10-31"
+    section: "§18.2.2, PDF s. 608, yürürlük 2025-10-31"
+  - title: "NYISO Open Access Transmission Tariff, Rate Schedule 1, yürürlük 2025-10-31"
+    url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
+    section: "§6.1.10, §6.1.12, PDF s. 254-259 (DAMAP ve BPCG'yi kim öder)"
   - title: "ISO New England Market Rule 1, Appendix F, yürürlük 2026-11-01"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf"
-    section: "§III.F.2.2.2.5, §III.F.3.1.1(f), §III.F.3.2, §III.F.4"
+    section: "§III.F.2.1.2, PDF s. 10; §III.F.2.2.2.5, PDF s. 20; §III.F.3.1.1-2, PDF s. 44-46; §III.F.4, PDF s. 55"
   - title: "ISO-NE Internal Market Monitor, 2025 Annual Markets Report"
     url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
-    section: "s. 13 (NCPC 0.04 milyar dolar, ikincil kaynak üzerinden)"
+    section: "PDF s. 16 (NCPC 42 milyon dolar)"
   - title: "SPP Market Monitoring Unit, 2025 Annual State of the Market Report"
     url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
     section: "PDF s. 15, 19"
-  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-18"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1, 2026-09-17"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "§2.6.12-13, §2.7.8, §2.7.10"
+    section: "§2.6.12-13, PDF s. 95, 145; §2.7.8, PDF s. 345; §2.7.10, PDF s. 452"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "PDF s. 99, 101, 102 (RUC make-whole, clawback, NPRR 1172)"
+    section: "PDF s. 99, 101, 102 (RUC make-whole, clawback, maliyeti kim öder)"
+  - title: "BPA 2026 Transmission, Ancillary, and Control Area Service Rate Schedules (BP-26, Appendix E)"
+    url: "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26/Final-Proposal/Appendix-EFinal-Proposal-Transmission-Rate-Schedules-and-GRSPsBP26A01AP02.pdf"
+    section: "Section IV.F, PDF s. 76; EIM Measured Demand tanımı, PDF s. 119"
   - title: "BPA, EIM 101 Workshop, 2018-09-13"
     url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
     section: "s. 77 (WEIM uplift dağıtımı)"
   - title: "PJM Data Dictionary"
     url: "https://www.pjm.com/markets-and-operations/data-dictionary"
-    section: "prelim_or_rates tanımı ve düzeltme süresi"
+    section: "Preliminary Operating Reserves Rates tanımı ve düzeltme süresi"
+  - title: "PJM Data Miner 2 API Guide, Version 15, 2026-02-10"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "s. 23 (gen_specific_uplift_credit), s. 35 (ops_init_commit), s. 39 (prelim_or_rates), s. 48 (uplift_by_zone, uplift_charges_by_zone)"
 quiz:
   - q: "A unit runs at 30 MW for 2 hours on PJM's instruction, with no day-ahead schedule. Start-up is $900, no-load is $150/hour, the energy offer is $60/MWh and LMP is $45/MWh. How many dollars is the balancing credit?"
     choices: ["900", "1,200", "2,100", "4,800"]
@@ -108,7 +123,7 @@ There are two conditions. The unit must be **pool-scheduled**, meaning PJM commi
 - **Balancing credit, deviations.** If PJM's need came from deviations, the parties that deviated from their day-ahead schedule during the day pay. The base, in MWh, is the deviation. Load, INCs, DECs, UTCs, imports, exports and generators not following dispatch all fall in here.
 - **Balancing credit, reliability.** If the unit ran for reliability, real-time load plus exports pays.
 
-The class is set by **BORCA** (Balancing Operating Reserve Cost Analysis). PJM uses this analysis to determine why a credit arose. It also assigns each credit to the RTO, East or West region. The cost of a unit running for a transmission constraint at 345 kV or below stays in the region (M28 §5.3.2). This split changes the result. In Example A the same credit becomes \$50.00/MWh or \$4.19/MWh. The method is in Manual 11 and is not covered in this lesson.
+The class is set by **BORCA** (Balancing Operating Reserve Cost Analysis). PJM uses this analysis to determine why a credit arose. It also assigns each credit to the RTO, East or West region. The cost of a unit running for a transmission constraint at 345 kV or below stays in the region (M28 §5.3.2). This split changes the result. In Example A the same credit becomes \$50.00/MWh or \$4.19/MWh. The test depends on when PJM called the unit (Manual 11 §2.14). For a unit called before the operating day, the reason decides: deviations pay if it was to cover forecast load plus the reserve requirement, load and exports pay if it was for extra reliability margin. For a unit called during the day, the price decides: deviations pay if LMP reached its offer in at least four five-minute intervals of one clock hour, otherwise load and exports pay.
 
 Black start, reactive services and transfer interface credits are allocated separately. The cost of a unit running for a local constraint on behalf of a transmission owner, or for a unit-specific constraint, is charged directly to whoever requested it (M28 §5.3).
 
@@ -120,13 +135,14 @@ The labels do not measure the same thing, so adding the table up across ISOs wou
 |---|---|---|---:|
 | PJM | Energy uplift credits | 2025 | \$764.8m, +183.4% |
 | PJM | Same item | H1 2026 | \$1,132.5m, +99.0% on H1 2025's \$569.2m |
+| PJM | Same item | January-September 2026 | \$1,405.8m, +112.5% on the year before |
 | MISO | Day-ahead RSG | 2025 | \$47.8m, +55% |
 | MISO | Real-time RSG | 2025 | +58%, about \$0.16/MWh |
 | NYISO | Guarantee payment uplift | 2025 | \$81m, +102% |
 | SPP | Make-whole payments | 2025 | \$257m, 54 percent from RUC |
 | SPP | Revenue neutrality uplift | 2025 | \$290m, up from \$163m the year before |
 | ERCOT | RUC make-whole | 2025 | Over \$21m, clawbacks \$4.5m |
-| ISO-NE | NCPC | 2025 | About \$0.04 billion, from a secondary source |
+| ISO-NE | NCPC | 2025 | \$42m, up from \$35m the year before |
 | CAISO | Bid cost recovery | | No amount found |
 
 PJM's breakdown, in \$ million (IMM Table 4-1):
@@ -144,7 +160,7 @@ The money piled up in January 2026. Day-ahead and balancing charges that month c
 
 ### A rule that is changing
 
-When you talk about today's numbers, you need to know about one change. According to the IMM, under current practice units can receive make-whole for energy they produced even when they were not following PJM's dispatch instructions. The tariff excludes a unit that does not comply; practice does not. PJM filed rules with FERC on 2025-10-07 that screen units for following dispatch before they qualify for uplift. FERC approved them on 2025-12-05. PJM expects to implement them in the first half of 2027. This lesson describes Manual 28 Rev. 104, in force as of 2026-11-01.
+When you talk about today's numbers, you need to know about one change. According to the IMM, under current practice units can receive make-whole for energy they produced even when they were not following PJM's dispatch instructions. The tariff excludes a unit that does not comply; practice does not. PJM filed rules with FERC on 2025-10-07 that screen units for following dispatch before they qualify for uplift. FERC approved them on 2025-12-05. PJM expects to implement them in the first half of 2027. This lesson describes Manual 28 Rev. 105, in force since 2026-12-01.
 
 One debate is also open. The IMM argues that uplift should net daily rather than by hourly segments, and that day-ahead operating reserve credits should be eliminated entirely. That is the market monitor's proposal, not a rule. Read the IMM as a party to this issue.
 
@@ -152,7 +168,7 @@ FERC has not changed real-time uplift allocation centrally. Order 844 (2018) mad
 
 ## Calculation
 
-The source is PJM Manual 28 Rev. 104, effective 2026-03-01. The target and credit equations below were compared term by term against the Manual text.
+The source is PJM Manual 28 Rev. 105, effective 2026-12-01. The target and credit equations below were compared term by term against the Manual text.
 
 ::: formul
 **Day-ahead credit, one unit, one day:**
@@ -193,7 +209,7 @@ $$\text{Dev}^{I}_{p,loc,h}=\frac{1}{12}\sum_{i=1}^{12}\Bigl\lvert INC+M^{DA}-M^{
 | Term | Meaning | Unit | Source |
 |---|---|---|---|
 | $u,d,h,i$ | Unit, day, hour, five-minute interval | | |
-| $seg$ | Operating segment. The longer of the day-ahead schedule and the minimum run time is one segment. A block of intervals beyond it, operated on PJM's instruction, is a separate segment | | M28 §5.2.1 |
+| $seg$ | Operating segment. The longer of the day-ahead schedule and the minimum run time is one segment. A block of intervals beyond it, operated on PJM's instruction, is a separate segment. For a unit with a soak process, the intervals before the commitment starts belong to neither | | M28 §5.2.1 |
 | $r$, $p$, $loc$ | Region (RTO, East, West), participant, location (zone, hub, interface) | | M28 §5.3.2 |
 | $\text{Offer}^{DA}$ | Start-up, no-load and energy offer, calculated with the Committed Offer | \$ | M28 §5.2.1 |
 | $\text{Offer}^{RT}$ | Real-time offer amount, including no-load / 12 and start-up. The lesser of the Committed Offer and the Final Offer is used | \$ | M28 §5.2.1 |
@@ -201,13 +217,14 @@ $$\text{Dev}^{I}_{p,loc,h}=\frac{1}{12}\sum_{i=1}^{12}\Bigl\lvert INC+M^{DA}-M^{
 | $\lambda^{DA}$, $\lambda^{RT}$ | LMP at the unit's bus | \$/MWh | M28 §5.2.1 |
 | $V^{DA}$ | Total day-ahead value in the segment, $\sum q^{DA}\lambda^{DA}$ | \$ | M28 §5.2.1 |
 | $V^{Bal}$ | Total balancing value in the segment | \$ | M28 §5.2.1 |
-| $MW^{RT}$, $MW^{DA}$ | Real-time MW, and the flat profile of the hourly schedule | MW | M28 §5.2.1 |
+| $MW^{RT}$, $MW^{DA}$ | Real-time MW, and the flat profile of the hourly schedule. If the unit fell below its schedule because it raised its own offer, the MW PJM still wanted replaces the lower output | MW | M28 §5.2.1 |
 | $C^{DA\,OR}$ | Day-ahead credit already paid | \$ | M28 §5.2.1 |
 | $R^{SR},R^{NSR},R^{Sec}$ | Revenue above cost from Synchronized, Non-Synchronized and Secondary Reserve | \$ | M28 §5.2.1 |
 | $\text{MRNO}$ | Market Revenue Neutrality Offset for these three products | \$ | M28 §5.2.1 |
 | $C^{React}$ | Reactive Services make-whole credit | \$ | M28 §5.2.1 |
 | Reserve Revenue | Reserve revenue above cost, minus MRNO, plus $C^{React}$ | \$ | M28 §5.2.1 |
 | RT Energy Revenue | Balancing value plus DA Revenues | \$ | M28 §5.2.1 |
+| Resource Costs | Real-time start-up, no-load and energy offer cost, only over the intervals with a day-ahead schedule | \$ | M28 §5.2.1 |
 | $C^{DA}$ | Total day-ahead credits for the day, excluding black start, reactive and transfer interface | \$ | M28 §5.3.1 |
 | $C^{dev}$, $C^{rel}$ | The region's deviation and reliability credits | \$ | M28 §5.3.2.1-2 |
 | $D,DEC,UTC,X,LR$ | Cleared day-ahead demand, DECs, UTC sink, exports, Load Response. LR is subtracted only for an LSE whose load drops by that many MW | MWh in the denominator, MW in the deviation | M28 §5.3.1, §5.3.2.4 |
@@ -231,11 +248,11 @@ Every ISO calculates the same thing: $\max(0,\ \text{offer cost}-\text{market re
 |---|---|---|---|
 | PJM | Operating reserve | DA day, balancing segment | DA volume. In balancing, deviations or load plus exports |
 | MISO | RSG | DA day, RT Commitment Period | DA withdrawal volume. In RT, the CMC, DDC and VLR buckets, with the rest to Revenue Neutrality Uplift |
-| NYISO | BPCG, DAMAP | DA whole day | Residual funding through Withdrawal Billing Units |
-| ISO-NE | NCPC | In RT, a Commitment Period portion up to the Minimum Run Time, after that by the best stopping point | RT energy NCPC through the deviation share, the remaining DA portion through Load Obligation including DECs |
-| SPP | Make Whole Payment | Each commitment in RUC, within the Operating Day | DA load obligation. RUC, RTBM deviations |
+| NYISO | BPCG, DAMAP | DA whole day | Withdrawals: the local Subzone for local reliability, everyone for the rest |
+| ISO-NE | NCPC | In DA, contiguous cleared hours. In RT, a Commitment Period portion up to the Minimum Run Time, after that by the best stopping point | RT energy NCPC through the deviation share, the remaining DA portion through Load Obligation including DECs |
+| SPP | Make Whole Payment | Each commitment, in DA and in RUC, within the Operating Day | DA: Demand Bids, exports and Virtual Energy Bids. RUC: RTBM deviations |
 | ERCOT | RUC make-whole | Protocol formula not verified. Excess revenue is taken back through clawback | First capacity-short QSEs, then load ratio share |
-| CAISO | Bid cost recovery | Tariff formula not read | In WEIM, the entity allocates to load by metered demand (BPA, 2018) |
+| CAISO | Bid cost recovery | Tariff formula not read | In WEIM, the entity passes it on. BPA uses metered load plus exports (rate schedule IV.F) |
 
 ::: dikkat
 **Do not read the rate table as printed.** IMM Table 4-13 gives PJM's ten separate rates. Two cells are broken. The RTO Deviation Max column reads 0.017, which is impossible with a mean of 1.288, and the value matches the Canceled Resources row. The Day-Ahead mean shows 0.000, yet the same report puts total day-ahead charges at \$239.0 million. Collecting that amount at a rate below \$0.0005/MWh would take 478,000 TWh of volume. So do not use the day-ahead row in calculations. The means are simple averages over days, not MWh-weighted.
@@ -282,7 +299,7 @@ Every ISO calculates the same thing: $\max(0,\ \text{offer cost}-\text{market re
 | Generator | 4 | \$200 | 0 | \$0 |
 | Total | 30 | \$1,500 | 358.0 | \$1,500 |
 
-If BORCA assigns the same credit to reliability, the rate becomes 1,500 / 358 = **\$4.19/MWh**. The rate falls by a factor of 11.93, the INC and the generator drop out, and load takes the whole bill. The credit did not change; only the payer did.
+If BORCA assigns the same credit to reliability, the rate becomes 1,500 / 358 = **\$4.19/MWh**. The rate falls by a factor of 11.93, the INC and the generator drop out, and load takes the whole bill. The credit did not change; only the payer did. Which class is right here? C's LMP of \$35 never reaches its \$50 offer. If PJM called C during the day, the credit goes to reliability. If PJM called it the day before to cover the load forecast, it goes to deviations.
 
 **B. Day-ahead offset (illustrative).** A unit cleared 100 MW × 4 hours day-ahead. Offer \$45, no-load \$250/hour, start-up \$1,000, DA LMP \$47.50. In real time PJM asked for 120 MW, and RT LMP was \$52.50.
 
@@ -330,7 +347,7 @@ For an East INC, 1.288 + 0.958 + 0.875 + 0.000 = **\$3.121/MWh**. A 100 MWh INC 
 :::
 
 ::: dikkat
-**\$3.12 is not a cost estimate.** This number is a period average. On a single day the LOC rate reached \$31.756 and RTO reliability \$55.837. An ordinary day outside January is most likely much lower. The pool is known only once the day is over, and BORCA sets the class afterwards. A virtual trader cannot know the rate before trading.
+**\$3.12 is not a cost estimate.** This number is a period average, and January 2026 alone held 75.9 percent of the half-year's day-ahead and balancing charges. An ordinary day outside January is most likely much lower. The pool is known only once the day is over, and BORCA sets the class afterwards. A virtual trader cannot know the rate before trading.
 
 **Make-whole is a floor on losses, not a profit guarantee.** It does not protect the unit's margin. A unit that earns a high profit in one interval covers another interval's loss inside the same segment out of its own pocket, because the total is taken over the segment.
 :::
@@ -346,14 +363,14 @@ First pull LMP up to the \$110 break-even, then lower the evening revenue and wa
 ::: veri
 | System | Report or feed | Fields | What you see |
 |---|---|---|---|
-| PJM Data Miner | `prelim_or_rates` | Field names not read | Daily operating reserve rate. Can change until the fifth business day of the following month |
-| PJM Data Miner | `uplift_credits_by_zone`, `uplift_charges_by_zone` | Field names not read | Credits and charges by zone |
-| PJM Data Miner | `gen_specific_uplift_credit` | `generator`, zone, `pnode_id`, category, credit | Credits by resource. Monthly, one month in arrears, as Order 844 requires |
-| PJM Data Miner | `ops_init_commit` | Zone, eco max, reason | Operator-initiated commitments |
+| PJM Data Miner | `prelim_or_rates` | `da_operating_reserve_rate`, `rto_bal_op_res_dev_rate`, `rto_bal_op_res_reliab_rate`, the same pair for East and West | Daily operating reserve rates. No LOC rate. Can change until the fifth business day of the following month |
+| PJM Data Miner | `uplift_by_zone`, `uplift_charges_by_zone` | `operating_reserve_credit_da`, `operating_reserve_credit_bal`, `lost_opportunity_cost_credit`; `charge_category`, `charge_reason`, `region`, `uplift_charges` | Daily credits and charges by zone |
+| PJM Data Miner | `gen_specific_uplift_credit` | `generator`, `zone`, `pnode_id`, `credit_category`, `uplift_credit` | Credits by resource. Monthly, one month in arrears, as Order 844 requires |
+| PJM Data Miner | `ops_init_commit` | `zone`, `economic_max_mw`, `reason` | Operator-initiated commitments |
 | PJM MSRS | Bill line items | "Operating Reserve (Day-ahead) charges", "Operating Reserve (Balancing) charges" and the credits of the same names | Only the participant's own amounts |
 | IMM report | Tables 4-1, 4-8, 4-10, 4-11, 4-13, 4-14 | Category, rate, payer | Period totals and rates |
-| MISO | `_Total_Uplift_by_Resource.xlsx`, `_Daily_Uplift_by_Local_Resource_Zone.xlsx`, `_ms_rsg_srw.xlsx` | Resource name, CPNode | Uplift by resource and by zone |
-| ISO-NE | `/transform/csv/loadzonencpc`, `/transform/csv/monthlyassetncpc` | Asset name, credit | About D+6 lag for zones, about four months for named assets |
+| MISO | `YYYYMMDD_Total_Uplift_by_Resource.xlsx` | Resource name, total uplift amount | Monthly total by resource, published on the first of the month, about three months late |
+| ISO-NE | `/transform/csv/loadzonencpc`, `/transform/csv/monthlyassetncpc` | Asset name, credit | About D+6 lag for zones, about four months for named assets. Read on 2026-11-01; the site refused a direct request on 2026-12-28 |
 
 The Data Miner API requires a free PJM key. On a real day, Example A's \$1,500 would land in C's row of `gen_specific_uplift_credit`, and the \$50.00 rate in the deviation rate in `prelim_or_rates`. The resource-level row comes monthly; the rate is daily.
 :::

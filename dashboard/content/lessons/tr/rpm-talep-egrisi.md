@@ -3,12 +3,12 @@ id: rpm-talep-egrisi
 track: kapasite
 title: "RPM talep eğrisi: gereksinim, Net CONE, VRR"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 updated: 2026-12-28
 labs: [vrr-egrisi]
 sources:
-  - title: "PJM OATT Attachment DD, sayfa damgası Effective Date 4/29/2026, Docket ER26-1556-000"
+  - title: "PJM OATT Attachment DD, §5.10 sayfa damgası Effective Date 10/31/2026, Docket ER26-3661-000"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
     section: "§5.10(a), §5.10(a)(i) eğri, (ii) LDA, (iv) CONE, (v) ve (v-1) E&AS; tanımlar: Reference Resource, Variable Resource Requirement Curve, Updated VRR Curve"
   - title: "PJM Manual 18 Rev. 63, yürürlük 2026-09-24"
@@ -44,13 +44,16 @@ sources:
   - title: "PJM RPM Auction Schedule"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx"
     section: "Sayfa 29-30 BRA Post"
+  - title: "FERC, 194 FERC ¶ 61,049, ER26-455, 2026-01-21"
+    url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/8578/20260121-er26-455-000.pdf"
+    section: "VRR eğrisi (1.15 × CONE − 0.75 × EAS), CONE değerleri, 67. yüzdelik; yürürlük 2026-01-23"
   - title: "FERC, 197 FERC ¶ 61,019, ER26-3515, 2026-10-09"
     url: "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf"
     section: "IRAS ve New Large Load kararı"
   - title: "MISO BPM-011 Resource Adequacy r35, yürürlük 2026-10-01"
     url: "https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip"
     section: "Appendix G"
-  - title: "NYISO Market Services Tariff, sayfa damgası 8/25/2026, ER26-2959-000"
+  - title: "NYISO Market Services Tariff, sayfa damgası 11/30/2026, ER26-3893-000"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
     section: "§5.14.1.2, §5.14.1.2.1"
   - title: "Potomac Economics, 2025 NYISO State of the Market Report, 2026-05-19"
@@ -59,6 +62,9 @@ sources:
   - title: "ISO-NE CAR-SA Seasonal Payment Rate memo, 2026-05-08"
     url: "https://www.iso-ne.com/static-assets/documents/100035/a07g_2026_05_12-14_mc-rc_carsa_seasonal_payment_rate_calculation_memo.pdf"
     section: "Denklem 1 ila 4"
+  - title: "ISO-NE Capacity Auction Reforms proje sayfası, okuma 2026-12-28"
+    url: "https://www.iso-ne.com/committees/key-projects/capacity-auction-reforms-key-project"
+    section: "Background: CAR-SA başvurusu 2026 4. çeyrek bekleniyor"
   - title: "SPP Resource Adequacy Workbook Instruction Manual v11, 2025-12-05"
     url: "https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx"
     section: "RAR ve Deficient tanımları"
@@ -97,7 +103,7 @@ Zincir yedi halkadır. Her halka bir sonrakinin girdisini üretir.
 1. **Güvenilirlik hedefi.** PJM'in ölçütü **1-in-10**'dur. **LOLE** (Loss of Load Expectation, beklenen yük kaybı) yılda 0.1 günü geçmemelidir. Olasılıksal çalışma, verilen filonun bu ölçütle taşıyabileceği 50/50 zirveyi çözer. 50/50 zirve, aşılma olasılığı yüzde 50 olan zirvedir. Sonuç **IRM**'dir (Installed Reserve Margin, kurulu rezerv marjı).
 2. **Birim değişimi.** **ICAP** kurulu MW'dır. **UCAP** (Unforced Capacity) kaynağın kredilendirilmiş MW'ıdır ve müzayede bununla yapılır. IRM kurulu güç cinsinden rezervdir. **FPR** (Forecast Pool Requirement) aynı rezervin UCAP karşılığıdır.
 3. **Gereksinim.** Zirve tahmini × FPR, **Reliability Requirement**'ı verir. Bu sayıyı kimse doğrudan ödemez. Eğrinin yerini belirler. **FRR** (Fixed Resource Requirement) seçen yük sağlayıcılar kapasitesini müzayede dışında karşıladığı için, RPM'de alınacak miktardan düşülürler.
-4. **Yerel gereksinim.** **LDA** (Locational Deliverability Area), iletim kısıtı olabilecek alt bölgedir. **CETO** (Capacity Emergency Transfer Objective) LDA'nın ithal etmesi gereken MW'dır. **CETL** (Capacity Emergency Transfer Limit) ithal edebileceği MW'dır. CETL < 1.15 × CETO ise veya LDA son üç BRA'dan birinde Locational Price Adder aldıysa, LDA kendi eğrisini alır. MAAC, EMAAC ve SWMAAC her zaman kendi eğrisini alır.
+4. **Yerel gereksinim.** **LDA** (Locational Deliverability Area), iletim kısıtı olabilecek alt bölgedir. **CETO** (Capacity Emergency Transfer Objective) LDA'nın ithal etmesi gereken MW'dır. **CETL** (Capacity Emergency Transfer Limit) ithal edebileceği MW'dır. CETL < 1.15 × CETO ise veya LDA son üç BRA'dan birinde Locational Price Adder aldıysa ya da PJM'in ön analizi adder'ı olası buluyorsa, LDA kendi eğrisini alır. MAAC, EMAAC ve SWMAAC her zaman kendi eğrisini alır. PJM, güvenilirlik gerektirdiğinde başka bir LDA'yı da ekleyebilir.
 5. **Maliyet çıpası.** **Reference Resource**, tek GE 7HA türbinli, çift yakıtlı bir **CT**'dir (combustion turbine, gaz türbini). **CONE** (Cost of New Entry) bu santralin levelized yıllık gelir ihtiyacıdır. **Net E&AS Revenue Offset** (Energy and Ancillary Services), santralin enerji ve yan hizmetlerden kazanacağı net gelirin simülasyonudur. **Net CONE** ikisinin farkıdır: kapasiteden gelmesi gereken para.
 6. **Eğri.** Tarife üç nokta tanımlar. Fiyat, gereksinimin biraz altına kadar yüksek kalır. Düşüş gereksinimin hemen altında başlar ve iki eğimli çizgiyle gereksinimin üstünde sıfıra iner. OATT'nin tanımlar bölümü (Part I, §1) eğriyi "a series of maximum prices that can be cleared in a Base Residual Auction" olarak tanımlar: her miktar için ödenebilecek en yüksek fiyat. Attachment DD §5.10(a), temizlenen miktarın gereksinimi aşabileceğini açıkça kabul eder.
 7. **Collar.** 2026/27'den 2029/30'a kadar tarife eğriyi yatay bir tavan ve tabanla keser. Tavan ve taban ICAP cinsinden sabittir: \$256.75 ve \$138.25/MW-day. UCAP fiyatı, referans kaynağın puanına bölünerek çıkar. Tarife 2030/31'den itibaren collar içermez. O yılın BRA penceresi 2027-05-12'de açılıyor. PJM'in 2026-12-22 tarihli raporu 2029/30'u mevcut kurallarla tavan ve tabanın son yılı sayar (s.8).
@@ -153,7 +159,7 @@ $$NetCONE^{ICAP}=\frac{CONE_{RTO}-EAS_{RTO}}{365},\qquad NetCONE^{UCAP}=\frac{Ne
 | $PPI_{mat}$, $PPI_{turb}$ | BLS inşaat malzemesi ve türbin üretici fiyat endeksleri | endeks | Manual 18 §3.3.1 |
 | $GDPdefl$ | BEA GSYH deflatörü, 2017=100 | endeks | Manual 18 §3.3.1 |
 | $ALF_y$ | ComEd için asset life factor: 2029/30'dan 2031/32'ye 1.025, 1.054, 1.088 | çarpan | Manual 18 §3.3.1 |
-| $EAS_z$ | $z$ bölgesinin net enerji ve yan hizmet geliri. Forward fiyatlar, önceki üç takvim yılının şekilleriyle üç simülasyon, ortalaması alınır | \$/MW-yr ICAP | Manual 18 §3.3.2, OATT §5.10(a)(v), (v-1) |
+| $EAS_z$ | $z$ bölgesinin net enerji ve yan hizmet geliri. Forward fiyatlar, önceki üç takvim yılının şekilleriyle üç simülasyon. Çalışma kitabı bölge başına tek değer verir | \$/MW-yr ICAP | Manual 18 §3.3.2, OATT §5.10(a)(v), (v-1) |
 | $P_{67}$ | 21 bölge üzerinde 67. yüzdelik, doğrusal aralama | \$/MW-yr ICAP | Manual 18 §3.3.3 |
 | $R_{ref}$ | Reference Resource'un ELCC (Effective Load Carrying Capability) Class Rating değeri, 2029/30 için 0.76 | oran | ELCC Class Ratings |
 
@@ -205,7 +211,7 @@ Kuralın şekli her birkaç yılda değişti. Eski bir rakamı yeni formülle ye
 | 2028/29, 2029/30 | max(1.15 CONE − 0.75 EAS, 0.2 CONE) / R, %99 | 0.5 × P1, %101.5 | 0, %106 | \$256.75 ve \$138.25 ICAP, tavan en fazla P1 |
 | 2030/31 ve sonrası | Aynı | Aynı | Aynı | Tarifede yok |
 
-Kaynak: OATT §5.10(a)(i), Docket ER26-1556-000. Yeni CONE değerleri, 1.15/0.75 şekli ve 67. yüzdelik kuralı ER26-455 dosyasından gelir, FERC 2026-01-21'de onayladı. Collar'ı 2028/29 ve 2029/30'a uzatan metin ER26-1556'dır, sayfa damgası 2026-04-29.
+Kaynak: OATT §5.10(a)(i), sayfa damgası 2026-10-31. Yeni CONE değerleri, 1.15/0.75 şekli ve 67. yüzdelik kuralı ER26-455 dosyasından gelir, FERC 2026-01-21'de onayladı (194 FERC ¶ 61,049). Collar'ı 2028/29 ve 2029/30'a uzatan metin ER26-1556 ile geldi, yürürlük 2026-04-29.
 
 ### Diğer ABD piyasalarında talep eğrisi
 
@@ -214,8 +220,8 @@ Her piyasa aynı soruyu farklı çözer. PJM'in eğrisi idari bir şekildir, hes
 | Piyasa | Talep tarafı | Çıpa | Kaynak |
 |---|---|---|---|
 | MISO | RBDC (Reliability-Based Demand Curve): mevsim başına dışbükey eğri, $P_s(q)=SF\times MRI_s(q)/days_s$. MRI, Marginal Reliability Impact'tır | $SF=NetCONE/MRI@0.1\,LOLE$. Tavan mevsimde 1 × CONE, dört mevsimde 4 × CONE. İlk kullanım 2025 Planning Resource Auction | BPM-011 r35 Appendix G |
-| NYISO | Bölge başına aylık tek doğru: $P=\min[P_{max},\max(0,P_{100}(Z-s)/(Z-1))]$. $s$ gereksinime oranı, $Z$ sıfır noktası | $P_{max}=1.5\times$ aylık peaker maliyeti. Mayıs 2025'ten beri referans 2 saatlik batarya | MST §5.14.1.2.1, NYISO SOM Appendix VI |
-| ISO-NE | Bugün MRI eğrisi, Net CONE'a ölçekli. CAR-SA reformu mevsimlik eğri öneriyor. FERC'e başvuru 2026 sonuna planlı, henüz kural değil | Forward Capacity Auction 18 Net CONE \$9.078/kW-month | CAR-SA memo, 2026-05-08 |
+| NYISO | Bölge başına aylık tek doğru: $P=\min[P_{max},\max(0,P_{100}(Z-s)/(Z-1))]$. $s$ gereksinime oranı, $Z$ sıfır noktası | $P_{max}=1.5\times$ aylık peaker maliyeti. Mayıs 2025'ten beri referans 2 saatlik batarya | MST §5.14.1.2 ve §5.14.1.2.1, NYISO SOM Appendix VI |
+| ISO-NE | Bugün MRI eğrisi, Net CONE'a ölçekli. CAR-SA reformu mevsimlik eğri öneriyor. ISO-NE'nin proje sayfası 2026-12-28'de FERC başvurusunu hâlâ 2026 4. çeyrekte bekliyordu, henüz kural değil | Forward Capacity Auction 18 Net CONE \$9.078/kW-month | CAR-SA memo, 2026-05-08 |
 | SPP | Müzayede yok. Load Responsible Entity başına mevsimlik test: $RAR=NPD\times(1+PRM)$. NPD net zirve talebi, PRM planlama rezerv marjıdır | Eksik MW için deficiency ödemesi | Workbook manual v11 |
 | ERCOT | Kapasite ürünü yok. Yatırım sinyali kıtlık fiyatlamasıdır | Yok | 2025 State of the Market |
 
@@ -293,7 +299,7 @@ Aynı kodla 2028/29 ve 2029/30'un yayımlanmış 35 eğrisi yeniden üretildi. E
 
 **Tarife metni çift bölme yazar.** OATT Attachment DD §5.10(a)(i) nokta 2'yi "[0.5 times the price calculated for point 1] divided by (the applicable ELCC Class Rating of the Reference Resource)" diye verir. Manual 18 §3.4 "The price is equal to 50% of point 1 divided by (the applicable ELCC Class Rating of the Reference Resource)" der. Nokta 1 zaten bölünmüştür. Harfiyen okunursa 2029/30 $P_2$ = \$391.10 olurdu. PJM'in yayımladığı değer \$297.24'tür ve bütün eğriler tek bölmeyle üretilir. Aynı ifade 2030/31 metninde de durur. Hesabı yayımlanan eğriye göre yap, metindeki çelişkiyi bil.
 
-**2029/30 dosyasının eski kopyalarında RTO satırı FRR düşülmeden durur.** Bu dersin ilk okuduğu, 2026-10-26 etiketli kopya FRR yükümlülüğünü 10,932.904 MW gösteriyordu, ama `Reliability Requirement adjusted for FRR` yine 158,712.4 ve (a) 160,551.3 idi. 2026-11-04'te okunan 2026-10-27 tarihli dosya 147,779.5 MW, (a) 149,491.7, (b) 149,996.2, (c) 152,576.5, (d) 156,646.3 gösterir. 2028/29'da aynı satır 145,149.085'ti ve eğri ona otururdu. Fiyatlar değişmedi, miktarlar yaklaşık 11,060 MW kaydı. Dosyayı yeniden yayımlanmadan önce kaydettiysen tekrar indir.
+**2029/30 dosyasının eski kopyalarında RTO satırı FRR düşülmeden durur.** Bu dersin ilk okuduğu, 2026-10-26 etiketli kopya FRR yükümlülüğünü 10,932.904 MW gösteriyordu, ama `Reliability Requirement adjusted for FRR` yine 158,712.4 ve (a) 160,551.3 idi. 2026-11-04'te okunan 2026-10-27 tarihli dosya 147,779.5 MW, (a) 149,491.7, (b) 149,996.2, (c) 152,576.5, (d) 156,646.3 gösterir. 2028/29'da aynı satır 145,149.085'ti ve eğri ona otururdu. Fiyatlar değişmedi, miktarlar yaklaşık 11,060 MW kaydı. Eski kopya artık yayımda değil, rakamları okuma notlarımızdan gelir; dosyanın kendi değişiklik notu 2026-10-27 FRR güncellemesini doğrular. Dosyayı yeniden yayımlanmadan önce kaydettiysen tekrar indir.
 :::
 
 ## Laboratuvar
@@ -322,7 +328,7 @@ Referans puanını 0.76'dan aşağı çek, UCAP tavanı yükselirken eğrinin na
 
 **Ayrıştırma tuzağı.** Posted (b) her zaman kırılma değildir. 2029/30'da altı LDA'da (b) taban kesişimi, (c) $Q_3$, (d) boştur. Aynı etiketler aşağıda PRD bloğunda yeniden geçer. Etikete göre okuyan bir ayrıştırıcı değerlerin üstüne boş yazar. Satır okuyucu değil, eğri modeli kur.
 
-**Yerel darboğaz.** 2029/30'da CETL/CETO oranı ComEd için 0.718 (500 / 696), DOM için 0.707 (5,717 / 8,087). PJM WEST 1.050 ile ilk kez modellendi. LDA gereksinimi özdeşliği ComEd'de: 22,663 = 21,967 + 696.
+**Yerel darboğaz.** 2029/30'da CETL/CETO oranı ComEd için 0.718 (500 / 696), DOM için 0.707 (5,717 / 8,087). PJM WEST 1.050 ile ilk kez modellendi. Çalışma kitabı iç kapasiteyi yayımlamaz, ama LDA formülü geri verir. FRR yükü olmayan ComEd'de: 22,663 − 696 = 21,967 MW.
 
 **Takip et.** Çalışma kitabının dipnotu, eğri noktalarının ER26-3515'teki IRAS (Interim Resource Adequacy Service) kabulüne bağlı olduğunu ve güncel eğrilerin BRA'dan 30 gün önce yayımlanacağını söyler, yani yaklaşık 2026-11-09. FERC 2026-10-09'da IRAS'ı ve New Large Load'un VRR eğrisinden çıkarılmasını reddetti (197 FERC ¶ 61,019). Dipnot 2026-10-27 revizyonunda yine de duruyor ve 2026-12-28'de yayımdaki dosya hâlâ buydu. Yeni eğri gelmedi: sonuç çalışma kitabı aynı 147,779.5 MW gereksinimi kullanır.
 :::

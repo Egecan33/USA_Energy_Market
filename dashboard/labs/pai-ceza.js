@@ -117,8 +117,8 @@
       label: 'Fazla performans, çizelge sınırı',
       values: scenario({ actual: expectedAtDefaults + 150, scheduled: expectedAtDefaults + 50 }),
     },
-    { label: 'Tarife okuması: ComEd', values: scenario({ netCone: netConeFor(5544.74) }) },
-    { label: 'Tarife okuması: DOM', values: scenario({ netCone: netConeFor(1644.34) }) },
+    { label: 'Karşılaştırma: ComEd LDA', values: scenario({ netCone: netConeFor(5544.74) }) },
+    { label: 'Karşılaştırma: DOM LDA', values: scenario({ netCone: netConeFor(1644.34) }) },
   ];
 
   const unique = (points) => [...new Set(points)].sort((a, b) => a - b);
@@ -163,13 +163,13 @@
         "c26": "BR at its cap",
         "c27": "Overperformance",
         "c28": "Overperformance, schedule limit",
-        "c29": "Tariff interpretation: ComEd",
-        "c30": "Tariff interpretation: DOM",
+        "c29": "Comparison: ComEd LDA",
+        "c30": "Comparison: DOM LDA",
         "c31": "PAI penalty",
         "c32": "{p0} million $",
         "c33": "{p0}%",
         "c34": "Example: a 500 MW UCAP unit delivers 120 MW during 24 hours of scarcity. The 2028/29 rate is real; the event is illustrative.",
-        "c35": "On an ICAP basis. The 2028/29 RTO value is 257.297. The tariff says LDA; Manual 18 says RTO.",
+        "c35": "On an ICAP basis. The 2028/29 RTO value is 257.297. The rate has used the RTO value since 2026/27.",
         "c36": "365 for 2028/29; 366 for a year containing February 29.",
         "c37": "System, Balancing Ratio",
         "c38": "Generation and storage in the interval.",
@@ -213,10 +213,10 @@
         "c76": "Credit minus penalty",
         "c77": "Penalty as the event lengthens, $",
         "c78": "Capped penalty",
-        "c79": "Open issue: tariff §10A(e) specifies LDA Net CONE; Manual 18 §8.4A specifies RTO Net CONE. The tariff is binding; the manual is newer. This calculation uses RTO and leaves the question open. The ComEd and DOM presets show the difference between interpretations.",
+        "c79": "The rate uses RTO Net CONE from 2026/27. FERC accepted this on February 14, 2025 (190 FERC ¶ 61,088, ER25-682), and Manual 18 §8.4A applies it. The posted tariff page for §10A(e), read on December 28, 2026, still carries the old LDA wording. The ComEd and DOM presets are for comparison only: they show what the rate would be with an LDA value.",
         "c80": "This calculation holds the shortfall constant. Actual charges are calculated separately for every interval, without netting across intervals. BR is calculated for the Emergency Action area. Approved planned or maintenance outages and units not scheduled by PJM are exempt, unless their own parameter restrictions or above-cost offers prevented scheduling. DR Expected Performance is its committed MW.",
         "c81": "Energy settlement is excluded: the unit also settles at RT LMP, which is high during scarcity. Penalties and credits transfer money between suppliers without a cost to load.",
-        "c82": "Actual event: Winter Storm Elliott, December 23–24, 2022. There were 277 intervals at 250.69 $ per interval, about 750 resources, and $1.80 billion in total charges, equal to 45% of that year's RPM credits. The limit then was 1.5 × Net CONE; today it is 1.5 × BRA price."
+        "c82": "Actual event: Winter Storm Elliott, December 23–24, 2022. There were 277 intervals. The rate was set by LDA that year, 215.22 to 258.34 $ per MW-interval, with an RTO value of 250.69. About 750 resources were charged $1.80 billion in total, equal to 45% of that year's RPM credits (PJM report, July 17, 2023). The limit then was 1.5 × Net CONE; today it is 1.5 × BRA price."
       },
       "tr": {
         "c0": "Kalem",
@@ -247,13 +247,13 @@
         "c26": "BR tavanda",
         "c27": "Fazla performans",
         "c28": "Fazla performans, çizelge sınırı",
-        "c29": "Tarife okuması: ComEd",
-        "c30": "Tarife okuması: DOM",
+        "c29": "Karşılaştırma: ComEd LDA",
+        "c30": "Karşılaştırma: DOM LDA",
         "c31": "PAI cezası",
         "c32": "{p0} milyon $",
         "c33": "%{p0}",
         "c34": "Örnek: 500 MW UCAP ünite, 24 saatlik kıtlıkta 120 MW veriyor. Oran 2028/29 için gerçek, olay temsilîdir.",
-        "c35": "ICAP cinsinden. 257,297 RTO değeri, 2028/29. Tarife LDA, Manual 18 RTO diyor.",
+        "c35": "ICAP cinsinden. 2028/29 RTO değeri 257,297. Oran 2026/27'den beri RTO değerini kullanır.",
         "c36": "2028/29 için 365. 29 Şubat içeren yıl 366.",
         "c37": "Sistem, Balancing Ratio",
         "c38": "Aralıktaki üretim ve depolama.",
@@ -297,10 +297,10 @@
         "c76": "Kredi eksi ceza",
         "c77": "Olay uzadıkça ceza, $",
         "c78": "Ceza, sınırlı",
-        "c79": "Açık nokta: tarife §10A(e) LDA Net CONE, Manual 18 §8.4A RTO Net CONE diyor. Tarife bağlayıcı, manuel daha yeni. Hesap RTO ile yapıldı ve soru açık. ComEd ve DOM düğmeleri iki okumanın farkını gösterir.",
+        "c79": "Oran 2026/27'den itibaren RTO Net CONE ile hesaplanır. FERC bunu 14 Şubat 2025'te kabul etti (190 FERC ¶ 61,088, ER25-682), Manual 18 §8.4A de uygular. Yayımlanan §10A(e) tarife sayfası 28 Aralık 2026'da okunduğunda hâlâ eski LDA ifadesini taşıyordu. ComEd ve DOM düğmeleri yalnız karşılaştırma içindir: oranın LDA değeriyle kaç olacağını gösterir.",
         "c80": "Bu hesap açığı tek ve sabit alır. Gerçekte her aralık ayrı hesaplanır, aralıklar arası mahsup yoktur. BR, Emergency Action alanı için hesaplanır. Onaylı planlı veya bakım kesintisi ve PJM'in çizelgelemediği ünite muaftır, kendi parametre sınırı ya da maliyet üstü teklifi yüzünden çizelgelenmediyse değil. DR için Expected, taahhüt edilen MW'tır.",
         "c81": "Enerji tarafı dışarıda: ünite ayrıca RT LMP üzerinden uzlaşır, kıtlıkta bu fiyat da yüksektir. Ceza ve kredi tedarikçiler arası transferdir, yüke maliyeti yoktur.",
-        "c82": "Gerçek olay: Winter Storm Elliott, 23 ve 24 Aralık 2022. 277 aralık, aralık başına 250,69 $, yaklaşık 750 kaynak, toplam 1,80 milyar $, o yılın RPM kredilerinin %45'i. O dönemde sınır 1,5 × Net CONE idi, bugün 1,5 × BRA fiyatı."
+        "c82": "Gerçek olay: Winter Storm Elliott, 23 ve 24 Aralık 2022. 277 aralık. Oran o yıl LDA'ya göre belirleniyordu, MW-aralık başına 215,22 ile 258,34 $ arasındaydı, RTO değeri 250,69'du. Yaklaşık 750 kaynağa toplam 1,80 milyar $ ceza yazıldı, o yılın RPM kredilerinin %45'i (PJM raporu, 17 Temmuz 2023). O dönemde sınır 1,5 × Net CONE idi, bugün 1,5 × BRA fiyatı."
       }
     },
     // END LANGUAGE COPY

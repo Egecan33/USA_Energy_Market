@@ -3,54 +3,57 @@ id: talimat-sapmasi
 track: uzlasma
 title: "The cost of failing to follow dispatch"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
-  - title: "SPP Integrated Marketplace Protocols v120 (2026-10-16)"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
-    section: "4.4.4.1, PDF s. 207-209"
-  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1 (2026-09-18)"
+  - title: "SPP Integrated Marketplace Protocols v121 (2026-11-03)"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "4.4.4.1, PDF s. 207-210"
+  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.1 (2026-09-17)"
     url: "https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip"
-    section: "2.7.40, 2.7.41, s. 684-690; tolerans PDF s. 374-375, 396"
-  - title: "SPP Integrated Marketplace Settlements Calculation Guide 3.3a (2026-10-21)"
-    url: "https://www.spp.org/Documents/78119/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.3a.zip"
-    section: "Cost Disallowance. Bu sürümün yürürlükte olup olmadığı doğrulanmadı"
+    section: "2.7.40, 2.7.41, PDF s. 684-690; tolerans PDF s. 373-376, 396-397; 2.7.8(g), PDF s. 372-373 (make-whole kesintisi)"
+  - title: "FERC, 187 FERC ¶ 61,168, ER24-1754-000 (2024-06-12), SPP kopyası"
+    url: "https://www.spp.org/Documents/71798/20240612_Order%20-%20Revisions%20to%20Modify%20the%20Uninstructed%20Resource%20Deviation%20Charge_ER24-1754-000.pdf"
+    section: "PDF s. 1-4 (URD bedelinin kabulü; CAISO §11.23(m) atfı s. 3)"
+  - title: "SPP, ER24-1754-000 tarife başvurusu (2024-04-15)"
+    url: "https://www.spp.org/Documents/71468/20240415_Revisions%20to%20Modify%20the%20Uninstructed%20Resource%20Deviation%20Charge_ER24-1754-000.pdf"
+    section: "PDF s. 6-7; Attachment AE 6.4.1.1, PDF s. 23-24 (muafiyetler)"
+  - title: "SPP, ER24-1754 yürürlük tarihi bildirimi (2024-09-16)"
+    url: "https://www.spp.org/Documents/72379/20240916_Notice%20of%20Effective%20Date%20-%20Revisions%20to%20Modify%20the%20Uninstructed%20Resource%20Deviation%20Charge_ER24-1754-000.pdf"
+    section: "PDF s. 2 (yürürlük 2024-10-16)"
   - title: "SPP Settlements Public Data Guide v2.11 (2025-06-02)"
     url: "https://www.spp.org/Documents/73981/Settlements_Public_Data_Guide_v2.11_20250602.pdf"
     section: "Metin taraması: URD geçmiyor"
-  - title: "MISO BPM-005 Market Settlements: MS-OP-031 r48 (2026-06-01), MS-OP-029 r59 (2026-07-01)"
+  - title: "MISO BPM-005 Market Settlements: MS-OP-031 r51 (2026-12-01), MS-OP-029 r61 (2026-11-11)"
     url: "https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip"
-    section: "MS-OP-031 D.3, E.1, E.2, PDF s. 25, 33-44, 124; MS-OP-029 D.24-D.26, s. 345-355"
+    section: "MS-OP-031 D.3, E.1, E.2, PDF s. 25, 33-44, 124-125; MS-OP-029 D.24-D.26, PDF s. 345-355"
   - title: "NYISO Market Services Tariff (PDF 2026-10-29)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "Rate Schedule 3-A 15.3A.1, 15.3A.1.1, 15.3A.2 (PDF s. 455); 2.3; 4.5.2.1.1-2"
+    section: "Rate Schedule 3-A 15.3A.1, 15.3A.1.1, 15.3A.2 (PDF s. 456-459); 2.3 (PDF s. 18-19); 4.5.2.1.1-2 (PDF s. 154-155)"
   - title: "NYISO OATT (PDF 2026-10-29)"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf"
-    section: "Schedule 4, 6.4.1"
-  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104 (2026-03-01)"
+    section: "Schedule 4, 6.4.1, PDF s. 272-274"
+  - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 105 (2026-12-01)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "5.2.6, 5.3.1-5.3.2.5, PDF s. 61-66"
-  - title: "PJM Manual 29: Billing (PDF 2026-10-27)"
+    section: "5.2.6, PDF s. 56-57; 5.3.2.2-5.3.2.5, PDF s. 67-71"
+  - title: "PJM Manual 29: Billing, Rev. 32 (2025-05-21)"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf"
-    section: "Operating Reserve (Balancing) charges satırı"
+    section: "2.2, PDF s. 13, Operating Reserve (Balancing) charges satırı"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 4"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf"
     section: "Table 4-13, PDF s. 16; yalnız ortalama sütunu"
   - title: "ISO-NE Market Rule 1, Appendix F (yürürlük 2026-11-01)"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf"
-    section: "III.F.3.2, III.F.4"
-  - title: "ERCOT NPRR 285, Generation Resource Base Point Deviation Charge (2010, arama özeti üzerinden)"
-    url: "https://www.ercot.com/files/docs/2010/10/13/285nprr_01_generation_resource_base_point_deviation_charge_c.doc"
-    section: "Yapı ve load ratio share dağıtımı. Güncel metin farklı olabilir"
-  - title: "ERCOT Nodal Protocols, June 1 2026"
-    url: "https://www.ercot.com/files/docs/2026/05/29/June-1-2026-Nodal-Protocols.pdf"
-    section: "İçindekiler, 6.6.5.2. Madde metni okunmadı"
+    section: "III.F.3.2, PDF s. 47-49; III.F.4, PDF s. 55"
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "s. 24, dipnot 1"
+  - title: "BPA 2026 Transmission, Ancillary, and Control Area Service Rate Schedules (BP-26, Appendix E)"
+    url: "https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26/Final-Proposal/Appendix-EFinal-Proposal-Transmission-Rate-Schedules-and-GRSPsBP26A01AP02.pdf"
+    section: "Section IV.A.2, PDF s. 69-70 (UIE, RTD fiyatı); IV.C, PDF s. 74 (%5 ya da 2 MW sınırı)"
   - title: "BPA EIM 101 Workshop (2018-09-13)"
     url: "https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf"
     section: "s. 75, 96"
@@ -83,7 +86,7 @@ quiz:
     why: "The two references differ. The balancing line looks at the day-ahead schedule, so the 30 MWh settle at the RT LMP. The instruction test looks at the instruction, and the deviation is zero. If the RT LMP is $68.31, for example, the line is −$2,049.30 and no extra charge is assessed. In PJM, a resource dispatched down can also receive a lost opportunity cost credit."
 ---
 
-An RTO (the organization that runs a region's transmission grid and its wholesale market together) sends each generator a dispatch instruction every five minutes: produce this many MW in this interval. If the plant misses the instruction, the difference first settles at the real-time LMP, the nodal price for that interval. That line is not a penalty, and every market has it. The real question is what gets added on top, and the answer depends on the market. SPP multiplies the MW outside tolerance by the full LMP. NYISO multiplies the same shortfall by the regulation price. MISO cuts pay and charges congestion once the deviation lasts four intervals. PJM and ISO-NE write no separate penalty and put the MWh into the uplift allocation instead. In an illustrative hour, the same 30 MW miss costs anywhere from $94 to $1,708 extra. For a generator, a spread that wide changes ramp and control decisions.
+An RTO (the organization that runs a region's transmission grid and its wholesale market together) sends each generator a dispatch instruction every five minutes: produce this many MW in this interval. If the plant misses the instruction, the difference first settles at the real-time LMP, the nodal price for that interval. That line is not a penalty, and every market has it. The real question is what gets added on top, and the answer depends on the market. SPP multiplies the MW outside tolerance by the full LMP. NYISO multiplies the same shortfall by the regulation price. MISO cuts pay and charges congestion once the deviation lasts four intervals. PJM and ISO-NE have no separate penalty; they put the MWh into the uplift allocation instead. In an illustrative hour, the same 30 MW miss costs anywhere from $94 to $1,708 extra. For a generator, a spread that wide changes ramp and control decisions.
 
 ## How it works
 
@@ -105,14 +108,13 @@ Each market names the instruction differently:
 | NYISO | RTD Base Point Signal |
 | PJM | Ramp-limited desired MW, dispatch LMP desired MW or the day-ahead schedule |
 | ISO-NE | Desired Dispatch Point |
-| ERCOT | Base point. The 2026 tables of contents use the name "Set Point" |
 
 ### Three designs
 
 | Design | Who | What a deviation becomes |
 |---|---|---|
-| Formula charge | SPP, NYISO. ERCOT has one too, but its formula was not read | MW outside tolerance times a price |
-| Pay cut and congestion | MISO | After four consecutive bad intervals, excess energy is paid a lower price, congestion is charged and reserve payments are taken back |
+| Formula charge | SPP, NYISO | MW outside tolerance times a price |
+| Pay cut and congestion | MISO | After four consecutive bad intervals, excess energy is paid a lower price, congestion is charged and regulation and short-term reserve payments are taken back |
 | Uplift share | PJM, ISO-NE | No separate penalty; the MWh join the base of the uplift allocation |
 
 Uplift is the make-whole payments the market price does not cover. A make-whole payment covers the loss of a unit the RTO ran.
@@ -126,9 +128,11 @@ Uplift is the make-whole payments the market price does not cover. A make-whole 
 
 ### Why there is no price multiplier inside an RTO
 
-FERC said so in 2007, in Order 890 (¶670): "LMP-based markets can provide an efficient and nondiscriminatory means of settling imbalances". The logic is that the LMP already shows the marginal cost of the deviation, so there is no need to make deviations more expensive with a multiplier. Commenters in the record argued the same point (¶645, ¶661). Those views are comments, not FERC findings.
+FERC accepted this in 2007, in Order 890 (¶670): it agreed that markets built on LMP can settle imbalances efficiently and without discrimination. The logic is that the LMP already shows the marginal cost of the deviation, so there is no need to make deviations more expensive with a multiplier. Commenters in the record argued the same point (¶645, ¶661). Those views are comments, not FERC findings.
 
-Multipliers are not dead in the US. Outside the RTOs, the pro forma OATT (FERC's model transmission tariff) still uses tiers of 110% and 125%. The calculation is below. NYISO's OATT Schedule 4 keeps the name, but settles on LBMP with no multiplier (§6.4.1).
+Multipliers are not dead in the US. Outside the RTOs, the pro forma OATT (FERC's model transmission tariff) still uses tiers of 110% and 125%. The calculation is below. NYISO's OATT Schedule 4 keeps the name. A customer with a Services Tariff agreement pays LBMP with no multiplier; a customer without one pays the higher of 150% of LBMP or $100/MWh (§6.4.1).
+
+SPP went the other way for its own reason. It told FERC in 2024 that its old deviation cost, a share of uplift, averaged only $3.65 per MW in 2022 and deterred nobody. The LMP-based charge below followed.
 
 ## Calculation
 
@@ -150,7 +154,7 @@ $$\text{Net}=q^{DA}\,\lambda^{DA}+\bigl(q^{RT}-q^{DA}\bigr)\,\lambda^{RT}-\text{
 
 ### SPP: Uninstructed Resource Deviation (URD)
 
-The rule is new. The charge sentence is absent from Protocols v108 (2024-07-16) and present in v110 (2025-01-21). v109 was not checked. URD is a resource's deviation from its instruction. The charge is computed separately for each 5-minute Dispatch Interval.
+The rule is new. FERC accepted it on 2024-06-12 (ER24-1754) and it took effect on 2024-10-16. URD is a resource's deviation from its instruction. The charge is computed separately for each 5-minute Dispatch Interval.
 
 ::: formul
 $$\text{RtURD5minAmt}_{a,s,b,i}=\begin{cases}\dfrac{\bigl(\lvert\text{URD5minQty}_{a,s,b,i}\rvert-\text{ResOpTol5minQty}_{a,s,b,i}\bigr)\,\lvert\text{RtLmp5minPrc}_{s,i}\rvert}{12} & \lvert\text{URD}\rvert>\text{Tol},\ \text{XmptDev5minFlg}=0\\[6pt]0 & \text{otherwise}\end{cases}$$
@@ -172,9 +176,22 @@ $$\text{RtURDDistHrlyAmt}_{a,s,b,h}=\text{RtURDBaaHrlyAmt}_{b,h}\times\text{RtLo
 | RtURDBaaHrlyAmt | Hourly URD collected in the area | \$ |
 | RtLoadRatioShareHrlyFct | The Asset Owner's real-time load share | ratio |
 
-Source: SPP Protocols v120 §4.4.4.1, Settlements Calculation Guide 3.1 §2.7.40-41. The rule text carries no pending-change flag.
+Source: SPP Protocols v121 §4.4.4.1, Settlements Calculation Guide 3.1 §2.7.40-41.
 
-The tolerance is written for generators. Block demand response uses its Economic limit, and storage uses the larger of its charge and discharge limits. Separately, the Cost Disallowance in Guide 3.3a removes from make-whole coverage the energy above Desired Dispatch of a resource running outside tolerance. Exemptions are in Tariff Attachment AE §6.4.1.1, and that text was not read. So whether wind and solar pay URD is an open question.
+The tolerance is written for generators. Block demand response uses its Economic limit, and storage uses the larger of its charge and discharge limits. Separately, a resource outside tolerance loses make-whole coverage for the cost of its energy above Desired Dispatch (Guide 3.1 §2.7.8(g)).
+
+Exemptions are in Tariff Attachment AE §6.4.1.1. We read the text SPP filed in ER24-1754; later amendments were not checked. A resource is exempt in an interval when:
+
+- it is deployed for Contingency Reserve or a reserve test;
+- it trips or is derated after the instruction;
+- its SCADA data is missing or bad;
+- its deviation helps in an emergency, for example extra output during a shortage;
+- the instruction exceeded its reported capability;
+- its Common Bus as a whole is within tolerance;
+- force majeure caused the deviation, or extreme weather for a Variable Energy Resource;
+- SPP issued it an out-of-merit energy instruction.
+
+The list has no blanket exemption for wind and solar.
 
 ### MISO: excessive and deficient energy
 
@@ -214,9 +231,17 @@ $$FFDF\_CH_i=\begin{cases}-LMP\_CC\times EXE_i/12 & EXE_i\ne0,\ LMP\_CC<0\\[4pt]
 | $LMP\_CC$ | Congestion component of the LMP | \$/MWh |
 | $EEW$, $EWP$ | Excessive withdrawal volume and price, for storage | MW, \$/MWh |
 
-Source: MS-OP-031 r48 §D.3, §E.1, MS-OP-029 r59 D.24-D.26. The constants are dated: 12% since 2019-05-01, the 30 MW cap since 2010-03-01, and a 6 MW floor. The $-1$ in the formula is a sign convention and does not change the size of the amount. On the excessive side, congestion is charged only when $LMP\_CC<0$; on the deficient side, only when $LMP\_CC>0$. On our reading, the charge arises when the deviation worsens congestion.
+Source: MS-OP-031 r51 §D.3, §E.1, MS-OP-029 r61 D.24-D.26. The constants are dated: 12% since 2019-05-01, the 30 MW cap since 2010-03-01, and a 6 MW floor. The $-1$ in the formula is a sign convention and does not change the size of the amount. On the excessive side, congestion is charged only when $LMP\_CC<0$; on the deficient side, only when $LMP\_CC>0$. On our reading, the charge arises when the deviation worsens congestion.
 
-A Dispatchable Intermittent Resource uses 4% instead of 12%, and a single bad interval sets its flag. Exemptions (E.2): intermittent classification, emergencies, test mode, start-up and shut-down, the hour in which the unit trips, and manual re-dispatch. The flag also takes back regulation and short-term reserve payments and puts the volume into the real-time RSG allocation. The notes have no formula for that clawback.
+A Dispatchable Intermittent Resource uses 4% instead of 12%, and a single bad interval sets its flag. If it relies on MISO's own forecast, it is tested only in intervals where MISO dispatches it below that forecast or for certain reason codes. Exemptions (E.2): intermittent classification, emergencies, test mode, start-up and shut-down, the hour in which the unit trips, manual re-dispatch, a market-wide exemption and Contingency Reserve deployment.
+
+The flag has two more effects. The volume enters the real-time RSG allocation. And the unit pays a deployment charge for the hour (D.24.2):
+
+::: formul
+$$RT\_ASM\_EXE\_DFE\_DEP\_REG=\max(\text{REG}+\text{STR},\ 0)+Q^{inj}\times\max(\text{Rate}^{MISO},\ 0)$$
+:::
+
+$\text{REG}$ and $\text{STR}$ are the unit's day-ahead plus real-time regulation and short-term reserve payments for the hour, in \$. $Q^{inj}$ is its metered injection in MWh. $\text{Rate}^{MISO}$ is the footprint's regulation and short-term reserve cost per MWh of withdrawals. So the unit gives the payment back and also pays a share of that cost.
 
 ### NYISO: persistent undergeneration and Compensable Overgeneration
 
@@ -243,9 +268,9 @@ $$\text{Pay}=\bigl(\min(AE_{iu},\ RTS_{iu})-DAS_{hu}\bigr)\times LBMP^{RT}_{iu}\
 
 Source: MST Rate Schedule 3-A §15.3A.1, §15.3A.1.1, §15.3A.2, §2.3, §4.5.2.1.1-2.
 
-The tolerance has two parts. The steady-state part is "initially" 3% × $UOL$. The dynamic part starts from a 15-minute time constant and is left to ISO Procedures. That procedure was not read, so the examples use only the 3%. Compensable Overgeneration is also "initially" 3%. The pay cap applies while the LBMP is positive. When the LBMP is negative, or during a reserve pickup, $AE$ is used in place of the $\min$.
+The tolerance has two parts. The steady-state part is "initially" 3% × $UOL$. The dynamic part starts from a 15-minute time constant and is left to ISO Procedures. NYISO's site could not be opened to read that procedure, so the examples use only the 3%. Compensable Overgeneration is also "initially" 3%. The pay cap applies while the LBMP is positive. When the LBMP is negative, or during a reserve pickup, $AE$ is used in place of the $\min$.
 
-Outside the rule: wind, solar, landfill gas, run-of-river with limited control, certain pre-1999 contracts, a Fixed Block Unit that has reached 70% of $UOL$, and a Supplier providing regulation. Wind and solar under a Wind and Solar Output Limit pay an over-generation charge instead.
+Outside the rule: wind, solar, landfill gas, run-of-river with limited control, certain contracts from before November 1999, some steam-system units, a Fixed Block Unit that has reached 70% of $UOL$, and a Supplier providing regulation. Wind and solar under a Wind and Solar Output Limit pay an over-generation charge instead.
 
 ### PJM and ISO-NE: the MWh join the uplift base
 
@@ -268,32 +293,33 @@ $$\text{Dev}=\begin{cases}0 & \lvert\text{metered}-DDP\rvert\le 5\%\times DDP\ \
 | Term | Meaning | Unit |
 |---|---|---|
 | $MW^{RT}$ | Actual output | MW |
-| $MW^{ref}$ | Reference: ramp-limited desired MW when off dispatch by more than 10%, dispatch LMP desired MW when off by more than 20%, and day-ahead schedule MW if the unit tripped, did not run or is non-dispatchable | MW |
+| $MW^{ref}$ | Reference: ramp-limited desired MW when off dispatch by more than 10%, dispatch LMP desired MW when off by more than 20% or when a unit that was dispatchable day-ahead is Fixed Gen in real time, and day-ahead schedule MW if the unit tripped, did not run or is non-dispatchable in both markets | MW |
 | $\text{Dev}^{gen}_h$ | Hourly generator deviation | MWh |
 | $\text{Credits}^{dev}$ | Balancing credits allocated to deviations, region $r$, day $d$ | \$ |
 | $\text{Rate}^{dev}$ | Deviation rate | \$/MWh |
 | $p$ | Participant | index |
 | $DDP$ | Desired Dispatch Point | MW |
 
-Source: PJM M28 §5.3.2.3 (Rev. 104, effective 2026-03-01), ISO-NE Appendix F §III.F.3.2 (effective 2026-11-01).
+Source: PJM M28 §5.3.2.2-5.3.2.3 (Rev. 105, effective 2026-12-01), ISO-NE Appendix F §III.F.3.2(d) (effective 2026-11-01).
 
 Three details change the result:
 
 - A dispatchable PJM unit counts as not following dispatch only when its "% off dispatch" exceeds 10%. That is why the 5% test bites mainly on units measured against a schedule.
-- PJM plants at the same bus under the same customer account can net their deviations (supplier netting).
+- PJM plants at the same bus under the same customer account can net their deviations (supplier netting). Intervals in which PJM has the unit on regulation or moves it down for reserves are left out.
 - In PJM the rate is not fixed. The credit to be recovered is given, and the rate moves to match it. The simple means of the January-June 2026 daily rates are $1.288 for RTO deviation, $0.958 for East deviation and $0.875 for LOC. The total, $3.121/MWh, applies to a participant in the East region. Dispatch Differential LOC (mean $0.002) is not included. A typical day may come in below this mean, and a bad day far above it.
 
-### ERCOT and CAISO: structure only
+### ERCOT and CAISO: not covered in full
 
-The rule text for these two markets was not read. With no verified formula, there is no example either.
+The Protocols of ERCOT and the tariff of CAISO could not be opened. This lesson therefore gives no formula or example for them, only what official third documents show.
 
-**ERCOT.** What search summaries show of NPRR 285 from 2010: the charge is computed per QSE (the entity that represents a resource in ERCOT), Settlement Point, resource and 15-minute interval, uses RTSPP (the real-time settlement price) and measures against the Adjusted Aggregated Base Point. The money collected goes to the QSEs representing load by load ratio share. The 2024-25 Protocols list §6.6.5.1.1.1 "Base Point Deviation Charge for Over Generation", and the 2026 versions list §6.6.5.2 "Set Point Deviation Charge for Over Generation". The rename lines up with Real-Time Co-optimization (RTC+B), which went live on 2025-12-05. But this reading comes only from a table of contents; the section text was not read. The market monitor counts "Base Point Deviation Payments" among uplift items.
+**ERCOT.** The market monitor lists "Base Point Deviation Payments" among the uplift items it adds up. So a deviation item exists. Its tolerance and price are not covered here.
 
-**CAISO and the Western EIM.** This comes from the 2018 and 2022 files of BPA (an EIM participant), not from CAISO's own text.
+**CAISO and the Western EIM.** The first bullet comes from FERC's order on the SPP charge, the rest from the rate schedule in force and the 2018 and 2022 files of BPA (an EIM participant). None of it is CAISO's own text.
 
+- CAISO Tariff §11.23(m) sets an Uninstructed Deviation Penalty: negative deviation beyond a tolerance band is priced at 50% of the interval LMP. Whether CAISO applies it today was not checked.
 - Deviation from dispatch settles as Uninstructed Imbalance Energy at the RTD LMP, charge code 64750, with no multiplier.
 - CC 6045 Over/Under Scheduling Charge: assessed if BPA fails the Balancing Test and the customer contributed to the failure. It is always a charge.
-- CC 6046 Over/Under Scheduling Allocation: a credit if BPA passes the test and the customer's daily average absolute UIE is below the greater of 5% or 2 MW. A 100 MW customer's limit is 5 MW; a 20 MW customer's is 2 MW. This threshold earns a reward, not a penalty.
+- CC 6046 Over/Under Scheduling Allocation: a credit if BPA passes the test and the customer's daily average absolute UIE is below the greater of 5% of its daily average schedule or 2 MW. With an average schedule of 100 MW the limit is 5 MW; with 20 MW it is 2 MW. This threshold earns a reward, not a penalty.
 - Intentional Deviation and Persistent Deviation penalties are billed by BPA itself, not by CAISO.
 
 ### Outside the RTOs: pro forma OATT bands
@@ -457,13 +483,13 @@ SPP's charge is 83.3% of the balancing line; PJM's is 4.6%. The MISO row exclude
 | 13 | 546.48 | 234.00 | 8.00 | 40.57 |
 | 30 | 1,707.75 | 540.00 | 144.00 | 93.63 |
 
-NYISO and PJM jump at the threshold. Going from 3 MW to 4 MW adds $72.00 in NYISO; going from 5 MW to 6 MW adds $18.73 in PJM. SPP and MISO rise smoothly past the threshold. The MISO column assumes the deviation lasts the whole hour, so the flag is set. The PJM column is for a unit measured against its schedule. For a dispatchable unit, a deviation that does not exceed 10% is not assessed.
+NYISO and PJM jump at the threshold. Going from 3 MW to 4 MW adds $72.00 in NYISO; going from 5 MW to 6 MW adds $18.73 in PJM. SPP and MISO rise smoothly past the threshold. The MISO column assumes the deviation lasts the whole hour, so the flag is set. The PJM column is for a unit measured against its schedule. A dispatchable unit that is no more than 10% off dispatch is not assessed.
 :::
 
 ::: dikkat
-These tables compare only the direct charge. Calling SPP "the harshest market" on the strength of a one-hour comparison would be wrong. PJM's rate moves with the day, MISO's RSG share and regulation clawback are not in the table, NYISO's dynamic tolerance was left out, and SPP's exemptions were not read.
+These tables compare only the direct charge. Calling SPP "the harshest market" on the strength of a one-hour comparison would be wrong. PJM's rate moves with the day, MISO's RSG share and regulation clawback are not in the table, and NYISO's dynamic tolerance was left out.
 
-Do not use the tolerance and charge figures that circulate for ERCOT and CAISO. The notes have no verified formula for them.
+Do not use tolerance and charge figures that circulate for ERCOT and CAISO without reading the current rule text. This lesson has not verified them.
 :::
 
 ## Where to find it in the data
@@ -475,11 +501,12 @@ Deviation charges mostly stay on the private settlement statement. Usually only 
 |---|---|---|---|
 | SPP | Settlement statement | `RtURD5minAmt`, `RtURDHrlyAmt`, `RtURDDistHrlyAmt` | RTBM LMP file `RTBM-LMP-SL`. The Settlements Public Data Guide does not mention URD |
 | MISO | Settlement statement | `FFDF_HRLY`, `EEEF_HRLY`, `RT_ASM_EXE`, `RT_ASM_NXE`, `RT_ASM_EXE_DFE_DEP`, `RT_FFDF_CHG_HR`, `EXE_HRLY`, `DFE_HRLY`. RSG side: `CMC_RT_EXE_DFE_VOL`, `DDC_RT_EXE_DFE_VOL` | Weekly `YYYYMMDD_5MIN_LMP.zip`, 5-minute ex-post LMP |
-| NYISO | Private statement | No public field found | `realtime`: `LBMP ($/MWHr)`, `Marginal Cost Congestion`. Regulation prices in `damasp`, `rtasp` |
+| NYISO | Private statement | No public field known to us | `realtime`: `LBMP ($/MWHr)`, `Marginal Cost Congestion`. Regulation prices in `damasp`, `rtasp` |
 | PJM | Invoice | "Operating Reserve (Balancing) charges" line | Prices in `rt_fivemin_hrl_lmps`. For rates, the monitor's report Table 4-13, mean column only |
-| ISO-NE | Reports required by the tariff | Zonal NCPC Report (within 20 days after month end), Resource-Specific NCPC Report (within 90 days) | The notes give no field name for deviation MWh |
-| ERCOT | Settlement | The market monitor's "Base Point Deviation Payments" item | Field name not verified |
+| ISO-NE | Reports required by the tariff | Zonal NCPC Report (within 20 days after month end), Resource-Specific NCPC Report (within 90 days) | They show credits paid, not deviation MWh |
 | Western EIM | Settlement | CC 64750, CC 6045, CC 6046 | BPA customer workbooks, 2022 vintage |
+
+NYISO's file host could not be reached on 2026-12-28; its file names come from the gridstatus open-source client.
 
 You can take a price and rebuild the same formula, but you cannot rebuild the actual charge. For that you need the generator's own instruction and meter data.
 :::

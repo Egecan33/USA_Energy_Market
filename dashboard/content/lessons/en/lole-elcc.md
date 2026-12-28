@@ -3,8 +3,8 @@ id: lole-elcc
 track: kapasite
 title: "LOLE, EUE and ELCC: how much capacity does a megawatt count for?"
 minutes: 30
-status: taslak
-as_of: 2026-11-01
+status: dogrulandi
+as_of: 2026-12-28
 updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
@@ -14,7 +14,7 @@ sources:
     section: "1.2, 1.3, 2.4, 2.5, 2.6, 2.7"
   - title: "PJM, 2026 ELCC and Reserve Requirement Study (2026-10-30)"
     url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf"
-    section: "Tablo 3, 21 ile 26; LOLP Model and ELCC Class Ratings; ELCC Resource Performance Adjustment; Accredited UCAP, Tablo 23 ve dipnot 6"
+    section: "Tablo 2, 3, 21 ile 26, 33, 34, 36; LOLP Model and ELCC Class Ratings; ELCC Resource Performance Adjustment; Accredited UCAP, Tablo 23, dipnot 5 ve 6; ileri yıl tablosu (havuz faktörü)"
   - title: "PJM, 2029/2030 BRA ELCC Class Ratings"
     url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/29-30-bra-elcc-class-ratings.pdf"
     section: "Sınıf tablosu"
@@ -42,7 +42,7 @@ sources:
   - title: "PJM Manual 18: The Capacity Market, Rev. 63"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
     section: "5.7.2"
-  - title: "PJM OATT, Attachment DD (2026-04-29, ER26-1556-000)"
+  - title: "PJM OATT, Attachment DD, §5.10 sayfa damgası 2026-10-31, ER26-3661-000"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
     section: "5.10(a)(i), collar ve bittiği yıl"
   - title: "PJM RPM auction schedule"
@@ -62,7 +62,10 @@ sources:
     section: "DLOL planı, mevcut güneş akreditasyonu"
   - title: "ISO-NE, CAR-SA design update (2026-09-08)"
     url: "https://www.iso-ne.com/static-assets/documents/100039/a04a_mc-rc-tc_2026_09_08-10_overview_summary_design_updates.pdf"
-    section: "Mevsimsel LOLE bölüşümü, rMRI, MRIC, geçiş"
+    section: "Mevsimsel LOLE bölüşümü, rMRI, MRIC"
+  - title: "ISO-NE, CAR-SA updated proposal, NEPOOL Markets Committee, 2026-11-04"
+    url: "https://www.iso-ne.com/static-assets/documents/100040/a03a_2026_11_4-5_car-sa_iso_updated_proposal_presentation.pdf"
+    section: "Slayt 8: üç yıllık geçiş (öneri)"
   - title: "Potomac Economics, NYISO 2025 State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
     section: "Appendix VI, CAF değerleri"
@@ -72,9 +75,15 @@ sources:
   - title: "Potomac Economics, 2025 State of the Market Report for ERCOT"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "V.E, System-Wide Offer Cap"
-  - title: "SPP Resource Adequacy Workbook Instruction Manual v11 (2025-12-05)"
-    url: "https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx"
-    section: "PBA, ELCC, Fuel Assurance, ACAP PRM"
+  - title: "SPP OATT Attachment AA, Section 4 (2026-04-01, ER26-1144-000)"
+    url: "https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17047.pdf"
+    section: "Base PRM ve LOLE ölçütü. Yükümlülük §5 (17048.pdf), akreditasyon §15 (27476.pdf) aynı klasörde"
+  - title: "SPP, 2026 Winter Resource Adequacy Report (2026-12-15)"
+    url: "https://www.spp.org/Documents/78603/2026%20SPP%20Winter%20Resource%20Adequacy%20Report.pdf"
+    section: "2026/27 kışı base PRM ve ACAP PRM; PBA ve ELCC"
+  - title: "SPP, 2026 Summer Resource Adequacy Report"
+    url: "https://www.spp.org/Documents/76932/2026%20SPP%20Summer%20Resource%20Adequacy%20Report.pdf"
+    section: "2026 yazı base PRM ve ACAP PRM"
 quiz:
   - q: "A model simulates 1,000 equally likely years. 40 of them have a shortfall. Each of those years has 2 shortfall days, each day has 5 shortfall hours, and each hour is 300 MW short. What are LOLE, LOLH and EUE?"
     choices:
@@ -115,7 +124,7 @@ quiz:
       - "It rises by about 6 points."
       - "It falls by about 41 points."
     answer: 1
-    why: "The average is weighted by the hours where the risk falls. With 80% in winter: 0.2 × 97.2 + 0.8 × 56.6 = 64.7%. With 95% in winter: 0.05 × 97.2 + 0.95 × 56.6 = 58.6%. The difference is 6.1 points. In PJM, as winter's share of EUE rose from 90.2% to 96.3%, the Gas CT rating fell from 67% to 59%. Revenue fell while the plant stayed the same."
+    why: "The average is weighted by the hours where the risk falls. With 80% in winter: 0.2 × 97.2 + 0.8 × 56.6 = 64.7%. With 95% in winter: 0.05 × 97.2 + 0.95 × 56.6 = 58.6%. The difference is 6.1 points. In PJM, as winter's share of EUE rose from 90.2% to 96.3%, the Gas CT rating fell from 67% to 59%. PJM names a second cause as well: the set of units in the class changed."
 ---
 
 A capacity market pays sellers by the MW. Yet 100 MW of solar and 100 MW of nuclear do not do the same job on a cold winter morning. US markets measure the difference with a probability model. LOLE (loss of load expectation) is the number of days per year with a supply shortfall. LOLH (loss of load hours) counts the hours, and EUE (expected unserved energy) counts the MWh that go unserved. ELCC (Effective Load Carrying Capability) gives, as a percentage, how much a resource reduces that risk compared with a perfect resource. In PJM that percentage turns installed capacity (ICAP, Installed Capacity) into capacity a resource can sell (UCAP, Unforced Capacity). For 2029/30, nuclear gets 96%, a gas combustion turbine 59% and tracking solar 7%. The same capacity price therefore becomes very different revenue per installed MW. Nobody pays for LOLE, but these numbers set both how much capacity the system needs and what each resource earns.
@@ -226,10 +235,10 @@ The unit-level details are in Manual 21B. This lesson does not rely on that manu
 |---|---|---|---|
 | PJM | Annual 0.1 days/year. The winter weighting comes from the result, not from a rule | Marginal ELCC class rating × performance adjustment | In effect since 2025/26 |
 | MISO | 0.1 days/year. A floor of 0.01 in seasons other than summer: "1-day-in-10 for Summer and 1-day-in-100 for other seasons" | Tiered availability for thermal. Seasonal ELCC for wind. Solar ELCC is used only in the requirement, not in accreditation | Marginal DLOL (Direct Loss of Load) accreditation planned for 2028/29 |
-| ISO-NE | Under the CAR-SA (seasonal capacity and accreditation reform) proposal, the .10 LOLE is split administratively: .05 summer, .05 winter | Qualified Capacity (QC) today. Under the proposal, $MRIC=rMRI\times MCap$. $rMRI$ is the EUE reduction relative to a perfect resource | Proposal. FERC filing expected by the end of 2026. Transition: 2/3 QC in 2028/29, 1/3 QC in 2029/30, full MRIC in 2030/31 |
+| ISO-NE | Under the CAR-SA (seasonal capacity and accreditation reform) proposal, the .10 LOLE is split administratively: .05 summer, .05 winter | Qualified Capacity (QC) today. Under the proposal, $MRIC=rMRI\times MCap$. $rMRI$ is the EUE reduction relative to a perfect resource | Proposal, not approved by FERC on 2026-12-28. Transition in the November 2026 version: 3/4 QC in 2028/29, 1/2 in 2029/30, 1/4 in 2030/31, full MRIC in 2031/32 |
 | NYISO | The requirement is stated as an IRM (Installed Reserve Margin). 24.4% in 2025 | An EFORd-type (forced outage rate) derate × Capacity Accreditation Factor (CAF). Non-firm gas and oil CAFs for 2026/27: Rest of State and GHI 55%, NYC 59%, Long Island 95% | CAF values from the market monitor's report |
 | ERCOT | 0.1 events/year. Events, not days. Also duration under 12 hours and magnitude below rotatable load. A 1.00% exceedance tolerance for each | No capacity market | 16 TAC §25.508 |
-| SPP | An obligation on the load side, no auction | The December 2025 manual adds PBA, ELCC and Fuel Assurance | Manual v11, 2025-12-05 |
+| SPP | 0.1 days/year, summer and winter combined. The study result is a base Planning Reserve Margin (PRM): 16% for summer 2026, 36% for winter 2026/27 | ELCC for wind, solar and storage. Performance-Based Accreditation (PBA) for conventional units. The base PRM is restated in accredited terms (ACAP PRM): 7.06% and 15.28% for the same two seasons | An obligation on the load side, no auction. Attachment AA §4, §5, §15, 2026-04-01 |
 
 MISO's thermal formula differs from PJM's:
 
@@ -237,7 +246,7 @@ MISO's thermal formula differs from PJM's:
 $$ISAC=0.20\times ISAC_{T1}+0.80\times ISAC_{T2},\qquad SAC=ISAC\times Ratio_{UCAP/ISAC}$$
 :::
 
-$ISAC_{T1}$ is the three-year average offered availability in non-RA hours. $ISAC_{T2}$ is the average in tight RA hours, 65 hours per season. The weights have been 20/80 since 2025/26. This formula looks at the hours the unit actually offered in the past, not at model hours. An example, with made-up $T1$ and $T2$: with $T1$ at 68 MW, $T2$ at 72 MW and a real summer ratio of 0.99, ISAC is 71.2 MW and SAC is 70.49 MW.
+$ISAC_{T1}$ is the three-year average offered availability in non-RA hours. $ISAC_{T2}$ is the average in tight RA hours, 65 hours per season. The weights have been 20/80 since 2025/26. This formula looks at the hours the unit actually offered in the past, not at model hours. An example with made-up inputs: with $T1$ at 68 MW, $T2$ at 72 MW and a ratio of 0.99, ISAC is 71.2 MW and SAC is 70.49 MW.
 
 ## Example
 
@@ -386,9 +395,11 @@ $w$ is the row weight, $a_{c,h}$ the class's availability in that hour, and $S_h
 | Onshore wind | 36.3% | 37% | 9.3% | 39.2% |
 | Tracking solar | 4.0% | 7% | 19.2% | 2.2% |
 
-The Gas CT rating comes from this 40-point gap between summer and winter. PJM's report says the same thing: in 2028/29 winter risk eased and Gas CT was the class that rose most; in 2029/30, as winter's share grew, most of that rise reversed. As winter's share of EUE rose from 90.2% to 96.3%, Gas CT fell from 67% to 59%. Wind went the other way, from 34% to 37%.
+The Gas CT rating comes from this 40-point gap between summer and winter. PJM's report says the same about direction: in 2028/29 winter risk eased and Gas CT was the class that rose most; in 2029/30 winter's share grew and the gains largely reversed. As winter's share of EUE rose from 90.2% to 96.3%, Gas CT fell from 67% to 59%. For this class the report gives a second cause: the set of units in it changed (Table 33). So the 8 points cannot be put down to winter alone. Wind went the other way, from 34% to 37%.
 
-**What a perfect MW is worth.** In the small system, 1 MW of perfect capacity cut EUE by LOLH. In PJM, LOLH is 0.377, yet 1 MW of perfect capacity cuts 0.4529 MWh. The direct effect for 100 MW, capped at each hour's shortfall, is 38.50 MWh; PJM reports 45.29. One can infer that the roughly 18% difference comes from firm capacity early in an event leaving storage and DR energy for later hours. This is an inference; PJM does not say it. It also fits the solar and wind estimates coming in below PJM's.
+**What a perfect MW is worth.** In the small system, 1 MW of perfect capacity cut EUE by LOLH. In PJM, LOLH is 0.377, yet 1 MW of perfect capacity cuts 0.4529 MWh. The direct effect for 100 MW, capped at each hour's shortfall, is 37.37 MWh in the file. That is 82.5% of the 45.29 MWh PJM reports. PJM's own split agrees: Table 34 puts 82.51% of the EUE reduction in loss-of-load hours and 17.49% in other hours of energy-constrained days. In those other hours, firm capacity recharges storage or delays its use, and storage then delivers more during the shortfall.
+
+This also explains why the solar estimate comes in below PJM's. Table 36 gives average performance in both sets of hours. For tracking solar it is 3.99% and 23.61%: 0.8251 × 3.99 + 0.1749 × 23.61 = 7.4%. For 4-hour storage it is 69.49% and −4.32%, because storage is recharging in those other hours: the result is 56.6%.
 :::
 
 ::: dikkat
@@ -438,7 +449,7 @@ The same model was also run at full PJM scale, and it did not reproduce PJM. The
 
 ### From installed MW to revenue
 
-The unit and its performance adjustment are illustrative. The class rating and the price are real. \$337.83/MW-day UCAP is the clearing price of the 2029/30 BRA (Base Residual Auction, the main auction), posted 2026-12-22. It is also that auction's cap. The auction did not reach the 1-in-10 target: the total reserve margin came out at 8.0%, against the 20.4% this study asks for. The cap and floor are temporary: under the text of OATT Att. DD §5.10(a)(i) (2026-04-29), there is no collar from 2030/31 on.
+The unit and its performance adjustment are illustrative. The class rating and the price are real. \$337.83/MW-day UCAP is the clearing price of the 2029/30 BRA (Base Residual Auction, the main auction), posted 2026-12-22. It is also that auction's cap. The auction did not reach the 1-in-10 target: the total reserve margin came out at 8.0%, against the 20.4% this study asks for. The cap and floor are temporary: under the text of OATT Att. DD §5.10(a)(i) (page stamp 2026-10-31), there is no collar from 2030/31 on.
 
 ::: ornek
 **Step 1: the performance adjustment.** Take a Gas CC with 600 MW of ICAP whose availability in the risky hours is slightly better than its class.

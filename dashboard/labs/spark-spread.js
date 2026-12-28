@@ -133,8 +133,9 @@
       values: { ...DEFAULTS, P: 80.69, G: 6.27, Bg: 0, hr: 7.8, V: 0, A: 22.38 },
     },
     {
+      // EIA Daily Prices, page dated 2026-12-23: PJM Western Hub and TETCO M3.
       label: 'PJM Western Hub, ucuz gaz günü',
-      values: { ...DEFAULTS, P: 46.99, G: 1.34, Bg: 0, V: 0, A: 0 },
+      values: { ...DEFAULTS, P: 28.17, G: 1.22, Bg: 0, V: 0, A: 0 },
     },
     {
       label: 'Winter Storm Fern, gaz 100 $',
@@ -195,7 +196,7 @@
         "c23": "Spark spread and heat rate",
         "c24": "{p0}Range: {p1} to {p2}.",
         "c25": "undefined",
-        "c26": "Example: PJM Western Hub real-time peak price of 64.89 $/MWh (ICE, delivery 2026-10-28), with the EIA benchmark heat rate of 7.0. Gas, basis, VOM and carbon prices are illustrative.",
+        "c26": "Example: PJM Western Hub real-time peak price of 64.89 $/MWh (ICE, delivery 2026-10-27), with the EIA benchmark heat rate of 7.0. Gas, basis, VOM and carbon prices are illustrative.",
         "c27": "Power and gas",
         "c28": "Power price, P",
         "c29": "Hub or node price.",
@@ -289,7 +290,7 @@
         "c23": "Spark spread ve ısı oranı",
         "c24": "{p0}Aralık: {p1} ile {p2}.",
         "c25": "tanımsız",
-        "c26": "Örnek: PJM Western Hub gerçek zamanlı peak fiyatı 64,89 $/MWh (ICE, 2026-10-28 teslimat), EIA kıyas ısı oranı 7,0. Gaz, baz, VOM ve karbon fiyatı temsilî.",
+        "c26": "Örnek: PJM Western Hub gerçek zamanlı peak fiyatı 64,89 $/MWh (ICE, 2026-10-27 teslimat), EIA kıyas ısı oranı 7,0. Gaz, baz, VOM ve karbon fiyatı temsilî.",
         "c27": "Elektrik ve gaz",
         "c28": "Elektrik fiyatı, P",
         "c29": "Hub veya düğüm fiyatı.",

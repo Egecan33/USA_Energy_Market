@@ -3,46 +3,50 @@ id: teklif-siniri-negatif
 track: fiyat
 title: "Offer caps, floors and negative LMP"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [lmp-3bara]
 source_metadata_lang: tr
 sources:
   - title: "FERC Order 831, Offer Caps in Markets Operated by RTOs and ISOs, 81 FR 87770"
     url: "https://www.govinfo.gov/content/pkg/FR-2016-12-05/pdf/2016-28320.pdf"
-    section: "Tavan kuralı ve maliyetin LMP dışında geri alınması"
+    section: "¶1 (kural), ¶13 (LMP sınırı değildir), ¶73 (Potomac Economics görüşü), ¶¶77-78 (soft ve hard cap, uplift), ¶90 (merit order)"
     date: "2016-12-05"
-  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137"
+  - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 138"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
-    section: "§2.2 (ceza faktörü), §2.7.4 (doğrulanmış teklif), §2.9 ($3,700 tavanı), §2.17 (ceza değerleri)"
-    date: "2026-07-28"
-  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r26"
+    section: "§2.2 (LMP tanımı), §2.3.3.2 (teklif kuralı, PDF s. 34), §2.7.4 (doğrulanmış teklif, PDF s. 71), §2.9 ve §2.9.1 ($3,700, PDF s. 75), §2.17 (ceza değerleri, PDF s. 81-82), Rev. 42 kaydı (PDF s. 244)"
+    date: "2026-12-01"
+  - title: "PJM Operating Agreement"
+    url: "https://www.pjm.com/directory/merged-tariffs/oa.pdf"
+    section: "Schedule 1 §1.10.1A(d)(viii) (teklif sınırı, PDF s. 286); §18.17.1(e)(i) (tekliflerin dört ay sonra yayımı, PDF s. 206)"
+    date: "2026-12-28'de okundu"
+  - title: "MISO BPM-002 Energy and Operating Reserve Markets, r27"
     url: "https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip"
-    section: "§4.5 (PDF s. 107), §5.2 (Pricing VOLL), §8.2.6.1 (Transmission Constraint Demand Curves)"
-    date: "2025-09-30"
-  - title: "SPP Integrated Marketplace Protocols 120 (yürürlükte)"
-    url: "https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip"
-    section: "PDF s. 350 (doğrulanmış teklif clearing'de $2,000'la sınırlı, make-whole mümkün)"
-    date: "2026-10-16"
+    section: "IMM doğrulaması (PDF s. 119), §4.5 (teklif sınırları, PDF s. 193-195), §5.2.1 ve §5.2.1.1 (Pricing VOLL, PDF s. 208-209), §8.2.6.1 (Transmission Constraint Demand Curves, PDF s. 296-297)"
+    date: "2026-09-30"
+  - title: "SPP Integrated Marketplace Protocols 121 (yürürlükteki metin)"
+    url: "https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip"
+    section: "§4.1.4 (Violation Relaxation Limit değerleri, PDF s. 71-73), §8.2.2.3(12) (doğrulanmış teklif, PDF s. 350), §8.2.5 (tavan ve taban, PDF s. 363)"
+    date: "2026-11-03"
   - title: "SPP Integrated Marketplace Protocols 120a (FERC onayı bekleyen metin)"
     url: "https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip"
-    section: "§8.2.5, PDF s. 382-383 (tavan ve taban), PDF s. 44, 46 (bekleyen değişiklik)"
+    section: "§3.1.1, PDF s. 44, 46 (RR659, bekleyen değişiklik)"
     date: "2026-10-16"
   - title: "NYISO Market Services Tariff, yayım 2026-10-29"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§17.1.1, §17.1.4 (Transmission Shortage Cost), §21 Attachment F, PDF s. 640-641"
+    section: "§6.3 (tekliflerin üç ay sonra yayımı, PDF s. 360), §17.1.4 (Transmission Shortage Cost, PDF s. 585-587), §21.4.1 (teklif sınırları, PDF s. 641-642)"
     date: "2026-10-29"
   - title: "ISO-NE Market Rule 1"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
-    section: "III.1.9.1.2, III.2.4, III.2.5(c)"
+    section: "III.1.9.1.1, III.1.9.1.2 (PDF s. 71-72), III.2.4, III.2.5(c)"
     date: "2026-11-01"
   - title: "ISO-NE Transmission, Markets and Services Tariff, Section I"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_1/sect_i.pdf"
     section: "Energy Offer Floor ve External Transaction Floor tanımları, PDF s. 39, 42"
   - title: "16 Texas Administrative Code §25.509 (hukuki kopya)"
     url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509"
-    section: "HCAP, LCAP ve Peaker Net Margin"
+    section: "(b)(6): HCAP, LCAP ve Peaker Net Margin"
     date: "2023-12-20"
   - title: "SPP Markets+ Protocols, MPEC onaylı metin"
     url: "https://www.spp.org/Documents/73199/MarketsPlus%20Protocols%20-%20Combined%20-%20MPEC%20Approved%20as%20of%2020250131.pdf"
@@ -52,9 +56,29 @@ sources:
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
     section: "PDF s. 31 (sıfır ve altı teklifler), PDF s. 125 (sistem tavanı)"
     date: "2026-06"
-  - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 1"
-    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
-    section: "s. 36 ($1,700 önerisi), s. 38 (ceza faktörlerinin LMP etkisi)"
+  - title: "ERCOT Nodal Protocols, Section 4: Day-Ahead Operations"
+    url: "https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx"
+    section: "§4.4.9.3.1(2), s. 4-48 (-$250 teklif tabanı, real-time tavanının kapsamı); §4.4.11, s. 4-78 (teklif tavanları); §4.4.11.1(3), s. 4-79 (Peaker Net Margin eşiği); 2026-12-28'de okundu"
+    date: "2026-12-01"
+  - title: "ERCOT Nodal Protocols, Section 6: Adjustment Period and Real-Time Operations"
+    url: "https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx"
+    section: "§6.5.7.3(14)(d) (VOLL sınırı); §6.6.1(1), §6.6.1.1, §6.6.1.2, s. 6-139 ile 6-142 (-$251 tabanı); §6.6.3.1(4), bölüm s. 6-167'den başlar (üretici sayaç fiyatında aynı taban). Sayfalar dosyanın içindekiler listesindendir; 2026-12-28'de okundu"
+    date: "2026-12-01"
+  - title: "CAISO tarifesi, Appendix A, Master Definition Supplement"
+    url: "https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf"
+    section: "Soft Energy Bid Cap, PDF s. 206; Hard Energy Bid Cap, PDF s. 102; 2026-12-28'de okundu"
+    date: "2026-05-29"
+  - title: "CAISO tarifesi, Section 39"
+    url: "https://www.caiso.com/documents/section-39-market-power-mitigation-procedures-as-of-may-1-2026.pdf"
+    section: "En düşük teklif -$150/MWh, PDF s. 5; 2026-12-28'de okundu"
+    date: "2026-05-01"
+  - title: "Monitoring Analytics, 2026 Quarterly State of the Market Report for PJM, January through September, Section 1"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec1.pdf"
+    section: "PDF s. 34 ($1,700 önerisi), s. 36 (ceza faktörlerinin LMP etkisi)"
+    date: "2026"
+  - title: "Monitoring Analytics, 2026 Quarterly State of the Market Report for PJM, January through September, Section 3"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf"
+    section: "PDF s. 57, 59 ($3,700 sınırı yalnız pricing run'da), s. 117 (LMP'nin $3,700'ü geçtiği senaryolar)"
     date: "2026"
   - title: "Potomac Economics, MISO IMM Quarterly Report, Winter 2026"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/03/IMM-Quarterly-Report_Winter-2026-MSC.pdf"
@@ -70,7 +94,7 @@ sources:
     date: "2026"
   - title: "Federal Register 91 FR, 4 Eylül 2026, §45Y kredi değerleri"
     url: "https://www.govinfo.gov/content/pkg/FR-2026-09-04/pdf/2026-18105.pdf"
-    section: "2026 için 3.1¢/kWh alternatif oran"
+    section: "2026 için 3.1¢/kWh alternatif oran, 0.6¢/kWh temel oran"
     date: "2026-09-04"
   - title: "Public Law 119-21 (OBBBA)"
     url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
@@ -81,19 +105,35 @@ sources:
     date: "2026-03-24"
   - title: "MISO day-ahead ex-post LMP dosyası, 2026-11-01"
     url: "https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv"
-    section: "2026-11-01'de okundu"
+    section: "2026-12-28'de yeniden okundu"
     date: "2026-11-01"
   - title: "ISO-NE day-ahead LMP dosyası, 2026-11-02"
     url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261102.csv"
-    section: "2026-11-01'de okundu"
+    section: "2026-12-28'de yeniden okundu"
     date: "2026-11-01"
-  - title: "ISO-NE day-ahead enerji teklifleri, 2026-07-31"
-    url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-energy-offer/hbdayaheadenergyoffer_20260731.csv"
-    section: "Segment Price; 2026-11-01'de okundu"
-    date: "2026-11-01"
+  - title: "ISO-NE day-ahead enerji teklifleri, 2026-08-31"
+    url: "https://www.iso-ne.com/static-transform/csv/histRpts/da-energy-offer/hbdayaheadenergyoffer_20260831.csv"
+    section: "Segment Price; 2026-12-28'de okundu"
+    date: "2026-12-01"
   - title: "ERCOT Public API sürüm notları"
     url: "https://developer.ercot.com/applications/pubapi/relnotes/"
     section: "NP4-791-CD, Day-Ahead and Real-Time System Wide-Offer Caps"
+  - title: "ERCOT Public API spesifikasyonu"
+    url: "https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json"
+    section: "NP6-788-CD, NP4-183-CD, NP6-86-CD, NP4-791-CD, NP3-965-ER, NP3-966-ER"
+  - title: "PJM Data Miner 2 API Guide"
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf"
+    section: "da_hrl_lmps, rt_fivemin_hrl_lmps, rt_marginal_value, energy_market_offers"
+  - title: "SPP Markets Public Data Guide and Samples v36"
+    url: "https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip"
+    section: "DA-LMP-SL ve DA-ENERGY-OFFERS örnek dosyaları, 90 günlük gecikme"
+  - title: "MISO real-time kısıt dosyası, 2026-12-26"
+    url: "https://docs.misoenergy.org/marketreports/20261226_rt_bc.xls"
+    section: "Preliminary Shadow Price sütunu; 2026-12-28'de okundu"
+    date: "2026-12-26"
+  - title: "gridstatus, açık kaynak istemci kodu (nyiso.py ve caiso.py, ikincil kaynak)"
+    url: "https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py"
+    section: "NYISO ve CAISO dosya ve alan adları"
   - title: "Utility Dive görüş yazısı, CAISO ve EDAM analizi (basın)"
     url: "https://www.utilitydive.com/news/caiso-edam-day-ahead-pacificorp-analysis/823240/"
     section: "Mayıs 2026 negatif saat payları"
@@ -115,27 +155,29 @@ quiz:
     choices: ["It does not run, because the price is negative", "It runs and pays 500 dollars an hour", "It runs and pays 300 dollars an hour", "It runs and is paid 300 dollars an hour"]
     answer: 2
     why: "LMP1 = 2 × 18 - 42 = -6. The offer of -10 is below the LMP, so the unit runs. It gets the bus price, not its own offer: 50 × (-6) = -300, so it pays 300 dollars an hour. The -10 offer says the unit was willing to pay up to 50 × 10 = 500 dollars, which leaves it 200 dollars of surplus. Here the unit is accepted at full capacity."
-  - q: "In SPP a constraint clears at its penalty factor: μ = 2,000 dollars/MWh. The energy component is 40 dollars/MWh and the bus's shift factor is 0.30. What LMP does the solver produce?"
-    choices: ["-500, because the Energy Offer Floor cuts off the price", "-560, because the floor limits offers", "40, because the component drops when the constraint is violated", "2,040, because the penalty pushes the price up"]
+  - q: "In SPP a constraint clears at its penalty factor: μ = 1,500 dollars/MWh. The energy component is 40 dollars/MWh and the bus's shift factor is 0.40. What LMP does the solver produce?"
+    choices: ["-500, because the Energy Offer Floor cuts off the price", "-560, because the floor limits offers", "40, because the component drops when the constraint is violated", "1,540, because the penalty pushes the price up"]
     answer: 1
-    why: "LMP = 40 - 0.30 × 2,000 = -560. The -500 floor limits offers. The shift factor multiplies μ, and the price can fall below every offer. Assuming the penalty pushes prices up is also wrong: the sign depends on which way the bus loads the constraint. A bus that reduces the flow sees its price rise, and a bus that adds to the flow sees its price fall."
+    why: "LMP = 40 - 0.40 × 1,500 = -560. The -500 floor limits offers. The shift factor multiplies μ, and the price can fall below every offer. Assuming the penalty pushes prices up is also wrong: the sign depends on which way the bus loads the constraint. A bus that reduces the flow sees its price rise, and a bus that adds to the flow sees its price fall."
   - q: "In a PJM shortage interval the energy component sits at the $3,700 ceiling. A constraint binds with μ = 2,000 dollars/MWh, and the bus's shift factor is -0.10. Losses are taken as zero. What is the LMP?"
     choices: ["3,500", "3,700", "3,900", "5,700"]
     answer: 2
-    why: "The ceiling belongs to the energy component, not to the whole LMP. LMP = 3,700 - (-0.10 × 2,000) = 3,900. The bus's factor is negative, so the congestion component adds +200. That is why a bus above $3,700 in the data is not an error. M11 does not spell out how the ceiling is applied inside the solver, so read the number as illustrative."
+    why: "The ceiling belongs to the energy component, not to the whole LMP. LMP = 3,700 - (-0.10 × 2,000) = 3,900. The bus's factor is negative, so the congestion component adds +200. That is why a bus above $3,700 in the data is not an error. M11 §2.9.1 says it directly: the LMP can differ from $3,700 by congestion and marginal losses."
 ---
 
-In the organized US wholesale markets, generators submit energy offers to the ISO or RTO (independent system operator or regional transmission organization). Rules bound both ends of an offer: the offer cap and the offer floor. In markets under FERC (the Federal Energy Regulatory Commission), Order 831 has set the cap at \$1,000/MWh since 2016, and a verified cost can lift it as far as \$2,000/MWh. The floor runs from -\$150 to -\$1,000/MWh depending on the ISO. But these numbers bound offers, not the LMP (locational marginal price, the marginal price at a bus). An LMP is a dual value from an optimization. That is why it rises well above the offer cap in a shortage and falls below the floor when a constraint penalty binds. A bus can get a negative price even when every offer is positive. This is not a corner case: in SPP in 2025, 7.6% of day-ahead intervals and 12.7% of real-time intervals priced negative (SPP MMU, p. 14). In PJM in the first half of 2026, transmission constraint penalty factors added \$14.75/MWh to real-time LMP (independent market monitor, p. 38). This lesson works through the cap, the floor and negative prices with numbers.
+In the organized US wholesale markets, generators submit energy offers to the ISO or RTO (independent system operator or regional transmission organization). Rules bound both ends of an offer: the offer cap and the offer floor. In markets under FERC (the Federal Energy Regulatory Commission), Order 831 (published in December 2016) sets the cap at \$1,000/MWh, and a verified cost can lift it as far as \$2,000/MWh. The floor runs from -\$150 to -\$1,000/MWh depending on the ISO. But these numbers bound offers, not the LMP (locational marginal price, the marginal price at a bus). An LMP is a dual value from an optimization. That is why it rises well above the offer cap in a shortage and falls below the floor when a constraint penalty binds. ERCOT is the exception at the bottom: it floors its real-time settlement point price too, at -\$251/MWh. A bus can get a negative price even when every offer is positive. This is not a corner case: in SPP in 2025, 7.6% of day-ahead intervals and 12.7% of real-time intervals priced negative (SPP MMU, p. 14). In PJM in the first nine months of 2026, transmission constraint penalty factors added \$14.11/MWh to real-time LMP (independent market monitor, p. 36). This lesson works through the cap, the floor and negative prices with numbers.
 
 ## How it works
 
 **The cap does two separate jobs.** The first number in Order 831 is a soft cap: an offer without verified cost enters the price at no more than \$1,000/MWh. If a generator shows that its cost is higher, the cap rises for that generator. The second number is a hard cap: even a verified cost enters the LMP calculation at no more than \$2,000/MWh.
 
-**\$2,000 limits the price, not cost recovery.** PJM Manual 11 §2.7.4 says so directly: units above \$2,000 "are dispatched in economic merit order but are capped at \$2,000/MWh for the purposes of calculating LMP". The unit runs, and the gap between its verified cost and the LMP is paid as make-whole (a payment that tops up the missing revenue). That money is collected from the market through uplift. During the rulemaking, Potomac Economics argued for barring recovery above \$2,000 as well; FERC did not adopt that. This is not theoretical: during Winter Storm Fern in January 2026, several MISO units had marginal costs above \$2,000 (MISO IMM Winter 2026, p. 2).
+**\$2,000 limits the price, not cost recovery.** PJM Manual 11 §2.7.4 says so directly: units above \$2,000 "are dispatched in economic merit order but are capped at \$2,000/MWh for the purposes of calculating LMP". The unit runs, and the gap between its verified cost and the LMP is paid as make-whole (a payment that tops up the missing revenue). That money is collected from the market through uplift. During the rulemaking, Potomac Economics argued for barring recovery above \$2,000 as well; FERC did not adopt that (Order 831 ¶¶73, 78). One line in the manual's offer rules (§2.3.3.2) says that cost-based offers may not exceed \$2,000 for dispatch either. This lesson follows §2.7.4, because FERC describes PJM's practice the same way: offers above \$2,000 count in merit order, and only the price is capped (¶90). This is not theoretical: during Winter Storm Fern in January 2026, several MISO units had marginal costs above \$2,000 (MISO IMM Winter 2026, p. 2).
 
-**Shortage pricing sits on top of the cap.** The offer cap limits the energy offer. It does not limit the value that reserve constraints add to the price. In PJM, if the marginal offer is at \$2,000 and two reserve constraints are both violated at \$850, the energy component reaches \$3,700. That is the ceiling in M11 §2.9. In MISO, Pricing VOLL does the same job, with a default of \$10,000/MWh (BPM-002 r26, §5.2, effective 2025-09-30).
+**Shortage pricing sits on top of the cap.** The offer cap limits the energy offer. It does not limit the value that reserve constraints add to the price. In PJM, if the marginal offer is at \$2,000 and two reserve constraints are both violated at \$850, the energy component reaches \$3,700. That is the ceiling in M11 §2.9. Congestion and losses can still move the LMP above or below it (§2.9.1). The market monitor writes that PJM applies this ceiling only in the pricing run, and that it is not in the Operating Agreement (2026 Q3, PDF p. 57). In MISO, Pricing VOLL does the same job, with a default of \$10,000/MWh (BPM-002 r27, §5.2.1, effective 2026-09-30). In a long load shed it steps down to \$5,000 and then \$2,000 (§5.2.1.1). In ERCOT the limit is VOLL (value of lost load), \$5,000/MWh. System Lambda, the energy part of the price, and the reserve prices stop there. One bus can still go higher, because congestion comes on top (Protocols §6.5.7.3(14)(d)).
 
-**The floor limits offers, not prices.** A generator cannot offer below the floor. But an LMP is not a number picked from the offer list; it is the sum $\lambda-\sum_k S_{i,k}\mu_k$. None of the offer floor rules read for this lesson bound that sum. The ERCOT and CAISO texts could not be read.
+**In most markets the floor limits offers, not prices.** A generator cannot offer below the floor. But an LMP is not a number picked from the offer list; it is the sum $\lambda-\sum_k S_{i,k}\mu_k$. The offer floor rules read for MISO, SPP, NYISO and ISO-NE do not bound that sum. In CAISO the lowest bid is -\$150/MWh (tariff §39); this lesson did not check for a floor on CAISO's prices.
+
+**ERCOT limits both.** An offer cannot go below -\$250/MWh (Protocols §4.4.9.3.1(2)), and the real-time settlement point price cannot go below -\$251/MWh (§6.6.1.1). The second floor acts on the 15-minute average. The LMP of a single dispatch interval inside it can be lower.
 
 **There are three routes to a negative LMP.**
 
@@ -161,6 +203,10 @@ $$\text{(1)}\ LMP_i=c_m<0\qquad\text{(2)}\ \sum_k S_{i,k}\mu_k>\lambda\qquad\tex
 $$LMP_1=2\,LMP_2-LMP_3\quad\text{(equal-reactance triangle, one binding constraint)}$$
 
 $$\bar\lambda^{PJM}=2000+2\times 850=3700$$
+
+$$LMP_i^{ERCOT}=\max\big(VOLL,\ LMP_i-(\lambda-VOLL)\big)\quad\text{(ERCOT, when }\lambda\text{ and }LMP_i\text{ are both above }VOLL\text{)}$$
+
+$$RTSPP=\max\Big(-251,\ \sum_y w_y\,(RTLMP_y+RTRDPA_y)\Big)\quad\text{(ERCOT, 15-minute settlement point price)}$$
 :::
 
 The first line gives the number that enters the price. With no verified cost, the $\hat c_g$ term drops out and the inner limit is \$1,000. The second line is a simple form of the amount LMP does not cover. The real make-whole calculation also counts start-up and no-load costs; the details are in the settlement lessons. The third line leaves out the loss term for simplicity. The triangle identity comes from the $S$ values (2/3, 1/3, 0) being evenly spaced, so the three LMPs form an arithmetic sequence.
@@ -176,34 +222,38 @@ The first line gives the number that enters the price. With no verified cost, th
 | $\text{Shortfall}_g$ | Amount covered outside LMP, for one hour | \$ | Derived; make-whole eligibility from Order 831 |
 | $LMP_i$ | Price at bus $i$ | \$/MWh | M11 §2.2; BPM-002 eq. 5-1 |
 | $\lambda$ | Energy component, which also carries the reserve penalty in a shortage | \$/MWh | M11 §2.9 |
-| $S_{i,k}$ | Shift factor: flow on constraint $k$ from 1 MW injected at the bus | MW/MW | BPM-002 eq. 5-7 |
-| $\mu_k$ | Shadow price of the constraint, $\mu_k\ge0$ | \$/MWh | M11 §2.2, §2.17 |
+| $S_{i,k}$ | Shift factor: flow on constraint $k$ from 1 MW injected at the bus | MW/MW | BPM-002 eq. 5-8 |
+| $\mu_k$ | Shadow price of the constraint, $\mu_k\ge0$ | \$/MWh | M11 §2.17; BPM-002 eq. 5-7 |
 | $c_m$ | Offer of the marginal unit | \$/MWh | Offer data |
+| $VOLL$ | In ERCOT, the limit on System Lambda and reserve prices: 5,000, or 2,000 past the net margin threshold | \$/MWh | Protocols §6.5.7.3(14)(d), §4.4.11.1(3) |
+| $RTSPP$ | ERCOT's real-time settlement point price for 15 minutes | \$/MWh | Protocols §6.6.1.1 |
+| $w_y$ | Share of dispatch interval $y$ in the 15 minutes, by seconds | none | Protocols §6.6.1.1 |
+| $RTLMP_y$, $RTRDPA_y$ | LMP of interval $y$ and its reliability deployment price adder | \$/MWh | Protocols §6.6.1.1 |
 | 850 | PJM's reserve penalty | \$/MWh | M11 §2.9 |
 
-The markets are not the same. The table reflects 2026-11-01.
+The markets are not the same. The table reflects 2026-12-28.
 
 | Market | Offer cap | Limit on the price side | Offer floor | Source |
 |---|---|---|---|---|
-| PJM | \$1,000, \$2,000 if verified | \$2,000 for LMP; in a shortage the energy component reaches \$3,700 | No numeric floor found in M11 or the OA. The M11 revision history mentions units with negative offers | M11 Rev. 137 §2.7.4, §2.9 |
-| MISO | \$1,000 soft, \$2,000 hard. Offers are accepted up to \$9,999.99, and the IMM verifies them before they can set price | Pricing VOLL \$10,000 | -\$500 | BPM-002 r26 §4.5, §5.2 |
-| SPP | \$1,000 Safety-Net. If verified, \$2,000 in clearing | Make-whole possible above \$2,000 | -\$500 | Protocols 120, PDF p. 350; §8.2.5 |
-| NYISO | \$1,000, \$2,000 if verified | Transmission Shortage Cost up to \$4,000 | -\$1,000 | MST §21 Att. F, §17.1.4 |
+| PJM | \$1,000, \$2,000 if verified | \$2,000 for LMP; in a shortage the energy component reaches \$3,700 | No numeric floor found in M11 or the OA. The M11 revision history mentions units with negative offers | M11 Rev. 138 §2.7.4, §2.9 |
+| MISO | \$1,000 soft, \$2,000 hard. Offers are accepted up to \$9,999.99, and the IMM verifies them before they can set price | Pricing VOLL \$10,000 | -\$500 | BPM-002 r27 §4.5, §5.2.1 |
+| SPP | \$1,000 Safety-Net. If verified, \$2,000 in clearing | \$2,000 for the offer; make-whole possible above it | -\$500 | Protocols 121 §8.2.2.3(12), §8.2.5 |
+| NYISO | \$1,000, \$2,000 if verified, in commitment and dispatch as well as in prices | Transmission Shortage Cost up to \$4,000 | -\$1,000 | MST §21.4.1, §17.1.4 |
 | ISO-NE | \$1,000, \$2,000 if verified | In a Minimum Generation Emergency the price is set to the floor | -\$150. The External Transaction Floor is the same, except -\$1,000 for Coordinated External Transactions | MR1 III.1.9.1.2, III.2.5(c); Section I |
-| ERCOT | System-wide cap \$5,000 (HCAP). Once the Peaker Net Margin passes three times CONE in a year, about \$315/kW-year, \$2,000 (LCAP) for the rest of the year | Shortage pricing tops out at \$5,000 (per the market monitor) | Not read in the sources | 16 TAC §25.509; ERCOT SOM PDF p. 125 |
-| CAISO | Not read in the sources | Not read in the sources | Not read in the sources | None |
+| ERCOT | \$5,000 for day-ahead offers, \$2,000 for real-time offers. Past the Peaker Net Margin threshold, \$315,000/MW in a year, the day-ahead cap is \$2,000 as well | System Lambda and reserve prices stop at VOLL: \$5,000, or \$2,000 past the threshold. Congestion can lift one bus above it. The real-time settlement point price is at least -\$251 | -\$250 | Protocols §4.4.9.3.1(2), §4.4.11, §6.5.7.3(14)(d), §6.6.1.1 |
+| CAISO | \$1,000 soft, \$2,000 hard. A bid above \$1,000 needs cost verification | Not checked | -\$150 | Tariff Appendix A, §39 |
 | Markets+ (West) | \$1,000 soft, \$2,000 hard. Not yet operating; target October 2027 | None | -\$150 | Protocols §11.2.5, 2025-01-31 |
 
-ERCOT's cap comes from Texas regulation, not the FERC rule, and it follows a different logic: it tracks the system's earnings over the year, not a single offer. The Peaker Net Margin calculation is in the resource adequacy lesson. The copy of §25.509 that was read still refers to the old ORDC, so the legal text may lag the market design.
+ERCOT's caps come from Texas regulation, not the FERC rule. There are two. The \$2,000 one covers offers sent for real time, after 14:30 on the day before (Protocols §4.4.9.3.1(2)). The \$5,000 one covers day-ahead offers, and it can move: it tracks the system's earnings over the year, not a single offer. When the Peaker Net Margin passes the threshold, the day-ahead cap and VOLL both fall to \$2,000 from the second day after the crossing, for the rest of the year (§4.4.11.1(3); 2025 SOM, PDF p. 125). The calculation is in the lesson [Adequacy without auctions](#ders-muzayedesiz-yeterlilik). The copy of 16 TAC §25.509 that was read sets a single system-wide cap and still refers to the old ORDC. The protocols of 2026-12-01 are newer, and the table follows them.
 
-A rule change is pending in SPP. Under Protocols 120, which is in force, a verified offer is "capped at \$2,000/MWh in the applicable market clearing process", so clearing also sees \$2,000. Version 120a, dated 2026-10-16, carries text that keeps \$2,000 for pricing but removes the limit in dispatch, and that text is marked "Awaiting FERC Approval and Implementation". The difference today: PJM puts a \$2,400 unit in the stack at its real cost, and SPP puts it in at \$2,000.
+A rule change is pending in SPP. Under Protocols 121 (2026-11-03), which is in force, a verified offer is "capped at \$2,000/MWh in the applicable market clearing process", so clearing also sees \$2,000. Version 120a, dated 2026-10-16, carries text (RR659) that keeps \$2,000 for pricing but removes the limit in dispatch. That text is marked "Awaiting FERC Approval and Implementation", and version 121 does not include it. The difference today: PJM puts a \$2,400 unit in the stack at its real cost, while SPP and NYISO put it in at \$2,000.
 
-Constraint penalties also differ by market. PJM's defaults (M11 §2.17) are \$30,000/MWh in the day-ahead dispatch run, \$2,000/MWh in the day-ahead pricing run, and \$2,000/MWh in both real-time runs. NYISO caps the shadow price with the Transmission Shortage Cost, whose steps go up to \$4,000/MWh (MST §17.1.4). MISO uses a Transmission Constraint Demand Curve for each constraint (BPM-002 §8.2.6.1).
+Constraint penalties also differ by market. PJM's defaults (M11 §2.17) are \$30,000/MWh in the day-ahead dispatch run, \$2,000/MWh in the day-ahead pricing run, and \$2,000/MWh in both real-time runs. NYISO caps the shadow price with the Transmission Shortage Cost, whose steps go up to \$4,000/MWh (MST §17.1.4). MISO uses a Transmission Constraint Demand Curve for each constraint (BPM-002 §8.2.6.1). SPP's Violation Relaxation Limit is \$1,500 for a transmission constraint; on a constraint coordinated with MISO, MISO's shadow price takes its place (Protocols 121 §4.1.4).
 
 ::: dikkat
-**Five numbers limit five different things.** \$1,000 limits an offer that enters the price without verification, \$2,000 limits the offer that can enter the price at all, \$3,700 limits PJM's energy component including shortage, \$5,000 is ERCOT's system-wide cap, and \$10,000 is MISO's administrative shortage price. Comparing them as one "price cap" misleads.
+**Five numbers limit five different things.** \$1,000 limits an offer that enters the price without verification, \$2,000 limits the offer that can enter the price at all, \$3,700 limits PJM's energy component including shortage, \$5,000 is ERCOT's VOLL and its cap on day-ahead offers, and \$10,000 is MISO's administrative shortage price. Comparing them as one "price cap" misleads. One number can also do two jobs: \$2,000 is ERCOT's cap on real-time offers as well, but there it comes from the ERCOT protocols, not from Order 831.
 
-**Do not assume -\$500, or any other floor, for PJM.** The PJM texts read for this lesson give no number. The same goes for ERCOT and CAISO. Do not use a floor from memory for these markets; open the current rule text.
+**Do not carry a floor from one market to another.** It is -\$150 in CAISO and ISO-NE, -\$250 in ERCOT, -\$500 in MISO and SPP, and -\$1,000 in NYISO. The PJM texts read for this lesson give no number, so do not assume one for PJM.
 :::
 
 ## Example
@@ -229,6 +279,8 @@ The last row shows that when the verified cost is below \$1,000, the cap is stil
 If system load is 20,000 MW, that comes to \$2.00/MWh of load. Had the price risen to \$2,400, the load's bill would have gone from \$40,000,000 to \$48,000,000, up \$8,000,000. That is what the hard cap does: one unit's cost is not repriced across all load, but collected as a small uplift.
 
 **Step 3, a price above the cap.** In PJM the energy component reaches at most $2000+2\times850=$ \$3,700 in a shortage. If a constraint binds with $\mu=$ \$2,000 and the bus's factor is -0.10, then $LMP=3700+0.10\times2000=$ **\$3,900**. The ceiling belongs to the energy component, not to the whole LMP.
+
+ERCOT cuts in a different way. Say the solver finds a System Lambda of \$5,300, with VOLL at \$5,000. Lambda is cut to \$5,000. A bus at \$5,500, where congestion adds \$200, becomes $\max(5000,\ 5500-300)=$ **\$5,200**: the congestion part stays. A bus at \$5,200, where congestion takes off \$100, becomes $\max(5000,\ 5200-300)=$ \$5,000.
 
 **Step 4, negative LMP, the offer route.** One bus, 1,100 MW of load. Nuclear is fixed at 900 MW. Wind offers up to 300 MW at -\$25, and gas offers up to 400 MW at +\$25. Wind covers the remaining 200 MW, gas does not run, and wind is marginal at part load. The LMP is **-\$25**. Re-solve check: adding 1 MW of load lowers total cost by \$25.
 
@@ -285,7 +337,9 @@ The money: load pays $400\times40=$ \$16,000. Generators receive $300\times15+10
 | Bus that relieves the constraint | -0.10 | 2,000 | $30+200=$ +\$230 |
 | Bus that loads the constraint, at NYISO's top step | 0.40 | 4,000 | $30-1600=$ -\$1,570 |
 
--\$770 is below ISO-NE's -\$150 floor and the -\$500 floor in MISO and SPP, even though no one could have offered that low. At a \$2,000 penalty, the shift factor needed to break through the floor is $(30-\text{floor})/2000$: 0.09 for -\$150, 0.265 for -\$500, 0.515 for -\$1,000. A unit producing 50 MW at the -\$770 bus for one hour pays \$38,500.
+-\$770 is below ISO-NE's -\$150 floor and the -\$500 floor in MISO and SPP, even though no one could have offered that low. At a \$2,000 penalty, the shift factor needed to break through the floor is $(30-\text{floor})/2000$: 0.09 for -\$150, 0.265 for -\$500, 0.515 for -\$1,000. At SPP's \$1,500 value, -\$500 needs $530/1500=0.353$. A unit producing 50 MW at the -\$770 bus for one hour pays \$38,500.
+
+**Step 9, the same price in ERCOT.** Take three equal dispatch intervals in 15 minutes, with no adder. If the bus is at -\$770 in all three, the average is -\$770 and the settlement point price stops at **-\$251**. Someone who bought 50 MW there day-ahead and did not use it holds 12.5 MWh in the interval and pays $12.5\times251=$ \$3,137.50. Without the floor it would be $12.5\times770=$ \$9,625. If the bus is at -\$770 in one interval and at \$30 in the other two, the average is $(-770+30+30)/3=$ **-\$236.67**. That is above the floor, so nothing is cut. A generator's metered output settles at a separate meter price, and the same -\$251 floor applies to it (§6.6.3.1(4); see [Five minutes, fifteen minutes and WEIM settlement layers](#ders-uzlasma-araligi)).
 :::
 
 The network example was solved two ways: by hand from the marginal-unit equations, and from the duals of the linear program. The re-solve differences gave the same numbers. The lab's compute function produced the same result for Step 5 and Step 7.
@@ -295,7 +349,7 @@ The network example was solved two ways: by hand from the marginal-unit equation
 
 **You do not pay the price you offer.** A negative offer does not mean "I will pay this price"; it means "I will produce down to this price". The unit is paid or pays the bus LMP. The -\$20 offer in Step 7 paid \$10 per MWh.
 
-**The penalty factor does not push in one direction.** In PJM in the first half of 2026, penalty effects made up \$6.0 billion of \$29.3 billion in real-time load cost (IMM, p. 38). That is the market monitor's calculation, and most of the cost arose during Fern. PJM's own response is not in these sources. The number is the cost on the load side. The same $\mu$ pushes prices down on the other side of the constraint. So a very high bus and an extremely low bus can be two faces of the same event.
+**The penalty factor does not push in one direction.** In PJM in the first nine months of 2026, penalty effects made up \$9.0 billion of \$47.6 billion in real-time load cost (IMM, p. 36). That is the market monitor's calculation, and most of the cost arose during Fern. PJM's own response is not in these sources. The number is the cost on the load side. The same $\mu$ pushes prices down on the other side of the constraint. So a very high bus and an extremely low bus can be two faces of the same event.
 :::
 
 ## Lab
@@ -312,16 +366,16 @@ A negative LMP carries no special flag; it shows up in the ordinary price field.
 | System | Report or feed | Fields and lag |
 |---|---|---|
 | PJM Data Miner 2 (API key required) | `da_hrl_lmps`, `rt_fivemin_hrl_lmps`; constraints `rt_marginal_value`; offers `energy_market_offers` | `total_lmp_da`, `congestion_price_da`, `system_energy_price_da`. Offers after four months, masked |
-| MISO Market Reports | `YYYYMMDD_da_expost_lmp.csv`, `YYYYMMDD_rt_lmp_final.csv`; constraints `_da_bc.xls`, `_rt_bc.xls`; offers `_da_co.zip`, `_rt_co.zip` | `Value` column for `LMP`, `MCC`, `MLC`. Offers after 90 days |
+| MISO Market Reports | `YYYYMMDD_da_expost_lmp.csv`, `YYYYMMDD_rt_lmp_final.csv`; constraints `_da_bc.xls`, `_rt_bc.xls`; offers `_da_co.zip`, `_rt_co.zip` | `Value` column for `LMP`, `MCC`, `MLC`. The constraint file writes `Shadow Price` with a sign, mostly minus. Offers after about three months |
 | SPP Marketplace Portal | `DA-LMP-SL-*.csv`, `RTBM-LMP-SL-*.csv`; offers `DA-ENERGY-OFFERS`, `RTBM-ENERGY-OFFERS` under `Markets/HistoricalOffers/` | `LMP`, `MCC`. Offers after 90 days, at most 10 price-MW pairs, masked |
-| NYISO MIS | `damlbmp`, `realtime` CSV; bid data | `LBMP ($/MWHr)`. Offers after three months, anonymized. File names could not be verified |
+| NYISO MIS | `damlbmp`, `realtime` CSV; bid data | `LBMP ($/MWHr)`. Offers after three months, anonymized |
 | ISO-NE | `WW_DALMP_ISO_YYYYMMDD.csv`, `lmp_5min_YYYYMMDD_HH-HH.csv`; offers `hbdayaheadenergyoffer_YYYYMMDD.csv`, `hbrealtimeenergyoffer_YYYYMMDD.csv` | `Locational Marginal Price`; in offers `Segment Price`, `Masked Asset ID`. Offers on the first day of the fourth month |
 | ERCOT | `NP6-788-CD`, `NP4-183-CD`; constraints `NP6-86-CD`; caps `NP4-791-CD`; offers `NP3-965-ER`, `NP3-966-ER` | `LMP`, `shadowPrice`. The cap report is Day-Ahead and Real-Time System Wide-Offer Caps. 60-Day Disclosure after 60 days |
 | CAISO OASIS | `PRC_LMP`, `PRC_INTVL_LMP`; offers `PUB_DAM_GRP`, `PUB_RTM_GRP` | `LMP_TYPE`. Offers after 90 days |
 
-The PJM, SPP, NYISO and CAISO price fields come from the `gridstatus` client code; their live files were not opened for this lesson.
+PJM names come from the Data Miner 2 guide, SPP names from the sample files in its data guide, and ERCOT names from the API specification. NYISO and CAISO names, and CAISO's 90 days, come from the `gridstatus` client code; their live files were not opened for this lesson.
 
-The cap leaves a trace in prices: an LMP of exactly \$2,000 plus a shortage component points to it. The floor leaves its trace in the offer file. ISO-NE's day-ahead offer file for 2026-07-31 has offers at -\$150.00, the same number as the floor.
+The cap leaves a trace in prices: an LMP of exactly \$2,000 plus a shortage component points to it. The floor leaves its trace in the offer file. In ISO-NE's day-ahead offer file for 2026-08-31, the lowest price is -\$150.00, the same number as the floor, and 43 masked assets offered at it.
 
 Real numbers:
 
