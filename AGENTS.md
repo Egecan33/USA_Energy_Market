@@ -169,7 +169,8 @@ Last updated 2026-12-28.
   is unverified; make-whole beyond ERCOT's day-ahead payment is open. Eleven lessons were checked in
   data/research_notes/audits/closed-sources-2026-12-28.md. The corrections it lists are not yet in
   the lessons. It also gives ERCOT and CAISO day-ahead times, settlement calendars and price-correction
-  deadlines. The CPUC hosts are closed to that session, so the Slice of Day guide is unread.
+  deadlines, and how California's Slice of Day test counts a battery. The CPUC's template caps a battery
+  at its NQC in every hour, so Example 4 and one quiz answer in `muzayedesiz-yeterlilik` need a fix or a note.
 - #7: five more episodes mined (219 extractions). #8: Day-Ahead Market and Spark Spread are full
   draft notes; ERCOT and CAISO gate times are unverified.
 - `kb` runs on Windows: file locks in `kb.locks`, Unix line endings everywhere. Tests that need

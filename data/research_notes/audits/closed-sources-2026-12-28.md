@@ -1,12 +1,13 @@
-# Audit: lesson claims with an ERCOT, NYISO or CAISO source (issue #3)
+# Audit: lesson claims with an ERCOT, NYISO, CAISO or CPUC source (issue #3)
 
 Audited 2026-12-28. Lessons: `ercot-kitlik`, `uzlasma-araligi`, `muzayedesiz-yeterlilik`,
 `teklif-siniri-negatif`, `piyasa-haritasi`, `ppa`, `nyiso-isone-veri`, `lmp-dogrulama`,
 `gridstatus`, `veri-haritasi`, `surum-saat-tuzaklari`. No lesson was edited.
 
-The last three sections answer questions from the session that edits the lessons. They touch
+The last four sections answer questions from the session that edits the lessons. The first three touch
 `gazdan-lmp-ye`, `gaz-gunu`, `iletim-bedeli`, `nyiso-isone-kapasite`, `uzlasma-takvimi`, `piyasa-takvimi` and
-`scuc-sced`, which are outside the list above.
+`scuc-sced`, which are outside the list above. The fourth covers storage in California's Slice of Day test,
+for `muzayedesiz-yeterlilik`.
 
 ## Method
 
@@ -28,6 +29,7 @@ The last three sections answer questions from the session that edits the lessons
 | www.ercot.com, developer.ercot.com | Open |
 | www.nyiso.com, mis.nyiso.com | Open. For `mis` only https was reachable from here |
 | www.caiso.com, bpmcm.caiso.com | Open. `bpmcm` holds the Business Practice Manuals |
+| www.cpuc.ca.gov, docs.cpuc.ca.gov | Open, after the owner allowed them later the same day |
 
 The first attempt was refused by the session's own network settings, not by the operators. The owner
 then approved an environment that allows these hosts.
@@ -87,6 +89,12 @@ then approved an environment that allows these hosts.
 | [PUCT Project 58000, proposal for publication][pfp] | For the meeting of 2026-07-09, 37 pages |
 | [ERCOT SB 6 status deck][sb6] | September 2026, 34 pages |
 | [ERCOT data center report][dcr] | 2026-12-10 |
+| CPUC Resource Adequacy and Slice of Day Guide, [2026][g26] and [2027][g27] | Issued 2025-09-23, 78 pages; issued 2026-09-18, 72 pages |
+| CPUC Showing Template User's Guide, [revision 36][ug36] and [revision 39][ug39] | 2025-09-23 and 2026-09-18, 61 pages each |
+| CPUC Showing Template, [revision 36][t36] and [revision 39][t39] | Same releases. Formulas read from the file; no macro was run |
+| CPUC decisions [D.22-06-050][d22], [D.23-04-010][d23], [D.25-06-048][d25], [D.26-07-008][d26] | 2022-06-23, 2023-04-06, 2025-06-26, 2026-07-02 |
+| [Appendix A to D.26-07-008][lfa], load forecast process | File date 2026-07-09, 13 pages |
+| [2027 demand forecast instructions][ins27] | File date 2026-03-04, 3 pages |
 
 ## `ercot-kitlik`
 
@@ -665,6 +673,128 @@ each other and are the ones to use.
 | `surum-saat-tuzaklari`, step 7, day 2026-11-01 | The real-time window may extend to 11-13 | Real time ends on 2026-11-06 unless an EIM entity joined in the previous 90 days, which was not checked. The 10-day window is for day-ahead prices and ends on 2026-11-16, because Veterans Day is not a Business Day |
 | `surum-saat-tuzaklari`, run table | Whether HASP settles anything was not verified | It does not set a price. See above |
 
+## Other lessons: storage in the CPUC Slice of Day test
+
+`muzayedesiz-yeterlilik`, section 4 and Example 4. All documents were read on 2026-12-28. Page numbers are the
+printed ones. The two guides are the current ones for compliance years 2026 and 2027. The Showing Template is
+the workbook in which each load-serving entity (LSE) files, and its User's Guide explains the tests.
+
+### 1. Must an LSE show excess capacity to charge a battery?
+
+Yes. The LSE must show capacity above its hourly requirement that covers the storage it shows plus efficiency
+losses ([2026 guide][g26], 5.4, p. 17; [2027 guide][g27], 5.4, p. 15; first adopted in [D.23-04-010][d23],
+Appendix A, p. A-2). The template tests it as energy over the whole day ([User's Guide rev. 39][ug39], "Storage
+Excess Capacity", pp. 31-32). Without on-site resources it is:
+
+$$\sum_{t=1}^{24} \max\left(0,\ \sum_{i \notin S} C_{i,t} - R_t\right) \ \ge\ \sum_{j \in S} \sum_{t=1}^{24} \frac{C_{j,t}}{\eta_j},
+\qquad R_t = K\,(1+\mathrm{PRM})\,D_t$$
+
+| Term | Meaning | Unit |
+|---|---|---|
+| $C_{i,t}$ | Deliverable capacity shown by non-storage resource $i$ in hour $t$ | MW |
+| $C_{j,t}$ | Capacity shown by battery $j$ in hour $t$ | MW |
+| $\eta_j$ | Round-trip efficiency of battery $j$ | ratio |
+| $D_t$ | The LSE's load forecast for the worst day | MW |
+| $K$ | 0.9 in the year-ahead showing, 1.0 in the month-ahead showing (pp. 28-29) | ratio |
+
+- **Losses.** All of them sit on the charging side: shown discharge divided by the round-trip efficiency. A
+  100 MW battery shown for 4 hours at 80% needs 400 / 0.80 = 500 MWh of excess. The efficiency is a field per
+  resource. In the database inside the revision 39 template, 134 of 146 battery rows have 80%.
+- **Hours.** None are prescribed. The excess of all 24 hours is added up, and hours with a deficit count as
+  zero. The test does not check that the excess falls in the hours in which the battery charges.
+- **What cannot charge it.** Other storage and supply-side demand response (both guides, 5.4). On demand
+  response the documents disagree: the template counts it as excess, up to 8.3% of the hourly requirement
+  ([User's Guide rev. 39][ug39], p. 33). The guide states the rule.
+
+New for 2027, from [D.26-07-008][d26]:
+
+- **Long-duration storage** (8 hours or more at maximum capacity): the charging energy is divided by a
+  multiplier of 2 to 8 that rises with duration (OP 9-10, p. 198; [2027 guide][g27], p. 15). The guide's
+  example, 10 MW for 12 hours at 80%, needs 120 / 0.80 / 3 = 50 MWh. The decision's two examples on p. 52
+  give 50 and 60 MWh. All three were recalculated and match.
+- **Co-located energy-only resources:** their energy left after on-site charging counts, up to the
+  interconnection limit (OP 8, p. 197).
+- **A charging shortfall now carries a penalty.** The missing MWh are spread evenly over 24 hours and added to
+  each hour's position; the hour with the largest deficit sets the penalty (OP 24, p. 204).
+
+### 2. How may the discharge be spread, and what limits it?
+
+The LSE chooses the hours. The default profile is one discharge at full capacity in hours ending 18 to 21; a
+custom or optimized profile can replace it ([User's Guide rev. 39][ug39], p. 17). These limits apply together:
+
+| Limit | Rule | Source |
+|---|---|---|
+| MW per hour | Not above the NQC under contract, which cannot exceed the month's NQC | [User's Guide rev. 39][ug39], "Custom Profile", p. 33, and note on p. 16 |
+| NQC, 2026 | Maximum continuous energy / 4, limited by Pmax | [2026 guide][g26], 6.2, p. 20 |
+| NQC, 2027 | (Maximum - minimum continuous energy limit) / 4, limited by the interconnection | [D.26-07-008][d26], OP 6, p. 197; [2027 guide][g27], 6.2, p. 19 |
+| MWh per day | Not above energy per cycle times the daily cycles | [User's Guide rev. 39][ug39], "Storage Daily Energy", p. 34, and p. 43 |
+| State of charge | Never below zero over two identical days, starting full. It recharges only in hours with no discharge, at up to the NQC under contract times the efficiency | Same, p. 33 and p. 43 |
+| More than one cycle | Only if the battery can do it by design and by contract, with enough energy and time to recharge between cycles | [2027 guide][g27], 6.2, pp. 19-20 |
+
+**Pmax or NQC?** The documents do not agree on the hourly limit:
+
+- [D.26-07-008][d26], p. 28, says a battery may discharge at Pmax for its duration in the compliance tool. Both
+  guides say the value is "based on Pmax", restricted by daily capability (6.2). The User's Guide also says
+  Pmax on p. 18.
+- The template itself uses the NQC. Its custom-profile check passes an ordinary battery only when the NQC under
+  contract is at least the largest hourly value, in [revision 36][t36] and [revision 39][t39]. The revision 39
+  optimizer has the same cap. Only storage allocated through the Cost Allocation Mechanism is scaled up to
+  Pmax.
+
+So a filing made with the template is limited by the NQC. This matters for batteries shorter than four hours: in
+the revision 39 database, 35 of the 129 batteries with a September NQC have an NQC below Pmax. One has 20 MW
+and 40 MWh, and its NQC is 10 MW.
+
+### 3. Is the "worst day" the day with the month's highest coincident peak hour?
+
+Yes. It is the day of the month with the hour that has the "highest coincident peak load forecast"
+([2026 guide][g26], 5.1, p. 15; [2027 guide][g27], 5.1, p. 13; [D.23-04-010][d23], Appendix A, p. A-1).
+[Appendix A to D.26-07-008][lfa], Step 1, p. 4, says it as the day with the highest CAISO system peak, taken
+from the latest adopted IEPR Planning Scenario of the California Energy Commission.
+
+**"Managed" is right, but it is not in the definition.** It describes the forecast: Appendix A, p. 5, calls the
+base the "IEPR-managed demand forecast", and Form 1 of the [2027 instructions][ins27], p. 1, asks for "Managed
+Load", net of excess behind-the-meter production. The guides call the LSE's profile a "gross load profile"
+(5, p. 15 and p. 13). Read together, load is net of behind-the-meter resources, and wind and solar on the grid
+are not subtracted from it. They count as supply. The LSE's own peak day can differ: it files that day, and
+the Commission (CEC) adjusts it to the time of the system peak (Appendix A, pp. 4 and 9).
+
+### 4. Which PRM applies to 2026 and 2027?
+
+18% in both years, the same in every hour ([D.25-06-048][d25], OP 6, p. 123; [2026 guide][g26], 2, p. 5 and 5.3,
+p. 16; [2027 guide][g27], 2, p. 7 and 5.3, pp. 14-15). Both templates carry 18 for each month. The year before
+it was 17% ([User's Guide rev. 36][ug36], "Planning Reserve Margin", p. 25).
+
+The "effective PRM" is separate: 1,260 to 2,300 MW for June to October, bought by the three large utilities (120-220 MW
+SDG&E, 570-1,040 MW each PG&E and SCE). It is worth 3 to 5.5% on top (D.25-06-048, pp. 37-39) and is not part of
+an LSE's hourly test. For 2028 the Commission will set the PRM again (p. 39), and capacity will be counted as UCAP
+from that year (D.26-07-008, OP 13, p. 199).
+
+### What this changes in `muzayedesiz-yeterlilik`
+
+| Text now | Documents say |
+|---|---|
+| Storage terms "not confirmed", formula "a draft" | Confirmed in substance, with three differences below |
+| Hourly balance with $-C_h$, so charging needs surplus in the same hour | Two separate tests: excess energy over the day, and a state of charge that ignores where the excess is. The lesson's form is stricter |
+| Losses split as $\sqrt{\eta}$ on each side | All losses on charging. A full battery can show its whole energy per cycle |
+| Power limit $\bar{P}$ is the battery's power | The template's limit is the NQC under contract, energy / 4 for a battery under four hours |
+| PRM 18%, "from a search summary" | Right, D.25-06-048, OP 6 |
+| Worst day has the highest coincident peak hour | Right |
+| First compliance year 2025 | Right ([2027 guide][g27], 4, p. 13) |
+| Hourly obligation trading was rejected in D.26-07-008 | Right. The decision found "no demonstrated need" (Conclusion of Law 20, p. 195) |
+
+**Example 4, 120 MW and 240 MWh.** This battery's NQC is 240 / 4 = 60 MW. Recalculated in Python with the lesson's loads:
+
+| Rule | Discharge in hours 18, 19, 20 (MW) | Flat purchase (MW) | Battery is worth (MW) | Charging energy (MWh) |
+|---|---|---:|---:|---:|
+| Lesson now | 94.1, 94.1, 36.9 | 434.3 | 94.1 | 255.8 |
+| Template: hourly limit 60 MW | 60.0, 60.0, 2.8 | 468.4 | 60.0 | 139.6 |
+| Decision text: hourly limit Pmax | 99.1, 99.1, 41.9 | 429.4 | 99.1 | 272.7 |
+
+The excess in hours 15 to 21 alone covers the charging energy in all three rows. The quiz question with a 100 MW
+and 180 MWh battery has the same issue: its NQC is 45 MW, so under the template the answer is 455 MW and not 420.
+The lesson can keep both as general examples if it says they are not the CPUC count.
+
 [np2]: https://www.ercot.com/files/docs/2024/06/28/02-120126_Nodal.docx
 [np4]: https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx
 [np6]: https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx
@@ -733,3 +863,15 @@ each other and are the ones to use.
 [o230]: https://www.caiso.com/documents/nov-20-2026-order-granting-waiver-request-edam-settlement-dispute-deadlines-er27-230.pdf
 [edamoct]: https://www.caiso.com/documents/extended-day-ahead-market-performance-october-report.pdf
 [bpmmi]: https://bpmcm.caiso.com/BPM%20Document%20Library/Market%20Instruments/BPM_for_Market%20Instruments_V96_Clean.doc
+[g26]: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/2026-ra-slice-of-day-filing-guide.pdf
+[g27]: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/2027-resource-adequacy-filing-guide-final.pdf
+[ug36]: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/rashowing_template_usersguide_rev36.pdf
+[ug39]: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/sod-template-users-guide-version-39.pdf
+[t36]: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/rashowingtemplate_rev36.xlsm
+[t39]: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/guides-and-resources/rashowingtemplaterev39updated-sept-2026.xlsm
+[d22]: https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M488/K540/488540633.PDF
+[d23]: https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M505/K753/505753716.PDF
+[d25]: https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M571/K237/571237404.PDF
+[d26]: https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M610/K575/610575803.PDF
+[lfa]: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/load-forecast-document---track-1-ra-decision-june-2026.pdf
+[ins27]: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/resource-adequacy-compliance-materials/load-forecast/ra-2027-demand-forecast-instructions.pdf
