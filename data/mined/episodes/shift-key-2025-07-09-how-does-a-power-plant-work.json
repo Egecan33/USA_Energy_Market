@@ -88,7 +88,7 @@
       "confidence": "high"
     },
     {
-      "text": "Three-phase power gives motors and large users a constant average supply and needs no large return wire, because the phases cancel out. Jenkins says the phases are 30 degrees apart; outside knowledge: the offset is 120 degrees.",
+      "text": "Three-phase power gives motors and large users a constant average supply and needs no large return wire, because the phases cancel out. Jenkins says the phases are 30 degrees apart; the offset is 120 degrees. Checked 2026-12-28 against University of Michigan course notes (CAD3E, chapter 10).",
       "kind": "mechanism",
       "speaker": "Jesse Jenkins",
       "at": "00:07:42",
@@ -274,7 +274,7 @@
       "confidence": "high"
     },
     {
-      "text": "The first US gas turbine boom peaked at almost 60 GW in a single year. Jenkins places it in 2005 or 2006; outside knowledge: the peak year was 2002. The plants ran little until shale gas made fuel cheap.",
+      "text": "The first US gas turbine boom peaked at almost 60 GW in a single year. Jenkins places it in 2005 or 2006, which looks too late. Checked 2026-12-28 against EIA (Today in Energy 1690): the combined-cycle building boom ran from 2000 to 2004, and yearly additions since 2005 were well below that. The plants ran little until shale gas made fuel cheap.",
       "kind": "number",
       "speaker": "Jesse Jenkins",
       "at": "00:51:01",
@@ -505,6 +505,7 @@
   "open_questions": [
     "How many urban peaking plants could batteries replace now? Jenkins says many cases, without giving a number.",
     "Will combined-cycle plants run fewer hours as wind and solar grow, and does their cost structure still work then?",
-    "Where will US spent nuclear fuel go, since no permanent site has been agreed?"
+    "Where will US spent nuclear fuel go, since no permanent site has been agreed?",
+    "Which year was the peak for new US gas turbines? Jenkins says 2005 or 2006, but EIA puts the boom in 2000 to 2004."
   ]
 }
